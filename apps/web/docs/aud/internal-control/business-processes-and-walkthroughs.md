@@ -5,6 +5,8 @@ description: "Finding significant business processes, documenting them, and walk
 
 # Business Processes and Walkthroughs
 
+<Picture name="ana" />
+
 Every number in the financial statements is the end of a process. A sale starts as a customer's order, passes through a credit check, a warehouse, a billing system, and the general ledger, and ends as a line called net sales and a note that breaks it down by product. Misstatements arise at specific points along that path, and controls are placed (or forgotten) at specific points too. To assess risk, the auditor has to see the path: which processes feed each significant account, how data moves between people and systems, what could go wrong at each step, and which controls are there to stop it.
 
 The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business processes and the design of internal controls, including the IT environment". This page covers two of the topic's tasks:
@@ -19,6 +21,8 @@ This page follows the first half of the auditor's order of work: identifying sig
 ---
 
 ## What a Business Process Is to the Auditor {/* #what-a-business-process-is-to-the-auditor */}
+
+<Picture name="invoice" />
 
 A **business process** is the set of activities that turns an economic event into recorded information. Every process has the same skeleton. A transaction is **initiated** (a customer places an order), **authorized** (credit is approved), **recorded** (a sales order and an invoice are entered), **processed** (the system prices, posts, and summarizes it, and errors are corrected), and **reported** (it reaches the general ledger, the financial statements, and the disclosures). AU-C 315 (as revised by SAS 145) requires the auditor to understand that flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor.
 
@@ -131,6 +135,8 @@ The auditor does not document every process the entity runs. The work starts fro
 </MultipleChoice>
 
 ### Direct and Indirect Data Flows {/* #direct-and-indirect-data-flows */}
+
+<Picture name="price-list" />
 
 The blueprint asks for the data flows that **directly or indirectly** affect the financial statements. A direct flow carries data that becomes an amount, such as an invoice posting to revenue. An indirect flow supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note. Indirect flows are easy to miss because no journal entry comes from them, yet a wrong credit limit or a stale price file can misstate thousands of transactions. The auditor also maps the **hand-offs**, where data moves between people or systems (a nightly interface, a file upload, a spreadsheet re-keyed into the ledger), because that is where transactions get lost, duplicated, or changed.
 
@@ -251,6 +257,8 @@ Financial close and reporting is significant in every audit because every accoun
 
 ### Processes Behind Accounting Estimates {/* #processes-behind-accounting-estimates */}
 
+<Picture name="boss" />
+
 Some significant accounts come from an estimate rather than a stream of transactions: the allowance for credit losses, a warranty reserve, an inventory write-down. An estimate has a process too, and AU-C 540 (as revised by SAS 143) requires the auditor to understand it: how management identifies the need for estimates, how it selects the **methods**, **assumptions**, and **data** it uses, how it addresses estimation uncertainty, the controls over the process, and how management reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement for issuers.
 
 The three inputs map neatly to what could go wrong. The **method** is the measurement technique, such as a spreadsheet model that applies a loss rate to each aging category; it can be the wrong technique or contain a broken formula. The **data** are the facts the method works on, such as the balances and invoice dates in the aging report; they can be incomplete or inaccurate. The **assumptions** are management's judgments about uncertain matters, such as how a coming slowdown will change loss rates; they can be unreasonable or biased. A well-designed process has a control over each: approval and protection of the model, agreement of the data to the ledger, and review of the assumptions by someone with the authority and expertise to challenge them. Comparing last year's estimate with what actually happened tells management, and the auditor, how good the process is.
@@ -300,6 +308,8 @@ AU-C 540 has the auditor understand the methods, assumptions, and data managemen
 | **Narrative** | A written description of each step: who does it, with what document or system, and what control applies | Simple processes, judgment-heavy steps, small entities |
 | **Flowchart** | Symbols linked by arrows for documents, steps, decisions, and files | Seeing sequence, decisions, and who does what at a glance |
 | **Process diagram** | Activities and hand-offs, often in a lane for each department or system, as in Business Process Model and Notation (BPMN) | Processes that cross several departments and systems |
+
+<Picture name="chart-on-board" />
 
 A narrative is easy to write but hard to scan; a gap can hide in its third paragraph. A flowchart makes gaps visible: a document that goes nowhere, a decision with no "no" branch, one person holding both the goods and the records of them. Whatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate. (The ISC section covers drawing and reading process models in more depth in [Business Process Models](../../isc/data-management/business-process-models.md).)
 
@@ -426,9 +436,13 @@ Flowcharts use a few standard symbols: a rounded box for the start or end, a rec
 
 ### What the Standards Require {/* #what-the-standards-require */}
 
+<Picture name="walk-beside" />
+
 A **walkthrough** follows a transaction from origination through the entity's processes, including its information systems, until it is reflected in the financial records, using the same documents and IT that the entity's personnel use. Walkthrough procedures usually combine inquiry, observation, inspection of relevant documentation, and reperformance of controls. AU-C 315, AS 2110, and AS 2201 describe a walkthrough in almost the same words.
 
 **Nonissuers (AU-C 315).** Within the control activities component, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over **significant risks**, controls over **journal entries** and other adjustments, controls whose **operating effectiveness the auditor plans to test** (including controls over risks that substantive procedures alone cannot address), and **others** the auditor judges appropriate. The auditor then identifies the related IT applications and general IT controls. For each identified control, the auditor must **evaluate whether it is designed effectively** and **determine whether it has been implemented by performing procedures in addition to inquiry**. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both.
+
+<Picture name="checklist" />
 
 **Issuers (AS 2110 and AS 2201).** AS 2110 requires the auditor to evaluate the design of controls relevant to the audit and determine whether they have been implemented, and paragraphs .37-.38 describe walkthroughs as a way to do it. In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand the flow of transactions for each relevant assertion, verify that it has identified the points where a material misstatement (including one due to fraud) could arise, and identify the controls management has implemented over those misstatements and over the safeguarding of assets. The auditor must do this personally or supervise those providing direct assistance (paragraph .35), and walkthroughs will frequently be the most effective way to do it (paragraph .37).
 
@@ -494,6 +508,8 @@ Under AU-C 315, the auditor identifies the controls that address risks of materi
 6. **Record** the document numbers, the people spoken to, the procedures at each step, and the conclusion on each control.
 
 At each point where important processing occurs, the standards direct the auditor to ask personnel what the prescribed procedures and controls require. These **probing questions** turn a walkthrough from a tour into an evaluation of design: "What do you do if the documents do not match?" "What happens when the nightly interface fails?" "Who does this review when you are on vacation?" "Can anyone change this field after approval?" "What other kinds of orders come through here?" The answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show.
+
+<Picture name="water-meter" />
 
 A good answer still needs a look at the latest example. The city of Baltimore sends the water bills for the county around it too. When the county saw an account with a problem, it sent the city a ticket: 11,747 of them in about three years. In December 2020, the inspectors general of the city and the county [reported](https://www.baltimorecity.gov/media/document/20-0040-iroifppdf) that 8,650 were still open, and that senior officials had been "unaware of the 8,650 open tickets." A list of exceptions is a control only if someone works through it. So after asking "What do you do when you find an error?", the auditor asks to see the last one.
 
@@ -589,13 +605,19 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 ### When the Process Changes During the Year {/* #when-the-process-changes-during-the-year */}
 
+<Picture name="old-computer" />
+
 A walkthrough of one current transaction shows the process as it runs today. If the entity replaced a system or redesigned a process during the year, today's process is not the one that recorded the earlier months. Transactions processed under both versions end up in the financial statements, so the auditor's understanding has to cover each version that processed a significant class of transactions during the period, and the evaluation of design and implementation applies to the identified controls in each. The auditing standards list the installation of significant new IT systems related to financial reporting among the events and conditions that may indicate risks of material misstatement.
 
 The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
 
-<RealExample logos="hershey" title="New software before the Halloween season" />
+<RealExample logos="hershey" title="New software before the Halloween season">
+
+<Picture name="warehouse" />
 
 A new system can also break a link in the process itself. In July 1999, Hershey switched on new software for its sales orders, warehouse messages, transportation, and billing. Orders came in, but in its peak season before Halloween the company had trouble filling them. Its [Form 10-K for 1999](https://www.sec.gov/Archives/edgar/data/0000047111/000004711100000070/0000047111-00-000070.txt) described problems with "customer service, warehousing and order fulfillment," and "lost sales, longer turnaround times." No fraud or misstatement was involved. But an auditor who had walked a sale through in the spring would have seen a process that was gone by the fall.
+
+</RealExample>
 
 **Example:** Polar Inc. moved its billing from an old system to a new ERP on July 1. The auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and the evidence of its controls, and inspects the July 1 reconciliation showing that the 4,812 open invoices and \$9,630,000 of receivables in the old system agreed to the new one.
 
@@ -659,6 +681,8 @@ At each step, the auditor asks **what could go wrong** (WCGW) that would misstat
 | Posting | A purchase is coded to the wrong account or period | Classification, cutoff |
 | Month-end | Goods received but not invoiced are not accrued | Completeness |
 
+<Picture name="packages" />
+
 Each WCGW also affects the **data** the entity produces, which is how the blueprint frames the Analysis task. If receipts can go unrecorded, the "received not invoiced" report that Grizzly uses to accrue payables is incomplete, and so is any search for unrecorded liabilities based on it. If anyone can change the vendor master file, every payment drawn from it is less reliable. This is the link to **information produced by the entity**: before the auditor uses a report as evidence, or relies on a control that uses one, it needs evidence that the report is complete and accurate, and the process controls that produce the data are part of that evidence (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md#procedures-to-validate-reliability)).
 
 <MultipleChoice id="MCQ-AUD-00381">
@@ -698,6 +722,8 @@ A what-could-go-wrong analysis links each step to an assertion. At posting, a pu
 ### Nonroutine Transactions {/* #nonroutine-transactions */}
 
 The processes in this chapter handle **routine** transactions: thousands of sales, purchases, and payroll runs that pass through the same steps and controls every day. Some transactions do not. The sale of a building, the settlement of a lawsuit, a business acquisition, or a contract with unusual terms happens rarely, often at management's initiative, and is usually recorded by a manual journal entry outside the systems that process routine transactions.
+
+<Picture name="signing" />
 
 **Nonroutine transactions** are unusual in size or nature, so they occur infrequently, and they are more likely to be misstated. They involve more management intervention in choosing the accounting, more manual handling of the data, and more complex calculations or accounting principles, and their nature can make it hard for the entity to build effective controls over them. The routine controls the walkthrough examined never touch them. For each kind of nonroutine transaction the entity had during the year, the auditor asks how it is identified, who decides the accounting, how the entry is prepared, and who reviews it. Most of the controls that answer those questions are part of the financial close and the controls over journal entries described earlier, such as review of the supporting agreement and the proposed entry by someone with the expertise and independence to challenge it.
 

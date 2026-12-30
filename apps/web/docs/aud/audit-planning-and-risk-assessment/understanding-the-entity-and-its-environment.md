@@ -5,6 +5,8 @@ description: "Understanding the entity: industry, regulation, operations, accoun
 
 # Understanding the Entity and Its Environment
 
+<Picture name="ask-the-mechanic" />
+
 An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. AU-C 315 (as revised by SAS 145) and PCAOB AS 2110 require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
 
 ---
@@ -42,6 +44,8 @@ The understanding of the entity is the auditor's frame of reference. It is used 
 
 ## External Factors {/* #external-factors */}
 
+<Picture name="newspaper" />
+
 The auditor considers the factors outside the entity that could affect its operations or the inherent risk of misstatement. The blueprint lists economic, environmental, financial reporting framework, government policy, industry, regulatory, supply chain, and technology factors. In practice these include:
 
 - **Industry conditions**: competition, demand, seasonality, and industry-specific accounting practices
@@ -77,6 +81,8 @@ External factors are conditions outside the entity that affect its operations or
 ### Economic Concepts the Exam Tests {/* #economic-concepts-the-exam-tests */}
 
 The blueprint expects candidates to understand a few basic economic ideas and to connect them to audit risk.
+
+<Picture name="too-many-tents" />
 
 **Supply and demand.** The market price of a product settles where the quantity buyers want equals the quantity sellers offer. When demand falls (the demand curve shifts left), prices and quantities fall. For the auditor, falling demand raises questions about inventory obsolescence and write-downs to net realizable value, and about whether long-lived assets are impaired.
 
@@ -127,11 +133,15 @@ columns h=420 $ lines=3
 - green Auditor // 8,000 // at $220 | 1760000
 ```
 
+<Picture name="fuel-stop" />
+
 Real products sit far apart on this scale. In 2014, when the price of gasoline fell 28% in less than six months, the [U.S. Energy Information Administration](https://www.eia.gov/todayinenergy/detail.php?id=19191) told readers not to expect much more driving. It put the short-term elasticity of gasoline at only 0.02 to 0.04, in absolute value. At that rate, it takes a 25% to 50% fall in the price to raise driving by 1%. Air travel for vacations is elastic, according to the same article: a price that is 10% higher cuts it by more than 10%.
 
 **Profit maximization.** A firm maximizes profit by producing up to the point where **marginal revenue** (the revenue from one more unit) equals **marginal cost** (the cost of one more unit). Production beyond that point adds more cost than revenue.
 
 **The business cycle.** Economies move through four phases: **expansion**, **peak**, **recession** (contraction), and **trough**, after which expansion begins again. Recessions raise many audit risks at once: weaker collections, impairments, covenant violations, and going concern doubts.
+
+<Picture name="three-workers" />
 
 **Economic indicators.** Indicators are grouped by when they move relative to the economy. **Leading** indicators change before the economy does (examples include stock prices, building permits, new orders, and the gap between long-term bond yields and short-term rates). **Coincident** indicators move with it (gross domestic product, industrial production, personal income, payroll employment). **Lagging** indicators change afterward (the unemployment rate, consumer price inflation, the prime rate). The blueprint names several specific measures:
 
@@ -187,7 +197,7 @@ $$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demand
 
 It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
 
-<RealExample logos="winnebago" title="Motor homes in a recession" />
+<RealExample logos="winnebago" title="Motor homes in a recession">
 
 The recession of 2008 and 2009 shows how far apart two companies can be. Winnebago makes motor homes, which people buy when they have money to spare. Its revenue fell 76% from fiscal 2007 to fiscal 2009 ([Form 10-K for fiscal 2009](https://www.sec.gov/Archives/edgar/data/0000107687/000089710109002143/wgo094796_10k.htm)):
 
@@ -205,9 +215,15 @@ columns h=380 max=1000 lines=1
 - 2009 | 212
 ```
 
-<RealExample logos="dollar-tree" title="Household basics in the same recession" />
+</RealExample>
+
+<RealExample logos="dollar-tree" title="Household basics in the same recession">
+
+<Picture name="price-basket" />
 
 Dollar Tree sells household basics at low prices. In its [fiscal 2009](https://corporate.dollartree.com/_assets/_f62ce33f0e49f98e68424b06444b5b94/dollartreeinfo/db/893/7741/annual_report/2dbd075a-ade5-4e06-9cfa-d66575cb083a.pdf), sales at its existing stores rose 7.2%, and it wrote of "increases in the demand for basic, consumable products". So one economy brought two companies different risks. At Winnebago, they were in unsold inventory and a plant being closed. At Dollar Tree, they were those of fast growth.
+
+</RealExample>
 
 **Cross-price elasticity of demand** measures how the quantity demanded of one product responds to a change in the price of another:
 
@@ -255,6 +271,8 @@ Cross-price elasticity of demand equals the percentage change in the quantity de
 
 ## Internal Factors {/* #internal-factors */}
 
+<Picture name="robot-clerk" />
+
 Next the auditor looks at the entity itself. The blueprint groups the internal factors that define the nature of an entity as its operations, ownership and governance structure, investment and financing plans, selection of accounting policies, objectives and strategies, and adoption and use of technologies, including artificial intelligence.
 
 - **Operations**: products and services, revenue sources, key customers and suppliers, locations and segments, and related party relationships
@@ -294,6 +312,8 @@ For issuers, part of the understanding is the entity's responsibilities under th
 | **404** | Management reports annually on the effectiveness of internal control over financial reporting (404(a)); for larger public companies, the auditor also attests to it (404(b)) |
 | **406** | The company discloses whether it has a code of ethics for its senior financial officers, and if not, why not |
 | **407** | The company discloses whether its audit committee includes at least one financial expert, and if not, why not |
+
+<Picture name="clubhouse" />
 
 An honest report on weak controls is not enough: the company has to fix them. In January 2019, the SEC [charged four companies](https://www.sec.gov/news/press-release/2019-6) for reporting material weaknesses in their internal control year after year without fixing them. Grupo Simec had done so for 10 years in a row, and Lifeway Foods for 9. An SEC official said, "Disclosure of material weaknesses is not enough without meaningful remediation." All four settled without admitting or denying the SEC's findings.
 
@@ -337,6 +357,8 @@ Section 407 is a disclosure requirement: the company discloses whether its audit
 
 An entity's objectives and strategies bring **business risks**: conditions, events, or actions that could keep the entity from achieving its objectives or carrying out its strategies. Business risk is broader than the risk of material misstatement. It includes that risk, but many business risks never reach the financial statements, so the auditor is not responsible for identifying or assessing all of them. The auditor's interest is in the business risks that could lead to a material misstatement.
 
+<Picture name="retired" />
+
 Some have an immediate effect on the statements. A shrinking customer base, for example, raises the risk that receivables will not be collected, so the allowance for credit losses may be understated. Others have a longer-term effect: the same shrinking customer base, combined with a weak economy, may eventually raise substantial doubt about the entity's ability to continue as a going concern. Still others, such as the chance that a key engineer will retire in a few years, may matter a great deal to the business without creating any risk of misstatement in this year's statements.
 
 ```drawing
@@ -366,9 +388,13 @@ svg h=880
 
 **Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
 
-<RealExample logos="peloton" title="From slow sales to an inventory reserve" />
+<RealExample logos="peloton" title="From slow sales to an inventory reserve">
+
+<Picture name="exercise-bike" />
 
 Peloton, which sells exercise bikes, shows a business risk on its way into the statements. In the year ended June 30, 2022, its revenue fell 11%, but its inventory rose 18%, to about \$1.1 billion. The company added \$222 million to its inventory reserves for "excess inventory we do not expect to sell above cost" ([Form 10-K](https://www.sec.gov/Archives/edgar/data/1639825/000163982522000117/pton-20220630.htm)). The business risk is that people stop buying bikes. The risk of material misstatement is that the bikes in the warehouse are carried at more than they will bring, which is a matter of valuation. An auditor who follows the business sees it before opening the ledger.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00206">
 
@@ -392,6 +418,8 @@ Business risk is broader than the risk of material misstatement, and the auditor
 AU-C 315 also requires the auditor to understand the **measures used, internally and externally, to assess the entity's financial performance**. Inside the entity, these include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay. Outside it, analysts' forecasts, credit rating agencies, lenders' debt covenants, and comparisons with competitors all judge the entity by its numbers.
 
 The purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. A measure can also show unexpected results or trends that the auditor should ask about, such as a division that lands exactly on budget every quarter. Understanding the measures therefore helps the auditor identify risks of material misstatement, including risks due to fraud.
+
+<Picture name="loan" />
 
 **Example:** Polar Inc.'s loan agreement requires it to keep its ratio of debt to EBITDA below 3.0, and its regional managers earn bonuses for beating quarterly sales budgets. Both measures put pressure on the same numbers: revenue and earnings. The auditor plans more work on revenue cutoff at the end of each quarter and on year-end expense accruals that may be understated.
 
@@ -467,6 +495,8 @@ The auditor obtains an understanding of the entity's **system of internal contro
 - **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities, then evaluates whether the system appropriately supports the preparation of the financial statements.
 - **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate. (Before SAS 145, these were called "controls relevant to the audit.") For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
 
+<Picture name="ceo-cfo-sign" />
+
 Controls that operate across the whole organization rather than within one process are often called **entity-level controls**. Examples are the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most entity-level controls work indirectly, by making the process-level controls more reliable, so a weakness in them tends to affect many assertions at once. A few, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.
 
 The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well.
@@ -515,6 +545,8 @@ Entity-level controls operate across the whole organization: the tone at the top
 
 ## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
+<Picture name="bike-buyer" />
+
 The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows and performing and documenting a walkthrough, and [Risk and Control Matrices](../internal-control/risk-and-control-matrices.md) covers concluding whether transaction-level controls are effectively designed and placed in operation.
 
 <MultipleChoice id="MCQ-AUD-00211">
@@ -562,6 +594,8 @@ The understanding comes from many sources: inquiries of management and others, p
 </MultipleChoice>
 
 ### Information From Prior Audits and Other Engagements {/* #information-from-prior-audits-and-other-engagements */}
+
+<Picture name="notes" />
 
 On a recurring audit, much of what the auditor knows about the client comes from earlier work: prior-year audit documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AU-C 315 lets the auditor draw on this information, with three requirements:
 

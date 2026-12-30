@@ -12,6 +12,7 @@ import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
 import drawings from "./plugins/drawings";
 import remarkDrawings from "./plugins/remark-drawings";
+import remarkPictures from "./plugins/remark-pictures";
 import remarkRealExamples from "./plugins/remark-real-examples";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
@@ -124,13 +125,14 @@ const config: Config = {
           // remarkPracticeAnswers moves each open-ended question's answer
           // under it, as a <PracticeQuestion>. rehypeSectionCodes sets the
           // sections' codes (FAR, AUD, ...) in their own typeface.
-          // remarkDrawings draws the `drawing` fences, and
-          // remarkRealExamples finds the logos for the headings of the real
-          // examples.
+          // remarkDrawings draws the `drawing` fences, remarkRealExamples
+          // finds the logos of the real examples, and remarkPictures sets the
+          // pictures beside the text.
           remarkPlugins: [
             remarkMath,
             remarkDrawings,
             remarkRealExamples,
+            remarkPictures,
             remarkMultipleChoice,
             remarkQuestionIds,
             remarkPracticeAnswers,

@@ -5,6 +5,8 @@ description: "How to prepare the statement of changes in stockholders' equity, c
 
 # Statement of Changes in Stockholders' Equity
 
+<Picture name="pigeonholes" />
+
 The **statement of changes in stockholders' equity** (also called the **statement of shareholders' equity**) reconciles the beginning and ending balance of each component of equity for the period. The balance sheet shows equity at a point in time, and the income statement shows one period's earnings; this statement shows how equity got from one balance sheet to the next. It is the linking statement: net income and other comprehensive income flow in from the period statements, owner transactions such as stock issuances and dividends are added, and the ending balances flow out to the equity section of the balance sheet. FAR asks you to prepare it from a trial balance, correct it, and agree it to supporting documents. This chapter covers what the statement must show, the items that change each column, a complete example, and the errors to look for.
 
 ---
@@ -33,6 +35,8 @@ ASC 505-10-50-2 requires disclosure of the changes in each separate component of
 </MultipleChoice>
 
 ### Reconciling Shares Outstanding {/* #reconciling-shares-outstanding */}
+
+<Picture name="split-share" />
 
 The disclosure covers shares as well as dollars, so the statement usually adds a column for the number of shares of each class beside its dollar column. The share columns follow their own rules. Shares **issued** rise with new issuances and stock dividends, change in proportion to a stock split, and fall when shares are retired. Shares **outstanding** are the shares issued less the shares held in treasury, so they also fall when treasury stock is bought and rise when it is reissued. Treasury shares receive no dividends, so a stock dividend is computed on the shares outstanding at the time, not on all shares issued.
 
@@ -147,6 +151,8 @@ A 5% stock dividend is a small stock dividend, recorded at fair value: 5,000 new
 
 ### Conversions and Retirements {/* #conversions-and-retirements */}
 
+<Picture name="buy-back" />
+
 Several transactions move amounts between columns without changing total equity, and one that looks similar does change it. Converting **preferred stock** into common stock moves the preferred stock's carrying amount, its par value plus any APIC from issuing it, into the common stock and APIC columns, so total equity is unchanged. **Retiring treasury stock** removes the shares' cost from the treasury stock column and takes the same amount out of common stock at par and out of APIC or retained earnings for the rest, so again the total does not move. Converting **bonds** into common stock is different, because a liability becomes equity. When bonds convert on their original terms, their carrying amount, including any unamortized discount or premium, is credited to common stock and APIC, no gain or loss is recognized, and total equity rises by that carrying amount. Neither conversion appears in the statement of cash flows; both are disclosed as noncash financing activities.
 
 Grizzly Inc. converts bonds with a face amount of \$200,000 and an unamortized discount of \$6,000 into 8,000 shares of \$1 par common stock. Its common stock column rises by \$8,000 and its APIC column by \$186,000, so total equity increases by \$194,000. If Grizzly instead converted preferred stock carried at \$194,000 into the same shares, the same \$194,000 would move into common stock and APIC, but the preferred stock column would fall by the same amount, leaving total equity unchanged.
@@ -236,7 +242,9 @@ stack max=1006000 December 31
 - green 201000 $201,000 ;; Net income and OCI
 ```
 
-<RealExample logos="ralph-lauren" title="Where a year's profit went" />
+<RealExample logos="ralph-lauren" title="Where a year's profit went">
+
+<Picture name="shirts" />
 
 A real company can earn a great deal and add little to its equity. In fiscal 2026, Ralph Lauren earned \$941 million, but its equity rose by only about \$253 million, to \$2.84 billion. It added \$627 million to treasury stock, including shares withheld for its employees' taxes, and it declared \$221 million of dividends, while stock-based compensation and OCI added about \$160 million ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm)). By our arithmetic, the shares and the dividends together took about 90 cents of every dollar that it earned:
 
@@ -249,6 +257,8 @@ stack max=941 Net income: $941 million
 - dark 221 $221 million ;; Dividends declared
 - (hatch) 93 $93 million ;; Left over
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00136">
 
@@ -326,6 +336,8 @@ The stock split changes only the par value and the number of shares, so it has n
 </MultipleChoice>
 
 #### Opening Balance Adjustments in Comparative Statements {/* #opening-balance-adjustments-in-comparative-statements */}
+
+<Picture name="dusty-files" />
 
 Two kinds of change usually explain an adjusted opening balance of retained earnings: correcting an error in statements already issued (a prior period adjustment) and changing to a new accounting principle, which is generally applied retrospectively. A third, a change in reporting entity, is rarer: every period presented is restated for the new group of companies, opening balances included. A change in accounting estimate, such as a new useful life or a revised warranty rate, never adjusts an opening balance; it is accounted for prospectively, in the net income of the current and future periods. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
 
@@ -425,6 +437,8 @@ The reclassification adjustment removes a gain from AOCI in the year it is reali
 </MultipleChoice>
 
 ### Noncontrolling Interest {/* #noncontrolling-interest */}
+
+<Picture name="stake" />
 
 In consolidated financial statements, NCI is presented within equity, separately from the parent's equity, in its own column. It increases for the noncontrolling shareholders' share of the subsidiary's net income and OCI, and decreases for dividends paid to them. A subsidiary's NCI that begins the year at \$45,000, is allocated \$12,000 of net income and \$2,000 of OCI, and receives \$5,000 of dividends ends the year at \$54,000. Only the dividends paid to the noncontrolling shareholders reduce NCI; dividends the subsidiary pays to the parent are intercompany transfers and are eliminated in consolidation.
 

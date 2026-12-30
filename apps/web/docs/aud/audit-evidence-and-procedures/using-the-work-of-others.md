@@ -5,6 +5,8 @@ description: "Using internal auditors, direct assistance, specialists, and IT au
 
 # Using the Work of Others
 
+<Picture name="quinn" />
+
 Few audits are performed by the engagement team alone. Internal auditors know the business, specialists bring expertise in valuation or actuarial science, IT auditors test systems, and other audit firms may audit a subsidiary in another country ([Group Audits](./group-audits.md) has a chapter of its own). The standards let the auditor use all of this work, but only after evaluating it, and the auditor keeps **sole responsibility** for the opinion in every case except one: making reference to another auditor in a group audit. This chapter covers the internal audit function (including direct assistance), management's and the auditor's specialists, and IT auditors, then closes with the responsibility principle that ties them together.
 
 | Whose Work | AICPA Standard | PCAOB Standard |
@@ -48,9 +50,13 @@ stairs
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
-<RealExample logos="worldcom" title="Internal auditors who answered to the finance chief" />
+<RealExample logos="worldcom" title="Internal auditors who answered to the finance chief">
+
+<Picture name="late-audit" />
 
 The people to whom a function reports matter so much because they can hold it back. WorldCom's own internal auditors found the company's fraud in June 2002, after its chief financial officer had asked them to put off their audit. A committee of its board [said in 2003](https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) that internal audit had "reported in most respects to" that same officer, and that "its duties generally did not include financial reporting matters." A function in that position cannot easily question the chief financial officer's own work.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00583">
 
@@ -92,6 +98,8 @@ Even a strong internal audit function cannot take over the external auditor's ju
 
 ### Direct Assistance {/* #direct-assistance */}
 
+<Picture name="directs-work" />
+
 When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AU-C 610 adds safeguards:
 
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
@@ -119,6 +127,8 @@ Under AU-C 610, internal auditors providing direct assistance work under the ext
 </MultipleChoice>
 
 ### Using the Work of Others in an Integrated Audit {/* #using-the-work-of-others-in-an-integrated-audit */}
+
+<Picture name="consultant" />
 
 In an integrated audit of an issuer, the auditor reports on internal control over financial reporting as well as on the financial statements, and AS 2201 widens the circle of people whose work it may use. Besides internal auditors, the circle includes other company personnel and third parties working under the direction of management or the audit committee, such as a compliance group that tests controls or a consulting firm the audit committee hires to test them.
 
@@ -173,11 +183,17 @@ A **specialist** is an individual or organization with expertise in a field **ot
 
 Common examples include valuation experts (complex financial instruments, real estate, business combinations), actuaries (pensions, insurance reserves), engineers (environmental remediation estimates), and geologists (oil, gas, and mineral reserves).
 
-<RealExample logos="exxonmobil" title="Oil reserves, estimated by the company's own experts" />
+<RealExample logos="exxonmobil" title="Oil reserves, estimated by the company's own experts">
+
+<Picture name="rock-core" />
 
 An oil company's report shows management's specialists at work. ExxonMobil's own geologists and engineers estimate its reserves, and for 2025 that estimate drove \$21.4 billion of depreciation and depletion on \$228.2 billion of oil and gas property. [Its auditor's report](https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf), dated February 18, 2026, says that "the specialists' qualifications were understood and the Corporation's relationship with the specialists was assessed." The auditor then evaluated their methods and assumptions, tested the data they had used, and evaluated their findings.
 
+</RealExample>
+
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
+
+<Picture name="report" />
 
 Under the AICPA's standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion, with one exception (a key audit matter), because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to one when that helps explain the modification, and it must then say that the reference does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains the exception and sets these rules beside the PCAOB's.
 
@@ -201,6 +217,8 @@ The actuary is a management's specialist: an expert in a field other than accoun
 ### Working With an Auditor's Specialist {/* #working-with-an-auditors-specialist */}
 
 Using an auditor's specialist takes more than checking credentials. Under AU-C 620, the auditor first decides how much work to do on the specialist's work, considering the nature of the matter, its risks of material misstatement, the significance of the specialist's work to the audit, the auditor's experience with the specialist's earlier work, and whether the specialist is subject to the firm's quality management policies (a specialist employed by the firm usually is).
+
+<Picture name="hotel-appraiser" />
 
 The auditor then agrees with the specialist, in writing when appropriate, on four matters:
 
@@ -261,6 +279,8 @@ AU-C 620 requires the auditor to evaluate the adequacy of its specialist's work,
 
 A management's specialist helps to prepare the very numbers that the auditor is testing, so its report is not evidence until the auditor has looked behind it. Under AU-C 501, the auditor of a nonissuer does three things, to the extent necessary given how much the specialist's work matters to the audit: evaluate the specialist's competence, capabilities, and objectivity; obtain an understanding of the work; and evaluate whether the work is appropriate evidence for the relevant assertion.
 
+<Picture name="dentist-car" />
+
 **Competence** has to be in the right specialty. An actuary who knows property and casualty insurance may know little about pensions. **Objectivity** turns largely on who pays the specialist:
 
 - **Employed by the entity.** The threat to objectivity is always there. An employee cannot ordinarily be regarded as more objective than the entity's other employees, whatever the title. To understand the work, the auditor asks the specialist and management about it.
@@ -314,6 +334,8 @@ A management's specialist has expertise in a field other than accounting or audi
 </MultipleChoice>
 
 ### One Field, Two Appraisers {/* #one-field-two-appraisers */}
+
+<Picture name="field-appraiser" />
 
 Polar Inc., a nonissuer, bought a field for a new warehouse and later sold part of it. In Year 1, it gives up the plan, so it has to test the field, carried at \$6,000,000, for impairment. The only cash the field will bring in is its price when it is sold, so its fair value decides whether there is a loss, and how large it is. Polar engages an appraiser, who values it at \$6,500,000: 50 acres at \$130,000 an acre. Management concludes that there is no loss.
 
@@ -418,9 +440,13 @@ table Whose specialist? | PCAOB
 
 The PCAOB treats income taxes and information technology as parts of accounting and auditing, so experts in those two are ordinary members of the team, not specialists. Under the AICPA's standard, it depends on the expertise. Someone who interprets complex tax law is a specialist, and someone who knows how to account for deferred taxes is not.
 
-<RealExample logos="hca-healthcare" title="Two sets of actuaries for one number" />
+<RealExample logos="hca-healthcare" title="Two sets of actuaries for one number">
+
+<Picture name="two-actuaries" />
 
 HCA Healthcare runs hospitals, and it records a liability for malpractice claims, including claims that no one has made yet. At December 31, 2025, it was \$2.044 billion. [Ernst & Young's report](https://s23.q4cdn.com/949900249/files/doc_financials/2024/ar/HCA-2025-Annual-Report-to-Shareholders-FINAL.pdf), dated February 10, 2026, describes both kinds of specialist at work on it. HCA had used actuaries, so the auditor's work included "assessing the actuarial analyses performed by management and its actuaries," testing the claims data that they had used, and looking back at how earlier estimates had turned out. The auditor also developed a range of its own to compare with HCA's number, "with the involvement of our actuarial specialists." HCA is an issuer, and the opinion is unqualified. The auditor's specialists come up in a **critical audit matter**, which the next section turns to.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02089">
 
@@ -516,6 +542,8 @@ The rules differ by the kind of client. For an issuer, AS 1210 no longer forbids
 ---
 
 ## IT Auditors on the Engagement Team {/* #it-auditors-on-the-engagement-team */}
+
+<Picture name="servers" />
 
 **IT auditors** are professionals with specialized knowledge of information technology who help the engagement team understand and test IT. They are typically involved when the entity's systems are complex, when IT general controls (access, program change, IT operations) must be evaluated, when automated application controls are tested, or when data integrity or cybersecurity is a concern.
 

@@ -5,6 +5,8 @@ description: "Quality management under SQMS and the PCAOB's QC 1000, engagement 
 
 # Quality Management
 
+<Picture name="staff-class" />
+
 Good audits do not happen by accident. They depend on a firm that hires and trains the right people, accepts only engagements it can handle, supervises the work, and checks afterward whether it got things right. The standards call this **quality management**, and they address it at two levels: the firm's system as a whole and each individual engagement. Recent years brought the biggest change in this area in decades. AICPA firms moved from a checklist-style system of quality control to a risk-based system of quality management on December 15, 2025, and the PCAOB's new standard for issuer audit firms, **QC 1000**, took effect on December 15, 2026. This chapter covers the AICPA firm-level standard (SQMS 1), engagement quality reviews, quality management on each engagement (AU-C 220), the PCAOB's QC 1000, and monitoring and remediation.
 
 ---
@@ -17,6 +19,8 @@ Good audits do not happen by accident. They depend on a firm that hires and trai
 - the engagement reports issued by the firm or its engagement partners are appropriate in the circumstances.
 
 Reasonable assurance is high but not absolute; no system can guarantee that every engagement is flawless.
+
+<Picture name="no-meeting" />
 
 When a firm has no working system, the damage is not one bad audit. In May 2024, [the SEC found](https://www.sec.gov/news/press-release/2024-51) that failures at BF Borgers, which audited hundreds of small public companies, had reached more than 1,500 filings from January 2021 through June 2023. The SEC said that the staff copied the prior year's workpapers and changed only the dates, wrote up planning meetings that never took place, and left out required engagement quality reviews. These were audits under the PCAOB's standards, before QC 1000 took effect. The firm paid \$12 million and was permanently barred from auditing public companies. It settled without admitting or denying the findings.
 
@@ -82,6 +86,8 @@ SQMS 1 has eight components. The resources component includes technological reso
 The old quality control standards told firms which policies to have. SQMS 1 instead asks each firm to manage the risks it actually faces. Through its risk assessment process, the firm establishes **quality objectives** for each component, identifies and assesses **quality risks** (risks with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective), and designs and implements **responses** to those risks. A small firm that only performs compilations will end up with a much simpler system than a large firm that audits banks.
 
 Some responses are required of every firm regardless of its risk assessment. These **specified responses** include policies for identifying engagements that need an engagement quality review, for obtaining confirmations of independence, and for dealing with complaints and allegations.
+
+<Picture name="boss" />
 
 Responsibility is assigned to people. The firm's managing partner (or equivalent) has **ultimate responsibility and accountability** for the system. Other individuals are assigned operational responsibility for the system as a whole, for independence, and for monitoring and remediation. At least annually, the individual with ultimate responsibility evaluates, on behalf of the firm, whether the system is providing reasonable assurance that its objectives are being achieved.
 
@@ -173,6 +179,8 @@ For nonissuer engagements, SQMS 1 leaves the choice largely to the firm: its pol
 
 ### Who Can Serve {/* #who-can-serve */}
 
+<Picture name="audit" />
+
 The reviewer must have the competence, capability, time, and authority to perform the review, and must comply with ethical requirements, including objectivity and independence. Objectivity is hard to maintain when reviewing your own past decisions, and the two standards deal with a former engagement partner differently. AS 1220 sets a fixed **cooling-off period**: a person who served as engagement partner on either of the two audits before the one under review cannot be its engagement quality reviewer, so the partner sits out **two years**. (The smallest firms, with fewer than five issuer audit clients and fewer than ten partners, can be exempt.) SQMS 2 sets no fixed period. It requires the firm's policies to **address the threat to objectivity** when a former engagement partner is appointed as the reviewer. A firm may do that with a cooling-off period of its own, and a suitable length depends on the facts and circumstances of the engagement, such as how much the significant judgments have changed since the individual led it.
 
 Suppose that a partner led the audits of Grizzly Industries, an issuer, for Years 1 and 2. For the Year 3 audit, the two audits before it are Years 1 and 2, and for the Year 4 audit, they are Years 2 and 3. The partner led at least one of each pair, so the partner can review neither. The two audits before Year 5 are Years 3 and 4, so the partner may review that one.
@@ -211,6 +219,8 @@ An engagement quality reviewer must be objective, and objectivity is hard to kee
 </MultipleChoice>
 
 ### What the Reviewer Does {/* #what-the-reviewer-does */}
+
+<Picture name="aud/3.8/second-look" />
 
 The review is an evaluation, not a second audit. The reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, evaluates the basis for the team's conclusions on independence, and reads the financial statements and the proposed report. The reviewer is not expected to reperform audit procedures.
 
@@ -263,7 +273,11 @@ An engagement quality review is an objective evaluation of the significant judgm
 
 ### When the Reviewer Has Concerns {/* #when-the-reviewer-has-concerns */}
 
+<Picture name="held-report" />
+
 An engagement quality reviewer who disagrees with the team does not take over the team's work, and does not simply sign off with a note of dissent either. SQMS 2 sets out an escalation path instead. If the reviewer has concerns that the team's significant judgments, or the conclusions reached on them, are not appropriate, the reviewer notifies the engagement partner. If the concerns are not resolved to the reviewer's satisfaction, the reviewer notifies the appropriate individuals in the firm that the engagement quality review **cannot be completed**. The firm's policies name those individuals (for example, whoever appoints the firm's reviewers) and may require consultation inside or outside the firm. A disagreement between the team and the reviewer is also a difference of opinion, so the firm's policies for resolving differences of opinion, covered in the next section, apply as well. Until it is resolved, the review is not complete, and the timing rules above hold up the report.
+
+<Picture name="signs-report" />
 
 The PCAOB reaches the same place through concurring approval. Under AS 1220, the reviewer may provide concurring approval of issuance only if, after performing the review with due professional care, the reviewer is not aware of a **significant engagement deficiency**: the team failed to obtain sufficient appropriate evidence, the team reached an inappropriate overall conclusion, the report is not appropriate in the circumstances, or the firm is not independent of the client.
 
@@ -291,6 +305,8 @@ SQMS 2 gives the reviewer an escalation path. She first notifies the engagement 
 ## Quality Management on the Engagement {/* #quality-management-on-the-engagement */}
 
 The firm's system creates the environment; the engagement partner applies it to a specific engagement. **SAS 146** rewrote AU-C 220, *Quality Management for an Engagement Conducted in Accordance With GAAS*, for engagements for periods beginning on or after December 15, 2025.
+
+<Picture name="team" />
 
 Under AU-C 220, the **engagement partner** has overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout. The engagement partner is responsible for:
 
@@ -343,6 +359,8 @@ Under AU-C 220, the engagement partner has overall responsibility for managing a
 
 ### Information Found After Acceptance {/* #information-found-after-acceptance */}
 
+<Picture name="search" />
+
 A firm decides to accept or continue an engagement with the information it has at the time. Sometimes the team learns something later that would have changed the answer: management misled the firm about why it changed auditors, an owner is under investigation for fraud, or the entity's integrity is not what it seemed. AU-C 220 makes the engagement partner the link back to the firm. If the engagement team becomes aware of information that may have caused the firm to decline the engagement had the firm known it before accepting or continuing, the engagement partner communicates that information **promptly to the firm**, so that the firm and the engagement partner can take the necessary action.
 
 The partner does not decide alone. SQMS 1 requires the firm to have policies for this situation, and they may call for consultation within the firm or with legal counsel, considering whether a professional, legal, or regulatory requirement obliges the firm to continue, and discussing the possible action with management and those charged with governance. If the firm decides to withdraw, it informs management and those charged with governance of the decision and the reasons, and considers whether it must report the withdrawal to a regulator.
@@ -369,6 +387,8 @@ The firm decides to accept or continue a client with the information it has at t
 ### Consultation and Differences of Opinion {/* #consultation-and-differences-of-opinion */}
 
 Two of the engagement partner's engagement performance duties decide what happens when the team is unsure or divided.
+
+<Picture name="phonecall" />
 
 **Consultation.** The engagement partner takes responsibility for the team consulting on difficult or contentious matters, on matters the firm's policies say require consultation, and on other matters the partner judges need it, at the appropriate level inside or outside the firm. Asking the question is not the end of it. AU-C 220 requires the engagement partner to determine that the nature and scope of the consultation, and the conclusions resulting from it, are **agreed with the party consulted**, and that the conclusions agreed have been **implemented**.
 
@@ -414,6 +434,8 @@ When members of the engagement team disagree, or the team disagrees with the eng
 
 ## The PCAOB's QC 1000 {/* #the-pcaobs-qc-1000 */}
 
+<Picture name="government" />
+
 For firms registered with the PCAOB, **QC 1000**, *A Firm's System of Quality Control*, replaces the PCAOB's interim quality control standards. The PCAOB adopted it in May 2024 and the SEC approved it in September 2024. Its effective date was postponed from December 15, 2025 to **December 15, 2026**.
 
 QC 1000 follows the same risk-based design as SQMS 1 and has the same **eight components**: two processes (the firm's risk assessment process and monitoring and remediation) and six others (governance and leadership; ethics and independence; acceptance and continuation; engagement performance; resources; and information and communication). It also requires the firm to **evaluate its system annually** and report the results to the PCAOB on **Form QC**. Only a firm with engagements under PCAOB standards, whether it leads the audit or plays a substantial role in it, has to operate the system, evaluate it, and file. Registration alone does not bring those duties.
@@ -447,6 +469,8 @@ QC 1000, the PCAOB's quality control standard for registered firms, follows the 
 
 ## Monitoring and Remediation {/* #monitoring-and-remediation */}
 
+<Picture name="magnifier" />
+
 A system of quality management is only as good as the firm's ability to tell whether it works. Under SQMS 1, the firm designs **monitoring activities**, which combine ongoing monitoring built into the firm's work (such as reviewing how policies are applied) with periodic activities, most importantly **inspections of completed engagements**, selected so that each engagement partner is inspected on a cycle.
 
 When monitoring identifies findings, the firm:
@@ -457,6 +481,8 @@ When monitoring identifies findings, the firm:
 4. designs and implements **remedial actions**, then checks whether they worked.
 
 Information from outside the firm feeds the same process. AICPA members' firms that perform accounting and auditing work undergo **peer review**: a system review of the whole quality management system for firms that perform audits or examinations, or an engagement review for firms whose highest level of service is reviews, compilations, or agreed-upon procedures. Firms that audit issuers are also inspected by the **PCAOB**, annually if they audit more than 100 issuers and at least every three years otherwise.
+
+<Picture name="three-folders" />
 
 **Example:** During its annual internal inspection, the firm that audits Ursa Security finds that three engagement files, including Ursa Security's, did not document the assessed risks of material misstatement at the assertion level. The firm evaluates the finding as a deficiency, because the same gap appeared on several engagements. The root-cause analysis shows that staff were not trained on the new risk assessment templates. The firm requires training, updates its templates, and checks the next round of inspected files to confirm the fix worked.
 
@@ -513,6 +539,8 @@ flow
 - Is it pervasive too? | No > Reasonable assurance, except for it ;; Like a qualified opinion
 - (end) No reasonable assurance ;; Like an adverse opinion
 ```
+
+<Picture name="too-many" />
 
 **Example:** A firm's monitoring shows that one of its smaller regional offices ignored many firm policies because the office's leaders focused on revenue over quality. The deficiency is severe, because it goes to the office's culture and its compliance with firm policies, but not pervasive, because it is confined to a small office. If it has not been fixed by the evaluation date, the managing partner concludes that, except for matters related to that deficiency, the system provides reasonable assurance, and the firm acts promptly and informs the affected teams.
 

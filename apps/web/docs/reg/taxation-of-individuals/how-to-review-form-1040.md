@@ -5,17 +5,23 @@ description: "How to review Form 1040: work a diagnostic message and find where 
 
 # How to Review Form 1040
 
+<Picture name="magnifier" />
+
 Three topics in Area IV of the REG blueprint, Federal Taxation of Individuals, end with the same pair of tasks at the **Analysis** skill level: review Form 1040 and the source data behind it to determine whether the gross income, the adjusted gross income (AGI) and taxable income, or the losses reported are complete and accurate, and resolve the discrepancies that automated diagnostic and validation checks identify. A task-based simulation can hand you a stack of Forms W-2, 1099, and K-1, a draft return, and a list of software messages, and ask what is wrong. Answering takes more than knowing the rules. It takes a method for working each message and a map of where each item belongs on the return.
 
 This chapter supplies both. It starts with how to work a diagnostic message, including what to do when an information return does not match the return. Then comes a one-page reference to where each common item goes on the 2026 Form 1040, followed by notes on the information returns behind the most common errors, from Forms 1099-R and SSA-1099 to Form W-2G, and a worked example that takes one couple's stack of forms to the return. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md); this chapter shows where they land on the return. [Review Exercise: Form 1040](./reviewing-form-1040.md) then puts the method and the map to work on two complete returns for tax year 2026.
 
 ## How to Work a Diagnostic Message {/* #how-to-work-a-diagnostic-message */}
 
+<Picture name="exhibits" />
+
 A business return is built from a trial balance. Form 1040 is built mostly from **information returns** (Forms W-2, 1099, K-1, 1098, and 5498) plus a few client records, such as a settlement agreement or last year's return. Tax software checks that assembly in two ways.
 
 **Validation checks** test whether the return agrees with itself and with the information returns entered: each schedule's total reaches its Form 1040 line, the Forms W-2, box 1 add up to line 1a, every Form 1099 appears where its boxes belong (box 8 of Form 1099-INT on line 2a, not on Schedule B), a partner's self-employment earnings from Schedule K-1, box 14 reach Schedule SE, and required forms such as Form 8889 (HSA) or Form 7203 (S corporation loss) are attached. The IRS runs the same match: its automated underreporter program compares information returns with the returns filed, and an unmatched Form 1099 produces a notice.
 
 **Diagnostics** are review notes that flag a likely mistake in substance: tax-exempt interest entered as taxable, a K-1 loss without a basis computation, a capital loss beyond the annual limit, a broker-reported wash sale with no adjustment, or a Schedule C that loses money year after year. Both kinds of message tell you where to look. Neither tells you the answer.
+
+<Picture name="marked-return" />
 
 Work every message the same way:
 
@@ -63,6 +69,8 @@ Working the message means tracing the amount to its source and classifying it. M
 </MultipleChoice>
 
 ### Information Returns That Do Not Match {/* #information-returns-that-do-not-match */}
+
+<Picture name="two-savers" />
 
 Many messages come from a mismatch between the return and an information return. Three situations come up again and again, and each has a set way to handle it.
 
@@ -118,6 +126,8 @@ A missing Form 1099 is never a reason to leave income off the return. Cash tips 
 
 #### Early Withdrawal Penalties {/* #early-withdrawal-penalties */}
 
+<Picture name="coin-jar" />
+
 A Form 1099-INT can report a cost along with the income. When a depositor cashes in a certificate of deposit before it matures, the bank keeps part of the interest as a penalty. It reports the full interest in box 1 and the penalty in box 2. The two go on different lines: the whole box 1 amount goes on Schedule B, so the return agrees with the form, and the penalty is an adjustment to income on Schedule 1. Because it is an adjustment, the penalty is deductible whether or not the taxpayer itemizes, and it is deductible in full even when it exceeds the interest. A draft that reports only the net interest usually reaches the right AGI, but its Schedule B does not match the IRS's copy of the form.
 
 > **Example:** Kodiak Bank's Form 1099-INT for Ines shows \$1,500 of interest in box 1 and a \$400 early withdrawal penalty in box 2. She reports \$1,500 on Schedule B and deducts \$400 on Schedule 1. Her AGI includes \$1,100 from the account either way, but only this way does the return match the form.
@@ -140,6 +150,8 @@ The interest and the penalty go on separate lines: the \$900 in box 1 on Schedul
 </MultipleChoice>
 
 #### A Form the Taxpayer Disputes {/* #a-form-the-taxpayer-disputes */}
+
+<Picture name="house-painter" />
 
 An information return is evidence, and it can be wrong. In 1991, a federal appeals court heard the case of a house painter in El Paso, [Portillo v. Commissioner](https://static.case.law/f2d/932/html/1128-01.html). The painter had reported \$10,800 from one contractor for 1984, and the contractor's Form 1099 said \$35,305. The painter agreed that \$3,125 had been missed, which brought the total to \$13,925, exactly the checks that the contractor could show. The contractor said that the other \$21,380 had been paid in cash, with nothing to prove it. The IRS taxed the painter on the whole gap because of the form, and the court held that the form alone was not enough: the IRS's notice "lacks any 'ligaments of fact.'"
 
@@ -202,6 +214,8 @@ A payer can make a mistake, or report a payment that it never made, and a taxpay
 
 #### The IRS's Match and the CP2000 {/* #the-irs-match-and-the-cp2000 */}
 
+<Picture name="form-wall" />
+
 The IRS receives a copy of almost every form in the stack. In its 2025 fiscal year, it received about 4.5 billion information returns. Its Automated Underreporter Program, which matches them with people's returns, closed about 987,000 cases in which it had sent a notice, and assessed about \$5.9 billion more in tax and interest ([IRS Data Book, Table 3-8](https://www.irs.gov/pub/irs-pdf/p55b.pdf)).
 
 What people get wrong depends a good deal on what the IRS can see. For tax years 2014 to 2016, it estimates that about 1% of wages were misreported, since they come with a Form W-2 and withholding. For income with substantial reporting but no withholding, the figure was 6%, and for income with little or no reporting, such as a sole proprietor's, it was 55% ([IRS Publication 5869](https://www.irs.gov/pub/irs-pdf/p5869.pdf)).
@@ -226,6 +240,8 @@ When a return and a form differ, the IRS usually sends a [**CP2000**](https://ww
 | Agrees | The signed response form. No amended return is needed if nothing else changes. |
 | Agrees with part, or disagrees | The response form, a signed statement that says why, and copies (never originals) of the papers that prove it |
 | Has other income, credits, or expenses to report | Form 1040-X as well, with "CP2000" written on top |
+
+<Picture name="letter" />
 
 The answer is due within 30 days of the notice's date, or 60 days for a taxpayer outside the United States, and the IRS may give more time to someone who asks for it. On a joint return, both spouses sign. A taxpayer who does not answer gets a statutory notice of deficiency by certified mail, which gives 90 days to petition the Tax Court, and then a bill. And a taxpayer who agrees should look at other years too. If the same form was missed before, amend those returns.
 
@@ -371,6 +387,8 @@ Form 1040 subtracts the Schedule 1 adjustments to reach AGI, and then the deduct
 
 ### Retirement Distributions and Social Security Benefits {/* #retirement-distributions-and-social-security-benefits */}
 
+<Picture name="ira-shares" />
+
 Two more information returns feed the income lines. **Form 1099-R** reports distributions from pensions, 401(k) plans, and IRAs: the gross distribution in box 1, the taxable amount in box 2a (which the payer may leave undetermined), federal tax withheld in box 4, and a distribution code in box 7. Form 1040 shows each gross distribution and its taxable part on separate lines, so the reviewer's job is to decide the taxable part from the facts, not to copy box 1. Three checks catch most errors:
 
 - **Rollovers.** A direct rollover (code G) to a traditional IRA or another employer plan is not taxable. When an employer plan pays an eligible rollover distribution to the participant instead, it must withhold 20%, and only the amount the participant deposits in an IRA or another plan within 60 days escapes tax. To roll over the whole distribution, the participant must make up the withheld amount from other funds; any part not rolled over is taxable.
@@ -415,6 +433,8 @@ Provisional income is AGI before the benefits (\$22,000), plus tax-exempt intere
 
 #### Qualified Charitable Distributions {/* #qualified-charitable-distributions */}
 
+<Picture name="check" />
+
 An IRA owner who is 70½ or older can have the IRA's custodian pay part of a distribution straight to a charity. This **qualified charitable distribution** (QCD) is excluded from gross income, up to \$100,000 a year (indexed for inflation since 2024), and it counts toward the owner's required minimum distribution for the year. The price of the exclusion is that the gift is not also deductible as a charitable contribution. Even for an owner who itemizes, the exclusion is usually worth more than the deduction, because it keeps AGI lower, and AGI drives the medical and charitable floors and the taxation of Social Security benefits.
 
 A transfer qualifies only if it meets every condition. It must come from an IRA, not a 401(k) or other employer plan. It must go directly from the custodian to the charity, not through the owner's hands. And the charity must be a public charity, not a donor-advised fund, a supporting organization, or most private foundations. The custodian reports the whole distribution on Form 1099-R, often with all of it shown as taxable, so the return reports the gross distribution, leaves the QCD out of the taxable amount, and checks the "QCD" box on line 4c.
@@ -457,6 +477,8 @@ A qualified charitable distribution must meet each condition: the owner is 70½ 
 
 #### Pensions With After-Tax Contributions {/* #pensions-with-after-tax-contributions */}
 
+<Picture name="money-back" />
+
 A pension from a qualified employer plan is taxable except for the employee's own after-tax contributions, and those come back a little at a time, not all at once. Under the **Simplified Method**, which applies to most annuities paid from qualified plans, the tax-free part of each monthly payment is the employee's after-tax contributions divided by a number of expected payments set by his or her age on the annuity starting date. For an annuity paid over one life, the numbers are:
 
 | Age when payments begin | Number of payments |
@@ -491,6 +513,8 @@ Fay was 67 on her annuity starting date, so the table gives 210 expected payment
 </MultipleChoice>
 
 #### Loans From an Employer Plan {/* #loans-from-an-employer-plan */}
+
+<Picture name="cash" />
 
 Many 401(k) plans let participants borrow from their own accounts. A loan within the limits of §72(p), generally no more than the lesser of \$50,000 or the greater of half the vested balance or \$10,000, and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code in box 7, even though the participant receives no cash.
 
@@ -535,6 +559,8 @@ A loan offset is an actual distribution, so it can be rolled over, and an offset
 </MultipleChoice>
 
 #### Medicare Premiums and Tax Withheld From Benefits {/* #medicare-premiums-and-tax-withheld-from-benefits */}
+
+<Picture name="hospital" />
 
 Form SSA-1099 reports Social Security benefits before anything is withheld from them. Box 3 is the total paid during the year, including the Medicare premiums deducted from the monthly payments and any federal income tax withheld at the retiree's request, which box 6 also shows. Box 4 subtracts benefits the retiree repaid, and box 5, the net benefits, is the amount that enters the taxable benefits computation.
 
@@ -605,6 +631,8 @@ Rae is under 59½ and not disabled, so the distribution is not qualified, and th
 
 #### Roth Conversions {/* #roth-conversions */}
 
+<Picture name="piggybank" />
+
 A **Roth conversion** moves money from a traditional IRA to a Roth IRA. It is taxed like a distribution from the traditional IRA: the converted amount is taxable except for its share of basis, figured with the same pro rata ratio as above, in which the conversion is added to the year-end value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs. Two things set it apart from an ordinary early distribution. The 10% additional tax does not apply to a conversion, whatever the owner's age, and Form 1099-R shows code 2 for an owner under 59½ to say so. And a conversion is final: since 2018, it can no longer be recharacterized back to a traditional IRA.
 
 The pro rata ratio is what trips up a "backdoor" Roth, in which a taxpayer whose income is too high for a Roth contribution makes a nondeductible contribution to a traditional IRA and then converts it. If the taxpayer has no other traditional IRA money, the conversion is mostly basis and nearly tax free. If he or she also has a pretax rollover IRA, most of the conversion is taxable, because the basis is spread over every IRA.
@@ -629,6 +657,8 @@ Jon's \$7,500 of basis is spread over all of his traditional IRAs: the year-end 
 </MultipleChoice>
 
 ### Wages on Form W-2 {/* #wages-on-form-w-2 */}
+
+<Picture name="ferelith" />
 
 Line 1a takes box 1 of each Form W-2, and box 1 is already net of the pay that is excluded from income tax: elective deferrals to a 401(k) or 403(b) plan (box 12, code D or E), employer HSA contributions (code W), and pretax health premiums. Boxes 3 and 5, Social Security and Medicare wages, are often higher, because elective deferrals are still subject to payroll taxes. The other box 12 codes need the same care. Code C, the taxable cost of group-term life coverage over \$50,000, is already included in box 1. Code DD, the cost of employer-sponsored health coverage, is reported for information only and is never taxable. A draft that uses box 5, or adds box 12 amounts to box 1, overstates wages.
 
@@ -811,6 +841,8 @@ Gifted shares generally take the donor's basis and holding period. The shares we
 
 #### Shares From Employee Stock Options {/* #shares-from-employee-stock-options */}
 
+<Picture name="option-shares" />
+
 When an employee exercises a nonqualified stock option, the bargain element (the stock's value at exercise minus the price paid) is compensation. The employer includes it in box 1 of Form W-2 and also reports it in box 12 with code V. The employee's basis in the shares is the price paid plus that income, which equals the shares' value at exercise, and the holding period starts the day after the exercise, not at the grant.
 
 The broker's Form 1099-B does not reflect this. For shares from options granted since 2014, brokers report only the price the employee paid as basis, even though the shares are covered securities. A draft that copies the broker's basis taxes the bargain element twice, once as wages and again as capital gain. The taxpayer reports the sale on Form 8949 with the basis the broker reported, code B, and an adjustment that reduces the gain by the compensation already taxed.
@@ -845,6 +877,8 @@ The \$15,000 bargain element was taxed as wages when Mia exercised the option, s
 </MultipleChoice>
 
 #### Reinvested Dividends {/* #reinvested-dividends */}
+
+<Picture name="coins" />
 
 Many investors have a mutual fund reinvest their dividends and capital gain distributions in more shares. Each reinvestment is a purchase. The distribution is taxed in the year it is paid, as Form 1099-DIV reports, and the shares it buys take a basis equal to the amount reinvested and a holding period that starts on the reinvestment date. So when the investor sells, basis is the original investment plus every distribution that was reinvested. Distributions taken in cash are taxed the same way but buy nothing, so they add nothing to basis.
 
@@ -893,6 +927,8 @@ The amount realized is \$900,000 - \$50,000 = \$850,000, and the adjusted basis 
 </MultipleChoice>
 
 ### Nonemployee Compensation on Form 1099-NEC {/* #nonemployee-compensation-on-form-1099-nec */}
+
+<Picture name="invoice" />
 
 Form 1099-NEC reports fees paid to someone who is not an employee. When the work is a trade or business, carried on regularly for profit, the fees belong on Schedule C with the expenses of earning them, and the net profit is subject to self-employment tax on Schedule SE, half of which is then an adjustment to income. Schedule 1, line 8z is for income that has no line of its own and does not come from a business. A draft that enters business fees there skips the expenses, the self-employment tax, and the deduction for half of it, so the correction usually lowers AGI while it raises the total tax.
 
@@ -1083,6 +1119,8 @@ Astrid and Linus file a joint return for 2026. Astrid works for Polar Inc., and 
 | Form 1099-NEC, a music school | \$41,000 |
 | Form 1099-B, Sun Bear Securities | Grizzly Inc. shares, proceeds \$38,000; Panda Growth Fund, proceeds \$31,000; no basis for either |
 
+<Picture name="couple" />
+
 Their notes add what the forms do not say:
 
 - They took the standard deduction in 2025.
@@ -1118,6 +1156,8 @@ Code G is a direct rollover, and moving money from a 401(k) plan to a traditiona
 </MultipleChoice>
 
 #### A Wrong Form, and No Form {/* #a-wrong-form-and-no-form */}
+
+<Picture name="piano-tuner" />
 
 Linus asks the school for a corrected form and reports what he earned. The \$850 from neighbors came with no form, and it is income all the same. For payments made in 2026, a business generally files a Form 1099-NEC or 1099-MISC only when it pays someone \$2,000 or more in the year, up from \$600 ([26 U.S.C. 6041](https://www.law.cornell.edu/uscode/text/26/6041)). The \$2,000 is adjusted for inflation for payments made after 2026. And a neighbor who pays for a personal service files nothing at all. So more income than before comes with no form.
 
@@ -1164,6 +1204,8 @@ doc Form 8949, Part II ;; Long-term, with box E checked
 - Column (e), basis | 36,500
 - (total) Column (h), gain | $1,500
 ```
+
+<Picture name="old-shares" />
 
 Because the broker reported no basis to the IRS, there is nothing to adjust. The right basis goes in column (e), and box E at the top of Part II tells the IRS that the form had none. If the broker had reported a wrong basis to the IRS, they would leave it in column (e) and correct it in column (g), with code B in column (f). Line 7a is \$1,500 + \$4,600 = \$6,100, not the draft's \$49,000.
 

@@ -5,6 +5,8 @@ description: "Audit data analytics: preparing data, the four kinds of analytics,
 
 # Audit Data Analytics
 
+<Picture name="exhibits" />
+
 For most of auditing's history, the auditor looked at a sample because looking at everything was impossible. **Audit data analytics (ADAs)** change that: with the right data and software, the auditor can analyze every transaction in a population, find the handful that look wrong, and focus the work there. This chapter covers what ADAs are and the process for performing them, the data skills the blueprint tests (how relational databases are structured, measurement scales, requesting and transforming data), the four categories of analytics, how ADAs are used at each stage of the audit, and how to read and act on the results. The reliability of the underlying data is covered in [Reliability of Data and Information](./reliability-of-data-and-information.md).
 
 ---
@@ -12,6 +14,8 @@ For most of auditing's history, the auditor looked at a sample because looking a
 ## What Audit Data Analytics Are {/* #what-audit-data-analytics-are */}
 
 Audit data analytics are techniques for discovering and analyzing **patterns, anomalies, and other useful information** in the data underlying an audit, often across **entire populations**, through analysis, modeling, and visualization. They can be used in risk assessment, tests of controls, substantive procedures, and the overall conclusion.
+
+<Picture name="packages" />
 
 **Example:** The audit team at Bear Co. compares every sales transaction recorded during the year with the shipping records. The analysis flags 47 sales totaling \$218,000 that were recorded with no shipment within 15 days. Instead of hoping a random sample of invoices would hit a cutoff problem, the team now knows exactly which transactions to examine.
 
@@ -63,6 +67,8 @@ Most accounting data lives in **relational databases**, which organize data into
 - Each column is a **field**, also called an **attribute** (customer name, invoice date, amount).
 - A **primary key** is a field that uniquely identifies each record in a table, such as the invoice number.
 - A **foreign key** is a field in one table that refers to the primary key of another, which is how tables are linked. The customer number on each invoice is a foreign key pointing to the customer table.
+
+<Picture name="customer-cards" />
 
 **Normalization** is the process of organizing tables so that each fact is stored only once. In a normalized design, a customer's address is kept in the customer table, not repeated on every invoice. That reduces redundancy and prevents inconsistencies, such as one invoice showing an old address and another the new one. For the auditor, the practical consequence is that answering most questions requires **joining** tables through their keys.
 
@@ -169,6 +175,8 @@ Raw data rarely arrive ready to analyze. Auditors often describe preparation as 
 | **Load** | Import the prepared data into the analysis tool | Truncated or corrupted records during import |
 
 Every transformation should be documented, and the auditor should confirm that the prepared data still reconcile to the source totals. Cleaning that silently drops records is a common way for an analysis to go wrong.
+
+<Picture name="same-card" />
 
 **Example:** Koala Inc.'s payroll system reports 7 checks for the December 5 payday, totaling \$20,400. The file that the auditor receives holds 8 rows and \$23,000. The \$2,600 difference is check 704, which is in the file twice and in the system once, so the auditor removes the copy. The other two problems are fixed, not deleted: the auditor corrects the date of check 703, which an office abroad typed with the day first, and looks up the missing employee number in the payroll system. Dropping check 706 because its row is hard to use would leave the file \$2,700 short.
 
@@ -279,6 +287,8 @@ Descriptive analytics answer what happened, diagnostic analytics why it happened
 
 ADAs help identify where misstatements are most likely: unusual growth by product line or customer, journal entries posted at odd hours, by unusual users, or in round amounts, and digit patterns that depart from what **Benford's Law** predicts.
 
+<Picture name="fake-vendor" />
+
 **Example:** Planning the audit of Grizzly Inc., the team runs a Benford's Law analysis on all vendor payments over \$1,000. Payments beginning with the digit 8 occur far more often than expected. Investigation finds a procurement clerk who set up a fictitious vendor and billed between \$8,000 and \$8,999 each time, staying just under the \$10,000 level that requires a manager's approval.
 
 Say that an 8 begins 10% of the payments. Benford's Law predicts about 5%, so the eights stand far above the line while every other digit stays close to it:
@@ -346,6 +356,8 @@ Four kinds of data do not fit:
 - **Amounts set by policy or price**, such as fixed fees or a price list, which cluster at a few values
 - **Small populations**, where the digit counts are too few to settle into any pattern
 
+<Picture name="price-list" />
+
 In data like these, the leading digits reflect the numbering system, the cap, or the price list, so a departure from Benford's Law is not a sign of misstatement and the analysis produces false alarms instead of evidence.
 
 **Example:** Sloth Security's auditor considers two Year 2 populations for a Benford's Law test. Sloth's 30,000 vendor payments run from \$20 to \$400,000 and come from ordinary purchasing, so they suit the test. Its 4,800 monthly monitoring charges are billed at contract rates of \$250 or \$275, so every charge begins with the digit 2. That result reflects the price list, not a misstatement, and the test would tell the auditor nothing about the charges.
@@ -373,6 +385,8 @@ ADAs can test a control across the whole population instead of a sample: checkin
 
 ### Tests of Details {/* #tests-of-details */}
 
+<Picture name="delivery-truck" />
+
 ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB amendments effective for fiscal years beginning on or after December 15, 2025, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
 
 <MultipleChoice id="MCQ-AUD-00549">
@@ -399,6 +413,8 @@ ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue
 ### Journal Entry Analytics {/* #journal-entry-analytics */}
 
 In every audit, AU-C 240 requires the auditor to test the appropriateness of journal entries, as a response to the risk of [management override](../audit-planning-and-risk-assessment/fraud-risk.md#management-override-a-fraud-risk-in-every-audit). Analytics let the auditor examine every entry in the year and pick out those with fraud characteristics, but two steps make the selection trustworthy.
+
+<Picture name="hidden-page" />
 
 **First, prove the population is complete.** An analysis of a journal entry file that is missing entries could miss exactly the ones that matter. The usual check is a **roll-forward**: for each account, the beginning balance (agreed to the prior year's audited balances) plus the debits and minus the credits in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as a liability, the credits add and the debits subtract. Any difference means entries are missing from the file or the file holds entries the ledger does not, and the auditor resolves it before selecting anything.
 
@@ -456,9 +472,13 @@ svg w=760 h=790
 <circle cx="16" cy="760" r="16" fill="var(--quiet)" /><text x="50" y="773">Effective date</text><circle cx="406" cy="760" r="13" fill="none" stroke="var(--text)" stroke-width="6" /><text x="438" y="773">Posting date</text>
 ```
 
-<RealExample logos="interface" title="A late entry, just enough to round up" />
+<RealExample logos="interface" title="A late entry, just enough to round up">
+
+<Picture name="carpet-tiles" />
 
 Dates are one clue. A late entry made by hand, with little behind it, is another. In October 2015, the first draft of a quarter at Interface, which makes carpet tiles, came to 2 cents a share less than the 31 cents that analysts expected. [The SEC found](https://www.sec.gov/files/litigation/admin/2020/33-10854.pdf) that a manager told the staff to find "a pick up of about 740k," that manual entries followed the same day, and that the last, worth a fifth of a cent, was just enough to round up to 31. Entries like these, it said, regularly had "nothing more than an email or oral directive" behind them. Interface settled in 2020 without admitting or denying the findings.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00550">
 
@@ -550,6 +570,8 @@ Match the chart to the question. Bar charts compare categories, line charts show
 
 **Regression analysis** models the relationship between the amount being audited and one or more drivers, then compares the model's prediction with the recorded amount.
 
+<Picture name="stadium-seats" />
+
 **Example:** The auditor models Cub Entertainment's monthly revenue using active subscribers, average ticket price, and a seasonal index. The model predicts December revenue of \$4.2 million; recorded revenue is \$5.1 million. The \$900,000 difference exceeds the auditor's threshold. Investigation shows that management recorded \$850,000 of gift card sales as revenue instead of deferring them as a contract liability.
 
 **Variance analysis** compares recorded amounts with budgets, prior periods, or benchmarks, such as identifying Kodiak Partners' departments that overspent budget by more than 10% and corroborating management's explanations. **Trend analysis** looks for unusual changes over time, such as a buildup of Bear Co.'s inventory over three years or a falling allowance-to-receivables ratio.
@@ -576,6 +598,8 @@ Regression gives an expectation, here \$2,400,000, and the \$350,000 difference 
 A regression's prediction is only as good as the model behind it, so before relying on one the auditor asks three questions.
 
 **How well does the model fit?** The **coefficient of determination**, $R^2$, runs from 0 to 1 and gives the share of the variation in the account that the drivers explain. An $R^2$ of 0.94 means the drivers explain 94% of the month-to-month variation. A low $R^2$ means the prediction can miss by a wide margin, so the expectation is too imprecise to detect much.
+
+<Picture name="fake-receipt" />
 
 **Are the drivers independent of the amount being audited?** A driver built from the same records, such as receivables used to model sales, moves with any misstatement: a fictitious sale raises both, so the model predicts the misstatement instead of revealing it. Nonfinancial operating data from outside the accounting records, such as attendance or units shipped, make the best drivers.
 
@@ -668,6 +692,8 @@ buckets h=230
 - ![lost-records] A data problem
   - A ship date left blank in the file
 ```
+
+<Picture name="catheter-desk" />
 
 Asking for the ordinary explanation first is the habit to learn. In 2023, bills to Medicare for one kind of catheter rose by more than 5,000% in a year, for another kind by 163%, and for a third by about 16%. Before the agency that runs Medicare called anything wrong, it looked for an ordinary reason, such as a new product. For the first two, [it wrote in 2024](https://www.govinfo.gov/content/pkg/FR-2024-09-27/html/2024-22054.htm), it "was unable to identify a clear justification for the increases," so it left them out of the figures it uses to measure other providers. It left the third alone.
 

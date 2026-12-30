@@ -1,10 +1,18 @@
 import type { ReactNode } from "react";
 import Link from "@docusaurus/Link";
-import clsx from "clsx";
+import { Building2 } from "lucide-react";
 
 import type { Logo } from "@site/plugins/remark-real-examples";
 import InfoTip from "@site/src/components/InfoTip";
 import styles from "./styles.module.css";
+
+type Props = {
+  title: string;
+  /** The logos, as JSON. */
+  logos: string;
+  /** What tells the example. */
+  children: ReactNode;
+};
 
 /**
  * What a company's logo is there for, and what it does not mean. The license
@@ -25,22 +33,25 @@ function Note({ owner }: { owner: string }): ReactNode {
 }
 
 /**
- * The heading of an example about a real company, over the paragraph that tells
- * it: what it is, a short title, and the company's logo. A chapter writes
- * <RealExample logos="costco" title="..." />, and
+ * An example about a real company: a label on a line that fades out, as over a
+ * practice question, what the example shows, the companies' logos in a row
+ * under it, the paragraphs that tell it, and a line that ends it. A chapter
+ * writes <RealExample logos="costco" title="..."> around the paragraphs, and
  * plugins/remark-real-examples.ts finds the logos' files, sizes, and owners.
  *
- * One logo stands beside the title, with its note after the label. Two or more
- * stand in a row under it, each with a note of its own. The paragraph names
- * each company, so a screen reader skips the logos themselves.
+ * Each logo has a note beside it. The paragraphs name each company, so a
+ * screen reader skips the logos themselves.
  */
-export default function RealExample({ title, logos: data }: { title: string; logos: string }): ReactNode {
-  const logos = JSON.parse(data) as Logo[];
-  const several = logos.length > 1;
+export default function RealExample({ title, logos, children }: Props): ReactNode {
   return (
-    <div className={clsx(styles.example, several && styles.several)}>
+    <div className={styles.example}>
+      <div className={styles.label}>
+        <Building2 aria-hidden />
+        Real-world example
+      </div>
+      <div className={styles.title}>{title}</div>
       <div className={styles.logos}>
-        {logos.map(({ owner, src, wide, tall }) => (
+        {(JSON.parse(logos) as Logo[]).map(({ owner, src, wide, tall }) => (
           <span key={src} className={styles.logo}>
             <img
               src={src}
@@ -49,17 +60,11 @@ export default function RealExample({ title, logos: data }: { title: string; log
               decoding="async"
               style={{ width: `${wide}em`, height: `${tall}em` }}
             />
-            {several && <Note owner={owner} />}
+            <Note owner={owner} />
           </span>
         ))}
       </div>
-      <div className={styles.heading}>
-        <div className={styles.label}>
-          Real-world example
-          {!several && <Note owner={logos[0].owner} />}
-        </div>
-        <div className={styles.title}>{title}</div>
-      </div>
+      {children}
     </div>
   );
 }

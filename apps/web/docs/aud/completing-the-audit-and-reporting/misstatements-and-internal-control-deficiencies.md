@@ -5,6 +5,8 @@ description: "Evaluating misstatements, and telling significant deficiencies fro
 
 # Misstatements and Internal Control Deficiencies
 
+<Picture name="audit" />
+
 By the end of fieldwork the auditor has a list of everything that went wrong: amounts that were misstated and controls that did not work. Before forming an opinion, the auditor has to decide what that list adds up to. Do the uncorrected misstatements make the financial statements materially misstated? How serious are the control failures, and who must be told about them? This chapter covers the types of misstatements, how the auditor accumulates them and prepares a summary, how uncorrected misstatements are evaluated, and how control deficiencies are classified and communicated. It follows AU-C 450 and AU-C 265 for nonissuers, with the PCAOB differences noted.
 
 ---
@@ -67,6 +69,8 @@ When the auditor's evidence supports a range of reasonable amounts and managemen
 
 ## Accumulating Misstatements {/* #accumulating-misstatements */}
 
+<Picture name="paper-clips" />
+
 The auditor accumulates every misstatement identified during the audit except those that are **clearly trivial**: amounts so small that they would be inconsequential individually or in the aggregate, judged by size, nature, or circumstances. Firms commonly set the clearly trivial threshold at a small percentage of materiality, often 5% or less. "Clearly trivial" is a much lower bar than "not material." A misstatement that is not clearly trivial must be accumulated and evaluated even if it looks immaterial on its own.
 
 ```drawing
@@ -84,6 +88,8 @@ The auditor communicates all accumulated misstatements to the appropriate level 
 1. A pattern of corrected misstatements can reveal a **control deficiency**.
 2. A material misstatement found by the auditor that the entity's controls would not have caught is an indicator of a **material weakness**, even after management corrects it.
 3. The nature and number of misstatements may show that others probably exist, so the audit plan needs revising.
+
+<Picture name="plan" />
 
 **Example.** The auditor of Grizzly Industries finds 14 misstatements in revenue totaling \$380,000, which exceeds materiality in the aggregate. Management corrects all 14, so the financial statements are no longer misstated. But Grizzly's controls did not catch them, so the auditor evaluates whether the deficiencies in revenue controls amount to a material weakness, and communicates them accordingly.
 
@@ -118,6 +124,8 @@ The auditor accumulates every misstatement identified during the audit except th
 ### When Management Examines an Area or Declines to Correct {/* #when-management-examines-an-area-or-declines-to-correct */}
 
 Two follow-ups to the request for corrections come up often. First, when the misstatements found suggest a wider problem, such as errors in a sample that project to a large amount, the auditor may ask management to examine the whole class of transactions, account balance, or disclosure, find the cause, determine the actual misstatement, and correct it. Management's examination does not show that the area is now right, because the auditor has not tested it. So when management has examined an area at the auditor's request and corrected the misstatements it found, the auditor **performs additional audit procedures to determine whether misstatements remain**.
+
+<Picture name="tilted-scale" />
 
 Second, management may decline to correct some or all of the misstatements the auditor communicates. The auditor then **obtains an understanding of management's reasons** for not making the corrections and takes that understanding into account in evaluating whether the financial statements as a whole are free from material misstatement. The reasons can reveal something. If management records every correction that raises income and declines every one that lowers it, the pattern is an indicator of possible bias in management's judgments, which the auditor weighs along with the amounts.
 
@@ -167,6 +175,8 @@ Materiality was set at the planning stage, often using estimated or interim resu
 
 ### Then Evaluate Individually and in the Aggregate {/* #then-evaluate-individually-and-in-the-aggregate */}
 
+<Picture name="pebbles" />
+
 The auditor considers whether the uncorrected misstatements are material **individually or in the aggregate**, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from **prior periods** that carry into the current year.
 
 That effect can be measured in two ways. Suppose that Panda Industries' warranty liability is \$60,000 too low at the end of the year, and that \$45,000 of it was already missing a year ago. Only \$15,000 went wrong in this year's income, but the year-end balance sheet is wrong by all \$60,000. In Staff Accounting Bulletin 108, the SEC's staff tells public companies to look at it both ways, so that a small error cannot build up, year after year, into a large one that nobody corrects.
@@ -213,6 +223,8 @@ Materiality for Honey Entertainment is \$500,000 of pretax income. The auditor's
 | 4 | Revenue recorded as other income | Factual (classification) | No effect | None | None |
 | | **Total** | | **Overstated \$255,000** | **Overstated \$160,000** | **Understated \$95,000** |
 
+<Picture name="receipts" />
+
 The \$180,000 misclassification in item 4 does not enter the income total, because it moves revenue between two lines without changing pretax income. Quantitatively, the \$255,000 overstatement of income is about half of materiality. The auditor now considers the qualitative factors below; if none applies, the uncorrected misstatements are immaterial and the opinion is not affected. Management's written representations will include a statement that management believes the effects of the uncorrected misstatements are immaterial, with this summary attached.
 
 The working paper usually also lists the misstatements management **corrected**, in a separate section with the same columns. They no longer affect the financial statements, but they show where the entity's controls failed. Unless everyone charged with governance also manages the entity, the auditor tells those charged with governance about the material ones that its procedures brought to management's attention; auditors of issuers tell the audit committee about every one, other than clearly trivial ones, that might not have been detected except through the audit (see [Communications with Audit Committees](./communications-with-audit-committees.md#uncorrected-misstatements)).
@@ -256,7 +268,9 @@ A misstatement below materiality can still be material because of its nature or 
 | **Segments** | The amount is small for the entity but material to a reportable segment |
 | **Fraud** | The misstatement results from an intentional act, which raises questions about management's integrity |
 
-<RealExample logos="fannie-mae" title="Just enough earnings for the top bonus" />
+<RealExample logos="fannie-mae" title="Just enough earnings for the top bonus">
+
+<Picture name="house" />
 
 Fannie Mae shows the second factor in the table. According to an [SEC complaint](https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf), its own systems said at the end of 1998 that it needed \$439 million more of expense. It recorded \$240 million and left out \$199 million, or 4.3% of its earnings before taxes. With that left out, the SEC said, earnings per share were just high enough for the top bonus. Fannie Mae [settled in 2006](https://www.sec.gov/news/press/2006/2006-80.htm) without admitting or denying the allegations.
 
@@ -281,9 +295,13 @@ svg h=390
 <circle cx="143" cy="230" r="13" fill="var(--text)" /><text x="143" y="84" text-anchor="middle" font-weight="500">$3.10</text><text class="ax" x="0" y="140">With the whole expense,</text><text class="ax" x="0" y="188">the SEC said</text>
 ```
 
-<RealExample logos="kraft-heinz" title="A small error that still called for a restatement" />
+</RealExample>
+
+<RealExample logos="kraft-heinz" title="A small error that still called for a restatement">
 
 Intent counts too. In May 2019, Kraft Heinz said that several employees in its procurement area had recorded supplier rebates and costs at the wrong time, for years. In 2017, net income was off by about \$69 million out of \$11 billion, or about 0.6% (we worked it out). The company said that no single year was off by a "quantitatively material" amount, and it restated anyway, "due to the qualitative nature of the matters identified in the investigation, including the number of years over which the misconduct occurred" ([Form 8-K](https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm)).
+
+</RealExample>
 
 :::tip
 
@@ -310,6 +328,8 @@ A misstatement below materiality can still be material because of its nature or 
 
 ### The Effect on the Opinion {/* #the-effect-on-the-opinion */}
 
+<Picture name="report" />
+
 If uncorrected misstatements are material, individually or in the aggregate, and management will not correct them, the financial statements are materially misstated and the auditor modifies the opinion. For example, Kodiak Partners has \$180,000 of uncorrected misstatements against materiality of \$200,000, and they include an overstatement of revenue that lets Kodiak meet a loan covenant. The auditor concludes they are material in the aggregate. Because their effect is confined to a few accounts, the auditor issues a **qualified opinion**; if the effect were pervasive, the opinion would be adverse.
 
 <MultipleChoice id="MCQ-AUD-01044">
@@ -334,6 +354,8 @@ If uncorrected misstatements are material, individually or in the aggregate, and
 A **classification misstatement** puts an amount on the wrong line: a current liability reported as noncurrent, or a selling expense reported in cost of sales. It does not change the total the two lines share, so the auditor does not decide its materiality by comparing its size with overall materiality alone. The auditor weighs qualitative considerations instead: the effect on debt covenants and other contractual requirements, on individual line items and subtotals, and on key ratios.
 
 That judgment can go either way. A classification misstatement may be immaterial even though it exceeds the materiality used for other misstatements, if it is small relative to the line items it affects and changes neither the income statement nor any key ratio. A smaller one can be material if it changes a subtotal or ratio that users rely on.
+
+<Picture name="loan" />
 
 **Example.** Materiality for Grizzly Industries is \$400,000. Grizzly reported a \$600,000 long-term note receivable in other noncurrent assets rather than in long-term investments, two lines of \$8 million and \$12 million. The amount exceeds materiality, but it is small relative to both lines and changes no subtotal, income, or key ratio, so the auditor can conclude it is immaterial. Grizzly also reported \$250,000 of debt due within a year as long-term. That amount is below materiality, but Grizzly's loan agreement requires a current ratio of at least 1.5. With current assets of \$3,800,000 and reported current liabilities of \$2,500,000, Grizzly shows a ratio of 1.52; with the debt classified correctly, current liabilities are \$2,750,000 and the ratio falls to 1.38, a covenant violation. That misstatement is material.
 
@@ -376,6 +398,8 @@ A classification misstatement is evaluated with qualitative considerations, such
 Uncorrected misstatements go to those charged with governance as well as to management. The auditor communicates the uncorrected misstatements to those charged with governance, together with the effect they may have, individually or in the aggregate, on the opinion in the auditor's report, and asks that they be corrected. The communication identifies **material** uncorrected misstatements individually. It also covers the effect of uncorrected misstatements related to **prior periods** on the relevant classes of transactions, account balances, and disclosures and on the financial statements as a whole.
 
 Small items need not each get their own line. When there are a large number of individually immaterial uncorrected misstatements, the auditor may communicate their **number and overall monetary effect** rather than the details of each one. A material misstatement is never folded into such a total, and the request for correction is made even though management has already declined.
+
+<Picture name="board" />
 
 **Example.** Panda Industries' uncorrected misstatements are a \$450,000 overstatement of inventory, which the auditor judges material, and 38 small cutoff and pricing errors, each above the clearly trivial threshold, that together overstate pretax income by \$95,000. The auditor's communication to Panda's audit committee describes the inventory misstatement on its own and explains that it will lead to a modified opinion if it is not corrected, reports the 38 small errors as one group with their count and total, describes the effect of the uncorrected misstatements carried from the prior year, and asks that all of them be corrected.
 
@@ -433,6 +457,8 @@ Severity depends on two questions: **how likely** is it that the deficiency coul
 
 Certain findings are **indicators of a material weakness**: fraud of any size by senior management, a restatement of previously issued statements to correct a material misstatement, a material misstatement found by the auditor that the entity's controls would not have caught, and ineffective oversight of financial reporting by those charged with governance.
 
+<Picture name="pays-alone" />
+
 **Example.** At Sloth Security, one employee authorizes, records, and reconciles all cash disbursements, and no one reviews the work. A material misstatement, or a material theft, could easily go undetected. This is a **material weakness**.
 
 The size that counts is what could get through, not what the auditor found. Suppose that the employee pays \$2,500,000 of bills in a year, that materiality is \$250,000, and that the auditor's sample turns up one error of \$2,000. The error is small, but every payment goes through the same person, so the amount exposed is ten times materiality:
@@ -482,9 +508,11 @@ svg h=560
 <circle cx="80" cy="140" r="15" fill="var(--quiet)" /><text x="108" y="153">Polar</text>
 ```
 
-<RealExample logos="macys" title="Three years of hidden delivery expenses" />
+<RealExample logos="macys" title="Three years of hidden delivery expenses">
 
 Because severity is about what could happen, a misstatement that turns out to be immaterial can still point to a material weakness. In November 2024, Macy's found that one employee had used false entries to hide about \$151 million of delivery expenses over about three years. It decided that the errors were not material to any year, and it reported a material weakness all the same ([Form 8-K](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01048">
 
@@ -504,6 +532,8 @@ Severity rests on two questions: how likely it is that the deficiency could resu
 </MultipleChoice>
 
 #### Evaluating Deficiencies in Combination {/* #evaluating-deficiencies-in-combination */}
+
+<Picture name="two-fences" />
 
 The definitions of a significant deficiency and a material weakness both speak of "a deficiency, or combination of deficiencies." After judging each deficiency on its own, the auditor considers whether deficiencies together are more severe than any one of them. Deficiencies that affect the same account balance or disclosure, the same relevant assertion, or the same component of internal control increase the likelihood of misstatement in that area, so together they may be a significant deficiency or a material weakness even though none of them alone is. The combination is judged by the same two questions as a single deficiency: how likely is it that the deficiencies, working together, let a misstatement through, and how large could it be?
 
@@ -563,6 +593,8 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
 
+<Picture name="letter" />
+
 **Nonissuers (AU-C 265).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance, including matters reported in earlier years that remain uncorrected. The auditor also communicates them in writing to management, unless that would be inappropriate (for example, when management is involved in the problem), and communicates other deficiencies that merit management's attention either orally or in writing. The written communication is best made by the report release date (the date the auditor grants the entity permission to use the report, which is often a few days after the report date) and must be made **no later than 60 days after** it. It includes the definitions of the terms used, a description of each deficiency and its potential effects, a statement that the audit was not designed to express an opinion on internal control, and an alert restricting its use to management, those charged with governance, and others within the organization (plus any regulator that requires it). The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control. A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.
 
 **Issuers (PCAOB).** The auditor communicates significant deficiencies and material weaknesses **in writing** to management and the audit committee **before the auditor's report is issued**. In an integrated audit, the auditor also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Material weaknesses are also described in the auditor's adverse report on internal control.
@@ -604,6 +636,8 @@ Under AU-C 265, the auditor communicates significant deficiencies and material w
 ---
 
 ## Putting It Together {/* #putting-it-together */}
+
+<Picture name="checklist" />
 
 Near the end of the audit, the auditor:
 

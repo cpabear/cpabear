@@ -5,6 +5,8 @@ description: "How an auditor judges whether data is reliable: its source, comple
 
 # Reliability of Data and Information
 
+<Picture name="typing" />
+
 Most audit evidence today begins life as data in a client's system: an aging report, a payroll register, a query result, a reconciliation produced by automation software. An elegant regression model or a full-population match still leads to the wrong conclusion if the data underneath it is incomplete, inaccurate, or manipulated. So before relying on data or information, the auditor performs procedures to validate it. This chapter covers the four attributes of reliable data, how the source affects reliability, the specific validation procedures the blueprint names (agreeing information to original sources and validating query criteria), the role of IT general controls, and information generated using technologies such as artificial intelligence.
 
 The 2027 blueprint task reads: perform procedures to validate the reliability (completeness, accuracy, authenticity, and susceptibility to management bias) of data and information from internal and external sources, with examples that include "analyses, schedules or reconciliations generated using various technologies including artificial intelligence." The 2026 task already included artificial intelligence, so only the wording of the example changed.
@@ -22,7 +24,9 @@ The 2027 blueprint task reads: perform procedures to validate the reliability (c
 
 Management bias is often the hardest attribute to evaluate because it can be subtle. Suppose management gives the auditor an extract of "active" customer accounts. The auditor cannot assume the filter did not also drop accounts with disputed balances. The question to ask is whether management had both the **opportunity and the incentive** to shape the data.
 
-<RealExample logos="jpmorgan-chase" title="A customer list that passed the wrong test" />
+<RealExample logos="jpmorgan-chase" title="A customer list that passed the wrong test">
+
+<Picture name="form" />
 
 A list can pass one of these tests and fail another. In 2021 JPMorgan Chase was about to buy Frank, a startup that helped students with financial aid forms and said that it had more than 4 million customers. An outside firm did what it was asked to do: it counted the rows of the customer list and checked that the fields were filled in, according to the [prosecutors' filing](https://business.cch.com/srd/20250915_US-v-Javice_sentencing_memo_US.pdf). The bank paid \$175 million. The real number of customers, [the SEC said](https://www.sec.gov/newsroom/press-releases/2023-74), was less than 300,000. The rest had been made up. In March 2025 a jury convicted the founder and another executive of fraud. Both appealed.
 
@@ -38,6 +42,8 @@ columns h=300
 - green Real customers, // at most | 0.3
 small In millions
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00465">
 
@@ -130,6 +136,8 @@ The source of data strongly affects how much testing it needs. Information from 
 
 ### Evaluating an External Information Source {/* #evaluating-an-external-information-source */}
 
+<Picture name="consultant" />
+
 External information is not reliable just because it comes from outside the entity. Entities and auditors draw on many **external information sources**, such as pricing services, published interest and exchange rates, government statistics, industry reports, and credit agencies, and their reliability varies. The auditor considers factors such as these:
 
 - **Independence from the entity.** Could the entity influence what the source says, for example because it commissioned, paid for, or reviewed the information?
@@ -181,6 +189,8 @@ How an external source develops information affects its reliability. The listed 
 
 ### Agreeing Information to Original Sources {/* #agreeing-information-to-original-sources */}
 
+<Picture name="exception-list" />
+
 The most direct procedure is to select items from the data and agree them to the **original source documents**: invoices, contracts, purchase orders, or receipts. Comparing the key fields (date, amount, customer or vendor, description) tests **accuracy**, and finding legitimate support tests **authenticity**. Selections should cover different periods, transaction types, and dollar ranges, plus any large or unusual items, so that the test reaches the parts of the data that matter most.
 
 ### Validating Search or Query Criteria {/* #validating-search-or-query-criteria */}
@@ -226,6 +236,8 @@ When data come from a query or report, the auditor validates the criteria that p
 </MultipleChoice>
 
 ### Reconciling to Control Totals {/* #reconciling-to-control-totals */}
+
+<Picture name="lost-invoice" />
 
 Reconciling an extract to **control totals** in the source system gives evidence that the extraction did not drop or add records. The auditor compares the extract's **dollar total** to the general ledger or trial balance and its **record count** to the source system's count, and investigates any difference, however small.
 
@@ -273,6 +285,8 @@ doc Extract ;; 3 records
 - (total) Dollar total | $2,370
 - Hash total | __=yellow 728__
 ```
+
+<Picture name="calculator-tape" />
 
 Auditors use hash totals the same way the entity's own batch controls use them: as a quick check that a file arrived intact. A difference tells the auditor that the data changed somewhere between the system and the extract, and the auditor finds out why before relying on it.
 
@@ -326,6 +340,8 @@ Agreeing an extract's total to the general ledger shows that the extraction did 
 </MultipleChoice>
 
 ### Spreadsheets and Other User-Developed Tools {/* #spreadsheets-and-other-user-developed-tools */}
+
+<Picture name="exhibits" />
 
 Many schedules the auditor receives are built in spreadsheets: an allowance calculation, a lease schedule, a bonus accrual. Spreadsheets are flexible, and that is the problem. Unlike a system module, a spreadsheet rarely has controls over who can change it or testing of its changes, and its errors are hard to see. The common ones are:
 
@@ -383,6 +399,8 @@ The reliability of electronic data depends on the **IT general controls (ITGCs)*
 | **IT operations** | Make sure batch jobs, interfaces, and backups run completely and correctly |
 | **Program development** | Make sure new applications are tested before they go live |
 
+<Picture name="servers" />
+
 **Example:** Sloth Security generates monthly invoices from a custom billing system. The auditor finds that billing access is limited to authorized clerks, every system change is tested and approved, and the IT manager reviews nightly batch logs each morning. Effective ITGCs give the auditor more confidence in billing data drawn from the system.
 
 If ITGCs are **deficient**, the auditor cannot rely on the affected data to the same degree. The options are to test the data more extensively, obtain it from another source, or rely less on data-dependent procedures and do more of other substantive work.
@@ -436,6 +454,8 @@ Entities increasingly use artificial intelligence, robotic process automation, a
 | **Opacity** | If the auditor cannot understand or test the logic (a "black box"), the output is less reliable |
 
 **Example:** Cub Entertainment uses an AI-based tool to estimate its allowance for expected credit losses. The auditor cannot accept the tool's output at face value. The auditor tests the input data (historical losses and current receivables), obtains an understanding of the model and how it was validated, compares the output to an independent expectation, and considers whether management could have adjusted the model's parameters to reach a desired answer.
+
+<Picture name="robot-reader" />
 
 Typical procedures for technology-generated information are:
 
@@ -495,6 +515,8 @@ list numbers
 - The auditor gets the schedule
 ```
 
+<Picture name="waiting-contracts" />
+
 If the auditor tests the controls over the tool and finds them effective, the auditor can test fewer contracts directly. If the auditor cannot get comfortable, for example because the tool's output cannot be explained or agreed to the contracts, the auditor does not rely on the schedule and instead obtains the evidence another way, such as testing the leases directly from the contracts.
 
 The same thinking applies to the audit team's own tools: evidence produced by the firm's software, including AI tools the firm has approved, is only as reliable as the data it used and the team's understanding of how it works. The team checks a tool's output against source documents before relying on it, just as it would review a staff member's work.
@@ -536,6 +558,8 @@ The same reliability thinking applies to the audit team's own tools. Evidence pr
 ### Reconciliations Produced by Automation {/* #reconciliations-produced-by-automation */}
 
 Many entities now reconcile accounts with software that matches items between two sources, such as the bank statement and the cash ledger, or the payables subledger and the general ledger, and reports only what it cannot match. The output looks clean, but two features need attention.
+
+<Picture name="same-card" />
 
 First, **matching rules** decide what counts as a match. A tool set to treat items as matched when their amounts differ by less than a tolerance, or to write off unmatched differences below a threshold, can hide many small differences that add up to a large one. The auditor reads the rules and tolerances, asks who can change them, and obtains the total of the differences the tool cleared or wrote off.
 
@@ -580,6 +604,8 @@ A reconciliation is only as good as the two balances it starts from. The book ba
 ---
 
 ## Relationship to Audit Data Analytics {/* #relationship-to-audit-data-analytics */}
+
+<Picture name="laptops" />
 
 Validating data is a **prerequisite** to any audit data analytic. If the auditor skips it, even a sophisticated analysis is undermined: unreliable data can create false exceptions or hide real misstatements. When an analysis produces odd results, the auditor should also consider whether a data problem, rather than a misstatement, is the cause. The [Audit Data Analytics](./audit-data-analytics.md) chapter shows where these procedures fit in the analytics process.
 

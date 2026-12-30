@@ -5,6 +5,8 @@ description: "Comprehensive income: what goes in OCI and AOCI, one or two statem
 
 # Statement of Comprehensive Income
 
+<Picture name="share-price" />
+
 Net income does not capture every change in a company's equity from nonowner sources. A few kinds of gains and losses, mostly unrealized changes in the value of certain assets and liabilities, are kept out of net income so that it is not whipsawed by remeasurements that may reverse before they are ever realized. Those items are **other comprehensive income (OCI)**, and **comprehensive income** is the total of the two:
 
 $$
@@ -30,15 +32,21 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 :::
 
+<Picture name="retired" />
+
 **Pension adjustments.** When an employer sponsors a defined benefit plan, two kinds of change are recognized first in OCI rather than in pension expense: **prior service cost**, from plan amendments that grant credit for past service, and **net actuarial gains and losses**, from changes in assumptions and from differences between actual and expected returns on plan assets. Both are later amortized from accumulated OCI into pension expense.
 
 **AFS debt securities and cash flow hedges.** AFS debt securities are reported at fair value, and their unrealized gains and losses go to OCI. The exception is credit losses, which go to net income through an allowance (see the investments chapter). For a **cash flow hedge**, the change in the hedging instrument's fair value that is included in the assessment of hedge effectiveness is recorded in OCI and reclassified to earnings when the hedged transaction affects earnings. Since ASU 2017-12, the older idea of separating an "effective portion" no longer applies.
 
+<Picture name="globe" />
+
 **Foreign currency translation adjustments.** When a foreign subsidiary's statements are **translated** from its functional currency into the parent's reporting currency, the resulting translation adjustment goes to OCI. Do not confuse translation with **remeasurement**, which is used when the subsidiary's functional currency is the parent's currency, or with foreign currency **transaction** gains and losses on receivables and payables. Both of those go to net income.
 
-<RealExample logos="coca-cola" title="Currency swings that stay out of net income" />
+<RealExample logos="coca-cola" title="Currency swings that stay out of net income">
 
 Translation can swing a long way in both directions. Coca-Cola does business around the world and reports in dollars. In 2024, translation adjustments took away \$2.9 billion, and in 2025 they gave back \$2.9 billion, both net of tax. Neither amount is in its consolidated net income, which was \$10.6 billion in 2024 and \$13.1 billion in 2025. Both are in OCI ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R4.htm)).
+
+</RealExample>
 
 **Instrument-specific credit risk.** When an entity elects the **fair value option** for a financial liability, the part of the change in fair value caused by a change in its own credit risk is reported in OCI rather than net income (ASC 825).
 
@@ -151,6 +159,8 @@ The gain increases accumulated other comprehensive income by \$30,000, net of ta
 
 ### An Equity Method Investee's OCI {/* #an-equity-method-investees-oci */}
 
+<Picture name="board" />
+
 PUFI covers the OCI items a company produces from its own assets and liabilities. A company that holds an investment under the equity method also reports its share of the investee's OCI. The equity method gives the investor its slice of every change in the investee's equity from nonowner sources, and each slice keeps its character: the investor's share of the investee's net income goes to its own net income, as equity in earnings, and its share of the investee's OCI goes to its own OCI. Both increase the investment account. Dividends from the investee are neither. They return part of the investment, so they reduce the investment account and are not income at all (see the investments chapter).
 
 Bear Co. owns 30% of Polar Co. For Year 2, Polar reports net income of \$200,000 and an unrealized gain of \$50,000 on available-for-sale debt securities in its OCI, and it pays dividends of \$40,000. Ignoring income taxes, Bear records its shares of Polar's income and OCI, and then the dividend it receives:
@@ -259,6 +269,8 @@ AOCI at December 31, Year 2, is \$60,000 - \$3,000 = \$57,000. The \$10,000 gain
 
 ### Comprehensive Income and the Change in Equity {/* #comprehensive-income-and-the-change-in-equity */}
 
+<Picture name="safe" />
+
 The FASB's conceptual framework defines comprehensive income as the change in a business's equity during a period from transactions and other events and circumstances from nonowner sources. Put simply, it is every change in equity except investments by owners and distributions to owners. Issuing stock, buying treasury stock, and declaring dividends all change equity, but they are dealings with owners, so none of them is part of comprehensive income.
 
 The definition gives a quick way to find comprehensive income, or to check it: start with the change in total equity and remove the owner transactions. Polar Co.'s total equity rose from \$900,000 to \$1,150,000 during Year 2. Polar issued common stock for \$100,000, bought treasury stock for \$30,000, and declared cash dividends of \$50,000:
@@ -322,6 +334,8 @@ The stock dividend moved \$90,000 from retained earnings to paid-in capital with
 
 ## Presenting Comprehensive Income {/* #presenting-comprehensive-income */}
 
+<Picture name="report" />
+
 GAAP allows two formats. Under either one, OCI must appear in a **statement of comprehensive income**; it may not be presented only in the statement of changes in stockholders' equity. (An entity with no OCI items does not need to report comprehensive income, and not-for-profit entities are not required to report it.)
 
 **A single continuous statement** shows net income and OCI together:
@@ -340,9 +354,11 @@ GAAP allows two formats. Under either one, OCI must appear in a **statement of c
 
 **Two separate but consecutive statements** consist of a traditional income statement that ends with net income, followed immediately by a statement of comprehensive income that begins with net income and adds the OCI items. For Cub, the second statement would start at net income of \$250,000 and end at the same \$253,000. Bear Co.'s [statements of comprehensive income](./sample-financial-statements.md#statements-of-comprehensive-income) in the Sample Financial Statements chapter use this format, with a reclassification adjustment, and so do Apple's.
 
-<RealExample logos="lululemon" title="One statement, from revenue to comprehensive income" />
+<RealExample logos="lululemon" title="One statement, from revenue to comprehensive income">
 
 lululemon uses the single statement. For fiscal 2025, it runs from net revenue to net income of \$1.58 billion, and then goes on to comprehensive income of \$1.77 billion ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
+
+</RealExample>
 
 Either way, each OCI component can be shown **net of tax**, as above, or **before tax**, with a single line for the aggregate tax effect. The tax effect of each component must be shown on the face of the statement or disclosed in the notes. Cub's OCI presented before tax looks like this:
 
@@ -443,6 +459,8 @@ Comprehensive income attributable to the NCI is 30% × (\$200,000 + \$30,000) = 
 
 ## Reclassification Adjustments {/* #reclassification-adjustments */}
 
+<Picture name="mirror-lantern" />
+
 When an OCI item is **realized**, for example when AFS securities are sold, the gain or loss is recognized in net income. Because the same gain was already included in OCI when it arose, a **reclassification adjustment** removes it from OCI in the same period. Without it, the gain would be counted twice in comprehensive income.
 
 Kodiak Partners holds AFS debt securities with an amortized cost of \$100,000. It previously recorded a \$10,000 unrealized gain in OCI, so the securities are carried at \$110,000. In the current year, it sells them for \$110,000. The sale produces a realized gain of \$10,000 in net income:
@@ -480,9 +498,11 @@ stack max=20000 The year of the sale
 eq Both years together: **$10,000**
 ```
 
-<RealExample logos="procter-gamble" title="Losses that moved from AOCI to net income" />
+<RealExample logos="procter-gamble" title="Losses that moved from AOCI to net income">
 
 Securities are not the only items that leave AOCI. Over the years, Procter & Gamble's currency losses in Argentina built up there. In fiscal 2025, the company substantially liquidated its operations in Argentina, which released the losses into net income as a charge of \$752 million, with no cash paid for it ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/R21.htm)). Taxes aside, OCI rose by the same amount, so the charge left comprehensive income unchanged.
+
+</RealExample>
 
 This table compares net income with comprehensive income:
 
@@ -524,6 +544,8 @@ Net income includes the \$13,000 realized gain, so comprehensive income from the
 </MultipleChoice>
 
 ### A Gain That Changes Before the Sale {/* #a-gain-that-changes-before-the-sale */}
+
+<Picture name="bond-buyer" />
 
 Kodiak sold its securities for the amount on its last balance sheet. More often, the value has moved again since then, and the year of the sale has two amounts in OCI: the holding gain or loss that arose this year, up to the date of sale, and the reclassification adjustment for the whole realized gain.
 
@@ -574,6 +596,8 @@ chart h=560 x=0..21 y=195000..225000:10000 $ xt="12 Year 1, 21 Sold" right=275
 - span 21,212000 21,200000 dx=0 anchor=start ;; $12,000 more
 small Bought for $200,000, and sold for $212,000
 ```
+
+<Picture name="share-drop" />
 
 Compared with last year's balance sheet, the bonds lost \$8,000. That is the right answer for Year 2 comprehensive income (\$12,000 - \$20,000) and the wrong one for net income, which reports a \$12,000 gain.
 
@@ -679,7 +703,9 @@ A loss goes through the same steps with the signs turned around. It lowers OCI i
 
 When only part of a holding is sold, only the gain or loss on that part is reclassified. The rest stays in AOCI.
 
-<RealExample logos="truist" title="An old loss reaches net income" />
+<RealExample logos="truist" title="An old loss reaches net income">
+
+<Picture name="bank" />
 
 Truist, a large bank, shows both points. When interest rates rose in 2022, its AFS bonds lost value, and the losses went to OCI. By the end of 2023, AOCI held a loss of \$8.8 billion on AFS securities, net of tax. In 2024, the bank sold \$27.7 billion of its lower-yielding bonds. For the year as a whole, \$6.2 billion of losses moved from AOCI to net income, or \$4.7 billion after tax ([Form 10-K for 2024](https://filecache.investorroom.com/mr5ir_truist/997/download/TFC%20Form%2010-K%20-%202024%20-%20Final.pdf), Note 13). Its bonds lost another \$0.5 billion after tax during the year, and it kept many of them, so AOCI still held a \$4.6 billion loss at year-end:
 
@@ -694,6 +720,8 @@ bridge h=420 $
 - (total) End of // 2024 | -4.6
 small In billions, rounded and after tax
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01554">
 
@@ -715,6 +743,8 @@ The bonds sold cost \$125,000 (1/4 × \$500,000) and brought \$115,000, so net i
 ### Reclassifying Pension Amounts {/* #reclassifying-pension-amounts */}
 
 An AFS gain is reclassified all at once, when the securities are sold. Pension amounts leave AOCI gradually. Prior service cost and net actuarial gains and losses enter OCI in the year they arise. Prior service cost is then amortized into pension expense over later years, and net actuarial gains and losses are amortized once they grow large enough. How those amounts are measured is a BAR topic; for FAR, what matters is the OCI side.
+
+<Picture name="hourglass" />
 
 Each year's amortization is a reclassification adjustment. Amortizing prior service cost increases pension expense, which reduces net income, and moves the same amount out of AOCI, which increases OCI. Comprehensive income does not change, because the cost was already in comprehensive income in the year it arose.
 
@@ -795,6 +825,8 @@ Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassi
 
 ### When the Investor Sells Its Shares {/* #when-the-investor-sells-its-shares */}
 
+<Picture name="third-of-shares" />
+
 An equity method investor's share of its investee's OCI waits in the investor's AOCI, too. It is reclassified when the investor sells its shares, so the gain or loss in net income has two parts: the proceeds less the carrying amount of the shares sold, and the same fraction of the amount in AOCI.
 
 Go back to Bear's 30% of Polar Co., with \$15,000 of Polar's OCI in Bear's AOCI (see [An Equity Method Investee's OCI](#an-equity-method-investees-oci)). Suppose that a few years later, the investment is carried at \$450,000 and the \$15,000 is still there. Bear sells one-third of its shares for \$170,000 and keeps 20% of Polar, with significant influence. Ignoring income taxes:
@@ -812,6 +844,8 @@ Dr. OCI (reclassification adjustment)[oci]       5,000
 ```
 
 Bear continues the equity method on the remaining \$300,000, and \$10,000 stays in AOCI.
+
+<Picture name="far/2.5/empty-chair" />
 
 If the sale had ended Bear's significant influence, the part of AOCI that goes with the shares sold would still go to net income, but the rest would not. It is offset against the carrying amount of the shares that Bear keeps (ASC 323-10-35-39). Had Bear sold two-thirds of its shares and lost its influence, \$10,000 of the \$15,000 would go to net income, and the other \$5,000 would reduce the carrying amount of the remaining shares from \$150,000 to \$145,000, before they are measured under ASC 321.
 

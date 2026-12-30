@@ -5,6 +5,8 @@ description: "Auditing payables: expenditure cycle controls and the search for u
 
 # Auditing Payables and Expenses
 
+<Picture name="bills" />
+
 The expenditure cycle covers everything from a purchase request to the payment that settles it. For receivables, the auditor worries that management has recorded too much. For payables, the worry runs the other way: a company that wants to look healthier simply leaves bills unrecorded, which understates both liabilities and expenses. That is why the audit of payables centers on **completeness**. This chapter covers the controls in the cycle, the search for unrecorded liabilities, confirmations of payables, and the testing of expenses.
 
 ---
@@ -71,15 +73,21 @@ svg h=696 w=760
 eq 480 units | × $10 | = [g:$4,800 to pay]
 ```
 
-<RealExample logos="amazon" title="An invoice for 7,000 toothbrushes" />
+<RealExample logos="amazon" title="An invoice for 7,000 toothbrushes">
+
+<Picture name="toothbrushes" />
 
 A bill for the wrong goods fails the same test. In August 2020, prosecutors in New York [charged four people](https://www.theregister.com/2020/08/20/amazon_fraud_bust/) who sold goods to Amazon. In one example, prosecutors said, the sellers had promised disinfectant spray, sent 7,000 toothbrushes instead, and billed \$94.03 for each one, and Amazon paid \$658,210. Comparing the item on the invoice with the item on the purchase order is meant to stop such a bill before anyone pays it.
 
+</RealExample>
+
 Two more controls protect the payments themselves. Adding a vendor to the **vendor master file**, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves, so no one in the cycle can set up a fictitious vendor and pay it. And when the treasurer signs or releases a payment, the invoice and its supporting documents are **canceled** (stamped or perforated "paid"), so they cannot support a second payment.
 
-<RealExample logos="google, facebook" title="Fake bills from a company with a familiar name" />
+<RealExample logos="google, facebook" title="Fake bills from a company with a familiar name">
 
 The match does not check whose bank account the money goes to. From 2013 to 2015, a man in Lithuania used a company with the same name as a real hardware supplier of Google and Facebook. The two companies received fake bills, with forged contracts and letters, and [paid more than \$100 million](https://www.npr.org/2019/03/25/706715377/) into his accounts. He pleaded guilty in 2019, and both companies said that they had recovered all or most of the money. That is why a new bank account for a vendor is confirmed with the vendor, at a phone number already on file, and approved by someone who does not pay the bills.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00730">
 
@@ -119,6 +127,8 @@ The three-way match compares the purchase order (what was authorized, at what pr
 
 ## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
 
+<Picture name="found-bill" />
+
 The most important substantive procedure in the cycle is the **search for unrecorded liabilities**. Its logic is simple: an unrecorded liability is not in the accounting records, so the auditor cannot find it by sampling the records. Instead, the auditor starts with evidence **outside** the payables ledger and works back to see whether the liability was recorded at year-end.
 
 The auditor:
@@ -149,6 +159,8 @@ timeline 0..110
 - 54 w=240 January ;; Kodiak pays $150,000
 - 104 w=300 The report date
 ```
+
+<Picture name="walnut-grower" />
 
 In August 2010, just after its year ended on July 31, Diamond Foods mailed checks to its walnut growers. About \$20 million in them was not on the books at year-end. The company said that this part was an advance on the next crop. But the [SEC said](https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf) that the paper that came with the checks read "Final Payment 2009 Crop," for walnuts already delivered, that more than \$400,000 went to growers with no contract for the next crop, and that the company's 2010 earnings were \$10.5 million too high. Diamond [settled in January 2014](https://www.sec.gov/news/press-release/2014-4) without admitting or denying it. For each large payment after year-end, the search pulls the paper behind it and asks what it was for.
 
@@ -181,6 +193,8 @@ Confirming payables is not required, and auditors use it less often than receiva
 | **Assertion** | Existence | Completeness |
 | **Whom to ask** | Customers with large recorded balances | Major vendors, including those with **small or zero recorded balances** |
 | **Form** | Often states the balance | Usually asks the vendor to fill in the amount owed (a blank form) |
+
+<Picture name="mailbox" />
 
 A vendor the client buys from every month that shows a zero balance at year-end is exactly where an unrecorded invoice would hide, so the auditor selects vendors from a list of every vendor the client used during the year, such as the vendor master file or the cash disbursement records, not from the year-end payables listing, which leaves out every vendor with no recorded balance. Payables confirmations are most useful when controls are weak, when vendor statements are not available, or when the auditor suspects the client is holding back invoices.
 
@@ -236,6 +250,8 @@ svg h=540 w=760
 <path d="M165 358L165 418M173.9 403.5L165 418L156.1 403.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
 <path d="M595 178L595 418M603.9 403.5L595 418L586.1 403.5M586.1 192.5L595 178L603.9 192.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
 ```
+
+<Picture name="delivery-truck" />
 
 Most differences between a vendor statement and the client's records are timing differences: a payment the client mailed in late December that the vendor recorded in January, or an invoice for goods that were still in transit at year-end. The auditor sorts out each difference by asking which side has it right at year-end. A payment in transit needs no entry, because the client has already recorded it. An invoice the client should have recorded, because it already owned the goods or had received the service, is a misstatement.
 
@@ -303,6 +319,8 @@ The auditor reviews expense accounts for items that belong elsewhere, a test of 
 
 ### Testing Expenses {/* #testing-expenses */}
 
+<Picture name="audit" />
+
 Most expense accounts are tested with a mix of **analytical procedures** and **tests of details**. The auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that the auditor's understanding of the business does not explain. Expenses that can be predicted, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests **prepaid expenses** and **accrued liabilities** together with the expense accounts they affect.
 
 Data analytics makes some expenditure tests far more powerful. The auditor can scan every disbursement for the year to find **duplicate payments** (same vendor, amount, and invoice number) or compare the vendor master file with the employee master file to find vendors that share an address or bank account with an employee, a common sign of fictitious vendor fraud.
@@ -334,6 +352,8 @@ Data analytics lets the auditor test every disbursement and every vendor rather 
 
 The accounts payable listing sometimes includes vendors with **debit balances**: the client paid an invoice twice, paid in advance, or returned goods after paying for them. A debit balance is not a reduction of what the client owes its other vendors. It is a claim against that vendor, an asset, and GAAP does not allow it to be offset against amounts owed to different vendors. Netting understates both the liability and the asset, and it can hide an overpayment that was never recovered or a payment to a vendor that does not exist.
 
+<Picture name="check" />
+
 The auditor reviews the listing for debit balances, investigates the larger ones by examining the related payments and correspondence, and proposes reclassifying material amounts to a current asset, such as other receivables or prepaid expenses. A debit balance caused by a duplicate payment is also a sign that the controls described earlier in this chapter failed.
 
 **Example.** Grizzly Inc.'s payables listing totals \$455,000, the net of \$480,000 of credit balances and \$25,000 of debit balances. Of the debit balances, \$18,000 is a duplicate payment that the vendor has agreed to refund, and \$7,000 is an advance on goods to be delivered in February. Grizzly should report accounts payable of \$480,000 and \$25,000 of current assets: an \$18,000 receivable and a \$7,000 prepayment.
@@ -358,6 +378,8 @@ The accounts payable listing should not net debit balances against credit balanc
 ### Purchase Commitments {/* #purchase-commitments */}
 
 A **purchase commitment** is a contract to buy goods or services in the future at a set price. Because nothing has been delivered or billed, a commitment leaves no trace in the payables records, yet a large one binds the entity to future cash outflows, so significant purchase commitments are disclosed in the notes. A commitment can also require a loss. When an entity has a firm, noncancelable commitment to buy inventory that it has not hedged, and the market price falls below the contract price by year-end, it recognizes the loss in earnings, measured the same way as a write-down of inventory on hand, along with a liability. A rise in price is not recognized.
+
+<Picture name="handshake" />
 
 Since the accounting records will not show them, the auditor looks for commitments elsewhere. It reads significant contracts and the board minutes, inquires of purchasing personnel, reviews open purchase orders for unusually large or long-term orders, and may confirm the terms of significant contracts with the vendors. It then compares the contract prices with year-end market prices.
 

@@ -8,6 +8,8 @@ import TabItem from '@theme/TabItem';
 
 # Commitments and Warranties
 
+<Picture name="contract" />
+
 Some obligations hinge on no uncertain event at all. A signed contract for a new assembly line, a take-or-pay agreement that commits a company to buy batteries for three more years, and a lease of a store that is still being finished are promises to act in the future. Neither party has performed yet, so they are generally disclosed rather than recorded, with one exception: a firm purchase commitment whose goods have lost value. Warranties and premium offers run the other way. The sale has already happened, a future cost is probable, and experience gives its amount, so the cost is accrued at the sale, much as a probable loss contingency is. ASC 440 covers commitments, and ASC 606 decides which warranties are costs to accrue and which are revenue to defer.
 
 This page builds on [Contingencies](./contingencies-and-commitments.md), which covers the three likelihood categories, loss and gain contingencies, and guarantees. It starts with commitments: unconditional purchase obligations, losses on firm purchase commitments, and leases signed but not yet commenced. Then come warranties, premium offers, and cash rebates. The rest of the page takes up the blueprint's **Analysis** task: "Review supporting documentation to determine whether a commitment or contingency requires recognition and/or disclosure in the financial statements." A simulation for this task hands you a lawyer's letter, board minutes, contracts, and claims data, and asks what belongs in the statements, so it draws on the rules from both pages. This page shows how to review the documents and works a full exercise for Grizzly Inc.: eight documents at year-end, a staff accountant's draft accruals and note with errors, and the corrected versions. A summary table, common traps, and practice questions close the page.
@@ -18,7 +20,7 @@ This page builds on [Contingencies](./contingencies-and-commitments.md), which c
 
 A **commitment** is a promise to act in the future, such as a contract to buy inventory, a non-cancelable purchase obligation, or a signed construction contract. Because neither party has performed yet, an unexecuted commitment is generally **not recorded**. Significant commitments, such as contracts to acquire plant and equipment, unconditional purchase obligations, and long-term supply contracts, are **disclosed** in the notes. Disclose what remains to be paid, not the original contract price: amounts already paid are on the books.
 
-<RealExample logos="southwest-airlines" title="Airplanes ordered but not delivered" />
+<RealExample logos="southwest-airlines" title="Airplanes ordered but not delivered">
 
 Southwest Airlines had promised to buy a lot of airplanes. At December 31, 2025, it had firm orders with Boeing through 2031 that would cost it \$14.8 billion, and its notes gave the amount for each year ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/R49.htm)). The airplanes had not come yet, so the \$14.8 billion was a commitment and not a liability.
 
@@ -46,6 +48,8 @@ svg w=820 h=380
 small In billions
 ```
 
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00391">
 
 On November 1, Year 1, Bear Co. signed a noncancelable \$4,000,000 contract for a new warehouse to be built in Year 2 and paid a \$600,000 deposit, which it recorded as construction in progress. The contractor had not begun work by December 31, Year 1. What amounts should Bear report as a liability for the contract and disclose as its remaining commitment, respectively, at December 31, Year 1?
@@ -65,6 +69,8 @@ A signed contract to acquire plant creates no liability until the contractor per
 
 ### Unconditional Purchase Obligations {/* #unconditional-purchase-obligations */}
 
+<Picture name="locked-files" />
+
 Under a **take-or-pay** or **throughput** contract, the buyer must pay for a minimum quantity whether or not it takes delivery. Suppliers often use such contracts to finance the plant that will make the goods. ASC 440 requires disclosure of an unrecorded unconditional purchase obligation that has three features:
 
 1. It is **noncancelable**, or cancelable only on a remote contingency, with the other party's permission, by signing a replacement agreement, or by paying a penalty large enough that continuing is reasonably assured.
@@ -75,9 +81,13 @@ The note gives the nature and term of the obligation, the **fixed and determinab
 
 The buyer cannot always see the second feature. It does not have to investigate whether its supplier used the contract to get a loan when it would not otherwise know.
 
-<RealExample logos="chevron" title="Paying for a pipeline, used or not" />
+<RealExample logos="chevron" title="Paying for a pipeline, used or not">
+
+<Picture name="pipeline" />
 
 Chevron has long contracts for things such as pipelines and storage, and under some of them it pays whether or not it uses them. Its notes for 2025 list "throughput and take-or-pay agreements, some of which may relate to suppliers' financing arrangements." At the end of the year, it still had to pay \$1.3 billion in 2026, \$1.6 billion in 2027, \$1.8 billion in 2028, \$1.8 billion in 2029, \$1.7 billion in 2030, and \$11.1 billion after that ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R33.htm), in a table that is in millions of dollars, though the page linked here does not say so). The note prints no total. By our own addition, the five years come to \$8.2 billion and the whole to \$19.3 billion, so the five yearly amounts alone would leave out more than half of it.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00392">
 
@@ -179,6 +189,8 @@ Kodiak recognizes a loss on a firm, noncancelable purchase commitment when the m
 
 ### Leases Signed but Not Yet Commenced {/* #leases-signed-but-not-yet-commenced */}
 
+<Picture name="half-storeroom" />
+
 A signed lease is a commitment until the lessee gets the asset. Under ASC 842, a lessee recognizes its right-of-use asset and lease liability at the **commencement date**, the date the lessor makes the asset available for the lessee to use, not the date the lease is signed. A store lease signed in November for space the landlord will finish and hand over in March is not on the December balance sheet. Until commencement, the lessee discloses leases that have not yet commenced but create significant rights and obligations for it, as part of its lease disclosures.
 
 Everything is then measured as of the commencement date: the lease term, the lease payments, the classification, and the discount rate. When the rate implicit in the lease is not readily determinable, the lessee uses its incremental borrowing rate at commencement, not the rate on the day it signed.
@@ -246,6 +258,8 @@ The lease liability is measured at the commencement date, at the present value o
 Product warranties and premium offers create estimated liabilities that are accrued much like loss contingencies. The obligation arises from a past event (the sale), a future cost is probable, and the amount can be reasonably estimated from experience.
 
 ### Warranties {/* #warranties */}
+
+<Picture name="kettle-line" />
 
 Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
 
@@ -373,6 +387,8 @@ A warranty accrual is an estimate, and claims experience soon shows whether it w
 
 The warranty rollforward in the notes shows the adjustment on its own line, as a change in estimate for preexisting warranties, separate from accruals for warranties issued during the period. That lets a reader tell the cost of new sales from revisions of old estimates.
 
+<Picture name="kettle-pile" />
+
 Bear Co.'s warranty liability at January 1, Year 2, is \$50,000, all for Year 1 sales. It accrues \$70,000 for Year 2 sales and pays \$65,000 of claims during Year 2: \$40,000 on Year 1 sales and \$25,000 on Year 2 sales. At year-end, claims data shows that Year 1 sales will need \$18,000 more, not the \$10,000 left in the liability, so Bear adds \$8,000. Year 2 warranty expense is \$78,000 (\$70,000 + \$8,000), and the rollforward reads:
 
 | Warranty liability | Amount |
@@ -385,7 +401,7 @@ Bear Co.'s warranty liability at January 1, Year 2, is \$50,000, all for Year 1 
 
 The ending balance is the \$18,000 still expected on Year 1 sales plus the \$45,000 still expected on Year 2 sales (\$70,000 - \$25,000).
 
-<RealExample logos="ford" title="When old repairs cost more than expected" />
+<RealExample logos="ford" title="When old repairs cost more than expected">
 
 Ford's note has the same lines. It accrues the expected cost of its warranties and recalls when it sells a vehicle. During 2025, it added about \$6.7 billion for the vehicles that it sold that year and another \$2.3 billion because the ones it had sold before were costing more than it had expected. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R134.htm), rounded:
 
@@ -411,6 +427,8 @@ table In billions | Amount
 - Other | (0.1)
 - (double) End | $17.2
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00400">
 
@@ -447,6 +465,8 @@ The rollforward of the warranty liability presents the beginning balance, accrua
 </MultipleChoice>
 
 #### Service-Type Coverage Included in the Price {/* #service-type-coverage-included-in-the-price */}
+
+<Picture name="gift" />
 
 A warranty does not have to be sold separately to be a service-type warranty. When a product's price includes coverage beyond assuring that the product works as specified, such as scheduled maintenance or protection against accidental damage, that extra coverage is a separate performance obligation even though the customer pays nothing extra for it. The company allocates the transaction price between the product and the service in proportion to their standalone selling prices, recognizes the product's share as revenue when control of the product transfers, and recognizes the service's share over the coverage period. Any assurance coverage is still accrued as a cost at the sale. If a warranty mixes the two kinds of coverage and the company cannot reasonably account for them separately, it accounts for the whole warranty as one performance obligation, deferring part of the price for it.
 
@@ -502,6 +522,8 @@ A warranty that only assures a product works is accrued as a cost at the sale, a
 </MultipleChoice>
 
 ### Premium Offers {/* #premium-offers */}
+
+<Picture name="free-mug" />
 
 Premium offers (for example, "send in 5 box tops and receive a free toy") create a liability similar to a warranty. The company estimates how many premiums will be redeemed and accrues the cost in the period of the sale.
 
@@ -664,6 +686,8 @@ Grizzly first recorded a refund liability of 20,000 × 40% × \$15 = \$120,000. 
 
 ## Reviewing Supporting Documentation {/* #reviewing-supporting-documentation */}
 
+<Picture name="board" />
+
 Contingencies arrive as documents, not as labeled facts. A lawyer's letter never says "accrue \$400,000"; it says a loss is probable and gives a range. Board minutes mention a guarantee in passing, and a supply contract hides a take-or-pay clause in its fine print. The Analysis task asks you to read the documents and decide. Work each item the same way:
 
 1. **Find the condition and its date.** What happened, and when? A condition that existed at the balance sheet date can be accrued even if the evidence arrives later; a condition that arose after year-end cannot.
@@ -740,6 +764,8 @@ Read each document for its part. The lawyer's letter makes the loss probable wit
 
 ### The Words That Decide {/* #the-words-that-decide */}
 
+<Picture name="blank-offer" />
+
 No contract says "write a note about me." A few words in it decide, and they answer two questions. First, is the company bound to anything? An offer that it has not accepted, or an order that it can cancel for free, binds it to nothing. Second, does it already owe something, or has it already lost something? If so, there is an amount to record. If not, the promise is only a commitment, and belongs in the notes when it is significant.
 
 One paper can lead to both. The part that has already happened gets an entry, and the part that is only promised goes in the note.
@@ -794,6 +820,8 @@ U.S. GAAP requires disclosure of several commitments that are easy to miss becau
 
 ### A File of Seven Papers {/* #a-file-of-seven-papers */}
 
+<Picture name="honey" />
+
 Honey Bear Foods buys honey and sells it in jars. Its year ends on December 31, Year 1, and it will issue its statements in March. The file has seven papers:
 
 1. **Supply contract.** A glass company built a furnace for Honey Bear's jars, with a bank loan that rests on this contract. Honey Bear pays for 1,000,000 jars a year at \$0.30 each, "whether or not it takes delivery," and cannot cancel. Five years are left. In Year 1, it bought \$340,000 of jars.
@@ -803,6 +831,8 @@ Honey Bear Foods buys honey and sells it in jars. Its year ends on December 31, 
 5. **Construction contract.** A new storeroom for \$900,000. The engineer's certificate puts "work completed to date" at \$360,000 on December 31. Honey Bear has paid \$270,000.
 6. **Lease.** A warehouse for five years at \$60,000 a year, signed in November and "available for use on March 1," Year 2.
 7. **Offer.** A machine maker is "pleased to offer" a filling machine for \$250,000. Nobody at Honey Bear has signed it.
+
+<Picture name="glass-furnace" />
 
 The amounts, one paper at a time:
 
@@ -923,11 +953,15 @@ Authorizing is not signing. At December 31, Year 1, Panda was free to change its
 
 ### Read the Old Papers Again {/* #read-the-old-papers-again */}
 
+<Picture name="old-contract" />
+
 A paper that led only to a note last year may lead to an entry this year, though no word in it has changed. A market price can fall below the price of a firm order, a builder can finish more work, or a company whose promises you guaranteed can fail. So last year's papers go back on the pile every year.
 
-<RealExample logos="general-motors" title="A promise of 1999, and the bill in 2005" />
+<RealExample logos="general-motors" title="A promise of 1999, and the bill in 2005">
 
 In 1999, the old General Motors, the company that went bankrupt in 2009, spun off its parts maker, Delphi. It promised three unions that it would cover certain pensions and retiree health benefits of the workers who moved if Delphi ever failed to pay them. In October 2005, Delphi filed for bankruptcy. General Motors said that month that a loss was not probable, but could reach \$10 billion to \$11 billion ([Form 8-K](https://www.sec.gov/Archives/edgar/data/40730/000095012405005691/k98971e8vk.htm)). By the time it closed its books for 2005, it had recorded \$5.5 billion for what Delphi's bankruptcy might cost it, including under the promises to the unions, and it gave a range of \$5.5 billion to \$12 billion ([Form 10-K for 2005](https://www.sec.gov/Archives/edgar/data/40730/000095012406001534/k03376e10vk.htm)). Under a rule that came after 1999, a guarantee of another company's bank loan, like the one for the bee farm, has a liability at fair value from its first day.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01573">
 
@@ -974,6 +1008,8 @@ A guarantee has two parts. The obligation to stand ready was recorded at the fee
 ## Exercise: Grizzly Inc. {/* #exercise-grizzly-inc */}
 
 {/* #EX-FAR-00001 */}
+
+<Picture name="paper-stack" />
 
 Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters. Its 2026 financial statements will be available to be issued on March 12, 2027, and Honeycomb & Hollow LLP is its auditor. A staff accountant drafted the year-end entries for contingencies and commitments and the commitments and contingencies note. You are the controller reviewing them. Pretax income in the draft is \$4,000,000.
 
@@ -1033,6 +1069,8 @@ Dr. Reserve for tariffs[l] 500,000
 
 If the board wants the risk visible, it can appropriate \$500,000 of retained earnings within equity.
 
+<Picture name="factory-machine" />
+
 **4. Assembly line (document 2): disclose only. Right as drafted.** A signed contract to acquire plant is an unexecuted commitment. The \$200,000 deposit is already recorded as an asset, so the note discloses the remaining \$2,800,000 (\$3,000,000 - \$200,000).
 
 **5. Battery contract (document 3): disclose only.** The contract is noncancelable, supports the supplier's financing of a dedicated line, and has three years left, so it is an unconditional purchase obligation that must be disclosed. There is no loss to record: the \$95 market price is above the \$90 contract price, and Grizzly will use every pack. The draft's \$7,200,000 counts all four years, including 2026, which is complete. The fixed and determinable portion at December 31, 2026, is \$1,800,000 (20,000 × \$90) for each of 2027, 2028, and 2029, or \$5,400,000 in total, and the note must also give 2026 purchases of \$1,800,000.
@@ -1061,6 +1099,8 @@ Dec 31, 2026
 Dr. Warranty expense[x] 25,000
     Cr. Warranty liability[l] 25,000
 ```
+
+<Picture name="factory" />
 
 **8. Environmental notice (document 6): accrue \$750,000.** The notice arrived in January, but the contamination happened while Grizzly ran the plant, years before the balance sheet date. The notice is evidence, received before the statements are available to be issued, about a condition that existed at year-end, so it is used in the 2026 statements. Being named a responsible party for a site it operated makes an unfavorable outcome probable, and the engineers' most likely cost is a best estimate, so Grizzly accrues \$750,000 rather than the \$600,000 minimum. The amount is not discounted, because the timing is not fixed. The note adds a reasonably possible additional cost of up to \$150,000 (\$900,000 - \$750,000). The insurance policy's pollution exclusion rules out a recovery.
 
@@ -1125,6 +1165,8 @@ The corrections change the statements as follows (increases are positive):
 | Environmental accrual | (750,000) | 750,000 | 0 |
 | Jury award reversed | (500,000) | 0 | (500,000) |
 | **Total** | **(\$825,000)** | **\$475,000** | **(\$350,000)** |
+
+<Picture name="notes" />
 
 Pretax income falls from \$4,000,000 to \$3,175,000. The accrued liabilities on the list rise from \$830,000 (litigation \$250,000, tariffs \$500,000, warranties \$80,000) to \$1,305,000 (litigation \$400,000, environmental \$750,000, warranties \$105,000, guarantee \$50,000). Two of the errors offset in income and one did not touch income at all, which is why a review of the documents, item by item, finds what a glance at the bottom line would miss.
 

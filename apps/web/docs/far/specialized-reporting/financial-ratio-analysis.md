@@ -5,6 +5,8 @@ description: "Liquidity, activity, solvency, and profitability ratios, with form
 
 # Financial Ratio Analysis
 
+<Picture name="calculator-tape" />
+
 A balance sheet that shows \$480,000 of current assets says little by itself. Compared with \$300,000 of current liabilities, it says the company can cover its short-term debts 1.6 times over. Financial ratios turn raw financial statement numbers into comparable measures like that one. On FAR you may be asked to choose the right ratio for a given type of analysis, calculate it, or interpret a change in it, and to compare actual results with a budget. This chapter groups the ratios the way analysts do: **liquidity** (the ability to meet short-term obligations), **activity** (how efficiently the company uses its assets), **solvency** (the ability to meet long-term obligations), and **profitability**. It then covers DuPont analysis, market-based performance metrics, a comprehensive example, and budget variances.
 
 :::info[Exam Tip]
@@ -36,6 +38,8 @@ $$
 $$
 
 Bear Co. has \$1.60 of current assets for every \$1.00 of current liabilities.
+
+<Picture name="check" />
 
 A transaction that changes current assets and current liabilities by the same amount leaves **working capital** (current assets minus current liabilities) unchanged, but it does move the ratio. Paying a current liability with cash raises a current ratio that is above 1.0 and lowers one that is below 1.0; borrowing short-term cash does the reverse. If Bear Co. pays \$60,000 of its accounts payable, its current ratio rises to \$420,000 ÷ \$240,000 = 1.75, while its working capital stays at \$180,000.
 
@@ -168,6 +172,8 @@ The quick ratio still counts receivables, which turn into cash only when custome
 $$
 \text{Cash Ratio} = \frac{\text{Cash and Cash Equivalents} + \text{Marketable Securities}}{\text{Current Liabilities}}
 $$
+
+<Picture name="cash-chest" />
 
 Receivables, inventory, and prepaid expenses all drop out of the numerator, so the cash ratio is never higher than the quick ratio. Like the current and quick ratios, it compares balances at the same date, so it uses **ending** current liabilities. Few healthy companies have a cash ratio near 1.0, because holding that much cash earns little; lenders watch it most closely for companies with slow or doubtful receivables.
 
@@ -305,7 +311,7 @@ $$
 
 Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
-<RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172" />
+<RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172">
 
 What counts as a good number depends on what a company sells. Costco sells the goods on its shelves in about 26 days, while Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days. We worked out both from the companies' Forms 10-K for fiscal 2026 ([Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm), [Signet](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)). Food cannot wait, and diamonds can:
 
@@ -317,6 +323,8 @@ cards h=290
 - ![grocery-aisle] Costco ;; About 26 days in inventory
 - ![jeweler] Signet Jewelers ;; About 172 days in inventory
 ```
+
+</RealExample>
 
 ### Days Payables Outstanding (DPO) {/* #days-payables-outstanding-dpo */}
 
@@ -364,9 +372,13 @@ timeline 0..120 pad=150
 - span green row=1 47.5..120 Cash is gone, 72.5 days
 ```
 
-<RealExample logos="amazon" title="A cash cycle below zero" />
+<RealExample logos="amazon" title="A cash cycle below zero">
+
+<Picture name="packages" />
 
 The cycle can even be negative. Amazon's came out at about minus 56 days for 2025: about 37.1 days in inventory plus 31.4 days to collect, less 124.8 days to pay. We worked these out from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), and the 124.8 is too high, since the payables include more than goods. The sign is the point. In Amazon's words, "We seek to turn inventory quickly and collect from consumers before our payments to vendors and sellers become due."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00851">
 
@@ -461,6 +473,8 @@ Two companies with identical operations can report different ratios simply becau
 | Inventory turnover | Higher (larger numerator, smaller denominator) |
 | Days in inventory | Fewer |
 | Current ratio | Lower |
+
+<Picture name="chair-pile" />
 
 To compare a LIFO company with FIFO companies, analysts restate it to FIFO using the **LIFO reserve**, the difference between inventory at FIFO and at LIFO. FIFO inventory is LIFO inventory plus the reserve, and FIFO cost of goods sold is LIFO cost of goods sold minus the increase in the reserve during the year.
 
@@ -794,6 +808,8 @@ $$
 
 ### Return on Common Equity {/* #return-on-common-equity */}
 
+<Picture name="shareholders" />
+
 ROE compares net income with all of the equity, but when a company has preferred stock, part of that income belongs to the preferred stockholders, and part of the equity is theirs too. **Return on common equity** isolates the return earned for the common stockholders, the residual owners. It matches the numerator to the denominator the same way basic EPS does: preferred dividends come out of income, and the preferred stock comes out of equity.
 
 $$
@@ -857,6 +873,8 @@ The three levers are profitability (margin), asset efficiency (turnover), and le
 | Equity Multiplier | \$600,000 ÷ \$300,000 | 2.00× |
 | **ROE** | 10.0% × 1.50 × 2.00 | **30.0%** |
 
+<Picture name="guitar-shares" />
+
 The result matches the direct ROE calculation above (\$90,000 ÷ \$300,000 = 30%). Now suppose Polar borrowed to buy back some of its shares. Ignoring the added interest, its margin and turnover would not change, but lower equity would raise the equity multiplier and therefore ROE. DuPont analysis shows that the higher ROE came from leverage, not from better operations.
 
 Say that the purchase adds \$100,000 to average debt and takes \$100,000 from average equity, still ignoring the added interest. The multiplier becomes \$600,000 ÷ \$200,000 = 3.00, and ROE becomes 10.0% × 1.50 × 3.00 = 45.0%:
@@ -873,9 +891,11 @@ stack max=600 After the purchase: return on equity is __45%__
 - green 200 $200,000 ;; Equity
 ```
 
-<RealExample logos="apple" title="A 142% return on equity" />
+<RealExample logos="apple" title="A 142% return on equity">
 
 Apple shows how far a thin slice of equity can carry the ratio. In fiscal 2026, its ROE was about 142%. Its margin was 27.6% and its asset turnover about 1.25, but it had about \$4.11 of assets for each dollar of equity. (These are our calculations, with average balances, from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm).)
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00861">
 
@@ -974,6 +994,8 @@ $$
 \text{Debt-to-EBITDA} = \frac{\text{Interest-Bearing Debt}}{\text{EBITDA}}
 $$
 
+<Picture name="loan" />
+
 The numerator is borrowed money: notes, bonds, and other loans, **including the current portion** of long-term debt. Operating liabilities such as accounts payable and accrued expenses are left out, which makes this ratio narrower than the debt-to-assets and debt-to-equity ratios, which use total liabilities. Debt is measured at year-end and EBITDA for the year. A lower ratio is safer, and loan agreements commonly cap it, at 3.0 or 4.0, say, as a covenant. Because the agreement defines both terms, a covenant test follows the agreement's definitions when they differ from the usual ones.
 
 **Example (Sloth Security):** Using the EBITDA example above, Sloth's EBITDA is \$290,000. Its interest-bearing debt at year-end is \$870,000.
@@ -1061,6 +1083,8 @@ $$
 \text{Dividend Yield} = \frac{\text{Dividends per Common Share}}{\text{Market Price per Common Share}}
 $$
 
+<Picture name="share-price" />
+
 The price is the current market price, usually the price at the end of the period when a question gives several. Because the dividend yield is dividends over price, it equals the payout ratio (dividends over EPS) divided by the P/E ratio (price over EPS). A company with a high P/E, which investors expect to grow, usually has a low yield; a mature company that pays out most of its earnings usually has a higher one.
 
 **Example (Grizzly Inc.):** Grizzly pays common dividends of \$1.20 per share, and its stock trades at \$60.
@@ -1103,6 +1127,8 @@ The dividend yield is dividends per common share divided by the market price per
 ### Leases and the Ratios {/* #leases-and-the-ratios */}
 
 Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease. Signing a lease therefore adds the same amount to total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The part of the lease liability due within a year is a current liability, while the right-of-use asset is noncurrent, so a new lease also lowers the current ratio.
+
+<Picture name="bigger-workshop" />
 
 The classification still matters for the income statement, and so for EBITDA. A **finance lease** produces amortization of the right-of-use asset and interest on the liability, and EBITDA adds both back, so a finance lease does not reduce EBITDA. An **operating lease** produces a single straight-line lease cost reported among operating expenses, so the whole cost reduces EBITDA. The same lease therefore gives a higher EBITDA if it is classified as a finance lease, even though the cash paid is identical.
 
@@ -1287,6 +1313,8 @@ A transaction that swaps one current asset for another leaves the current ratio 
 
 ## Variance Analysis (Actual vs. Plan) {/* #variance-analysis-actual-vs-plan */}
 
+<Picture name="telescope" />
+
 Ratios compare one part of the statements with another. **Variance analysis** compares actual results with the **budget** (or business plan) to show where performance beat or fell short of expectations. A **variance** is the difference between the actual and budgeted amount for a line item. It is **favorable (F)** if it makes income higher than planned and **unfavorable (U)** if it makes income lower, so revenue and cost variances read in opposite directions:
 
 | Variance Type | Favorable (F) | Unfavorable (U) |
@@ -1356,9 +1384,13 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
 
-<RealExample logos="netflix" title="A forecast missed by one charge" />
+<RealExample logos="netflix" title="A forecast missed by one charge">
+
+<Picture name="movie-night" />
 
 Netflix gives a good example of where to look. For the third quarter of 2025, it [forecast](https://ir.netflix.net/files/doc_financials/2025/q2/FINAL-Q2-25-Shareholder-Letter.pdf) operating income of \$3.63 billion, and the [actual amount](https://ir.netflix.net/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf) was \$3.25 billion, an unfavorable variance of about \$0.38 billion. One item explains it: an expense of about \$0.62 billion in a dispute over taxes in Brazil (not income taxes), which was not in the forecast. We worked out that everything else, taken together, was about \$0.24 billion better than planned.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00871">
 

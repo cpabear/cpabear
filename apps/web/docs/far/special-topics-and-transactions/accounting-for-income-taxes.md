@@ -5,6 +5,8 @@ description: "Deferred taxes: temporary and permanent differences, DTAs and DTLs
 
 # Accounting for Income Taxes
 
+<Picture name="tax-return" />
+
 A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. Accounting Standards Codification (ASC) 740 reconciles them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the income tax disclosures introduced by ASU 2023-09.
 
 ## Why Book Income and Taxable Income Differ {/* #why-book-income-and-taxable-income-differ */}
@@ -50,6 +52,8 @@ Both items are permanent differences. The \$50,000 of life insurance proceeds is
 </MultipleChoice>
 
 ### Temporary Differences {/* #temporary-differences */}
+
+<Picture name="signpost" />
 
 **Temporary differences** arise when the book basis of an asset or liability differs from its tax basis. They reverse in future periods, and they create **deferred tax assets (DTAs)** or **deferred tax liabilities (DTLs)**. To classify one, ask what it will do when it reverses. If it will **increase** future taxable income (a future taxable amount), it creates a **DTL**. If it will **decrease** future taxable income (a future deductible amount), it creates a **DTA**.
 
@@ -124,6 +128,8 @@ $$
 $$
 \text{Current Tax Expense} = \text{Taxable Income} \times \text{Enacted Tax Rate}
 $$
+
+<Picture name="four-envelopes" />
 
 Current tax expense is not always what the company still owes at year-end. Companies make estimated tax payments during the year, so **income taxes payable** is the current tax expense less those payments. If the payments exceed the current tax, the difference is an **income tax receivable**. A company with current tax expense of \$90,000 that made \$100,000 of estimated payments reports a \$10,000 receivable.
 
@@ -256,9 +262,13 @@ chart h=520 x=0..5 y=0..100000:50000 $ xt="1 Year 1, 3 Year 3, 5 Year 5"
 text At the end of Year 2, the gap is __$20,000__
 ```
 
-<RealExample logos="union-pacific" title="Deferred taxes on a railroad's property" />
+<RealExample logos="union-pacific" title="Deferred taxes on a railroad's property">
+
+<Picture name="freight-train" />
 
 New equipment keeps opening new gaps, so at a company that owns a great deal of it, the liability can stay large for years. Union Pacific, the railroad, reported about \$14.1 billion of deferred tax liabilities at the end of 2025, and about \$13.3 billion of that was from its property ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R76.htm)). That is not a bill the company has received. It is tax on income that its books have already counted and its later returns will.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00575">
 
@@ -312,6 +322,8 @@ The future deduction is the balance in the allowance: amounts expensed in the bo
 ### Inventory Basis Differences {/* #inventory-basis-differences */}
 
 Inventory often has a different basis in the books and on the tax return, and two causes are common. First, the uniform capitalization rules of the Internal Revenue Code, which apply to larger businesses, require some costs that the books expense, such as certain purchasing, warehousing, and administrative costs, to be added to inventory for tax. Second, an obsolescence reserve reduces inventory in the books when the loss is estimated, but the loss is deductible for tax only when the goods are sold or scrapped. Either way, the tax basis of the inventory is higher than its book basis, and the excess will be deducted when the goods are sold: a deductible temporary difference, which creates a DTA.
+
+<Picture name="old-mowers" />
 
 As with any basis difference, compare the two bases at year-end and apply the enacted rate. Grizzly Inc.'s ending inventory costs \$400,000 in its books, less a \$25,000 obsolescence reserve, for a book basis of \$375,000. For tax, Grizzly capitalized another \$15,000 of costs into that inventory, and the reserve is not deductible, so the tax basis is \$415,000. The \$40,000 difference creates a DTA of \$40,000 × 21% = \$8,400. The change in the DTA during the year is the year's deferred tax benefit or expense from inventory.
 
@@ -449,6 +461,8 @@ Dr. Deferred tax asset[a] 5,250
 
 A DTA is worth something only if the company will have enough taxable income in the future to use the deductions. A **valuation allowance** reduces a DTA to the amount that is **more likely than not** (a likelihood of more than 50%) to be realized. If it is more likely than not that some or all of the DTA will **not** be realized, an allowance is required for that portion.
 
+<Picture name="evidence-scale" />
+
 The judgment weighs all available evidence. Realization depends on future taxable income from four possible sources:
 
 1. Future reversals of existing taxable temporary differences (existing DTLs)
@@ -467,9 +481,11 @@ Dr. Income tax expense[x]      20,000
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
 
-<RealExample logos="uber" title="An allowance released, and a tax benefit" />
+<RealExample logos="uber" title="An allowance released, and a tax benefit">
 
 Uber shows how much that reduction can matter. After years of losses, it kept a valuation allowance against nearly all of its U.S. deferred tax assets. In 2024, after steady profits in the United States, it released \$6.4 billion of the allowance. Uber's income before income taxes that year was about \$4.1 billion, and its income tax was a benefit of about \$5.8 billion. It reported net income of about \$9.9 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/R19.htm)). The release itself brought in no cash.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00579">
 
@@ -529,9 +545,13 @@ Dr. Deferred tax liability[l]  28,000
     Cr. Income tax expense[x]          28,000
 ```
 
-<RealExample logos="berkshire-hathaway, citigroup" title="One rate cut, opposite effects" />
+<RealExample logos="berkshire-hathaway, citigroup" title="One rate cut, opposite effects">
+
+<Picture name="government" />
 
 The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had. Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)). Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00580">
 
@@ -585,6 +605,8 @@ The warranty liability will produce deductions as it is paid, so each payment is
 ---
 
 ## Net Operating Losses {/* #net-operating-losses */}
+
+<Picture name="loss-bridge" />
 
 A **net operating loss (NOL)** occurs when allowable tax deductions exceed gross income. Under current federal law, an NOL arising in a tax year beginning after 2020 cannot be carried back (apart from narrow exceptions such as farming losses). It is carried forward indefinitely, but the NOL deduction in any year is limited to **80% of taxable income** computed before the deduction. Older losses followed different rules, such as a 2-year carryback and 20-year carryforward for losses arising before 2018.
 
@@ -644,6 +666,8 @@ Dr. Income tax expense[x] 84,000
 
 ### Tax Credit Carryforwards {/* #tax-credit-carryforwards */}
 
+<Picture name="gift-card" />
+
 A **tax credit**, such as the research credit, reduces the tax itself, dollar for dollar, rather than taxable income. A credit used in the current year simply lowers current tax expense and creates no temporary difference. When a credit cannot be used in full this year, because the company owes too little tax or a limitation applies, the unused amount can be carried forward to reduce tax in later years. Like an NOL carryforward, a credit carryforward is a future tax benefit, so it creates a **DTA**, subject to the same valuation allowance assessment.
 
 The difference is in measurement. An NOL carryforward reduces future taxable income, so its DTA is the loss times the tax rate. A credit carryforward reduces future tax directly, so its DTA is the amount of the credit itself, with no rate applied.
@@ -675,6 +699,8 @@ Panda's tax before credits is \$300,000 × 21% = \$63,000. It uses \$45,000 of c
 ---
 
 ## Uncertain Tax Positions {/* #uncertain-tax-positions */}
+
+<Picture name="preparer" />
 
 A company sometimes takes a position on its return that the tax authority might challenge, such as an aggressive deduction. ASC 740-10 lets the company recognize the benefit of the position in its financial statements only to the extent the benefit is likely to survive an examination. It uses a **two-step approach**:
 
@@ -711,9 +737,13 @@ Dr. Income tax expense[x]       6,000
 
 If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
 
-<RealExample logos="microsoft" title="Ten years of tax returns, still in dispute" />
+<RealExample logos="microsoft" title="Ten years of tax returns, still in dispute">
+
+<Picture name="audit" />
 
 Positions like this can stay open for years. In September 2023, the IRS told Microsoft that it wants another \$28.9 billion, plus penalties and interest, for the tax years 2004 to 2013. Microsoft disagrees and is contesting it, and as of June 30, 2026, nothing was decided. On that date, Microsoft had about \$25.8 billion of unrecognized tax benefits for all of its uncertain positions together ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R21.htm)). The filing does not say how much of that belongs to this dispute.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00584">
 
@@ -759,6 +789,8 @@ cards h=250
 - ![handshake] A settlement ;; With the tax authority, // or in court
 - ![case-closed] Time runs out ;; The statute of // limitations expires
 ```
+
+<Picture name="calendar" />
 
 Each of these changes is recorded in the period it occurs, through income tax expense, along with any related interest and penalties. Earlier statements are not restated, because they measured the position on the information available at their balance sheet date. That holds even when the new information arrives before those statements are issued.
 
@@ -850,6 +882,8 @@ $$
 \text{DTL} = \text{Undistributed Earnings} \times \text{Tax Rate}
 $$
 
+<Picture name="globe" />
+
 This simplified formula ignores any dividends-received deduction (DRD). If a DRD applies, use only the taxable portion of the undistributed earnings. The **indefinite reversal** exception, which allows a company to skip the DTL when it can show the earnings will be reinvested indefinitely, applies only to the undistributed earnings of **foreign subsidiaries and foreign corporate joint ventures** that are essentially permanent in duration. It does not apply to an ordinary equity-method investee.
 
 <MultipleChoice id="MCQ-FAR-00588">
@@ -880,6 +914,8 @@ ASU 2023-09 rewrote the income tax footnote to give investors more detail about 
 - **Income taxes paid** (net of refunds), split among federal, state, and foreign, and further split by any individual jurisdiction that accounts for at least 5% of total income taxes paid
 - **Pretax income (loss) from continuing operations**, split between domestic and foreign
 - **Income tax expense (benefit) from continuing operations**, split among federal, state, and foreign
+
+<Picture name="calculator-tape" />
 
 **Public business entities** also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the statutory rate to the effective rate. It uses eight specific categories:
 

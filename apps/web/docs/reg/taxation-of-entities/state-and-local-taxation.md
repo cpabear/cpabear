@@ -13,6 +13,8 @@ The REG blueprint tests both: the concepts and rationale of nexus, allocation, a
 
 ## Nexus {/* #nexus */}
 
+<Picture name="tie" />
+
 **Nexus** is the minimum connection between a taxpayer and a state that allows the state to impose its tax. Without nexus, a state cannot require a business to file a return or pay income tax. The rationale is fairness: a business that benefits from a state's markets, roads, courts, and workforce should help pay for them, and a business with no real connection to the state should not.
 
 Activities that commonly create income tax nexus include:
@@ -42,9 +44,13 @@ fork
 - (end) No state income tax
 ```
 
-<RealExample logos="wrigley" title="Stale gum, and a state's income tax" />
+<RealExample logos="wrigley" title="Stale gum, and a state's income tax">
+
+<Picture name="gum-swap" />
 
 Even small extra jobs can cost a company this protection. Wrigley, in Chicago, sent sales representatives into Wisconsin, and their orders were filled from outside the state. But the representatives also swapped stale gum for fresh, sold some gum from their cars, and stored gum in the state. In 1992, the [Supreme Court](https://www.law.cornell.edu/supct/html/91-119.ZO.html) ruled that these three activities together went beyond asking for orders, so Wisconsin could tax Wrigley's income.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00864">
 
@@ -82,9 +88,13 @@ Two questions decide the answer: whether State W has nexus, and whether P.L. 86-
 
 ### Sales and use taxes {/* #sales-and-use-taxes */}
 
-<RealExample logos="wayfair" title="The end of the physical presence rule" />
+<RealExample logos="wayfair" title="The end of the physical presence rule">
 
 Nexus matters for sales taxes too, but the question is different: whether a state can make an out-of-state **seller** collect its sales tax. For decades the Supreme Court required the seller to have a physical presence in the state. In *South Dakota v. Wayfair* (2018), the Court dropped that requirement, so a state may now require a remote seller to collect its tax once the seller's sales into the state pass an economic threshold, such as \$100,000 a year. P.L. 86-272 does not help here, because it limits only net income taxes.
+
+</RealExample>
+
+<Picture name="sofa-box" />
 
 A state's sales tax applies to retail sales of goods (and some services) delivered to customers in the state. When a business buys taxable goods from a seller that does not collect the tax, typically one with no nexus in the buyer's state, the buyer owes a **use tax** at the same rate on goods it uses, stores, or consumes there. The use tax keeps buyers from escaping the sales tax by buying out of state. Goods bought **for resale** are exempt from both taxes, because the tax is collected when they are sold at retail.
 
@@ -125,6 +135,8 @@ Once a state has nexus, the next step is deciding how much income it may tax. Th
 |---|---|---|
 | **Business income** | Apportionment | Divided among the states by a **formula** |
 | **Nonbusiness income** | Allocation | Assigned **entirely** to one state |
+
+<Picture name="stake" />
 
 **Business income** arises from transactions in the regular course of the taxpayer's trade or business, including income from property that is an integral part of the business. Because it is earned through activity in many states, it is divided among them.
 
@@ -180,6 +192,8 @@ Business income arises from transactions in the regular course of the taxpayer's
 
 ### Gains on business property {/* #gains-on-business-property */}
 
+<Picture name="old-bike-factory" />
+
 UDITPA's definition of business income has two parts. The **transactional test** covers income from transactions in the regular course of the business, such as sales to customers. The **functional test** adds income from property whose acquisition, management, and disposition are integral parts of the business. The functional test matters most for gains on selling business assets. A manufacturer does not sell factories in the regular course of its business, but a factory it used in the business is integral to it, so the gain on its sale is generally business income and is **apportioned** among the states, not allocated to the state where the factory sits.
 
 Property that was never part of the business is different. Gain on land held only as an investment is nonbusiness income, allocated to the state where the land is located. What decides the treatment is how the property was used, not how unusual the sale was or where the property is.
@@ -200,9 +214,13 @@ stack max=600000 Only an investment: allocated
 - green 600000 $600,000 ;; State C, where the building is
 ```
 
-<RealExample logos="jim-beam" title="A mixer business sold at a gain" />
+<RealExample logos="jim-beam" title="A mixer business sold at a gain">
+
+<Picture name="mixers" />
 
 A sale of a whole business can pass the functional test too. Jim Beam, the whiskey company, owned a business that made cocktail mixes, tomato juice, and margarita salt, and in 1987 it sold that business at a gain. It told California that the gain was nonbusiness income and belonged to Kentucky alone, the home state of the subsidiary that held the shares. In 2005, a [California appeals court](https://cases.justia.com/california/court-of-appeal/a107209.pdf) disagreed. The mixer company had been an integral part of Jim Beam's business, so the gain was business income, and California could tax its share.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00869">
 
@@ -333,6 +351,8 @@ A sale of goods is in State A's numerator if it is delivered to a customer in St
 
 #### Sales of services {/* #sales-of-services */}
 
+<Picture name="team" />
+
 Delivery works for goods but not for services, so states assign receipts from services under one of two rules. UDITPA's original rule uses **cost of performance**: receipts belong to the state where the income-producing activity is performed, and when it is performed in more than one state, all of the receipts go to the state where the largest share of the costs of performance is incurred. The rule is all or nothing; it does not split receipts by the share of costs. Most states now use **market-based sourcing** instead, which the Multistate Tax Commission adopted for its model version of UDITPA in 2014: receipts from a service are assigned to the state where the customer receives the benefit of the service. Like a single sales factor, market-based sourcing shifts tax toward the states where customers are and away from the states where the work is done.
 
 > **Example:** Panda Industries performs engineering studies from offices in States A and B, and on every engagement 70% of its costs are incurred in State A. This year it earns \$2,000,000, all from customers in State B. Under cost of performance, all \$2,000,000 is in State A's sales numerator and none is in State B's. Under market-based sourcing, all of it is in State B's numerator.
@@ -355,6 +375,8 @@ Under cost of performance, receipts from an activity performed in more than one 
 </MultipleChoice>
 
 ### Weighted and single sales factor formulas {/* #weighted-and-single-sales-factor-formulas */}
+
+<Picture name="ski-build" />
 
 Most states have moved away from equal weighting. Some **double-weight the sales factor** (counting it twice and dividing by four), and many now use a **single sales factor**, which apportions income using only the sales ratio. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.
 
@@ -472,6 +494,8 @@ Starting from federal taxable income of \$1,000,000, State A adds back the \$60,
 
 ## Combined Reporting {/* #combined-reporting */}
 
+<Picture name="shops" />
+
 Some states require **combined reporting** for a group of related corporations engaged in a **unitary business**, meaning their operations are integrated, interdependent, or contribute to one another. Combined reporting keeps a group from moving income into an affiliate located in a low-tax or no-tax state.
 
 1. **Identify the unitary group:** the commonly owned entities that operate as a unitary business.
@@ -522,6 +546,8 @@ Combined reporting treats the unitary group as one business. The members' income
 ---
 
 ## Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
+
+<Picture name="partners" />
 
 Most states tax partnerships and S corporations through their owners, just as the federal system does. Because individuals' federal deduction for state and local taxes is capped, many states also let a partnership or S corporation elect to pay the state income tax at the **entity level**, a **pass-through entity tax (PTET)**. The entity deducts that tax in computing its federal ordinary business income, so it is not limited by the owners' cap, and the owners usually receive a state credit or exclusion so the income is not taxed twice.
 

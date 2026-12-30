@@ -5,6 +5,8 @@ description: "Foreign currency transactions: receivables and payables, spot rate
 
 # Foreign Currency Issues
 
+<Picture name="same-bill" />
+
 When a U.S. company sells to a customer in London and agrees to be paid in pounds, the dollar value of its receivable changes every time the exchange rate moves. Accounting Standards Codification (ASC) 830, _Foreign Currency Matters_, says how to record those changes. FAR tests **foreign currency transactions**: recording them at the spot rate, adjusting receivables and payables at the balance sheet date, and computing the transaction gain or loss reported in net income. Two related topics, converting a foreign subsidiary's financial statements into dollars and hedging with forward contracts, are tested in BAR. This chapter covers transactions in full and closes with a short preview of the BAR material.
 
 ## What Counts as a Foreign Currency Transaction {/* #what-counts-as-a-foreign-currency-transaction */}
@@ -50,6 +52,8 @@ A foreign currency transaction is one that will be settled in a currency other t
 
 An exchange rate can be quoted two ways. A **direct quote** gives the number of dollars per unit of foreign currency, such as \$1.30/£; this chapter uses direct quotes. An **indirect quote** gives the number of foreign currency units per dollar, such as ¥150/\$. Each is the reciprocal of the other: 150 yen per dollar is the same rate as \$1 ÷ 150 = \$0.006667 per yen.
 
+<Picture name="far/14.5/seesaw" />
+
 The accounting is the same with either quote, but the arithmetic differs. To convert a foreign currency amount to dollars, multiply by a direct quote or divide by an indirect quote. A change in the rate also reads differently. A rising direct quote means the foreign currency has strengthened, because each unit is worth more dollars. A rising indirect quote means it has weakened, because a dollar now buys more of it.
 
 Bear Co. owes a supplier ¥3,000,000, recorded when the rate was 150 yen per dollar, at ¥3,000,000 ÷ 150 = \$20,000. At year-end the rate is 160 yen per dollar. The yen has weakened, so the payable falls to ¥3,000,000 ÷ 160 = \$18,750, and Bear reports a \$1,250 transaction gain.
@@ -93,6 +97,8 @@ The rates are indirect quotes, pesos per dollar, so Kodiak divides to convert. I
 ### When the Transaction Is Recorded {/* #when-the-transaction-is-recorded */}
 
 The transaction date is the date on which the transaction is recorded under GAAP, which is not always the date the deal is struck. Placing an order or signing a purchase contract creates only an unrecognized firm commitment. Nothing is recorded, and a change in the rate before the transaction date simply changes the dollar amount eventually recorded (locking that amount in with a forward contract is hedging, covered in BAR). A purchase of goods is recorded when title and control pass to the buyer: for goods shipped FOB shipping point, usually when they are shipped, and for goods shipped FOB destination, when they arrive. The asset and the payable are both measured at the spot rate on that date. From then on, the payable is remeasured and the asset stays at that dollar cost.
+
+<Picture name="bill-balloon" />
 
 Bear Co. orders a machine from a manufacturer in Germany on November 1 for €100,000, when the spot rate is \$1.08/€. The machine is shipped FOB destination and arrives on December 1, when the rate is \$1.10/€, and Bear pays on January 15. Bear records nothing on November 1. On December 1 it records the machine and the payable at €100,000 × \$1.10 = \$110,000. The machine stays at \$110,000 however the euro moves before Bear pays; only the payable changes.
 
@@ -354,6 +360,8 @@ The inventory stays at \$375,000, its historical cost, which is below its net re
 
 ### Foreign Currency Loans {/* #foreign-currency-loans */}
 
+<Picture name="coins" />
+
 Borrowing in a foreign currency works like a purchase on account, with interest added. The loan principal is a monetary item, so it is remeasured at the spot rate at each balance sheet date, and the change is a transaction gain or loss. Interest expense is measured at the exchange rates in effect as the interest accrues; in practice, an average rate for the period is used as an approximation. Interest that has accrued but not been paid is a payable in the foreign currency, so it too is remeasured at the year-end spot rate, and the difference between that amount and the expense recorded is a further transaction gain or loss. A lender holding a loan receivable in a foreign currency follows the same steps, with interest income in place of interest expense.
 
 On October 1, Bear Co. borrows €1,000,000 at 6% from a bank in Frankfurt, with principal and interest due in one year. The spot rate is \$1.10/€ on October 1 and \$1.16/€ on December 31, and the average rate for the quarter is \$1.12/€. Interest for three months is €1,000,000 × 6% × 3/12 = €15,000. Bear records it at the average rate and remeasures the interest payable to the year-end rate:
@@ -385,9 +393,13 @@ timeline 0..60 pad=60
 - 52 w=440 December 31, at $1.16 ;; Owes $1,160,000 // and $17,400 of interest
 ```
 
-<RealExample logos="netflix" title="Euro notes whose dollar amount moves" />
+<RealExample logos="netflix" title="Euro notes whose dollar amount moves">
+
+<Picture name="movie-night" />
 
 Netflix borrowed like this too: €1.3 billion of notes due in May 2027. The euros never change, but the same notes were about \$1.39 billion at the end of 2022 and \$1.43 billion at the end of 2023. On all of its euro notes together, Netflix had a remeasurement [gain of \$353 million in 2022](https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/R14.htm), when the euro weakened, and a [loss of \$176 million in 2023](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/R15.htm), when it strengthened. Both went to net income years before the 2027 notes were due.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00666">
 

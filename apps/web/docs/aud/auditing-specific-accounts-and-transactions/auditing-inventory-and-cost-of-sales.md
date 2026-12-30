@@ -5,6 +5,8 @@ description: "Auditing inventory: observing the count, goods held by others, val
 
 # Auditing Inventory and Cost of Sales
 
+<Picture name="watched-count" />
+
 Inventory is often one of the largest assets on the balance sheet, and it is hard to audit from the records alone. Quantities can be inflated, goods can be counted that belong to someone else, and items that will never sell can sit on the books at full cost. Because ending inventory flows straight into cost of sales, an error in one is an error in the other. This chapter follows the inventory audit in the order the auditor performs it: observing the physical count, dealing with inventory held by others, testing valuation, testing cutoff, and using analytical procedures on cost of sales.
 
 ---
@@ -12,6 +14,8 @@ Inventory is often one of the largest assets on the balance sheet, and it is har
 ## Observing the Physical Count {/* #observing-the-physical-count */}
 
 When inventory is material, AU-C 501 (and PCAOB AS 2510 for issuers) requires the auditor to obtain evidence about its **existence and condition** by **attending the physical count**, unless that is impracticable, and by performing procedures on the final inventory records to confirm that they reflect the count results.
+
+<Picture name="drugstore" />
 
 The requirement goes back to a scandal. In 1938, it came out that about \$20 million of the inventory and receivables of McKesson & Robbins, a seller of drugs and chemicals, did not exist. Its auditor had not gone to look at the goods or written to the customers, which nobody required then. After that case, as a [PCAOB speech on the history of auditing](https://pcaobus.org/news-events/speeches/speech-detail/independent-oversight-of-the-auditing-profession-lessons-from-u-s-history_32) tells it, the profession made auditors do both.
 
@@ -24,6 +28,8 @@ The work falls into three stages:
 3. **After the count**, the auditor traces the test counts to the final inventory listing, accounts for all prenumbered tags (used, unused, and voided), and tests the listing's accuracy by recalculating quantity times price and footing the totals. If the entity keeps perpetual records, the auditor also compares the count results with them and investigates significant differences and the adjustments made to correct them.
 
 If a test count does not agree with the count team's figure, the auditor has the item recounted and the tag corrected. Frequent disagreements suggest that the count itself is unreliable, and the auditor may ask management to recount the affected area before concluding that the final records reflect the count.
+
+<Picture name="open-trunk" />
 
 The auditor also keeps control of the test counts, because they are the auditor's own evidence. MiniScribe, which made disk drives, came up millions of dollars short at its count in January 1987. A federal appeals court [found in 1996](https://law.resource.org/pub/us/case/reporter/F3/102/102.F3d.1043.94-1592.95-1022.html) that people at the company "broke into the auditors' work trunks at Miniscribe after business hours and altered the test count." In December 1987, the court said, the company was short again, so it bought 26,000 bricks, wrapped them on pallets that weighed about as much as pallets of disk drives, and booked them as about \$4 million of inventory on its way to customers. Goods that are not on the floor need evidence of their own.
 
@@ -59,6 +65,8 @@ list plain
 - From the sheet to the floor, existence: finds the compasses
 ```
 
+<Picture name="dump-drums" />
+
 Not every count happens on the balance sheet date. If the count takes place before year-end, the auditor tests the transactions between the count date and year-end (a rollforward). If the entity keeps reliable perpetual records and counts sections of inventory throughout the year (cycle counts), the auditor observes some of those counts and evaluates the counting program. If the auditor cannot attend on the planned date because of unforeseen circumstances, the auditor makes or observes some counts on another date and tests the transactions in between. If attending the count is impracticable, for example because the inventory is in a location that would be unsafe for the auditor, or because the auditor was engaged after year-end, the auditor performs alternative procedures, such as observing a current count and reconciling it back to the year-end quantities, or examining documentation of later sales of specific items purchased before the count. General inconvenience, difficulty, or cost does not make attendance impracticable. If no alternative procedure provides sufficient appropriate evidence, the auditor has a scope limitation and modifies the opinion.
 
 ```drawing
@@ -70,6 +78,8 @@ fork
 - Do other procedures give enough evidence? | No > Modify the opinion
 - (end) Rely on the other procedures
 ```
+
+<Picture name="dusty-boxes" />
 
 **Example.** Grizzly Industries manufactures electronic components. At the year-end count, the auditor confirms that shipping and receiving are shut down, observes two-person teams at work, and makes 40 test counts in both directions. The auditor notes a bin of circuit boards for a discontinued product line and later traces all 40 test counts to the final listing. The obsolete boards become a valuation question for later in the audit.
 
@@ -112,6 +122,8 @@ Test counts run in two directions. Starting from the goods on the floor and trac
 A count before year-end saves time at the busiest point of the year, but it is only as good as the records that carry it to year-end. It suits an entity whose controls over receiving, shipping, and the perpetual records are effective, with a short gap between the count and the balance sheet date. The weaker those controls and the longer the gap, the more the auditor will want the count at or near year-end. Whenever the count is early, AU-C 501 requires the auditor to obtain evidence that the changes in inventory between the count date and year-end were properly recorded.
 
 The usual tool is a **rollforward**: inventory at the count, plus purchases received between the count and year-end, less the cost of goods shipped in the same period, should equal year-end inventory. The auditor vouches a sample of the purchases and shipments in the gap to receiving reports, shipping documents, and invoices, tests cutoff at both ends of the gap, and investigates any difference between the rollforward and the year-end records.
+
+<Picture name="tent-count" />
 
 **Example.** Kodiak Partners counts its inventory on October 31 at a cost of \$900,000. From November 1 to December 31 it receives purchases of \$400,000 and records sales of \$750,000 at a gross margin of 40%, so its cost of goods sold is \$450,000. The rollforward supports year-end inventory of \$900,000 + \$400,000 - \$450,000 = \$850,000. If Kodiak's perpetual records show \$910,000, the auditor investigates the \$60,000 difference before accepting the year-end balance.
 
@@ -163,6 +175,8 @@ Some inventory sits outside the entity's own facilities: in a public warehouse, 
 - **Performing inspection or other procedures**, such as attending the third party's count, reviewing a SOC 1 report or another auditor's report on the warehouse's controls, or examining warehouse receipts.
 
 Confirmation is strongest when the third party is independent and reputable. If the custodian is related to the entity, or the inventory is a large part of total assets, the auditor usually adds procedures beyond the confirmation. If the warehouse receipts have been pledged as collateral, the auditor may also confirm with the lender.
+
+<Picture name="bag-scale" />
 
 A warehouse receipt is good evidence, and it is still worth an inspection when something looks wrong. In March 2023, the London Metal Exchange, where people trade nickel that sits in approved warehouses, [found](https://www.lme.com/-/media/Files/News/Notices/2023/03/WAREHOUSING-23-044-INVALIDATION-OF-NINE-NICKEL-WARRANTS-AND-ASIAN-HOURS-NICKEL-TRADING-POSTPONEMENT.pdf) that nine lots in one warehouse were not the metal that the papers promised. What gave it away was "the weight of the bags." The exchange had every bag of nickel in its warehouses checked and found no more.
 
@@ -223,6 +237,8 @@ Inventory is measured at the lower of cost and net realizable value (lower of co
 - **Cost.** For purchased goods, the auditor vouches unit costs to vendor invoices and checks that the costing method (FIFO, weighted average) is applied correctly. For manufactured goods, the auditor tests how material, labor, and overhead are accumulated and how overhead is allocated.
 - **Net realizable value.** The auditor compares carrying amounts to selling prices after year-end, less costs to complete and sell. An item that sold in January for less than its cost needs a write-down.
 
+<Picture name="unsold-games" />
+
 Obsolete and slow-moving goods are the classic valuation risk. Observation at the count helps, but it is not enough, because management knows things a walk-through will not reveal. The auditor **inquires** of management, production, and sales personnel about obsolete, damaged, or excess goods, and analyzes aging and turnover reports, often using data analytics to flag items with no sales in the last year.
 
 **Example.** Cub Entertainment holds an inventory of DVDs and other physical media. When the auditor asks about obsolescence, management acknowledges that sales of physical media have fallen sharply as customers moved to streaming. The aging report shows that 30% of the titles have not sold in over 18 months. The auditor evaluates management's obsolescence reserve against these facts and proposes a larger write-down to net realizable value.
@@ -247,6 +263,8 @@ Inventory is measured at the lower of cost and net realizable value, so the audi
 ### Fixed Overhead and Abnormal Capacity {/* #fixed-overhead-and-abnormal-capacity */}
 
 For manufactured goods, testing cost includes testing how fixed production overhead is assigned to units. GAAP allocates fixed overhead on the basis of the plant's **normal capacity**, the production expected over a number of periods under normal circumstances. When production is abnormally low, because of a strike, a long shutdown, or a collapse in demand, the fixed overhead per unit does not rise. The overhead left unallocated is expensed in the period it is incurred, rather than loaded into inventory as the cost of idle plant. In a period of abnormally high production, the rate per unit falls, so inventory is not carried above actual cost.
+
+<Picture name="factory" />
 
 The auditor compares the year's production with normal capacity, recalculates the overhead rate, and looks for idle-capacity costs that were capitalized. The risk runs one way: spreading a slow year's fixed overhead over fewer units overstates the cost of each unit, and so overstates ending inventory.
 
@@ -320,9 +338,13 @@ svg h=690 w=760
 <path d="M660 498V650" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="638" y="520" text-anchor="end">Title passes in January</text>
 ```
 
-<RealExample logos="trafigura" title="Nickel on the papers, but not in the containers" />
+<RealExample logos="trafigura" title="Nickel on the papers, but not in the containers">
+
+<Picture name="open-container" />
 
 Shipping papers show who owns goods in transit, and they do not show what is in the box. Trafigura, one of the world's largest traders of metal and oil, paid about \$500 million for 107 cargoes of nickel in containers at sea, with shipping papers for every one. In November 2022, some of the containers were opened in Rotterdam, and they held what looked like carbon steel. What was in the cargoes sold for just under \$10 million. In January 2026, [a court in England](https://www.judiciary.uk/wp-content/uploads/2026/01/Trafigura-v-Gupta-and-others.pdf) called the company a "victim of fraud on a grand scale." When goods in transit are this material, papers alone may not be enough.
+
+</RealExample>
 
 **Example.** Kodiak Partners' last receiving report before December 31 is #2945. The auditor confirms that the goods on #2945 were counted and that the related payable was recorded. Report #2946, dated January 2, covers goods that are properly excluded from both year-end inventory and accounts payable.
 
@@ -358,6 +380,8 @@ Cutoff testing uses the last receiving report recorded at the count to check tha
 
 ## Cost of Sales {/* #cost-of-sales */}
 
+<Picture name="empty-shelf" />
+
 Because cost of sales equals beginning inventory plus purchases minus ending inventory, much of the evidence for cost of sales comes from the inventory and purchases testing above. The auditor adds **analytical procedures**: comparing gross margin by product line and by month to the prior year, budgets, and industry data, and computing inventory turnover. A gross margin that jumps in the last month of the year can point to overstated ending inventory, since every dollar of overstated inventory is a dollar of understated cost of sales.
 
 <MultipleChoice id="MCQ-AUD-00707">
@@ -380,6 +404,8 @@ Because cost of sales equals beginning inventory plus purchases minus ending inv
 ### Opening Inventory in a First-Year Audit {/* #opening-inventory-in-a-first-year-audit */}
 
 Cost of sales depends on two inventory balances, not one. In a first-year audit, the auditor did not observe the count at the beginning of the year, yet an error in opening inventory flows straight into this year's cost of sales and net income. AU-C 510 requires the auditor to obtain sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period's financial statements.
+
+<Picture name="old-folder" />
 
 Several procedures can supply it. If another auditor audited the prior year, the auditor can review that predecessor's working papers, including those on the prior year-end count. The auditor can also test the records behind the opening balance, such as the prior-year count sheets and costing, and, when the entity keeps reliable perpetual records, observe a current count and reconcile it back to the opening quantities through the year's purchases and sales.
 

@@ -5,6 +5,8 @@ description: "Auditing related parties: finding them and their transactions, res
 
 # Auditing Related Parties
 
+<Picture name="sibling-deal" />
+
 A related party transaction is a deal between an entity and someone who can influence it, such as an owner, an officer, or a company they control. Such deals are legal and often ordinary, but they may not be negotiated at arm's length, and they can be used to dress up results: a sale to a company owned by the CEO looks like revenue even if it will never be collected. The auditing difficulty is that management knows its related parties far better than the auditor does and may not volunteer them. This chapter follows AU-C 550 (nonissuers) and PCAOB AS 2410 (issuers). It covers who counts as a related party, how the auditor identifies relationships and transactions, how the auditor responds to the transactions found, and the reporting and representation issues that follow.
 
 ---
@@ -12,6 +14,8 @@ A related party transaction is a deal between an entity and someone who can infl
 ## Who Is a Related Party {/* #who-is-a-related-party */}
 
 Under ASC 850, related parties include the entity's affiliates and equity method investees, trusts for the benefit of employees (such as pension plans managed by management), **principal owners** (owners of more than 10% of the voting interests) and their immediate families, **management** and their immediate families, and any other party that can significantly influence the entity's policies, or be significantly influenced by it, so that one party might be prevented from fully pursuing its own interests.
+
+<Picture name="banker" />
 
 Importance alone does not make a party related. A customer that buys much of the entity's output, a bank that lends to it on ordinary terms, and a shareholder that owns 10% or less of the voting interests and has no other means of influence are not related parties unless they can significantly influence the entity's policies. Heavy dependence on one customer is a concentration that may call for disclosure under other guidance, not a related party relationship. A company that a member of management controls is different: that person's influence over both companies could keep them from dealing at arm's length, so the company is a related party.
 
@@ -73,9 +77,13 @@ Two rules adjust the disclosure requirement at its edges, one in each direction.
 
 Some related party transactions need no disclosure. In consolidated financial statements, transactions between the parent and its subsidiaries are eliminated, so they are not disclosed there: a sale from Bear Co. to its wholly owned subsidiary never reaches the consolidated income statement. ASC 850 also excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as officers' salaries and travel reimbursements, although PCAOB standards still require an issuer's auditor to understand the company's arrangements with its executive officers, as the next section explains. Transactions with an equity method investee are not eliminated this way, so material ones are disclosed.
 
-<RealExample logos="skechers" title="Relatives on the payroll" />
+<RealExample logos="skechers" title="Relatives on the payroll">
+
+<Picture name="sneakers" />
 
 An issuer's proxy statement follows a rule of its own, and pay is not left out of it. The SEC requires a company to tell shareholders about dealings of more than \$120,000 with its executives and their families, and a relative's job can be one. In March 2024, the [SEC found](https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf) that Skechers, the shoe company, had not reported several family ties, including a relative who earned \$486,790 in 2021. The SEC did not say that the pay was too high, only that shareholders should have been told. Skechers paid \$1.25 million, without admitting or denying the findings.
+
+</RealExample>
 
 Other relationships need disclosure even without transactions. When the entity and another company are under common ownership or management control, and that control could make the entity's results or financial position significantly different from what they would be if the two were independent, the notes disclose the nature of the control relationship even if the two companies did no business with each other during the year. The owner could, for example, steer customers or opportunities from one company to the other at any time.
 
@@ -119,6 +127,8 @@ Under ASC 850, when the reporting entity and another entity are under common own
 
 ## Identifying Related Parties and Their Transactions {/* #identifying-related-parties-and-their-transactions */}
 
+<Picture name="boss" />
+
 The auditor's work starts in risk assessment. The engagement team discusses how the entity could use related party transactions to misstate its financial statements or commit fraud. The auditor then asks management to identify its related parties, the nature of each relationship, and the transactions during the year, and obtains an understanding of the controls management uses to identify, authorize, approve, and record related party transactions.
 
 Inquiry alone is not enough, because the risk is precisely that management will leave something out. Throughout the audit, the auditor stays alert for evidence of relationships management did not mention.
@@ -134,6 +144,8 @@ Inquiry alone is not enough, because the risk is precisely that management will 
 | **Prior-year audit files and the predecessor auditor** | Related parties identified in earlier years |
 
 Two kinds of transactions deserve special attention. **Significant unusual transactions** are those outside the normal course of business or otherwise unusual because of their timing, size, or nature, such as a large sale in the last week of the year with extended payment terms. The auditor evaluates their business purpose, because a transaction with no sensible business rationale may involve an undisclosed related party or be designed to misstate the financial statements. Under PCAOB standards, the auditor must also obtain an understanding of the company's financial relationships and transactions with its **executive officers**, such as employment and bonus arrangements, loans, and special perquisites, by reading employment contracts and the proxy statement, for example.
+
+<Picture name="forgotten-tool" />
 
 Other warning signs include prices or terms far from market (a loan to an officer at no interest, a purchase at twice the going rate), complex structures or entities with no apparent economic substance, and sales to or purchases from parties that share an address, owner, or officer with the entity.
 
@@ -230,6 +242,8 @@ For issuers, PCAOB standards require the auditor to obtain an understanding of t
 
 ### Related Parties with Dominant Influence {/* #related-parties-with-dominant-influence */}
 
+<Picture name="quiet-board" />
+
 A related party with **dominant influence** over the entity, such as a founder who owns a controlling stake and still runs the company, raises the risk of fraud, because one person can push through transactions that no one else reviews. AU-C 550 requires the auditor to take this into account: when the auditor identifies fraud risk factors, including a related party with dominant influence, it considers them in identifying and assessing the risks of material misstatement due to fraud.
 
 Ownership alone does not show dominance; behavior does. Signs that a related party exercises dominant influence include:
@@ -261,6 +275,8 @@ Dominant influence shows in how decisions are made: a related party that has vet
 ---
 
 ## Responding to Related Party Transactions {/* #responding-to-related-party-transactions */}
+
+<Picture name="contract" />
 
 For each significant related party transaction identified, the auditor:
 
@@ -337,9 +353,13 @@ If the relationships and transactions are properly accounted for and disclosed, 
 
 If the statements are misstated, for example because a material related party transaction is not disclosed or a note claims arm's-length terms that management cannot support, the problem is a departure from the framework. The opinion is qualified or adverse, depending on whether the effect is pervasive.
 
-<RealExample logos="adelphia, deloitte" title="A debt that the related-party note left out" />
+<RealExample logos="adelphia, deloitte" title="A debt that the related-party note left out">
+
+<Picture name="cable-tv" />
 
 Finding the related party is not enough if the note stays wrong. The founding family of Adelphia, a cable company, owned other companies that borrowed together with it, so Adelphia could have to repay what they owed. That was \$1.6 billion at the end of 2000, and the notes did not say so. The [SEC found](https://www.sec.gov/litigation/admin/34-51606.pdf) that its auditor, Deloitte, had copies of the loan agreements and put the amount "in at least six drafts" of the annual report, that management resisted, and that the amount was dropped. The opinion was unqualified. In 2005, Deloitte paid \$50 million to settle, without admitting or denying the findings.
+
+</RealExample>
 
 If the auditor cannot obtain sufficient appropriate evidence, the problem is a scope limitation. That happens, for example, when management will not provide the records of transactions with a company the CEO owns and the auditor cannot get the evidence another way. The opinion is qualified or disclaimed, depending on whether the possible effects are pervasive. Because the limitation is imposed by management, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations; when the possible effects are pervasive, withdrawing from the engagement may be appropriate where practicable.
 
@@ -375,6 +395,8 @@ A related party finding leads to one of three outcomes. Proper accounting and di
 ---
 
 ## Representations and Communications {/* #representations-and-communications */}
+
+<Picture name="signs-report" />
 
 Management's written representations include a statement that management has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that those relationships and transactions have been appropriately accounted for and disclosed.
 

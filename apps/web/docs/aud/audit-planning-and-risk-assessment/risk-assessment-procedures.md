@@ -5,6 +5,8 @@ description: "Risk assessment and the audit risk model: inherent, control, and d
 
 # Risk Assessment Procedures
 
+<Picture name="magnifier" />
+
 The modern audit is **risk-based**. Instead of testing everything equally, the auditor identifies where material misstatements are most likely and concentrates the work there. [Understanding the Entity and Its Environment](./understanding-the-entity-and-its-environment.md) described what the auditor learns about the entity; this chapter explains how the auditor turns that understanding into an assessment of risk. It covers the risk assessment procedures themselves, the audit risk model, inherent risk and the inherent risk factors introduced by SAS 145, control risk, significant risks, the "stand-back" requirement, and how the assessed risk sets the level of detection risk and the substantive work that follows. The AICPA standard is AU-C 315, as revised by SAS 145; the PCAOB standard is AS 2110.
 
 ---
@@ -38,9 +40,13 @@ Risk assessment procedures consist of inquiries of management and others, analyt
 
 ### The Engagement Team Discussion {/* #the-engagement-team-discussion */}
 
+<Picture name="board" />
+
 The engagement team discussion is the one risk assessment procedure the team performs among its own members. AU-C 315 requires the engagement partner and other key members of the team to discuss two things: how the applicable financial reporting framework applies to the entity's facts and circumstances, and how susceptible the entity's financial statements are to material misstatement, whether due to error or fraud. PCAOB AS 2110 requires a similar discussion in an issuer audit. The part of the discussion that deals with fraud is described in [Fraud Risk](./fraud-risk.md).
 
 The point is to pool what the team knows. The partner and the more experienced members share their knowledge of the entity, each member sees how a risk in one area could affect the areas assigned to others, and specialists who attend, such as an IT auditor, add their own view. Not everyone has to be in the room: the engagement partner decides which matters to communicate to team members who were not part of the discussion. Nor is it a single event. The discussion comes early, because it helps identify the risks, and team members keep sharing information about risks as the audit goes on.
+
+<Picture name="system-setup" />
 
 **Example:** Before fieldwork on Kodiak Corp., the engagement partner, the manager, the senior, and the firm's IT specialist meet. The IT specialist explains that Kodiak's new billing system went live in November, and the senior, who will test revenue, plans cutoff work around the conversion date. Two staff auditors join the team the next week, and the partner briefs them on the matters that affect their areas.
 
@@ -117,6 +123,8 @@ The **risk of material misstatement (RMM)** is the risk that the statements are 
 
 $$\text{RMM} = \text{Inherent Risk} \times \text{Control Risk}$$
 
+<Picture name="auditor-counts" />
+
 **Detection risk** is the risk that the auditor's procedures will fail to detect a misstatement that exists and could be material. The auditor does not control inherent risk or control risk; it **assesses** them. Detection risk is the only component the auditor sets, by choosing the nature, timing, and extent of procedures.
 
 Picture a hundred audits with the same risks: inherent risk of 80%, control risk of 25%, and detection risk of 25%. A material misstatement gets into 80 of the 100 sets of statements. The controls miss 25% of those, or 20, and the auditor's procedures miss 25% of what is left, or 5. RMM is 20%, and audit risk is 5%. It is only a picture: in a real audit, each risk is a judgment about one set of statements, not a count of audits.
@@ -169,6 +177,8 @@ Audit risk equals the risk of material misstatement times detection risk, and th
 
 Inherent risk is assessed on a **spectrum**, from lower to higher, by considering the **likelihood** of a misstatement and its potential **magnitude** together. A risk that is both quite likely and potentially large sits near the top of the spectrum. Both do not have to be high, though: a misstatement that is fairly unlikely but would be very large if it occurred can also be assessed near the top.
 
+<Picture name="vague" />
+
 **Example:** Cub Entertainment produces feature films and must estimate the ultimate revenue from each film to amortize its capitalized costs. The estimate is highly subjective and uncertain, and management's bonuses depend on reported earnings. Three inherent risk factors point the same way, so inherent risk for the film cost asset is near the upper end of the spectrum.
 
 Compare the film costs with three other items at Cub. The premium for a year of insurance is one bill, spread evenly over twelve months. The merchandise in Cub's warehouse is easy to count and to price, but also easy to steal. And one license fee, six times as large as materiality, was recorded two days before year-end. A mistake about its date is not very likely, but it would be very large.
@@ -194,9 +204,11 @@ svg h=960
 <picture name="insurance" x="210" y="890" width="190" height="175" /><text x="340" y="820">Insurance</text>
 ```
 
-<RealExample logos="nvidia" title="Cash in the bank, and chips that have to sell" />
+<RealExample logos="nvidia" title="Cash in the bank, and chips that have to sell">
 
 NVIDIA's balance sheet at January 25, 2026, has two numbers to place on that scale. It had \$10.6 billion of cash and cash equivalents, and a bank can tell the auditor whether that is there. It also had \$21.4 billion of inventory, and what that is worth depends on how many of its chips people will still want. NVIDIA's auditor made the estimate the only critical audit matter in its report, because of the "significant auditor judgment, subjectivity, and effort" that it took ([Form 10-K for fiscal 2026](https://investor.nvidia.com/files/doc_financials/2026/q4/10K-NVDA.pdf)). The report does not use the words inherent risk, but uncertainty, subjectivity, and change are all there.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00240">
 
@@ -235,6 +247,8 @@ SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher
 ---
 
 ## Control Risk {/* #control-risk */}
+
+<Picture name="two-counts" />
 
 **Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. SAS 145 requires the auditor to assess control risk **separately** from inherent risk. Control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
 
@@ -275,6 +289,8 @@ The auditor identifies and assesses risks at two levels:
 
 - **Financial statement level** risks are **pervasive**: they affect many assertions at once. A weak control environment, doubts about management's integrity, and going concern problems are examples. They call for **overall responses**, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.
 - **Assertion level** risks relate to specific classes of transactions, account balances, and disclosures, such as the valuation of inventory. They call for **further audit procedures** aimed at those assertions.
+
+<Picture name="paper-planes" />
 
 The auditor's view of the **control environment** shapes the overall response. When the control environment is weak, the auditor cannot place much confidence in the entity's own controls, so it typically performs more procedures at year-end rather than at an interim date, obtains more evidence from substantive procedures, and extends the work to more locations.
 
@@ -323,6 +339,8 @@ A few financial statement level risks are so severe that they call the whole aud
 
 More testing does not cure either problem, because the evidence would come from the same doubtful people or records. The auditor instead looks to AU-C 705 to decide whether to express a qualified opinion or disclaim an opinion or, in some cases, to withdraw from the engagement where withdrawal is possible.
 
+<Picture name="lost-records" />
+
 **Example:** While planning the audit of Sloth Security, the auditor learns that a server failure destroyed Sloth's accounting records for the first eight months of the year and that no backup exists. The controller has rebuilt monthly totals from bank statements, but no invoices, shipping records, or payroll records survive for those months. Because the gap affects nearly every account, the auditor's first question is not which tests to add but whether enough evidence can be obtained to support an opinion at all.
 
 <MultipleChoice id="MCQ-AUD-00245">
@@ -357,6 +375,8 @@ cards h=230
 - ![register] Revenue recognition ;; The presumed // fraud risk
 - ![handshake] Related parties ;; Significant deals outside // the normal course of business
 ```
+
+<Picture name="clear" />
 
 Significant risks carry extra requirements:
 
@@ -433,17 +453,25 @@ The auditor lowers detection risk by changing the **nature**, **timing**, and **
 | **Timing** | At or near the balance sheet date | Interim testing may be acceptable |
 | **Extent** | Larger samples, more items tested | Smaller samples |
 
-<RealExample logos="disney" title="How fast a show becomes an expense" />
+<RealExample logos="disney" title="How fast a show becomes an expense">
+
+<Picture name="movie-night" />
 
 The procedure also has to fit what could go wrong. Disney turns much of the cost of its shows and movies into expense as people watch them, so it has to project how much each group of titles will be watched, and when. In fiscal 2026, that expense was about \$6.6 billion for content that it produced and that mostly earns money as a group. Its auditor compared the pattern of the expense with how people had watched similar titles, recalculated a sample, tested Disney's controls over the projections, and tested that the viewing data was complete and accurate ([Form 10-K for fiscal 2026](https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf)).
+
+</RealExample>
 
 Detection risk can never be zero. Sampling, the choice of procedures, and human error in performing or evaluating them all leave some risk.
 
 **Example:** Panda Industries licenses its products under contracts with variable consideration. Inherent risk for revenue is high (complexity and subjectivity), and the auditor does not plan to rely on controls, so control risk is at the maximum. With RMM high, the auditor sets detection risk low: it reads and recalculates revenue contract by contract (nature), concentrates the work at year-end (timing), and tests a larger sample of contracts (extent).
 
-<RealExample logos="compass-minerals" title="Weak controls, so larger samples" />
+<RealExample logos="compass-minerals" title="Weak controls, so larger samples">
+
+<Picture name="road-salt" />
 
 An auditor's report can show the same reasoning. Compass Minerals sells the salt that goes on icy roads. For fiscal 2025, it reported that its internal control over financial reporting was not effective, and the weak controls touched almost every account. Its auditor still had to audit the financial statements, so it "increased the number of sample selections compared to what we would have otherwise made" if the controls had worked ([Form 10-K for fiscal 2025](https://s22.q4cdn.com/834578860/files/doc_financials/2025/ar/Fiscal-2025-Form-10-K.pdf)). Its opinion on the statements was clean, and its opinion on the controls was adverse. The report does not name the audit risk model, but the logic is the same: control risk went up, so detection risk had to come down.
+
+</RealExample>
 
 :::tip[Exam Tip]
 
@@ -473,6 +501,8 @@ Detection risk moves opposite to the assessed risk of material misstatement. Whe
 ### Revising the Risk Assessment {/* #revising-the-risk-assessment */}
 
 The risk assessment made in planning is a starting point, not a final answer. AU-C 315 recognizes that the assessment of the risks of material misstatement may change as the audit proceeds. When further audit procedures or new information produce evidence that is inconsistent with the evidence the original assessment rested on, the auditor revises the assessment and modifies the planned further audit procedures. Before the audit ends, AU-C 330 also requires the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.
+
+<Picture name="one-count" />
 
 Two findings most often force a revision. Tests of controls may show that a control the auditor planned to rely on did not operate effectively, which raises control risk, often to the maximum. Substantive procedures may turn up misstatements larger or more frequent than the assessment anticipated, which suggests that inherent risk or control risk was assessed too low, and possibly that a control is deficient.
 

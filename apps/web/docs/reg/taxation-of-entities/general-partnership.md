@@ -5,6 +5,8 @@ description: "Partnership tax: formation, outside basis, separately stated items
 
 # General Partnership
 
+<Picture name="partners" />
+
 A **general partnership** is an unincorporated business with two or more owners carrying on a trade or business for profit. Legally it is a separate entity in many respects, but for federal income tax it is a **pass-through**: the partnership files a return and pays no income tax, and the partners pay tax on their shares of its income whether or not any cash is distributed.
 
 For REG, the partnership rules come down to three skills: computing ordinary business income and separately stated items, computing a partner's basis, and applying the limits on losses. This chapter covers formation, the Form 1065 computation, guaranteed payments, start-up costs, the QBI deduction, basis, losses, self-employment tax, and distributions. The same rules apply to limited partnerships and to LLCs taxed as partnerships.
@@ -24,9 +26,13 @@ For REG, the partnership rules come down to three skills: computing ordinary bus
 
 When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss (§721).
 
-<RealExample logos="verizon" title="The businesses that became Verizon Wireless" />
+<RealExample logos="verizon" title="The businesses that became Verizon Wireless">
+
+<Picture name="flip-phone" />
 
 The property can be a whole business. Verizon Wireless, the phone company, was legally a general partnership named Cellco Partnership. In April 2000, Vodafone put its U.S. wireless business into it, and Bell Atlantic, now Verizon, put in wireless interests of its own. GTE's wireless business went in that July, and after that Verizon owned 55% and Vodafone 45%, according to the partnership's [2002 Form 10-K](https://www.sec.gov/Archives/edgar/data/0001175215/000095010303000788/mar2003_10k.txt). In general, partners who contribute a business this way recognize no gain, and its old basis carries over.
+
+</RealExample>
 
 The rule covers contributions of **property**, not services. A partner who receives a capital interest in exchange for services, rather than for cash or property, recognizes **ordinary income** equal to the fair market value of the interest when it is fully vested, as if the partnership had paid the partner in cash. (A profits interest, a share only of future profits, is generally not taxed when received.)
 
@@ -58,6 +64,8 @@ Section 721 makes a contribution of money or property in exchange for a partners
 </MultipleChoice>
 
 ### Outside basis {/* #outside-basis */}
+
+<Picture name="jar-pour" />
 
 A partner's **outside basis** (tax basis in the partnership interest) starts with:
 
@@ -99,6 +107,8 @@ Morgan's basis starts at the building's \$20,000 adjusted basis. He is relieved 
 ### Inside basis {/* #inside-basis */}
 
 The partnership's **inside basis** in contributed property is the partner's **carryover basis**, and the partner's holding period carries over as well.
+
+<Picture name="treehouse" />
 
 Suppose that Julia and Howard form Koala Partners to open a tree house hotel, and each owns half. Julia contributes forest land that is worth \$150,000 and has an adjusted basis of \$60,000. Howard contributes \$150,000 of cash. Julia's outside basis is \$60,000, and so is the partnership's inside basis in the land. Her \$90,000 of gain is not taxed now, but it has not disappeared. If Koala Partners sells the land for \$150,000, it has a \$90,000 gain, and all of it is taxed to Julia, because the land gained that value before she put it in.
 
@@ -150,9 +160,13 @@ Because the contribution is tax free under §721, Grizzly's inside basis in the 
 
 The partnership files **Form 1065** to report its income, deductions, gains, losses, and credits. Schedule K summarizes the partnership-level totals, and each partner receives a **Schedule K-1** showing his or her share. Each partner then reports those items on his or her own return.
 
-<RealExample logos="enterprise-products" title="A pipeline partnership's income tax" />
+<RealExample logos="enterprise-products" title="A pipeline partnership's income tax">
+
+<Picture name="pipeline" />
 
 Even a very large partnership may pay almost no income tax itself. Enterprise Products, a pipeline company whose units trade on the New York Stock Exchange, is a partnership. In 2025, it earned \$5.9 billion before income taxes and recorded only \$23 million of income tax ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1061219/000106121926000006/R5.htm)). Its [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm) gives the reason: "A partnership is not a taxable entity and incurs no federal income tax liability." Each owner reports a share of the income instead, whether or not any cash comes with it.
+
+</RealExample>
 
 :::info
 
@@ -264,6 +278,8 @@ Ordinary business income nets the items every partner treats the same way: \$500
 
 ### Nondeductible expenses {/* #nondeductible-expenses */}
 
+<Picture name="game-seats" />
+
 Some of a partnership's costs are not deductible by anyone. They are left out of ordinary business income, and they are not separately stated as deductions either, because no partner can deduct them. The partnership reports them on Schedule K and each K-1 as **nondeductible expenses**, and each partner reduces outside basis by his or her share (the S in BASE). The ones that come up most often are:
 
 - Fines and penalties paid to a government for breaking a law
@@ -306,6 +322,8 @@ Ordinary business income is \$300,000 - \$120,000 - \$30,000 - \$5,000 = \$145,0
 </MultipleChoice>
 
 ### Sales of business property {/* #sales-of-business-property */}
+
+<Picture name="factory-machine" />
 
 When a partnership sells equipment it has used in its business for more than a year, the gain is split by character before anything reaches the K-1. Gain up to the depreciation the partnership has taken is **§1245 depreciation recapture**, which is ordinary income. The partnership computes it on Form 4797 and includes it in ordinary business income, like any other ordinary income of the business. Only the gain above the recapture, which arises when the price exceeds the equipment's original cost, is **§1231 gain**. That part is separately stated, because each partner nets it with his or her own §1231 gains and losses to find out whether it is capital gain or ordinary income. A loss on the sale has no recapture and is a separately stated §1231 loss.
 
@@ -371,9 +389,13 @@ Guaranteed payments are compensation: deductible by the partnership and income t
 
 :::
 
-<RealExample logos="goldman-sachs" title="Distributions, not guaranteed payments" />
+<RealExample logos="goldman-sachs" title="Distributions, not guaranteed payments">
+
+<Picture name="bank" />
 
 Goldman Sachs shows the distribution side of that difference. It was a partnership until May 7, 1999, when it became a corporation and sold shares to the public. Until then, on its books, what it paid the limited partners who shared in its profits was "accounted for as distributions of partners' capital rather than as compensation expense" ([1999 Form S-1](https://www.sec.gov/Archives/edgar/data/0000886982/000095012399009951/0000950123-99-009951.txt)). Those were distributions, not guaranteed payments, so they did not reduce the firm's income. Once it was a corporation, the same people's pay became an expense.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00699">
 
@@ -395,6 +417,8 @@ A guaranteed payment is ordinary income to the partner whether or not the partne
 ### Health insurance premiums paid for a partner {/* #health-insurance-premiums-paid-for-a-partner */}
 
 A partner is not an employee of the partnership, so the exclusion an employee gets for health insurance paid by an employer does not apply. When a partnership pays accident and health insurance premiums for a partner in return for services, without regard to its income, the premiums are a **guaranteed payment** (Rev. Rul. 91-26). The partnership deducts them in computing ordinary business income, and the partner includes them in gross income and in self-employment income, along with any other guaranteed payment.
+
+<Picture name="doctor" />
 
 The partner usually gets the income tax back through the **self-employed health insurance deduction** (§162(l)), an adjustment in computing AGI. The deduction cannot exceed the partner's earned income from the partnership, and it is not allowed for any month in which the partner could join a subsidized health plan offered by an employer of the partner or of the partner's spouse. A partner who cannot take it may count the premiums only as a medical expense, deductible as an itemized deduction to the extent his or her medical expenses exceed 7.5% of AGI. Either way, the deduction does not reduce self-employment income, so the premiums still bear self-employment tax.
 
@@ -469,6 +493,8 @@ The legal fees for the partnership agreement and the accounting fees for setting
 
 ## Qualified business income (QBI) deduction {/* #qualified-business-income-qbi-deduction */}
 
+<Picture name="gerald-mail" />
+
 Partners may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that flows through from the partnership. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. It is computed on each partner's own return, using QBI, W-2 wage, and property information from the K-1. A partner's **guaranteed payments are not QBI**.
 
 For partners with taxable income above the threshold, the deduction can be limited by the W-2 wages the partnership paid, by the unadjusted basis of its qualified property, and by whether the business is a **specified service trade or business (SSTB)**. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the full computation.
@@ -508,6 +534,8 @@ Below the threshold, the QBI deduction is the lesser of 20% of qualified busines
 | **E** | **Ending** tax basis (never below zero) |
 
 :::
+
+<Picture name="loan" />
 
 A partner's share of **partnership liabilities**, recourse and nonrecourse, is part of basis. An increase in that share is treated as a cash contribution, and a decrease is treated as a **cash distribution**, which can trigger gain if it exceeds basis. This is the most important difference from an S corporation, where entity-level debt never adds to a shareholder's basis.
 
@@ -587,6 +615,8 @@ Losses suspended for lack of basis are **lost** if the partner sells or otherwis
 
 > **Example:** Jamie's outside basis in Grizzly Partners is \$15,000, and her share of the year's ordinary loss is \$22,000. She deducts \$15,000, reducing her basis to zero, and the remaining \$7,000 is suspended. If she sells her interest next year without restoring basis, the \$7,000 is never deductible.
 
+<Picture name="hurdles" />
+
 Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities, and by the partner's share of nondeductible expenses, such as fines (Reg. §1.704-1(d)(2)). Losses come last. They are deductible only against the basis that remains, so a distribution or a nondeductible expense in a loss year can push part of the loss into the suspended carryforward.
 
 In the example, suppose that Jamie had also taken a \$5,000 cash distribution during the year. It would have used up \$5,000 of her \$15,000 of basis first. She could then have deducted only \$10,000 of the loss, and \$12,000 would have been suspended.
@@ -648,6 +678,8 @@ A general partner's self-employment income is his distributive share of ordinary
 </MultipleChoice>
 
 ### Items that are not self-employment income {/* #items-that-are-not-self-employment-income */}
+
+<Picture name="apartments" />
 
 A general partner's self-employment income comes from the partnership's trade or business, not from everything on the K-1. Even for a general partner who works full time in the business, three kinds of income are left out (§1402(a)):
 
@@ -734,6 +766,8 @@ stack max=23000 How it is taxed
 - gray 15000 $15,000 ;; Covered by basis, not taxed
 - green 8000 $8,000 ;; Gain
 ```
+
+<Picture name="basketball-hoop" />
 
 Partners have to keep track of their own basis to apply this rule. For years, investors could buy units of Boston Celtics Limited Partnership, which owned the basketball team, and for its fiscal year 1995 it [declared \$3.00 of cash a unit](https://www.sec.gov/Archives/edgar/data/0000805009/000091064797000210/0000910647-97-000210.txt). When it planned a reorganization in 1998, its [filing with the SEC](https://www.sec.gov/Archives/edgar/data/0000805009/000095013398002229/0000950133-98-002229.txt) told the owners of its units that "gain is recognized to the partner to the extent that the cash distributed exceeds the adjusted basis." It also said that it did not have enough information to determine each owner's basis.
 

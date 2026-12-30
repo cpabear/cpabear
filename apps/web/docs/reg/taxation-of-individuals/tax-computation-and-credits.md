@@ -5,6 +5,8 @@ description: "Regular tax, the AMT, and individual tax credits, both refundable 
 
 # Tax Computation and Credits
 
+<Picture name="wallet" />
+
 Once taxable income is known, two steps remain: compute the tax, then subtract credits. The tax comes from the rate schedule, with lower rates for long-term capital gains and qualified dividends, and with the alternative minimum tax as a backstop. Credits then reduce the tax dollar for dollar, and some of them can produce a refund even when no tax is owed.
 
 This chapter covers the rate structure, the AMT, and the individual credits the exam tests most. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Two related topics live elsewhere: the QBI deduction is in [Adjustments and Deductions](./adjustments-and-deductions.md), and the other taxes on Form 1040 (self-employment tax, the additional Medicare tax, the net investment income tax, the kiddie tax) and the estimated tax safe harbors are in [Other Individual Taxes](./other-individual-taxes.md).
@@ -14,6 +16,8 @@ This chapter covers the rate structure, the AMT, and the individual credits the 
 ## Regular Tax {/* #regular-tax */}
 
 ### Ordinary Income Rates {/* #ordinary-income-rates */}
+
+<Picture name="layer-cake" />
 
 Ordinary income is taxed under a progressive schedule of seven rates: **10%, 12%, 22%, 24%, 32%, 35%, and 37%**. OBBBA made these rates permanent. The bracket thresholds differ by filing status and are indexed every year, so an exam question supplies the schedule; what you need is the mechanics.
 
@@ -51,6 +55,8 @@ svg h=560
 <g><text x="165" y="80" text-anchor="end" font-weight="500">The raise</text></g>
 <g><text x="165" y="352" text-anchor="end" font-weight="500">Before it</text></g>
 ```
+
+<Picture name="old-desk" />
 
 Brackets were stacked this way on the [first Form 1040](https://www.irs.gov/pub/irs-prior/f1040--1913.pdf), for 1913. It had a normal tax of 1% on income above an exemption (\$3,000 a year for a single person) and an additional tax on top of it, from 1% on income between \$20,000 and \$50,000 to 6% on what was over \$500,000. And today, most returns never reach the upper layers: on [returns for 2023](https://www.irs.gov/pub/irs-soi/23in34tr.xls), the highest rate was 12% or less for about two-thirds of them, and fewer than 1 in 100 reached 37%.
 
@@ -128,6 +134,8 @@ Net capital gain is stacked on top of ordinary income. Hal's ordinary income is 
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
+<Picture name="two-forms" />
+
 The **alternative minimum tax** is a parallel tax system that keeps taxpayers with large preferences and deductions from paying too little. The taxpayer computes the regular tax and a **tentative minimum tax (TMT)**, and pays the AMT only if the TMT is higher:
 
 1. Start with regular taxable income.
@@ -145,6 +153,8 @@ OBBBA made the larger exemptions permanent (indexed; \$90,100 single and \$140,2
 | Interest on private activity bonds | Added back |
 | Exercise of an incentive stock option | The bargain element (FMV minus exercise price) is added at exercise |
 | 200% declining balance MACRS on personal property | Recomputed using 150% declining balance (no adjustment for bonus depreciation or straight-line property) |
+
+<Picture name="shares" />
 
 Not everything changes. Home mortgage interest on debt used to buy, build, or improve the home and charitable contributions are deductible for the AMT as well, and interest on a state's or city's general obligation bonds stays tax-exempt; only private activity bond interest is a preference. The incentive stock option adjustment applies only if the taxpayer still holds the shares at the end of the year of exercise.
 
@@ -184,6 +194,8 @@ AMTI starts with regular taxable income and adds back the state and local tax de
 Some AMT adjustments never reverse, and others only move income from one year to another. Once the AMT is paid, the law treats the two kinds differently.
 
 **Exclusion items** are permanent. The add-backs for the standard deduction and for state and local taxes, and private activity bond interest, raise AMTI in the year they arise and never lower it later. **Deferral items** are timing differences. The main one is the incentive stock option bargain element: the AMT counts it at exercise, which gives the shares a higher basis for the AMT than for the regular tax, so a later sale produces less gain for the AMT. Depreciation is another, because 150% declining balance gives smaller deductions than 200% at first and larger ones later.
+
+<Picture name="calendar" />
 
 So that the same income is not taxed twice, AMT caused by deferral items becomes a **minimum tax credit**. The credit is the AMT paid minus the AMT that would have been owed if the exclusion items had been the only adjustments. It carries forward with no time limit and is nonrefundable. In a later year it can reduce the tax only by the amount by which the regular tax (after other nonrefundable credits) exceeds that year's TMT, so it never pushes the tax below the TMT.
 
@@ -243,6 +255,8 @@ A **nonrefundable** credit can reduce tax to zero but no further; any excess is 
 | Excess Social Security withholding from two or more employers | Foreign tax credit |
 
 Most people receive the premium tax credit in advance, paid to their health insurer, and reconcile it on the return. Starting in 2026, OBBBA requires any excess advance payment to be repaid in full; the old income-based caps on repayment no longer apply.
+
+<Picture name="check" />
 
 Order matters when a taxpayer has both kinds. Nonrefundable credits are subtracted from the tax first, and any part that exceeds the tax is lost (or carried forward, if the credit allows it). Refundable credits are then treated like tax payments, alongside withholding, so whatever exceeds the remaining tax is refunded. A credit that is partly refundable, such as the AOTC, is split first: 40% is refundable and 60% is nonrefundable.
 
@@ -363,6 +377,8 @@ Mia's tentative credit is 2 × \$2,200 = \$4,400, but she owes no tax, so the no
 
 ### Child and Dependent Care Credit {/* #child-and-dependent-care-credit */}
 
+<Picture name="childcare" />
+
 This nonrefundable credit covers care for a child under 13, or a disabled spouse or dependent, so that the taxpayer (and spouse) can work or look for work. Eligible expenses are capped at **\$3,000** for one qualifying individual or **\$6,000** for two or more, and any excluded employer-provided dependent care assistance lowers that cap dollar for dollar. They also cannot exceed the earned income of the lower-earning spouse.
 
 Starting in 2026, OBBBA raised the credit rate. The rate is **50%** for AGI of \$15,000 or less. It drops 1 percentage point for each \$2,000 (or part) of AGI above \$15,000 until it reaches **35%**, and stays at 35% until AGI reaches \$75,000 (\$150,000 MFJ). Above that, it drops 1 point for each \$2,000 (\$4,000 MFJ) of additional AGI, but never below **20%**. These amounts are statutory. The maximum credit is therefore \$1,500 for one qualifying individual and \$3,000 for two or more.
@@ -403,6 +419,8 @@ Eligible expenses are capped at \$6,000 for two or more qualifying children, and
 
 #### Which Care Expenses Qualify {/* #which-care-expenses-qualify */}
 
+<Picture name="after-school" />
+
 The credit pays for care that lets a parent work, not for everything a child costs. Care inside or outside the home counts: a babysitter or nanny, a day care center, before- and after-school programs, and a day camp. Three limits often catch candidates.
 
 First, schooling is not care once a child reaches kindergarten. Nursery school and preschool count, but tuition for kindergarten or a higher grade does not. Second, an overnight camp does not count, even though a day camp does. Third, some payments to family members do not count: payments to the taxpayer's spouse, to anyone the taxpayer or spouse can claim as a dependent, or to the taxpayer's own child who is under 19 at year-end. Payments to other relatives qualify, so a grandparent who is not the taxpayer's dependent can be paid for care, even one who lives in the taxpayer's home.
@@ -437,6 +455,8 @@ The qualifying expenses are the after-school program (\$2,600) and the summer ca
 
 #### A Spouse Who Is a Student or Disabled {/* #a-spouse-who-is-a-student-or-disabled */}
 
+<Picture name="student" />
+
 On a joint return, eligible expenses cannot exceed the earned income of the lower-earning spouse, so a couple in which one spouse has no earnings would normally get no credit. The law makes an exception for a spouse who is a full-time student or is physically or mentally unable to care for himself or herself. For each month that spouse is a student or disabled, he or she is treated as earning \$250 if the couple has one qualifying individual, or \$500 if it has two or more. These amounts are fixed by statute, not indexed. A spouse counts as a student only if enrolled full time during at least five calendar months of the year, and if both spouses are students or disabled in the same month, only one of them is treated as earning income for that month.
 
 The deemed income only sets that spouse's earned income limit. The \$3,000 and \$6,000 limits and the credit rate still apply as usual.
@@ -461,6 +481,8 @@ Eligible expenses are the smallest of the amount paid (\$7,500), the \$6,000 lim
 </MultipleChoice>
 
 ### Earned Income Credit (EIC) {/* #earned-income-credit-eic */}
+
+<Picture name="reg/10.1/bram" />
 
 The **earned income credit** is a **refundable** credit for low- and moderate-income workers. Its amount depends on earned income, AGI, filing status, and the number of qualifying children, and every phase-in and phase-out amount is indexed. A taxpayer loses the credit entirely if investment income exceeds an indexed limit. A worker with no qualifying child must be at least 25 and under 65. An MFS filer can claim the credit only if separated from his or her spouse.
 
@@ -543,6 +565,8 @@ The AOTC is 100% of the first \$2,000 of qualified expenses plus 25% of the next
 
 #### Scholarships and Other Tax-Free Aid {/* #scholarships-and-other-tax-free-aid */}
 
+<Picture name="university" />
+
 Both education credits are based on the expenses the family actually bears. Qualified expenses are reduced by tax-free educational assistance: the excluded part of a scholarship or fellowship, a Pell grant, employer-provided educational assistance excluded from income, and veterans' educational benefits. Gifts, inheritances, and the family's own savings do not reduce them, and expenses paid with a student loan count in the year they are paid to the school, not as the loan is repaid. Expenses used to figure a credit also cannot be used again to make a distribution from a 529 plan tax-free.
 
 Who claims the credit follows its own rule. If a student is claimed as someone else's dependent, only the person who claims the student can take a credit for the student's expenses, and expenses the student pays are treated as paid by that person. A student whom someone else claims as a dependent cannot claim either credit.
@@ -573,6 +597,8 @@ Qualified expenses are the \$8,000 of tuition and required fees less the \$5,000
 
 ### Adoption Credit {/* #adoption-credit */}
 
+<Picture name="adopted" />
+
 The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs, the full credit is allowed in the year the adoption becomes final, whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
 
 <MultipleChoice id="MCQ-REG-00566">
@@ -595,6 +621,8 @@ Because the child has special needs, the couple's credit is the full \$17,670 re
 #### When Adoption Expenses Count {/* #when-adoption-expenses-count */}
 
 The adoption credit is not always claimed in the year the expenses are paid. The timing depends on whether the child is from the United States or another country, and on the year the adoption becomes final.
+
+<Picture name="irma-harry" />
 
 For a child who is a U.S. citizen or resident, expenses paid before the year the adoption becomes final are taken into account in the year after they are paid. Expenses paid in the year it becomes final, or later, are taken into account in the year paid. A domestic adoption that never becomes final can still produce a credit for its expenses. For a foreign child, nothing counts until the adoption becomes final: expenses paid before or during that year are all taken into account in that year, and later expenses in the year paid. Either way, the dollar limit applies to the adoption of the child as a whole, across all years, not to each year separately.
 
@@ -634,6 +662,8 @@ For a U.S. child, expenses paid before the year the adoption becomes final are t
 </MultipleChoice>
 
 ### Energy Credits That Have Ended {/* #energy-credits-that-have-ended */}
+
+<Picture name="house" />
 
 OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 

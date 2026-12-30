@@ -5,6 +5,8 @@ description: "Auditing cash, tax, regulatory, and contractual basis statements, 
 
 # Special-Purpose Frameworks
 
+<Picture name="five-books" />
+
 Not every set of financial statements is prepared under U.S. GAAP. A small business may keep its books on the cash basis, a partnership may report on the same basis it uses for its tax return, an insurance company may file statements under its regulator's rules, and a borrower may prepare statements under accounting rules written into its loan agreement. These are **special-purpose frameworks**, and auditing statements prepared under them follows **AU-C 800**. The audit itself is much like any other; what changes is the acceptability of the framework, the disclosures, and the auditor's report. This chapter describes the five special-purpose frameworks, the auditor's responsibilities at acceptance and during the audit, and the reporting requirements, including when the report must restrict its use.
 
 ---
@@ -41,6 +43,8 @@ AU-C 800 recognizes five special-purpose frameworks: the cash basis (including a
 </MultipleChoice>
 
 ### Cash Basis {/* #cash-basis */}
+
+<Picture name="cash-consultant" />
 
 Under the pure cash basis, there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. Under a modified cash basis, the entity adds a few accrual-basis items that have substantial support in practice, such as capitalizing and depreciating property and recording long-term debt.
 
@@ -132,6 +136,8 @@ A regulatory basis follows the rules the regulator sets, and statutory accountin
 
 ### Frameworks That Are Not Special-Purpose {/* #frameworks-that-are-not-special-purpose */}
 
+<Picture name="shareholders" />
+
 "Special-purpose" does not mean "anything other than U.S. GAAP." A **general-purpose framework** is designed to meet the common needs of a wide range of users, and the frameworks set by the bodies the AICPA's Council designates are general-purpose: U.S. GAAP as set by the FASB (including the private company alternatives it offers), the GASB's standards for state and local governments, and **International Financial Reporting Standards (IFRS)** as issued by the International Accounting Standards Board (IASB). Statements prepared under them are audited and reported on under AU-C 700, not AU-C 800. The opinion names the framework, for example "in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board," and the report needs no Basis of Accounting paragraph and no restricted-use alert.
 
 Going the other way, a framework written by a respected body can still be special-purpose. The AICPA's **Financial Reporting Framework for Small- and Medium-Sized Entities (FRF for SMEs)** is a set of simplified accrual-basis principles, a blend of traditional accounting methods and accrual income tax methods, that a privately held company may choose instead of GAAP. It is not GAAP, and the AICPA places it in the other-basis category, so its statements are audited under AU-C 800, and the report includes a Basis of Accounting paragraph but no alert, like any other-basis report.
@@ -190,6 +196,8 @@ An audit of statements prepared under a general-purpose framework other than U.S
 ---
 
 ## Acceptance and Performing the Audit {/* #acceptance-and-performing-the-audit */}
+
+<Picture name="signpost" />
 
 Before accepting the engagement, the auditor obtains an understanding of the purpose for which the financial statements are prepared, the intended users, and the steps management took to determine that the framework is **acceptable in the circumstances**. When management has a choice of frameworks, it is responsible for choosing an acceptable one, and the engagement letter describes that responsibility. For a contractual basis, the auditor also understands any significant interpretations of the contract that management made in preparing the statements.
 
@@ -255,12 +263,16 @@ In forming an opinion on special-purpose financial statements, the auditor evalu
 
 ### What the Report Includes {/* #what-the-report-includes */}
 
+<Picture name="report" />
+
 The auditor's report on special-purpose financial statements follows the usual form of an audit report, adjusted in a few ways:
 
 - The opinion states that the financial statements are presented fairly, in all material respects, **in accordance with the special-purpose framework**, for example "in accordance with the income tax basis of accounting described in Note 1." It does not refer to GAAP, except for regulatory-basis statements intended for general use (discussed below).
 - When management has a choice of frameworks, the description of management's responsibility includes its responsibility for **determining that the framework is acceptable** in the circumstances.
 - For a regulatory or contractual basis, the report describes the **purpose** for which the statements are prepared, or refers to a note that does.
 - The report includes an **emphasis-of-matter paragraph** (usually headed "Basis of Accounting") that states that the statements are prepared in accordance with the special-purpose framework, refers to the note that describes it, and states that the framework is a basis of accounting other than GAAP. Regulatory-basis statements intended for general use are the exception, discussed below.
+
+<Picture name="tax-return" />
 
 **Example:** Honey Entertainment prepares its statements on the income tax basis. They are titled "Statement of Assets, Liabilities, and Equity (Income Tax Basis)" and "Statement of Revenues and Expenses (Income Tax Basis)." The opinion says the statements "present fairly, in all material respects, the assets, liabilities, and equity of Honey Entertainment as of December 31, 20X5, and its revenues and expenses for the year then ended in accordance with the income tax basis of accounting described in Note 1." A Basis of Accounting paragraph follows, noting that the income tax basis is a basis other than GAAP.
 
@@ -309,6 +321,8 @@ For two of the frameworks, the auditor's report must also include an **alert tha
 | **Other basis** | No |
 | **Regulatory basis** | Yes, unless the statements are intended for general use |
 | **Contractual basis** | Yes |
+
+<Picture name="one-reader" />
 
 **Example:** Polar Inc.'s loan agreement with First National Bank requires annual statements prepared under the agreement's own accounting provisions, which, for instance, exclude certain noncash gains from earnings. The auditor's report states that the statements are prepared in accordance with the financial reporting provisions of the loan agreement, describes their purpose, includes a Basis of Accounting paragraph, and ends with an alert:
 
@@ -375,11 +389,15 @@ Regulatory-basis statements prepared only for filing with the regulator get an o
 
 A report on general-use regulatory-basis statements carries two opinions, and AU-C 800's illustrative report heads them "Adverse and Unmodified Opinions." The adverse opinion states that the statements do not present fairly, in accordance with GAAP, the entity's financial position or the changes in it. The unmodified opinion, under its own heading, states that the statements present fairly, in all material respects, the entity's regulatory-basis amounts in accordance with the financial reporting provisions the regulator prescribes.
 
+<Picture name="notes-check" />
+
 The reason for the adverse opinion goes in a section headed "Matter Giving Rise to Adverse Opinion on U.S. Generally Accepted Accounting Principles." It explains that the statements are prepared on the regulatory basis described in a note, to meet the regulator's requirements, and that this basis is not GAAP. The auditor does not have to restate the statements under GAAP to support the opinion. When the effects of the differences cannot reasonably be determined, the illustrative report says that they, "although not reasonably determinable, are presumed to be material and pervasive," and that presumption supports the adverse opinion.
 
-<RealExample logos="new-york-life" title="Two opinions in one report" />
+<RealExample logos="new-york-life" title="Two opinions in one report">
 
 New York Life publishes statements like these. They follow New York's insurance rules, which, for example, expense the costs of selling a policy at once. The [auditor's report on its 2025 statements](https://www.newyorklife.com/assets/docs/pdfs/financial-info/2025/2025-NYLIC-Stat-Audited-Financial-Statements.pdf) has an "Unmodified Opinion on Statutory Basis of Accounting" and an "Adverse Opinion on U.S. Generally Accepted Accounting Principles." It says that the effects of the differences, "although not reasonably determinable, are presumed to be material," without the illustration's "and pervasive." The adverse opinion does not mean that the insurer did something wrong, only that its rules are not GAAP.
+
+</RealExample>
 
 **Example:** Grizzly County prepares its statements on the regulatory basis that state law prescribes, which records receipts and expenditures as cash changes hands, and publishes them as its general-purpose statements. It has never measured what the statements would show under GAAP. Honeycomb & Hollow LLP finds them fairly presented on the regulatory basis. The report gives an adverse opinion on GAAP, explains in the matter section that the effects of the differences, although not reasonably determinable, are presumed to be material and pervasive, and gives an unmodified opinion on the regulatory basis.
 
@@ -405,6 +423,8 @@ Regulatory-basis statements intended for general use get an opinion on GAAP and 
 A report on special-purpose statements carries extra paragraphs, but they do not modify the opinion. The Basis of Accounting paragraph is an emphasis-of-matter paragraph and says so: "Our opinion is not modified with respect to this matter." The restricted-use alert is an other-matter paragraph. Nor are the differences between the framework and GAAP misstatements. Cash-basis statements that report no receivables are not wrong, because their framework has no receivables; the note describing the basis tells readers about the difference.
 
 The opinion is modified for the same reasons as in any audit, under AU-C 705, but the yardstick is the special-purpose framework. A material misstatement measured against the framework calls for a qualified opinion if its effects are not pervasive and an adverse opinion if they are, and an inability to obtain sufficient appropriate evidence calls for a qualified opinion or a disclaimer. A qualified opinion still names the framework: except for the effects of the matter described, the statements are presented fairly in accordance with, say, the income tax basis of accounting described in Note 1.
+
+<Picture name="stage" />
 
 **Example:** Honey Entertainment's tax-basis statements report depreciation under MACRS and record no deferred taxes, as the income tax basis requires, so the \$150,000 by which its depreciation exceeds the straight-line amount GAAP would use is not a misstatement, and the opinion is unmodified. If the statements had instead reported the straight-line amount while the tax return deducted MACRS depreciation, they would depart from their own framework, and a material but not pervasive departure would lead to a qualified opinion on the income tax basis.
 

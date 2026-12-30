@@ -5,6 +5,8 @@ description: "Auditing PP&E: the rollforward, vouching additions, disposals, dep
 
 # Auditing Property, Plant, and Equipment
 
+<Picture name="ledger" />
+
 Property, plant, and equipment (PP&E) changes slowly. Most of the buildings and machines on this year's balance sheet were there last year and were audited then. So instead of re-auditing the whole balance every year, the auditor starts from the prior year's audited balance and concentrates on what changed: **additions**, **disposals**, and **depreciation**. This chapter follows that rollforward, then covers the search for capital items hidden in repair expense, impairment, and disclosure.
 
 ---
@@ -38,9 +40,13 @@ table Sloth's equipment, at cost |
 - (total) This year's general ledger | $2,730,000
 ```
 
-<RealExample logos="worldcom" title="Two rollforwards that did not agree" />
+<RealExample logos="worldcom" title="Two rollforwards that did not agree">
+
+<Picture name="phone-tower" />
 
 When the rollforward does not agree, the difference has to be run down. In 2001, WorldCom, then a giant phone company, began to book rent that it paid to other phone companies as equipment under construction. For the first nine months of that year, its auditor's rollforward showed \$2.7 billion moving out of construction in progress, and the company's own showed \$5.6 billion, "a difference of \$2.9 billion." A [committee of WorldCom's board](https://sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) reported in 2003 that it had found no sign that anyone asked why, and that the auditor had tested "only a handful" of the construction projects.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00716">
 
@@ -81,6 +87,8 @@ For significant additions, the auditor examines:
 - **The asset itself**, by physical inspection of significant items, to confirm it exists and is in service
 
 The auditor also checks that each addition was properly capitalized under the entity's policy, assigned to the right asset class, and given a sensible useful life and depreciation method. Errors run both ways: capitalizing an item that should have been expensed overstates assets and income, and expensing an item that should have been capitalized understates them.
+
+<Picture name="alarm-watch" />
 
 **Example.** Sloth Security bought surveillance equipment for \$450,000. The auditor agrees the cost to the vendor invoice and the payment, confirms that the purchase was approved in the capital budget, inspects the equipment at the main facility, and confirms it was recorded as security equipment with a seven-year life consistent with similar assets.
 
@@ -144,6 +152,8 @@ cards h=220
 - ![control-gear] Equipment ;; A paid invoice in the entity's name
 ```
 
+<Picture name="contract" />
+
 The test also runs the other way. Equipment the entity uses under a lease does not belong in its owned PP&E; under ASC 842, a lessee reports it as a right-of-use asset. Reading lease agreements and reviewing rent and lease expense helps the auditor tell the two apart.
 
 **Example.** Panda Industries reports a warehouse it bought during the year for \$2,000,000. Touring the warehouse supports existence. To test rights, the auditor examines the deed, agrees it to the copy recorded with the county, and checks that the property tax bill for the year is addressed to Panda.
@@ -170,6 +180,8 @@ Physical inspection shows that an asset exists, not who owns it. For real proper
 ## Reviewing Disposals {/* #reviewing-disposals */}
 
 When assets are sold, scrapped, or retired, the cost and accumulated depreciation must come off the books and any gain or loss must be measured correctly. The auditor reviews the schedule of disposals and the authorization for each one, recalculates the gain or loss, and makes sure depreciation was recorded up to the date of disposal. Skipping the current year's depreciation before removing the asset overstates the carrying amount and misstates the gain or loss.
+
+<Picture name="scrap-cameras" />
 
 The harder problem is the disposal nobody recorded. Assets that were scrapped, abandoned, or idled may still be on the register, overstating PP&E. To find them, the auditor asks plant and operations personnel about retirements, looks for proceeds from scrap sales in miscellaneous income, and notes when new assets clearly replaced old ones that are still listed.
 
@@ -237,6 +249,8 @@ The expectation starts from the depreciable base: the January 1 cost less the fu
 
 ### What Disposal Gains Say About Useful Lives {/* #what-disposal-gains-say-about-useful-lives */}
 
+<Picture name="three-trucks" />
+
 Useful lives and salvage values are accounting estimates, and the entity's own disposals are a ready test of them. The gain or loss on a sale is the difference between what the asset fetched and its carrying amount, so a steady pattern of gains means carrying amounts have been running below what the assets are worth: depreciation has been too fast, because the lives are too short or the salvage values too low. A steady pattern of losses points the other way, to lives that are too long. Many fully depreciated assets still in service send the same signal as recurring gains.
 
 When the evidence shows that an estimate no longer fits how the assets are actually used, management revises it, and the auditor checks the accounting. A change in useful life or salvage value is a **change in accounting estimate**, applied **prospectively** under ASC 250: the carrying amount at the date of the change, less the new salvage value, is spread over the remaining life. Prior years are not restated.
@@ -296,6 +310,8 @@ After two years at \$15,000 a year, the truck's carrying amount at January 1, Ye
 ---
 
 ## Searching Repairs Expense for Capital Items {/* #searching-repairs-expense-for-capital-items */}
+
+<Picture name="invoice" />
 
 One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans **repairs and maintenance expense** for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency, since those costs should be capitalized. Data analytics makes it easy to list every repair invoice over a threshold for review.
 
@@ -367,6 +383,8 @@ The auditor considers whether impairment indicators exist, such as idle plants, 
 ### Evaluating Management's Impairment Test {/* #evaluating-managements-impairment-test */}
 
 When an indicator is present, the auditor checks that management ran the right test and fed it reasonable numbers. For assets held and used, ASC 360 tests impairment in two steps. First, **recoverability**: management compares the carrying amount of the asset group with the **undiscounted** cash flows it expects from using the assets and eventually disposing of them. If those cash flows equal or exceed the carrying amount, no impairment loss is recognized, even if fair value is lower. Second, if the carrying amount is not recoverable, the loss is the amount by which the carrying amount exceeds the group's **fair value**.
+
+<Picture name="shut-cannery" />
 
 The auditor tests both steps. It compares the cash flow forecasts with budgets the board has approved, with the group's recent results, and with management's plans; a forecast that assumes an idle line will restart at full capacity is not credible if management has decided to close it. It evaluates the support for fair value, often an appraisal by a valuation specialist. And it checks the mechanics, because two errors are common: measuring the loss against the undiscounted cash flows instead of fair value, which usually understates it, and using discounted cash flows in the recoverability step, which can report a loss on assets that are recoverable.
 

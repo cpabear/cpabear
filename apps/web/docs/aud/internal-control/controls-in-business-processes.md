@@ -5,6 +5,8 @@ description: "Controls in business processes: automated and manual controls over
 
 # Controls in Business Processes
 
+<Picture name="plan" />
+
 Once the auditor has traced a significant process and listed what could go wrong at each step, the next question is what stops it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) covers the first half of that work: identifying the significant processes and data flows, documenting them, walking a transaction through, and asking what could go wrong (WCGW) at each step. This page finds the transaction-level controls that address each of them, process by process: cash receipts, payroll, inventory and production, and property and equipment. [Risk and Control Matrices](./risk-and-control-matrices.md) then organizes risks and controls in one table, and decides whether each control is effectively designed and placed in operation.
 
 The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business processes and the design of internal controls, including the IT environment":
@@ -68,12 +70,16 @@ Preventive controls stop an error before it is recorded; detective controls find
 
 ### Controls in the Cash Receipts Process {/* #controls-in-the-cash-receipts-process */}
 
+<Picture name="cash" />
+
 Cash is the asset most easily stolen, so the cash receipts process leans hardest on segregation of duties: the people who handle customers' payments should not post them to customer accounts or reconcile the bank account. Many entities take custody out of their own hands with a **lockbox**: customers mail payments to a post office box the bank controls, and the bank deposits them and sends the entity a file of the remittances to apply. Where checks still arrive at the entity, the classic design is:
 
 1. Someone with no access to the accounting records opens the mail, lists each check on a **remittance list** (a prelisting), and restrictively endorses it "for deposit only" at once.
 2. The checks go to the cashier, who deposits them intact each day. The remittance advices go to accounts receivable, which posts the customer accounts from them and never handles the checks.
 3. Someone independent of both compares the remittance list with the validated deposit slip and with the postings, and someone who neither handles cash nor posts receivables reconciles the bank account.
 4. Customer statements are sent by someone outside receivables, and customers' questions about their balances go to that person.
+
+<Picture name="soap-mail" />
 
 Each step answers a what-could-go-wrong. Listing and endorsing checks on arrival makes a stolen check visible before it is recorded anywhere. Depositing intact each day lets the bank's record serve as a check on the list. Comparing the list with the deposit and the postings exposes [lapping](../auditing-specific-accounts-and-transactions/auditing-cash-and-investments.md#lapping), in which a clerk steals one customer's payment and covers it with the next customer's. Independent statements bring out payments a customer made that never reached its account.
 
@@ -207,6 +213,8 @@ A write-off lowers what a customer owes with no cash coming in, so it can make a
 
 #### Reading the Three Totals {/* #reading-the-three-totals */}
 
+<Picture name="soap-bars" />
+
 The daily comparison gives more than a yes or a no. Which total is short says where to look.
 
 **Example:** Polar Soap Co. sells soap to hotels and shops, which mail it their checks. Nell opens the mail and makes the list, Otto is the cashier, and Pearl posts the payments to customers' accounts. Hugo, an accountant who does none of that, compares three totals for each day:
@@ -240,6 +248,8 @@ columns h=320 $
 ```
 
 The comparison works only because the deposit is made every day and **intact**, meaning all of it. A check that waits in a drawer can be lost, and near the end of a month it can be recorded in the wrong one. Suppose that Monday's receipts had included some cash, and that Otto had paid \$150 of it for stamps. The bank would show \$9,250, and Hugo could not tell an honest purchase from a theft by looking at the totals.
+
+<Picture name="phonecall" />
 
 Two problems leave all three totals equal. A check taken before the list is made is missing from all three. And a payment from Lakeside Inn that is posted to Lakeside Lodge is in all three, at the right amount, under the wrong name. Comparing the list with the postings name by name, and not only in total, would find the second. What finds both is the customer: the next statement asks Lakeside Inn for \$1,200 that it has already paid, and it calls. That call has to go to someone outside receivables, because a clerk who caused the difference could explain it away.
 
@@ -289,6 +299,8 @@ Equal totals show that every payment on the list reached the bank and was posted
 
 A lockbox closes the gap before the list, because no employee opens the mail. An electronic payment leaves no check to take at all: the money goes from the customer's bank to the company's. Both take custody out of the company's hands, and leave it the other half of the work. Somebody still has to apply each payment to the right customer, compare the payments applied with the deposits on the bank's record, reconcile the bank account, and send the statements.
 
+<Picture name="mail-crates" />
+
 Somebody also has to ask whether everything that came in was deposited. In 2001, Mellon Bank ran a lockbox in Pittsburgh for the Internal Revenue Service. Taxpayers mailed their returns and checks there, and the bank opened the mail and deposited the checks. The April mail had to be done by midnight on April 29, and the bank did not have enough people. That afternoon, one of its officers [told the IRS](https://webarchive.library.unt.edu/eot2008/20090118202743mp_/http://judiciary.house.gov/hearings/pdf/deferredprosecution/Mellon060817.pdf) that the work was completed. It was not. Employees hid tens of thousands of returns and checks, and then destroyed them, about 77,000 in all, [according to the Justice Department](https://www.justice.gov/archive/opa/pr/2007/June/07_civ_469.html). The [General Accounting Office](https://www.gao.gov/products/gao-03-299), now the Government Accountability Office, put the payments that were lost or destroyed at more than \$1.2 billion. The bank paid more than \$34 million in two settlements, in 2002 and 2007. Nobody had to cash a check for the payments to go missing, and the bank's word that it had finished was not a control. A comparison of the mail that came in with the checks deposited is one.
 
 <MultipleChoice id="MCQ-AUD-01981">
@@ -310,6 +322,8 @@ Electronic payments, like a lockbox, take custody of customers' payments out of 
 
 #### Cash Over the Counter {/* #cash-over-the-counter */}
 
+<Picture name="soap-tour" />
+
 A check in the mail comes with a name, and an invoice stays open until it is paid. Cash over a counter has neither. If a sale is never recorded, no customer is asked to pay again, and nobody calls. So the record has to be made at the moment of the sale, and it has to be one that the cashier cannot change later:
 
 - **A record that the customer sees.** The register shows the price and prints a receipt, so the customer is a witness to the sale.
@@ -324,6 +338,8 @@ A check in the mail comes with a name, and an invoice stays open until it is pai
 - **The difference:** \$30, or **3 visitors**
 
 The \$30 does not say what happened. Three children may have come in free, the turnstile may have miscounted, or somebody may have kept the money. But the question gets asked on the same day. It never would be if the only count of the visitors were the cashier's own.
+
+<Picture name="parking-booth" />
 
 In 2004, the Smithsonian's inspector general [reviewed the parking lot](https://webarchive.library.unt.edu/eot2008/20090115215413mp_/http:/www.si.edu/oig/AuditReports/Audit0406.pdf) at its air and space museum near Washington, where a contractor's cashiers charged \$12 a car. Over three and a half months, 18,636 of 147,411 visitors, or 13%, had been allowed to park without paying, some because the museum let people leave for lunch and come back. But a log that the contractor sent "contained inaccurate vehicle counts," so nobody could compare the cars with the money. The museum's rules and the contractor's procedures together, the review said, "increased the risk that cashiers could charge a visitor \$12 for a daily parking pass and pocket the money without detection." The museum agreed, and wrote new procedures. In a separate case, after another contractor had taken over, some of its employees [stole more than \$1.3 million](https://www.oversight.gov/sites/default/files/oig-sa-reports/Semiannual_Report_033113.pdf) in parking fees over about three years, starting in April 2009.
 
@@ -384,6 +400,8 @@ svg h=724 w=760
 <g><rect x="160" y="600" width="440" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="380" y="651" text-anchor="middle">An accountant</text><text x="380" y="695" text-anchor="middle" class="ax">Reconciles the account</text></g>
 ```
 
+<Picture name="notes-check" />
+
 Two risks drive most of the design. Pay can go to **people who do not work for the entity**: a fictitious employee added to the file, or a terminated employee never removed, which misstates the occurrence of payroll expense. HR's exclusive control of the master file, prompt processing of terminations, and a periodic comparison of the payroll register with HR's list of active employees address that risk. Pay can also be **wrong in amount**, through unapproved hours or unauthorized rate changes. Supervisors' approval of hours, and review of the master file's change log by someone outside payroll, address that one. A department manager's review of each pay run's register for her own staff catches both after the fact, because she knows who works for her and roughly what each person earns.
 
 In June 2026, Atlanta's city auditor [reported](https://www.atlaudit.org/uploads/3/9/5/8/39584481/26.03_ghost_employees_final_06.04.2026_1__2_.pdf) on its search for ghost employees, people who are paid and do not work there, in a payroll of more than 8,000. It found none. But 13 people in human resources could manage pay in the system, and 8 of those 13 could also create an employee. The auditor said that these rights "could be incompatible." Someone who holds both could add a name and then pay it, so the design can be weak even when nothing has gone wrong yet.
@@ -435,6 +453,8 @@ Each function leaves a record, and the next one works from it. What could go wro
 | **Payroll register**, with each person's gross pay, withholdings, and net pay | A wrong computation (accuracy) | Someone outside payroll reviews the register before the pay goes out |
 | **Payment file**, or the paychecks | Pay changed after the register was approved, or sent to another account (occurrence; accuracy) | Treasury releases only the total on the approved register; the employee confirms any new bank account |
 | **Payroll entry** | Pay in the wrong department's account (classification) or the wrong period (cutoff), or withholdings that are not recorded as owed (completeness) | A manager approves department codes; accounting accrues unpaid days at the end of the period |
+
+<Picture name="check" />
 
 Where paychecks are still paper, one that nobody picks up goes to someone outside payroll, not back to the person who prepared it. An unclaimed check can be a sign of an employee who does not exist.
 
@@ -576,6 +596,8 @@ Each move in a plant has its own risk, and the record of that move is what shows
 
 #### Following One Production Order {/* #following-one-production-order */}
 
+<Picture name="storekeeper" />
+
 **Example:** Sun Bear Shelving Co. makes wooden bookcases. Each one takes five boards: two sides and three shelves. The papers for one production order tell its whole story:
 
 - **Received:** 600 boards go into the storeroom, on a receiving report.
@@ -608,6 +630,8 @@ svg h=880 w=760
 
 The papers do not say what became of the 10 boards. They could have been scrapped without a ticket, be on the floor in a half-built bookcase, or have been taken home. But because every move was recorded, somebody can ask in the week that it happened, and not at a count months later. Until somebody does, their cost stays in the books. At \$6 a board, the requisition put 500 × \$6 = \$3,000 of boards into work in process. The move tickets take out \$2,820 of it and the scrap tickets \$120, which leaves **\$60** for bookcases that may never exist.
 
+<Picture name="delivery-truck" />
+
 The numbers on the papers do the same job for papers that go missing. If the move tickets in accounting run 341, 342, and 344, somebody looks for 343. It may have been voided. Or it may be for bookcases that are in the warehouse and not in the records. A gap in the shipping documents can mean goods that left and were never billed.
 
 <MultipleChoice id="MCQ-AUD-01986">
@@ -639,6 +663,8 @@ Cr. Finished Goods Inventory[a] 50
 ```
 
 A difference that comes back month after month in the same place is a question about the place, and not only an entry.
+
+<Picture name="aud/6.11/syrup-barrels" />
 
 A count also has to look at what it is counting. Quebec's federation of maple syrup producers keeps syrup in a warehouse. In July 2012, a routine inventory check there [found barrels containing water instead of maple syrup](https://scc-csc.gc.ca/pdf/cb/2022/39162-eng.pdf), according to a summary by the Supreme Court of Canada. The stolen syrup was worth over \$18 million in Canadian dollars, and the police arrested 16 people. A barrel of water still counts as one barrel, so somebody has to open some of them. In a plant, the same step is to open a few of the boxes, and to check that what is inside is what the label says. [Auditing Inventory and Cost of Sales](../auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales.md#observing-the-physical-count) covers what the auditor does at the count.
 
@@ -680,6 +706,8 @@ A physical count compares quantities with the records, so it finds goods that ar
 
 A manufacturer that uses standard costs prices everything that it makes from one file. The **bill of materials** says what goes into one unit, and the standard cost file says what each part of it should cost. A change in either is an [indirect data flow](./business-processes-and-walkthroughs.md#direct-and-indirect-data-flows): it is not a transaction, and it reaches every unit made afterward. So the right to change the file belongs to someone who neither buys the materials nor runs production, because a standard set too high hides a bad price from the first and waste from the second. Each change is approved, and the standards are reviewed on a schedule. GAAP accepts standard costs for inventory only when they [reasonably approximate cost](../../bar/business-analysis-historical/variance-analysis.md#disposing-of-variances-at-period-end) under a recognized method such as FIFO.
 
+<Picture name="bookcase" />
+
 **Example:** Sun Bear Shelving Co.'s standard cost for a bookcase is \$50: five boards at \$6, or \$30, plus \$14 of labor and \$6 of overhead. The price of a board has gone up to \$8 and stayed there, and nobody has updated the file.
 
 - **On each purchase:** the variance is \$2 a board, unfavorable. On 600 boards, that is \$1,200.
@@ -704,9 +732,13 @@ stack max=60
 
 Whoever reviews the variances could have seen it in the first month. One large variance is a question about one purchase. A variance that comes back every month, in the same direction, says that the standard itself is out of date.
 
-<RealExample logos="american-apparel" title="Standard costs that fell out of date" />
+<RealExample logos="american-apparel" title="Standard costs that fell out of date">
+
+<Picture name="tshirt-line" />
 
 American Apparel made its own clothes. In 2011, it [told investors](https://www.sec.gov/Archives/edgar/data/0001336545/000144530511000880/app0331201110q.htm) that its internal control had several material weaknesses. Among the deficiencies behind them was how it identified and evaluated "manufacturing variances resulting from out-of-date standard costs and recent changes in the manufacturing process." Its answer was partly about who owns the file. It moved the job of maintaining standard costs from the production planning department to the accounting department, and it improved its production reports so that it could record and analyze variances separately.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01989">
 
@@ -784,6 +816,8 @@ An asset leaves records at the start, in the middle, and at the end of its life,
 | An asset is in use, and accounting does not know | Depreciation starts late, so property is too high (accuracy, valuation, and allocation) | A notice of the day it was placed in service; a monthly review of construction in progress |
 | An asset is sold, traded in, or scrapped with no notice | Property and depreciation too high (existence), and no gain or loss recorded | A prenumbered disposal form; an inquiry into any cash from scrap; the physical check |
 | An asset is moved to another plant | The total is right, and depreciation goes to the wrong department (classification) | A transfer form, signed by the department that receives it |
+
+<Picture name="factory-machine" />
 
 **Example:** Panda Industries' register lists 40 machines at one plant. Internal audit goes to look, and works in both directions.
 

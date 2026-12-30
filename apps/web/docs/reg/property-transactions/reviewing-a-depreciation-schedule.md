@@ -5,9 +5,13 @@ description: "A review exercise: find and correct the errors in a company's tax 
 
 # Review Exercise: Depreciation Schedule
 
+<Picture name="exhibits" />
+
 A depreciation schedule holds many of the judgment calls on a business return. Every asset on it carries a cost, a placed-in-service date, a recovery period, a convention, and often an election, and a mistake in any of them changes the deduction this year and in later years. Tax software computes flawlessly from whatever it is given, so the errors that survive are input errors: land coded as a building, a used asset coded as ineligible for bonus depreciation, a vehicle with no mileage, a date copied from the wrong document.
 
 That is why the REG blueprint includes two cost recovery tasks at the **Analysis** skill level: "Review a tax depreciation and amortization schedule for the current year and supporting documentation, including any source data used to create the schedule, to determine the completeness and accuracy of the expense amounts deducted for tax purposes," and "Review and resolve discrepancies identified by automated diagnostic and validation checks to ensure the completeness and accuracy of the depreciation and amortization expense reported on a tax return based on the source data used to prepare the return." Both rest on three **Application** tasks: calculating MACRS depreciation with the right recovery period and convention, determining which property is eligible for bonus depreciation or a Section 179 deduction, and calculating amortization of intangibles. A task-based simulation can hand you a fixed-asset schedule, invoices, a mileage log, and a list of software messages, and ask which deductions are wrong and by how much.
+
+<Picture name="notes" />
 
 This chapter works a full exercise for Kodiak Coffee Inc., a C corporation, for tax year 2026: source data, a draft schedule prepared by someone else, the software's messages, and a worked solution with the corrected schedule and Form 4562. A checklist, exam tips, and a summary close the chapter. The exercise applies the review method and the quick reference in [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md), including the 2026 indexed amounts given under [Recovery Periods and Eligibility](./how-to-review-a-depreciation-schedule.md#recovery-periods-and-eligibility), so read that chapter first. The rules themselves are taught in [Cost Recovery, Depreciation, and Amortization](./cost-recovery-depreciation-and-amortization.md); this chapter applies them.
 
@@ -28,6 +32,8 @@ The assets carried forward from the 2025 schedule all used the half-year convent
 | Office furniture (7-year) | March 2024 | \$50,000 | \$30,000 | \$20,000 |
 | Computers (5-year) | June 2024 | \$40,000 | \$24,000 | \$16,000 |
 | Roaster (7-year) | May 2023 | \$200,000 | \$160,000 | \$40,000 |
+
+<Picture name="filing-cabinet" />
 
 Notes from the client file for 2026:
 
@@ -192,6 +198,8 @@ A difference between the tax schedule's ending cost and the book register that e
 
 **Message 1: land depreciated.** Land is never depreciable. The appraisal in note 3 puts \$300,000 of the price on the land, so asset 6 stays on the schedule (its cost is part of the property's basis for a later sale) but is recoded as land with no recovery period. Depreciation **decreases \$3,846**. The reverse check also passes: nothing in the closing statement is a land improvement that should have been depreciated.
 
+<Picture name="calendar" />
+
 **Message 2: building on the half-year convention.** A nonresidential building is 39-year straight-line property under the [mid-month convention](./cost-recovery-depreciation-and-amortization.md#mid-month-convention), so a building placed in service in April gets 8.5 months in its first year (half of April plus May through December). The 39-year mid-month table in Publication 946 (Table A-7a) gives 1.819% for the fourth month, so \$1,200,000 × 1.819% = **\$21,828**. (Computing \$1,200,000 ÷ 39 × 8.5/12 directly gives \$21,795; software uses the table's rounded rates.) The draft's half-year convention allowed only 6 months, \$1,200,000 ÷ 39 × 6/12 = \$15,385. Depreciation **increases \$6,443**. Fixing a convention error does not always lower the deduction.
 
 **Message 3: the mid-quarter convention.** Recheck the 40% test with the corrected facts. Only four additions count: the building is 39-year real property, the land is not depreciable, the customer list is amortized, and the first three assets were placed in service in earlier years. The build-out counts even though it is part of the building, because QIP is 15-year property, not 39-year real property.
@@ -208,15 +216,23 @@ The fourth quarter holds \$440,000 ÷ \$516,400 = **85.2%** of the basis, far mo
 
 The convention changes the 2026 deduction only where basis remains after Section 179 and bonus depreciation. The build-out and, once message 5 is fixed, the forklift are fully deducted by bonus depreciation, and the SUV is held to its dollar cap either way. That leaves the roasting line's \$160,000 of MACRS basis, which as 7-year property placed in service in the fourth quarter gets 1.5 months of depreciation: \$160,000 × 3.57% = **\$5,712**, against \$22,864 at 14.29% under the half-year convention. Depreciation **decreases \$17,152**, and the mid-quarter tables apply to the line in every later year too.
 
+<Picture name="stamp" />
+
 **Message 4: the 20% bonus rate.** No change. The 100% rate applies to property **acquired** after January 19, 2025, and property bought under a written binding contract is acquired when the contract is signed. Note 7 shows a binding contract signed December 10, 2024, so the line stays on the old phase-down schedule and gets 20% when placed in service in 2026. The draft applied the provisions in the [right order](./cost-recovery-depreciation-and-amortization.md#combining-section-179-bonus-and-macrs): Section 179 on \$300,000 first, then 20% of the remaining \$200,000, or \$40,000, then MACRS on \$160,000. The reduced bonus rate is also why Kodiak elected Section 179 for this asset rather than for property that already qualifies for 100%. Clear the message with a workpaper note citing the contract date.
 
 **Message 5: no bonus depreciation on the used forklift.** Used property qualifies for bonus depreciation if the taxpayer did not use it before and did not buy it from a related party. Note 5 shows an unrelated dealer and no prior use by Kodiak, and the forklift was acquired in 2026, so it qualifies for 100%. Because bonus depreciation applies unless the taxpayer elects out for the whole class, and note 8 shows no election out, the allowance is required. The deduction is the full **\$40,000**, against \$5,716 of regular MACRS in the draft. Depreciation **increases \$34,284**.
 
+<Picture name="car" />
+
 **Message 6: the SUV's business use.** The log in note 2 shows 14,000 of 20,000 miles for business, or **70%**. Because the president owns more than 5% of Kodiak, the commuting and personal miles cannot be counted as business use, even if their value is reported as wages (that relief is only for employees who are not 5% owners or related persons). Because business use is more than 50%, the SUV gets MACRS and bonus depreciation on its business-use basis of \$36,400. With a gross vehicle weight rating of 5,200 pounds, it is a passenger automobile, so the first-year cap of \$20,300 applies, reduced to the business-use share: \$20,300 × 70% = **\$14,210**. Bonus depreciation on \$36,400 is more than that, so the cap controls. The draft assumed 100% business use and claimed the full \$20,300. Depreciation **decreases \$6,090**. Enter the 70% on the schedule and answer lines 24a and 24b (evidence supporting business use, and whether it is written) in Part V of Form 4562. Had the SUV's gross vehicle weight rating been over 6,000 pounds, no cap would apply: bonus depreciation would deduct the whole \$36,400, and only a Section 179 election would be limited, to \$32,000.
+
+<Picture name="ledger" />
 
 **Message 7: the cost roll-forward.** The \$200,000 difference is exactly the cost of the 2023 roaster, which note 1 shows was sold in December. The draft left it on the schedule and depreciated it for a full year. In the year of a disposition under the half-year convention, the asset gets half a year: the fourth-year rate is 12.49%, so \$40,000 × 12.49% × ½ = **\$2,498**, against \$4,996 in the draft. Depreciation **decreases \$2,498**. Marking the asset as disposed brings ending cost to \$2,602,000, in agreement with the book register. The gain is already on Form 4797; its taxation is covered in TCP under [Section 1245 Depreciation Recapture](../../tcp/property-transactions/gains-and-losses-on-asset-disposition.md#section-1245-depreciation-recapture).
 
 **No message: the customer list.** Rows 1, 2, and 7 raised no message, and checking them against the source data confirms them. The furniture is in its third year (\$20,000 × 17.49% = \$3,498), the computers are in their third year (\$16,000 × 19.20% = \$3,072), and the build-out is interior, nonstructural work placed in service after the building was first placed in service, so it is QIP eligible for 100% bonus depreciation. Row 9 also raised no message, but it is wrong. The draft started amortization in January, the month of the letter of intent and the deposit, and claimed 12 months. A Section 197 intangible is amortized from the month it is **acquired**, and note 6 shows the purchase closed on August 3. The \$180,000 list is amortized at \$180,000 ÷ 180 = \$1,000 a month for August through December, or **\$5,000**, against \$12,000 in the draft. Amortization **decreases \$7,000**. No software check could catch this; only the purchase agreement shows it.
+
+<Picture name="new-chest" />
 
 **Message 8: Section 179 above the business income limit.** Leave this for last. For a corporation, the business income limit on line 11 is taxable income before the Section 179 deduction, the net operating loss deduction, and special deductions. The controller entered taxable income before **all** depreciation and amortization, \$640,000. The message's \$268,323 is no better, because it uses the draft's wrong deductions. With every other correction made, depreciation other than Section 179 is \$370,818 and amortization is \$5,000, so:
 
@@ -260,6 +276,8 @@ The corrected amounts flow to the forms as follows:
 | **Form 1120, line 28** | **(\$31,677)** | **\$0** |
 
 Line 14a now holds the bonus depreciation on the build-out (\$240,000), the forklift (\$40,000), and the roasting line (\$40,000). The forklift has left line 19c, so the only 2026 MACRS on that line is the roasting line's \$5,712. The SUV's deduction is reported in Part V and carried to line 21.
+
+<Picture name="tax-return" />
 
 Three things stand out. First, corrected taxable income before the NOL deduction is exactly zero. That is the signature of a binding business income limit: Section 179 can bring taxable income down to zero but never below, while bonus depreciation can create a loss, so the draft's \$31,677 loss was itself a sign that something was wrong. Second, the six depreciation corrections net to only \$11,141, although they range from \$2,498 to \$34,284. Comparing the total with last year's would miss almost all of them; only an asset-by-asset review against source documents finds them. Third, several corrections carry into later years: the land comes off for good, the roasting line follows the mid-quarter tables until it is fully depreciated, and the \$35,818 carryover goes on line 10 of the 2027 Form 4562.
 

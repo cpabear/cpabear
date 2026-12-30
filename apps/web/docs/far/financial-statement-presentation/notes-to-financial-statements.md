@@ -5,6 +5,8 @@ description: "What the notes must disclose: accounting policies, risks and uncer
 
 # Notes to Financial Statements
 
+<Picture name="notes" />
+
 The **notes to financial statements** (also called footnotes or disclosures) are an integral part of a complete set of financial statements prepared under U.S. generally accepted accounting principles (GAAP). The face of the statements gives the numbers; the notes explain how those numbers were measured, break them into their parts, and report risks and events that the numbers alone cannot show. The auditor's opinion covers both. One rule frames everything that follows: **disclosure does not substitute for recognition**. If GAAP requires an item to be recognized on the face of the statements, describing it in a note does not fix the omission. FAR tests the notes by asking you to correct errors and omissions in them and to compare them with the statements to find inconsistencies. This chapter covers how the notes are organized, the policies note, the main disclosures for individual accounts (including the new income tax and expense disclosures), risks and uncertainties, subsequent events, and how to review a set of notes.
 
 ---
@@ -20,6 +22,8 @@ Notes are typically presented in this order:
 5. Subsequent events
 
 ## Note 1: Summary of Significant Accounting Policies {/* #note-1-summary-of-significant-accounting-policies */}
+
+<Picture name="packages" />
 
 The policies note tells readers how the numbers were prepared. Under ASC 235, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. The note describes methods rather than amounts, and it should not repeat details presented elsewhere in the notes, such as the composition of inventories or of plant assets. Common topics include:
 
@@ -175,6 +179,8 @@ The \$130,000 in the note should also match depreciation expense in the income s
 
 ### Long-Term Debt and Leases {/* #long-term-debt-and-leases */}
 
+<Picture name="loan" />
+
 The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
 
 Suppose that Polar's truck lease calls for \$100,000 of payments over the next five years, and that its lease liability is \$87,000:
@@ -282,6 +288,8 @@ A public entity presents this rollforward for its recurring Level 3 measurements
 
 #### Fair Value Disclosed for Instruments at Amortized Cost {/* #fair-value-disclosed-for-instruments-at-amortized-cost */}
 
+<Picture name="bank" />
+
 The hierarchy table covers items measured at fair value. Many financial instruments are not: held-to-maturity debt securities and loans receivable are carried at amortized cost, and so are most bonds and notes payable. For these, ASC 825 requires a **public business entity** to disclose fair value in the notes, measured as an exit price under ASC 820, together with the level of the hierarchy in which each measurement falls. The disclosure changes nothing on the face of the statements. The instrument stays at amortized cost, and the gap between that amount and fair value is not recognized as a gain or loss. Entities that are not public business entities are not required to make this disclosure.
 
 Polar Co., a public business entity, holds held-to-maturity bonds with an amortized cost of \$300,000 and a fair value of \$290,000, based on quoted prices for similar bonds. It also owes bonds payable with a carrying amount of \$1,000,000 and a fair value of \$1,040,000. Its balance sheet reports the investment at \$300,000 and the debt at \$1,000,000. Its notes disclose the two fair values, \$290,000 and \$1,040,000, as Level 2 measurements, separately from the table of items measured at fair value on a recurring basis. A private company holding the same instruments would report the same balance sheet amounts and could leave the fair values out.
@@ -312,6 +320,8 @@ A **contingency** is an existing condition involving uncertainty about a possibl
 | **Probable** | Accrue if reasonably estimable, and disclose | Do not accrue; may disclose, with care not to imply it will be realized |
 | **Reasonably possible** | Disclose only | Do not accrue; may disclose, with the same care |
 | **Remote** | No disclosure required (except guarantees) | Not disclosed |
+
+<Picture name="courthouse" />
 
 Panda Industries is being sued for \$500,000, and its counsel believes an unfavorable outcome is reasonably possible but not probable. Panda records nothing and discloses the claim:
 
@@ -355,7 +365,7 @@ The income tax note explains the gap between the statutory rate and the company'
 - Income (or loss) from continuing operations before tax, split between **domestic and foreign**
 - Income tax expense from continuing operations, split among **federal, state, and foreign**
 
-<RealExample logos="cvs-health" title="Income taxes paid, by who received them" />
+<RealExample logos="cvs-health" title="Income taxes paid, by who received them">
 
 CVS Health adopted these rules for 2025. Its [Form 10-K](https://s206.q4cdn.com/752775519/files/doc_financials/2025/q4/2025-Form-10-K.pdf) shows \$2,166 million of income taxes paid as one line in the statement of cash flows. The income tax note splits the same \$2,166 million by who received it:
 
@@ -368,6 +378,10 @@ stack max=2166 Income taxes paid: $2,166 million
 - dark 457 $457 million ;; State
 - gray 126 $126 million ;; Foreign
 ```
+
+</RealExample>
+
+<Picture name="government" />
 
 **Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. It uses eight required categories: state and local income tax (net of the federal effect), foreign tax effects, the effect of changes in tax laws or rates enacted in the current period, the effect of cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits. Any reconciling item equal to at least **5% of pretax income times the statutory rate** must be shown separately by its nature, including an item that falls outside the eight categories; smaller items outside the categories are grouped as other adjustments. Other entities describe the significant reconciling items qualitatively instead of in a table.
 
@@ -422,6 +436,8 @@ The current requirements call for every entity to disclose income taxes paid (by
 
 ### Expense Disaggregation (ASU 2024-03) {/* #expense-disaggregation-asu-2024-03 */}
 
+<Picture name="receipts" />
+
 Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md) chapter shows an example.
 
 ### Segments {/* #segments */}
@@ -430,11 +446,15 @@ Public entities report information about their **operating segments** under ASC 
 
 ### Related Parties {/* #related-parties */}
 
+<Picture name="family-landlord" />
+
 Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
-<RealExample logos="under-armour" title="A plane leased from the chief executive's company" />
+<RealExample logos="under-armour" title="A plane leased from the chief executive's company">
 
 For example, Under Armour's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/0001336917/000133691726000073/R27.htm) says that it leases an aircraft from an entity that its president and chief executive officer controls, that the lease payments were \$1.6 million in the year ended March 31, 2026, and that the company determined the payments were at fair market lease rates.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00157">
 
@@ -456,6 +476,8 @@ Related parties include management and the members of their immediate families, 
 #### Exclusions and Common Control {/* #exclusions-and-common-control */}
 
 Not every dealing with a related party needs a note. ASC 850 excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, so officers' salaries, bonuses, and travel allowances are not related party disclosures. Transactions that are eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, need not be disclosed in those consolidated statements, although the subsidiary's own separate statements would still disclose them. And a company does not become a related party just because the entity does a lot of business with it: a vendor that supplies 40% of the entity's materials may be a concentration to disclose under ASC 275, not a related party.
+
+<Picture name="martin" />
 
 The rule also reaches past transactions. When the entity and another entity are under common ownership or management control, and that control could make the entity's operating results or financial position significantly different from what they would be if the two were independent, the entity discloses the nature of the control relationship even if no transactions took place between them. If one investor controls both Grizzly Inc. and a competing distributor and could steer business from one to the other, Grizzly discloses the relationship, even in a year with no sales between the two.
 
@@ -483,6 +505,8 @@ Besides disaggregating revenue into categories, which the [revenue recognition](
 **Contract balances.** The note gives the opening and closing balances of receivables, contract assets, and contract liabilities, and the amount of revenue recognized in the period that was included in the contract liability balance at the beginning of the period. That amount tells readers how much of this year's revenue was paid for in earlier years.
 
 **Remaining performance obligations.** The note discloses the total transaction price allocated to performance obligations that are unsatisfied, or partly unsatisfied, at the balance sheet date, and when the entity expects to recognize it as revenue, either in time bands (such as within one year and after one year) or qualitatively. This is the contracted revenue still to come, whether or not it has been billed or collected. An entity may leave out performance obligations in contracts with an original expected duration of one year or less. An entity that is not a public business entity may elect to omit the remaining performance obligations disclosure and, for contract balances, to give only the opening and closing balances.
+
+<Picture name="warranty-fix" />
 
 On January 1, Year 1, Bear Co. signs a four-year contract to service a customer's equipment for \$400,000, a single performance obligation satisfied evenly over time, and collects \$150,000 at signing. At December 31, Year 1, Bear has recognized \$100,000 of revenue and reports a \$50,000 contract liability. Its remaining performance obligation is \$300,000 (\$400,000 - \$100,000), of which \$100,000 is expected to be recognized within one year. The \$300,000 includes the \$50,000 already collected.
 
@@ -542,6 +566,8 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 
 **Use of estimates.** Every set of GAAP financial statements must state that their preparation requires management to make estimates and assumptions that affect reported amounts, and that actual results could differ.
 
+<Picture name="slow-rockers" />
+
 **Significant estimates.** When it is **reasonably possible** that an estimate will change in the near term (within one year) and the effect would be **material**, the entity discloses the nature of the uncertainty. Common examples are the allowance for credit losses, inventory obsolescence, warranty obligations, valuation allowances for deferred tax assets, Level 3 fair values, and litigation accruals.
 
 **Concentrations.** An entity discloses concentrations that make it vulnerable to a severe near-term impact, such as one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, or a workforce covered by one union contract. Concentrations of credit risk on financial instruments are disclosed under ASC 825.
@@ -550,9 +576,13 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 >
 > Approximately 35% of the Company's revenue for the year ended December 31 was derived from a single customer. As of December 31, the accounts receivable balance due from this customer was \$420,000. The loss of this customer would have a material adverse effect on the Company's operations.
 
-<RealExample logos="mattel, walmart, target, amazon" title="Three customers, 42% of sales" />
+<RealExample logos="mattel, walmart, target, amazon" title="Three customers, 42% of sales">
+
+<Picture name="supermarket" />
 
 Mattel, the maker of Barbie and Hot Wheels, has a note like this one. In 2025, three customers, Walmart, Target, and Amazon, accounted for 42% of its worldwide net sales. The note names each one and its amount, about \$1.08 billion, \$0.63 billion, and \$0.52 billion, respectively ([Form 10-K for 2025](https://s21.q4cdn.com/605014885/files/doc_financials/2025/q4/1b590871-218d-4229-871d-1df3ea2858a6.pdf), Note 14). None of the three is a related party just because it buys so much.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00161">
 
@@ -607,6 +637,8 @@ Grizzly discloses two percentages for this concentration: 60.0% of its labor for
 </MultipleChoice>
 
 ### Going Concern {/* #going-concern */}
+
+<Picture name="hourglass" />
 
 The most serious uncertainty is whether the entity can keep operating at all. Under ASC 205-40, management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
 
@@ -711,12 +743,16 @@ A subsequent event is recognized only if it gives evidence about a condition tha
 
 ## Reviewing the Notes Against the Statements {/* #reviewing-the-notes-against-the-statements */}
 
+<Picture name="notes-check" />
+
 Because the notes and the statements describe the same facts, they must agree, and a common simulation asks you to find where they do not. Work through the notes with the statements beside you:
 
 - **Tie the numbers.** Totals in the notes (inventory components, PP&E by class, debt maturities, the fair value table) should equal the related balance sheet lines, and next year's debt maturities should equal the current portion of long-term debt. Depreciation expense in the PP&E note should match the expense in the income statement and the add-back in the statement of cash flows.
 - **Check the policies against the accounting.** If Note 1 says inventory is costed on FIFO, the inventory amounts should reflect FIFO. If it says an expedient was elected, the numbers should reflect that election.
 - **Look for omissions.** A probable, estimable loss that is disclosed but not accrued, a missing use-of-estimates statement, or a known concentration that is not disclosed are all errors to correct.
 - **Check classification language.** A note that describes debt as callable because of a covenant violation is inconsistent with a balance sheet that shows the debt as noncurrent, unless a qualifying waiver is also described.
+
+<Picture name="audit" />
 
 Bear Co.'s [selected notes](./sample-financial-statements.md#selected-notes), in the Sample Financial Statements chapter, sit beside a complete set of statements, so you can practice these ties on them.
 

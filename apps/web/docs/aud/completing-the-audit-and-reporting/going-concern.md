@@ -5,6 +5,8 @@ description: "Going concern: substantial doubt, the look-ahead period, managemen
 
 # Going Concern
 
+<Picture name="aud/12.3/opening" />
+
 Financial statements are normally prepared on the assumption that the entity will keep operating: it will sell its inventory in the ordinary course and pay its debts as they come due, rather than being forced to liquidate. When that assumption is in question, users need to know, and the auditor has to decide whether the doubt is real and whether the financial statements say enough about it. This chapter covers the look-ahead period (where the AICPA and PCAOB differ), the procedures that surface going concern problems, the conditions that raise doubt, the evaluation of management's plans, and the reporting that results. AU-C 570 governs nonissuers and PCAOB AS 2415 governs issuers.
 
 ---
@@ -38,9 +40,13 @@ chart h=560 x=0..12 y=-400000..1000000:200000 $ xt="0 March, 8 Nov., 12 March"
 text Cash falls by $70,000 a month. On November 15, a $400,000 loan comes due, and by the next March, Koala is $340,000 short.
 ```
 
-<RealExample logos="wework" title="From substantial doubt to bankruptcy in three months" />
+<RealExample logos="wework" title="From substantial doubt to bankruptcy in three months">
+
+<Picture name="aud/12.3/coworking" />
 
 WeWork, which rents out shared offices, reached this point in 2023. Its [results for the second quarter](https://www.wework.com/ideas/newsroom-landing-page/wework-reports-second-quarter-2023-results) showed a loss of \$397 million and \$205 million of cash. Its Form 10-Q, filed on August 8, said that "substantial doubt exists about the Company's ability to continue as a going concern." Three months later, on November 6, it [filed for bankruptcy](https://www.pbs.org/newshour/nation/wework-files-for-bankruptcy-in-stunning-turn-for-company-once-valued-at-nearly-50-billion).
+
+</RealExample>
 
 The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
 
@@ -63,9 +69,13 @@ Under ASC 205-40, management evaluates whether conditions and events, considered
 
 ### What Management Must Disclose {/* #what-management-must-disclose */}
 
+<Picture name="aud/12.3/notes" />
+
 ASC 205-40 also sets out what the notes must say once conditions raise substantial doubt, and the content depends on whether management's plans resolve it. In both cases the notes give users enough to understand three things: the **principal conditions or events** that raised substantial doubt, before considering management's plans; **management's evaluation** of how significant those conditions are to the entity's ability to meet its obligations; and **management's plans**.
 
 When the plans **alleviate** the doubt, the notes describe the plans that alleviated it, and they do not say that substantial doubt exists, because after the plans it does not. When the plans **do not alleviate** the doubt, the notes must also include a statement that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued), and they describe the plans intended to mitigate the conditions. The auditor evaluates these disclosures in either case, because inadequate disclosure is a departure from GAAP.
+
+<Picture name="aud/12.3/bank" />
 
 **Example.** Panda Industries, a nonissuer, lost its largest customer and has a \$5,000,000 loan due in eight months. Before the statements are issued, a bank signs a commitment to refinance the loan over five years, and management concludes that the refinancing alleviates substantial doubt. Panda's notes describe the lost customer and the maturing loan, management's evaluation of their significance, and the refinancing. They do not state that substantial doubt exists. Had there been no commitment and no other workable plan, the notes would also have had to state that there is substantial doubt about Panda's ability to continue as a going concern within one year after the date the statements are issued.
 
@@ -166,6 +176,8 @@ AU-C 570 uses the look-ahead period that the applicable financial reporting fram
 
 ### When Management's Evaluation Falls Short {/* #when-managements-evaluation-falls-short */}
 
+<Picture name="aud/12.3/telescope" />
+
 For a nonissuer, the auditor's evaluation covers the same period as management's, the period the framework requires. Sometimes management's own evaluation does not reach that far, often because it looked ahead twelve months from the balance sheet date out of habit, and sometimes management has not evaluated going concern at all. AU-C 570 tells the auditor what to do. If management's evaluation covers less than the required period, the auditor requests that management extend it to the full period. If conditions or events have been identified and management has not yet made an evaluation, the auditor requests that management make one. Either way, the evaluation stays management's: the auditor evaluates it but does not prepare it.
 
 If management is unwilling to make or extend its evaluation when the auditor requests it, the auditor considers the implications for the report. Without management's evaluation, the auditor may be unable to obtain sufficient appropriate evidence about going concern. That is a scope limitation, which leads to a qualified opinion if the possible effects are material but not pervasive, or a disclaimer of opinion if they are pervasive.
@@ -209,6 +221,8 @@ If management is unwilling to make or extend its evaluation when the auditor req
 ---
 
 ## Procedures That Surface Going Concern Problems {/* #procedures-that-surface-going-concern-problems */}
+
+<Picture name="aud/12.3/trend" />
 
 Going concern problems usually show up through work the auditor is already doing:
 
@@ -286,6 +300,8 @@ When conditions raise substantial doubt, the auditor evaluates management's plan
 | **Issue equity** | Are investors identified and committed, or is the offering still hypothetical? |
 | **Cut or delay spending** | Is the plan realistic, and can the entity still operate afterward? |
 
+<Picture name="aud/12.3/plan" />
+
 When the plans depend on forecasts, the auditor evaluates the significant assumptions behind them. The auditor also obtains **written representations** from management about its plans and their feasibility, and communicates the going concern findings to those charged with governance.
 
 **Example.** Grizzly Industries faces negative cash flows and a line of credit that matures in four months. Management's plan is to "explore strategic alternatives." No buyer, lender, or investor has been identified and no agreements exist, so it is not probable that the plan will be effectively implemented. The plan does not alleviate substantial doubt.
@@ -300,9 +316,11 @@ fork
 - (end) The doubt is alleviated
 ```
 
-<RealExample logos="kodak" title="Plans that were not in the company's control" />
+<RealExample logos="kodak" title="Plans that were not in the company's control">
 
 A plan can fail this test although management believes in it. At the end of June 2025, Kodak had \$155 million of cash. It planned to pay down its debt with surplus money from its pension plan, and to extend or refinance the rest. Its [second-quarter results](https://www.kodak.com/en/company/press-release/q2-2025-financial-results/), released in August, said that these plans "are not solely within Kodak's control" and so were not probable under U.S. GAAP, and that substantial doubt existed. By November, Kodak [reported](https://www.kodak.com/en/company/press-release/q3-2025-financial-results/) that the problem was fully resolved. Substantial doubt is not a prediction that the company will fail.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00839">
 
@@ -322,6 +340,8 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 </MultipleChoice>
 
 ### Support from an Owner or Parent {/* #support-from-an-owner-or-parent */}
+
+<Picture name="aud/12.3/owner" />
 
 Many plans rest on a promise from someone else: a parent company that will cover a subsidiary's shortfalls, an owner-manager who will lend the business cash, or another party that will guarantee its debts. Such a promise mitigates the conditions only if the supporter both **intends** to provide the support and is **able** to provide it, so the auditor looks for evidence of each. Evidence of intent is usually a written commitment from the supporting party, such as a signed support letter, whose terms the auditor may confirm with the supporter directly. Evidence of ability comes from the supporter's own financial position: its financial statements, its cash and other liquid resources, and the other demands on them. A letter from a parent that is itself in financial difficulty shows intent but not ability. Management's written representations about the support add to this evidence but cannot replace it. The test is the same as for any other plan: it must be probable that the support will be provided and probable that it will mitigate the conditions within the look-ahead period.
 
@@ -359,6 +379,8 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 ## Reporting {/* #reporting */}
 
 ### When Substantial Doubt Remains and Disclosure Is Adequate {/* #when-substantial-doubt-remains-and-disclosure-is-adequate */}
+
+<Picture name="aud/12.3/clear" />
 
 The opinion is **not modified**. The auditor adds language that draws attention to the uncertainty and must use the terms **"substantial doubt"** and **"going concern."** The auditor should not use conditional language, such as saying the entity "may" be unable to continue if financing is not obtained.
 

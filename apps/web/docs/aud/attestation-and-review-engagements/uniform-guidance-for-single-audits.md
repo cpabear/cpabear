@@ -5,6 +5,8 @@ description: "Single audits under the Uniform Guidance: the threshold, the SEFA,
 
 # Uniform Guidance for Single Audits
 
+<Picture name="many-auditors" />
+
 A university or a large nonprofit may receive dozens of federal awards from different agencies. If every agency sent its own auditor, the entity would face a stream of overlapping audits. The **Single Audit Act** solves that problem by requiring one audit of the whole entity that serves every federal agency at once. The audit requirements are set by the Office of Management and Budget (OMB) in the **Uniform Guidance**, 2 CFR Part 200, **Subpart F**. This chapter follows a single audit in the order the auditor works: deciding whether one is required, the layers of standards that apply, the schedule of federal expenditures, choosing major programs, testing compliance and internal control over compliance, and reporting. The blueprint tests when a single audit is required and how major programs are identified (Area II), the testing of federal award transactions (Area III), and the single audit reports (Area IV).
 
 ---
@@ -25,6 +27,8 @@ Subpart F applies to non-federal entities: states, local governments, Indian tri
 | **\$1,000,000 or more** | Single audit required (or, in limited cases, a program-specific audit) |
 
 The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024. For earlier fiscal years the threshold was \$750,000, so older study materials and questions may show the lower figure.
+
+<Picture name="soup-kitchen" />
 
 Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance, such as donated property or food commodities, counts at fair market value when received, and a loan program counts new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. Subpart F does not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
 
@@ -108,6 +112,8 @@ When a non-federal entity passes part of a federal award to another organization
 | Makes programmatic decisions | Normally operates in a competitive environment |
 | Must follow the program's compliance requirements and carries out its public purpose | Provides goods or services ancillary to the program and is not subject to its compliance requirements |
 
+<Picture name="handshake" />
+
 The classification matters on both sides. A subrecipient counts what it spends from the subaward as federal awards expended, toward its own \$1,000,000 threshold; a contractor counts nothing, because what it earns is payment for goods or services. The pass-through entity counts **both** kinds of payment as its own federal awards expended: disbursing funds to a subrecipient is an expenditure of the award, just as paying a contractor is. One organization can be a subrecipient under one agreement and a contractor under another.
 
 **Example:** Bear County, a county, spends a federal job training grant. It pays \$400,000 to Bruin Community Foundation, which selects the trainees, designs the courses, and must follow the program's rules, and \$90,000 to Polar Inc., which sells the same scheduling software to many governments. Bruin is a subrecipient and counts the \$400,000 toward its own threshold; Polar is a contractor and counts nothing. Bear County counts both payments, along with what it spends directly.
@@ -171,6 +177,8 @@ A pass-through entity's federal awards expended include its own program costs, i
 ### Program-Specific Audits {/* #program-specific-audits */}
 
 The table above allows a program-specific audit "in limited cases." The case is an auditee that expends federal awards under **only one federal program**. It may elect a program-specific audit instead of a single audit, but only if the program's statutes, regulations, and award terms **do not require a financial statement audit** of the auditee. Research and development is stricter: a program-specific audit of R&D is allowed only if all of the auditee's R&D awards come from the same federal agency (or the same agency and the same pass-through entity) and that agency or pass-through entity approves it in advance.
+
+<Picture name="class-supplies" />
 
 A program-specific audit is narrower than a single audit. The auditor does not audit the entity's financial statements or select major programs. It reports on the one program: the program's financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with the program's requirements.
 
@@ -240,6 +248,8 @@ A single audit stacks three layers that apply at the same time. GAAS, with AU-C 
 ---
 
 ## The Schedule of Expenditures of Federal Awards (SEFA) {/* #the-schedule-of-expenditures-of-federal-awards-sefa */}
+
+<Picture name="typing" />
 
 The **SEFA** lists every federal award the auditee expended during the period. **The auditee prepares it**, and the auditor audits it. It shows:
 
@@ -334,11 +344,15 @@ The Type A threshold depends on total federal awards expended. For totals over \
 
 #### Clusters of Programs {/* #clusters-of-programs */}
 
+<Picture name="grant-bundle" />
+
 Some federal programs are so closely related that they share common compliance requirements. The Uniform Guidance groups them into a **cluster of programs**, of three kinds: **research and development (R&D)**, **student financial assistance (SFA)**, and **other clusters** that OMB defines in the Compliance Supplement or that a state designates for awards it passes through to subrecipients.
 
 A cluster counts as **one program** when the auditor determines major programs. The auditor adds up the expenditures of all the programs in the cluster to classify it as Type A or Type B, and a cluster selected as a major program is audited as one major program. R&D awards form a single cluster even when they come from several federal agencies.
 
 **Example:** Polar University, a state university, expends \$9,000,000 of federal awards, so its Type A threshold is \$1,000,000. Its three student aid programs expend \$600,000, \$500,000, and \$300,000. Taken one at a time, each would be Type B; as the SFA cluster, they total \$1,400,000, and the cluster is a single Type A program.
+
+<Picture name="lab" />
 
 MIT shows how far one cluster can reach. In the year ended June 30, 2025, it spent about \$2.1 billion of federal money, so its Type A threshold was about \$6.4 million, or 0.3% of the total. About 98% of the money, by our arithmetic, went to research, in hundreds of grants, and all of them together counted as one program. Its auditor's [single audit report](https://vpf.mit.edu/sites/default/files/downloads/AuditReport/2025_mit_uniform_guidance_report.pdf) names that one major program and no other, and it covered far more than the 20% that Step 4, below, asks of a low-risk auditee such as MIT.
 
@@ -427,6 +441,8 @@ At a minimum, the major programs are:
 
 ### Worked Example {/* #worked-example */}
 
+<Picture name="search" />
+
 Grizzly Foundation expends \$20 million of federal awards across 10 programs, and it had a material weakness in last year's single audit, so it is **not** a low-risk auditee.
 
 1. Total expenditures are under \$34 million, so the Type A threshold is **\$1,000,000**. Six programs exceed it and are Type A; together they total \$18 million. The other four programs (\$2 million in total) are Type B.
@@ -502,6 +518,8 @@ Step 4 makes the major programs every Type A program that is not low risk, plus 
 </MultipleChoice>
 
 ### Low-Risk Auditees {/* #low-risk-auditees */}
+
+<Picture name="on-time" />
 
 An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meets all of these conditions for **each of the two preceding audit periods**:
 
@@ -581,6 +599,8 @@ Testing compliance is only half of the major program work. For each major progra
 3. **Perform the tests of controls** as planned
 4. Evaluate deficiencies and report significant deficiencies and material weaknesses in internal control over compliance
 
+<Picture name="broken-bridge" />
+
 This is stricter than a financial statement audit, where testing controls is required only when the auditor plans to rely on them or when substantive procedures alone are not enough. The one exception: if the controls over a compliance requirement are **likely to be ineffective**, the auditor does not have to plan and perform those tests. Instead, the auditor reports the matter as a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.
 
 Internal control over compliance is a separate subject from internal control over financial reporting. An entity can keep excellent accounting records and still have weak controls over who qualifies for its program.
@@ -639,6 +659,8 @@ A single audit produces four auditor's reports. Two carry opinions: the opinion 
 </MultipleChoice>
 
 #### Materiality and Modified Compliance Opinions {/* #materiality-and-modified-compliance-opinions */}
+
+<Picture name="bad-crate" />
 
 Materiality works differently in the two halves of a single audit. For the financial statements, the auditor judges misstatements against the statements as a whole. For compliance, the auditor judges noncompliance against **each major program** separately. An amount too small to matter to the entity's financial statements can be material to one program, and because the report gives a **separate opinion on each major program**, a problem in one program does not change the opinions on the others.
 
@@ -706,6 +728,8 @@ A modified compliance opinion follows the logic of an audit report. Noncomplianc
 
 ### Schedule of Findings and Questioned Costs {/* #schedule-of-findings-and-questioned-costs */}
 
+<Picture name="receipts" />
+
 The auditor also prepares the **schedule of findings and questioned costs**, which has three parts:
 
 1. **Summary of the auditor's results**: the type of opinion on the financial statements, whether material weaknesses or significant deficiencies were found (for financial reporting and for compliance), the type of compliance opinion for each major program, the major programs, the Type A threshold, and whether the auditee qualified as low risk
@@ -713,6 +737,8 @@ The auditor also prepares the **schedule of findings and questioned costs**, whi
 3. **Federal award findings and questioned costs**
 
 **Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. The federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance related to a major program, known questioned costs whenever known or likely questioned costs exceed **\$25,000** for a type of compliance requirement in a major program, and known or likely fraud affecting a federal award. Each finding presents the federal program and award, the **criteria**, the **condition**, the **cause**, the **effect**, any **questioned costs**, whether it repeats a prior finding, a **recommendation**, and the views of responsible officials.
+
+<Picture name="after-school" />
 
 The \$25,000 test looks at likely questioned costs as well as known ones. Suppose that Bruin Community Foundation's after-school program expends \$600,000 and is a major program. The auditor tests \$150,000 of that, one-fourth, and finds \$9,000 of costs that break the allowable costs requirement. If the rest is like the part tested, the likely questioned costs for the whole program are \$9,000 × 4 = \$36,000. That is over \$25,000, so the auditor reports a finding with the known questioned costs, \$9,000.
 
@@ -759,6 +785,8 @@ Federal award findings include significant deficiencies and material weaknesses 
 </MultipleChoice>
 
 ### The Auditee's Documents {/* #the-auditees-documents */}
+
+<Picture name="plan" />
 
 The auditee, not the auditor, prepares the **summary schedule of prior audit findings** (the status of findings from earlier audits) and a **corrective action plan** for each current-year finding. The auditor follows up on prior findings, and if the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding. The full reporting package (financial statements, SEFA, auditor's reports, schedule of findings and questioned costs, summary schedule of prior audit findings, and corrective action plan) is submitted electronically to the **Federal Audit Clearinghouse**, together with the **data collection form (Form SF-SAC)**, which summarizes the audit results. The auditee and the auditor each complete and sign their parts of the form.
 

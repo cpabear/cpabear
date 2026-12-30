@@ -5,6 +5,8 @@ description: "What counts in gross income: wages, fringe benefits, interest, ret
 
 # Gross Income
 
+<Picture name="coins" />
+
 Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
 
 This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
@@ -12,6 +14,8 @@ This chapter starts with who must file, then works through the inclusions the ex
 ---
 
 ## Who Must File {/* #who-must-file */}
+
+<Picture name="tax-return" />
 
 An individual generally must file a return when gross income reaches the standard deduction for his or her filing status, including the additional amount for age 65 or older (but not the additional amount for blindness). Because the standard deduction is indexed, so are these thresholds. Three special cases are worth remembering:
 
@@ -45,6 +49,8 @@ The general filing threshold is gross income equal to the standard deduction for
 ### Wages, Salaries, Bonuses, and Tips {/* #wages-salaries-bonuses-and-tips */}
 
 All compensation for services is gross income, whether it is paid in cash, in property, or in digital assets. Property is valued at its fair market value when the employee receives it, and that value becomes the employee's basis, so only later appreciation is gain when the property is sold. Tips are included, and an employee who receives \$20 or more of cash tips in a month must report them to the employer. Overtime pay is wages like any other pay.
+
+<Picture name="overtime" />
 
 The deductions for qualified tips and qualified overtime that apply for 2025 through 2028 do not exclude anything from gross income. They are subtracted later in computing taxable income (see [Adjustments and Deductions](./adjustments-and-deductions.md)), and the tips and overtime remain subject to Social Security and Medicare taxes.
 
@@ -114,6 +120,8 @@ A fringe benefit is income unless a specific section excludes it. Employer-paid 
 
 The §79 exclusion covers only the cost of the first \$50,000 of group-term life coverage. The cost of coverage above \$50,000 is taxable wages, but the amount included is not what the employer actually pays for the policy. It comes from the IRS's uniform premium table (Table I in the regulations), which sets a monthly cost for each \$1,000 of coverage based on the employee's age at the end of the year. The employee includes the Table I rate times each \$1,000 of coverage above \$50,000, times the number of months of coverage, less anything the employee paid for the coverage with after-tax dollars.
 
+<Picture name="insurance" />
+
 The employer includes this amount in box 1 of Form W-2 (and shows it in box 12 with code C), and it is subject to Social Security and Medicare taxes. Coverage on the life of an employee's spouse or dependent works differently: it is excluded only as a de minimis fringe, when the death benefit is \$2,000 or less.
 
 > **Example:** Polar Co. provides Ezra, age 47, with \$200,000 of group-term life coverage all year. The Table I rate for ages 45 to 49 is \$0.15 per \$1,000 per month. Ezra includes 150 × \$0.15 × 12 = **\$270**, whatever Polar pays for the policy. If Ezra paid \$100 toward the coverage through after-tax payroll deductions, he would include \$170.
@@ -138,6 +146,8 @@ Only the cost of coverage above \$50,000 is income, and the cost is measured wit
 #### Qualified Employee Discounts {/* #qualified-employee-discounts */}
 
 An employee discount is excluded under §132 only up to a limit that reflects what the employer gives up. For **merchandise**, the excluded discount cannot exceed the employer's **gross profit percentage** times the price charged to customers, so the employer may sell to employees at its cost but not below it. For **services**, the limit is **20%** of the price charged to customers. Any discount above the limit is taxable wages. The exclusion applies only to property or services the employer offers to customers in the line of business in which the employee works, and never to real estate or to investment property such as stock or gold coins.
+
+<Picture name="empty-seat" />
 
 A **no-additional-cost service** is a separate exclusion with no dollar limit: a service the employer sells to customers in the employee's line of business that costs the employer nothing substantial to provide to the employee, such as a standby airline seat or a hotel room that would otherwise sit empty.
 
@@ -211,6 +221,8 @@ Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is tax
 
 #### Bonds Bought Between Interest Dates {/* #bonds-bought-between-interest-dates */}
 
+<Picture name="bond-sale" />
+
 Bond interest accrues every day but is paid only on fixed dates, usually twice a year. When a bond changes hands between those dates, the buyer pays the seller the interest accrued since the last payment date on top of the price of the bond, and the tax law splits the interest the same way. The **seller** reports the accrued interest received from the buyer as interest income, not as part of the amount realized on the sale. The **buyer** receives the full payment on the next interest date but reports as income only the part that accrued after the purchase. The accrued interest the buyer paid is a return of the buyer's own money: it reduces the buyer's interest income and is not added to the bond's basis. (On Schedule B, the buyer lists the full payment shown on Form 1099-INT and then subtracts the accrued interest.)
 
 > **Example:** On April 1, Pilar buys a \$100,000 corporate bond at par. It pays 6% interest, \$3,000 each June 30 and December 31. She pays the seller \$100,000 plus \$1,500 of interest accrued since January 1. She receives \$6,000 of interest during the year but reports only \$6,000 - \$1,500 = **\$4,500**, and her basis in the bond is \$100,000. The seller reports the \$1,500 as interest income.
@@ -245,6 +257,8 @@ When a bond is bought between interest dates, the interest accrued before the pu
 </MultipleChoice>
 
 ### Dividends {/* #dividends */}
+
+<Picture name="shares" />
 
 **Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates. Some payments called "dividends" are not dividends at all: the "dividends" a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are interest, taxed at ordinary rates.
 
@@ -303,6 +317,8 @@ Nadia received \$24,000 - \$600 = \$23,400 of cash rent for 2026. The \$600 the 
 
 ## Retirement Income and Social Security {/* #retirement-income-and-social-security */}
 
+<Picture name="amos" />
+
 Distributions from a traditional IRA, a 401(k), or a pension are ordinary income, except for any part that returns the taxpayer's after-tax contributions (basis). A **qualified Roth distribution** (the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased, or, for a Roth IRA, uses up to \$10,000 for a first-time home purchase) is entirely tax free. A distribution before age 59½ generally also carries a 10% additional tax, with exceptions for death, disability, and a series of substantially equal periodic payments, among others. A rollover completed within 60 days is not taxable.
 
 **Social Security benefits** are partly taxable once **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) passes a base amount. The base amounts are fixed by statute:
@@ -314,6 +330,8 @@ Distributions from a traditional IRA, a 401(k), or a pension are ordinary income
 | Above the second base amount | Over \$34,000 | Over \$44,000 | Up to 85% |
 
 An MFS filer who lived with his or her spouse at any time during the year has a base amount of zero, so up to 85% of benefits are taxable. The new senior deduction did not change these rules.
+
+<Picture name="reg/8.3/vera" />
 
 The base amounts catch far more people than they used to, because Congress never tied them to inflation. Social Security benefits were exempt from income tax until 1984, when a 1983 law began to tax up to half of them above \$25,000 of income for a single person and \$32,000 for a couple. The commission that proposed taxing benefits expected its plan to reach about 10% of the people who receive them. By 2019, about half paid some tax on them, according to a [report to Congress](https://www.congress.gov/crs_external_products/RL/PDF/RL32552/RL32552.42.pdf).
 
@@ -388,6 +406,8 @@ Retirement distributions are ordinary income except for the part that returns af
 
 ### Annuities and the Exclusion Ratio {/* #annuities-and-the-exclusion-ratio */}
 
+<Picture name="annuity-desk" />
+
 A commercial annuity bought with after-tax dollars pays the buyer's investment back a little at a time. Each payment is split by the **exclusion ratio**, the investment in the contract divided by the expected return. For a life annuity, the expected return is the annual payment times the annuitant's life expectancy from the IRS tables, which a question will give. That fraction of each payment is a tax-free return of capital, and the rest is ordinary income.
 
 The ratio stays fixed, with an adjustment at each end. Once the annuitant has recovered the entire investment tax free, by outliving the life expectancy, every later payment is fully taxable. If the annuitant dies before recovering it and nothing more is payable under the contract, the unrecovered investment is deductible on the annuitant's final return. Payments from a qualified employer plan that include after-tax contributions use a different computation, the simplified method, which divides the investment by a number of expected monthly payments set by the annuitant's age.
@@ -449,6 +469,8 @@ An annuitant who dies before recovering the full investment through the exclusio
 
 ### Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
 
+<Picture name="university" />
+
 A distribution before age 59½ from a traditional IRA or an employer plan such as a 401(k) is ordinary income, and it also bears a **10% additional tax** on the part included in gross income (§72(t)). A return of after-tax basis and a rollover completed within 60 days therefore escape it. Several exceptions apply to both kinds of account, among them death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one kind, and the exam likes to mix them up:
 
 | Exception | IRA | Employer Plan |
@@ -494,6 +516,8 @@ All three distributions are ordinary income, but the 10% additional tax applies 
 
 **Unemployment compensation** is fully taxable.
 
+<Picture name="prize-bicycle" />
+
 **Prizes and awards** are taxable at fair market value, unless the winner of certain achievement awards assigns the award directly to a charity.
 
 **Gambling winnings** are included in full. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count.
@@ -503,6 +527,8 @@ All three distributions are ordinary income, but the 10% additional tax applies 
 > **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
 
 The Supreme Court settled the punitive part in 1996, in [*O'Gilvie v. United States*](https://www.law.cornell.edu/supct/html/95-966.ZO.html). A family had won \$1,525,000 of actual damages and \$10 million of punitive damages from a product's maker. They paid tax on the punitive damages and then asked for it back. The Court said no: punitive damages are not received "on account of" a personal injury, so they are income.
+
+<Picture name="torn-contract" />
 
 **Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
@@ -558,6 +584,8 @@ Compensatory damages for a personal physical injury are excluded under §104(a)(
 
 The 2027 REG blueprint names digital assets in its capital gain task. The IRS treats a **digital asset** (convertible virtual currency such as bitcoin, a stablecoin, or a non-fungible token) as **property**, not currency. That one rule explains most of the results.
 
+<Picture name="coin-sprout" />
+
 **Ordinary income when received.** Digital assets paid as wages are W-2 wages, and digital assets paid to an independent contractor are self-employment income on Schedule C. Staking and mining rewards, and new tokens received in a hard-fork airdrop, are ordinary income equal to their fair market value when the taxpayer gains control of them. That value becomes the taxpayer's basis in the units received.
 
 **Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because §1031 applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
@@ -579,9 +607,13 @@ buckets h=200
 
 **Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
 
-<RealExample logos="coinbase" title="Customer records that the IRS went to court for" />
+<RealExample logos="coinbase" title="Customer records that the IRS went to court for">
+
+<Picture name="search" />
 
 The question and the form help to close a wide gap. The IRS went to court for the records of customers of Coinbase, an exchange, for 2013 to 2015. Coinbase served 5.9 million customers, but only 800 to 900 people a year had reported a gain on bitcoin on an electronically filed Form 8949. In November 2017, a [federal court in San Francisco](https://www.govinfo.gov/app/details/USCOURTS-cand-3_17-cv-01431) ordered part of what the IRS wanted: the records of accounts with at least \$20,000 of one kind of transaction in a year, about 14,355 account holders in all. Coinbase itself was not accused of breaking any law.
+
+</RealExample>
 
 > **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.
 
@@ -625,6 +657,8 @@ Because the IRS treats digital assets as property, each transaction is tested se
 ---
 
 ## Capital Gains, Gifts, and Inherited Property {/* #capital-gains-gifts-and-inherited-property */}
+
+<Picture name="will" />
 
 Gains from selling stocks, bonds, digital assets, and other investments are included in gross income. Each gain is classified as **long-term** if the asset was held more than one year and **short-term** otherwise, and the classification drives the netting process and the tax rate. How the taxpayer acquired the asset can change both basis and holding period:
 
@@ -707,6 +741,8 @@ Life insurance proceeds paid at death are normally excluded under §101, but a p
 
 The §102 exclusion for gifts does not reach transfers from an employer to an employee (§102(c)). Whatever the employer calls them, they are compensation, unless another section excludes them. Two sections do.
 
+<Picture name="gift-card" />
+
 A **de minimis fringe** (§132(e)) is property or a service so small in value that accounting for it would be unreasonable: a holiday turkey or ham, flowers for a special occasion, occasional theater or sports tickets, or coffee in the break room. Cash and cash equivalents, such as gift cards, never qualify, however small the amount.
 
 An **employee achievement award** (§74(c)) is excluded if it is tangible personal property given for length of service or for safety achievement as part of a meaningful presentation, such as a dinner or ceremony. The exclusion is limited to \$400 a year per employee, or \$1,600 in total if some of the awards come from a written, nondiscriminatory qualified plan. When the award's value equals its cost, the amount above the limit is income. Cash, gift cards, vacations, meals, lodging, event tickets, and securities are not tangible personal property, so they are always taxable. A length-of-service award does not qualify during the employee's first five years of employment, or if the employee received another one in the same year or any of the four years before. A safety award does not qualify when it goes to a manager, administrator, clerical employee, or professional employee.
@@ -753,6 +789,8 @@ An employee achievement award is excluded under §74(c) when it is tangible pers
 
 ### Constructive Receipt {/* #constructive-receipt */}
 
+<Picture name="held-check" />
+
 Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction, even if the taxpayer has not physically received it. A taxpayer cannot defer income by declining to pick it up. A check is income when it is received, even if it arrives too late to deposit until the next year. The doctrine does not reach an amount the payer has not yet made available, such as a bonus that is approved in December but cannot be paid or drawn on until a later year.
 
 What matters is whether the taxpayer could have taken it. About 4:30 in the afternoon on Sunday, December 31, 1961, the football player Paul Hornung learned that a magazine had awarded him a Corvette worth \$3,331.04. The car was at a dealership in New York, which was closed, and the editor who told him had neither the key nor the title. Hornung got the car on January 3, 1962, and argued that it was income for 1961. In 1967, the [Tax Court said 1962](https://static.case.law/tc/47/html/0428-01.html), because the basis of constructive receipt is "essentially unfettered control by the recipient." On December 31, he could not have taken the car.
@@ -791,6 +829,8 @@ A cash-method taxpayer reports income when it is actually or constructively rece
 </MultipleChoice>
 
 ### Assignment of Income {/* #assignment-of-income */}
+
+<Picture name="fruit-basket" />
 
 Income is taxed to the person who **earns** it. In *Lucas v. Earl* (1930), the Supreme Court described this as taxing the fruit to the tree that grew it. A taxpayer cannot shift income by directing that it be paid to someone else.
 
@@ -892,6 +932,8 @@ Under the tax benefit rule, a recovery is income only to the extent the earlier 
 
 ## Income in the Year of Death {/* #income-in-the-year-of-death */}
 
+<Picture name="estate" />
+
 When a taxpayer dies, a **final Form 1040** covers the period from January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income the decedent had earned but not yet received, such as a final paycheck, accrued interest, or an IRA balance, is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it (the estate or an heir), keeps the character it would have had to the decedent, and gets no step-up in basis. A surviving spouse may still file a joint return for the year of death.
 
 > **Example:** Walt, a cash-method taxpayer, dies on June 30. Before his death he received \$60,000 of salary and \$1,000 of interest. In July his employer pays his final \$5,000 paycheck to his estate. Walt's final return reports \$61,000. The \$5,000 is IRD, taxable to the estate.
@@ -928,6 +970,8 @@ The final return of a cash-method taxpayer covers January 1 through the date of 
 ---
 
 ## Income From Pass-Through Entities {/* #income-from-pass-through-entities */}
+
+<Picture name="partners" />
 
 Owners of S corporations, partnerships, and LLCs taxed as partnerships report their share of the entity's income whether or not any cash is distributed, and each item keeps its character (ordinary income, capital gain, tax-exempt interest) on the owner's return.
 

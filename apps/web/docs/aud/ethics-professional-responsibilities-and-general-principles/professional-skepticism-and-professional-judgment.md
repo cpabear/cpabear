@@ -5,6 +5,8 @@ description: "Professional skepticism and judgment in an audit, and the biases t
 
 # Professional Skepticism and Professional Judgment
 
+<Picture name="other-side" />
+
 Two auditors can perform the same procedures on the same account and reach different conclusions. The difference is usually not technique. It is whether the auditor questioned what the evidence showed and made a sound decision about what to do next. Those two qualities, **professional skepticism** and **professional judgment**, run through every stage of an audit, and the blueprint tests both the concepts and the things that get in their way: unconscious biases, threats, incentives, and mental shortcuts. This chapter defines each concept, shows how they work together, and then looks at the impediments.
 
 Both sets of standards require them. For nonissuers, AU-C 200 requires the auditor to plan and perform the audit with professional skepticism and to exercise professional judgment. For issuers, **AS 1000**, *General Responsibilities of the Auditor in Conducting an Audit*, requires due professional care, which includes professional skepticism. AS 1000 replaced several older PCAOB standards, including AS 1015 on due professional care, for audits of fiscal years beginning on or after December 15, 2024.
@@ -33,13 +35,19 @@ svg h=530
 <g><circle cx="30" cy="440" r="14" fill="var(--text)" /><text x="84" y="452" font-weight="500">Assume management is lying</text><text x="84" y="502" class="ax">"Every paper is a fake"</text></g>
 ```
 
+<Picture name="audit" />
+
 In practice, skepticism means probing explanations instead of accepting them at face value, actively looking for evidence that contradicts management's assertions (not only evidence that supports them), questioning whether documents are authentic and information is reliable, and holding off on a conclusion until the evidence is sufficient. It applies from planning, when the team asks how the financial statements could be misstated, through the final review, when the auditor asks whether the evidence really supports the opinion.
 
 **Example:** Bear Co.'s fourth-quarter sales are 35% higher than in any prior quarter. Management says a new product launch drove the increase. A skeptical auditor does not stop at the explanation. The auditor examines shipping records and customer contracts for late-December sales and reviews January returns and credit memos, looking for signs of channel stuffing or revenue recorded before the goods shipped.
 
-<RealExample logos="bdo" title="A bank deposit that never existed" />
+<RealExample logos="bdo" title="A bank deposit that never existed">
 
 Noticing a problem is only half of skepticism. The other half is not settling for a weak answer. In 2009, General Employment Enterprises, a staffing company, said that \$2.3 million, about half of its assets, was in a bank certificate of deposit. A bank employee said that the bank had "no record of a CD", yet the company's auditor, BDO USA, held a confirmation signed by the bank's own president. Management's explanations did not agree, and BDO signed a clean opinion anyway. The deposit had never existed. In [a 2015 SEC order](https://www.sec.gov/files/litigation/admin/2015/34-75862.pdf), BDO admitted the facts and the violation and agreed to pay a \$1.5 million penalty and about \$600,000 of fees and interest.
+
+</RealExample>
+
+<Picture name="desk" />
 
 Skepticism matters just as much when the evidence comes from a system rather than a person. Reports from the client's ERP system, schedules produced by data analytics, and analyses generated using artificial intelligence can look precise and still be incomplete, built on the wrong data, or (for some AI tools) simply wrong. The 2027 blueprint asks candidates to consider the relevance, reliability, and authenticity of information used as evidence, including information generated using technologies such as artificial intelligence. The skeptical question is the same either way: how do I know this is complete and accurate?
 
@@ -87,6 +95,8 @@ Professional skepticism is an attitude that includes a questioning mind, alertne
 
 Skepticism is an attitude, but the standards also build it into the way the auditor gathers information. A team that has already decided where the risks are tends to look for information that confirms that picture. To counter this, AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is **not biased** toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory.
 
+<Picture name="review-talk" />
+
 In practice, that means drawing on more than one source, inside and outside the entity, rather than building the risk assessment around management's account of the business. Inquiries of people outside the accounting function, such as sales staff, in-house legal counsel, or internal auditors, can surface information that management's explanations leave out. Sources outside the entity, such as industry data, regulators' reports, analysts' reports, and news coverage, give the auditor a picture that management did not prepare. Information that contradicts management's view is not a nuisance to be explained away; it is often the first sign of a risk.
 
 **Example:** Grizzly Industries' CFO tells the audit team that a new competitor has had no effect on the business. The team's risk assessment procedures also include reading trade publications and asking Grizzly's sales managers about pricing. Both point to deep price cuts in Grizzly's main market, so the team identifies a risk that some inventory is carried above its net realizable value, a risk the CFO's account alone would have hidden.
@@ -111,6 +121,8 @@ AU-C 315 requires the auditor to design and perform risk assessment procedures i
 ---
 
 ## Professional Judgment {/* #professional-judgment */}
+
+<Picture name="signpost" />
 
 **Professional judgment** is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement.
 
@@ -147,6 +159,8 @@ Professional judgment is the application of training, knowledge, and experience 
 </MultipleChoice>
 
 ### How Judgments Are Evaluated {/* #how-judgments-are-evaluated */}
+
+<Picture name="calendar" />
 
 Judgments get second-guessed: by the engagement quality reviewer, by the firm's inspectors, by regulators, and, after something goes wrong, by plaintiffs. GAAS supply the yardstick. A professional judgment is evaluated on whether it reflects a **competent application of auditing and accounting principles** and is appropriate in light of, and consistent with, the **facts and circumstances that were known to the auditor up to the date of the auditor's report**.
 
@@ -186,6 +200,8 @@ GAAS evaluate a professional judgment on whether it reflects a competent applica
 ---
 
 ## How Skepticism and Judgment Work Together {/* #how-skepticism-and-judgment-work-together */}
+
+<Picture name="scale" />
 
 Skepticism is the mindset; judgment is the decision-making. One without the other fails. A skeptical auditor with poor judgment raises questions but cannot resolve them, and an auditor with good judgment but no skepticism resolves the wrong questions efficiently. On an engagement they work in a cycle:
 
@@ -290,6 +306,8 @@ Starting from last year's allowance and adjusting too little for new conditions 
 
 ### Threats {/* #threats */}
 
+<Picture name="coins" />
+
 The threats described in the [Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct) erode skepticism as well as independence. A **self-interest threat**, such as heavy fee dependence on Grizzly Industries, makes the team reluctant to raise contentious issues. A **familiarity threat**, such as a long friendship with the CFO, makes management's explanations easier to accept. An **undue influence threat** (other frameworks call it intimidation), such as Ursa Security's CEO hinting that the firm will be replaced, pressures the auditor to back down. A **self-review threat** arises when the firm audits its own earlier work, because people rarely look hard for their own mistakes.
 
 <MultipleChoice id="MCQ-AUD-00044">
@@ -314,6 +332,8 @@ A self-review threat arises when the auditor evaluates its own earlier work, suc
 Some impediments come from the way audits are run. **Fee pressure** and tight budgets can encourage cutting procedures. **Deadline pressure** can lead to hurried conclusions. The desire to **keep a profitable client** can discourage taking a hard position. None of these is an excuse; the standards require sufficient appropriate evidence regardless of budget.
 
 #### How the Firm Addresses Incentives {/* #how-the-firm-addresses-incentives */}
+
+<Picture name="overtime" />
 
 An individual auditor cannot fix incentives that the firm creates, so the standards put much of the responsibility on the firm. Under SQMS No. 1, a firm's system of quality management includes quality objectives for governance and leadership and for resources, and two of them speak directly to these pressures.
 
@@ -358,6 +378,8 @@ SQMS No. 1 includes a quality objective that personnel demonstrate a commitment 
 </MultipleChoice>
 
 ### Judgment-Making Shortcuts {/* #judgment-making-shortcuts */}
+
+<Picture name="waves-off" />
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming this engagement is "just like" another one. The standards push back in a specific way: if the auditor identifies information that is inconsistent with the auditor's final conclusion on a significant matter, the auditor must document how the inconsistency was addressed. That requirement forces the auditor to confront contrary evidence instead of setting it aside.
 

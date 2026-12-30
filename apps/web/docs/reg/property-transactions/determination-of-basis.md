@@ -5,6 +5,8 @@ description: "Tax basis of purchased, gifted, inherited, and converted property,
 
 # Determination of Basis
 
+<Picture name="assets" />
+
 **Basis** is the taxpayer's investment in an asset for tax purposes. It is the starting point for depreciation while the taxpayer owns the asset and for gain or loss when the taxpayer sells it, so an error in basis carries through every later computation. How basis is determined depends on how the taxpayer acquired the property. This chapter starts with property bought for cash, then covers property received as a gift or inheritance, stock acquired in a wash sale, property converted from personal to business use, and intangible assets such as start-up costs. Along the way it explains the related rule for when a cost must be capitalized into basis rather than deducted.
 
 ---
@@ -19,6 +21,8 @@ When a taxpayer buys property, basis is its **cost**: the purchase price plus th
 - Sales tax
 - Freight and installation
 - Legal fees, recording fees, and transfer taxes connected with the purchase
+
+<Picture name="brick-shop" />
 
 When a taxpayer buys land and a building together, the cost must be **allocated** between them in proportion to their fair market values, because the building can be depreciated and the land cannot.
 
@@ -84,6 +88,8 @@ For purchased property, the holding period starts the **day after** the acquisit
 
 ### Digital Assets {/* #digital-assets */}
 
+<Picture name="digital-coin" />
+
 The same cost rule applies to **digital assets** such as cryptocurrency, stablecoins, and NFTs. Basis is generally the amount paid in U.S. dollars, plus fees and commissions. A digital asset received as **income**, such as payment for services or a staking reward, takes a basis equal to the fair market value that was included in income.
 
 When a taxpayer holds units of the same asset bought at different prices, basis is tracked **wallet by wallet** (or account by account) starting January 1, 2025. The taxpayer identifies which units were sold by **specific identification**; otherwise, the units held longest in that wallet or account are treated as sold first (**FIFO**).
@@ -109,6 +115,8 @@ Since January 1, 2025, a taxpayer tracks digital asset basis wallet by wallet or
 
 ### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
+<Picture name="shareholders" />
+
 A **stock split** or a **nontaxable stock dividend** gives a shareholder more shares but no new investment, so it is not income and brings no new basis. Instead, the basis of the shares the shareholder already owned is spread over the old and new shares together:
 
 - If the new shares are the **same class** as the old (common stock paid on common), divide the total basis by the total number of shares.
@@ -116,9 +124,13 @@ A **stock split** or a **nontaxable stock dividend** gives a shareholder more sh
 
 Either way, the holding period of the new shares includes the time the shareholder held the old ones. A stock dividend is taxable, with a basis equal to the fair market value included in income, only in special cases, such as when shareholders could have chosen cash instead.
 
-<RealExample logos="nvidia" title="One share becomes ten, with the same total basis" />
+<RealExample logos="nvidia" title="One share becomes ten, with the same total basis">
+
+<Picture name="chip" />
 
 NVIDIA's 10-for-1 split in June 2024 shows how little a split changes. Its shareholders received nine more shares for each one they owned, and the [form that NVIDIA filed with the IRS](https://s201.q4cdn.com/141608511/files/doc_downloads/form_8937/Form-8937-06-07-24-stock-split.pdf) says that "each shareholder's total basis and proportionate interest in the Company remained the same." Each share now has 10% of the old basis, so a share bought for \$500, for example, became ten shares with a basis of \$50 each.
+
+</RealExample>
 
 > **Example:** Jamie bought 100 shares of Polar Co. common stock for \$6,000, or \$60 a share. Polar declares a 20% stock dividend in common stock, and she receives 20 new shares. Her basis is still \$6,000, now spread over 120 shares, or \$50 a share. If she sells the 20 new shares a month later, her basis in them is \$1,000, and her gain or loss is long-term if she has held the original shares for more than a year.
 
@@ -150,6 +162,8 @@ A cost that creates or improves an asset is **capitalized**: added to basis and 
 | Improvements that better, restore, or adapt property to a new use | Routine repairs and maintenance |
 | Additions to property | Supplies used up during the year |
 | A new roof, HVAC system, or structural change | Painting, patching, and cleaning |
+
+<Picture name="tool-cabinet" />
 
 Two simplifying rules let taxpayers deduct small items:
 
@@ -184,6 +198,8 @@ A taxpayer without an applicable financial statement may elect the de minimis sa
 Property received as a gift generally keeps the donor's basis, but a special rule prevents a donor from passing a built-in **loss** to the donee.
 
 ### When FMV Is at Least the Donor's Basis {/* #when-fmv-is-at-least-the-donors-basis */}
+
+<Picture name="gift" />
 
 If the property's **fair market value (FMV)** at the date of the gift equals or exceeds the donor's adjusted basis, the donee simply takes the **donor's adjusted basis** (a **carryover basis**). The donor's holding period **tacks on** to the donee's. If the donor paid gift tax, the donee's basis is increased by the part of the gift tax attributable to the property's appreciation while the donor held it:
 
@@ -284,6 +300,8 @@ When gifted property is worth less than the donor's basis at the date of the gif
 
 ### Transfers Between Spouses {/* #transfers-between-spouses */}
 
+<Picture name="spouse-sale" />
+
 Property transferred to a spouse, or to a former spouse as part of a divorce, follows its own rule. The transferor recognizes **no gain or loss**, even if the spouse pays for the property, and the spouse takes the transferor's **adjusted basis** in every case. Unlike an ordinary gift, there is no dual basis rule: when the property is worth less than its basis, the built-in loss carries over to the spouse, who can deduct it on a later sale to someone else. The transferor's holding period tacks on.
 
 > **Example:** Ben owns stock with an adjusted basis of \$50,000 and a fair market value of \$35,000. He sells it to his wife for \$35,000. Ben recognizes no loss, and his wife's basis is \$50,000. If she later sells the stock to an unrelated buyer for \$32,000, she recognizes an \$18,000 loss. Had Ben given the stock to his son instead, the son's basis for a loss would be the \$35,000 fair market value.
@@ -311,6 +329,8 @@ A transfer of property to a spouse, or to a former spouse as part of a divorce, 
 
 ### Basis Is FMV at Death {/* #basis-is-fmv-at-death */}
 
+<Picture name="estate" />
+
 The basis of property acquired from a decedent is generally its **FMV at the date of death**. This differs sharply from the carryover rule for gifts.
 
 - **Step-up:** if the decedent bought property for \$10,000 and it was worth \$50,000 at death, the heir's basis is \$50,000. The \$40,000 of appreciation is never taxed as income.
@@ -330,9 +350,11 @@ stack max=55000 Received as a gift, and sold for $55,000
 - green 45000 $45,000 ;; Gain
 ```
 
-<RealExample logos="apple" title="Apple shares held since 1980" />
+<RealExample logos="apple" title="Apple shares held since 1980">
 
 After a few decades, the untaxed gain can be very large. Apple first sold its stock to the public on December 12, 1980, for \$22.00 a share, and after [five splits](https://investor.apple.com/faq/default.aspx), one of those shares had become 224 by 2026. Say that somebody bought 100 shares that day for \$2,200 and never sold. In September 2026, [Apple paid about \$330 a share](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm) for its own stock, and at that price, the 22,400 shares were worth about \$7.4 million. A sale then would have made nearly all of that a taxable gain. Had the owner died then instead, an heir would have started with a basis of about \$7.4 million, and the gain up to that day would never be taxed as income.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00272">
 
@@ -352,6 +374,8 @@ Property acquired from a decedent takes a basis equal to its fair market value a
 </MultipleChoice>
 
 ### Alternate Valuation Date {/* #alternative-valuation-date */}
+
+<Picture name="weigh-dates" />
 
 The executor may elect the **alternate valuation date** for the estate, but only if the election reduces **both** the value of the gross estate **and** the estate tax. The election applies to all of the estate's property. Each asset is then valued at the earlier of **6 months after death** or the date it is distributed or sold.
 
@@ -413,6 +437,8 @@ A traditional IRA is income in respect of a decedent, so the rule giving inherit
 
 ### Property Owned Jointly by Spouses {/* #property-owned-jointly-by-spouses */}
 
+<Picture name="cabin-couple" />
+
 When a married couple owns property as **joint tenants with right of survivorship** (or as tenants by the entirety), half of the property is included in the estate of the spouse who dies first, no matter which spouse paid for it. Only that half gets a new basis. The surviving spouse's basis is their own half of the original basis plus half of the fair market value at the date of death.
 
 > **Example:** Robin and her husband, Sam, bought land as joint tenants for \$200,000. When Sam dies, the land is worth \$600,000. Robin's basis is \$100,000 (her half of the cost) + \$300,000 (half the value at death) = **\$400,000**.
@@ -469,6 +495,8 @@ For community property, the surviving spouse's own half, as well as the half inh
 
 ## Stock Acquired in a Wash Sale {/* #stock-acquired-in-a-wash-sale */}
 
+<Picture name="revolving-door" />
+
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys substantially identical stock or securities within 30 days before or after the sale. The loss is disallowed, but it is not lost: it is **added to the basis** of the replacement shares, and the holding period of the old shares **tacks on** to the new ones. The disallowance rule itself is covered in [Gains and Losses](./gains-and-losses.md#wash-sales).
 
 $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text{Disallowed Loss}$$
@@ -498,6 +526,8 @@ Sarah's loss is \$7,000 - \$4,000 = \$3,000, or \$30 a share. Buying substantial
 
 ### Replacement Shares Bought in an IRA {/* #replacement-shares-bought-in-an-ira */}
 
+<Picture name="ira-shares" />
+
 The wash sale rule also reaches purchases made through the taxpayer's **individual retirement account**. If an individual sells stock at a loss in a taxable account and, within 30 days before or after the sale, their traditional or Roth IRA buys substantially identical stock, the loss is disallowed just as if the individual had bought the shares directly.
 
 But the usual cure does not work. The IRS has ruled that a loss disallowed because of an IRA purchase is **not added** to the basis of the shares in the IRA or to the individual's basis in the IRA. Nothing carries the loss forward, so it is lost for good.
@@ -524,6 +554,8 @@ A sale of stock at a loss is a wash sale when substantially identical stock is b
 ---
 
 ## Property Converted from Personal to Business Use {/* #property-converted-from-personal-to-business-use */}
+
+<Picture name="rental" />
 
 When a taxpayer converts personal-use property, such as a home, to business or rental use, the basis rules keep the taxpayer from deducting a decline in value that occurred during personal use. Only the building is depreciable; any land must be separated out.
 
@@ -583,6 +615,8 @@ A purchased intangible, such as a patent, trademark, customer list, or goodwill,
 
 #### Allocating the Price of a Business {/* #allocating-the-price-of-a-business */}
 
+<Picture name="hugo-store" />
+
 When a buyer pays one price for the assets of a business, the buyer and the seller must allocate it under the **residual method** of §1060. The price is assigned to the assets class by class, in a fixed order, and no asset receives more than its fair market value. Whatever is left after the first six classes goes to goodwill and going-concern value:
 
 | Class | Assets |
@@ -620,9 +654,13 @@ table | What Polar Co. paid
 - (total) Goodwill | $250,000
 ```
 
-<RealExample logos="intuit, mailchimp" title="Goodwill that is deductible, and goodwill that is not" />
+<RealExample logos="intuit, mailchimp" title="Goodwill that is deductible, and goodwill that is not">
+
+<Picture name="envelope" />
 
 Goodwill can be most of the price. When Intuit bought Mailchimp in 2021 for \$12.0 billion, \$8.1 billion of that was goodwill, and Intuit's [2022 annual report](https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-22-000028/0000896878-22-000028.pdf) says that substantially all of it is deductible for income tax. The same report says that the \$3.9 billion of goodwill from its 2020 purchase of Credit Karma is not deductible. Whether a buyer can amortize goodwill for tax depends on how the deal is set up: in a purchase of a business's assets, like Polar's, the goodwill gets a basis of its own.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00280">
 
@@ -687,6 +725,8 @@ chart h=520 x=45..60 y=0..6000:2000 $ xt="45 $45, 50 $50, 55 $55 thousand" right
 - dot green 52,3000 at=52.2,3500 ;; $3,000 at $52,000
 small What may be deducted right away, by the category's total costs
 ```
+
+<Picture name="openday" />
 
 Costs of issuing or selling stock or partnership interests, such as underwriting commissions, are neither organizational nor start-up costs and are never deductible.
 

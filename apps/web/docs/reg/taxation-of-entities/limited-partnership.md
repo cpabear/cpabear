@@ -5,6 +5,8 @@ description: "Limited partnerships: general and limited partners, loss limits, a
 
 # Limited Partnership
 
+<Picture name="signing" />
+
 A **limited partnership (LP)** has at least one **general partner**, who manages the business and is personally liable for its debts, and at least one **limited partner**, who invests capital and risks only that investment. For tax purposes an LP is simply a partnership, so the rules in [General Partnership](./general-partnership.md) apply. What the exam adds is the contrast between the two kinds of partners: their liability, their share of partnership debt, whether their losses are passive, and whether their income is subject to self-employment tax.
 
 ## Core legal and tax profile {/* #core-legal-and-tax-profile */}
@@ -27,6 +29,8 @@ As with any partnership, contributing cash or property is generally tax free, an
 ### Basis and liabilities {/* #basis-and-liabilities */}
 
 Every partner's outside basis includes a share of partnership liabilities, but the two kinds of debt are shared differently. **Recourse** debt is allocated to the partners who bear the economic risk of loss, which usually means the general partners, because limited partners are not personally liable. **Nonrecourse** debt, which no partner is personally liable for, is generally shared by all partners, including limited partners, in proportion to their profit shares.
+
+<Picture name="firehouse" />
 
 Suppose that Walter, a general partner, and Rachel, a limited partner, buy an old fire station and rent it out as artists' studios. Walter puts in \$40,000 for a 40% interest, and Rachel puts in \$60,000 for a 60% interest. Their partnership owes \$50,000 on a recourse loan for the roof and \$300,000 on a nonrecourse mortgage. The roof loan is all Walter's, because only he would have to repay it. They share the mortgage 40% and 60%. Walter's outside basis is \$40,000 + \$50,000 + \$120,000 = \$210,000, and Rachel's is \$60,000 + \$180,000 = \$240,000.
 
@@ -74,6 +78,8 @@ Recourse liabilities are allocated to the partners who would bear the loss if th
 #### Amount at risk {/* #amount-at-risk */}
 
 A share of nonrecourse debt adds to a limited partner's basis, but it does not always let the partner deduct more loss. After the basis limit, a loss must clear the at-risk limit (§465), and the amount at risk counts only what the partner could actually lose: cash and the adjusted basis of property contributed, plus the partner's share of income, less losses and distributions, plus any debt for which the partner is personally liable. Ordinary nonrecourse debt is not at risk.
+
+<Picture name="seller-loan" />
 
 The exception matters for limited partnerships, because so many of them hold real estate. **Qualified nonrecourse financing** counts as at risk: nonrecourse debt borrowed for the activity of holding real property, from a commercial lender or a government, secured by that real property, and not convertible into an equity interest. A loan from the seller of the property does not qualify. So a limited partner's share of a bank mortgage on the partnership's building is usually at risk, while a share of a nonrecourse equipment loan or of seller financing is not.
 
@@ -128,6 +134,8 @@ A partner's share of the debt is not settled when the loan is made. It is worked
 | A partner contributes property with a loan on it | The partner's own debt leaves and a share of it comes back, and only the net change counts |
 | A new partner joins | Up for the new partner and down for the others, on the loans that they all share |
 
+<Picture name="balloons" />
+
 Suppose that Floyd and Selma start Moon Bear Partners LP, a hot-air balloon business that breaks even every year. Floyd, the general partner, puts in \$20,000 of cash for 25% of profits and losses. Selma, a limited partner, puts in \$60,000 for 75%.
 
 - **Two new loans (2026).** The partnership borrows \$40,000 on a recourse loan for balloons, which is all Floyd's, and \$80,000 on a nonrecourse mortgage for a field, which they share \$20,000 and \$60,000. Floyd's basis is \$20,000 + \$40,000 + \$20,000 = **\$80,000**, and Selma's is \$60,000 + \$60,000 = **\$120,000**.
@@ -135,6 +143,8 @@ Suppose that Floyd and Selma start Moon Bear Partners LP, a hot-air balloon busi
 - **A repayment (2027).** The partnership pays off the \$40,000 balloon loan. It was all Floyd's, so only his basis falls, to **\$20,000**.
 - **Property with a loan on it (2028).** Floyd contributes a barn worth \$120,000, with a basis of \$110,000 and a \$100,000 nonrecourse loan. The loan stops being his own, and 25% of it comes back as his share of the partnership's debt. The net decrease of \$75,000 counts as cash paid to him. His basis is \$20,000 + \$110,000 - \$75,000 = **\$55,000**.
 - **Cash from the other partner (2028).** To keep her 75%, Selma contributes \$60,000 of cash, and her share of the barn's loan is \$75,000. Her basis is \$140,000 + \$60,000 + \$75,000 = **\$275,000**.
+
+<Picture name="balloon-barn" />
 
 Floyd has no gain on the barn, because the \$75,000 is less than the \$130,000 of basis that he has with the barn in it. Comparing the whole \$100,000 loan with his basis, before his share comes back, is the common mistake: when one transaction both raises and lowers a partner's share, only the net change is a contribution or a distribution.
 
@@ -177,9 +187,13 @@ Two kinds of guarantee move nothing:
 - **A limited partner guarantees a loan that the general partner already owes.** If Selma had guaranteed the balloon loan and had to pay it, she could collect the money from Floyd, who is liable for it as the general partner. He would still bear the loss, so the loan would stay all his.
 - **A partner promises to pay only the last part of a loan.** Since October 2016, such a "bottom dollar" guarantee is generally not counted, because the partner pays nothing until the lender has already lost the rest of the loan.
 
-<RealExample logos="chicago-cubs" title="The 5% partner that guaranteed most of the debt" />
+<RealExample logos="chicago-cubs" title="The 5% partner that guaranteed most of the debt">
+
+<Picture name="stadium-seats" />
 
 In 2009, Tribune put the Chicago Cubs into a new partnership and kept a 5% interest. It also guaranteed most of the debt. For that year, the partnership reported that Tribune had 5% of the debt that it had not guaranteed, about \$6.1 million, and all of the debt that it had guaranteed, about \$673.8 million. The IRS argued that the chance of ever having to pay was so remote that the guarantees should be ignored. In 2021, [the Tax Court held](https://tpcases.com/wp-content/uploads/US-Tax-Court-TC-MEMO-2021-122.htm) that a remote chance "is not sufficient to disregard" a real guarantee, so the \$425 million that banks had lent was Tribune's share. The other \$248.8 million, which came from a company related to the new owners, did not count, because the court found that it was really equity and not debt. Both sides [appealed](https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/R19.htm).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01439">
 
@@ -242,9 +256,11 @@ stack max=100000 After Pippa joins
 
 Pippa's basis is her \$40,000 of cash plus her \$20,000 share of the loan. Floyd and Selma are treated as if the partnership had paid them \$5,000 and \$15,000, though neither received anything.
 
-<RealExample logos="enterprise-products" title="New units, and a payment that nobody receives" />
+<RealExample logos="enterprise-products" title="New units, and a payment that nobody receives">
 
 Enterprise Products Partners, which runs pipelines, is a partnership whose units trade on an exchange, so it can take in new partners by issuing units. [Its 2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm) warns the owners it already has that a smaller percentage interest means a smaller share of its nonrecourse debt, and "thus will result in a corresponding deemed distribution of cash."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01441">
 
@@ -264,6 +280,8 @@ A new partner takes over part of the debt that all the partners share. Morgan's 
 </MultipleChoice>
 
 #### When a smaller share of the debt is taxed {/* #when-a-smaller-share-of-the-debt-is-taxed */}
+
+<Picture name="cash" />
 
 A deemed distribution is taxed like a real one: tax free up to the partner's basis, and gain beyond it. The gain is generally capital, but it is ordinary to the extent of the partner's share of unrealized receivables and inventory. Because basis includes the partner's share of the debt, a drop in that share can exceed basis only when the partner has taken out more, in losses and distributions, than the partner put in and earned.
 
@@ -301,6 +319,8 @@ The \$30,000 decrease in Sam's share of the liabilities is treated as cash distr
 
 ### Passive activity treatment {/* #passive-activity-treatment */}
 
+<Picture name="hourglass" />
+
 A limited partner's share of losses is generally **passive**, because a limited partner can show material participation under only three of the seven tests (more than 500 hours, material participation in 5 of the prior 10 years, or a personal service activity in which the partner materially participated in 3 prior years). Passive losses can offset only passive income until the partner disposes of the interest.
 
 > **Example:** Kodiak Partners LP allocates a \$20,000 ordinary loss to Pat, a limited partner who does not work in the business. Pat has enough basis and amount at risk to absorb it, but the loss is passive. If Pat has no passive income, the \$20,000 is suspended and carries forward.
@@ -318,9 +338,13 @@ columns h=340 $
 - Year of the sale | 0
 ```
 
-<RealExample logos="enterprise-products" title="Losses that wait until the units are sold" />
+<RealExample logos="enterprise-products" title="Losses that wait until the units are sold">
+
+<Picture name="pipeline" />
 
 Enterprise Products, a pipeline partnership whose units trade on the New York Stock Exchange, tells its owners the same in a [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm). Losses that they could not use "may be deducted in full" once they sell their entire investment to somebody unrelated in a taxable sale. Until then, the rule for a partnership that trades on an exchange is stricter: its passive losses can offset only later income from that same partnership, and not passive income from anywhere else.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00721">
 
@@ -374,6 +398,8 @@ Pat does not materially participate in Kodiak, so the \$15,000 loss is passive. 
 
 #### Rental real estate and the \$25,000 allowance {/* #rental-real-estate-and-the-25000-allowance */}
 
+<Picture name="keys" />
+
 Rental activities are generally passive however much the owner works in them, but the Code softens that rule for small landlords. An individual who owns at least 10% of a rental real estate activity and **actively participates** in it, for example by approving tenants and setting rents, may deduct up to \$25,000 of rental losses a year against nonpassive income such as wages. The allowance phases out as modified AGI rises from \$100,000 to \$150,000. These amounts are fixed by statute.
 
 A limited partner cannot use the allowance. The Code treats no interest as a limited partner as one in which the partner actively participates (§469(i)(6)(C)), whatever the partner's income or involvement, so a limited partner's share of a rental real estate loss offsets only passive income. A general partner who owns at least 10% and takes part in management decisions can qualify.
@@ -410,6 +436,8 @@ Rental real estate losses are passive. An individual who owns at least 10% and a
 </MultipleChoice>
 
 ### Self-employment tax {/* #self-employment-tax */}
+
+<Picture name="noodle-bar" />
 
 A limited partner's distributive share of ordinary business income is generally **not** self-employment income (§1402(a)(13)). Guaranteed payments to a limited partner for services actually performed **are** self-employment income. A general partner's distributive share is self-employment income.
 

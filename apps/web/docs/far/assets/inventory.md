@@ -5,11 +5,15 @@ description: "Inventory: FIFO, LIFO, and average cost, lower of cost and NRV, go
 
 # Inventory
 
+<Picture name="supermarket" />
+
 For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers purchase commitments, estimation methods, and the rollforward and count reconciliations that appear in simulations.
 
 ## What Counts as Inventory {/* #what-counts-as-inventory */}
 
 Inventory includes goods held for sale in the ordinary course of business, goods in production, and materials that will be consumed in production. A manufacturer such as Panda Industries carries three kinds: **raw materials** (lumber waiting to be used), **work in process** (partially completed goods), and **finished goods** ready for sale. A retailer carries only merchandise inventory.
+
+<Picture name="sewing-tent" />
 
 The cost of inventory includes the purchase price and the costs of bringing the goods to a saleable condition and location, such as freight-in and, for a manufacturer, direct labor and allocated overhead. Purchase discounts reduce cost. Selling costs, freight-out, and abnormal amounts of waste or idle capacity are expensed as incurred rather than added to inventory.
 
@@ -71,6 +75,8 @@ Inventory cost is the purchase price, net of purchase discounts, plus the costs 
 </MultipleChoice>
 
 ### Purchase Discounts: Gross and Net Methods {/* #purchase-discounts-gross-and-net-methods */}
+
+<Picture name="calendar" />
 
 A supplier's cash discount, such as 2/10, n/30 (2% off if paid within 10 days, otherwise the full price within 30), can be recorded in two ways. Under the **gross method**, the purchase is recorded at the full invoice price, and a discount taken is credited to purchase discounts, which reduces the cost of the goods. Under the **net method**, the purchase is recorded at the invoice price less the discount, on the view that the net price is what the goods really cost. If the company then misses the discount, the extra amount it pays is not added to inventory. It is debited to **purchase discounts lost**, an expense of the period, because it is the cost of paying late, not a cost of the goods. Both methods are acceptable; the net method has the advantage of showing management what its late payments cost.
 
@@ -166,9 +172,13 @@ svg h=880 w=820
 <text x="0" y="858" text-anchor="start" font-weight="500">The seller's: leave out $20,000 of poles</text>
 ```
 
-<RealExample logos="tjx" title="A quarter of the inventory, still in transit" />
+<RealExample logos="tjx" title="A quarter of the inventory, still in transit">
+
+<Picture name="ship" />
 
 For a large retailer, goods on their way are a big part of inventory. TJX, which owns T.J. Maxx, Marshalls, and HomeGoods, records inventory when title transfers, which is typically when the goods are shipped. At January 31, 2026, \$1.8 billion of its \$7.3 billion of inventory was still in transit, and comparable amounts were already in its accounts payable ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/R11.htm)).
+
+</RealExample>
 
 In a **consignment**, the consignor ships goods to a consignee (often a retailer) who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. If Panda Industries sends goods costing \$18,000 to a retailer on consignment, Panda records no sale when it ships them and continues to report the \$18,000 as inventory, even though the goods sit on the retailer's shelves. The retailer never includes them in its own inventory.
 
@@ -202,6 +212,8 @@ Goods belong to whoever holds title: \$500,000 - \$35,000 + \$40,000 + \$18,000 
 
 The rule that goods belong to whoever holds title has two exceptions worth knowing. Both come from ASC 606, which asks whether the buyer has obtained **control** of the goods.
 
+<Picture name="loan" />
+
 In a **repurchase agreement**, a company sells inventory and either must buy it back (a forward) or has the right to buy it back (a call option). A buyer that must or may have to return the goods cannot direct their use, so control has not passed and no sale is recorded. When the repurchase price is **at least the original selling price**, the arrangement is a **financing**: the seller keeps the goods in its inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. (A repurchase price below the original selling price makes the arrangement a lease.) Grizzly Inc. transfers goods that cost \$60,000 to a finance company on December 1 for \$80,000 and must buy them back on March 1 for \$83,000. Grizzly keeps the goods in inventory at \$60,000, records an \$80,000 liability, and accrues interest of \$1,000 a month, so the liability is \$81,000 at December 31.
 
 ```drawing
@@ -215,6 +227,8 @@ timeline 0..3 pad=120
 - 1 December 31 ;; Owes $81,000
 - 3 March 1 ;; Pays $83,000
 ```
+
+<Picture name="sleeping-bags" />
 
 In a **bill-and-hold** arrangement, the seller bills the customer but keeps the goods at the customer's request. The customer obtains control, and the goods leave the seller's inventory, only when all four of these criteria are met: the reason for the arrangement is substantive (the customer has no space for the goods yet, say); the goods are identified separately as the customer's; they are ready for physical transfer; and the seller cannot use them or direct them to another customer. If any one fails, the goods stay in the seller's inventory, and no revenue is recognized.
 
@@ -321,6 +335,8 @@ Goods available for sale are 300 units costing \$3,600. Bear sells 220 units, so
 | LIFO | 80 × \$10 = \$800 | \$2,800 |
 | Weighted average (\$3,600 ÷ 300 = \$12) | 80 × \$12 = \$960 | \$2,640 |
 
+<Picture name="lamp-shelf" />
+
 FIFO leaves the newest costs in ending inventory, and LIFO leaves the oldest. So when prices are rising, FIFO produces the highest ending inventory and the highest net income, LIFO produces the lowest of both, and weighted average falls in between. A simple memory aid: when prices rise, LIFO means lowest. The exam often asks which method gives the highest income or the highest ending inventory rather than for every journal entry.
 
 ```drawing
@@ -373,15 +389,21 @@ A moving average is recomputed after each purchase, and each sale is costed at t
 
 Under LIFO, each year in which a company buys more than it sells adds a new **layer** to inventory, priced at that year's costs, on top of the older layers. If the company later sells more than it buys, it dips into the old layers, a **LIFO liquidation**. When prices have been rising, those old, low costs flow into cost of goods sold and inflate income. A company that uses LIFO on its federal income tax return must also use it in its financial statements (the **LIFO conformity rule**), and LIFO companies commonly disclose the **LIFO reserve**, the difference between inventory at FIFO (or current cost) and at LIFO.
 
-<RealExample logos="caterpillar" title="A LIFO liquidation that raised profit" />
+<RealExample logos="caterpillar" title="A LIFO liquidation that raised profit">
+
+<Picture name="excavator" />
 
 Caterpillar's 2009 results show how much a liquidation can add. Its sales fell 37% that year, and it cut its inventory sharply, which reached layers from earlier years with lower costs. That raised its profit before tax by \$300 million, and its profit per share by \$0.39, to \$1.43 ([2009 results](https://www.sec.gov/Archives/edgar/data/18230/000001823010000040/ex_99-1.htm)). Caterpillar calls it a LIFO decrement, another name for the same thing.
+
+</RealExample>
 
 Tracking layers unit by unit is impractical for a company with thousands of products, so most LIFO companies use **dollar-value LIFO**, which measures layers in dollars with a price index. Grizzly Inc. adopted dollar-value LIFO when its inventory was \$100,000 (a base-year index of 1.00). At the end of Year 1, inventory at year-end prices is \$132,000, and the price index is 1.10:
 
 1. Convert ending inventory to base-year prices: \$132,000 ÷ 1.10 = \$120,000.
 2. Find the new layer at base-year prices: \$120,000 - \$100,000 = \$20,000.
 3. Price each layer at the index for the year it was added: (\$100,000 × 1.00) + (\$20,000 × 1.10) = \$122,000.
+
+<Picture name="earth-layers" />
 
 Ending inventory under dollar-value LIFO is \$122,000. In a later year when inventory at base-year prices falls, no layer is added, and the decrease comes out of the most recent layer first, then older ones.
 
@@ -549,6 +571,8 @@ A write-down to NRV creates a new cost basis. Each later year compares that basi
 
 ### Lower of Cost or Market {/* #lower-of-cost-or-market */}
 
+<Picture name="balloon-room" />
+
 Inventory measured using LIFO or the retail inventory method is carried at the **lower of cost or market (LCM)**. Here "market" means replacement cost, limited by a ceiling and a floor:
 
 - The **ceiling** is NRV.
@@ -631,9 +655,13 @@ Dr. Estimated liability on purchase commitment[l]   16,000
     Cr. Cash[a]   90,000
 ```
 
-<RealExample logos="nvidia" title="Chips that needed an export license" />
+<RealExample logos="nvidia" title="Chips that needed an export license">
+
+<Picture name="graphics-card" />
 
 One charge can hold both an inventory write-down and a loss on commitments. In April 2025, the U.S. government told NVIDIA that it needed a license to export its H20 chips, which were designed mainly for China, to that market. In the quarter that ended that month, NVIDIA took a charge of \$4.5 billion: \$1.9 billion for the chips it held, and \$2.6 billion for those it had ordered from its suppliers ([Form 10-Q for the first quarter of fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/R15.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00219">
 
@@ -691,6 +719,8 @@ A decline in market price below the price of a noncancelable purchase commitment
 </MultipleChoice>
 
 ## Estimating Ending Inventory {/* #estimating-ending-inventory */}
+
+<Picture name="flooded-shop" />
 
 When a physical count is not practical, for example at an interim date or after a fire destroys the warehouse, companies estimate ending inventory from historical relationships. The gross profit method is only an estimate. The retail inventory method goes further: many retailers use it as their costing method in annual financial statements, applying it to a physical count taken at retail prices.
 
@@ -779,9 +809,11 @@ Polar Co. has the following data:
 
 Under the conventional method, the ratio is 60% (\$150,000 ÷ \$250,000), and ending inventory at cost is \$18,000 (\$30,000 × 60%). Under the average cost version, the markdowns are also included, so the ratio is 62.5% (\$150,000 ÷ \$240,000) and ending inventory is \$18,750.
 
-<RealExample logos="target" title="A large retailer on the retail method" />
+<RealExample logos="target" title="A large retailer on the retail method">
 
 Target uses the retail method, together with LIFO, for the vast majority of its inventory, which was \$12.3 billion at January 31, 2026. It describes the method as "an averaging method that has been widely used in the retail industry due to its practicality" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/R19.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00222">
 
@@ -812,6 +844,8 @@ Goods available at cost are \$192,000, including freight-in. At retail, before m
 </MultipleChoice>
 
 #### Returns, Discounts, and Shrinkage {/* #returns-discounts-and-shrinkage */}
+
+<Picture name="tagged-shelf" />
 
 Real retail records hold more than purchases, markups, markdowns, and sales, and each extra item needs a place. The guiding idea is that the cost-to-retail ratio should show the normal relationship between what the goods available cost and what they are priced to sell for. Items that change the goods available therefore go in before the ratio is computed, in whichever columns they affect. Items that reduce the goods on hand once they are available come out of the retail column afterward, like sales.
 
@@ -899,6 +933,8 @@ $$
 $$
 
 A simulation may give you any three of the amounts and ask for the fourth, or give you all four and ask you to find the error. Because this year's ending inventory is next year's beginning inventory, an error in ending inventory misstates income in both years; [Accounting Changes and Error Corrections](../special-topics-and-transactions/accounting-changes-and-error-corrections.md) shows how to correct one.
+
+<Picture name="tent-count" />
 
 Under a perpetual system, the general ledger balance should agree with the inventory subledger, and both should agree with the physical count. Differences point to specific problems: goods received but not yet recorded, cutoff errors at year-end (often involving FOB terms or consigned goods), pricing errors, or **shrinkage** from theft, breakage, or spoilage. Correct recording errors where they occurred. Shrinkage that is confirmed by the count is written off, usually to cost of goods sold. If Kodiak Partners' perpetual records show \$52,000 of inventory but the count supports only \$50,500, and the difference is shrinkage, Kodiak records:
 

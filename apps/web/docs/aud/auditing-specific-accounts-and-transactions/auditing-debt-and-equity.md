@@ -5,6 +5,8 @@ description: "Auditing debt, covenants, equity, and payroll: the key assertions,
 
 # Auditing Debt and Equity
 
+<Picture name="reads-loan" />
+
 Debt and equity transactions are usually few in number but large in amount, and almost all of them are governed by documents: loan agreements, bond indentures, the articles of incorporation, and board resolutions. That makes this part of the audit document-heavy and well suited to confirmation and recalculation. The bigger risks are an unrecorded borrowing, a covenant violation that changes how debt must be classified, and an equity transaction that was never authorized. This chapter covers debt, then equity, and ends with the payroll cycle, which is audited with similar tools.
 
 ---
@@ -15,7 +17,9 @@ Debt and equity transactions are usually few in number but large in amount, and 
 
 The auditor confirms debt directly with lenders, bond trustees, and other creditors, asking for the principal outstanding, interest rate, maturity dates, collateral, and any unused lines of credit. Requests go to every lender the client did business with during the year, including those with no recorded balance, because a confirmation from a lender the client "forgot" is one of the few ways to find an **unrecorded borrowing**. The bank confirmation used for cash also reports direct loans.
 
-<RealExample logos="americanas" title="Debt that the banks knew about" />
+<RealExample logos="americanas" title="Debt that the banks knew about">
+
+<Picture name="supplier-paid" />
 
 A lender knows what it is owed, even when the borrower's books do not show it. In 2023, Americanas, one of Brazil's best-known chains of stores, said that its books had been falsified for years. By its own account, banks had paid its suppliers, and it owed the banks the money, with interest, but had not shown that as debt. In its [restated statements](https://api.mziq.com/mzfilemanager/v2/d/347dba24-05d2-479e-a775-2ea8677c50f2/a0a24676-9552-a96e-80b1-b5c6a7a90e46?origin=1), prepared under international accounting standards, debt at the end of 2021 went from 12.0 billion reais to 27.6 billion.
 
@@ -27,6 +31,8 @@ stack max=27.6 In all, 27.6 billion Brazilian reais
 - gray 12 12.0 billion ;; First reported
 - green 15.6 15.6 billion ;; Added in the restatement
 ```
+
+</RealExample>
 
 The auditor reads the loan agreements and bond indentures and traces their key terms to the financial statements: the interest rate, the maturity schedule, the collateral, and the **restrictive covenants**. The board minutes should show authorization for new borrowings, refinancings, and early repayments.
 
@@ -70,6 +76,8 @@ Annual interest on the note is \$3,000,000 × 8% = \$240,000, or \$20,000 a mont
 
 ### Covenants and Classification {/* #covenants-and-classification */}
 
+<Picture name="call-loan" />
+
 A covenant violation can change the balance sheet. When a borrower violates a covenant and the lender can demand repayment, long-term debt generally must be reclassified as **current** unless the lender has waived its right to demand repayment for more than a year from the balance sheet date, or the agreement allows a grace period and it is probable the violation will be cured within it. A violation can also signal liquidity problems that bear on the going concern evaluation (see [Going Concern](../completing-the-audit-and-reporting/going-concern.md)). The auditor recalculates each covenant ratio from the audited figures rather than relying on management's computation.
 
 ```drawing
@@ -98,9 +106,13 @@ timeline -2.5..15.4 pad=0
 - span green row=2 0..14 To the end of February: noncurrent
 ```
 
-<RealExample logos="tupperware" title="A covenant that was about to get tighter" />
+<RealExample logos="tupperware" title="A covenant that was about to get tighter">
+
+<Picture name="food-tubs" />
 
 A covenant can matter before it is broken. At the end of 2022, Tupperware Brands was still inside its loan agreement's limit on how much debt it could have next to its earnings. But the limit was about to get tighter, and the company could see that it was not going to meet it. In its [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1008654/000100865423000079/tup-20221231.htm), about \$710 million of its debt, nearly all of it, was current. A year earlier, about \$9 million had been.
+
+</RealExample>
 
 **Example.** Grizzly Industries has \$5,000,000 of 5% bonds issued at a discount, with \$500,000 maturing within the next 12 months. The auditor confirms the balance with the bond trustee, recalculates interest and discount amortization, and verifies that the \$500,000 is classified as current. The indenture requires a current ratio of at least 1.5 to 1; the auditor recalculates the ratio from the audited balance sheet as 1.7 to 1, so the covenant is met. The board minutes also show approval of a new \$1,000,000 line of credit, which the auditor traces to the bank confirmation and the debt note.
 
@@ -122,6 +134,8 @@ When a covenant violation lets the lender demand repayment, long-term debt is ge
 </MultipleChoice>
 
 ### Short-Term Debt Expected to Be Refinanced {/* #short-term-debt-expected-to-be-refinanced */}
+
+<Picture name="note-swap" />
 
 A note due within a year is normally a current liability, but GAAP makes an exception for one the entity will replace with long-term financing. A short-term obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and demonstrates its ability to do so before the financial statements are issued (or available to be issued), in one of two ways. It may actually refinance the obligation, by issuing long-term debt or equity securities after the balance sheet date. Or it may enter into a **financing agreement** that clearly permits long-term refinancing, does not expire within one year of the balance sheet date, cannot be canceled by the lender during that year, is not in violation, and is with a lender that is financially capable of honoring it. Either way, the amount excluded cannot exceed the proceeds of the new securities or the amount available under the agreement.
 
@@ -147,6 +161,8 @@ A short-term obligation is excluded from current liabilities when the entity int
 </MultipleChoice>
 
 ### Analytical Procedures on Interest Expense {/* #analytical-procedures-on-interest-expense */}
+
+<Picture name="loan" />
 
 Recalculation tests the interest on debt the auditor already knows about. An analytical procedure can also point to debt the auditor does not know about. The auditor builds an expectation of interest expense from the debt outstanding during the year, weighted for the months each borrowing was outstanding, and the interest rates, then compares it with the recorded expense. Recorded interest well above the expectation may mean the entity is paying interest on a borrowing that is missing from its records, or that the debt schedule is wrong. Recorded interest well below it may mean accrued interest was left out. Either way, the auditor investigates a difference it cannot explain.
 
@@ -184,6 +200,8 @@ Interest on the original notes is \$4,000,000 × 8% = \$320,000 for the year, an
 ## Equity {/* #equity */}
 
 ### Authorization and Documents {/* #authorization-and-documents */}
+
+<Picture name="board" />
 
 Equity transactions require approval by the board or the shareholders, so **board minutes** are a primary source of evidence. They should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The **articles of incorporation** show the classes of stock, the number of shares authorized, par or stated value, and the rights of each class.
 
@@ -238,6 +256,8 @@ The auditor analyzes the change in retained earnings by starting with the beginn
 </MultipleChoice>
 
 ### Testing Dividends {/* #testing-dividends */}
+
+<Picture name="shareholders" />
 
 Dividends are tested by tracing and recalculation. For each declaration, the auditor reads the board minutes for the rate per share, the record date, and the payment date, and recalculates the total as the rate times the shares outstanding on the record date. Treasury shares are issued but not outstanding, so they receive no dividends, and shares issued after the record date do not share in that dividend. Where a transfer agent pays the dividends, the auditor agrees the total to the agent's report of dividends paid and traces the payment to the bank statement.
 
@@ -317,6 +337,8 @@ A ghost employee appears on the payroll register but not in the human resources 
 </MultipleChoice>
 
 ### Accrued Payroll {/* #accrued-payroll */}
+
+<Picture name="calendar" />
 
 Pay periods rarely end on the balance sheet date, so most entities owe wages at year-end for days their employees have worked but have not yet been paid for. Because the liability is easy to overlook and recurs every year, the auditor recalculates it from the first payroll after year-end: the gross pay for that pay period, times the fraction of the period's working days that fell on or before the balance sheet date. The auditor agrees the gross pay to the payroll register, checks the working days against the calendar, and compares the accrual with the prior year's. The related payroll taxes, and any amounts withheld from employees but not yet remitted, are liabilities too, and the auditor tests them the same way.
 

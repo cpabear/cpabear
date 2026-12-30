@@ -11,7 +11,8 @@
 // The pictures: the videos' own, in videos/, so there is one copy of each. A
 // build takes along those that a chapter shows, to /img/drawings, and the dev
 // server serves them all. The companies' logos over the real examples
-// (remark-real-examples.ts) go the same way.
+// (remark-real-examples.ts) and the pictures beside the text
+// (remark-pictures.ts) go the same way.
 
 import { copyFile, mkdir, readdir, readFile } from "node:fs/promises";
 import path from "node:path";
@@ -20,6 +21,7 @@ import type { LoadContext, Plugin } from "@docusaurus/types";
 import type { Root } from "postcss";
 
 import { bookValue } from "@cpabear/core/drawing/still";
+import { besideText } from "./remark-pictures";
 import { logosIn } from "./remark-real-examples";
 import { drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
 
@@ -74,7 +76,7 @@ export default function drawings(context: LoadContext): Plugin {
         const files = await readdir(path.join(context.siteDir, dir), { recursive: true });
         for (const file of files.filter((name) => /\.mdx?$/.test(name))) {
           const source = await readFile(path.join(context.siteDir, dir, file), "utf8");
-          for (const at of [...picturesIn(source), ...logosIn(source)]) used.add(at);
+          for (const at of [...picturesIn(source), ...logosIn(source), ...besideText(source)]) used.add(at);
         }
       }
       const to = path.join(outDir, PICTURES_URL);

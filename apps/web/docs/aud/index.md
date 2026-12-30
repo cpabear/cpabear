@@ -8,6 +8,8 @@ description: "Study for the AUD CPA exam: a free textbook on every topic of the 
 
 # Auditing and Attestation (AUD)
 
+<Picture name="handed-numbers" />
+
 Auditing and Attestation is the Core section of the CPA exam that asks you to think like an auditor. You decide whether to accept a client, assess where the financial statements could go wrong, gather evidence to find out whether they did, and then say so in a report that other people will rely on. The same reasoning carries over to reviews, compilations, attestation engagements, and audits of governments and federal award recipients. This section of the CPA Bear Book follows that sequence, from the ethical rules that come first to the reports that come last.
 
 Whether a publicly traded company like **Grizzly Industries** files its statements with the SEC or a private business like **Honey Entertainment** needs a review for its bank, the ideas in this section apply. The difference is which set of standards governs the work, and the exam expects you to notice it.
@@ -46,11 +48,15 @@ stack max=100 The middle of each range in the 2027 blueprint
 - gray 15 15% ;; Reporting
 ```
 
+<Picture name="answer-sheet" />
+
 The blueprint also sets how much of the exam tests each skill level: Remembering and Understanding 30-40%, Application 30-40%, Analysis 15-25%, and Evaluation 5-15%. In practice, that means you need to know the rules, but most of your points come from applying them to a fact pattern. Questions tell you whether the entity is an issuer or a nonissuer and which kind of engagement is involved ("an audit of an issuer," "a review engagement," "a compilation engagement"), so read those words first.
 
 About half of all attempts at AUD succeed. In 2025, 48% of the AUD exams taken were passed, compared with 42% for FAR and 63% for REG, according to the [AICPA's pass rates](https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates). Those are shares of exams, retakes included, not of people, and they come from before the 2027 blueprint. A passing score is 75 on a scale that runs from 0 to 99, which is not the same as answering 75% of the questions correctly.
 
 ### What the 2027 Blueprint Changes {/* #what-the-2027-blueprint-changes */}
+
+<Picture name="student" />
 
 This book is written for the **2027 CPA Exam Blueprints**, which take effect January 1, 2027. For AUD, the AICPA says the revisions are not intended to change the nature or scope of the section in any significant way. Four representative tasks in Area III were reworded:
 
@@ -66,6 +72,8 @@ Several new standards also become eligible for testing on January 1, 2027: the P
 This book still works for you. The 2026 and 2027 AUD blueprints are nearly identical, and the standards taught here are the ones in force. The exceptions are QC 1000, SAS 149, and SSARS 27, which are not tested until January 1, 2027. Until then, the exam tests the rules they replace, such as the earlier group audit standard (extant AU-C 600) and the PCAOB's interim quality control standards. Each affected page points out the difference.
 
 :::
+
+<Picture name="test-center" />
 
 Exam delivery is also changing in 2027. No appointments are available from July 1 to July 11, 2027, and testing resumes on July 12, 2027 on a new delivery platform. For about a year after the launch, scores are released on an adjusted, roughly quarterly schedule, so plan your credit window with that in mind and check your board of accountancy's rules.
 
@@ -99,6 +107,8 @@ svg h=960
 
 **Ethics, Professional Responsibilities, and General Principles** (Area I) starts with the AICPA Code of Professional Conduct and its independence rules, then the stricter SEC, PCAOB, GAO, and Department of Labor rules, and [cases](./ethics-professional-responsibilities-and-general-principles/independence-cases.md) that put them side by side. It continues with professional skepticism, the types of engagements, engagement acceptance and terms, documentation, communications with management and those charged with governance, and quality management at the firm and engagement level.
 
+<Picture name="magnifier" />
+
 **Audit Planning and Risk Assessment** and **Internal Control** (Area II) cover the overall strategy, understanding the entity and its environment, materiality, risk assessment, fraud risk, and compliance with laws and regulations. The internal control pages explain the COSO framework, the limits of any control system, IT general controls, [business processes and walkthroughs](./internal-control/business-processes-and-walkthroughs.md), [controls in business processes](./internal-control/controls-in-business-processes.md), [risk and control matrices](./internal-control/risk-and-control-matrices.md) (including how to conclude whether transaction-level controls are effectively designed and placed in operation), and how a user auditor relies on a SOC 1 report.
 
 **Audit Evidence and Procedures**, **Audit Sampling**, and **Auditing Specific Accounts and Transactions** (Area III) are the heart of fieldwork: what makes evidence sufficient and appropriate, tests of controls and substantive procedures, analytical procedures, data analytics, confirmations, using the work of others, group audits, sampling, and the audit approach for cash, receivables, inventory, estimates, litigation, related parties, and other accounts.
@@ -129,6 +139,8 @@ The single most useful habit on AUD is to ask which entity type the question des
 ---
 
 ## How to Study This Section {/* #how-to-study-this-section */}
+
+<Picture name="study-table" />
 
 Start with ethics. Independence and the threats-and-safeguards approach show up in planning, evidence, and reporting questions, so the rest of the section makes more sense once they are familiar. Then work through the pages in order, because each stage of the audit builds on the one before it.
 

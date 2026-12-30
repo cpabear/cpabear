@@ -7,6 +7,8 @@ description: "The risk and control matrix: key controls, design and implementati
 
 [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) traces a process and asks what could go wrong (WCGW) at each step, and [Controls in Business Processes](./controls-in-business-processes.md) finds the controls that address it. This page puts the two together. It builds a risk and control matrix, chooses the controls to test, decides whether each control is effectively designed and placed in operation, and then works through a full case, Bear Co.'s order-to-cash process.
 
+<Picture name="six-pages" />
+
 The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business processes and the design of internal controls, including the IT environment". Its last task is at the Evaluation level, the highest on the AUD blueprint: "Conclude whether relevant automated and manual transaction-level internal controls are effectively designed and placed in operation." Expect a simulation that hands you a process narrative and walkthrough notes and asks you to decide, control by control, whether each one is effectively designed and placed in operation, and why.
 
 ---
@@ -53,6 +55,8 @@ A risk and control matrix links each what-could-go-wrong and its assertion to th
 
 ### Choosing the Controls to Test {/* #choosing-the-controls-to-test */}
 
+<Picture name="audit" />
+
 A matrix often shows more than one control for a risk, and one control can appear on several rows. When the auditor tests controls, it does not test everything on the matrix. AS 2201 states the rule for an integrated audit: the auditor tests the controls that are **important to its conclusion** about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to a relevant assertion, or to test **redundant** controls, unless redundancy is itself a control objective. Auditors often call the controls they select **key controls**.
 
 Three habits guide the choice. Prefer a control that addresses the risk directly and precisely over one that touches it only broadly, such as a review of totals against budget. Prefer a control that covers several assertions or locations at once, which makes the testing more efficient. And weigh the evidence each would need: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period. In a financial statement audit the logic is the same, applied to the controls the auditor plans to rely on.
@@ -95,6 +99,8 @@ When several controls are mapped to the same assertion, the auditor selects the 
 
 ### Worked Example: Building a Matrix Row by Row {/* #worked-example-building-a-matrix */}
 
+<Picture name="rental-yard" />
+
 **Kodiak Corp.**, a nonissuer with a December 31 year-end, rents out diggers, loaders, and other building machines. It has 160 of them with a carrying amount of \$9,600,000, or \$60,000 each on average. Materiality is \$200,000, so four missing machines (\$240,000) would be a material misstatement. About 100 of the machines are at customers' building sites on any day, and the rest are in Kodiak's yard. The process runs from buying a machine to getting rid of it, and the audit team builds its matrix one column at a time.
 
 #### Turn Each Assertion Around {/* #turn-each-assertion-around */}
@@ -111,6 +117,8 @@ The quickest way to write what could go wrong is to say the opposite of what the
 | 6 | Machines are carried at more than Kodiak can recover from them | Valuation |
 
 A complete matrix would have more rows. The cost of each purchase needs one, and if Kodiak used machines that belong to others, rights would need one too.
+
+<Picture name="empty-spot" />
 
 Two mistakes are common here. The first is to write a missing control as if it were the risk. "Nobody approves disposals" says that a control is missing. What could go wrong is that a machine leaves and stays on the books. Written the first way, the row can have only one answer, an approval, and a better control is easy to overlook.
 
@@ -190,6 +198,8 @@ svg h=690 w=760
 <text x="70" y="662">Row 3: completeness</text>
 ```
 
+<Picture name="tag-on" />
+
 The kinds tell the team where each control could fail. P1 and P5 rest on the system's settings, so they need effective general IT controls. P2 rests on somebody remembering a form, and a yard manager who took a machine would not fill one out for it. P4 is only as good as the list: a purchase that the list leaves out is never read. And a detective control has to come in time. Kodiak's December count does, because any difference can be corrected before the statements are issued.
 
 <MultipleChoice id="MCQ-AUD-02159">
@@ -241,6 +251,8 @@ Controls over one risk often work in layers. The report is meant to get every re
 </MultipleChoice>
 
 #### An Empty Box Is a Finding {/* #an-empty-box-is-a-finding */}
+
+<Picture name="idle-digger" />
 
 Nothing addresses row 6. The team writes "none" and does not fill the box with a control that is only near it. The count shows that a digger exists. It says nothing about what the digger can still earn.
 
@@ -317,6 +329,8 @@ Kodiak is a nonissuer, nobody has asked for an opinion on its internal control, 
 | P4, repairs list | No | The team can read the large items in the repair account itself |
 | P5, table of lives | **Yes** | With effective general IT controls, one test may be enough |
 | P6, reconciliation | **Yes** | The count reaches only as far as the register |
+
+<Picture name="tag-check" />
 
 Before it tests the three, the team evaluates their design and checks that they are in place. The count happens only twice a year, so the team can test all of it: watch the December count, look for some of the machines again itself, and read June's sheets to see that each difference was settled.
 
@@ -425,6 +439,8 @@ Testing operating effectiveness is required when the auditor plans to rely on co
 
 ### Is the Control Effectively Designed? {/* #is-the-control-effectively-designed */}
 
+<Picture name="gate-locked" />
+
 A control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement in the assertion it addresses, alone or with other controls. Work through seven questions:
 
 1. **Risk.** Does it address a specific WCGW and assertion, or does it only sound relevant?
@@ -437,9 +453,11 @@ A control is effectively designed if, operated as prescribed by people with the 
 
 A "no" to any of these is a **design deficiency**: a necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed.
 
-<RealExample logos="macys" title="A control that one employee could get around" />
+<RealExample logos="macys" title="A control that one employee could get around">
 
 In 2024, Macy's found that one employee, who no longer works there, had made false accounting entries for almost three years and had hidden about \$151 million of delivery expenses. The company [reported a material weakness](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) and said that "the design of the controls did not consider the potential for employee circumvention of these controls." With a design like that, everyone else can do their part perfectly and the false entry still gets through.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00401">
 
@@ -477,11 +495,15 @@ A control is effectively designed if, operated as prescribed, it can prevent, or
 
 ### Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
 
+<Picture name="careless" />
+
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting the evidence of performance, observing the control, or reperforming it. Watch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Even signatures can mislead, because a reviewer who initials a reconciliation without reading it leaves the same mark as one who reads every line; probing questions about how the work is done expose the difference.
 
-<RealExample logos="unitedhealth-group" title="A policy that one portal did not follow" />
+<RealExample logos="unitedhealth-group" title="A policy that one portal did not follow">
 
 A case about security rather than financial reporting shows how far apart the two can be. In February 2024, criminals used a stolen login to get into a remote access system at Change Healthcare, which handles medical claims, and nine days later they locked its systems with ransomware. Its parent, UnitedHealth, told the Senate that year that its [policy called for](https://www.finance.senate.gov/imo/media/doc/responses_for_questions_for_the_record_to_andrew_witty.pdf) multi-factor authentication, a second step at sign-in, but that "[the portal did not have](https://www.finance.senate.gov/imo/media/doc/0501_witty_testimony.pdf) multi-factor authentication." Reading the policy would not have shown that. Watching someone sign in would have.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00403">
 
@@ -518,6 +540,8 @@ A control is implemented, or placed in operation, if it exists and the entity is
 </MultipleChoice>
 
 ### Documenting the Conclusion {/* #documenting-the-conclusion */}
+
+<Picture name="notes" />
 
 AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
 
@@ -570,6 +594,8 @@ cards h=250
 - ![open-gate] Deficiency in operation ;; A good gate, and nobody closes it
 ```
 
+<Picture name="clear" />
+
 Either way, the auditor:
 
 1. **Does not rely on or test the control.** Control risk for the affected assertions is at the maximum (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#control-risk)).
@@ -617,6 +643,8 @@ In an integrated audit, a material weakness that exists at year-end leads to an 
 ---
 
 ## Case: Bear Co. Order to Cash {/* #case-bear-co-order-to-cash */}
+
+<Picture name="camp-gear" />
 
 **Bear Co.**, an outdoor gear manufacturer, is a nonissuer audited by **Honeycomb & Hollow LLP** for the year ending December 31, 2026. It sells to about 600 retailers on credit. Revenue for January through October was \$66,000,000, and overall materiality is \$400,000. Revenue (occurrence, completeness, accuracy, cutoff) and receivables (existence, valuation) are significant, and revenue recognition is a presumed fraud risk ([Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md#revenue-recognition-a-presumed-fraud-risk)). Bear Co. uses a packaged ERP system for orders, billing, receivables, and the general ledger, and a separate warehouse management system (WMS) for shipping.
 
@@ -834,6 +862,8 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 | C6 | Yes | Yes | Effectively designed and implemented |
 | C7 | Yes | Yes | Effectively designed and implemented |
 
+<Picture name="price-locked" />
+
 **C1 and C4: automated pricing and invoicing.** Both address their risks directly, cover every order and shipment, and leave no room for a clerk's judgment, so they are effectively designed. The walkthrough saw both work on a current transaction (the locked price field, and an invoice for the 190 bags shipped rather than the 200 ordered), so they are placed in operation. Their reliability for the rest of the year depends on the ERP's general IT controls, especially over who can change the price master and the invoicing setup. If those ITGCs are tested and effective, the walkthrough can also serve as the test of operating effectiveness of these automated controls, and the team can reduce its testing of invoice prices and quantities. Note C4's limit: it can bill only shipments that reach the ERP.
 
 **C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since ASC 606 requires collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
@@ -848,6 +878,8 @@ stack max=66 Established customers
 - (hatch) 61.75 $61,750,000 ;; __=yellow Not checked__
 ```
 
+<Picture name="customer-cards" />
+
 **C3: customer records and credit memos, a design gap.** The clerks' role combines recording transactions (orders and credits) with control over the data that authorizes them (credit limits) and over where each customer's statement goes (billing addresses), and no one reviews the change log. That breaks the separation of authorization and recordkeeping ([Segregation of Duties](./coso-framework.md#segregation-of-duties)). Small credits are approved by no one: 92.3% of credit memos by count and 68.1% by amount, \$842,300 so far, more than twice materiality. A clerk could raise a limit to push through an order the credit manager would refuse, or give a cooperating customer a stream of small credits and change its billing address so its statements never show them. The role works as designed, so it is implemented; the design is the problem. It affects the occurrence and accuracy of credit memos (and so of net revenue) and the valuation of receivables, with a fraud risk on top, and it makes the customer master file (which feeds the credit check, customer statements, and the auditor's own confirmations) unreliable as a record of what was authorized. Response: control risk at the maximum; analyze all credit memos by clerk, customer, and amount, looking for clusters just under \$2,500 and credits after year-end; vouch a sample to return receipts and dispute files; review the change log for address or limit changes followed by credits; and verify [confirmation](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#confirming-receivables) addresses independently of the master file.
 
 ```drawing
@@ -860,6 +892,8 @@ stack max=1236000 Credit memos, January through October
 stack max=1236000 Overall materiality
 - green 400000 $400,000
 ```
+
+<Picture name="old-inbox" />
 
 **C5: unbilled shipments review, an implementation failure.** The design is sound: a daily comparison of every WMS shipment with the ERP's invoices, reviewed by someone outside the warehouse, with every item cleared, would catch shipments lost in the interface (provided the report itself is complete and accurate, which the team would test before relying on it). But it has not been placed in operation since August 21, and 46 shipments totaling \$212,450, 53.1% of materiality, are unbilled, 31 of them (\$148,900) for more than 30 days. This deficiency in operation affects the **completeness** and **cutoff** of revenue and receivables, and the monthly reconciliation (C6) cannot catch it, because an unbilled sale is in neither the subledger nor the ledger. The potential misstatement is larger than what was found: Bear Co. ships about \$304,000 on an average weekday (76% of materiality), so an interface failure in late December could understate revenue materially. Response: ask management to bill the 46 shipments and assign the review; at year-end, match the full year's WMS shipments to ERP invoices with data analytics (after testing the completeness of the WMS data), expand [cutoff](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#cutoff) testing, and accumulate any shipments still unbilled as misstatements. Even if the review resumes in November, it cannot be relied on for the year.
 
@@ -874,6 +908,8 @@ timeline -24..104
 - 44 w=260 September 14 ;; A new supervisor starts
 - 103 w=360 November 12 ;; 46 shipments for $212,450 not billed
 ```
+
+<Picture name="signs-report" />
 
 **C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AU-C 315 requires the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
 
@@ -925,6 +961,8 @@ Four of Bear Co.'s seven controls are effectively designed and in place, which s
 | Cutoff of sales | C4 and C7, which cover only what gets recorded | C5 | Maximum | Examine more shipments just before and just after December 31 |
 | Valuation of receivables | None | C2, C3 | Maximum | Compare balances with limits, look at cash received after year-end, and do more work on the allowance |
 | Occurrence and accuracy of credit memos | None | C3 | Maximum | Analyze every credit memo, and vouch a sample |
+
+<Picture name="every-box" />
 
 The table shows three things that a control-by-control list hides:
 
@@ -989,6 +1027,8 @@ stack max=480 $2,001 to $2,500
 small Number of credits with no approval, January through October
 ```
 
+<Picture name="slip-split" />
+
 That is a pattern, not proof. A clerk may be stealing with a customer's help, or may be splitting a \$4,800 credit in two so that a customer doesn't have to wait for the sales manager. Either way, someone would be steering around the approval. Or there may be an ordinary reason, such as a product that sells for about that much. So the team looks closer at the 120:
 
 1. **Who?** Sort them by the clerk who entered them, and by customer.
@@ -1038,6 +1078,8 @@ stack max=608000 Overall materiality
 stack max=608000 If two nights fail late in December
 - dark 608000 $608,000
 ```
+
+<Picture name="raised-bar" />
 
 Then the team looks at the gaps together. C2 and C3 both affect the valuation of receivables, so they are evaluated as a combination: most customers' balances are never compared with their limits, and the clerks can change the limits. If somebody raised Sun Bear's limit to \$200,000, the \$163,400 that it owes with its October order would look fine. That is why the team agrees the limits to the credit manager's approvals before it compares anything with them.
 

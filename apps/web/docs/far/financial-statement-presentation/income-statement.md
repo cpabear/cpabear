@@ -5,6 +5,8 @@ description: "Single-step and multiple-step income statements, discontinued oper
 
 # Income Statement
 
+<Picture name="far/2.3/register" />
+
 The **income statement** (also called the **statement of operations** or **profit and loss statement**) reports an entity's financial performance over a period of time. It answers one question: how much did the company earn, or lose, during the period? Investors read it to judge how well the business is doing and to predict how it will do next, which is why GAAP cares so much about separating ongoing results from one-time events. FAR asks you to prepare single-step and multiple-step statements, place items in the right section, report discontinued operations, and compute gains and losses on foreign currency transactions. This chapter covers each of these in turn, along with the new expense disaggregation disclosures for public companies.
 
 ## Elements of the Income Statement {/* #elements-of-the-income-statement */}
@@ -113,6 +115,8 @@ A **multiple-step** statement separates operating from nonoperating activities a
 | Income tax expense                    |      (30,600) |
 | **Income from continuing operations** |  **\$71,400** |
 
+<Picture name="many-steps" />
+
 Net income is the same under both formats; only the subtotals differ. (With no discontinued operations, income from continuing operations is net income.) The multiple-step format is tested more often, so know its order: sales, cost of goods sold, gross profit, operating expenses, operating income, other revenues, gains, expenses, and losses, income tax expense, income from continuing operations, discontinued operations (net of tax), and net income.
 
 ```drawing
@@ -142,9 +146,13 @@ stack max=500000 Operating income: $110,000
 
 Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
 
-<RealExample logos="exxonmobil, lululemon" title="One single-step statement, and one multiple-step" />
+<RealExample logos="exxonmobil, lululemon" title="One single-step statement, and one multiple-step">
+
+<Picture name="refinery" />
 
 Real companies use both. ExxonMobil's statement has the single-step shape. For 2025, it added up \$332 billion of revenues and other income, subtracted \$291 billion of costs and other deductions at once, and reported \$41 billion of income before income taxes, with no line for gross profit or operating income ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/R3.htm)). The statement of lululemon stops along the way. For fiscal 2025, it went from \$11.1 billion of net revenue to \$6.3 billion of gross profit, \$2.2 billion of income from operations, and \$1.6 billion of net income ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/R5.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00046">
 
@@ -238,9 +246,13 @@ ASC 360 requires gains and losses on the sale of property, plant, and equipment,
 
 Items that are **unusual in nature or infrequent in occurrence**, such as a large loss from an earthquake, stay inside income from continuing operations. They may be shown as a separate line item or disclosed in the notes, but they are reported **before tax**, not net of tax. GAAP no longer has a separate "extraordinary items" category, so discontinued operations are the only income statement section reported net of tax.
 
-<RealExample logos="norfolk-southern" title="A derailment among the operating expenses" />
+<RealExample logos="norfolk-southern" title="A derailment among the operating expenses">
+
+<Picture name="freight-train" />
 
 In February 2023, a Norfolk Southern train derailed in East Palestine, Ohio. The railroad's income statement for 2023 has a line called "Eastern Ohio incident," \$1,116 million, among its railway operating expenses ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R3.htm)). The amount is before tax. It is part of the \$9,305 million of operating expenses that leave \$2,851 million of income from railway operations, and the year's tax is on one line further down. Nothing at the foot of the statement is called extraordinary or shown net of tax.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00048">
 
@@ -385,6 +397,8 @@ Discontinued operations are reported **separately**, **net of tax**, **below** i
 
 ### What Qualifies {/* #what-qualifies */}
 
+<Picture name="far/2.3/handover" />
+
 A disposal of a **component** of an entity (operations and cash flows that can be clearly distinguished from the rest of the entity) is reported as a discontinued operation when it represents a **strategic shift** that has, or will have, a major effect on the entity's operations and financial results. Examples include the disposal of a major line of business, a major geographical area, or a major equity method investment. The component must either have been disposed of (by sale or otherwise) or be classified as **held for sale**, using the same six criteria that apply to long-lived assets (see the property, plant, and equipment chapter). Closing one store in a chain of hundreds is usually not a strategic shift.
 
 ```drawing
@@ -437,6 +451,8 @@ A disposal is reported as a discontinued operation when it involves a component 
 
 Timing matters. A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. If the held-for-sale criteria are first met after the balance sheet date but before the financial statements are issued (or are available to be issued), the component is still classified as **held and used** in those statements. Its results stay in income from continuing operations, its assets continue to be depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned disposal: the facts and circumstances that led to it and its expected manner and timing.
 
+<Picture name="books-close" />
+
 Panda Industries' year ends on December 31, and its Year 2 statements are issued on March 1, Year 3. On February 10, Year 3, its board commits to a plan to sell the apparel division, a component whose sale will be a strategic shift, and the division meets all the held-for-sale criteria that day. In the Year 2 statements, the apparel division is held and used: its Year 2 results are in continuing operations, and the planned sale is disclosed in the notes. In the Year 3 statements, the division is reported in discontinued operations, and its Year 2 results are reclassified there too, so that both years are presented on the same basis.
 
 ```drawing
@@ -488,6 +504,8 @@ The results of a discontinued operation have two parts, each reported net of tax
 
 The disposal gain or loss may be shown separately on the face of the income statement or disclosed in the notes.
 
+<Picture name="far/2.3/marked" />
+
 A component held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and any write-down is an impairment loss reported in discontinued operations.
 
 Polar Co. decides to sell its consulting division, which qualifies as a discontinued operation. The division's net assets have a carrying amount of \$800,000 and a fair value less costs to sell of \$650,000. The division lost \$120,000 from operations during the year, and the tax rate is 25%.
@@ -533,9 +551,11 @@ chart h=560 x=0..13 y=500..900:100 $ right=20 xt="2 Before, 8.5 Held for sale"
 
 Amounts sometimes change after the sale is over. When a company adjusts, in a later year, something that it had reported in discontinued operations, such as a reserve for environmental or warranty claims from a business that it sold, the adjustment is shown separately in discontinued operations too, in the year when it is made.
 
-<RealExample logos="ppg" title="Gains from sold businesses, on the wrong line" />
+<RealExample logos="ppg" title="Gains from sold businesses, on the wrong line">
 
 PPG, the paint company, had sold its glass and fiberglass businesses and reported them as discontinued operations. The SEC found that in 2017 it released about \$7.1 million of reserves that it had kept for those businesses and recorded the gains in continuing operations, when they "should have been classified as income from discontinued operations" ([SEC order, September 26, 2019](https://www.sec.gov/files/litigation/admin/2019/33-10701.pdf)). Net income was the same either way, but income from continuing operations, the figure that investors carry into the next year, was too high. PPG restated its results in June 2018, and it settled with the SEC without admitting or denying the findings.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00053">
 
@@ -586,6 +606,8 @@ Three rules decide which costs belong in the income or loss from operations of a
 **Depreciation stops** when the component is classified as held for sale. Its assets are carried at the lower of carrying amount or fair value less costs to sell, and no depreciation or amortization is recorded while they are held for sale. Interest and other expenses on the liabilities of the disposal group continue to be accrued.
 
 **Interest** on debt that the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.
+
+<Picture name="far/2.3/office" />
 
 **General corporate overhead** is not allocated to discontinued operations, even if it used to be charged to the division. Those costs stay in continuing operations, because selling the division will not make them go away.
 
@@ -657,6 +679,8 @@ Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and addin
 
 ## Expense Disaggregation Disclosures (ASU 2024-03) {/* #expense-disaggregation-disclosures-asu-2024-03 */}
 
+<Picture name="notes" />
+
 Most companies present expenses on the face of the income statement **by function**, in captions such as cost of sales and selling, general, and administrative expenses. Investors have long asked what is inside those captions. ASU 2024-03 answers that question in the notes, without changing the face of the statement.
 
 A **public business entity** must disclose, in a tabular note, the amounts of the following that are included in each **relevant expense caption** (any expense caption on the face of the income statement, within continuing operations, that contains one of these categories):
@@ -710,6 +734,8 @@ In a tabular note, a public business entity discloses the purchases of inventory
 ---
 
 ## Foreign Currency Transactions {/* #foreign-currency-transactions */}
+
+<Picture name="same-bill" />
 
 When a U.S. company buys or sells on credit in a **foreign currency**, the dollar amount it will pay or receive changes as exchange rates move. Those changes are **foreign currency transaction gains and losses**, and they are reported in net income.
 
@@ -834,6 +860,8 @@ The \$2,000 loss is in Year 2 net income, and the inventory stays at \$50,000. W
 
 ### Which Transactions Produce Gains and Losses {/* #which-transactions-produce-gains-and-losses */}
 
+<Picture name="ship" />
+
 A foreign customer or supplier does not by itself create exchange risk. What matters is the currency in which the receivable or payable is **denominated**: the currency in which its amount is fixed and will be settled. A transaction gain or loss arises only on a receivable or payable denominated in a currency other than the entity's functional currency. If Grizzly's French supplier had invoiced \$110,000, payable in U.S. dollars, Grizzly would owe a fixed number of dollars whatever happened to the euro. It would record the payable at \$110,000, pay \$110,000, and recognize no gain or loss. The supplier would bear the exchange risk instead.
 
 The rule works the same way from any functional currency. A Canadian subsidiary whose functional currency is the Canadian dollar has transaction gains and losses on a payable denominated in U.S. dollars, even though the dollar is its parent's currency.
@@ -877,6 +905,8 @@ Only the receivable and payable denominated in euros are remeasured. Where the c
 ---
 
 ## Correcting a Draft Income Statement {/* #correcting-a-draft-income-statement */}
+
+<Picture name="sorter" />
 
 A draft income statement goes wrong in three ways. An item sits on the wrong line, it belongs on another statement, or it belongs to another year. So ask three questions about each item: **which line, which statement, and which year?**
 
@@ -936,6 +966,8 @@ Cr. Cost of goods sold[x] 20,000
 ```
 
 **Interest expense** is the cost of borrowing, not of selling tents, so it goes below operating income. Operating income rises by \$15,000, and income before taxes does not change.
+
+<Picture name="storm-warehouse" />
 
 **The storm loss** is unusual, but it is still part of continuing operations, and it is shown before tax. The \$40,000 gets a line of its own (describing it in the notes would do, too). GAAP does not say where in continuing operations a storm loss goes, but an impairment loss on an asset that a company keeps using belongs in operating income. This loss is damage to a warehouse that Black Bear works from, so its line goes with the operating expenses. The \$10,000 of tax that the loss saves becomes part of the one line for income tax expense. Operating income falls by \$40,000 and income from continuing operations by \$30,000, while net income, which already had the \$30,000 in it, stays the same.
 
@@ -1187,6 +1219,8 @@ The lines above it were off by much more:
 | January's sale | (12,000) | (9,000) | (9,000) |
 | December's commissions | (12,000) | (9,000) | (9,000) |
 | **The finished statement** | **\$131,000** | **\$87,000** | **\$66,000** |
+
+<Picture name="refile" />
 
 An item that only moves from one line to another cannot change net income, but it can change every subtotal between the two lines. Income from continuing operations is \$39,000 lower than in the draft, and that is where a reader starts to guess what next year will bring, since the ski shops are gone. The storm's own line helps with that guess, too: it shows that \$40,000 of the year's expenses may not come back.
 

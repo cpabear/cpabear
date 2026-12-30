@@ -5,6 +5,8 @@ description: "General IT controls and application controls, spreadsheets, and wh
 
 # Information Technology Controls
 
+<Picture name="laptops" />
+
 Almost every transaction an auditor tests today was initiated, recorded, or processed by a computer system. That is good news for consistency (a system performs the same calculation the same way every time) and a source of risk (a single unauthorized change can corrupt thousands of transactions without anyone noticing). The auditor therefore has to understand the entity's **IT environment** and the **controls** over it, both to assess risk and to decide whether the system's output can be trusted. This chapter explains the IT environment, the difference between general IT controls and application controls, the main categories of each, automated and manual controls, spreadsheets and other end-user tools, artificial intelligence, cybersecurity, and how all of this shapes the audit approach.
 
 For nonissuers, AU-C 315 (as revised by **SAS 145**) sets the requirements; for issuers, AS 2110 and AS 2201. SAS 145 expanded the guidance on IT and requires the auditor to identify the risks arising from the entity's use of IT and the general IT controls that address them.
@@ -12,6 +14,8 @@ For nonissuers, AU-C 315 (as revised by **SAS 145**) sets the requirements; for 
 ---
 
 ## The IT Environment {/* #the-it-environment */}
+
+<Picture name="servers" />
 
 The **IT environment** consists of the entity's IT applications and the supporting IT infrastructure, together with the IT processes and personnel involved in managing them. In practice that includes:
 
@@ -52,6 +56,8 @@ In a **cloud computing** arrangement, the entity uses computing resources that a
 | **Platform as a service (PaaS)** | The infrastructure plus the operating systems and other software that applications run on | The applications it builds or installs, user access, and data |
 | **Software as a service (SaaS)** | The infrastructure, the platform, and the application itself | User access, configuration settings, and its own data |
 
+<Picture name="cloud-desk" />
+
 Moving to the cloud shifts some general IT controls to the provider, but never all of them. Even in a SaaS arrangement, where the provider runs and changes the application, the entity decides who gets access and what each user can do, sets up the application's configuration, and remains responsible for the data it enters and the reports it uses. For the controls the provider performs, such as physical security, backups, and changes to the application's code, the auditor usually looks to the provider's SOC 1 report. For the controls the entity keeps, the auditor obtains an understanding at the entity, as with any other application.
 
 **Example:** Ursa Security moves its billing to a SaaS application. The provider patches the servers and releases new versions of the software. Ursa's billing manager approves each new user, assigns roles, and sets the rules that determine when an invoice is generated.
@@ -85,6 +91,8 @@ IT controls fall into two broad categories. General IT controls are also called 
 | **Application controls** | Controls within a specific application (often automated) that address the completeness, accuracy, validity, and authorization of transactions | Apply to a particular business process or class of transactions |
 
 GITCs are the foundation for application controls. An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access.
+
+<Picture name="marlow" />
 
 **Example:** Polar Inc.'s ERP system performs an automated three-way match of purchase orders, receiving reports, and vendor invoices before releasing payments. If Polar Inc. has no effective control over program changes, a programmer could alter the matching logic without anyone knowing, so the auditor could not rely on the three-way match even though it appears well designed.
 
@@ -137,6 +145,8 @@ GITCs are organized around the three IT processes.
 
 Access controls restrict who can use systems and data and what they can do. **Logical access** controls protect software and data through user authentication (passwords, multi-factor authentication), role-based permissions, and restrictions on direct access to databases. **Physical access** controls protect the hardware through locked server rooms, badge readers, and cameras.
 
+<Picture name="keys" />
+
 Effective access management rests on a few principles: **least privilege** (users receive only the access their job requires), **segregation of incompatible access** (the same user cannot, for example, both create vendors and approve payments), careful control of **privileged** or administrator access, prompt **removal of access** when employees leave or change jobs, and **periodic reviews** in which managers confirm that each user's access is still appropriate.
 
 <MultipleChoice id="MCQ-AUD-00342">
@@ -159,6 +169,8 @@ Access management rests on least privilege, segregation of incompatible access, 
 #### Privileged Access {/* #privileged-access */}
 
 Some users need more power than others. System administrators can create users and change their permissions, database administrators can change data directly in the database, and an application may have a "superuser" role that can do almost anything. This **privileged access** is necessary to keep systems running, but it is also the most dangerous access an entity grants, because a privileged user can go around application controls entirely: change a vendor's bank account without the approval workflow, edit a posted transaction, give its own account a role it should not have, or, if logging is weak, erase the trail.
+
+<Picture name="glass-log" />
 
 Because privileged access cannot simply be taken away, the controls aim to limit it and watch it. The entity keeps the number of privileged accounts small and assigns each to a named person rather than a shared login. Administrators use those accounts only for administrative work and ordinary accounts for everything else. Elevated access for a specific task is approved and removed afterward. And privileged activity is logged, with the logs protected from the administrators and reviewed by someone independent of them. An administrator's review of his or her own activity is not a control.
 
@@ -185,6 +197,8 @@ Privileged users, such as database administrators, can bypass application contro
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach the live (production) environment. Key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. The same discipline applies to developing or acquiring a new system and to converting data from an old system to a new one.
 
+<Picture name="test-copy" />
+
 **Example:** Grizzly Industries requires every change to its revenue module to go through a written change request, testing in a separate environment, sign-off by the IT manager and the controller, and migration to production by a different IT staff member, with each step recorded in a change log.
 
 Knight Capital, which traded stocks by computer, shows what one unchecked step can cost. In late July 2012, it set out to put new code on eight servers, and one of them was missed. The [SEC found](https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf) that nobody else reviewed the work, and that Knight "had no written procedures that required such a review." On the morning of August 1, the eighth server ran old code. In 45 minutes, 212 customer orders became more than 4 million trades, and Knight lost more than \$460 million. It settled without admitting or denying the findings. That was a trading system, but the same control protects the programs that keep a company's books.
@@ -207,6 +221,8 @@ Change management controls make sure that changes to applications, databases, an
 </MultipleChoice>
 
 #### Emergency Changes {/* #emergency-changes */}
+
+<Picture name="nat-changes" />
 
 Sometimes a problem in production cannot wait for the normal process. If the billing system stops generating invoices at midnight, someone has to fix it before morning, without days of testing and sign-offs. Most entities allow such **emergency changes** through a faster path, and that path is a common weak spot: a route that skips the usual controls can become the way changes are routinely made.
 
@@ -243,6 +259,8 @@ Emergency changes skip the normal process so that urgent problems can be fixed, 
 </MultipleChoice>
 
 #### Data Conversion {/* #data-conversion */}
+
+<Picture name="carry-records" />
 
 When an entity replaces a system, it moves its balances and master data (open invoices, customer and vendor files, the fixed asset register) from the old system to the new one. A **data conversion** can introduce errors into thousands of records at once: records dropped, amounts truncated, fields mapped to the wrong place. The entity's controls over conversion therefore focus on proving that what arrived matches what left. Typical controls compare record counts and control totals (the number of open invoices and their total, say) between the old system and the new, investigate every difference, and have the business owner sign off before the new system goes live. Some entities also run both systems side by side for a period, a **parallel run**, and compare their results.
 
@@ -297,6 +315,8 @@ The auditor tests controls for the particular time, or throughout the period, fo
 
 ### Managing IT Operations {/* #managing-it-operations */}
 
+<Picture name="night-alert" />
+
 IT operations controls keep systems running as intended day to day: **job scheduling** so that batch processes run on time and in the right order, **monitoring** that alerts staff to failures, **backup and recovery** procedures that are periodically tested, and **incident management** for identifying and resolving problems.
 
 **Example:** Bear Co. runs a nightly job that posts all subledger activity to the general ledger. Operations controls make sure the job runs every night, send an automated alert to IT if it fails, and require IT to confirm that a failed job was rerun completely before the next business day.
@@ -336,6 +356,8 @@ Application controls operate at the transaction level and are usually grouped by
 
 The checks complement each other. A validity check accepts any value on the approved list, so it cannot catch a customer number keyed with two digits swapped if the result happens to be another customer's number. A check digit can: it is computed from the other digits and stored as part of each number, and a swap leaves digits that no longer fit the formula.
 
+<Picture name="wrong-bill" />
+
 Batch totals complement each other, too. Suppose that a clerk at Panda Records enters a batch of five invoices and types customer 246 in place of customer 264. The number of invoices still agrees, and so do the dollars. Only the **hash total**, a sum that means nothing in itself, such as the sum of the customer numbers, comes out wrong. U.S. banks use the idea every day: each batch of direct deposits carries an "[Entry Hash](https://achdevguide.nacha.org/ach-file-details)," made by adding up the banks' routing numbers.
 
 ```drawing
@@ -359,6 +381,8 @@ table tight | On paper | Typed
 **Processing controls** make sure transactions are processed completely and accurately once entered, for example through run-to-run totals, sequence checks that flag missing or duplicate document numbers, and automated calculations of amounts such as sales tax or discounts.
 
 **Output controls** make sure results are complete and accurate and reach only authorized people, for example by reconciling output totals to input totals, restricting the distribution of sensitive reports, and having management review exception reports.
+
+<Picture name="exception-list" />
 
 **Example:** Honey Entertainment's billing system accepts an invoice only if it has a valid customer number (validity check), an amount between \$1 and \$1,000,000 (range check), and a due date (completeness check). Rejected invoices go to an exception report that the billing supervisor reviews and clears daily.
 
@@ -431,6 +455,8 @@ timeline 0..12
 - span green 0..12 General IT controls: no change to the program
 ```
 
+<Picture name="late-list" />
+
 Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, and [Risk and Control Matrices](./risk-and-control-matrices.md) how it records them in a matrix and concludes on their design and implementation.
 
 <MultipleChoice id="MCQ-AUD-00351">
@@ -455,6 +481,8 @@ Automated controls perform the same way every time, handle large volumes efficie
 ## Spreadsheets and Other End-User Computing {/* #spreadsheets-and-other-end-user-computing */}
 
 **End-user computing** refers to spreadsheets, small databases, scripts, and similar tools that business users build and maintain outside the formal IT environment. They are common in exactly the places auditors care about, such as calculating reserves, allocations, and fair values. Because they usually sit outside IT's change management and access controls, they carry familiar risks: formulas changed without review, files on shared drives that anyone can edit, several versions in circulation, logic that was never tested, and no record of who changed what.
+
+<Picture name="calculator-tape" />
 
 **Example:** Honey Entertainment calculates its allowance for credit losses in a spreadsheet that one accountant maintains, using data exported from the ERP system. No one else reviews the formulas, and the file is not protected. The auditor treats the calculation as higher risk, tests the completeness of the exported data, and recalculates the allowance independently rather than relying on the spreadsheet.
 
@@ -523,6 +551,8 @@ An AI tool is another IT application, and one of its distinctive risks is a mode
 
 ## Cybersecurity {/* #cybersecurity */}
 
+<Picture name="locked-files" />
+
 Cyber incidents such as data breaches, ransomware, and unauthorized access can affect the financial statements directly. Financial data can be lost or corrupted, unauthorized transactions can be processed, operations can be disrupted (affecting the completeness of recorded transactions), and the entity may face losses, contingent liabilities, and disclosure obligations. The auditor considers whether the entity has assessed its cybersecurity risks, how its access and network controls protect financial systems, whether any significant incidents occurred during the period, and how they were reflected in the financial statements.
 
 **Example:** Panda Records suffers a ransomware attack in November that locks its billing system for two weeks. The auditor asks how transactions were recorded during the outage and how the data was restored, tests the completeness of billings for that period, and evaluates whether the company has properly accounted for and disclosed the costs, any customer claims, and any insurance recoveries.
@@ -573,9 +603,11 @@ A weakness in a GITC is **pervasive** within the applications it covers. If prog
 
 :::
 
-<RealExample logos="costco" title="Weak IT controls, and an adverse opinion" />
+<RealExample logos="costco" title="Weak IT controls, and an adverse opinion">
 
 Costco's annual report for fiscal 2018 shows how far such a weakness reaches. In October 2018, the company [told investors](https://s201.q4cdn.com/287523651/files/doc_news/2018/10/costco-wholesale-corporation-reports-fourth-quarter-and-10.pdf) that some of its IT general controls had not worked, "in the areas of user access and program change-management," and that no misstatements had been identified. Its auditor gave the financial statements a clean opinion, but its opinion on internal control was [adverse](https://www.sec.gov/Archives/edgar/data/0000909832/000090983218000013/cost10k9218.htm). The controls in the business processes that depended on those systems, automated and manual alike, were ineffective, too.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00355">
 
@@ -598,9 +630,13 @@ Automated controls perform consistently only if their programs cannot be changed
 
 A general IT control that fails does not put a wrong number in the financial statements by itself. What it takes away is the reason to trust everything that stands on it. The auditor then works out what the weakness touches, whether it did any harm, what other evidence there is, and how serious it is.
 
-<RealExample logos="foot-locker" title="Weak IT controls at a chain of shoe stores" />
+<RealExample logos="foot-locker" title="Weak IT controls at a chain of shoe stores">
+
+<Picture name="shoe-store" />
 
 In 2021, Foot Locker bought WSS, a chain of shoe stores. In its [annual report for fiscal 2022](https://www.sec.gov/Archives/edgar/data/850209/000143774923009723/formars.pdf), Foot Locker said that general IT controls at WSS did not work in two areas: who can get into the systems, and how the programs are changed. The weakness did not stay in the IT department. "As a result, process level automated controls and manual controls that are dependent on the completeness and accuracy of information derived from the affected information systems were also ineffective." Foot Locker reported a material weakness, and its auditor, KPMG, concluded that internal control over financial reporting was not effective as of January 28, 2023. Even so, KPMG gave the financial statements a clean opinion, and the company said that the deficiencies "did not result in any errors."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01969">
 
@@ -622,6 +658,8 @@ General IT controls are the reason to trust the automated controls and reports t
 #### What the Weakness Touches {/* #what-the-weakness-touches */}
 
 Start with the application. The weakness reaches every automated control and every report in the applications that the general IT control covers, and every manual control that uses one of those reports. It does not reach another application whose own general IT controls work.
+
+<Picture name="beach-hotel" />
 
 **Example:** Cave Bear Hotels, a nonissuer, runs eight small hotels, where every room costs \$120 a night. Its auditor planned to test each automated control in the booking system once and rely on it for the whole year. Then the auditor finds that Nat, the programmer, can put a change into the live booking system without anybody's approval. Payroll runs on a different system, where every change is approved.
 
@@ -677,6 +715,8 @@ AU-C 330's guidance on a deficient general IT control starts with a question: di
 
 **Example (continued):** The company that hosts the booking system keeps a log of every change to it, and Nat cannot edit the log. It shows 14 changes in the year. Twelve match a signed request, and two match nothing. In April, one of those two changed a color on the booking page, which cannot affect a bill. On July 1, the other one changed the way the system works out a bill.
 
+<Picture name="late-checkout" />
+
 An automated control works the same way until its program changes, so the year now holds two versions of this one, and the auditor tests each. Cave Bear's rule is that a guest who leaves after 6 p.m. pays for one more night.
 
 - **January through June:** In May, a guest who slept three nights and left at 1 p.m. was billed 3 × \$120 = \$360, which is right. The log shows that no change touched the calculation in those months, so **one test covers them**.
@@ -731,6 +771,8 @@ An automated control works the same way until its program changes, so each versi
 
 #### Looking for Another Control {/* #looking-for-another-control */}
 
+<Picture name="bank" />
+
 The same guidance then asks whether another control covers the same risk. It may be an **alternate or redundant** general IT control: an IT manager who compares the log with the approved requests every month would notice a change that nobody asked for. (Cave Bear has nobody who does this.) It may also be a control outside IT, when the information can be reconciled to an **external source**, such as a bank statement, or to a separate system that the weakness does not touch. The auditor evaluates such a control's design, determines that it has been implemented, and tests whether it worked, as for any control it relies on.
 
 Two questions sort the useful controls from the ones that only sound useful: where does the control get its facts, and which risk does it cover?
@@ -763,6 +805,8 @@ When a general IT control does not work, another control can take its place only
 
 Where no control can be relied on, the evidence has to come from substantive procedures. Control risk for the assertion goes up, to the maximum when nothing supports a lower assessment, and the auditor tests more. PCAOB standards (AS 2301) say the same for an issuer: test other controls over the same assertion, or revise the assessment of control risk and modify the substantive procedures.
 
+<Picture name="door-lock" />
+
 **Example (continued):** The auditor needs facts that did not come from the booking system. The door locks in the hotels record when each guest leaves, and they run on a system of their own. So the auditor recomputes every bill since July 1 with the times from the locks.
 
 - **The bills:** 400 guests left between noon and 6 p.m., and each was billed for one night too many. Revenue is overstated by 400 × \$120 = **\$48,000**, and the auditor asks Cave Bear to correct it.
@@ -788,6 +832,8 @@ When no control over a report can be relied on, the auditor tests the report its
 </MultipleChoice>
 
 #### Judging How Serious It Is {/* #judging-how-serious-it-is */}
+
+<Picture name="cracked-base" />
 
 An IT control often would not prevent or detect a misstatement by itself, so its severity is judged through what depends on it. The PCAOB's staff [describes the chain](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf): find the important controls that the deficient IT control weakens, and then ask how likely and how large the misstatements are that could result. As with [any deficiency](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity), the question is what **could** happen, not what did.
 

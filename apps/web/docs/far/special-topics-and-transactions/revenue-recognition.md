@@ -5,6 +5,8 @@ description: "Revenue recognition under ASC 606: the five-step model, variable c
 
 # Revenue Recognition (ASC 606)
 
+<Picture name="shopkeeper" />
+
 Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. Accounting Standards Codification (ASC) 606, _Revenue from Contracts with Customers_, replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-accounting.md).
 
 ```mermaid
@@ -52,6 +54,8 @@ Two or more contracts entered into at or near the same time with the same custom
 
 ### Contract Modifications {/* #contract-modifications */}
 
+<Picture name="signing" />
+
 A modification is treated as a **separate contract** when both conditions are met:
 
 1. The scope increases because of **distinct** goods or services, **and**
@@ -91,6 +95,8 @@ The added units are distinct, but their price does not reflect their standalone 
 ## Step 2: Identify Performance Obligations {/* #step-2-identify-performance-obligations */}
 
 A **performance obligation** is a promise to transfer a distinct good or service, or a series of distinct goods or services that are substantially the same and have the same pattern of transfer.
+
+<Picture name="two-promises" />
 
 A good or service is **distinct** if both conditions are met:
 
@@ -135,9 +141,11 @@ Variable amounts (discounts, rebates, refunds, bonuses, penalties) are estimated
 
 Variable consideration is included only to the extent it is **probable** that a **significant reversal** of cumulative revenue will not occur when the uncertainty is resolved. This limit is called the **constraint**, and it is reassessed at each reporting date.
 
-<RealExample logos="bristol-myers-squibb" title="Rebates, returns, and charge-backs at a drug maker" />
+<RealExample logos="bristol-myers-squibb" title="Rebates, returns, and charge-backs at a drug maker">
 
 These estimates can take away almost half of the price. In 2025, Bristol Myers Squibb had gross product sales of about \$88.1 billion. It took off about \$41.3 billion for charge-backs, rebates, returns, and discounts, amounts that it estimates when it makes a sale, and its net product sales were about \$46.8 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/R57.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00510">
 
@@ -157,6 +165,8 @@ Grizzly estimates variable consideration with whichever method better predicts t
 </MultipleChoice>
 
 ### Significant Financing Component {/* #significant-financing-component */}
+
+<Picture name="coin-jar" />
 
 If the timing of payments gives the customer or the entity a significant financing benefit, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed if the period between payment and transfer is expected to be **one year or less**.
 
@@ -201,6 +211,8 @@ Dr. Contract liability[l] 112,360
 
 ### Noncash Consideration {/* #noncash-consideration */}
 
+<Picture name="shares" />
+
 Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value at contract inception**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised. Later changes in fair value that come only from the form of the consideration, such as a change in a share price, do not change the transaction price.
 
 ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under ASC 321.
@@ -223,6 +235,8 @@ Noncash consideration is measured at its fair value at contract inception: 2,000
 </MultipleChoice>
 
 ### Consideration Payable to a Customer {/* #consideration-payable-to-a-customer */}
+
+<Picture name="blender-shelf" />
 
 Payments to a customer, such as slotting fees or cooperative advertising allowances, **reduce the transaction price** unless they are for a **distinct good or service** the entity receives from the customer. Even then, any amount paid above the fair value of that good or service reduces the transaction price, and if the fair value cannot be reasonably estimated, the whole payment does.
 
@@ -254,9 +268,13 @@ Consideration payable to a customer reduces the transaction price unless it pays
 
 ### Implicit Price Concessions {/* #implicit-price-concessions */}
 
+<Picture name="price-cut" />
+
 Sometimes a seller expects to accept less than the price written in the contract. It may plan to give ground to win a new market, or its customers may know from experience that it settles for less. Either way, the amount the seller expects to receive is variable: the shortfall it expects to allow is an **implicit price concession**, and it reduces the transaction price. The Step 1 test that collection be probable is then applied to this reduced amount, not to the stated price.
 
 A price concession is different from a credit loss, and the difference decides where a shortfall is reported. A price concession is the seller's decision to accept less, so it reduces revenue. A credit loss arises from the customer's inability to pay what it owes, a credit risk, so it is measured under the credit loss guidance and reported as **credit loss expense**, never as a reduction of revenue. That holds from the start: the allowance for expected credit losses recorded when a receivable is first recognized is also credit loss expense.
+
+<Picture name="factory-machine" />
 
 Panda Industries sells equipment to a distributor in a new region for a stated price of \$500,000. To build the relationship, Panda expects to accept \$400,000, and it expects the distributor to pay that amount. The transaction price is \$400,000, and Panda recognizes \$400,000 of revenue when the distributor obtains control of the equipment. If the distributor later runs into financial trouble and Panda expects to collect only \$300,000, the \$100,000 shortfall is credit loss expense, and revenue stays at \$400,000.
 
@@ -381,6 +399,8 @@ The \$20,000 discount equals the discount Grizzly regularly gives on B and C sol
 
 Variable consideration is allocated entirely to one performance obligation only if the variable payment relates specifically to that obligation **and** allocating it entirely to that obligation is consistent with the overall allocation objective.
 
+<Picture name="flat-tires" />
+
 The same two tests can give a variable amount to one part of a **series** of distinct services, such as one month of a maintenance contract. Suppose Sun Bear Bikes looks after a town's bikes for \$1,000 a month, and the contract takes \$500 off for any month in which more than a tenth of the bikes are out of order. The credit relates to that month's service alone, and it leaves the month with a price that fits what the town got. So after a bad March, March's revenue is \$500 lower, and no other month changes.
 
 ```drawing
@@ -418,6 +438,8 @@ A variable amount is allocated entirely to one distinct service in a series when
 The transaction price can change after a contract begins, most often when an uncertain bonus or penalty is resolved or the estimate of variable consideration is updated. A change in the transaction price is not a new allocation exercise. It is allocated to the performance obligations on the **same basis as at contract inception**, using the original standalone selling prices. Standalone selling prices that change after inception are ignored, so the contract is never reallocated because prices moved.
 
 The part of the change allocated to a performance obligation that is already satisfied is recognized as revenue, or as a reduction of revenue, **in the period the transaction price changes**. It is not spread forward. The part allocated to an unsatisfied obligation is recognized as that obligation is satisfied. The one exception is a change that meets the criteria for allocating variable consideration entirely to one obligation, as described above: that change goes entirely to that obligation.
+
+<Picture name="target-hit" />
 
 Bear Co. sells a machine and a training program for \$90,000, plus a \$10,000 bonus if the customer's production line meets an output target within a year. The bonus depends on both the machine and the training, and Bear excludes it from the transaction price because a significant reversal is possible. The standalone selling prices are \$80,000 for the machine and \$20,000 for the training, so the \$90,000 is allocated \$72,000 and \$18,000. Bear delivers the machine in Year 1. Early in Year 2, before the training begins, the line meets the target. The \$10,000 is allocated 80% and 20%: Bear recognizes \$8,000 of machine revenue in Year 2 at once, and the \$2,000 for training is recognized as the training is delivered.
 
@@ -457,6 +479,8 @@ At inception, Polar allocated the \$120,000 fixed price as \$80,000 to A and \$4
 #### Obligations That Are Partly Done {/* #obligations-that-are-partly-done */}
 
 When the price changes, an obligation satisfied over time is often only partly done. Its share of the change is then split once more: the part for the work done so far is revenue at once, and the rest waits for the rest of the work.
+
+<Picture name="town-bikes" />
 
 On May 1, Year 1, Sun Bear Bikes signs a \$100,000 contract with a town, which pays for each part as it is done. Sun Bear delivers bikes that month, looks after them for 20 months, to the end of Year 2, and installs docks for them in September of Year 2. It will also get a \$10,000 bonus if the town's people take 50,000 rides by the end of Year 2. The bonus depends on all three obligations. Nobody knows yet how popular the bikes will be, so Sun Bear leaves the bonus out of the price:
 
@@ -523,15 +547,21 @@ Total revenue | $58,000 | $52,000
 
 Year 2's upkeep is \$1,100 for each of its 12 months, plus \$100 for each of Year 1's eight. Over the two years, revenue is \$110,000, the whole price. The same idea works for a long-term contract measured by its costs. If the work is 40% complete when a \$50,000 bonus becomes likely, \$20,000 is revenue at once.
 
-<RealExample logos="open-lending" title="A quarter with less than zero revenue" />
+<RealExample logos="open-lending" title="A quarter with less than zero revenue">
+
+<Picture name="new-sedan" />
 
 Open Lending helps banks and credit unions make car loans to people with weaker credit. An insurer covers the loans, and Open Lending gets a share of the insurer's profit. Its work is done when the loan is made, so it records its share then, as an estimate. In 2024, it [cut its estimates for loans already made](https://www.sec.gov/Archives/edgar/data/1806201/000180620125000033/lpro-20241231.htm) by \$96 million, \$81 million of it in the fourth quarter. Its share on the year's new loans was \$53 million, so for the year, its profit share revenue was minus \$43 million. With the work already done, there was nothing to spread forward, and [that quarter's total revenue](https://www.sec.gov/Archives/edgar/data/1806201/000180620125000032/a20241231-ex991.htm) was minus \$57 million. A change in an estimate is not an error, so earlier years stay as they were.
 
+</RealExample>
+
 A public company also discloses how much of a period's revenue is for work done in earlier periods. In Sun Bear's Year 2, that is \$5,800: \$5,000 for the bikes and \$800 for Year 1's eight months of upkeep.
 
-<RealExample logos="eli-lilly" title="Rebate estimates, corrected later" />
+<RealExample logos="eli-lilly" title="Rebate estimates, corrected later">
 
 For some companies, this is routine, and the amounts are small. When Eli Lilly ships a drug, it estimates the rebates that it will owe, and it corrects the estimate later. The changes for drugs shipped in earlier periods came to [3% of its U.S. revenue in 2024 and less than 1% in 2025](https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R11.htm).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01596">
 
@@ -568,6 +598,8 @@ Commissions that depend on the future are variable consideration. When their est
 </MultipleChoice>
 
 #### When the Price Goes Down {/* #when-the-price-goes-down */}
+
+<Picture name="idle-bikes" />
 
 A penalty or a rebate works the same way, with the signs turned around. Suppose Sun Bear's contract had no bonus. Instead, it promised to pay \$10,000 back if the town's people took too few rides, and at the end of February, Year 2, that became likely. The split is the same, so \$6,000 comes off revenue at once, and the other \$4,000 comes off the docks and the ten months to come:
 
@@ -612,6 +644,8 @@ A penalty is variable consideration. Once Kodiak expects to finish late, the tra
 </MultipleChoice>
 
 #### A Changed Price or a New Deal {/* #a-changed-price-or-a-new-deal */}
+
+<Picture name="handshake" />
 
 Each of these amounts could move from the day the contract was signed, because the contract said so. When the two sides agree later to a price that the contract did not foresee, that is a [contract modification](#contract-modifications), and the change lands somewhere else.
 
@@ -670,6 +704,8 @@ The original contract did not foresee the cut, Panda does not usually give cuts,
 Revenue is recognized when (or as) the entity **satisfies a performance obligation** by transferring **control** of the promised good or service to the customer. The first question is whether control transfers over time or at a point in time.
 
 ### Satisfaction Over Time {/* #satisfaction-over-time */}
+
+<Picture name="night-cleaning" />
 
 A performance obligation is satisfied over time if **any one** of the following criteria is met:
 
@@ -747,9 +783,13 @@ stack max=400000 Both years together: a loss of $200,000
 - dark 200000 $200,000 ;; The whole expected loss
 ```
 
-<RealExample logos="northrop-grumman" title="Years of losses, recorded at once" />
+<RealExample logos="northrop-grumman" title="Years of losses, recorded at once">
+
+<Picture name="covered-plane" />
 
 In 2015, the U.S. Air Force hired Northrop Grumman to design the B-21 stealth bomber and to build the first 21 airplanes. The prices of the first five batches are largely fixed. At the end of 2023, Northrop expected those batches to cost more than they would bring in, so it recorded a loss of \$1.56 billion [in that one quarter](https://www.sec.gov/Archives/edgar/data/1133421/000113342124000006/noc-20231231.htm), although the airplanes will be built through about the end of the decade. In the first quarter of 2025, its estimate got worse, and it recorded [\$477 million more](https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm). Each time, the whole change went into the quarter in which the estimate changed.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00519">
 
@@ -815,6 +855,8 @@ In Year 1, progress was 40% (\$1,800,000 ÷ \$4,500,000), so Kodiak recognized \
 
 Measuring progress needs reliable information, such as a dependable estimate of total costs for the cost-to-cost method. Early in a contract for a new kind of project, a company may not have it. Recognizing a full margin on a guess would overstate profit, but recognizing nothing would hide the fact that work is being done for a customer who controls it.
 
+<Picture name="vague" />
+
 ASC 606 takes a middle path. A performance obligation satisfied over time produces revenue only when progress can be reasonably measured. When the company cannot yet measure progress but **expects to recover the costs it incurs**, it recognizes revenue **equal to the costs incurred**, so the contract shows no gross profit. It continues this way until it can measure progress. From then on, it measures progress normally, and the first year of measurement catches up the profit on all the work done to date.
 
 Grizzly Inc. agrees to build a prototype for \$3,000,000. The design is new, and at the end of Year 1 Grizzly cannot reliably estimate total costs, but it expects to recover its costs. It incurs \$600,000 in Year 1 and recognizes \$600,000 of revenue, with zero gross profit. By the end of Year 2, Grizzly has incurred \$1,200,000 in total and can now estimate total costs at \$2,400,000. Progress is 50%, so cumulative revenue is \$1,500,000, and Year 2 revenue is \$900,000 (\$1,500,000 - \$600,000). Against Year 2 costs of \$600,000, Year 2 gross profit is \$300,000, the profit on all the work done so far.
@@ -839,6 +881,8 @@ Kodiak satisfies the obligation over time but cannot reasonably measure progress
 #### Costs That Do Not Measure Progress {/* #costs-that-do-not-measure-progress */}
 
 Cost-to-cost works because spending on a job usually follows the work that the customer receives. Sometimes it does not. When a company wastes materials, labor, or other resources through a significant inefficiency that the contract price did not allow for, the customer has nothing more to show for it. Those costs are expensed as incurred, but they are left out of the measure of progress, so they earn no revenue.
+
+<Picture name="wrong-wall" />
 
 Grizzly Inc. builds a library for \$12,000,000 and expects it to cost \$8,000,000. In Year 1, it spends \$2,400,000, but \$400,000 of that went into a wall that its crew built in the wrong place and had to tear down. Apart from the wasted work, Grizzly still expects a cost of \$8,000,000.
 
@@ -869,7 +913,7 @@ Costs of a significant inefficiency that the price did not allow for do not show
 
 If none of the over-time criteria are met, revenue is recognized at the **point in time** when control transfers. Indicators of transfer include a present right to payment, the customer's legal title, physical possession, the significant risks and rewards of ownership, and the customer's acceptance of the asset.
 
-<RealExample logos="boeing" title="Revenue at delivery, and revenue over time" />
+<RealExample logos="boeing" title="Revenue at delivery, and revenue over time">
 
 Boeing has both kinds of revenue, as its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/R148.htm) shows. An airline gets control of a plane on the day it accepts it, however long the plane took to build. In its defense business, Boeing transfers control to the customer continuously, as it does the work:
 
@@ -882,6 +926,8 @@ cards h=250
 - ![plane-ribs] Defense: $27.2 billion ;; 99% over time
 small Boeing's revenue in 2025
 ```
+
+</RealExample>
 
 Bear Co. ships inventory FOB (free on board) shipping point on December 28 for \$75,000. The inventory cost \$50,000. Control transfers at shipment, so Bear Co. recognizes the sale on December 28:
 
@@ -922,9 +968,13 @@ Allocate the \$90,000 transaction price in proportion to standalone selling pric
 
 #### Customer Acceptance Clauses {/* #customer-acceptance-clauses */}
 
+<Picture name="measure-shelf" />
+
 Many contracts let the customer accept or reject a product before the deal is final. Customer acceptance is one of the indicators that control has transferred, but whether an acceptance clause delays revenue depends on what the customer is accepting.
 
 If the seller can **objectively determine** that the product meets the agreed specifications, such as its size, weight, or output in a test the seller runs before shipping, acceptance is a formality. Control transfers at the usual time, such as shipment or delivery, and revenue is recognized then. The seller considers whether it has other obligations, such as installation, but the clause itself does not delay revenue. If the seller **cannot objectively determine** that the product meets the specifications, for example because acceptance depends on how the product performs in the customer's own environment, the seller cannot conclude that the customer has control until the customer accepts. A product delivered for a **trial or evaluation**, which the customer is not committed to pay for until it decides, is not transferred until the customer accepts it or the trial period lapses.
+
+<Picture name="robot-picker" />
 
 Bear Co. ships shelving FOB shipping point on December 28. The customer may reject shelving that does not meet stated dimensions, and Bear measures every unit before shipping, so Bear recognizes revenue on December 28. The same day, Bear delivers a robotic picker for a 45-day free trial. Bear recognizes no revenue for the picker until the customer accepts it or the 45 days pass.
 
@@ -1090,6 +1140,8 @@ Dr. Accounts receivable[a]  7,000
     Cr. Revenue[r]                9,000
 ```
 
+<Picture name="bakery" />
+
 **Terms 4: nobody has done anything, but the money is due.** A contract liability begins when the customer pays **or** when the payment is due, whichever comes first. On December 15, Panda has an unconditional right to the \$9,000, because the bakery cannot get out of the contract. It also owes the bakery \$9,000 of machines. So the balance sheet shows both a receivable and a contract liability, with no revenue yet:
 
 ```journal
@@ -1139,6 +1191,8 @@ Both a contract asset and a receivable arise when the company performs before th
 </MultipleChoice>
 
 ### Contract Balances on Long-Term Contracts {/* #contract-balances-on-long-term-contracts */}
+
+<Picture name="excavator" />
 
 On a long-term contract accounted for over time, revenue is recognized as work progresses, while the customer is billed on a schedule in the contract. The two rarely match, so at each balance sheet date the company compares them, one contract at a time.
 
@@ -1194,6 +1248,8 @@ Compare cumulative revenue with cumulative billings on each contract. Contract 1
 
 #### A Three-Year Contract, Year by Year {/* #a-three-year-contract-year-by-year */}
 
+<Picture name="library-start" />
+
 One contract, followed from the first wall to the last payment, shows how the pieces fit. The costs and the estimate set the revenue, the bills set the receivable, and the gap between the revenue and the bills is the contract asset or the contract liability.
 
 Grizzly Inc. builds a library for a city at a fixed price of \$12,000,000. The library stands on the city's own land, so the city controls it as it goes up. Grizzly recognizes revenue over time and measures progress by cost. The city owes each bill as soon as Grizzly sends it under the contract's schedule.
@@ -1219,6 +1275,8 @@ At the end of Year 1, Grizzly expects a total cost of \$8,000,000. In Year 2, st
 | Revenue for the year | \$3,000,000 | \$5,400,000 | \$3,600,000 |
 | Costs for the year | (2,000,000) | (5,000,000) | (3,000,000) |
 | Gross profit for the year | \$1,000,000 | \$400,000 | \$600,000 |
+
+<Picture name="new-library" />
 
 Two checks prove the finished schedule. The revenue of the three years adds up to the price, \$12,000,000. The gross profit adds up to the price less what the job really cost, \$2,000,000.
 
@@ -1308,9 +1366,11 @@ Dr. Accounts receivable[a]    2,800,000
 
 Everything is back to zero once the library is finished, billed, and paid for. A balance that is left on a finished contract is a sign that something was missed, such as a last bill.
 
-<RealExample logos="northrop-grumman" title="New estimates that move over a billion each way" />
+<RealExample logos="northrop-grumman" title="New estimates that move over a billion each way">
 
 Northrop Grumman works on many long contracts, and their estimates keep changing. In 2025, the new estimates that came out better raised its operating income by \$1,696 million, and the ones that came out worse lowered it by \$1,487 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm)). The net effect of those catch-ups was \$209 million of profit in one year.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01604">
 
@@ -1362,6 +1422,8 @@ Dr. Accounts receivable[a] 2,400,000
 
 #### What an Old Estimate Does {/* #what-an-old-estimate-does */}
 
+<Picture name="hidden-paper" />
+
 The total expected cost decides the percentage, the revenue, and whether there is a loss, so an estimate that is too low makes every one of them wrong. Suppose that at the end of Year 2 Grizzly had kept the old total of \$8,000,000, although it knew that the library would cost \$10,000,000. Progress would look like 87.5% (\$7,000,000 ÷ \$8,000,000) and revenue to date like \$10,500,000.
 
 | Gross profit | Year 1 | Year 2 | Year 3 | Total |
@@ -1411,6 +1473,8 @@ When a construction contract is expected to lose money, the entire loss is recog
 
 #### Retainage {/* #retainage */}
 
+<Picture name="tenth-bundle" />
+
 A customer may hold back part of each bill, such as 10%, until the building is finished or has passed an inspection. The amount held back is called **retainage**. ASC 606 has no rule of its own for it. As the FASB's staff explained in a [2025 paper](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf), the usual question decides: what still stands between the contractor and the money?
 
 - **Something other than time,** such as finishing the building or passing the inspection. The right is conditional, so the retainage is part of that contract's contract asset or contract liability, even though it has been billed.
@@ -1421,6 +1485,8 @@ Grizzly Inc. is also building a gym for a school. By December 31, Year 1, it has
 - **Retainage, still conditional:** \$90,000
 - **Billed ahead of the work:** \$900,000 - \$840,000 = \$60,000
 - **One balance for the contract:** \$90,000 - \$60,000 = **\$30,000, a contract asset**
+
+<Picture name="gym-inspection" />
 
 The result is the same as comparing the \$840,000 of revenue with the \$810,000 that Grizzly has an unconditional right to. Grizzly does not report a \$90,000 asset and a \$60,000 liability for the same contract, though it may tell readers in parentheses or in a note how much of the balance is retainage. When retainage is a receivable, a contractor discloses the amount and any part of it that it expects to collect after more than one year.
 
@@ -1470,6 +1536,8 @@ Retainage has no rule of its own, so the usual question decides: is anything oth
 2. The costs generate or enhance resources used to satisfy performance obligations in the future
 3. The costs are expected to be recovered
 
+<Picture name="commission-win" />
+
 Capitalized contract costs are **amortized** on a systematic basis consistent with the pattern of transfer of the related goods or services. That period can extend beyond the current contract to specific anticipated renewals, for example when a commission is paid on the first contract but not on renewals. The asset is also tested for **impairment**: a loss is recognized when its carrying amount exceeds the remaining consideration the entity expects to receive, less the costs of providing the related goods or services that have not yet been expensed. Under U.S. GAAP, an impairment loss on contract costs is never reversed.
 
 Bear Co. pays a salesperson a \$12,000 commission for signing a customer to a 3-year service contract. The commission would not have been paid without the contract, and Bear expects to recover it, so Bear capitalizes it:
@@ -1518,9 +1586,13 @@ When another party is involved in providing goods or services to a customer, the
 
 Cub Entertainment operates a ticket marketplace. For standard listings, Cub never takes possession of the tickets and has no pricing discretion. It simply connects the seller and buyer and earns a 15% commission. Cub is an **agent** and recognizes revenue equal to its commission.
 
-<RealExample logos="groupon" title="Coupon revenue, first gross and then net" />
+<RealExample logos="groupon" title="Coupon revenue, first gross and then net">
+
+<Picture name="coupon-meal" />
 
 The answer can cut a company's revenue by more than half. When Groupon filed to go public in June 2011, it [reported](https://www.sec.gov/Archives/edgar/data/0001490281/000104746911005613/a2203913zs-1.htm) revenue of about \$713 million for 2010, everything customers had paid for its coupons. In September, it [restated](https://www.sec.gov/Archives/edgar/data/1490281/000104746911008207/a2205238zs-1a.htm) that to about \$313 million, only the part it kept, "because we are acting as an agent of the merchant in the transaction." The restaurants and shops provided the meals and services, and Groupon only arranged the sales. ASC 606 came later, but the question was the same.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00527">
 
@@ -1594,6 +1666,8 @@ Dr. Cash[a] 500,000
 
 ### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
 
+<Picture name="tagged-bikes" />
+
 In a **bill-and-hold** arrangement, the entity bills the customer but keeps physical possession of the goods. Revenue may be recognized before delivery only if **all** of the following criteria are met:
 
 1. There is a **substantive reason** for the arrangement (for example, the customer lacks warehouse space)
@@ -1643,6 +1717,8 @@ Delivery to a consignee is not a sale: Bear keeps control of the units, Polar ma
 
 ### Warranties {/* #warranties */}
 
+<Picture name="warranty-fix" />
+
 An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. The journal entries for both kinds are shown in [Commitments and Warranties](../liabilities/commitments-and-warranties.md#warranties).
 
 Polar Co. sells a laptop for \$1,200 with a standard 1-year warranty (assurance-type) and offers an optional 2-year extended warranty for \$150 (service-type). The \$1,200 is recognized at the point of sale, along with an accrual for estimated costs under the standard warranty. The \$150 is recognized ratably over the 2-year extended period.
@@ -1665,6 +1741,8 @@ The standard warranty is an assurance-type warranty, so it is not a separate per
 </MultipleChoice>
 
 ### Customer Right of Return {/* #customer-right-of-return */}
+
+<Picture name="speaker-back" />
 
 When a customer has the right to return a product, the entity:
 
@@ -1721,6 +1799,8 @@ Dr. Right of return asset[a] 22,400
 
 An option to buy more goods or services later, such as loyalty points or a discount voucher, is a separate performance obligation only if it gives the customer a **material right**: a benefit the customer would not get without entering into the contract, such as a discount larger than the one other customers receive. Part of the transaction price is allocated to the material right based on relative SSP, and that part is recognized when the customer uses the option or it expires.
 
+<Picture name="stamp-card" />
+
 Bear Co. sells \$9,000 of goods and awards loyalty points. Taking into account the points it expects customers never to redeem, Bear estimates the SSP of the points at \$1,000. It allocates \$8,100 to the goods (\$9,000 × \$9,000 ÷ \$10,000), recognized now, and \$900 to the points, recorded as a contract liability. When customers have redeemed half of the points Bear expects to be redeemed, Bear recognizes \$450 of the \$900 as revenue.
 
 A **gift card** is a prepayment for future goods or services, so the cash received is a contract liability. Some cards are never redeemed, and the unredeemed amount is called **breakage**. If the entity expects to be entitled to breakage, it recognizes the expected breakage as revenue in proportion to the pattern of redemptions. If it does not, it recognizes breakage only when the chance of redemption becomes remote. Amounts the entity must remit to a state under unclaimed property laws are a liability, never revenue.
@@ -1732,9 +1812,11 @@ Dr. Contract liability[l]       5,000
     Cr. Revenue[r]                     5,000
 ```
 
-<RealExample logos="starbucks" title="Gift cards that nobody will use" />
+<RealExample logos="starbucks" title="Gift cards that nobody will use">
 
 For a company with many cards, breakage is real money. Starbucks recognized about \$222 million of it as revenue in fiscal 2026, the sum of two amounts in its [Form 10-K](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/R29.htm). Like Cub, it recognizes the part it expects never to be used in proportion to what customers do use, and it does not wait for the cards to expire.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00533">
 
@@ -1766,6 +1848,8 @@ A license gives a customer rights to a company's intellectual property, such as 
 |---|---|---|---|
 | **Functional** | Software, patented processes, films, drug formulas | A right to **use** the property as it exists when the license begins | At a point in time, when the customer can first use the property |
 | **Symbolic** | Brands, logos, trade names, franchise rights | A right to **access** property the licensor keeps supporting | Over time, across the license period |
+
+<Picture name="brand-cap" />
 
 Functional property is useful on its own, so the licensor satisfies its promise when it hands it over. Symbolic property has value mainly because the licensor keeps up the brand's reputation, so the promise is satisfied over the whole license.
 
@@ -1829,9 +1913,13 @@ A trademark is symbolic intellectual property, so the \$150,000 upfront fee is r
 
 ### Nonrefundable Upfront Fees {/* #nonrefundable-upfront-fees */}
 
+<Picture name="gym-desk" />
+
 Many contracts start with a fee the customer pays once and cannot get back: a health club's joining fee, an activation fee for a phone plan, or a setup fee for a service. The fee is often tied to work the company does at the start, such as enrolling the member or setting up an account. That work usually transfers nothing to the customer, so it is not a performance obligation, and the fee cannot be recognized when the work is done.
 
 Instead, a nonrefundable upfront fee is treated as an **advance payment for the future goods or services** in the contract, and it is recognized as those goods or services are provided. If the customer can renew without paying the fee again, and that option is a material right, the period extends over the expected renewals; if each renewal requires a new fee, the period is the contract term. The costs of the setup work are expensed, or capitalized when they meet the criteria for costs to fulfill a contract.
+
+<Picture name="load-client" />
 
 Polar Co. sells a one-year payroll processing service for \$100 a month plus a nonrefundable setup fee of \$600. A customer that renews pays the setup fee again. Polar recognizes the \$600 over the 12 months of service, \$50 a month, so each month's revenue is \$150. Recognizing the \$600 when the account is set up would report revenue before Polar has delivered any payroll service.
 
@@ -1862,9 +1950,13 @@ Revenue may be presented as a single line item on the income statement. Entities
 
 Each contract has one net balance, and its receivables stay apart from it, as [Contract Balances on Long-Term Contracts](#contract-balances-on-long-term-contracts) explains. A company with many contracts adds up its contract assets, adds up its contract liabilities, and reports both totals.
 
-<RealExample logos="lockheed-martin" title="Two large totals, kept apart" />
+<RealExample logos="lockheed-martin" title="Two large totals, kept apart">
 
 Lockheed Martin works on many long contracts at once, so its balance sheet has all three balances. At the end of 2025, it reported \$3.9 billion of receivables, \$13.0 billion of contract assets, and \$11.4 billion of contract liabilities ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/R55.htm)). The contract assets come from contracts where the work is ahead of the bills, and the contract liabilities from contracts where the customer's money is ahead of the work. Netting the totals would leave \$1.6 billion and hide both.
+
+</RealExample>
+
+<Picture name="invoice" />
 
 **The names may differ.** A company does not have to use the words "contract asset" and "contract liability". Many call a contract liability deferred revenue, and a contractor may write "revenue in excess of billings" and "billings in excess of revenue". But if a contract asset goes by another name, the statements must give readers enough information to tell it from a receivable, because it carries a risk that a receivable does not: the company still has something to do, or something still has to happen, before the money is due.
 
@@ -1872,9 +1964,13 @@ Lockheed Martin works on many long contracts at once, so its balance sheet has a
 
 **What the notes say.** The company gives the opening and closing balances of receivables, contract assets, and contract liabilities, unless the statements already show them. A public business entity also discloses how much of the year's revenue was in the opening contract liability, explains how the timing of its work compares with the timing of its payments, and explains the significant changes in the balances, such as a cumulative catch-up from a new cost estimate. [Notes to Financial Statements](../financial-statement-presentation/notes-to-financial-statements.md#revenue-from-contracts-with-customers) works through an example.
 
-<RealExample logos="t-mobile" title="A phone deal that comes with a condition" />
+<RealExample logos="t-mobile" title="A phone deal that comes with a condition">
+
+<Picture name="phone-ribbon" />
 
 T-Mobile's [notes for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R21.htm) show why the difference matters. When a customer gets a phone with credits on the monthly bills to come, T-Mobile records revenue for the phone at once, but the credits come over time and are "contingent on the customer maintaining a service contract." Part of that revenue therefore depends on more than time, so it is a contract asset, \$1,307 million at the end of 2025, and not a receivable. The balance sheet has no line by that name: \$920 million of it is inside other current assets. Prepaid customers, who pay for service that is still to come, are the other way around. T-Mobile records a contract liability when it collects money, or has an unconditional right to it, "in advance of delivery of goods or services." It had \$1,653 million of contract liabilities at the end of 2025, most of them inside deferred revenue on its balance sheet. The year before, it had \$1,219 million, and \$1,173 million of that became revenue during 2025.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01610">
 

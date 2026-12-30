@@ -5,6 +5,8 @@ description: "Auditing litigation and claims: the letter of audit inquiry, the l
 
 # Litigation, Claims, and Assessments
 
+<Picture name="gavel" />
+
 A pending lawsuit can turn into a large liability or vanish when the case is dismissed, and management is often the party least eager to talk about it. The auditor's task is to find out what litigation, claims, and assessments exist, to evaluate their likely outcome, and to decide whether the financial statements account for and disclose them properly. The governing standards are AU-C 501 for nonissuers and PCAOB AS 2505 for issuers, and they work the same way in substance. This chapter starts with the accounting the auditor is evaluating, then covers the procedures that detect legal matters, the letter of inquiry to the client's lawyers, and the effect on the auditor's report.
 
 ---
@@ -30,9 +32,13 @@ stack max=8000000 The class action: a probable loss of up to $8,000,000
 - (hatch) 5000000 $5,000,000 ;; In the notes, as a possible additional loss
 ```
 
-<RealExample logos="crowdstrike, delta" title="A lawsuit whose loss could not be estimated" />
+<RealExample logos="crowdstrike, delta" title="A lawsuit whose loss could not be estimated">
+
+<Picture name="stuck-travelers" />
 
 A loss that is only reasonably possible looks different. In July 2024, a faulty update from CrowdStrike, a security software company, crashed computers around the world, and Delta Air Lines sued it that October. At October 31, 2026, the case was still open. CrowdStrike's [note on the lawsuits](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R18.htm) over the incident said that a loss was reasonably possible and that "it is not possible to estimate the amount of any loss." An auditor does not have to know how such a case will end. The auditor checks that the note tells readers what is known, and that management has not described a probable loss as only a possible one.
+
+</RealExample>
 
 To evaluate this accounting, the auditor needs evidence about three things for each matter: the period in which the underlying cause occurred (a matter that arose from events before year-end can require an accrual even if the suit was filed later), the likelihood of an unfavorable outcome, and the amount or range of the potential loss.
 
@@ -54,6 +60,8 @@ For each legal matter, the auditor needs evidence about the period in which the 
 </MultipleChoice>
 
 ### Unasserted Claims and Assessments {/* #unasserted-claims-and-assessments */}
+
+<Picture name="cracked-bottle" />
 
 Some exposures have not turned into claims yet. An **unasserted claim** is one that no one has made, such as a product defect the entity knows about but no customer has complained of, or a sales tax the entity should have collected but the state has not yet asked about. When the potential claimant has shown no awareness of the claim, ASC 450 adds a first question: is it **probable that the claim will be asserted**?
 
@@ -100,6 +108,8 @@ For an unasserted claim, the first question is whether assertion is probable. Th
 </MultipleChoice>
 
 ### Settlements and Rulings After Year-End {/* #settlements-and-rulings-after-year-end */}
+
+<Picture name="appeals-table" />
 
 Legal matters often move between the balance sheet date and the date the statements are issued, and the auditor's subsequent events review is how it learns of the change. Which way the matter moves decides the accounting.
 
@@ -158,6 +168,8 @@ ASC 450-30 does not allow a gain contingency to be recognized before it is reali
 
 ## Procedures to Detect Litigation {/* #procedures-to-detect-litigation */}
 
+<Picture name="review-talk" />
+
 Because management may not volunteer unfavorable legal matters, the auditor combines several procedures:
 
 - **Inquire of management**, including in-house legal counsel, about pending or threatened litigation, claims, and assessments, and about the entity's process for identifying and evaluating them. Frame the questions broadly: management may not think of a regulatory investigation, a tax dispute, or a demand letter from a former employee as "litigation."
@@ -196,6 +208,8 @@ Management may leave out unfavorable legal matters, so the auditor does not rely
 ---
 
 ## The Letter of Audit Inquiry {/* #the-letter-of-audit-inquiry */}
+
+<Picture name="letter-desk" />
 
 The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
 
@@ -265,6 +279,8 @@ Unasserted claims are handled delicately because the attorney-client privilege b
 
 Lawyers may limit their responses for legitimate reasons, and not every limit is a problem. A lawyer may respond only about matters to which the lawyer has given substantive attention. The lawyer and auditor may agree on a materiality threshold, so that only matters above a stated amount are covered. A lawyer may also say that a matter's outcome is too uncertain to evaluate. That last case is an **inherent uncertainty**, not a limitation on the audit; the auditor evaluates whether the financial statements disclose it adequately.
 
+<Picture name="leaving" />
+
 When in-house counsel is responsible for the entity's legal matters, the auditor also sends a similar letter of inquiry to in-house counsel. That evidence helps, but it does not replace direct communication with outside counsel. If the auditor learns that the entity has changed law firms or that its lawyer has resigned, the auditor considers asking why, since a lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. When a matter is complex or management and the lawyer disagree, the auditor may meet with the lawyer, with management's permission and usually with a member of management present.
 
 RPM, which makes Rust-Oleum paint, shows why the auditor wants to hear from outside counsel too. The SEC said that the company's own lawyer knew how a government investigation of its contracts was going and did not tell the other executives or the audit committee, so nothing was recorded or disclosed on time. RPM agreed to pay \$2 million in [December 2020](https://www.sec.gov/litigation/litreleases/lr-24994), without admitting or denying the allegations.
@@ -317,6 +333,8 @@ A loss that is probable and can be reasonably estimated is accrued; when the est
 
 ### Reading the Lawyer's Evaluation {/* #reading-the-lawyers-evaluation */}
 
+<Picture name="tightrope" />
+
 Lawyers choose their words carefully, and not every comment in a response is an evaluation the auditor can use. To accept that a loss is **remote**, the auditor needs wording that says so clearly, for example: "We are of the opinion that this action will not result in any liability to the company," or "We believe that the plaintiff's case against the company is without merit."
 
 Other common phrases sound reassuring but say much less. A statement that the company "will be able to assert meritorious defenses" means only that its defenses are substantial enough not to be dismissed out of hand, not that it will win. "A substantial chance of prevailing" or "a reasonable opportunity to succeed" admits more uncertainty than an opinion that the company will prevail. "The action can be settled for less than the damages claimed" says nothing about whether a loss is likely. None of these supports treating a matter as remote.
@@ -357,9 +375,13 @@ The auditor can rely on a lawyer's evaluation that a loss is remote only when th
 
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
-<RealExample logos="healthcare-services-group" title="Letters that did not match what management said" />
+<RealExample logos="healthcare-services-group" title="Letters that did not match what management said">
+
+<Picture name="clean-and-cook" />
 
 When the two do not match, the mismatch is what the auditor follows up. The [SEC found](https://www.sec.gov/files/litigation/admin/2021/33-10967.pdf) that in June 2015, Healthcare Services Group agreed to the outline of a settlement, for up to \$8 million, with workers who had sued over their pay. Its lawyers' letters told the auditor of settlement talks, and the auditor's papers recorded management saying that nothing significant had changed. The company accrued nothing and reported \$0.23 a share for the quarter. With the settlement, it would have been \$0.17. In August 2021, it paid \$6 million to settle, without admitting or denying the findings.
+
+</RealExample>
 
 **Example.** During the subsequent events review, the auditor of Honey Entertainment learns of a \$5,000,000 lawsuit filed in mid-January over products sold in November. The matter appears in neither management's list nor the lawyer's response. The auditor asks management why it was omitted and obtains an updated response from counsel. Because the suit arises from sales made before year-end, the auditor evaluates whether information available before the financial statements are issued shows that a loss is probable and estimable, which would require an accrual, or whether disclosure is enough. The auditor also considers what the omission says about the reliability of management's other representations.
 
@@ -392,6 +414,8 @@ The management representation letter states that management has disclosed all kn
 | The lawyer **cannot evaluate** the outcome because of inherent uncertainty | Not a scope limitation; the auditor evaluates the disclosure |
 
 A significant lawsuit that is properly accounted for and disclosed does not change the opinion. If the auditor believes users should pay particular attention to it, the auditor may add an **emphasis-of-matter paragraph** (an emphasis paragraph for issuers) that points to the disclosure. When litigation is serious enough to threaten the entity's survival, the auditor also evaluates going concern.
+
+<Picture name="empty-mailbox" />
 
 **Example.** Polar Inc. is the subject of a \$50,000,000 government fraud investigation, and its outside counsel refuses to respond to the inquiry letter about it. The auditor cannot obtain sufficient appropriate evidence about the potential liability by other means. Because the possible effect is both material and pervasive, the auditor issues a **disclaimer of opinion**. A smaller matter with a material but not pervasive effect would lead to a qualified opinion instead.
 
@@ -436,6 +460,8 @@ For issuers, the procedures under AS 2505 are the same in substance as those und
 ### Litigation That Threatens Going Concern {/* #litigation-that-threatens-going-concern */}
 
 A lawsuit or claim large enough to exceed the entity's resources is one of the conditions that can raise substantial doubt about its ability to continue as a going concern for a reasonable period, which under U.S. GAAP is one year after the date the financial statements are issued (or available to be issued). The auditor then works under AU-C 570 as well as AU-C 501. It considers management's plans, such as insurance coverage, a settlement, or new financing, and whether they alleviate the doubt.
+
+<Picture name="coin-jar" />
 
 Two separate questions then shape the report. The litigation question is whether the contingency is properly accounted for and disclosed and whether the auditor has the evidence it needs. The going concern question is whether substantial doubt remains after management's plans. If substantial doubt remains and the notes disclose it adequately, the opinion is unmodified, and the report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern". A lawyer's inability to predict the outcome does not turn this into a scope limitation; it is the uncertainty that the section describes. If the disclosure is inadequate, the opinion is qualified or adverse for a departure from the framework.
 

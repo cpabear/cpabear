@@ -5,6 +5,8 @@ description: "Fraud risk: the fraud triangle, fraudulent reporting, misappropria
 
 # Fraud Risk
 
+<Picture name="fake-receipt" />
+
 Fraud is what separates a misstatement that someone intended from one that happened by mistake, and that difference changes how the auditor must work. Management and those charged with governance are primarily responsible for preventing and detecting fraud. The auditor's responsibility is to plan and perform the audit to obtain **reasonable assurance** that the financial statements are free of material misstatement, **whether caused by fraud or error**. This chapter defines the two kinds of fraud that matter to an audit, explains the fraud triangle, walks through the auditor's required steps, lists common fraud risk factors, and covers the two fraud risks presumed in every audit: revenue recognition and management override of controls. The AICPA standard is AU-C 240; the PCAOB standard is AS 2401.
 
 ---
@@ -12,6 +14,8 @@ Fraud is what separates a misstatement that someone intended from one that happe
 ## What Fraud Is {/* #what-fraud-is */}
 
 **Fraud** is an intentional act by one or more individuals among management, those charged with governance, employees, or third parties, involving the use of deception that results in a misstatement in the financial statements being audited. **Intent** is what distinguishes fraud from **error**. The auditor does not make legal determinations of whether fraud occurred; the auditor's concern is fraud that causes a material misstatement.
+
+<Picture name="covered-eyes" />
 
 Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion among several people. Fraud by management is harder to detect than fraud by employees, because management can override controls and direct others. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why the standards require a specific, skeptical approach.
 
@@ -47,6 +51,8 @@ Fraud is harder to detect than error because it is concealed, sometimes through 
 **Example:** Polar Inc.'s CFO tells the accounting staff to record fictitious sales in the last week of the year so that earnings meet analysts' expectations.
 
 ### Misappropriation of Assets {/* #misappropriation-of-assets */}
+
+<Picture name="kept-money" />
 
 **Misappropriation of assets** is theft or misuse of the entity's assets. It can be committed by **employees at any level** and is often accompanied by false records to hide the loss. Examples include embezzling cash receipts, stealing inventory, paying fictitious vendors, and using company assets for personal purposes.
 
@@ -120,7 +126,9 @@ svg h=760
 
 Internal controls act mainly on **opportunity**. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls. That is why management override is treated as a fraud risk in every audit.
 
-<RealExample logos="koss" title="A limit on invoices that wire transfers got around" />
+<RealExample logos="koss" title="A limit on invoices that wire transfers got around">
+
+<Picture name="stamp" />
 
 A control also has to cover every way out. Koss makes headphones in Milwaukee. From fiscal 2005 to December 2009, a senior accounting officer stole more than \$30 million from it, used the money to pay personal credit card bills, and had false entries put in the books to hide the theft. According to the [SEC](https://www.sec.gov/files/litigation/complaints/2011/comp22138.pdf), the CEO was supposed to approve every invoice of \$5,000 or more, but the officer paid with wire transfers and cashier's checks, which were not invoices, so the rule never saw them. The officer [pleaded guilty](https://www.sec.gov/litigation/litreleases/lr-22138) in 2010, and Koss restated two fiscal years and three quarters of a third. The theft grew until it was found, by the company's own count:
 
@@ -136,6 +144,8 @@ columns h=380 $
 - gray Fiscal 2009 | $8.5 million
 - green July to // December 2009 | $10.3 million
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00258">
 
@@ -198,6 +208,8 @@ AU-C 240 treats assessed risks of material misstatement due to fraud as signific
 
 ### 5. Respond to the Assessed Risks {/* #5-respond-to-the-assessed-risks */}
 
+<Picture name="surprise-count" />
+
 Responses work at two levels:
 
 - **Overall responses**: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies (especially for subjective measurements and complex transactions) suggests fraudulent reporting, and building **unpredictability** into the audit (testing accounts or locations not normally tested, changing the timing, using different sampling methods)
@@ -223,6 +235,8 @@ AU-C 240 requires the auditor to incorporate an element of unpredictability in s
 #### Responding to the Risk of Misappropriation {/* #responding-to-the-risk-of-misappropriation */}
 
 When the assessed fraud risk is misappropriation of assets, the responses aim at the assets at risk and at the records used to hide their loss. AU-C 240's examples include counting cash or securities at or near year-end; confirming account activity, including credit memos and sales returns, directly with customers; analyzing recoveries of written-off accounts; analyzing inventory shortages by location or product type; reviewing the level and propriety of senior management's expense reports; and reviewing the authorization and carrying value of loans to senior management and related parties. Computer searches are common for schemes that create fake payees: matching the vendor list against the employee list for shared addresses or phone numbers, and searching payroll records for duplicate addresses, identification numbers, or bank accounts.
+
+<Picture name="dale-prints" />
 
 The response should fit the scheme the auditor is worried about. A risk that a clerk is diverting customer payments and covering the loss with false credit memos calls for confirming credits with customers, not for observing inventory.
 
@@ -284,6 +298,8 @@ When the auditor finds a misstatement, it considers whether the misstatement may
 
 ### 7. Communicate {/* #7-communicate */}
 
+<Picture name="board" />
+
 If the auditor has identified fraud, or has information indicating that fraud may exist, the auditor brings it to the attention of the **appropriate level of management** on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is communicated to **those charged with governance**. Reporting outside the entity is ordinarily prevented by confidentiality, unless a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, or government audit requirements call for it.
 
 <MultipleChoice id="MCQ-AUD-00263">
@@ -339,6 +355,8 @@ Fraud risk factors are events or conditions that indicate an incentive or pressu
 </MultipleChoice>
 
 ### Opportunities for Misappropriation {/* #opportunities-for-misappropriation */}
+
+<Picture name="register" />
 
 Most of the risk factors in the table above point to fraudulent financial reporting. Misappropriation has its own opportunity factors, and AU-C 240 describes two kinds.
 
@@ -399,6 +417,8 @@ The fraud triangle separates incentives or pressures (the cashier's debts), oppo
 
 ## Revenue Recognition: A Presumed Fraud Risk {/* #revenue-recognition-a-presumed-fraud-risk */}
 
+<Picture name="commission-win" />
+
 The auditor must **presume** that there are risks of fraud in revenue recognition and evaluate which types of revenue, revenue transactions, or assertions give rise to them. Revenue earns this presumption because it is usually the largest line item, it often involves judgments about timing and measurement, management is under pressure to meet revenue targets, and it is easy to manipulate through:
 
 - Fictitious sales
@@ -430,6 +450,8 @@ AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition 
 </MultipleChoice>
 
 ### Analytical Procedures That Point to Revenue Fraud {/* #analytical-procedures-that-point-to-revenue-fraud */}
+
+<Picture name="hidden-note" />
 
 Step 3 above requires the auditor to evaluate unusual or unexpected relationships found in analytical procedures, especially those involving revenue. AU-C 240 gives two examples. Comparing the sales volume implied by recorded revenue with the entity's **production capacity** can expose fictitious sales, because an entity cannot sell more units than it could make or buy. And a **trend analysis of revenue and sales returns by month**, shortly before and after year-end, can reveal undisclosed side agreements that let customers return goods, which, if known, would preclude recognizing the revenue: a spike in December sales followed by a wave of January returns is the classic pattern.
 
@@ -483,6 +505,8 @@ AU-C 240 gives a trend analysis of revenue and sales returns by month, shortly b
 
 ## Management Override: A Fraud Risk in Every Audit {/* #management-override-a-fraud-risk-in-every-audit */}
 
+<Picture name="boss" />
+
 Management can override controls that otherwise appear effective. Because that risk exists in **every** entity, it is a significant risk that **cannot be rebutted**. Whatever the auditor's assessment of other risks, the auditor must:
 
 1. **Test the appropriateness of journal entries** recorded in the general ledger and other adjustments made in preparing the statements, with a focus on entries made at the end of the period
@@ -517,6 +541,8 @@ AU-C 240 requires the auditor to test the appropriateness of journal entries and
 ---
 
 ## Looking Ahead: SAS 151 {/* #looking-ahead-sas-151 */}
+
+<Picture name="law-books" />
 
 The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements*, which will supersede AU-C 240. It adds a stronger fraud focus to risk assessment, requires the auditor to understand the entity's whistleblower or fraud-reporting program, and expands the responses and communications required when fraud is identified or suspected, while keeping the revenue recognition presumption. It is effective for periods ending on or after December 15, 2028, so it is not expected to be tested before 2029; the exam continues to test AU-C 240 as described in this chapter.
 

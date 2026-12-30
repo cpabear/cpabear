@@ -5,6 +5,8 @@ description: "Attribute sampling: tolerable and expected deviation rates, sample
 
 # Sampling for Tests of Controls
 
+<Picture name="filing-pile" />
+
 When the auditor plans to rely on a control to reduce substantive testing, the auditor needs evidence that the control actually worked throughout the period. Attribute sampling provides that evidence by estimating how often the control failed. This chapter walks through the process in the order the auditor performs it: defining what a deviation is and what population to sample, deciding how many items to test, evaluating the results, and responding when the control does not hold up. It ends with discovery sampling, a variation used when even one deviation matters.
 
 ---
@@ -12,6 +14,8 @@ When the auditor plans to rely on a control to reduce substantive testing, the a
 ## How Attribute Sampling Works {/* #how-attribute-sampling-works */}
 
 Each item in an attribute sample is evaluated on a **yes/no basis**: either the control was performed as prescribed, or it was not. The auditor cares about the **rate** of deviations, not the dollar amount of any misstatement that resulted. That is why attribute sampling is the method for tests of controls, while variables sampling is the method for tests of details.
+
+<Picture name="checklist" />
 
 The process follows a predictable sequence:
 
@@ -43,6 +47,8 @@ Attribute sampling suits manual controls that leave evidence of performance and 
 </MultipleChoice>
 
 ### Testing Several Attributes With One Sample {/* #testing-several-attributes-with-one-sample */}
+
+<Picture name="folder-tower" />
 
 Auditors often examine one sample of documents for several controls at once, because pulling the documents is the costly part. A sample of Bear Co.'s disbursement vouchers might be checked for the controller's approval, an attached receiving report, and cancellation of the supporting documents to prevent a second payment. Each of these is a separate **attribute**, and the auditor plans and evaluates each one on its own.
 
@@ -87,6 +93,8 @@ When one sample serves several attributes, the size each attribute requires is d
 ---
 
 ## Defining the Population and Sampling Unit {/* #defining-the-population-and-sampling-unit */}
+
+<Picture name="aud/9.2/owen" />
 
 The population must include **every item that was subject to the control** during the period the auditor intends to rely on it. If the auditor tests Polar Inc.'s purchase order approval control using only January through September purchase orders, the results say nothing about October through December. The auditor must either extend testing to the remaining months or perform other procedures to cover them.
 
@@ -146,6 +154,8 @@ The population for a test of controls must include every item subject to the con
 ### When the Control Changes During the Period {/* #when-the-control-changes-during-the-period */}
 
 The population is defined by the control, not just by the transactions it covers. If the entity replaces one control with a substantially different one partway through the year, the auditor considers each control separately: each version is its own population, covering the part of the period it operated, and the auditor needs evidence about each one for the part of the period it plans to rely on it. Lumping the two together would let results from one control stand in for a different control.
+
+<Picture name="servers" />
 
 The method can differ too. A manual control is tested with an attribute sample drawn from the items it covered. An automated control that replaced it can usually be tested with one or a few instances, supported by effective IT general controls for the months it ran.
 
@@ -219,6 +229,8 @@ The tolerable deviation rate is the highest rate of deviation the auditor can ac
 
 Confidence level and the expected deviation rate move in the **same direction** as sample size. The tolerable deviation rate moves in the **opposite direction**. If the auditor expects the deviation rate to be at or above the tolerable rate, the test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
+<Picture name="notes" />
+
 To see the size of the effect, consider a sample planned at 95% confidence with no deviations expected. A tolerable rate of 5% requires 59 items. Doubling the tolerable rate to 10% cuts the sample to 29 items. The expected rate pushes the other way: keeping the 5% tolerable rate, an expected rate of 1% raises the sample to 93 items, and an expected rate of 2% raises it to 181. These sizes come from published sampling tables, so you do not need to memorize them; what you need to know is which way each factor moves the sample size.
 
 ```drawing
@@ -284,6 +296,8 @@ In attribute sampling, the confidence level and the expected deviation rate move
 
 ### Why the Size of the Population Hardly Matters {/* #why-the-size-of-the-population-hardly-matters */}
 
+<Picture name="two-pots" />
+
 It feels as if a company with more invoices should need a larger sample. For a test of controls, AU-C 530 lists the number of items in the population as a factor only "if the population is very small," and the reason is in how a sample works. Suppose that 5% of a company's invoices lack approval. Whether it has 1,000 invoices or 1,000,000, each one that the auditor picks has about a 5% chance of being one of them. So a sample of a given size is about as likely to catch a problem in either population.
 
 These are the smallest samples that have a 95% chance of catching at least one deviation when 5% of the items are deviations. We worked them out from the exact odds:
@@ -319,6 +333,8 @@ A federal audit in California shows it at full scale. In December 2018 the inspe
 | \$9,200 to under \$1,000,000 | 113,797 | 30 |
 | \$1,000,000 or more | 5 | 5 |
 | Total | 7,072,052 | 125 |
+
+<Picture name="hospital" />
 
 The second group is almost 13 times the size of the third, and both got 30. The same office [tested 240 claims at one hospital](https://oig.hhs.gov/documents/audit/7190/A-04-16-04049-Complete%20Report.pdf) in Charlotte, North Carolina, out of only 3,088. The two audits asked different questions, and the reports do not explain their sample sizes, so the comparison is ours, but it shows that the larger population did not get the larger sample. A small sample has a price, though. The auditors estimated that California had paid \$959 million for people who did not qualify, with a 90% range from \$545 million to \$1,627 million. Testing more people would narrow that range. The 7 million hardly affect it.
 
@@ -374,6 +390,8 @@ columns h=400
 - Expect 2%, // not 0% | 181 | 167
 - 90% sure, // not 95% | 45 | 47
 ```
+
+<Picture name="dominoes" />
 
 The two tests are also linked. If the control fails, the auditor assesses a higher risk of material misstatement, accepts a lower risk of incorrect acceptance, and takes a larger sample of the balance. The nonstatistical formula shows how much is at stake. Cub's \$2,000,000 ÷ \$100,000 is 20. With an assurance factor of 1.0, when the risk of material misstatement and the risk that other substantive procedures will miss one are both low, the sample is 20 balances. With a factor of 3.0, when both are at the maximum, it is 60.
 
@@ -491,6 +509,8 @@ If the auditor examines 50 of Bear Co.'s purchase orders and 2 lack the required
 
 ### Step 2: Determine the Upper Deviation Rate {/* #step-2-determine-the-upper-deviation-rate */}
 
+<Picture name="crowd-few" />
+
 The sample rate is the auditor's best estimate of the population rate, but the true rate could be higher. Using statistical tables or software, the auditor finds the **upper deviation rate** (also called the upper limit or achieved upper precision limit): the highest rate the population could have at the chosen confidence level. The difference between the two is the **allowance for sampling risk**:
 
 $$
@@ -530,6 +550,8 @@ stack max=8 Two deviations: __=yellow 6.2%__
 - 4.2 4.2% ;; Allowance
 - (mark) 6 6% tolerable
 ```
+
+<Picture name="own-package" />
 
 The GAO's 2008 credit card report, mentioned earlier, also looked past the sample rate. It checked each of its 96 purchases of more than \$50 for two controls: was it approved, and did someone other than the buyer receive the goods? It estimated that 41% of all such purchases failed at least one, and it was 95% confident that the true rate was between 31% and 51%. The GAO set no tolerable rate, but even the low end of that range is far over the 6% that Honey Entertainment's auditor would tolerate. The GAO concluded that "both controls were ineffective." (This range runs both ways from the estimate. The upper deviation rate is a limit on the high side only.)
 
@@ -592,6 +614,8 @@ Numbers are not the whole story. Even when the upper deviation rate is below the
 
 ### Evaluating a Nonstatistical Sample {/* #evaluating-a-nonstatistical-sample */}
 
+<Picture name="old-binder" />
+
 Steps 2 and 3 rely on statistical tables or software to turn the sample results into an upper deviation rate. A nonstatistical sample has no such measure of sampling risk, so the auditor needs another yardstick, and the AICPA's audit sampling guide uses the **expected deviation rate** from planning. If the sample deviation rate **exceeds** the expected rate used to plan the sample, the auditor generally concludes that the risk that the true rate exceeds the tolerable rate is unacceptably high, and it does not rely on the control as planned. If the sample deviation rate does not exceed the expected rate, the auditor can generally conclude that the risk is acceptable, after also considering the nature of the deviations as in Step 4.
 
 The logic mirrors statistical sampling, where sample sizes are planned so that finding no more deviations than expected leaves room under the tolerable rate for sampling risk. A sample rate below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.
@@ -629,6 +653,8 @@ A nonstatistical sample yields no upper deviation rate, so the auditor compares 
 ---
 
 ## When the Control Fails {/* #when-the-control-fails */}
+
+<Picture name="clear" />
 
 If the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned. The auditor then:
 
@@ -668,6 +694,8 @@ When the upper deviation rate exceeds the tolerable rate, the auditor reassesses
 
 **Discovery sampling** is a form of attribute sampling designed to find **at least one** deviation if deviations exist at or above a very low rate. It is used when the expected deviation rate is near zero and a single deviation would be significant, such as testing whether any unauthorized wire transfers occurred at Grizzly Industries.
 
+<Picture name="hush-pay" />
+
 The auditor sets the sample size so that, if the deviation rate in the population were at or above the critical rate, the sample would almost certainly contain at least one. If the sample turns up no deviations, the auditor concludes, at the planned confidence level, that the rate is below the critical rate. If even one deviation appears, that conclusion is no longer possible, and the auditor typically stops sampling and investigates the deviation directly.
 
 <MultipleChoice id="MCQ-AUD-00631">
@@ -698,6 +726,8 @@ A discovery sample is sized from two judgments: the confidence level and the **c
 | 2% | 114 | 149 |
 
 The lower the critical rate and the higher the confidence, the larger the sample. As with other attribute samples, the size of a large population has little effect.
+
+<Picture name="lottery-balls" />
 
 **Example.** To test whether any of Grizzly Industries' wire transfers lacked authorization, the auditor chooses 95% confidence and a critical rate of 2%, so it examines 149 randomly selected transfers. If unauthorized transfers made up 2% or more of the population, a sample of 149 would contain at least one of them with 95% probability. If the sample contains none, the auditor concludes, with 95% confidence, that the rate is below 2%.
 

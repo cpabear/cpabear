@@ -5,6 +5,8 @@ description: "PP&E: capitalized cost and interest, depreciation methods, depleti
 
 # Property, Plant, and Equipment (PP&E)
 
+<Picture name="factory" />
+
 Property, plant, and equipment (PP&E) are the **tangible, long-lived assets** a business uses to operate: its land, buildings, machinery, and vehicles. Under U.S. generally accepted accounting principles (GAAP), PP&E is carried at **historical cost** less accumulated depreciation and any impairment losses. The life of an asset gives this chapter its structure: what goes into the cost at acquisition, how that cost is spread over the asset's useful life, when the carrying amount must be written down, and what happens when the asset is held for sale or disposed of. The chapter ends with the rollforward that ties these pieces together, a common simulation format.
 
 ## What Qualifies as PP&E {/* #what-qualifies-as-ppe */}
@@ -23,9 +25,11 @@ PP&E is recorded at the **total cost to acquire the asset and prepare it for its
 | Asset retirement obligations (AROs) | Present value (PV) of legally required future removal or restoration costs (debit the asset, credit a liability) |
 | Interest during construction | Capitalized for qualifying assets (see below) |
 
-<RealExample logos="worldcom" title="Network fees recorded as assets" />
+<RealExample logos="worldcom" title="Network fees recorded as assets">
 
 WorldCom, a large long-distance phone company, broke this rule on a grand scale. In June 2002, it announced that it had moved about \$3.9 billion of fees out of expense and into capital assets in 2001 and early 2002. The fees paid other phone companies for the use of their networks. Using a network for a month buys nothing that lasts beyond the month, so they were expenses, and without the transfers WorldCom would have reported a loss for 2001 rather than a profit ([announcement](https://www.sec.gov/Archives/edgar/data/0000723527/000091205702025338/a2083227zex-99_1.txt)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00232">
 
@@ -57,6 +61,8 @@ The machine is recorded at every cost necessary to acquire it and prepare it for
 </MultipleChoice>
 
 ### Land and Land Improvements {/* #land-and-land-improvements */}
+
+<Picture name="demolition" />
 
 Land is recorded at all costs to acquire it and prepare it for use: the purchase price, closing costs (title search, legal fees, recording fees), any liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of any salvage proceeds.
 
@@ -206,6 +212,8 @@ The foundation's \$300,000 carrying amount and the \$420,000 assessed value are 
 
 ### Constructed Assets and Capitalized Interest {/* #constructed-assets-and-capitalized-interest */}
 
+<Picture name="cruise-yard" />
+
 When a company builds an asset for its own use, or builds a discrete project for sale or lease (such as a ship or a real estate development), the interest it incurs during construction is part of the asset's cost. Such an asset is a **qualifying asset**. Interest is not capitalized on inventory that is routinely produced in large quantities, or on assets that are already in use or ready for use.
 
 The amount capitalized is **avoidable interest**: the interest the company would not have incurred if it had not built the asset. It is computed in three steps:
@@ -303,6 +311,8 @@ timeline 0..12 pad=30
 - span gray 10..12 Expense
 ```
 
+<Picture name="stopped-tower" />
+
 Boyd Gaming, which runs casinos, shows what happens when the work stops. On August 1, 2008, it suspended work on Echelon, a resort that it was building in Las Vegas. Its policy follows the rule: when substantially all of the construction is suspended, "capitalization of interest will cease until such activities are resumed" ([Form 10-K for 2008](https://www.sec.gov/Archives/edgar/data/0000906553/000119312509042674/d10k.htm)). With most of its building stopped, the interest it capitalized fell from \$37.7 million in 2008 to \$0.4 million in 2009 ([Form 10-K for 2010](https://www.sec.gov/Archives/edgar/data/0000906553/000144530511000424/byd10k2010.htm)).
 
 Two more limits catch candidates. First, a company often invests the unspent proceeds of a construction loan until it needs the cash. Under U.S. GAAP, the interest it earns is generally **not** subtracted from the interest capitalized; it is reported as investment income. If Grizzly's avoidable interest is \$110,000 and it earns \$30,000 on unspent loan proceeds, it capitalizes \$110,000, not \$80,000. Second, land qualifies only while it is being developed. When land is being prepared for a building, the interest on the land expenditures becomes part of the cost of the building, the asset the development produces, not of the land.
@@ -342,6 +352,8 @@ Interest is capitalized from January 1, when expenditures, construction, and bor
 </MultipleChoice>
 
 ### Assets Bought on Deferred Payment Terms {/* #assets-bought-on-deferred-payment-terms */}
+
+<Picture name="delivery-truck" />
 
 A seller who lets the buyer pay over several years without interest is not giving the money away: the stated price includes interest. When a company buys PP&E with a note that carries no interest, or a rate well below the market rate, the asset is recorded at the **present value** of the payments, not their total, using the market rate for a similar loan. The difference is a discount on the note, recognized as interest expense over the note's term by the effective interest method. If the asset's cash price, or the note's market value, is more clearly determinable, that amount is used instead.
 
@@ -390,6 +402,8 @@ A machine bought with a noninterest-bearing note is recorded at the present valu
 </MultipleChoice>
 
 ## Costs After Acquisition {/* #costs-after-acquisition */}
+
+<Picture name="track-work" />
 
 Once an asset is in service, the question for each new cost is whether it merely keeps the asset working or makes it better. **Ordinary repairs and maintenance** keep the asset in normal operating condition and are expensed as incurred. **Improvements and extraordinary repairs** extend the useful life or increase capacity or efficiency, and they are capitalized.
 
@@ -520,6 +534,8 @@ chart h=620 x=0..5 y=0..100:20 $ xt="0 Bought, 2 Year 2, 4 Year 4"
 small Book value, in thousands of dollars
 ```
 
+<Picture name="book-press" />
+
 Assets are rarely bought on January 1. When one is placed in service during the year, the usual approach is to depreciate it to the nearest month: the first year gets a full year's charge times the fraction of the year the asset was in service. Under the declining balance method, every later year then applies the rate to the book value at the start of that year, just as before. If Panda had bought the equipment on July 1, Year 1, DDB depreciation would be \$20,000 for Year 1 (\$100,000 × 40% × 6/12) and \$32,000 for Year 2 ((\$100,000 - \$20,000) × 40%).
 
 <MultipleChoice id="MCQ-FAR-00243">
@@ -619,6 +635,8 @@ The depletion base is \$4,800,000 + \$600,000 + \$400,000 - \$300,000 = \$5,500,
 
 ## Impairment of Assets Held for Use {/* #impairment-of-assets-held-for-use */}
 
+<Picture name="lone-rider" />
+
 An asset's carrying amount should not exceed what the company can recover from it. Under ASC 360, a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
 
 ```mermaid
@@ -656,9 +674,13 @@ small The cash flows are undiscounted
 
 The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
 
-<RealExample logos="kroger" title="Automated warehouses written down to fair value" />
+<RealExample logos="kroger" title="Automated warehouses written down to fair value">
+
+<Picture name="robot-warehouse" />
 
 Kroger went through the same steps in 2025, when it decided to close three automated warehouses for online grocery orders and to cancel a fourth. Each warehouse was its own asset group. For each, the carrying amount was more than all the cash that Kroger expected from using and selling the assets, so it wrote the assets down to fair value. Its impairment and related charges came to \$2.5 billion, including a payment of about \$350 million to its partner to end their arrangement ([Form 10-K for fiscal 2025](https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/R28.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00246">
 
@@ -697,9 +719,13 @@ Most assets do not earn anything alone, so the first question is what to test to
 
 A group can also hold assets that ASC 360 does not cover, such as inventory and accounts receivable. Those are brought to the right amount under their own rules **before** the group is tested. Goodwill goes in only when the group is, or includes, a whole reporting unit, and it is tested after the group. Operating liabilities, such as accounts payable, usually go in too. Debt normally stays out, because how a company pays for its assets should not decide whether they are impaired.
 
-<RealExample logos="gap" title="A store and the right to use its space" />
+<RealExample logos="gap" title="A store and the right to use its space">
+
+<Picture name="closed-store" />
 
 Gap Inc. tests its stores one at a time. What is in a store's group is not only its fixtures: "The asset group is comprised of both property and equipment and operating lease assets." Gap rents almost all of its stores, so a store is tested together with the right to use its space. In fiscal 2020, with the pandemic, Gap wrote its stores down by about \$526 million in all: \$391 million off the rights to use the space, which went from \$1,635 million to \$1,244 million at the stores it wrote down, and \$135 million off the assets inside the stores ([Form 10-K for fiscal 2020](https://s204.q4cdn.com/320226404/files/doc_financials/2020/ar/Gap-Inc.-10-K-FY2020_FINAL_print-version.pdf), Notes 1 and 6).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01588">
 
@@ -746,6 +772,8 @@ The recoverability test adds up the cash that the group is expected to bring in,
 | Costs to keep the group working, such as new trucks for old ones? | Taken off |
 | Costs to make the group bigger or better? | Left out, along with what they would earn |
 | How many years? | The remaining life of the **primary asset** |
+
+<Picture name="ice-cream-machine" />
 
 The primary asset is the one, among those depreciated or amortized, that does the most to bring in the group's cash. It cannot be land. When another asset in the group will last longer, the estimate assumes that the group is sold at the end of the primary asset's life, and counts what that sale would bring in.
 
@@ -825,6 +853,8 @@ The estimate runs for the remaining life of the group's primary asset, the one a
 
 ### Allocating an Impairment Loss to an Asset Group {/* #allocating-an-impairment-loss-to-an-asset-group */}
 
+<Picture name="three-dishes" />
+
 When the test is applied to an asset group, the loss is measured for the group as a whole: the group's carrying amount minus the group's fair value. The loss then has to be spread over the assets in the group, and ASC 360 sets three rules:
 
 1. Only the group's **long-lived assets** absorb the loss. Current assets in the group, such as receivables and inventory, are measured under their own standards before the test and are not written down by it.
@@ -869,6 +899,8 @@ The group fails the recoverability test (\$1,000,000 is less than \$1,200,000), 
 
 #### A Plant's Loss, Shared Step by Step {/* #a-plants-loss-shared-step-by-step */}
 
+<Picture name="ice-cream" />
+
 Polar Co.'s ice cream plant, from [the test above](#estimating-a-groups-cash-flows), has a carrying amount of \$2,100,000 and a fair value of \$1,560,000, so the loss is **\$540,000**. The receivables and the inventory take none of it. The trucks could be sold for \$260,000, and nobody can say without a lot of cost and effort what the building or the machines would sell for by themselves.
 
 - **Shares.** The three long-lived assets add up to \$1,800,000. The building is 9/18 of that, the machines 6/18, and the trucks 3/18.
@@ -909,11 +941,15 @@ Cr. Accumulated depreciation, machines[ca] 200,000
 Cr. Accumulated depreciation, trucks[ca] 40,000
 ```
 
+<Picture name="ice-cream-line" />
+
 The loss is part of income from continuing operations, and of operating income when the income statement shows it. From here on, each asset is depreciated from its new amount over its own remaining life. With no salvage value, that is \$30,000 a year for the building (20 years), \$40,000 for the machines (10 years), and \$65,000 for the trucks (4 years): \$135,000 in all, where it had been \$180,000. Later years show higher income only because more of the cost was expensed in Year 1. If the large customer comes back, none of the loss is reversed.
 
-<RealExample logos="hertz" title="The assets that took none of the loss" />
+<RealExample logos="hertz" title="The assets that took none of the loss">
 
 An asset can be in an impaired group and lose nothing. In the third quarter of 2024, Hertz tested its rental business as groups of assets: the cars, the right to use its locations, and its other property and equipment. It recorded a loss of \$1,048 million, \$923 million of it on the cars and \$125 million on the rights to use the locations. "No impairment was recognized for property and equipment assets." The filing does not say why, but an asset that is already at or below its own fair value has no room for a share ([Form 10-K for 2024](https://s204.q4cdn.com/384814028/files/doc_financials/2024/q4/Hertz-Global-2024-10-K.pdf), Note 3).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01592">
 
@@ -942,6 +978,8 @@ The group's \$1,600,000 is not recoverable from \$1,400,000, so the loss is \$1,
 </MultipleChoice>
 
 ## Assets Held for Sale {/* #assets-held-for-sale */}
+
+<Picture name="sale" />
 
 An asset (or group of assets) that a company plans to sell is classified as **held for sale** when **all** of the following criteria are met:
 
@@ -1007,9 +1045,13 @@ chart h=560 x=0..1 y=360..440:20 $ right=275 xt="0 June 30, 1 Dec. 31"
 small In thousands of dollars
 ```
 
-<RealExample logos="hertz" title="Electric cars held for sale" />
+<RealExample logos="hertz" title="Electric cars held for sale">
+
+<Picture name="electric-lot" />
 
 The loss does not wait for the sale. In December 2023, Hertz decided to sell [about 20,000](https://sec.gov/Archives/edgar/data/47129/000165785324000010/htz-20240111.htm) of its electric cars. It had more of them than customers wanted, and their resale values had fallen. It classified them as held for sale and wrote them down at once by \$245 million, to fair value less costs to sell ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1657853/000165785324000022/R18.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00249">
 
@@ -1084,6 +1126,8 @@ An asset that is no longer held for sale is measured at the lower of (1) its car
 
 A group of assets for sale together, called a **disposal group**, is measured as **one unit**. When the plan changes and the company keeps the assets, each long-lived asset is measured **on its own**. That difference is easy to miss, and it can change the answer.
 
+<Picture name="plant-for-sale" />
+
 After its impairment, [Polar Co.'s ice cream plant](#a-plants-loss-shared-step-by-step) is depreciated for a year. On December 31, Year 2, Polar decides to sell the building, the machines, and the trucks together, and the plan passes all six tests. Their carrying amounts are \$570,000, \$360,000, and \$195,000, or \$1,125,000 in all.
 
 - **Fair value less costs to sell.** \$1,100,000 - \$75,000 = \$1,025,000.
@@ -1134,9 +1178,13 @@ small In thousands of dollars
 
 The \$65,000 is in income from continuing operations, on the same line that a write-down of assets held for sale uses. The change can also go the other way, as it did for Sloth's building, and be a gain. If the group had been reported as a discontinued operation, its results go back into continuing operations for every period shown. Inventory and receivables that were part of the group are not remeasured for the change, since they followed their own rules all along.
 
-<RealExample logos="embraer, boeing" title="An airliner business that was not sold after all" />
+<RealExample logos="embraer, boeing" title="An airliner business that was not sold after all">
+
+<Picture name="resting-jet" />
 
 Embraer, the Brazilian maker of regional jets, agreed to put its airliner business into a joint venture with Boeing. Its depreciation "ceased when the business was designated as discontinued operations on February 26, 2019". In April 2020, Boeing ended the agreement, and each company blamed the other. Embraer kept the business. In the second quarter of 2020 it recorded \$101.2 million of depreciation and amortization for the months it had stopped, and an impairment loss of \$91.1 million ([results for the second quarter of 2020](https://www.edrmagazine.eu/wp-content/uploads/2020/08/Embraer-Q2-2020.pdf)). Embraer reports under international rules, which are close to U.S. GAAP here: the assets go back at the lower of two amounts, and the first is what they would be with the missed depreciation. But the second is their recoverable amount, which is not always their fair value.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01593">
 
@@ -1223,6 +1271,8 @@ stack max=50 What the buyer pays: $20,000
 
 A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation.
 
+<Picture name="burned-machine" />
+
 An **involuntary conversion**, such as the destruction of an asset by fire, is treated the same way, with the insurance proceeds in place of sale proceeds. If equipment with a book value of \$15,000 (cost \$50,000, accumulated depreciation \$35,000) is destroyed and the insurer pays \$60,000, the gain is \$45,000. Under U.S. GAAP, the gain or loss is recognized even if the proceeds are reinvested in replacement property.
 
 ```journal
@@ -1262,6 +1312,8 @@ The replacement machine is a separate purchase, recorded at its \$135,000 cost.
 
 Not every asset leaves by sale. A machine that will simply be scrapped or abandoned cannot be classified as held for sale, because nothing will be sold. It stays **held for use** until it is abandoned, so it keeps being depreciated and tested for impairment, and it is treated as disposed of when it stops being used. When a company commits to abandon an asset before the end of its original useful life, it revises its depreciation estimates for the shorter life, so the asset is depreciated down to its salvage value, often zero, by the date it stops being used. That is a change in estimate, applied prospectively.
 
+<Picture name="covered-machine" />
+
 An asset that is only **temporarily idle**, such as a machine shut down during a slowdown, is not treated as abandoned. It remains held for use, and its depreciation continues.
 
 Bear Co. has a machine with a carrying amount of \$90,000 and five years of its useful life left, depreciated by the straight-line method with no salvage value. At the start of the year, Bear commits to stop using the machine and abandon it at the end of the following year, two years from now. Depreciation rises from \$18,000 to \$45,000 a year (\$90,000 ÷ 2), and the machine's carrying amount reaches zero on the day Bear stops using it.
@@ -1298,6 +1350,8 @@ Grizzly Inc. reports the following for the year:
 | **Ending balance** | **\$990,000** | **\$(335,000)** | **\$655,000** |
 
 The disposal row removes the asset's full cost and its accumulated depreciation, so the net effect is the asset's \$15,000 book value. Any proceeds and gain or loss appear in cash and the income statement, not in the rollforward.
+
+<Picture name="delivery-vans" />
 
 The fixed asset subledger lists each asset with its cost, accumulated depreciation, and location, and its totals should agree with the general ledger. When they do not, common causes are an asset disposed of in the field but never removed from the records, a repair that was capitalized (or an improvement that was expensed), an addition recorded in the ledger but not the subledger, and depreciation computed on the wrong life or method. Each difference should be traced to its source before the general ledger is adjusted. [Exercise 4 in Reconciling Inventory, PP&E, and Payables](../accounting-basics/reconciling-inventory-ppe-and-payables.md#exercise-4-grizzly-inc-property-plant-and-equipment) rolls Grizzly's balances forward another year, with a transfer from construction in progress, a sale, a retirement, and an impairment, and reconciles a fixed asset register that disagrees with the general ledger.
 

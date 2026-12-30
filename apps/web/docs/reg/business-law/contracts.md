@@ -7,6 +7,8 @@ description: "Contract law: offer, acceptance, consideration, defenses, the Stat
 
 ## Introduction {/* #introduction */}
 
+<Picture name="handshake" />
+
 A **contract** is a promise, or set of promises, that the law will enforce. Contracts are the backbone of business law, and on the exam they come up in two forms: a scenario that asks whether a valid contract was ever formed, and a scenario that asks whether a party performed, was excused, or owes a remedy. This chapter follows the life of a contract in that order: formation, defenses, the Statute of Frauds and the parol evidence rule, third-party rights, performance and discharge, and remedies for breach.
 
 Two bodies of law govern contracts. **Common law** (judge-made law) governs contracts for services, real estate, and employment. **Article 2 of the Uniform Commercial Code (UCC)** governs contracts for the sale of goods and changes several common law rules. This chapter teaches the common law and notes the main UCC differences; the [Sales Article of the UCC](./sales-article-of-the-ucc.md) chapter covers Article 2 in full.
@@ -22,6 +24,8 @@ Two bodies of law govern contracts. **Common law** (judge-made law) governs cont
 | **Express** | Terms stated in words, orally or in writing |
 | **Implied in fact** | Terms inferred from the parties' conduct |
 | **Quasi-contract (implied in law)** | Not a true contract; a court imposes an obligation to pay for a benefit received, to prevent unjust enrichment |
+
+<Picture name="handcuffs" />
 
 Courts also describe contracts by their legal effect. A **valid** contract is fully enforceable. A **void** contract has no legal effect at all, such as an agreement to commit a crime. A **voidable** contract is valid, but one party may choose to cancel it, such as a contract signed by a minor. An **unenforceable** contract is valid but cannot be enforced in court, such as an oral contract that the Statute of Frauds requires to be in writing.
 
@@ -67,9 +71,13 @@ stairs
 
 > **Example:** Polar Co. writes to Kodiak Inc.: "We will sell you 1,000 widgets at \$10 each, delivery within 30 days." This is an offer. It identifies the parties, the subject matter, the quantity, and the price, and it shows intent to be bound.
 
-<RealExample logos="pepsi" title="A fighter jet for 7,000,000 points" />
+<RealExample logos="pepsi" title="A fighter jet for 7,000,000 points">
+
+<Picture name="jet" />
 
 "Objectively" means as a reasonable person would see it. In 1996, a Pepsi commercial that offered prizes for Pepsi Points ended with a Harrier fighter jet for 7,000,000 points. Points could also be bought for ten cents each, so a man sent in an order form and a check for \$700,008.50 and asked for the jet, which cost roughly \$28 million. In 1999, a [federal court in New York](https://static.case.law/f-supp-2d/88/html/0116-01.html) ruled for Pepsi, and in 2000 the [appeals court](https://static.case.law/f3d/210/html/0088-01.html) agreed. A commercial is usually not an offer, and no reasonable person would have taken this one as a real offer of a fighter jet.
+
+</RealExample>
 
 An offer ends in any of these ways:
 
@@ -96,6 +104,8 @@ An offeror may generally revoke an offer at any time before acceptance, even aft
 </MultipleChoice>
 
 ### Acceptance {/* #acceptance */}
+
+<Picture name="postbox" />
 
 Under the common law **mirror image rule**, an acceptance must match the offer exactly. A response that changes the terms is a **counteroffer**, which rejects the original offer. (The UCC relaxes this rule for sales of goods.)
 
@@ -135,6 +145,8 @@ This is a contract for services, so the common law applies. An acceptance sent b
 
 ### Consideration {/* #consideration */}
 
+<Picture name="scale" />
+
 **Consideration** is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. Two things are **not** consideration:
 
 - **Past consideration:** a promise to pay for something already done.
@@ -163,6 +175,8 @@ A contract to build a warehouse is a contract for services, so the common law go
 
 The preexisting duty rule also decides whether a creditor who agrees to take less than it is owed can later sue for the rest. The answer depends on the kind of debt.
 
+<Picture name="loan" />
+
 A **liquidated** debt is one that is due, certain in amount, and not disputed. Paying part of it is only part of what the debtor already owed, so it is not consideration for the creditor's promise to forgive the balance. The creditor may accept the partial payment and still recover the rest, even after agreeing to take less. The result changes if the debtor gives something new along with the smaller payment, such as paying before the due date or paying in a different form, like property instead of cash.
 
 An **unliquidated** debt is one whose existence or amount is disputed honestly and in good faith. A settlement of it is supported by consideration on both sides: the debtor gives up its claim that it owes less, and the creditor gives up its claim that it is owed more. Once the debtor pays the agreed amount, the whole claim is discharged.
@@ -180,9 +194,13 @@ stack max=8000 The bill is honestly disputed, and they settle
 - gray 6000 $6,000 ;; Paid, and nothing more is owed
 ```
 
-<RealExample logos="con-edison" title="Small checks marked as payment in full" />
+<RealExample logos="con-edison" title="Small checks marked as payment in full">
+
+<Picture name="check" />
 
 Cashing a check can settle a disputed debt too. A Con Edison customer in New York thought that his electric bills for three summers were far too high. He wrote to the company to explain, and then he sent it five checks for \$35 each, marked as payment in full. Con Edison cashed them and sued him for the rest. In 1971, a [New York City court](https://static.case.law/misc2d/66/html/0816-01.html) found that the meter had been right, and Con Edison still lost, because the customer had honestly disputed the bills. Today, the UCC in most states gives a business ways to protect itself, such as naming an office where disputed checks must be sent.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00123">
 
@@ -227,6 +245,8 @@ Sam, as a minor, may disaffirm the lease, so Polar cannot enforce it. But a mino
 Some contracts are lawful in themselves but run into a statute or public policy. Two situations come up often.
 
 Many states require a **license** for certain work, such as practicing law or accounting, selling real estate, or building. Whether an unlicensed person can enforce a contract for that work depends on the purpose of the license. If the license is **regulatory**, protecting the public by requiring proof of skill or character (an exam, experience, or a bond), a contract made without it is unenforceable, and the unlicensed person cannot recover for the work, even work done well. If the license only **raises revenue**, so that anyone who pays the fee can get it, the contract is enforceable, although the person may owe the fee and a penalty.
+
+<Picture name="handover" />
 
 A **covenant not to compete** restrains trade, so courts enforce it only if it is **ancillary** to a legitimate transaction, such as the sale of a business or an employment contract, and **reasonable** in duration and geographic area to protect the buyer's goodwill or the employer's legitimate interests. A bare promise not to compete, made only to remove a competitor, is unenforceable. Courts treat these covenants more generously in the sale of a business than in employment, and state law varies, with some states refusing to enforce most noncompete agreements with employees.
 
@@ -354,6 +374,8 @@ The one-year category of the Statute of Frauds covers only contracts that cannot
 
 Even when a contract falls within the Statute of Frauds, courts enforce it without a signed writing in some situations. Two of them come up often.
 
+<Picture name="farmland" />
+
 **Part performance of a land contract.** An oral contract to buy land is enforceable when the buyer, relying on the agreement and with the seller's consent, has done things that can be explained only by the contract. Most courts require the buyer to have taken **possession** of the land and either paid part of the price or made **substantial improvements**. Paying part of the price alone is usually not enough, because the seller can simply refund it. A court that enforces the contract usually orders specific performance, so the buyer gets the land.
 
 **The main purpose rule.** A promise to pay another person's debt must be in writing when the promisor acts as a surety, mainly to help the debtor. If the promisor's **main purpose** is its own economic benefit, the promise is enforceable even if it is oral.
@@ -397,6 +419,8 @@ The surety category of the Statute of Frauds covers a promise to pay the debt of
 ---
 
 ## The Parol Evidence Rule {/* #the-parol-evidence-rule */}
+
+<Picture name="contract" />
 
 When the parties sign a writing intended as their **final and complete agreement** (an integrated contract), the **parol evidence rule** bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. Evidence is still admissible to show:
 
@@ -468,6 +492,8 @@ When the parties sign a writing that they intend as their complete and final agr
 
 ### Which Side Promises Are Kept Out {/* #which-side-promises-are-kept-out */}
 
+<Picture name="ice-house" />
+
 In the fall of 1923, a buyer looked at a farm in New York and disliked the ice house across the road. The sellers promised aloud to take it down by the next spring. The written contract to buy the farm for \$8,400 said nothing about it, and the ice house stayed. In 1928, [New York's highest court](https://static.case.law/ny/247/html/0377-01.html) accepted that the promise had been made, and still refused to enforce it. A promise like that would naturally have been in the contract, which spelled out in detail what each side had to do.
 
 The court said when an oral side agreement may come in beside a written contract, and all three conditions have to be met:
@@ -477,6 +503,8 @@ The court said when an oral side agreement may come in beside a written contract
 3. It is one that the parties would **not ordinarily be expected to put in the writing**.
 
 The ice house failed the third. Two of the seven judges disagreed about how the rule applied to it, which shows how close these cases can be.
+
+<Picture name="warehouse" />
 
 For a sale of goods, the UCC starts from the same place: a final writing may not be contradicted by an earlier agreement, or by an oral one made at the same time. It does let the parties explain or supplement the writing with their **course of performance**, their **course of dealing**, or a **usage of trade**. It also lets in consistent additional terms, unless the writing was meant to be the complete and exclusive statement of the deal ([UCC 2-202](https://www.law.cornell.edu/ucc/2/2-202)).
 
@@ -529,6 +557,8 @@ Hay is a good, so Article 2 of the UCC applies. A final writing may not be contr
 
 An intended beneficiary is either a **donee beneficiary**, to whom a party wants to make a gift, or a **creditor beneficiary**, to whom a party owes something that the contract will pay. Cub Supply is a creditor beneficiary. Everybody else who would gain from the contract is an incidental beneficiary, however much depends on it.
 
+<Picture name="referee" />
+
 In March 1982, a referee called a late foul in a college basketball game, and the free throws gave Purdue a last-minute win over Iowa. A shop in Iowa City that sold souvenirs of the Iowa team lost its hope of selling champions' goods. It asked for \$175,000 from the referee, in part as a beneficiary of his contract with the Big Ten Conference. In 1984, an [Iowa court](https://static.case.law/nw2d/357/html/0047-01.html) said no. Even if there was such a contract, nobody had made it as a gift to the shop or to pay the shop a debt, so the shop was at most an incidental beneficiary.
 
 <MultipleChoice id="MCQ-REG-01348">
@@ -555,6 +585,8 @@ The two parties who made a contract may change their minds. Until an intended be
 - **Relies** on the promise by materially changing its position
 - **Sues** to enforce the promise
 - **Agrees** to the promise at the request of one of the parties
+
+<Picture name="rosa-boat" />
 
 After that, the parties can no longer take the promise away without the beneficiary's consent. A contract may also say that the beneficiary's rights cannot be revoked. The [Illinois Supreme Court](https://static.case.law/ill-2d/177/html/0396-01.html) adopted the majority rule in 1997, in place of its old one, under which the rights vested at once.
 
@@ -630,6 +662,8 @@ A delegation transfers contract duties to a third party. Painting offices requir
 
 #### Notice of an Assignment {/* #notice-of-an-assignment */}
 
+<Picture name="mailbox" />
+
 An assignment takes effect between the assignor and the assignee as soon as it is made, and the **obligor** (the party who owes the performance) need not consent. But the obligor cannot be expected to pay someone it has never heard of. Until the obligor receives **notice** of the assignment, it may pay the assignor, and that payment discharges its obligation to the extent of the payment. The assignee must then collect from the assignor, who holds the payment for the assignee. Once the obligor has notice, paying the assignor no longer discharges it, and it must pay the assignee, even if that means paying twice.
 
 The assignee also takes the right subject to the obligor's defenses. The obligor can raise against the assignee any defense arising from the contract itself, such as the assignor's defective performance, as well as other defenses and claims against the assignor that arose before the obligor received notice. For both reasons, an assignee usually notifies the obligor at once.
@@ -673,6 +707,8 @@ An assignee stands in the assignor's shoes: it gets the assignor's right, with w
 - Those that arise from the **same contract**, whenever they come up
 - **Other claims** against the assignor, but only if they arose **before** the obligor received notice of the assignment
 
+<Picture name="gus-dock" />
+
 These claims reduce what the obligor owes. They do not make the assignee pay money out.
 
 > **Example:** Vera owes Gus \$24,000 for the dock. He sells his right to the money to a bank, and Vera gets the bank's letter on June 5. She has three complaints about Gus.
@@ -693,6 +729,8 @@ bridge h=430 $
 - Old hotel bill | -500
 - (total) To the bank | 20,500
 ```
+
+<Picture name="bank" />
 
 A contract may take these defenses away. If Vera had agreed with Gus not to raise them against an assignee, a bank that paid value in good faith, without notice of the problem, could generally enforce that promise and collect in full ([UCC 9-403](https://www.law.cornell.edu/ucc/9/9-403)). Consumers have more protection.
 
@@ -789,6 +827,8 @@ A contract right can generally be assigned without the consent of the party who 
 
 #### Who Answers for a Delegated Duty {/* #who-answers-for-a-delegated-duty */}
 
+<Picture name="soda-machine" />
+
 Most business duties can be delegated, because most of them do not depend on one person's talent. In December 1967, Macke, a large vending company, bought the assets of a small one, Virginia Coffee Service, and took over its contracts for cold drink machines in six Maryland pizza shops. The shops tried to get out, and said that they had picked Virginia for its personal service. In 1970, [Maryland's highest court](https://static.case.law/md/259/html/0479-01.html) held them to the contracts. The contracts did not forbid an assignment, and keeping a machine working and full does not take a rare skill. The court quoted a California case from 1866: "Rare genius and extraordinary skill are not transferable," but they are not needed to dig down a sand hill, so a contract for that can pass to somebody else.
 
 After a delegation, the other party has **two** people to look to. The delegating party is still liable on its promise. The delegate who agreed to do the work is liable too, because its promise was made for the other party's benefit, which makes the other party an intended beneficiary. It can be paid for its loss only once. In a sale of goods, a party that is worried about the delegate may also demand assurances from it, without giving up its rights against the delegating party ([UCC 2-210](https://www.law.cornell.edu/ucc/2/2-210)).
@@ -823,6 +863,8 @@ After a delegation, the other party has two people to look to. The delegating pa
 ## Performance and Discharge {/* #performance-and-discharge */}
 
 ### Conditions and the Standard of Performance {/* #conditions-and-the-standard-of-performance */}
+
+<Picture name="deed" />
 
 Many duties depend on **conditions**. A **condition precedent** must occur before a duty arises (for example, a buyer's duty to close only if financing is approved). A **condition subsequent** ends an existing duty if it occurs. **Concurrent conditions** require both parties to perform at the same time, as when a buyer pays and a seller delivers at closing.
 
@@ -873,6 +915,8 @@ fork
 - (end) The party must perform
 ```
 
+<Picture name="empty-cafe" />
+
 Courts apply these excuses narrowly. When Massachusetts barred restaurants from serving anyone inside in the spring of 2020, Caffe Nero had a lease in Boston that let it run a cafe there "and for no other purpose." In 2021, a [Massachusetts trial court](https://www.nutter.com/assets/htmldocuments/UMNV%20v.%20Caffe%20Nero.pdf) excused its rent for the time that the ban lasted. The same year, a [federal court in New York](https://law360.com/articles/1363241/attachments/0) held that Gap still owed rent for two stores in Manhattan. It had closed them for the pandemic, but from June it was allowed to hand orders to customers at the curb, so the lease still had a purpose. In 2023, a [Massachusetts appeals court](https://natlawreview.com/article/frustration-purpose-defense-still-frustrating-commercial-tenants) also turned down the excuse, for a tenant that was closed for three months of a ten-year lease.
 
 The agreement in an accord and satisfaction does not discharge the original obligation by itself. The **accord** (the promise to accept a substitute performance) only suspends the original obligation, and the **satisfaction** (carrying out that performance) discharges it. If the debtor fails to perform the accord, the creditor may sue on either the original obligation or the accord. A **novation** or other substituted contract is different: the new agreement itself replaces the old obligation at once.
@@ -906,9 +950,13 @@ An accord and satisfaction discharges a contract only when both parts are comple
 | **Specific performance** | A court order to perform; available only when money damages are inadequate because the subject matter is **unique**, such as land or a rare item. Not available to force someone to perform personal services |
 | **Rescission and restitution** | Cancel the contract and return each party what it gave |
 
-<RealExample logos="new-england-patriots" title="Season tickets, and a clause for the rest of the price" />
+<RealExample logos="new-england-patriots" title="Season tickets, and a clause for the rest of the price">
+
+<Picture name="stadium-seats" />
 
 Liquidated damages can be a large sum and still not be a penalty. A fan signed up for two club seats at the New England Patriots' stadium for ten seasons, 2002 to 2011, at \$3,750 a seat each year. The contract said that if he stopped paying, all the remaining years were due at once, and he stopped in the first year. The trial judge called that a penalty and awarded \$6,000. In 2008, [Massachusetts's highest court](https://static.case.law/mass/451/html/0417-01.html) enforced the clause for \$65,500 plus interest: the loss was hard to estimate when he signed, and he owed no more than he had promised to pay.
+
+</RealExample>
 
 The injured party has a **duty to mitigate**: it must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided. **Punitive damages** are generally **not** available for breach of contract. They are possible only when the breach also involves a tort such as fraud.
 

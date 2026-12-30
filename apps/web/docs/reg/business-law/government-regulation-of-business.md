@@ -7,6 +7,8 @@ description: "Employment taxes, worker classification, the Affordable Care Act, 
 
 ## Introduction {/* #introduction */}
 
+<Picture name="government" />
+
 Federal law touches almost every business, but the REG blueprint limits this topic to five areas: **employment taxes**, **worker classification**, **qualified health plans** under the Affordable Care Act, **bankruptcy**, and **anti-bribery** rules under the Foreign Corrupt Practices Act. These are the federal rules a CPA meets most often when advising a business client or preparing its returns. This chapter covers employment taxes first, then the closely related question of who counts as an employee, then the Affordable Care Act and the FCPA. Bankruptcy is covered in [Debtor-Creditor Relationships](./debtor-creditor-relationships.md#bankruptcy).
 
 ---
@@ -28,6 +30,8 @@ The **Federal Insurance Contributions Act (FICA)** funds Social Security and Med
 The employer **withholds** the employee's share, along with federal income tax, and pays its own matching share. It deposits these taxes electronically on a monthly or semiweekly schedule, depending on how much it owed during a prior lookback period; a liability of \$100,000 or more on any day must be deposited the next business day. It reports them quarterly on **Form 941** and gives each employee a **Form W-2** by January 31. The employer's share is a deductible business expense; the employee's share is not deductible by the employee. An employee who works for two employers can have too much Social Security tax withheld in total, because each employer withholds on its own wages up to the wage base. The employee claims the excess as a credit on his or her income tax return. Each employer still owes its full matching share and cannot recover any of it.
 
 > **Example:** Bear Co. pays an employee a \$100,000 salary in 2026. Bear Co. withholds \$6,200 of Social Security tax (6.2%) and \$1,450 of Medicare tax (1.45%) from her pay, and pays a matching \$7,650 of its own. No additional Medicare tax applies because her wages do not exceed \$200,000.
+
+<Picture name="waiter" />
 
 **Tips and overtime** remain fully subject to FICA and to income tax withholding. The new deductions for qualified tips and qualified overtime that took effect in 2025 reduce only the employee's **income tax**. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2. Employees must report tips of \$20 or more a month to their employer, and employers in food and beverage service, and now beauty services, can claim a business credit for their share of FICA on certain tips.
 
@@ -130,6 +134,8 @@ The employer's share of FICA matches the employee's regular FICA: Social Securit
 
 ### Self-Employment Tax {/* #self-employment-tax */}
 
+<Picture name="reg/5.1/owen" />
+
 Self-employed people pay both halves of Social Security and Medicare themselves, as **self-employment tax** of 15.3% on 92.35% of net self-employment earnings. They deduct half of it in computing AGI. The full computation is in [Other Individual Taxes](../taxation-of-individuals/other-individual-taxes.md).
 
 Compare \$100 of earnings, below the Social Security wage base. An employee pays \$7.65 of FICA on it, and the employer adds another \$7.65. A self-employed person pays 15.3% × \$92.35 = \$14.13, and nobody adds anything.
@@ -217,6 +223,8 @@ The trust fund recovery penalty equals 100% of the unpaid taxes an employer with
 
 ### Depositing Employment Taxes {/* #depositing-employment-taxes */}
 
+<Picture name="calendar" />
+
 An employer deposits the income tax it withholds and both shares of FICA on one of two schedules. It does not choose: the schedule for each calendar year is set by the total of these taxes it reported for a **lookback period**, the 12 months ending on June 30 of the prior year. For 2026, the lookback period runs from July 1, 2024, through June 30, 2025.
 
 ```drawing
@@ -279,6 +287,8 @@ An employer that accumulates \$100,000 or more of withheld income tax and FICA o
 
 ### Why It Matters {/* #why-it-matters */}
 
+<Picture name="reg/5.1/team" />
+
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
 
 <MultipleChoice id="MCQ-REG-00178">
@@ -310,9 +320,13 @@ For employment taxes, the IRS asks whether the business has the **right to contr
 
 No single factor decides the question, and a contract that calls the worker an "independent contractor" does not control if the facts show otherwise. A business or worker can ask the IRS for a determination on **Form SS-8**.
 
-<RealExample logos="fedex" title="Contractors on paper, employees in court" />
+<RealExample logos="fedex" title="Contractors on paper, employees in court">
+
+<Picture name="reg/5.1/van" />
 
 FedEx Ground's drivers in California had signed agreements that called them independent contractors, and on paper nobody at FedEx could set their hours or their route. But FedEx told them which packages to deliver and when, required a uniform and neat, trimmed hair, and planned loads that filled 9.5 to 11 hours a day. In [*Alexander v. FedEx Ground*](https://static.case.law/f3d/765/html/0981-01.html) (2014), a federal appeals court held that the drivers, about 2,300 of them, were employees. The court applied California's test, not the IRS's, but both turn on who has the right to control how the work is done.
+
+</RealExample>
 
 > **Example:** Kodiak Partners hires a bookkeeper who sets her own hours, uses her own computer and software, works for several other clients, and bills a flat fee each month. Kodiak tells her what reports it needs but not how to prepare them. The evidence points to an **independent contractor**. If Kodiak instead set her hours, gave her a desk and company software, and paid her an hourly wage with benefits, she would likely be an **employee**.
 
@@ -337,6 +351,8 @@ For employment taxes, the IRS asks whether the business has the right to control
 
 ### Statutory Employees and Statutory Nonemployees {/* #statutory-employees-and-statutory-nonemployees */}
 
+<Picture name="reg/5.1/w2" />
+
 For a few kinds of workers, the Internal Revenue Code settles the question by statute instead of leaving it to the control test.
 
 **Statutory employees** are treated as employees for FICA even if the common law test would make them independent contractors. They are full-time life insurance sales agents; full-time traveling or city salespeople who take orders for the business from retailers, wholesalers, restaurants, and similar customers; agent or commission drivers who distribute food, beverages other than milk, or laundry services; and home workers who make goods to the business's specifications from materials it supplies. Each must do the work personally, have no substantial investment in facilities other than transportation, and have a continuing relationship with the business. The business withholds and pays Social Security and Medicare tax on their pay, but it does **not withhold income tax**. They receive a Form W-2 with the statutory employee box checked and deduct their business expenses on Schedule C, and they owe no self-employment tax on that pay.
@@ -351,6 +367,8 @@ cards h=230
 - ![driver] Commission // driver ;; Food, laundry, or // drinks but not milk
 - ![home] Home // worker ;; With the business's // materials
 ```
+
+<Picture name="reg/5.1/realtor" />
 
 **Statutory nonemployees** are treated as **self-employed** whatever the control test would say. They are **licensed real estate agents** and **direct sellers**, such as people who sell consumer products in homes rather than in a permanent retail store, whose pay is tied to their sales or output rather than their hours, under a written contract providing that they will not be treated as employees for federal tax purposes. The business withholds nothing and owes no FICA or FUTA on their pay, and the worker pays self-employment tax.
 
@@ -435,6 +453,8 @@ An applicable large employer that offers minimum essential coverage to at least 
 
 ### Counting Full-Time Equivalents {/* #counting-full-time-equivalents */}
 
+<Picture name="hourjar" />
+
 Whether an employer is an ALE for a year depends on its workforce in the **prior** calendar year. For each month of that year, count the full-time employees (those with at least 130 hours of service in the month, the monthly equivalent of 30 hours a week) and add the **full-time equivalents**: the total hours of all other employees for the month, counting no more than 120 hours for any one employee, divided by 120. If the average of the 12 monthly totals is 50 or more, the employer is an ALE for the current year. Part-time employees count toward ALE status, but the mandate concerns offers of coverage to full-time employees only.
 
 > **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks a §4980H payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
@@ -472,6 +492,8 @@ ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 
 </MultipleChoice>
 
 ### The Premium Tax Credit {/* #the-premium-tax-credit */}
+
+<Picture name="exchange" />
 
 The **premium tax credit (§36B)** is a **refundable** credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. A person who is offered affordable employer coverage that provides minimum value is not eligible. Most people receive the credit in advance, paid directly to the insurer, and reconcile it on **Form 8962** when they file.
 
@@ -521,6 +543,8 @@ A small employer with fewer than 25 full-time equivalent employees and low avera
 
 #### Phase-Out of the Credit {/* #phase-out-of-the-credit */}
 
+<Picture name="bakery" />
+
 The full 50% (or 35%) rate goes only to the smallest, lowest-paying employers. The credit shrinks in two ways, and the two reductions are added together:
 
 1. **Size.** If the employer has more than 10 full-time equivalent employees, the credit is reduced by the number of FTEs above 10, divided by 15. At 25 FTEs, nothing is left.
@@ -564,6 +588,8 @@ A taxable small employer's credit starts at 50% of the premiums it pays, here 50
 The **Foreign Corrupt Practices Act of 1977 (FCPA)** has two parts.
 
 ### Anti-Bribery Provisions {/* #anti-bribery-provisions */}
+
+<Picture name="offer" />
 
 U.S. companies, their officers, employees, and agents, and anyone acting in the United States may not **corruptly** pay, offer, or promise **anything of value** to a **foreign official**, a foreign political party, or a candidate for foreign office to obtain or keep business or to win **preferential treatment** from a foreign government. The prohibition covers cash, gifts, travel, and entertainment, and it reaches payments made through intermediaries when the payer knows some of the money will be passed on as a bribe.
 
@@ -609,6 +635,8 @@ The FCPA bars corruptly paying, offering, or promising anything of value to a fo
 
 #### Who Is a Foreign Official {/* #who-is-a-foreign-official */}
 
+<Picture name="clerk" />
+
 The anti-bribery provisions reach payments to a **foreign official**, and the statute defines the term broadly: any officer or employee of a foreign government or of any department, agency, or **instrumentality** of one, or of a **public international organization** such as the World Bank, and anyone acting in an official capacity for any of them. Rank does not matter. A clerk is a foreign official just as a minister is.
 
 The word instrumentality catches many companies off guard. A business that a foreign government owns or controls and that performs a function the government treats as its own, such as a national oil company, a state-owned utility, or a public hospital, is an instrumentality, so its employees are foreign officials even though they work for a company. Paying a purchasing manager at a state-owned oil company to win a supply contract violates the FCPA just as paying a minister would.
@@ -623,9 +651,13 @@ cards h=220
 - ![hospital] Public hospital
 ```
 
-<RealExample logos="goldman-sachs" title="A government fund, and a go-between" />
+<RealExample logos="goldman-sachs" title="A government fund, and a go-between">
+
+<Picture name="coins" />
 
 Business won from a government's investment fund counts too, and so does a bribe paid through somebody else. The government of Malaysia owned a fund called 1MDB. The SEC said that, beginning in 2012, former senior employees of Goldman Sachs used a go-between to bribe high-ranking officials in Malaysia and Abu Dhabi, and that the bank won business from the fund, including about \$6.5 billion of bond offerings. In [October 2020](https://www.sec.gov/news/press-release/2020-265), Goldman agreed to pay more than \$2.9 billion to settle with several governments and agencies.
+
+</RealExample>
 
 The definition has limits. An employee of a **privately owned** foreign company is not a foreign official, so a kickback to a private customer's purchasing agent falls outside the anti-bribery provisions. It may still violate other laws, and an issuer that records it falsely violates the accounting provisions described below.
 
@@ -650,9 +682,13 @@ The FCPA defines a foreign official as any officer or employee of a foreign gove
 
 Companies with securities registered with the SEC (**issuers**) must keep **books and records** that accurately and fairly reflect their transactions in reasonable detail, and must maintain a system of **internal accounting controls** that provides reasonable assurance that transactions are authorized and properly recorded. These provisions apply to every issuer, whether or not it does business abroad. They do not apply to a privately held company, which is subject only to the anti-bribery provisions.
 
-<RealExample logos="siemens" title="Corrupt payments recorded as consulting fees" />
+<RealExample logos="siemens" title="Corrupt payments recorded as consulting fees">
+
+<Picture name="suitcase" />
 
 Siemens, a German company, was an issuer because its shares were listed in New York. In 2008, it [pleaded guilty](https://www.justice.gov/archive/opa/pr/2008/December/08-crm-1105.html) to violating the internal controls and the books and records provisions, not the anti-bribery provisions. It paid a \$448.5 million fine and gave up \$350 million of profits to the SEC. Its subsidiary in Argentina had made about \$31 million in corrupt payments to officials through "purported consultants" and other go-betweens, and its books called them consulting fees and legal fees.
+
+</RealExample>
 
 Violations can bring criminal fines, civil penalties, and imprisonment for individuals. The statute has not changed recently, although the Justice Department narrowed its enforcement priorities in 2025. That shift affects which cases are brought, not what the law prohibits.
 

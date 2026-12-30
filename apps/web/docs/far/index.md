@@ -8,6 +8,8 @@ description: "Study for the FAR CPA exam: a free textbook on every topic of the 
 
 # Introduction to FAR
 
+<Picture name="exhibits" />
+
 The **Financial Accounting and Reporting (FAR)** section of the CPA Exam tests whether you can prepare, review, and correct financial statements under U.S. generally accepted accounting principles (GAAP). It is the most content-heavy section of the exam, and most candidates find it the most technical. This page explains what the 2027 blueprint covers, where the rules come from, and how this textbook is organized so you can plan your study.
 
 FAR is one of three Core sections of the Uniform CPA Examination, along with AUD (Auditing and Attestation) and REG (Taxation and Regulation). Each candidate also takes one Discipline section: BAR (Business Analysis and Reporting), ISC (Information Systems and Controls), or TCP (Tax Compliance and Planning). In most jurisdictions, you must pass all four sections within a rolling 30-month window.
@@ -44,6 +46,8 @@ The American Institute of CPAs (AICPA) publishes a blueprint for each section. T
 | **Area II: Select Balance Sheet Accounts** | Cash, trade receivables, inventory, property, plant, and equipment (PP&E), investments, intangible assets, payables and accrued liabilities, long-term debt, and equity | 30%-40% |
 | **Area III: Select Transactions** | Accounting changes and error corrections, contingencies and commitments, revenue recognition, income taxes, fair value measurement, lessee accounting, and subsequent events | 25%-35% |
 
+<Picture name="report" />
+
 A few related topics are split between FAR and BAR. Consolidation procedures stay in FAR (Area I, Group A, Topic 6): you may be asked to prepare or correct consolidated statements, including the adjustments and eliminations, for wholly owned subsidiaries and for subsidiaries with a noncontrolling interest. The acquisition method for business combinations, goodwill and other indefinite-lived intangible assets (including impairment), variable interest entities, foreign currency translation, stock compensation, and lessor accounting are tested in BAR. This book still covers business combinations and foreign currency in FAR because consolidation and foreign currency transactions build on them.
 
 The blueprint also weights questions by skill level. FAR tests the first three levels and not the highest, Evaluation:
@@ -71,6 +75,8 @@ The FAR blueprint lists the sources its questions are drawn from: the FASB Accou
 
 ### U.S. GAAP and the FASB {/* #us-gaap-and-the-fasb */}
 
+<Picture name="law-books" />
+
 U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. You will see ASC topic numbers throughout this book, such as ASC 606 (Revenue from Contracts with Customers), ASC 842 (Leases), ASC 820 (Fair Value Measurement), and ASC 450 (Contingencies).
 
 ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, plus, for SEC registrants, the rules and interpretive releases of the Securities and Exchange Commission (SEC). Everything else is **nonauthoritative**, including widely recognized industry practice, FASB Concepts Statements, AICPA Issues Papers, International Financial Reporting Standards (IFRS), and textbooks. When the ASC does not address a transaction, first look for ASC guidance on similar transactions and apply it by analogy. Turn to nonauthoritative sources only after that.
@@ -78,6 +84,8 @@ ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, p
 On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are described in AU-C Section 800 and covered in the chapter on the modified cash basis and other special purpose frameworks.
 
 ### The SEC {/* #the-sec */}
+
+<Picture name="government" />
 
 The **SEC** has legal authority over financial reporting by publicly traded companies. Under the Securities Exchange Act of 1934, registrants file annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, which the public company reporting chapter covers. The SEC generally relies on the FASB to set accounting standards, but it issues its own rules and guidance:
 
@@ -106,6 +114,8 @@ Dr. Cash[a]                   150,000
     Cr. Common Stock[e]           10,000
     Cr. Additional Paid-in Capital[e] 140,000
 ```
+
+<Picture name="flash-cards" />
 
 **Use active recall.** Passive reading is not enough. After studying a topic, close the book and write down everything you remember, revisit the topic a few days later, and use flashcards for key definitions and formulas.
 
@@ -141,6 +151,8 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
 | **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
+
+<Picture name="scale" />
 
 If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third and fourth, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./accounting-basics/reconciling-inventory-ppe-and-payables.md), work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; they draw on the asset and liability chapters, so read them after those.
 

@@ -5,6 +5,8 @@ description: "SEC reporting on Forms 10-K, 10-Q, and 8-K, filer deadlines, and b
 
 # Public Company Reporting (SEC, EPS)
 
+<Picture name="government" />
+
 A company whose securities trade publicly in the United States takes on a continuing duty to report to investors. The **Securities Exchange Act of 1934** requires registered companies to file periodic reports with the **Securities and Exchange Commission (SEC)**, and the SEC's rules say what those reports contain and when they are due. Public companies must also report **earnings per share (EPS)**, the most widely quoted measure of a company's performance. FAR tests both halves of this chapter: the purpose of Forms 10-K, 10-Q, and 8-K and the main items in the 10-K and 10-Q, and the calculation of basic and diluted EPS.
 
 ## The SEC's Role {/* #the-secs-role */}
@@ -47,6 +49,8 @@ Public float is measured on the last business day of the second fiscal quarter a
 ---
 
 ## Form 10-K (Annual Report) {/* #form-10-k-annual-report */}
+
+<Picture name="signs-report" />
 
 The **Form 10-K** is the annual report filed with the SEC. It gives a complete picture of the company for the fiscal year, including its business and risk factors, its audited financial statements, and management's report on internal control over financial reporting (ICFR). Management's ICFR report is required of all filers (a newly public company is exempt in its first 10-K). The auditor's attestation on ICFR is required only for accelerated and large accelerated filers, and emerging growth companies are exempt. The 10-K also includes a cybersecurity section describing the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it. The Sample Financial Statements chapter shows [condensed statements](../financial-statement-presentation/sample-financial-statements.md#real-companies-statements) from four companies' recent 10-Ks.
 
@@ -147,6 +151,8 @@ Part II of the 10-Q covers other information, such as legal proceedings and mate
 | Accelerated Filer       | **40 days**                |
 | Non-Accelerated Filer   | **45 days**                |
 
+<Picture name="thick-thin" />
+
 The interim statements in Item 1 follow ASC 270, which treats each quarter as an **integral part of the year** rather than a stand-alone period. Most revenues and expenses are recognized just as they would be in the annual statements, but costs that benefit the whole year, such as annual property taxes, may be spread across the quarters, and each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income.
 
 Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
@@ -234,6 +240,8 @@ Item 1 of Form 10-Q presents an interim balance sheet at the end of the most rec
 
 ### Inventory in Interim Periods {/* #inventory-in-interim-periods */}
 
+<Picture name="beans" />
+
 ASC 270 has two inventory rules that keep a quarter from showing a loss or a profit that the year as a whole will not have.
 
 **Declines in value.** A drop in inventory's value below cost (net realizable value, or market for inventory measured by LIFO or the retail method) is recognized as a loss in the quarter it occurs, not spread over the rest of the year. If the value of the same inventory recovers in a later quarter of the same fiscal year, the recovery is a gain in that quarter, but only up to the losses recognized earlier in the year, so the inventory never goes back above cost. A decline that is temporary, one reasonably expected to reverse before year-end, need not be recognized at all.
@@ -280,6 +288,8 @@ When a LIFO base layer is liquidated at an interim date and is expected to be re
 
 ## Form 8-K (Current Report) {/* #form-8-k-current-report */}
 
+<Picture name="fires-auditor" />
+
 The **Form 8-K** reports **material events** that occur between periodic filings, so investors do not have to wait for the next 10-Q or 10-K. It must generally be filed within **4 business days** of the triggering event. Common triggering events include:
 
 - Entry into or termination of a material agreement
@@ -294,7 +304,9 @@ The **Form 8-K** reports **material events** that occur between periodic filings
 
 Because the 8-K is event-driven, it does not contain a regular set of financial statements. The main exception is a significant business acquisition, which requires the acquired business's financial statements and pro forma financial information (these may be filed later by amendment).
 
-<RealExample logos="berkshire-hathaway" title="A Form 8-K on the fourth business day" />
+<RealExample logos="berkshire-hathaway" title="A Form 8-K on the fourth business day">
+
+<Picture name="board" />
 
 Berkshire Hathaway used the whole window in 2025. On Sunday, May 4, its board voted for a new chief executive, effective January 1, 2026. That is an event under Item 5.02, and Berkshire filed its [Form 8-K](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) on Thursday, May 8. When an event falls on a weekend, the count starts on the next business day, so by our count that was the fourth day.
 
@@ -309,6 +321,8 @@ timeline 0..4 pad=170
 - 3 Wednesday ;; Day 3
 - 4 Thursday ;; __Day 4:__ // 8-K filed
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00826">
 
@@ -417,6 +431,8 @@ Basic EPS subtracts the dividends that belong to preferred shareholders for the 
 
 #### Net Losses and Discontinued Operations {/* #net-losses-and-discontinued-operations */}
 
+<Picture name="slice-first" />
+
 The preferred dividend adjustment applies whatever the bottom line. When a company has a loss, the preferred dividend for the period is added to it, so the loss per share grows: the preferred shareholders' claim comes ahead of the common shareholders, who bear both the loss and the dividend. When the income statement reports discontinued operations, the dividend is subtracted from income from continuing operations as well as from net income. The per-share amount for discontinued operations is simply that line divided by the shares, with no dividend adjustment.
 
 Grizzly Inc. reports a loss from continuing operations of \$300,000 and a gain from discontinued operations of \$500,000, so net income is \$200,000. It has 100,000 weighted average common shares and a \$40,000 cumulative preferred dividend for the year, declared or not:
@@ -492,11 +508,15 @@ $$
 
 ### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
+<Picture name="four-eight" />
+
 A stock dividend or split changes the number of shares without bringing in any resources, so it is treated as if it had occurred at the **beginning of the earliest period presented**. The shares are **retroactively adjusted** for all periods presented, and the new shares are **not** weighted by their issue date. The same treatment applies to a split or stock dividend that occurs **after year-end but before the statements are issued**. If Bear Co. declared a 2-for-1 stock split on July 1, the weighted average computation would use post-split share counts for the **entire year**, and prior-year EPS would be restated.
 
-<RealExample logos="nvidia" title="EPS restated for a 10-for-1 split" />
+<RealExample logos="nvidia" title="EPS restated for a 10-for-1 split">
 
 NVIDIA split its stock ten for one in June 2024, after it had filed its [10-K for fiscal 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/R3.htm), which reported basic EPS of \$12.05. Its [10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm) shows \$1.21 for that same year. Net income for the year did not change, about \$29.8 billion in both. Only the shares were restated, from about 2.5 billion to about 24.7 billion.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00831">
 
@@ -543,6 +563,8 @@ $$
 $$
 
 ### If-Converted Method (Convertible Securities) {/* #if-converted-method-convertible-securities */}
+
+<Picture name="bond" />
 
 The **if-converted method** is used for **convertible bonds** and **convertible preferred stock**. It assumes conversion at the **beginning of the period** (or at the date of issuance, if later), so it removes the cost of the security from the numerator and adds the shares to the denominator. Convertible instruments that the issuer may settle in cash or shares are presumed to be settled in shares for this purpose.
 
@@ -592,6 +614,8 @@ Basic EPS is (\$800,000 - \$120,000) ÷ 200,000 = \$3.40. Under the if-converted
 
 #### Bonds Issued at a Discount or Premium {/* #bonds-issued-at-a-discount-or-premium */}
 
+<Picture name="bond-sale" />
+
 The numerator adds back the cost the company would have avoided if the bonds had been converted, and that cost is the **interest expense** for the period, not the cash coupon. For bonds issued at a discount, interest expense is the coupon plus the discount amortized, so the add-back is larger than the coupon; for bonds issued at a premium, it is the coupon minus the premium amortized, so the add-back is smaller. Either way, the add-back is net of tax, and the shares added are the same.
 
 Bear Co. has \$1,000,000 of 5% convertible bonds, issued at a discount and convertible into 25,000 shares. In Year 2, Bear paid \$50,000 of interest and amortized \$6,000 of the discount, so its interest expense was \$56,000. At a 25% tax rate, diluted EPS adds back \$56,000 × (1 - 0.25) = \$42,000, not the \$37,500 that the after-tax coupon would give, and adds 25,000 shares.
@@ -614,6 +638,8 @@ The if-converted method adds back the after-tax interest expense on the bonds, \
 </MultipleChoice>
 
 ### Treasury Stock Method (Options and Warrants) {/* #treasury-stock-method-options-and-warrants */}
+
+<Picture name="buy-back" />
 
 The **treasury stock method** is used for **stock options** and **warrants**. It assumes the options are exercised and the exercise proceeds are used to **buy back shares** at the average market price for the period:
 
@@ -643,9 +669,11 @@ stack max=10000 10,000 shares go out, and $200,000 comes in
 - green 6000 6,000 ;; Net new shares
 ```
 
-<RealExample logos="palantir" title="Stock options that lower diluted EPS" />
+<RealExample logos="palantir" title="Stock options that lower diluted EPS">
 
 Palantir's employees hold stock options and restricted stock units. In 2025, Palantir's basic EPS was \$0.69 and its diluted EPS was \$0.63, on the same net income. The treasury stock method added about 196 million shares to the roughly 2.4 billion in the basic denominator ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/R20.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00835">
 
@@ -696,9 +724,13 @@ $$
 
 The test always uses **income from continuing operations** (after preferred dividends) as the benchmark, called the control number, even when the entity also reports discontinued operations. So if an entity reports a **loss from continuing operations**, every potential common share is antidilutive and diluted EPS equals basic EPS on every line, even if a gain on discontinued operations makes net income positive.
 
-<RealExample logos="snapchat" title="200 million shares left out of a loss per share" />
+<RealExample logos="snapchat" title="200 million shares left out of a loss per share">
+
+<Picture name="phone-photo" />
 
 Snap, the company behind Snapchat, had a net loss of about \$460 million in 2025, and its loss per share was \$0.27, basic and diluted alike. It had more than [200 million potential shares](https://www.sec.gov/Archives/edgar/data/1564408/000156440826000013/R53.htm), mostly employees' stock units, and it left all of them out. With more shares, the loss per share would have been smaller.
+
+</RealExample>
 
 Sloth Security has income available to common shareholders of \$400,000 and 100,000 weighted average shares, so basic EPS is \$4.00. It has three potentially dilutive securities:
 
@@ -743,6 +775,8 @@ When a convertible security is actually converted, or an option actually exercis
 - **Exercises.** Diluted EPS adds the treasury stock method's incremental shares, weighted for the period before exercise and computed with the average market price for that period.
 
 As always, a security is included only if it is dilutive.
+
+<Picture name="shareholders" />
 
 On October 1, Year 2, holders converted all of Grizzly Inc.'s \$1,000,000 of 6% bonds, issued at face, into 40,000 shares. Grizzly's tax rate is 25%. Basic EPS weights the new shares for three months, 10,000 weighted shares, and Grizzly's net income already reflects nine months of interest expense, \$45,000. Diluted EPS adds 40,000 × 9/12 = 30,000 shares and \$45,000 × (1 - 0.25) = \$33,750 to the numerator, so the conversion shares count as 40,000 for the full year.
 
@@ -849,6 +883,8 @@ Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. Each security is tested
 </MultipleChoice>
 
 ## EPS Disclosure Requirements {/* #eps-disclosure-requirements */}
+
+<Picture name="report" />
 
 ASC 260 requires basic and diluted EPS on the face of the income statement for income from continuing operations and net income; EPS for discontinued operations, on the face of the income statement or in the notes; a **reconciliation** of the numerators and denominators of basic and diluted EPS; and a description of potentially dilutive securities that were excluded because they were antidilutive.
 

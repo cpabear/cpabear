@@ -5,6 +5,8 @@ description: "The COSO internal control framework: its five components, their pr
 
 # COSO Framework
 
+<Picture name="cabinet-guard" />
+
 When auditors, regulators, and managers talk about internal control in the United States, they almost always mean the framework published by the **Committee of Sponsoring Organizations of the Treadway Commission (COSO)**. Its *Internal Control: Integrated Framework* (updated in 2013) gives everyone a shared vocabulary: what internal control is, what it is for, and how to tell whether it works. It is the framework management uses to assess internal control over financial reporting, the one the auditor uses to evaluate it, and the only internal control framework in the AUD References. This chapter defines internal control, then walks through the framework's structure and its five components and seventeen principles, and ends with why the auditor needs to understand internal control on every audit.
 
 ---
@@ -44,11 +46,15 @@ COSO groups an entity's objectives into three categories: operations (effective 
 
 ### Why Assurance Is Only Reasonable {/* #why-assurance-is-only-reasonable */}
 
+<Picture name="careless" />
+
 No system of internal control can provide absolute assurance. People make mistakes and use poor judgment, two or more people can collude to get around a control, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth. These **inherent limitations**, and the risk of management override in particular, are the subject of the next chapter, [Limitations of Controls and Management Override](/textbook/aud/internal-control/limitations-of-controls-and-management-override).
 
 ### Who Is Responsible for Internal Control {/* #who-is-responsible-for-internal-control */}
 
 Because internal control is carried out by people, COSO gives each group a role. **Management**, led by the CEO, is responsible for designing, implementing, and maintaining internal control; in an audit, management acknowledges that responsibility as part of the terms of the engagement. The **board of directors**, often through its audit committee, oversees internal control (Principle 2) but does not run it. **Internal auditors** evaluate whether controls are present and functioning and recommend improvements, which is part of monitoring. And **other personnel** perform controls as part of their daily work, so internal control is, in some measure, everyone's job.
+
+<Picture name="invoice" />
 
 Parties outside the entity are a different matter. External auditors, regulators, and others may supply information that is useful to internal control, but they are not part of the entity's system of internal control and are not responsible for it. The auditor's procedures are designed to support an opinion on the financial statements, not to operate as one of the entity's controls. So when the auditor finds a misstatement that the entity's controls missed, the finding does not show that the controls worked. It reveals a deficiency, and a material misstatement found this way is an indicator of a material weakness.
 
@@ -93,6 +99,8 @@ Internal control is effected by the board, management, and other personnel, each
 ## How the Framework Is Built {/* #how-the-framework-is-built */}
 
 The framework has three layers. There are **five components** of internal control. Each component is supported by **principles**, seventeen in total, that describe what the component requires. Each principle comes with **points of focus**, which are characteristics that help management judge whether the principle is present and functioning; they are guidance, not a checklist.
+
+<Picture name="team" />
 
 For internal control to be **effective**, each of the five components and each relevant principle must be **present** (it is designed and in place) and **functioning** (it operates as designed), and the five components must **operate together** as an integrated system. A deficiency that severely reduces the likelihood that the entity can achieve its objectives is called a **major deficiency** in COSO terms, and management cannot conclude that internal control is effective while one exists.
 
@@ -178,7 +186,9 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
-<RealExample logos="new-york-community-bank" title="When the board's oversight is weak" />
+<RealExample logos="new-york-community-bank" title="When the board's oversight is weak">
+
+<Picture name="board" />
 
 New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
 
@@ -208,6 +218,8 @@ svg h=860
 <text x="310" y="262">Information and</text><text x="310" y="308">communication</text><text class="ax" x="310" y="356">No weakness reported</text>
 <text x="310" y="122">Monitoring activities</text><text class="ax" x="310" y="170">"not operating effectively"</text>
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00298">
 
@@ -318,6 +330,8 @@ Management then decides how to **respond**. COSO groups the responses into four 
 
 The choice links risk assessment to the next component. When management decides to reduce a risk, control activities are the way it carries out that decision.
 
+<Picture name="policy-office" />
+
 **Example:** Polar Inc. identifies the risk that a fire at its only warehouse could destroy its inventory. A fire is unlikely, but its impact would be severe. Polar installs sprinklers and alarms (reduce) and buys property insurance for the loss that remains (share). For minor theft of office supplies, it decides that any control would cost more than it would save (accept).
 
 On a map of likelihood against impact, Polar's two risks sit far apart. The fire is unlikely but severe. Petty theft is likelier, but the harm is minor.
@@ -385,6 +399,8 @@ Control activities can be **preventive** (stopping an error before it is recorde
 | **Supervisory controls** | A supervisor reviews a sample of reconciliations prepared by staff |
 | **Segregation of duties** | The person who records cash receipts does not also handle deposits |
 
+<Picture name="safe" />
+
 **Physical** controls protect tangible assets and locations: locks, badge readers, cameras, safes. **Logical access** controls protect systems and data: user authentication, role-based permissions, encryption. Both matter, but because most financial data now lives in systems, weak logical access can undo strong physical security. A locked office does not help if anyone can log into the accounting system from home. The [Information Technology Controls](/textbook/aud/internal-control/information-technology-controls) chapter covers IT controls in detail.
 
 <MultipleChoice id="MCQ-AUD-00302">
@@ -419,6 +435,8 @@ cards h=220
 - ![ledger] Recordkeeping ;; The accounts payable clerk records the invoice
 - ![warehouse] Custody ;; The warehouse supervisor holds the goods
 ```
+
+<Picture name="horses" />
 
 In Dixon, a small city in Illinois, one person held all three. Between 1990 and 2012, its comptroller stole about \$53 million from the city. The comptroller had the authority to move the city's money, made up the invoices that explained the transfers, and alone controlled the bank account that the money went into. The money paid for a lavish life and more than 400 horses ([federal appeals court, 2013](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-13-01407/pdf/USCOURTS-ca7-13-01407-0.pdf)). The comptroller, who pleaded guilty in 2012, was found out during a long vacation, when another employee took over the job and came across the account's records ([news report, 2012](https://www.cbsnews.com/chicago/news/crundwell-admits-embezzling-53m-from-dixon-since-1990/)). That is why many companies make people in such jobs take time off.
 
@@ -461,6 +479,8 @@ Segregation of duties separates authorization, recordkeeping, and custody so tha
 ### Preventive and Detective Controls {/* #preventive-and-detective-controls */}
 
 The control types in the table can also be sorted by when they act. A **preventive** control is designed to stop an error or fraud before it occurs or is recorded: a manager approves a purchase order before it is sent, the system refuses to pay an invoice that does not match a purchase order, or segregation of duties keeps the person who handles cash from recording it. A **detective** control is designed to find an error or fraud after it has occurred, in time to correct it: a monthly bank reconciliation, a comparison of a physical count with the records, or a supervisor's review of an exception report.
+
+<Picture name="two-approve" />
 
 Neither kind is enough alone. Preventive controls keep many errors out of the records, but they cannot anticipate every error, and people can get around them. Detective controls catch what gets through, but only after the fact, and only if someone investigates what they find and corrects it. COSO therefore expects a **mix** of control types, preventive and detective, manual and automated, chosen to fit the risks (Principle 10). The same activity can fall on either side depending on its timing: a review of a vendor payment before it is released is preventive, while a review of last month's payments is detective.
 
@@ -512,6 +532,8 @@ Preventive controls are designed to stop an error or fraud before it occurs or i
 | 13 | The organization obtains or generates and uses **relevant, quality information** to support internal control |
 | 14 | The organization **internally communicates** information, including objectives and responsibilities for internal control |
 | 15 | The organization **communicates with external parties** about matters affecting internal control |
+
+<Picture name="pass-file" />
 
 What places an activity in this component is that it produces or moves information. A review that uses the information to find and correct errors is a control activity, and one that uses it to judge whether controls are working is monitoring.
 
@@ -576,9 +598,13 @@ Monitoring activities determine whether each component of internal control, and 
 
 ### Adjusting Monitoring to Risk {/* #adjusting-monitoring-to-risk */}
 
+<Picture name="calendar" />
+
 COSO leaves the mix of ongoing and separate evaluations to management's judgment, but it says what should drive the choice. Ongoing evaluations, built into routine operations, give timely information and catch problems as they arise. Separate evaluations, performed periodically by people outside the process, give a fresh and objective look. The more effective an entity's ongoing evaluations are, the less often it needs separate ones, and management varies the **scope and frequency** of separate evaluations with the **risk** involved and the **rate of change** in the business. A process that is stable and well monitored day to day may need an outside look only occasionally. A new system, a reorganization, new people in key roles, or a history of problems calls for separate evaluations that come sooner and go deeper. Evaluations also need a starting point: management first establishes a baseline understanding of how the system is designed, against which later evaluations measure it.
 
 Monitoring does not end with a report. Under Principle 17, management tracks whether the deficiencies it has communicated are corrected on a timely basis, because a deficiency that is reported but never fixed leaves the risk in place.
+
+<Picture name="bank" />
 
 Barings, an old British bank, never got that far. In August 1994, its internal auditors said that one manager in Singapore should not run both the trading and the office that recorded and settled the trades. The [official report on its collapse](https://assets.publishing.service.gov.uk/media/5a7ca783ed915d6969f46688/0673.pdf) says of their advice: "These recommendations were never implemented." By February 27, 1995, the losses came to about £830 million, and the bank had failed.
 
@@ -606,6 +632,8 @@ COSO leaves the mix of ongoing and separate evaluations to management's judgment
 ## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
 
 On every audit, under both AU-C 315 and PCAOB AS 2110, the auditor must obtain an understanding of the entity's system of internal control. The auditor does not do this to grade the client's controls. The purpose is to identify and assess the **risks of material misstatement** and to design further audit procedures that respond to them. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence will be needed.
+
+<Picture name="audit" />
 
 The understanding covers all five components. Within control activities, the auditor identifies the specific controls that address risks of material misstatement at the assertion level, such as controls over significant risks, controls over journal entries, and controls the auditor plans to test. For those controls, the auditor **evaluates their design** and **determines whether they have been implemented** (that they exist and are being used), using inquiry together with observation, inspection, or a walkthrough. Inquiry alone is not enough. Older standards, and the blueprint, describe an implemented control as one that has been **placed in operation**; the two phrases mean the same thing. The auditor also identifies the IT applications involved and the general IT controls that address the risks arising from their use.
 

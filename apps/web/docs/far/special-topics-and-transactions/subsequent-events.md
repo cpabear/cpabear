@@ -5,6 +5,8 @@ description: "Subsequent events: recognized (Type I) and nonrecognized (Type II)
 
 # Subsequent Events
 
+<Picture name="courthouse" />
+
 Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. Accounting Standards Codification (ASC) 855 sorts them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
 
 ```drawing
@@ -26,6 +28,8 @@ fork
 | Most other entities | Date the financial statements are **available to be issued** | Required |
 
 There is one narrow exception among the other entities. A state or local government sometimes issues bonds to finance a specific third party, such as a hospital, that must repay them. If those bonds trade in a public market, the third party (a **conduit bond obligor**) evaluates events through the date its statements are **issued**, even though it is not an SEC filer. It still discloses that date.
+
+<Picture name="send-reports" />
 
 Financial statements are **available to be issued** when they are complete in a form and format that complies with generally accepted accounting principles (GAAP) and all approvals necessary for issuance have been obtained. An entity that is not an SEC filer must disclose the date through which it evaluated subsequent events and whether that date is the date the statements were issued or the date they were available to be issued.
 
@@ -92,6 +96,8 @@ A **recognized** (Type I, or adjusting) subsequent event provides **additional e
 | Customer bankruptcy caused by financial difficulty that existed at year-end | The receivable was already impaired |
 | Sale of inventory below cost, confirming a net realizable value (NRV) write-down | The decline in value existed at year-end |
 
+<Picture name="gavel" />
+
 Bear Co.'s fiscal year ends December 31. On February 10, before the financial statements are issued, a court rules that Bear Co. must pay \$250,000 to settle a lawsuit filed in October. Bear Co. had accrued \$150,000 at year-end.
 
 Because the lawsuit existed at December 31, this is a **Type I event**. Bear Co. increases the accrual by \$100,000 (\$250,000 - \$150,000), so the year-end statements report the \$250,000 liability:
@@ -103,9 +109,13 @@ Dr. Loss from litigation[lo]  100,000
 
 What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
 
-<RealExample logos="morgan-stanley" title="A cost added after the earnings were announced" />
+<RealExample logos="morgan-stanley" title="A cost added after the earnings were announced">
 
 Announcing the year's earnings does not end the evaluation period. Morgan Stanley announced its 2014 earnings on January 20, 2015. On February 25, before it had filed its Form 10-K, it raised its legal reserves by \$2.8 billion, mostly for a settlement with the Department of Justice over old mortgage business. That business was years old at December 31, 2014, so the cost went into 2014. It took \$2.7 billion, or \$1.35 a share, off the income that the company had already announced ([Form 10-K for 2014](https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/R32.htm)).
+
+</RealExample>
+
+<Picture name="new-roof" />
 
 The rule is not only for lawsuits. ASC 855 also covers assets that turn out to be worth less, such as inventory, and **estimated liabilities** that are settled after year-end, when the settlement is the end of something that was already going on before it. The adjustment can go either way. Suppose that Bear Co. accrued \$50,000 at year-end for repairs done in December, and the final bill arrives in February for \$45,000. The liability at year-end, and the expense, both come down by \$5,000.
 
@@ -190,17 +200,23 @@ A **nonrecognized** (Type II, or nonadjusting) subsequent event provides evidenc
 
 Income taxes are the trap in this list. A tax dispute about a prior-year position existed at year-end, so it looks like a Type I event. But ASC 740 measures tax positions and deferred taxes using the facts and the tax law in effect at the balance sheet date, and it records later changes in the period they occur. A settlement with the tax authority after year-end, or a new tax rate enacted after year-end, is therefore not recognized in the year-end statements; it is disclosed if significant.
 
+<Picture name="ski-warehouse" />
+
 On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of \$2,000,000. Polar Co.'s fiscal year ends December 31, and the financial statements have not yet been issued. The fire did not relate to conditions at December 31, so this is a **Type II event**. Polar Co. does **not** adjust its statements, but it **discloses** the event:
 
 > _Subsequent Event Disclosure:_ On January 25, a fire destroyed the Company's main warehouse, resulting in an estimated uninsured loss of approximately \$2,000,000. This event occurred after the balance sheet date and is not reflected in the accompanying financial statements.
 
-<RealExample logos="allstate" title="Wildfires just after year-end" />
+<RealExample logos="allstate" title="Wildfires just after year-end">
 
 The size of the loss does not change the answer. In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate, which insured some of them, had ended its year on December 31, 2024, and had not yet issued its statements. It estimated its losses at \$1.07 billion, after expected reinsurance, and disclosed them in a note rather than in its 2024 results ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/899051/000089905125000015/R11.htm)).
 
-<RealExample logos="1-800-flowers" title="A fire after year-end, and a note with no amount" />
+</RealExample>
+
+<RealExample logos="1-800-flowers" title="A fire after year-end, and a note with no amount">
 
 A company does not wait until it knows the amount. The year of 1-800-Flowers.com ended on June 28, 2026. On July 29, a fire at its building in Hebron, Ohio, damaged property, equipment, and inventory. Its report, signed on September 11, tells readers about the fire in a note, which gives no amount for the loss. The balance sheet did not change: "Because the event occurred after the balance-sheet date, no loss related to the fire has been recognized" ([Form 10-K for the year ended June 28, 2026](https://www.sec.gov/Archives/edgar/data/1084869/000108486926000029/R26.htm)).
+
+</RealExample>
 
 :::tip[Exam Tip]
 
@@ -223,9 +239,13 @@ buckets h=260
   - Type II: __=yellow disclose only__
 ```
 
-<RealExample logos="kodak" title="A customer failed in January, and the loss is December's" />
+<RealExample logos="kodak" title="A customer failed in January, and the loss is December's">
+
+<Picture name="failed-store" />
 
 Kodak sold to Kmart on credit. Kmart [filed for bankruptcy](https://sec.gov/Archives/edgar/data/56824/000095012402001856/k69258e10-k.txt) on January 22, 2002, three weeks after Kodak's year had ended. Kodak's [report for 2001](https://www.sec.gov/Archives/edgar/data/0000031235/000003123502000002/ek10-k2001.txt) was not out yet: it is dated March 20. Kodak put a charge of \$20 million into the last quarter of 2001, "to provide for the potential uncollectible amounts due from Kmart". The case is older than today's rules for expected credit losses, but the question is the same: was the customer already in trouble at year-end?
+
+</RealExample>
 
 ASC 855 itself no longer lists a customer's bankruptcy among its examples of recognized events. The standard that brought in expected credit losses, [ASU 2016-13](https://storage.fasb.org/ASU%202016-13.pdf), took the example out. The answer for a customer like Kmart stays as it was: facts about that customer that were already there at year-end, such as falling sales or late payments, still go into the year-end allowance, even if the company learns of them later ([SEC staff remarks](https://www.sec.gov/news/speech/speech-vaughn-121018), December 2018). A change in expected losses that comes from something new after year-end does not.
 
@@ -264,6 +284,8 @@ For the allowance, as for other estimates, ask when the condition arose, not whe
 </MultipleChoice>
 
 ### Pro Forma Financial Data {/* #pro-forma-financial-data */}
+
+<Picture name="bond" />
 
 A note that describes a nonrecognized event in words is usually enough. Occasionally, though, an event after year-end is so significant that readers cannot judge it without numbers: a bond issue that doubles the company's debt, say, or an acquisition of a business larger than the company itself. For such an event, ASC 855 says the disclosure may best be made with **pro forma financial data**.
 
@@ -350,6 +372,8 @@ The stock dividend and the share sale are both nonrecognized subsequent events, 
 
 ### Gain Contingencies Resolved After Year-End {/* #gain-contingencies-resolved-after-year-end */}
 
+<Picture name="handshake" />
+
 The Type I rule has a one-sided limit. A lawsuit in which the company is the **defendant** is a loss contingency, and a settlement after year-end is evidence about an obligation that existed at the balance sheet date, so the accrual is adjusted. A lawsuit in which the company is the **plaintiff** is a gain contingency, and gain contingencies are not recognized until they are **realized**. A settlement reached after year-end is realized after year-end, so it is not recognized in the year-end statements, even though the suit existed at the balance sheet date. The company discloses it as a subsequent event, and the gain is recognized in the period of the settlement.
 
 The asymmetry comes from ASC 450 itself: reflecting a gain contingency in the statements might recognize income before it is realized, while a loss that existed at year-end belongs in the year-end statements once its amount is known.
@@ -387,6 +411,8 @@ The customer's suit arose from a product failure in Year 1, so the February cour
 </MultipleChoice>
 
 ### Cash Dividends Declared After Year-End {/* #cash-dividends-declared-after-year-end */}
+
+<Picture name="shareholders" />
 
 A cash dividend becomes a liability on the date the board **declares** it, not on the record date or the payment date. That date decides how a dividend near year-end is reported.
 
@@ -428,6 +454,8 @@ A cash dividend is a liability from its declaration date. The December 10 divide
 
 ### Plans to Sell an Asset After Year-End {/* #plans-to-sell-an-asset-after-year-end */}
 
+<Picture name="handover" />
+
 A long-lived asset is classified as held for sale only when a list of criteria is met, beginning with management's commitment to a plan to sell it. When the criteria are first met **after** the balance sheet date but before the statements are issued (or available to be issued), the decision is a new development, not evidence about year-end. ASC 360 therefore keeps the asset **held and used** in the year-end statements: it stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell.
 
 The plan is disclosed instead. The notes describe the facts and circumstances leading to the expected sale and its expected manner and timing. The asset is reclassified as held for sale in the period the criteria are met, when depreciation stops and the asset is measured at the lower of its carrying amount and its fair value less costs to sell.
@@ -455,11 +483,13 @@ When the criteria for held-for-sale classification are first met after the balan
 
 New shares can appear after year-end in two ways, and only one of them reaches back into last year's statements.
 
+<Picture name="split-share" />
+
 In a **stock split** or a **stock dividend**, nobody pays for the new shares. The same company is cut into more pieces, so EPS is restated for every period presented, as if the shares had always been there. A company that files with the SEC also gives the change retroactive effect in its balance sheet, which shows the new number of shares, and a note explains it and gives its date (SEC [Staff Accounting Bulletin Topic 4.C](https://www.sec.gov/interps/account/sabcodet4.htm)).
 
 In a **sale of shares**, the buyers bring in cash. That is new financing, a nonrecognized event. The year-end balance sheet shows neither the cash nor the shares, and the new shares are not in the year's EPS. The company discloses the sale if it matters.
 
-<RealExample logos="amc" title="More new shares in January than there were in December" />
+<RealExample logos="amc" title="More new shares in January than there were in December">
 
 The size of a sale does not change that. AMC Entertainment closed its books for 2020 on December 31. In January 2021, it sold 187 million new Class A shares for about \$597 million before fees. It had 173 million Class A shares outstanding at year-end, so it sold more than there had been. None of it is in the balance sheet for 2020. It is in a note called Subsequent Events ([Form 10-K for 2020](https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-21-000006/0001411579-21-000006.pdf), Note 17).
 
@@ -472,6 +502,8 @@ columns h=300
 - gray Outstanding, // December 31, 2020 | 173
 - green Sold in // January 2021 | 187
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01508">
 
@@ -491,6 +523,8 @@ New shares reach back into the year-end statements only when nobody pays for the
 </MultipleChoice>
 
 ### Debt Refinanced or a Covenant Waived After Year-End {/* #debt-refinanced-or-waived-after-year-end */}
+
+<Picture name="note-swap" />
 
 Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities-and-contingencies.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
 
@@ -603,6 +637,8 @@ The fire, the split, and the new shares go into the notes, in words such as thes
 >
 > _Stock split:_ On February 10, Year 2, the Company split its common stock two for one. All share and per-share amounts reflect the split.
 
+<Picture name="bank-waits" />
+
 The notes about debt say what happened there too: the terms of the new loan, and the amount and the length of the bank's waiver.
 
 The last lawsuit is the same kind of event as the first one. Only the date is different. It was settled after the statements were issued, so the extra \$15,000 is a change in estimate, a loss of Year 2. It is not an error, because \$20,000 was the best estimate that Panda could make with what it knew.
@@ -674,6 +710,8 @@ Each event needs its own answer. The customer's trouble began in August, so its 
 ---
 
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
+
+<Picture name="weigh-dates" />
 
 Financial statements are sometimes **reissued** after they were first issued, for example when they are included in a later filing or presented again as comparative statements. In reissued statements, the entity does **not** recognize events that occurred between the original issuance date (or available-to-be-issued date) and the reissuance date, unless GAAP or regulatory requirements call for the adjustment.
 

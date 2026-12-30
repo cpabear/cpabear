@@ -5,6 +5,8 @@ description: "Audit sampling basics: populations, statistical and nonstatistical
 
 # Audit Sampling Concepts
 
+<Picture name="picks-few" />
+
 No auditor examines every invoice, paycheck, and receivable. Instead, the auditor tests part of a population and uses the results to reach a conclusion about the whole. That shortcut is what makes an audit affordable, but it carries a cost: the part tested may not look like the whole. This chapter explains what counts as audit sampling, how the auditor matches the sampling method to the procedure, how to choose the population to sample, and the risks that come with drawing conclusions from a sample. The next two chapters apply these ideas to tests of controls and to tests of details.
 
 ---
@@ -12,6 +14,8 @@ No auditor examines every invoice, paycheck, and receivable. Instead, the audito
 ## What Counts as Audit Sampling {/* #what-counts-as-audit-sampling */}
 
 **Audit sampling** is applying an audit procedure to less than 100% of the items in a population so that the items selected are expected to be representative, and then using the results to reach a conclusion about the entire population. The key word is *representative*: the auditor projects what the sample shows onto the items that were never looked at.
+
+<Picture name="overtime" />
 
 Not every selection of fewer than all items is sampling. When the auditor tests every item over \$50,000 in an account, or every journal entry posted on a weekend, the auditor is **selecting specific items**. The results tell the auditor about those items only; they are not projected to the rest of the population. If the remaining items could still hold a material misstatement, the auditor may sample them separately or apply other procedures.
 
@@ -44,6 +48,8 @@ The 2027 blueprint frames the choice in two pairs: the sampling method (attribut
 |---|---|---|---|
 | **Test of controls** | **Attribute sampling** | The rate of deviation from a control (a yes/no characteristic) | Is the control operating effectively enough to rely on? |
 | **Test of details** | **Variables sampling** (classical variables sampling or probability-proportional-to-size sampling) | The dollar amount of misstatement | Is the account balance or class of transactions materially misstated? |
+
+<Picture name="stamp" />
 
 Attribute sampling counts how often something happens. Each purchase order either carries the required approval or it does not. Variables sampling measures how much: each receivable is overstated by some number of dollars, or it is not misstated at all. A single sample can serve both purposes (a **dual-purpose test**), such as examining an invoice for approval and for the correct amount, but the auditor evaluates the deviation rate and the dollar misstatements separately.
 
@@ -114,6 +120,8 @@ To test completeness, the auditor samples from a population that would contain t
 
 ### What Counts as a Misstatement or Deviation {/* #what-counts-as-a-misstatement-or-deviation */}
 
+<Picture name="check" />
+
 What counts as a misstatement (or, in a test of controls, a deviation) depends on the **objective** of the procedure, so the auditor defines it before testing begins. Suppose the auditor confirms Bear Co.'s receivables to test their **existence**. A payment that a customer mailed before year-end and that Bear received a few days after is not a misstatement: the receivable still existed at year-end. A payment posted to the wrong customer's account does not change total receivables, so it is not a misstatement for this test either, although it may matter elsewhere, for example in assessing fraud risk or the allowance for credit losses. A balance billed for goods that were never shipped is a misstatement.
 
 ```drawing
@@ -129,6 +137,8 @@ Some selected items cannot be tested as planned. AU-C 530 gives two rules:
 
 - If the procedure **does not apply** to a selected item, such as a properly voided check in a test of whether payments were approved, the auditor performs the procedure on a **replacement** item.
 - If the auditor **cannot perform** the designed procedure or a suitable alternative on a selected item, for example because the supporting documents have been lost, the auditor treats the item as a **deviation** in a test of controls or a **misstatement** in a test of details.
+
+<Picture name="cash" />
 
 An unanswered confirmation is not, by itself, an item that cannot be tested: the auditor turns to alternative procedures, such as examining cash received after year-end and the documents behind it. Only when no suitable alternative works does the item count as a misstatement. The auditor also considers whether the reason an item could not be tested points to a risk of fraud.
 
@@ -270,6 +280,8 @@ A sample that lacks either one is nonstatistical. An auditor who picks items wit
 
 Statistical sampling helps the auditor design an efficient sample, measure how much evidence the sample provides, and state the sampling risk in numbers, which helps when a conclusion has to be defended. Its costs are the training, software, and effort that random selection and formal evaluation require. Neither approach gives better evidence: properly applied, both are acceptable.
 
+<Picture name="hospital" />
+
 The government's [yearly estimate of improper Medicare payments](https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf) shows what a statistical technique adds. The one for fiscal 2026 covers about \$464 billion of claims that traditional Medicare paid. Rather than check every claim, the government reviewed 37,551 claims drawn at random and estimated that 7.32% of the dollars, about \$34 billion, were paid improperly. Because the sample was statistical, the estimate comes with a measure of its own sampling risk: the government is 95% confident that the true rate is between 6.8% and 7.8%. (Improper does not mean fraudulent: about two thirds of that amount was missing or incomplete paperwork.)
 
 **Example:** The auditor of Polar Inc. selects 80 receivable balances with a random number generator and finds \$3,200 of overstatements. It projects them to the population and compares the projection with tolerable misstatement using its judgment, without computing an allowance for sampling risk. The selection was random, but the evaluation was not statistical, so the sample is nonstatistical. To make it statistical, the auditor would evaluate the results with a technique that measures sampling risk, such as PPS or classical variables sampling.
@@ -305,6 +317,8 @@ Under AU-C 530, statistical sampling has two characteristics: random selection o
 ## Sampling Risk and Nonsampling Risk {/* #sampling-risk-and-nonsampling-risk */}
 
 **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. It exists only because the auditor looked at a sample. Larger samples reduce it, and testing 100% of the items eliminates it.
+
+<Picture name="misses-blank" />
 
 **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem (vouching recorded payables will never find an unrecorded one), misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for nonsampling risk. Adequate planning, supervision, and the firm's quality management reduce it.
 
@@ -447,6 +461,8 @@ The confidence level, or reliability level, is the complement of the effectivene
 #### Setting the Acceptable Risk {/* #setting-the-acceptable-risk */}
 
 The confidence level is a judgment, and it depends on how much the auditor is relying on the sample.
+
+<Picture name="dana-signs" />
 
 In a **test of controls**, the sample is usually the main evidence that the control operated effectively, so auditors accept only a low risk of assessing control risk too low, commonly 5% or 10%.
 

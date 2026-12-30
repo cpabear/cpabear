@@ -148,8 +148,10 @@ type Heading = {
   line: number;
 };
 
+/** A hash of a text, without the pictures beside it, which say nothing. */
 export function hash(text: string): string {
   const normalized = text
+    .replace(/^<Picture\b[^>]*\/>$/gm, "")
     .split("\n")
     .map((line) => line.trimEnd())
     .join("\n")

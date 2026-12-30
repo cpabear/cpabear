@@ -7,6 +7,8 @@ description: "A CPA's liability to clients and third parties, negligence and fra
 
 ## Introduction {/* #introduction */}
 
+<Picture name="edith" />
+
 When a CPA agrees to prepare a return or give tax advice, the engagement creates legal duties beyond the tax rules themselves. A client who is harmed by poor work can sue under **contract** or **tort** law, and in some states so can third parties who relied on the work. Separate rules protect what the client tells the CPA: confidentiality duties, privacy laws, and a limited privilege for tax advice. The REG blueprint frames these topics from the tax return preparer's point of view, and so does this chapter. (Liability under the federal securities laws is not in the REG blueprint, so it is not covered here.)
 
 ---
@@ -40,6 +42,8 @@ To recover for breach of contract, Grizzly must prove the contract, the firm's b
 
 ### Negligence {/* #negligence */}
 
+<Picture name="dominoes" />
+
 Negligence is the most common claim against tax preparers. The client must prove four elements:
 
 1. **Duty:** the CPA owed the client a duty to perform with the skill and care of a reasonably competent tax practitioner.
@@ -63,9 +67,13 @@ fork
 - (end) The CPA may be liable for it
 ```
 
-<RealExample logos="pwc" title="An auditor found negligent" />
+<RealExample logos="pwc" title="An auditor found negligent">
+
+<Picture name="failed-bank" />
 
 The same four elements decide a claim against an auditor. Colonial Bank failed in August 2009, after a fraud by its largest customer and some of the bank's own employees that its auditor, PwC, had missed for years. The FDIC, which had taken over the bank, sued PwC in the bank's place. In December 2017, a federal judge found PwC negligent, and in July 2018 the judge [ordered it to pay \$625 million](https://www.housingwire.com/wp-content/uploads/media/files/Editorial/Documents/FDIC-TBW-Colonial-decision.pdf). PwC [settled for \$335 million](https://www.fdic.gov/news/press-releases/2019/pr19019.html) in March 2019, before any appeal was decided.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00081">
 
@@ -109,6 +117,8 @@ Fraud requires a material misrepresentation, made with knowledge of its falsity 
 
 ### Defenses {/* #defenses */}
 
+<Picture name="shield" />
+
 A CPA sued by a client typically argues one or more of the following:
 
 - **No breach:** the work met the standard of a reasonably competent practitioner.
@@ -148,9 +158,13 @@ A client's own fault is a defense to a negligence claim, and its effect depends 
 
 ### The Scope of the Engagement {/* #the-scope-of-the-engagement */}
 
+<Picture name="contract" />
+
 A CPA's duty to a client reaches as far as the work the CPA agreed to do, which is why a written **engagement letter** matters. It states the services, the returns and periods covered, what the client must provide, and what the CPA will not do. A CPA engaged only to prepare tax returns has not agreed to audit the client's books, so the CPA generally has no duty to search for errors or theft beyond what the return work involves.
 
 That limit has an important exception. A CPA who **notices signs of a problem** during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, a New York case from the early 1970s, accountants with no written engagement letter said they had been hired only to write up the client's books. The court held them liable for failing to tell the client about missing invoices they had noted in their working papers, which would have exposed the managing agent's theft. The case shows both points: without a letter, a court decides the scope of the engagement from the evidence, and even a limited engagement carries a duty to report what the CPA sees.
+
+<Picture name="pocket" />
 
 What the CPA owes for staying silent follows from causation. Say that a bookkeeper has already stolen \$30,000 when, in May, the CPA who prepares the client's return notices large checks with no invoices. The CPA tells nobody, and the bookkeeper takes another \$24,000 before the client finds out in November. A warning in May would have stopped only the second amount, so that is the loss the silence caused.
 
@@ -231,6 +245,8 @@ svg h=900 w=820
 <g><circle cx="410" cy="656" r="190" fill="var(--tint)" stroke="var(--green)" stroke-width="5" /><text x="410" y="636" text-anchor="middle" font-weight="500">Ultramares</text><text class="ax" x="410" y="682" text-anchor="middle">A bank the CPA</text><text class="ax" x="410" y="726" text-anchor="middle">knew by name</text></g>
 ```
 
+<Picture name="rubber" />
+
 The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." The claim for fraud, though, could go on.
 
 For **fraud** or constructive fraud, these limits fall away. A CPA who commits fraud is liable to any third party who reasonably relied on the work and was harmed.
@@ -265,6 +281,8 @@ Under the majority Restatement approach, a CPA is liable for negligence to the c
 ### Duties to Protect Client Information {/* #duties-to-protect-client-information */}
 
 Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure brings a civil penalty under §6713 and can be a crime under §7216 (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
+
+<Picture name="locked-files" />
 
 Federal privacy law adds an obligation to **safeguard** client data. Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so they must protect the security and confidentiality of client information and maintain a written information security plan. Under the Federal Trade Commission's Safeguards Rule, a preparer must also notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers.
 
@@ -310,9 +328,13 @@ buckets h=210
   - Not protected
 ```
 
-<RealExample logos="valero" title="Tax papers that were not privileged" />
+<RealExample logos="valero" title="Tax papers that were not privileged">
+
+<Picture name="refinery" />
 
 Those limits have decided real disputes. The oil refiner Valero claimed \$105 million of losses in 2002, from a plan that it had worked out with its accountants, Arthur Andersen. The IRS ordered Andersen to hand over its papers, and Valero said that they were privileged. In 2009, a federal appeals court [let the IRS have the papers still in dispute](https://static.case.law/f3d/569/html/0626-01.html). The privilege, it explained, does not reach return preparation, accounting work, or written advice that promotes a tax shelter.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00088">
 
@@ -351,6 +373,8 @@ cards
 - ![lawyer] The attorney ;; Gives // the advice
 - ![laptop] The CPA ;; Helps // the attorney
 ```
+
+<Picture name="explains-books" />
 
 Three points decide whether the privilege applies:
 
@@ -400,10 +424,14 @@ Working papers a CPA prepares during an engagement belong to the CPA, who must k
 
 #### IRS Summonses for Working Papers {/* #irs-summonses-for-working-papers */}
 
+<Picture name="investigators" />
+
 Owning the working papers does not let a CPA keep them from the IRS. The IRS may **summon** books, records, papers, and testimony from anyone who holds information relevant to a taxpayer's liability, including the taxpayer's CPA, and the AICPA Code's exception for a valid subpoena or summons lets the CPA comply without breaching confidentiality. Two Supreme Court cases close off the arguments clients most often raise:
 
 - **No accountant work-product privilege.** In *United States v. Arthur Young & Co.* (1984), the Court held that an independent auditor's **tax accrual workpapers**, the analysis supporting the reserve for income taxes in the client's financial statements, are not protected by any work-product privilege for accountants, so the IRS may summon them.
 - **The Fifth Amendment is personal.** In *Couch v. United States* (1973), the Court held that a taxpayer cannot use the privilege against self-incrimination to stop the IRS from summoning records the taxpayer had given an accountant. The privilege protects a person from being compelled to testify against himself. It does not travel with the documents, and a summons to the accountant compels nothing from the taxpayer.
+
+<Picture name="cabinet-guard" />
 
 Privileges that do exist still apply: tax advice protected by §7525 in a noncriminal matter, or communications covered by a Kovel arrangement, can be withheld even when the IRS issues a summons.
 

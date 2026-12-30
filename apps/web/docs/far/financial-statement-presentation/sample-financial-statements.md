@@ -5,6 +5,8 @@ description: "A full set of sample financial statements for one company, showing
 
 # Sample Financial Statements
 
+<Picture name="linked-pages" />
+
 The earlier chapters in this part take the financial statements one at a time. This chapter puts them side by side, because on the exam and in practice they are never read alone: net income on the income statement is a line in retained earnings, the change in cash on the balance sheet is the bottom line of the statement of cash flows, and the notes explain the amounts on every page.
 
 The chapter starts with a complete, two-year set of statements for Bear Co., a wholesaler of outdoor gear: balance sheets, income statements, statements of comprehensive income, statements of changes in stockholders' equity, statements of cash flows, and selected notes. Every amount ties to the others, and a walkthrough after the statements traces each tie. The chapter ends with condensed statements from the latest annual reports of four public companies, Apple, Costco, JPMorgan Chase, and Consolidated Edison, to show what real statements look like and how a company's industry shapes them. A task-based simulation often hands you a trial balance or a partly finished statement, so it pays to know what a finished set looks like.
@@ -12,6 +14,8 @@ The chapter starts with a complete, two-year set of statements for Bear Co., a w
 ---
 
 ## Bear Co.'s Financial Statements {/* #bear-cos-financial-statements */}
+
+<Picture name="warehouse" />
 
 Bear Co. reports on the calendar year. Its statements are **comparative**: each shows the current year (Year 2) in the first column and the prior year (Year 1) in the second, so a reader can see what changed. GAAP encourages comparative statements, and the SEC requires them of public companies.
 
@@ -88,6 +92,8 @@ Total liabilities and stockholders' equity | $5,025,000 | $4,298,000
 ===
 ```
 
+<Picture name="loan" />
+
 A few conventions are worth noticing. A dollar sign appears on the first amount in each column and on the totals, not on every line. A single rule means the amounts above it are about to be added, and a double rule marks a final total. The **current portion of long-term debt**, \$120,000, is the part of Bear's debt due within a year of the balance sheet date: \$100,000 on the term loan and \$20,000 on the new note. The rest is long-term. The **commitments and contingencies** caption has no amount. It points readers to Note 6, which describes a lawsuit that Bear has not accrued (see [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md)). **Treasury stock** is subtracted at cost, as the last component of equity.
 
 <MultipleChoice id="MCQ-FAR-00977">
@@ -148,6 +154,8 @@ Earnings per share, basic and diluted | $2.90 | $2.55
 ===
 Weighted-average shares outstanding | 203,750 | 200,000
 ```
+
+<Picture name="shares" />
 
 General and administrative expenses include depreciation (\$180,000 and \$160,000), amortization of the patent (\$20,000 each year), and credit loss expense (\$36,000 and \$30,000). Bear's shares are publicly traded, so it reports **earnings per share** on the face of the statement. Year 2's weighted-average shares are 200,000 + 10,000 × 6/12 - 5,000 × 3/12 = 203,750, and \$591,000 ÷ 203,750 = \$2.90. Bear has no potentially dilutive securities, so basic and diluted EPS are the same (see [Basic EPS](../specialized-reporting/public-company-reporting.md#basic-eps)).
 
@@ -235,6 +243,8 @@ Cash dividends, $1.20 per share | | | (246,000) | | | (246,000)
 Balance, December 31, Year 2 | $210,000 | $1,190,000 | $1,966,000 | $16,500 | $(225,000) | $3,157,500
 ===
 ```
+
+<Picture name="buy-back" />
 
 Read across a row to see what one event did to each component: the stock issue added \$10,000 at par to common stock and the other \$390,000 to additional paid-in capital. Read down a column to see the roll-forward of one balance. The Net income and Other comprehensive income rows come straight from the two statements before this one, and the Year 2 balances are the equity lines on the balance sheet. The dividend is \$1.20 on the 205,000 shares outstanding when it was declared: 210,000 issued less 5,000 in the treasury. Treasury shares receive no dividends.
 
@@ -386,6 +396,8 @@ Start with net income of \$591,000. Add depreciation, amortization, and deferred
 
 ### Selected Notes {/* #selected-notes */}
 
+<Picture name="notes" />
+
 A complete set of statements includes notes, and a real set runs to many pages (see [Notes to Financial Statements](./notes-to-financial-statements.md)). These are the notes behind the amounts above, shortened.
 
 **Note 1: Summary of significant accounting policies.** Bear sells outdoor gear to retailers and recognizes revenue when it ships the goods, the point at which control passes to the customer. Inventories are stated at the lower of cost (first-in, first-out) and net realizable value. Property, plant, and equipment is stated at cost and depreciated by the straight-line method over 30 years for buildings and 5 to 10 years for equipment. The patent is amortized by the straight-line method over its 10-year useful life. Available-for-sale debt securities are stated at fair value, with unrealized gains and losses, net of tax, reported in other comprehensive income.
@@ -481,6 +493,8 @@ Total income tax expense is current tax expense plus deferred tax expense. The d
 
 ## How the Statements Tie Together {/* #how-the-statements-tie-together */}
 
+<Picture name="magnifier" />
+
 The statements are built from one set of accounts, so they have to agree with each other. Checking that they do is the fastest way to find an error in a set you have prepared, and many simulations are built on exactly these links. There are three kinds of ties.
 
 **Flows from one statement to the next.** Net income from the income statement is the first line of the statement of comprehensive income, the net income row of the retained earnings column, and the first line of operating activities. OCI goes to the AOCI column. The ending balances in the statement of changes in equity are the equity lines on the balance sheet, and the ending cash on the statement of cash flows is the cash on the balance sheet.
@@ -565,6 +579,8 @@ small OCI is other comprehensive income, and AOCI is its running total
 
 The AFS securities sold had a carrying amount of \$110,000, their fair value at the end of Year 1, which is what they sold for.
 
+<Picture name="cash" />
+
 **Working capital in the indirect method.** Each change in a current operating asset or liability on the balance sheet appears in operating activities: accounts receivable, net, rose \$74,000 (from \$575,000 to \$649,000), so \$74,000 of sales were not yet collected and are subtracted; accounts payable rose \$60,000, so \$60,000 of purchases had not been paid and the increase is added. The same changes, run the other way, give the direct method's figures. For example, Bear collected \$5,890,000 from customers: the \$600,000 of gross receivables at the start of the year, plus sales of \$6,000,000, less \$30,000 written off, less the \$680,000 still owed at year-end.
 
 ```drawing
@@ -585,9 +601,11 @@ Work from the balance sheet. If assets do not equal liabilities plus equity, rol
 
 :::
 
-<RealExample logos="spirit-airlines" title="The right total, from the wrong sections" />
+<RealExample logos="spirit-airlines" title="The right total, from the wrong sections">
 
 A set can also tie and still be wrong. In March 2020, Spirit Airlines said that its 2019 statement of cash flows had \$142.1 million in the wrong section. When it was corrected, cash provided by operating activities went from \$409.2 million to \$551.3 million, and cash used in investing activities from \$314.8 million to \$456.9 million. The decrease in cash was \$25.8 million both times, so the bottom line gave no sign of the error ([Form 10-K/A for 2019](https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf), Note 22). A total that agrees proves the total, not the lines above it.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00985">
 
@@ -627,13 +645,15 @@ Accumulated depreciation increases by depreciation expense and decreases when an
 
 ## Real Companies' Statements {/* #real-companies-statements */}
 
+<Picture name="report" />
+
 Every company that files with the SEC includes its audited statements in its annual report on Form 10-K, which anyone can read free on the SEC's EDGAR website (see [Form 10-K](../specialized-reporting/public-company-reporting.md#form-10-k-annual-report)). The statements below come from four companies' latest 10-Ks: [Apple](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm) and [Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm) for their fiscal years ended in 2026, and [JPMorgan Chase](https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm) and [Con Edison](https://www.sec.gov/Archives/edgar/data/1047862/000104786226000031/ed-20251231.htm) for calendar 2025. They are condensed to fit: some lines are combined and some captions shortened, but every total is as filed, in millions of dollars.
 
 Two things stand out before you read a single number. Real statements are **consolidated**, combining the parent and every company it controls. And a fiscal year need not end on December 31: Apple's ends on the last Saturday of September and Costco's on the Sunday nearest the end of August, so both report 52- or 53-week years.
 
 ### Apple {/* #apple */}
 
-<RealExample logos="apple" title="Products and services on separate lines" />
+<RealExample logos="apple" title="Products and services on separate lines">
 
 Apple designs and sells iPhones, Macs, and other devices, and sells services such as the App Store, iCloud, and AppleCare. SEC rules require a company to show each class of revenue that is more than 10% of the total, such as sales of products and revenue from services, as its own line, with its own cost. Services are about a quarter of Apple's sales, so Apple shows them separately, and the split shows how different the two businesses are: products earn a gross margin of about 39%, services about 76%.
 
@@ -706,6 +726,8 @@ Other comprehensive income/(loss), net of tax:
 Total comprehensive income | $131,324 | $113,611
 ===
 ```
+
+<Picture name="far/1.5/shred-shares" />
 
 The balance sheet is classified, like Bear's. Two lines are unusual. **Vendor non-trade receivables** are amounts owed to Apple by the contract manufacturers that assemble its products: Apple buys components and sells them to these manufacturers, then buys back the finished goods. And Apple's equity has no treasury stock. Apple retires the shares it buys back and charges their cost against retained earnings, and years of buybacks larger than its earnings left an **accumulated deficit** at the end of fiscal 2025, even though Apple is among the most profitable companies in the world. Total equity stayed positive, because paid-in capital was larger than the deficit.
 
@@ -819,6 +841,8 @@ Cash, cash equivalents, and restricted cash, ending balances | $36,305 | $35,934
 ===
 ```
 
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00987">
 
 Panda Industries settles the restricted stock units that vest for its employees on a net basis: it withholds shares worth \$400,000 from the shares it delivers and pays \$400,000 in cash to the taxing authorities for the employees' withholding taxes. How should Panda report the \$400,000 payment in its statement of cash flows?
@@ -838,7 +862,9 @@ When a company withholds shares from a vesting award to cover the employee's tax
 
 ### Costco {/* #costco */}
 
-<RealExample logos="costco" title="Membership fees on a line of their own" />
+<RealExample logos="costco" title="Membership fees on a line of their own">
+
+<Picture name="member-card" />
 
 Costco runs membership warehouse clubs. It shows **membership fees** as a separate line of revenue, recognized ratably over the one-year membership period, and the fees collected but not yet earned are a current liability, **deferred membership fees**. Membership fees are only 2% of Costco's revenue, but they equal about half of its operating income, because Costco prices its merchandise to earn a gross margin of only about 11%. Its income statement has no gross profit line: merchandise costs are simply the first of its operating expenses.
 
@@ -970,6 +996,8 @@ Cash and cash equivalents, end of year | $20,207 | $14,161
 ===
 ```
 
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00988">
 
 Polar Inc. operates warehouse clubs and charges an annual membership fee of \$60, collected in advance, which lets a member shop for one year. On October 1, Year 2, 20,000 members paid their fees, and none of the memberships was canceled. What amounts should Polar report as membership fee revenue for Year 2 and as deferred membership fees in its December 31, Year 2, balance sheet, respectively?
@@ -991,7 +1019,9 @@ The fees total 20,000 × \$60 = \$1,200,000. Membership gives the right to shop 
 
 Apple and Costco both sell goods, so their statements share a shape with Bear's. A bank and a regulated utility look quite different, because their businesses are different.
 
-<RealExample logos="jpmorgan-chase" title="A bank's income statement" />
+<RealExample logos="jpmorgan-chase" title="A bank's income statement">
+
+<Picture name="bank" />
 
 JPMorgan Chase is a bank, and a bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So its income statement leads with revenue from fees and trading, then reports **interest income**, **interest expense**, and their difference, **net interest income**, which together make **total net revenue**. There is no cost of goods sold. The **provision for credit losses**, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line, because it is one of a bank's largest and most closely watched costs.
 
@@ -1083,7 +1113,11 @@ Total liabilities and stockholders' equity | $4,424,900 | $4,002,814
 ===
 ```
 
-<RealExample logos="con-edison" title="A utility's income statement" />
+</RealExample>
+
+<RealExample logos="con-edison" title="A utility's income statement">
+
+<Picture name="power-plant" />
 
 Con Edison delivers electricity, gas, and steam in and around New York City at rates set by its regulators. Its revenues are reported by service, and its largest operating costs are the power and gas it buys for its customers. **Taxes other than income taxes**, mostly property taxes on its plant, are 22% of its revenues. Interest is reduced by an **allowance for borrowed funds used during construction**, the utility version of capitalized interest: interest on money borrowed to build plant is added to the plant's cost instead of being expensed.
 
@@ -1204,6 +1238,8 @@ Total liabilities and shareholders' equity | $74,603 | $70,562
 ===
 ```
 
+</RealExample>
+
 Set side by side, the four companies' statements show how much an industry shapes the numbers:
 
 | | Apple | Costco | JPMorgan Chase | Con Edison |
@@ -1216,6 +1252,8 @@ Set side by side, the four companies' statements show how much an industry shape
 | **Net income ÷ revenue** | 28% | 3% | 31% of total net revenue | 12% |
 | **PP&E ÷ total assets** | 13% | 40% | Under 1% | 74% |
 | **Equity ÷ total assets** | 28% | 40% | 8% | 32% |
+
+<Picture name="bulk-cart" />
 
 Costco earns 3 cents on each dollar of sales and Apple 28, yet both are highly profitable businesses: Costco's sales are more than three times its assets, while Apple earns a high margin and its sales are a little more than its assets. Con Edison's plant and JPMorgan Chase's loans show where each business keeps its capital. When an exam question gives you a set of statements, the shape of the balance sheet and the lines on the income statement tell you what kind of entity you are dealing with.
 

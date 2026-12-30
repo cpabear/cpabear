@@ -7,6 +7,8 @@ description: "Permanent and temporary book-tax differences, and how Schedules M-
 
 ## Introduction {/* #introduction */}
 
+<Picture name="ledger" />
+
 A corporation keeps two sets of numbers. Its books follow **GAAP**, which aims to measure economic performance, while its tax return follows the **Internal Revenue Code**, which serves other goals, such as raising revenue and encouraging investment. The gap between **book income** and **taxable income** is reconciled on **Schedule M-1** or **Schedule M-3** of Form 1120. The REG blueprint asks you to classify each difference as **permanent** or **temporary**, compute the adjustments, and find them by reviewing a trial balance. This chapter explains the two kinds of differences, walks through the M-1 and M-3 formats, and finishes with a checklist for reviewing a trial balance and the traps the exam likes to set.
 
 ---
@@ -45,9 +47,13 @@ The Schedule M-3 requirement for Form 1120 turns on total assets at the end of t
 
 A **permanent difference** is an item that is counted for book purposes but never for tax purposes, or the reverse. It never reverses. Permanent differences change the corporation's effective tax rate, but they do **not** create deferred tax assets or liabilities.
 
-<RealExample logos="facebook" title="A settlement that it did not expect to deduct" />
+<RealExample logos="facebook" title="A settlement that it did not expect to deduct">
+
+<Picture name="social-phone" />
 
 Facebook had a large one in 2019. It recorded \$5.0 billion of expense for its settlement with the Federal Trade Commission, and said that it did not expect to deduct it. The books had an expense that the return never would, so nothing was left to even out later. Instead, it added 4.5 percentage points to the company's effective tax rate for the year, according to its [2019 Form 10-K](https://www.sec.gov/Archives/edgar/data/1326801/000132680120000013/fb-12312019x10k.htm). (Other items moved the rate too, some up and some down.)
+
+</RealExample>
 
 | Permanent Difference | Book Treatment | Tax Treatment | M-1 Adjustment |
 |---|---|---|---|
@@ -81,6 +87,8 @@ buckets h=210
   - Proceeds: normally __not taxed__
   - Premiums: not deducted
 ```
+
+<Picture name="check" />
 
 The **dividends-received deduction** is also a permanent difference. Because it is a special deduction taken after the line where Schedule M-1 ends, it does not appear in the M-1 reconciliation.
 
@@ -136,6 +144,8 @@ Stock-based pay produces one difference of each kind. On the books, a corporatio
 
 An **incentive stock option** (ISO) gives the corporation no deduction, as long as the employee holds the shares for the required periods. Its book expense is a **permanent** difference, added back on Schedule M-1 and never reversed. (If the employee sells the shares early, in a disqualifying disposition, the corporation deducts the ordinary income the employee recognizes.)
 
+<Picture name="share-price" />
+
 A **nonqualified stock option** (NQSO) gives the corporation a deduction in the year the employee exercises it, equal to the spread (the value of the shares at exercise minus the exercise price) that the employee reports as wages. While the option vests, its book expense is added back, a **temporary** difference that reverses when the deduction is taken. The deduction rarely equals the total book expense, because the spread depends on the stock price at exercise rather than the option's value at grant, and the part that differs never reverses.
 
 > **Example:** In 2026, Polar Co. records \$60,000 of stock option expense: \$40,000 for nonqualified options and \$20,000 for incentive stock options, none yet exercised. Polar adds back all \$60,000 on Schedule M-1. The \$20,000 is permanent. The \$40,000 is temporary: Polar will deduct the spread when the nonqualified options are exercised.
@@ -187,6 +197,8 @@ The book expense for a nonqualified option is not deductible; instead, the corpo
 
 #### From Grant to Exercise {/* #from-grant-to-exercise */}
 
+<Picture name="balloon" />
+
 One award can take years to play out, so follow it from the day it is granted. Kodiak Inc. makes hot air balloons. In January 2026, it gives Ada, its designer, 10,000 nonqualified options, and Otto, its test pilot, 4,000 incentive stock options. Each option can buy one share for \$20 and has a fair value of \$6 on the grant date. The options vest after three years. In January 2029, when a share is worth \$32, Ada and Otto exercise all of them.
 
 Ada's options have a fair value of 10,000 × \$6 = \$60,000, which the books expense over the three years. Her spread, and so Kodiak's deduction, is 10,000 × (\$32 - \$20) = \$120,000.
@@ -218,11 +230,15 @@ columns h=330 $
 - green At $23 | 30000
 ```
 
+<Picture name="otto" />
+
 Otto's options have a fair value of 4,000 × \$6 = \$24,000, so Kodiak adds back \$8,000 a year. It gets no deduction in 2029, although his spread is \$48,000, as long as he keeps the shares until both of two dates have passed: **two years after the grant** and **one year after the exercise** (§422(a)). The first passed in January 2028, so the second, in January 2030, is the one that matters. If Otto sells before then, Kodiak deducts the ordinary income that he reports, in the year of the sale (§421(b)).
 
-<RealExample logos="tesla" title="Options that outgrew their value on the books" />
+<RealExample logos="tesla" title="Options that outgrew their value on the books">
 
 Tesla shows how far apart the grant and the exercise can be. In 2012, it gave its chief executive a ten-part option award, which its [proxy statement](https://ir.tesla.com/_flysystem/s3/sec/000119312513158904/d506419ddef14a.html) valued at \$78.1 million on the grant date. In 2021, the chief executive exercised most of the options, when the shares were worth \$23.5 billion more than the price paid for them ([Form 10-K/A for 2021](https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf)). That is more than 300 times as much. Tesla's filings do not say how much of it was deducted. A public company could not count on deducting a gain like that on options it grants today. It can deduct no more than \$1 million a year of a covered employee's pay (§162(m)), and for tax years after 2017, gains on options no longer escape that limit as performance-based pay.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01471">
 
@@ -262,6 +278,8 @@ An incentive stock option gives the corporation no deduction if the employee kee
 
 ## Temporary Differences {/* #temporary-differences */}
 
+<Picture name="hourglass" />
+
 A **temporary difference** arises when an item is recognized in **different years** for book and tax purposes. Over time, it reverses. Temporary differences create **deferred tax liabilities** (when taxable income is lower now and will be higher later) or **deferred tax assets** (when taxable income is higher now and will be lower later).
 
 Two questions tell the two kinds apart. When the return counts only part of an item, ask them about each part: the half of a business meal that is deducted makes no difference, and the other half is permanent.
@@ -293,6 +311,8 @@ fork
 
 Starting in 2026, a corporation may deduct charitable contributions only to the extent they exceed **1%** of taxable income and do not exceed the 10% cap, so the deduction is at most 9% of taxable income. The part below the 1% floor carries forward only from a year in which contributions also exceeded the 10% cap; otherwise it is lost, which makes it a **permanent** difference. The details are in [C Corporation](./c-corporation.md#charitable-contributions).
 
+<Picture name="lab" />
+
 **Domestic** research and experimental costs no longer create a difference for most corporations. For tax years beginning after 2024, §174A lets a corporation deduct them when paid or incurred, as the books expense them. From 2022 through 2024 they had to be capitalized and amortized over 5 years, so a corporation still deducting that older balance has a reversing temporary difference.
 
 > **Example:** In 2026, Panda Industries buys equipment for \$100,000 and claims 100% bonus depreciation. For the books, it depreciates the equipment straight-line over 10 years, or \$10,000 a year (assume a full year). Tax depreciation of \$100,000 exceeds book depreciation by \$90,000, so taxable income is \$90,000 lower than book income this year. That temporary difference creates a **deferred tax liability**, which reverses over the next 9 years as Panda records \$10,000 of book depreciation each year with no tax depreciation left to claim.
@@ -316,9 +336,13 @@ chart h=560 x=0..10 y=0..150000:50000 $ xt="1 2026, 4 2029, 7 2032, 10 2035" rig
 small Depreciation deducted so far
 ```
 
-<RealExample logos="delta" title="Depreciation that puts off tax" />
+<RealExample logos="delta" title="Depreciation that puts off tax">
+
+<Picture name="plane" />
 
 For a company that keeps buying equipment, the deferred tax can grow large. At the end of 2025, Delta Air Lines reported \$10.4 billion of deferred tax liabilities, before taking off its deferred tax assets, and depreciation accounted for \$7.8 billion of them, about three quarters ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R85.htm)). The \$7.8 billion is the tax that Delta has put off, not the depreciation itself.
+
+</RealExample>
 
 **Advance payments** for goods and services have their own timing rule (§451(c)). An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
 
@@ -374,6 +398,8 @@ Advance rent is taxable when received, whatever the books do, so all \$36,000 is
 
 ### Investments Carried at Fair Value {/* #investments-carried-at-fair-value */}
 
+<Picture name="shares" />
+
 Under GAAP, stock that a corporation holds as an investment, without significant influence over the issuer, is generally remeasured to fair value at each balance sheet date when its fair value is readily determinable, and the unrealized gain or loss goes into net income. The tax law recognizes a gain or loss only when the stock is sold, measured from its cost. So an unrealized gain is **subtracted** on Schedule M-1 and an unrealized loss is **added back**, a temporary difference that reverses when the stock is sold. In the year of sale, book income shows only the change since the last remeasurement, while the return reports the whole gain or loss from cost, and the M-1 adjustment makes up the difference.
 
 > **Example:** In 2026, Bear Co. buys stock for \$100,000, and at year end the stock is worth \$130,000. Bear's book income includes a \$30,000 unrealized gain, which it subtracts on its 2026 Schedule M-1. In 2027, Bear sells the stock for \$125,000. The books record a \$5,000 loss from the \$130,000 carrying amount, but the return reports a \$25,000 capital gain from the \$100,000 cost, so Bear adds \$30,000 on its 2027 Schedule M-1, reversing the 2026 subtraction.
@@ -409,6 +435,8 @@ From the purchase to the sale, the books and the return count the same total, so
 - **2027:** Only the books count the loss, so it goes on line 5, expenses on the books that are not on the return.
 - **2028:** The books start from last year's value, \$115,000 - \$90,000 = \$25,000. The return starts from the cost, \$115,000 - \$100,000 = \$15,000. The other \$10,000 goes on line 7.
 
+<Picture name="bond" />
+
 Schedule M-1 starts from net income, so this adjustment is only for changes in value that go **through net income**. An available-for-sale debt security is carried at fair value too, but its unrealized gains and losses go to other comprehensive income (apart from credit losses). They never enter net income while the security is held, so there is nothing to take out.
 
 ```drawing
@@ -426,9 +454,11 @@ chart h=500 x=0..3 y=-20000..40000:20000 $ xt="0 Start, 1 2026, 2 2027, 3 Sale" 
 - ring 3,15000
 ```
 
-<RealExample logos="berkshire-hathaway" title="Gains on the books now, and tax later" />
+<RealExample logos="berkshire-hathaway" title="Gains on the books now, and tax later">
 
 At the end of 2025, Berkshire Hathaway's stocks had cost it \$85.4 billion and were worth \$297.8 billion, according to its [2025 annual report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf). The \$212.4 billion of growth is already on its books, but the return counts a gain only when Berkshire sells. So its balance sheet carries \$48.4 billion of deferred tax liabilities for its investments, half of all its deferred tax liabilities. (That amount covers all of its investments, not only these stocks.) It is not a bill that is due. It is tax that waits for a sale.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01473">
 
@@ -448,6 +478,8 @@ Schedule M-1 starts with net income per books, so an unrealized gain is subtract
 </MultipleChoice>
 
 ### Equity Method Investments {/* #equity-method-investments */}
+
+<Picture name="stake" />
 
 A corporation that owns enough stock to exert significant influence over another corporation, generally 20% to 50%, uses the equity method on its books. It records its share of the investee's net income as income and treats dividends from the investee as a return of its investment, not as income. The tax return does the reverse: the investee's earnings are not the investor's income, and the dividends are. On Schedule M-1, the investor **subtracts** its equity in the investee's earnings and **adds** the dividends received. The difference is temporary, since it is the growth of the investment's book carrying amount over its tax basis, and it reverses as the investee pays out those earnings or the investor sells the stock.
 
@@ -485,6 +517,8 @@ For tax, Grizzly's income from Salmon is the \$20,000 of dividends, not its \$80
 
 #### From the Purchase to the Sale {/* #from-the-purchase-to-the-sale */}
 
+<Picture name="cloth-mill" />
+
 In a year when an investee pays out more than it earns, the adjustment changes direction, and by the time the investor sells its shares, the adjustments add up to zero. Suppose that Kodiak Inc. pays \$200,000 in January 2026 for 30% of a domestic corporation that owns a cloth mill, and uses the equity method. The mill earns \$100,000 and pays \$40,000 of dividends in 2026. In 2027, it earns \$20,000 and pays \$50,000. In January 2028, Kodiak sells its shares for \$230,000.
 
 | | 2026 | 2027 | 2028 | In all |
@@ -517,6 +551,8 @@ Under the equity method, the investment account grows with Panda's share of the 
 </MultipleChoice>
 
 ### Goodwill {/* #goodwill */}
+
+<Picture name="handover" />
 
 Goodwill bought with a business is recovered on very different schedules for book and tax. For tax, goodwill acquired in a purchase of a business's assets is a Section 197 intangible, amortized straight-line over 15 years (180 months) from the month it is acquired. On the books, a public company does not amortize goodwill at all; it tests the goodwill for impairment and writes it down only when it is impaired. (A private company may elect to amortize goodwill on its books over ten years or less.) Each year, then, the corporation **subtracts** the tax amortization on Schedule M-1, and in a year its books record an impairment loss, it **adds** that loss back, because the return does not deduct it. Both are temporary differences: the books and the return recover the same cost, just on different schedules.
 
@@ -558,6 +594,8 @@ An impairment loss on goodwill reduces book income, but the return recovers good
 
 #### Goodwill Bought With Stock {/* #goodwill-bought-with-stock */}
 
+<Picture name="basket-maker" />
+
 The 15 years belong to a purchase of **assets**. When a corporation buys another company's **stock** instead, what it has paid for, in the tax law's eyes, is shares, and Section 197 gives no amortization for the cost of shares (Treas. Reg. §1.197-2(c)(1)). Its consolidated balance sheet still shows goodwill, because the books look through the shares to the business. So that goodwill is on the books and never on the return, and an impairment loss is a **permanent** difference, added back with nothing to reverse it. Example 7 in the IRS's [instructions for Schedule M-3](https://www.irs.gov/pub/irs-pdf/i1120sm3.pdf) reports an impairment charge the same way when the goodwill cannot be amortized for tax. (An election under Section 338 is an exception: it treats a qualifying purchase of stock as a purchase of the assets.)
 
 Suppose that Kodiak Inc. buys a basket maker on October 1, 2026, and that \$180,000 of the price is goodwill. Its books do not amortize goodwill, and they record a \$50,000 impairment loss in 2028.
@@ -571,9 +609,11 @@ Suppose that Kodiak Inc. buys a basket maker on October 1, 2026, and that \$180,
 | Schedule M-1 in 2028: amortization on the return | Subtract \$12,000 | Nothing |
 | Kind of difference | Temporary | Permanent |
 
-<RealExample logos="microsoft" title="Goodwill with no deduction to come" />
+<RealExample logos="microsoft" title="Goodwill with no deduction to come">
 
 In December 2016, Microsoft bought all of LinkedIn's shares for \$27.0 billion, and \$16.8 billion of that was goodwill. The note in Microsoft's [annual report for fiscal 2017](https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/R17.htm) says, "None of the goodwill is expected to be deductible for income tax purposes." The note does not say why, but it is what you would expect when a company buys shares.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01475">
 
@@ -648,9 +688,13 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
 
-<RealExample logos="amazon" title="Two different incomes for the same year" />
+<RealExample logos="amazon" title="Two different incomes for the same year">
+
+<Picture name="packages" />
 
 A large company's annual report shows that its two incomes are different numbers, though not what its taxable income was. For 2025, Amazon reported \$89.5 billion of U.S. income before income taxes and \$1.2 billion of current federal income tax expense. Another \$11.1 billion of federal tax was deferred. Its [2025 annual report](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf) says that accelerated depreciation reduces its U.S. taxable income, and that tax credits then reduce the tax itself. (These amounts are from its financial statements, since its tax return is private. A company of that size files Schedule M-3.)
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00660">
 
@@ -914,6 +958,8 @@ The balance sheet often has the clue. An allowance or a liability that rests on 
 | Allowance for bad debts | \$9,000 | \$14,000 | Add \$5,000 |
 | Warranty liability | \$20,000 | \$28,000 | Add \$8,000 |
 
+<Picture name="sauna-heater" />
+
 The expense accounts lead to the same answers. Sun Bear's bad debt expense was \$12,000, and it wrote off \$7,000. Its warranty expense was \$23,000, and it paid \$15,000 for repairs.
 
 An allowance for slow-moving inventory deserves the same look. In 1964, Thor Power Tool wrote its excess spare parts down by \$926,952, kept them on the shelf, and went on selling them at the old prices. Its books were right to do so, but in 1979 the [Supreme Court](https://static.case.law/us/439/html/0522-01.html) refused the deduction. For other goods, which Thor had scrapped or sold at reduced prices, the IRS had allowed the write-down. The books take an estimate. The return waits for something to happen.
@@ -963,9 +1009,13 @@ stack max=24000 On the return
 - green 18000 $18,000 ;; 2026
 ```
 
-<RealExample logos="aaa" title="Dues that were taxed when members paid" />
+<RealExample logos="aaa" title="Dues that were taxed when members paid">
+
+<Picture name="customer-cards" />
 
 The rule against waiting goes back to cases like the one that the American Automobile Association lost. Its members paid a year's dues in advance, and for 1952 and 1953, AAA counted in each year only the months that fell in it, on its books and on its return. The IRS counted the dues when they were received. In 1961, the [Supreme Court](https://static.case.law/us/367/html/0687-01.html) agreed with the IRS, 5 to 4, partly because AAA's services were "rendered solely upon a member's demand", so an even share for each month did not follow the services. The law is kinder now. Section 451(c) allows the one-year deferral, and a membership organization can elect to spread prepaid dues over the time it owes the services (§456).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01478">
 
@@ -1018,9 +1068,13 @@ buckets h=200
   - Deducted: __all of it__
 ```
 
-<RealExample logos="churchill-downs" title="The gala before the Kentucky Derby" />
+<RealExample logos="churchill-downs" title="The gala before the Kentucky Derby">
+
+<Picture name="horse-gala" />
 
 Churchill Downs, which runs the Kentucky Derby, holds parties around the race for invited guests. For 1994 and 1995, it deducted the full cost of its "Sport of Kings" gala and other events, which it saw as part of the entertainment that it sells. The IRS looked at what the money had bought and found entertainment, which was half deductible under the law then. In 2002, a federal [appeals court](https://static.case.law/f3d/307/html/0423-01.html) agreed. The public could not buy a ticket to these parties, and as the IRS put it, the company was "in the horse racing business, not the business of throwing parties." The law is stricter now. Since 2018, entertainment has generally not been deductible at all.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01479">
 
@@ -1119,6 +1173,8 @@ In the order of Schedule M-1, Sun Bear's differences are:
 | 7 | Interest from the city bonds | (7,000) | Permanent |
 | 8 | Depreciation | (55,000) | Temporary |
 | 10 | **Taxable income** | **\$176,000** | |
+
+<Picture name="marked-return" />
 
 Two checks catch many of the mistakes in a list like this:
 

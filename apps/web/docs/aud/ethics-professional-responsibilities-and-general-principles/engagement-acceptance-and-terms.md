@@ -5,6 +5,8 @@ description: "Accepting an audit: preconditions, the engagement letter, and chan
 
 # Engagement Acceptance and Terms
 
+<Picture name="handshake" />
+
 The most effective way for an audit firm to avoid a bad audit is to avoid a bad client. Before any planning begins, the auditor decides whether to accept (or continue) the engagement and then agrees with the client, in writing, on exactly what the engagement involves. This step protects the firm, but it also protects users: an auditor who accepts an engagement without the right conditions in place may end up unable to form an opinion at all. This chapter covers the preconditions for an audit, the other factors in the acceptance decision (including communication with a predecessor auditor), the engagement letter, recurring engagements, and requests to change the engagement after it has started.
 
 For nonissuers, the governing standard is AU-C 210. For issuers, AS 2101 treats acceptance and the terms of the engagement as preliminary engagement activities, and AS 1301 requires the auditor to establish the terms with the audit committee.
@@ -16,6 +18,8 @@ For nonissuers, the governing standard is AU-C 210. For issuers, AS 2101 treats 
 Before accepting an audit, the auditor must establish that two **preconditions** are present.
 
 First, the **financial reporting framework must be acceptable**. Without suitable criteria, such as U.S. GAAP, IFRS, or an acceptable special-purpose framework, the auditor has nothing against which to measure the financial statements.
+
+<Picture name="explains-books" />
 
 Second, **management must acknowledge and understand its responsibilities**:
 
@@ -76,6 +80,8 @@ The first precondition is settled before acceptance, not discovered during field
 
 AU-C 210 points the auditor to several factors: the **nature of the entity** (a business, a not-for-profit, or a government); the **purpose of the financial statements**, meaning whether they are meant to meet the common financial information needs of a wide range of users or the needs of specific users; the **nature of the financial statements** (a complete set or a single statement); and whether **law or regulation prescribes** the framework.
 
+<Picture name="law-books" />
+
 For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, AU-C 800 adds its own requirements, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
 
 ```drawing
@@ -117,9 +123,13 @@ Meeting the preconditions is necessary but not enough. The firm also considers:
 - **Competence and resources.** Whether the firm has the people, expertise, and time to do the work properly.
 - **Independence and ethics.** Whether the firm can meet all applicable independence requirements.
 
-<RealExample logos="supermicro, ey" title="Why an auditor resigned in the middle of an audit" />
+<RealExample logos="supermicro, ey" title="Why an auditor resigned in the middle of an audit">
+
+<Picture name="closed-case" />
 
 Integrity comes first because an audit depends on what management tells the auditor, and the firm asks the same question about a client that it already has. In October 2024, EY resigned in the middle of its first audit of Super Micro Computer, which makes servers. Its letter said that new information "has led us to no longer be able to rely on management's and the Audit Committee's representations" ([Form 8-K, October 30, 2024](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000036/smci-20241024.htm)). Super Micro disagreed with the decision. In December 2024, it said that a special committee of its board had found ["no evidence of fraud or misconduct on the part of management or the Board of Directors"](https://www.sec.gov/Archives/edgar/data/1375365/000137536524000044/pressrelease-specialcommit.htm). An auditor that cannot rely on management does not plan a larger audit. It leaves.
+
+</RealExample>
 
 ### Communicating With the Predecessor Auditor {/* #communicating-with-the-predecessor-auditor */}
 
@@ -131,6 +141,8 @@ When an entity changes auditors, the **successor auditor** must communicate with
 - communications about significant deficiencies and material weaknesses in internal control;
 - the predecessor's understanding of the entity's relationships and transactions with related parties and of significant unusual transactions; and
 - the predecessor's understanding of why the entity is changing auditors.
+
+<Picture name="two-calls" />
 
 The inquiries about fraud and noncompliance were made explicit by **SAS 147**, effective for periods beginning on or after June 30, 2023, which also requires the successor to document the inquiries and the predecessor's responses.
 
@@ -193,6 +205,8 @@ Before accepting, the successor initiates communication with the predecessor, af
 
 ### Reviewing the Predecessor's Audit Documentation {/* #reviewing-the-predecessors-audit-documentation */}
 
+<Picture name="pass-file" />
+
 The required inquiry comes before acceptance. Once the engagement is accepted, the successor usually wants something more: a look at the predecessor's audit documentation for the prior year, which can help with the opening balances, the consistency of accounting policies, and the planning of the first audit. Under AU-C 510, the successor asks management to authorize the predecessor to allow the review.
 
 The predecessor decides, as a matter of judgment, which documentation to make available and which, if any, may be copied. It ordinarily lets the successor see documentation of matters of continuing significance, such as its analyses of balance sheet accounts and its work on contingencies. Before granting access, the predecessor may ask the client for a **consent and acknowledgment letter** and ask the successor for a letter acknowledging how the documentation will be used.
@@ -254,6 +268,8 @@ AU-C 210 requires the letter to include:
 
 Letters commonly include other terms as well, such as fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor.
 
+<Picture name="city-hall" />
+
 Some cities publish these letters. When El Mirage, Arizona, engaged its auditor for the year ended June 30, 2025, the [engagement letter](https://public.destinyhosted.com/elmirdocs/2025/CC/20250617_330/2465_FY25_Audit_Engagement_Letter.pdf) went into the city council's papers. It lists 22 responsibilities of management, and it says that "an unavoidable risk that some material misstatements may not be detected exists, even though the audit is properly planned and performed in accordance with GAAS." Those are required terms. It also caps the fee for the financial audit at \$57,500, with an increase of at least 10% if the city's trial balance comes late or the audit needs more than 15 adjustments. A term like that is common, but optional.
 
 **Example:** Bear Co.'s engagement letter states that the firm will audit the financial statements in accordance with GAAS to express an opinion, that management is responsible for the financial statements and internal control under U.S. GAAP, and that an audit has inherent limitations. It also describes the expected report, sets out the fee schedule and fieldwork dates, and is signed by the engagement partner and Bear Co.'s CFO.
@@ -278,6 +294,8 @@ AU-C 210 requires the engagement letter to include the objective and scope of th
 ---
 
 ## Recurring Engagements {/* #recurring-engagements */}
+
+<Picture name="new-chief" />
 
 For a continuing client, the auditor does not have to issue a new engagement letter every year. Each year, however, the auditor must assess whether circumstances require revising the terms. If they do not, the auditor reminds management of the existing terms, in writing or orally, and documents the reminder. A new or revised letter is usually appropriate when there is:
 
@@ -350,6 +368,8 @@ For a recurring nonissuer audit, AU-C 210 does not require a new engagement lett
 
 ## Changes in the Terms of the Engagement {/* #changes-in-the-terms-of-the-engagement */}
 
+<Picture name="swap-letter" />
+
 Sometimes, after an audit has begun, management asks to change it, most often to a lower level of service such as a review or a compilation. The auditor should agree only if there is **reasonable justification** for the change. Legitimate reasons include:
 
 - a change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements; or
@@ -368,6 +388,8 @@ flow
 - Will management let // the audit go on? | Yes > Finish the audit
 - (end) Withdraw if the law permits, tell the board, and consider reporting it to others
 ```
+
+<Picture name="edith-phone" />
 
 **Example:** Partway through the audit of Polar Inc., the auditor finds significant problems with revenue recognition. Soon afterward, the CFO asks to convert the audit into a compilation. Because the request appears designed to keep the auditor from investigating further, there is no reasonable justification. The auditor refuses the change, discusses the matter with those charged with governance, and considers withdrawing from the engagement.
 
@@ -423,6 +445,8 @@ buckets h=190
 ```
 
 The change itself is judged the same way as any other: the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows the attestation standard for agreed-upon procedures, AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.
+
+<Picture name="banker" />
 
 **Example:** Midway through the audit of Grizzly Industries, Grizzly's only lender decides that it no longer needs audited statements and asks instead for a report on specified procedures applied to receivables and inventory. Grizzly asks to change the engagement, and the firm agrees that the change is justified. The firm had already confirmed receivables, and confirmation is one of the procedures the lender wants. The agreed-upon procedures report lists the confirmation procedure and its findings along with the other procedures, without mentioning that the work began as an audit.
 

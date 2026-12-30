@@ -1,6 +1,6 @@
 # Companies' logos
 
-The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, in the heading of the example (see Real examples in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
+The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, under the title of the example (see Real examples in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
 
 ## Disclaimer
 

@@ -5,6 +5,8 @@ description: "Audits, attestation, and SSARS engagements: who sets the standards
 
 # Nature and Scope of Engagements
 
+<Picture name="handshake" />
+
 A CPA firm can be hired to do many different things with a set of financial statements: audit them, review them, compile them, simply prepare them, or perform specific procedures someone has asked for. Each engagement has its own objective, its own level of assurance, and its own set of standards, and the report must match what was actually done. The exam regularly describes a client's situation and asks which engagement fits, which standards apply, or what the report can say. This chapter starts with who sets the standards, then explains what an audit is and what it cannot do, the general requirements of GAAS, the different kinds of audits, and finally the attestation and accounting and review services engagements.
 
 ---
@@ -73,6 +75,8 @@ The standards depend on the kind of entity and the kind of engagement. A grant t
 
 ### Interpretive Publications and Other Auditing Publications {/* #interpretive-publications-and-other-auditing-publications */}
 
+<Picture name="two-books" />
+
 The SASs are not the only auditing guidance an auditor of a nonissuer reads. AU-C 200 sorts the rest into two tiers below the standards themselves, and the tier decides how much weight a publication carries.
 
 **Interpretive publications** are recommendations on how to apply GAAS in specific circumstances, including audits of entities in specialized industries. They include auditing interpretations of the SASs, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. They are not auditing standards, but they are issued under the authority of the ASB, so the auditor should consider the applicable ones in planning and performing the audit. An auditor who does not apply the auditing guidance in an applicable interpretive publication should document how it complied with the requirements of GAAS in the circumstances that guidance addresses.
@@ -118,6 +122,8 @@ AU-C 200 recognizes three tiers of auditing guidance: the SASs, which the audito
 ---
 
 ## What an Audit Is {/* #what-an-audit-is */}
+
+<Picture name="report" />
 
 The purpose of an audit is to **enhance the degree of confidence** that intended users can place in the financial statements. The auditor does this by expressing an opinion on whether the financial statements are presented fairly, in all material respects, in accordance with the applicable financial reporting framework, such as U.S. GAAP.
 
@@ -174,9 +180,13 @@ cards h=200
 - ![calendar] Time and cost ;; The audit has to end
 ```
 
-<RealExample logos="walmart, ey" title="A report signed 41 days after year-end" />
+<RealExample logos="walmart, ey" title="A report signed 41 days after year-end">
+
+<Picture name="supermarket" />
 
 Even the largest audits work against a calendar and a budget. Walmart's fiscal 2026 ended on January 31, 2026, and its auditor, EY, signed the report on March 13, 41 days later ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm)). Walmart paid EY about \$44.7 million in audit fees for that year, which also covered the audit of internal control and the reviews of each quarter ([2026 proxy statement](https://stock.walmart.com/2026-proxy-statement)).
+
+</RealExample>
 
 The practical consequence of these limits is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. Whether the auditor met the standards depends on whether the audit was performed with due care, not on whether a misstatement later surfaced.
 
@@ -208,6 +218,8 @@ AU-C 200 sets out the overall requirements that apply to every audit of a noniss
 3. **exercise professional judgment** throughout the audit;
 4. **obtain sufficient appropriate audit evidence** to reduce audit risk to an acceptably low level, so that the auditor can draw reasonable conclusions; and
 5. **comply with every AU-C section relevant to the audit**. The auditor may not claim compliance with GAAS without having complied with all the relevant requirements.
+
+<Picture name="law-books" />
 
 The standards also use two levels of obligation. An **unconditional requirement** (the word "must") has to be followed whenever it is relevant. A **presumptively mandatory requirement** (the word "should") also has to be followed, except that in rare circumstances the auditor may depart from it by performing alternative procedures that achieve its intent and documenting the justification.
 
@@ -250,6 +262,8 @@ AU-C 200 requires the auditor to comply with every AU-C section relevant to the 
 ### When an Objective Cannot Be Achieved {/* #when-an-objective-cannot-be-achieved */}
 
 Each AU-C section states an objective, a summary of what the auditor is trying to accomplish in that area, and AU-C 200 tells the auditor to use those objectives in planning and performing the audit. They work as a check. Having followed a section's requirements, the auditor asks whether its objective has been met, and whether more procedures are needed to meet it.
+
+<Picture name="checklist" />
 
 Sometimes an objective cannot be achieved, for example because records the auditor needs no longer exist. The auditor then evaluates whether the shortfall prevents it from achieving its **overall objectives**: obtaining reasonable assurance about the financial statements as a whole and reporting on them as GAAS require. If it does, the auditor modifies the opinion or withdraws from the engagement, where withdrawal is possible under applicable law or regulation. Either way, a failure to achieve an objective is a **significant finding or issue** that the auditor documents.
 
@@ -311,6 +325,8 @@ GAAS distinguish between what the auditor found and what the auditor could not f
 ---
 
 ## Types of Audit Engagements {/* #types-of-audit-engagements */}
+
+<Picture name="government" />
 
 The blueprint asks you to distinguish the kinds of audits performed for issuers and nonissuers. They share the same foundation but have different objectives.
 
@@ -417,7 +433,9 @@ svg h=710
 
 A **review** of financial statements consists mainly of **inquiry** and **analytical procedures**. The accountant obtains written representations from management but is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records. The result is limited assurance, expressed as a conclusion that the accountant is not aware of any material modifications needed.
 
-<RealExample logos="microsoft, deloitte" title="An audit in July, and a review in October" />
+<RealExample logos="microsoft, deloitte" title="An audit in July, and a review in October">
+
+<Picture name="letter-desk" />
 
 One company can receive both kinds of report within months. On July 29, 2026, Deloitte signed its [audit report on Microsoft's fiscal 2026](https://www.microsoft.com/investor/reports/ar26/index.html), which gives an opinion. On October 28, it signed a [review report on the next quarter](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm), which gives none and says that a review "is substantially less in scope than an audit". Both followed PCAOB standards, since Microsoft is an issuer, but the review's main sentence is the one that the SSARSs use too:
 
@@ -437,9 +455,13 @@ doc Review report ;; October 28, 2026, on one quarter
 - that should be made..."
 ```
 
+</RealExample>
+
 A **compilation** goes one step down. The accountant helps management present financial information in the form of financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements. The accountant does not verify the information, and the report says so.
 
 A **preparation** engagement is the most basic service. The accountant prepares the financial statements, issues no report, and places a legend such as "No assurance is provided" on each page. SSARS 27 clarifies that the preparation standard does not apply when financial statements are prepared as part of a consulting engagement whose primary objective is something other than preparing them, a situation common in client advisory services. SSARS 27 becomes eligible for testing January 1, 2027.
+
+<Picture name="street-collection" />
 
 Which service a client needs usually depends on who will read the statements, and sometimes a law decides. In New York, a charity that has to register before it asks for gifts files a yearly report with the attorney general. Under [section 172-b of the Executive Law](https://www.nysenate.gov/legislation/laws/EXC/172-B), as of December 2026, what goes with that report depends on the charity's revenue and support:
 

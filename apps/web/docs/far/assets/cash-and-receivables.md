@@ -5,6 +5,8 @@ description: "Cash equivalents, bank reconciliations, the CECL allowance, notes 
 
 # Cash and Receivables
 
+<Picture name="cash" />
+
 Cash and receivables are the most liquid assets on the balance sheet, and they are where many FAR simulations begin. The questions combine classification (is this item cash, a cash equivalent, a receivable, or something else?), measurement (how much do we expect to collect?), and journal entries. This chapter starts with cash and the bank reconciliation, then turns to trade receivables: the allowance for credit losses, rollforwards, notes receivable, and transfers of receivables to banks and factors.
 
 ## Cash and Cash Equivalents {/* #cash-and-cash-equivalents */}
@@ -28,9 +30,13 @@ timeline pad=0 2..14
 - span green 11..13 Two: it is
 ```
 
-<RealExample logos="berkshire-hathaway" title="Treasury bills on two different lines" />
+<RealExample logos="berkshire-hathaway" title="Treasury bills on two different lines">
+
+<Picture name="same-bills" />
 
 The test can decide the line for a great deal of money. At the end of 2025, Berkshire Hathaway reported about \$52 billion of cash and cash equivalents in all and, on a line of its own, about \$321 billion of short-term investments in Treasury bills. It counts a bill as a cash equivalent only if the bill matures within three months of the day Berkshire bought it ([annual report for 2025](https://www.berkshirehathaway.com/2025ar/2025ar.pdf)). The rest are the same kind of bill from the same government, with longer to run when Berkshire bought them.
+
+</RealExample>
 
 | Item | Typical treatment |
 | --- | --- |
@@ -74,11 +80,15 @@ Cash equivalents are short-term, highly liquid investments with an original matu
 
 ### Restricted Cash and Overdrafts {/* #restricted-cash-and-overdrafts */}
 
+<Picture name="locked-jar" />
+
 **Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on what the cash is for and when it will be used. Cash set aside to buy or build a long-term asset, such as a plant, is noncurrent even if it will be spent within a year. In the statement of cash flows, however, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
 
-<RealExample logos="lyft" title="Restricted cash on a line of its own" />
+<RealExample logos="lyft" title="Restricted cash on a line of its own">
 
 Lyft shows both treatments. At the end of 2025, it had about \$1.1 billion of cash and cash equivalents and another \$705 million of restricted cash, most of it held as collateral for insurance ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1759509/000162828026006960/R3.htm)). On the balance sheet, the restricted cash is on a line of its own, outside current assets. The statement of cash flows explains the change in the two together, about \$1.8 billion at year-end.
+
+</RealExample>
 
 **Bank overdrafts** are generally reported as **current liabilities**. If an entity has more than one account at the same bank, a negative balance may be offset against a positive balance at that bank. An overdraft may not be netted against an account at a different bank.
 
@@ -111,6 +121,8 @@ On its balance sheet, Bear reports cash of \$50,500 in current assets, the \$40,
 
 ### The Cash Equivalents Policy {/* #the-cash-equivalents-policy */}
 
+<Picture name="plan" />
+
 The three-month test sets the outer limit of what may be a cash equivalent, but it does not force every qualifying investment into that line. Under ASC 230, each entity sets a **policy** for which short-term, highly liquid investments that meet the definition it treats as cash equivalents, and it discloses that policy. A company that buys and sells Treasury bills to earn a trading return might report all of them as short-term investments, while a company that parks spare cash in the same bills for a few weeks might report them as cash equivalents. A policy can narrow the category but never widen it: a certificate of deposit bought with six months to maturity is not a cash equivalent under any policy.
 
 A change in the policy is a **change in accounting principle**. Like any voluntary change, it must be justified as preferable, and it is applied retrospectively: the financial statements for earlier years presented for comparison are restated, so that every year shows cash and cash equivalents on the same basis. If Grizzly Inc. decides in Year 2 to treat the 60-day commercial paper it has always reported as short-term investments as cash equivalents, it includes the paper in cash and cash equivalents at the end of both Year 1 and Year 2 in its comparative statements, restates its Year 1 statement of cash flows to match, and describes the change in the notes.
@@ -133,6 +145,8 @@ Under ASC 230, each entity decides which short-term, highly liquid investments t
 </MultipleChoice>
 
 ### Petty Cash Funds {/* #petty-cash-funds */}
+
+<Picture name="petty-keeper" />
 
 Most companies keep a small amount of currency on hand for minor payments, such as postage or a courier, in a **petty cash fund** run on the **imprest system**. The company writes a check to set up the fund at a fixed amount, and a custodian pays small bills from it, keeping a receipt for each. No entry is made when the custodian pays a bill. When the fund runs low, the company **replenishes** it with a check for the amount needed to bring the currency back to the fixed amount, and it records the expenses then, from the receipts. The Petty Cash account itself changes only when the fund is set up or its fixed amount is changed. If the receipts and the remaining currency do not add up to the fixed amount, the difference goes to **cash over and short**, an expense when cash is short and a revenue when it is over.
 
@@ -220,6 +234,8 @@ The trick is to sort each reconciling item by who does not yet know about it:
 | Bank errors (add or subtract) | NSF checks returned by the bank (subtract) |
 | | Errors in the company's books (add or subtract) |
 
+<Picture name="check-back" />
+
 Only the book-side items need journal entries. The bank-side items will clear on their own when the bank records them.
 
 **Example.** At December 31, Bear Co.'s bank statement shows \$48,000 and its general ledger shows \$45,860. Bear identifies the following:
@@ -297,6 +313,8 @@ Only book-side items need journal entries: the items the bank knew about and Bea
 </MultipleChoice>
 
 ### Finding Deposits in Transit and Outstanding Checks {/* #finding-deposits-in-transit-and-outstanding-checks */}
+
+<Picture name="dropoff" />
 
 Exam problems and simulations often give a month's deposits and checks as totals, from the cash records and the bank statement, and leave you to work out which ones are still in transit at month-end. The logic is a rollforward. Every deposit the company records eventually reaches the bank, so the deposits in transit at the end of the month are the ones in transit at the start, plus the ones recorded during the month, less the ones the bank credited during the month. Checks work the same way:
 
@@ -378,9 +396,13 @@ Trade receivables are reported at amortized cost, here the amount billed, less t
 
 ### Credit Balances and Nontrade Receivables {/* #credit-balances-and-nontrade-receivables */}
 
+<Picture name="paid-too-much" />
+
 The accounts receivable control account is a net figure, and some of what it nets belongs elsewhere on the balance sheet. When a customer overpays, pays in advance, or is owed a refund for goods it returned after paying, its subledger account has a **credit balance**: the company owes the customer. Credit balances are reported as a current liability, not netted against other customers' debit balances, because one customer's overpayment does not reduce what another owes.
 
 **Nontrade receivables**, such as advances to officers and employees, loans to affiliated companies, income tax refunds, and notes received on the sale of property, do not arise from sales to customers. They are reported apart from trade receivables, and receivables from officers, employees, and affiliated companies are always shown separately rather than under a general heading such as accounts receivable. Each nontrade receivable is current or noncurrent according to when it will be collected.
+
+<Picture name="phone-plan" />
 
 Receivables from customers follow a broader rule. Installment and other deferred accounts and notes receivable are current assets, even when some installments fall due more than a year away, as long as their terms conform to the normal trade practices of the business.
 
@@ -442,9 +464,13 @@ Installment and deferred receivables from customers are current assets when thei
 
 U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model in ASC 326 for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
 
-<RealExample logos="jpmorgan-chase" title="The first quarter of CECL, and of the pandemic" />
+<RealExample logos="jpmorgan-chase" title="The first quarter of CECL, and of the pandemic">
+
+<Picture name="telescope" />
 
 The first quarter of 2020 showed how far ahead of the write-offs the expense can run. JPMorgan Chase adopted CECL on January 1, and the change alone, which was not an expense, raised its allowance by about \$4.3 billion. Over the next three months, it wrote off only about \$1.5 billion of loans, net of recoveries. But the pandemic had begun, and its forecast now had the economy shrinking fast, so it recorded a provision (its name for credit loss expense) of about \$8.3 billion. The allowance on its loans and lending commitments together, about \$14.3 billion at the start of the year, ended March at about \$25.4 billion ([Form 10-Q for the first quarter of 2020](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/1q20-10-q.pdf)).
+
+</RealExample>
 
 The **direct write-off method**, which records expense only when a specific account proves uncollectible, is not acceptable under GAAP when credit losses are material. It recognizes the expense in the wrong period and overstates receivables until the write-off.
 
@@ -482,6 +508,8 @@ Under CECL, the allowance covers the lifetime expected credit losses on a receiv
 </MultipleChoice>
 
 ### Estimating the Allowance {/* #estimating-the-allowance */}
+
+<Picture name="aging-piles" />
 
 Most trade receivable questions use one of two approaches. The **percentage of receivables** approach applies a single expected loss rate to the ending balance. The **aging** approach groups balances by how long they have been outstanding and applies a higher loss rate to older groups, because they are less likely to be collected. Either way, the result is the **required ending balance** of the allowance. Credit loss expense is whatever adjustment brings the allowance to that balance.
 
@@ -558,6 +586,8 @@ Dec 31
 Dr. Credit loss expense[x] 5,000
     Cr. Allowance for credit losses[ca] 5,000
 ```
+
+<Picture name="ski-shop-closed" />
 
 Polar reports accounts receivable of \$200,000 less an allowance of \$6,000, or \$194,000 net. Notice that net receivables did not change when the account was written off: gross receivables and the allowance fell by the same amount.
 
@@ -697,6 +727,8 @@ Dr. Sales returns and allowances[cr] 1,500
 
 ## Notes Receivable {/* #notes-receivable */}
 
+<Picture name="signing" />
+
 An **interest-bearing note** is recorded at its face amount, and interest income is accrued over its life. A **non-interest-bearing note**, or one with an unreasonably low stated rate, is recorded at the **present value** of its future cash receipts, discounted at the market rate of interest. The difference between face value and present value is a **discount**, amortized to interest income over the life of the note.
 
 Sloth Security sells merchandise and accepts a \$50,000 note due in two years. The note states no interest, and the market rate is 8%:
@@ -776,6 +808,8 @@ Dr. Notes receivable[a] 100,000
 
 ### Discounting a Note at a Bank {/* #discounting-a-note-at-a-bank */}
 
+<Picture name="note-for-cash" />
+
 A company that needs cash before a note matures can **discount** it, transferring it to a bank in exchange for the maturity value less the bank's charge. Work it in four steps:
 
 1. Compute the **maturity value**: face value plus interest to maturity.
@@ -809,6 +843,8 @@ stack max=836 The bank's charge: $836
 - gray 600 $600 ;; Interest the note still earns
 - dark 236 $236 ;; Grizzly's loss
 ```
+
+<Picture name="bank-returns" />
 
 Discounting is a transfer of a receivable, so the sale-or-borrowing test in the next section applies to it. Banks often discount notes **with recourse**: if the maker does not pay at maturity, the company that discounted the note must. When the transfer still qualifies as a sale, the company records its recourse obligation as a liability at fair value, which increases the loss. When it does not qualify, the note stays on the books, and the proceeds are recorded as a borrowing.
 
@@ -852,6 +888,8 @@ fork
 - Is the cash price unknown? | No > The cash price
 - (end) Present value
 ```
+
+<Picture name="loan" />
 
 On the balance sheet, the unamortized discount is a direct deduction from the face amount of the note, not a separate liability or deferred credit, so the note appears at its carrying amount.
 
@@ -916,9 +954,13 @@ stairs
 - (end) Sale
 ```
 
-<RealExample logos="t-mobile, verizon" title="Receivables sold, and receivables borrowed against" />
+<RealExample logos="t-mobile, verizon" title="Receivables sold, and receivables borrowed against">
+
+<Picture name="phone-bills" />
 
 Two phone companies show the difference on a balance sheet. T-Mobile sells some of its customers' monthly bills and phone installments to outside companies that it does not control. At the end of 2025, about \$1.65 billion of those receivables were off its balance sheet, and its losses on these sales for the year were \$58 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000010/R15.htm)). Verizon moves receivables like these into separate companies that borrow against them. It still controls those companies, so everything stays on its own balance sheet: about \$30 billion of receivables and about \$27 billion of debt ([Form 10-K for 2025](https://www.verizon.com/about/sites/default/files/2025-Annual-Report-on-Form-10k.pdf)).
+
+</RealExample>
 
 Two common borrowing arrangements are the simplest. In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge. In an **assignment**, specific receivables are assigned to a lender as collateral. The company records the loan, reclassifies the assigned receivables to a separate account (Accounts receivable assigned), and discloses the arrangement. As customers pay the assigned accounts, the company credits Accounts receivable assigned, and the cash it passes on to the lender reduces the note. Panda Industries assigns \$50,000 of receivables to its bank as collateral for a \$40,000 loan, and the bank charges a 1% finance fee, which it keeps from the cash it lends. A fee paid to the lender is a discount on the note: Panda reports the note net of the unamortized fee and amortizes the fee to interest expense over the loan's term.
 
@@ -927,6 +969,8 @@ Dr. Cash[a] 39,600
 Dr. Discount on notes payable[cl] 400
     Cr. Notes payable[l] 40,000
 ```
+
+<Picture name="factor-buys" />
 
 In **factoring**, the company sells receivables to a finance company (the factor). In a factoring **without recourse**, the factor bears the credit risk. In a factoring **with recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse can still be a sale if the control conditions are met. The seller then records the recourse obligation as a liability at fair value, which increases the loss on the sale.
 

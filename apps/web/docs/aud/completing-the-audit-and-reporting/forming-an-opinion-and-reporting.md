@@ -39,9 +39,13 @@ The client's status decides the standards. An issuer, a company with securities 
 
 ### Reporting Under More Than One Set of Standards {/* #reporting-under-more-than-one-set-of-standards */}
 
+<Picture name="shares" />
+
 Two situations blur the line between the two sets of standards. The first is a company that is not an issuer but is still audited under PCAOB standards. Brokers and dealers registered with the SEC are the main example. The Dodd-Frank Act gave the PCAOB oversight of their audits, and SEC rules require those audits to follow PCAOB standards, even when the broker-dealer's shares are privately held and it has no securities registered with the SEC.
 
 The second is an audit performed under two sets of standards at once. A nonissuer with foreign lenders or owners may ask for an audit that also follows the International Standards on Auditing (ISAs). The auditor's report may say that the audit was conducted in accordance with both GAAS and another set of auditing standards only if the auditor complied with **both sets in their entirety**. The SASs and the ISAs are converged but not identical, so meeting every GAAS requirement does not by itself meet every ISA requirement. If the audit fell short of any ISA requirement, the report refers to GAAS alone.
+
+<Picture name="passport" />
 
 **Example.** Kodiak Partners, a nonissuer, borrows from a lender in Germany that asks for an audit under both GAAS and the ISAs. Honeycomb & Hollow LLP plans the audit to meet every requirement of both sets, so its report can say that the audit was conducted in accordance with both. Sun Bear Securities, a broker-dealer registered with the SEC whose shares are owned by its founders, is not an issuer, but its audit follows PCAOB standards.
 
@@ -156,6 +160,8 @@ Professional skepticism is an attitude of a questioning mind and a critical asse
 
 ## Factors the Auditor Considers in Forming the Opinion {/* #factors-the-auditor-considers-in-forming-the-opinion */}
 
+<Picture name="audit" />
+
 Near the end of the audit, the auditor steps back and asks whether the work done supports a conclusion. The main factors are:
 
 - **Sufficiency and appropriateness of the evidence.** Did the procedures performed respond to the assessed risks, and does the evidence, taken together, support the conclusion? Evidence that contradicts management's assertions counts as much as evidence that supports them.
@@ -205,6 +211,8 @@ The overall analytical review near the end of the audit asks whether the financi
 ---
 
 ## Different Opinions on Different Statements {/* #different-opinions-on-different-statements */}
+
+<Picture name="boat-count" />
 
 The auditor's report covers each statement presented, and the opinion need not be the same for all of them. The most common case arises in a first-year audit. If the auditor cannot obtain sufficient evidence about **opening inventory**, the ending balance sheet may still be fully supported, but cost of sales, net income, and cash flows from operations depend on the unverified opening amount. The auditor may then issue an unmodified opinion on the balance sheet and a qualified opinion or disclaimer on the statements of income, retained earnings, and cash flows.
 
@@ -331,13 +339,19 @@ SAS 149 is eligible for testing starting January 1, 2027. Candidates testing in 
 
 ### Nonissuers Under SAS 149 {/* #nonissuers-under-sas-149 */}
 
+<Picture name="visits-store" />
+
 The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements. SAS 149 takes a **risk-based approach**: instead of classifying components as "significant," the group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them. To address **aggregation risk** (small misstatements at several components adding up to a material amount for the group), the group auditor sets **component performance materiality** lower than group performance materiality.
 
 The group auditor then decides how to treat the work of another firm's auditors.
 
 **Being involved in the work of component auditors.** A **component auditor** performs audit work on a component for the group audit and, under SAS 149, is a **member of the engagement team**. The group engagement partner directs, supervises, and reviews the component auditor's work, just as for the firm's own staff, under the quality management standard for engagements (AU-C 220). The group auditor evaluates the component auditor's competence and independence, communicates the work to be done and the materiality to use, and receives two-way communications about significant matters, including fraud, related parties, and going concern. The group auditor's report does not mention the component auditor, because the group engagement partner takes responsibility for all of the work.
 
+<Picture name="aud/8.11/two-reports" />
+
 **Making reference to a referred-to auditor.** Alternatively, the group auditor may rely on another firm's own audit report on a component and **make reference** to it in the group report. That firm is a **referred-to auditor** and is **not** part of the engagement team. The group report states that the component's financial statements were audited by other auditors and indicates the portion of the group they represent (for example, a percentage of total assets and revenues). The referred-to auditor is not named unless that firm agrees and its report is presented with the group auditor's. Making reference divides responsibility; it is **not** a modification of the opinion. Before making reference, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards. A component that uses a different financial reporting framework from the group's is not ruled out, but two more conditions apply: the framework's criteria for material items must be similar to the group's, and the group auditor must obtain enough evidence to evaluate the adjustments that convert the component's statements to the group's framework without being involved in the component audit. The group report then names the component's framework and states that the group auditor takes responsibility for those adjustments.
+
+<Picture name="alarm-install" />
 
 **Example.** Bear Co. owns Sloth Security, which another firm audits. If the group auditor involves Sloth's auditors in the group audit, directing their work, setting component performance materiality, and reviewing their documentation, the group report makes no mention of them. If the group auditor instead relies on the other firm's separate audit report on Sloth, the group report refers to that audit and states the share of consolidated total assets and revenues that Sloth represents.
 
@@ -396,13 +410,19 @@ Under SAS 149, the group auditor addresses aggregation risk, the risk that small
 
 For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility, names the referred-to auditor and refers to its report, and gives the magnitude of the portion that firm audited.
 
-<RealExample logos="newmont" title="Two audit firms, and a report that divides the work" />
+<RealExample logos="newmont" title="Two audit firms, and a report that divides the work">
+
+<Picture name="gold-mine" />
 
 Newmont's report for 2025 divides responsibility in this way. EY audits the gold company, and another firm audits the Nevada mines, of which Newmont owns 38.5%. [EY's report](https://s24.q4cdn.com/382246808/files/doc_earnings/2025/q4/filing/Q4-2025-10-K.pdf), dated February 19, 2026, says, "We did not audit the financial statements of Nevada Gold Mines LLC," gives the size of that part (13% of Newmont's assets and 16% of its sales), and states that its opinion on it "is based solely on the report of PricewaterhouseCoopers LLP." The opinion is still unqualified. Under the AICPA's rules, the other firm would be named only if it agreed and its report was presented too.
+
+</RealExample>
 
 #### Serving as Lead Auditor {/* #serving-as-lead-auditor */}
 
 Before relying on other firms, the engagement partner on an issuer audit has to decide whether the partner's own firm is doing enough of the work to be the lead auditor at all. A firm that signs the report takes responsibility for the opinion, and it cannot do that credibly if other firms audit nearly everything that matters. Under AS 2101, the PCAOB's planning standard, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such on the company's financial statements. In making that determination, the partner weighs the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion, against the portions that other auditors audit. If the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for concluding that it can serve as lead auditor.
+
+<Picture name="office" />
 
 **Example.** Panda Industries, an issuer, has a small U.S. headquarters and three large foreign subsidiaries that hold 85% of its assets and carry its significant risks. If Honeycomb & Hollow LLP planned to audit only the headquarters and the consolidation, leaving the subsidiaries to three other firms, the engagement partner would have to question whether the firm's participation is sufficient. Performing the audit procedures at the largest subsidiary itself could give the firm a share that supports serving as lead auditor.
 

@@ -5,6 +5,8 @@ description: "Schedule C income and deductions, self-employment tax, the QBI ded
 
 # Sole Proprietorship
 
+<Picture name="karen" />
+
 A **sole proprietorship** is the default form for a business with one individual owner who has not formed a separate legal entity. Legally and for federal income tax, the owner and the business are the same person: there is no separate return, and the business's income and expenses go straight onto the owner's Form 1040.
 
 That simplicity makes the sole proprietorship the baseline against which the exam compares partnerships, LLCs, and corporations. This chapter covers Schedule C reporting, the deductions that are limited or disallowed, self-employment tax, the business interest limit, and how losses and hobby rules apply. A single-member LLC that has not elected corporate treatment is taxed exactly the same way.
@@ -35,6 +37,8 @@ tree
 ```
 
 ### Income {/* #income */}
+
+<Picture name="dentist" />
 
 Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. All of it is income whether or not a payor issues an information return. For payments made after 2025, the threshold for a business to file Form 1099-NEC or 1099-MISC rose from \$600 to \$2,000 (indexed for inflation after 2026, to \$2,100 for payments made in 2027), and payment platforms file Form 1099-K only when a seller has more than \$20,000 of payments and more than 200 transactions. Fewer forms do not mean less income: a return preparer still reconciles gross receipts to the owner's own records.
 
@@ -110,7 +114,7 @@ Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule
 
 The table above allows a home office used regularly and exclusively for the business. The space must also be one of three kinds of place: the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it; a place where the owner regularly meets clients; or a separate structure, such as a detached studio, used in connection with the business. The owner then chooses between two methods each year.
 
-<RealExample logos="etsy" title="Home businesses on Etsy" />
+<RealExample logos="etsy" title="Home businesses on Etsy">
 
 Running a business from home is not enough by itself. In an October 2024 survey of its sellers in six countries, [Etsy](https://investors.etsy.com/_assets/_00ce1b62c9dddcc346d8c8749d03c62f/etsy/db/1016/10068/pdf/ETSY+12.31.2025+10K.pdf) found that 97% ran their business from home, and 89% were a business of one. For any of them who file a Schedule C, the deduction still depends on the space:
 
@@ -124,6 +128,10 @@ stairs
 - Is it one of the three // kinds of place? | No > No deduction
 - (end) A home office // deduction
 ```
+
+</RealExample>
+
+<Picture name="studio-house" />
 
 The **simplified method** allows \$5 per square foot of office space, up to 300 square feet, for a maximum of \$1,500. It replaces the actual expenses of the home, including depreciation, so an owner who itemizes deducts all of the mortgage interest and real estate taxes on Schedule A.
 
@@ -219,6 +227,8 @@ Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2
 
 #### Business gifts and recordkeeping {/* #business-gifts-and-recordkeeping */}
 
+<Picture name="gift" />
+
 Gifts to clients and customers are deductible, but only up to \$25 per recipient per year, however many gifts the recipient receives. Costs incidental to a gift, such as engraving, packaging, and shipping, do not count toward the \$25. Items that cost \$4 or less, have the business's name permanently imprinted, and are handed out widely, such as pens or calendars, are not treated as gifts at all and are fully deductible, as are signs and display racks given to a retailer to use on its premises.
 
 Travel, gifts, and the use of a car also face strict substantiation rules under §274(d). The owner needs adequate records, such as a log or account book kept at or near the time, showing the amount, the time and place, and the business purpose (for a gift, also the business relationship with the recipient). A receipt or other documentary evidence is also required for every lodging expense and for any other expense of \$75 or more. An estimate made later, however reasonable, does not meet these rules, and an expense that fails them is not deductible at all.
@@ -281,6 +291,8 @@ A business bad debt is an **ordinary deduction** when a specific receivable beco
 | **Cash** | No; the income was never reported, so the receivable has no basis |
 
 > **Example:** Sarah operates Polar Co. on the accrual method. She bills a client \$8,000 and includes it in income. When the client goes bankrupt and the receivable becomes worthless, she deducts \$8,000 as a business bad debt on Schedule C. A cash-method owner in the same situation would deduct nothing, because the \$8,000 was never income.
+
+<Picture name="wallet" />
 
 A **loan** is different from an unpaid bill. When the owner lends cash for a business reason, such as an advance to a supplier, customer, or employee, the cash itself is the basis, so a loan that becomes worthless is a business bad debt under **either** method. A personal loan to a friend or relative that goes bad is a **nonbusiness bad debt**: it is deductible only when it is wholly worthless, and only as a **short-term capital loss** on the owner's Schedule D, never on Schedule C.
 
@@ -388,6 +400,8 @@ Rent and the employer's share of payroll taxes on employees' wages are deductibl
 
 ## Self-employment tax {/* #self-employment-tax */}
 
+<Picture name="receipts" />
+
 Net earnings from the business are subject to **self-employment (SE) tax** in addition to income tax. SE tax is the owner's version of both the employer and employee halves of Social Security and Medicare.
 
 1. Start with Schedule C net profit.
@@ -438,6 +452,8 @@ Net earnings from self-employment are 92.35% of Schedule C net profit: \$80,000 
 Schedule C net profit from a qualified trade or business is **qualified business income**, so a sole proprietor may claim the §199A deduction of up to 20% of it on the same return. The deduction does not reduce net profit for SE tax purposes. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md).
 
 ### Figuring QBI from Schedule C {/* #figuring-qbi-from-schedule-c */}
+
+<Picture name="insurance" />
 
 For a sole proprietor, qualified business income is not simply Schedule C net profit. It is net profit reduced by the deductions attributable to the business that are taken elsewhere on the return: the deductible half of self-employment tax, the self-employed health insurance deduction, and contributions to a self-employed retirement plan such as a SEP. QBI also leaves out investment items, such as capital gains and interest not earned in the business, and any wages the owner earns as someone else's employee.
 

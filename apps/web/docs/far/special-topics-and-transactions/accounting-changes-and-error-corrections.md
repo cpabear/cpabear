@@ -5,6 +5,8 @@ description: "Changes in estimate, principle, and entity, and error corrections:
 
 # Accounting Changes and Error Corrections
 
+<Picture name="fresh-pages" />
+
 Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. Accounting Standards Codification (ASC) 250 sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
 
 ## The Four Types at a Glance {/* #the-four-types-at-a-glance */}
@@ -71,11 +73,17 @@ chart h=560 x=0..10 y=0..120000:40000 $ xt="0 Bought, 4 Year 4, 8 Year 8" right=
 small Depreciation for a year, under each plan
 ```
 
-<RealExample logos="amazon" title="Servers that last six years, or five" />
+<RealExample logos="amazon" title="Servers that last six years, or five">
+
+<Picture name="servers" />
 
 Amazon has changed one estimate in both directions. From January 1, 2024, it said that its servers would last six years instead of five, which raised its net income for 2024 by about \$2.5 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/R10.htm)). From January 1, 2025, it went back to five years for some of its servers and networking equipment, because technology was moving faster, above all in artificial intelligence. That lowered its net income for 2025 by about \$1.0 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/R10.htm)). Neither time did it change an earlier year.
 
+</RealExample>
+
 A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
+
+<Picture name="bamboo-bender" />
 
 Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Nothing is restated; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
 
@@ -130,6 +138,8 @@ A change in depreciation method is a change in estimate effected by a change in 
 ### Change in Estimate or Error? {/* #change-in-estimate-or-error */}
 
 Estimates often settle at amounts different from what was recorded. A lawsuit accrued at \$300,000 settles for \$380,000; a warranty liability turns out too high once the claims come in. If the original amount was a good-faith estimate based on the information available when the statements were prepared, the difference is a change in estimate. It goes into income in the period the new information arrives, and the earlier statements are not restated.
+
+<Picture name="typing" />
 
 An error is different. It comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed when the statements were prepared. So the test is not whether the outcome differs from the estimate, but whether the earlier statements used the facts available at the time. A revision prompted by later events, new information, or more experience is a change in estimate. A correction prompted by a fact that existed and should have been used, such as goods overlooked in the year-end count, is an error, corrected by restatement.
 
@@ -188,6 +198,8 @@ A change in estimate comes from new information, more experience, or later event
 
 ## Changes in Accounting Principle {/* #changes-in-accounting-principle */}
 
+<Picture name="lumber" />
+
 A **change in principle** occurs when an entity switches from one generally accepted accounting principle to another, such as from first-in, first-out (FIFO) to weighted-average inventory. A company may change voluntarily only if the new principle is **preferable**. A change required by a new Financial Accounting Standards Board (FASB) standard follows the transition method in that standard.
 
 Changes in principle are applied **retrospectively**, as if the new principle had always been used:
@@ -232,9 +244,13 @@ timeline 0..4 pad=0
 - span gray 3..4 Polar changes its method on January 1
 ```
 
-<RealExample logos="whirlpool" title="A switch to FIFO that changed two earlier years" />
+<RealExample logos="whirlpool" title="A switch to FIFO that changed two earlier years">
+
+<Picture name="big-washer" />
 
 Whirlpool made this kind of change on January 1, 2021, when it moved its U.S. inventories from LIFO to FIFO and adjusted the earlier years that it presented. Net earnings for 2020, first reported as \$1,081 million, became \$1,075 million, and those for 2019 went from \$1,184 million to \$1,168 million ([Form 8-K of April 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000070/whr-20210422_d2.htm)). It also had to say why FIFO was preferable. One of its reasons was that FIFO "provides better comparability with our peers" ([Form 10-Q for the first quarter of 2021](https://www.sec.gov/Archives/edgar/data/106640/000010664021000067/whr-20210331.htm)).
+
+</RealExample>
 
 :::warning[Exception: Change to LIFO]
 
@@ -282,6 +298,8 @@ A change in principle is applied retrospectively: the Year 2 statements are rest
 
 Retrospective application is required unless it is **impracticable**, and ASC 250 allows that conclusion in only three situations: the entity cannot apply the new principle after making every reasonable effort to do so; applying it would require assumptions about management's intent in a prior period that cannot be independently substantiated; or it would require significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from information that became available later. Cost or inconvenience alone is not enough.
 
+<Picture name="lost-records" />
+
 When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not restated. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
 
 ```drawing
@@ -296,9 +314,11 @@ fork
 
 Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
 
-<RealExample logos="macys" title="A change that old records could not support" />
+<RealExample logos="macys" title="A change that old records could not support">
 
 Macy's had old records that could not answer the question. On February 4, 2024, it moved its inventory from one LIFO method, which works from retail prices, to another, which works from cost. It did not restate earlier years, because its systems had not kept the information by period ([Form 10-Q for the third quarter of 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00603">
 
@@ -324,6 +344,8 @@ Dr. Retained earnings[e] 30,000
 </MultipleChoice>
 
 ### A Worked Change from LIFO to FIFO {/* #a-worked-change-from-lifo-to-fifo */}
+
+<Picture name="oldest-first" />
 
 Kodiak Corp. buys and sells coffee beans, and it has always used last-in, first-out (LIFO). On January 1, Year 4, it changes to FIFO, which it can justify as preferable because its oldest beans are the first to leave. Its tax rate is 25%, and its Year 4 report also presents Years 3 and 2. Its records give the inventory under both methods:
 
@@ -383,6 +405,8 @@ Dr. Inventory[a] 100,000
     Cr. Deferred tax liability[l] 25,000
     Cr. Retained earnings[e] 75,000
 ```
+
+<Picture name="tax-return" />
 
 The tax is a deferred tax liability because, on that date, the inventory still has its lower LIFO cost for tax purposes, so the extra \$100,000 has not been taxed yet. It will be. Under the [LIFO conformity rule](../assets/inventory.md#lifo-layers-and-dollar-value-lifo), a company that gives up LIFO in its financial statements has to give it up on its tax return too, and the tax law generally spreads the difference over four years of taxable income. None of the \$100,000 is income of Year 4 in the statements.
 
@@ -488,7 +512,9 @@ The amount of the opening adjustment depends on the years in the report. If Kodi
 
 The change moves no cash. In Year 2's operating section, net income is \$30,000 higher, the deferred tax liability grows by \$10,000, and the increase in inventory is \$50,000 instead of \$10,000. Net cash provided by operating activities is \$110,000 under either method, if everything else was settled in cash.
 
-<RealExample logos="herman-miller" title="Inventory up $15.0 million, equity up $10.9 million" />
+<RealExample logos="herman-miller" title="Inventory up $15.0 million, equity up $10.9 million">
+
+<Picture name="office-chairs" />
 
 MillerKnoll, which makes the Herman Miller chairs, moved the part of its inventory that was still on LIFO, about 9% of the total, to FIFO in the last quarter of its fiscal 2022. Its reason was that "FIFO more closely resembles the physical flow of inventory being used in production" ([Form 10-K for fiscal 2022](https://www.sec.gov/Archives/edgar/data/66382/000006638222000046/R9.htm)). It adjusted the two earlier years in its report. For fiscal 2021, in millions:
 
@@ -516,6 +542,8 @@ small In millions, after tax
 ```
 
 The same change can take income down. Wolverine World Wide, the company behind Merrell and Saucony shoes, moved part of its inventory from LIFO to FIFO in the third quarter of 2025. Its net earnings for the first nine months of 2024 went from \$26.2 million to \$25.0 million, although its retained earnings at the end of 2023 went up by \$8.3 million ([Form 10-Q for the third quarter of 2025](https://www.sec.gov/Archives/edgar/data/110471/000162828025049956/www-20250927.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01537">
 
@@ -554,6 +582,8 @@ An inventory method decides how costs are divided between inventory and cost of 
 ---
 
 ## Changes in Reporting Entity {/* #changes-in-reporting-entity */}
+
+<Picture name="shops" />
 
 A **change in reporting entity** occurs when the entity being reported on differs from the one reported in prior periods. Examples include presenting consolidated statements in place of individual company statements and changing which subsidiaries are included in the consolidated group. All prior-period statements presented are **restated** as if the new entity structure had always existed.
 
@@ -594,9 +624,13 @@ cards h=250
 
 A material error in prior-period statements is corrected by **restatement**. The prior-period statements presented are restated, and the cumulative effect on earlier periods is a **prior period adjustment** to the beginning balance of retained earnings (net of tax) for the earliest period presented. The correction never runs through current-year income.
 
-<RealExample logos="hertz" title="Errors corrected in the years they were made" />
+<RealExample logos="hertz" title="Errors corrected in the years they were made">
+
+<Picture name="smallcar" />
 
 Hertz had to do this for several years at once. In July 2015, it restated 2012, 2013, and earlier periods, after finding material errors in 17 areas of its accounting. With revisions it had made in early 2014, the corrections took \$235 million off the pretax income it had reported, according to an [SEC order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) that Hertz settled in 2018 without admitting or denying the findings. The corrections went to the years in which the errors were made.
+
+</RealExample>
 
 Grizzly Inc. discovers in Year 3 that it failed to record \$40,000 of depreciation expense in Year 1. The tax rate is 21%, so the after-tax effect is \$40,000 × (1 - 0.21) = \$31,600.
 
@@ -644,6 +678,8 @@ Dr. Land[a] 80,000
 </MultipleChoice>
 
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
+
+<Picture name="seesaw" />
 
 Some errors correct themselves over two periods. Suppose Polar Co. understates its Year 1 ending inventory by \$10,000 (ignore income taxes). Year 1 cost of goods sold is overstated, so Year 1 net income is understated. But Year 1's ending inventory is Year 2's beginning inventory, so Year 2 cost of goods sold is understated and Year 2 net income is overstated by the same \$10,000. These are **counterbalancing errors**:
 
@@ -760,6 +796,8 @@ Work out each error's effect on Year 2 income. The overstated December 31, Year 
 
 ### Correcting an Asset Charged to Expense {/* #correcting-an-asset-charged-to-expense */}
 
+<Picture name="band-saw" />
+
 Charging the cost of a long-lived asset to expense is a common non-counterbalancing error. It overstates expense in the year of purchase and then works in the other direction: every later year misses the depreciation it should have recorded, so the error does not fully reverse until the asset's useful life is over. The correction restores the asset at its cost, records the accumulated depreciation that should exist at the start of the current year, and puts the difference, net of tax, into opening retained earnings. The current year then records its normal depreciation.
 
 When comparative statements are presented, each prior year presented is restated too. The year of purchase gets back the cost it expensed, less its own depreciation, and each later year is charged with the depreciation it missed.
@@ -834,6 +872,8 @@ Restatement presents each period as if the truck had been capitalized from the s
 
 ### Four Errors Traced Through Two Years {/* #four-errors-traced-through-two-years */}
 
+<Picture name="far/13.4/double-count" />
+
 Two questions follow an error from one year into the next: which way did it move each year's income, and what is still wrong on the balance sheet at the end of each year? Polar Co. runs a ski shop. It reported net income of \$100,000 for Year 1 and \$120,000 for Year 2, and its Year 1 books had four errors (ignore income taxes for now):
 
 - **Ending inventory too high.** Some skis were counted twice on December 31, Year 1, for \$10,000.
@@ -850,6 +890,8 @@ Two questions follow an error from one year into the next: which way did it move
 | **All four** | **\$1,000** | **(\$21,000)** | **\$1,000** | **(\$20,000)** |
 
 Correct net income is \$99,000 for Year 1 and \$141,000 for Year 2. Year 1 looks almost right as reported, but only because the machine hides the other three errors. Its balance sheet is wrong on four lines: inventory is \$10,000 too high, the machine is missing at \$30,000, and wages payable and unearned revenue are \$6,000 and \$15,000 too low.
+
+<Picture name="snow-machine" />
 
 The first three errors fix themselves in Year 2, since the same dollars that were wrong in one direction come back in the other. The machine moves back by only \$10,000 a year. Left alone, retained earnings would be too low by \$30,000 at the end of Year 1, \$20,000 at the end of Year 2, and \$10,000 at the end of Year 3, and right at the end of Year 4.
 
@@ -962,6 +1004,8 @@ Dr. Machine[a] 40,000
     Cr. Retained earnings[e] 20,000
 ```
 
+<Picture name="old-folder" />
+
 Having no entry does not mean that nothing is left to correct. If the errors are material, the statements of Years 1 and 2 are restated wherever they are presented, for the errors that fixed themselves as well.
 
 **With income taxes,** each correction is net of tax. Suppose that the skis were counted twice in the tax return as well, at a rate of 25%. Polar then paid \$2,500 too much tax for Year 1, and an entry made in Year 2 claims it back:
@@ -1000,6 +1044,8 @@ Dr. Income tax refund receivable[a] 5,000
 #### When a New Error Comes in Each Year {/* #when-a-new-error-comes-in-each-year */}
 
 A method that is applied wrongly makes a new error every year while the last one turns around. A year's income is then off by the **change** in the error. Suppose that Polar's inventory is \$10,000 too high at the end of Year 1 and \$4,000 too high at the end of Year 2. Year 2's net income is \$4,000 - \$10,000 = \$6,000 too low, and its ending retained earnings is \$4,000 too high, the error still in inventory at that date.
+
+<Picture name="sale-coat" />
 
 Stein Mart, a discount clothing chain, shows the pattern quarter by quarter. When it cut a price for good, it should have lowered the inventory at once, but for some markdowns it waited until the item sold, so its inventory was too high in between. For the four quarters of fiscal 2011, the SEC found that this error made its pretax income too high by \$3,051,000, too low by \$1,904,000, too high by \$975,000, and too low by \$2,817,000. The whole year was too low by only \$696,000. Stein Mart restated in 2013, and settled with the SEC in 2015 without admitting or denying the findings ([SEC order](https://www.sec.gov/litigation/admin/2015/34-75958.pdf)).
 
@@ -1091,6 +1137,8 @@ Income tax expense | 15,000 | (5,000) | 10,000
 Net income | 45,000 | (15,000) | 30,000
 Basic earnings per share | 0.45 | (0.15) | 0.30
 ```
+
+<Picture name="two-tallies" />
 
 The first column is the one that people forget. Kodiak reports Year 4 on FIFO, but the note gives the effect of the change on the current period too, so Kodiak has to work out what Year 4 would have been on LIFO, one last time. At December 31, Year 4, its inventory is \$510,000 on FIFO and would have been \$350,000 on LIFO. That difference of \$160,000 is \$60,000 more than a year earlier. So Year 4's net income is \$210,000, and it would have been \$165,000 on LIFO.
 

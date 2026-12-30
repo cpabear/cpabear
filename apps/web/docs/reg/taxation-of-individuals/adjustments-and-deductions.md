@@ -5,6 +5,8 @@ description: "Adjustments to gross income, HSAs and IRAs, the standard deduction
 
 # Adjustments and Deductions
 
+<Picture name="tax-return" />
+
 Deductions are where much of the planning, and much of the exam's arithmetic, happens on an individual return. They come in two layers. **Adjustments** (also called above-the-line deductions) are subtracted from gross income to reach **adjusted gross income (AGI)**, the figure that drives most floors and phase-outs later on the return. **Deductions from AGI** are then subtracted to reach taxable income: the larger of the standard deduction or itemized deductions, plus a group of deductions allowed whether or not the taxpayer itemizes, led by the qualified business income (QBI) deduction.
 
 This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025); its provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return's AGI and taxable income.
@@ -49,6 +51,8 @@ Adjustments are the deductions §62 allows in computing AGI, and the penalty on 
 
 ## Educator Expenses {/* #educator-expenses */}
 
+<Picture name="teacher" />
+
 An **eligible educator** is a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year. An eligible educator may deduct unreimbursed classroom costs such as books, supplies, computer equipment, and supplementary materials, up to an indexed cap (\$300 for 2025, and \$350 for both 2026 and 2027). The cap applies per educator, so two eligible spouses filing jointly can each claim it.
 
 Starting in 2026, OBBBA adds a second layer. Unreimbursed educator expenses above the cap are deductible as an itemized deduction, with no dollar cap and no 2%-of-AGI floor. This itemized layer also covers interscholastic sports coaches and administrators, who do not qualify for the adjustment.
@@ -78,6 +82,8 @@ Gwen is an eligible educator, so she deducts \$350 as an adjustment to income, a
 
 ## Student Loan Interest {/* #student-loan-interest */}
 
+<Picture name="graduate" />
+
 A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who is claimed as someone else's dependent.
 
 > **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum.
@@ -106,6 +112,8 @@ The deduction for interest on qualified education loans is limited to \$2,500 an
 A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other health coverage that is not an HDHP (apart from dental, vision, and a few other permitted kinds), may contribute to a health savings account (HSA) and deduct the contribution as an adjustment. Contributions made by an employer are excluded from the employee's income instead, so they are not deducted a second time. The annual limits are indexed (\$4,400 for self-only coverage and \$8,750 for family coverage in 2026; \$4,500 and \$9,000 for 2027). A taxpayer age 55 or older may add a \$1,000 catch-up contribution, an amount fixed by statute.
 
 Distributions used for qualified medical expenses are tax free. A distribution used for anything else is included in gross income and, before age 65, also carries a 20% additional tax.
+
+<Picture name="video-visit" />
 
 OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). OBBBA also made permanent the rule letting an HDHP cover telehealth before the deductible, for plan years beginning after 2024.
 
@@ -148,6 +156,8 @@ HSA distributions used for qualified medical expenses are tax free, so the \$1,8
 ### Partial-Year Eligibility {/* #partial-year-eligibility */}
 
 The HSA limits assume a full year of eligibility. A taxpayer who is eligible for only part of the year earns the limit month by month: 1/12 of the annual limit for each month in which the taxpayer is eligible on the first day of the month. The \$1,000 catch-up is prorated the same way, and a taxpayer enrolled in Medicare is not eligible for any month of enrollment. Employer contributions still count against the prorated limit.
+
+<Picture name="calendar" />
 
 The **last-month rule** is the exception. A taxpayer who is eligible on December 1 is treated as eligible for the whole year and may contribute the full annual limit. The price is a **testing period**: the taxpayer must stay eligible through December 31 of the following year. A taxpayer who fails, for any reason other than death or disability, includes in gross income the contributions that only the last-month rule allowed, in the year of the failure, and pays a 10% additional tax on that amount.
 
@@ -203,6 +213,8 @@ Kendra was eligible on December 1, 2026, so the last-month rule let her contribu
 ---
 
 ## Moving Expenses {/* #moving-expenses */}
+
+<Picture name="moving" />
 
 OBBBA permanently repealed the moving expense deduction, along with the exclusion for employer reimbursements of moving costs, for almost everyone. Two groups keep it: active-duty members of the Armed Forces who move under military orders for a permanent change of station, and, beginning in 2026, certain intelligence-community employees and new appointees who must relocate. For those taxpayers, the deductible costs are the reasonable costs of moving household goods and of traveling to the new home, including lodging but not meals.
 
@@ -284,6 +296,8 @@ Whether alimony is deductible depends on when the instrument was executed. A dec
 
 ## IRA Contributions {/* #ira-contributions */}
 
+<Picture name="piggybank" />
+
 A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account, and traditional and Roth IRAs share it. Traditional contributions count against it first: a taxpayer may put into Roth IRAs only what is left of the limit after the year's traditional IRA contributions, so when the two together run over the limit, the excess sits in the Roth IRA. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
 
 | Type | Contributions | Distributions |
@@ -318,6 +332,8 @@ Each spouse may contribute up to the annual limit, and a spouse with no earnings
 ### Contribution Deadline and Excess Contributions {/* #contribution-deadline-and-excess-contributions */}
 
 An IRA contribution for a year does not have to be made during that year. A taxpayer may contribute for a year until the **due date of that year's return, not including extensions** (generally April 15 of the next year), and the contribution counts for the year the taxpayer designates. A contribution made in early 2027 can therefore still be deducted on the 2026 return.
+
+<Picture name="jar-over" />
 
 A contribution above the taxpayer's limit (more than the annual limit, or more than the taxpayer's compensation) is an **excess contribution**. It is not deductible, and it carries a **6% excise tax** for each year it remains in the IRA at year-end. The taxpayer avoids the tax by withdrawing the excess, with any earnings on it, by the due date of the return, including extensions; the earnings withdrawn are taxable income.
 
@@ -359,6 +375,8 @@ A contribution made by the due date of the return, not including extensions, and
 Self-employed individuals get several adjustments that mirror benefits an employer would otherwise provide.
 
 **One-half of self-employment tax.** The taxpayer deducts 50% of the self-employment tax computed on Schedule SE. See [Other Individual Taxes](./other-individual-taxes.md) for the computation.
+
+<Picture name="hank" />
 
 **Self-employed health insurance.** A self-employed individual may deduct 100% of health insurance premiums for the taxpayer, spouse, and dependents. The deduction cannot exceed the net self-employment income of the business that sponsors the plan, and it is not available for any month in which the taxpayer or spouse is eligible for an employer-subsidized health plan.
 
@@ -403,6 +421,8 @@ A SEP allows contributions of up to 25% of compensation, but a self-employed own
 ---
 
 ## Standard Deduction {/* #standard-deduction */}
+
+<Picture name="stack-or-block" />
 
 After computing AGI, a taxpayer subtracts the **larger** of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent. The basic amounts are indexed; for 2026 they are \$16,100 for single or MFS, \$24,150 for head of household, and \$32,200 for MFJ or a qualifying surviving spouse (for 2027, \$16,600, \$24,925, and \$33,200).
 
@@ -456,6 +476,8 @@ Itemized deductions are reported on **Schedule A**. The main categories are medi
 
 ## Medical and Dental Expenses {/* #medical-and-dental-expenses */}
 
+<Picture name="elsa-family" />
+
 A taxpayer may deduct unreimbursed medical and dental expenses paid for the taxpayer, spouse, and dependents, but only the amount that exceeds **7.5% of AGI**. Expenses are deducted in the year **paid**, whenever the care was provided.
 
 Qualifying expenses include payments to physicians, dentists, and other practitioners; hospital and nursing home fees; prescription drugs and insulin; health insurance premiums paid with after-tax dollars; transportation for medical care; and long-term care costs (premiums for long-term care insurance are subject to age-based limits). Cosmetic surgery (unless it corrects a deformity from disease, accident, or a congenital condition), over-the-counter medicines other than insulin, gym memberships, and funeral costs do not qualify.
@@ -491,6 +513,8 @@ Deductible medical expenses are those paid and not reimbursed: \$7,000 - \$2,000
 ### Home Improvements and Travel for Medical Care {/* #home-improvements-and-travel-for-medical-care */}
 
 Some medical spending happens away from the doctor's office. When a taxpayer installs equipment or makes an improvement to a home mainly for medical care, such as an elevator for a patient with a heart condition, the cost is a medical expense only to the extent it **exceeds the increase in the home's value**. Improvements that make a home accessible to a person with a disability, such as entrance ramps, wider doorways, and grab bars, usually add no value, so their full cost counts. The costs of operating and maintaining the equipment count too, even when none of its cost did.
+
+<Picture name="night-inn" />
 
 Travel for medical care also qualifies. Transportation to and from care counts, including the travel of a parent who must go with a child who is the patient. Lodging away from home counts when the care is given by a doctor in a hospital or a similar facility and the trip has no significant element of personal pleasure, but only up to **\$50 a night for each person**, including a person who must go with the patient. Meals on the trip do not count.
 
@@ -579,6 +603,8 @@ Ivy deducts state income tax or general sales tax, not both, so she takes the la
 
 The combined deduction for state and local income (or sales), real property, and personal property taxes is capped. OBBBA raised the cap from \$10,000 to **\$40,000 for 2025** and **\$40,400 for 2026**. It grows 1% a year through 2029 and drops back to \$10,000 in 2030. An MFS filer gets half. These amounts are written into the statute rather than indexed, so they are fair game on the exam.
 
+<Picture name="statehouse" />
+
 The higher cap phases down for high-income taxpayers. It is reduced by **30% of MAGI above a threshold** (\$500,000 for 2025 and \$505,000 for 2026, also rising 1% a year; half for MFS), but never below \$10,000 (\$5,000 MFS).
 
 > **Example:** In 2026, Carmen and Ben file jointly with MAGI of \$300,000. They pay \$30,000 of state income tax and \$15,000 of real property tax, a total of \$45,000. Their SALT deduction is limited to **\$40,400**. If their MAGI were \$555,000 instead, the cap would drop by 30% × (\$555,000 - \$505,000) = \$15,000, to \$25,400.
@@ -641,6 +667,8 @@ The SALT cap applies only to taxes claimed as personal itemized deductions. Paul
 
 Most individuals use the cash method, so they deduct a tax in the year they **pay** it, not the year it is for. For state and local income tax, the year's deduction is the tax withheld from wages during the year, estimated payments made during the year (including a fourth-quarter estimate for the prior year paid in January), and any balance due for the prior year paid with that year's return. An estimate for this year paid in January of next year is deducted next year.
 
+<Picture name="house" />
+
 Real property tax on a home sold during the year is split by time. The seller is treated as paying the tax for the part of the year before the **date of sale**, and the buyer the tax for the rest of the year, starting on that date, whoever actually pays the bill. When the buyer pays the seller's share and is not repaid at closing, the seller still deducts that share (and adds it to the amount realized on the sale), and the buyer adds it to the home's basis instead of deducting it.
 
 > **Example:** Reed has \$4,000 of state income tax withheld from his wages in 2026, and in January 2026 he pays a \$500 fourth-quarter estimate of his 2025 state income tax. His 2026 deduction for state income tax is \$4,500, subject to the SALT cap.
@@ -693,6 +721,8 @@ A contribution to a qualified charity is deductible as an itemized deduction. Ho
 | Cash or ordinary income property to a private nonoperating foundation | Amount given (lesser of basis or FMV for property) | 30% |
 | Long-term capital gain property to a private nonoperating foundation | Generally basis (FMV for publicly traded stock) | 20% |
 
+<Picture name="donation-jar" />
+
 When a taxpayer makes several kinds of gifts, the limits are applied in a set order, and total charitable deductions generally cannot exceed 60% of AGI. Any excess carries forward for **5 years**, subject to the same limits each year.
 
 The table has one exception. Long-term capital gain property that is **tangible personal property**, such as a painting, counts only at its basis when the charity puts it to a use unrelated to its exempt purpose.
@@ -704,6 +734,8 @@ Three OBBBA changes apply starting in 2026:
 3. **A deduction for non-itemizers.** A taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 MFJ) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify.
 
 Every gift needs records. A gift of \$250 or more requires a written acknowledgment from the charity, noncash gifts over \$500 are reported on Form 8283, and noncash gifts over \$5,000 (other than publicly traded securities) generally require a qualified appraisal.
+
+<Picture name="self-appraisal" />
 
 A missing record can cost the whole deduction. A couple gave very valuable real estate to a charitable trust, and the donor, who was also the trustee, valued it himself instead of hiring an independent appraiser. The IRS agreed that he had not overstated the value. In 2012, the [Tax Court](https://www.irs.gov/pub/irs-counsel/20200114-partial-charitable-contribution-case-summaries.pdf) still allowed no deduction at all. "We recognize that this result is harsh," it said.
 
@@ -746,6 +778,8 @@ Starting in 2026, a taxpayer who takes the standard deduction may deduct up to \
 </MultipleChoice>
 
 ### Benefits Received and Services Donated {/* #benefits-received-and-services-donated */}
+
+<Picture name="charity-dinner" />
 
 A charitable deduction is for what the donor gives up. When a donor receives something in return, such as a dinner at a fundraising gala, only the part of the payment that exceeds the **value of the benefit** is a contribution. A charity that receives a payment of more than \$75 of this kind must tell the donor in writing how much of it is deductible.
 
@@ -794,6 +828,8 @@ The value of Felipe's 100 hours is not deductible, but his unreimbursed costs of
 Whether an individual can deduct interest depends on what the borrowed money was used for. The categories most often tested are qualified residence interest and personal interest.
 
 ### Qualified Residence Interest {/* #qualified-residence-interest */}
+
+<Picture name="builder" />
 
 Interest on debt secured by a **qualified residence** (the main home and one other home) is an itemized deduction if the debt is **acquisition indebtedness**: debt incurred to buy, build, or substantially improve the residence that secures it. OBBBA made the post-2017 rules permanent:
 
@@ -856,6 +892,8 @@ Interest on acquisition debt for a qualified residence is deductible on up to \$
 
 #### Points on a Home Mortgage {/* #points-on-a-home-mortgage */}
 
+<Picture name="closing-day" />
+
 **Points** are charges a borrower pays the lender up front, usually in exchange for a lower interest rate. Points paid for the use of money are prepaid interest, and prepaid interest is normally deducted over the life of the loan, not when it is paid.
 
 Points paid on a loan **to buy, build, or improve the taxpayer's main home**, secured by that home, are the exception: they are deductible in full in the year paid, if charging points is an established practice in the area and the amount is normal there. Points paid to **refinance** a mortgage, or on a loan for a second home, are deducted ratably over the term of the loan. If the home is sold and the loan paid off early, any points not yet deducted are deducted in that year.
@@ -880,6 +918,8 @@ Points paid on a loan to buy the main home, secured by it, are deductible in ful
 </MultipleChoice>
 
 ### Investment Interest {/* #investment-interest */}
+
+<Picture name="shares" />
 
 Interest on money borrowed to buy taxable investments is deductible only up to **net investment income**. Any excess carries forward indefinitely.
 
@@ -911,6 +951,8 @@ Personal (consumer) interest is **not deductible**. Common examples are credit c
 ---
 
 ## Casualty and Theft Losses {/* #casualty-and-theft-losses */}
+
+<Picture name="house-storm" />
 
 A personal casualty or theft loss is deductible only if it results from a **federally declared disaster**, except to the extent of personal casualty gains. OBBBA made this rule permanent, and starting in 2026 losses from certain **state-declared disasters** also qualify.
 
@@ -954,6 +996,8 @@ Only the hurricane loss qualifies, because it occurred in a federally declared d
 
 ### Deducting a Disaster Loss in the Prior Year {/* #deducting-a-disaster-loss-in-the-prior-year */}
 
+<Picture name="flooded-home" />
+
 A taxpayer whose property is damaged in a federally declared disaster often needs the tax savings quickly. For such a loss, the Code offers an **election to deduct it on the return for the year before** the disaster year, by filing or amending that return. A loss from a disaster in 2027 can then reduce the taxpayer's 2026 tax, and the refund can arrive long before the 2027 return is filed.
 
 The wildfires around Los Angeles that began on January 7, 2025, were declared a major disaster the next day. The [IRS said](https://www.irs.gov/newsroom/irs-california-wildfire-victims-qualify-for-tax-relief-various-deadlines-postponed-to-oct-15) that people with losses that insurance did not cover could claim them on the return for 2025 or on the one for the year before, 2024, and they had until October 15, 2026, to choose.
@@ -994,6 +1038,8 @@ The loss is the lesser of the \$30,000 decline in value or the \$200,000 basis, 
 ---
 
 ## Gambling Losses {/* #gambling-losses */}
+
+<Picture name="coin-grate" />
 
 Gambling winnings are included in gross income in full. Gambling losses are deductible only as an itemized deduction and only up to the year's gambling winnings; an excess cannot be carried to another year. Starting in 2026, OBBBA limits the deduction further: only **90%** of wagering losses (including a professional gambler's business expenses) can be deducted, still capped at winnings. As a result, a gambler who exactly breaks even now has taxable income.
 
@@ -1049,6 +1095,8 @@ A few deductions are subtracted from AGI in addition to the standard or itemized
 
 ### Qualified Business Income (QBI) Deduction {/* #qualified-business-income-qbi-deduction */}
 
+<Picture name="kayak-shop" />
+
 Section 199A lets owners of sole proprietorships, partnerships, S corporations, and certain trusts deduct up to **20%** of their qualified business income. OBBBA made the deduction permanent at 20%.
 
 **What counts as QBI.** QBI is the net ordinary income from a qualified trade or business conducted in the United States. It does not include investment items (capital gains, dividends, and interest not allocable to the business), wages earned as an employee, reasonable compensation paid to an S corporation shareholder-employee, guaranteed payments to a partner, or qualified tips deducted under the tips deduction. A net QBI loss carries forward and reduces next year's QBI.
@@ -1059,6 +1107,8 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 
 1. **SSTB limit.** A **specified service trade or business (SSTB)** is one in health, law, accounting, actuarial science, performing arts, consulting, athletics, financial or brokerage services, investing and investment management, or any business whose principal asset is the reputation or skill of its owners or employees. Engineering and architecture are not SSTBs. Above the phase-in range, SSTB income produces no deduction.
 2. **W-2 wage and property limit.** For any other business, the deduction for that business cannot exceed the **greater** of 50% of the W-2 wages it paid, or 25% of those wages plus 2.5% of the unadjusted basis immediately after acquisition (UBIA) of its qualified property.
+
+<Picture name="lawyer" />
 
 **Inside the phase-in range**, both limits apply only partly, in proportion to how far taxable income has moved into the range. For a business that is not an SSTB, start with 20% of QBI and subtract the shortfall (20% of QBI minus the W-2 wage and property limit) times that fraction. For an SSTB, first count only the remaining fraction of its QBI, W-2 wages, and UBIA, then apply the same steps. Example 4 below works through both.
 
@@ -1159,6 +1209,8 @@ Twenty percent of QBI is \$60,000. Because Paige's taxable income is above the p
 
 #### Qualified REIT Dividends {/* #qualified-reit-dividends */}
 
+<Picture name="apartments" />
+
 Section 199A has a second, simpler part for investors: a taxpayer may also deduct **20% of qualified REIT dividends**. A qualified REIT dividend is an ordinary dividend from a real estate investment trust; capital gain dividends and dividends taxed as qualified dividends are left out.
 
 This part is not QBI and is figured separately. The SSTB rules and the W-2 wage and property limit never apply to it, so it is available at any income. It does count toward the overall limit, though: the QBI part and the REIT part together cannot exceed 20% of taxable income before the QBI deduction, minus net capital gain.
@@ -1183,6 +1235,8 @@ Quinn's QBI is the \$50,000 from the landscaping partnership; his wages and bank
 </MultipleChoice>
 
 ### Senior Deduction (2025-2028) {/* #senior-deduction-2025-2028 */}
+
+<Picture name="retired" />
 
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct an extra **\$6,000**, on top of the additional standard deduction for age. On a joint return, each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$75,000 (\$150,000 MFJ), so it disappears at MAGI of \$175,000 for a single filer and \$250,000 on a joint return. The qualifying person's SSN must be on the return, and married taxpayers must file jointly. The deduction does not change how Social Security benefits are taxed.
 
@@ -1209,9 +1263,13 @@ Ruth's standard deduction is the \$16,100 basic amount plus \$2,050 for being 65
 
 These two deductions take part of a worker's pay out of taxable income. The pay itself is still gross income and is still subject to Social Security and Medicare taxes and to withholding; only the income tax deduction is new.
 
+<Picture name="tip-tray" />
+
 **Qualified tips (§224).** A worker may deduct up to **\$25,000** per return of qualified tips: voluntary cash or charged tips, including tip-pool shares, received in an occupation that Treasury lists as customarily receiving tips. The tips must be reported on a Form W-2, a Form 1099, or Form 4137, and they cannot be received in an SSTB. A mandatory service charge is not a tip. A self-employed worker's deduction cannot exceed the net income of the business, and tips deducted this way are not QBI.
 
 **Qualified overtime (§225).** An employee may deduct up to **\$12,500 (\$25,000 MFJ)** of qualified overtime compensation. Only the premium required by the Fair Labor Standards Act (FLSA) counts: the "half" in time-and-a-half. The regular rate paid for overtime hours does not count, and neither does overtime paid only because of state law, a union contract, or employer policy, or any premium above the FLSA half-time amount. An employee who is exempt from the FLSA overtime rules gets no deduction.
+
+<Picture name="overtime" />
 
 **Shared rules.** Each deduction is reduced by \$100 for every \$1,000 of MAGI over \$150,000 (\$300,000 MFJ). The worker's SSN must be on the return, and married taxpayers must file jointly.
 
@@ -1265,6 +1323,8 @@ Qualified tips are voluntary, so only the \$17,000 counts; the mandatory service
 </MultipleChoice>
 
 ### Car Loan Interest (2025-2028) {/* #car-loan-interest-2025-2028 */}
+
+<Picture name="new-suv" />
 
 For 2025 through 2028, an individual may deduct up to **\$10,000** a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle. The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, its final assembly must have occurred in the United States, and its original use must begin with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the vehicle identification number (VIN) must be on the return. The deduction is reduced by \$200 for each \$1,000 (or part of \$1,000) of MAGI over \$100,000 (\$200,000 MFJ).
 

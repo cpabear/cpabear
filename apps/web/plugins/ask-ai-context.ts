@@ -75,9 +75,12 @@ const QUESTION_MARKER = /\s*\{\/\*\s*#[A-Za-z]+-[^\s*]*\s*\*\/\}\s*/;
 const MCQ_OPEN = /^\s*<MultipleChoice\b([^>]*)>\s*$/;
 const MCQ_CLOSE = /^\s*<\/MultipleChoice>\s*$/;
 const ID_ATTRIBUTE = /\bid=["']([^"']*)["']/;
-/** The heading of an example about a real company (remark-real-examples.ts),
- *  of which the model gets the title. */
-const REAL_EXAMPLE = /^<RealExample\b.*\btitle="([^"]*)" \/>\s*$/;
+/** An example about a real company (remark-real-examples.ts), of which the
+ *  model gets the title and the text. */
+const REAL_EXAMPLE = /^<RealExample\b.*\btitle="([^"]*)">\s*$/;
+const REAL_EXAMPLE_CLOSE = /^<\/RealExample>\s*$/;
+/** A picture beside the text (remark-pictures.ts), which is for decoration. */
+const PICTURE = /^<Picture\b[^>]*\/>\s*$/;
 const PARTIAL_TAG = /^\s*<([A-Z]\w*)\b[^>]*\/>\s*$/;
 
 function tidy(text: string): string {
@@ -96,9 +99,9 @@ function partialBody(content: string): string {
 
 /**
  * A stretch of a chapter's lines as the model reads it: heading ID comments,
- * imports, and exports removed, each partial written in, a real example's
- * heading as a line of text, and each multiple-choice question replaced by a
- * marker such as `[Practice question MCQ-FAR-00123]`.
+ * imports, exports, and pictures removed, each partial written in, a real
+ * example's title as a line of text, and each multiple-choice question replaced
+ * by a marker such as `[Practice question MCQ-FAR-00123]`.
  */
 export function cleanLines(
   lines: string[],
@@ -142,7 +145,7 @@ export function cleanLines(
       if (MCQ_CLOSE.test(line)) inQuestion = false;
       continue;
     }
-    if (/^(import|export)\s/.test(line)) continue;
+    if (/^(import|export)\s/.test(line) || PICTURE.test(line) || REAL_EXAMPLE_CLOSE.test(line)) continue;
     const example = REAL_EXAMPLE.exec(line);
     if (example) {
       out.push(`**Real-world example: ${example[1]}**`);

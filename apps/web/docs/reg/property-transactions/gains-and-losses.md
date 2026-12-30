@@ -5,6 +5,8 @@ description: "Computing tax gains and losses: character, holding period, home sa
 
 # Gains and Losses
 
+<Picture name="handshake" />
+
 When a taxpayer sells or exchanges property, three questions decide the tax result: **how much** gain or loss there is, what **character** it has (capital or ordinary), and, for capital assets, whether it is **short-term or long-term**. The answers determine the rate on a gain and how much of a loss can be deducted. This chapter takes the questions in that order, applies them to digital assets, and then covers the netting rules for individuals, the exclusion for selling a home, and the losses the Code disallows. Dispositions of business property under Sections 1231, 1245, and 1250, like-kind exchanges, and installment sales are tested in TCP and covered in [Gains and Losses on Asset Disposition](../../tcp/property-transactions/gains-and-losses-on-asset-disposition.md).
 
 ---
@@ -21,6 +23,8 @@ The **amount realized** is everything the seller receives:
 - The fair market value (FMV) of any property or services received
 - Any debt of the seller that the buyer assumes or takes the property subject to
 - Minus selling expenses, such as commissions, legal fees, and transfer taxes
+
+<Picture name="ledger" />
 
 **Adjusted basis** is the seller's cost or other basis, increased by improvements and reduced by depreciation and similar recoveries, as explained in [Determination of Basis](./determination-of-basis.md).
 
@@ -102,6 +106,8 @@ Every asset is a capital asset unless §1221 excludes it. The Polar stock is an 
 
 ### Nonbusiness Bad Debts {/* #nonbusiness-bad-debts */}
 
+<Picture name="friend-loan" />
+
 A loan that goes bad is another case where the Code sets the character directly. When an individual lends money outside a trade or business, such as a loan to a friend or relative, and the debt becomes **wholly worthless**, the loss is a **short-term capital loss**, however long the loan was outstanding. It is deducted in the year the debt becomes completely worthless; a nonbusiness debt that is only partly worthless gives no deduction.
 
 Two conditions come first. The loan must be a **bona fide debt**, with a real obligation to repay and a real expectation of repayment; a "loan" to a relative that no one expected to be repaid is a gift, which produces no deductible loss. And the lender must have **basis** in the debt, so wages, rent, or fees that a cash-method taxpayer was never paid, and so never included in income, cannot become a bad debt. A **business bad debt**, such as an uncollectible receivable of a business, is an ordinary loss instead, and it can be deducted even when it is only partly worthless.
@@ -128,6 +134,8 @@ Riley's loan was a bona fide debt made outside a trade or business, so it is a n
 #### Was It Really a Loan? {/* #was-it-really-a-loan */}
 
 The deduction turns on what both sides intended **when the money changed hands**, and the lender has to prove it. A signed note, interest, and a date for repayment all help, and so do payments already made and letters that ask for the rest. Money for a relative starts at a disadvantage, because the courts presume that a transfer between family members is a gift.
+
+<Picture name="family-loans" />
 
 One return for 2010 shows what happens without that proof. A bridge and tunnel worker deducted five bad debts, \$20,900 in all, for money given to a daughter, a son, a brother, and two friends. There were no loan papers for the family and no letters that asked for the money back. One friend's note was dated in March 2011, after the tax year had ended, and said that the friend "will be borrowing" the money. In 2015, the Tax Court ([docket 2452-14](https://dawson.ustaxcourt.gov/case-detail/2452-14)) allowed none of the five.
 
@@ -182,6 +190,8 @@ A nonbusiness bad debt gives no deduction until it is wholly worthless. The bank
 </MultipleChoice>
 
 #### Business or Nonbusiness? {/* #business-or-nonbusiness-bad-debt */}
+
+<Picture name="thea-lends" />
 
 An owner who works for a small company often has two reasons to lend it money: to keep the job and to protect the investment. The loss is a business bad debt only if the job or business was the **dominant** reason, not just one of the reasons.
 
@@ -244,6 +254,8 @@ A holding period begins the day after the property is acquired and includes the 
 
 ## Digital Assets {/* #digital-assets */}
 
+<Picture name="digital-coin" />
+
 A **digital asset** is a digital representation of value recorded on a cryptographically secured ledger, such as a blockchain. The term covers cryptocurrency, stablecoins, and non-fungible tokens (NFTs). The 2027 REG blueprint names digital assets, alongside stocks and bonds, as investments whose sale you may need to report.
 
 **Property, not currency.** For federal tax purposes, digital assets are **property**. A digital asset held as an investment is a **capital asset**, so its sale produces a capital gain or loss, long-term if the taxpayer held it for **more than one year**. Basis is generally the cost in U.S. dollars plus fees, tracked wallet by wallet (see [Determination of Basis](./determination-of-basis.md#digital-assets)). An NFT that represents a collectible, such as a piece of art, can be a **collectible** taxed at up to 28%.
@@ -253,6 +265,8 @@ A **digital asset** is a digital representation of value recorded on a cryptogra
 - **Sell** a digital asset for U.S. dollars or another currency
 - **Exchange** one digital asset for another
 - **Use** a digital asset to pay for goods or services
+
+<Picture name="two-pizzas" />
 
 The third one is easy to miss. In May 2010, a member of an online bitcoin forum offered 10,000 bitcoins for a couple of large pizzas, and soon [reported that the trade was done](https://bitcointalk.org/index.php?topic=137.0). Under today's rule, a trade like that is a sale of the coins: the buyer's gain or loss is what the pizzas are worth, less what the coins cost.
 
@@ -297,6 +311,8 @@ Short-term capital gains are taxed at **ordinary income rates**. Long-term capit
 
 Higher-income taxpayers may also owe the **3.8% net investment income tax** on capital gains and other investment income.
 
+<Picture name="buys-direct" />
+
 Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
 
 <MultipleChoice id="MCQ-REG-00294">
@@ -326,6 +342,8 @@ Because long-term gains are taxed at different rates, an individual cannot simpl
 - **28% group:** long-term gains and losses on collectibles and qualified small business stock
 - **25% group:** unrecaptured §1250 gain
 - **0/15/20% group:** all other long-term gains and losses
+
+<Picture name="scale" />
 
 **Step 2: Net across groups.** A net loss in one group offsets net gains in the others, starting with the group taxed at the highest rate. A **net short-term capital loss** offsets the 28% group first, then the 25% group, and then the 0/15/20% group. A net loss in the 28% group offsets the 25% group and then the 0/15/20% group, and a net loss in the 0/15/20% group offsets the 28% group first.
 
@@ -382,6 +400,8 @@ Netting within each group gives a net short-term gain of \$8,000, a 28% group ga
 
 ### The \$3,000 Loss Limit and Carryforwards {/* #the-3000-loss-limit-and-carryforwards */}
 
+<Picture name="finn-sack" />
+
 If losses exceed gains after netting, an individual may deduct up to **\$3,000** of the net capital loss against ordinary income each year (**\$1,500** if married filing separately). This amount is fixed by statute. Any unused loss carries forward **indefinitely** and keeps its character as short-term or long-term.
 
 The \$3,000 has not moved since 1978. The [Tax Reform Act of 1976](https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg1520.pdf) raised the limit from \$1,000 to \$2,000 for 1977 and to \$3,000 for every year after that. In November 2026, [consumer prices](https://fred.stlouisfed.org/series/CPIAUCSL) were about five times their average for 1978, so \$3,000 bought about a fifth of what it had then. A large loss can take a very long time to use: an investor with a \$60,000 net loss and no later gains needs 20 years to deduct all of it.
@@ -415,6 +435,8 @@ Within each group, the short-term items net to a \$3,000 gain (\$4,000 - \$1,000
 </MultipleChoice>
 
 #### Which Losses Carry Forward {/* #which-losses-carry-forward */}
+
+<Picture name="finn-sorts" />
 
 When netting leaves a loss in only one group, the whole carryforward has that group's character, as in Jamie's example. When both groups end in a loss, the taxpayer has to know which loss the \$3,000 deduction used up, because a short-term carryforward and a long-term carryforward are netted differently next year.
 
@@ -486,6 +508,8 @@ The deduction uses up a capital loss only as far as there is income for it to re
 
 #### Who Gets the Carryforward {/* #who-gets-the-carryforward */}
 
+<Picture name="wedding" />
+
 A carryforward belongs to the person who had the loss.
 
 - **Two people who marry** and file a joint return combine their carryforwards. The joint return still deducts no more than \$3,000 a year.
@@ -533,6 +557,8 @@ A capital loss carryover can be used on the taxpayer's final return, under the s
 C corporations follow different rules: their capital gains get no preferential rate, their capital losses can offset only capital gains, and an unused net capital loss is carried back 3 years and forward 5 years as a short-term loss. See [C Corporation](../taxation-of-entities/c-corporation.md#capital-gains-and-losses).
 
 ### Worthless Securities and Section 1244 Stock {/* #worthless-securities-and-section-1244-stock */}
+
+<Picture name="worthless" />
 
 When stock or a bond held as a capital asset becomes **wholly worthless**, nothing is sold, but §165(g) treats the security as sold for \$0 on the **last day of the tax year** in which it became worthless. The loss is a capital loss, and that deemed sale date, not the day the company failed, ends the holding period, so it can make the loss long-term. A security that has only fallen in value gives no deduction until it is sold or becomes wholly worthless.
 
@@ -592,7 +618,11 @@ Leo's loss is \$150,000 - \$20,000 = \$130,000. Because he bought the stock dire
 
 #### The Year a Security Became Worthless {/* #the-year-a-security-became-worthless */}
 
+<Picture name="empty-showroom" />
+
 The loss belongs to the year in which the security became worthless, and the investor cannot choose another. In 1929, an investor paid \$32,440 for stock in a furniture company. Receivers took the company over in 1932, and it stopped operating in 1933. She claimed the loss for 1934, and the IRS said that the stock had not become worthless that year. In 1937, a lawsuit against the directors was settled, her share was \$12,500, and she claimed the remaining \$19,940 for 1937. The IRS said that the stock had not become worthless that year, either. The Tax Court found that it was already worthless before 1937, and in 1945 the [Supreme Court](https://static.case.law/us/326/html/0287-01.html) upheld that. The test, it said, is "a flexible, practical one, varying according to the circumstances of each case." What the investor believed counts, but so do events that anyone can see, such as a receivership, the end of operations, and debts far larger than what the company owns.
+
+<Picture name="magnifier" />
 
 Because the right year can be hard to see, the law gives more time to fix it. A taxpayer has **7 years** from the due date of that year's return, rather than the usual 3 years from filing, to claim a refund for a worthless security or a bad debt (§6511(d)(1)).
 
@@ -675,6 +705,8 @@ For a single filer, \$50,000 of the \$65,000 loss is ordinary and \$15,000 is a 
 
 ### Three Years of Losses, Step by Step {/* #three-years-of-losses-step-by-step */}
 
+<Picture name="thea-suitcases" />
+
 A large loss has to be followed one year at a time, because what a year starts with decides what its gains and losses do. Each year takes the same four steps:
 
 1. Bring in last year's carryforward, each part in its own column.
@@ -717,6 +749,8 @@ stack max=6000 Long-term loss carried in: $6,000
 - green 3000 $3,000 ;; Deducted
 - (hatch) 2000 $2,000 ;; Carried to 2027
 ```
+
+<Picture name="thea-canoe" />
 
 **2027: part of the loss is ordinary**
 
@@ -779,6 +813,8 @@ The loss on the Section 1244 stock is \$75,000 - \$10,000 = \$65,000. For a sing
 ---
 
 ## Sale of a Principal Residence (§121) {/* #sale-of-a-principal-residence-121 */}
+
+<Picture name="sale-day" />
 
 An individual who sells a **principal residence** may exclude up to **\$250,000** of gain (**\$500,000** on a joint return) if the taxpayer **owned** the home and **used** it as a principal residence for at least **2 of the 5 years** before the sale. The two years of ownership and use need not be the same years or consecutive. For the \$500,000 joint exclusion, either spouse may meet the ownership test, but both must meet the use test. The exclusion is available only once every **2 years**.
 
@@ -845,6 +881,8 @@ The amount realized is \$500,000 - \$20,000 = \$480,000, and the realized gain i
 
 Two rules keep the exclusion from sheltering gain that does not come from living in the home.
 
+<Picture name="reg/6.8/home-office" />
+
 **Depreciation.** Gain equal to any depreciation claimed on the home after May 6, 1997, such as for a home office or a period of rental use, cannot be excluded. It is taxed even when the rest of the gain is excluded, as unrecaptured §1250 gain at up to 25%. When the office was a room inside the house, only the depreciation is taxed; the gain is not split between the office and the rest of the home.
 
 **Nonqualified use.** Gain is also taxed to the extent it belongs to periods of **nonqualified use** after 2008, when neither spouse used the property as a principal residence, such as years it served as a vacation home or rental before the owners moved in. The gain, apart from any depreciation, is allocated by time:
@@ -908,6 +946,8 @@ Robin and Sam owned the house for 8 years. The 2 years it served as a vacation h
 Several losses are disallowed, either permanently or for now. A helpful mnemonic is **WRaP**: **W**ash sales, **R**elated parties, and **P**ersonal-use property.
 
 ### Wash Sales {/* #wash-sales */}
+
+<Picture name="calendar" />
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window. The loss is **disallowed**, but it is added to the basis of the replacement shares, so the taxpayer recovers it when those shares are sold. The rule applies only to losses, and only to stock and securities (including options to buy them).
 
@@ -994,6 +1034,8 @@ small Green: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws
 
 The rule holds even when the two family members never deal with each other. In 1940 and 1941, a man who managed his wife's investments as well as his own told his broker, several times, to sell a stock for one of them and, at the same time, to buy the same number of its shares for the other. Both orders went through the stock exchange, at the market price, so the shares were sold to strangers and bought from strangers. In [*McWilliams v. Commissioner*](https://static.case.law/us/331/html/0694-01.html) (1947), the Supreme Court disallowed the losses. It called the rule "an absolute prohibition," and the exchange in the middle made no difference.
 
+<Picture name="land-deal" />
+
 The buyer takes a cost basis. If the buyer later sells to an unrelated party at a **gain**, the buyer may use the seller's disallowed loss to reduce that gain, but not below zero. The disallowed loss never creates or increases a loss for the buyer.
 
 > **Example:** Marcus sells land to his daughter Priya for \$60,000. His adjusted basis was \$80,000, so he has a \$20,000 loss, which is **disallowed**.
@@ -1063,6 +1105,8 @@ Marcus realizes a \$15,000 loss (\$30,000 - \$45,000), which §267 disallows bec
 </MultipleChoice>
 
 ### Personal-Use Property {/* #personal-use-property */}
+
+<Picture name="car" />
 
 A loss on selling **personal-use property**, such as a personal residence, car, furniture, or jewelry, is not deductible. A **gain** on the same property is taxable as a capital gain. This asymmetry appears often on the exam.
 

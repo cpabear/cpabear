@@ -5,6 +5,8 @@ description: "Tests of controls: when they are required, how to do them, deviati
 
 # Tests of Controls
 
+<Picture name="shield" />
+
 Once the auditor understands an entity's internal control and has identified the controls that address the risks of material misstatement, the next decision is whether to **test** them. A test of controls asks a simple question: did this control actually work, consistently, throughout the period? The answer drives the auditor's assessment of **control risk** and therefore how much substantive testing is needed. This chapter covers when tests of controls are required, the procedures used, how deviations are evaluated, timing and the use of evidence from prior audits, and dual-purpose tests. The AICPA standard is AU-C 330; the PCAOB standards are AS 2301 and, in an integrated audit, AS 2201.
 
 Testing controls is different from understanding them. During risk assessment, the auditor evaluates the **design** of relevant controls and determines whether they have been **implemented** (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md)). That tells the auditor a control exists and could work. Only a test of **operating effectiveness** shows that it did work over the period.
@@ -62,6 +64,8 @@ Under AU-C 330, tests of operating effectiveness are required in two situations:
 **Example:** Grizzly Inc.'s accounts payable clerk explains in detail how she matches each invoice to the purchase order and receiving report before approving payment. The explanation is helpful but is not evidence that she actually does it.
 
 ### Observation {/* #observation */}
+
+<Picture name="robin-matches" />
 
 **Observation** means watching the control being performed. It is good evidence for the moment observed and weak evidence for any other time, because people tend to follow procedures more carefully when the auditor is watching.
 
@@ -158,6 +162,8 @@ Each procedure suits different controls. Inquiry is not sufficient alone. Observ
 
 Many important controls are reviews. A controller compares each month's expenses with budget and investigates large variances; a credit manager reviews a report of customers over their credit limits and stops their orders. A signature or initials on the report shows that someone looked at it. It does not show that the review would catch a misstatement, so inspecting sign-offs is not enough to test a review control.
 
+<Picture name="controller-calls" />
+
 To test one, the auditor finds out what the reviewer looks for and what triggers follow-up, such as a dollar threshold, then selects items that met those criteria and inspects how the reviewer investigated and resolved them. The auditor also judges whether the review is **precise** enough to detect a misstatement that could be material. Precision is measured against materiality, not against the size of the account: a review that investigates only variances larger than materiality cannot address the risk, however carefully it is signed. And because most reviews work from system reports, the auditor determines whether it needs evidence that the report is complete and accurate. AU-C 330 calls controls that the tested control depends on, such as IT general controls over the report, **indirect controls**.
 
 **Example:** Grizzly Inc.'s controller investigates every expense variance from budget over \$50,000, and materiality is \$400,000. The auditor selects three months, identifies the variances over \$50,000 in each, and inspects the controller's notes and the corrections that followed. Had the threshold been \$1,000,000, the review could not address the risk of a material misstatement of expenses, however consistently it was performed.
@@ -210,6 +216,8 @@ Testing a review control asks two questions: did it operate as designed, and is 
 
 #### What a Signature Leaves Open {/* #what-a-signature-leaves-open */}
 
+<Picture name="signs-report" />
+
 The PCAOB's staff put the problem in one sentence, in [guidance for audits of public companies](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf) from October 2013: "Verifying that a review was signed off provides little or no evidence by itself about the control's effectiveness." AICPA standards do not contain that sentence, but they lead to the same place. AU-C 330 asks for evidence of how a control was applied during the year, how consistently, and by whom, including whether that person has the authority and competence to perform it. A signature speaks only to the last of these, and only in part.
 
 So the auditor asks the questions that a signature cannot answer. Most of them are about the **design** of the review: done exactly as planned, could it catch a material misstatement? The last is about its **operation**: was it done that way all year?
@@ -260,6 +268,8 @@ The threshold is only part of a review's precision. The same PCAOB staff guidanc
 | Repairs | 100,000 | 230,000 | 130,000 |
 | **Total** | **\$2,000,000** | **\$2,010,000** | **\$10,000** |
 
+<Picture name="packing-machine" />
+
 One warehouse's pay of \$120,000 was left out of wages, and a \$130,000 packing machine that belongs in equipment was charged to repairs. A controller who read only the last line would have signed for both.
 
 **Small errors add up.** A threshold well under materiality can still let the same error through every month. Suppose freight is recorded \$45,000 too high each month. No month reaches \$50,000, yet the year is off by 12 × \$45,000 = \$540,000, more than materiality of \$400,000. So the auditor asks whether the criteria would catch misstatements that are material in combination, not only one at a time. Grizzly's controller also compares the **year to date** with the budget, and there the error reaches \$90,000 by the end of February.
@@ -281,7 +291,7 @@ chart h=460 x=0..12.6 y=0..600000:200000 $ xt="1 Jan, 6 June, 12 Dec"
 - note 9,570000 ;; $540,000
 ```
 
-<RealExample logos="jpmorgan-chase" title="A price check with limits twice as wide" />
+<RealExample logos="jpmorgan-chase" title="A price check with limits twice as wide">
 
 JPMorgan Chase had a review whose limits let almost everything through. In 2012, a unit of the bank checked, at each month-end, the prices that its traders in London had put on a large portfolio of credit derivatives. It compared each price with an outside one and corrected any that was too far away. At the end of March, the portfolio had 132 positions, and one person did the check. In some cases, "too far" was set twice as wide as the bank's policy called for, and the check lowered the portfolio's value by about \$17 million. With the right limits, the bank's internal auditors worked out, it would have been \$307 million. The unit "was understaffed, insufficiently supervised, and did not adequately document its actual price-testing policies," says the [SEC's order](https://www.sec.gov/litigation/admin/2013/34-70458.pdf) of September 2013. JPMorgan admitted the facts in an annex to the order, which include the limits and both amounts. The bank restated its first-quarter results, reported a material weakness, and paid the SEC a \$200 million penalty. So a review can be done on time, every month, and still miss almost everything it is there to catch.
 
@@ -305,6 +315,8 @@ svg h=500
 <rect x="120" y="270" width="520" height="80" fill="var(--tint)" /><rect x="120" y="270" width="4" height="80" fill="var(--green)" /><rect x="636" y="270" width="4" height="80" fill="var(--green)" /><circle cx="575" cy="310" r="13" fill="var(--text)" />
 small The dot is a trader's price
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02002">
 
@@ -341,6 +353,8 @@ The auditor asks whether a review's criteria would catch misstatements that are 
 </MultipleChoice>
 
 #### The Report That the Reviewer Reads {/* #the-report-that-the-reviewer-reads */}
+
+<Picture name="missing-warehouse" />
 
 A reviewer can react only to what the report shows. Say that Grizzly opens a new warehouse in August, and nobody adds it to the monthly expense report. The ledger has \$2,150,000 of warehouse expenses for August, and the report shows \$2,000,000, right on budget. The controller sees nothing to chase and signs. The new warehouse's \$150,000 a month is never reviewed at all, and nothing on the report says so.
 
@@ -409,6 +423,8 @@ To test operation, the auditor gets the information that the reviewer used, **re
 | June: freight, \$60,000 over | Read the carrier's new price list, and changed nothing | The new prices explain the \$60,000. The review worked, since a difference need not be an error. |
 | October: freight, \$80,000 over | Wrote "timing" and signed | No one can say what the note means. One carrier's bill of \$80,000 was recorded twice. |
 
+<Picture name="double-bill" />
+
 October is a deviation. The controller saw the difference and did not resolve it, so the signature covers an error of \$80,000 that the review was there to catch. The auditor asks for the error to be corrected, but the correction does not repair the control. The auditor finds out why it happened, decides whether the review can still be relied on, and evaluates the deviation as a possible control deficiency, as the next section describes.
 
 The reverse does not hold. If the auditor's own tests had found no error in freight, that would not show that the review works: under AU-C 330, the absence of misstatements found by substantive procedures is not evidence that a control is effective.
@@ -435,6 +451,8 @@ The auditor repeats the comparison to make its own list of differences that shou
 ---
 
 ## Evaluating Operating Effectiveness and Deviations {/* #evaluating-operating-effectiveness-and-deviations */}
+
+<Picture name="stamp" />
 
 The auditor evaluates how the control was applied at relevant times during the period, how **consistently** it was applied, **by whom**, and **by what means**. For a control that operates on every transaction (an approval), the auditor tests a sample of transactions. For a periodic control (a monthly reconciliation), the auditor tests a sample of the periods.
 
@@ -489,6 +507,8 @@ The auditor evaluates how a control was applied at relevant times during the per
 
 ### Testing at an Interim Date {/* #testing-at-an-interim-date */}
 
+<Picture name="hourglass" />
+
 The auditor may test controls at an **interim date**. Because the auditor usually relies on a control for the whole year, the interim results must be **rolled forward** to year-end. AU-C 330 requires two steps: obtain evidence about any **significant changes** to the controls after the interim date, and determine what **additional evidence** is needed for the **remaining period**. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
 
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
@@ -505,6 +525,8 @@ timeline 0..12 pad=60
 - span gray 9..12 Remaining period
 text For the remaining period: ask what changed, inspect the change log, and test a few more sales
 ```
+
+<Picture name="file-inspectors" />
 
 Asking is usually only the first part. In 2012, the PCAOB [reported on its inspections](https://pcaobus.org/Inspections/Documents/12102012_Release_2012_06.pdf) of how eight U.S. firms audited internal control. One audit team had tested controls six months before year-end, and to cover those six months it only asked questions, even about controls with higher risk. The PCAOB said that this was not enough. Elsewhere in the report, it gives the rule: "Inquiry alone does not provide sufficient evidence to support a conclusion about the effectiveness of a control."
 
@@ -541,6 +563,8 @@ After year-end, the auditor asks the head of payroll what changed since Septembe
 | Planned reduction in substantive procedures | Large: very few paychecks will be tested | More |
 | Significance of the assessed risk | Not a significant risk | Less |
 | Control environment | Good: the head office follows up with the stores | Less |
+
+<Picture name="head-office" />
 
 AU-C 330 names two ways to get the additional evidence, and the auditor may use either or both:
 
@@ -587,6 +611,8 @@ svg w=760 h=580
 text The last 3 weeks: 36 approvals on paper, __=yellow a different control__
 ```
 
+<Picture name="dark-clock" />
+
 This happened to many employers at once. In December 2021, a ransomware attack on the company behind Kronos, a widely used time system, put it out of service. Harford County, Maryland, used it, and the county's auditor was still at work on a report about payroll controls for the two years through June 2021, a period with about 88,000 payments. [The report](https://www.harfordcountymd.gov/ArchiveCenter/ViewFile/Item/2036) came out in March 2022, and found the controls generally effective. By then, the county had gone back to older systems, and the report says plainly what the work did not cover: "We did not confirm the accuracy of the time tracked or test the controls in place during the outage since it was after the audit period." The auditor then went back to look at the next ten months, July 2021 through April 2022, and [reported again](https://www.harfordcountymd.gov/ArchiveCenter/ViewFile/Item/2066) in May 2022 that the data had been fully restored. This was the county's own auditor, not an audit of financial statements, but the thinking is the same: a test covers the period that was tested, and no more. New York's transit agency, the MTA, met the same outage: in its [report on overtime for 2021](https://www.mta.info/document/84736), the figures on how often employees were available for work stop at the end of November.
 
 ```drawing
@@ -626,6 +652,8 @@ A test of a control supports reliance only for the time when that control operat
 
 #### When Inquiry Alone Can Be Enough {/* #when-inquiry-alone-can-be-enough */}
 
+<Picture name="review-talk" />
+
 In an **integrated audit**, the PCAOB leaves one narrow opening. AS 2201 says that when the factors point to a low risk that a control is no longer effective, inquiry alone **might** be sufficient as a roll-forward procedure. That covers only the update since the interim date: the interim test itself always needs more than inquiry. AU-C 940 says the same for a nonissuer's integrated audit. The standards for an audit of financial statements alone, AU-C 330 and AS 2301, have no such sentence, so at Moon Bear Grocers, asking is not enough by itself.
 
 The PCAOB's staff has [explained when that fits](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf):
@@ -659,6 +687,8 @@ Inquiry alone is not sufficient to test whether a control operated effectively. 
 ### Using Evidence From Prior Audits {/* #using-evidence-from-prior-audits */}
 
 The AICPA and PCAOB standards differ here, and the exam tests the difference.
+
+<Picture name="two-kinds" />
 
 Under **AICPA standards (AU-C 330)**, the auditor may use evidence about operating effectiveness obtained in a prior audit, but only after confirming that the control has **not changed**. That confirmation requires inquiry combined with observation or inspection. If the control has changed, it must be tested in the current audit. If it has not changed, the auditor must still test it **at least once every third audit** and should test some controls in each audit. Controls that address a **significant risk** must be tested in the current period.
 
@@ -777,6 +807,8 @@ Under AU-C 330, every third audit is the longest that the auditor of a nonissuer
 
 #### Planning Three Years of Tests {/* #planning-three-years-of-tests */}
 
+<Picture name="no-review" />
+
 The rule has a second half that is easy to miss: the auditor tests **some controls in every audit**. An auditor who tested everything in Year 1 and nothing in Years 2 and 3 would meet the first half and fail the second.
 
 **Example:** The auditor of Moon Bear Grocers relies on seven controls. Control A addresses a significant risk. The other six, B through G, do not, and none of them has changed since it was last tested. The auditor plans to test A every year and to take the other six in turn, two a year:
@@ -839,6 +871,8 @@ Under AU-C 330, three rules decide which controls the auditor of a nonissuer mus
 
 An issuer's auditor cannot use this plan. Under AS 2301, it obtains evidence **during the current year's audit** about the design and operating effectiveness of every control it relies on. What it learned before affects only how much evidence it needs this year. Among the factors are the inherent risk, how material the misstatements are that the control should prevent or detect, whether the volume or nature of the transactions changed, whether the account has a history of errors, how competent the people are who perform the control and whether they changed, and how much the control depends on other controls, such as general IT controls.
 
+<Picture name="expected-visit" />
+
 In an integrated audit, AS 2201 adds that the auditor **varies** the tests from year to year, so that they do not become predictable. It might test at a different interim date, test more items or fewer, or combine the procedures differently. If the same auditor always came in the first week of October, a store manager would soon know which approvals to be careful with.
 
 <MultipleChoice id="MCQ-AUD-02013">
@@ -862,6 +896,8 @@ Under PCAOB standards, the auditor obtains evidence every year about the control
 
 In an integrated audit, the PCAOB's yearly evidence requirement has a practical strategy for **automated** controls, called **benchmarking** (AS 2201, Appendix B). An automated control does what its program tells it to, every time, unless the program or the data it uses changes. Once the auditor has tested the control (the **baseline**), it may conclude in a later year that the control is still effective without repeating those tests, if two things hold: the IT general controls over program changes, access to programs, and computer operations are effective and are tested again in the current year, and the auditor verifies that the control's program has not changed since the baseline. The auditor still obtains evidence each year; it simply comes from the IT general controls and the check for changes rather than from retesting the control.
 
+<Picture name="system-setup" />
+
 Benchmarking suits stable applications whose controls can be traced to a defined program, especially purchased software whose code the company cannot change, and a reliable report of the dates programs were placed in production makes the check for changes easier. It does not apply to manual controls, which can break down through human failure. Nor is the baseline permanent: after a period that depends on the circumstances, such as the IT control environment, the changes made to the programs, and the consequences of an error, the auditor tests the control again to set a new one.
 
 **Example:** Cub Entertainment, an issuer, uses purchased ticketing software that applies group discounts from a table of rates. The auditor tested the discount calculation in its Year 1 integrated audit. In Year 2, it finds the IT general controls effective, confirms that the discount table was not changed, and finds no change to the program in the production report, so it need not retest the calculation.
@@ -884,6 +920,8 @@ Under PCAOB standards, the auditor obtains evidence each year about the controls
 </MultipleChoice>
 
 ### Testing for the Period of Reliance {/* #testing-for-the-period-of-reliance */}
+
+<Picture name="tent-count" />
 
 How much of the year a test of controls must cover depends on when the control operates and how long the auditor relies on it. Some controls matter only at one point in time. Controls over a **year-end physical inventory count**, such as prenumbered count tags, counting in pairs, and recounts by supervisors, operate only while the count is taken, so evidence from the count itself can be enough, and there is no earlier operation to test. A control the auditor relies on **over a period**, as with most controls over the flow of transactions, must be tested at relevant times throughout that period.
 
@@ -969,6 +1007,8 @@ Under SAS 145, the auditor assesses inherent risk and control risk separately. T
 ---
 
 ## Dual-Purpose Tests {/* #dual-purpose-tests */}
+
+<Picture name="audit" />
 
 A **dual-purpose test** uses the same sample of transactions for a test of controls and a substantive test of details at the same time. It is efficient, and it is common in practice.
 

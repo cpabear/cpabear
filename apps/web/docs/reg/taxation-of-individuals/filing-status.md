@@ -5,6 +5,8 @@ description: "The five filing statuses, the rules for dependents, and how each c
 
 # Filing Status and Dependency
 
+<Picture name="form" />
+
 Filing status is the first decision on an individual return, and it shapes almost everything after it: the rate brackets, the standard deduction, which credits are available, and where phase-outs begin. There are five statuses. Two of them, head of household and qualifying surviving spouse, depend on whether a qualifying person lives in the taxpayer's home, so the dependency tests and the filing status rules have to be learned together.
 
 This chapter starts with how marital status is determined, walks through the five statuses, and then sets out the qualifying child and qualifying relative tests. It closes with the exam's favorite filing status traps.
@@ -84,6 +86,8 @@ columns h=330
 
 ### 1. Married Filing Jointly (MFJ) {/* #1-married-filing-jointly-mfj */}
 
+<Picture name="winter-wedding" />
+
 Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident. Without that election, a U.S. citizen or resident married to a nonresident alien files as married filing separately, or as head of household if he or she has a qualifying person, because a nonresident alien spouse is disregarded for head of household purposes.
 
 Both spouses are **jointly and severally liable** for the tax on a joint return, which means the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief under §6015.
@@ -109,6 +113,8 @@ A couple may file jointly only if neither spouse was a nonresident alien at any 
 
 #### Joint Returns in the Year a Spouse Dies {/* #joint-returns-in-the-year-a-spouse-dies */}
 
+<Picture name="family-papers" />
+
 A taxpayer whose spouse dies during the year is treated as married for that year, because marital status is tested at the spouse's death rather than on December 31, and may file a joint return with the deceased spouse. The joint return reports the decedent's income and deductions from January 1 through the date of death and the survivor's for the whole year, and it gets the full MFJ brackets and standard deduction. The decedent's executor or other personal representative decides whether the decedent joins in the return; if none has been appointed by the return's due date, the survivor may file the joint return alone.
 
 Remarriage changes the result. A survivor who remarries before the end of the year may not file jointly with the deceased spouse (§6013(a)(2)). The survivor files with the new spouse instead, jointly or separately, and the decedent's final return is filed as married filing separately, because the decedent was married at death but has no joint return to join.
@@ -133,6 +139,8 @@ A survivor may usually file a joint return with a spouse who died during the yea
 </MultipleChoice>
 
 ### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
+
+<Picture name="todd" />
 
 QSS lets a surviving spouse keep the MFJ brackets and standard deduction for the **two years after** the year of the spouse's death. In the year of death itself, the survivor files MFJ. The requirements are:
 
@@ -176,6 +184,8 @@ The status follows a timeline. In the year of the spouse's death (2024), the sur
 </MultipleChoice>
 
 ### 3. Head of Household (HOH) {/* #3-head-of-household-hoh */}
+
+<Picture name="gina" />
 
 HOH gives wider brackets and a larger standard deduction than single. The taxpayer must meet three requirements:
 
@@ -268,6 +278,8 @@ Single is the status for an unmarried taxpayer who does not qualify as HOH or QS
 
 ### 5. Married Filing Separately (MFS) {/* #5-married-filing-separately-mfs */}
 
+<Picture name="reg/8.8/two-desks" />
+
 Either spouse may choose MFS. It has the narrowest brackets, and it gives up a long list of benefits:
 
 - The standard deduction is half of the MFJ amount, and if one spouse itemizes, the other must itemize too.
@@ -296,6 +308,8 @@ Filing separately can help a spouse with large medical expenses, because the 7.5
 </MultipleChoice>
 
 #### Switching Between Separate and Joint Returns {/* #switching-between-separate-and-joint-returns */}
+
+<Picture name="couple" />
 
 The choice between separate and joint returns can be changed later, but mostly in one direction. Spouses who filed separate returns may replace them with a joint return within **3 years after the original due date** of the returns, not counting any extension (§6013(b)). The window closes early if either spouse petitions the Tax Court after receiving a notice of deficiency for the year, sues for a refund, or settles the year's tax with the IRS. The switch often pays when the spouses later find that filing separately cost them credits or a lower bracket.
 
@@ -358,6 +372,8 @@ flowchart TD
 
 ## Dependents {/* #dependents */}
 
+<Picture name="family" />
+
 The personal exemption deduction is permanently zero under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), so claiming a dependent no longer produces a deduction by itself. Dependency still matters because it unlocks HOH and QSS status and several credits: the child tax credit, the \$500 credit for other dependents, the child and dependent care credit, and (through the qualifying child rules) the earned income credit.
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
@@ -390,6 +406,8 @@ Three rules apply to every dependent, whether a qualifying child or a qualifying
 | **R**esidency | Same main home as the taxpayer for more than half the year (temporary absences, such as for school, count as time at home) |
 | **E**xempt from the gross income test | A qualifying child can have any amount of income |
 | **S**upport | The child did not provide more than half of his or her own support |
+
+<Picture name="breakfast" />
 
 When two taxpayers could claim the same child, **tiebreaker rules** decide: a parent wins over a non-parent; between two parents, the one the child lived with longer wins, and if that is equal, the parent with the higher AGI. If the parents do not claim the child, another eligible person may claim the child only if his or her AGI is higher than either parent's.
 
@@ -442,6 +460,8 @@ When a child is the qualifying child of more than one person, the tiebreakers de
 #### Birth or Death During the Year {/* #birth-or-death-during-the-year */}
 
 The residency test asks whether a child lived with the taxpayer for more than half the year, which a child born in October, or one who died in March, cannot literally meet. The rule measures the period differently for such a child: a child who was born or died during the year is treated as living with the taxpayer for more than half the year if the taxpayer's home was the child's home for more than half of the time the child was alive. A hospital stay required after birth counts as time in the home. A child who is born alive qualifies even if he or she lived only a moment, but a stillborn child cannot be claimed as a dependent.
+
+<Picture name="newborn" />
 
 Head of household follows the same idea. A taxpayer whose qualifying person is born or dies during the year may file as HOH if the taxpayer paid more than half the cost of keeping up a home that was that person's main home for the part of the year he or she was alive.
 
@@ -508,6 +528,8 @@ No sibling gave more than half of the mother's support, so none passes the suppo
 
 #### The Gross Income Test {/* #the-gross-income-test */}
 
+<Picture name="retired" />
+
 A qualifying relative's gross income must be less than the exemption amount (\$5,300 for 2026). Gross income here means income that is not exempt from tax, so the test ignores tax-exempt interest, gifts, and Social Security benefits that are not taxable, however large they are. A relative who lives on nontaxable Social Security benefits can pass easily, while one with modest taxable income may fail.
 
 Two kinds of income count before expenses. Rental income counts at its **gross receipts**, with no deduction for taxes, repairs, or depreciation, and business income counts at gross sales less the cost of goods sold. A partner counts his or her share of the partnership's gross income, not its net income. Gross income also includes taxable unemployment compensation, the taxable part of Social Security benefits, and the taxable part of a scholarship.
@@ -532,6 +554,8 @@ Gross income for the qualifying relative test is income that is not exempt from 
 </MultipleChoice>
 
 #### What Counts as Support {/* #what-counts-as-support */}
+
+<Picture name="quinn-father" />
 
 Both dependency tests turn on support: a qualifying child must not provide more than half of his or her own support, and a qualifying relative must receive more than half of it from the taxpayer (or from a multiple support group). Total support is what is actually spent on the person during the year for food, lodging, clothing, education, medical and dental care (including health insurance premiums), recreation, and transportation. Lodging is measured at its **fair rental value**, not at the provider's actual costs. Some payments are not support at all: the person's own income and Social Security taxes, life insurance premiums, and funeral expenses. The person's own money counts only if it is actually spent on support, so Social Security benefits used for clothing are support the person provides, but benefits put into savings are not support.
 

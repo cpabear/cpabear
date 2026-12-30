@@ -8,6 +8,8 @@ import TabItem from '@theme/TabItem';
 
 # Current Liabilities
 
+<Picture name="bills" />
+
 At the end of every period a business owes someone something: suppliers, employees, tax authorities, lenders. This chapter is about recognizing and measuring those obligations. FAR tests it with classifications, calculations, and journal entries: you will classify obligations as current or non-current, record payables under the gross and net methods, reconcile the payables subledger to the general ledger, and accrue interest, wages, bonuses, taxes, payroll, vacation pay, and self-insured claims. The chapter ends with two larger accruals, exit or disposal costs and asset retirement obligations. The harder cases, where it is not yet clear whether an obligation exists at all, such as a lawsuit, a guarantee, or a warranty, are covered in [Contingencies](./contingencies-and-commitments.md) and [Commitments and Warranties](./commitments-and-warranties.md).
 
 ## Payables and Accrued Liabilities {/* #payables-and-accrued-liabilities */}
@@ -39,6 +41,8 @@ A liability is a present obligation to transfer an economic benefit, created by 
 </MultipleChoice>
 
 #### Customer Advances and Refundable Deposits {/* #customer-advances-and-refundable-deposits */}
+
+<Picture name="register" />
 
 Cash received before a company performs is a liability, not revenue. A publisher that sells a three-year subscription, a theme park that sells annual passes, and a contractor that takes an advance all owe their customers goods or services, or the money back. The advance is reported as **unearned revenue** (a contract liability under ASC 606) and moves to revenue as the company performs. Like any liability, it is current to the extent the company expects to settle it, here by performing, within one year or the operating cycle, whichever is longer, and noncurrent for the rest.
 
@@ -99,9 +103,13 @@ Deposits are a liability from the day they are received until they are refunded 
 
 ### Current vs. Non-Current Classification {/* #current-vs-non-current-classification */}
 
+<Picture name="calendar" />
+
 A liability is **current** if the entity expects to settle it within **one year** of the balance sheet date or within the **operating cycle**, whichever is longer. Accounts payable, accrued wages, and the current portion of long-term debt are current. Bonds payable, long-term notes, and lease obligations are non-current, except for the portion due within the next year.
 
 Two classification rules come up often. The first lets a short-term obligation be classified as non-current when it will be **refinanced**. The company must intend to refinance on a long-term basis and show the **ability** to do so before the statements are issued (or available to be issued), either by actually refinancing or by entering into a qualifying financing agreement. The second rule works in the other direction: a debt covenant violation that makes long-term debt callable moves the debt into current liabilities. That rule and its exceptions are covered with debt covenants in [Long-Term Liabilities and Bonds](./long-term-liabilities-and-bonds.md).
+
+<Picture name="note-swap" />
 
 Two details of the refinancing rule are tested often. First, the amount excluded from current liabilities cannot exceed the amount actually refinanced: the proceeds of the new long-term debt or equity, or the amount available under the financing agreement. Any excess stays current. Second, the refinancing must replace the short-term obligation. If the company pays the obligation with current assets and only afterward borrows long-term to rebuild its cash, the obligation stays current, because it was settled with current assets.
 
@@ -146,11 +154,15 @@ Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000.
 
 #### Refinancing Under a Financing Agreement {/* #refinancing-under-a-financing-agreement */}
 
+<Picture name="contract" />
+
 A company that has not refinanced by the time it issues its statements can still show the ability to refinance with a financing agreement, but only with one the lender cannot easily walk away from. Under ASC 470-10, the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:
 
 1. The agreement does not expire within one year of the balance sheet date (or the operating cycle, if longer), and during that period the lender cannot cancel it or call the borrowings under it, except for a violation of a provision whose compliance is objectively determinable or measurable, such as a minimum current ratio. A clause that lets the lender cancel on its own judgment, such as a material adverse change it alone decides has occurred, disqualifies the agreement.
 2. No provision of the agreement was violated at the balance sheet date or afterward, before the statements are issued, unless the lender has waived the violation.
 3. The lender is expected to be financially capable of honoring the agreement.
+
+<Picture name="banker" />
 
 When the amount the company can borrow fluctuates, such as a percentage of its inventory or receivables, the amount excluded from current liabilities is limited to a reasonable estimate of the minimum amount expected to be available at any date from the obligation's maturity to the end of the fiscal year. If no reasonable estimate can be made, the whole obligation stays current.
 
@@ -257,6 +269,8 @@ Dr. Purchase discounts lost[x] 1,000
 </TabItem>
 </Tabs>
 
+<Picture name="invoice" />
+
 The net method is considered theoretically better because it records the purchase at its cash price and shows a missed discount for what it is, a cost of paying late. The gross method is more common in practice.
 
 Some buyers pay their suppliers through a **supplier finance program** (sometimes called reverse factoring): a bank pays the supplier early, and the buyer pays the bank on the original due date. ASC 405-50 does not change how the buyer recognizes or presents the obligation. It requires disclosure of the program's key terms, the amount outstanding at period-end and where it appears on the balance sheet, and an annual rollforward of that amount.
@@ -312,6 +326,8 @@ Dr. Accounts payable[l] 8,000
 
 Had the subledger been wrong instead, Grizzly would correct the subledger and leave the ledger alone.
 
+<Picture name="magnifier" />
+
 Agreement between the two records does not prove that payables are complete, because an invoice that has not arrived is in neither one. At year-end, look for **unrecorded liabilities**: goods received before year-end (shown on receiving reports) with no recorded invoice, and services received but not yet billed. Both are accrued. Accrued liability accounts are checked the same way, against supporting schedules such as a list of unused vacation by employee. Two more year-end items work in opposite directions. A check written and recorded before year-end but held and not mailed until after it has not paid anyone, so it is added back to both cash and accounts payable. A purchase order for goods not yet shipped or received is only a commitment, so it is not a liability.
 
 [Exercise 5 in Reconciling Inventory, PP&E, and Payables](../accounting-basics/reconciling-inventory-ppe-and-payables.md#exercise-5-grizzly-inc-payables-and-accrued-liabilities) works a vendor statement reconciliation and a subledger-to-ledger reconciliation for Grizzly Inc., including an unrecorded liability found in the search and a goods-received-not-invoiced accrual.
@@ -348,6 +364,8 @@ Two more year-end items change the accounts payable reported on the balance shee
 
 The first is **goods in transit**. The buyer owes for goods once title passes to it, and the shipping terms say when that happens. Under **FOB shipping point**, title passes when the seller hands the goods to the carrier, so goods shipped before year-end and still on the way belong to the buyer, and so does the payable for them, even though no receiving report exists yet and the invoice may not have arrived. Under **FOB destination**, title passes when the goods arrive, so goods still in transit at year-end belong to the seller, and the buyer has no payable for them.
 
+<Picture name="two-debts" />
+
 The second is a **debit balance** in a vendor's account, which arises when the company pays a vendor twice, overpays, or returns goods it has already paid for. A vendor that owes the company money is not a creditor, and one vendor's debit balance cannot be offset against what the company owes other vendors. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables.
 
 Polar Co.'s subledger shows credit balances of \$180,000 and a \$4,000 debit balance from a duplicate payment, a net \$176,000 that agrees with the ledger. Goods costing \$9,000 were shipped to Polar FOB shipping point on December 30 and arrive on January 2; another \$6,000 of goods shipped FOB destination are also in transit. Polar records the \$9,000 shipment in inventory and accounts payable, and it reports accounts payable of \$189,000 (\$180,000 + \$9,000) and a \$4,000 receivable from the vendor it paid twice.
@@ -372,6 +390,8 @@ Accounts payable are the credit balances owed to vendors, \$300,000, plus the un
 ---
 
 ### Notes Payable and Accrued Interest {/* #notes-payable-and-accrued-interest */}
+
+<Picture name="hourglass" />
 
 A **trade note payable** is a formal written promise to pay a specified amount on a definite date. Unlike accounts payable, notes usually carry an explicit **stated interest rate** and a defined maturity. Interest accrues with time, so at each reporting date the borrower accrues interest from the last payment date through the balance sheet date, even if the note pays interest only at maturity:
 
@@ -509,6 +529,8 @@ The current portion of long-term debt is the principal due within one year (or t
 
 ### Dividends Payable {/* #dividends-payable */}
 
+<Picture name="board" />
+
 A cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. If Bear Co. declares a \$2 per share dividend on 50,000 shares on December 15, payable January 10, it reports \$100,000 of dividends payable at December 31. Two things that look similar are not liabilities: a declared **stock dividend**, which is settled in the company's own shares and stays in equity, and **dividends in arrears** on cumulative preferred stock, which are disclosed but not recorded until declared. The [Stockholders' Equity](../equity/stockholders-equity.md) chapter shows the entries.
 
 <MultipleChoice id="MCQ-FAR-00326">
@@ -630,6 +652,8 @@ list plain
 - The new year: 3 days, $42,000
 ```
 
+<Picture name="cash" />
+
 **Bonuses** are accrued in the year employees earn them. Polar Co. pays its managers a bonus of 5% of income before the bonus and income taxes. Income before both items is \$800,000, so Polar accrues a \$40,000 bonus at year-end (debit bonus expense, credit bonus payable). Read the bonus formula carefully. If the bonus were 5% of income **after** deducting the bonus, it would solve the equation B = 0.05 × (\$800,000 - B), which gives a bonus of \$38,095.
 
 Some plans also deduct income taxes. Because the bonus is deductible, the tax depends on the bonus, so two equations are solved together: B = rate × (Income - B - T) and T = tax rate × (Income - B). Substituting the second into the first leaves one equation in B.
@@ -744,6 +768,8 @@ Dr. Income tax expense[x] 75,000
 
 ### Payroll Taxes and Deductions {/* #payroll-taxes-and-deductions */}
 
+<Picture name="split-pay" />
+
 Payroll creates two kinds of liabilities, and the exam expects you to keep them apart. **Employee withholdings** are part of the employee's gross pay; the employer collects them and remits them, acting as an agent. **Employer payroll taxes** are an additional cost to the employer. FICA is the Federal Insurance Contributions Act tax (Social Security and Medicare). FUTA and SUTA are the federal and state unemployment taxes.
 
 | Category | Paid By | Examples |
@@ -833,6 +859,8 @@ Payroll tax expense is the employer's own taxes: matching FICA of \$22,950, FUTA
 
 ### Compensated Absences (Vacation and Sick Pay) {/* #compensated-absences-vacation-and-sick-pay */}
 
+<Picture name="hammock" />
+
 Employees who have earned paid time off have, in effect, been paid partly in future days off. Under Accounting Standards Codification (ASC) 710-10, the employer accrues a liability for **compensated absences** when all four conditions are met:
 
 1. The obligation relates to services **already rendered**.
@@ -890,6 +918,8 @@ ASC 710 requires accrual of compensated absences when the obligation relates to 
 
 #### Sabbatical Leave {/* #sabbatical-leave */}
 
+<Picture name="sailing-leave" />
+
 Some employers grant a paid sabbatical, months of leave at full pay, after a set number of years of service. Whether the employer accrues it depends on what the leave pays for. If the employee is free to spend the time as they wish, with no duties to the employer, the sabbatical pay is compensation for the years already worked. ASC 710-10 then treats the right as accumulating, so when the other conditions for compensated absences are met, the employer accrues the cost over the required service period, even though the employee cannot take the leave until that service is complete. This applies when the benefit does not grow with additional years of service.
 
 If instead the sabbatical is granted only so that the employee can do research or public service that benefits the employer, the pay is for that future work, not for past service. Nothing is accrued in advance; the cost is recognized as the employee performs the work during the leave.
@@ -940,9 +970,11 @@ Dr. Employee medical claims expense[x] 55,000
     Cr. Self-insurance liability[l] 55,000
 ```
 
-<RealExample logos="fedex" title="A delivery company's own insurance" />
+<RealExample logos="fedex" title="A delivery company's own insurance">
 
 FedEx insures itself for risks such as workers' compensation and vehicle accidents. At May 31, 2026, it [owed about \$2.0 billion](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R63.htm) for claims that it expected to pay within a year, and another \$4.4 billion after that. According to its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/R35.htm), the estimate "includes incurred-but-not-reported claims," like the \$15,000 in Sloth's.
+
+</RealExample>
 
 :::caution[Exam trap]
 
@@ -978,6 +1010,8 @@ When a company closes a plant or exits a business line, it is tempting to book a
 | **One-time termination benefits** | When the plan is communicated to employees, if they are not required to work beyond the minimum retention period |
 | **Contract termination costs** | When the contract is terminated, or at the cease-use date for costs that continue with no economic benefit |
 | **Other associated costs** (relocation, consolidation) | When incurred |
+
+<Picture name="staff-news" />
 
 The **minimum retention period** cannot exceed the legal notification period, or 60 days if there is no legal requirement. If employees must work beyond it to receive their termination benefits, the cost is measured at the communication date and recognized **ratably** over the future service period.
 
@@ -1015,9 +1049,13 @@ $$
 
 Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
 
-<RealExample logos="meta" title="One restructuring, three kinds of cost" />
+<RealExample logos="meta" title="One restructuring, three kinds of cost">
+
+<Picture name="leaving" />
 
 Meta's restructuring charges for 2022, about \$4.6 billion, were three different costs. About \$1.0 billion was for severance and other personnel costs, after it announced in November that it would lay off about 11,000 employees. Another \$2.3 billion was for offices that it was giving up, and \$1.3 billion was for data center projects that it canceled or redesigned. Most of those two were write-downs of assets, not new liabilities. The liability for the layoff was \$772 million at the end of 2022 ([Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/R11.htm)) and zero at the end of 2023 ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/1326801/000132680124000012/R50.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00337">
 
@@ -1088,6 +1126,8 @@ A revision of the estimated cash flows is measured at the credit-adjusted risk-f
 ---
 
 ### Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
+
+<Picture name="dock-crew" />
 
 An **asset retirement obligation (ARO)** is a legal obligation to dismantle, remove, or remediate a long-lived asset when it is retired. An offshore platform that must be removed and a landfill that must be capped are typical examples. The obligation is recognized at **fair value** when it is incurred, usually when the asset is placed in service. The same amount is added to the carrying amount of the related asset as the **asset retirement cost (ARC)**, so the cost of retirement is spread over the asset's life through depreciation.
 
@@ -1167,7 +1207,9 @@ buckets h=220
   - __The original rate__
 ```
 
-<RealExample logos="chevron" title="One year of a retirement obligation" />
+<RealExample logos="chevron" title="One year of a retirement obligation">
+
+<Picture name="oil-pump" />
 
 Chevron owes the cost of closing its oil and gas wells and taking down the equipment, and one year of that liability has nearly every step in it. During 2025, it grew from about \$12.7 billion to \$15.0 billion. Assets that Chevron bought or built brought new obligations, accretion added to the old ones, and Chevron raised its estimates. In the other direction, it finished some of the work and sold some of the assets. The amounts are from its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm), rounded, and we grouped some of them:
 
@@ -1193,6 +1235,8 @@ table In billions | Amount
 - Higher estimates | 1.4
 - (double) End | $15.0
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00340">
 
@@ -1257,9 +1301,13 @@ Some retirement obligations are certain to exist but uncertain in timing or meth
 
 When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons its fair value cannot be reasonably estimated, and it recognizes the liability in the first period in which a reasonable estimate can be made.
 
-<RealExample logos="chevron" title="An obligation with no date, and so no amount" />
+<RealExample logos="chevron" title="An obligation with no date, and so no amount">
 
 Chevron's [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R34.htm) gives this reason for having recorded no significant AROs on its downstream assets: "indeterminate settlement dates for the asset retirements prevent estimation of the fair value of the associated ARO."
+
+</RealExample>
+
+<Picture name="asbestos" />
 
 Grizzly Inc. owns a warehouse whose asbestos will cost \$100,000 to remove. It estimates a 60% chance that it will demolish the warehouse in 10 years and a 40% chance that it will do so in 20 years. At its 6% credit-adjusted risk-free rate, the present value factors are 0.558395 for 10 periods and 0.311805 for 20 periods, so the obligation is \$100,000 × (0.6 × 0.558395 + 0.4 × 0.311805) = \$45,976.
 

@@ -5,6 +5,8 @@ description: "Substantive procedures: tests of details and analytics, their natu
 
 # Substantive Procedures
 
+<Picture name="magnifier" />
+
 Tests of controls ask whether the client's safeguards work. **Substantive procedures** go straight to the numbers: they are designed to **detect material misstatements at the assertion level** in classes of transactions, account balances, and disclosures. Every audit includes them, however good the controls are. This chapter explains why they are always required, describes the two kinds (tests of details, including how to evaluate the exceptions they find, and substantive analytical procedures), shows how the assessed risk shapes their nature, timing, and extent, and ends with examples by account.
 
 ---
@@ -12,6 +14,8 @@ Tests of controls ask whether the client's safeguards work. **Substantive proced
 ## Why Substantive Procedures Are Always Required {/* #why-substantive-procedures-are-always-required */}
 
 Whatever the assessed risk of material misstatement, the auditor must design and perform substantive procedures for each relevant assertion of each **significant** class of transactions, account balance, and disclosure. (PCAOB standards state the same rule for significant accounts and disclosures.) An item is significant when at least one of its assertions has an identified risk of material misstatement. An item that is material but not significant is outside this rule, so the auditor first [evaluates again](../audit-planning-and-risk-assessment/risk-assessment-procedures.md#the-stand-back-requirement) whether it was right to leave it off the list. The reason for the rule is that the risk assessment is a judgment that could be wrong, and internal control has inherent limitations, including the possibility that management overrides it. Effective controls can **reduce** substantive testing, but they can never **eliminate** it.
+
+<Picture name="ledger" />
 
 Two further requirements apply in every audit:
 
@@ -70,6 +74,8 @@ Effective controls can reduce substantive testing but never eliminate it, and so
 
 Tests of details are the natural choice when the risk is high, when an account consists of a few large items (such as major fixed asset additions), or when relationships among the data are not predictable enough for analytical procedures.
 
+<Picture name="team" />
+
 Technology has blurred the lines between procedures. An auditor can now analyze every transaction in an account and flag items for follow-up, which looks partly like an analytical procedure and partly like a test of details. **PCAOB amendments to AS 1105 and AS 2301**, effective for fiscal years beginning on or after December 15, 2025, address this. They clarify what makes a procedure a test of details, require the auditor to investigate the items such a test identifies for follow-up and determine whether they indicate misstatements or control deficiencies, and provide that when one procedure is designed to serve more than one purpose (for example, both risk assessment and a test of details), the auditor must achieve the objective of each purpose. They also close a gap: when the auditor tests only the items an analysis flagged, the auditor must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.
 
 <MultipleChoice id="MCQ-AUD-00510">
@@ -90,6 +96,8 @@ PCAOB amendments to AS 1105 and AS 2301 clarify what makes a technology-assisted
 </MultipleChoice>
 
 ### Evaluating Exceptions in Tests of Details {/* #evaluating-exceptions-in-tests-of-details */}
+
+<Picture name="invoice" />
 
 An **exception** in a test of details is a difference between what was recorded and what the evidence supports. The auditor determines its **cause** (a one-time error, a systematic problem, or possible fraud), whether it is truly a **misstatement** rather than, say, a timing difference that reverses correctly, and its **amount**. Misstatements found in a sample are **projected** to the population (see [Sampling for Substantive Tests](../audit-sampling/sampling-for-substantive-tests.md)), and every misstatement is accumulated for the evaluation described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md). The auditor also asks what the exception says about the controls and about the original risk assessment.
 
@@ -124,6 +132,8 @@ Each exception is evaluated before it is projected. The \$6,000 payment was in t
 </MultipleChoice>
 
 #### Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
+
+<Picture name="shrug" />
 
 Now and then a misstatement found in a sample looks like a one-time event that could not have happened anywhere else, such as a duplicate invoice created when the power failed on a single day. It is tempting to set that misstatement aside and project only the others. U.S. standards do not allow it. Under AU-C 530, the auditor investigates the **nature and cause** of each misstatement found in the sample and **projects** the sample's results to the population, with no exception for a misstatement that looks isolated. PCAOB standards have no exception either. The international standard, ISA 530, does let an auditor leave a proven **anomaly** out of the projection in extremely rare circumstances, but the Auditing Standards Board left that rule out of U.S. standards to prevent its misuse.
 
@@ -160,6 +170,8 @@ The auditor investigates the cause of each misstatement but projects all of them
 </MultipleChoice>
 
 #### What Substantive Results Say About Controls {/* #what-substantive-results-say-about-controls */}
+
+<Picture name="careless" />
 
 Substantive procedures test amounts, but their results also bear on the auditor's view of internal control, in one direction only. A misstatement that the auditor's substantive procedures find, and that the entity's controls should have prevented or detected, is evidence that a control is not operating effectively. So when evaluating controls it relies on, the auditor considers whether misstatements found this way show that those controls failed. In an integrated audit of an issuer, a material misstatement the auditor finds in circumstances indicating that the company's controls would not have detected it is an indicator of a material weakness.
 
@@ -212,6 +224,8 @@ Substantive results bear on controls in one direction only. A misstatement that 
 
 ### Substantive Analytical Procedures {/* #substantive-analytical-procedures */}
 
+<Picture name="pay-stubs" />
+
 **Substantive analytical procedures** develop an independent **expectation** of a recorded amount and compare it with the amount recorded. If the difference is larger than the auditor can accept, the auditor investigates.
 
 **Example:** The auditor estimates Sloth Security's payroll expense as average headcount × average pay per period × number of pay periods. If recorded payroll differs from this expectation by more than the acceptable threshold, the auditor investigates the difference.
@@ -246,6 +260,8 @@ The auditor tailors substantive procedures to the **assessed risk of material mi
 | **Nature** (type of procedure) | More reliable, more direct evidence: tests of details, external confirmations, physical inspection | Substantive analytical procedures or less extensive tests may suffice |
 | **Timing** (when) | At or near year-end | Some work at an interim date |
 | **Extent** (how much) | Larger samples, more items tested | Smaller samples |
+
+<Picture name="chair-count" />
 
 **Nature** matters most. For a high-risk assertion, an external confirmation is stronger than an internal inquiry, and a test of details is usually stronger than an analytical procedure.
 
@@ -311,6 +327,8 @@ The higher the assessed risk, the more persuasive the evidence must be, and pers
 </MultipleChoice>
 
 #### Misstatements Found at an Interim Date {/* #misstatements-found-at-an-interim-date */}
+
+<Picture name="calendar" />
 
 Interim testing rests on a risk assessment that said the account could safely be tested early. If substantive procedures at the interim date turn up misstatements the auditor **did not expect** when assessing the risks, that assessment may have been wrong. The standards therefore require the auditor to evaluate whether the related risk assessment, and the planned nature, timing, or extent of the substantive procedures covering the **remaining period**, need to be modified.
 

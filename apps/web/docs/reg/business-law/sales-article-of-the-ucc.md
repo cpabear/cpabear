@@ -7,6 +7,8 @@ description: "UCC Article 2 sales: merchant rules, risk of loss, warranties, rem
 
 ## Overview {/* #overview */}
 
+<Picture name="packages" />
+
 **Article 2 of the Uniform Commercial Code (UCC)**, the Sales Article, governs contracts for the sale of **goods**: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stocks, which remain under common law or other statutes. Article 2 was written to make trade easier, so it fills gaps and relaxes several strict common law rules, especially for **merchants**. This chapter follows a sale from formation through performance: forming the contract, the defenses that can block enforcement, delivery and risk of loss, warranties, remedies for breach, and the rule that protects buyers from merchants. The general contract rules it modifies are in [Contracts](./contracts.md).
 
 When a contract mixes goods and services, courts apply the **predominant purpose test**. If the main purpose is to buy goods, Article 2 governs the whole contract; if it is to buy services, common law governs.
@@ -42,6 +44,8 @@ A **merchant** is a party who deals in goods of the kind sold or who holds itsel
 | **Additional terms in an acceptance** | Become part of the contract between merchants, unless an exception applies | Are only proposals |
 | **Written confirmation** | Can satisfy the Statute of Frauds against a merchant who receives it and does not object | Does not apply |
 | **Implied warranty of merchantability** | Given by a merchant seller | Not given |
+
+<Picture name="van" />
 
 Bear Co., a dealer in office furniture, is a merchant when it sells desks. When it sells its old delivery van, it is likely not a merchant for that sale, because it does not deal in vehicles.
 
@@ -115,6 +119,8 @@ Polar is a merchant, its offer was a signed writing, and it gave assurance that 
 
 ### Acceptance and the Battle of the Forms {/* #acceptance-and-the-battle-of-the-forms */}
 
+<Picture name="invoice" />
+
 The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
 
 - **Between merchants**, additional terms automatically become part of the contract **unless** (1) the offer expressly limits acceptance to its terms, (2) the new terms **materially alter** the contract, or (3) the offeror objects within a reasonable time.
@@ -133,6 +139,8 @@ fork
 - Does Kodiak let it stand? | No > The term stays out
 - (end) Delivery by 8 a.m. is in the contract
 ```
+
+<Picture name="software-box" />
 
 Giving up a warranty is not a minor change. In 1986 and 1987, a company called Step-Saver bought 142 copies of a program to resell. Its purchase orders and the seller's invoices said nothing about warranties, but a license printed on each package gave up nearly all of them. The program caused trouble, and in 1991 a [federal appeals court](https://static.case.law/f2d/939/html/0091-01.html) held that the license was not part of the contract between the two merchants, because it would have materially altered the deal.
 
@@ -207,6 +215,8 @@ An auction is with reserve unless it is announced otherwise. In an auction with 
 
 ### Statute of Frauds {/* #statute-of-frauds */}
 
+<Picture name="letter" />
+
 A contract for the sale of goods for **\$500 or more** is enforceable only if there is a **writing** sufficient to show that a contract was made, **signed** by the party against whom enforcement is sought. The writing must state the **quantity**, and the contract is enforceable only up to that quantity. Other terms may be missing.
 
 Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
@@ -240,6 +250,8 @@ A contract for the sale of goods for \$500 or more is enforceable only if a writ
 #### The Parol Evidence Rule Under the UCC {/* #the-parol-evidence-rule-under-the-ucc */}
 
 Once the parties put their deal in a final writing, the **parol evidence rule** limits what else they can prove about it. Article 2 has its own version, which lets in more outside evidence than the common law rule described in [Contracts](./contracts.md#the-parol-evidence-rule).
+
+<Picture name="contract" />
 
 A writing the parties intended as the final expression of the terms it covers **cannot be contradicted** by evidence of an earlier agreement or of an oral agreement made at the same time. It **can be explained or supplemented**, though, in two ways:
 
@@ -292,6 +304,8 @@ A suit for breach of a sales contract must be brought within 4 years after the b
 </MultipleChoice>
 
 ### Commercial Impracticability {/* #commercial-impracticability */}
+
+<Picture name="ship" />
 
 A seller is excused from delivering if performance becomes **commercially impracticable** because of an event whose nonoccurrence was a basic assumption of the contract. The defense is narrow. An increase in cost alone, even a large one, is usually not enough, because sellers are expected to bear ordinary market risk.
 
@@ -415,6 +429,8 @@ timeline 0..10
 - span row=1 green 2..8.8 Not a merchant: the customer has the risk
 ```
 
+<Picture name="burned-truck" />
+
 A party that **breaches** may bear the risk of loss even when it would otherwise have passed:
 
 - If the seller ships **nonconforming goods** that the buyer may reject, the risk stays with the seller until the seller cures the defect or the buyer accepts the goods.
@@ -469,9 +485,13 @@ A sale or return is a sale to a buyer who takes the goods mainly to resell them,
 
 Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
 
-<RealExample logos="apple" title="Title passes first, and risk passes later" />
+<RealExample logos="apple" title="Title passes first, and risk passes later">
+
+<Picture name="delivery-truck" />
 
 Title and risk do not have to pass together. As of 2026, [Apple's sales terms](https://www.apple.com/legal/sales-support/sales-policies/retail_us.html) in the United States say that title passes to the buyer when the carrier picks up the products from Apple's warehouse, but that the risk of loss passes only when the buyer, or a person the buyer names, has them in hand. While the package is on its way, the buyer owns it, and Apple bears the risk.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00238">
 
@@ -500,9 +520,13 @@ An **express warranty** arises from an **affirmation of fact or promise** about 
 
 > **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
 
-<RealExample logos="ford, papa-johns" title="A promise in print, and a slogan" />
+<RealExample logos="ford, papa-johns" title="A promise in print, and a slogan">
+
+<Picture name="old-car" />
 
 A fact in print can bind the company that printed it, and an opinion does not. Ford once printed that its windshield was "so made that it will not fly or shatter under the hardest impact." In 1930, a pebble shattered one, and in 1932 the [Washington Supreme Court](https://static.case.law/wash/168/html/0456-01.html) said that the buyer could rely on Ford's printed words. Compare "Better Ingredients. Better Pizza." In 2000, a [federal appeals court](https://static.case.law/f3d/227/html/0489-01.html) called that slogan of Papa John's, on its own, puffery, because nobody can measure "better." That case was about false advertising rather than a warranty, but the line between a fact and an opinion is the same.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00239">
 
@@ -551,6 +575,8 @@ Every sale by a **merchant** who deals in goods of the kind includes a warranty 
 > **Example:** Panda Industries, a pump manufacturer, sells a pump that fails in normal use within weeks of delivery. Panda has breached the implied warranty of merchantability.
 
 ### Implied Warranty of Fitness for a Particular Purpose {/* #implied-warranty-of-fitness-for-a-particular-purpose */}
+
+<Picture name="which-one" />
 
 This warranty arises when the seller has reason to know the buyer's **particular purpose**, the seller has reason to know the buyer is **relying on the seller's skill or judgment** to choose suitable goods, and the buyer does rely on it. **Any seller**, merchant or not, can give this warranty.
 
@@ -615,6 +641,8 @@ To exclude the implied warranty of merchantability, the language must mention me
 
 ### Who Can Sue for Breach of Warranty {/* #who-can-sue-for-breach-of-warranty */}
 
+<Picture name="house" />
+
 A warranty is a term of the contract, so the traditional rule let only a party to the contract, someone in **privity** with the seller, sue for its breach. That left out the people most often hurt by defective consumer goods: the buyer's family and guests. **UCC §2-318** extends warranties beyond the buyer, and it comes in three alternatives that states choose among.
 
 Under **Alternative A**, the version most states use, a seller's express or implied warranty extends to any **natural person** who is in the buyer's **family or household** or is a **guest in the buyer's home**, if it is reasonable to expect that person to use, consume, or be affected by the goods and the person is **injured in person** by the breach. The seller cannot exclude or limit this extension. Alternative B reaches any natural person reasonably expected to use or be affected by the goods, and Alternative C reaches any person, including a business, and covers damage to property as well as injury to the person. A person outside the statute's reach may still have a claim in negligence or strict product liability, which are tort claims rather than warranty claims.
@@ -644,6 +672,8 @@ Under the version of UCC §2-318 that most states use, a seller's warranty exten
 
 ### Anticipatory Repudiation and Adequate Assurance {/* #anticipatory-repudiation-and-adequate-assurance */}
 
+<Picture name="phonecall" />
+
 If a party clearly indicates **before performance is due** that it will not perform, the other party may wait a commercially reasonable time for performance, or treat the contract as breached and pursue any remedy, and in either case may suspend its own performance. The repudiating party may **retract** the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or said it considers the repudiation final.
 
 When **reasonable grounds for insecurity** arise about the other party's performance, a party may **demand adequate assurance in writing** and suspend its own performance until it receives it. Failure to provide adequate assurance within a reasonable time, not more than **30 days**, is a repudiation.
@@ -671,9 +701,13 @@ A party that repudiates may retract the repudiation until its performance is due
 
 Bad news about the other party is not a repudiation, and a party that cancels because of a rumor may be the one that breaches. The demand for assurance turns the worry into an answer. Between merchants, both the grounds for the demand and the answer to it are judged by **commercial standards**. A buyer that has stopped paying its other suppliers, or a seller whose first machines keep failing, can be reason enough. While it waits, the worried party may, if that is commercially reasonable, suspend any performance that it has not already been paid for, including the work of getting ready, such as building the goods.
 
-<RealExample logos="mcdonalds" title="The cash register that kept breaking down" />
+<RealExample logos="mcdonalds" title="The cash register that kept breaking down">
+
+<Picture name="failing-register" />
 
 In 1968, McDonald's tried AMF's new computerized cash register in its busiest restaurant, and 23 more were ordered, 16 for its own restaurants and 7 for its licensees. The first one never worked well. In March 1969, McDonald's asked AMF to hold off building the others until the two agreed on how reliable they had to be, and AMF then proposed a standard under which a register could fail to work properly for 90 hours a year. McDonald's canceled the orders. In 1976, a [federal appeals court](https://static.case.law/f2d/536/html/1167-01.html) held that it could: it had "reasonable grounds for insecurity," and AMF repudiated the contract when it did not give adequate assurance. McDonald's had never put its demand in writing, and the court excused that because AMF plainly understood what McDonald's was waiting for. The rule itself, and an exam question, asks for a written demand.
+
+</RealExample>
 
 A party that has clearly said no may take it back by any method that clearly shows it will perform. The **retraction** must include any assurance that the other party has justifiably demanded, and the other party is excused for any delay that the repudiation caused.
 
@@ -743,12 +777,16 @@ A seller that resells in good faith and in a commercially reasonable manner afte
 
 #### Reselling the Goods {/* #reselling-the-goods */}
 
+<Picture name="old-puzzle" />
+
 A resale may be **private** or **public** (an auction), and every part of it, including the method, time, place, and terms, must be commercially reasonable. The buyer must hear about it first:
 
 - **Private sale.** The seller must give the buyer reasonable notice that it intends to resell.
 - **Public sale.** The seller must give reasonable notice of the time and place, so that the buyer can bid or bring other bidders, unless the goods are perishable or threaten to lose value quickly. The seller itself may bid.
 
 A seller that gives no notice, or resells in a careless way, loses this measure of damages and is left with the contract price minus the **market price**. In 1974, a [North Carolina appeals court](https://static.case.law/nc-app/23/html/0001-01.html) threw out an award of \$9,355, the contract price less the resale price, to a woman whose buyer had backed out of a deal for a laundry and dry cleaning business, in effect a sale of its equipment. She had resold it without telling the buyer first, so the case went back to be measured by the market price. If a resale brings **more** than the contract price, the seller keeps the extra and owes the buyer nothing for it.
+
+<Picture name="half-bikes" />
 
 If the goods are **unfinished** when the buyer breaches, the seller may use reasonable commercial judgment to complete them, or to stop and sell what there is for scrap or salvage value.
 
@@ -796,6 +834,8 @@ When the buyer breaches while the goods are unfinished, the seller may use reaso
 #### The Lost-Volume Seller {/* #the-lost-volume-seller */}
 
 Subtracting the resale price assumes that the second buyer took the first buyer's place. A dealer or manufacturer that can get or build as many as it can sell would have sold to both, so the breach cost it a whole sale. **UCC §2-708(2)** gives such a **lost-volume seller** its **lost profit**, including reasonable overhead, plus incidental damages. The profit is normally the list price less the dealer's cost, or less the manufacturer's cost of making the goods.
+
+<Picture name="coins" />
 
 Two buyers once ordered a new boat from a dealer for \$12,587.40, put down \$4,250, and canceled six days later. About four months after that, the dealer sold the boat to someone else for the same price, so the contract price less the resale price was \$0. In 1972, [New York's highest court](https://static.case.law/ny-2d/30/html/0393-01.html) held that the dealer had still lost a sale. It could keep \$3,253 of the deposit, \$2,579 for its lost profit and \$674 for incidental costs such as storage and insurance, and had to return the other \$997. The court refused the dealer's claim for \$1,250 of lawyer's fees, which are not incidental damages.
 
@@ -853,6 +893,8 @@ Unless the contract sets reasonable liquidated damages, a seller that proves no 
 
 #### When the Seller Can Have the Whole Price {/* #when-the-seller-can-have-the-whole-price */}
 
+<Picture name="painted-bikes" />
+
 A seller that still has goods it cannot sell must normally show that it made a reasonable effort to resell them at a reasonable price, or that trying would be useless. It must hold the goods for the buyer, who gets them by paying the judgment. If a chance to sell them comes up before then, the seller may take it, and the net proceeds come off what the buyer owes.
 
 One order, for 100 bicycles at \$50,000, can therefore be worth four different amounts:
@@ -893,6 +935,8 @@ Stopping a shipment is a burden on the carrier, which has other customers' goods
 | **A few boxes among other shipments** | May stop it | May not stop it |
 
 A buyer is **insolvent** under the UCC if it has generally stopped paying its debts in the ordinary course of business (other than in a genuine dispute), cannot pay its debts as they come due, or is insolvent under bankruptcy law. An insolvent buyer can still have the goods by paying **cash**, including for anything already delivered under the contract.
+
+<Picture name="truck-turns" />
 
 The seller's right to stop the goods ends when any of these happens:
 
@@ -940,9 +984,13 @@ A seller that learns that its buyer is insolvent may stop goods in transit and r
 
 A seller that learns the buyer is insolvent **before delivery** is protected by the remedies above: it may refuse to deliver except for cash, and it may stop goods in transit. The harder case is a credit sale in which the goods have already reached the buyer. Normally the seller is then just an unsecured creditor for the price, but **UCC §2-702** gives it a narrow right to take the goods back.
 
+<Picture name="bills" />
+
 A seller that discovers the buyer **received goods on credit while insolvent** may **reclaim** them by demanding their return **within 10 days after the buyer received them**. The 10-day limit does not apply if the buyer made a **misrepresentation of solvency in writing** to that seller within **3 months before delivery**. An oral assurance, or a false statement made to someone else, does not extend the period. The right to reclaim does not reach goods the buyer has already resold to a buyer in the ordinary course of business or another good-faith purchaser, and a seller that reclaims goods gives up its other remedies for those goods.
 
 > **Example:** Kodiak Inc. sells 100 chairs to Bear Co. on 30-day credit and delivers them on March 1. On March 6, Kodiak learns that Bear has not been paying its debts as they come due, and on March 8 it demands the chairs back. The demand came within 10 days of receipt, so Kodiak may reclaim the chairs Bear still holds. Had Kodiak waited until March 15, it could reclaim them only if Bear had given Kodiak a false written statement of its solvency in the 3 months before March 1.
+
+<Picture name="bike-shop" />
 
 Suppose that the 100 bicycles reached Panda on June 1, on 30-day credit, while Panda was insolvent, and that Panda has sold 30 of them to customers by June 6, when Kodiak finds out and demands them back. The demand is in time, but it reaches only the 70 that Panda still has. For those 70, Kodiak can claim nothing more. For the other 30, it is an unsecured creditor for their price, \$15,000.
 
@@ -1060,6 +1108,8 @@ A buyer that covers in good faith and without unreasonable delay recovers the co
 
 #### Rejecting, Accepting, and Revoking in Time {/* #rejecting-accepting-and-revoking-in-time */}
 
+<Picture name="wrong-bikes" />
+
 A buyer that receives the wrong goods has to do something about it, because silence becomes acceptance.
 
 - **To reject,** the buyer must act within a **reasonable time** after delivery and **notify the seller**. It should say what is wrong. If an inspection would have shown a defect, and the seller could have cured it, a buyer that did not name it cannot use it later to justify the rejection.
@@ -1067,6 +1117,8 @@ A buyer that receives the wrong goods has to do something about it, because sile
 - **A buyer accepts** by telling the seller, after a reasonable chance to inspect, that it will take the goods; by failing to reject them in time; or by treating them as its own, such as by putting them on sale in its shops.
 - **After accepting,** the buyer owes the contract price. If the goods are defective, it must notify the seller within a reasonable time after it discovers the breach, or should have, or it loses **every** remedy.
 - **To revoke** an acceptance, the buyer must notify the seller within a reasonable time after it finds the reason, or should have, and before the goods change substantially for any cause other than their own defects.
+
+<Picture name="hourglass" />
 
 A seller can sometimes cure even **after the due date**. If it had reasonable grounds to believe that the buyer would take the goods as they were, with or without a lower price, and it promptly tells the buyer that it will cure, it gets a further reasonable time to deliver the right ones.
 
@@ -1138,6 +1190,8 @@ table 100 bicycles | Price
 
 When a seller refuses before the goods are due, as Kodiak did, courts have not all read "learned of the breach" the same way. The plain words point to the day of the refusal. In 1984, a [federal appeals court](https://static.case.law/f2d/736/html/1064-01.html) used the market price a commercially reasonable time later, because the UCC lets a buyer wait that long before it acts. For the exam, use the UCC's own words, the day that the buyer learned of the breach.
 
+<Picture name="lettuce" />
+
 A buyer that covers gets the full difference, even if it later passes the extra cost on. In May and June 1991, the price of lettuce shot up, and a California grower that had promised a buyer 14 truckloads a week at 9 cents a pound stopped delivering and sold to others for more. The buyer replaced the lettuce on the open market. In 1995, a [California appeals court](https://static.case.law/cal-app-4th/36/html/0376-01.html) let it recover the whole difference, \$655,960, although its own customer had paid all but \$70,000 of the extra cost. The \$233,000 that the buyer still owed for lettuce it had received came off, which left \$422,960.
 
 <MultipleChoice id="MCQ-REG-01402">
@@ -1178,6 +1232,8 @@ A buyer that does not cover recovers the market price when it learned of the bre
 
 The perfect tender rule has an important exception. An **installment contract** calls for the goods to be delivered in separate lots, each to be separately accepted, such as monthly shipments over a year. Rejecting a whole shipment for a small flaw would disrupt an ongoing relationship, so **UCC §2-612** replaces perfect tender with a substantial impairment test.
 
+<Picture name="calendar" />
+
 The buyer may **reject an installment** only if its nonconformity **substantially impairs the value of that installment** and cannot be cured. If the seller gives **adequate assurance that it will cure** the defect, the buyer must accept the installment. The buyer may treat the **whole contract** as breached only if the nonconformity in one or more installments **substantially impairs the value of the whole contract**. A buyer that has that right but accepts a nonconforming installment without promptly notifying the seller of cancellation, or demands performance of future installments, reinstates the contract.
 
 > **Example:** Grizzly Inc. contracts to buy 12,000 cartons from Panda Industries, delivered in 12 monthly lots of 1,000. The March lot includes 40 cartons with smudged printing, and Panda promptly promises to replace them within the week. Under the perfect tender rule, Grizzly could reject the whole March lot. Because this is an installment contract and Panda has given adequate assurance of cure, Grizzly must accept the lot, and the rest of the contract continues. If every lot so far had been unusable and Grizzly's production depended on them, the defects might impair the whole contract, and Grizzly could cancel it.
@@ -1204,6 +1260,8 @@ Under UCC §2-612, the buyer in an installment contract may reject an installmen
 Both parties must take reasonable steps to **mitigate** their losses. The parties may agree in advance to **liquidated damages** in an amount that is reasonable in light of the anticipated or actual harm; an unreasonably large amount is void as a penalty. The UCC remedies are **compensatory**: they aim to put the injured party in the position it would have been in had the contract been performed, and **punitive damages** are not available for breach alone.
 
 #### Limiting Remedies by Agreement {/* #limiting-remedies-by-agreement */}
+
+<Picture name="phone-return" />
 
 Sellers often replace the UCC's remedies with a narrower one of their own, most commonly a promise to repair or replace defective parts. **UCC §2-719** allows this. A limited remedy is in addition to the UCC remedies unless the contract expressly makes it **exclusive**, in which case it is the buyer's only remedy.
 
@@ -1280,6 +1338,8 @@ svg h=900
 <path d="M120 588V688M96 664L120 692L144 664" fill="none" stroke="var(--green)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" /><text x="174" y="654">Sold by mistake</text>
 <g><picture name="musician" x="120" y="892" width="220" height="190" /><text x="280" y="796" font-weight="500">Customer</text><text x="280" y="842" class="ax">Gets good title</text></g>
 ```
+
+<Picture name="clock-shop" />
 
 The rule protects only a buyer in the ordinary course. A buyer who knows the merchant has no right to sell does not qualify. Neither does a buyer from a merchant who does not deal in goods of that kind, such as a customer who buys a car from a repair shop that does not sell cars.
 

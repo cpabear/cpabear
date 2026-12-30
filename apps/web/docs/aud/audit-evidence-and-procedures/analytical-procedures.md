@@ -5,6 +5,8 @@ description: "Analytical procedures in planning, as substantive tests, and in th
 
 # Analytical Procedures
 
+<Picture name="sidewalk" />
+
 **Analytical procedures** evaluate financial information by studying **plausible relationships** among financial and nonfinancial data. The auditor builds an expectation of what an amount or ratio should be and compares it with what was recorded; a large unexplained difference points to a possible misstatement. Few tools are as versatile. Analytical procedures are required when planning the audit, optional as substantive evidence, and required again at the end. This chapter covers the types of analytical procedures, when each use is required, the step-by-step process for a substantive analytical procedure with a worked example, and the final overall review.
 
 The AICPA standards are AU-C 315 (risk assessment) and AU-C 520 (substantive and final analytical procedures). The PCAOB counterparts are AS 2110, AS 2305, and AS 2810.
@@ -45,6 +47,8 @@ svg h=470
 
 Ratio analysis pays off when the auditor knows which way a misstatement would push a ratio. Two ratios do much of the work for receivables and inventory.
 
+<Picture name="dusty-coats" />
+
 **Days' sales in receivables** is year-end accounts receivable divided by average daily credit sales (credit sales divided by 365). Fictitious credit sales and accounts that will never be collected both swell receivables relative to sales, so the ratio rises. A rise with no change in credit terms or customers points the auditor toward the **existence** and **valuation** of receivables and the **occurrence** of revenue.
 
 **Inventory turnover** is cost of goods sold divided by average inventory. Obsolete goods that should have been written down, or quantities overstated in the count, swell inventory without adding to cost of goods sold, so turnover falls. A fall points toward the **valuation** and **existence** of inventory.
@@ -60,7 +64,7 @@ Ratio analysis pays off when the auditor knows which way a misstatement would pu
 
 Customers are taking half again as long to pay, or some of the receivables are not real. The auditor plans more work on the existence of receivables, such as confirmations, on the allowance for credit losses, and on the cutoff and occurrence of revenue.
 
-<RealExample logos="sunbeam" title="Receivables that grew faster than sales" />
+<RealExample logos="sunbeam" title="Receivables that grew faster than sales">
 
 Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$109 million for 1997, after a loss the year before. Anyone who read its [annual report](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt) could have worked out these growth rates, which are our arithmetic:
 
@@ -75,6 +79,8 @@ columns h=320 % lines=1
 ```
 
 Receivables grew about twice as fast as sales, and inventories about three times as fast. The company put the higher receivables down to "increased sales in 1997." In November 1998 it [restated the year](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-002145.txt), and net earnings fell to \$38 million. The ratios did not prove that anything was wrong. They showed where to look.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00524">
 
@@ -151,6 +157,8 @@ At the planning stage, the auditor usually works with high-level data, such as a
 
 #### Analytical Procedures Related to Revenue {/* #analytical-procedures-related-to-revenue */}
 
+<Picture name="coat-returns" />
+
 Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 requires the planning analytics to include procedures relating to **revenue**, and the auditor evaluates whether any unusual or unexpected relationships they reveal point to a risk of material misstatement due to fraud. PCAOB standards impose a similar requirement in audits of issuers. Three comparisons are especially useful:
 
 - **Revenue by month and by product line** against prior periods, which shows a buildup at year-end that annual totals hide
@@ -194,6 +202,8 @@ AU-C 240 requires the risk assessment analytics to include procedures relating t
 When an analytical procedure is used as **substantive evidence**, it must be designed with more care. The auditor works through five steps.
 
 ### Step 1: Determine Suitability {/* #step-1-determine-suitability */}
+
+<Picture name="bills" />
 
 The auditor decides whether an analytical procedure suits the assertion and the assessed risk. Analytical procedures work best for large volumes of transactions whose relationships are **plausible and predictable** over time. That is why they often suit **income statement accounts** (interest expense, payroll, rental revenue) better than balance sheet accounts, which are snapshots that can be affected by a few unusual transactions.
 
@@ -270,6 +280,8 @@ Precision depends on disaggregation, the predictability of the relationship, the
 
 #### Where the Expectation Comes From {/* #where-the-expectation-comes-from */}
 
+<Picture name="closed-book" />
+
 Write the expectation down before you look at the recorded amount. Once you have seen the books, every choice you make (which rate, which headcount, which month a raise began) tends to drift toward them, and an expectation that borrows from the books proves nothing when it agrees with them.
 
 AU-C 520 and AS 2305 name much the same starting points. An expectation can come from:
@@ -326,6 +338,8 @@ How precise an expectation must be depends on what else the auditor plans. AICPA
 
 #### Building the Expectation in Pieces {/* #building-the-expectation-in-pieces */}
 
+<Picture name="bakery" />
+
 AU-C 520 explains why detail helps: in a large total, an error can be hidden by something that offsets it, so monthly amounts may be more effective than annual ones, and comparisons by location usually are more effective than companywide ones. In practice, start a new piece each time something changes: a loan, a raise, a new location. The examples below are for Cub Co., a private company that runs 10 bakeries.
 
 **Interest.** Cub owed \$4,000,000 at 5% all year and borrowed \$1,000,000 more at 8% on July 1.
@@ -359,6 +373,8 @@ A shortcut goes wrong here. The average balance is \$4,500,000 and the average o
 | July to September (3) | 60 | 4,200 | 756,000 |
 | October to December (3) | 70 | 4,200 | 882,000 |
 | **Year** | | | **\$3,078,000** |
+
+<Picture name="pay-stubs" />
 
 January's headcount and pay, carried through the year, would give 60 × \$4,000 × 12 = \$2,880,000, which is \$198,000 too low.
 
@@ -414,6 +430,8 @@ Before comparing, the auditor decides how large a difference can be accepted **w
 #### Higher Risk, Lower Threshold {/* #higher-risk-lower-threshold */}
 
 How large a difference the auditor can accept depends on how much the procedure has to prove. AU-C 330 requires more persuasive evidence the higher the assessed risk of material misstatement, so AU-C 520 explains that **as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases**. The threshold must also be small enough, given materiality, that an unexamined difference of that size, alone or added to other misstatements, could not make the financial statements materially misstated.
+
+<Picture name="keys" />
 
 **Example:** The auditor of Polar Inc. sets performance materiality at \$100,000 and plans substantive analytical procedures for two expenses. Rent expense comes from a few long-term leases and has a low assessed risk, so the auditor accepts differences up to \$60,000. Sales commissions changed this year under a new bonus plan, and the auditor found deficiencies in the controls over them, so their assessed risk is higher and the auditor sets a threshold of \$20,000. A \$35,000 difference between the expectation and the recorded amount needs no further work for rent, but the auditor investigates it for commissions.
 
@@ -499,6 +517,8 @@ small The green band is the expectation, give or take $30,000. The dot is the re
 
 Splitting an account does not multiply what the auditor can accept. If payroll were compared month by month, twelve differences of \$25,000 in the same direction would each be under \$30,000 and would add up to \$300,000, twice performance materiality. So the auditor looks at the pieces and at their sum. The government's manual says the same: when the data are split up, the limit still applies to the year.
 
+<Picture name="bond" />
+
 The interest on the national debt shows how much a few percent can be. At the end of fiscal 2025 and 2026, the federal debt held by the public was \$30.3 trillion and \$32.4 trillion. Take the average balance of each kind of security, times its average rate, and you would expect about \$1,043 billion of interest for fiscal 2026. The [audited schedules](https://www.gao.gov/assets/gao-27-108795.pdf) show \$1,084 billion. The difference is less than 4%, and it is about \$40 billion. (The expectation is ours, not that of GAO, which audits the schedules and gave them a clean opinion.) The main thing it left out is in the notes: \$70 billion of inflation adjustments on inflation-protected securities, which their average stated rates of about 1% do not include. That is more than the whole gap, so the rest of our estimate runs a little high. A gap can mean that the books are wrong, or that the expectation is missing a piece.
 
 <MultipleChoice id="MCQ-AUD-01965">
@@ -537,6 +557,8 @@ Comparing by month makes an expectation more precise, but it does not raise the 
 
 ### Step 5: Investigate Significant Differences {/* #step-5-investigate-significant-differences */}
 
+<Picture name="manager-says" />
+
 The auditor investigates any difference above the threshold. AU-C 520 also requires investigating fluctuations or relationships that are **inconsistent with other relevant information**, even when the recorded amount is close to expectations. The absence of an expected change is a warning sign too: if Bear Co. doubled its sales force but recorded flat commission expense, the auditor wants to know why. For each such difference, the auditor:
 
 1. **Inquires** of management for an explanation
@@ -568,6 +590,8 @@ With commissions at 5% of sales, expected commission expense is 5% × \$10,000,0
 
 An explanation can be true and still not be enough. "We were busy, so there was a lot of overtime" says why payroll might be higher than expected. It does not say how much higher, so it cannot show that overtime, rather than an error, is the whole difference.
 
+<Picture name="time-cards" />
+
 **Example:** Cub Co.'s recorded payroll is \$112,000 over the auditor's expectation, and the threshold is \$30,000. Management says that the cause is overtime.
 
 - **Ask for the amount:** Management's records show 2,500 hours of overtime at an average of \$36 an hour, or \$90,000.
@@ -579,7 +603,9 @@ The government's [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO
 
 If the explanation cannot be supported, the manual gives the auditor two ways on: make the expectation more precise and compare again, or put the analytical procedure aside and test the details.
 
-<RealExample logos="netflix" title="Interest that the notes alone do not explain" />
+<RealExample logos="netflix" title="Interest that the notes alone do not explain">
+
+<Picture name="projector" />
 
 Netflix reported \$777 million of interest expense in its [annual report for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm). Its notes have fixed rates that average about 4.75%, and it owed \$15,653 million on them at the start of the year and \$14,519 million at the end. The average balance of \$15,086 million times 4.75% is an expectation of about \$717 million (ours, not its auditor's), so the books are about \$60 million higher. "We borrowed more" cannot be the reason, because the notes went down. The report gives a reason with an amount: in December 2025, Netflix arranged a \$59 billion bridge loan for a planned purchase of Warner Bros., and although it had borrowed nothing under it by the end of the year, about \$60 million of interest expense came from arranging the financing. An auditor would look at the loan agreement and the fees.
 
@@ -595,6 +621,8 @@ stack max=777 What we can explain
 ```
 
 The report also says that interest on the notes was \$716 million, so our expectation was very close, and part of that is luck. Three notes were repaid in February and June. Note by note, counting those three only until they were repaid, the expectation would be about \$700 million.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01967">
 
@@ -631,6 +659,8 @@ An explanation is not evidence until the auditor corroborates it. Management's h
 </MultipleChoice>
 
 ### Worked Example {/* #worked-example */}
+
+<Picture name="price-list" />
 
 Sloth Security sells alarm monitoring under monthly contracts. The auditor plans a substantive analytical procedure for revenue.
 
@@ -675,9 +705,13 @@ svg h=580
 small The green band is the expectation, give or take $40,000
 ```
 
-<RealExample logos="dominos" title="Advertising fees that an auditor can predict" />
+<RealExample logos="dominos" title="Advertising fees that an auditor can predict">
+
+<Picture name="pizza" />
 
 You could run the same procedure on a real company. Domino's [annual report for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm) says that each U.S. store owes 6% of its sales to an advertising fund. Take the sales of all U.S. stores, subtract those of the stores that Domino's owns, and franchisees sold about \$9.6 billion. That subtraction is ours, and so is the expectation: 6% of those sales, or about \$575 million. Domino's recorded about \$559 million of advertising fees from them, less than 3% lower. The report has an explanation: some stores pay less because of "certain incentives and waivers." An auditor would ask for the list of waivers and see whether it adds up to the difference.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00533">
 
@@ -701,6 +735,8 @@ Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data 
 ## The Overall Review Near the End of the Audit {/* #the-overall-review-near-the-end-of-the-audit */}
 
 Near the end of the audit, the auditor steps back and reads the financial statements as a whole. Do the amounts and relationships make sense given everything learned about the entity, its industry, and the economy? This review often uses the same comparisons as planning (trends, ratios, the current year against expectations) but with audited figures.
+
+<Picture name="aud/8.6/second-look" />
 
 If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud** (AU-C 240), such as revenue that rose sharply in the last month of the year while cash collections did not.
 

@@ -5,6 +5,8 @@ description: "Auditing revenue and receivables: revenue cycle controls, cutoff, 
 
 # Auditing Receivables and Revenue
 
+<Picture name="commission-win" />
+
 Revenue is usually the largest number on the income statement and the one management is most tempted to inflate, which is why auditing standards presume a risk of fraud in revenue recognition. Receivables travel with revenue: a fictitious sale leaves behind a fictitious receivable. This chapter starts with the controls in the revenue cycle, then explains the fraud presumption and the substantive procedures that respond to it: tests in both directions, cutoff, confirmation of receivables, and evaluation of the allowance for credit losses.
 
 ---
@@ -57,6 +59,8 @@ The scheme works because one person can both reach the cash and remove the custo
 
 ## Revenue Is a Presumed Fraud Risk {/* #revenue-is-a-presumed-fraud-risk */}
 
+<Picture name="hidden-note" />
+
 Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are **risks of material misstatement due to fraud in revenue recognition**. The auditor identifies which types of revenue, transactions, or assertions give rise to that risk. Common schemes include recording fictitious sales, recognizing revenue before control transfers to the customer, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return the contract does not show. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.
 
 The response typically combines several procedures: confirming contract terms (including the absence of side agreements) with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month, gross margin, and days sales outstanding. A spike in revenue in the last week of the year, followed by heavy returns in January, is the pattern to look for.
@@ -93,6 +97,8 @@ Under AU-C 240 and AS 2401, the auditor presumes risks of fraud in revenue recog
 
 ### Bill-and-Hold Arrangements {/* #bill-and-hold-arrangements */}
 
+<Picture name="tagged-blowers" />
+
 In a bill-and-hold arrangement, the seller bills the customer for goods but keeps them in its own warehouse until the customer asks for delivery. Such arrangements have legitimate uses, such as a customer that has bought ahead but has no room to store the goods yet. They are also a classic way to pull next year's sales into this year, because the goods never leave the building.
 
 Under ASC 606, the seller recognizes revenue on a bill-and-hold arrangement only when the customer has obtained control of the goods, which requires all four of these:
@@ -104,9 +110,13 @@ Under ASC 606, the seller recognizes revenue on a bill-and-hold arrangement only
 
 The auditor tests each criterion with evidence from outside the sales records. It reads the customer's written request and the contract, inspects the goods to see that they are finished, set apart, and tagged with the customer's name, confirms the terms directly with the customer, and checks that the goods were later delivered and paid for. An arrangement proposed by the seller's sales staff to meet a target, or goods still mixed into general stock, means the revenue belongs in a later period.
 
-<RealExample logos="sunbeam" title="Sales that stayed with the seller" />
+<RealExample logos="sunbeam" title="Sales that stayed with the seller">
+
+<Picture name="stored-grills" />
 
 The SEC found that in 1997 Sunbeam, which made grills, blankets, and mixers, told stores that they could buy now, pay later, and leave the goods with it. Sunbeam paid for the storage, the shipping, and the insurance, the stores could send the goods back, and it recorded them all as sales, \$14 million of them in the second quarter. The SEC's [2001 order](https://www.sec.gov/litigation/admin/33-7976) said that the second quarter's transactions "were little more than projected orders disguised as sales." Sunbeam settled without admitting or denying the findings. The rules were older than ASC 606, but the test is much the same: by the SEC's account, the arrangement was the seller's idea, and the seller kept the risk.
+
+</RealExample>
 
 **Example.** On December 28, Panda Industries billed Cub Entertainment \$300,000 for display units. Cub's letter asks Panda to hold the units until its new store opens in March. The auditor finds the units finished, crated, tagged for Cub, and stored apart from other stock, and Panda's contract bars it from selling them to anyone else. The arrangement meets all four criteria, so Panda may recognize revenue for the units in December.
 
@@ -130,6 +140,8 @@ Under ASC 606, revenue on a bill-and-hold arrangement is recognized only when th
 ---
 
 ## Testing in Both Directions {/* #testing-in-both-directions */}
+
+<Picture name="shipping-log" />
 
 The direction of a test determines which assertion it addresses.
 
@@ -194,6 +206,8 @@ The direction of a test decides the assertion. Starting from source documents (h
 
 Cutoff testing checks that sales near year-end are recorded in the right period. Under ASC 606, revenue from selling goods is recognized when control passes to the customer, which for shipped goods often depends on the shipping terms: FOB shipping point usually transfers control at shipment, and FOB destination at delivery. The auditor examines shipping documents for the last few days before and the first few days after year-end and compares them to the dates and terms of the recorded sales. The auditor also reviews credit memos and returns recorded after year-end, since a large return in January may reveal a December sale that should not have been recorded.
 
+<Picture name="books-close" />
+
 If Cub Entertainment shipped goods FOB shipping point on January 2 but recorded the sale on December 30, revenue and receivables are overstated at year-end.
 
 Goods that leave in December can be recorded too early, too. If Cub ships goods FOB destination on December 30 and records the sale that day, and the truck arrives on January 2, control passes in January, and the sale belongs in the new year.
@@ -216,9 +230,11 @@ timeline pad=0 0..8
 - 5.8 w=460 January 2 ;; __Control passes__ on delivery
 ```
 
-<RealExample logos="computer-associates" title="The 35-day month" />
+<RealExample logos="computer-associates" title="The 35-day month">
 
 The dates on the paper can be false as well. In 2004, the SEC [filed a complaint against Computer Associates](https://www.sec.gov/litigation/litreleases/lr-18891), then one of the world's largest software companies. It said that when sales were short at the end of a quarter, the company kept the quarter open. Contracts signed in the days after often carried its last day as their date, and some employees called it the "35-day month." The SEC said that this put more than \$3.3 billion of revenue in the wrong quarter from January 1998 to September 2000, and that staff took the fax machine's time stamps off contracts before the auditor saw them. The date typed on a contract does not show the day it was signed. The fax stamp did.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00686">
 
@@ -247,6 +263,8 @@ Control of shipped goods passes at shipment under FOB shipping point and at deli
 </MultipleChoice>
 
 ### Consignment Shipments {/* #consignment-shipments */}
+
+<Picture name="hardware-shop" />
 
 Not every shipment is a sale. When goods are shipped **on consignment**, the consignee, such as a dealer, holds them and sells them for the consignor, but the consignor keeps control: the dealer can usually return unsold goods and does not have to pay for them until it sells them. Under ASC 606, the consignor recognizes no revenue when it ships the goods. It recognizes revenue when the dealer sells them to an end customer, and until then the goods stay in the consignor's inventory.
 
@@ -298,6 +316,8 @@ Shipment 1 is an outright sale under FOB shipping point terms, so control passed
 Confirmation sends a request directly to the customer and asks the customer to respond directly to the auditor. It is strong evidence that a receivable **exists**, because it comes from an independent outside party. It is weaker evidence of **valuation**: a customer may confirm that it owes \$50,000 and still be unable to pay.
 
 ### When Confirmation Is Expected {/* #when-confirmation-is-expected */}
+
+<Picture name="law-books" />
 
 The two standard setters both expect receivables to be confirmed, but they frame the rule differently.
 
@@ -363,6 +383,8 @@ The two standard setters treat negative confirmations differently. Under AICPA s
 
 ## The Allowance for Credit Losses {/* #the-allowance-for-credit-losses */}
 
+<Picture name="closed-office" />
+
 The allowance is an accounting estimate, so the approaches in [Auditing Accounting Estimates](./auditing-accounting-estimates.md) apply. Typical procedures include:
 
 - Testing the **aging schedule** by recalculating it and vouching a sample of invoices to confirm they sit in the right age category.
@@ -393,6 +415,8 @@ The allowance for credit losses is an accounting estimate, and the most direct e
 An allowance is only as good as the aging schedule under it. The schedule is a report from the company's own system, so before relying on it the auditor tests that it is complete and accurate, or tests the controls that make it so (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md)).
 
 That takes two tests, because they answer different questions. Agreeing the schedule's total to the general ledger, and its customers' balances to the subsidiary ledger, shows whether every receivable is in it. Going from a sample of invoices to the original terms and shipping dates, and working out how late each one is, shows whether each is in the right column. An invoice in the wrong column leaves the total exactly as it was, so the first test cannot find it.
+
+<Picture name="new-due-date" />
 
 An old invoice can look new for ordinary reasons: the customer asked for more time and the system gave the invoice a new due date, or the invoice was canceled and issued again, or a payment went against the wrong invoice. When the auditor finds one such item, it asks what caused it and looks for every other invoice that the same cause touched.
 
@@ -446,6 +470,8 @@ Invoices that are 100 days late belong in the group over 90 days late, where Pol
 
 A loss rate has two parts, and the auditor tests each. The first is **history**: how much of each age group the company failed to collect in the past. The auditor recomputes it from the company's records of invoices and write-offs. Those records have to be complete too, so the auditor also picks write-offs from the ledger and looks for them in the calculation, since one that was left out makes the rate too low. And each group needs a history of its own. An average for all invoices is too high for the new ones and far too low for the old ones.
 
+<Picture name="empty-cafe" />
+
 The second part is the **adjustment** for what is different now. Under the current expected credit loss model, the company adjusts its history for current conditions and for reasonable and supportable forecasts (see [Estimating the Allowance](/textbook/far/assets/cash-and-receivables#estimating-the-allowance)). The auditor compares the forecast with information from outside the company and with the assumptions behind its other estimates and budgets. A company cannot expect its customers to struggle when it estimates the allowance and to thrive when it budgets its sales. AU-C 540 asks whether the assumptions agree with each other and with those that the company uses elsewhere. For issuers, AS 2501 also lists industry and economic conditions, market information, and the company's own plans and experience. (A company that has elected the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date. It then has no forecast to test, but its history still has to fit current conditions.)
 
 **Example, continued.** A trade group's figures show that a quarter more cafes are likely to close next year than in an average year of the last three. Grizzly raises its historical rates by a quarter, and the auditor finds the forecast reasonable and consistent with Grizzly's sales budget. The rate for the oldest group, however, does not follow from its history: it was set five years ago, and nobody has updated it.
@@ -459,7 +485,9 @@ The second part is the **adjustment** for what is different now. Under the curre
 
 On the \$150,000 that is really more than 90 days late, a rate of 60% rather than 40% adds **\$30,000** to the allowance.
 
-<RealExample logos="hertz" title="An average rate for the oldest claims" />
+<RealExample logos="hertz" title="An average rate for the oldest claims">
+
+<Picture name="dented-car" />
 
 Hertz shows both tests. When a renter or another driver damages a car, Hertz tries to collect the cost, and it used to carry a 100% allowance on claims more than 360 days old. In 2012, it began to send its old claims to attorneys and gave them the average write-off rate for all claims instead, 11% to 16%. According to the [SEC's order](https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf) of December 2018, the attorneys were collecting only about 2% of those claims, and later about 3%, so about 97% was being lost. Then, in May 2013, Hertz's internal auditors found that a spreadsheet had no allowance at all for claims over 360 days. At 100%, the correction would have cost \$7 million. Hertz used 11%, and it cost less than \$1 million, which the SEC found was not in accordance with GAAP. Hertz settled without admitting or denying the findings. The years are before the current expected credit loss model, and these were damage claims rather than ordinary sales, but the lesson about rates is the same: compare each group's rate with what that group really paid.
 
@@ -472,6 +500,8 @@ stack max=100 The loss that it allowed for
 stack max=100 What it was losing
 - green 97 About 97%
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02040">
 
@@ -509,6 +539,8 @@ A loss rate starts from the group's own history and is then adjusted for current
 
 ### A Customer That No Longer Fits the Pool {/* #a-customer-that-no-longer-fits-the-pool */}
 
+<Picture name="own-card" />
+
 A rate for a whole group works only while the customers in it carry similar risks. When one of them no longer does, such as a customer that has filed for bankruptcy, the company takes its balance out of the pool and estimates the loss on its own. Leaving the balance in the pool as well would count its loss twice.
 
 An aging schedule is not built to show this, because a customer can fail before any of its invoices is late. So the auditor looks at the largest balances one by one, whatever their age. It reads the credit files, asks the credit manager who is in trouble, reads the minutes, and checks public records and the news for bankruptcies.
@@ -519,7 +551,9 @@ An aging schedule is not built to show this, because a customer can fail before 
 - **On its own:** 80% of \$150,000 is \$120,000.
 - **Added to the allowance:** \$120,000 - \$1,500 = **\$118,500**.
 
-<RealExample logos="mckesson" title="One customer, and 89% of the year's bad debt" />
+<RealExample logos="mckesson" title="One customer, and 89% of the year's bad debt">
+
+<Picture name="drugstore" />
 
 McKesson delivers medicines to drugstores, and Rite Aid was one of its big customers until Rite Aid filed for bankruptcy in October 2023. In the [fiscal year](https://www.sec.gov/Archives/edgar/data/927653/000092765324000035/mck-20240331.htm) that ended on March 31, 2024, McKesson took a charge of \$725 million for what Rite Aid owed it. It had begun that year with an allowance of \$114 million for all of its customers together. Of the \$725 million, \$210 million was still unpaid from September 30, and \$515 million was for goods sold in October, just before the filing. That one customer was 89% of the \$819 million that McKesson charged to expense for credit losses that year, and its allowance went from 0.7% of its receivables to 4.5%. As we see it, an aging schedule would have given little warning, because goods delivered a few days earlier are not late yet.
 
@@ -531,6 +565,8 @@ stack max=725
 - gray 210 $210 million ;; Unpaid from September
 - green 515 $515 million ;; Sold in October
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02042">
 
@@ -571,6 +607,8 @@ An aging schedule shows trouble only once invoices are late, and a customer can 
 Two more tests use what has happened since. The first is cash received after year-end, up to the date of the auditor's report. The auditor traces it to the bank statement rather than only to the customer's account, because an invoice can also leave the schedule through a credit memo, and a credit memo is not a collection.
 
 **Example, continued.** At year-end, \$200,000 of Grizzly's receivables were 31 to 90 days late, with an allowance of 15%, or \$30,000. By February 28, the bank statements show that customers have paid \$150,000 of it. If Grizzly ends up losing \$30,000 of the \$50,000 that is left, that is 60% of it, the rate that the auditor expects for accounts that late. The 15% holds up.
+
+<Picture name="old-folder" />
 
 The second test looks back. The auditor compares last year's allowance with the write-offs that followed, a part of the [retrospective review](./auditing-accounting-estimates.md#why-estimates-carry-risk) of estimates. At the end of Year 1, Grizzly's allowance was \$90,000, and in Year 2 it wrote off \$130,000 of the receivables that the allowance was for. The \$40,000 shortfall does not prove that last year's statements were wrong, since new facts may have come in after they were issued. But it says that Grizzly's method has been running low, and it agrees with what the auditor found about the rate for old invoices.
 
@@ -629,6 +667,8 @@ $$
 $$
 
 A write-off removes an account judged uncollectible from both receivables and the allowance, so it changes neither net receivables nor expense. A recovery, cash later collected on an account already written off, reinstates the account and puts the amount back into the allowance. Credit loss expense is then whatever amount brings the allowance to management's year-end estimate of expected credit losses.
+
+<Picture name="audit" />
 
 The auditor agrees the beginning balance to last year's audited statements, vouches a sample of write-offs to their approval by someone independent of cash receipts and receivables and to evidence that collection efforts failed, traces recoveries to the cash receipts records, evaluates the ending balance as an accounting estimate, and recalculates the expense. An expense that does not reconcile can reveal write-offs charged directly to expense or recoveries recorded as income.
 
@@ -711,6 +751,8 @@ Dr. Credit loss expense[x] 168,000
 Cr. Allowance for credit losses[ca] 168,000
 ```
 
+<Picture name="tilted-scale" />
+
 The rollforward then shows what the year really cost. Grizzly began with \$90,000, wrote off \$130,000, and recovered \$5,000, so it takes an expense of \$304,000, not the \$136,000 that it recorded, to end at \$269,000.
 
 Whether that matters depends on materiality. If materiality for the statements is \$100,000, the misstatement is material on its own, and unless Grizzly corrects it, the auditor cannot give an unmodified opinion. All three findings also ran in the same direction, toward a smaller expense, so the auditor considers whether they point to [management bias](./auditing-accounting-estimates.md#indicators-of-management-bias) in this estimate and in others.
@@ -756,6 +798,8 @@ The auditor checks that receivables that have been pledged, factored, or sold ar
 </MultipleChoice>
 
 ### Credit Balances in Customer Accounts {/* #credit-balances-in-customer-accounts */}
+
+<Picture name="invoice" />
 
 A customer account sometimes ends the year with a credit balance: the customer overpaid, paid the same invoice twice, or paid in advance for goods not yet shipped, or a credit memo exceeded the amount owed. A credit balance is not a smaller receivable. It is an amount the entity owes the customer, so when credit balances are material in total, they are reported as a liability (for advance payments, a contract liability under ASC 606) rather than netted against the debit balances.
 

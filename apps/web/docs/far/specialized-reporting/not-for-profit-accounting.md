@@ -5,6 +5,8 @@ description: "Not-for-profit accounting: net assets with and without donor restr
 
 # Not-for-Profit Accounting
 
+<Picture name="animal-rescue" />
+
 Private colleges, museums, charities, and nongovernmental hospitals have no owners and no profit motive, but they still need financial statements. Their readers, mainly donors, grantors, creditors, and members, want to know what resources the organization has, what restrictions donors have placed on them, and how much of its spending goes to its mission. Nongovernmental not-for-profit entities (NFPs) follow generally accepted accounting principles (GAAP) set by the Financial Accounting Standards Board (FASB), mainly Topic 958 of the Accounting Standards Codification (ASC), and they use the **full accrual basis**. FAR tests the NFP financial statements, how contributions are recognized and classified, contributed services, and transfers through intermediaries. This chapter starts with the three statements, then covers contributions and the other revenue streams, and ends with a worked statement of activities.
 
 ---
@@ -49,6 +51,8 @@ Every NFP reports expenses by function and presents an analysis of expenses by b
 
 ## Statement of Financial Position {/* #statement-of-financial-position */}
 
+<Picture name="payday-jars" />
+
 The statement of financial position reports assets, liabilities, and net assets. Its purpose is to give donors, creditors, and others information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. Assets are presented in order of liquidity or classified as current and noncurrent. Net assets are divided into two classes. Think of two jars of money, one of them with a donor's tag on it:
 
 ```drawing
@@ -74,6 +78,8 @@ These are resources subject to **donor-imposed** stipulations of two kinds:
 
 - **Purpose or time restrictions**: the donor specifies how or when the funds may be used (for example, "use for scholarships next year").
 - **Perpetual restrictions**: the donor requires that the principal be maintained permanently, as in an endowment. Only the investment return may be spent, subject to any further restrictions.
+
+<Picture name="notes" />
 
 Notes to the statement of financial position describe the amounts and purposes of donor restrictions and board designations. NFPs also disclose information about **liquidity**: qualitative information on how they manage liquid resources to meet cash needs for general expenditures within one year, and quantitative information on the financial assets available for those expenditures within one year of the balance sheet date. [Worked Example: NFP Statement of Financial Position](./nfp-statement-of-financial-position.md) builds a complete statement and its liquidity note from a trial balance and supporting documents.
 
@@ -183,6 +189,8 @@ Expenses are classified by function: program services carry out the mission, and
 
 ### Joint Cost Allocation {/* #joint-cost-allocation */}
 
+<Picture name="heart-mailing" />
+
 Some activities serve both program and fundraising functions, such as a mailing that educates the public and also asks for donations. The **joint costs** of such an activity may be allocated between functions only if all three criteria are met: **purpose**, **audience**, and **content**. If any criterion is not met, all costs of the activity are reported as fundraising. The purpose and content criteria require the activity to call for a specific action that helps accomplish the mission, such as "read to your child every day," rather than only asking for money. The audience criterion fails if the audience was chosen mainly for its ability or likelihood to give, such as a list of past donors, unless it was also chosen because it needs or can act on the program message.
 
 Bruin Community Foundation mails 100,000 brochures about childhood literacy (a program purpose) that also include a donation envelope. Total cost is \$200,000. The foundation meets all three criteria and determines that 60% of the cost relates to the educational content, so it reports \$120,000 as program expense and \$80,000 as fundraising expense. Had the mailing failed even one criterion, all \$200,000 would be fundraising expense.
@@ -232,6 +240,8 @@ NFPs follow the same **ASC 230** rules as businesses and classify cash flows as 
 Contributions that donors restrict for the **acquisition of long-lived assets** or for **endowment** are **financing** inflows, not operating. A contribution the **board** designates for construction, with no donor restriction, remains an **operating** inflow.
 
 :::
+
+<Picture name="library-site" />
 
 Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
 
@@ -311,6 +321,8 @@ Both gifts were received in cash during Year 1 and are included in the increase 
 #### Noncash Contributions and Investment Gains {/* #noncash-contributions-and-investment-gains */}
 
 The change in net assets also includes revenues and gains that brought in no operating cash, and the reconciliation takes them out. **Realized and unrealized gains on investments** are subtracted, and losses added back: an unrealized gain brings in no cash, and the full proceeds of a sale are reported as an investing inflow, so leaving a realized gain in operating activities would count it twice. **Contributions of noncash assets**, such as donated equipment or donated securities the NFP keeps, are subtracted too, because the contribution revenue came with no cash. A gift of land, a building, or equipment is reported instead as a **noncash investing and financing activity**, disclosed with the statement.
+
+<Picture name="giving" />
 
 Donated securities have one more rule. If the NFP had no limitations of its own on selling them and converts them to cash nearly immediately after receiving them, the proceeds are classified as if the donor had given cash: an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. If instead the NFP holds the securities as investments and sells them later, the proceeds are an investing inflow.
 
@@ -401,6 +413,8 @@ graph TD
 
 ### Exchange Transactions {/* #exchange-transactions */}
 
+<Picture name="museum-cafe" />
+
 In an exchange transaction, each party receives and gives up approximately **equal value**. Tuition, patient fees, and membership dues that provide substantial benefits to members are examples. Exchange transactions follow ASC 606, the same revenue rules businesses use: revenue is recognized when (or as) the NFP satisfies a performance obligation. Exchange revenue is classified as **without donor restrictions**.
 
 Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model. ASU 2025-12, eligible for testing January 1, 2027, makes that explicit for NFPs. Under ASU 2025-05, any entity may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change. An entity that elects it and is not a public business entity, which includes every NFP, may also consider collections after the balance sheet date. Pledges (promises to give) are outside CECL's scope; Topic 958 measures them, as shown below.
@@ -415,6 +429,8 @@ A **contribution** is an unconditional, voluntary, nonreciprocal transfer of ass
 | Conditional promise | Do **not** recognize until the condition is met |
 | Cash contributions | Recognize at the amount received |
 | Noncash contributions | Recognize at **fair value** on the date of the gift |
+
+<Picture name="foundation-grant" />
 
 A promise is **conditional** only if it contains both a **barrier** (something the NFP must achieve, or that must happen, before it is entitled to the assets) and a **right of return** of assets transferred or a **right of release** from the promise if the barrier is not overcome. A restriction on how the money may be used is **not** a condition. A gift "for scholarships" is unconditional and restricted; a gift "if you raise a matching \$500,000" is conditional.
 
@@ -488,6 +504,8 @@ An unconditional promise to give is recognized as a receivable and revenue when 
 
 #### Intentions to Give and Bequests {/* #intentions-to-give-and-bequests */}
 
+<Picture name="will" />
+
 Not every statement about future giving is a promise. A promise to give, written or oral, is recognized only when there is sufficient verifiable evidence that the donor made it and the NFP received it. An **intention to give** is not a promise and is not recognized. The common example is a will. A donor who tells Bruin Community Foundation that she has named it in her will can change the will at any time while she is alive, so Bruin records nothing.
 
 A **bequest** becomes an unconditional promise to give after the donor dies, when the probate court declares the will valid. The NFP then recognizes a receivable and contribution revenue for the fair value of what it will receive, even though the estate may not pay for months.
@@ -541,6 +559,8 @@ An unconditional promise to give is recognized when it is made, even when the ca
 
 #### A Pledge Paid Over Five Years {/* #a-pledge-paid-over-five-years */}
 
+<Picture name="three-signers" />
+
 On December 31, Year 1, the 100 workers at Polar Inc. sign one letter to Bear Haven, a nongovernmental, not-for-profit animal shelter. Each of them will give \$1,000 on December 31 of each of the next five years, Years 2 through 6, so the letter promises \$100,000 a year and \$500,000 in all. It has no conditions and names no purpose. From earlier pledges like this one, Bear Haven expects 10% of each payment not to come, and it discounts pledges at 5%. The present value factor at 5% for an ordinary annuity of five payments is 4.329477.
 
 The promise is unconditional, so all of it is revenue in Year 1, at what it is worth on that day:
@@ -556,6 +576,8 @@ Dr. Pledges receivable[a] 500,000
     Cr. Discount on pledges receivable[ca] 60,347
     Cr. Contributions with donor restrictions[r] 389,653
 ```
+
+<Picture name="jars-away" />
 
 Take the 10% off the payments, not off the answer. The full \$100,000 a year is worth \$432,948 today. Subtracting \$50,000 from that leaves \$382,948, which is too low. The \$50,000 would have come over five years, so it is worth only \$43,295 today.
 
@@ -629,9 +651,13 @@ table | Net | Discount and // allowance
 
 The discount rate is set when the promise is first recorded, and it is not changed later, even if market rates move (ASC 958-605-30-5), unless the NFP has elected to report the pledge at fair value.
 
-<RealExample logos="american-heart-association" title="The discount comes back as contributions" />
+<RealExample logos="american-heart-association" title="The discount comes back as contributions">
+
+<Picture name="hourglass" />
 
 On June 30, 2026, the American Heart Association had been promised about \$517 million that it had not received yet, and it reported \$440 million of it, after a discount of about \$74 million and an allowance of about \$3 million. Its [audited statements](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) say what happens to the discount later: "Accretion of the discounts is recognized as contribution revenue using the effective-interest method."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01516">
 
@@ -672,6 +698,8 @@ A pledge due in more than one year is recorded at the present value of the cash 
 The implied time restriction on a pledge generally ends when a payment is **due**, not when it is collected. Suppose that the workers' Year 3 payment, due December 31, reaches Bear Haven on January 20, Year 4. The release still belongs to Year 3. Until the cash arrives, the payment is a receivable like any other, without donor restrictions.
 
 The restriction is only implied, so it gives way to what the donor says. If the letter, or the circumstances around it, make clear that the gift is meant to support the current year's activities, the pledge has no time restriction, even though the cash comes later.
+
+<Picture name="dog-shot" />
 
 A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended (ASC 958-205-45-9). The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on January 1, Year 1, for vaccinations, payable on December 31, Year 1, and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 1. That spending releases nothing: the pledge was not yet due. If Bear Haven spends at least \$60,000 on vaccinations in Year 2, the \$60,000 is released in Year 2.
 
@@ -732,6 +760,8 @@ A pledge to buy or build a long-lived asset is generally released when the asset
 
 #### When Less of a Pledge Will Come {/* #when-less-of-a-pledge-will-come */}
 
+<Picture name="closed-office" />
+
 An allowance recorded on the day of the promise only makes the revenue smaller. A drop in what the NFP expects to collect **after** that day is different: it is a loss. Expenses are reported only in the without donor restrictions column, so a drop in a pledge that is still with donor restrictions is reported as a **loss**, not an expense, in the with donor restrictions column (ASC 958-310-45-3).
 
 Suppose that after the payment on December 31, Year 3, Polar Inc. closes, and Bear Haven now expects only half of the \$90,000 a year that it was counting on. At the same 5%, the pledge is worth half as much, \$122,547 in place of \$245,093:
@@ -783,6 +813,8 @@ Pledges receivable, net | $389,653
 ===
 ```
 
+<Picture name="dinosaur-box" />
+
 Conditional promises are left out of these amounts and disclosed on their own, because none of them is a receivable yet.
 
 A real note has the same steps. On June 30, 2026, donors had promised the American Museum of Natural History, in New York, \$41.6 million that it had not received yet: \$11.3 million due within one year, \$18.9 million in one to five years, and \$11.4 million after that. The museum's balance sheet shows \$34.5 million, after a discount of \$6.5 million and an allowance of \$0.6 million. The note in its [audited statements](https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf) adds that its discount factors are set in the fiscal year in which each contribution begins and "are not subsequently adjusted".
@@ -812,6 +844,8 @@ A conditional promise is **not** recognized as revenue or a receivable until the
 Dr. Pledges receivable[a] 200,000
     Cr. Contribution revenue[r] 200,000
 ```
+
+<Picture name="lab" />
 
 In 2013, Nike co-founder Phil Knight and his wife, Penny, pledged \$500 million to a cancer institute in Oregon, which had to raise another \$500 million within two years. "If the campaign raises \$499 million, we are relieved of our pledge," Knight said, [as OPB reported](https://www.opb.org/news/article/cure-cancer-oregon-knight-institute-quest/). In June 2015, the institute's university [announced](https://news.ohsu.edu/2015/06/25/ohsu-sets-fundraising-record-by-meeting-1-billion-challenge-from-nike-co-founder-and-wife) that the money had been raised. We have not seen how the pledge was recorded. Under the rule above, though, a nongovernmental, not-for-profit organization that is promised money on such terms faces a barrier, and its donor has a right of release, so it has no revenue until the money is raised.
 
@@ -857,6 +891,8 @@ Kodiak's promise has a barrier (enrolling 500 children by a set date) and a righ
 
 ### Contributed Services {/* #contributed-services */}
 
+<Picture name="builder" />
+
 Volunteers give NFPs enormous amounts of time, but most of it is not recorded. Contributed services are recognized as contribution revenue only if **either** of these criteria is met:
 
 1. The services **create or enhance a nonfinancial asset** (for example, a contractor builds a wall for a charity), **or**
@@ -873,9 +909,13 @@ Dr. Accounting expense[x] 10,000
 
 By contrast, fifteen volunteers who spend 200 hours sorting donations at Bruin Community Foundation's warehouse provide valuable help, but the work requires no specialized skills and does not enhance a nonfinancial asset. **No entry** is recorded. The same is true of general volunteers at a soup kitchen or gift shop.
 
-<RealExample logos="wikipedia" title="Volunteers' time, and lawyers' time" />
+<RealExample logos="wikipedia" title="Volunteers' time, and lawyers' time">
+
+<Picture name="laptop" />
 
 Wikipedia shows both sides of the rule. Volunteers all over the world do most of the work on it, and [the statements](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) of the nonprofit behind it, the Wikimedia Foundation, put no value on their time, because it does not meet the criteria. The same statements, for the year ended June 30, 2026, do record about \$461,000 of donated legal services, skilled work that the foundation would otherwise have to pay for.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00724">
 
@@ -904,9 +944,13 @@ Works of art, historical treasures, and similar items **need not be capitalized*
 
 If the NFP elects not to capitalize, it records neither an asset nor revenue. The policy must be applied consistently and disclosed.
 
-<RealExample logos="moma" title="A museum with no art on its balance sheet" />
+<RealExample logos="moma" title="A museum with no art on its balance sheet">
+
+<Picture name="painting" />
 
 The Museum of Modern Art in New York has made that choice. It owns Van Gogh's *The Starry Night*, but on [its statement of financial position](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) for June 30, 2026, the line for its collections has only a dash, and none of its \$2.8 billion of assets is art. When the museum buys a work, its net assets go down, and no asset takes the place of the cash: it spent about \$20 million on art in fiscal 2026. Another museum may choose to capitalize its collection.
+
+</RealExample>
 
 ### Contributed Materials and Supplies {/* #contributed-materials-and-supplies */}
 
@@ -959,6 +1003,8 @@ Contributed materials are recognized at fair value: the supplies are \$15,000 of
 
 #### Contributed Use of Facilities {/* #contributed-use-of-facilities */}
 
+<Picture name="warehouse" />
+
 A donor can give the use of an asset instead of the asset itself, as when a company lets an NFP occupy space rent-free. The NFP receives something it would otherwise pay for, so it recognizes contribution revenue at the **fair rental value** of what it uses (the rent it would pay for the same space in an arm's-length lease) and an equal rent expense, assigned to the functions that use the space. The donor's own costs of the space, such as its depreciation and property taxes, do not measure the gift. Like supplies, the use of facilities is a contributed nonfinancial asset, so it is part of the separate line for gifts in kind and the notes that describe them.
 
 Kodiak Corp. lets Bruin Community Foundation use a floor of its office building rent-free for all of Year 1. Similar space rents for \$4,000 a month, and Kodiak's depreciation and taxes on the floor are \$18,000 a year. Bruin uses 75% of the space for its programs and 25% for administration:
@@ -1009,6 +1055,8 @@ A restriction affects classification, not timing. Polar recognizes the \$300,000
 </MultipleChoice>
 
 #### Gifts of Long-Lived Assets {/* #gifts-of-long-lived-assets */}
+
+<Picture name="gift-microscope" />
 
 Gifts of buildings and equipment, and gifts of cash to buy them, follow the same principle, with one rule about when a restriction ends. A long-lived asset given with **no donor stipulations** is a contribution without donor restrictions, even though the NFP will use it for many years; the NFP may not imply a time restriction over its useful life. Cash that a donor restricts to buying or building a long-lived asset is with donor restrictions until the NFP **places the asset in service**. At that point the whole restriction expires at once, and the release is reported then, not spread over the asset's useful life. Only an explicit donor stipulation about how long the asset must be used keeps a restriction in place after that, and the restriction then expires over the stipulated period.
 
@@ -1170,9 +1218,13 @@ cards h=170
 - ![hospital] Bear Valley Hospital ;; A receivable, and revenue
 ```
 
-<RealExample logos="feeding-america" title="Donated food that it has the power to redirect" />
+<RealExample logos="feeding-america" title="Donated food that it has the power to redirect">
+
+<Picture name="donated-food" />
 
 Variance power can bring in a great deal of revenue. Feeding America, a network of food banks, recorded about \$4.7 billion of donated food in the year ended June 30, 2026. Its national donors send most of that food straight to local food banks, but its contracts let Feeding America redirect it. So the food is Feeding America's contribution revenue, and then its expense. Money that it passes on without that power is not its revenue ([audited statements](https://www.feedingamerica.org/sites/default/files/2026-10/Feeding_America_26_FS_Final.pdf), Note 2).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00731">
 
@@ -1216,6 +1268,8 @@ Variance power and financial interrelationship decide how a recipient reports a 
 - The transfer is revocable or repayable, for example because it comes with the resource provider's conditional promise.
 - The resource provider controls the recipient and names an unaffiliated beneficiary.
 - The resource provider names itself or its affiliate as the beneficiary, unless the two entities are financially interrelated and the transfer is an equity transaction.
+
+<Picture name="signpost" />
 
 Do not confuse the first case with variance power. Variance power is the **recipient's** power to redirect the gift, granted by the donor, and it makes the gift the recipient's contribution. A right to redirect that the **donor** keeps means the donor has not yet given anything away, so neither the recipient nor the named beneficiary has a contribution.
 
@@ -1320,6 +1374,8 @@ The \$60,000 Year 1 gain was never appropriated, so it remained in net assets wi
 
 ### Where an Endowment's Return Goes {/* #where-an-endowments-return-goes */}
 
+<Picture name="apple-fence" />
+
 A gift to be kept forever does its work through its return. On a donor-restricted endowment, the return belongs to the fund: the gift, any later gifts to it, and all of the investment return stay in **net assets with donor restrictions** until two things have happened (ASC 958-205-45-13D and 45-13E):
 
 1. The governing board **appropriates** an amount, which means that it approves it for spending.
@@ -1337,13 +1393,17 @@ stairs
 - (end) It is released
 ```
 
+<Picture name="board" />
+
 An approval for a later period counts when that period begins. If the board approves \$40,000 in November, Year 1, as part of the Year 2 budget, the \$40,000 is appropriated in Year 2.
 
 A board that took out the whole return every year would leave a fund that buys less and less as prices rise. So many boards set a spending rate, below the return that they expect.
 
-<RealExample logos="american-heart-association, yale, moma" title="Three boards, and three spending rates" />
+<RealExample logos="american-heart-association, yale, moma" title="Three boards, and three spending rates">
 
 In their statements for the year ended June 30, 2026, the [American Heart Association](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) says that it appropriates at most 4% of each endowment's average fair value over the prior five years, [Yale University](https://your.yale.edu/media/4641/download?inline) aims for 5.25% over the long term, and the [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its spending to 5.75% of market value.
+
+</RealExample>
 
 A few NFPs follow **trust law** instead. There, the gift and its gains are typically not available for spending, while ordinary income, such as interest and dividends, generally is. That income is without donor restrictions unless the donor limited its use.
 
@@ -1365,6 +1425,8 @@ The return on a donor-restricted endowment stays in net assets with donor restri
 </MultipleChoice>
 
 #### A Donor's Endowment Beside the Board's {/* #a-donors-endowment-beside-the-boards */}
+
+<Picture name="new-library" />
 
 Bear Valley Library is a nongovernmental, not-for-profit library. On January 1, Year 1, a retired teacher gives it \$1,000,000 in cash, to be kept forever, with the return to be spent on free tutoring for children. On the same day, the library's board sets aside \$200,000 of the library's own money as an endowment for general use. Both funds are invested together and earn the same return:
 
@@ -1393,6 +1455,8 @@ Dec 31, Year 1
 Dr. Net assets with donor restrictions[e] 40,000
     Cr. Net assets without donor restrictions[e] 40,000
 ```
+
+<Picture name="two-shelves" />
 
 The two funds earn the same 8%, and the return goes to two classes. The **board-designated** fund and all of its return are without donor restrictions, so nothing in it ever needs a release. (In rare cases, a board also puts donor-restricted gifts that it cannot spend soon into such a fund, and those keep their restriction.) On the Year 1 statement of activities, the two funds add these lines:
 
@@ -1441,6 +1505,8 @@ chart h=520 x=0..37 y=900000..1100000:50000 $ xt="6 Year 1, 18 Year 2, 30 Year 3
 - note 24,1015000 ;; The gift
 ```
 
+<Picture name="pond-jar" />
+
 All of the loss and all of the \$90,000 are in net assets with donor restrictions. Nothing moves to the other class to cover the shortfall, as the FASB's former rule required. If the investments then return 10% in Year 3 and the board appropriates nothing, the fund ends that year at \$910,000 × 1.10 = \$1,001,000, and it is no longer underwater. That \$91,000 return is with donor restrictions too, like every other year's.
 
 The board's own fund cannot be underwater in this sense. No donor set an amount that it has to keep, so it is simply worth less.
@@ -1485,11 +1551,15 @@ Falling below the gift does not by itself stop the spending. Many boards read UP
 
 So the policy is the NFP's own, and the notes have to state it, along with what the NFP did under it that year.
 
-<RealExample logos="yale, american-heart-association" title="May an underwater fund still be spent?" />
+<RealExample logos="yale, american-heart-association" title="May an underwater fund still be spent?">
+
+<Picture name="board-jar" />
 
 Yale University and the American Heart Association answer that question in opposite ways. Yale's policy is to go on spending from a fund as long as it is worth more than 70% of its historical dollar value ([financial statements for the year ended June 30, 2026](https://your.yale.edu/media/4641/download?inline)). The American Heart Association's policy "does not permit spending from underwater endowment funds unless otherwise required by donor intent or relevant laws and regulations" ([financial statements for the same year](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en)). It had no underwater funds on that date.
 
 The American Museum of Natural History takes a third way. If a donor's fund fell below its required level, the museum would stop appropriating from it and appropriate from its board-designated endowment instead, as Bear Valley Library did for part of its cost. It had no such shortfall at June 30, 2026 ([audited statements](https://www.amnh.org/content/download/434105/6315256/file/consolidated-financial-statements-for-fiscal-years-ended-june-30-2026-and-2025.pdf)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01525">
 
@@ -1537,9 +1607,13 @@ December 31, Year 2 | $180,400 | $910,000 | $1,090,400
 
 For Year 2, the note also says that one fund is underwater: a fair value of \$910,000, an original gift of \$1,000,000, and a deficiency of \$90,000.
 
-<RealExample logos="moma" title="One fund, $18,000 short" />
+<RealExample logos="moma" title="One fund, $18,000 short">
+
+<Picture name="far/15.9/art-museum" />
 
 The Museum of Modern Art started its year ended June 30, 2026, with \$808.9 million in donor-restricted endowment funds. Investment return added \$73.9 million and new gifts \$13.4 million, the museum appropriated \$38.4 million for spending, and the year ended at \$857.8 million. Another \$200.5 million was the board's own, without donor restrictions. One fund in the first group was underwater, by \$18,000, on gifts of \$1,389,000. Its [audited statements](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) say that such a deficit is "classified as a reduction of net assets with donor restrictions".
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01526">
 
@@ -1572,6 +1646,8 @@ An endowment is underwater when its fair value is below the original gift or the
 ## Industry Notes: Colleges and Health Care {/* #industry-notes-colleges-and-health-care */}
 
 **Colleges and universities.** Tuition revenue is reported net of scholarships that require no service from the student, which are shown as a **scholarship allowance** (a reduction of gross tuition). Payments to students who perform services, such as teaching assistantships, are **expenses**. If Polar University bills \$10,000,000 of tuition, awards \$1,500,000 of merit scholarships, and pays \$400,000 of assistantship stipends, it reports net tuition revenue of \$8,500,000 and \$400,000 of compensation expense.
+
+<Picture name="heart-screening" />
 
 **Health care.** NFP hospitals follow ASC 606 for patient revenue, reported at the amount the provider expects to be entitled to: gross charges less contractual adjustments with insurers, discounts, and **implicit price concessions** (amounts the provider does not expect to collect at the time of service). **Charity care**, service provided to patients who are not expected to pay, is **never recognized as revenue**; the notes disclose the charity care policy and its cost. **Bad debt expense** arises only when a patient's ability to pay declines after the service.
 
@@ -1668,6 +1744,8 @@ Bruin Community Foundation reports the following activity for the year ended Dec
 | Management and general | (110,000) | 0 | (110,000) |
 | Fundraising | (55,000) | 0 | (55,000) |
 | **Change in net assets** | **\$200,000** | **\$50,000** | **\$250,000** |
+
+<Picture name="ledger" />
 
 Notice the pattern that makes NFP statements balance: all expenses sit in the without donor restrictions column, the release of restrictions moves resources into that column to cover the scholarships, and the two columns together explain the \$250,000 change in total net assets.
 

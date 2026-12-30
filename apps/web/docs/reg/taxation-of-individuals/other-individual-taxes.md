@@ -5,6 +5,8 @@ description: "Self-employment tax, Additional Medicare Tax, NIIT, the kiddie tax
 
 # Other Individual Taxes
 
+<Picture name="tax-return" />
+
 The regular income tax is not the only tax on an individual return. Self-employed people owe self-employment tax, high earners can owe two Medicare surtaxes, a child's investment income can be taxed at the parent's rate, and almost everyone without enough withholding must make estimated payments during the year. The exam tests each of these separately, usually with a short computation.
 
 This chapter covers them in that order: **self-employment tax**, the **additional Medicare tax**, the **net investment income tax**, the **kiddie tax**, and **estimated tax** with its safe harbors.
@@ -34,6 +36,8 @@ buckets h=200
 | **Total** | **15.3%** | |
 
 SE tax is computed on **92.35%** of net earnings from self-employment (for a sole proprietor, Schedule C net profit). The 92.35% factor (100% less 7.65%) leaves out the employer's half, because an employee pays no FICA tax on the half the employer pays. If the taxpayer also has W-2 wages, those wages use up part of the Social Security wage base first, so less SE income is exposed to the 12.4% portion. The 2.9% Medicare portion always applies in full. No SE tax is due if net earnings from self-employment (after the 92.35% factor) are less than \$400, a statutory amount that is not indexed.
+
+<Picture name="receipts" />
 
 The taxpayer then deducts **half of the SE tax** as an adjustment to income on Schedule 1. That deduction lowers AGI but does not lower the earnings subject to SE tax.
 
@@ -78,6 +82,8 @@ Net earnings from self-employment are \$50,000 × 92.35% = \$46,175. Ivy's \$160
 </MultipleChoice>
 
 ### Several Businesses and Self-Employed Spouses {/* #several-businesses-and-self-employed-spouses */}
+
+<Picture name="shopkeeper" />
 
 SE tax is figured per person, not per business. A taxpayer who runs more than one business adds up the net profit or loss of each one, including a general partner's share of partnership income or loss, and applies the 92.35% factor and the rates to the combined total. A loss from one business therefore reduces the SE tax on another.
 
@@ -158,6 +164,8 @@ An **additional 0.9% Medicare tax** applies to wages and self-employment income 
 | Married filing separately | \$125,000 |
 | All others (single, HOH, QSS) | \$200,000 |
 
+<Picture name="pay-stubs" />
+
 An employer must withhold the extra 0.9% on an employee's wages above \$200,000, whatever the employee's filing status, and the employee settles any difference on Form 8959. There is **no employer match** for this tax. A self-employed person combines wages and SE income in applying the threshold. On a joint return, the \$250,000 threshold applies to the spouses' combined wages and SE income, so a couple can owe the tax even though neither spouse's employer withheld it, or owe more than was withheld.
 
 > **Example:** Sarah, who files single, earns \$280,000 of W-2 wages. Her additional Medicare tax is (\$280,000 - \$200,000) × 0.9% = **\$720**, which her employer withholds during the year.
@@ -212,6 +220,8 @@ A self-employed person combines wages and self-employment income in applying the
 
 ### Self-Employment Losses and the Threshold {/* #self-employment-losses-and-the-threshold */}
 
+<Picture name="vince" />
+
 Combining wages and self-employment income works in one direction only. Self-employment income above zero is added, as in Kira's case: the threshold is first reduced by wages, though not below zero, and self-employment income above what is left bears the tax. A self-employment loss, however, is ignored. It does not reduce the wages that are measured against the threshold, so an employee with a losing side business owes the 0.9% tax on wages above the threshold as if the business did not exist.
 
 The 0.9% tax on self-employment income is also left out of the deduction for half of SE tax. That deduction is half of the 15.3% tax figured on Schedule SE; the additional Medicare tax figured on Form 8959 is not deductible, just as an employee's own share of payroll taxes is not.
@@ -238,6 +248,8 @@ The additional Medicare tax applies to wages and self-employment income above th
 ---
 
 ## Net Investment Income Tax (NIIT) {/* #net-investment-income-tax-niit */}
+
+<Picture name="share-price" />
 
 The **net investment income tax** is a **3.8%** tax on the **lesser** of (1) net investment income or (2) modified AGI above a threshold. The thresholds are fixed by statute: \$250,000 for MFJ and a qualifying surviving spouse, \$125,000 for MFS, and \$200,000 for everyone else. They match the additional Medicare tax thresholds except for a qualifying surviving spouse, who uses \$200,000 for the Medicare tax but \$250,000 here.
 
@@ -292,6 +304,8 @@ The NIIT is 3.8% of the lesser of net investment income or MAGI above \$200,000 
 
 ### Gain on the Sale of a Home {/* #gain-on-the-sale-of-a-home */}
 
+<Picture name="house" />
+
 Gain on property held for personal use or investment is net investment income, and a home is no exception, but only gain that is included in gross income counts. When a taxpayer sells a principal residence, the gain excluded under §121 (up to \$250,000, or \$500,000 on a joint return, for an owner who meets the ownership and use tests) is neither net investment income nor part of MAGI. Only the taxable gain above the exclusion enters both. A vacation home gets no exclusion, so all of the gain on its sale is net investment income.
 
 > **Example:** Hugo, who files single, sells the house he has owned and lived in for 12 years at a gain of \$310,000. He excludes \$250,000, so \$60,000 is taxable long-term capital gain. With \$190,000 of wages and \$5,000 of interest, his MAGI is \$255,000, which exceeds the threshold by \$55,000. His net investment income is the interest and the taxable gain, \$65,000. The tax applies to the lesser amount: 3.8% × \$55,000 = **\$2,090**.
@@ -316,6 +330,8 @@ The couple excludes \$500,000 of the gain, so \$80,000 is taxable. MAGI is \$260
 ---
 
 ## Kiddie Tax {/* #kiddie-tax */}
+
+<Picture name="rose" />
 
 The **kiddie tax** keeps parents from shifting investment income to a child in a lower bracket. A child's **net unearned income** above a threshold is taxed at the **parent's** marginal rate.
 
@@ -392,6 +408,8 @@ A taxpayer whose withholding does not cover his or her tax, typically a self-emp
 | 2nd | April 1 to May 31 | June 15 |
 | 3rd | June 1 to August 31 | September 15 |
 | 4th | September 1 to December 31 | January 15 of the next year |
+
+<Picture name="pay-window" />
 
 Paying during the year became the rule in 1943. Until then, people paid each year's income tax the year after. The [Current Tax Payment Act](https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg126.pdf), signed on June 9, 1943, had employers take 20% out of wages above an exemption, starting that July, and had people with other income estimate their tax and pay it in four installments. Those are still the two ways to pay: withholding and estimates.
 
@@ -495,6 +513,8 @@ To avoid the penalty, a taxpayer pays the lesser of 90% of the current year's ta
 </MultipleChoice>
 
 ### Farmers and Fishermen {/* #farmers-and-fishermen */}
+
+<Picture name="farmer" />
 
 Farmers and commercial fishermen get simpler rules, because their income often arrives all at once, at harvest or at the end of a season. A taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing. A qualifying taxpayer has only one required installment, due January 15 of the next year, instead of four. The current-year safe harbor drops from 90% to two-thirds of the year's tax, the prior-year safe harbor stays at 100% of last year's tax, and the 110% rule for high-income taxpayers does not apply. And no penalty applies at all if the taxpayer files the return and pays all of the tax by March 1 of the next year.
 

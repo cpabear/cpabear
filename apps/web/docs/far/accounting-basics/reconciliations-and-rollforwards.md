@@ -5,6 +5,8 @@ description: "Reconciliations and rollforwards step by step, with a bank reconci
 
 # Reconciliations and Rollforwards
 
+<Picture name="two-records" />
+
 Most balance sheet accounts are kept in two places. The general ledger carries one number for cash, receivables, inventory, fixed assets, or payables, and behind it sits a second record with the detail: the bank statement, the customer subledger, the perpetual inventory records and the physical count, the fixed asset register, the vendor subledger and vendor statements. A **reconciliation** compares the ledger balance with one of those records at a single date and explains every difference. A **rollforward** explains how a balance moved over a period, from the beginning balance through each addition and reduction to the ending balance. Done well, the two catch the errors that slip through day-to-day bookkeeping before they reach the financial statements. Done badly, with a plug to make the numbers agree, they hide them.
 
 The FAR blueprint tests this work in Area II with nine tasks, all at the **Analysis** skill level. This page covers the four on cash and trade receivables:
@@ -13,6 +15,8 @@ The FAR blueprint tests this work in Area II with nine tasks, all at the **Analy
 - **Trade receivables:** "Prepare a rollforward of the trade receivables account balance using various sources of data and information" and "Reconcile and investigate differences between the subledger and general ledger for trade receivables to determine whether an adjustment is necessary."
 
 The other five, which apply the same tasks to inventory, to property, plant and equipment, and (the subledger task only) to accounts payable and accrued liabilities, are covered in [Reconciling Inventory, PP&E, and Payables](./reconciling-inventory-ppe-and-payables.md).
+
+<Picture name="magnifier" />
 
 A task-based simulation typically hands you exhibits (a bank statement, journal totals, a count summary, a vendor statement) and a draft schedule, and asks which items need an adjusting entry and for how much.
 
@@ -69,6 +73,8 @@ svg h=624
 <bar x="0" y="568" width="252" class="dark" height="34" />
 ```
 
+<Picture name="register" />
+
 Two cautions. First, a journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables. Second, solving for a missing amount, such as cash collected as the figure that makes the column foot, is a way to answer an exam question when a fact is withheld. It is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so it proves nothing about that line.
 
 <MultipleChoice id="MCQ-FAR-00902">
@@ -116,6 +122,8 @@ Two rollforwards share a line. The inventory rollforward solves for purchases: \
 
 A **subledger** holds the detail behind a **control account** in the general ledger: one balance per customer, inventory item, asset, or vendor. In an integrated system the same transaction posts to both, so differences come from a short list of places: a manual journal entry posted directly to the control account, a transaction in the subledger that never reached the ledger (a void, a failed interface batch), a posting to the wrong ledger account, or two reports run as of different dates.
 
+<Picture name="ledger" />
+
 Prepare the reconciliation in two halves, the way a bank reconciliation is prepared. Start each half with its own balance, correct each for the errors on its side, and show that both arrive at the same corrected balance. Items that are not errors on either side are listed as reconciling items until they clear.
 
 Cub Co.'s receivables subledger totals \$50,000, and its general ledger shows \$51,000. A \$1,500 credit memo was entered in the subledger but never posted to the ledger, and a \$500 invoice was keyed into the subledger twice. The corrected ledger is \$49,500 (\$51,000 - \$1,500), and so is the corrected subledger (\$50,000 - \$500). Only the credit memo needs a journal entry; the duplicate invoice is deleted from the subledger.
@@ -134,6 +142,8 @@ stack max=1500 The subledger was too high by
 ```
 
 Agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong. That is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, shipping and receiving records around year-end, and, for payables, a search for unrecorded liabilities.
+
+<Picture name="newspaper" />
 
 That evidence has to be real, too. In June 2020, the German payments company Wirecard said that 1.9 billion euros it had counted as cash in bank trust accounts, about a quarter of its assets, most likely did not exist. Its auditor had refused to sign off on its 2019 accounts, and two banks in the Philippines said that documents showing Wirecard's money with them were false ([Reuters report of June 22, 2020, on Al Jazeera's site](https://www.aljazeera.com/economy/2020/6/22/what-2-1bn-wirecard-says-missing-funds-most-likely-do-not-exist)). Cash on the books is a claim, and what proves it is the bank's own record.
 
@@ -255,6 +265,8 @@ Dr. Depreciation expense[x] 1,500
 
 ### Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
 
+<Picture name="typing" />
+
 An unexplained difference is not an answer; it is work not yet done. A few clues narrow the search. A difference equal to a single transaction suggests a posting made in one record and not the other. A difference equal to twice an item suggests that the item was added when it should have been subtracted. A difference evenly divisible by 9 suggests a transposition, such as \$2,930 recorded as \$2,390 (a \$540 difference, which is 9 × \$60). Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger. Check the reports themselves, too: two reports run on different days, or with different parameters, will not agree.
 
 ```drawing
@@ -270,9 +282,13 @@ buckets h=190
   - Look for two // switched digits
 ```
 
-<RealExample logos="goodyear" title="Two accounting systems that did not match" />
+<RealExample logos="goodyear" title="Two accounting systems that did not match">
 
 A difference that nobody looks for can stay for years. From 1999, Goodyear moved to a new accounting system, parts of which did not work with its old ones, so sales and accounts receivable in its general ledger came out too high, while its bills to customers and the cash it collected were right. In 2003, it set out to reconcile its accounts, found the problem, and took \$25 million off the receivables of its North American tire business. The excess dated from April 1999 to November 2000 ([Form 10-K for 2003, Note 2](https://corporate.goodyear.com/content/dam/goodyear-corp/documents/annualreports/2003annual.pdf)).
+
+</RealExample>
+
+<Picture name="plug" />
 
 Never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other. Many companies allow a truly small residual to be written off after investigation, with a supervisor's approval and under a set threshold. Judge it on more than size, though. An unexplained difference in cash may be a theft. One that recurs or grows means a process is failing every period. Either one signals a control deficiency to report, not just an amount to clear.
 
@@ -313,6 +329,8 @@ Size is not the only test. Before writing off a residual, Polar considers whethe
 ### Proof of Cash {/* #proof-of-cash */}
 
 A bank reconciliation compares two balances on one date. When it will not balance, or when the concern is that receipts or disbursements were misstated during the month, a **proof of cash** reconciles the month's activity as well. It has four columns, each reconciled from bank to books: the beginning balance, receipts, disbursements, and the ending balance. Each column must reconcile on its own, so a difference shows up in the column, and the month, where it arose.
+
+<Picture name="dropoff" />
 
 The reconciling items move between the columns in a predictable way. A deposit in transit at the start of the month was in the books' receipts last month and reaches the bank's receipts this month; one at the end of the month is in the books' receipts this month and reaches the bank's next month. Outstanding checks do the same for disbursements. So each list of reconciling items rolls forward like an account:
 
@@ -378,6 +396,8 @@ Each column of a proof of cash reconciles on its own, so the columns that fail s
 
 #### Each Item Changes Two Columns {/* #each-item-changes-two-columns */}
 
+<Picture name="jar-pour" />
+
 A proof of cash runs across as well as down. In every row, the opening (or beginning) balance plus the receipts less the disbursements gives the ending balance, and that holds for a row of adjustments too. So no item can change one column alone. It changes two of them, and which two depends on when it arose:
 
 - An item from **last month** that is settled this month changes the opening balance and one of this month's flows.
@@ -435,6 +455,8 @@ svg h=420
 | Customer's check returned NSF | | | Add | Subtract |
 | Own check recorded twice | | | Subtract | Add |
 | Transfer to another account, not recorded | | | Add | Subtract |
+
+<Picture name="night-bag" />
 
 Two of these are easy to get wrong. Last month's deposits in transit are added to the bank's opening balance but *subtracted* from its receipts, because the bank received them this month although they belong to last month. And this month's outstanding checks are *added* to the bank's disbursements but subtracted from its ending balance, because they are payments of this month that the bank has not made yet. Paying more leaves less, so an amount added to disbursements always lowers the ending balance. In the example that the next section works in full, the bank paid \$58,000 in June and ended the month at \$34,000, and \$8,000 of June's checks were still outstanding:
 
@@ -519,6 +541,8 @@ Take the items one at a time, and give each its two effects:
 | Transfer to payroll | | | 5,000 | (5,000) |
 | **Books, corrected** | **\$29,000** | **\$64,000** | **\$61,000** | **\$32,000** |
 
+<Picture name="two-forms" />
+
 All four columns meet, and each corrected row works across: \$29,000 + \$64,000 - \$61,000 = \$32,000. Look back at the first table, too. Before any correction, both receipts totals were \$62,000, and both were wrong by \$2,000: the bank's because of the deposits in transit, and the books' because of the note. Two totals that agree before they are corrected prove nothing.
 
 If the corrected rows do not meet, see which columns are off. One missed item throws two of them off by the same amount, and the pair says where to look:
@@ -601,6 +625,8 @@ Dr. Cash, payroll account[a] 20,000
 
 #### When the Balance Agrees but the Month Does Not {/* #when-the-balance-agrees-but-the-month-does-not */}
 
+<Picture name="sneak-back" />
+
 The proof takes longer than a reconciliation of one balance, and this is why it is worth doing. In April, an office worker at Grizzly took \$3,000 out of the account, used it, and put \$3,000 back before the end of the month. Neither movement is in the books. There were no deposits in transit and no outstanding checks at either date:
 
 | April | Opening | Receipts | Disbursements | Ending |
@@ -612,6 +638,8 @@ The proof takes longer than a reconciliation of one balance, and this is why it 
 A bank reconciliation at April 30 compares \$28,000 with \$28,000 and finds nothing. The proof of cash shows \$3,000 of receipts and \$3,000 of payments that the books do not know about. An honest mistake can leave the same pattern, such as a bank error made and put right within the month, so the difference says where to look and not yet what happened.
 
 It has a limit, too. Like any reconciliation, a proof of cash cannot find what is in neither record. Cash sales that someone pocketed before they were recorded or deposited are missing from both sides, and all four columns still agree.
+
+<Picture name="puzzle-plug" />
 
 The proof is also only as good as its lists. Deposits in transit have to be deposits that someone can name, and not the number that makes a column agree. The City of Oneida, New York, had a bank reconciliation every month. For one account, though, the deposits in transit were worked out from the difference, as what the state's auditors called a "plug". The auditors found them \$39,361 too high in June 2025, and the city's outside accountant, after going back through the records, told them that the same difference was there every month from January. A real deposit in transit reaches the bank within days. The lists also held \$25,665 of journal entries between the city's own accounts, although no money was on its way to a bank ([audit report 2026M-58](https://www.osc.ny.gov/files/local-government/audits/2026/pdf/oneida-city-2026-58.pdf), September 2026). The report accuses nobody of taking money, and the city disagreed with parts of it.
 
@@ -637,6 +665,8 @@ A bank reconciliation compares two balances on one date, so it cannot see money 
 Companies in a group keep two records of every balance between them: a parent's receivable from its subsidiary is the subsidiary's payable to the parent. Consolidated statements eliminate the pair in full, whatever the parent's ownership percentage, so the two must agree before they are eliminated. A difference left in place would show up in the consolidated balance sheet as an amount the group owes itself, and one forced out with a plug would hide whatever caused it.
 
 The reconciliation works like any other with two halves. Most differences are items in transit, recorded by one company and not yet by the other: cash the subsidiary has sent that has not reached the parent, goods shipped FOB shipping point that the buyer has not yet recorded, or a charge the parent has billed that has not reached the subsidiary. Each is recorded as of the balance sheet date by the company that has not caught up, and then the agreed balances are eliminated. A difference that is not in transit is an error on one side and is corrected there.
+
+<Picture name="mailbox" />
 
 Bear Co.'s ledger shows a \$75,000 receivable from its subsidiary, Polar Co., at December 31, and Polar's shows a \$68,000 payable to Bear. Polar mailed a \$7,000 payment on December 30, and it reached Bear on January 3. The \$7,000 is recorded as cash in transit at December 31 (debit cash, credit the receivable from Polar), which leaves both balances at \$68,000, and the \$68,000 is eliminated.
 
@@ -710,6 +740,8 @@ Before reading on, decide what the \$2,980 is made of.
 **The plug.** The proposed \$2,980 entry has no source document behind it. It would make the books agree with a bank-side total that is itself wrong, and it would hide the three errors below, which explain the whole difference.
 
 **Check 2188 is not outstanding.** It was carried over from October's list, but it cleared in November. Every check on the list must be compared with the checks paid on the current statement. Outstanding checks are \$9,600 (\$3,150 + \$1,840 + \$4,610), not \$10,800. This explains \$1,200.
+
+<Picture name="mixup" />
 
 **The bank error is missing.** The \$700 Bear Creek Landscaping check is the bank's mistake. It is added back to the balance per bank, and Bear asks the bank to reverse it. Bear's books are right, so no entry is recorded. This explains \$700.
 
@@ -870,6 +902,8 @@ Dr. Bank service charge expense[x] 60
 
 Two kinds of checks on the outstanding list need a second look. A **certified check** is one the bank has guaranteed. When Bear asks its bank to certify a check, the bank deducts the amount from Bear's account at once and holds it to pay the check, so the balance per bank already reflects the payment, even if the payee has not yet cashed it. A certified check is therefore never an outstanding check; listing it subtracts it twice. On the books it is recorded when it is issued, like any other check.
 
+<Picture name="stale-check" />
+
 A **stale check** is one that has been outstanding for a long time, often six months or more, because the payee lost it or never cashed it. Banks are not required to pay checks more than six months old, and many companies void them. Voiding takes the check off the outstanding list and puts the cash back on the books, but it does not cancel the debt the check was meant to pay. A liability is removed only when it is paid or the creditor legally releases the debtor, so the void reinstates the payable (or records a liability for unclaimed property), never income. If the payee cannot be found, state unclaimed property laws require the amount to be remitted to the state after a dormancy period, and that remittance settles the liability.
 
 Bear Co. finds that check 1942, \$800 to a former supplier, has been on its outstanding list for 14 months. Bear voids it:
@@ -918,9 +952,13 @@ A stale check comes off the outstanding list when it is voided, and the book bal
 
 ### Transfers Between Bank Accounts {/* #transfers-between-bank-accounts */}
 
+<Picture name="moves-cash" />
+
 Companies with more than one bank account move cash among them, and each transfer appears in two reconciliations. When Bear writes a check on its operating account and deposits it in its payroll account, its books should record both sides on the same date, a disbursement from one account and a receipt in the other, so total cash does not change. The banks take a few days to catch up. Until the paying bank pays it, the transfer is an outstanding check in the operating account's reconciliation; until the receiving bank credits it, it is a deposit in transit in the payroll account's. Both are bank-side timing items, and neither needs an entry.
 
 Trouble starts when the two sides are recorded in different periods. If the receipt is recorded before year-end and the disbursement after, the same cash is counted in both accounts, and cash is overstated; recorded the other way round, the cash is in neither account, and cash is understated. Either way the books are wrong, and the side recorded late is recorded in the right period. The auditor's bank transfer schedule, which looks for the first pattern, is covered in [Kiting](../../aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments.md#kiting).
+
+<Picture name="coin-move" />
 
 On December 30, Bear transfers \$15,000 from its operating account to its payroll account by check and records both sides that day. The payroll bank credits the deposit on January 2, and the operating bank pays the check on January 3. At December 31, the \$15,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and Bear's total cash is unaffected.
 
@@ -989,7 +1027,11 @@ Read the books' two dates first. When both are on the same side of year-end, as 
 
 Together, the two mistakes leave Grizzly's cash \$5,000 too high (\$9,000 - \$4,000). The correction moves the late side of each into December: the payment of transfer 2 and the receipt of transfer 3. Because the late side is always in January, a schedule that stops at December 31 would miss both.
 
+<Picture name="government" />
+
 A transfer that nobody makes is missing from the schedule altogether. In the City of Fulton, New York, one checking account took in and paid out money for the city's other accounts, which made it necessary to settle up among them. The state's auditors found that in 2024 "Routine transfers between City bank accounts totaling \$5.3 million were not completed." That may explain, they said, why single accounts did not agree with the bank: at the end of 2024, the books of 21 of the city's 22 accounts did not, and as of May 2026 its last completed reconciliations were for December 2022. It could not explain why cash was off by about \$1.0 million for all of the accounts together, since a transfer changes no total. For that, the auditors pointed to collections and payments that had not been recorded properly ([audit report 2026M-87](https://www.osc.ny.gov/files/local-government/audits/2026/pdf/fulton-city-2026-87.pdf), September 2026). They did not accuse anyone of taking money.
+
+<Picture name="visiting-cash" />
 
 Every date can also be right while the balance still gives a wrong picture. The SEC found that on December 26, 2019, a related business sent the cannabis company Acreage Holdings about \$4.2 million, which Acreage had promised to send back, and that the money went back on January 3, 2020. With it, Acreage's internal records showed \$30.7 million of cash at December 31 rather than \$26.5 million. In the SEC's words, Acreage "engaged in a round-trip transfer of cash with an affiliated but unconsolidated entity". Acreage settled without admitting or denying the findings, with a \$225,000 penalty ([order of January 10, 2025](https://www.sec.gov/files/litigation/admin/2025/34-102141.pdf)). The \$30.7 million never reached its published statements, because the entry was reversed after employees raised it. The money really moved, so this is not kiting. What gives it away is January's side of the schedule, and the question of what each transfer was for.
 
@@ -1120,6 +1162,8 @@ The amount is small, but the entry shows that someone outside accounting could p
 
 **The rollforward solves for collections.** Every line was available from a source, and collections on account are in the cash receipts journal: \$914,000, not \$908,400. Rebuilt from sources, the rollforward also needs a line the staff left out, the \$1,000 recovery reinstated, because reinstatement debits receivables before the collection credits them. The rebuilt rollforward ends at \$217,000 (\$200,000 + \$960,000 + \$1,000 - \$914,000 - \$22,000 - \$8,000), so the ledger holds \$4,600 that the source documents do not support. The staff's balancing figure absorbed that \$4,600 and the \$1,000 recovery, which is why it was \$5,600 short. Subtracting the cash receipts journal's \$950,000 total would have been wrong in the other direction, because cash sales and the van proceeds never touched receivables.
 
+<Picture name="torn-tent" />
+
 **CM-418 is a ledger error, not a subledger error.** The memo was approved, it is in the register, and the customer is entitled to it. Credit memos posted to the ledger total only \$18,000, so the \$4,000 memo never reached the ledger. Reversing it in the subledger, as the staff proposed, would make the two records agree and both be wrong. The ledger needs the entry.
 
 **The duplicate invoice is a subledger error.** The staff handled it correctly: delete it from the subledger, with no ledger entry. It also inflated the 31-90 day bucket, which matters for the allowance.
@@ -1158,6 +1202,8 @@ svg h=728
 <bar x="0" y="672" width="798" class="dark" height="34" />
 small The bars start at $204,000
 ```
+
+<Picture name="shipping-log" />
 
 **A shipment is missing from both records.** The shipping log shows the December 31 shipment to Black Bear Sports. Under FOB shipping point terms, control passed to the customer at shipment, so the sale and receivable [belong in 2026](../special-topics-and-transactions/revenue-recognition.md#satisfaction-at-a-point-in-time). Because it is missing from both the ledger and the subledger, no reconciliation could find it; only the shipping log does. This is a cutoff error, so it needs an entry, for both the revenue and the cost.
 
@@ -1408,6 +1454,8 @@ A reconciliation cannot find what is in neither record. Cutoff errors like this 
 ## Common Traps {/* #common-traps */}
 
 The most common trap is the plug, in either form: a residual booked to miscellaneous expense, or a rollforward line solved for instead of sourced. Both make the schedule agree and destroy its value as evidence. Close behind is accepting a small net difference, which can hide larger errors that offset each other.
+
+<Picture name="invoice" />
 
 The second trap is fixing the wrong record. The record that matches the source document is right, whichever it is. Reversing a valid credit memo makes the records agree by making both wrong. The mirror-image error is booking entries for timing items such as deposits in transit and outstanding checks.
 

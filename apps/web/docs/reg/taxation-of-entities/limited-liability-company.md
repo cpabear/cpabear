@@ -5,6 +5,8 @@ description: "How an LLC is taxed: default classification, elections, and what f
 
 # Limited Liability Company
 
+<Picture name="statehouse" />
+
 A **limited liability company (LLC)** is a business entity created under state law that gives its owners, called **members**, corporate-style protection from the entity's debts. For federal income tax, though, an LLC is not a tax system of its own. It is taxed as a sole proprietorship, a partnership, a C corporation, or an S corporation, depending on how many members it has and what it elects.
 
 The REG blueprint asks candidates to recall these classification options, so this chapter is short: the default rules, the elections, and what each choice means for the rest of the analysis.
@@ -25,9 +27,11 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 | One | **Disregarded entity** | On the owner's return (Schedule C, E, or F for an individual owner) |
 | Two or more | **Partnership** | Form 1065, with a K-1 for each member |
 
+<Picture name="wall" />
+
 A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
 
-<RealExample logos="chrysler" title="One company, both default rules" />
+<RealExample logos="chrysler" title="One company, both default rules">
 
 In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group LLC had two members at the end of that year: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. So it was taxed as a partnership. Nearly all of the U.S. subsidiaries that it owned alone were LLCs too, and for federal tax they were disregarded, according to its 2013 Form 10-K (the notes on [ownership](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R9.htm) and on [income taxes](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R21.htm)).
 
@@ -50,6 +54,8 @@ tree
     - LLCs that it owned alone ;; One member each: disregarded
 ```
 
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00729">
 
 Bear Co., a calendar-year C corporation, forms Cub Logistics LLC, a domestic LLC, with Bear as its only member. Cub never files Form 8832 or Form 2553, and in its first year it earns \$200,000 of net income from trucking services. How is Cub's income reported for federal income tax purposes?
@@ -70,6 +76,8 @@ Classification depends on the number of members, not on who they are. A domestic
 ### When the number of members changes {/* #when-the-number-of-members-changes */}
 
 Because the default classification turns on the number of members, it changes by itself when that number changes. A single-member LLC that admits a second member becomes a partnership on that date, and an LLC taxed as a partnership becomes a disregarded entity when it is left with one member. No election or form is needed (Reg. §301.7701-3(f)).
+
+<Picture name="handover" />
 
 How the new member comes in decides whether anyone is taxed on the change (Rev. Rul. 99-5). If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither recognizes gain or loss under §721. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
 
@@ -136,6 +144,8 @@ Default classification depends on the number of members, but elected classificat
 </MultipleChoice>
 
 ## Elections {/* #elections */}
+
+<Picture name="form" />
 
 An LLC that wants a different result can elect it:
 
@@ -209,6 +219,8 @@ An LLC can elect S status only if it could qualify as an S corporation, and two 
 
 The first is its members. Each member is treated as a shareholder, and every shareholder must be eligible: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. An LLC with a member that is a corporation, a partnership (including an LLC taxed as one), or a nonresident alien cannot elect S status.
 
+<Picture name="contract" />
+
 The second is its operating agreement. An S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. Operating agreements written for partnership taxation often give one member a preferred return, special allocations, or liquidation rights based on capital accounts, and provisions like these can create a second class of stock. An LLC planning an S election usually amends its agreement first so that distributions follow ownership. Differences in voting or management rights alone are allowed.
 
 An LLC that elects S status and later admits an ineligible member loses its S election on that date. Its election of corporate classification stays in effect, so from then on it is taxed as a C corporation, not as a partnership.
@@ -241,6 +253,8 @@ An election to change classification is more than new paperwork. The regulations
 | Corporation to partnership | The corporation distributes all its assets and liabilities to its members in complete liquidation, and they contribute them to a new partnership | Taxable liquidation |
 | Corporation to disregarded entity | The corporation distributes all its assets and liabilities to its single member in complete liquidation | Taxable liquidation if the member is an individual |
 
+<Picture name="one-way-gate" />
+
 Moving into corporate status is usually tax free, because the members control the corporation they are treated as forming. Moving out is expensive. In a complete liquidation, the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests, so the appreciation is taxed twice.
 
 > **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free under §721.
@@ -267,6 +281,8 @@ The regulations treat a classification election as a set of deemed transactions.
 LLCs combine **limited liability**, which a partnership's general partners lack, with **tax flexibility**: the default pass-through treatment of a partnership or sole proprietorship, plus the option to elect corporate or S corporation status later. That combination makes LLCs common for closely held businesses, real estate ventures, and professional practices.
 
 ## How classification drives the analysis {/* #how-classification-drives-the-analysis */}
+
+<Picture name="sorter" />
 
 Always identify how the LLC is taxed before analyzing basis, distributions, or owner compensation.
 

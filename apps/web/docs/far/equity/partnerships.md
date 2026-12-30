@@ -5,6 +5,8 @@ description: "Partnership accounting: formation, dividing profits, the bonus and
 
 # Partnership Accounting
 
+<Picture name="partners" />
+
 A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. Limited liability companies (LLCs) taxed as partnerships keep a capital account for each member and use the same entries. This chapter takes the events in the order a partnership lives through them.
 
 ## Capital Accounts and Taxation {/* #capital-accounts-and-taxation */}
@@ -15,9 +17,11 @@ $$\text{Ending capital} = \text{Beginning capital} + \text{Contributions} + \tex
 
 Partnerships are **not separate taxable entities**. Income and losses pass through to the partners, who report them on their own tax returns. The partnership files an information return but pays no federal income tax, which is why partnership financial statements show no income tax expense.
 
-<RealExample logos="goldman-sachs" title="One year, as a partnership and as a corporation" />
+<RealExample logos="goldman-sachs" title="One year, as a partnership and as a corporation">
 
 So a partnership's net income is hard to compare with a corporation's. Goldman Sachs was a partnership until May 1999, and it reported net earnings of about \$2.4 billion for 1998. [Its prospectus](https://www.sec.gov/Archives/edgar/data/886982/0000950123-99-004070.txt) estimates the same year as if it had been a corporation, and there net earnings are about \$1.3 billion. Two of the reasons are what the partners were paid, which had been a share of income and not an expense, and income tax, little of which the partnership had paid itself.
+
+</RealExample>
 
 | Feature | Partnership | Corporation |
 |---|---|---|
@@ -44,6 +48,8 @@ Ending capital is beginning capital plus contributions and the share of income, 
 </MultipleChoice>
 
 ### Loans From Partners {/* #loans-from-partners */}
+
+<Picture name="friend-loan" />
 
 A partner can put money into the business in two ways. A **capital contribution** increases the partner's ownership and is credited to the partner's capital account. A **loan** is different: the partnership owes the money back on stated terms, so the loan is a **liability**, reported with the partnership's other debts, and the interest the partnership pays on it is **interest expense** that reduces net income. Contrast the interest allowance on capital balances in the next section, which is not an expense at all but a step in dividing net income.
 
@@ -84,6 +90,8 @@ The loan is a liability of the partnership, so the \$8,000 of interest (\$100,00
 ---
 
 ## Formation {/* #formation */}
+
+<Picture name="put-in" />
 
 Each partner's contribution is recorded at **fair value** on the date of contribution, because that is the economic value each partner is putting at risk. If the partnership assumes a liability attached to a contributed asset, that partner's capital account is credited for the net amount.
 
@@ -191,6 +199,8 @@ Dr. Equipment[a] 60,000
 
 ## Dividing Profits and Losses {/* #dividing-profits-and-losses */}
 
+<Picture name="lunch-half" />
+
 Partners share profits and losses according to their **partnership agreement**. If the agreement is **silent**, partners share them **equally**, regardless of capital balances or time devoted to the business. If it states a ratio for profits but not for losses, losses are shared in the profit ratio. Agreements commonly combine three steps:
 
 - **Salary allowances**: fixed amounts that compensate partners for services
@@ -252,6 +262,8 @@ Net income is \$600,000 - \$400,000 = \$200,000. It is then divided: salary allo
 </MultipleChoice>
 
 ### Drawings {/* #drawings */}
+
+<Picture name="take-out" />
 
 Partners often withdraw cash during the year in anticipation of their share of profit. Each withdrawal is debited to the partner's **drawing account**, a temporary account that is closed to the capital account at year-end. Drawings are distributions to owners, not expenses, so they do not affect net income or its division. If Bear withdrew \$50,000 during the year, the closing entry is:
 
@@ -315,6 +327,8 @@ timeline 0..12 pad=130
 - span dark 8..12 $180,000
 ```
 
+<Picture name="bonus-cake" />
+
 **A bonus to a managing partner.** An agreement may give a partner a bonus equal to a percentage of net income, measured either before or after the bonus. A bonus of 20% of net income after the bonus must satisfy $B = 20\% \times (\text{Net income} - B)$, so $B = \text{Net income} \times 0.20 \div 1.20$. With net income of \$120,000, the bonus is \$20,000, which is 20% of the \$100,000 left after it, not \$24,000. Like a salary allowance, the bonus is a step in dividing net income, not an expense, and the rest of net income is divided by the other terms of the agreement.
 
 <MultipleChoice id="MCQ-FAR-00490">
@@ -372,6 +386,8 @@ cards h=360
 Dr. Bear, Capital[e] 60,000
     Cr. Panda, Capital[e] 60,000
 ```
+
+<Picture name="hands" />
 
 **Contributing assets to the partnership.** Total assets and capital increase. The accounting depends on how the contribution compares with the book value of the ownership share the new partner receives. If they are equal, the entry is simple. Kodiak Partners has total capital of \$200,000. Panda contributes \$100,000 for a one-third interest. Total capital after admission is \$300,000, and one-third of it is \$100,000, exactly what Panda paid, so Panda's capital account is credited for \$100,000 and no adjustment is needed.
 
@@ -555,6 +571,8 @@ Capital is then Bear \$150,000, Polar \$90,000, and Sloth \$60,000, a total of \
 
 ### Revaluing Assets Before Admission {/* #revaluing-assets-before-admission */}
 
+<Picture name="mixer" />
+
 Book values can be out of date when a new partner joins. If the partnership's assets are worth more or less than their carrying amounts, the existing partners often agree to **revalue** them first, so that the gain or loss that arose while they owned the business is theirs alone. The adjustment is allocated to the existing partners in their **profit-and-loss ratio**, and the admission is then recorded, by the bonus or goodwill method, using the revised capital balances.
 
 Return to Kodiak Partners, with capital of Bear \$120,000 and Polar \$80,000 and equal profit sharing. Suppose its land, carried at \$50,000, is worth \$90,000. Before admitting Cub, the partners write the land up:
@@ -599,9 +617,13 @@ Bear's capital becomes \$94,000 and Polar's \$46,000.
 
 When a partner withdraws and is paid from partnership assets, the payment rarely equals the partner's capital balance. The difference is handled with either the bonus or the goodwill method.
 
-<RealExample logos="apple" title="The partner who left after 11 days" />
+<RealExample logos="apple" title="The partner who left after 11 days">
+
+<Picture name="stake" />
 
 The amount is whatever the partners agree on. Apple began as a partnership of three people, with shares of 45%, 45%, and 10%, under an agreement signed on April 1, 1976. Eleven days later, the partner with 10% withdrew, and the other two [agreed to pay \$800](https://www.christies.com.cn/lot/lot-6570347) for that share.
+
+</RealExample>
 
 Grizzly withdraws from a three-partner firm. Capital balances are Bear \$100,000, Polar \$80,000, and Grizzly \$70,000, and the partners share profits and losses equally. The partnership pays Grizzly \$85,000.
 
@@ -656,6 +678,8 @@ Grizzly's capital is now \$70,000, which the partnership pays out. Bear's capita
 ---
 
 ## Liquidation {/* #liquidation */}
+
+<Picture name="bakery-sale" />
 
 **Liquidation** winds down the partnership: it sells its assets, pays its creditors, and distributes what is left to the partners. The steps are always in this order:
 
@@ -821,6 +845,8 @@ Cash after the sale and the payment of liabilities is \$20,000 + \$80,000 - \$40
 </MultipleChoice>
 
 ### Installment Liquidations {/* #installment-liquidations */}
+
+<Picture name="hourglass" />
 
 Selling every asset can take months, and partners often want cash as soon as it is available. In an **installment liquidation**, the partnership pays its creditors first and then distributes cash to the partners in stages. The risk is paying a partner too much early and finding, after later losses, that the partner owes some of it back. To avoid that, each distribution is a **safe payment**, computed on the most pessimistic assumptions:
 
