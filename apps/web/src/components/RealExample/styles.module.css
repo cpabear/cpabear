@@ -22,8 +22,10 @@
   }
 }
 
-/* The label of an example right after another ends the first one too. */
-.example:has(+ .example)::after {
+/* The label of an example right after another ends the first one too, and so
+   does a multiple-choice question's, unless the reader has hidden questions. */
+.example:has(+ .example)::after,
+:global(:root:not([data-questions="hidden"])) .example:has(+ [data-question="multiple-choice"])::after {
   display: none;
 }
 
