@@ -270,7 +270,7 @@ Dr. Bank service charge expense[x] 50
     Cr. Accounts payable[l] 90
 ```
 
-If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger. [Exercise 1 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-1-bear-co-bank-reconciliation) works a reconciliation that does not balance, from the bank statement to the adjusting entry.
+If the two adjusted balances do not agree, something is unreconciled. Investigate before booking a plug: the difference is usually an unrecorded book-side item or an error on one side, and only a book-side item calls for an adjustment to the general ledger. [Exercise 1 in Reconciliations and Rollforwards](../reconciliations/reconciliations-and-rollforwards.md#exercise-1-bear-co-bank-reconciliation) works a reconciliation that does not balance, from the bank statement to the adjusting entry.
 
 <MultipleChoice id="MCQ-FAR-00179">
 
@@ -379,7 +379,7 @@ $$
 \text{Net receivables} = \text{Gross receivables} - \text{Allowance for credit losses}
 $$
 
-Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-recognition.md#customer-right-of-return) works an example.
+Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-right-of-return) works an example.
 
 <MultipleChoice id="MCQ-FAR-00182">
 
@@ -760,7 +760,7 @@ A **rollforward** explains how a balance moved from the beginning of the period 
 
 If the cash collected were unknown, you could solve for it as the amount that makes the column foot to \$200,000.
 
-The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, trace each difference to its source, such as a credit memo entered in the subledger but not posted to the ledger. Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. [Exercise 2 in Reconciliations and Rollforwards](../accounting-basics/reconciliations-and-rollforwards.md#exercise-2-polar-co-trade-receivables) carries Polar Co. into the next year: it builds the rollforward from the sales journal, cash receipts, credit memos, write-offs, and recoveries, reconciles the subledger to the ledger, and recomputes the allowance on the corrected aging.
+The same logic applies to the **accounts receivable subledger**, which lists each customer's balance. The subledger total should equal the general ledger control account. When it does not, trace each difference to its source, such as a credit memo entered in the subledger but not posted to the ledger. Adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger. [Exercise 2 in Reconciliations and Rollforwards](../reconciliations/reconciliations-and-rollforwards.md#exercise-2-polar-co-trade-receivables) carries Polar Co. into the next year: it builds the rollforward from the sales journal, cash receipts, credit memos, write-offs, and recoveries, reconciles the subledger to the ledger, and recomputes the allowance on the corrected aging.
 
 <MultipleChoice id="MCQ-FAR-00189">
 

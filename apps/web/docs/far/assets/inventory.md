@@ -993,7 +993,7 @@ Dr. Cost of goods sold[x]    1,500
 
 For reference, the basic perpetual entries are a purchase (debit Inventory, credit Accounts Payable) and, for each sale, two entries: one recording the revenue and receivable at the selling price, and one moving the cost of the goods from Inventory to Cost of Goods Sold.
 
-[Exercise 3 in Reconciling Inventory, PP&E, and Payables](../accounting-basics/reconciling-inventory-ppe-and-payables.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.
+[Exercise 3 in Reconciling Inventory, PP&E, and Payables](../reconciliations/reconciling-inventory-ppe-and-payables.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.
 
 <MultipleChoice id="MCQ-FAR-00225">
 

@@ -526,7 +526,7 @@ New shares reach back into the year-end statements only when nobody pays for the
 
 <Picture name="note-swap" />
 
-Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities-and-contingencies.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
+Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
 
 - **A short-term note is refinanced.** If the company replaces the note with long-term debt before the statements are issued (or available to be issued), the amount refinanced is noncurrent at year-end, although the new loan did not exist then. Any part paid from the company's own cash stays current.
 - **A broken covenant is waived.** If the company broke a covenant by year-end, so that the lender could demand its money, the loan is current. It stays noncurrent if, before the statements are issued, the lender gives up that right for more than a year from the balance sheet date.

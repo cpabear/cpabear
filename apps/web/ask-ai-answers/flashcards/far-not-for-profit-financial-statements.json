@@ -1,0 +1,1055 @@
+{
+  "chapter": "far-not-for-profit-financial-statements",
+  "cards": [
+    {
+      "question": "far-not-for-profit-financial-statements.three-nfp-statements",
+      "hash": "f27d305b4474",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.three-nfp-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each statement answers a question that a donor or a lender would ask.\n\n- **Statement of financial position.** What does the organization have and owe on one date? Assets less liabilities leaves **net assets**, the term an NFP uses in place of equity.\n- **Statement of activities.** What happened during the year? It reports revenues, expenses, gains, and losses, and shows the change in each class of net assets and in the total.\n- **Statement of cash flows.** Where did the cash come from and go? It follows the same operating, investing, and financing rules that a business uses.\n\nA business adds a statement of changes in stockholders' equity to track its owners' stake: shares sold, dividends paid, treasury stock. Nobody owns a charity, so there is nothing for that statement to track. The statement of activities does two jobs instead, since it shows the year's results and explains how net assets changed.\n\nOther comprehensive income is also missing. In a business, some unrealized gains and losses skip net income and wait in equity. An NFP has no such place, so realized and unrealized investment gains and losses both go straight into the statement of activities.\n\nThe set has one more required piece that is not a statement of its own: an analysis of expenses by function and by nature. An NFP may present it as a separate statement, but it can also sit on the face of the statement of activities or in the notes. On the exam, a choice that lists a required statement of functional expenses as a fourth statement goes too far.",
+          "followups": [
+            "What are the two classes of net assets?",
+            "What do donors look for in these statements?",
+            "May an NFP use the direct method for cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.three-nfp-statements.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Haven, an animal shelter, starts Year 1 with net assets of $400,000. During the year it reports $250,000 of revenue and $210,000 of expenses.\n\n1. **Statement of activities.** Net assets increase by $250,000 - $210,000 = $40,000, so they end the year at $440,000.\n2. **Statement of financial position.** At year-end the shelter has assets of $500,000 and liabilities of $60,000. Net assets are $500,000 - $60,000 = $440,000, which agrees with the first statement.\n3. **Statement of cash flows.** Cash rose by only $15,000. Some of the gifts are still pledges, so they counted as revenue before any cash came in.\n\n**Change one fact.** Suppose the shelter's bonds also gained $5,000 in value and were not sold. A business holding the same bonds as available for sale would put that gain in other comprehensive income. Bear Haven reports it in the statement of activities, so net assets now rise by $45,000, to $445,000. Investments rise by the same $5,000, and cash does not change.",
+          "followups": [
+            "Why do pledges count as revenue before the cash arrives?",
+            "How are investments held by an NFP measured?",
+            "What would the liquidity note say about Bear Haven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.three-nfp-statements.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Donors, grantors, and lenders cannot ask an NFP for its earnings per share. They want to know what it has, what donors have restricted, and how the year went. The three statements are built around those questions, and a reader who expects a company's statements can misread them.\n\nAn easy mistake is to treat the change in net assets as profit. Suppose Grizzly Wildlife Fund reports an increase of $300,000, and $280,000 of it is a gift that must be invested forever. Only $20,000 came from everything else. A board member who reads the $300,000 as profit may vote for a new program that the fund has no money to run.\n\nLeaving out a statement hides something too. Without the statement of cash flows, a bank could not tell whether the increase came in as cash or as pledges due next year. The bank might lend on the strength of money that has not arrived. If those donors pay late, the loan payment comes due first, and the fund has to cut services to meet it.",
+          "followups": [
+            "Where would the $280,000 gift appear in net assets?",
+            "Where does the cash flow statement show an endowment gift?",
+            "What replaces net income under the indirect method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.three-nfp-statements.card-plain": 1,
+        "far-not-for-profit-financial-statements.three-nfp-statements.card-example": 2,
+        "far-not-for-profit-financial-statements.three-nfp-statements.card-matters": 3,
+        "far-not-for-profit-financial-statements.three-nfp-statements.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.expenses-by-function-and-nature",
+      "hash": "6faaf7aa61d6",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Every dollar the organization spends is sorted twice, and the two sortings answer different questions.\n\n**Function asks what the money was for.** Program services carry out the mission, such as teaching or patient care. Management and general covers the work that keeps the organization running, such as accounting and human resources. Fundraising covers the cost of bringing in gifts.\n\n**Nature asks what kind of cost it was.** Salaries, rent, depreciation, and supplies are the usual lines.\n\nNeither view is enough alone. Knowing that $300,000 went to salaries does not say whether those people taught children or wrote donor letters. Knowing that $300,000 went to programs does not say whether it paid for teachers or for printing. So the analysis is a grid, with kinds of cost down the side and purposes across the top. One kind of cost often spreads over several columns. Rent on a shared building is program, management, and fundraising in part.\n\nThe rule covers every NFP, and it fixes the content, not the place. Any of the three locations will do, as long as both views appear together in one of them. The column totals must agree with the functional expenses on the statement of activities, which makes the grid a check on both.\n\nTwo wrong answers are tempting on the exam. One says that only the functional split is required. The other says that a separate statement of functional expenses is the only acceptable format.",
+          "followups": [
+            "How is depreciation split among the functions?",
+            "Which net asset column holds all of these expenses?",
+            "Is donated rent included in the analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-example.v3",
+          "preset": "card-example",
+          "text": "Bear Haven, an animal shelter, spent $300,000 this year and shows this grid in its notes:\n\n| | Program | Management | Fundraising | Total |\n|---|---:|---:|---:|---:|\n| Salaries | $150,000 | $30,000 | $20,000 | $200,000 |\n| Rent | 48,000 | 8,000 | 4,000 | 60,000 |\n| Supplies | 36,000 | 3,000 | 1,000 | 40,000 |\n| **Total** | **$234,000** | **$41,000** | **$25,000** | **$300,000** |\n\n1. **Read across** for nature. Salaries cost $200,000, spread over all three functions because different people do different work.\n2. **Read down** for function. Programs cost $234,000, or 78% of the total.\n3. **Check.** The three column totals must match the functional expenses on the statement of activities, and $234,000 + $41,000 + $25,000 = $300,000.\n\n**Change one fact.** Suppose the statement of activities shows only the three functional totals, and the notes list only the three natural totals. Every number is right, but the requirement is not met. The two views sit in different places, so a reader cannot see how much of the $200,000 of salaries went to programs.",
+          "followups": [
+            "What would a statement of functional expenses look like?",
+            "Why might part of the rent count as fundraising?",
+            "How would a $10,000 joint mailing fit into the grid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Donors ask how much of each dollar reaches the mission, and the functional split is the answer they get. It is also the easiest number to flatter, because moving a cost from one function to another changes no total.\n\nSuppose Koala Relief Fund spends $500,000 in all. Programs cost $350,000, and a $40,000 appeal mailing belongs in fundraising. The fund reports the mailing as a program cost instead. Programs now read $390,000, so the share of spending on the mission looks like 78% rather than 70%. Total expenses and the change in net assets are both correct, and nothing in the statement of activities looks wrong.\n\nThe natural split is what gives it away. A program column with $40,000 of printing and postage makes a reader wonder what the program was. With only the functional totals, nobody would ask.\n\nThe harm falls on donors who give to Koala because it looks lean, and on the honest charity next door that reported its own mailing as fundraising and now looks wasteful beside it. Requiring both views in one place does not stop the mistake. It makes the mistake much easier to see.",
+          "followups": [
+            "When may part of a mailing count as a program cost?",
+            "What else belongs in management and general?",
+            "Who decides how shared costs are split among functions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-plain": 1,
+        "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-example": 3,
+        "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-matters": 2,
+        "far-not-for-profit-financial-statements.expenses-by-function-and-nature.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.purpose-of-nfp-position",
+      "hash": "4154fca3ef80",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Donors and lenders bring three questions to this statement, and the total of net assets does not answer any of them well.\n\n- **Liquidity.** Can the organization pay the bills that come due soon? That depends on how close its assets are to cash and on whether donors allow the cash to be used.\n- **Financial flexibility.** If a grant is lost or a roof fails, can it adjust? An NFP with unrestricted cash and little debt has choices. One whose wealth is a building and an endowment has few.\n- **Assets compared with liabilities.** How much does it owe against what it holds?\n\nThe order of the assets serves the first question. The NFP may list them from the closest to cash to the furthest, or split them into current and noncurrent. Either is acceptable, so a choice that says a classified statement is required is wrong.\n\nNet assets are then divided into two classes, with and without donor restrictions. The split matters here because restricted resources cannot pay just any bill.\n\nThe statement cannot say everything on its face, so the notes add liquidity information in two forms. One describes how the NFP manages its liquid resources to meet cash needs for general expenditures within one year. The other gives the amount of financial assets available for those expenditures within one year of the balance sheet date.\n\nMeasuring how well the year went is not this statement's job. That belongs to the statement of activities.",
+          "followups": [
+            "Would a pledge due in five years count as liquid?",
+            "Do board-designated funds count as unrestricted?",
+            "Which assets cannot be used for general expenditures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-example.v2",
+          "preset": "card-example",
+          "text": "Two NFPs each report assets of $900,000, liabilities of $100,000, and net assets of $800,000. Each has $90,000 of bills due within two months.\n\n1. **Bear Haven** holds $300,000 of unrestricted cash and a $600,000 building. Its cash covers the bills more than three times over ($300,000 ÷ $90,000), and $210,000 is left for surprises.\n2. **Grizzly Wildlife Fund** holds $40,000 of cash and $860,000 of land and permanent endowment investments. Its cash covers less than half of the bills, a shortfall of $50,000. It may not spend the endowment principal to close the gap.\n\nTotal net assets say the two are equal. The order of the assets, and the restrictions on them, show that only the first is liquid and flexible.\n\n**Change one fact.** A donor restricted $250,000 of Bear Haven's cash to a new clinic. The assets and the total are the same, but only $50,000 can pay the bills, so Bear Haven is now $40,000 short. The restriction has to be visible for a reader to know that.",
+          "followups": [
+            "What could Grizzly do to raise cash quickly?",
+            "How would each NFP present the $860,000 or $600,000 of assets?",
+            "When would the $250,000 clinic gift be released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-matters.v3",
+          "preset": "card-matters",
+          "text": "An NFP can be rich and still miss a payroll. Much of what it holds may be a building it uses, an endowment it must keep, or gifts promised to one project. A statement that showed only total assets and total liabilities would hide that.\n\nSuppose Polar Museum reports $800,000 of cash and owes $200,000. Of that cash, $700,000 was given for a new wing. The museum lists the cash as one amount and does not say that most of it is restricted.\n\n- **As the bank reads it,** cash covers the debt four times.\n- **In fact,** only $100,000 is free for debts and salaries, half of what the museum owes.\n\nThe bank lends another $150,000 on the first reading. When the payments fall due, the museum can miss them or spend the donors' wing money. The bank is hurt by the first and the donors by the second.\n\nShowing assets in order of liquidity, separating donor-restricted net assets, and disclosing what is available within a year all push against this. They let a reader see how much of the wealth can be used, and how soon.",
+          "followups": [
+            "Which net asset class would hold the $700,000?",
+            "What must the note say about managing liquid resources?",
+            "Does the new wing gift affect operating cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-plain": 1,
+        "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-example": 2,
+        "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-matters": 3,
+        "far-not-for-profit-financial-statements.purpose-of-nfp-position.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.net-asset-classes",
+      "hash": "6cc8e88c626f",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.net-asset-classes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One question sorts everything an NFP has left after its debts: has a donor limited how these resources may be used?\n\n**With donor restrictions.** The limit can take three forms:\n\n- **Purpose.** The donor says what the money is for, such as scholarships.\n- **Time.** The donor says when it may be used. A pledge due next year carries an implied time restriction, even if the donor says nothing about it.\n- **Perpetual.** The principal must be kept permanently, as in an endowment. The NFP may spend only the return, subject to any further limits.\n\nThe first two end one day, when the money is spent as the donor asked or the time passes. The third never does. All three share one class, and the notes describe the amounts and kinds of restrictions.\n\n**Without donor restrictions.** Everything else goes here, including all exchange revenue, such as tuition and patient fees.\n\nThe governing board's plans do not move money between classes. A board may set aside $100,000 for a new roof, or build a board-designated endowment (a quasi-endowment). It can undo either one by voting again, so the money stays in the class without donor restrictions. The NFP may show it on a separate line within that class or disclose it in the notes.\n\nA trap to watch for is the word \"endowment\" or \"set aside\". Look for who imposed the limit. If it was the board, the answer is without donor restrictions.",
+          "followups": [
+            "When does money move from one class to the other?",
+            "Are these restricted gifts revenue when received?",
+            "What happens if an endowment falls below the original gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.net-asset-classes.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar University receives three cash gifts in Year 1: $50,000 with no limits, $70,000 for cancer research, and $200,000 to be invested permanently. The board then votes to save $30,000 of the first gift for a new roof.\n\n1. **The $50,000.** No donor set a limit, so all of it is without donor restrictions. The $30,000 is board-designated, which is a label within the class, not a move out of it.\n2. **The $70,000.** The donor set a purpose, so it is with donor restrictions until the university spends it on cancer research.\n3. **The $200,000.** The donor set a perpetual limit, so it stays with donor restrictions.\n\nAt year-end, if nothing has been spent, net assets without donor restrictions include $50,000 and those with donor restrictions include $70,000 + $200,000 = $270,000.\n\n**Change one fact.** The donor of the first gift, not the board, says that $30,000 must go to the roof. Now the $30,000 is donor-restricted. The class without restrictions falls to $20,000, and the other rises to $300,000. The money and the plan are the same. Only the person who set the limit is different.",
+          "followups": [
+            "How is the $70,000 reported once it is spent?",
+            "Where does the income on the $200,000 go?",
+            "Can the board spend the $30,000 on salaries instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.net-asset-classes.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Restricted money cannot pay the electric bill. The two classes exist so that a reader can see how much of an NFP's wealth is free to use, and so that donors can see their limits being respected.\n\nSuppose Bear Haven receives $500,000 restricted to a new clinic and reports it without donor restrictions by mistake. It has $100,000 of other unrestricted net assets. Total net assets are right, so the statements still balance, but the unrestricted class reads $600,000 instead of $100,000.\n\nTwo people act on that number. A lender sees a cushion six times its true size and approves a loan. The board sees plenty of free money and spends $300,000 on salaries. The donor learns that the clinic money is gone, and may ask for it back.\n\nThe opposite mistake does harm too. If Bear Haven reported a board-designated reserve as donor-restricted, it would look unable to touch money that one vote could free. A lender could turn it down for a loan it was strong enough to repay. In both cases the total is right and the classification does the damage.",
+          "followups": [
+            "What do the notes say about board designations?",
+            "How does a release of restrictions change each class?",
+            "Which class do unrealized investment gains go in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.net-asset-classes.card-plain": 1,
+        "far-not-for-profit-financial-statements.net-asset-classes.card-example": 2,
+        "far-not-for-profit-financial-statements.net-asset-classes.card-matters": 2,
+        "far-not-for-profit-financial-statements.net-asset-classes.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.expenses-column",
+      "hash": "ab75a6caab52",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-column.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things happen when the NFP awards the scholarships, and the statement of activities shows both.\n\n**The restriction is satisfied.** The donor asked for scholarships, and students now have them. The $25,000 no longer has a limit on it, so it is reclassified from net assets with donor restrictions to net assets without. The line is called **net assets released from restrictions**. It is negative in one column and positive in the other, so it adds to zero.\n\n**The money is spent.** The $25,000 expense goes in the without donor restrictions column, right beside the release. The two offset each other there.\n\nExpenses all sit in one column for a reason. By the time restricted money has been spent as the donor asked, the restriction has been met, so the resources used up are no longer restricted. One column also shows the full cost of running the NFP in one place.\n\nThe release is not revenue. The gift was already recognized, in full, as revenue with donor restrictions when it was received. Counting the release as new income would record the same gift twice.\n\nA time restriction is released in the same way when the time passes, even though no expense may appear with it.\n\nWatch for exam choices that put the expense in the restricted column because the money came from a restricted gift. The source of the money decides where the contribution was reported. It does not decide where the expense goes.",
+          "followups": [
+            "Can the NFP ever skip the release step?",
+            "What releases a gift restricted to buying a building?",
+            "Is spending from an endowment's income also a release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-column.card-example.v2",
+          "preset": "card-example",
+          "text": "Bruin Community Foundation receives $80,000 restricted to after-school tutoring. It spends $30,000 on tutors this year.\n\n| | Without donor restrictions | With donor restrictions | Total |\n|---|---:|---:|---:|\n| Contributions | $0 | $80,000 | $80,000 |\n| Released from restrictions | 30,000 | (30,000) | 0 |\n| Tutoring expense | (30,000) | 0 | (30,000) |\n| **Change in net assets** | **$0** | **$50,000** | **$50,000** |\n\n1. The whole gift is restricted revenue this year, spent or not.\n2. Spending $30,000 on tutors meets that much of the restriction, so $30,000 is released.\n3. The expense sits beside the release, and the first column nets to zero.\n4. The $50,000 left in the second column is the tutoring money still to be spent.\n\n**Change one fact.** Bruin spends $95,000 on tutoring instead. Only $80,000 can be released, because that is all the donor gave. The first column shows a release of $80,000 and an expense of $95,000, a decrease of $15,000. Bruin paid the extra from its own unrestricted resources.",
+          "followups": [
+            "What happens when Bruin spends the other $50,000 next year?",
+            "Where does tutoring go in the functional analysis?",
+            "Could Bruin report part of this gift directly as unrestricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.expenses-column.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Donors want to see that a restricted gift was spent as they asked, and managers want one column that shows what the organization cost to run. Reporting every expense in one column, with a release beside it, gives both.\n\nSuppose Koala Learning Center spends $25,000 of scholarship money and records the expense but forgets the release.\n\n- **Without donor restrictions** is $25,000 too low. The center seems to have run a shortfall, though the gift paid for the scholarships.\n- **With donor restrictions** is $25,000 too high. The donor reads that the money is still waiting, when students already have it.\n\nTotal net assets are correct, so nothing flags the error. The donor may hold back next year's gift because the last one looks unspent. The board may cut a program to close a gap that does not exist.\n\nReporting the expense in the restricted column does a different kind of damage. That column would end at the right balance, but anyone adding up the cost of running the center would come out $25,000 short. A grantor would then compare it with other charities on a cost figure that left out part of the work.",
+          "followups": [
+            "Does a release change total net assets?",
+            "Does depreciation go in the same column?",
+            "How is the restricted balance explained in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.expenses-column.card-plain": 1,
+        "far-not-for-profit-financial-statements.expenses-column.card-example": 2,
+        "far-not-for-profit-financial-statements.expenses-column.card-matters": 3,
+        "far-not-for-profit-financial-statements.expenses-column.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.restriction-met-same-period",
+      "hash": "7e53ec24f2dd",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.restriction-met-same-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A restricted gift normally takes two steps. It goes into the column with donor restrictions as revenue, and it moves out as a release when the NFP does what the donor asked. If both happen in the same reporting period, the reader sees the same money enter a column and leave it again.\n\nThe option lets the NFP go straight to the end result. It reports the contribution as revenue without donor restrictions, in the column where the related expense already sits. No release appears, because nothing was ever placed in the restricted column.\n\nSeveral things do not change:\n\n- total contribution revenue\n- total expenses\n- the year-end balance of either class, since the gift would have left the restricted column by then anyway\n\nThree conditions go with it:\n\n- **The restriction must be met in the same period.** Any part still unmet at year-end is reported with donor restrictions as usual.\n- **The policy is applied consistently.** An NFP may not use it for one gift and skip it for the next to suit the year.\n- **The policy is disclosed**, so a reader knows why few releases appear.\n\nIt is a choice, not a requirement. An exam question may say whether the NFP made the election. If it says so, the contribution goes directly to the class without donor restrictions. If it does not, use the ordinary two steps. Never treat the option as permission to delay the revenue.",
+          "followups": [
+            "What are net assets released from restrictions?",
+            "When is a restricted pledge recognized as revenue?",
+            "Can the option apply to a gift for equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.restriction-met-same-period.card-example.v2",
+          "preset": "card-example",
+          "text": "In March, Polar University receives $12,000 restricted to emergency grants for students. By June it has awarded all of it.\n\n| | Elected | Not elected |\n|---|---:|---:|\n| Contributions without donor restrictions | $12,000 | $0 |\n| Contributions with donor restrictions | 0 | 12,000 |\n| Released into the unrestricted column | 0 | 12,000 |\n| Grant expense | (12,000) | (12,000) |\n| **Restricted net assets left at year-end** | **$0** | **$0** |\n\n1. Contribution revenue is $12,000 in both cases.\n2. The expense is in the unrestricted column in both cases.\n3. The only difference is the path: one line under the election, a contribution and a release without it.\n\n**Change one fact.** By year-end the university has awarded only $9,000. The other $3,000 has not met its restriction, so it stays with donor restrictions under either policy. With the election, the statement shows $9,000 of contributions directly without donor restrictions and $3,000 with them. Without it, all $12,000 enters the restricted column and $9,000 is released.",
+          "followups": [
+            "How is the remaining $3,000 reported when it is spent?",
+            "What does the university have to disclose about its choice?",
+            "Does either method change the cash flow classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.restriction-met-same-period.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The option saves readers from a pair of lines that cancel within the same year. The price is that two charities can do the same things and show different columns, which is why the policy must be consistent and disclosed.\n\nSuppose Bear Haven and Koala Relief Fund each receive $60,000 of restricted gifts and spend it all as asked in the same year. Bear Haven shows $60,000 of restricted contributions and a $60,000 release. Koala made the election, so it shows $60,000 of contributions without donor restrictions and no release. A donor who misses the policy note could decide that nobody trusts Koala with restricted gifts, or that its general support is $60,000 stronger. Neither is true.\n\nConsistency matters more. If Koala could decide gift by gift, it could send restricted gifts straight to the unrestricted line in a weak year and use the two steps in a good one. Unrestricted contributions would seem steady while general giving was falling. Total revenue would be right each year, so few readers would notice. The board and its lenders would learn about the decline a year or two late.",
+          "followups": [
+            "Where do releases appear in the statement of activities?",
+            "What if the restriction is met the following year?",
+            "How do board designations differ from donor restrictions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.restriction-met-same-period.card-plain": 1,
+        "far-not-for-profit-financial-statements.restriction-met-same-period.card-example": 2,
+        "far-not-for-profit-financial-statements.restriction-met-same-period.card-matters": 2,
+        "far-not-for-profit-financial-statements.restriction-met-same-period.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.functional-expense-drill",
+      "hash": "c035f08b9d27",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.functional-expense-drill.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask what each cost does for the organization, and the category follows.\n\n- **Program services** carry out the mission itself. The clinic exists to treat patients, and nurses do that directly.\n- **Management and general** keeps the organization running as a whole. The accountant treats no one, but no clinic lasts long without records, payroll, and a budget. Human resources and the executive office belong here too.\n- **Fundraising** brings in contributions. The mailing asks for the next gift, so it belongs here even though the money raised will pay nurses.\n\nThe last two together are called **supporting services**. The word does not mean wasteful or optional. It means that the cost helps the mission indirectly.\n\nThree things people get wrong:\n\n- **What the money will pay for does not count.** A grant writer's salary is fundraising, because the job is to raise money, even when the grant funds a program.\n- **The job title does not decide.** The work does. When a person or a building serves more than one function, the cost is split among them.\n- **The kind of cost does not decide either.** All three costs here could be salaries by nature and still fall in three different functions.\n\nA mailing can sometimes be split between program and fundraising. That happens only when it also teaches people something and passes three tests on purpose, audience, and content. A plain request for donations never does.",
+          "followups": [
+            "What do the purpose, audience, and content tests require?",
+            "Where does the cost of a gala dinner go?",
+            "Which net asset column shows all of these expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.functional-expense-drill.card-example.v2",
+          "preset": "card-example",
+          "text": "Sort four of this year's costs at Bear Haven, an animal shelter:\n\n1. **Veterinarian's salary, $70,000: program.** Treating animals is the mission.\n2. **Dog food, $20,000: program.** It cares for the animals directly.\n3. **Executive director's salary, $90,000: management and general.** The director runs the whole shelter.\n4. **Grant writer's salary, $45,000: fundraising.** The job is to bring in money.\n\nProgram services are $70,000 + $20,000 = $90,000 out of a total of $225,000, or 40%. The grant writer is the one people misplace. The grants may pay the veterinarian, but the writer's own work is raising funds.\n\n**Change one fact.** The veterinarian spends a fifth of the year running the office while a manager is on leave. The cost follows the work, so $70,000 × 1/5 = $14,000 moves to management and general and $56,000 stays in program services. Program services fall to $76,000, or about 34% of the same total. The salary did not change, and neither did the change in net assets.",
+          "followups": [
+            "How would these four costs look sorted by nature?",
+            "Where would promoting a benefit gala go?",
+            "Is rent on the shelter building all program expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.functional-expense-drill.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Many donors compare charities by the share of spending that goes to programs. That makes the sorting valuable, and it makes a generous label tempting.\n\nSuppose Kodiak Free Clinic spends $400,000 in all: $280,000 on patient care, $60,000 on its accountant, and $60,000 on fundraising. It reports the accountant's salary as a program cost.\n\n- Program services read $340,000 instead of $280,000, so the share looks like 85% rather than 70%.\n- Management and general is understated by $60,000, and here it reads zero.\n- Total expenses and the change in net assets are both correct.\n\nNo patient received anything more. Yet donors who pick by percentage now prefer Kodiak to a clinic that spends 75% on care and says so honestly. Their gifts go to the wrong place.\n\nThe clinic's own board is misled as well. It thinks the office costs nothing, so it never asks whether $60,000 is reasonable. And when a grantor visits and asks who keeps the books, the clinic has to explain why its overhead was missing. That costs more trust than an honest 70% would have.",
+          "followups": [
+            "Where must the functional analysis be presented?",
+            "What does the natural classification add?",
+            "Can a mailing ever count partly as program?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.functional-expense-drill.card-plain": 1,
+        "far-not-for-profit-financial-statements.functional-expense-drill.card-example": 2,
+        "far-not-for-profit-financial-statements.functional-expense-drill.card-matters": 2,
+        "far-not-for-profit-financial-statements.functional-expense-drill.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.joint-cost-criteria",
+      "hash": "0728c11d92cc",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.joint-cost-criteria.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One mailing can do two jobs: teach people something and ask them for money. The NFP would like to call most of the cost a program expense, because donors prefer that to fundraising. The three criteria make it prove that the program side is real.\n\n- **Purpose.** The activity must help accomplish the mission. It has to call for a specific action, such as \"read to your child every day.\" Asking for a gift is not such an action.\n- **Audience.** The people reached must need the message or be able to act on it. If they were chosen mainly because they are likely to give, such as a list of past donors, the criterion fails, unless they were also chosen for their need or ability to act.\n- **Content.** The material itself must carry that call to action and support the mission.\n\nIf all three are met, the NFP may allocate the joint costs between program and fundraising on a reasonable basis. If even one fails, the whole cost is fundraising, including the part that taught something.\n\nThat all-or-nothing result is the point to know best for the exam. A question may describe a mailing whose text is 80% educational but that went only to major donors. The tempting answer splits the cost 80 and 20. The right answer is no split at all.\n\nA mailing that only asks for money is simply a fundraising cost, so no allocation question comes up.",
+          "followups": [
+            "What does a reasonable allocation look like in numbers?",
+            "Is \"learn more about our work\" a specific action?",
+            "Does the split change the total change in net assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.joint-cost-criteria.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly Wildlife Fund spends $50,000 on leaflets that tell people to lock up their trash so bears stay wild. The leaflets also ask for gifts. It sends them to every household near the forest.\n\n1. **Purpose.** Locking up trash is a specific action that helps the mission. Met.\n2. **Audience.** These households have the bears and the trash cans, so they can act on the message. Met.\n3. **Content.** The leaflet explains what to do and why. Met.\n4. **Split the cost.** If 70% relates to the safety message, program expense is $50,000 × 70% = **$35,000** and fundraising is **$15,000**.\n\n**Change one fact.** Grizzly sends the same leaflet only to its biggest past donors, who live in distant cities. They were picked because they give, and they have no bears at their trash cans. The audience criterion fails, so all **$50,000** is fundraising. The words on the page did not change, and purpose and content cannot rescue the allocation.",
+          "followups": [
+            "What if the leaflet had no donation request?",
+            "Could past donors who live near the forest qualify?",
+            "Where does the $15,000 appear in the analysis by nature?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.joint-cost-criteria.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Without a strict rule, any appeal letter could carry a health tip and become a program cost. Donors who choose charities by how little they spend on fundraising would then be choosing by who stretches the label furthest.\n\nSuppose Panda Health Fund spends $1,000,000 this year, including a $200,000 mailing that went only to past donors. The mailing fails the audience criterion, but the fund reports 60% of it, $120,000, as program expense.\n\n- Fundraising is understated by $120,000.\n- Program services are overstated by $120,000.\n- Total expenses, the change in net assets, and cash are all correct.\n\nIf honest program spending was $700,000, the fund shows $820,000, so 82% seems to reach the mission instead of 70%. A family foundation with a 75% minimum approves a grant it would have refused. The next charity on its list, which followed the rule, goes without.\n\nLosing the whole split over one failed criterion makes stretching the rule a poor bet. It also gives managers a reason to plan the audience and the message before the mailing goes out, not after the bill arrives.",
+          "followups": [
+            "What else does fundraising expense normally include?",
+            "What is an example of failing the content criterion?",
+            "How do readers check the split by nature?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.joint-cost-criteria.card-plain": 1,
+        "far-not-for-profit-financial-statements.joint-cost-criteria.card-example": 2,
+        "far-not-for-profit-financial-statements.joint-cost-criteria.card-matters": 2,
+        "far-not-for-profit-financial-statements.joint-cost-criteria.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.nfp-cash-flow-sort",
+      "hash": "a163830d2395",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An NFP uses the same three sections as a business, and most receipts sort the same way. The gifts need extra thought.\n\n**Operating** holds the cash that keeps the mission going: fees for services, contributions without donor restrictions, and contributions that donors restrict to current operations. Interest and dividends received go here too, unless a donor restricted that income to a long-term purpose.\n\n**Investing** holds purchases and sales of investments and equipment. The full proceeds of a sale go here, not only the gain, because the section reports cash and not profit.\n\n**Financing** holds borrowing and one kind of gift: cash that donors restrict to a long-term purpose, meaning an endowment or a long-lived asset such as a building. A gift seems like income, so why financing? The donor said to keep the principal permanently, so that money will never pay a salary. It strengthens the NFP for the long run, much as an owner's investment strengthens a company.\n\nSo \"restricted\" alone does not decide the section. A gift restricted to this year's tutoring program is operating. The limit must come from a donor, and it must be for an endowment or a long-lived asset.\n\nAn exam question may rely on two mistakes. One puts every contribution in operating because contributions are revenue. The other sends every restricted gift to financing. Ask what the donor wants the cash used for, and the section follows.",
+          "followups": [
+            "What if the board set aside the unrestricted gifts?",
+            "Where does an NFP report buying equipment?",
+            "How does the indirect method treat the endowment gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Operating.** Add the cash tied to running the NFP. Neither amount carries a long-term limit from a donor: $50,000 of unrestricted gifts + $20,000 of service fees = **$70,000**.\n2. **Investing.** Selling investments brought in **$30,000**. All of the proceeds go here, whatever gain or loss was made, because this statement follows the cash.\n3. **Financing.** Donors restricted $100,000 to the endowment, which must be kept, so it is a financing inflow of **$100,000**.\n4. **Check the total.** $70,000 + $30,000 + $100,000 = $200,000. That equals all the cash received ($50,000 + $20,000 + $100,000 + $30,000), so nothing was left out or counted twice.\n\nAn easy mistake is to put every gift in operating because all contributions are revenue. That gives $50,000 + $20,000 + $100,000 = $170,000 of operating cash, which is $100,000 too high, and leaves financing at zero. The check in step 4 will not catch it, since the total is still $200,000. Look at each gift and ask whether a donor tied it to an endowment or a long-lived asset.",
+          "followups": [
+            "What if the investments were sold at a gain?",
+            "Would a bank loan go in the same section?",
+            "What if the service fees had not been collected yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Operating cash flow tells a lender whether an organization can pay its way in an ordinary year. Money that must be kept forever says nothing about that, so it belongs somewhere else.\n\nSuppose the NFP reports all its gifts as operating. Operating cash reads $170,000 instead of $70,000. It pays $60,000 a year on its debts, so the bank believes that operations cover the payments almost three times over. The true cover is barely more than one. If the bank lends enough to add another $30,000 of yearly payments, the NFP owes $90,000 a year against $70,000 of operating cash, and it may not touch the endowment to make up the rest.\n\nThe trend goes wrong as well. In Year 2 no endowment gift arrives, and operating cash is $70,000 again. The statements now show a fall of $100,000. A grantor may think the NFP is failing, when its everyday work brought in as much as before.\n\nNeither problem changes the total change in cash, so the bank reconciliation will not reveal it. Only the right sorting tells readers which cash they can expect to see again.",
+          "followups": [
+            "How is income restricted to the endowment classified?",
+            "Which gifts are disclosed as noncash activities?",
+            "Does the direct method change these classifications?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-plain": 1,
+        "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-steps": 3,
+        "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-matters": 2,
+        "far-not-for-profit-financial-statements.nfp-cash-flow-sort.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.long-term-gift-cash-flow",
+      "hash": "609aecbe90fd",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things decide the section: who set the limit, and what it is for.\n\n**Who set it.** When donors restrict money to a building, the NFP has received long-term funding that it may not use for anything else. That is a financing inflow, much like capital raised by a company. When the board sets money aside, the donors gave with no limit and the board made a plan. The board can cancel its plan next month and pay salaries, so the cash stays with ordinary operating receipts.\n\n**What it is for.** The donor's limit has to be for a long-term purpose: acquiring or building long-lived assets, or adding to an endowment. A donor's gift for this year's scholarships is restricted, but the purpose is current, so the cash is operating.\n\nThe same test sorts net assets. The donors' $300,000 is with donor restrictions, and the board's $100,000 is without. But the two questions do not always match. The scholarship gift is with donor restrictions and still operating.\n\nSpending the money is a separate event. When the NFP pays for the building, the payment is an investing outflow, whichever gift it came from. A question may describe the gift and the spending together to see whether you net them. Do not: the gift is one line in financing and the purchase is another in investing.\n\nRead for the word that says who decided: \"donor-restricted\" or \"board-designated\".",
+          "followups": [
+            "What if donors gave land instead of cash?",
+            "When is the donors' building restriction released?",
+            "Where do gifts of stock for a building go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar University receives four amounts in cash this year:\n\n1. **$250,000 from a donor for a science building: financing.** A donor set the limit, and a building is a long-lived asset.\n2. **$60,000 from a donor for the permanent endowment: financing.** An endowment is the other long-term purpose.\n3. **$40,000 from a donor for this year's scholarships: operating.** It is restricted, but not to a long-term purpose.\n4. **$90,000 of unrestricted gifts that the board votes to put toward the building: operating.** No donor set a limit.\n\nFinancing inflows are $250,000 + $60,000 = **$310,000**. Operating inflows are $40,000 + $90,000 = **$130,000**.\n\n**Change one fact.** Before giving, the donors of the $90,000 write that it must be used for the building. The board vote no longer matters, because the limit now comes from donors. The $90,000 moves to financing, which rises to $400,000, and operating falls to $40,000. Total cash received is $440,000 either way.",
+          "followups": [
+            "Where is the later spending on the building shown?",
+            "How does the indirect method treat the $310,000?",
+            "Which net asset class holds each of the four gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Only a donor can put money out of an NFP's reach. If a board vote could move cash between sections, the board could shape its own operating cash flow by changing a label.\n\nThe more tempting error goes the other way. Suppose Bear Haven runs a two-year building campaign that brings in $300,000 a year from donors, on top of $100,000 of ordinary operating cash. It reports the campaign gifts as operating.\n\n- **Years 1 and 2** show $400,000 of operating cash each, four times the true amount.\n- **Year 3**, after the campaign ends, shows $100,000.\n\nA bank that saw the first two years made a loan with payments of $150,000 a year. The payments were never affordable, because the campaign money could be spent only on the building. In Year 3 the shelter falls behind, and the statements make it look as if operations collapsed, though nothing about daily work changed.\n\nWith the gifts in financing, all three years show $100,000 of operating cash, and the bank would have seen the limit from the start.",
+          "followups": [
+            "Where are board designations disclosed?",
+            "What if part of the campaign came in as pledges?",
+            "Is interest earned on the campaign money operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-plain": 1,
+        "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-example": 2,
+        "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-matters": 2,
+        "far-not-for-profit-financial-statements.long-term-gift-cash-flow.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.indirect-method-nfp",
+      "hash": "e99ce107e422",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.indirect-method-nfp.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The indirect method asks how much of the $500,000 increase came in as cash from running the organization. It starts with the change in total net assets, the NFP's counterpart to net income, and takes out whatever does not belong.\n\nEach kind of adjustment has its own reason:\n\n- **Noncash expenses.** Depreciation lowered net assets, but no cash left, so it is added back.\n- **Investment gains.** An unrealized gain raised net assets on paper only, so it is subtracted. A realized gain is subtracted too, because the full sale proceeds already appear in investing activities. Losses are added back.\n- **Gifts restricted to long-term purposes.** This cash is real, but it is reported in financing activities, so it comes out of operating. This is the adjustment a business never has.\n- **Gifts of noncash assets.** Donated equipment raised net assets without any cash, so it is subtracted and disclosed as a noncash activity.\n- **Working capital.** Changes in receivables, payables, and similar items adjust the figure just as they do for a business.\n\nThe starting point is the change in **total** net assets, both classes together. Starting with one class would leave out revenue that the other class recorded.\n\nOn the exam, sort the adjustments by the question \"did cash move, and if so, does another section report it?\" Depreciation and unrealized gains fail the first half. The endowment gifts fail the second.",
+          "followups": [
+            "What would an increase in pledges receivable do here?",
+            "How are donated securities sold right away classified?",
+            "Can an NFP use the direct method instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.indirect-method-nfp.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start with the change in total net assets**, both classes together: $500,000. It is the NFP's counterpart to net income.\n2. **Add back depreciation.** It reduced net assets without using cash: $500,000 + $80,000 = $580,000.\n3. **Subtract the unrealized gains.** They raised net assets, but nothing was sold and no cash came in: $580,000 - $30,000 = $550,000.\n4. **Subtract the endowment gifts.** The cash is real, but donors restricted it to a long-term purpose, so it is reported in financing activities: $550,000 - $200,000 = **$350,000**.\n\nAn easy mistake is to stop at step 3, because the endowment cash did arrive. That gives **$550,000**, which is $200,000 too high. If the gifts are also listed in financing, the same cash is counted twice and the three sections no longer add up to the change in cash.\n\nA sign error on the gains is another one to watch. Adding the $30,000 instead of subtracting it gives $410,000, which is $60,000 too high.",
+          "followups": [
+            "Why start with total net assets, not one class?",
+            "What if the gains had been realized?",
+            "What if the NFP had received donated equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.indirect-method-nfp.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The change in net assets counts everything that made the organization better off, including gifts it must keep and gains on paper. A board that plans its spending from that figure can promise money it does not have.\n\nHere net assets rose by $500,000. Suppose the board of this NFP votes for $450,000 of new programs, thinking that leaves a margin of $50,000. Operations brought in only $350,000 of cash. Another $200,000 must stay invested, and the $30,000 of gains could vanish by spring. The new programs are $100,000 more than operations produced. The NFP then cuts staff in midyear, or is tempted to borrow from the endowment, which its donors never allowed.\n\nThe reconciliation exists to show that gap. It walks from the figure in the statement of activities to the cash from operations, one reason at a time, so a reader can see which part was real, which part was restricted, and which part was paper.\n\nSkipping the endowment step defeats it. Operating cash would read $550,000, and a lender would think the NFP could carry far more debt than it can.",
+          "followups": [
+            "What does the statement disclose about noncash gifts?",
+            "Where does the $200,000 appear instead?",
+            "Why can investment gains not go in other comprehensive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.indirect-method-nfp.card-plain": 1,
+        "far-not-for-profit-financial-statements.indirect-method-nfp.card-steps": 3,
+        "far-not-for-profit-financial-statements.indirect-method-nfp.card-matters": 2,
+        "far-not-for-profit-financial-statements.indirect-method-nfp.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.nfp-investment-return",
+      "hash": "fd6bf8208348",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-investment-return.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A business can keep some bond price changes out of net income, in other comprehensive income, until it sells the bonds. An NFP has no such place. When its bonds rise or fall in value, the change goes into the statement of activities in that period, sold or not.\n\n**What is measured this way.** NFPs carry debt securities, and equity securities with readily determinable fair values, at fair value, with limited exceptions such as equity method investments. The labels that businesses use for debt securities, such as available for sale, do not change where an NFP reports its gains.\n\n**What \"net\" means.** Investment return combines interest, dividends, and realized and unrealized gains and losses, less two kinds of cost: fees paid to outside managers, and the direct costs of the NFP's own staff who manage the investments. Showing the return before fees, with the fees among the expenses, is not allowed.\n\n**Which column.** The return is without donor restrictions unless a donor or the law limits its use. A donor who creates a scholarship endowment restricts the return as well as the principal, so that return goes in the restricted column. Income on the NFP's own reserves does not.\n\nExam questions tempt you with other comprehensive income, since that is the right answer for a business's available-for-sale bonds. The other tempting choice reports nothing until the bonds are sold.",
+          "followups": [
+            "How are losses on an endowment classified?",
+            "Do unrealized gains affect operating cash flow?",
+            "What if the board, not a donor, limits the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-investment-return.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar University owns bonds with no donor restriction. During the year they pay $8,000 of interest and rise in value from $200,000 to $206,000. An outside manager charges $1,000.\n\n1. **Interest:** $8,000.\n2. **Unrealized gain:** $206,000 - $200,000 = $6,000. It counts though nothing was sold.\n3. **Expenses:** subtract the manager's $1,000.\n4. **Net investment return:** $8,000 + $6,000 - $1,000 = **$13,000**, without donor restrictions.\n\nKodiak Co., a business holding the same bonds as available for sale, would report the $6,000 in other comprehensive income. The university has none, so the interest, the gain, and the fee meet in its statement of activities.\n\n**Change one fact.** The bonds fall to $195,000 instead. The unrealized loss is $5,000, so the return is $8,000 - $5,000 - $1,000 = $2,000. The university received the same $8,000 of cash interest, but net assets grew by only $2,000.",
+          "followups": [
+            "What if a donor restricted the income to scholarships?",
+            "Are the university's own staff costs netted too?",
+            "What happens when the bonds are finally sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.nfp-investment-return.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Investment results can be large next to an NFP's gifts and fees, so a reader needs to see all of them, in one place and after costs.\n\nSuppose Bear Haven holds $1,000,000 of bonds that fall to $950,000 during the year. The treasurer leaves the $50,000 loss out because nothing was sold. Investments and net assets are both $50,000 too high. The board, looking at that total, approves $50,000 of kennel repairs. When it sells bonds to pay for them, it finds that the money had been lost months earlier. Donors who asked how the reserve was doing were told that all was well.\n\nShowing the return before fees misleads in a quieter way. Two shelters each earn $60,000 before costs. One pays its manager $5,000 and the other pays $25,000. If both reported $60,000, no donor or board member would ask why one keeps $55,000 and the other only $35,000. The net figure raises the question by itself.\n\nReporting everything in the statement of activities does make the year's result jump around with the markets. That is the price of showing what the organization actually has.",
+          "followups": [
+            "How are equity securities treated by an NFP?",
+            "Which costs count as direct internal investment expenses?",
+            "How does the indirect method treat an unrealized loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.nfp-investment-return.card-plain": 1,
+        "far-not-for-profit-financial-statements.nfp-investment-return.card-example": 2,
+        "far-not-for-profit-financial-statements.nfp-investment-return.card-matters": 2,
+        "far-not-for-profit-financial-statements.nfp-investment-return.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.underwater-endowment",
+      "hash": "f36fee51c278",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-endowment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A donor gave $400,000 to be kept permanently. The market fell, and the fund now holds $370,000, less than went in. That shortfall is what \"underwater\" means.\n\n**What to compare.** Set the fund's fair value against the original gift, or against the amount the donor or the law requires to be maintained if that is different. The fund is underwater if fair value is the lower one. A fund can lose money in a year and still not be underwater, if earlier gains left it above the original gift.\n\n**Whose loss it is.** The investments belong to the donor's fund, so the fund bears the loss. The class with donor restrictions goes down by $30,000. The NFP's general resources do not shrink, and nothing is moved over to fill the gap.\n\n**Where the fund stays.** Falling below the gift does not end the donor's restriction. The whole $370,000 remains with donor restrictions.\n\n**What readers are told.** The notes give the fair value of the underwater funds, the original gifts or the amounts to be maintained, the total shortfall, and the board's policy on spending from such funds.\n\nThe trap on the exam is a choice that charges the loss to net assets without donor restrictions, on the reasoning that the NFP must make up the shortfall. Another trap puts the loss in other comprehensive income, which an NFP does not have.",
+          "followups": [
+            "What entry records the decline?",
+            "Would a board-designated endowment be treated the same?",
+            "What happens when the fund's value recovers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-endowment.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Test for underwater.** Compare fair value with the original gift: $370,000 is below $400,000, so the endowment is underwater.\n2. **Measure the loss.** $400,000 - $370,000 = **$30,000**. It is unrealized if nothing was sold, but an NFP reports it in the statement of activities either way.\n3. **Pick the class.** The investments belong to a donor-restricted fund, so the loss reduces **net assets with donor restrictions**, from $400,000 to $370,000.\n4. **Leave the other class alone.** Nothing moves over from net assets without donor restrictions, so the change there is $0.\n5. **Disclose the gap.** The notes report the $370,000 of fair value, the $400,000 gift, and the $30,000 shortfall.\n\nAn easy mistake is to charge the $30,000 to net assets without donor restrictions. The restricted class would still read **$400,000** with only $370,000 of investments behind it, and the unrestricted class would be $30,000 too low. Total net assets would be right, so the total gives no warning.",
+          "followups": [
+            "What if the donor required maintaining $420,000?",
+            "What is the journal entry for the loss?",
+            "What if the fund had earlier grown to $450,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-endowment.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A donor who gives an endowment wants it to last. An underwater fund is a sign that it might not, so the statements have to show both the loss and whose fund it hit.\n\nSuppose Koala College charges the $30,000 to net assets without donor restrictions. The restricted class still shows $400,000, and the donor believes that the gift is whole. The unrestricted class is $30,000 too low, so daily operations seem to have lost money. The college cuts a program to fix a problem that was never in its operations.\n\nNow suppose the college classifies the loss correctly but says nothing about its spending policy. It keeps paying $20,000 a year from the fund. At $370,000, that is more than 5% of what is left, and each payment makes it harder to climb back to $400,000. The students of ten years from now lose scholarships that the donor meant them to have.\n\nThe disclosures speak to that risk. Fair value, the original gift, the gap, and the policy on spending together let a donor ask the right question: is the college protecting the fund, or using it up?",
+          "followups": [
+            "How is ordinary return on an endowment classified?",
+            "Does an underwater fund stop being a permanent endowment?",
+            "What is a quasi-endowment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.underwater-endowment.card-plain": 1,
+        "far-not-for-profit-financial-statements.underwater-endowment.card-steps": 3,
+        "far-not-for-profit-financial-statements.underwater-endowment.card-matters": 3,
+        "far-not-for-profit-financial-statements.underwater-endowment.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.endowment-return-two-steps",
+      "hash": "868680cded59",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-return-two-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two different people hold a key to this money. The board has one, and the donor has the other.\n\n**The board's key is the appropriation.** An endowment is meant to last, so its return does not become spendable by being earned. The board decides how much may leave the fund this year. In most states, the law on institutional funds treats the return as restricted until the board makes that decision, even if the gift agreement never mentions gains.\n\n**The donor's key is the purpose.** The donor said that the return is for scholarships. An approved amount that is still in the bank has helped no student yet, so it is not released. The awards themselves meet the purpose, one dollar at a time.\n\n**What the unspent part is.** The $8,000 has left the endowment in one sense: the board has approved it for spending. It is still in net assets with donor restrictions, now waiting for a purpose alone. If it goes to scholarships next year, it is released next year, with no new vote needed.\n\n**Which amount decides.** The release can never be more than what has passed both steps. If the college had awarded $35,000 of scholarships, the release from this appropriation would stop at $30,000, and the other $5,000 would come from other resources.\n\nPeople often mix this up with a board-designated endowment. There, no donor holds a key, so nothing is ever released.",
+          "followups": [
+            "What if the board appropriates for next year?",
+            "How is the endowment's return classified when earned?",
+            "What happens to return that is never appropriated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-return-two-steps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Look for a purpose.** The donor gave the return to scholarships, so an appropriation by itself does not release it.\n2. **Take the amount that passed the first step.** The board appropriated **$30,000**.\n3. **Take the amount that passed the second step.** The NFP spent **$22,000** of that on scholarships.\n4. **Release what has passed both.** That is **$22,000**. It goes down in net assets with donor restrictions and up in net assets without.\n5. **Account for the rest.** $30,000 - $22,000 = **$8,000**. It stays with donor restrictions, and it needs only the spending, not another vote.\n6. **Compare the case with no purpose.** The first step would then be the last one, and all $30,000 would be released.\n\nThe mistake to avoid is stopping at the board's vote. Releasing $30,000 would put $8,000 in net assets without donor restrictions, as if Koala College or any other NFP could spend it on heating bills, while the donor's students are still owed it.",
+          "followups": [
+            "What if $35,000 were spent on scholarships?",
+            "When is the other $8,000 released?",
+            "What entry records the $22,000 release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-return-two-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An endowment donor gives up control of the money for good. The two steps are what the donor gets in return: a board that thinks before it spends, and a purpose that is honored.\n\nSuppose Polar University releases an appropriation of $30,000 for scholarships as soon as the board votes, though only $22,000 has been awarded. The $8,000 is now in net assets without donor restrictions. In June, the finance office looks for money to cover a gap in the travel budget and finds $8,000 that seems free. It is spent on airfare. No rule was broken on purpose, because the statements themselves said that the money was available. Two students who could have had $4,000 each get nothing.\n\nThe other step can be missed too. If the university releases return as it is earned, a strong year in the market puts a large amount in the spendable class. The board spends it, the next year is weak, and the fund has nothing saved to carry the scholarships through.\n\nDonors notice both. Many ask each year what their endowment earned, what was appropriated, and what it paid for, and the answers should agree with the statements.",
+          "followups": [
+            "How do boards set a spending rate?",
+            "What does the note on endowments show?",
+            "What law governs most endowments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.endowment-return-two-steps.card-detail": 1,
+        "far-not-for-profit-financial-statements.endowment-return-two-steps.card-steps": 1,
+        "far-not-for-profit-financial-statements.endowment-return-two-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.endowment-spending-next-year",
+      "hash": "72ef46337abd",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-spending-next-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Boards usually approve a budget before the year starts. If the return were released on the day of the vote, it would land in one year, and the costs that it is meant to pay for would land in the next.\n\n**The rule goes by the period, not by the vote.** An approval to spend counts as an appropriation when the board gives it, unless it is for a future period. In that case, the appropriation is considered to happen when the period is reached. A vote in November for a year that starts on January 1 is an appropriation on January 1.\n\n**What the statements show in between.** At December 31, the approved amount is still part of the endowment's return, in net assets with donor restrictions. No liability is recorded. The board has made a plan with the NFP's own fund, and it owes nothing to anybody.\n\n**What happens in the new year.** If the donor named no purpose, the full amount is released when the year begins. If the donor did name one, the appropriation is only the first step, and the amount is released as it is spent on the purpose.\n\nTwo dates are easy to confuse with this one. The date of the vote matters only when it approves spending for the current period. And the date when cash is taken out of the investments never matters: moving money from a brokerage account to a bank account changes no restriction.",
+          "followups": [
+            "What if the board's vote covers two years?",
+            "What releases return that has a donor's purpose?",
+            "Does the approved amount appear in the liquidity note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-spending-next-year.card-example.v1",
+          "preset": "card-example",
+          "text": "In November, Year 1, the board of Bruin Community Foundation approves spending $24,000 of a permanent endowment's return in Year 2, which starts on January 1. The donor named no purpose for the return.\n\n- **Year 1:** nothing is released. The $24,000 is still in net assets with donor restrictions at December 31, along with the rest of the unspent return.\n- **January 1, Year 2:** the period begins, so the $24,000 is appropriated. No purpose has to be met, and all of it is released:\n\n```journal\nJan 1, Year 2\nDr. Net assets with donor restrictions[e] 24,000\nCr. Net assets without donor restrictions[e] 24,000\n```\n\nNow change one fact: the donor limited the return to reading classes, and Bruin spends $18,000 on them in Year 2. The appropriation still happens on January 1, but it releases nothing by itself. The release for Year 2 is $18,000, as the classes are paid for, and $6,000 stays with donor restrictions at the end of the year.",
+          "followups": [
+            "What if the vote had been for Year 1 itself?",
+            "What if Bruin spent the $24,000 in December, Year 1?",
+            "How would the endowment note show the $24,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.endowment-spending-next-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps a year's support beside the costs that it supports. Without it, a board could move results from one year to another by choosing the date of a meeting.\n\nSuppose Koala College votes in November, Year 1, to use $200,000 of endowment return in its Year 2 budget, and releases it on the day of the vote. Year 1 now shows an extra $200,000 in net assets without donor restrictions. The year looks like a success, and the trustees approve a pay raise on the strength of it. Year 2 then has the costs and none of the release. It shows a deficit of about the same size, and a program is cut to repair it. Over the two years together, nothing was wrong. In each one, the reader was misled.\n\nIt could also be done on purpose. A college that expects to miss a loan's required balance at December 31 could call a meeting and vote next year's spending early.\n\nCounting the appropriation from the day the new year begins takes the date of the meeting out of it. A vote in October, November, or December gives the same statements.",
+          "followups": [
+            "What is a typical endowment spending policy?",
+            "How does the endowment note show appropriations?",
+            "How do readers learn about approved spending?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.endowment-spending-next-year.card-detail": 1,
+        "far-not-for-profit-financial-statements.endowment-spending-next-year.card-example": 1,
+        "far-not-for-profit-financial-statements.endowment-spending-next-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.donor-vs-board-endowment",
+      "hash": "023a5f60aeec",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both kinds of fund look the same from outside: money kept invested so that the return can support the organization year after year. The class of net assets asks a different question, which is who decided that it must be kept.\n\n**A donor decided.** The NFP accepted the gift on terms that it cannot change by itself. The gift is restricted for good. The return is restricted for a time, because it belongs to the same fund. It becomes free only when the board appropriates an amount and the NFP meets any purpose that the donor set. Until then, gains and losses alike are reported with donor restrictions.\n\n**The board decided.** The money had no restriction when it came in, and setting it aside added none. The board that made the rule can undo it at the next meeting. So the principal, the return, and any losses are all without donor restrictions. This fund is often called a **quasi-endowment**.\n\n**What follows for spending.** Taking money from the donor's fund shows up as net assets released from restrictions. Taking it from the board's fund shows up nowhere in the statement of activities but in the expense that it pays for.\n\n**One rare mix.** A board may put donor-restricted gifts that it cannot spend soon into its own fund. Those gifts keep the donor's restriction. The label on the fund never removes it.",
+          "followups": [
+            "Can a board-designated endowment be underwater?",
+            "How does the note show the two kinds?",
+            "Is board-designated money available for general expenditures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar University has two endowments invested together: $600,000 from a donor, for library books, and $400,000 that the board set aside from its own surplus. In Year 1, both earn 5%.\n\n- **Donor's fund:** $600,000 × 5% = $30,000 of return **with** donor restrictions.\n- **Board's fund:** $400,000 × 5% = $20,000 of return **without** donor restrictions.\n\nThe board then takes $12,000 from each fund, and the university spends all of it on library books.\n\n- From the donor's fund, $12,000 is appropriated and has met the purpose, so **$12,000 is released**.\n- From the board's fund, nothing is released, because the $12,000 was never restricted.\n\nThe book costs, $24,000, are in the without donor restrictions column either way.\n\nNow change one fact: the investments lose 5%. The donor's fund reports a $30,000 loss with donor restrictions, and the board's fund a $20,000 loss without. A loss follows the fund just as a gain does, and neither class makes up the other's.",
+          "followups": [
+            "What are the two funds worth after the spending?",
+            "What if the donor had named no purpose?",
+            "How is the return shown net of expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader wants to know how much an NFP could use tomorrow if it had to. The split between a donor's fund and a board's fund is a large part of the answer.\n\nSuppose Grizzly Wildlife Fund has a $1,000,000 board-designated endowment, and a new treasurer reports it and its return with donor restrictions, because it is \"the endowment.\" The class without donor restrictions is $1,000,000 too low. After a wildfire, the fund needs $300,000 at once. Its managers read the statements, conclude that nearly everything is tied up by donors, and borrow the money at a high rate. The board could have used its own fund after a single vote.\n\nThe opposite mistake is worse. Suppose the return on a donor's endowment is reported as free money. The managers spend it on the wildfire. The donor's fund was for training rangers, and its return had not been appropriated for anything. The fund has now broken the terms of the gift and perhaps state law, and it has to put the money back.\n\nOne mistake costs interest, and the other costs trust. Both begin with the same question left unasked: who said that this money must be kept?",
+          "followups": [
+            "What do the notes say about board designations?",
+            "Does the liquidity note count board-designated funds?",
+            "How is a quasi-endowment created?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-detail": 1,
+        "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-example": 1,
+        "far-not-for-profit-financial-statements.donor-vs-board-endowment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.underwater-recovery",
+      "hash": "69875390f9c8",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-recovery.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A fund that is worth less than its original gift has a hole in it, and it is natural to ask who pays to fill the hole. Under U.S. GAAP today, nobody does.\n\n**When the fund fell,** the loss was reported in net assets with donor restrictions, all of it. The NFP did not move any of its own net assets over to cover the shortfall. The class simply became smaller, like the fund.\n\n**When the fund rises,** there is nothing to pay back, since no other class ever helped. So the return is not split at the level of the original gift. The first dollars bring the fund up to the gift, the next ones take it above, and all of them came from the donor's money.\n\n**When it can leave.** The part above the gift is return like any other. The board may appropriate it, and it is released then, once any purpose of the donor's is met.\n\n**The old rule** worked differently, and older study materials may still describe it. It charged a shortfall to the unrestricted class, so the first part of a recovery was credited there. A wrong choice in a question can be built on that rule: it splits the return into two classes at the original gift.\n\nOnce the fund is worth at least the original gift, or the level that the donor or the law requires, it is no longer underwater, and it leaves that part of the notes.",
+          "followups": [
+            "How is the loss reported when a fund falls?",
+            "What if only part of the shortfall is recovered?",
+            "When can the board appropriate the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "A donor gave Grizzly Wildlife Fund $200,000 as a permanent endowment. At the end of Year 2, it is worth $180,000, so it is $20,000 underwater. In Year 3, it earns a net return of $35,000, and the board appropriates nothing.\n\n1. **New fair value:** $180,000 + $35,000 = $215,000.\n2. **Class of the return:** all $35,000 is with donor restrictions. That covers the $20,000 that refills the fund and the $15,000 above the gift.\n3. **Other class:** no change.\n4. **Underwater?** No longer, since $215,000 is more than $200,000.\n\nNow change one fact: during Year 3, the board also appropriates $10,000, and the donor named no purpose for the return. The return is still $35,000 with donor restrictions. The appropriation then releases $10,000 to the class without donor restrictions, so the restricted class rises by $25,000, and the fund ends the year at $205,000. The release comes from the board's decision, not from the recovery.",
+          "followups": [
+            "What if the return had been only $12,000?",
+            "What if the donor's purpose had not been met?",
+            "What did the notes say at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps the ups and downs of a donor's fund out of the money that the NFP runs on.\n\nSuppose Koala College has a donor's endowment that is $100,000 underwater. The next year, the markets rise, and the fund earns $150,000. The controller credits the first $100,000 to net assets without donor restrictions, as the old rule did. The college now seems to have $100,000 more to spend on anything. The president announces a new sports program. But the $100,000 is inside the donor's investment account. The board has not appropriated it, and the donor gave the fund for nursing scholarships. The program has no money behind it, and the college finds out when the first bills come.\n\nThe class with donor restrictions is wrong as well. It would show $100,000 less than the fund holds, so the donor's yearly report and the college's statements would disagree.\n\nWhen the loss and the recovery stay in one class, that class always equals the donor's fund, plus whatever other restricted gifts there are. The other class shows what the college has earned and been given for its own use, whatever the markets did.",
+          "followups": [
+            "How is a loss on a board-designated endowment reported?",
+            "How are gains on other investments classified?",
+            "What do donors see in the endowment note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.underwater-recovery.card-detail": 1,
+        "far-not-for-profit-financial-statements.underwater-recovery.card-example": 1,
+        "far-not-for-profit-financial-statements.underwater-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.spending-while-underwater",
+      "hash": "142b869a5e50",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.spending-while-underwater.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Many people assume that a permanent endowment has a floor, and that spending stops when the fund falls through it. An older uniform law came close to that rule. The present one, the Uniform Prudent Management of Institutional Funds Act (UPMIFA), does not have a floor. It asks what a careful board would do.\n\n**What the board weighs.** How long the fund should last, its purpose and the organization's, the economy, inflation, the return it expects, the organization's other resources, and its investment policy. A fund slightly under its gift, with good prospects, may bear normal spending. A fund far under it may call for less, or for a pause.\n\n**What limits the board.** The gift agreement comes first. A donor who wrote that the original gift may never be spent into has set a floor for that fund. A state may also have its own version of the act. And a board may adopt a stricter policy than the law requires.\n\n**What GAAP adds.** Accounting rules do not say whether to spend. They say how to report it. The appropriation is released from restrictions in the usual way, and it makes the shortfall bigger. The notes then give the policy, any spending under it that year, and the size of the shortfall.\n\nSo \"underwater\" describes a fund's value, and \"restricted\" describes its use. Neither word means \"frozen.\"",
+          "followups": [
+            "What amounts are disclosed for underwater funds?",
+            "What spending rates do boards choose?",
+            "Does trust law treat spending differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.spending-while-underwater.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College holds a donor's permanent endowment for nursing scholarships. The original gift was $300,000, and the fund is now worth $285,000. The gift agreement says nothing about spending when the fund is low, and the state follows UPMIFA.\n\nThe board expects the investments to return about 6% a year, or $17,100, and the college has few other funds for nursing students. It judges that $9,000 is prudent, less than its usual $13,500. The college awards the $9,000.\n\n- **Release:** $9,000 has been appropriated and has met the donor's purpose, so it is released from restrictions.\n- **Fund:** $285,000 - $9,000 = $276,000.\n- **Notes:** the fund is $24,000 underwater, and the college describes its policy and the $9,000 that it appropriated.\n\nNow change one fact: the gift agreement forbids spending while the fund is worth less than $300,000. The donor's rule comes before the board's judgment. The board appropriates nothing, and the scholarships have to be paid for in another way.",
+          "followups": [
+            "What if the board had chosen to spend $13,500?",
+            "What if the fund returns 6% next year?",
+            "Could the board use a quasi-endowment instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.spending-while-underwater.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board with an underwater fund has to choose between two groups: the people whom the fund helps now, and those whom it should help in thirty years. The law leaves the choice to the board, and the notes let others judge it.\n\nSuppose the treasurer of Bear Valley Hospital believes that spending must stop. The fund pays for a clinic for newborns, and it is 2% below its original gift after a bad quarter. The hospital closes the clinic. A year later, the markets have recovered, the nurses have found other jobs, and the clinic takes two more years to reopen. No law had asked for that.\n\nNow suppose the opposite. The board goes on spending its usual amount from a fund that is 40% below the gift, and never discusses it. Each payment takes a larger bite of what is left, and the fund may never recover.\n\nThe required note works against both. The hospital has to state its policy and what it did, so the board must have a policy to begin with. A donor who reads it can see whether the fund is being used, protected, or used up, and can ask about it in time.",
+          "followups": [
+            "What does the act ask a board to weigh?",
+            "How is the shortfall shown in the statements?",
+            "What if the gift agreement sets a floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.spending-while-underwater.card-detail": 1,
+        "far-not-for-profit-financial-statements.spending-while-underwater.card-example": 1,
+        "far-not-for-profit-financial-statements.spending-while-underwater.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.underwater-note-amounts",
+      "hash": "4ab1710a5e73",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-note-amounts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net assets with donor restrictions are reported as one amount, and a healthy fund in that amount can hide a weak one. The three amounts bring the weak ones into view.\n\n**Fair value** is what the underwater funds are worth at the balance sheet date.\n\n**The amount to be kept** is what they are measured against. It is usually the original gift, with any later gifts to the same fund. It is a different amount if the donor asked for one, such as a gift adjusted for inflation, or if the law requires one.\n\n**The difference** is the shortfall. It is not a liability, and no entry is made for it. The losses behind it are already in net assets with donor restrictions.\n\n**Fund by fund, then in total.** Each fund is tested alone, against its own terms. Only the funds that fail the test are added up. An NFP with fifty endowments and two weak ones gives three totals for the two.\n\n**Why a board's fund is left out.** Underwater means below a level that someone outside the board requires. A board-designated endowment has no such level, so a drop in its value is only a drop in its value.\n\nThe amounts come with words: the NFP's policy on spending from underwater funds, and what it did under that policy during the year. The amounts say how deep the shortfall is, and the words say what is being done about it.",
+          "followups": [
+            "What else is in the endowment note?",
+            "How is a loss on an endowment recorded?",
+            "What happens in the notes once a fund recovers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-note-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Valley Hospital has three endowments from donors at December 31, Year 1:\n\n| Fund | Original gift | Fair value |\n|---|---:|---:|\n| Nursing | $100,000 | $90,000 |\n| Research | 250,000 | 235,000 |\n| Children's care | 400,000 | 430,000 |\n\n1. **Test each fund.** Nursing is $10,000 under its gift, and Research is $15,000 under. Children's care is above its gift.\n2. **Add up the two that are underwater.** Fair value: $90,000 + $235,000 = $325,000. Original gifts: $100,000 + $250,000 = $350,000.\n3. **Give the difference:** $25,000.\n\nThe $30,000 excess in the Children's care fund does not offset anything, although the three funds together are worth more than the three gifts.\n\nNow change one fact: the Children's care fund is worth $392,000. It is $8,000 underwater, so it joins the others. The note gives a fair value of $717,000, original gifts of $750,000, and a difference of $33,000.",
+          "followups": [
+            "What if one donor required more than the gift?",
+            "What does the hospital say about its spending policy?",
+            "Which class holds the $25,000 of losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.underwater-note-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Endowments are promises made to many different donors, and an average keeps none of them. The note has to show the funds that are in trouble, even in a good year.\n\nSuppose Polar University has forty endowments, worth $20,000,000 against gifts of $18,000,000. Someone in the finance office compares the totals and concludes that nothing is underwater, so the note says nothing. In fact, three funds that were given just before a fall in the market are $400,000 short. The board keeps on spending from them at the usual rate, because nobody has told it otherwise. Five years later, one of the three can no longer pay for the professor whose salary it was given to support, and the donor's family learns of the problem from the newspaper.\n\nWith the note done properly, the $400,000 would have been in front of the board in the first year. It could have lowered the spending from those three funds and left the other thirty-seven alone.\n\nCounting a board-designated fund would mislead as well. Its decline would make the shortfall look larger, though no donor's promise is at stake and the board can use that money as it likes.",
+          "followups": [
+            "How do the statements show all endowment funds together?",
+            "Who decides whether to cut spending?",
+            "What is a board-designated endowment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.underwater-note-amounts.card-detail": 1,
+        "far-not-for-profit-financial-statements.underwater-note-amounts.card-example": 1,
+        "far-not-for-profit-financial-statements.underwater-note-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.patient-service-revenue",
+      "hash": "79aa9acc94ad",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.patient-service-revenue.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Revenue is the amount the hospital expects to be entitled to for the care it gave, not the amount on its price list. Two reductions get from one to the other.\n\n**Contractual adjustments.** Insurers have agreed to pay less than list price. The $500,000 was never owed by anyone, so it comes off first.\n\n**Implicit price concessions.** The hospital knows from experience, even as it treats people, that some of them will not pay in full. It accepts that and treats them anyway. In effect it has lowered its price for them without saying so, which is why the word is \"implicit\". The $100,000 comes off revenue too.\n\n**Bad debt expense is something else.** It arises only when the hospital did expect to be paid and the patient's ability to pay got worse after the service. A patient who loses a job a month after surgery may lead to bad debt expense. A patient the hospital never expected to pay does not.\n\n**Charity care** is left out of the computation altogether. Patients who qualify are not expected to pay anything, so there is no revenue to reduce.\n\nThe question to ask is when the doubt arose. If it existed at the time of service, it lowers revenue. If it came later, it is an expense. Exam choices are built on that difference: $1,500,000 with $100,000 of bad debt is the most tempting wrong answer here.",
+          "followups": [
+            "How does tuition with scholarships compare?",
+            "Which revenue standard covers patient revenue?",
+            "Are discounts for uninsured patients treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.patient-service-revenue.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start with gross charges** at the hospital's list prices: $2,000,000. Few patients or insurers pay this amount.\n2. **Subtract the contractual adjustments.** Insurers agreed in advance to pay less: $2,000,000 - $500,000 = $1,500,000.\n3. **Subtract the implicit price concession.** This is what the hospital did not expect to collect when it gave the care: $1,500,000 - $100,000 = **$1,400,000**.\n4. **Check for bad debt expense.** Nothing in the facts says that any patient's ability to pay got worse after the service, so bad debt expense is $0.\n\nAn easy mistake is to stop at step 2, which gives revenue of **$1,500,000**, and record $100,000 of bad debt expense. The effect on net assets is the same, but revenue and expenses are each $100,000 too high. Another mistake starts from cash collected, which is a matter for the receivable, not for revenue.",
+          "followups": [
+            "What if a patient loses their job after treatment?",
+            "How would charity care affect this computation?",
+            "What if the hospital had expected to collect the $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.patient-service-revenue.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A hospital's list prices say little about what it earns. If revenue were built on them, a hospital could look bigger by raising prices that nobody pays.\n\nSuppose this hospital reports $1,500,000 of revenue and $100,000 of bad debt expense. Net assets are right, but the hospital looks about 7% larger than it is. A lender that caps its loan at half of yearly revenue would offer $750,000 instead of $700,000, and the extra $50,000 rests on money that was never coming in.\n\nThe mistake also ruins a useful signal. Bad debt expense should tell readers that patients who could pay became unable to. Say that a factory closes in town, and bad debts from that cause rise from $10,000 to $60,000. A reader who sees them alone notices at once. Buried under $100,000 of amounts the hospital never expected to collect, the change goes from $110,000 to $160,000 and looks like ordinary noise. The board learns too late that its patients are in trouble.\n\nTaking expected shortfalls out of revenue leaves each line with one meaning: what the hospital expected to earn, and what went wrong afterward.",
+          "followups": [
+            "What is a contractual adjustment?",
+            "How does a hospital disclose its charity care?",
+            "When does a hospital record bad debt expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.patient-service-revenue.card-plain": 1,
+        "far-not-for-profit-financial-statements.patient-service-revenue.card-steps": 3,
+        "far-not-for-profit-financial-statements.patient-service-revenue.card-matters": 2,
+        "far-not-for-profit-financial-statements.patient-service-revenue.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.charity-care-reporting",
+      "hash": "e756beca5eee",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.charity-care-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Revenue means that you expect to be paid. With charity care, the hospital treats people under its policy knowing that it will not collect from them. There is no sale to report and, later, no unpaid bill to write off.\n\n**What does not appear.** No revenue, no receivable, no reduction of revenue, and no bad debt expense. The $150,000 of standard charges should not even enter the computation of patient service revenue.\n\n**What does appear.** The wages, medicine, and supplies used are in the hospital's expenses already, like the cost of any other patient. The notes then disclose the hospital's charity care policy and the **cost** of providing the care.\n\n**Why cost, not charges.** List prices usually run well above cost. A note that quoted $150,000 would make the hospital sound more generous than it was. Cost says what it gave up.\n\nThree kinds of unpaid care are easy to confuse:\n\n- **Charity care:** the hospital did not expect payment, under its policy. Never revenue.\n- **Implicit price concession:** the hospital billed the patient but expected at the time to collect less. Revenue is reduced.\n- **Bad debt:** the hospital expected payment, and the patient's ability to pay got worse later. An expense.\n\nExam choices may offer the $150,000 as revenue, as a deduction from revenue, or as bad debt expense. All three are wrong for the same reason: none of it was ever expected.",
+          "followups": [
+            "What else is deducted from gross patient charges?",
+            "Which revenue rules cover the hospital's paying patients?",
+            "How are contractual adjustments reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.charity-care-reporting.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Valley Hospital treats patients who qualify under its charity care policy. The care would be $80,000 at standard rates, and it cost the hospital $36,000 to provide.\n\n1. **Revenue:** $0, since the hospital does not expect to be paid.\n2. **Bad debt expense:** $0. Nothing was owed, so nothing went bad.\n3. **Expenses:** the $36,000 of wages and supplies is already among the hospital's program costs.\n4. **Notes:** the policy and a cost of **$36,000**, not the $80,000.\n\nIf all of its other patients brought in $500,000, patient service revenue is $500,000.\n\n**Change one fact.** The same care goes to patients with insurance. The $80,000 of charges carries a $24,000 contractual adjustment, and the hospital expects to collect the rest. Now it reports $80,000 - $24,000 = $56,000 of revenue, and the total is $556,000. The treatment and its $36,000 cost are identical. What differs is whether the hospital expects payment.",
+          "followups": [
+            "What if an insured patient later cannot pay?",
+            "Why not disclose the $80,000 as well?",
+            "What if the hospital expected $10,000 from these patients?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.charity-care-reporting.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Communities, donors, and lawmakers look at charity care to judge what a nonprofit hospital gives back. The rule makes the figure hard to inflate.\n\nSuppose Kodiak Hospital records the $150,000 as revenue and then writes it off as bad debt. Both lines are $150,000 too high. The change in net assets is right, so nothing looks wrong. But the statements now tell a false story. They say that patients failed to pay their bills, when the hospital had chosen to help them. A lender reading the bad debt line may think that collections are getting worse and raise the interest rate.\n\nQuoting standard rates in the notes misleads in another direction. Suppose the care cost $60,000 to provide. A hospital that discloses $150,000 looks two and a half times as generous as it was. It could look better still next year by raising its price list, without treating one more patient. A hospital across town that disclosed its true cost would seem stingy beside it, and a donor might move a gift for that reason.\n\nReporting cost, in the notes and nowhere in revenue, keeps the help visible and the comparison fair.",
+          "followups": [
+            "How does charity care differ from an implicit price concession?",
+            "Is the cost of charity care a program expense?",
+            "What must the note say about the hospital's policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.charity-care-reporting.card-plain": 1,
+        "far-not-for-profit-financial-statements.charity-care-reporting.card-example": 2,
+        "far-not-for-profit-financial-statements.charity-care-reporting.card-matters": 2,
+        "far-not-for-profit-financial-statements.charity-care-reporting.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-financial-statements.change-in-each-class",
+      "hash": "81cce7dd38c8",
+      "answers": [
+        {
+          "id": "far-not-for-profit-financial-statements.change-in-each-class.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each class has its own list of what goes in and what comes out.\n\n**With donor restrictions.** New restricted gifts come in, along with any restricted investment return. Releases go out when the NFP does what the donors asked, or when a time limit passes. No expense ever appears here.\n\n**Without donor restrictions.** Unrestricted gifts, exchange revenue, and releases come in. **All** expenses go out, whichever gift paid for them.\n\nThe release links the two. It is not revenue and it is not an expense. It only moves $90,000 from one class to the other, so it lowers one by the same amount that it raises the other. That is why the total change of $170,000 can be found without it: $500,000 + $150,000 of gifts, less $480,000 of expenses.\n\nIt helps to see why the restricted class grew. The NFP received $150,000 of restricted gifts and carried out $90,000 worth of donors' wishes. The $60,000 left is money still waiting to be used as donors asked. The growth is a sign of work to come, not of profit.\n\nTwo traps show up on the exam. One takes the $90,000 of spending out of the restricted class on top of the release, which turns a $60,000 increase into a $30,000 decrease. The other leaves out the release and reports $20,000 and $150,000. Either way the total for the year can still come to $170,000, so a check on the total proves nothing about the split.",
+          "followups": [
+            "Where would an unrealized endowment loss go?",
+            "How does the total tie to the balance sheet?",
+            "What if releases exceeded new restricted gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.change-in-each-class.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Without donor restrictions, resources in.** Add unrestricted gifts and releases: $500,000 + $90,000 = $590,000. The release counts here because those resources are now free of the donors' limits.\n2. **Subtract all of the expenses**, including those paid for by restricted gifts: $590,000 - $480,000 = **$110,000**.\n3. **With donor restrictions.** New gifts less releases: $150,000 - $90,000 = **$60,000**.\n4. **Add the classes.** $110,000 + $60,000 = $170,000.\n5. **Check without the release.** $500,000 + $150,000 - $480,000 = $170,000. The two agree, because the release nets to zero.\n\nAn easy mistake is to leave out the release. That gives $500,000 - $480,000 = **$20,000** for the class without donor restrictions, which is $90,000 too low, and $150,000 for the other, which is $90,000 too high. The total is still $170,000, so step 5 will not catch it. Look at each class alone and ask whether $90,000 left one and entered the other.",
+          "followups": [
+            "What if releases had been $150,000?",
+            "Where would $20,000 of investment return go?",
+            "What if $30,000 of the releases came from a time restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-financial-statements.change-in-each-class.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The total change says how much the organization grew. The split says how much of the growth it may use as it likes, and that is what a board, a donor, or a lender needs for a decision.\n\nSuppose the board of this NFP sees only the $170,000 and votes to spend all of it on a new office. Of that amount, $60,000 came from donors who asked for something else. The board has either broken its promise to them or has to stop the project $60,000 short.\n\nForgetting the release harms the picture in both columns. The first would show growth of $20,000, as if the NFP had barely broken even. A lender might turn down a loan that $110,000 would have supported. The second would show growth of $150,000, as if nothing the donors asked for had been done. A donor whose scholarships were awarded in full would read that the money was still in the bank, and might give elsewhere next year.\n\nReported correctly, the two numbers answer two questions at once. The NFP covered its costs with $110,000 to spare, and it still has $60,000 of donors' work ahead of it.",
+          "followups": [
+            "How do the notes describe remaining donor restrictions?",
+            "Is a release reported as revenue?",
+            "Why aren't any expenses in the restricted column?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-financial-statements.change-in-each-class.card-plain": 1,
+        "far-not-for-profit-financial-statements.change-in-each-class.card-steps": 3,
+        "far-not-for-profit-financial-statements.change-in-each-class.card-matters": 2,
+        "far-not-for-profit-financial-statements.change-in-each-class.card-detail": 1
+      }
+    }
+  ]
+}

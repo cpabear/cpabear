@@ -215,7 +215,7 @@ The cash side of a journal entry gives the amount, and the other account usually
 
 The rule covers interest that is capitalized, too. When Kodiak pays \$3,000 of interest while a shop is being built, and the \$3,000 becomes part of the shop's cost, the entry debits Building rather than Interest Expense, and the payment is an investing outflow. The rule fails when two different things share one account. A customer's note and a loan made to a supplier are both notes receivable, so the entry for a collection looks the same for either one, and the section depends on where the note came from.
 
-Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
+Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-financial-statements.md) chapter covers their statement of cash flows.
 
 <MultipleChoice id="MCQ-FAR-00111">
 

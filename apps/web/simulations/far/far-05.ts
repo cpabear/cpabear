@@ -460,7 +460,7 @@ export const simulations: TbsQuestion[] = [
     title: "Contingencies and commitments: review of a draft note",
     blueprint: "III-B",
     skill: "Analysis",
-    reference: "/textbook/far/liabilities/contingencies-and-commitments",
+    reference: "/textbook/far/liabilities/contingencies",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -1393,7 +1393,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue recognition: principal or agent, consignment, bill-and-hold and returns",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
+    reference: "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
     directions: SCROLL,
     exhibits: [
       exhibit(

@@ -94,7 +94,7 @@ Total liabilities and stockholders' equity | $5,025,000 | $4,298,000
 
 <Picture name="loan" />
 
-A few conventions are worth noticing. A dollar sign appears on the first amount in each column and on the totals, not on every line. A single rule means the amounts above it are about to be added, and a double rule marks a final total. The **current portion of long-term debt**, \$120,000, is the part of Bear's debt due within a year of the balance sheet date: \$100,000 on the term loan and \$20,000 on the new note. The rest is long-term. The **commitments and contingencies** caption has no amount. It points readers to Note 6, which describes a lawsuit that Bear has not accrued (see [Contingencies and Commitments](../liabilities/contingencies-and-commitments.md)). **Treasury stock** is subtracted at cost, as the last component of equity.
+A few conventions are worth noticing. A dollar sign appears on the first amount in each column and on the totals, not on every line. A single rule means the amounts above it are about to be added, and a double rule marks a final total. The **current portion of long-term debt**, \$120,000, is the part of Bear's debt due within a year of the balance sheet date: \$100,000 on the term loan and \$20,000 on the new note. The rest is long-term. The **commitments and contingencies** caption has no amount. It points readers to Note 6, which describes a lawsuit that Bear has not accrued (see [Contingencies and Commitments](../liabilities/contingencies.md)). **Treasury stock** is subtracted at cost, as the last component of equity.
 
 <MultipleChoice id="MCQ-FAR-00977">
 

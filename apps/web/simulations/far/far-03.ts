@@ -912,7 +912,7 @@ export const simulations: TbsQuestion[] = [
     title: "Revenue: costs to obtain and fulfill a contract",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/special-topics-and-transactions/revenue-recognition",
+    reference: "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements",
     directions: SCROLL,
     exhibits: [
       exhibit(

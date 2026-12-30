@@ -179,7 +179,7 @@ export const simulations: TbsQuestion[] = [
     title: "Balance sheet: adjusting a draft balance sheet to the year-end source documents",
     blueprint: "I-A-1",
     skill: "Analysis",
-    reference: "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables",
+    reference: "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables",
     directions: SCROLL,
     exhibits: [
       exhibit(

@@ -12,7 +12,7 @@ import TabItem from '@theme/TabItem';
 
 Some obligations hinge on no uncertain event at all. A signed contract for a new assembly line, a take-or-pay agreement that commits a company to buy batteries for three more years, and a lease of a store that is still being finished are promises to act in the future. Neither party has performed yet, so they are generally disclosed rather than recorded, with one exception: a firm purchase commitment whose goods have lost value. Warranties and premium offers run the other way. The sale has already happened, a future cost is probable, and experience gives its amount, so the cost is accrued at the sale, much as a probable loss contingency is. ASC 440 covers commitments, and ASC 606 decides which warranties are costs to accrue and which are revenue to defer.
 
-This page builds on [Contingencies](./contingencies-and-commitments.md), which covers the three likelihood categories, loss and gain contingencies, and guarantees. It starts with commitments: unconditional purchase obligations, losses on firm purchase commitments, and leases signed but not yet commenced. Then come warranties, premium offers, and cash rebates. The rest of the page takes up the blueprint's **Analysis** task: "Review supporting documentation to determine whether a commitment or contingency requires recognition and/or disclosure in the financial statements." A simulation for this task hands you a lawyer's letter, board minutes, contracts, and claims data, and asks what belongs in the statements, so it draws on the rules from both pages. This page shows how to review the documents and works a full exercise for Grizzly Inc.: eight documents at year-end, a staff accountant's draft accruals and note with errors, and the corrected versions. A summary table, common traps, and practice questions close the page.
+This page builds on [Contingencies](./contingencies.md), which covers the three likelihood categories, loss and gain contingencies, and guarantees. It starts with commitments: unconditional purchase obligations, losses on firm purchase commitments, and leases signed but not yet commenced. Then come warranties, premium offers, and cash rebates. The rest of the page takes up the blueprint's **Analysis** task: "Review supporting documentation to determine whether a commitment or contingency requires recognition and/or disclosure in the financial statements." A simulation for this task hands you a lawyer's letter, board minutes, contracts, and claims data, and asks what belongs in the statements, so it draws on the rules from both pages. This page shows how to review the documents and works a full exercise for Grizzly Inc.: eight documents at year-end, a staff accountant's draft accruals and note with errors, and the corrected versions. A summary table, common traps, and practice questions close the page.
 
 ---
 
@@ -574,7 +574,7 @@ stack max=24000 Premium expense in Year 1: $24,000
 - green 8000 $8,000 ;; 4,000 toys still owed
 ```
 
-This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-recognition.md#customer-options-and-gift-cards). Follow the method the question describes.
+This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-options-and-gift-cards). Follow the method the question describes.
 
 When customers must send cash along with their box tops or coupons, such as a fee for shipping, that cash offsets the cost, so the expense and the liability are measured at the **net cost** per premium.
 
@@ -1262,7 +1262,7 @@ A possible recession is a general business risk, not a contingency, so the draft
 
 ## Summary {/* #summary */}
 
-The rules for loss and gain contingencies and guarantees, which the exercise also applies, are summarized in [Contingencies](./contingencies-and-commitments.md#summary).
+The rules for loss and gain contingencies and guarantees, which the exercise also applies, are summarized in [Contingencies](./contingencies.md#summary).
 
 | Situation | Recognize? | Disclose? |
 |---|---|---|

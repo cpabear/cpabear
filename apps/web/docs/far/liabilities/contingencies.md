@@ -1,5 +1,5 @@
 ---
-uid: far-contingencies-and-commitments
+uid: far-contingencies
 description: "Loss and gain contingencies: probable, reasonably possible, or remote, and when to accrue or disclose. Free FAR chapter with practice questions."
 ---
 
@@ -11,7 +11,7 @@ On any balance sheet date, some outcomes are still open. A customer injured by a
 
 The FAR blueprint tests this area at three skill levels, and this page takes up the first two as they apply to contingencies. At **Remembering and Understanding**: "Recall the recognition and disclosure criteria used to identify commitments and contingencies." At **Application**: "Calculate amounts of contingencies and prepare journal entries." The **Analysis** task, reviewing supporting documentation to decide whether a commitment or contingency needs recognition or disclosure, is worked in [Commitments and Warranties](./commitments-and-warranties.md), along with commitments, warranties, and premiums.
 
-This page starts with the rules: what a contingency is, the three likelihood categories, loss contingencies (including ranges, unasserted claims, insurance recoveries, events after year-end, settlements after the statements are issued, and environmental remediation), guarantees, and gain contingencies. A decision framework for loss contingencies pulls them together. A summary table, common traps, and practice questions close the page. Ordinary payables and accrued liabilities are covered in [Current Liabilities](./current-liabilities-and-contingencies.md).
+This page starts with the rules: what a contingency is, the three likelihood categories, loss contingencies (including ranges, unasserted claims, insurance recoveries, events after year-end, settlements after the statements are issued, and environmental remediation), guarantees, and gain contingencies. A decision framework for loss contingencies pulls them together. A summary table, common traps, and practice questions close the page. Ordinary payables and accrued liabilities are covered in [Current Liabilities](./current-liabilities.md).
 
 ---
 
@@ -696,7 +696,7 @@ stack max=2000000 Who pays
 - gray 1250000 $1,250,000 ;; Two others: $1,000,000 + $250,000
 ```
 
-A remediation liability is not an [asset retirement obligation](./current-liabilities-and-contingencies.md#asset-retirement-obligations-asc-410-20). An ARO comes from the normal operation of a long-lived asset, such as a legal duty to cap a landfill or remove a platform at the end of its life, and its fair value is added to the asset's cost. A remediation liability comes from improper operation, such as a leak or a spill, so its cost is expensed.
+A remediation liability is not an [asset retirement obligation](./current-liabilities.md#asset-retirement-obligations-asc-410-20). An ARO comes from the normal operation of a long-lived asset, such as a legal duty to cap a landfill or remove a platform at the end of its life, and its fair value is added to the asset's cost. A remediation liability comes from improper operation, such as a leak or a spill, so its cost is expensed.
 
 ```drawing
 # Did it come from normal use, or did something go wrong?

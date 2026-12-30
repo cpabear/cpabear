@@ -1,5 +1,5 @@
 ---
-chapter: far-current-liabilities-and-contingencies
+chapter: far-current-liabilities
 ---
 
 ## customer-advance-current-portion

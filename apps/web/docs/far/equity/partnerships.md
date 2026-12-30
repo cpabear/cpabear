@@ -1,13 +1,13 @@
 ---
 uid: far-partnerships
-description: "Partnership accounting: formation, dividing profits, the bonus and goodwill methods, withdrawal, and liquidation. Free FAR chapter with practice questions."
+description: "Pass-through entity equity for FAR: partnerships (formation, profit division, admission, liquidation), LLCs (ASC 272), and S corporations. Free chapter."
 ---
 
-# Partnership Accounting
+# Partnerships, LLCs, and S Corporations
 
 <Picture name="partners" />
 
-A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. Limited liability companies (LLCs) taxed as partnerships keep a capital account for each member and use the same entries. This chapter takes the events in the order a partnership lives through them.
+A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. This chapter takes those partnership events in order, and then shows how limited liability companies (LLCs) under ASC 272 and S corporations report their equity.
 
 ## Capital Accounts and Taxation {/* #capital-accounts-and-taxation */}
 

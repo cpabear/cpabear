@@ -703,7 +703,7 @@ const assetRetirement: TbsQuestion = {
   title: "Asset retirement obligation: initial measurement, accretion, revision and settlement",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/textbook/far/liabilities/current-liabilities-and-contingencies",
+  reference: "/textbook/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -858,7 +858,7 @@ const accruedLiabilities: TbsQuestion = {
   title: "Accrued liabilities: wages, compensated absences, bonus, self-insurance and exit costs",
   blueprint: "II-G",
   skill: "Analysis",
-  reference: "/textbook/far/liabilities/current-liabilities-and-contingencies",
+  reference: "/textbook/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(

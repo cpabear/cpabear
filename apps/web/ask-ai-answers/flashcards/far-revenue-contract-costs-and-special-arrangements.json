@@ -1,0 +1,821 @@
+{
+  "chapter": "far-revenue-contract-costs-and-special-arrangements",
+  "cards": [
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain",
+      "hash": "b84c7f16d878",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The dividing question is whether the company would have paid the cost if it had lost the contract.\n\n**Capitalize: incremental and recoverable.** A sales commission is owed only because the customer signed. It bought a relationship that will bring in revenue for years, so it is carried as an asset and expensed as the services are provided. It must also be recoverable, meaning that the contract is expected to bring in enough to cover it. If not, it is an expense.\n\n**Expense: the cost would exist anyway.** Lawyers who draft a bid are paid whether the bid wins or loses. So are travel to meet the customer, advertising, and the sales staff's salaries. These costs paid for a chance at the contract.\n\n**The practical expedient.** If the asset would be amortized over a year or less, the company may expense the commission right away. Look at the amortization period, not only the length of the contract. A one-year contract that is expected to renew twice, with no commission on the renewals, has a three-year period, so the expedient is not available.\n\nAn exam question may put several costs of winning one contract in a single list. Take each alone. Being related to the contract, being large, or being paid on the day it was signed does not make a cost incremental. A bonus paid to a manager for reaching overall profit goals also fails, because it does not depend on winning this contract.",
+          "followups": [
+            "How do costs to fulfill a contract differ?",
+            "When is a capitalized commission impaired?",
+            "How is the amortization period chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. wins a four-year service contract on January 1. Along the way, it paid:\n\n- $20,000 commission, owed only because the contract was signed\n- $6,000 to lawyers for preparing the proposal\n- $2,000 of travel to present it\n\n**Sort the costs.** Only the commission depends on winning. Koala capitalizes $20,000 and expenses $6,000 + $2,000 = $8,000 at once.\n\n```journal\nDr. Contract acquisition costs[a] 20,000\nCr. Cash[a] 20,000\n```\n\n**Amortize.** No renewal is expected, and the service is even, so the yearly expense is $20,000 ÷ 4 = $5,000. Year 1 carries $8,000 + $5,000 = $13,000 of these costs, and the asset is $15,000 at year-end.\n\n**Change one fact.** The contract runs for one year, with no renewal expected. The amortization period is one year, so Koala may use the practical expedient and expense the $20,000 at once. Year 1 expense is then $28,000 for the contract. If the contract started on July 1, the choice would matter: expensing puts all $20,000 in Year 1, and capitalizing would leave $10,000 for Year 2.",
+          "followups": [
+            "What if a renewal were expected with no commission?",
+            "What if the customer later cuts its orders?",
+            "How would setup costs for this contract be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Winning a long contract costs money at the start and pays back over years. If all of it were expensed on signing, the best sales years would look like the worst.\n\nSuppose Cub Co. signs five-year contracts in Year 1 and pays $1,000,000 of commissions on them. The contracts will bring in $2,000,000 a year.\n\n- **If the commissions are expensed,** Year 1 profit is $800,000 lower than it should be, since only $200,000 belongs to that year. Assets are understated by $800,000.\n- **Years 2 to 5** then look $200,000 a year better than they are.\n\nAn investor comparing Cub with a rival that signed no one might choose the rival. Cub's own managers might cut the commission plan to improve the year, and slow the growth that was working.\n\nThe narrow definition guards the other side. Suppose Cub also capitalized $600,000 of sales salaries and failed bids as \"customer costs.\" Assets and profit would be overstated by spending that brought in nothing. A lender would count an asset that no customer stands behind. Asking whether the cost depended on winning keeps the asset tied to contracts that will pay for it.",
+          "followups": [
+            "What conditions apply to costs to fulfill?",
+            "Can an impairment of these costs be reversed?",
+            "What if a commission will not be recovered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-obtain.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.commission-amortization",
+      "hash": "c34be7ef56b2",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The period is five years because the one commission bought a five-year relationship. The company expects the customer to renew for two years, and it will pay nothing more to the salesperson when that happens.\n\n**The rule.** The asset is amortized in the pattern in which the related goods or services are transferred. \"Related\" can reach past the signed contract to specific renewals that the company anticipates. Here the service is even, so straight-line over five years fits.\n\n**When renewals do not count.** If the salesperson earned a similar commission at each renewal, the first payment would relate only to the first three years, and the second payment would cover the next two. Annual amortization of the first would then be $15,000 ÷ 3 = $5,000.\n\n**The point in between.** A small renewal commission, much lower than the first, does not fully replace it. Part of the first commission still relates to the renewal, so the longer period is used for it. The question to ask is whether the renewal commission is in proportion to the first one.\n\n**Other conditions.** The renewal has to be expected, based on experience with similar customers. Hoping is not enough. And if the customer leaves early, the remaining asset is no longer recoverable, so it is written down.\n\nAn exam question may put the fact about the renewal commission in the last sentence. Without that sentence, you cannot choose between three years and five.",
+          "followups": [
+            "When is a contract cost asset impaired?",
+            "When may a commission be expensed immediately?",
+            "Which selling costs cannot be capitalized at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Check that it is an asset.** The commission was paid only because the contract was won, so it is incremental and is capitalized at $15,000.\n2. **Find how long the benefit lasts.** The contract runs 3 years, a 2-year renewal is expected, and it carries no commission of its own: 3 + 2 = 5 years.\n3. **Divide.** With the service provided evenly, $15,000 ÷ 5 = **$3,000 a year**.\n\n```journal\nDr. Commission expense[x] 3,000\nCr. Contract acquisition costs[a] 3,000\n```\n\n4. **Find the asset at each year-end.** After Year 1 it is $15,000 - $3,000 = $12,000. After Year 3, when the original contract ends, it is $15,000 - $9,000 = $6,000, which waits for the renewal years.\n\nAn easy mistake is to stop at the signed contract: $15,000 ÷ 3 = **$5,000**. That overstates expense by $2,000 in each of the first three years and leaves the two renewal years with none of the cost of winning the customer.",
+          "followups": [
+            "What if the renewal carried its own $10,000 commission?",
+            "What if the customer does not renew after Year 3?",
+            "Would the one-year expedient apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Spreading the cost over the right years lets a reader see what a customer really earns. With the wrong period, the same customer looks poor at first and excellent later.\n\nSuppose Panda Industries has 200 customers on these terms and uses three years.\n\n- **Years 1 to 3** each carry 200 × $5,000 = $1,000,000 of amortization, instead of 200 × $3,000 = $600,000. Profit is $400,000 a year too low.\n- **Years 4 and 5** carry nothing, so profit is $600,000 a year too high.\n\nA manager reading those figures would conclude that new customers barely pay and renewed ones are very profitable. The natural decision is to spend less on finding new customers. That would be a mistake, because the difference comes from where the cost was put.\n\nThe opposite error hurts lenders. Suppose Panda assumes renewals that rarely happen and uses five years for everyone. After Year 3, most customers leave, but $15,000 - $9,000 = $6,000 of cost is still on the books for each. With 200 customers, that is up to $1,200,000 of assets with no contract behind them. The write-off comes later than it should, and a bank may have relied on those assets in the meantime.",
+          "followups": [
+            "Which renewals count as anticipated?",
+            "How is a write-down of this asset computed?",
+            "Are setup costs amortized over the same period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.commission-amortization.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill",
+      "hash": "a00f17a03370",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-detail.v1",
+          "preset": "card-detail",
+          "text": "These costs are carried as an asset only when they are an investment in work still to come. All three conditions must be met.\n\n1. **Tied to a specific contract.** The cost can be traced to one contract, or to one that the company specifically anticipates, such as a renewal being negotiated. General overhead does not pass unless the customer is charged for it under the contract.\n2. **Useful for future performance.** The spending creates or improves something that will help satisfy obligations not yet satisfied. Setting up a customer's data before the service starts is the typical case.\n3. **Recoverable.** The contract is expected to bring in enough to cover it.\n\n**Look at other standards first.** This rule applies only when no other standard covers the cost. Goods to be sold are inventory, and equipment bought for the contract is property, plant, and equipment, even though both help fulfill it.\n\n**What is expensed.** Costs of work already done for the customer, wasted materials and labor, and general administration. If the company cannot tell whether a cost relates to past or future work, it expenses it.\n\nThe word that decides most questions is \"future.\" An overrun on a completed phase may be large, directly related to the contract, and recoverable from the total price. It still fails, because the work it paid for has been delivered.\n\nSetup work is a good example of a cost that may be an asset although the activity itself earns no revenue.",
+          "followups": [
+            "How do costs to obtain a contract differ?",
+            "What happens to a nonrefundable setup fee charged to the customer?",
+            "When is this asset written down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar Inc. wins a three-year contract to process a customer's payroll. It spends:\n\n- **$45,000 setting up and testing the customer's data** before the service begins. The cost belongs to this contract, will be used in every future payroll run, and is expected to be recovered. Polar capitalizes it and amortizes $45,000 ÷ 3 = $15,000 a year.\n- **$9,000 running the first month's payroll.** This relates to work already performed, so it fails the second condition and is expensed.\n- **$12,000 of computers for the job.** These are equipment, which another standard covers. Polar capitalizes and depreciates them as equipment, not as a contract cost.\n\nYear 1 expense for the first two items is $15,000 + $9,000 = $24,000, and the contract cost asset is $30,000 at year-end.\n\n**Change one fact.** Of the $45,000, $10,000 was spent redoing a file that Polar's own staff had entered wrongly. The wasted work adds nothing to future payroll runs, so it is expensed at once. Polar capitalizes $35,000 and amortizes about $11,667 a year.",
+          "followups": [
+            "What if the contract will probably be renewed?",
+            "Does the setup work earn revenue of its own?",
+            "What if the customer cancels after one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The three conditions keep a company from hiding overspending on the balance sheet, and they still let real preparation count as an asset.\n\nSuppose Kodiak Co. is halfway through a $5,000,000 service contract. The first phase, already delivered, cost $700,000 more than planned. Kodiak's manager proposes to carry the $700,000 as a \"cost to fulfill\" and spread it over the second phase.\n\n- **Condition 1** is met: the cost relates to this contract.\n- **Condition 3** may be met, if the contract is still profitable.\n- **Condition 2** fails: the money paid for work already done.\n\nIf it is capitalized anyway, assets and profit are overstated by $700,000. The owners see the first phase finishing on budget. They bid on three more contracts at the same price and lose money on each. Had the overrun been expensed when it happened, the first report would have shown them that the price was too low.\n\nThe rule protects sound contracts too. A company that spends $2,000,000 preparing for a five-year outsourcing deal would show a heavy loss in its first year if everything were expensed. An investor might judge a good contract as a bad one. Carrying the preparation forward matches it with the years that use it.",
+          "followups": [
+            "Which costs does another standard cover instead?",
+            "What if the whole contract becomes unprofitable?",
+            "Can a written-down contract cost be raised again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.costs-to-fulfill.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment",
+      "hash": "a150eca12f77",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The asset can stay on the books only as long as the contract is expected to pay it back. The test compares two figures.\n\n**Carrying amount.** This is what remains of the capitalized commission or setup cost after amortization.\n\n**Amount available to recover it.** Take the consideration the company still expects to receive for the related goods or services. Subtract the costs of providing them that have not been expensed yet. Those future costs have the first claim on the money, because the company must spend them to earn it. What is left can recover the asset.\n\nIf the carrying amount is larger, the difference is an impairment loss, recorded now. The reduced figure becomes the new carrying amount and is amortized over the remaining service.\n\n**No reversal.** If prospects improve next year, the company does not write the asset back up. The benefit shows gradually, through lower amortization in the later years. This is the U.S. rule. International standards differ here.\n\n**What brings on an impairment.** The customer cuts its orders, cancels early, or negotiates a lower price, or the cost of serving it rises.\n\nAn easy exam mistake is to compare the carrying amount with the remaining consideration alone. A contract with $120,000 still to come can easily have an impaired $50,000 asset if serving the customer will use up most of that money. The other trap is an answer that restores the loss when conditions recover.",
+          "followups": [
+            "Which contract costs are capitalized in the first place?",
+            "How is the amortization period for the asset chosen?",
+            "How does an expected loss on a construction contract differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries carries $50,000 of capitalized costs for a contract with two years left. The customer then cuts back its order. Panda now expects $120,000 more from it and $85,000 more of costs to provide the service.\n\n1. **Available to recover the asset:** $120,000 - $85,000 = $35,000.\n2. **Compare with the carrying amount:** $50,000 - $35,000 = **$15,000** impairment loss.\n\n```journal\nDr. Impairment loss[lo] 15,000\nCr. Capitalized contract costs[a] 15,000\n```\n\n3. **Amortize the rest:** $35,000 ÷ 2 = $17,500 a year, instead of $25,000.\n\nA year later, the customer orders more and the outlook brightens. Panda does not add any of the $15,000 back.\n\n**Change one fact.** The remaining costs are only $60,000. Now $120,000 - $60,000 = $60,000 is available, more than the $50,000 carrying amount. There is no loss, and Panda goes on amortizing $25,000 a year. The customer's cutback alone did not create an impairment. What mattered was whether enough money would be left after the cost of serving it.",
+          "followups": [
+            "Does this test apply to a capitalized commission?",
+            "What could reduce the consideration expected?",
+            "What if the customer cancels the contract completely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-matters.v2",
+          "preset": "card-matters",
+          "text": "An asset tells readers that a benefit is still to come. When the contract behind it weakens, the benefit may be gone, and the statements have to say so.\n\nSuppose Grizzly Inc. carries $900,000 of setup costs for its largest customer. In November, the customer cuts its orders by half. Only $300,000 of the $900,000 can still be recovered, but Grizzly records no loss and plans to \"watch the situation.\"\n\n- **Assets and income** are overstated by $600,000 at year-end.\n- **The next years** carry heavy amortization with too little revenue to cover it.\n\nA bank sees $600,000 of assets that no longer exist and renews Grizzly's loan. The owners take their usual dividend out of profit that was not earned. When the asset is finally written off, that cash is gone, and the bank's cushion with it.\n\nThe ban on reversals protects readers in another way. Without it, managers could write off too much in a bad year, when one more loss goes unnoticed, and release part of it in a later year that needs help. Investors would mistake the release for better business. Since the loss is permanent, there is nothing to gain from exaggerating it.",
+          "followups": [
+            "When is a commission capitalized to begin with?",
+            "Is the asset still amortized after a write-down?",
+            "What if the whole contract becomes unprofitable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.contract-cost-impairment.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent",
+      "hash": "075e567f2639",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test is control, applied at one moment: just before the customer receives the good or service. If the company has it at its command then, the company is selling its own product and is a principal. If someone else has it, the company is only arranging a sale and is an agent.\n\nThree facts help to show who has control.\n\n- **Primary responsibility.** Whom does the customer blame if the product is faulty or never arrives? The party that must put it right is usually the principal.\n- **Inventory risk.** Who loses if the goods do not sell, or if the customer returns them? Committing to buy before finding a customer is strong evidence of control.\n- **Discretion over price.** Who decides what the customer pays? This is evidence, but not proof, since some agents have room to adjust prices too.\n\nThese are indicators, not a scoring system. Two out of three does not settle it. Go back to the question of control.\n\nThree things do **not** decide. Collecting the customer's cash does not make a company a principal, and neither does sending the invoice. Taking title for an instant as the goods pass through does not, either.\n\nThe test is applied to each specified good or service. One company can be a principal for the goods it stocks and an agent for the goods other sellers list on its site.\n\nProfit is the same under both. Only revenue and cost of sales change, so exam questions ask for revenue.",
+          "followups": [
+            "How is an agent's commission recorded?",
+            "Is a consignee an agent?",
+            "When does an agent recognize its fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. runs a travel site, and a guest pays $120 for a hotel night.\n\n**Rooms Koala bought.** It paid the hotel $80 a night in advance, whether or not the rooms are filled, and it sets its own price. It controls the room nights before any guest does, so it is a **principal**: revenue $120, cost $80, gross profit $40.\n\n**Rooms it only lists.** Another hotel sets the price, provides the room, and bears the loss on empty nights. Koala keeps 10% and passes on the rest. It is an **agent**: revenue $120 × 10% = $12. The other $108 is owed to the hotel.\n\n**Change one fact.** In the first case, the hotel agrees to take back any unsold rooms at the full $80 and to handle all guest complaints, and it sets the price range. Koala no longer bears the risk of empty nights, and it is not the one responsible to the guest. The evidence now points to the hotel as the party in control. Koala would be an agent, and its revenue would be the $40 it keeps, not $120. Its profit is $40 either way.",
+          "followups": [
+            "What if Koala set the price for the listed rooms?",
+            "What entry records the $108 owed to the hotel?",
+            "What does Koala report if its own rooms go unsold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Revenue is supposed to show the size of a company's own business. An agent that reports gross is showing someone else's.\n\nSuppose Bear Co. runs a marketplace that keeps $10 of each $100 sale. Sales through the site total $50,000,000, so its revenue is $5,000,000. Bear reports $50,000,000 and shows $45,000,000 as cost of sales.\n\n- **Net income** is unchanged, so no one is alarmed.\n- **Revenue** is ten times what it should be.\n- **Gross margin** shows 10%, when an agent keeps nearly all of its fee.\n\nAn investor values young companies at twice their sales. For Bear, that suggests $100,000,000 instead of $10,000,000. The investor pays for goods that Bear never owned and never could have sold on its own account.\n\nThe harm spreads to honest competitors. A rival that handles the same volume and reports its $5,000,000 fee looks one-tenth the size and may be refused capital it deserves. The low margin misleads Bear's own board as well. The site looks like a thin-margin retailer, so directors may push to raise fees when the business is already doing well.",
+          "followups": [
+            "Which facts show that a company has control?",
+            "Can one company be both principal and agent?",
+            "What revenue does a consignee report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.principal-vs-agent.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.agent-revenue",
+      "hash": "fd83bd0c8a0a",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The site reports $30 because that is all it sells: the service of bringing a buyer and a ticket owner together. The ticket itself was never the site's to sell.\n\n**Test for control.** Go through the usual evidence.\n\n- **Responsibility.** The owner promised a valid ticket. The site promised to find it a buyer and handle the payment.\n- **Inventory risk.** If nobody buys, the owner is left with the ticket. The site loses nothing but a commission.\n- **Price.** The owner sets it.\n\nEverything points to the owner as the party in control, so the site is an agent.\n\n**What happens to the other $170.** It passes through the site on its way to the owner. If the site collects the full $200, it holds $170 of someone else's money and shows a liability until it pays. Handling cash is not earning it.\n\n**When the $30 is earned.** The site's own promise is to arrange the sale. Once it has done that, its commission is revenue, even if the event is months away.\n\n**What would change the answer.** If the site bought tickets first and resold them, it would bear the risk of being stuck with them and would choose the price. It would then be a principal for those tickets, with $200 of revenue and the purchase price as cost.\n\nThe $30 of profit is the same in both presentations, so a question that asks about profit cannot tell the two roles apart. Read what is asked.",
+          "followups": [
+            "Which three indicators help to show control?",
+            "How would a resale site that owns tickets account for them?",
+            "Does collecting the customer's cash affect the role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Decide the role.** The site never controls the ticket, so it is an agent and reports only its fee.\n2. **Compute the fee.** $200 × 15% = **$30**.\n3. **Compute what belongs to the owner.** $200 - $30 = $170.\n4. **Record the sale.** If the site collects the full price:\n\n```journal\nDr. Cash[a] 200\nCr. Due to ticket owner[l] 170\nCr. Commission revenue[r] 30\n```\n\n5. **Pay the owner.** The liability is cleared, and nothing touches income:\n\n```journal\nDr. Due to ticket owner[l] 170\nCr. Cash[a] 170\n```\n\n6. **Check.** Cash kept is $200 - $170 = $30, which equals the revenue.\n\nAn easy mistake is to report **$200** of revenue and $170 of cost. Profit is still $30, but revenue is more than six times too high. Another is to record $170, the owner's share, as the site's revenue. That is the one amount in the transaction that the site has to give away.",
+          "followups": [
+            "What if the site bought the ticket for $170 first?",
+            "What if the ticket sells but the event is cancelled?",
+            "How is sales tax on a sale treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Reporting only the fee keeps other people's money out of the site's results, and the difference grows quickly with volume.\n\nSuppose Polar Inc. runs a site that sells 10,000 of these tickets in December. It collects $2,000,000, earns $300,000, and owes $1,700,000 to ticket owners in January.\n\n**If it reports gross,** revenue is $2,000,000. A rival with the same volume reports $300,000 correctly. A buyer comparing the two by sales would think Polar almost seven times larger and overpay badly for it.\n\n**If it also forgets the liability,** the harm is more direct. Polar's balance sheet shows $2,000,000 of cash and nothing owed. Its managers see plenty of money and spend $600,000 on advertising. In January, the ticket owners ask for $1,700,000, and only $1,400,000 is left. Polar must borrow the rest or pay late. The owners, who are ordinary people selling a spare ticket, bear the delay.\n\nNet presentation prevents both. Revenue of $300,000 shows the size of Polar's own business, and a $1,700,000 liability beside the cash warns managers and lenders that most of the money is only passing through.",
+          "followups": [
+            "What is the deciding test for principal or agent?",
+            "Does profit differ between the two presentations?",
+            "How does a dealer on consignment report its revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.agent-revenue.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement",
+      "hash": "990aa23c126c",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A buyer that must return the goods, or can be made to, never gains control of them. It cannot use them up, resell them freely, or count on keeping them. So whatever the paperwork says, no sale has taken place, and the price shows what the deal really is.\n\n**Buyback below the original price: a lease.** The customer paid more than it will get back. The difference is what it paid to use the goods for a while, which is rent.\n\n**Buyback at or above the original price: a financing.** The customer handed over cash and will get all of it back, usually with something extra. That is a loan, with the goods as security. The seller keeps the goods on its books, records the cash as a financial liability, and records any extra as interest expense over the period. At exactly the same price, there is no interest, but it is still a financing.\n\n**Forward and call are treated alike.** Under a forward, the seller must buy back. Under a call option, it may. Either way, the seller can take the goods away, so the customer lacks control. If a call option expires unused, the seller then removes the liability and records the sale.\n\n**A put option is different.** There, the customer decides whether to send the goods back. The customer has more control, so further tests apply, and the result may be a sale with a right of return.\n\nOn the exam, first find who holds the right. Then compare the two prices.",
+          "followups": [
+            "What tests apply when the customer holds a put option?",
+            "How is a sale with a right of return recorded?",
+            "Which control indicators does a buyback clause affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly Inc. \"sells\" a machine to a customer for $100,000 and must buy it back in one year.\n\n**Buyback at $106,000.** The price is higher than the original, so this is a loan:\n\n```journal\nDr. Cash[a] 100,000\nCr. Financial liability[l] 100,000\n```\n\nThe machine stays on Grizzly's books. Over the year, Grizzly records $6,000 of interest expense, which raises the liability to $106,000, and the final payment clears it.\n\n**Change one fact: buyback at $70,000.** The price is lower than the original, so this is a lease. In effect, the customer pays $100,000 - $70,000 = $30,000 to use the machine for a year. Grizzly reports lease income, not a sale.\n\nNeither case has any sales revenue or cost of goods sold. If Grizzly had an option to buy back instead of a duty, both results would be the same, because the customer still could not count on keeping the machine. Only if the agreement to buy back were removed, or the option expired, would Grizzly have a sale of $100,000.",
+          "followups": [
+            "What if the buyback price were exactly $100,000?",
+            "What if the customer could require the buyback instead?",
+            "Who depreciates the machine under the financing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A promise to buy goods back turns a sale into something else, and without this rule the promise could stay hidden.\n\nSuppose Sloth Bear Co. is short of its target. On December 30, it \"sells\" goods that cost $600,000 to a friendly company for $1,000,000. A side letter says that it will buy them back on January 31 for $1,010,000. It records a sale.\n\n- **Revenue** is overstated by $1,000,000, and gross profit by $400,000.\n- **Inventory** is understated by $600,000.\n- **Liabilities** are understated by $1,000,000, because the cash is really a one-month loan.\n\nA bank reading the year-end statements sees a profitable company with plenty of cash and no new debt. It lends another $1,000,000. In January, Sloth Bear uses that money to buy its own goods back. The bank has unknowingly paid off another lender, and Sloth Bear still has unsold inventory.\n\nThe auditor has a stake in this as well. The invoice, the shipping papers, and the cash all look like a sale. Only the side letter shows the truth, so auditors ask customers about unusual terms near year-end. The accounting follows the buyback clause because it says who will end up with the goods.",
+          "followups": [
+            "Why is the customer said never to get control?",
+            "How does a consignment compare with a buyback agreement?",
+            "When does a put option still allow a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.repurchase-agreement.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.bill-and-hold",
+      "hash": "7f8ce78fbedf",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Goods still in the seller's warehouse normally have not been sold. The four criteria describe the exception: goods that already belong to the customer and are only being stored.\n\n1. **A substantive reason.** There is a real purpose behind leaving the goods, usually the customer's: its new building is not finished, or its warehouse is full. A seller that suggests the delay to reach a sales target does not have one.\n2. **Separately identified.** You can walk into the warehouse and point to the customer's goods. A promise to supply \"any 100 units\" fails.\n3. **Ready for transfer.** The goods could go on a truck today. If they still need painting, testing, or assembly, the seller has not finished.\n4. **No other use.** The seller cannot sell them to someone else or use them itself, even if it plans to replace them. This is what shows that the customer, not the seller, controls them.\n\nAll four are needed. Sending an invoice, receiving payment, or signing a contract meets none of them.\n\nThese come on top of the usual signs of control. Physical possession, one of the five indicators, is missing here, so the other evidence has to be stronger.\n\nWhen the criteria are met, the goods leave the seller's inventory, and it counts them as the customer's. The seller may also owe something further. If it stores the goods for a long time, storage may be a separate service that takes part of the price.",
+          "followups": [
+            "What are the usual indicators that control has passed?",
+            "How does a consignment differ from bill-and-hold?",
+            "How would part of the price be allocated to storage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries bills a retailer $60,000 for shelving on December 15. The retailer asked Panda to hold it because its new store is not finished.\n\n1. **Substantive reason?** Yes. The customer asked, and it has no place for the goods.\n2. **Separately identified?** Yes. The boxes are labeled for the retailer.\n3. **Ready for transfer?** Yes. They could ship today.\n4. **No other use?** No. Panda routinely sends labeled stock to other customers in a rush and replaces it later. It can still direct the goods elsewhere.\n\nOne criterion fails, so there is **no revenue in December**. The shelving stays in Panda's inventory at year-end. Panda recognizes the $60,000 when control passes, for example when it delivers to the finished store in February.\n\n**Change one fact.** The contract bars Panda from shipping those boxes to anyone else, and Panda keeps them in a locked area under the retailer's name. All four criteria are met. Panda recognizes $60,000 on December 15 and takes the shelving out of its inventory. If it counts the warehouse on December 31, it must leave those boxes out, though they are standing in plain sight.",
+          "followups": [
+            "What if Panda had proposed the delay itself?",
+            "What if the shelving still needed painting?",
+            "What if the retailer had already paid the $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Billing for goods that have not left the building is an old way to borrow next year's sales. The criteria make it hard to do without leaving evidence.\n\nSuppose Kodiak Co. is $800,000 short of its target in late December. The sales manager calls four customers and asks them to accept invoices now for goods they will want in March. Nobody asked for the delay, and the goods sit with the rest of the stock. Kodiak records $800,000 of revenue on goods that cost $500,000.\n\n- **Revenue and receivables** are overstated by $800,000.\n- **Inventory** is understated by $500,000, and gross profit is overstated by $300,000.\n- **March** has $800,000 less to sell, so the gap returns, larger.\n\nInvestors who read of a record year buy the shares. By spring, sales have dropped with no explanation, and those investors carry the loss. Kodiak's managers, who received a bonus for reaching the target, do not.\n\nEach criterion can be checked by someone outside the sales department. An auditor can ask the customer who wanted the delay, look for the labels, see whether the goods are finished, and find out whether any have gone to other buyers.",
+          "followups": [
+            "Whose inventory includes the goods at year-end?",
+            "Why does sending an invoice not prove a sale?",
+            "How does an agreement to buy goods back affect a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.bill-and-hold.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.consignment-revenue",
+      "hash": "ea9736c03c40",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Delivery to the dealer changes where the goods are, not whose they are. The consignor still controls them until someone buys them, so nothing has been sold and they remain in its inventory.\n\n**How to recognize a consignment.** These facts point to one, whatever the paperwork calls it:\n\n- The consignor controls the goods until a specified event, such as a sale to an end customer or the end of a set period.\n- It can require the goods back, or send them to another dealer.\n- The dealer has no unconditional duty to pay. It may have paid a deposit, but it does not owe the price until the goods sell.\n\n**When control passes.** Usually this happens when the dealer sells to the end customer. If the agreement says that the dealer must keep and pay for anything unsold after 90 days, control passes at the end of the 90 days, because the dealer then has to pay whatever happens.\n\n**What each side records.** The consignor reports the full selling price as revenue, the goods as cost of goods sold, and the dealer's commission as an expense. The dealer never controls the goods, so it acts as an agent. It reports only its commission, and it leaves the goods out of its own inventory.\n\nCosts of getting the goods to the dealer, such as freight, are added to the consignor's inventory rather than expensed.\n\nA year-end count is where an exam question may test this: add consigned-out goods and leave out consigned-in goods.",
+          "followups": [
+            "How is a normal sale with a right of return different?",
+            "Which test shows that the dealer is an agent?",
+            "When does shipping goods to a customer count as a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. ships 100 units costing $30 each to a dealer on consignment. The dealer sells them for $50 and keeps a 10% commission. By December 31, it has sold 60.\n\n1. **On shipment:** no revenue. The goods are still Cub's.\n2. **Sales revenue:** 60 × $50 = **$3,000**.\n3. **Commission expense:** $3,000 × 10% = $300.\n4. **Cost of goods sold:** 60 × $30 = $1,800.\n5. **Profit:** $3,000 - $300 - $1,800 = $900.\n6. **Inventory:** 40 × $30 = **$1,200**, though the units are on the dealer's shelf.\n\nThe dealer reports only its $300 commission. It owes Cub $3,000 - $300 = $2,700.\n\n**Change one fact.** The agreement says that the dealer must buy any units it still holds on December 15. On that date, it had 45 units left. Control of those 45 passed to the dealer on December 15, because it then had to pay for them. Cub has no inventory at the dealer at year-end, and sales the dealer makes after December 15 are the dealer's own.",
+          "followups": [
+            "What if the dealer has not paid Cub by year-end?",
+            "How would Cub treat freight to the dealer?",
+            "What if the dealer could return the 45 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-matters.v2",
+          "preset": "card-matters",
+          "text": "If shipping counted as selling, a company could raise its sales by filling its dealers' shelves, whether or not anyone was buying.\n\nSuppose Koala Co. sends $2,000,000 of goods, at selling price, to dealers in December on consignment terms. The goods cost $1,200,000, and dealers sell only a quarter of them by year-end. Koala records the whole $2,000,000.\n\n- **Revenue** is overstated by $1,500,000.\n- **Inventory** is understated by $900,000.\n- **Gross profit** is overstated by $600,000.\n\nA lender sees $2,000,000 of new receivables and advances cash against them. Three-quarters of that amount is owed by nobody. In spring, dealers send back what did not sell, Koala's receivables disappear, and the loan is left without the security the lender counted on.\n\nThe factory suffers too. Its managers think that the product is selling, so they make more of it. The unsold goods at the dealers and the new ones in the warehouse then compete for the same few customers. Recording a sale only when an end customer buys would have shown weak demand in December, when there was still time to cut production.",
+          "followups": [
+            "What are the signs of a consignment?",
+            "What revenue does the dealer report?",
+            "When does a holding period end a consignment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.consignment-revenue.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs",
+      "hash": "5f3b5af3c51f",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The signs help to answer one question: is the warranty only a promise that the product works, or is it an extra service that the customer is paying for?\n\n1. **Not required by law.** A legal requirement usually exists to protect buyers from defective goods. A warranty that a law requires is therefore probably just assurance. One that the seller offers freely may be something more.\n2. **A long coverage period.** Defects present at the sale tend to show up early. The longer the coverage, the more it protects against ordinary wear, which is a service.\n3. **Specified tasks.** Yearly tune-ups, cleaning, or inspections go beyond fixing what was wrong when the product was sold.\n\nThese are signs to weigh together, not a test that needs all three. A separate price is different. If the customer can buy the warranty alone, it is a distinct service, and no weighing is needed.\n\n**Why the type matters.** An assurance-type warranty is not a performance obligation. The full price is revenue at the sale, and the expected **cost** of repairs is accrued as a liability. A service-type warranty is an obligation of its own. Part of the **price** is allocated to it, held as a contract liability, and recognized over the coverage period, with repair costs expensed as they occur.\n\nOne product can carry both. A laptop may have a standard one-year warranty in its price and an optional two-year plan sold beside it. Each follows its own rule.",
+          "followups": [
+            "How is part of the price allocated to a service-type warranty?",
+            "How is the expected repair cost estimated and recorded?",
+            "What makes a promised service distinct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. sells a treadmill for $1,000, and two promises come with it.\n\n**Repair of defects for 90 days, as state law requires.** It is required, short, and limited to defects, so it only assures that the treadmill works. Koala accrues the expected repair cost, say $15, when it sells the treadmill, and it defers no revenue.\n\n**Five years of yearly tune-ups and belt changes.** It is not required by law, it is long, and it promises specific tasks. All three signs point to a service-type warranty.\n\nThe standalone prices are $900 for the treadmill and $100 for the plan. Koala recognizes $900 at the sale and $100 over five years, **$20 a year**. After the sale, it shows an $80 contract liability at the end of the first full year.\n\n**Change one fact.** The five-year plan covers only defects, with no tune-ups, and Koala sells it separately for $100. There are no specified tasks now, but the separate sale settles the matter: the customer can choose to buy it or not, so it is a service. The accounting is the same, $20 a year.",
+          "followups": [
+            "What if the plan had no observable price?",
+            "What entry records the expected repair costs?",
+            "What if the customer never uses the tune-ups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A wrong label puts income in the wrong years and measures the obligation in the wrong way.\n\nSuppose Polar Inc. sells 1,000 heating systems in Year 1 for $5,000 each. Each comes with a four-year maintenance plan that accounts for $800 of the price. Polar calls the plan an ordinary guarantee.\n\n- **As recorded:** revenue of $5,000,000 in Year 1, with a liability for expected costs of, say, $500 a unit, or $500,000.\n- **As it should be:** $4,200,000 of revenue for the systems, and $800,000 held as a contract liability, earned at $200,000 a year.\n\nRevenue in Year 1 is too high, and so is profit. The liability is too low by $300,000 at the date of sale, because it shows what the work will cost Polar and not what customers have paid for it.\n\nAn investor who sees strong Year 1 profit buys the shares. In Years 2 to 4, the maintenance crews are busy, but no revenue appears for their work. Profit falls, the investor blames the crews or the market, and the shares drop. The plan was profitable all along, and the label hid when that profit was earned.",
+          "followups": [
+            "Why is an assurance-type warranty not a separate obligation?",
+            "What happens if repair costs exceed the estimate?",
+            "What does the contract liability tell a creditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.service-type-warranty-signs.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.right-of-return",
+      "hash": "2d3522e9443e",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The seller records only the sales it expects to keep. With 10% of the goods expected back, 90% are treated as sold, and the other 10% needs two extra accounts.\n\n**The refund liability, $20,000.** This is the money the seller expects to give back or never collect. It is measured at **selling price**, because that is what customers will get back. Revenue is therefore $180,000 from the start. Returns are variable consideration, so the estimate must also be one that is unlikely to cause a significant reversal later.\n\n**The right of return asset, $14,000.** The goods expected back still have value to the seller. The asset is measured at **cost**, because what returns is the seller's own inventory, not a sale. It is reduced if getting the goods back is costly or if they will be worth less when they come.\n\n**Why the two are not netted.** They run in opposite directions, one owed to customers and one claimed from them, and they are measured differently. The $6,000 between them is the profit the seller gives up on the returned goods.\n\n**Afterward.** The estimate is updated at each reporting date. If returns look like 12%, the refund liability rises and revenue falls in that period. When goods actually come back, the liability is used up, and the asset moves back to inventory.\n\nDo not confuse expected returns with bad debts. Returns lower revenue. A customer who keeps the goods and cannot pay is a credit loss.",
+          "followups": [
+            "What entry is made when goods come back?",
+            "How does a free trial differ from a sale with returns?",
+            "Which method estimates returns on many similar sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Estimate the returns at selling price.** $200,000 × 10% = $20,000. This is the refund liability.\n2. **Find revenue.** $200,000 - $20,000 = **$180,000**, the sales expected to last.\n3. **Find the cost of everything shipped.** $200,000 × 70% = $140,000. All of it leaves inventory, because the customers now have the goods.\n4. **Find the cost of the goods coming back.** $20,000 × 70% = **$14,000**, the right of return asset.\n5. **Find cost of goods sold.** $140,000 - $14,000 = **$126,000**.\n6. **Check the margin.** Gross profit is $180,000 - $126,000 = $54,000, or 30% of $180,000. That matches a cost of 70%.\n\nAn easy mistake is to record the return asset at the selling price, **$20,000**. Cost of goods sold would then be $140,000 - $20,000 = $120,000, and gross profit $60,000, the profit on all $200,000 of goods. The seller would be claiming a profit on goods it expects to get back.",
+          "followups": [
+            "What if the return rate were 5% instead?",
+            "What if customers pay cash at the sale?",
+            "What if actual returns are only $12,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Many sales are made in December, and many returns arrive in January, so ignoring the returns to come puts the two halves of one event in different years.\n\nSuppose Bear Co. sells $6,000,000 of gifts in December. It knows from past years that 15% will come back, and the goods cost 60% of the selling price. It records the full $6,000,000.\n\n- **Revenue** is overstated by $900,000.\n- **Gross profit** is overstated by $900,000 - $540,000 = $360,000.\n- **Liabilities** leave out $900,000 of refunds.\n\nThe owners look at the year's profit and pay themselves a large dividend. In January, customers line up for refunds, and Bear needs $900,000 of cash that it has partly given away. It has to borrow, and the bank, looking at a January with more returns than sales, charges a higher rate.\n\nA buyer comparing two retailers would be misled too. The one with easy returns would look stronger in December than the one with strict returns, though many of its sales would not last.\n\nRecording the expected returns at once shows what Bear really sold, and it warns the owners that part of the cash in the drawer will be going back.",
+          "followups": [
+            "How do returns differ from credit losses?",
+            "Why is the return asset recorded at cost?",
+            "Does a price concession also reduce revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.right-of-return.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.material-right",
+      "hash": "fd512b1d8a30",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.material-right.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The points take part of the price because customers paid for them, even though they feel like a gift. Someone who spends $20,000 today receives goods and a claim on future goods.\n\n**What makes the right \"material.\"** The customer gets a benefit it would not get without this purchase. A discount larger than the one other customers receive qualifies. A coupon that anyone can pick up in the store does not, because it is only an offer to sell more, and nothing is deferred for it.\n\n**Why the goods get $16,000 and not the full $20,000.** Together, the goods and the points are worth $25,000 at standalone prices, and customers paid $20,000 for both. The $5,000 discount is shared, so each part gets 80% of its standalone price: $16,000 and $4,000.\n\n**The points' standalone price already allows for unused points.** The seller estimates how many points customers will never use and leaves them out of the $5,000. So it does not record a separate gain for those later.\n\n**When the $4,000 becomes revenue.** It follows actual use, measured against the use that is expected. When customers have redeemed half of the points expected to be redeemed, half of the $4,000 is recognized. If the points expire, whatever is left becomes revenue then.\n\nThe liability is measured at the price allocated, not at the cost of the free goods. An answer that accrues the expected cost of rewards as an expense uses the wrong model.",
+          "followups": [
+            "How do gift cards compare with loyalty points?",
+            "How does the seller estimate a standalone price?",
+            "Is a free renewal option a material right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.material-right.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Add the standalone prices.** $20,000 of goods + $5,000 of points = $25,000.\n2. **Find the goods' share.** $20,000 ÷ $25,000 = 80%, and $20,000 × 80% = **$16,000** of revenue now.\n3. **Find the points' share.** $5,000 ÷ $25,000 = 20%, and $20,000 × 20% = $4,000, a contract liability.\n4. **Check.** $16,000 + $4,000 = $20,000, the price the customers paid.\n5. **Record the sale:**\n\n```journal\nDr. Cash[a] 20,000\nCr. Sales revenue[r] 16,000\nCr. Contract liability[l] 4,000\n```\n\nThe two $20,000 figures play different roles. One is the price paid, which is being shared. The other is the goods' standalone price, which sets the share.\n\nAn easy mistake is to set aside the points' full $5,000 and report **$15,000**. That gives the goods the whole discount. The other common mistake reports the full **$20,000** and treats the points as a cost to deal with later.",
+          "followups": [
+            "What happens when a quarter of the points are redeemed?",
+            "What if the points expire unused?",
+            "What if every customer were offered the same discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.material-right.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Points are a promise, and customers can hold a great many of them. The accounting has to show what is owed.\n\nSuppose Grizzly Inc. runs a chain of outdoor stores. In Year 1 it sells $50,000,000 of goods with points, and $4,000,000 of the price belongs to the points. It records all $50,000,000 as revenue and mentions the points nowhere.\n\n- **Year 1 revenue** is overstated by the value of the points still outstanding.\n- **Liabilities** are understated by the same amount.\n- **Year 2** is when customers redeem. Goods leave the stores, their cost is recorded, and no revenue appears beside it. Margins fall, though the stores are full.\n\nA company thinking of buying Grizzly asks for its liabilities. It is not told about the points, and it agrees on a price. After the purchase, it finds that customers expect millions of dollars of merchandise that they have already paid for. It has to supply the goods or anger the best customers it just bought.\n\nThe deferral also keeps promotions honest. Without it, a manager could lift this year's sales by offering very generous points in December and leave the next year to bear the cost.",
+          "followups": [
+            "What makes an option a material right?",
+            "When does the deferred amount become revenue?",
+            "Which other promises create a contract liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.material-right.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.material-right.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.material-right.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.material-right.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage",
+      "hash": "dabb08efb2df",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cub earns two things as cards are used: the cards themselves, and a matching share of the money that will never be claimed.\n\n**At the sale of the cards.** Cub receives $50,000 and owes goods, so the whole amount is a contract liability. No revenue is recorded, breakage included.\n\n**As cards are redeemed.** Customers use $18,000, which is revenue. Cub expects $45,000 of redemptions in all, so it is 40% of the way through. It recognizes 40% of the $5,000 breakage too, or $2,000. In effect, every $9 redeemed brings $1 of breakage with it.\n\n**Why in proportion?** Recognizing all of the breakage on day one would report income before Cub had served anyone. Waiting until the last card is certainly dead could take many years, and the liability would hold money that nobody will claim.\n\n**The condition.** Cub must expect to be **entitled** to keep the breakage. Experience with similar cards usually supports the estimate. If Cub has no basis for expecting it, it waits until the chance of redemption becomes remote.\n\n**Money that belongs to the state.** Some unclaimed property laws require unused balances to be turned over. That part is a liability and never becomes revenue, however unlikely redemption is.\n\nThe percentage is always based on expected redemptions, not on the cards sold. Cub reviews the 10% estimate as evidence comes in, and a change affects revenue from then on, not the years already reported.",
+          "followups": [
+            "How do loyalty points deal with unused balances?",
+            "What does Cub report in Year 2?",
+            "When is a customer's ordinary prepayment recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Estimate the breakage.** $50,000 × 10% = $5,000.\n2. **Find the expected redemptions.** $50,000 - $5,000 = $45,000.\n3. **Find the share redeemed so far.** $18,000 ÷ $45,000 = 40%.\n4. **Take the same share of the breakage.** $5,000 × 40% = $2,000.\n5. **Add.** $18,000 + $2,000 = **$20,000**.\n\n```journal\nDr. Contract liability[l] 20,000\nCr. Revenue[r] 20,000\n```\n\n6. **Check what is left.** The contract liability is $50,000 - $20,000 = $30,000. It covers $27,000 of redemptions still expected and $3,000 of breakage.\n\nAn easy mistake is to divide by all the cards sold: $18,000 ÷ $50,000 = 36%, which gives $1,800 of breakage and **$19,800** of revenue. At that rate, breakage would never be fully recognized, because redemptions stop at 90% of the cards. Another mistake adds the whole $5,000 in Year 1, for $23,000.",
+          "followups": [
+            "What would Year 2 show if $27,000 is redeemed?",
+            "What if Cub did not expect to keep any breakage?",
+            "What entry records the sale of the cards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Gift cards bring in cash long before the company does anything for it, and some of that cash stays forever. Readers need to see which part is owed and which is earned.\n\nSuppose Panda Industries sells $10,000,000 of gift cards in December and expects $1,000,000 never to be used. It records that $1,000,000 as revenue on the spot.\n\n- **December's profit** is overstated by $1,000,000, though nobody has redeemed a card.\n- **The contract liability** is understated by the same amount.\n\nNext year, customers redeem more than expected, and breakage turns out to be only $400,000. Panda has to give back $600,000 of income it has already reported. Managers may have received bonuses on it, and investors bought on a holiday season that looked better than it was. Recognizing breakage alongside actual redemptions would have kept most of the estimate out of December.\n\nNever recognizing breakage misleads too. The liability would grow each year with balances no one will claim, and a lender would think that Panda owes far more than it does.\n\nThere is also a legal risk. If a state is entitled to unused balances, booking them as revenue reports income that belongs to the state, and Panda will have to pay it over, perhaps with penalties.",
+          "followups": [
+            "What does it mean to be entitled to breakage?",
+            "Why is breakage tied to redemptions?",
+            "How is an option to buy more at a discount treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.gift-card-breakage.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.license-timing",
+      "hash": "a7d31c0ea2a1",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.license-timing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The timing depends on whether the licensor has finished its job when it hands over the rights.\n\n**Functional property** does something useful by itself. A program runs, a formula produces the drug, and a film plays, even if the licensor never lifts a finger again. The customer gets a right to use the property as it exists at that moment. The promise is complete, so the revenue is recorded at once.\n\n**Symbolic property** has little use apart from the licensor's ongoing business. A team's logo sells shirts because the team keeps playing and keeps its name in good standing. The customer gets access to something that the licensor supports every day, so the revenue is earned day by day.\n\n**Two dates to watch for functional property.** Revenue waits until the customer can first use and benefit from the license. A film licensed in October for showing from January 1 is January revenue, even if the copy was delivered and paid for in October.\n\n**First, check that the license is distinct.** If it is only one part of a larger promise, such as software that cannot work without a long customization by the seller, the combined promise decides the timing.\n\nThe length of the license, and whether the fee is paid at once or in installments, does not decide. A ten-year patent license is still recognized at a point in time. Royalties based on the customer's sales or usage follow a separate rule for either kind of property.",
+          "followups": [
+            "How are sales-based royalties treated?",
+            "What makes a license distinct from other promises?",
+            "How is software sold with support split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.license-timing.card-example.v2",
+          "preset": "card-example",
+          "text": "On July 1, Year 1, Polar Inc. signs two four-year licenses, each for $80,000 paid up front.\n\n**A patented process (functional).** The customer can use it from July 1, and it works without further help from Polar. All **$80,000** is revenue on July 1.\n\n**Polar's brand name (symbolic).** Its value depends on Polar keeping up the brand, so revenue is $80,000 ÷ 4 = $20,000 a year. Year 1 has six months: $20,000 × 6/12 = **$10,000**. The other $70,000 is a contract liability at December 31.\n\nYear 1 license revenue is $80,000 + $10,000 = $90,000. The price, the term, and the payment were the same. Only the kind of property differs.\n\n**Change one fact.** The patent contract is signed and paid on July 1, but the customer may not use the process until January 1, Year 2, when an earlier license to someone else ends. The customer cannot benefit from the patent in Year 1, so the $80,000 is a contract liability at year-end and becomes revenue on January 1. Year 1 license revenue is only the $10,000 from the brand.",
+          "followups": [
+            "What if the brand license also paid a royalty?",
+            "What entry records the brand license fee when received?",
+            "How would a franchise right be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.license-timing.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The two kinds of license place very different duties on the licensor, and the timing shows readers which duties remain.\n\nSuppose Kodiak Co. grants 20 franchises in Year 1, each a ten-year right to its brand for $500,000 up front. It records all $10,000,000 at signing. The brand is symbolic, so only $1,000,000 a year is earned.\n\n- **Year 1 revenue** is overstated by at least $9,000,000.\n- **The contract liability** for nine more years of supporting the brand is missing.\n- **Years 2 to 10** carry the cost of advertising and quality checks with no fee revenue.\n\nInvestors see enormous growth and pay for it. When Kodiak runs out of new franchisees, revenue drops almost to nothing. To save money, it cuts the advertising, and the 20 franchise owners, who paid for a living brand, watch their sales fall. A $9,000,000 liability on the balance sheet would have reminded everyone that the fee came with a duty.\n\nSpreading a functional license misleads in the other direction. A company that has delivered a patent and owes nothing more would show a liability that does not exist, and a lender might refuse a loan it could safely make.",
+          "followups": [
+            "Is a drug formula functional or symbolic?",
+            "Why does keeping up a brand count as performance?",
+            "When does a contract liability become revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.license-timing.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.license-timing.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.license-timing.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.license-timing.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty",
+      "hash": "d60fead6a8cb",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The licensor waits for two things, and the second of them to happen sets the date.\n\n1. **The customer's sale or usage.** The royalty depends on what someone else sells: shirts, downloads, or tickets. Until those sales occur, no royalty has been earned.\n2. **The licensor's own performance.** The license that the royalty pays for must have been provided, in whole or in part. If the customer somehow sells before the license begins, the royalty waits.\n\n**Why this is an exception.** A royalty is an uncertain amount, so the general rule would require an estimate of variable consideration, limited by the constraint. For licenses, an estimate would cover years of someone else's sales, and it would be revised constantly. So the licensor recognizes the royalty as the sales occur.\n\n**What it covers.** The exception is for sales-based or usage-based royalties on licenses of intellectual property, functional or symbolic. It does not cover other uncertain prices. A volume discount on goods, a completion bonus, or a fee that depends on a drug's approval must still be estimated.\n\n**What it leaves alone.** A fixed fee in the same contract follows the kind of property: at once for functional, over time for symbolic. Compute the two parts separately and add them.\n\nThe date cash is received plays no part. Royalties on December sales are December revenue even if the customer reports and pays in January. An exam question may give a sales forecast. It is there to tempt you.",
+          "followups": [
+            "How is other variable consideration estimated?",
+            "When is a fixed license fee recognized?",
+            "Which licenses are functional and which are symbolic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. licenses a character design to a toy maker for three years for a 4% royalty. Bear's forecast says that the toys will sell $3,000,000 in all, which would mean $120,000 of royalties.\n\n**At signing.** Bear records nothing. It ignores the forecast.\n\n**Year 1.** The toy maker sells $500,000. Bear recognizes $500,000 × 4% = **$20,000**. If the cash arrives in January of Year 2, it is still Year 1 revenue:\n\n```journal\nDr. Accounts receivable[a] 20,000\nCr. Royalty revenue[r] 20,000\n```\n\n**Year 2.** A rival toy becomes popular, and sales are $150,000. Royalty revenue is $150,000 × 4% = $6,000. There is nothing to reverse, because Bear never counted on more.\n\n**Change one fact.** The license begins on January 1, Year 1, but the toy maker sold $50,000 of early stock in December, before the license began. The sale has happened, but Bear has not yet provided the license the royalty pays for. The $50,000 × 4% = $2,000 waits until January 1, the later of the two events.",
+          "followups": [
+            "What if there were also an upfront fee?",
+            "What if the toy maker sells nothing in Year 2?",
+            "What if the licensed property were functional instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A royalty forecast is a guess about another company's customers. This rule keeps the guess out of revenue.\n\nSuppose Cub Co., a small film studio, licenses a film to a streaming company for five years at a fee for each viewing. It expects $8,000,000 in all. Without the rule, it would try to record much of that at the start. It books $6,000,000.\n\n- **Year 1 revenue** and **assets** are overstated by most of the $6,000,000.\n- The film disappoints, viewers bring in $900,000 over two years, and Cub has to reverse millions.\n\nA bank lent Cub money for its next film on the strength of that first year. The money has been spent, the asset it relied on is gone, and the bank faces a loss. The actors who took a share of profits may also have been paid on income that never came.\n\nWaiting costs readers little, because each viewing settles its own royalty.\n\nThe relief is narrow, though, and stretching it does harm as well. If a company used it for volume discounts on goods, it would ignore refunds it expects to pay, and revenue would be overstated all year. For ordinary sales, customers and lenders are better served by an estimate.",
+          "followups": [
+            "What does the constraint require for other uncertain amounts?",
+            "Does the rule apply to a logo and a patent alike?",
+            "How is a retroactive volume discount recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.sales-based-royalty.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.logo-license",
+      "hash": "4df17584a29e",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.logo-license.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Year 1 revenue has two parts because the contract pays for the logo in two ways, and each way has its own rule.\n\n**The fixed fee: $20,000.** A logo is symbolic property. It is worth something to the licensee only while its owner keeps up the brand's reputation. So the owner performs throughout the five years, and the $100,000 is earned at $20,000 a year. Receiving all the cash on day one does not matter. The unearned part is a contract liability.\n\n**The royalty: $20,000.** This depends on the licensee's sales, so it is recognized as those sales occur: 5% of $400,000. The owner does not estimate the royalties for all five years in advance.\n\nThe two amounts happen to be equal here, but nothing links them. The fee will be $20,000 every year, and the royalty will move with sales.\n\n**What functional property would change.** Software works without further help from its owner, so the whole $100,000 would be revenue when the license began and the customer could use it. A royalty on it would still wait for the sales. Year 1 would then be $100,000 + $20,000 = $120,000. So the kind of property decides the timing of the fixed fee only.\n\nAn exam question may add a wrinkle, such as a license that starts on April 1. The fee is then prorated for the months of the year covered, while the royalty needs no proration, because it follows actual sales.",
+          "followups": [
+            "Why are royalties not estimated in advance?",
+            "Which other property is symbolic?",
+            "When can a functional license's revenue be delayed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.logo-license.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Classify the property.** A logo is symbolic, so the fixed fee is earned over the license period.\n2. **Find Year 1's share of the fee.** $100,000 ÷ 5 = $20,000.\n3. **Compute the royalty on sales that happened.** 5% × $400,000 = $20,000.\n4. **Add.** $20,000 + $20,000 = **$40,000**.\n5. **Find what is left to earn.** $100,000 - $20,000 = $80,000 of the fee is still a contract liability at the end of Year 1.\n\nIf sales reach $600,000 in Year 2, the fee part stays at $20,000 and the royalty becomes 5% × $600,000 = $30,000, for $50,000 in all.\n\nAn easy mistake is to recognize the whole fee because the cash is in hand: $100,000 + $20,000 = **$120,000**. That is the answer for functional property, not for a logo. Another is to spread the royalty as well, or to estimate it for five years at the start. Royalties follow the licensee's actual sales.",
+          "followups": [
+            "What if the license started on July 1?",
+            "What entry is made when the $100,000 is received?",
+            "What is the contract liability after Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.logo-license.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A long brand license is a steady business, and the accounting should make it look like one.\n\nSuppose Koala Co. signs this contract and takes the whole fee in Year 1.\n\n- **Year 1** reports $120,000, three times the right amount.\n- **Years 2 to 5** report only royalties, about $20,000 a year if sales hold.\n\nRevenue seems to fall by five-sixths, though the clothing sells as well as ever. A shareholder who sees that drop may sell at a low price. The buyer who understands the contract gains what the seller loses.\n\nThe missing liability matters to Koala's creditors. At the end of Year 1, $80,000 of the fee has not been earned. It came with a duty to protect the brand for four more years by policing misuse, keeping quality high, and advertising. If the balance sheet shows no such duty, a lender counts the $80,000 as Koala's own. Koala may spend it, neglect the brand, and face a licensee that wants its money back.\n\nSpreading the fee keeps revenue level at $40,000 while sales are level. When revenue does change, the reader knows that the licensee's sales have changed, which is the news worth having.",
+          "followups": [
+            "How would a patent license look different?",
+            "How does symbolic property differ from functional?",
+            "What happens to the liability as each year passes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.logo-license.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.logo-license.card-steps": 3,
+        "far-revenue-contract-costs-and-special-arrangements.logo-license.card-matters": 3,
+        "far-revenue-contract-costs-and-special-arrangements.logo-license.card-detail": 2
+      }
+    },
+    {
+      "question": "far-revenue-contract-costs-and-special-arrangements.upfront-fee",
+      "hash": "92bcfdea1dd9",
+      "answers": [
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The fee is spread over the service because the customer gets nothing from the setup work itself. Opening an account or entering a member's name helps the seller get ready. What the customer came for is the year of service, and the setup fee is really the first part of its price.\n\n**The question to ask.** Does the activity transfer a distinct good or service to the customer? If the \"activation fee\" also pays for a device that the customer keeps, that part may be a separate obligation with revenue of its own. Pure paperwork is not.\n\n**How long to spread it.** It depends on what happens at renewal.\n\n- **A new fee at each renewal.** Each fee covers one contract term, here one year.\n- **No fee at renewal.** The customer who paid once can renew more cheaply than a new customer can join. If that advantage is a material right, part of what was paid relates to later years, so the period extends over the renewals the seller expects.\n\n**What \"nonrefundable\" adds.** Nothing about timing. It means that the seller keeps the cash if the customer leaves. Until the service is given, the fee is a contract liability.\n\n**The seller's own setup costs** are a separate matter. They are expensed, unless they meet the three conditions for costs to fulfill a contract.\n\nThe tempting exam answer recognizes the fee on day one because the setup work is finished. Finishing work is not enough. The customer must have received something from it.",
+          "followups": [
+            "What makes a renewal option a material right?",
+            "When can setup costs be capitalized?",
+            "What if the contract ends early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. runs a fitness club. A new member pays a nonrefundable $360 joining fee and $50 a month for a one-year membership, and the fee is due again at each renewal.\n\n**On joining.** Entering the member in the system gives the member nothing, so there is no revenue yet:\n\n```journal\nDr. Cash[a] 360\nCr. Contract liability[l] 360\n```\n\n**Each month.** The fee covers one year: $360 ÷ 12 = $30. Monthly revenue is $50 + $30 = **$80**. After six months, $360 - $180 = $180 is still a contract liability.\n\n**Change one fact.** Renewals carry no joining fee, and members usually stay three years. A member can renew for $600 a year, while a newcomer pays $960 for the first year. That advantage is a material right, so the $360 is spread over 36 months: $10 a month, for monthly revenue of **$60**. After six months, $360 - $60 = $300 is still a liability.\n\nIn neither case is any of the $360 revenue on the day the member signs up.",
+          "followups": [
+            "What if the joining fee included a gym bag?",
+            "What if the member quits after eight months?",
+            "How would Koala treat the cost of signing up members?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Recording the fee at sign-up rewards a company for recruiting customers, not for serving them.\n\nSuppose Sloth Bear Co. runs clubs and signs 1,000 members on December 1 at $360 each. It records $360,000 in December, when only $30,000 has been earned.\n\n- **December revenue** is overstated by $330,000.\n- **The contract liability** is missing the same $330,000, so the clubs seem to owe their members nothing.\n\nAn investor sees a profitable December and helps pay for five more clubs. The plan works only while new members keep joining. When recruiting slows, the fee income stops at once. Every member is still attending, the staff still has to be paid, and the clubs show losses. If they close, 1,000 members have paid for a year they will not get, and nothing in the statements had warned them or the club's lenders.\n\nThe temptation is strong because the fee cannot be refunded and the paperwork is done. Keeping cash and earning it are different things, though. Spreading the fee shows revenue rising with members served, which is the figure that tells an investor whether the clubs can pay their way.",
+          "followups": [
+            "What counts as transferring something to the customer?",
+            "How are deposits treated when no contract exists yet?",
+            "How does a prepaid subscription compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-plain": 1,
+        "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-example": 2,
+        "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-matters": 2,
+        "far-revenue-contract-costs-and-special-arrangements.upfront-fee.card-detail": 1
+      }
+    }
+  ]
+}

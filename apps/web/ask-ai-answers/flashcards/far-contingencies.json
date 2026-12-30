@@ -1,12 +1,12 @@
 {
-  "chapter": "far-contingencies-and-commitments",
+  "chapter": "far-contingencies",
   "cards": [
     {
-      "question": "far-contingencies-and-commitments.contingency-definition",
+      "question": "far-contingencies.contingency-definition",
       "hash": "970adbfdf4ac",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.contingency-definition.card-detail.v1",
+          "id": "far-contingencies.contingency-definition.card-detail.v1",
           "preset": "card-detail",
           "text": "A contingency has two halves, and it needs both: something has already happened, and nobody yet knows how it will turn out.\n\n- **The condition exists.** On the balance sheet date, the company is already in the situation. A lawsuit has been filed, a product has been sold with a warranty, or a loan has been guaranteed. This half ties the matter to the current period.\n- **The outcome is uncertain.** A future event will settle it: a court rules, a customer returns the product, or the borrower repays or defaults. Until then, the company may gain, lose, or see nothing happen.\n\nTake away either half and different rules apply. If the outcome is known, there is an ordinary payable or receivable. If the condition does not exist yet, there is only a business risk, which is neither accrued nor disclosed under ASC 450.\n\nThe definition covers gains as well as losses. A company suing a competitor has a contingency too. The two are not treated alike, though: a probable, estimable loss is accrued, while a gain waits until it is realized.\n\nMeeting the definition does not mean recording anything. It only sends the matter to the next question, which is how likely the loss or gain is.\n\nA trap to watch for is timing. Ask when the event behind the claim occurred, not when the claim was filed or the letter arrived.",
           "followups": [
@@ -18,7 +18,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.contingency-definition.card-example.v2",
+          "id": "far-contingencies.contingency-definition.card-example.v2",
           "preset": "card-example",
           "text": "On December 5, a customer slips in a Kodiak Co. store and is hurt. The customer sues for $50,000 on December 20.\n\n1. **Does a condition exist at December 31?** Yes. The fall and the suit have both happened.\n2. **Is the outcome uncertain?** Yes. A court or a settlement will decide whether Kodiak pays, and how much.\n\nSo Kodiak has a loss contingency, and it goes on to judge whether the loss is probable, reasonably possible, or remote.\n\nKodiak is also opening larger stores and worries that more customers will slip next year. That worry fails at the first step. No one has fallen in those stores, so there is no condition at year-end, only a general business risk.\n\n**Change one fact.** The customer falls on December 5 but does not complain until January 15, before the statements are issued. The answer for December 31 stays the same. The accident is the condition, and it happened in December, so the January letter is evidence about something that already existed. If the fall itself had been on January 5, there would be no contingency at December 31.",
           "followups": [
@@ -30,7 +30,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.contingency-definition.card-matters.v3",
+          "id": "far-contingencies.contingency-definition.card-matters.v3",
           "preset": "card-matters",
           "text": "The definition decides which year a loss belongs to. By tying each contingency to a condition that already exists, it stops two kinds of abuse: booking next year's fears now, and putting off this year's troubles until later.\n\nSuppose a Panda Industries truck causes an accident in November, and a $120,000 loss is probable. The injured driver's lawyer writes in January. If Panda reasons that nothing had been claimed by December 31, it leaves the loss out.\n\n- **This year,** income is overstated and liabilities are understated by $120,000.\n- **Next year,** income carries a $120,000 loss for an accident that happened before the year began.\n\nA bank that renews Panda's loan on the strength of the first set of statements has been misled, and next year's managers are blamed for the wrong thing.\n\nThe opposite mistake is quieter. In a strong year, Panda charges $120,000 for accidents it might have someday. Nothing has happened, so the loss is invented, and it leaves a cushion that can be released in a weak year. Investors then see steadier profits than the business earned.\n\nOne question guards against both: what had already happened by the balance sheet date?",
           "followups": [
@@ -43,18 +43,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.contingency-definition.card-plain": 1,
-        "far-contingencies-and-commitments.contingency-definition.card-example": 2,
-        "far-contingencies-and-commitments.contingency-definition.card-matters": 3,
-        "far-contingencies-and-commitments.contingency-definition.card-detail": 1
+        "far-contingencies.contingency-definition.card-plain": 1,
+        "far-contingencies.contingency-definition.card-example": 2,
+        "far-contingencies.contingency-definition.card-matters": 3,
+        "far-contingencies.contingency-definition.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.not-a-contingency",
+      "question": "far-contingencies.not-a-contingency",
       "hash": "4a87e725dc9f",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.not-a-contingency.card-detail.v1",
+          "id": "far-contingencies.not-a-contingency.card-detail.v1",
           "preset": "card-detail",
           "text": "Each of the three items lacks one part of the definition, which calls for an existing condition and real doubt about whether there will be a gain or loss.\n\n**Depreciation lacks the doubt.** The company has already bought the asset and knows that it will wear out. The useful life is an estimate, but it only decides how a known cost is spread over the years. No future event will reveal whether the cost was incurred.\n\n**Unbilled utilities lack it too.** The power has been used, so the company owes for it now. The missing bill leaves the amount to be estimated, not the debt. That makes it an ordinary accrued liability, recorded without any likelihood test.\n\n**A recession lacks the condition.** There is plenty of doubt, but nothing has happened to the company yet. No one has a claim against it. A general business risk like this is neither accrued nor disclosed under ASC 450.\n\nThe lesson is that an estimate and a contingency are different things. An estimate asks how much. A contingency also asks whether there is a loss at all. Compare a product warranty. It uses estimates too, but the products have been sold and no one knows which will fail, so warranties and product defects are typical loss contingencies.\n\nFor any item on the exam, ask two questions. Has something already happened? Is it uncertain whether that will cost the company anything?",
           "followups": [
@@ -66,7 +66,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.not-a-contingency.card-example.v2",
+          "id": "far-contingencies.not-a-contingency.card-example.v2",
           "preset": "card-example",
           "text": "At December 31, Panda Industries reviews four items.\n\n1. **A $60,000 truck with a five-year life.** Panda records depreciation of $60,000 ÷ 5 = $12,000 a year. The life is a guess, but the cost is not. Not a contingency.\n2. **December power, not yet billed, estimated at $4,000.** The power was used, so Panda accrues $4,000 as an ordinary liability. Not a contingency.\n3. **A chance that sales will fall if the economy slows.** Nothing has happened yet. Panda records and discloses nothing under ASC 450.\n4. **A customer's lawsuit over goods that arrived broken in November.** The shipment and the suit exist, and the result is unknown. This is the one contingency, so Panda judges whether the loss is probable, reasonably possible, or remote.\n\n**Change one fact.** The economy does slow in December, and a customer that owes Panda $20,000 runs into trouble as a result. The slowdown itself is still not a contingency. But Panda now holds a receivable it may not collect, and that is a real asset with a possible loss. The risk has turned into a condition that Panda must measure, under the credit loss rules for receivables.",
           "followups": [
@@ -78,7 +78,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.not-a-contingency.card-matters.v2",
+          "id": "far-contingencies.not-a-contingency.card-matters.v2",
           "preset": "card-matters",
           "text": "The label decides whether a cost reaches the statements at all. An ordinary liability is recorded without asking how likely it is. A contingency goes through a likelihood test and may end up only in a note. A business risk does neither.\n\nSuppose Koala Co. uses $30,000 of advertising services in December and has no bill by year-end. A manager calls it a contingency because the final amount is not known and settles for a note. But the ads have run, and Koala owes for them.\n\n- **Income statement.** Expenses are too low, so income is overstated by $30,000.\n- **Balance sheet.** Liabilities are understated by the same amount.\n- **Next year.** The $30,000 lands in a year that got no benefit from it.\n\nA supplier checking whether Koala can pay its bills sees $30,000 less debt than there is.\n\nMislabeling a recession does the reverse. A loss would appear this year for something that has not happened, and managers could release it in a bad year to make income look steady. Shareholders would then be reading management's mood, not the company's results.\n\nSorting the item correctly comes before any measurement. Once it is in the wrong group, careful arithmetic cannot fix it.",
           "followups": [
@@ -91,18 +91,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.not-a-contingency.card-plain": 2,
-        "far-contingencies-and-commitments.not-a-contingency.card-example": 2,
-        "far-contingencies-and-commitments.not-a-contingency.card-matters": 2,
-        "far-contingencies-and-commitments.not-a-contingency.card-detail": 1
+        "far-contingencies.not-a-contingency.card-plain": 2,
+        "far-contingencies.not-a-contingency.card-example": 2,
+        "far-contingencies.not-a-contingency.card-matters": 2,
+        "far-contingencies.not-a-contingency.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.likelihood-categories",
+      "question": "far-contingencies.likelihood-categories",
       "hash": "5d3f283b0f03",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.likelihood-categories.card-detail.v1",
+          "id": "far-contingencies.likelihood-categories.card-detail.v1",
           "preset": "card-detail",
           "text": "The three words form a scale, and each step on it leads to a different place in the statements.\n\n| Likelihood | A possible loss is |\n|---|---|\n| Probable | Accrued if it can be reasonably estimated, otherwise disclosed |\n| Reasonably possible | Disclosed only |\n| Remote | Generally left out, except for guarantees of others' debt |\n\n**Probable** does not mean certain. The future event is likely to occur, and that is enough.\n\n**Reasonably possible** is the wide middle. It starts just above a slight chance and runs all the way up to probable. A loss that counsel calls \"unlikely, but it could happen\" can still be here.\n\n**Remote** means only a slight chance. A frivolous lawsuit is the usual example.\n\nASC 450 uses words rather than numbers, so the company has to judge, usually with its lawyer's help. The missing percentage is itself a point to know for the exam. \"More than 50%\" is the meaning of a different phrase, more likely than not, which belongs to income taxes. An outcome can pass that test and still fall short of probable.\n\nThe same three categories apply to gains, but the results differ. A probable gain may be disclosed and is never accrued, because recording it early could show income that never arrives. When you see \"probable\" in a question, check whether it describes a loss or a gain before you decide.",
           "followups": [
@@ -114,7 +114,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.likelihood-categories.card-example.v3",
+          "id": "far-contingencies.likelihood-categories.card-example.v3",
           "preset": "card-example",
           "text": "A supplier sues Polar Inc. for $200,000 late in Year 1. Polar judges the case again at each year-end.\n\n- **Year 1.** Counsel sees only a slight chance of losing, so the loss is **remote**. Polar neither accrues nor discloses it.\n- **Year 2.** An old email turns up that supports the supplier. Counsel now says Polar could lose but is not likely to. The loss is **reasonably possible**, so Polar describes the suit and the possible $200,000 loss in a note.\n- **Year 3.** A judge rules against Polar on the main point. Counsel says a $200,000 loss is likely. The loss is **probable** and estimable, so Polar accrues $200,000 in Year 3.\n\nYears 1 and 2 are not restated. Each judgment was sound on the evidence available then, so the $200,000 is a loss of Year 3, when the estimate changed.\n\n**Change one fact.** In Year 3, counsel says a loss is likely but cannot put any amount on it. The likelihood is still probable, but the loss is not estimable. Polar accrues nothing. It discloses the suit and says that an estimate cannot be made.",
           "followups": [
@@ -126,7 +126,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.likelihood-categories.card-matters.v3",
+          "id": "far-contingencies.likelihood-categories.card-matters.v3",
           "preset": "card-matters",
           "text": "The category decides where a reader meets the bad news: in the numbers, in a note, or nowhere. A one-step mistake can therefore remove a large loss from sight.\n\nSuppose Grizzly Inc. faces a $600,000 claim, and its lawyer says that a loss is probable.\n\n- **Grizzly calls it reasonably possible.** Income is overstated and liabilities are understated by $600,000. A careful reader can still find the matter in the notes.\n- **Grizzly calls it remote.** The numbers are wrong by the same amount, and now there is no note either. A lender learns about the claim when the check is written.\n\nThe pressure is often toward a lower category, since it makes this year look better. Because ASC 450 gives no percentage, a manager can say that the words are open to opinion. That is why the company should be able to show what its judgment rests on, usually its lawyer's assessment, and why auditors ask counsel directly.\n\nMoving a claim up too far does harm as well. If every reasonably possible claim were accrued, income would carry losses that will mostly never be paid, and investors might sell a sound company's shares. The middle category exists so that a real but unlikely loss can be reported in words without distorting the figures.",
           "followups": [
@@ -139,18 +139,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.likelihood-categories.card-plain": 1,
-        "far-contingencies-and-commitments.likelihood-categories.card-example": 3,
-        "far-contingencies-and-commitments.likelihood-categories.card-matters": 3,
-        "far-contingencies-and-commitments.likelihood-categories.card-detail": 1
+        "far-contingencies.likelihood-categories.card-plain": 1,
+        "far-contingencies.likelihood-categories.card-example": 3,
+        "far-contingencies.likelihood-categories.card-matters": 3,
+        "far-contingencies.likelihood-categories.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.probable-vs-more-likely-than-not",
+      "question": "far-contingencies.probable-vs-more-likely-than-not",
       "hash": "5389dc25595e",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-detail.v1",
+          "id": "far-contingencies.probable-vs-more-likely-than-not.card-detail.v1",
           "preset": "card-detail",
           "text": "Probable asks for more. An outcome is more likely than not as soon as its chance passes 50%. Probable means likely to occur, and although ASC 450 gives no percentage, it is a higher bar. So there is a band of outcomes, a little better than even, that meet the first test and fail the second.\n\nU.S. GAAP uses different words on purpose, and the word in each standard decides which test applies:\n\n- **Probable.** Accruing a loss contingency, recognizing an insurance recovery, and classifying a long-lived asset as held for sale.\n- **More likely than not.** Recording a valuation allowance against a deferred tax asset, and recognizing the benefit of an uncertain tax position.\n- **Reasonably certain.** Including a renewal or purchase option in a lessee's lease term and payments. This one calls for a high degree of likelihood.\n\nDo not carry a threshold from one topic to another. If counsel says that losing a suit is \"more likely than not,\" the loss sounds as if it should be accrued. It is not probable yet, so the company accrues nothing and discloses a reasonably possible loss.\n\nNotice too what each test is about. For a deferred tax asset, the question is whether some of it will **not** be realized. For a tax position, it is whether the position will hold up. In both, 50% is the dividing line, but one leads to a reduction of an asset and the other to a benefit.",
           "followups": [
@@ -162,7 +162,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example.v3",
+          "id": "far-contingencies.probable-vs-more-likely-than-not.card-example.v3",
           "preset": "card-example",
           "text": "At year-end, Grizzly Inc. looks at two matters. It judges each at slightly better than even, but not likely.\n\n1. **A lawsuit with a $90,000 possible loss.** The test is probable, and a little over 50% does not reach it. Grizzly **accrues nothing** and discloses a reasonably possible loss of $90,000.\n2. **A $90,000 deferred tax asset that may go unused.** The test for an allowance is more likely than not, and a little over 50% passes. Grizzly **records a $90,000 valuation allowance**, which raises income tax expense by $90,000.\n\nThe amounts and the odds are the same, yet one cuts net income by $90,000 this year and the other leaves it alone. The only difference is the word in each standard.\n\n**Change one fact.** In January, before the statements are issued, new evidence shows that Grizzly was likely to lose the suit at year-end. The loss is now probable and estimable, so Grizzly accrues $90,000 too. The tax result does not change, because it had already passed its lower bar.",
           "followups": [
@@ -174,7 +174,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-matters.v2",
+          "id": "far-contingencies.probable-vs-more-likely-than-not.card-matters.v2",
           "preset": "card-matters",
           "text": "Each threshold reflects how cautious the standard wants the company to be, so swapping them breaks both answers, in opposite directions.\n\n**Too low a bar for a lawsuit.** If Koala Co. accrues a $300,000 loss because counsel says losing is slightly more likely than not, income is understated and liabilities are overstated by $300,000. The opposing lawyers may also read the entry as a sign of how the case will go.\n\n**Too high a bar for a tax asset.** Koala has had several bad years and carries an $800,000 deferred tax asset. It thinks the chance of never using it is about 60%. That is more likely than not, so an allowance is required now. If Koala waits until the loss is probable:\n\n- total assets are overstated by $800,000,\n- income tax expense is too low, and net income too high, by $800,000,\n- the balance sheet hides that Koala doubts it will earn enough to use the asset.\n\nThe second error tends to strike at the worst time. Companies with large unused tax assets are often the ones in trouble, and lenders are looking for exactly this kind of signal. When the allowance finally appears, a creditor who lent against those assets finds out that they were never worth what the statements said.",
           "followups": [
@@ -187,18 +187,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-plain": 2,
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-example": 3,
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-matters": 2,
-        "far-contingencies-and-commitments.probable-vs-more-likely-than-not.card-detail": 1
+        "far-contingencies.probable-vs-more-likely-than-not.card-plain": 2,
+        "far-contingencies.probable-vs-more-likely-than-not.card-example": 3,
+        "far-contingencies.probable-vs-more-likely-than-not.card-matters": 2,
+        "far-contingencies.probable-vs-more-likely-than-not.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.loss-accrual-conditions",
+      "question": "far-contingencies.loss-accrual-conditions",
       "hash": "f1cf33e3cf78",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.loss-accrual-conditions.card-detail.v1",
+          "id": "far-contingencies.loss-accrual-conditions.card-detail.v1",
           "preset": "card-detail",
           "text": "Both answers must be yes before a loss goes into the numbers. The conditions do different jobs: the first asks whether there is a liability at all, and the second asks whether it can be stated in dollars.\n\n1. **Probable, as of the balance sheet date.** It is likely that the company already owes something, or that an asset is already impaired. Two tests sit inside this one: how likely the loss is, and whether the event behind it happened by year-end. A certain loss from a January fire fails for December, because nothing had happened yet.\n2. **Reasonably estimated.** The company needs a supportable amount, not an exact one. A range is enough. If one figure in it is a better estimate, accrue that. If none is, accrue the minimum.\n\nWhen only the first condition is met, the loss is real but cannot be counted, so the note describes it and says that no estimate can be made. When the loss is only reasonably possible, having a precise figure does not help. It is disclosed, not accrued.\n\nFacts that arrive after year-end, before the statements are issued or available to be issued, still count if they shed light on a condition that existed at year-end. They can show that a loss was probable, or fix its amount.\n\nOn the exam, \"a loss is reasonably possible and estimated at $80,000\" is bait. The clear amount invites an entry, but the first condition has not been met.",
           "followups": [
@@ -210,7 +210,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-accrual-conditions.card-example.v2",
+          "id": "far-contingencies.loss-accrual-conditions.card-example.v2",
           "preset": "card-example",
           "text": "On December 10, a Koala Co. delivery truck runs into a shop. Koala's lawyer says it will almost certainly have to pay, and a contractor prices the repairs at $80,000.\n\n1. **Probable at December 31?** Yes. The crash happened in December, and Koala is likely to lose.\n2. **Reasonably estimable?** Yes. The contractor's figure supports $80,000.\n\nBoth conditions are met, so Koala accrues the loss:\n\n```journal\nDec 31\nDr. Loss from truck accident[lo] 80,000\nCr. Accident claims liability[l] 80,000\n```\n\n**Change one fact.** No one can yet tell how badly the shop is damaged, and no range can be given. The loss is still probable, but the second condition fails. Koala records nothing. It discloses the accident and says that the loss cannot be estimated.\n\nIf an engineer then sends a report on February 5 with a cost of $95,000, before the statements are issued, the second condition is met after all. The report measures damage that was done in December, so Koala accrues $95,000 at December 31.",
           "followups": [
@@ -222,7 +222,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-accrual-conditions.card-matters.v3",
+          "id": "far-contingencies.loss-accrual-conditions.card-matters.v3",
           "preset": "card-matters",
           "text": "The two conditions strike a balance between warning readers early and giving them numbers that mean something.\n\nWithout the first, companies could record any loss they feared. Without the second, they would have to print figures no one could support, and a guess in the statements looks just as solid as a fact.\n\nSee what happens when a company adds a condition of its own. Polar Inc. knows in December that a $250,000 loss on a contract claim is probable. The court date is in June, so management decides to wait until it is certain.\n\n- **This year.** Income is overstated and liabilities are understated by $250,000.\n- **The loan.** Polar's bank tests its debt ratio in March using those statements. Polar passes, though with the liability it might have failed.\n- **Next year.** The loss arrives all at once, and the bank asks how long Polar had known.\n\nThe harm falls on the lender, which lost its chance to act in time, and on anyone who bought shares in between. Certainty was never the test. A company that expects to pay, and has a fair idea how much, already has a liability.",
           "followups": [
@@ -235,18 +235,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.loss-accrual-conditions.card-plain": 1,
-        "far-contingencies-and-commitments.loss-accrual-conditions.card-example": 2,
-        "far-contingencies-and-commitments.loss-accrual-conditions.card-matters": 3,
-        "far-contingencies-and-commitments.loss-accrual-conditions.card-detail": 1
+        "far-contingencies.loss-accrual-conditions.card-plain": 1,
+        "far-contingencies.loss-accrual-conditions.card-example": 2,
+        "far-contingencies.loss-accrual-conditions.card-matters": 3,
+        "far-contingencies.loss-accrual-conditions.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.loss-disclosed-not-accrued",
+      "question": "far-contingencies.loss-disclosed-not-accrued",
       "hash": "e83e0ed60157",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-detail.v1",
+          "id": "far-contingencies.loss-disclosed-not-accrued.card-detail.v1",
           "preset": "card-detail",
           "text": "Each kind fails one of the two conditions for accrual, but the loss is still likely enough that readers need to hear about it.\n\n- **Probable, not estimable.** The company expects to lose and cannot put a supportable figure on it. An entry needs an amount, so there is no entry.\n- **Reasonably possible.** The chance is more than slight but short of likely. The company may even have an exact figure. It does not matter, because it is not yet likely that a liability exists.\n\nThe note has the same content for both. It gives the nature of the contingency, then an estimate of the possible loss or range of loss, or a statement that an estimate cannot be made. Leaving out the amount without saying why is not enough.\n\nA third situation mixes the two treatments. When a probable loss is accrued at the best estimate or the minimum of a range, a further loss above the accrual may be reasonably possible. The accrued part is in the numbers, and the note reports the possible excess.\n\nDo not put \"cannot be estimated\" on a loss just because the exact figure is unknown. If counsel can support a range, the loss is estimable, and at least the minimum is accrued. On the exam, a probable loss with a range and no best estimate is an accrual question, not a disclosure one.",
           "followups": [
@@ -258,7 +258,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example.v3",
+          "id": "far-contingencies.loss-disclosed-not-accrued.card-example.v3",
           "preset": "card-example",
           "text": "Polar Inc. has two open matters at December 31.\n\n1. **A state agency finds that Polar underpaid a permit fee for years.** Counsel is almost sure that Polar will owe something, but the agency has not said how it will compute the amount, and no range can be supported. The loss is **probable, not estimable**. Polar's note describes the matter and says that an estimate cannot be made.\n2. **A landlord claims damage to a warehouse.** Counsel says Polar could lose but probably will not, and puts the loss at $50,000 to $90,000. The loss is **reasonably possible**. Polar's note describes the claim and gives the range.\n\nNeither one changes net income or liabilities this year.\n\n**Change one fact.** On January 20, before the statements are issued, the agency sends its computation: $140,000. The underpayment happened before year-end, so the letter supplies the missing estimate for a condition that already existed. The first matter now meets both conditions, and Polar accrues $140,000 at December 31. The landlord's claim stays in the note.",
           "followups": [
@@ -270,7 +270,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-matters.v2",
+          "id": "far-contingencies.loss-disclosed-not-accrued.card-matters.v2",
           "preset": "card-matters",
           "text": "For these losses, the note is the only warning a reader gets. Net income, total liabilities, and every ratio built on them look the same as if the matter did not exist.\n\nSuppose Kodiak Co. has equity of $2,000,000 and faces a suit in which it could lose $1,500,000. Counsel calls the loss reasonably possible. Compare two notes:\n\n- **Vague:** \"The company is subject to claims in the ordinary course of business.\"\n- **Useful:** \"A customer has sued over a product failure. A loss of up to $1,500,000 is reasonably possible.\"\n\nThe first would be true of nearly every company. The second tells a lender that one bad verdict could wipe out three quarters of Kodiak's equity. That may change the interest rate, the collateral, or whether to lend at all.\n\nWhen a loss is probable and no estimate can be made, saying so is information too. It tells the reader that the uncertainty is about size, not about whether a loss is coming.\n\nIf the note is missing, the numbers have not been misstated, but the statements are still not fairly presented. The supplier who ships on credit and the investor who buys shares take a risk that management knew about and they did not.",
           "followups": [
@@ -283,18 +283,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-plain": 1,
-        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-example": 3,
-        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-matters": 2,
-        "far-contingencies-and-commitments.loss-disclosed-not-accrued.card-detail": 1
+        "far-contingencies.loss-disclosed-not-accrued.card-plain": 1,
+        "far-contingencies.loss-disclosed-not-accrued.card-example": 3,
+        "far-contingencies.loss-disclosed-not-accrued.card-matters": 2,
+        "far-contingencies.loss-disclosed-not-accrued.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.remote-loss",
+      "question": "far-contingencies.remote-loss",
       "hash": "70b2887f9b89",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.remote-loss.card-detail.v1",
+          "id": "far-contingencies.remote-loss.card-detail.v1",
           "preset": "card-detail",
           "text": "A remote loss has only a slight chance of occurring, so neither the numbers nor the notes need it. Every company faces countless unlikely troubles, and a list of them all would bury the few that matter. Size does not change this. A frivolous $10,000,000 claim is still left out.\n\n**Why guarantees are the exception.** The company chose to take on the risk, it can be very large compared with the company's own debt, and nothing else in the statements would point to it. So the promise is disclosed whatever the odds. The same treatment covers:\n\n- guarantees of the debt of others, including indirect ones,\n- standby letters of credit,\n- guarantees to repurchase receivables that have been sold.\n\nThe note gives the nature of the guarantee, the maximum the company could have to pay, the carrying amount of any liability, and any recourse or collateral.\n\n**Remote does not always mean no liability.** A guarantor of an unrelated party's debt also records a liability at the start, at the fair value of standing ready to pay. That obligation exists from the first day, even when default is unlikely. Guarantees between a parent and its subsidiary, or between companies under common control, are disclosed but not recorded.\n\nAn exam question may give a guarantee with the words \"default is remote\" and offer \"neither recognize nor disclose\" as a choice. That choice is right for an ordinary claim and wrong for a guarantee.",
           "followups": [
@@ -306,7 +306,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.remote-loss.card-example.v2",
+          "id": "far-contingencies.remote-loss.card-example.v2",
           "preset": "card-example",
           "text": "Panda Industries has two matters that are both unlikely to cost it anything.\n\n1. **A stranger sues for $3,000,000,** claiming that Panda stole the idea for its logo. Counsel calls the suit frivolous. The loss is remote, so Panda neither accrues nor discloses it, however large the number.\n2. **Panda has guaranteed an unrelated supplier's $500,000 bank loan.** The supplier is healthy, so having to pay is remote too. Panda still **discloses** the guarantee, including the $500,000 maximum it could have to pay.\n\nThe guarantee also reaches the balance sheet. Because the supplier is unrelated, Panda recorded a liability at the start for the fair value of standing ready to pay. Suppose Panda received a $10,000 arm's-length fee. The liability starts at $10,000 and shrinks as the loan runs its course.\n\n**Change one fact.** The judge lets the logo suit go to trial, and counsel now thinks Panda could lose. The loss is reasonably possible, no longer remote. Panda still accrues nothing, but its notes must describe the suit and give the possible loss. Nothing changes for the guarantee, which was disclosed all along.",
           "followups": [
@@ -318,7 +318,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.remote-loss.card-matters.v2",
+          "id": "far-contingencies.remote-loss.card-matters.v2",
           "preset": "card-matters",
           "text": "Leaving out remote losses keeps the notes useful, and the exception for guarantees keeps that shortcut from hiding something big.\n\nSuppose Koala Co. has $1,000,000 of equity and little debt. It has guaranteed a $5,000,000 loan for a business partner. The partner is doing well, so Koala's accountant decides that the risk is remote and says nothing.\n\n1. A bank reads Koala's statements, sees a lightly borrowed company, and lends it $800,000.\n2. A year later the partner loses its main customer and defaults.\n3. Koala owes the partner's lender up to $5,000,000, five times its equity.\n\nThe bank finds out that day. Had the note been there, it could have asked about the partner, charged more, or declined. The default may have been unlikely, but what the bank needed to know was how much of Koala's strength was already promised to someone else.\n\nOrdinary remote claims tip the other way. If Koala's notes listed every groundless suit, a sound company would look troubled. Worse, a claim that deserves attention would be lost among ten that do not. Readers can take silence about a lawsuit as good news only if companies reserve their notes for matters with a real chance of loss.",
           "followups": [
@@ -331,18 +331,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.remote-loss.card-plain": 1,
-        "far-contingencies-and-commitments.remote-loss.card-example": 2,
-        "far-contingencies-and-commitments.remote-loss.card-matters": 2,
-        "far-contingencies-and-commitments.remote-loss.card-detail": 1
+        "far-contingencies.remote-loss.card-plain": 1,
+        "far-contingencies.remote-loss.card-example": 2,
+        "far-contingencies.remote-loss.card-matters": 2,
+        "far-contingencies.remote-loss.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.three-lawsuits",
+      "question": "far-contingencies.three-lawsuits",
       "hash": "45badba4a31a",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.three-lawsuits.card-detail.v1",
+          "id": "far-contingencies.three-lawsuits.card-detail.v1",
           "preset": "card-detail",
           "text": "Each suit is judged on its own, and the first question is always how likely the loss is. The amount matters only after that.\n\n- **A is probable and has an estimate,** so both conditions for accrual are met. The entry debits a litigation loss and credits a litigation liability for $200,000. The note describes the nature of the accrual, and gives the amount when leaving it out would mislead.\n- **B is reasonably possible.** There is a real chance of loss, but it falls short of likely. A liability cannot be recorded for something that will probably not be owed, so the $150,000 appears only in a note, along with the nature of the suit.\n- **C is remote.** The chance is slight. The $1,000,000 claimed is what the other side is asking for, not what the company expects to pay. Nothing is recorded or disclosed.\n\nTotal effect on income: a $200,000 loss.\n\nDo not average or add the three. Accounting for contingencies does not multiply each amount by its probability, and it does not pool separate lawsuits into one accrual.\n\nThree facts would change an answer. If A could not be estimated, it would be disclosed instead of accrued. If B's loss became probable, it would be accrued. And if C were a guarantee of another company's debt rather than a lawsuit, it would be disclosed even though paying is remote. Exam questions may slip that last one into a list of claims.",
           "followups": [
@@ -354,7 +354,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.three-lawsuits.card-example.v3",
+          "id": "far-contingencies.three-lawsuits.card-example.v3",
           "preset": "card-example",
           "text": "Sloth Bear Co. faces three claims at December 31, Year 1.\n\n| Claim | Amount | Likelihood | Treatment |\n|---|---:|---|---|\n| Unpaid sales commission | $40,000 | Probable | Accrue $40,000 |\n| Customer injury | $120,000 | Reasonably possible | Disclose $120,000 |\n| Patent claim | $900,000 | Remote | Nothing |\n\nIncome falls by only $40,000, the smallest of the three amounts. The three claims total $1,060,000, but that figure appears nowhere in the statements.\n\n**Change one fact.** On February 8, before the statements are issued, Sloth Bear settles the injury claim for $75,000. The injury happened in Year 1, so the settlement is the best evidence of the year-end loss. It is no longer only possible, and its amount is known. Sloth Bear accrues $75,000 for it in Year 1.\n\nThe total accrual becomes $40,000 + $75,000 = $115,000. The $120,000 disclosure is no longer needed, because the claim is settled. The other two claims do not change, since the settlement says nothing about them.",
           "followups": [
@@ -366,7 +366,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.three-lawsuits.card-matters.v2",
+          "id": "far-contingencies.three-lawsuits.card-matters.v2",
           "preset": "card-matters",
           "text": "If size drove the answer, anyone could damage a company's statements by filing a big enough claim. Tying the treatment to likelihood keeps groundless demands out and expected costs in.\n\nSuppose a manager looks at the three suits and works by size.\n\n- **C, the $1,000,000 suit, gets accrued** because it is frightening. Income drops by $1,000,000 for a loss that will almost surely never be paid. An investor who sells on that news has lost out for nothing.\n- **A, the $200,000 suit, gets left for later** because it looks small beside C. But A is the one that will really be paid. Leaving it out overstates income and understates liabilities by $200,000.\n\nTogether, the two mistakes understate income by $800,000 and put the liability on the wrong case.\n\nAccruing all three to be safe is no better. A $1,350,000 loss would be $1,150,000 more than the evidence supports. A bank might refuse a loan that the company could easily repay. And when B and C fade away, that $1,150,000 would come back as income in later years, which would then look better than they were.\n\nThe note about B does its own work here. It tells the reader that another $150,000 is possible, without pretending that it is expected.",
           "followups": [
@@ -379,18 +379,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.three-lawsuits.card-plain": 1,
-        "far-contingencies-and-commitments.three-lawsuits.card-example": 3,
-        "far-contingencies-and-commitments.three-lawsuits.card-matters": 2,
-        "far-contingencies-and-commitments.three-lawsuits.card-detail": 1
+        "far-contingencies.three-lawsuits.card-plain": 1,
+        "far-contingencies.three-lawsuits.card-example": 3,
+        "far-contingencies.three-lawsuits.card-matters": 2,
+        "far-contingencies.three-lawsuits.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.range-no-best-estimate",
+      "question": "far-contingencies.range-no-best-estimate",
       "hash": "f29cafa5b203",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.range-no-best-estimate.card-detail.v1",
+          "id": "far-contingencies.range-no-best-estimate.card-detail.v1",
           "preset": "card-detail",
           "text": "The minimum is accrued because it is the one amount the company can fully support. Counsel says a loss is probable and will not be less than $300,000. Above that floor, every figure up to $700,000 is as good as any other, so nothing singles out $400,000, $500,000, or $650,000.\n\nA range still counts as a reasonable estimate. The company cannot say \"we do not know the exact amount\" and skip the entry. Both conditions for accrual are met, at least for the first $300,000.\n\nThe rest of the range is not ignored. An additional loss is reasonably possible, so the note describes the lawsuit and reports the exposure above the accrual, $400,000. The accrual and the note together cover the whole range.\n\nThe order of the questions matters:\n\n1. **Is the loss probable?** If it were only reasonably possible, there would be no entry, and the note would give the $300,000 to $700,000 range.\n2. **Is one amount a better estimate than the others?** If so, accrue that amount, even if it is the top of the range.\n3. **If not, accrue the minimum.**\n\nThe midpoint attracts people because it feels fair. But averaging the ends is arithmetic, not evidence. It would be right only if counsel named $500,000 as the most likely result.\n\nThe accrual is normally not discounted, since the amount and timing of payment are rarely fixed.",
           "followups": [
@@ -402,7 +402,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-no-best-estimate.card-steps.v3",
+          "id": "far-contingencies.range-no-best-estimate.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Check the likelihood.** The loss is probable, and a range counts as a reasonable estimate. Both conditions are met, so something must be accrued.\n2. **Look for a best estimate.** There is none. No amount in the range is better than another, so the fallback rule applies.\n3. **Accrue the minimum.** That is **$300,000**, debited to Litigation loss and credited to Litigation liability. Income falls by $300,000.\n4. **Find the exposure above the accrual.** $700,000 - $300,000 = **$400,000**. The note reports it as a reasonably possible additional loss.\n5. **Check the total.** $300,000 accrued + $400,000 disclosed = $700,000, the top of the range. Nothing is counted twice or left out.\n\nAn easy mistake is the midpoint: ($300,000 + $700,000) ÷ 2 = $500,000. That overstates the loss and the liability by $200,000.\n\nA second slip is in the note. Disclosing $700,000 as the additional loss counts the first $300,000 twice, because it is already in the accrual, and suggests a worst case of $1,000,000.",
           "followups": [
@@ -414,7 +414,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-no-best-estimate.card-matters.v2",
+          "id": "far-contingencies.range-no-best-estimate.card-matters.v2",
           "preset": "card-matters",
           "text": "A range gives managers room to choose, and the rule takes most of that room away. Without it, two companies with the same lawsuit could report anything from $300,000 to $700,000, and an investor could not compare them.\n\nThe minimum has a cost, though: it is a floor, and a reader may take it for the expected bill. Suppose the company accrues $300,000 and forgets the note. Its bank sees a $300,000 liability and sets the loan terms around it. The case then ends at $700,000. The extra $400,000 hits income and cash in one blow, and the bank has lent to a company weaker than it looked.\n\nWith the note, the bank could have planned for the worst case from the start. That is why the disclosure is part of the answer and not an extra.\n\nAccruing $500,000 to be safe fails in the other direction. Income is $200,000 too low this year, on evidence no one has. If the case settles at $300,000, the unused $200,000 comes back as income in a later year. Profit has moved from one year to another, and shareholders who compare the two years see an improvement that did not happen.",
           "followups": [
@@ -427,18 +427,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.range-no-best-estimate.card-plain": 1,
-        "far-contingencies-and-commitments.range-no-best-estimate.card-steps": 3,
-        "far-contingencies-and-commitments.range-no-best-estimate.card-matters": 2,
-        "far-contingencies-and-commitments.range-no-best-estimate.card-detail": 1
+        "far-contingencies.range-no-best-estimate.card-plain": 1,
+        "far-contingencies.range-no-best-estimate.card-steps": 3,
+        "far-contingencies.range-no-best-estimate.card-matters": 2,
+        "far-contingencies.range-no-best-estimate.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.range-with-best-estimate",
+      "question": "far-contingencies.range-with-best-estimate",
       "hash": "81f11e0f5060",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.range-with-best-estimate.card-detail.v1",
+          "id": "far-contingencies.range-with-best-estimate.card-detail.v1",
           "preset": "card-detail",
           "text": "A best estimate wins over every other point in the range, because it is the one figure backed by evidence about what will probably be paid. Counsel has looked at the case and says that $250,000 is the most likely result. The company uses it.\n\nThe minimum has a narrower job than people remember. It is a fallback for ranges in which no amount stands out. Once one amount does, the $100,000 floor has no part in the entry or the note.\n\nThe best estimate can sit anywhere in the range. If counsel thought $400,000 most likely, the company would accrue $400,000, and there would be no additional loss in the range to disclose. If counsel thought $100,000 most likely, the accrual would match the minimum, but for a different reason.\n\nThe note then looks upward from the accrual. An additional loss of up to $150,000 is reasonably possible, so the company describes the lawsuit and gives that amount. It does not report the $150,000 between $100,000 and $250,000 as a possible saving.\n\nHere both gaps happen to be $150,000, which can hide a mistake. The disclosed amount is the top of the range less the **accrual**, not the accrual less the minimum. In an exam question with uneven gaps, only the first gives the right answer.\n\nA best estimate is not the midpoint by default either. $250,000 is right here only because counsel named it.",
           "followups": [
@@ -450,7 +450,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-with-best-estimate.card-steps.v3",
+          "id": "far-contingencies.range-with-best-estimate.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Confirm that an accrual is needed.** The loss is probable, and counsel can estimate it. Both conditions are met.\n2. **Look for a best estimate.** Counsel names $250,000 as most likely, so accrue **$250,000**:\n\n```journal\nDr. Litigation loss[lo] 250,000\nCr. Litigation liability[l] 250,000\n```\n\n3. **Measure the exposure above the accrual.** Go from the accrual to the top of the range: $400,000 - $250,000 = **$150,000**. The note reports it as a reasonably possible additional loss.\n4. **Check the total.** $250,000 accrued + $150,000 disclosed = $400,000, the most counsel expects the case to cost.\n\nThe $100,000 minimum plays no part in either answer.\n\nAn easy mistake is accruing it anyway, because \"accrue the minimum\" is the rule people remember. That gives a $100,000 loss, which is $150,000 too low, and a disclosure of $400,000 - $100,000 = $300,000, which is $150,000 too high. The minimum applies only when no amount in the range is a better estimate than another.",
           "followups": [
@@ -462,7 +462,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-with-best-estimate.card-matters.v2",
+          "id": "far-contingencies.range-with-best-estimate.card-matters.v2",
           "preset": "card-matters",
           "text": "Using the best estimate puts what the company really expects into its statements. If management could fall back on the minimum whenever counsel gives a range, a probable cost would be cut down simply because someone also named a lower number.\n\nSuppose the company accrues $100,000 although its lawyer expects $250,000.\n\n- **Year 1.** Income is overstated and liabilities are understated by $150,000.\n- **Year 2.** The case settles for $250,000. The company reports a new $150,000 loss, although it expected that cost all along.\n\nThat second loss cannot be called a change in estimate. The $250,000 figure was available when the Year 1 statements were prepared, and the company ignored it. That is an **error**, and errors lead to restatement. Investors who bought on Year 1's income learn that the number was wrong on the day it was published.\n\nThe auditor's letter from counsel makes the shortcut hard to hide. It gives the same estimate that management had, so a $100,000 accrual raises a question of honesty as well as one of measurement.\n\nThe note matters as well. Accruing the right $250,000 but leaving out the possible $150,000 would let a lender treat an expected cost as a maximum.",
           "followups": [
@@ -475,18 +475,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.range-with-best-estimate.card-plain": 1,
-        "far-contingencies-and-commitments.range-with-best-estimate.card-steps": 3,
-        "far-contingencies-and-commitments.range-with-best-estimate.card-matters": 2,
-        "far-contingencies-and-commitments.range-with-best-estimate.card-detail": 1
+        "far-contingencies.range-with-best-estimate.card-plain": 1,
+        "far-contingencies.range-with-best-estimate.card-steps": 3,
+        "far-contingencies.range-with-best-estimate.card-matters": 2,
+        "far-contingencies.range-with-best-estimate.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.business-risk-reserve",
+      "question": "far-contingencies.business-risk-reserve",
       "hash": "6c6e10bbe19f",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.business-risk-reserve.card-detail.v1",
+          "id": "far-contingencies.business-risk-reserve.card-detail.v1",
           "preset": "card-detail",
           "text": "Nothing has happened yet, so there is nothing to accrue. The tariffs may rise or they may not, and the company owes no one anything today. A contingency needs a condition that already exists, and a general business risk has none. The same goes for a possible recession, a future fire, and self-insurance against losses that have not occurred.\n\nWhat the board can do is send a signal inside equity. An appropriation moves part of retained earnings into a separately named account:\n\n- **What it says.** The board does not intend to pay that amount out as dividends.\n- **What it does not do.** It sets no cash aside, creates no liability, and does not change income or total equity.\n- **How it ends.** When the need passes, the amount goes back to retained earnings. It is never used up by paying costs.\n\nIf the tariffs do rise, the higher costs run through income in the year they are incurred. Charging them to the appropriation would skip the income statement, and that is never allowed.\n\nThe word \"reserve\" causes much of the confusion. In everyday speech it suggests money put away, and some people also use it for a liability. A descriptive name, such as \"retained earnings appropriated for possible tariff increases,\" avoids both.\n\nOn the exam, watch for choices that accrue a \"prudent\" amount or disclose the risk as reasonably possible. Both treat a business risk as if it were a contingency.",
           "followups": [
@@ -498,7 +498,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.business-risk-reserve.card-example.v2",
+          "id": "far-contingencies.business-risk-reserve.card-example.v2",
           "preset": "card-example",
           "text": "Bear Co.'s directors worry about a recession and want to hold back $500,000. Bear has $2,000,000 of retained earnings.\n\nThe most Bear can do is relabel part of its equity:\n\n```journal\nDr. Retained earnings[e] 500,000\nCr. Retained earnings appropriated for possible recession[e] 500,000\n```\n\nUnappropriated retained earnings fall to $1,500,000, and the appropriation is $500,000. The total is still $2,000,000. Income, liabilities, and cash do not change.\n\nNext year the recession comes, and Bear loses $200,000 closing two stores. That loss goes through the **income statement**. Bear may not debit it to the appropriation. Once the danger has passed, Bear reverses the entry and moves the $500,000 back to retained earnings.\n\n**Change one fact.** Before year-end, a customer had already sued Bear over a canceled order, and counsel says a $70,000 loss is probable. Now a condition exists. Bear accrues the $70,000 as a loss and a liability, whatever the board has done with its equity. The appropriation neither replaces that accrual nor absorbs it.",
           "followups": [
@@ -510,7 +510,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.business-risk-reserve.card-matters.v2",
+          "id": "far-contingencies.business-risk-reserve.card-matters.v2",
           "preset": "card-matters",
           "text": "A reserve for something that has not happened is a classic way to smooth earnings. The rule closes it off from both ends: no loss goes in early, and no cost can be hidden later.\n\nSuppose Grizzly Inc. could book a $400,000 reserve for tariffs.\n\n- **Year 1, a strong year.** Income should be $1,000,000. Grizzly charges $400,000 to build the reserve and reports $600,000.\n- **Year 2, a weak year.** Income should be $200,000 after $400,000 of tariff costs. Grizzly charges those costs to the reserve and reports $600,000 again.\n\nThe two years look the same, although profit really fell by 80%. A lender sees a steady business and renews its loan. Shareholders hold on, unaware that the tariffs are eating into results.\n\nWith an appropriation instead, Year 1 shows $1,000,000 and Year 2 shows $200,000. The board has still told shareholders that it is holding back $400,000 of past profits, so they know why dividends may be lower. But the warning sits in equity, where it cannot change what the company earned.\n\nThe $400,000 liability in the first version would have been false as well. Creditors would have seen a debt that Grizzly owed to nobody.",
           "followups": [
@@ -523,18 +523,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.business-risk-reserve.card-plain": 1,
-        "far-contingencies-and-commitments.business-risk-reserve.card-example": 2,
-        "far-contingencies-and-commitments.business-risk-reserve.card-matters": 2,
-        "far-contingencies-and-commitments.business-risk-reserve.card-detail": 1
+        "far-contingencies.business-risk-reserve.card-plain": 1,
+        "far-contingencies.business-risk-reserve.card-example": 2,
+        "far-contingencies.business-risk-reserve.card-matters": 2,
+        "far-contingencies.business-risk-reserve.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.unasserted-claim",
+      "question": "far-contingencies.unasserted-claim",
       "hash": "e7327f3c6bcc",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.unasserted-claim.card-detail.v1",
+          "id": "far-contingencies.unasserted-claim.card-detail.v1",
           "preset": "card-detail",
           "text": "The event behind the claim has already happened, but no one has complained. So there is an extra question in front of the usual one: will anyone ever come forward?\n\n**If assertion is not probable, stop.** Nothing is accrued or disclosed, even if the company would lose. No dispute exists, and none is expected. This surprises people, because a strong case for the injured party sounds as if it must matter. It would matter only at the second question, which is never reached.\n\n**If assertion is probable, treat the claim as though it had been made.** Then ask about the outcome:\n\n- Loss probable and estimable: accrue.\n- Loss probable but not estimable, or only reasonably possible: disclose.\n- Loss remote: generally neither.\n\nSo there can be two separate judgments of likelihood in one problem. Keep them apart. The first is about the claim being made, and the second is about losing it. A question that says \"a claim is unlikely, but the company would probably lose\" answers the first with no.\n\nTiming still counts. The event, such as the injury or the sale of a defective product, must have occurred by year-end. An unasserted claim is a year-end condition that no one has acted on yet, not a worry about future accidents.\n\nAuditors handle these matters with care. Management lists the unasserted claims it considers probable of assertion, and the lawyer confirms an understanding rather than volunteering others, which could invite lawsuits.",
           "followups": [
@@ -546,7 +546,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-claim.card-example.v2",
+          "id": "far-contingencies.unasserted-claim.card-example.v2",
           "preset": "card-example",
           "text": "In November, Kodiak Co. finds that one of its products copies a design owned by a small studio. The studio has said nothing.\n\n**First question: will the studio probably make a claim?** Suppose counsel thinks so, because the product is about to be advertised nationally.\n\n**Second question: what will probably happen?** Counsel expects Kodiak to lose and to pay about $70,000. The loss is probable and estimable, so Kodiak accrues it:\n\n```journal\nDec 31\nDr. Infringement loss[lo] 70,000\nCr. Estimated infringement liability[l] 70,000\n```\n\n**Change one fact.** Kodiak sold only a few units, has dropped the product, and counsel thinks the studio will probably never notice. The first answer is now no. Kodiak records and discloses nothing, even though it would still lose if the studio sued.\n\nNow go back to the first version but give Kodiak a fair defense, so that losing is only reasonably possible. The first answer is yes and the second falls short of probable. Kodiak accrues nothing and discloses the matter with an estimate of the possible loss.",
           "followups": [
@@ -558,7 +558,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-claim.card-matters.v2",
+          "id": "far-contingencies.unasserted-claim.card-matters.v2",
           "preset": "card-matters",
           "text": "The first question protects two groups with different interests: shareholders, who would pay for claims a company stirs up, and readers, who need to know about claims it expects.\n\n**Skipping it exposes the company.** Suppose Koala Co. discloses every mistake that no one has noticed. People who would never have complained now have a published admission. Koala pays claims that would not have been made, and its shareholders bear the cost.\n\n**Stopping at \"no one has complained\" misleads readers.** Suppose Koala knows that 10,000 units it sold this year have a bad switch. Customers will soon find out, and fixing each one costs $15. A quiet mailbox on December 31 changes nothing. The expected cost is 10,000 × $15 = $150,000. Leave it out, and:\n\n- income is overstated by $150,000 in the year of the sales,\n- liabilities are understated by $150,000,\n- next year bears the repairs for goods it did not sell.\n\nA lender who sets loan terms on those statements does not know that $150,000 is already on its way out.\n\nThe second mistake is the greater danger, because management knows something that readers cannot find out alone. Silence is acceptable only when it reflects an honest view that no claim is coming.",
           "followups": [
@@ -571,18 +571,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.unasserted-claim.card-plain": 1,
-        "far-contingencies-and-commitments.unasserted-claim.card-example": 2,
-        "far-contingencies-and-commitments.unasserted-claim.card-matters": 2,
-        "far-contingencies-and-commitments.unasserted-claim.card-detail": 1
+        "far-contingencies.unasserted-claim.card-plain": 1,
+        "far-contingencies.unasserted-claim.card-example": 2,
+        "far-contingencies.unasserted-claim.card-matters": 2,
+        "far-contingencies.unasserted-claim.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.unasserted-defect-claims",
+      "question": "far-contingencies.unasserted-defect-claims",
       "hash": "41b9583a5fd3",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-detail.v1",
+          "id": "far-contingencies.unasserted-defect-claims.card-detail.v1",
           "preset": "card-detail",
           "text": "The loss was incurred when the faulty heaters were sold, not when a customer picks up the phone. That is why the silence at year-end does not matter.\n\nThree tests have to be passed, in this order:\n\n1. **The event has happened.** The company sold 400 heaters with a bad part before year-end. The condition exists.\n2. **Claims are probable.** No one has complained, so this is an unasserted claim, and the first question is whether anyone will. The company expects that customers will.\n3. **A loss is probable and estimable.** The company expects to pay for the repairs, and each costs $125. A count and a unit cost make a supportable estimate.\n\nA no at any point changes the result. If the heaters had been sold in January, nothing would belong in December's statements. If claims were not expected, nothing would be accrued or disclosed. If claims and losses were expected but the cost could not be estimated, the defect would be disclosed without an accrual.\n\nThe accrual also puts the cost in the right year. The sales of those heaters are in this year's revenue, so the cost of making them good belongs beside it.\n\nA common wrong answer is to disclose only, because \"no claim has been asserted.\" Lack of a claim is a reason to ask whether one is coming. It is not a reason to treat the loss as less than probable.",
           "followups": [
@@ -594,7 +594,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-steps.v3",
+          "id": "far-contingencies.unasserted-defect-claims.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Place the event in time.** The heaters were sold before year-end, so the condition existed on the balance sheet date.\n2. **Ask whether claims will be made.** That is probable, so the matter goes on to the usual test. If the answer were no, the work would stop here at $0.\n3. **Ask whether a loss is probable and estimable.** It is, at $125 a heater.\n4. **Compute the loss.** 400 heaters × $125 = **$50,000**.\n5. **Record it at year-end:**\n\n```journal\nDr. Product defect loss[lo] 50,000\nCr. Estimated product defect liability[l] 50,000\n```\n\nIncome falls by $50,000 this year, and next year's repairs reduce the liability rather than next year's income.\n\nAn easy mistake is counting complaints instead of heaters. None have come in, so 0 × $125 = $0, and income is overstated by $50,000. What enters the computation is the number of repairs the company expects to pay for, whether or not anyone has asked yet. If it expected to repair only 300 heaters, the accrual would be 300 × $125 = $37,500.",
           "followups": [
@@ -606,7 +606,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-matters.v3",
+          "id": "far-contingencies.unasserted-defect-claims.card-matters.v3",
           "preset": "card-matters",
           "text": "A company learns about its own defects before its customers do. Without this rule, it could report the profit on faulty goods now and let the cost surface whenever someone complained.\n\nSuppose the company sold the 400 heaters for a total gross profit of $60,000 and will spend $50,000 fixing them.\n\n- **With the accrual,** this year shows $60,000 - $50,000 = $10,000 from the heaters, and a $50,000 liability.\n- **Without it,** this year shows $60,000 and no liability. Next year shows a $50,000 cost with no sales to go with it.\n\nAn investor who buys shares in January, on the second set of numbers, pays for profit that management already expects to give back. A lender sees $50,000 more equity than there is. And a manager with a bonus tied to this year's income is paid for heaters that do not work.\n\nThere is a cost to customers too. An unrecorded defect is easier for a company to put off, and a faulty thermostat can be dangerous. Recording the $50,000 does not repair anything, but it puts the problem in front of the directors, the auditor, and the lenders before the first complaint arrives.",
           "followups": [
@@ -619,18 +619,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-plain": 1,
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-steps": 3,
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-matters": 3,
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-detail": 1
+        "far-contingencies.unasserted-defect-claims.card-plain": 1,
+        "far-contingencies.unasserted-defect-claims.card-steps": 3,
+        "far-contingencies.unasserted-defect-claims.card-matters": 3,
+        "far-contingencies.unasserted-defect-claims.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.filed-and-unfiled-claims",
+      "question": "far-contingencies.filed-and-unfiled-claims",
       "hash": "afd01696b078",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-detail.v1",
+          "id": "far-contingencies.filed-and-unfiled-claims.card-detail.v1",
           "preset": "card-detail",
           "text": "A claim is a piece of paper. A loss is what an event has already cost the company. The accounting follows the loss, so the paper is only evidence.\n\n**A filed lawsuit** settles one question: somebody has claimed. It says nothing about who will win or how much will be paid. The company still asks whether the loss is probable and can be estimated. If the loss is only reasonably possible, the suit goes in the notes. If it is remote, it generally goes nowhere.\n\n**A claim that nobody has made** needs one more question at the front: is it probable that someone will make it? If the answer is no, the company stops, and neither accrues nor discloses, even when such a claim would probably succeed. If the answer is yes, it judges the outcome like any other suit.\n\n**What this leads to.** One event can put several matters into different places. A product fault may bring a filed suit that counsel expects to win and a group of customers who have not written yet but surely will. The second may be the only liability.\n\nThe two mistakes run in opposite directions. One is to accrue every filed suit because it looks official. The other is to ignore a likely claim because no letter has come. For both, ask the same thing: what does the company expect to lose because of something that has already happened?",
           "followups": [
@@ -642,7 +642,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-example.v1",
+          "id": "far-contingencies.filed-and-unfiled-claims.card-example.v1",
           "preset": "card-example",
           "text": "A batch of Cub Entertainment's snow globes cracks during December, Year 1. By year-end, two matters are open.\n\n1. **A shop has sued for $40,000.** Counsel thinks a loss is reasonably possible but not probable. Cub discloses the suit and accrues nothing.\n2. **A hotel has not complained yet.** Its lobby floor was ruined, and counsel considers it probable that it will claim and win $25,000. A claim is probable and so is the loss, so Cub accrues **$25,000**.\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 25,000\nCr. Estimated liability for product defects[l] 25,000\n```\n\nThe only amount on the balance sheet belongs to the customer who has not said a word.\n\n**Change one fact.** The hotel is closing, and counsel now thinks that it will not bother to claim. Assertion is no longer probable, so Cub accrues nothing and discloses nothing about the hotel, although a claim would still succeed. The shop's suit stays in the notes either way.",
           "followups": [
@@ -654,7 +654,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-matters.v1",
+          "id": "far-contingencies.filed-and-unfiled-claims.card-matters.v1",
           "preset": "card-matters",
           "text": "If only filed claims counted, a company could keep bad news off its books by keeping quiet about it.\n\nSuppose Sloth Security learns in November that a faulty lock let thieves into 200 homes. It expects claims of about $600,000. No homeowner knows yet that the lock was to blame, so the controller waits for letters and records nothing.\n\n- **Year 1** reports a profit that is $600,000 too high, with no word in the notes.\n- **January** brings a loan. The bank reads the Year 1 statements and lends on the strength of them.\n- **March** brings the letters, all 200 of them. Sloth breaks a promise to the bank about its debt within weeks of signing it.\n\nThe bank asks when Sloth knew. The answer, November, is the harm: the statements left out a loss that management could already see.\n\nAccruing every filed suit does damage too. A company with many weak cases against it would report liabilities that it never expects to pay, and readers could not tell those from the real ones. Judging likelihood each time keeps the balance sheet close to what the company will actually lose.",
           "followups": [
@@ -667,17 +667,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-detail": 1,
-        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-example": 1,
-        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-matters": 1
+        "far-contingencies.filed-and-unfiled-claims.card-detail": 1,
+        "far-contingencies.filed-and-unfiled-claims.card-example": 1,
+        "far-contingencies.filed-and-unfiled-claims.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.insurance-recovery-gross",
+      "question": "far-contingencies.insurance-recovery-gross",
       "hash": "c660482727cc",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.insurance-recovery-gross.card-detail.v1",
+          "id": "far-contingencies.insurance-recovery-gross.card-detail.v1",
           "preset": "card-detail",
           "text": "Two different relationships come out of one lawsuit. Kodiak owes the plaintiff $500,000. The insurer owes Kodiak $400,000. Each is measured and reported on its own.\n\n**The liability.** Insurance does not shrink it. The plaintiff can collect the full $500,000 from Kodiak whether or not the insurer ever pays.\n\n**The receivable.** A recovery is recognized when it is probable, and only up to the loss recognized. The insurer has accepted the claim, so the recovery is probable. The $400,000 is within the $500,000 loss, so all of it qualifies. The deductible is the $100,000 that Kodiak bears itself.\n\n**No offsetting.** Balances may be netted only when they are amounts owed between the same two parties, among other conditions. Here three parties are involved, so the test is not met.\n\n**The income statement is different.** There, the recovery may be shown as a reduction of the related loss. The income statement reports what the event cost Kodiak, and that is $100,000 either way.\n\nThis split is what an exam question may test. Net income is the same whether or not the balance sheet amounts are netted, so a wrong choice such as \"a $100,000 liability\" looks harmless. It understates both assets and liabilities by $400,000. If a question asks for the liability, ignore the insurance. If it asks for the net expense, use it.",
           "followups": [
@@ -689,7 +689,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-recovery-gross.card-steps.v3",
+          "id": "far-contingencies.insurance-recovery-gross.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Record the loss as if there were no insurance.** It is probable and estimated at $500,000.\n\n```journal\nDr. Litigation loss[lo] 500,000\nCr. Litigation liability[l] 500,000\n```\n\n2. **Measure the recovery.** The policy pays above the deductible: $500,000 - $100,000 = **$400,000**.\n3. **Test the recovery.** The insurer accepted the claim, so it is probable, and $400,000 is not more than the $500,000 loss. Record all of it as an asset.\n\n```journal\nDr. Insurance receivable[a] 400,000\nCr. Litigation loss[lo] 400,000\n```\n\n4. **Find the net expense.** $500,000 - $400,000 = $100,000, which equals the deductible.\n5. **Read the balance sheet.** A **$500,000** liability and a **$400,000** receivable, on separate lines.\n\nAn easy mistake is netting the two into a single $100,000 liability. The income statement still shows the right $100,000, so the slip is easy to miss. But assets and liabilities are each $400,000 too low. Subtract the recovery from the loss, never from the liability.",
           "followups": [
@@ -701,7 +701,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-recovery-gross.card-matters.v2",
+          "id": "far-contingencies.insurance-recovery-gross.card-matters.v2",
           "preset": "card-matters",
           "text": "Gross reporting shows readers two risks that netting would hide: how much Kodiak must pay, and how much depends on someone else paying Kodiak.\n\nSuppose Kodiak nets the amounts and shows only a $100,000 liability. A bank reviewing a loan request sees a small legal problem. Then two things happen.\n\n1. The court enters judgment, and Kodiak owes the plaintiff $500,000 within 30 days.\n2. The insurer takes nine months to pay.\n\nFor most of a year Kodiak needs $500,000 in cash, not $100,000. The bank planned for a fifth of the real demand. If the insurer became insolvent, Kodiak would bear the whole amount, and nothing on the balance sheet would have warned anyone that a $400,000 asset depended on that one company.\n\nRatios are affected too. Say Kodiak has other assets of $2,000,000 and other liabilities of $1,000,000.\n\n- **Netted:** $1,100,000 ÷ $2,000,000 = 55% debt to assets.\n- **Gross:** $1,500,000 ÷ $2,400,000 = 62.5%.\n\nA loan agreement with a 60% limit would be broken under the correct figures and look safe under the netted ones. Because net income is the same, a reader who checks only profit would never notice.",
           "followups": [
@@ -714,18 +714,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.insurance-recovery-gross.card-plain": 1,
-        "far-contingencies-and-commitments.insurance-recovery-gross.card-steps": 3,
-        "far-contingencies-and-commitments.insurance-recovery-gross.card-matters": 2,
-        "far-contingencies-and-commitments.insurance-recovery-gross.card-detail": 1
+        "far-contingencies.insurance-recovery-gross.card-plain": 1,
+        "far-contingencies.insurance-recovery-gross.card-steps": 3,
+        "far-contingencies.insurance-recovery-gross.card-matters": 2,
+        "far-contingencies.insurance-recovery-gross.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.recovery-recognition",
+      "question": "far-contingencies.recovery-recognition",
       "hash": "2ac8f6f04d25",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.recovery-recognition.card-detail.v1",
+          "id": "far-contingencies.recovery-recognition.card-detail.v1",
           "preset": "card-detail",
           "text": "A recovery is money coming back for a loss that the company has already recorded. That idea explains all three parts of the rule.\n\n- **When: probable.** The company needs good reason to expect payment, such as an insurer that has accepted the claim or a supplier that has agreed in writing. If the other side disputes it and payment is only reasonably possible, there is no asset yet.\n- **How much: up to the loss recognized.** Up to that point, the money makes the company whole. Anything above it would leave the company better off than before, so it is a gain contingency and waits until it is realized.\n- **Where: a separate asset.** The company owes one party and is owed by another. The liability stays at its full amount, and the receivable stands beside it. In the income statement, the recovery may reduce the related loss.\n\nThe rule covers more than insurance. An indemnity from a supplier, or another party's share of a cleanup, is treated the same way.\n\nNotice that the test for the loss and the test for its recovery use the same word, probable, but are applied separately. A loss can be probable while its recovery is not. Then the full loss is reported, with no asset against it.\n\nThe cap follows the loss **recognized**, not the loss suffered. Lost profits are never recorded as a loss, so insurance for them has nothing to recover, and the whole amount is a gain contingency.",
           "followups": [
@@ -737,7 +737,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-recognition.card-example.v2",
+          "id": "far-contingencies.recovery-recognition.card-example.v2",
           "preset": "card-example",
           "text": "Koala Co. sold faulty parts and accrues a $90,000 loss for a customer's claim. The factory that made the parts has agreed in writing to cover the problem and is expected to pay $120,000, which includes a penalty.\n\n1. **Is the recovery probable?** Yes. The factory has agreed.\n2. **How much may be recognized?** The smaller of $120,000 and the $90,000 loss, so **$90,000**.\n3. **What about the rest?** $120,000 - $90,000 = $30,000 would leave Koala better off than before. It is a gain contingency.\n\nKoala's balance sheet shows a $90,000 liability to its customer and a $90,000 receivable from the factory. Its net loss is $0.\n\n**Change one fact.** The factory denies that the parts were faulty, and Koala's lawyer thinks payment is only reasonably possible. Now there is no receivable. Koala reports the full $90,000 loss and the $90,000 liability. If the factory agrees to pay in a later year, Koala recognizes the recovery then. The customer's claim did not change at all, because what Koala owes never depended on the factory.",
           "followups": [
@@ -749,7 +749,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-recognition.card-matters.v3",
+          "id": "far-contingencies.recovery-recognition.card-matters.v3",
           "preset": "card-matters",
           "text": "A company that has just suffered a loss has every reason to be hopeful about getting it back. The rule makes that hope pass a test before it reaches the statements.\n\nSuppose Polar Inc. accrues a $400,000 loss on a claim. Its insurer says that the policy may not cover it and is still investigating. Polar records a $400,000 receivable anyway and reports no net loss.\n\n- **This year,** assets and income are overstated by $400,000.\n- **Next year,** the insurer refuses to pay. Polar writes off the receivable, and the loss finally shows up a year late.\n\nA bank that lent against that receivable was relying on money that Polar had only wished for.\n\nThe cap guards against a different temptation. If the insurer had accepted the claim and Polar expected $460,000, booking it all would report a $60,000 profit from a lawsuit Polar lost, before anyone had paid. The final check might be smaller.\n\nKeeping the asset separate from the liability completes the picture. A reader sees the full $400,000 that Polar owes, the amount it expects back, and who has to come through for that to happen.",
           "followups": [
@@ -762,18 +762,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.recovery-recognition.card-plain": 1,
-        "far-contingencies-and-commitments.recovery-recognition.card-example": 2,
-        "far-contingencies-and-commitments.recovery-recognition.card-matters": 3,
-        "far-contingencies-and-commitments.recovery-recognition.card-detail": 1
+        "far-contingencies.recovery-recognition.card-plain": 1,
+        "far-contingencies.recovery-recognition.card-example": 2,
+        "far-contingencies.recovery-recognition.card-matters": 3,
+        "far-contingencies.recovery-recognition.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.recovery-in-dispute",
+      "question": "far-contingencies.recovery-in-dispute",
       "hash": "3065d5219f8c",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-detail.v1",
+          "id": "far-contingencies.recovery-in-dispute.card-detail.v1",
           "preset": "card-detail",
           "text": "An asset is something the company can expect to get. When the other side says \"we do not owe you,\" that expectation needs more than hope behind it. So the rule starts from a presumption: a disputed recovery is not probable.\n\n**What counts as a dispute.** The insurer denies the claim, says that the policy does not cover it, or is being sued for it. The same goes for a supplier, an earlier owner of a site, or another company that caused part of the damage. The rule is about any recovery, not only insurance.\n\n**What can overcome the presumption.** Strong evidence, such as a clear policy and earlier cases with the same wording that went the policyholder's way. Management's own confidence is not evidence. The other side must also be able to pay.\n\n**What it leaves unchanged.** The loss. It is measured on its own and reported in full, however unfair the insurer's refusal seems.\n\n**What happens later.** If the insurer accepts the claim in a later year, the recovery is recognized then, up to the loss that was recognized. The first year is not restated, because the acceptance is new information.\n\nThis is easy to confuse with a gain contingency, which waits until it is realized. A recovery of a recorded loss has a lower bar. It needs only to be probable, so it can be recorded before the cash comes. A dispute is what usually keeps it from getting that far.",
           "followups": [
@@ -785,7 +785,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-example.v1",
+          "id": "far-contingencies.recovery-in-dispute.card-example.v1",
           "preset": "card-example",
           "text": "A pipe bursts at Koala Co. in Year 1, and a tenant's claim against Koala is a probable loss of $80,000. Koala's insurer writes that the policy excludes water damage. Koala disagrees and sues.\n\n1. **The loss.** Probable and estimated: accrue $80,000.\n2. **The recovery.** The claim against the insurer is in court, so the recovery is presumed not to be probable. Koala's lawyer thinks the case is about even, which is not strong evidence. No receivable.\n3. **The result.** An $80,000 liability, no asset, and an $80,000 loss in Year 1.\n\n**Change one fact.** Before Koala issues its Year 1 statements, the insurer gives in and agrees in writing to pay $70,000. The pipe burst in Year 1, so the letter is evidence about a loss that existed at year-end. The recovery is now probable:\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 70,000\nCr. Loss from water damage[lo] 70,000\n```\n\nThe liability stays at $80,000, and the net loss falls to $10,000.",
           "followups": [
@@ -797,7 +797,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-matters.v1",
+          "id": "far-contingencies.recovery-in-dispute.card-matters.v1",
           "preset": "card-matters",
           "text": "The moment when a recovery is in dispute is also the moment when a company most wants to record it. The loss is fresh, and an asset beside it would make the year look better.\n\nSuppose Panda Industries has a $2,000,000 loss, and its insurer refuses to pay. Panda's managers are certain that they are right, so they record a $2,000,000 receivable and report no net loss. Their bonuses depend on income, and they are paid.\n\nA year later, the court sides with the insurer. Panda writes off the receivable. Three things have gone wrong:\n\n- Year 1's income was $2,000,000 too high, and the loss landed in Year 2, which did nothing to cause it.\n- Anyone who bought Panda's shares in between paid for an asset that was never there.\n- The bonuses were paid out of a profit that did not exist.\n\nThe presumption takes the decision away from the people who are hoping. It asks for evidence that an outsider would accept.\n\nThe caution has a price. If Panda wins, Year 1 will have looked worse than things turned out. But good news that comes late does less harm than a loss that does, and the notes can tell readers about the dispute in the meantime.",
           "followups": [
@@ -810,17 +810,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.recovery-in-dispute.card-detail": 1,
-        "far-contingencies-and-commitments.recovery-in-dispute.card-example": 1,
-        "far-contingencies-and-commitments.recovery-in-dispute.card-matters": 1
+        "far-contingencies.recovery-in-dispute.card-detail": 1,
+        "far-contingencies.recovery-in-dispute.card-example": 1,
+        "far-contingencies.recovery-in-dispute.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.recovery-year",
+      "question": "far-contingencies.recovery-year",
       "hash": "e92ffe352234",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.recovery-year.card-detail.v1",
+          "id": "far-contingencies.recovery-year.card-detail.v1",
           "preset": "card-detail",
           "text": "Three dates compete here: the year of the loss, the year of the agreement, and the year of the cash. The agreement wins, because the test for a recovery is whether it is **probable**, and that is the day it became so.\n\n**Why not the year of the loss?** The rule does not pair a recovery with its loss. Each is judged on its own evidence. In Year 1 the loss was probable, but nothing yet showed that the insurer would pay.\n\n**Why not the year of the cash?** Waiting for cash is the test for a gain, which has to be realized. A recovery only gives back a loss that is already on the books, so it needs less. A written agreement from an insurer that can pay is enough.\n\n**How much.** Up to the loss recognized. If the insurer agrees to pay more than that, the extra is a gain contingency, and it waits.\n\n**When Year 1 would change.** The agreement might come early in Year 2, before the Year 1 statements are issued. Then it is evidence about a claim that existed at year-end, and the recovery can go into Year 1. That is why the card says \"late in Year 2.\" Once the statements are out, the agreement is news for the year in which it arrives, and Year 1 is not restated.\n\nSo a company can show a large loss one year and a large credit the next, for one event, with both years right.",
           "followups": [
@@ -832,7 +832,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-year.card-example.v1",
+          "id": "far-contingencies.recovery-year.card-example.v1",
           "preset": "card-example",
           "text": "A crane belonging to Kodiak Corp. damages a bridge in June, Year 1. Kodiak accrues a $300,000 loss. Its insurer spends a year studying the claim.\n\n1. **Year 1.** The insurer has not answered, and nothing shows that a payment is probable. Kodiak reports the full $300,000 loss.\n2. **October, Year 2.** The insurer accepts the claim in writing for $220,000. The recovery is probable, and it is below the $300,000 loss:\n\n```journal\nOct, Year 2\nDr. Insurance receivable[a] 220,000\nCr. Loss from property damage[lo] 220,000\n```\n\n3. **February, Year 3.** The cash arrives. Kodiak debits cash and credits the receivable for $220,000, with no effect on income.\n\n**Change one fact.** The insurer accepts the claim on February 1, Year 2, and Kodiak issues its Year 1 statements on March 10. The acceptance is evidence about a claim that existed at December 31, so the receivable goes into the Year 1 statements. Year 1's net loss is then $80,000, and Year 2 shows nothing.",
           "followups": [
@@ -844,7 +844,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-year.card-matters.v1",
+          "id": "far-contingencies.recovery-year.card-matters.v1",
           "preset": "card-matters",
           "text": "The year in which a recovery is recorded can decide whether a company looks as if it is in trouble or in good health, so the date must rest on something other than choice.\n\nPicture Grizzly Inc., with a $1,000,000 loss in Year 1 and an insurer that has not decided. Grizzly may not break a promise to its bank to keep its yearly profit above $500,000. Without the insurance, its Year 1 profit is $200,000.\n\nIf Grizzly records the recovery in Year 1 because it \"will surely come,\" its profit becomes $1,200,000, and the bank sees nothing wrong. Suppose the insurer then agrees to pay only $300,000. The bank learns a year late that Grizzly had broken its promise, after lending it more.\n\nWaiting too long misleads in the other direction. If the insurer agrees in Year 2 and Grizzly holds the news until the cash comes in Year 3, its Year 2 balance sheet hides an asset that it could collect or borrow against. A buyer of the business would pay too little for it.\n\nTying the date to the evidence, a clear agreement from someone who can pay, leaves neither the managers nor the calendar in charge of the result.",
           "followups": [
@@ -857,17 +857,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.recovery-year.card-detail": 1,
-        "far-contingencies-and-commitments.recovery-year.card-example": 1,
-        "far-contingencies-and-commitments.recovery-year.card-matters": 1
+        "far-contingencies.recovery-year.card-detail": 1,
+        "far-contingencies.recovery-year.card-example": 1,
+        "far-contingencies.recovery-year.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.settlement-after-issuance",
+      "question": "far-contingencies.settlement-after-issuance",
       "hash": "628790ecc8c0",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.settlement-after-issuance.card-detail.v1",
+          "id": "far-contingencies.settlement-after-issuance.card-detail.v1",
           "preset": "card-detail",
           "text": "Year 1 stands because the $150,000 was a sound estimate, and the facts that proved it low arrived after the statements were issued. The company learned more in Year 2, so the extra $40,000 is a Year 2 loss.\n\nThree situations look alike and have different answers.\n\n| When the better figure became known | Treatment |\n|---|---|\n| Before Year 1's statements were issued | Adjust Year 1's accrual |\n| After they were issued | Change in estimate, in income of the settlement year |\n| Before issuance, but ignored | Error: restate Year 1 |\n\nThe dividing line is the date the statements are issued or, for an entity that is not an SEC filer, available to be issued. Until then, a settlement is evidence about the year-end condition. After it, the books for Year 1 are closed.\n\nThe entry has two debits because the payment does two things. It clears the $150,000 liability recorded in Year 1, and it adds a loss for the part that was never accrued.\n\nA settlement below the accrual works in reverse. At $120,000, the company would pay $120,000, remove the $150,000 liability, and credit the $30,000 difference to Year 2 income, usually by reducing the litigation loss.\n\nMissing the final amount does not make an estimate an error. An error means that the company got wrong, or passed over, something it could have known at the time. An exam question may test that distinction by telling you when a lawyer's letter was received.",
           "followups": [
@@ -879,7 +879,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.settlement-after-issuance.card-steps.v3",
+          "id": "far-contingencies.settlement-after-issuance.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Remove the liability.** The obligation recorded in Year 1 is being settled, so debit Litigation liability for its full balance, $150,000.\n2. **Record the payment.** Credit Cash for what was paid, $190,000.\n3. **Find the amount never accrued.** $190,000 - $150,000 = **$40,000**.\n4. **Place it.** The new information came after issuance, so the $40,000 is a change in estimate, debited to Litigation loss in Year 2.\n5. **Check both ways.** Debits of $150,000 + $40,000 equal the $190,000 credit. Over the two years, the losses are $150,000 + $40,000 = $190,000, exactly what the case cost.\n\nAn easy mistake is charging the whole $190,000 to Year 2. That counts the first $150,000 twice, for a two-year loss of $340,000, and leaves a $150,000 liability on the books for a case that is over.\n\nAnother slip is to restate Year 1 for the $40,000. The amount is right but the year is wrong, since nothing available when the statements were prepared pointed to $190,000.",
           "followups": [
@@ -891,7 +891,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.settlement-after-issuance.card-matters.v2",
+          "id": "far-contingencies.settlement-after-issuance.card-matters.v2",
           "preset": "card-matters",
           "text": "Estimates are part of every set of statements, and most turn out a little high or low. If each miss led to a restatement, no published figure could be relied on for long.\n\nSuppose a bank tested the company's debt ratio using the Year 1 statements. If Year 1 were reopened for the $40,000, the bank would have to test it again, and then again for the next lawsuit, the next warranty cost, and the next bad debt. Letting Year 1 stand gives it a fixed record. Showing the $40,000 in Year 2 also tells readers something useful: the earlier estimate was low, and they can judge the company's other estimates in that light.\n\nThe exception for errors keeps this from becoming a loophole. Say that counsel's letter in February, before issuance, had put the loss at $190,000, and management still accrued $150,000.\n\n- Year 1 income was overstated by $40,000 on the day it was published.\n- Liabilities were understated by $40,000.\n- Calling the shortfall a \"change in estimate\" in Year 2 would hide that management had known.\n\nAn investor who bought shares on Year 1's profit deserves to see that year corrected. So the test is what the company could have known, not how far off the number was.",
           "followups": [
@@ -904,18 +904,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.settlement-after-issuance.card-plain": 1,
-        "far-contingencies-and-commitments.settlement-after-issuance.card-steps": 3,
-        "far-contingencies-and-commitments.settlement-after-issuance.card-matters": 2,
-        "far-contingencies-and-commitments.settlement-after-issuance.card-detail": 1
+        "far-contingencies.settlement-after-issuance.card-plain": 1,
+        "far-contingencies.settlement-after-issuance.card-steps": 3,
+        "far-contingencies.settlement-after-issuance.card-matters": 2,
+        "far-contingencies.settlement-after-issuance.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.environmental-probable-presumption",
+      "question": "far-contingencies.environmental-probable-presumption",
       "hash": "818898a45101",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.environmental-probable-presumption.card-detail.v1",
+          "id": "far-contingencies.environmental-probable-presumption.card-detail.v1",
           "preset": "card-detail",
           "text": "Two facts together create the presumption, and both must be present.\n\n1. **A claim.** The government or another party has asserted one, or it is probable that someone will.\n2. **A tie to the site.** The company owned or operated it, or sent or carried hazardous waste there.\n\nWith both in place, the company presumes that an unfavorable outcome is probable. It does not weigh its chances the way it would in an ordinary lawsuit, because companies tied to a contaminated site rarely escape paying something. Being named a potentially responsible party (PRP) for such a site usually settles the matter.\n\nThe presumption covers only the first condition for accrual. The loss must still be reasonably estimated. Often the first estimate is a range that narrows as studies progress, so the usual rule applies: accrue the best estimate, or the minimum if no amount is better, and disclose the possible excess.\n\nThe amount is the company's own share, plus its share of what other PRPs will not pay. PRPs are usually jointly and severally liable, which means that the government could collect the whole cost from any one of them.\n\nTwo arguments do not defeat the presumption. \"Others dumped more than we did\" affects the size of the share, not whether there is one. \"Our insurer will cover it\" concerns a separate asset. A company with no tie to the site, on the other hand, goes back to judging the likelihood from the facts.",
           "followups": [
@@ -927,7 +927,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.environmental-probable-presumption.card-example.v2",
+          "id": "far-contingencies.environmental-probable-presumption.card-example.v2",
           "preset": "card-example",
           "text": "A closed dump is leaking, and a state agency writes to Polar Inc., which trucked waste there for years.\n\n1. **Is there a claim?** Yes. The agency has asserted one.\n2. **Is Polar tied to the site?** Yes. It carried hazardous waste there.\n3. **So the loss is presumed probable.** Polar does not get to argue that it might win.\n4. **Can it be estimated?** Engineers put Polar's share at $300,000 to $450,000, with no better figure in between. Polar accrues the **$300,000** minimum and discloses a possible additional $150,000.\n\n```journal\nDr. Environmental remediation expense[x] 300,000\nCr. Environmental remediation liability[l] 300,000\n```\n\n**Change one fact.** The letter goes to Panda Industries, which owns the lot next door. Panda never owned or ran the dump and never sent waste there. A claim has been asserted, but the second fact is missing, so there is no presumption. Panda judges the likelihood of a loss from the evidence, as with any other claim. If counsel calls it remote, Panda reports nothing.",
           "followups": [
@@ -939,7 +939,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.environmental-probable-presumption.card-matters.v3",
+          "id": "far-contingencies.environmental-probable-presumption.card-matters.v3",
           "preset": "card-matters",
           "text": "Cleanup costs are large, slow to arrive, and easy to put off. The presumption takes away the easiest excuse, which is that nobody can be sure the company will have to pay.\n\nSuppose Kodiak Co. once operated a plating shop. The government names it a PRP, and engineers estimate its share at $2,000,000. Kodiak's managers say that the outcome is still open and that they plan to fight, so they put a sentence in the notes and record nothing.\n\n- Income is overstated and liabilities are understated by $2,000,000.\n- A buyer negotiating for the company prices it from that balance sheet. After the sale, the bill arrives, and the buyer has overpaid by up to $2,000,000.\n- Shareholders of the other PRPs see a loss at their companies, while Kodiak, at the same site, shows none. No one can compare them.\n\nThe presumption leads all of these companies to the same first answer: a loss is probable. What is left to judge is the amount, which studies and engineers can support.\n\nIt has a limit, and the limit matters as well. A neighbor with no tie to the site is not presumed liable, so its owners are not charged with a loss on the strength of a letter alone.",
           "followups": [
@@ -952,18 +952,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.environmental-probable-presumption.card-plain": 1,
-        "far-contingencies-and-commitments.environmental-probable-presumption.card-example": 2,
-        "far-contingencies-and-commitments.environmental-probable-presumption.card-matters": 3,
-        "far-contingencies-and-commitments.environmental-probable-presumption.card-detail": 1
+        "far-contingencies.environmental-probable-presumption.card-plain": 1,
+        "far-contingencies.environmental-probable-presumption.card-example": 2,
+        "far-contingencies.environmental-probable-presumption.card-matters": 3,
+        "far-contingencies.environmental-probable-presumption.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.discounting-the-accrual",
+      "question": "far-contingencies.discounting-the-accrual",
       "hash": "ae5c6ac7ff9f",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.discounting-the-accrual.card-detail.v1",
+          "id": "far-contingencies.discounting-the-accrual.card-detail.v1",
           "preset": "card-detail",
           "text": "A present value needs two inputs, how much will be paid and when. If either is a guess, the result is a guess too, and it always makes the liability smaller. So the full expected amount is recorded unless both are pinned down.\n\n**Fixed** means that an agreement sets them, such as a contract with equal payments on stated dates. **Reliably determinable** means that no contract sets them, but the evidence is firm enough to rely on, such as a dependable schedule for monitoring a site after the cleanup.\n\nBoth the amount **and** the timing must qualify. A known total with uncertain dates fails. So do firm dates with uncertain costs.\n\nCleanups rarely pass. The cost depends on what is found in the ground, and approvals and digging run late. Lawsuits rarely pass either, because no one knows when a court will rule or an appeal will end. That is why an accrual for a probable loss is normally the undiscounted amount.\n\nEven when both qualify, discounting is allowed, not required.\n\nDo not confuse this with an asset retirement obligation. An ARO is recorded at **fair value**, which is usually built from discounted expected cash flows. A remediation liability is a loss contingency, measured at the best estimate or the minimum of the range. If an exam question gives a discount rate for a cleanup with uncertain timing, the rate is a distractor.",
           "followups": [
@@ -975,7 +975,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.discounting-the-accrual.card-example.v3",
+          "id": "far-contingencies.discounting-the-accrual.card-example.v3",
           "preset": "card-example",
           "text": "Bear Co. accrues the cost of two contaminated sites at December 31. Each is expected to cost $300,000 in all.\n\n**Site 1.** A signed contract fixes payments of $100,000 at the end of each of the next three years. Both the amount and the timing are fixed, so Bear **may** discount. At 5%, the present value factor for three year-end payments is 2.7232:\n\n$100,000 × 2.7232 = **$272,320**\n\nThe $300,000 - $272,320 = $27,680 difference is recognized over the three years as the payments get closer.\n\n**Site 2.** Engineers' best estimate is $300,000, but the digging could take two years or six, and yearly costs depend on what turns up. Bear records the full **$300,000**.\n\n**Change one fact.** At Site 1, the contract sets the payment dates but bills for the contractor's actual cost, which cannot be predicted well. The timing is still fixed, but the amounts are not. One of the two is not enough, so Bear may no longer discount, and Site 1 also goes on the books at its undiscounted estimate.",
           "followups": [
@@ -987,7 +987,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.discounting-the-accrual.card-matters.v2",
+          "id": "far-contingencies.discounting-the-accrual.card-matters.v2",
           "preset": "card-matters",
           "text": "Discounting can make a large liability look small without changing what will be spent. The rule allows it only when the smaller number would mean something.\n\nSuppose Grizzly Inc. expects to spend $10,000,000 cleaning up a site. No contract exists, and no one knows when the work will be done. A manager assumes that it will all be paid in 14 years and discounts at 5%, a factor of 0.5051.\n\n- The liability shrinks to $10,000,000 × 0.5051 = $5,051,000.\n- Liabilities are understated, and income overstated, by $4,949,000.\n- Assume 20 years instead of 14, and the figure falls again, though nothing at the site has changed.\n\nA lender sees about half of the expected cost. If the state then orders the work to start next year, Grizzly must come up with cash that the lender never knew it needed.\n\nThe error always flatters the company, which is why it is tempting. Later dates mean a smaller debt, and the people choosing the dates are the ones being judged by the result.\n\nWhen a contract really does fix the payments, the present value is better information, not worse, and the company may use it. The test separates a measured discount from a hopeful one.",
           "followups": [
@@ -1000,18 +1000,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.discounting-the-accrual.card-plain": 1,
-        "far-contingencies-and-commitments.discounting-the-accrual.card-example": 3,
-        "far-contingencies-and-commitments.discounting-the-accrual.card-matters": 2,
-        "far-contingencies-and-commitments.discounting-the-accrual.card-detail": 1
+        "far-contingencies.discounting-the-accrual.card-plain": 1,
+        "far-contingencies.discounting-the-accrual.card-example": 3,
+        "far-contingencies.discounting-the-accrual.card-matters": 2,
+        "far-contingencies.discounting-the-accrual.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.remediation-vs-aro",
+      "question": "far-contingencies.remediation-vs-aro",
       "hash": "3728644995b8",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-detail.v1",
+          "id": "far-contingencies.remediation-vs-aro.card-detail.v1",
           "preset": "card-detail",
           "text": "Ask why the cleanup is needed. If running the asset properly leads to it, the cost was part of the deal from the start. If something went wrong, the cost is the price of a failure.\n\n| | Remediation liability | ARO |\n|---|---|---|\n| Cause | Leak, spill, improper operation | Normal operation and legal duty |\n| Recorded when | Loss is probable and estimable | Obligation is incurred, often when the asset is built or used |\n| Measured at | Best estimate, or minimum of a range | Fair value |\n| Debit | Expense | The asset's cost |\n\n**Why the debits differ.** A company cannot operate a landfill without agreeing to cap it, so the cap is a cost of getting the asset's benefits. Adding it to the asset spreads it over the years that benefit, through depreciation. A spill brings no future benefit. Paying for it only puts things back as they should have been, so there is nothing to capitalize.\n\n**Why the measurements differ.** A remediation liability is a loss contingency, so it follows the probable and estimable test. An ARO is a legal obligation that already exists, so it is recorded at fair value when incurred, and doubts about cost and timing go into that value.\n\nOne site can have both. Do not decide by the type of work, since digging up soil could belong to either. Decide by the cause. The word \"legal\" does not settle it either, because the law can require both kinds of cleanup.",
           "followups": [
@@ -1023,7 +1023,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-example.v3",
+          "id": "far-contingencies.remediation-vs-aro.card-example.v3",
           "preset": "card-example",
           "text": "Grizzly Inc. opens a landfill on January 1, Year 1. The law requires it to cap the site when it closes in 20 years.\n\n**At opening.** The duty comes from normal use, so it is an asset retirement obligation. Its fair value is $700,000:\n\n```journal\nDr. Landfill[a] 700,000\nCr. Asset retirement obligation[l] 700,000\n```\n\nNo expense yet. Depreciation then adds $700,000 ÷ 20 = $35,000 to each year's expense, and accretion on the liability is a further expense.\n\n**In Year 6.** A crew tears the liner, and waste reaches a stream. Cleanup will probably cost $300,000. That is improper operation, so it is a remediation liability:\n\n```journal\nDr. Environmental remediation expense[x] 300,000\nCr. Environmental remediation liability[l] 300,000\n```\n\nThe whole $300,000 hits Year 6, and the landfill's cost does not change.\n\n**Change one fact.** The liner never tears, but in Year 6 the state tightens its rules so that every landfill must have a thicker cap at closing. No one did anything wrong. The extra cost still comes from retiring the asset in the ordinary way, so it adds to the asset retirement obligation and to the landfill's cost, not to expense.",
           "followups": [
@@ -1035,7 +1035,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-matters.v3",
+          "id": "far-contingencies.remediation-vs-aro.card-matters.v3",
           "preset": "card-matters",
           "text": "The two debits send the same dollar to different places, one to this year's income and one to an asset that is expensed slowly. Choosing the wrong one moves profit between years.\n\n**A spill treated as an ARO.** Koala Co. spills chemicals, and the cleanup will cost $800,000. Koala adds the cost to its plant, which has 20 years left.\n\n- This year's expense is $800,000 ÷ 20 = $40,000 instead of $800,000, so income is overstated by $760,000.\n- The plant is overstated by $760,000, though the spill made it no more useful.\n- Each of the next 19 years carries $40,000 for an accident that happened before it began.\n\nAn investor sees a normal year when there was a disaster, and may not ask what went wrong or whether it could happen again.\n\n**An ARO treated as a spill.** Koala builds a second plant and must remove its tanks at the end of its life. Expensing the full obligation at once makes the plant's first year look terrible and every later year too cheap. Managers judging whether the plant pays its way would be misled in the other direction.\n\nKeeping them apart lets a reader see two things clearly: what it costs to run the business as planned, and what it cost when the plan failed.",
           "followups": [
@@ -1048,18 +1048,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.remediation-vs-aro.card-plain": 2,
-        "far-contingencies-and-commitments.remediation-vs-aro.card-example": 3,
-        "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 3,
-        "far-contingencies-and-commitments.remediation-vs-aro.card-detail": 1
+        "far-contingencies.remediation-vs-aro.card-plain": 2,
+        "far-contingencies.remediation-vs-aro.card-example": 3,
+        "far-contingencies.remediation-vs-aro.card-matters": 3,
+        "far-contingencies.remediation-vs-aro.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.cleanup-legal-fees",
+      "question": "far-contingencies.cleanup-legal-fees",
       "hash": "3dc134a7721d",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-detail.v1",
+          "id": "far-contingencies.cleanup-legal-fees.card-detail.v1",
           "preset": "card-detail",
           "text": "Sort legal fees by what the lawyer's work does for the cleanup, not by whose lawsuit it is.\n\n**Work that moves the cleanup forward is part of its cost.** Before anyone can dig, somebody has to agree with the government on what must be done and with the other companies on who pays. Lawyers do both. These fees are as much a cost of cleaning up as the engineers' study, so they are in the liability.\n\n**Work to get money back is not.** Suing an insurer or an earlier owner of the site changes who bears the cost in the end, but the site gets no cleaner. These fees are expensed as incurred. Once the recovery is probable and on the books, the fees still to come count in measuring what the company will really receive.\n\n**Work on other claims is separate too.** A neighbor who says that the pollution made them ill has a claim of their own, with its own likelihood and amount. U.S. GAAP gives a company a choice for the cost of defending such a suit: expense the fees as incurred, or include an estimate of them in the loss that it accrues. It must follow the same policy from year to year, and disclose it when the amounts are material.\n\nOne law firm may do all three jobs and send one bill. The company has to split it, because each part has a different home.",
           "followups": [
@@ -1071,7 +1071,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-example.v1",
+          "id": "far-contingencies.cleanup-legal-fees.card-example.v1",
           "preset": "card-example",
           "text": "Polar Inc. shares a polluted site with two other companies. At December 31, Year 1, its law firm estimates its fees for the coming year:\n\n| Work | Fee | In the cleanup liability? |\n|---|---:|---|\n| Agreeing with the state on what must be cleaned | $30,000 | Yes |\n| Agreeing with the other companies on shares | 20,000 | Yes |\n| Suing Polar's old insurer | 45,000 | No |\n| Defending a neighbor's suit over an illness | 25,000 | No |\n\n1. **Add the first two.** $30,000 + $20,000 = **$50,000** goes into the liability now, with the engineers' and contractors' costs.\n2. **The insurer's suit.** The insurer disputes the claim, so Polar expenses the $45,000 as the lawyers do the work.\n3. **The neighbor's suit.** Polar's policy is to expense defense costs as incurred, so nothing is accrued for the $25,000.\n\n**Change one fact.** Polar's policy is instead to accrue defense costs with the loss, and a loss on the neighbor's suit is probable. The $25,000 is then accrued too, but as part of that suit's liability. The cleanup liability keeps the same $50,000.",
           "followups": [
@@ -1083,7 +1083,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-matters.v1",
+          "id": "far-contingencies.cleanup-legal-fees.card-matters.v1",
           "preset": "card-matters",
           "text": "A cleanup liability is a promise to readers: this is what it will take to finish the job. Putting the wrong bills in it breaks that promise, and leaving the right ones out does too.\n\nSuppose Bear Co. expects a cleanup to cost $1,000,000. It also expects to spend $400,000 suing its insurer, and it adds that to the liability.\n\n- **This year,** expense is $400,000 too high, for work that no lawyer has done yet.\n- **Next year,** the lawyers do the work, and Bear charges their bills to the liability. The income statement shows no legal cost at all in the year of a major lawsuit.\n\nA lender comparing the two years sees a bad one and a good one. In truth, the second year had a large cost that nobody can see. The lender also overestimates what the cleanup will take, by 40%.\n\nThe opposite slip hurts as well. If Bear leaves out the lawyers who are settling the shares, the liability is too low, and every later bill is a small surprise.\n\nThere is a quieter reason to sort the fees. When Bear lumps lawsuits with soil and water, nobody inside the company notices that chasing the insurer costs $400,000, and nobody asks whether it is worth it.",
           "followups": [
@@ -1096,17 +1096,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.cleanup-legal-fees.card-detail": 1,
-        "far-contingencies-and-commitments.cleanup-legal-fees.card-example": 1,
-        "far-contingencies-and-commitments.cleanup-legal-fees.card-matters": 1
+        "far-contingencies.cleanup-legal-fees.card-detail": 1,
+        "far-contingencies.cleanup-legal-fees.card-example": 1,
+        "far-contingencies.cleanup-legal-fees.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.first-amount-for-a-cleanup",
+      "question": "far-contingencies.first-amount-for-a-cleanup",
       "hash": "dea735d91a0f",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-detail.v1",
+          "id": "far-contingencies.first-amount-for-a-cleanup.card-detail.v1",
           "preset": "card-detail",
           "text": "Not knowing everything is different from knowing nothing. Early in a cleanup, the total may be a mystery, but the engineers have quoted a price for studying the site. That price can be estimated, so it is accrued.\n\n**Why the study counts.** It is part of the cleanup's cost, not a step before it. A company named as responsible for a site that it is linked to is presumed to have a probable loss. So the only open question is the amount, and the study is the smallest amount that the loss can be. That makes it the **minimum**.\n\n**Whose share.** The company accrues its own part of the study, plus its part of what an insolvent company will not pay.\n\n**When the next amount is due.** The turning point is the study that compares the ways to clean up. When it is substantially complete, the company knows its choices and their rough prices. From then on, it should accrue at least a minimum for the whole cleanup. Two things are not excuses for waiting: the companies are still arguing about shares, or a claim against an insurer is still open.\n\n**What the notes add.** Until then, they say that more cost will follow and that it cannot be estimated yet.\n\nThis is easy to confuse with a loss that cannot be estimated at all, which is only disclosed. The difference is whether any part has a number.",
           "followups": [
@@ -1118,7 +1118,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-example.v1",
+          "id": "far-contingencies.first-amount-for-a-cleanup.card-example.v1",
           "preset": "card-example",
           "text": "In Year 1, the state names Panda Industries and one other company responsible for an old dump. Each has a 50% share, and both can pay.\n\n1. **December 31, Year 1.** Engineers have started a $240,000 study, and nobody has paid anything yet. The cleanup's cost is unknown. Panda accrues 50% × $240,000 = **$120,000** and says in the notes that more will follow.\n2. **During Year 2.** Panda pays its $120,000, and the liability goes to zero.\n3. **December 31, Year 2.** The study is nearly done. It shows that the cleanup will cost at least $3,000,000. Panda accrues 50% × $3,000,000 = **$1,500,000**, an expense of Year 2.\n\nPanda expects its insurer to pay part, and the insurer has not answered. That does not delay the $1,500,000.\n\n**Change one fact.** At December 31, Year 1, the engineers have not even quoted a price for the study. Now no part of the cost can be estimated. Panda accrues nothing, discloses the matter, and says that it cannot make an estimate.",
           "followups": [
@@ -1130,7 +1130,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-matters.v1",
+          "id": "far-contingencies.first-amount-for-a-cleanup.card-matters.v1",
           "preset": "card-matters",
           "text": "A cleanup can take ten years, and its full cost is rarely known before the end. If \"we cannot estimate it yet\" were always a good reason to record nothing, many companies would record nothing for most of those ten years.\n\nTake Sloth Security, which is named responsible for a polluted river. In Year 1 it learns that its share of a study will be $500,000, due next year. It records nothing, because \"the total is unknown.\" In Year 2 it pays for the study, which is almost complete and points to a cleanup of at least $8,000,000. Sloth does not record that amount, because it is arguing with two other companies about shares.\n\nIn Year 4 the argument ends, and Sloth records $8,000,000 at once. Its shareholders have had three years of statements that looked healthy. Some bought shares in that time. A supplier gave it long credit terms. All of them could have seen the first $500,000 in Year 1 and the large amount in Year 2.\n\nRecording in stages prevents that cliff. Each year's statements show what is known by then, and the notes say what is not. The amounts will be wrong in detail, since they are estimates. But readers learn early that the problem exists and roughly how large it is.",
           "followups": [
@@ -1143,17 +1143,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-detail": 1,
-        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-example": 1,
-        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-matters": 1
+        "far-contingencies.first-amount-for-a-cleanup.card-detail": 1,
+        "far-contingencies.first-amount-for-a-cleanup.card-example": 1,
+        "far-contingencies.first-amount-for-a-cleanup.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.insolvent-party-share",
+      "question": "far-contingencies.insolvent-party-share",
       "hash": "9ae9f1ecca42",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.insolvent-party-share.card-detail.v1",
+          "id": "far-contingencies.insolvent-party-share.card-detail.v1",
           "preset": "card-detail",
           "text": "Responsible companies are usually **jointly and severally liable**, which means that the government can collect the whole cost from any one of them. So when one of them cannot pay, its part does not disappear. It falls on those who can.\n\n**How it is divided.** In proportion to the shares of the companies that pay. Here they hold 100% - 10% = 90%. Grizzly's part of that is 40 out of 90, or about 44.4% of the whole cost.\n\n**Why not simply 40% of the missing part?** The other paying companies hold 50% between them. If Grizzly took 40% of the $90,000 and they took 50%, only 90% of it would be covered, and $9,000 would have nobody to pay it. Dividing by 90 covers all of it.\n\n**What Grizzly does not accrue.** The whole $900,000. It could be asked for that, but it expects the others to pay their own parts. The accrual is what Grizzly expects to bear, not the worst case.\n\n**What would change the result:**\n\n- The government agrees to pay the insolvent company's part. Grizzly then accrues only its own 40%.\n- Another company fails. The divisor shrinks, and Grizzly's part grows.\n- The insolvent company pays something after all. Only the unpaid part is spread.\n\nWhether the others can pay is a judgment about their finances. Grizzly makes it again at each reporting date, and a change is a change in estimate.",
           "followups": [
@@ -1165,7 +1165,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.insolvent-party-share.card-steps.v1",
+          "id": "far-contingencies.insolvent-party-share.card-steps.v1",
           "preset": "card-steps",
           "text": "1. **Find the shares that will pay.** 100% - 10% = 90%.\n2. **Turn Grizzly's share into its part of the total.** 40/90. It takes on that part of every dollar of the cleanup.\n3. **Multiply.** 40/90 × $900,000 = **$400,000**.\n\nTo see where the money goes, do it in two parts:\n\n- Grizzly's own share: 40% × $900,000 = $360,000.\n- The insolvent company's share: 10% × $900,000 = $90,000. Grizzly's part of it is 40/90 × $90,000 = $40,000.\n- Together: $360,000 + $40,000 = $400,000.\n\nThe other companies hold 50%, so they bear 50/90 × $900,000 = $500,000. The two amounts add up to $900,000, so nothing is left without a payer.\n\nThe mistake to avoid is taking 40% of the $90,000, which gives $36,000 and a total of $396,000. Run the same check on it. The others would take 50%, or $45,000, and $9,000 of the $90,000 would belong to nobody. If your shares of the missing part do not add up to 100%, the divisor is wrong.",
           "followups": [
@@ -1177,7 +1177,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.insolvent-party-share.card-matters.v1",
+          "id": "far-contingencies.insolvent-party-share.card-matters.v1",
           "preset": "card-matters",
           "text": "A company that looks only at its own percentage can be caught out by somebody else's bankruptcy.\n\nSuppose Koala Co. has a 20% share of a $10,000,000 cleanup, and it accrues $2,000,000. A company with a 60% share is already bankrupt. Koala's controller knows this but treats it as the other company's problem.\n\nIt is not. Only 40% of the shares can pay, and Koala holds half of them. Its real part is 20/40 × $10,000,000 = $5,000,000. The statements show a liability that is $3,000,000 too low, and the loss is short by the same amount.\n\nA bank that lends to Koala on those numbers finds out when the government's bills begin to arrive. By then the money is lent, and Koala may be the next company that cannot pay. If it fails, the last ones standing must take on its part too.\n\nThat chain is the reason for reviewing the others' finances every year. The accounting does not ask Koala to assume the worst and record all $10,000,000. It asks what Koala will probably bear, given who can still pay. A percentage from an old agreement answers a different question.",
           "followups": [
@@ -1190,17 +1190,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.insolvent-party-share.card-detail": 1,
-        "far-contingencies-and-commitments.insolvent-party-share.card-steps": 1,
-        "far-contingencies-and-commitments.insolvent-party-share.card-matters": 1
+        "far-contingencies.insolvent-party-share.card-detail": 1,
+        "far-contingencies.insolvent-party-share.card-steps": 1,
+        "far-contingencies.insolvent-party-share.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.cleanup-new-estimate",
+      "question": "far-contingencies.cleanup-new-estimate",
       "hash": "2f42d5fd3e48",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-detail.v1",
+          "id": "far-contingencies.cleanup-new-estimate.card-detail.v1",
           "preset": "card-detail",
           "text": "A cleanup liability always answers one question: how much is still to be paid? At the end of the year, the answer has changed for two reasons, and only one of them is an expense.\n\n**The payments.** They make the liability smaller. The cost was expensed when it was accrued, so paying it is not a second expense. Debit the liability and credit cash.\n\n**The new estimate.** It makes the liability larger, or smaller if the news is good. The difference goes to expense in the year when the estimate changes.\n\n**Why the year that found out bears it.** The first estimate used the best information of its time. Better information later, such as new tests or a longer pumping plan, does not make the old estimate wrong. That is a **change in accounting estimate**. Earlier years are restated only for an **error**, such as ignoring an engineer's report that was in the file when the statements were prepared.\n\n**When the estimate falls.** The same steps give a negative number, and the reduction is a credit to expense.\n\n**What stays out of it.** Insurance collected during the year. If the recovery was already a receivable, the cash changes nothing in income.\n\nThis is the same pattern as a warranty liability: opening balance, less payments, plus expense, equals closing balance. The difference is that a cleanup usually has no new sales to accrue for, so its expense comes from changes in the estimate alone.",
           "followups": [
@@ -1212,7 +1212,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-steps.v1",
+          "id": "far-contingencies.cleanup-new-estimate.card-steps.v1",
           "preset": "card-steps",
           "text": "1. **Take the opening liability.** $600,000 is what was expected to be paid from January 1 on.\n2. **Subtract this year's payments.** $600,000 - $250,000 = $350,000. If the old estimate had been right, this is what would be left.\n3. **Bring in the new estimate.** $420,000 is now expected still to come.\n4. **Find the difference.** $420,000 - $350,000 = **$70,000**. The liability has to rise by this amount, and the other side is expense.\n\n```journal\nDec 31\nDr. Environmental remediation expense[x] 70,000\nCr. Environmental remediation liability[l] 70,000\n```\n\n5. **Check.** $600,000 - $250,000 + $70,000 = $420,000.\n\nTwo slips give a wrong amount. One is to report the $250,000 paid as the expense, as if the cleanup were on a cash basis. The other is to compare $420,000 with the opening $600,000 and see a gain of $180,000. The $420,000 is a figure after the payments, so it must be compared with a figure after the payments too.",
           "followups": [
@@ -1224,7 +1224,7 @@
           "written": "2026-12-30"
         },
         {
-          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-matters.v1",
+          "id": "far-contingencies.cleanup-new-estimate.card-matters.v1",
           "preset": "card-matters",
           "text": "Cleanups last for years, and their estimates nearly always move. How a company handles the movement decides whether anyone can trust the balance.\n\nSuppose Polar Inc. starts a year with a $900,000 liability and pays $300,000. Its engineers now say that $1,000,000 is still to come. The controller records the payments, sees $600,000 left, and stops. The engineers' letter stays in a drawer because \"the job is not finished.\"\n\nThe liability is $400,000 too low, and so is the year's expense. A buyer who acquires Polar that spring pays a price based on a $600,000 obligation. Three months later, the bills show the truth, and the buyer has paid for $400,000 that is not there.\n\nThe letter also changes the name of the mistake. Had it come after the statements were issued, the $400,000 would be a change in estimate for the next year. But Polar had it when it closed the books. Ignoring information that was available is an **error**, so the issued statements must be restated, which is slow, public, and embarrassing.\n\nA yearly question to the engineers, \"How much is left?\", avoids all of it.",
           "followups": [
@@ -1237,17 +1237,17 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.cleanup-new-estimate.card-detail": 1,
-        "far-contingencies-and-commitments.cleanup-new-estimate.card-steps": 1,
-        "far-contingencies-and-commitments.cleanup-new-estimate.card-matters": 1
+        "far-contingencies.cleanup-new-estimate.card-detail": 1,
+        "far-contingencies.cleanup-new-estimate.card-steps": 1,
+        "far-contingencies.cleanup-new-estimate.card-matters": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-inception-liability",
+      "question": "far-contingencies.guarantee-inception-liability",
       "hash": "4b0f61e8cb03",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-inception-liability.card-detail.v1",
+          "id": "far-contingencies.guarantee-inception-liability.card-detail.v1",
           "preset": "card-detail",
           "text": "A guarantee contains two obligations, and \"remote\" describes only one of them.\n\n1. **To stand ready.** For the whole term, the guarantor must be able and willing to pay if the borrower does not. This starts on the first day and does not depend on any future event, so it is called noncontingent. ASC 460 has it recognized at inception at fair value.\n2. **To pay.** This happens only if the borrower defaults, so it is contingent. For a loan guarantee, it is measured under the credit loss rules of ASC 326. For other guarantees, the loss contingency rules apply.\n\nInsurance shows why the first has value. An insurer charges a premium even when a fire is unlikely, because being on the hook is a service in itself.\n\n**Measuring it.** When the guarantee is a standalone, arm's-length deal with an unrelated party, the fee is the fair value. With no fee, the guarantor estimates one, such as the premium it would charge a stranger.\n\n**Afterward.** The liability is reduced, with a credit to income, as the guarantor is released from risk, usually evenly over the term.\n\nGuarantees between a parent and its subsidiary, or between companies under common control, are excepted from recognition but still disclosed.\n\nThe amount causes trouble on the exam. The liability is not zero, because of the stand-ready obligation. It is not the full loan either. The full amount belongs in the note, as the maximum the guarantor could have to pay.",
           "followups": [
@@ -1259,7 +1259,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-inception-liability.card-example.v2",
+          "id": "far-contingencies.guarantee-inception-liability.card-example.v2",
           "preset": "card-example",
           "text": "Grizzly Inc. guarantees an unrelated retailer's $400,000, three-year bank loan. The retailer is healthy, and default is remote. Grizzly charges $9,000 in an arm's-length deal.\n\n1. **Fair value of standing ready.** The fee is the measure, so $9,000.\n2. **Entry at inception:**\n\n```journal\nDr. Cash[a] 9,000\nCr. Guarantee liability[l] 9,000\n```\n\n3. **Over the term.** Grizzly is released from risk evenly: $9,000 ÷ 3 = $3,000 moves from the liability to income each year. The balance is $6,000 after Year 1, $3,000 after Year 2, and $0 at the end.\n4. **In the notes.** Grizzly discloses the $400,000 maximum it could have to pay.\n\nThe chance of really paying is measured separately, under the credit loss rules.\n\n**Change one fact.** The borrower is Grizzly's own subsidiary. The risk is no different, but a parent's guarantee of its subsidiary's debt is excepted from recognition. Grizzly records no guarantee liability. The note does not change: it still reports the guarantee and the $400,000.",
           "followups": [
@@ -1271,7 +1271,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-inception-liability.card-matters.v2",
+          "id": "far-contingencies.guarantee-inception-liability.card-matters.v2",
           "preset": "card-matters",
           "text": "If a remote chance of paying meant no liability, a company could sell promises and look as if it had sold nothing.\n\nSuppose Polar Inc. guarantees ten customers' loans, each for five years, and collects $200,000 in fees. Default looks remote on every one, so Polar records the $200,000 as revenue on the day it signs.\n\n- **This year.** With a proper liability, only $200,000 ÷ 5 = $40,000 would be earned by the end of a full first year. Income is overstated by $160,000.\n- **Liabilities.** Polar shows none, though it still has four years of risk ahead, and $160,000 should remain on the balance sheet.\n- **Later years.** Polar carries the risk and reports no income for it.\n\nA sales manager paid on this year's profit would want to sign ten more. A bank thinking of lending to Polar would see strong income and no sign that Polar's credit is already backing ten other companies.\n\nRecording the stand-ready obligation fixes the timing and leaves a mark on the balance sheet. The amount is small beside the loans themselves, and for that reason the note about the maximum exposure has to go with it. One shows what the promise is worth today, and the other shows how bad things could get.",
           "followups": [
@@ -1284,18 +1284,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-inception-liability.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-inception-liability.card-example": 2,
-        "far-contingencies-and-commitments.guarantee-inception-liability.card-matters": 2,
-        "far-contingencies-and-commitments.guarantee-inception-liability.card-detail": 1
+        "far-contingencies.guarantee-inception-liability.card-plain": 1,
+        "far-contingencies.guarantee-inception-liability.card-example": 2,
+        "far-contingencies.guarantee-inception-liability.card-matters": 2,
+        "far-contingencies.guarantee-inception-liability.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-fee",
+      "question": "far-contingencies.guarantee-fee",
       "hash": "30dc61f08d7e",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-fee.card-detail.v1",
+          "id": "far-contingencies.guarantee-fee.card-detail.v1",
           "preset": "card-detail",
           "text": "Bear has been paid in advance for something it will do over four years: stand behind the dealer's loan. On the day the cash arrives, none of that service has been given, so the whole $40,000 is owed.\n\n**Why $40,000 is the starting amount.** A guarantor records the fair value of its obligation to stand ready. When the guarantee is a standalone, arm's-length deal with an unrelated party, the fee is that fair value. The size of the loan does not enter into it.\n\n**Why it falls by $10,000 a year.** Each year that passes, Bear has one year less of risk ahead of it. ASC 460 reduces the liability as the guarantor is released from risk, usually by systematic amortization over the term. Here that is even: a quarter each year, credited to guarantee fee income.\n\n**What the $30,000 means.** It is the part of the promise still to be kept, three of the four years. It is not an estimate of what Bear will have to pay the bank. The chance of a real payment is accounted for separately, under the credit loss rules of ASC 326.\n\nBear also discloses the guarantee, including the maximum it could have to pay, even if default is remote.\n\nRead an exam question for the amount it wants. \"Liability at the end of Year 1\" is $30,000. \"Income for Year 1\" is $10,000. Both appear among the choices, along with $0 and the full $40,000.",
           "followups": [
@@ -1307,7 +1307,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-fee.card-steps.v3",
+          "id": "far-contingencies.guarantee-fee.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Record the promise at fair value.** In an arm's-length deal, the fee is the fair value, so the liability starts at $40,000. Debit Cash and credit Guarantee liability.\n2. **Find one year's share.** Bear is released from risk evenly over four years: $40,000 ÷ 4 = $10,000.\n3. **Record Year 1's release from risk:**\n\n```journal\nDr. Guarantee liability[l] 10,000\nCr. Guarantee fee income[r] 10,000\n```\n\n4. **Find the ending liability.** $40,000 - $10,000 = **$30,000**.\n5. **Check it from the other end.** Three years of standing ready are left: 3 × $10,000 = $30,000.\n\nThe same pattern gives $20,000 after Year 2, $10,000 after Year 3, and $0 when the loan matures.\n\nAn easy mistake is treating the fee as earned when it is collected. That puts $40,000 in Year 1 income, $30,000 too much, and leaves a $0 liability with three years of risk still to run. Leaving the liability at $40,000 until the loan is repaid is wrong too, because Bear has already carried a year of the risk.",
           "followups": [
@@ -1319,7 +1319,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-fee.card-matters.v2",
+          "id": "far-contingencies.guarantee-fee.card-matters.v2",
           "preset": "card-matters",
           "text": "Income should follow the risk Bear carries, not the date the dealer's check clears. Spreading the fee makes each of the four years show what it earned for standing behind the loan.\n\nSuppose Bear books the whole $40,000 in Year 1.\n\n- **Year 1** income is overstated by $30,000, and liabilities are understated by $30,000 at year-end.\n- **Years 2 to 4** each show $10,000 too little, although Bear is still exposed in every one of them.\n\nNow follow the incentive. A manager whose bonus depends on this year's profit learns that signing a guarantee brings instant income. More guarantees are signed, some for weak borrowers. The fees look like easy money until one of those borrowers fails, by which time the bonus has been paid. The shareholders are left with the loss.\n\nWith the liability in place, the picture is harder to dress up. The balance sheet shows that $30,000 of the promise is still outstanding after a year. A reader who sees that line can turn to the note and find out how large the loan is, how long the guarantee runs, and what would make Bear pay.",
           "followups": [
@@ -1332,18 +1332,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-fee.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-fee.card-steps": 3,
-        "far-contingencies-and-commitments.guarantee-fee.card-matters": 2,
-        "far-contingencies-and-commitments.guarantee-fee.card-detail": 1
+        "far-contingencies.guarantee-fee.card-plain": 1,
+        "far-contingencies.guarantee-fee.card-steps": 3,
+        "far-contingencies.guarantee-fee.card-matters": 2,
+        "far-contingencies.guarantee-fee.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-disclosure",
+      "question": "far-contingencies.guarantee-disclosure",
       "hash": "7b6eb300289b",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-disclosure.card-detail.v1",
+          "id": "far-contingencies.guarantee-disclosure.card-detail.v1",
           "preset": "card-detail",
           "text": "The note gives the worst case: the most the guarantor could ever have to pay under the promise. Two adjustments that would make the number smaller are not allowed.\n\n- **No discounting.** Payment might be years away, but the figure is the undiscounted amount.\n- **No reduction for recoveries.** The guarantor might sell collateral or collect from someone else afterward. Those amounts are described in the note, not subtracted.\n\nAround that figure, the note tells the rest of the story:\n\n1. **Nature of the guarantee.** Its term, how it arose, what would trigger payment, and the current status of the risk.\n2. **Carrying amount of any liability.** This is usually far smaller than the maximum, because it measures the value of standing ready, not the loan.\n3. **Recourse and collateral.** Recourse is a right to recover from another party. Collateral is property the guarantor could take.\n\nThe disclosure is required even when the chance of paying is remote. That sets guarantees of others' debt apart from ordinary loss contingencies. It also applies to guarantees that are not recognized, such as a parent's guarantee of its subsidiary's loan.\n\nExam questions may give a loan balance, the value of the collateral, a present value, and the recorded liability, then ask for the maximum potential amount of future payments. Only the first is the answer. The others belong elsewhere in the note, or nowhere.",
           "followups": [
@@ -1355,7 +1355,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-disclosure.card-example.v2",
+          "id": "far-contingencies.guarantee-disclosure.card-example.v2",
           "preset": "card-example",
           "text": "Koala Co. guarantees an unrelated supplier's $600,000 bank loan, due in four years. If Koala has to pay, it can take the supplier's inventory, worth about $250,000. Koala received a $20,000 fee.\n\nKoala's first note reports:\n\n- **Maximum potential future payments: $600,000.** Not $600,000 - $250,000 = $350,000, and not a present value.\n- **Carrying amount of the liability: $20,000,** the fair value of standing ready.\n- **Collateral:** the supplier's inventory.\n- **Nature:** a four-year guarantee, given to help a key supplier borrow, payable if the supplier defaults.\n\n**Change one fact.** By the end of Year 2, the supplier has repaid $240,000 of principal. The most Koala could have to pay is now $600,000 - $240,000 = **$360,000**, so that is the new maximum. The figure fell because the exposure itself shrank. The inventory did not shrink the exposure. It only offers Koala a way to recover some of what it pays, after it has paid.\n\nIf the liability is amortized evenly, its carrying amount is then $20,000 - 2 × $5,000 = $10,000.",
           "followups": [
@@ -1367,7 +1367,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-disclosure.card-matters.v3",
+          "id": "far-contingencies.guarantee-disclosure.card-matters.v3",
           "preset": "card-matters",
           "text": "The liability on the balance sheet tells a reader what the promise is worth, not how much it could cost. Only the note gives the second number, so softening it leaves readers with no way to see the risk.\n\nSuppose Bear Co. has $900,000 of equity and has guaranteed a dealer's $1,000,000 loan. It holds a claim on the dealer's trucks, which it values at $700,000. Bear's note nets the two and reports an exposure of $300,000.\n\n1. A lender reads that note. A $300,000 loss would hurt, but Bear would survive it, so the lender goes ahead.\n2. The dealer fails. The bank demands $1,000,000 from Bear at once.\n3. The trucks turn out to be worn, and other dealers are selling too. Bear gets $350,000 for them, months later.\n\nBear had to find $1,000,000 in cash first and ended up losing $650,000, more than twice what the note suggested.\n\nCollateral tends to lose value when it is needed most, because the trouble that sinks a borrower often hits everyone in its trade. That is why the maximum comes first, with nothing taken off, and the trucks are described beside it. The lender can then judge how much comfort they really give.",
           "followups": [
@@ -1380,18 +1380,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-disclosure.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-disclosure.card-example": 2,
-        "far-contingencies-and-commitments.guarantee-disclosure.card-matters": 3,
-        "far-contingencies-and-commitments.guarantee-disclosure.card-detail": 1
+        "far-contingencies.guarantee-disclosure.card-plain": 1,
+        "far-contingencies.guarantee-disclosure.card-example": 2,
+        "far-contingencies.guarantee-disclosure.card-matters": 3,
+        "far-contingencies.guarantee-disclosure.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-recognition-exceptions",
+      "question": "far-contingencies.guarantee-recognition-exceptions",
       "hash": "288d4adf449d",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-detail.v1",
+          "id": "far-contingencies.guarantee-recognition-exceptions.card-detail.v1",
           "preset": "card-detail",
           "text": "Inside a group, no one sells the promise at a market price. A parent backs its subsidiary's loan because both belong to the same owners. Three relationships are excused from recording a liability at fair value:\n\n- a **parent** guaranteeing its **subsidiary's** debt,\n- a **subsidiary** guaranteeing its **parent's** debt,\n- companies under **common control** guaranteeing each other's debt, such as two subsidiaries of one parent.\n\n**What is excused.** Only the initial entry for the stand-ready obligation.\n\n**What is not excused.** The note. It gives the nature and term of the guarantee, the maximum potential amount of future payments, any recourse or collateral, and what would trigger payment. Default being remote changes nothing.\n\nThe exception matters most when a member of the group issues its own statements. In consolidated statements, the subsidiary's loan is already a liability of the group. In the separate statements of the company that gave the guarantee, the loan does not appear, and the note is the only sign of it.\n\nWatch the relationship in the question. A guarantee for a customer, a supplier, or the buyer of a division is a guarantee for an unrelated party, so it is recognized. A business tie or a long friendship is not common control.\n\nProduct warranties are kept apart as well. They are a kind of guarantee, but they follow the warranty rules.",
           "followups": [
@@ -1403,7 +1403,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-example.v2",
+          "id": "far-contingencies.guarantee-recognition-exceptions.card-example.v2",
           "preset": "card-example",
           "text": "Polar Inc. signs two guarantees on the same day, each for a $2,000,000, five-year bank loan. Default on both is remote.\n\n| | For its subsidiary | For an unrelated customer |\n|---|---|---|\n| Liability recorded | None | $45,000, the fair value |\n| Maximum disclosed | $2,000,000 | $2,000,000 |\n\nPolar charged the customer nothing, so it debits the $45,000 to expense. It then reduces the liability by $45,000 ÷ 5 = $9,000 a year as it is released from risk.\n\nThe amounts at risk are the same. The relationship changes only what goes on the balance sheet, never whether there is a note.\n\n**Change one fact.** Polar sells the subsidiary's shares and signs a new guarantee to help the buyer keep the bank loan in place. The borrower is no longer part of Polar's group, so the exception does not cover the new guarantee. Polar records its fair value as a liability. Because the guarantee is part of a sale, the amount comes out of the sale proceeds and reduces the gain, rather than going to expense.",
           "followups": [
@@ -1415,7 +1415,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-matters.v2",
+          "id": "far-contingencies.guarantee-recognition-exceptions.card-matters.v2",
           "preset": "card-matters",
           "text": "Since no liability is recorded, the note is the only trace of the promise. Drop it, and a very large risk disappears completely.\n\nSuppose Kodiak Co. is a subsidiary that issues its own statements. It has $3,000,000 of assets, $500,000 of debt, and a guarantee of its parent's $50,000,000 loan.\n\n1. Kodiak's accountant remembers that guarantees within a group are \"exempt\" and mentions it nowhere.\n2. A supplier sees a company with plenty of assets and little debt, and ships $200,000 of goods on credit.\n3. The parent defaults, and its bank turns to Kodiak for the $50,000,000.\n\nThe bank's claim is more than 16 times Kodiak's assets. The supplier, standing in the same line, may get almost nothing. No number in Kodiak's statements was wrong. The harm came from one missing paragraph.\n\nThe exemption is a sensible one. There is no market price for a favor between related companies, and inventing one would add a made-up figure to the statements. But it covers only the pricing of the promise, and it was never meant to excuse silence. If anything, the note matters more here than for a recognized guarantee, because there is no line on the balance sheet to make a reader look for it.",
           "followups": [
@@ -1428,18 +1428,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-example": 2,
-        "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-matters": 2,
-        "far-contingencies-and-commitments.guarantee-recognition-exceptions.card-detail": 1
+        "far-contingencies.guarantee-recognition-exceptions.card-plain": 1,
+        "far-contingencies.guarantee-recognition-exceptions.card-example": 2,
+        "far-contingencies.guarantee-recognition-exceptions.card-matters": 2,
+        "far-contingencies.guarantee-recognition-exceptions.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-in-a-sale",
+      "question": "far-contingencies.guarantee-in-a-sale",
       "hash": "90c8b736c6ce",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail.v2",
+          "id": "far-contingencies.guarantee-in-a-sale.card-detail.v2",
           "preset": "card-detail",
           "text": "The buyer paid $800,000 for two things: the division and the seller's promise to back its bank loan. The seller has delivered the first and still owes the second, so the proceeds have to be split.\n\n**The guarantee comes first, at fair value.** $25,000 is what a similar standalone guarantee would cost in an arm's-length deal. It is credited to a liability, because the seller must stand ready to pay for as long as the loan runs.\n\n**The rest is the price of the division.** $800,000 - $25,000 = $775,000 is compared with the $600,000 carrying amount, for a gain of $175,000.\n\nThe credit is always to the guarantee liability. What changes from case to case is the debit:\n\n- Standalone for a fee: cash or a receivable.\n- Part of a sale: some of the sale proceeds, which reduces the gain.\n- Standalone for nothing, to an unrelated party: expense.\n\nSo there is no expense here. The seller was paid for the promise, only not in a separate check.\n\nThe $25,000 is not lost to income. It is credited to income over time, as the seller is released from risk. The seller also discloses the guarantee, with the maximum potential payment.\n\nAn exam question may add the buyer's loan amount. It does not enter the entry. It is the figure for the note, and using it in place of the $25,000 fair value is a wrong answer to watch for.",
           "followups": [
@@ -1451,7 +1451,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps.v3",
+          "id": "far-contingencies.guarantee-in-a-sale.card-steps.v3",
           "preset": "card-steps",
           "text": "1. **Start with what came in.** Debit Cash for $800,000.\n2. **Take out the promise.** The guarantee's fair value, $25,000, is a liability. That leaves $800,000 - $25,000 = $775,000 for the division.\n3. **Remove the division.** Credit its net assets at their carrying amount, $600,000.\n4. **Compute the gain.** $775,000 - $600,000 = **$175,000**.\n5. **Check the entry.** Credits of $600,000 + $25,000 + $175,000 = $800,000, equal to the debit.\n\nAn easy mistake is comparing the full cash price with the carrying amount: $800,000 - $600,000 = $200,000. That treats the promise as free and overstates the gain by $25,000.\n\nA second slip starts from the right idea and puts the $25,000 in the wrong place. Debiting an expense for it and still showing a $200,000 gain gives the same net income, but it reports a cost the seller never had. The promise was paid for out of the sale price, so it belongs in the measurement of the gain.",
           "followups": [
@@ -1463,7 +1463,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-matters.v2",
+          "id": "far-contingencies.guarantee-in-a-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "A guarantee is often what gets a doubtful deal done, so a seller has a reason not to mention it. Splitting the price keeps the seller from reporting a clean sale when part of the risk stayed behind.\n\nSuppose the seller ignores the guarantee.\n\n- **Income.** The gain is $200,000 instead of $175,000, so income is overstated by $25,000.\n- **Balance sheet.** Liabilities are understated by $25,000.\n- **Notes.** If the promise is not mentioned either, readers have no idea that the seller could have to repay the buyer's loan.\n\nNow say the buyer is weak, and its bank would not lend without the guarantee. The seller's directors tell shareholders that the division was sold at a good price and is no longer their concern. Two years later the buyer defaults, and the bank comes to the seller. The loss may be many times the $25,000. Shareholders thought that they had left the business, and in fact they had kept its worst risk and given up its profits.\n\nWith the correct entry, the smaller gain and the new liability both raise the question of why the seller made such a promise. The note answers it, with the maximum the seller could have to pay.",
           "followups": [
@@ -1476,18 +1476,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps": 3,
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-matters": 2,
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail": 2
+        "far-contingencies.guarantee-in-a-sale.card-plain": 1,
+        "far-contingencies.guarantee-in-a-sale.card-steps": 3,
+        "far-contingencies.guarantee-in-a-sale.card-matters": 2,
+        "far-contingencies.guarantee-in-a-sale.card-detail": 2
       }
     },
     {
-      "question": "far-contingencies-and-commitments.guarantee-for-no-fee",
+      "question": "far-contingencies.guarantee-for-no-fee",
       "hash": "e3d67fe902c7",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-for-no-fee.card-detail.v1",
+          "id": "far-contingencies.guarantee-for-no-fee.card-detail.v1",
           "preset": "card-detail",
           "text": "A promise has a value whether or not anyone pays for it. By guaranteeing the loan, the company must stand ready to pay for the whole term, and a stranger would be charged for that. So the liability is recorded at fair value, just as it would be with a fee.\n\n**Finding the amount.** With no fee to point to, the company estimates one. A good starting point is the premium it would charge to give the same guarantee, on its own, to an unrelated party. The loan's full amount is not the measure.\n\n**Finding the debit.** The credit never changes, so the only question is what the company got in return.\n\n- With a fee, it got cash or a receivable.\n- As part of a sale, it got some of the sale proceeds.\n- Here it got nothing it can record, so the value given away is an **expense**.\n\nHelping a supplier may well bring real benefits, such as steady deliveries. But those hopes are not an asset the company controls, so they do not replace the expense.\n\n**Afterward.** The liability is reduced, with a credit to income, as the company is released from risk. The guarantee is also disclosed, including the maximum potential payment.\n\nThe supplier has to be unrelated. If the two companies were parent and subsidiary, or under common control, the guarantee would be disclosed and not recorded. On the exam, \"for no consideration\" tempts people to answer \"no entry.\" It changes the debit, not the liability.",
           "followups": [
@@ -1499,7 +1499,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-for-no-fee.card-example.v2",
+          "id": "far-contingencies.guarantee-for-no-fee.card-example.v2",
           "preset": "card-example",
           "text": "Kodiak Co. depends on a small, unrelated parts supplier. To help it get a $300,000, three-year bank loan, Kodiak guarantees the loan and charges nothing. Kodiak would charge a stranger $6,000 for the same promise.\n\n1. **Measure the promise.** Its fair value is $6,000.\n2. **Record it at inception:**\n\n```journal\nDr. Guarantee expense[x] 6,000\nCr. Guarantee liability[l] 6,000\n```\n\n3. **Reduce it over the term.** $6,000 ÷ 3 = $2,000 a year is debited to the liability and credited to income as Kodiak is released from risk.\n4. **Disclose it.** The note reports the $300,000 maximum potential payment from the start, even though default is unlikely.\n\nOver three years, the $6,000 expense and the $6,000 of income offset each other. The cost shows when the promise is made, and the credits come as the risk passes.\n\n**Change one fact.** The supplier pays Kodiak the $6,000. The credit is the same $6,000 liability, but the debit is to **Cash**, and there is no expense. Later income of $2,000 a year is then a real fee being earned.",
           "followups": [
@@ -1511,7 +1511,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters.v3",
+          "id": "far-contingencies.guarantee-for-no-fee.card-matters.v3",
           "preset": "card-matters",
           "text": "Without this entry, the statements would show the least about the promises that cost shareholders the most. A guarantee sold for a fee would leave a mark, and one given away would leave none.\n\nSuppose Panda Industries guarantees loans for five struggling suppliers and charges none of them. Strangers would have paid $80,000 for the same promises. Panda's managers say that no money changed hands, so there is nothing to record.\n\n- **Income** is overstated by $80,000 in the year the promises are made.\n- **Liabilities** are understated by $80,000 at that point, and by a shrinking amount until the loans end.\n- **The decision itself** goes unseen. Panda used its credit to support other businesses, and its owners were never told that this had a price.\n\nThe last point does the most harm. Shareholders might agree that keeping suppliers alive was worth $80,000. They might also learn that one supplier belongs to a director's friend. Either way, they need the expense in front of them to ask.\n\nA bank lending to Panda has its own interest. Five weak borrowers now lean on Panda's balance sheet. The liability and the note tell the bank that some of the strength it is lending against has already been promised elsewhere.",
           "followups": [
@@ -1524,18 +1524,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.guarantee-for-no-fee.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-for-no-fee.card-example": 2,
-        "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters": 3,
-        "far-contingencies-and-commitments.guarantee-for-no-fee.card-detail": 1
+        "far-contingencies.guarantee-for-no-fee.card-plain": 1,
+        "far-contingencies.guarantee-for-no-fee.card-example": 2,
+        "far-contingencies.guarantee-for-no-fee.card-matters": 3,
+        "far-contingencies.guarantee-for-no-fee.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.gain-contingency",
+      "question": "far-contingencies.gain-contingency",
       "hash": "4b948dfb33dc",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.gain-contingency.card-detail.v1",
+          "id": "far-contingencies.gain-contingency.card-detail.v1",
           "preset": "card-detail",
           "text": "Polar has won a round, not the case. While the appeal is open, a higher court can cut the $500,000 or take it away, so the gain has not been realized.\n\n**What counts as realized.** Typically one of two events: the judgment becomes final, with no appeal left, or the parties sign a settlement. Collecting the cash is not always necessary, but the right to it can no longer be in doubt.\n\n**What does not count.** A strong case, a lawyer's opinion that winning is probable, a verdict under appeal, or an expected settlement. None of these makes the gain final.\n\n**Why gains wait longer than losses.** A probable, estimable loss is accrued now. A probable gain is not, because recording it could recognize income that never arrives. The two rules are lopsided on purpose.\n\n**What Polar may do meanwhile.** It may describe the case in the notes. The wording has to be careful: stating that an award was won, without saying that it is under appeal, would mislead.\n\nTiming after year-end is a second trap. If the appeal ends in Polar's favor in February, before last year's statements are issued, the gain still belongs to the new year. A settlement in that window is used to measure a **loss** that existed at year-end, but it does not pull a gain contingency back.\n\nAn exam question may tell you that the outcome is \"probable\" and the amount \"reasonably estimable.\" Those words decide a loss, not a gain.",
           "followups": [
@@ -1547,7 +1547,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.gain-contingency.card-example.v2",
+          "id": "far-contingencies.gain-contingency.card-example.v2",
           "preset": "card-example",
           "text": "Panda Industries sues a contractor over a badly built warehouse. At December 31, Year 1, counsel thinks that a win of about $200,000 is probable.\n\n1. **Year 1 entry.** None. A probable gain is not accrued.\n2. **Year 1 note.** Panda may describe the suit and say that a favorable outcome is probable but not certain.\n3. **February 3, Year 2.** The contractor signs a settlement and pays $200,000. The gain is now realized:\n\n```journal\nFeb 3, Year 2\nDr. Cash[a] 200,000\nCr. Gain on lawsuit settlement[g] 200,000\n```\n\nPanda's Year 1 statements are not issued until March, but the gain still belongs to Year 2. Panda can disclose the settlement in Year 1's notes as a subsequent event.\n\n**Change one fact.** Panda is the one being sued, and it settles on February 3 by agreeing to pay $200,000. Now the settlement is evidence of a loss that existed at December 31, so Panda accrues $200,000 in Year 1. The date and the amount are the same, but a loss is recorded one year earlier than the gain would be.",
           "followups": [
@@ -1559,7 +1559,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.gain-contingency.card-matters.v3",
+          "id": "far-contingencies.gain-contingency.card-matters.v3",
           "preset": "card-matters",
           "text": "A gain recorded too early may have to be taken back, and by then people have acted on it. The rule makes a company wait until no one can take the money away.\n\nSuppose Polar records the $500,000 while the appeal is pending.\n\n- **Year 1.** Income and assets are overstated by $500,000. Polar pays bonuses based on that profit, and its board raises the dividend.\n- **Year 2.** The higher court reverses the verdict. Polar writes off the receivable and reports a $500,000 loss, although nothing about its business got worse.\n\nThe bonuses and dividends are already spent. Investors who bought shares on Year 1's profit paid for money that never existed, and creditors have less behind their loans.\n\nCompare the harm from waiting. If Polar holds off and then wins, Year 1's readers get good news a year later. They had the note, so they knew about the case. A reader warned too cautiously loses little, but one who relied on a gain that vanishes cannot get the money back.\n\nThat difference explains the note's careful wording as well. \"We won $500,000\" is true and still misleading. \"A jury awarded $500,000, and the defendant has appealed\" lets the reader weigh the chance.",
           "followups": [
@@ -1572,18 +1572,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.gain-contingency.card-plain": 1,
-        "far-contingencies-and-commitments.gain-contingency.card-example": 2,
-        "far-contingencies-and-commitments.gain-contingency.card-matters": 3,
-        "far-contingencies-and-commitments.gain-contingency.card-detail": 1
+        "far-contingencies.gain-contingency.card-plain": 1,
+        "far-contingencies.gain-contingency.card-example": 2,
+        "far-contingencies.gain-contingency.card-matters": 3,
+        "far-contingencies.gain-contingency.card-detail": 1
       }
     },
     {
-      "question": "far-contingencies-and-commitments.insurance-above-carrying-amount",
+      "question": "far-contingencies.insurance-above-carrying-amount",
       "hash": "a9ac3f8bdb6b",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail.v2",
+          "id": "far-contingencies.insurance-above-carrying-amount.card-detail.v2",
           "preset": "card-detail",
           "text": "The expected $520,000 is really two amounts with different rules.\n\n**The first $300,000 is a recovery.** The company wrote off a building with a $300,000 carrying amount, so it has recorded a loss. The insurer has accepted the claim, which makes payment probable. A probable recovery is recognized as an asset, up to the loss recognized. The loss and the recovery cancel, and the fire has no effect on this year's income.\n\n**The other $220,000 is a gain contingency.** It would leave the company better off on its books than before the fire. A gain waits until it is realized, typically when the company and the insurer settle the claim. Accepting a claim means that the insurer agrees it must pay. It does not fix how much.\n\nThe gap exists because the two figures measure different things. Carrying amount is old cost less depreciation. Replacement cost coverage pays what a new building costs today. The older the building, the wider the gap.\n\nDestruction by fire is an involuntary conversion, which is treated like a sale. The gain or loss is recognized even if every dollar goes into a new building, so rebuilding does not make the gain disappear or reduce the new building's cost.\n\nOn the exam, a claim that settles after year-end but before issuance is a fact to watch for. The $220,000 still belongs to the new year, because the settlement resolves a gain contingency.",
           "followups": [
@@ -1595,7 +1595,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps.v4",
+          "id": "far-contingencies.insurance-above-carrying-amount.card-steps.v4",
           "preset": "card-steps",
           "text": "1. **Write off the building.** It is gone, so its $300,000 carrying amount is a loss.\n2. **Measure the recovery that can be recognized.** Payment is probable, but the asset is capped at the loss recognized. The smaller of $520,000 and $300,000 is **$300,000**.\n3. **Find the effect on this year's income.** $300,000 - $300,000 = $0.\n4. **Hold back the rest.** $520,000 - $300,000 = **$220,000** is a gain contingency.\n5. **Finish when the claim settles.** If it settles next year for $520,000:\n\n```journal\nDr. Cash[a] 520,000\nCr. Insurance receivable[a] 300,000\nCr. Gain on involuntary conversion[g] 220,000\n```\n\nAn easy mistake is a $520,000 receivable with a $220,000 gain at year-end, on the reasoning that the insurer has accepted the claim. Acceptance makes recovery probable. It does not realize a gain.\n\nThe opposite slip records no receivable and shows a $300,000 loss. That would be right only if the recovery were not yet probable.",
           "followups": [
@@ -1607,7 +1607,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-matters.v2",
+          "id": "far-contingencies.insurance-above-carrying-amount.card-matters.v2",
           "preset": "card-matters",
           "text": "Without a cap on the receivable, a company could report a profit from its own fire before knowing what the insurer would pay.\n\nSuppose it books the full $520,000 in December. This year shows a $220,000 gain. In March, the insurer's adjuster argues that part of the building was in poor condition, and the claim settles for $430,000.\n\n- **This year** was overstated by the whole $220,000, because no gain had been realized.\n- **Next year** carries a $90,000 loss ($520,000 - $430,000), when it should show a gain of $430,000 - $300,000 = $130,000.\n- A bank that raised the company's credit line in January relied on income and assets that were too high.\n\nThe other extreme misleads too. If the company showed a $300,000 loss and no receivable, although the insurer had accepted the claim, a supplier might stop shipping to a business that was in fact covered.\n\nThe rule gives a fair picture in between. The building is gone and a claim of equal amount has taken its place, so the fire has neither helped nor hurt reported income. The note can mention that a larger settlement is possible. Any profit appears in the year when the amount is agreed.",
           "followups": [
@@ -1620,18 +1620,18 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-plain": 1,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps": 4,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-matters": 2,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail": 2
+        "far-contingencies.insurance-above-carrying-amount.card-plain": 1,
+        "far-contingencies.insurance-above-carrying-amount.card-steps": 4,
+        "far-contingencies.insurance-above-carrying-amount.card-matters": 2,
+        "far-contingencies.insurance-above-carrying-amount.card-detail": 2
       }
     },
     {
-      "question": "far-contingencies-and-commitments.business-interruption-insurance",
+      "question": "far-contingencies.business-interruption-insurance",
       "hash": "ad1a711a89cb",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.business-interruption-insurance.card-detail.v1",
+          "id": "far-contingencies.business-interruption-insurance.card-detail.v1",
           "preset": "card-detail",
           "text": "This insurance replaces profits the company would have earned if it had stayed open. That is what makes the accounting different from coverage for damaged property.\n\n**A recovery needs a recorded loss.** When a machine is destroyed, its carrying amount is written off, and a probable insurance payment can be recognized up to that loss. When customers cannot buy because the doors are closed, there is no entry. Sales simply do not happen. Lower revenue already shows the effect, but no loss was recorded that a receivable could offset.\n\n**So the whole amount is a gain contingency.** The usual cap, the loss recognized, is zero here. Every dollar would add to income, and a gain waits until it is realized, typically when the insurer and the company settle.\n\n**What does not trigger recognition.** Three events tempt people: the insurer accepts the claim, the company can estimate its lost profit reliably, or payment becomes probable. They would matter for a property claim. None settles the amount of this one.\n\nPolicies often cover both kinds of damage in one event, so split the claim before you apply a rule. The property part follows the recovery rule, up to the carrying amount written off. The lost profit part waits.\n\nThe company may disclose the pending claim, as long as the wording does not suggest that the money is certain. If the claim settles after year-end, the gain belongs to the year of the settlement, even if last year's statements have not been issued.",
           "followups": [
@@ -1643,7 +1643,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.business-interruption-insurance.card-example.v2",
+          "id": "far-contingencies.business-interruption-insurance.card-example.v2",
           "preset": "card-example",
           "text": "A November flood closes a Koala Co. plant for six weeks. It ruins machines carried at $100,000, and Koala estimates that it lost $250,000 of profit. In December the insurer accepts both claims but has not agreed on amounts. Payment of at least $100,000 for the machines is probable.\n\nAt December 31:\n\n- **Machines.** Koala records a $100,000 loss and a $100,000 receivable. The recovery is probable and offsets a recorded loss.\n- **Lost profit.** Koala records nothing. The $250,000 was never earned, so there is no loss to offset.\n\nIn March, the insurer settles the lost profit claim for $230,000, and Koala recognizes a **$230,000** gain then. The December statements do not change, even if they have not been issued.\n\n**Change one fact.** The insurer signs the $230,000 settlement on December 28 and pays in January. The amount is agreed before year-end, so the gain is realized in the old year. Koala records a $230,000 receivable and gain at December 31. The settlement decides the timing, not the check.",
           "followups": [
@@ -1655,7 +1655,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.business-interruption-insurance.card-matters.v3",
+          "id": "far-contingencies.business-interruption-insurance.card-matters.v3",
           "preset": "card-matters",
           "text": "A company hurt by a shutdown would like to record the claim at once, because it would fill the hole in its income. Waiting shows readers the damage first and the relief when it is real.\n\nSuppose Grizzly Inc. loses a quarter's production to a fire. Without insurance income, it earns $50,000 for the year instead of its usual $600,000. It estimates its claim at $550,000 and records that amount, so the year looks perfectly normal.\n\n- **Income and assets** are overstated by $550,000.\n- The insurer then argues that sales were already slowing before the fire and settles for $320,000. The next year has to absorb a $230,000 write-off.\n- A lender who saw a normal year did not ask how long Grizzly could last without the money. Grizzly runs short of cash in April, because a receivable does not pay wages.\n\nThe estimate is the weak point. A burned machine has a carrying amount on the books. Lost profit is an argument about what would have happened, and the insurer will have its own version.\n\nWith the rule applied, Grizzly reports $50,000 and describes the claim in a note. The lender sees both how badly the fire hurt and that help may be coming, and can plan for either result.",
           "followups": [
@@ -1668,10 +1668,10 @@
         }
       ],
       "versions": {
-        "far-contingencies-and-commitments.business-interruption-insurance.card-plain": 1,
-        "far-contingencies-and-commitments.business-interruption-insurance.card-example": 2,
-        "far-contingencies-and-commitments.business-interruption-insurance.card-matters": 3,
-        "far-contingencies-and-commitments.business-interruption-insurance.card-detail": 1
+        "far-contingencies.business-interruption-insurance.card-plain": 1,
+        "far-contingencies.business-interruption-insurance.card-example": 2,
+        "far-contingencies.business-interruption-insurance.card-matters": 3,
+        "far-contingencies.business-interruption-insurance.card-detail": 1
       }
     }
   ]

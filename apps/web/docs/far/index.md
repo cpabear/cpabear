@@ -139,22 +139,22 @@ stack max=240 Four hours is 240 minutes
 
 ## How This Textbook Is Organized {/* #how-this-textbook-is-organized */}
 
-The FAR chapters build from foundations to specialized topics. The sidebar groups them as follows:
+The FAR chapters build from foundations to specialized reporting in the same order as the FAR video series. The sidebar groups them as follows:
 
 | Part | Topics |
 |---|---|
-| **Introduction and Conceptual Framework** | Financial reporting foundations, the conceptual framework |
-| **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements, sample financial statements |
+| **Foundations** | Financial reporting foundations, types of accounts, adjusting journal entries, the conceptual framework |
+| **Financial Statement Presentation** | Balance sheet, income statement, comprehensive income, statement of changes in stockholders' equity, statement of cash flows, notes to financial statements, sample financial statements |
 | **Assets** | Cash and receivables, inventory, PP&E, investments, intangible assets |
-| **Liabilities** | Current liabilities, contingencies and commitments, long-term liabilities and bonds |
-| **Equity** | Stockholders' equity, partnerships |
-| **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
-| **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
-| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards, reconciling inventory, PP&E, and payables |
+| **Liabilities** | Current liabilities, contingencies, commitments and warranties, long-term liabilities and bonds |
+| **Account Reconciliations and Rollforwards** | Cash and receivables reconciliations and proof of cash; reconciling inventory, PP&E, and payables |
+| **Equity** | Stockholders' equity, partnerships, LLCs, and S corporations |
+| **Special Topics and Transactions** | Revenue recognition (five-step model; contract costs and special arrangements), leases, income taxes, accounting changes and error corrections, subsequent events, fair value measurement, business combinations, consolidated financial statements, foreign currency |
+| **Specialized Reporting** | Not-for-profit financial statements, not-for-profit contributions, worked NFP statement of financial position, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
 
 <Picture name="scale" />
 
-If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third and fourth, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./accounting-basics/reconciling-inventory-ppe-and-payables.md), work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; they draw on the asset and liability chapters, so read them after those.
+The **Foundations** chapters give you the accounting equation, debits and credits, adjusting entries, and the conceptual framework before you move into the statements. After **Assets** and **Liabilities**, [Reconciliations and Rollforwards](./reconciliations/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./reconciliations/reconciling-inventory-ppe-and-payables.md) work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II.
 
 ### Conventions {/* #conventions */}
 
@@ -170,4 +170,4 @@ If your debits and credits are rusty, read the first two Accounting Basics chapt
 
 Many candidates underestimate FAR because they already know accounting. The exam tests the specific rules, exceptions, and edge cases that go beyond introductory coursework, so read each chapter with fresh eyes.
 
-Turn to the next chapter, **Financial Reporting Foundations**, to see how the financial statements fit together. The **Conceptual Framework for Financial Reporting** chapter follows it and lays the foundation that every other FAR topic rests on.
+Turn to the next chapter, **Financial Reporting Foundations**, to see how the financial statements fit together, followed by **Types of Accounts**, **Adjusting Journal Entries**, and **Conceptual Framework for Financial Reporting**, which lay the foundation that every other FAR topic rests on.

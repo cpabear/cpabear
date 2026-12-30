@@ -336,7 +336,7 @@ Dr. Loss from litigation[lo]     350,000
     Cr. Estimated liability from litigation[l]  350,000
 ```
 
-[Contingencies](../liabilities/contingencies-and-commitments.md) covers the recognition rules in full.
+[Contingencies](../liabilities/contingencies.md) covers the recognition rules in full.
 
 <MultipleChoice id="MCQ-FAR-00154">
 

@@ -1,5 +1,5 @@
 ---
-chapter: far-contingencies-and-commitments
+chapter: far-contingencies
 ---
 
 ## contingency-definition
