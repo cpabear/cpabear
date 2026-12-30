@@ -25,7 +25,7 @@ Notes are typically presented in this order:
 
 <Picture name="packages" />
 
-The policies note tells readers how the numbers were prepared. Under ASC 235, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. The note describes methods rather than amounts, and it should not repeat details presented elsewhere in the notes, such as the composition of inventories or of plant assets. Common topics include:
+The policies note tells readers how the numbers were prepared. Under GAAP, it should preferably be the **first note**, or a separate summary just before the notes. Its main job is to disclose the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too, for readers' convenience. The note describes methods rather than amounts, and it should not repeat details presented elsewhere in the notes, such as the composition of inventories or of plant assets. Common topics include:
 
 | Policy Area                  | What to Disclose                                                                    |
 | ---------------------------- | ----------------------------------------------------------------------------------- |
@@ -76,7 +76,7 @@ Bear Co. is drafting the notes to its Year 2 financial statements. Which of the 
 - [o] The cost flow method used to measure inventory
   > The policies note discloses the accounting methods an entity chose where GAAP permits alternatives, and FIFO, LIFO, and weighted average are such alternatives.
 
-Under ASC 235, the summary of significant accounting policies describes the principles and methods used to prepare the statements, especially where GAAP allows a choice, along with unusual or industry-specific applications. Amounts and breakdowns, such as debt maturities, inventory components, and the year's depreciation expense, belong in the notes for the related accounts.
+Under GAAP, the summary of significant accounting policies describes the principles and methods used to prepare the statements, especially where GAAP allows a choice, along with unusual or industry-specific applications. Amounts and breakdowns, such as debt maturities, inventory components, and the year's depreciation expense, belong in the notes for the related accounts.
 
 </MultipleChoice>
 
@@ -181,7 +181,7 @@ The \$130,000 in the note should also match depreciation expense in the income s
 
 <Picture name="loan" />
 
-The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Co. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized. Under ASC 842-20-50-4, a lessee also discloses its **weighted-average remaining lease term** and **weighted-average discount rate**, reported separately for finance leases and operating leases.
+The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date. If Polar Co. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities: the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized. A lessee also discloses its **weighted-average remaining lease term** and **weighted-average discount rate**, reported separately for finance leases and operating leases.
 
 Suppose that Polar's truck lease calls for \$100,000 of payments over the next five years, and that its lease liability is \$87,000:
 
@@ -221,7 +221,7 @@ Bear discloses maturities of \$100,000 in Year 3, \$100,000 in Year 4, \$350,000
 
 ### Fair Value Measurements {/* #fair-value-measurements */}
 
-For assets and liabilities measured at fair value, ASC 820 requires disclosure of where each measurement falls in the **fair value hierarchy**: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs, such as quoted prices for similar items or yield curves), or Level 3 (unobservable inputs based on the entity's own assumptions).
+For assets and liabilities measured at fair value, GAAP requires disclosure of where each measurement falls in the **fair value hierarchy**: Level 1 (unadjusted quoted prices in active markets for identical items), Level 2 (other observable inputs, such as quoted prices for similar items or yield curves), or Level 3 (unobservable inputs based on the entity's own assumptions).
 
 > |                                      |   Level 1 |   Level 2 |  Level 3 |     Total |
 > | ------------------------------------ | --------: | --------: | -------: | --------: |
@@ -290,7 +290,7 @@ A public entity presents this rollforward for its recurring Level 3 measurements
 
 <Picture name="bank" />
 
-The hierarchy table covers items measured at fair value. Many financial instruments are not: held-to-maturity debt securities and loans receivable are carried at amortized cost, and so are most bonds and notes payable. For these, ASC 825 requires a **public business entity** to disclose fair value in the notes, measured as an exit price under ASC 820, together with the level of the hierarchy in which each measurement falls. The disclosure changes nothing on the face of the statements. The instrument stays at amortized cost, and the gap between that amount and fair value is not recognized as a gain or loss. Entities that are not public business entities are not required to make this disclosure.
+The hierarchy table covers items measured at fair value. Many financial instruments are not: held-to-maturity debt securities and loans receivable are carried at amortized cost, and so are most bonds and notes payable. For these, GAAP requires a **public business entity** to disclose fair value in the notes, measured as an exit price, together with the level of the hierarchy in which each measurement falls. The disclosure changes nothing on the face of the statements. The instrument stays at amortized cost, and the gap between that amount and fair value is not recognized as a gain or loss. Entities that are not public business entities are not required to make this disclosure.
 
 Polar Co., a public business entity, holds held-to-maturity bonds with an amortized cost of \$300,000 and a fair value of \$290,000, based on quoted prices for similar bonds. It also owes bonds payable with a carrying amount of \$1,000,000 and a fair value of \$1,040,000. Its balance sheet reports the investment at \$300,000 and the debt at \$1,000,000. Its notes disclose the two fair values, \$290,000 and \$1,040,000, as Level 2 measurements, separately from the table of items measured at fair value on a recurring basis. A private company holding the same instruments would report the same balance sheet amounts and could leave the fair values out.
 
@@ -307,7 +307,7 @@ Kodiak Corp., a public business entity, holds bonds classified as held to maturi
 - \$500,000; \$465,000
   > This reports the bonds at their face amount. Amortized cost reflects the \$20,000 of discount not yet amortized, so the bonds are carried at \$480,000.
 
-Held-to-maturity debt securities are measured at amortized cost, less any allowance for credit losses, and Kodiak expects none. ASC 825 requires a public business entity to disclose the fair value of the financial instruments it carries at amortized cost, with their level in the fair value hierarchy, so Kodiak reports \$480,000 in its balance sheet and discloses the \$465,000 fair value, a Level 2 measurement because it is based on prices for similar bonds. The \$15,000 difference is not recognized.
+Held-to-maturity debt securities are measured at amortized cost, less any allowance for credit losses, and Kodiak expects none. GAAP requires a public business entity to disclose the fair value of the financial instruments it carries at amortized cost, with their level in the fair value hierarchy, so Kodiak reports \$480,000 in its balance sheet and discloses the \$465,000 fair value, a Level 2 measurement because it is based on prices for similar bonds. The \$15,000 difference is not recognized.
 
 </MultipleChoice>
 
@@ -355,17 +355,17 @@ A loss contingency is accrued when it is probable and reasonably estimable. When
 
 </MultipleChoice>
 
-### Commitments (ASC 440) {/* #commitments-asc-440 */}
+### Commitments {/* #commitments-asc-440 */}
 
-Unlike a contingency, a **commitment** is an existing contractual obligation to make future outlays, even though no liability is yet recognized on the balance sheet. ASC 440-10-50 requires disclosure of material commitments so readers can see future cash demands:
+Unlike a contingency, a **commitment** is an existing contractual obligation to make future outlays, even though no liability is yet recognized on the balance sheet. GAAP requires disclosure of material commitments so readers can see future cash demands:
 
-- **Noncancelable purchase commitments and unconditional purchase obligations.** An entity discloses firm, noncancelable agreements to buy goods or services (such as a multi-year supply contract or a take-or-pay contract), including the nature and term of the obligation and the aggregate payments due for each of the next five years if the obligation is not recorded on the balance sheet. If market prices fall below a firm noncancelable purchase price and a loss is expected, the loss is accrued immediately under ASC 330 (see [Inventory](../assets/inventory.md)).
+- **Noncancelable purchase commitments and unconditional purchase obligations.** An entity discloses firm, noncancelable agreements to buy goods or services (such as a multi-year supply contract or a take-or-pay contract), including the nature and term of the obligation and the aggregate payments due for each of the next five years if the obligation is not recorded on the balance sheet. If market prices fall below a firm noncancelable purchase price and a loss is expected, the loss is accrued immediately under the inventory rules (see [Inventory](../assets/inventory.md)).
 - **Unused lines of credit and letters of credit.** Entities disclose the terms and amounts of unused bank credit lines (including commitment fees and any restrictions) and unused letters of credit, which signal both liquidity and off-balance-sheet obligations.
-- **Sinking fund requirements (ASC 470-10-50-1).** Alongside the five-year debt maturity schedule, an entity must disclose the combined aggregate amount of **sinking fund requirements** (mandatory cash deposits set aside to retire bonds or other long-term debt) for each of the five years following the balance sheet date.
+- **Sinking fund requirements.** Alongside the five-year debt maturity schedule, an entity must disclose the combined aggregate amount of **sinking fund requirements** (mandatory cash deposits set aside to retire bonds or other long-term debt) for each of the five years following the balance sheet date.
 
-### Income Taxes (ASU 2023-09) {/* #income-taxes-asu-2023-09 */}
+### Income Taxes {/* #income-taxes-asu-2023-09 */}
 
-The income tax note explains the gap between the statutory rate and the company's **effective tax rate** (income tax expense divided by pretax income), and where the cash paid for taxes went. ASU 2023-09 expanded it substantially. It has been eligible for testing since January 1, 2025.
+The income tax note explains the gap between the statutory rate and the company's **effective tax rate** (income tax expense divided by pretax income), and where the cash paid for taxes went. FASB's income tax disclosure update expanded this note substantially, and the updated rules have been eligible for testing since January 1, 2025.
 
 **All entities** must disclose, each year:
 
@@ -391,7 +391,7 @@ stack max=2166 Income taxes paid: $2,166 million
 
 <Picture name="government" />
 
-**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense (ASC 740-10-50-12A). The table uses eight required categories, with specific disaggregation rules using a **5% threshold** (5% of pretax income from continuing operations multiplied by the applicable statutory rate):
+**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. The table uses eight required categories, with specific disaggregation rules using a **5% threshold** (5% of pretax income from continuing operations multiplied by the applicable statutory rate):
 
 - **Foreign tax effects:** Disaggregated separately by **both jurisdiction and nature** for any individual jurisdiction or item meeting the 5% threshold.
 - **Cross-border tax laws, tax credits, nontaxable or nondeductible items, and items outside the eight categories:** Disaggregated separately by **nature** at the 5% threshold; smaller items outside the eight categories are grouped as other adjustments.
@@ -414,7 +414,7 @@ Bear Co., a public business entity, has pretax income of \$1,000,000 and a 21% f
 
 The research credit and the nondeductible fines exceed \$10,500, so each is described by its nature. The valuation allowance change is below the threshold but appears because it is a required category.
 
-ASU 2023-09 also removed two older disclosures: the estimated range of reasonably possible changes in unrecognized tax benefits over the next 12 months, and the cumulative amount of temporary differences for which no deferred tax liability is recognized on investments in subsidiaries and joint ventures. If a practice question shows either one as required, it is testing the old rules.
+FASB's income tax disclosure update also removed two older disclosures: the estimated range of reasonably possible changes in unrecognized tax benefits over the next 12 months, and the cumulative amount of temporary differences for which no deferred tax liability is recognized on investments in subsidiaries and joint ventures. If a practice question shows either one as required, it is testing the old rules.
 
 <MultipleChoice id="MCQ-FAR-00155">
 
@@ -450,11 +450,11 @@ The current requirements call for every entity to disclose income taxes paid (by
 
 </MultipleChoice>
 
-### Expense Disaggregation (ASU 2024-03) {/* #expense-disaggregation-asu-2024-03 */}
+### Expense Disaggregation {/* #expense-disaggregation-asu-2024-03 */}
 
 <Picture name="receipts" />
 
-Under ASU 2024-03 (*Disaggregation of Income Statement Expenses*, or DISEC), a **public business entity** must present a tabular note breaking out the natural expense components inside each relevant expense caption in continuing operations, without changing the face of the income statement:
+Under FASB's expense disaggregation update, a **public business entity** must present a tabular note breaking out the natural expense components inside each relevant expense caption in continuing operations, without changing the face of the income statement:
 
 | Required disclosure in the note | Details |
 | --- | --- |
@@ -463,17 +463,17 @@ Under ASU 2024-03 (*Disaggregation of Income Statement Expenses*, or DISEC), a *
 | Qualitative description of remaining amounts | Describe the nature of any residual costs in each caption that are not quantitatively broken out |
 | Total selling expenses | Disclose total selling expenses in annual and interim periods, and in annual periods disclose how the entity defines selling expenses |
 
-As clarified by ASU 2025-01, these disclosures are effective for **annual reporting periods beginning after December 15, 2026**, and for **interim periods within annual reporting periods beginning after December 15, 2027**. Private companies and not-for-profit entities are exempt. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md#expense-disaggregation-disclosures-asu-2024-03) chapter shows a worked example.
+As clarified by FASB, these disclosures are effective for **annual reporting periods beginning after December 15, 2026**, and for **interim periods within annual reporting periods beginning after December 15, 2027**. Private companies and not-for-profit entities are exempt. The expense disaggregation disclosures are eligible for testing starting January 1, 2027; the [income statement](./income-statement.md#expense-disaggregation-disclosures-asu-2024-03) chapter shows a worked example.
 
 ### Segments {/* #segments */}
 
-Public entities report information about their **operating segments** under ASC 280: components whose operating results are regularly reviewed by the chief operating decision maker (CODM). Since ASU 2023-07, each reportable segment's note includes the **significant segment expenses** regularly provided to the CODM, along with segment revenue, profit or loss, and assets. The FAR blueprint does not list segment reporting; it is tested in BAR, and the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter covers it.
+Public entities report information about their **operating segments**: components whose operating results are regularly reviewed by the chief operating decision maker (CODM). Under FASB's updated segment reporting rules, each reportable segment's note includes the **significant segment expenses** regularly provided to the CODM, along with segment revenue, profit or loss, and assets. The FAR blueprint does not list segment reporting; it is tested in BAR, and the BAR [Public Company Reporting Topics](../../bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics.md) chapter covers it.
 
 ### Related Parties {/* #related-parties */}
 
 <Picture name="family-landlord" />
 
-Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. ASC 850 requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
+Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. GAAP requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
 <RealExample logos="under-armour" title="A plane leased from the chief executive's company">
 
@@ -486,7 +486,7 @@ For example, Under Armour's [Form 10-K for fiscal 2026](https://www.sec.gov/Arch
 Grizzly Inc. leases its headquarters building from the spouse of its chief executive officer. Grizzly paid \$90,000 of rent in Year 2, about half the market rent for similar space, and owed \$15,000 of rent at December 31, Year 2. Which of the following should Grizzly disclose in the notes to its Year 2 financial statements?
 
 - [o] The relationship, a description of the lease, and the rent paid and owed
-  > ASC 850 requires the nature of the relationship, a description of the transactions, their dollar amounts, and the amounts due to or from the related party at the balance sheet date.
+  > GAAP requires the nature of the relationship, a description of the transactions, their dollar amounts, and the amounts due to or from the related party at the balance sheet date.
 - Nothing, because the chief executive officer is not a party to the lease
   > The immediate families of management are related parties, and a spouse is immediate family. The lease is a related party transaction even though the officer is not the landlord.
 - A statement that the lease terms are equal to those of an arm's-length lease
@@ -500,7 +500,7 @@ Related parties include management and the members of their immediate families, 
 
 #### Exclusions and Common Control {/* #exclusions-and-common-control */}
 
-Not every dealing with a related party needs a note. ASC 850 excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, so officers' salaries, bonuses, and travel allowances are not related party disclosures. Transactions that are eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, need not be disclosed in those consolidated statements, although the subsidiary's own separate statements would still disclose them. And a company does not become a related party just because the entity does a lot of business with it: a vendor that supplies 40% of the entity's materials may be a concentration to disclose under ASC 275, not a related party.
+Not every dealing with a related party needs a note. Related party disclosure rules exclude compensation arrangements, expense allowances, and similar items in the ordinary course of business, so officers' salaries, bonuses, and travel allowances are not related party disclosures. Transactions that are eliminated in preparing consolidated statements, such as a parent's sales to its subsidiary, need not be disclosed in those consolidated statements, although the subsidiary's own separate statements would still disclose them. And a company does not become a related party just because the entity does a lot of business with it: a vendor that supplies 40% of the entity's materials may be a concentration to disclose as a risk or uncertainty, not a related party.
 
 <Picture name="martin" />
 
@@ -517,15 +517,15 @@ The investor that controls Kodiak Corp. also controls a competitor and could shi
 - [o] Its common control with the competitor, though the two had no transactions
   > The common control could make Kodiak's results significantly different from those of an independent company, so the nature of the control relationship is disclosed even without transactions.
 - Purchases from an unrelated vendor that supplies 40% of its packaging
-  > Heavy reliance on a vendor does not make it a related party. If losing the vendor could cause a severe impact, the dependence is a concentration disclosed under ASC 275.
+  > Heavy reliance on a vendor does not make it a related party. If losing the vendor could cause a severe impact, the dependence is a concentration disclosed under risks and uncertainties.
 
-ASC 850 requires disclosure of material related party transactions other than compensation arrangements, expense allowances, and similar items in the ordinary course of business, and it does not require disclosure of transactions eliminated in consolidated statements. Separately, when common ownership or management control could produce results significantly different from those of autonomous entities, the nature of the control relationship is disclosed even if there were no transactions. The investor could shift customers between Kodiak and the competitor, so Kodiak discloses the relationship.
+GAAP requires disclosure of material related party transactions other than compensation arrangements, expense allowances, and similar items in the ordinary course of business, and it does not require disclosure of transactions eliminated in consolidated statements. Separately, when common ownership or management control could produce results significantly different from those of autonomous entities, the nature of the control relationship is disclosed even if there were no transactions. The investor could shift customers between Kodiak and the competitor, so Kodiak discloses the relationship.
 
 </MultipleChoice>
 
 ### Revenue From Contracts With Customers {/* #revenue-from-contracts-with-customers */}
 
-Besides disaggregating revenue into categories, which the [revenue recognition](../special-topics-and-transactions/revenue-recognition.md#presentation-and-disclosure) chapter covers, the revenue note links the year's revenue to the contracts behind it with two more disclosures under ASC 606.
+Besides disaggregating revenue into categories, which the [revenue recognition](../special-topics-and-transactions/revenue-recognition.md#presentation-and-disclosure) chapter covers, the revenue note links the year's revenue to the contracts behind it with two more disclosures.
 
 **Contract balances.** The note gives the opening and closing balances of receivables, contract assets, and contract liabilities, and the amount of revenue recognized in the period that was included in the contract liability balance at the beginning of the period. That amount tells readers how much of this year's revenue was paid for in earlier years.
 
@@ -583,9 +583,9 @@ Polar's support plan revenue for Year 2 is \$280,000: the \$120,000 opening bala
 
 ---
 
-## Risks and Uncertainties (ASC 275) {/* #risks-and-uncertainties-asc-275 */}
+## Risks and Uncertainties {/* #risks-and-uncertainties-asc-275 */}
 
-ASC 275 requires four kinds of disclosure that help readers judge how exposed the entity is to near-term surprises.
+GAAP requires four kinds of disclosure about risks and uncertainties to help readers judge how exposed the entity is to near-term surprises.
 
 **Nature of operations.** A short description of what the entity does: its principal products or services, markets, and locations. For example: "Bear Co. manufactures and distributes consumer electronics products, primarily in the United States and Canada."
 
@@ -595,7 +595,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 
 **Significant estimates.** When it is **reasonably possible** that an estimate will change in the near term (within one year) and the effect would be **material**, the entity discloses the nature of the uncertainty. Common examples are the allowance for credit losses, inventory obsolescence, warranty obligations, valuation allowances for deferred tax assets, Level 3 fair values, and litigation accruals.
 
-**Concentrations.** An entity discloses concentrations that make it vulnerable to a severe near-term impact, such as one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, or a workforce covered by one union contract. Concentrations of credit risk on financial instruments are disclosed under ASC 825, such as cash deposits held at a single financial institution in excess of the \$250,000 Federal Deposit Insurance Corporation (FDIC) insured limit.
+**Concentrations.** An entity discloses concentrations that make it vulnerable to a severe near-term impact, such as one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, or a workforce covered by one union contract. Concentrations of credit risk on financial instruments are also disclosed, such as cash deposits held at a single financial institution in excess of the \$250,000 Federal Deposit Insurance Corporation (FDIC) insured limit.
 
 > **Note 11: Concentrations**
 >
@@ -622,15 +622,15 @@ Kodiak Corp. is preparing the risks and uncertainties disclosures for its Year 2
 - [o] It buys a key chemical from the only supplier licensed to make it
   > With no other source, losing this supplier could severely disrupt operations in the near term, so the concentration makes Kodiak vulnerable and is disclosed.
 
-ASC 275 requires disclosure of a concentration that exists at the balance sheet date, makes the entity vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that events causing that impact will occur in the near term. A sole source of a key material is a classic example; a source that is easy to replace, or business spread over many customers or markets, is not.
+GAAP requires disclosure of a concentration that exists at the balance sheet date, makes the entity vulnerable to the risk of a near-term severe impact, and makes it at least reasonably possible that events causing that impact will occur in the near term. A sole source of a key material is a classic example; a source that is easy to replace, or business spread over many customers or markets, is not.
 
 </MultipleChoice>
 
 ### Labor and Foreign Operations Concentrations {/* #labor-and-foreign-operations-concentrations */}
 
-ASC 275 spells out what to disclose for two common concentrations. When a concentration of **labor under collective bargaining agreements** meets the disclosure criteria, the note gives two percentages: the percentage of the labor force covered by a collective bargaining agreement, and the percentage covered by an agreement that will expire within one year. The second figure matters because a contract up for renewal is when a strike or a costly settlement can happen. For a concentration of **operations located outside the entity's home country**, the note gives the carrying amount of the net assets located abroad and the geographic areas in which they are located.
+GAAP spells out what to disclose for two common concentrations. When a concentration of **labor under collective bargaining agreements** meets the disclosure criteria, the note gives two percentages: the percentage of the labor force covered by a collective bargaining agreement, and the percentage covered by an agreement that will expire within one year. The second figure matters because a contract up for renewal is when a strike or a costly settlement can happen. For a concentration of **operations located outside the entity's home country**, the note gives the carrying amount of the net assets located abroad and the geographic areas in which they are located.
 
-ASC 275 also settles the likelihood test for two common situations. It is always considered at least reasonably possible that any customer, grantor, or contributor will be lost in the near term, and that operations located outside the home country will be disrupted in the near term. So for a large customer or a foreign plant, the only question is whether the loss or disruption could cause a severe impact.
+GAAP also settles the likelihood test for two common situations. It is always considered at least reasonably possible that any customer, grantor, or contributor will be lost in the near term, and that operations located outside the home country will be disrupted in the near term. So for a large customer or a foreign plant, the only question is whether the loss or disruption could cause a severe impact.
 
 Panda Industries has 2,000 employees. Union contracts cover 1,200 of them, and the contract covering 500 of those expires eight months after year-end. Panda discloses that 60% of its labor force (1,200 ÷ 2,000) is covered by collective bargaining agreements and that 25% (500 ÷ 2,000) is covered by an agreement expiring within one year.
 
@@ -665,7 +665,7 @@ Grizzly discloses two percentages for this concentration: 60.0% of its labor for
 
 <Picture name="hourglass" />
 
-The most serious uncertainty is whether the entity can keep operating at all. Under ASC 205-40, management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
+The most serious uncertainty is whether the entity can keep operating at all. Under GAAP, management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
 
 Say that a company issues its Year 1 statements on March 15, Year 2. It looks ahead to March 15, Year 3, not only to December 31, Year 2:
 
@@ -698,7 +698,7 @@ Polar Co. will issue its December 31, Year 1, financial statements on April 10, 
 - April 10, Year 2
   > This is the issuance date, which ends the subsequent events period. The going concern evaluation looks one year past that date.
 - December 31, Year 2
-  > This looks one year past the balance sheet date. Under ASC 205-40, the one-year window starts on the date the statements are issued.
+  > This looks one year past the balance sheet date. Under GAAP, the one-year window starts on the date the statements are issued.
 - February 28, Year 3
   > This is the note's due date. The evaluation period is set by the issuance date, not by the maturity of any one obligation.
 - [o] April 10, Year 3
@@ -727,9 +727,9 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 
 ---
 
-## Subsequent Events (ASC 855) {/* #subsequent-events-asc-855 */}
+## Subsequent Events {/* #subsequent-events-asc-855 */}
 
-Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). Under ASC 855-10-50-1, an entity that is not an SEC filer must disclose both the **date through which subsequent events were evaluated** and **whether that date is the date the financial statements were issued or the date they were available to be issued**. The key question is whether the condition **existed at the balance sheet date**:
+Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). Under GAAP, an entity that is not an SEC filer must disclose both the **date through which subsequent events were evaluated** and **whether that date is the date the financial statements were issued or the date they were available to be issued**. The key question is whether the condition **existed at the balance sheet date**:
 
 | Type | Description | Treatment |
 | --- | --- | --- |
@@ -804,7 +804,7 @@ Here the statements are wrong, so Bruin debits cost of goods sold and credits in
 Even after the numbers agree, read the words in the notes against the supporting schedules and the statements. Reviewing Bruin Co.'s draft turns up three more errors:
 
 - **Policy conflict.** Note 1 states that Bruin costs inventory using FIFO, but the supporting inventory schedule uses average cost. Either the inventory calculation must be corrected to FIFO or, if Bruin actually changed methods, the change must be accounted for as a change in accounting principle and Note 1 updated.
-- **Omitted concentration.** One hotel chain accounts for 40% of Bruin's chair sales, yet the notes say nothing about it. Under ASC 275, losing a customer is always treated as at least reasonably possible, so a customer concentration that could cause a severe near-term impact must be disclosed.
+- **Omitted concentration.** One hotel chain accounts for 40% of Bruin's chair sales, yet the notes say nothing about it. Under GAAP, losing a customer is always treated as at least reasonably possible, so a customer concentration that could cause a severe near-term impact must be disclosed.
 - **Classification conflict.** The debt note states that Bruin broke a loan covenant and the bank can demand repayment now, while the balance sheet still reports the loan as noncurrent. Both can be right only if Bruin obtained a qualifying waiver covering more than one year from the balance sheet date, and the note would have to describe that waiver; otherwise the loan must be reclassified as current.
 
 :::warning[Common exam traps]
@@ -853,7 +853,7 @@ Cub Entertainment has the following situations at its December 31 year-end (fina
        Cr. Estimated liability from litigation[l]  180,000
    ```
 
-2. **Disclose** the customer concentration. No accrual is needed; this is a risk disclosure under ASC 275.
+2. **Disclose** the customer concentration. No accrual is needed; this is a risks and uncertainties disclosure.
 3. **Disclose only (nonrecognized subsequent event).** The acquisition reflects a condition that arose after year-end. Disclose the nature of the transaction and an estimate of its financial effect.
 4. **Adjust (recognized subsequent event).** The customer's financial difficulties existed at year-end; the bankruptcy confirms the receivable was uncollectible at December 31. Cub increases its allowance (or writes off the account if the allowance already covers it):
 
@@ -877,7 +877,7 @@ Kodiak Corp. will issue its Year 2 financial statements on March 15, Year 3. Cou
 - [o] \$360,000
   > The probable loss is accrued at its \$300,000 best estimate, and the \$60,000 uncollectible receivable reflects a condition that existed at year-end.
 
-Kodiak accrues the lawsuit at \$300,000 and discloses its nature, and it recognizes a \$60,000 credit loss for the bankrupt customer, a total of \$360,000. The acquisition arose after year-end, so it is disclosed but not recognized, and the customer concentration is a disclosure under ASC 275 with no accrual.
+Kodiak accrues the lawsuit at \$300,000 and discloses its nature, and it recognizes a \$60,000 credit loss for the bankrupt customer, a total of \$360,000. The acquisition arose after year-end, so it is disclosed but not recognized, and the customer concentration is a risk disclosure with no accrual.
 
 </MultipleChoice>
 
@@ -1001,7 +1001,7 @@ Kodiak Corp. is preparing the risks and uncertainties disclosures for its Decemb
 - [o] Credit losses, where a material near-term change is reasonably possible
   > A material change within one year is reasonably possible, which meets both conditions for disclosing a significant estimate.
 
-ASC 275 requires disclosure of an estimate when it is at least reasonably possible that the estimate will change in the near term, within one year of the date of the financial statements, and the effect of the change would be material. Kodiak discloses the nature of the uncertainty in its allowance for credit losses and that a change in the near term is reasonably possible. Each of the other estimates fails one of the conditions, though every set of statements still states that preparing them requires estimates and that actual results could differ.
+GAAP requires disclosure of an estimate when it is at least reasonably possible that the estimate will change in the near term, within one year of the date of the financial statements, and the effect of the change would be material. Kodiak discloses the nature of the uncertainty in its allowance for credit losses and that a change in the near term is reasonably possible. Each of the other estimates fails one of the conditions, though every set of statements still states that preparing them requires estimates and that actual results could differ.
 
 </MultipleChoice>
 

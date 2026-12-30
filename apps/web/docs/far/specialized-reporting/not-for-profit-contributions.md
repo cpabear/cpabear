@@ -1,11 +1,11 @@
 ---
 uid: far-not-for-profit-contributions
-description: "Not-for-profit contributions for FAR: pledges, conditional grants, contributed services, gifts in kind (ASU 2020-07), and agency transfers. Free chapter."
+description: "Not-for-profit contributions for FAR: pledges, conditional grants, contributed services, gifts in kind, and agency transfers. Free chapter."
 ---
 
 # Not-for-Profit Contributions
 
-The [Not-for-Profit Financial Statements](./not-for-profit-financial-statements.md) chapter covers Blueprint Area I.B: the three required statements, net asset classes, functional expenses, cash flows, and endowments. This chapter covers Blueprint Area III.C: how nongovernmental not-for-profit entities distinguish contributions from exchange transactions and recognize unconditional promises, conditional grants, contributed services, collection items, gifts in kind (ASU 2020-07), fundraising events, and transfers through intermediaries under ASC 958-605.
+The [Not-for-Profit Financial Statements](./not-for-profit-financial-statements.md) chapter covers Blueprint Area I.B: the three required statements, net asset classes, functional expenses, cash flows, and endowments. This chapter covers Blueprint Area III.C: how nongovernmental not-for-profit entities distinguish contributions from exchange transactions and recognize unconditional promises, conditional grants, contributed services, collection items, gifts in kind, fundraising events, and transfers through intermediaries under U.S. GAAP.
 
 ## Revenue Recognition for NFPs {/* #revenue-recognition-for-nfps */}
 
@@ -15,8 +15,8 @@ NFP revenue falls into two broad groups: **exchange transactions** and **contrib
 graph TD
     A[NFP Revenue] --> B[Exchange Transactions]
     A --> C[Contributions]
-    B --> D[Apply ASC 606, Revenue from Contracts]
-    C --> E[Apply ASC 958, Contribution Accounting]
+    B --> D[Apply Revenue from Contracts Rules]
+    C --> E[Apply Contribution Accounting Rules]
     E --> F{Conditional?}
     F -->|No, unconditional| G[Recognize when received/pledged]
     F -->|Yes, conditional| H[Recognize when condition is met]
@@ -26,9 +26,9 @@ graph TD
 
 <Picture name="museum-cafe" />
 
-In an exchange transaction, each party receives and gives up approximately **equal value**. Tuition, patient fees, and membership dues that provide substantial benefits to members are examples. Exchange transactions follow ASC 606, the same revenue rules businesses use: revenue is recognized when (or as) the NFP satisfies a performance obligation. Exchange revenue is classified as **without donor restrictions**.
+In an exchange transaction, each party receives and gives up approximately **equal value**. Tuition, patient fees, and membership dues that provide substantial benefits to members are examples. Exchange transactions follow the revenue recognition standard for contracts with customers, the same revenue rules businesses use: revenue is recognized when (or as) the NFP satisfies a performance obligation. Exchange revenue is classified as **without donor restrictions**.
 
-Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model. ASU 2025-12, eligible for testing January 1, 2027, makes that explicit for NFPs. Under ASU 2025-05, any entity may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change. An entity that elects it and is not a public business entity, which includes every NFP, may also consider collections after the balance sheet date. Pledges (promises to give) are outside CECL's scope; Topic 958 measures them, as shown below.
+Receivables from exchange transactions are measured like any business's receivables, using the current expected credit loss (CECL) model, which a FASB update eligible for testing January 1, 2027, makes explicit for NFPs. Under updated credit-loss rules, any entity may elect a practical expedient for current receivables that assumes conditions at the balance sheet date do not change. An entity that elects it and is not a public business entity, which includes every NFP, may also consider collections after the balance sheet date. Pledges (promises to give) are outside CECL's scope; not-for-profit contribution rules measure them, as shown below.
 
 ### Contributions: General Rules {/* #contributions-general-rules */}
 
@@ -54,7 +54,7 @@ cards h=240
 - ![jar-tagged] "For scholarships" ;; A restriction: revenue now, with donor restrictions
 ```
 
-Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. A common example is a cost-reimbursement grant, which pays the NFP only for the allowable costs it incurs, so the government owes nothing for amounts the NFP does not spend. Incurring the allowable costs is the barrier, so the NFP recognizes revenue as it incurs them, with a receivable for any reimbursement not yet received. ASU 2025-10, which creates a separate model for government grants, applies only to business entities and excludes NFPs.
+Grants to NFPs from governments are judged by these same rules. A benefit to the general public is not value received by the government, so most such grants are contributions, often conditional ones. A common example is a cost-reimbursement grant, which pays the NFP only for the allowable costs it incurs, so the government owes nothing for amounts the NFP does not spend. Incurring the allowable costs is the barrier, so the NFP recognizes revenue as it incurs them, with a receivable for any reimbursement not yet received. The FASB's separate accounting model for government grants applies only to business entities and excludes NFPs.
 
 <MultipleChoice id="MCQ-FAR-00720">
 
@@ -260,7 +260,7 @@ table | Net | Discount and // allowance
 - Year 5 | 85,715 | 14,285
 ```
 
-The discount rate is set when the promise is first recorded, and it is not changed later, even if market rates move (ASC 958-605-30-5), unless the NFP has elected to report the pledge at fair value.
+The discount rate is set when the promise is first recorded, and it is not changed later, even if market rates move, unless the NFP has elected to report the pledge at fair value.
 
 <RealExample logos="american-heart-association" title="The discount comes back as contributions">
 
@@ -312,9 +312,9 @@ The restriction is only implied, so it gives way to what the donor says. If the 
 
 <Picture name="dog-shot" />
 
-A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended (ASC 958-205-45-9). The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on December 31, Year 1, for vaccinations, payable on December 31, Year 2 (a future period, which creates an implied time restriction under ASC 958-605-45-5), and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 2 before December 31. That spending releases nothing: the pledge was not yet due. On December 31, Year 2, the time restriction expires, and if Bear Haven spends at least \$60,000 on vaccinations in Year 3, the \$60,000 is released in Year 3.
+A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended. The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on December 31, Year 1, for vaccinations, payable on December 31, Year 2 (a future period, which creates an implied time restriction), and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 2 before December 31. That spending releases nothing: the pledge was not yet due. On December 31, Year 2, the time restriction expires, and if Bear Haven spends at least \$60,000 on vaccinations in Year 3, the \$60,000 is released in Year 3.
 
-A pledge to buy or build a long-lived asset is an exception. The donor's own words count for more than an implied date, so the pledge is generally released when the asset is placed in service, even if some payments are not due yet (ASC 958-205-45-10A).
+A pledge to buy or build a long-lived asset is an exception. The donor's own words count for more than an implied date, so the pledge is generally released when the asset is placed in service, even if some payments are not due yet.
 
 ```drawing
 # The release waits for the last restriction
@@ -373,7 +373,7 @@ A pledge to buy or build a long-lived asset is generally released when the asset
 
 <Picture name="closed-office" />
 
-An allowance recorded on the day of the promise only makes the revenue smaller. A drop in what the NFP expects to collect **after** that day is different: it is a loss. Expenses are reported only in the without donor restrictions column, so a drop in a pledge that is still with donor restrictions is reported as a **loss**, not an expense, in the with donor restrictions column (ASC 958-310-45-3).
+An allowance recorded on the day of the promise only makes the revenue smaller. A drop in what the NFP expects to collect **after** that day is different: it is a loss. Expenses are reported only in the without donor restrictions column, so a drop in a pledge that is still with donor restrictions is reported as a **loss**, not an expense, in the with donor restrictions column.
 
 Suppose that after the payment on December 31, Year 3, Polar Inc. closes, and Bear Haven now expects only half of the \$90,000 a year that it was counting on. At the same 5%, the pledge is worth half as much, \$122,547 in place of \$245,093:
 
@@ -405,7 +405,7 @@ A drop in what an NFP expects to collect on a pledge after the day it was record
 
 #### The Note on Pledges {/* #the-note-on-pledges */}
 
-The statement of financial position shows one net amount, so the notes explain it. An NFP discloses how much of its unconditional promises is due **within one year**, in **one to five years**, and in **more than five years**, along with the allowance (ASC 958-310-50-1), and it shows the discount there or on the face of the statement (ASC 958-310-45-1). Strictly, the allowance that the standard asks for holds only what the NFP found uncollectible after it recorded the promise. This chapter puts the first day's estimate in it too, and the net amount is the same either way. So the amounts by due date below are what donors promised, before either deduction. Bear Haven's last payment is due exactly five years after the first balance sheet date, so nothing is in the third group:
+The statement of financial position shows one net amount, so the notes explain it. An NFP discloses how much of its unconditional promises is due **within one year**, in **one to five years**, and in **more than five years**, along with the allowance, and it shows the discount there or on the face of the statement. Strictly, the allowance that the standard asks for holds only what the NFP found uncollectible after it recorded the promise. This chapter puts the first day's estimate in it too, and the net amount is the same either way. So the amounts by due date below are what donors promised, before either deduction. Bear Haven's last payment is due exactly five years after the first balance sheet date, so nothing is in the third group:
 
 ```statement
 Bear Haven
@@ -572,13 +572,13 @@ Dr. Inventory (donated supplies)[a] 15,000
     Cr. Contribution revenue (donated materials)[r] 15,000
 ```
 
-Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets. Under **ASU 2020-07** (ASC 958-605-50-1A), the notes must also provide three mandatory disclosures:
+Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets. Under U.S. GAAP for contributed nonfinancial assets, the notes must also provide three mandatory disclosures:
 
 1. **Disaggregation by category and use:** Break down contributed nonfinancial assets by category (such as food, medicines, clothing, services, or use of facilities) and state qualitatively whether each category was **monetized** (sold) or **utilized** during the period. For categories that were utilized, describe the **programs or other activities** in which the assets were used.
 2. **Monetization policy:** State the NFP's **policy (if any)** about monetizing rather than utilizing contributed nonfinancial assets.
 3. **Donor restrictions, valuation techniques, and principal market:** Describe any **donor-imposed restrictions** on the contributed nonfinancial assets, the **valuation techniques and inputs** used to determine fair value at initial recognition, and the **principal market** (or most advantageous market) used to measure fair value if a donor-imposed restriction prohibits the NFP from selling or using the assets in that market.
 
-Fair value has to come from the right **market**, one where the goods can be sold. In the example in ASU 2020-07 (ASC 958-605-55-70V), an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
+Fair value has to come from the right **market**, one where the goods can be sold. In the FASB's illustrative example for contributed nonfinancial assets, an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
 
 ```drawing
 # The price comes from a market where the goods can be sold
@@ -930,12 +930,12 @@ When a resource provider transfers assets to a recipient and names itself or its
 
 | Topic | Key Rule |
 |---|---|
-| Exchange transactions vs. contributions | Reciprocal transfers of commensurate value follow ASC 606; nonreciprocal transfers follow ASC 958 contribution rules |
+| Exchange transactions vs. contributions | Reciprocal transfers of commensurate value follow the revenue recognition standard; nonreciprocal transfers follow not-for-profit contribution rules |
 | Unconditional vs. conditional | Conditional requires **both** a barrier to overcome and a right of return or release; do not recognize revenue until the barrier is met (advance cash = refundable advance) |
 | Unconditional promises (pledges) | Recognize at fair value (present value if due beyond one year); promises due in future periods carry an implied time restriction until the period due |
 | Contributed services | Recognize at fair value only if they create/enhance a nonfinancial asset, or require specialized skills provided by qualified individuals that would otherwise be purchased |
 | Contributed collections | Capitalization is optional if held for public exhibition/education/research, protected and preserved, and proceeds from sales are used for new items or direct care |
-| Gifts in kind (ASU 2020-07) | Present on a separate line in the statement of activities; disclose disaggregation by category (monetized vs. utilized and programs used), monetization policy, donor restrictions, valuation techniques, and principal market |
+| Gifts in kind | Present on a separate line in the statement of activities; disclose disaggregation by category (monetized vs. utilized and programs used), monetization policy, donor restrictions, valuation techniques, and principal market |
 | Fundraising events | Separate the exchange portion (fair value of direct donor benefits, such as a dinner) from the contribution portion |
 | Transfers through intermediaries | Recipient with **variance power** or financially interrelated with beneficiary recognizes contribution revenue; an agent without variance power records a liability to the specified beneficiary |
 

@@ -13,7 +13,7 @@ The **statement of changes in stockholders' equity** (also called the **statemen
 
 ## What the Statement Must Show {/* #what-the-statement-must-show */}
 
-Under U.S. generally accepted accounting principles (GAAP), when both a balance sheet and an income statement are presented, the entity must disclose the changes in **each separate component** of stockholders' equity, and in the number of shares outstanding (ASC 505-10-50-2). Most entities meet this requirement with a separate statement, although the disclosure may appear in the notes. A statement of retained earnings alone is **not** enough, because it ignores contributed capital, accumulated other comprehensive income (AOCI), and treasury stock.
+Under U.S. generally accepted accounting principles (GAAP), when both a balance sheet and an income statement are presented, the entity must disclose the changes in **each separate component** of stockholders' equity, and in the number of shares outstanding. Most entities meet this requirement with a separate statement, although the disclosure may appear in the notes. A statement of retained earnings alone is **not** enough, because it ignores contributed capital, accumulated other comprehensive income (AOCI), and treasury stock.
 
 The statement is usually presented in a **columnar format**: each equity component is a column, and each type of transaction is a row. The columns are the components covered in the stockholders' equity chapter: preferred stock, common stock, additional paid-in capital (APIC), retained earnings, AOCI, treasury stock, and, in consolidated statements, noncontrolling interest (NCI).
 
@@ -30,7 +30,7 @@ Bear Co. presents comparative balance sheets, statements of income and comprehen
 - Bear must present the changes in a separate statement, because note disclosure is not permitted.
   > The changes may be disclosed in the notes. Most entities use a separate statement because it is clearer, not because the rule requires one.
 
-ASC 505-10-50-2 requires disclosure of the changes in each separate component of stockholders' equity, and in the number of shares outstanding, whenever both a balance sheet and an income statement are presented. Bear's statement of retained earnings covers one component, so Bear must add the changes in common stock, APIC, treasury stock, and AOCI, either in a statement of changes in stockholders' equity or in the notes.
+GAAP requires disclosure of the changes in each separate component of stockholders' equity, and in the number of shares outstanding, whenever both a balance sheet and an income statement are presented. Bear's statement of retained earnings covers one component, so Bear must add the changes in common stock, APIC, treasury stock, and AOCI, either in a statement of changes in stockholders' equity or in the notes.
 
 </MultipleChoice>
 

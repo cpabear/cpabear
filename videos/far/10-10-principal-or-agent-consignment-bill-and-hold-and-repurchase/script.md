@@ -54,7 +54,7 @@ text @q "we are acting as __@ql=line an agent of the merchant__ // in the transa
 list plain
 - @qa The restaurant __@qa2 makes the meal__
 - @qb Groupon __@qb2 finds the customer__
-small From its September 2011 filing, before ASC 606
+small From its September 2011 filing, under older revenue rules
 --- @rule
 # Do you __@ti2* control it before the customer__ does?
 buckets h=200
@@ -162,7 +162,7 @@ timeline 2000..2005
 big @n1 Recorded improperly, the SEC said: __@n1b=yellow $1.5 billion__
 text @n4 The company settled __@n4b without admitting or denying__ it
 text @n5 If you still carry the risk, delivery __@n5b* is not a sale__
-small SEC press release 2004-105. The rules were older than ASC 606.
+small SEC press release 2004-105, under older revenue rules.
 ```
 
 This can happen without a shop, or the word consignment. [m0] The SEC said that in 2000 and 2001, Bristol Myers Squibb [ti1] sent its two biggest wholesalers [m1] more medicine than they [m1b] needed yet. [m2] To get them to take it, it covered their cost of [m2b] holding it, [m3] and it [m3b] guaranteed them a return on their money until they sold it. [m4] And it recorded all of that as [m4b] sales when it shipped. [sec] [m5] To the SEC, these deals were [ti2] like consignment, [n1] and [n1b] $1.5 billion of revenue had been recorded improperly. [n2] In [n2b] 2003, the company restated its results. [n3] In [n3b] 2004, it paid $150 million to settle, [n4] [n4b] without admitting or denying what the SEC said. The rules were older then, but the answer is the same today. [n5] If you still carry the risk, delivery [n5b] isn't a sale.

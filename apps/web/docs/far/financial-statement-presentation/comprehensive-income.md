@@ -36,7 +36,7 @@ OCI includes gains and losses that U.S. generally accepted accounting principles
 
 **Pension adjustments.** When an employer sponsors a defined benefit plan, two kinds of change are recognized first in OCI rather than in pension expense: **prior service cost**, from plan amendments that grant credit for past service, and **net actuarial gains and losses**, from changes in assumptions and from differences between actual and expected returns on plan assets. Both are later amortized from accumulated OCI into pension expense.
 
-**AFS debt securities and cash flow hedges.** AFS debt securities are reported at fair value, and their unrealized gains and losses go to OCI. The exception is credit losses, which go to net income through an allowance (see the investments chapter). For a **cash flow hedge**, the change in the hedging instrument's fair value that is included in the assessment of hedge effectiveness is recorded in OCI and reclassified to earnings when the hedged transaction affects earnings. Since ASU 2017-12, the older idea of separating an "effective portion" no longer applies.
+**AFS debt securities and cash flow hedges.** AFS debt securities are reported at fair value, and their unrealized gains and losses go to OCI. The exception is credit losses, which go to net income through an allowance (see the investments chapter). For a **cash flow hedge**, the change in the hedging instrument's fair value that is included in the assessment of hedge effectiveness is recorded in OCI and reclassified to earnings when the hedged transaction affects earnings. Under current hedge accounting rules, the older idea of separating an "effective portion" no longer applies.
 
 <Picture name="globe" />
 
@@ -48,9 +48,9 @@ Translation can swing a long way in both directions. Coca-Cola does business aro
 
 </RealExample>
 
-**Instrument-specific credit risk.** When an entity elects the **fair value option** for a financial liability, the part of the change in fair value caused by a change in its own credit risk is reported in OCI rather than net income (ASC 825).
+**Instrument-specific credit risk.** When an entity elects the **fair value option** for a financial liability, the part of the change in fair value caused by a change in its own credit risk is reported in OCI rather than net income.
 
-Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income** under ASC 321, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
+Just as important is what is **not** in OCI. Equity securities with readily determinable fair values are measured at fair value through **net income**, so their fair value changes never touch OCI. Unrealized gains and losses on trading debt securities also go to net income.
 
 ```drawing
 # Of these four changes, two go to OCI
@@ -68,7 +68,7 @@ cards h=200
 Polar Co. had each of the following items in Year 2. Which of them should Polar report in other comprehensive income?
 
 - An unrealized gain on equity securities with a readily determinable fair value
-  > Under ASC 321, equity securities with readily determinable fair values are measured at fair value through net income. Their unrealized gains never pass through OCI.
+  > Under GAAP, equity securities with readily determinable fair values are measured at fair value through net income. Their unrealized gains never pass through OCI.
 - A foreign currency transaction loss on a payable denominated in euros
   > Transaction gains and losses on foreign-currency receivables and payables go to net income. Only translation adjustments from translating a foreign operation's statements go to OCI.
 - [o] A noncredit decline in fair value of available-for-sale debt securities
@@ -847,7 +847,7 @@ Bear continues the equity method on the remaining \$300,000, and \$10,000 stays 
 
 <Picture name="far/2.5/empty-chair" />
 
-If the sale had ended Bear's significant influence, the part of AOCI that goes with the shares sold would still go to net income, but the rest would not. It is offset against the carrying amount of the shares that Bear keeps (ASC 323-10-35-39). Had Bear sold two-thirds of its shares and lost its influence, \$10,000 of the \$15,000 would go to net income, and the other \$5,000 would reduce the carrying amount of the remaining shares from \$150,000 to \$145,000, before they are measured under ASC 321.
+If the sale had ended Bear's significant influence, the part of AOCI that goes with the shares sold would still go to net income, but the rest would not. It is offset against the carrying amount of the shares that Bear keeps. Had Bear sold two-thirds of its shares and lost its influence, \$10,000 of the \$15,000 would go to net income, and the other \$5,000 would reduce the carrying amount of the remaining shares from \$150,000 to \$145,000, before they are measured under the equity securities rules.
 
 When the investor's share of OCI has been a loss, the reclassification makes the gain smaller. Altria Group, which makes Marlboro cigarettes, uses the equity method for its shares of the brewer Anheuser-Busch InBev. In March 2024, it sold some of them for \$408 million more than their carrying amount. But \$243 million of losses, mostly its share of the brewer's OCI, came out of AOCI with them, so the gain was \$165 million, before transaction costs ([Form 10-K for 2024](https://s204.q4cdn.com/505541855/files/doc_downloads/2025/05/2024-FORM-10-K-Q4-2024-FINAL-120pm-2-26-25-IR-version.pdf), Notes 8 and 15).
 

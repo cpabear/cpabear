@@ -1,13 +1,13 @@
 ---
 uid: far-partnerships
-description: "Pass-through entity equity for FAR: partnerships (formation, profit division, admission, liquidation), LLCs (ASC 272), and S corporations. Free chapter."
+description: "Pass-through entity equity for FAR: partnerships (formation, profit division, admission, liquidation), LLCs, and S corporations. Free chapter."
 ---
 
 # Partnerships, LLCs, and S Corporations
 
 <Picture name="partners" />
 
-A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. This chapter takes those partnership events in order, and then shows how limited liability companies (LLCs) under ASC 272 and S corporations report their equity.
+A **partnership** is an association of two or more persons who carry on a business as co-owners for profit. Instead of common stock and retained earnings, a partnership tracks each owner's stake in a separate **capital account**, and most of partnership accounting is about moving amounts into, out of, and between those accounts. The FAR blueprint lists capital account activity in pass-through entities among the equity transactions you should be able to journalize. For a partnership, that activity is forming the partnership, dividing profits and recording drawings, admitting a new partner, a partner's withdrawal, and liquidation. This chapter takes those partnership events in order, and then shows how limited liability companies (LLCs) and S corporations report their equity under U.S. GAAP.
 
 ## Capital Accounts and Taxation {/* #capital-accounts-and-taxation */}
 
@@ -914,7 +914,7 @@ Partnerships are not the only pass-through entities on the FAR exam. The bluepri
 
 An **LLC** combines the limited liability protection of a corporation with the flexible governance and pass-through taxation of a partnership. Its owners are called **members**, and its governing document is an **operating agreement**.
 
-Under **ASC 272 (Limited Liability Entities)**, the equity section of an LLC's balance sheet is titled **Members' equity** and is presented as a **single equity section** (unlike a corporation, it does not separate contributed capital from retained earnings on the face of the balance sheet). Internally and in the statement of changes in members' equity, the LLC tracks each member's capital activity using the same entries as a partnership:
+Under **U.S. GAAP for limited liability entities**, the equity section of an LLC's balance sheet is titled **Members' equity** and is presented as a **single equity section** (unlike a corporation, it does not separate contributed capital from retained earnings on the face of the balance sheet). Internally and in the statement of changes in members' equity, the LLC tracks each member's capital activity using the same entries as a partnership:
 
 - **Member contributions** increase members' equity at the fair value of assets contributed, net of any liabilities assumed by the LLC.
 - **Net income or loss** is closed to members' equity and allocated among the members according to the operating agreement (which may specify preferred returns, management allowances, or different allocation tiers).
@@ -943,7 +943,7 @@ Dr. Bear, Member Capital[e]          15,000
 
 At year-end, the balance sheet reports total **Members' equity** of \$185,000 (Bear \$105,000 and Polar \$80,000).
 
-ASC 272 requires specific disclosures for LLCs:
+U.S. GAAP requires specific disclosures for LLCs:
 
 1. **Limitation on members' liability:** the fact that members have limited liability (commonly noted in the financial statement headings or footnotes, along with "LLC" in the entity's name).
 2. **Classes of members' equity:** a description of the different classes of members (if more than one exists) and the rights, preferences, and privileges of each class.
@@ -964,7 +964,7 @@ Because an S corporation is legally a corporation, its GAAP balance sheet report
 |---|---|---|---|
 | **Owners** | Partners (general and limited) | Members | Shareholders |
 | **Owner liability** | Unlimited for general partners; limited for limited partners | Limited for all members | Limited for all shareholders |
-| **GAAP equity presentation** | Partners' capital accounts | Single equity section titled **Members' equity** (ASC 272) | Corporate **Stockholders' equity** (Common Stock, APIC, Retained Earnings) |
+| **GAAP equity presentation** | Partners' capital accounts | Single equity section titled **Members' equity** | Corporate **Stockholders' equity** (Common Stock, APIC, Retained Earnings) |
 | **Profit and loss allocation** | Per partnership agreement (equal if silent) | Per operating agreement | Strictly **pro rata** by share ownership (one class of stock) |
 | **Distributions** | Partner drawings closed to capital accounts | Member draws/distributions reducing members' equity | Pro-rata distributions reducing Retained Earnings |
 | **Federal income tax** | Pass-through (no entity-level federal tax) | Pass-through if taxed as a partnership (no entity-level federal tax) | Pass-through (no entity-level federal tax); tax AAA tracked separately from GAAP Retained Earnings |
@@ -986,7 +986,7 @@ Because an S corporation is legally a corporation, its GAAP balance sheet report
 | Liquidation and capital deficiencies | Sell noncash assets, allocate gains/losses in P&L ratio, pay outside creditors, distribute remaining cash by **capital balances**; uncollectible deficits are absorbed by solvent partners in their relative P&L ratio |
 | Right of offset | Offset a **loan payable to a deficient partner** against that partner's capital deficit before reallocating any remaining deficit to solvent partners |
 | Installment liquidations | Compute **safe payments** assuming all remaining noncash assets are worthless, withheld cash is spent, and any resulting deficit is uncollectible |
-| LLCs (ASC 272) and S corporations | LLCs report a single **Members' equity** section and disclose limited liability, classes of members, and finite life; S corporations use corporate **Stockholders' equity**, pay pro-rata distributions, and track tax **AAA** separately from GAAP Retained Earnings |
+| LLCs and S corporations | LLCs report a single **Members' equity** section and disclose limited liability, classes of members, and finite life; S corporations use corporate **Stockholders' equity**, pay pro-rata distributions, and track tax **AAA** separately from GAAP Retained Earnings |
 
 ## Review Questions {/* #review-questions */}
 

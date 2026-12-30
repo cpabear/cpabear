@@ -277,7 +277,7 @@ Under accrual accounting, Kodiak recognizes the \$15,000 of services it performe
 
 ### Offsetting Assets and Liabilities {/* #offsetting-assets-and-liabilities */}
 
-A related presentation rule is that assets and liabilities are generally reported **gross**. Netting an asset against a liability hides both: a reader who sees only the net amount cannot tell how much the entity owns or how much it owes. So offsetting is improper unless a **right of setoff** exists, and under ASC 210-20 that requires all four of these conditions:
+A related presentation rule is that assets and liabilities are generally reported **gross**. Netting an asset against a liability hides both: a reader who sees only the net amount cannot tell how much the entity owns or how much it owes. So offsetting is improper unless a **right of setoff** exists, and under GAAP that requires all four of these conditions:
 
 1. Each of two parties owes the other determinable amounts.
 2. The reporting entity has the right to set off what it owes against what the other party owes it.

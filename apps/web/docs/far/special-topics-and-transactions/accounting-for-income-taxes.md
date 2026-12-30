@@ -7,7 +7,7 @@ description: "Deferred taxes: temporary and permanent differences, DTAs and DTLs
 
 <Picture name="tax-return" />
 
-A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. Accounting Standards Codification (ASC) 740 reconciles them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the income tax disclosures introduced by ASU 2023-09.
+A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. U.S. GAAP income tax accounting rules reconcile them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the current income tax disclosures.
 
 ## Why Book Income and Taxable Income Differ {/* #why-book-income-and-taxable-income-differ */}
 
@@ -135,7 +135,7 @@ $$
 
 Current tax expense is not always what the company still owes at year-end. Companies make estimated tax payments during the year, so **income taxes payable** is the current tax expense less those payments. If the payments exceed the current tax, the difference is an **income tax receivable**. A company with current tax expense of \$90,000 that made \$100,000 of estimated payments reports a \$10,000 receivable.
 
-**Deferred tax expense** is the change in the deferred tax balances during the year. ASC 740 uses a balance sheet approach: compute the deferred tax balances that should exist at year-end (each temporary difference times the **enacted** rate expected to apply when it reverses), then compare them with the beginning balances.
+**Deferred tax expense** is the change in the deferred tax balances during the year. U.S. GAAP uses a balance sheet approach: compute the deferred tax balances that should exist at year-end (each temporary difference times the **enacted** rate expected to apply when it reverses), then compare them with the beginning balances.
 
 $$
 \text{Deferred Tax Expense} = \Delta \text{DTL} - \Delta \text{DTA}
@@ -350,7 +350,7 @@ The book basis of the inventory is \$600,000 - \$50,000 = \$550,000. The tax bas
 
 Goodwill creates a classic deferred tax trap because its tax treatment depends on how the business combination was structured:
 
-- **Non-tax-deductible goodwill (stock acquisitions):** In most stock acquisitions, goodwill has a carrying amount on the books but a **\$0 tax basis**, and it is neither amortized for GAAP nor deductible for tax. Even though book basis exceeds tax basis, **ASC 740-10-25-3(d) prohibits recognizing a deferred tax liability** on non-tax-deductible goodwill (otherwise recording the DTL would increase goodwill further in a circular loop). Treat non-tax-deductible goodwill like a permanent difference: no DTL is ever recorded.
+- **Non-tax-deductible goodwill (stock acquisitions):** In most stock acquisitions, goodwill has a carrying amount on the books but a **\$0 tax basis**, and it is neither amortized for GAAP nor deductible for tax. Even though book basis exceeds tax basis, **U.S. GAAP prohibits recognizing a deferred tax liability** on non-tax-deductible goodwill (otherwise recording the DTL would increase goodwill further in a circular loop). Treat non-tax-deductible goodwill like a permanent difference: no DTL is ever recorded.
 - **Tax-deductible goodwill (IRC Section 197 asset acquisitions):** When a company acquires goodwill that is deductible for tax purposes, tax law amortizes it straight-line over **15 years**, while GAAP does not amortize goodwill (testing it only for impairment). At acquisition, book basis equals tax basis, so there is no initial DTL. Each year afterward, as tax amortization lowers the tax basis below the book carrying amount, the difference creates a **deferred tax liability**. Because GAAP goodwill is indefinite-lived and has no scheduled reversal date, this DTL is an **indefinite-lived DTL** (often called a **"naked credit"**). It cannot be relied on as a source of future taxable income to support finite-lived DTAs (such as expiring carryforwards), though it can serve as a source of taxable income for indefinite-lived DTAs (such as post-2017 federal NOL carryforwards, subject to the 80% annual limitation).
 
 ---
@@ -468,7 +468,7 @@ Dr. Deferred tax asset[a] 5,250
 
 ## Valuation Allowance {/* #valuation-allowance */}
 
-A DTA is worth something only if the company will have enough taxable income in the future to use the deductions. Under ASC 740, a company must record a **valuation allowance** if, based on the weight of all available evidence, it is **more likely than not** (a likelihood of **more than 50%**) that some portion or all of the DTA will **not** be realized. Stated from the other side, if the likelihood of realizing the DTA is exactly 50%, the chance of non-realization is not more than 50%, so no valuation allowance is required; once the likelihood of non-realization exceeds 50% (realization falls below 50%), the company reduces the DTA to the amount more likely than not to be realized. Notice how this boundary differs from an [uncertain tax position](#uncertain-tax-positions), where a tax benefit is recognized only if there is a **more than 50%** likelihood that the position **will** be sustained on its technical merits (so at exactly 50%, a UTP receives zero benefit).
+A DTA is worth something only if the company will have enough taxable income in the future to use the deductions. Under U.S. GAAP, a company must record a **valuation allowance** if, based on the weight of all available evidence, it is **more likely than not** (a likelihood of **more than 50%**) that some portion or all of the DTA will **not** be realized. Stated from the other side, if the likelihood of realizing the DTA is exactly 50%, the chance of non-realization is not more than 50%, so no valuation allowance is required; once the likelihood of non-realization exceeds 50% (realization falls below 50%), the company reduces the DTA to the amount more likely than not to be realized. Notice how this boundary differs from an [uncertain tax position](#uncertain-tax-positions), where a tax benefit is recognized only if there is a **more than 50%** likelihood that the position **will** be sustained on its technical merits (so at exactly 50%, a UTP receives zero benefit).
 
 <Picture name="evidence-scale" />
 
@@ -613,7 +613,7 @@ The warranty liability will produce deductions as it is paid, so each payment is
 
 ### Enacted Rate Changes on OCI Items (No Backward Tracing) {/* #enacted-rate-changes-on-oci-items-no-backward-tracing */}
 
-Under ASC 740-10-45-15, GAAP prohibits **backward tracing**. Whenever an enacted tax rate change causes a company to remeasure a deferred tax asset or liability, the **entire remeasurement adjustment is recognized in income tax expense from continuing operations**, even if the underlying temporary difference originally bypassed net income and was charged or credited to other comprehensive income (OCI) or accumulated other comprehensive income (AOCI), such as unrealized gains on available-for-sale debt securities or pension adjustments.
+U.S. GAAP prohibits **backward tracing**. Whenever an enacted tax rate change causes a company to remeasure a deferred tax asset or liability, the **entire remeasurement adjustment is recognized in income tax expense from continuing operations**, even if the underlying temporary difference originally bypassed net income and was charged or credited to other comprehensive income (OCI) or accumulated other comprehensive income (AOCI), such as unrealized gains on available-for-sale debt securities or pension adjustments.
 
 Suppose Polar Co. has a \$40,000 unrealized gain on available-for-sale debt securities in AOCI, on which it originally recorded an \$8,400 deferred tax liability in OCI at 21%. If a new law enacted in Year 2 raises the future tax rate to 25%, the DTL increases by \$40,000 × (25% - 21%) = \$1,600. Polar records that \$1,600 adjustment in **income tax expense from continuing operations** in Year 2, not in OCI:
 
@@ -722,7 +722,7 @@ Panda's tax before credits is \$300,000 × 21% = \$63,000. It uses \$45,000 of c
 
 <Picture name="preparer" />
 
-A company sometimes takes a position on its return that the tax authority might challenge, such as an aggressive deduction. ASC 740-10 lets the company recognize the benefit of the position in its financial statements only to the extent the benefit is likely to survive an examination. It uses a **two-step approach**:
+A company sometimes takes a position on its return that the tax authority might challenge, such as an aggressive deduction. Income tax accounting rules let the company recognize the benefit of the position in its financial statements only to the extent the benefit is likely to survive an examination. It uses a **two-step approach**:
 
 1. **Recognition:** recognize a benefit only if the position is **more likely than not** (more than 50%) to be sustained on examination, based on its technical merits. Assume the tax authority will examine the position with full knowledge of all relevant information.
 2. **Measurement:** recognize the **largest amount** of benefit that has a cumulative probability of more than 50% of being realized on settlement.
@@ -897,7 +897,7 @@ All deferred tax balances are classified as noncurrent, and within each tax-payi
 An unrecognized tax benefit (UTB) has two balance-sheet presentation rules that the exam tests separately from ordinary DTA/DTL netting:
 
 - **Noncurrent unless paid within one year:** Classify a liability for unrecognized tax benefits as a **noncurrent liability**, unless the company expects to pay cash (or settle using current assets) within one year (or the operating cycle, if longer), in which case classify it as current.
-- **Netting against NOL or tax credit carryforward DTAs (ASU 2013-11):** Present an unrecognized tax benefit (or the relevant portion) as a **reduction of a deferred tax asset** rather than as a separate liability when an **NOL carryforward, a similar tax loss, or a tax credit carryforward** exists in the **same tax jurisdiction** and is available under the tax law at the reporting date to settle any additional tax that would result from disallowance of the position. If no such carryforward exists in that jurisdiction, or if the company is not permitted (or does not intend) to use it to settle the disallowance, present the UTB as a liability instead. Do not net a UTB against unrelated DTAs such as warranty or bad-debt DTAs.
+- **Netting against NOL or tax credit carryforward DTAs:** Present an unrecognized tax benefit (or the relevant portion) as a **reduction of a deferred tax asset** rather than as a separate liability when an **NOL carryforward, a similar tax loss, or a tax credit carryforward** exists in the **same tax jurisdiction** and is available under the tax law at the reporting date to settle any additional tax that would result from disallowance of the position. If no such carryforward exists in that jurisdiction, or if the company is not permitted (or does not intend) to use it to settle the disallowance, present the UTB as a liability instead. Do not net a UTB against unrelated DTAs such as warranty or bad-debt DTAs.
 
 ---
 
@@ -934,16 +934,16 @@ Under the equity method, Grizzly's book income from Kodiak is 30% × \$500,000 =
 
 ## Interim Period Income Taxes {/* #interim-period-income-taxes */}
 
-For interim financial statements (such as quarterly reports), ASC 740-270 treats each interim period as an integral part of the full annual period rather than a standalone tax year:
+For interim financial statements (such as quarterly reports), U.S. GAAP treats each interim period as an integral part of the full annual period rather than a standalone tax year:
 
 - **Ordinary income (or loss):** Compute year-to-date income tax expense on ordinary income by applying the best estimate of the **estimated annual effective tax rate (ETR)** expected for the full fiscal year (incorporating anticipated permanent differences and tax credits), updated at the end of each interim period.
 - **Discrete items:** Certain items are excluded from the estimated annual ETR and recognized **entirely in the interim period in which they occur**. Common discrete items include the tax effect of **enacted changes in tax laws or rates**, changes in judgment about the realizability of a **beginning-of-year valuation allowance**, discontinued operations, and significant unusual or infrequently occurring items.
 
 ---
 
-## Income Tax Disclosures (ASU 2023-09) {/* #income-tax-disclosures-asu-2023-09 */}
+## Income Tax Disclosures {/* #income-tax-disclosures-asu-2023-09 */}
 
-ASU 2023-09 rewrote the income tax footnote to give investors more detail about where a company pays tax and why its effective rate differs from the statutory rate. It took effect for public business entities for annual periods beginning after December 15, 2024, and for all other entities a year later, so these are the disclosures the exam tests.
+Updated income tax disclosure rules rewrote the income tax footnote to give investors more detail about where a company pays tax and why its effective rate differs from the statutory rate. They took effect for public business entities for annual periods beginning after December 15, 2024, and for all other entities a year later, so these are the disclosures the exam tests.
 
 **All entities** disclose:
 
@@ -964,7 +964,7 @@ ASU 2023-09 rewrote the income tax footnote to give investors more detail about 
 7. Nontaxable or nondeductible items
 8. Changes in unrecognized tax benefits
 
-Under ASC 740-10-50-12A(b), public business entities apply a **5% disaggregation threshold** (equal to 5% of pretax income from continuing operations multiplied by the applicable statutory rate; for a U.S. entity at 21%, that is 1.05% of pretax income) differently depending on the category:
+Public business entities apply a **5% disaggregation threshold** (equal to 5% of pretax income from continuing operations multiplied by the applicable statutory rate; for a U.S. entity at 21%, that is 1.05% of pretax income) differently depending on the category:
 
 - **Foreign tax effects:** Disaggregate by **both jurisdiction (country) and nature** for any item meeting or exceeding the 5% threshold.
 - **State and local income tax, net of federal effect:** Provide a **qualitative description** of the state and local jurisdictions that make up the majority (**more than 50%**) of the effect of this category (quantitative disaggregation by individual state is not required in the table).
@@ -981,7 +981,7 @@ If Panda Industries in the comprehensive example is a public business entity, it
 | Nontaxable or nondeductible items (municipal bond interest) | (4,200) | (0.84%) |
 | **Income tax expense and effective rate** | **\$100,800** | **20.16%** |
 
-ASU 2023-09 also removed two older disclosures: the estimate of how unrecognized tax benefits could reasonably change within the next 12 months, and the cumulative amount of temporary differences for which no DTL was recognized on investments in subsidiaries and corporate joint ventures.
+The updated disclosure rules also removed two older disclosures: the estimate of how unrecognized tax benefits could reasonably change within the next 12 months, and the cumulative amount of temporary differences for which no DTL was recognized on investments in subsidiaries and corporate joint ventures.
 
 <MultipleChoice id="MCQ-FAR-00589">
 

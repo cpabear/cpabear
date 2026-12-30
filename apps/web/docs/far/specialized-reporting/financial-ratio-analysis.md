@@ -1138,7 +1138,7 @@ The dividend yield is dividends per common share divided by the market price per
 
 ### Leases and the Ratios {/* #leases-and-the-ratios */}
 
-Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease. Signing a lease therefore adds the same amount to total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The part of the lease liability due within a year is a current liability, while the right-of-use asset is noncurrent, so a new lease also lowers the current ratio.
+Under lease accounting rules, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease. Signing a lease therefore adds the same amount to total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The part of the lease liability due within a year is a current liability, while the right-of-use asset is noncurrent, so a new lease also lowers the current ratio.
 
 <Picture name="bigger-workshop" />
 
@@ -1164,7 +1164,7 @@ stack max=1200 After: debt-to-assets of 0.67
 Before recording a new lease, Cub Entertainment had total assets of \$3,000,000 and total liabilities of \$1,800,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
 
 - 0.60
-  > This leaves the operating lease off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for an operating lease longer than 12 months.
+  > This leaves the operating lease off the balance sheet. Under lease accounting rules, a lessee records a right-of-use asset and a lease liability for an operating lease longer than 12 months.
 - [o] 0.67
   > The lease adds \$600,000 to both total liabilities and total assets: \$2,400,000 ÷ \$3,600,000 = 0.67.
 - 0.80

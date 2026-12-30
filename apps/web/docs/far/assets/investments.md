@@ -15,7 +15,7 @@ A **financial instrument** is cash, an ownership interest in an entity, or a con
 
 ## Debt Securities {/* #debt-securities */}
 
-A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under Accounting Standards Codification (ASC) 320, a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
+A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under U.S. GAAP, a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
 
 ```drawing
 # The plan on the day of purchase decides the category
@@ -38,7 +38,7 @@ cards h=230
 
 Interest income on all three categories is recognized using the effective interest method, so any premium or discount is amortized over the life of the security.
 
-Any of these securities may instead be measured at fair value with all changes in net income under the **fair value option** (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. It is also available for investments that would otherwise use the equity method. The [Fair Value Measurement](../special-topics-and-transactions/fair-value-measurement.md) chapter covers the election.
+Any of these securities may instead be measured at fair value with all changes in net income under the **fair value option**. The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. It is also available for investments that would otherwise use the equity method. The [Fair Value Measurement](../special-topics-and-transactions/fair-value-measurement.md) chapter covers the election.
 
 <MultipleChoice id="MCQ-FAR-00262">
 
@@ -53,7 +53,7 @@ Bear Co. elected the fair value option for corporate bonds when it bought them i
 - [o] Fair value, with the change in fair value in net income
   > The fair value option is elected instrument by instrument, generally when the investment is first recognized, and it cannot be reversed, so the bonds stay at fair value with all changes in net income.
 
-Under the fair value option in ASC 825, an entity may measure an eligible financial instrument at fair value, with all changes in fair value in net income. Bear made the election for these bonds when it bought them, so its intent to hold them to maturity no longer determines their measurement, and the board's Year 2 vote has no effect because the election cannot be reversed. Bear reports the bonds at fair value at December 31, Year 2, and the Year 2 decline in fair value is a loss in net income.
+Under the fair value option, an entity may measure an eligible financial instrument at fair value, with all changes in fair value in net income. Bear made the election for these bonds when it bought them, so its intent to hold them to maturity no longer determines their measurement, and the board's Year 2 vote has no effect because the election cannot be reversed. Bear reports the bonds at fair value at December 31, Year 2, and the Year 2 decline in fair value is a loss in net income.
 
 </MultipleChoice>
 
@@ -92,7 +92,7 @@ Trading securities are remeasured to fair value at each reporting date, and the 
 
 ### Available-for-Sale Securities {/* #available-for-sale-securities */}
 
-AFS securities are also reported at **fair value**, but the unrealized gains and losses go to **OCI** and accumulate in equity as accumulated other comprehensive income (AOCI). The exception is a decline caused by **credit losses**: that portion is recognized in net income through an allowance (ASC 326-30). The allowance cannot exceed the amount by which fair value is below amortized cost, because an investor could always sell the security at fair value.
+AFS securities are also reported at **fair value**, but the unrealized gains and losses go to **OCI** and accumulate in equity as accumulated other comprehensive income (AOCI). The exception is a decline caused by **credit losses**: that portion is recognized in net income through an allowance under the credit-loss standard. The allowance cannot exceed the amount by which fair value is below amortized cost, because an investor could always sell the security at fair value.
 
 Polar Co. buys AFS bonds at par for \$100,000. At year-end, fair value has dropped to \$92,000, and Polar determines that \$5,000 of the decline is a credit loss. The credit portion goes to net income:
 
@@ -256,7 +256,7 @@ chart h=520 x=0..5 y=94000..106000:4000 $ xt="1 Year 1, 3 Year 3, 5 Year 5" righ
 - dot dark 5,100000
 ```
 
-HTM securities are financial assets at amortized cost, so they follow the **current expected credit loss (CECL)** model in ASC 326-20. An allowance for **lifetime expected credit losses** is recorded from the date of purchase and adjusted at each reporting date, as with trade receivables. Expected losses may be zero for securities such as U.S. Treasuries. If Grizzly estimates lifetime expected credit losses of \$1,200 on its bond at year-end:
+HTM securities are financial assets at amortized cost, so they follow the **current expected credit loss (CECL)** model. An allowance for **lifetime expected credit losses** is recorded from the date of purchase and adjusted at each reporting date, as with trade receivables. Expected losses may be zero for securities such as U.S. Treasuries. If Grizzly estimates lifetime expected credit losses of \$1,200 on its bond at year-end:
 
 ```journal
 Dr. Credit loss expense[x]               1,200
@@ -265,9 +265,9 @@ Dr. Credit loss expense[x]               1,200
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
 
-Under ASC 326-20, HTM securities that share similar risk characteristics (such as credit rating, industry, or maturity) are evaluated for expected credit losses on a **collective (pooled) basis**; a security is evaluated individually only if it does not share risk characteristics with other assets. Unlike AFS securities, HTM securities have **no fair value floor**: an allowance for lifetime expected credit losses is recognized from acquisition even when fair value exceeds amortized cost. At each subsequent reporting date, if expected credit losses decrease because the issuer's credit quality improves, the allowance is reduced and the recovery is recognized immediately in net income (a credit to credit loss expense), down to a minimum allowance of zero.
+Under CECL, HTM securities that share similar risk characteristics (such as credit rating, industry, or maturity) are evaluated for expected credit losses on a **collective (pooled) basis**; a security is evaluated individually only if it does not share risk characteristics with other assets. Unlike AFS securities, HTM securities have **no fair value floor**: an allowance for lifetime expected credit losses is recognized from acquisition even when fair value exceeds amortized cost. At each subsequent reporting date, if expected credit losses decrease because the issuer's credit quality improves, the allowance is reduced and the recovery is recognized immediately in net income (a credit to credit loss expense), down to a minimum allowance of zero.
 
-| Feature | HTM Debt Securities (ASC 326-20) | AFS Debt Securities (ASC 326-30) |
+| Feature | HTM Debt Securities | AFS Debt Securities |
 |---|---|---|
 | Basis of evaluation | Collective (pooled) for similar risk characteristics; individual only if unique | Individual (security-by-security) |
 | When recognized | From initial acquisition (Day 1) for lifetime expected losses | Only when fair value is below amortized cost |
@@ -560,7 +560,7 @@ Timing matters here. Had Kodiak decided to sell before the end of Year 3, the wh
 
 <Picture name="power-plant" />
 
-Berkshire Hathaway bought about \$2 billion of bonds of Energy Future Holdings, a Texas power company whose prospects depended on the price of natural gas. The price fell, and Berkshire wrote the bonds down through net income, by about \$1 billion in 2010 and \$390 million in 2011 ([annual report for 2011](https://www.berkshirehathaway.com/2011ar/2011ar.pdf)), and by \$337 million in 2012 and \$228 million in 2013 ([annual report for 2013](https://www.berkshirehathaway.com/2013ar/2013ar.pdf)). Then, in 2013, it sold them for \$259 million. With the \$837 million of interest that it had received, its loss before tax was \$873 million ([shareholder letter for 2013](https://www.berkshirehathaway.com/letters/2013ltr.pdf)). That was under the rule before ASU 2016-13, when a write-down lowered the bond's cost for good. Today, the credit loss goes in an allowance, which can be reversed if the outlook improves.
+Berkshire Hathaway bought about \$2 billion of bonds of Energy Future Holdings, a Texas power company whose prospects depended on the price of natural gas. The price fell, and Berkshire wrote the bonds down through net income, by about \$1 billion in 2010 and \$390 million in 2011 ([annual report for 2011](https://www.berkshirehathaway.com/2011ar/2011ar.pdf)), and by \$337 million in 2012 and \$228 million in 2013 ([annual report for 2013](https://www.berkshirehathaway.com/2013ar/2013ar.pdf)). Then, in 2013, it sold them for \$259 million. With the \$837 million of interest that it had received, its loss before tax was \$873 million ([shareholder letter for 2013](https://www.berkshirehathaway.com/letters/2013ltr.pdf)). That was under the older rule before CECL, when a write-down lowered the bond's cost for good. Today, the credit loss goes in an allowance, which can be reversed if the outlook improves.
 
 </RealExample>
 
@@ -670,7 +670,7 @@ At maturity, fair value and amortized cost are both the \$200,000 face amount, s
 
 ### Transfers Between Categories {/* #transfers-between-categories */}
 
-Classification is set when a debt security is bought, but intent can change. A transfer from one category to another is recorded at the security's **fair value** on the transfer date. What matters is what happens to the unrealized holding gain or loss that exists at that moment, and ASC 320 sends it where the new category would have put it:
+Classification is set when a debt security is bought, but intent can change. A transfer from one category to another is recorded at the security's **fair value** on the transfer date. What matters is what happens to the unrealized holding gain or loss that exists at that moment, and U.S. GAAP sends it where the new category would have put it:
 
 | Transfer | Unrealized gain or loss at the transfer date |
 |---|---|
@@ -792,7 +792,7 @@ Dr. Cash[a]                             3,000
 
 ## Equity Securities {/* #equity-securities */}
 
-Under ASC 321, investments in stock that do **not** give the investor significant influence or control are measured at **fair value through net income (FVTNI)**. There is no AFS category for equity securities. Dividends received are dividend income.
+Under U.S. GAAP, investments in stock that do **not** give the investor significant influence or control are measured at **fair value through net income (FVTNI)**. There is no AFS category for equity securities. Dividends received are dividend income.
 
 Kodiak Partners buys equity securities for \$30,000. At year-end, fair value has risen to \$34,000:
 
@@ -908,7 +908,7 @@ Under the measurement alternative, the carrying amount is cost, plus or minus ob
 
 <Picture name="panda-board" />
 
-When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method** under ASC 323.
+When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method**.
 
 Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumption** of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence, and significant influence can exist below 20%. Indicators include representation on the board of directors, participation in policy-making, material transactions between the two companies, interchange of managerial personnel, and technological dependency. An investor that qualifies for the equity method may instead elect the fair value option.
 
@@ -1201,7 +1201,7 @@ Kodiak's gross profit rate on the sales is 40% (\$60,000 ÷ \$150,000), so the \
 
 <Picture name="buy-back" />
 
-When an investor's ownership **increases** to the point of significant influence, for example from 15% to 25%, the equity method is applied **prospectively** from that date. Prior periods are not restated. The investor adds the cost of the new shares to the carrying amount of the shares it already holds. Because the earlier shares were measured at fair value through net income under ASC 321, their past fair value changes are already in earnings, and nothing needs to be reclassified.
+When an investor's ownership **increases** to the point of significant influence, for example from 15% to 25%, the equity method is applied **prospectively** from that date. Prior periods are not restated. The investor adds the cost of the new shares to the carrying amount of the shares it already holds. Because the earlier shares were measured at fair value through net income, their past fair value changes are already in earnings, and nothing needs to be reclassified.
 
 Bear Co.'s 15% stake is carried at its fair value of \$300,000, and it pays \$200,000 in cash for another 10%:
 
@@ -1226,7 +1226,7 @@ In Year 1, Bear Co. bought 10% of Polar Co.'s common stock for \$160,000 and mea
 - \$678,000
   > This records 30% of Polar's income for the whole year. The equity method applies prospectively from July 1, when Bear obtained significant influence, and earlier periods are not restated.
 
-When an investment becomes qualified for the equity method, the investor adds the cost of the new shares to the carrying amount of the shares it already holds and applies the equity method from that date. Bear's basis is \$200,000 + \$400,000 = \$600,000, exactly 30% of Polar's \$2,000,000 of net assets, so there is no excess to amortize. Bear then adds \$45,000 (30% × \$300,000 × 6/12) and subtracts \$12,000 (30% × \$40,000): \$600,000 + \$45,000 - \$12,000 = \$633,000. The change in the first shares' fair value before July 1 is already in net income under ASC 321.
+When an investment becomes qualified for the equity method, the investor adds the cost of the new shares to the carrying amount of the shares it already holds and applies the equity method from that date. Bear's basis is \$200,000 + \$400,000 = \$600,000, exactly 30% of Polar's \$2,000,000 of net assets, so there is no excess to amortize. Bear then adds \$45,000 (30% × \$300,000 × 6/12) and subtracts \$12,000 (30% × \$40,000): \$600,000 + \$45,000 - \$12,000 = \$633,000. The change in the first shares' fair value before July 1 is already in net income.
 
 </MultipleChoice>
 
@@ -1297,7 +1297,7 @@ An investor applies the equity method from the day it gains significant influenc
 
 When an investor sells some or all of an equity method investment, it first brings the equity method up to the date of sale, recording its share of the investee's income (and any dividends) for the part of the year it held the shares. The gain or loss is then the proceeds minus the carrying amount of the shares sold, which is the same fraction of the investment account as the fraction of the shares sold.
 
-What happens next depends on the influence that remains. If the investor still has significant influence, it continues the equity method on the shares it keeps. If not, it stops applying the equity method: the retained shares keep their carrying amount, with no retroactive adjustment, and from then on they are accounted for as equity securities under ASC 321.
+What happens next depends on the influence that remains. If the investor still has significant influence, it continues the equity method on the shares it keeps. If not, it stops applying the equity method: the retained shares keep their carrying amount, with no retroactive adjustment, and from then on they are accounted for as equity securities without significant influence.
 
 Suppose Panda's investment in Sloth Security, with no excess of cost to amortize, has a carrying amount of \$645,000 at January 1. Sloth earns \$200,000 evenly over the year and pays no dividends before June 30, when Panda sells one-third of its shares for \$240,000. Panda first records \$30,000 of equity in earnings for the half year (30% × \$100,000), bringing the account to \$675,000. One-third of that, \$225,000, is removed:
 
@@ -1331,7 +1331,7 @@ Bear first brings the equity method up to April 1: \$480,000 + \$18,000 (30% × 
 
 <Picture name="share-price" />
 
-An investor that no longer has significant influence stops recording its share of the investee's results on that day. What it recorded before stays in the carrying amount of the shares it keeps, and that amount is their starting basis under ASC 321. The first measurement follows at once: shares with a quoted price go to fair value on the same day, with the difference in net income. Under the measurement alternative, shares with no quoted price move only if there is an observable price for them, such as the one in the sale itself. So one sale can bring two gains, one on the shares sold and one on the shares kept.
+An investor that no longer has significant influence stops recording its share of the investee's results on that day. What it recorded before stays in the carrying amount of the shares it keeps, and that amount is their starting basis under U.S. GAAP for equity securities. The first measurement follows at once: shares with a quoted price go to fair value on the same day, with the difference in net income. Under the measurement alternative, shares with no quoted price move only if there is an observable price for them, such as the one in the sale itself. So one sale can bring two gains, one on the shares sold and one on the shares kept.
 
 If the investor recorded a share of the investee's other comprehensive income over the years, that total is still in its accumulated other comprehensive income, and it leaves on the same day. After a sale, the part that goes with the shares sold is included in the gain or loss on the sale. The rest, which goes with the shares kept, is not part of that gain: it is offset against the carrying amount of those shares, before they go to fair value (see [When the Investor Sells Its Shares](/textbook/far/financial-statement-presentation/comprehensive-income#when-the-investor-sells-its-shares)).
 
@@ -1561,18 +1561,18 @@ Ownership of 20% to 50% creates a rebuttable presumption of significant influenc
 
 ### Equity Method Impairment and the Fair Value Option {/* #equity-method-impairment-and-the-fair-value-option */}
 
-**Impairment (other-than-temporary decline).** An equity method investment, including any embedded goodwill inside the investment account, is tested as a single unit under **ASC 323-10-35-32**, not under CECL or the ASC 360 undiscounted cash flow test, and its embedded goodwill is not tested separately. Temporary drops in the investee's share price are ignored. If a decline in fair value below the carrying amount is **other than temporary** (evidenced by factors such as a series of operating losses, an inability to sustain earnings capacity, or an inability to recover the carrying amount), the investor writes the investment down to **fair value**, recognizes the impairment loss in **net income**, and establishes a new cost basis that is **never reversed** even if fair value later recovers. For example, if Grizzly Inc.'s equity method investment in Kodiak Corp. has a carrying amount of \$500,000 and suffers an other-than-temporary decline to a fair value of \$380,000:
+**Impairment (other-than-temporary decline).** An equity method investment, including any embedded goodwill inside the investment account, is tested as a single unit under the equity method impairment model, not under CECL or the long-lived asset undiscounted cash flow test, and its embedded goodwill is not tested separately. Temporary drops in the investee's share price are ignored. If a decline in fair value below the carrying amount is **other than temporary** (evidenced by factors such as a series of operating losses, an inability to sustain earnings capacity, or an inability to recover the carrying amount), the investor writes the investment down to **fair value**, recognizes the impairment loss in **net income**, and establishes a new cost basis that is **never reversed** even if fair value later recovers. For example, if Grizzly Inc.'s equity method investment in Kodiak Corp. has a carrying amount of \$500,000 and suffers an other-than-temporary decline to a fair value of \$380,000:
 
 ```journal
 Dr. Impairment loss on equity method investment[lo]  120,000
     Cr. Investment in Kodiak Corp.[a]                    120,000
 ```
 
-**Fair value option (ASC 825).** Even when an investor holds significant influence (such as a 20% to 50% voting stake), it may elect the **fair value option** on an investment-by-investment basis when the investment is first acquired (or when an existing investment first qualifies for the equity method). Once elected, the choice is **irrevocable**. Under the fair value option, the equity method is not applied: the investor reports the investment at **fair value** at each reporting date, recognizes every change in fair value in **net income**, does not record its share of the investee's net income or amortize basis differences, and recognizes **dividends received as dividend income** in net income.
+**Fair value option.** Even when an investor holds significant influence (such as a 20% to 50% voting stake), it may elect the **fair value option** on an investment-by-investment basis when the investment is first acquired (or when an existing investment first qualifies for the equity method). Once elected, the choice is **irrevocable**. Under the fair value option, the equity method is not applied: the investor reports the investment at **fair value** at each reporting date, recognizes every change in fair value in **net income**, does not record its share of the investee's net income or amortize basis differences, and recognizes **dividends received as dividend income** in net income.
 
 ## Statement of Cash Flows Classification {/* #statement-of-cash-flows-classification */}
 
-Under **ASC 230**, cash flows from buying, holding, and selling investments are classified by the category of investment and the nature of the cash flow:
+Under U.S. GAAP for the statement of cash flows, cash flows from buying, holding, and selling investments are classified by the category of investment and the nature of the cash flow:
 
 | Cash flow item | Cash flow classification |
 |---|---|
@@ -1582,7 +1582,7 @@ Under **ASC 230**, cash flows from buying, holding, and selling investments are 
 | **Interest received** and **non-equity-method dividends received** | **Operating** |
 | **Dividends (distributions) received from equity method investees** | **Operating** (return on investment) or **Investing** (return of investment), per accounting policy election below |
 
-For **distributions received from equity method investees**, GAAP (ASC 230-10-45-16) permits an accounting policy election between two approaches, applied consistently:
+For **distributions received from equity method investees**, U.S. GAAP permits an accounting policy election between two approaches, applied consistently:
 
 - **Cumulative earnings approach:** Compare cumulative distributions received with the investor's cumulative equity in earnings. Distributions up to cumulative equity in earnings are presumed to be a return **on** investment (**operating** cash inflow); any excess is a return **of** investment (**investing** cash inflow).
 - **Nature of the distribution approach:** Evaluate each distribution based on the underlying activity of the investee that generated it (for example, a dividend from routine operations is **operating**, while a distribution from the sale of a major plant is **investing**). If the information needed to determine the nature of a specific distribution is not available, the investor defaults to the cumulative earnings approach for that investee.

@@ -127,7 +127,7 @@ On its balance sheet, Bear reports cash of \$50,500 in current assets, the \$40,
 
 <Picture name="plan" />
 
-The three-month test sets the outer limit of what may be a cash equivalent, but it does not force every qualifying investment into that line. Under ASC 230, each entity sets a **policy** for which short-term, highly liquid investments that meet the definition it treats as cash equivalents, and it discloses that policy. A company that buys and sells Treasury bills to earn a trading return might report all of them as short-term investments, while a company that parks spare cash in the same bills for a few weeks might report them as cash equivalents. A policy can narrow the category but never widen it: a certificate of deposit bought with six months to maturity is not a cash equivalent under any policy.
+The three-month test sets the outer limit of what may be a cash equivalent, but it does not force every qualifying investment into that line. Under U.S. GAAP, each entity sets a **policy** for which short-term, highly liquid investments that meet the definition it treats as cash equivalents, and it discloses that policy. A company that buys and sells Treasury bills to earn a trading return might report all of them as short-term investments, while a company that parks spare cash in the same bills for a few weeks might report them as cash equivalents. A policy can narrow the category but never widen it: a certificate of deposit bought with six months to maturity is not a cash equivalent under any policy.
 
 A change in the policy is a **change in accounting principle**. Like any voluntary change, it must be justified as preferable, and it is applied retrospectively: the financial statements for earlier years presented for comparison are restated, so that every year shows cash and cash equivalents on the same basis. If Grizzly Inc. decides in Year 2 to treat the 60-day commercial paper it has always reported as short-term investments as cash equivalents, it includes the paper in cash and cash equivalents at the end of both Year 1 and Year 2 in its comparative statements, restates its Year 1 statement of cash flows to match, and describes the change in the notes.
 
@@ -136,7 +136,7 @@ A change in the policy is a **change in accounting principle**. Like any volunta
 In Year 2, Polar Co. begins to treat as cash equivalents the Treasury bills it buys with three months or less to maturity, which it had always reported as short-term investments. The change is justified as preferable. How should Polar report the change in its comparative financial statements for Years 1 and 2?
 
 - [o] As a change in accounting principle, applied retrospectively
-  > The policy for which investments are treated as cash equivalents is an accounting principle, and ASC 230 requires a change in it to be made by restating the statements for earlier years presented, so both years use the same definition of cash and cash equivalents.
+  > The policy for which investments are treated as cash equivalents is an accounting principle, and U.S. GAAP requires a change in it to be made by restating the statements for earlier years presented, so both years use the same definition of cash and cash equivalents.
 - As a change in accounting principle, applied prospectively
   > This names the right kind of change but the wrong method. A change in the cash equivalents policy is made by restating the comparative statements, not only from Year 2 forward.
 - As a change in accounting estimate, applied prospectively
@@ -144,7 +144,7 @@ In Year 2, Polar Co. begins to treat as cash equivalents the Treasury bills it b
 - As a correction of an error in the previously issued Year 1 statements
   > The old policy was acceptable: GAAP lets each entity choose which qualifying investments to treat as cash equivalents. A move from one acceptable policy to another is not an error correction.
 
-Under ASC 230, each entity decides which short-term, highly liquid investments that meet the definition of cash equivalents it treats as cash equivalents, and it discloses that policy. A change in the policy is a change in accounting principle, made by restating the financial statements for earlier years presented. Polar restates its Year 1 balance sheet and statement of cash flows to include the qualifying Treasury bills in cash and cash equivalents, so both years are on the same basis, and it describes the change in the notes.
+Under U.S. GAAP, each entity decides which short-term, highly liquid investments that meet the definition of cash equivalents it treats as cash equivalents, and it discloses that policy. A change in the policy is a change in accounting principle, made by restating the financial statements for earlier years presented. Polar restates its Year 1 balance sheet and statement of cash flows to include the qualifying Treasury bills in cash and cash equivalents, so both years are on the same basis, and it describes the change in the notes.
 
 </MultipleChoice>
 
@@ -379,7 +379,7 @@ $$
 \text{Net receivables} = \text{Gross receivables} - \text{Allowance for credit losses}
 $$
 
-Expected sales returns are also estimated at the time of sale. Under ASC 606 that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-right-of-return) works an example.
+Expected sales returns are also estimated at the time of sale. Under the revenue recognition standard, that estimate reduces revenue and is recorded as a refund liability (with an asset for the right to recover the goods), not as part of the credit loss allowance. The [revenue recognition chapter](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-right-of-return) works an example.
 
 <MultipleChoice id="MCQ-FAR-00182">
 
@@ -402,7 +402,7 @@ Trade receivables are reported at amortized cost, here the amount billed, less t
 
 Two adjustments often appear alongside trade receivables: estimated sales returns and customer discounts.
 
-**Estimated sales returns (ASC 606).** When customers have a right to return goods, the seller estimates returns at the time of sale, reduces revenue, and records a **refund liability** (a current liability) along with a **return asset** (for the right to recover the returned goods, less any expected recovery costs). Suppose Bear Co. sells merchandise on account for \$100,000 (cost \$60,000) and estimates that 4% (\$4,000, costing \$2,400) will be returned in saleable condition:
+**Estimated sales returns.** When customers have a right to return goods, the seller estimates returns at the time of sale, reduces revenue, and records a **refund liability** (a current liability) along with a **return asset** (for the right to recover the returned goods, less any expected recovery costs). Suppose Bear Co. sells merchandise on account for \$100,000 (cost \$60,000) and estimates that 4% (\$4,000, costing \$2,400) will be returned in saleable condition:
 
 ```journal
 Dr. Accounts receivable[a]                   100,000
@@ -451,7 +451,7 @@ Dr. Sales discounts[cr]           200
 
 If the customer pays after 10 days, Bear debits Cash and credits Accounts receivable for \$10,000.
 
-**Net method.** Bear records the sale net of the 2% discount (\$9,800), which aligns with ASC 606 variable consideration when customers are expected to take the discount:
+**Net method.** Bear records the sale net of the 2% discount (\$9,800), which aligns with variable consideration under the revenue recognition standard when customers are expected to take the discount:
 
 ```journal
 At sale (net method)
@@ -536,7 +536,7 @@ Installment and deferred receivables from customers are current assets when thei
 
 ## The Allowance for Credit Losses (CECL) {/* #the-allowance-for-credit-losses-cecl */}
 
-U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model in ASC 326 for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
+U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
 
 <RealExample logos="jpmorgan-chase" title="The first quarter of CECL, and of the pandemic">
 
@@ -589,15 +589,15 @@ Most trade receivable questions use one of two approaches. The **percentage of r
 
 Both approaches estimate losses for pools of receivables that share risk characteristics, such as customer type, credit rating, or age. A receivable that no longer shares them, such as the balance of a customer that has filed for bankruptcy, is taken out of the pool and evaluated on its own: its allowance is the part of that balance the entity does not expect to collect. Leaving it in the pool as well would count its loss twice.
 
-:::note[Practical expedient for current receivables (ASU 2025-05)]
+:::note[Practical expedient for current receivables]
 
-For current accounts receivable and current contract assets that arise under ASC 606, any entity may elect a **practical expedient** to assume that current conditions at the balance sheet date do not change over the asset's remaining life. That removes the need for a macroeconomic forecast, though the entity must still adjust historical loss rates for current conditions, such as a customer known to be in financial distress.
+Under FASB's 2025 guidance for short-term receivables, any entity may elect a **practical expedient** for current accounts receivable and current contract assets arising from revenue contracts with customers: it may assume that current conditions at the balance sheet date do not change over the asset's remaining life. That removes the need for a macroeconomic forecast, though the entity must still adjust historical loss rates for current conditions, such as a customer known to be in financial distress.
 
 An entity **other than a public business entity** (a private company or not-for-profit entity) that elects the practical expedient may also make an **accounting policy election** to consider cash collected after the balance sheet date through a date on or before the date the financial statements are available to be issued: balances collected by that cutoff date need no allowance. The subsequent-collections election is available **only** if the entity also elects the practical expedient.
 
 **Required disclosures.** An entity that elects the practical expedient discloses that policy election. A non-PBE that also elects to consider subsequent collections discloses both elections and the **cutoff date** through which subsequent collections were considered (a date on or before the financial statements are available to be issued).
 
-**Worked comparison (PBE vs. non-PBE).** At December 31, Year 2, a company has \$200,000 of current ASC 606 trade accounts receivable and a 3% expected loss rate based on historical experience adjusted for December 31 current conditions. Between January 1 and February 20, Year 3 (the date the statements are available to be issued), customers pay \$140,000 of those year-end receivables, leaving \$60,000 uncollected:
+**Worked comparison (PBE vs. non-PBE).** At December 31, Year 2, a company has \$200,000 of current trade accounts receivable from customer contracts and a 3% expected loss rate based on historical experience adjusted for December 31 current conditions. Between January 1 and February 20, Year 3 (the date the statements are available to be issued), customers pay \$140,000 of those year-end receivables, leaving \$60,000 uncollected:
 
 - **Public business entity (practical expedient only):** May assume December 31 conditions persist, but cannot reduce the allowance for subsequent collections. Required allowance = 3% × \$200,000 = **\$6,000**.
 - **Non-PBE (practical expedient + subsequent-collections election, cutoff February 20, Year 3):** No allowance is needed on the \$140,000 collected by February 20. Required allowance = 3% × \$60,000 = **\$1,800**.
@@ -828,7 +828,7 @@ Dr. Notes receivable[a] 50,000
     Cr. Discount on notes receivable[ca] 7,133
 ```
 
-The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, ASC 606 lets the seller skip this discounting as a practical expedient. Long-term notes receivable are financial assets carried at amortized cost subject to the CECL model (ASC 326); because they are not current ASC 606 accounts receivable or contract assets, they are **ineligible** for the ASU 2025-05 practical expedient and non-PBE subsequent-collections election.
+The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, the revenue recognition standard lets the seller skip this discounting as a practical expedient. Long-term notes receivable are financial assets carried at amortized cost subject to the CECL model; because they are not current trade accounts receivable or contract assets from customer revenue contracts, they are **ineligible** for the 2025 FASB short-term receivable practical expedient and non-PBE subsequent-collections election.
 
 ```drawing
 # The note grows to its face amount
@@ -1054,7 +1054,7 @@ Grizzly records the note at the \$50,000 cash price, with a \$16,550 discount. I
 
 Companies also raise cash from receivables before customers pay. The accounting question is always the same: did the company **sell** the receivables, or did it **borrow** using them as collateral?
 
-Under ASC 860, a transfer is a **sale** only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor (beyond the reach of its creditors, even in bankruptcy), the transferee has the right to pledge or exchange them, and the transferor does not keep effective control (for example, through an agreement to repurchase them). If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is recorded as a liability.
+Under U.S. GAAP for transfers of financial assets, a transfer is a **sale** only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor (beyond the reach of its creditors, even in bankruptcy), the transferee has the right to pledge or exchange them, and the transferor does not keep effective control (for example, through an agreement to repurchase them). If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is recorded as a liability.
 
 ```drawing
 # Three yeses make it a sale
@@ -1117,7 +1117,7 @@ Dr. Interest expense[x]                300
 
 <Picture name="factor-buys" />
 
-In **factoring**, the company transfers receivables to a finance company (the factor). In a factoring **without recourse**, the factor bears the credit risk. In a factoring **with recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse can still be a sale if all three ASC 860 control conditions are met. The seller then records the recourse obligation as a liability at fair value, which increases the loss on the sale.
+In **factoring**, the company transfers receivables to a finance company (the factor). In a factoring **without recourse**, the factor bears the credit risk. In a factoring **with recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse can still be a sale if all three control conditions are met. The seller then records the recourse obligation as a liability at fair value, which increases the loss on the sale.
 
 Bear Co. factors \$120,000 of receivables without recourse (assuming no existing allowance on those accounts). The factor charges a 2% fee (\$2,400) and holds back 5% (\$6,000) to cover returns and allowances, which it will pay Bear once the accounts are settled:
 
@@ -1174,7 +1174,7 @@ Dr. Sales returns and allowances[cr]  1,800
     Cr. Due from factor[a]                6,000
 ```
 
-**Failed sale (secured borrowing).** If the transfer fails any ASC 860 sale condition (for example, Bear is obligated to repurchase the receivables), Bear keeps the receivables on its balance sheet, records no loss on sale, and recognizes a secured borrowing liability for the cash received (amortizing the \$2,400 financing cost to interest expense over the borrowing term, just like a discount on a note payable):
+**Failed sale (secured borrowing).** If the transfer fails any of the three sale conditions (for example, Bear is obligated to repurchase the receivables), Bear keeps the receivables on its balance sheet, records no loss on sale, and recognizes a secured borrowing liability for the cash received (amortizing the \$2,400 financing cost to interest expense over the borrowing term, just like a discount on a note payable):
 
 ```journal
 Failed sale (secured borrowing, net presentation)
@@ -1201,7 +1201,7 @@ Bear Co. transfers \$200,000 of trade receivables to a finance company for cash.
 - The finance company holds back 5% of the price to cover sales returns
   > A holdback for returns and allowances is common in a sale, and Bear records it as a receivable from the factor. It does not affect whether control has passed.
 
-Under ASC 860, a transfer is a sale only if the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control. A repurchase agreement keeps effective control with Bear, so Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.
+Under U.S. GAAP, a transfer is a sale only if the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control. A repurchase agreement keeps effective control with Bear, so Bear leaves the receivables on its balance sheet, records the cash received as a liability, and treats the finance company's charges as interest.
 
 </MultipleChoice>
 

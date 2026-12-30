@@ -48,7 +48,7 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 
 ### Reconciling Restricted Cash to the Balance Sheet {/* #reconciling-restricted-cash-to-the-balance-sheet */}
 
-When cash, cash equivalents, and restricted cash appear on more than one line of the balance sheet, ASC 230-10-50-8 (ASU 2016-18) requires a reconciliation tying those balance sheet lines to the beginning and ending totals on the statement of cash flows, either on the face of the statement or in the notes. For example, suppose Kodiak Corp. reports unrestricted cash and cash equivalents, current restricted cash (held in an escrow account for next year's debt service), and noncurrent restricted cash (held as collateral for a multi-year lease) on three separate lines of its balance sheet:
+When cash, cash equivalents, and restricted cash appear on more than one line of the balance sheet, GAAP requires a reconciliation tying those balance sheet lines to the beginning and ending totals on the statement of cash flows, either on the face of the statement or in the notes. For example, suppose Kodiak Corp. reports unrestricted cash and cash equivalents, current restricted cash (held in an escrow account for next year's debt service), and noncurrent restricted cash (held as collateral for a multi-year lease) on three separate lines of its balance sheet:
 
 ```statement
 Kodiak Corp.
@@ -205,9 +205,9 @@ A few classifications run against intuition, and they are tested constantly:
 | Principal paid on a note to a supplier of inventory, short-term or long-term | Operating | It pays for goods bought to sell |
 | Insurance proceeds | Based on the nature of the loss | Operating for an inventory loss; investing for destroyed PP&E |
 | Settling a lawsuit, giving to charity, or refunding customers | Operating | Neither an investing nor a financing activity |
-| Crypto assets received from customers as payment and sold nearly immediately | Operating | Under ASU 2023-08, the sale proceeds are in substance collections from customers |
+| Crypto assets received from customers as payment and sold nearly immediately | Operating | The sale proceeds are in substance collections from customers |
 | Bank overdrafts (not offset against an unrestricted balance at the same bank) | Financing | In substance a short-term bank borrowing |
-| Cash paid to tax authorities for shares withheld to cover employees' taxes on share-based awards | Financing | Treated like a share repurchase under ASC 230-10-45-15(f) |
+| Cash paid to tax authorities for shares withheld to cover employees' taxes on share-based awards | Financing | Treated like a share repurchase under GAAP |
 
 The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Corp. debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
 
@@ -627,7 +627,7 @@ Three noncash items show up frequently in indirect-method questions and catch ca
 
 - **Credit loss expense and gross vs. net accounts receivable.** Credit loss expense reduces net income without using cash. If the operating section uses the change in **gross** accounts receivable, credit loss expense is added back as a noncash expense, and gross accounts receivable must also be adjusted for actual write-offs (which lowered gross receivables without bringing in cash). Most statements instead use the change in **net** accounts receivable (gross accounts receivable minus the allowance for credit losses). Because credit loss expense already reduced net accounts receivable, using the change in net accounts receivable automatically captures both credit loss expense and write-offs, so credit loss expense is **not** added back separately (adding it back while using net receivables would double-count it).
 - **Bond discount and premium amortization.** For a borrower, amortizing a bond discount (or debt issue costs) increases interest expense without using cash, so it is **added back** to net income. Amortizing a bond premium decreases interest expense without bringing in cash, so it is **subtracted** from net income. For an investor holding bonds, the signs reverse: discount amortization raised interest income without cash (subtract), and premium amortization reduced interest income without cash (add back).
-- **Stock-based compensation.** Stock-based compensation expense reduces net income without using cash, so it is **added back** to net income in operating activities. If the employer later withholds shares on vesting and pays cash to tax authorities to cover employees' income tax withholding, that cash payment is reported as a **financing outflow**, like a share repurchase (ASC 230-10-45-15(f)).
+- **Stock-based compensation.** Stock-based compensation expense reduces net income without using cash, so it is **added back** to net income in operating activities. If the employer later withholds shares on vesting and pays cash to tax authorities to cover employees' income tax withholding, that cash payment is reported as a **financing outflow**, like a share repurchase.
 
 ### Payables for Equipment {/* #payables-for-equipment */}
 
@@ -817,7 +817,7 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 | Cash and cash equivalents, beginning of year | 84,000 |
 | **Cash and cash equivalents, end of year** | **\$180,000** |
 
-Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. When an entity holds cash denominated in foreign currencies, the **effect of exchange rate changes on cash, cash equivalents, and restricted cash** is reported as a separate line between the three sections and the net change in cash, so beginning and ending balances reconcile cleanly (ASC 830-230-45-1). For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
+Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. When an entity holds cash denominated in foreign currencies, the **effect of exchange rate changes on cash, cash equivalents, and restricted cash** is reported as a separate line between the three sections and the net change in cash, so beginning and ending balances reconcile cleanly. For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
 
 However many lines it has, the statement comes down to three totals, which explain the whole change in cash:
 
@@ -862,7 +862,7 @@ Under the indirect method, the \$6,000 loss is added back to net income because 
 
 <Picture name="calendar" />
 
-Gross reporting is the rule, but ASC 230 allows two exceptions, for items whose gross flows would tell readers little. First, receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their maturities are short, which means an **original maturity of three months or less**. Amounts due on demand count as having a maturity of three months or less. Second, an entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.
+Gross reporting is the rule, but GAAP allows two exceptions, for items whose gross flows would tell readers little. First, receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their maturities are short, which means an **original maturity of three months or less**. Amounts due on demand count as having a maturity of three months or less. Second, an entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.
 
 The three-month cutoff is the same one that defines cash equivalents. Equipment, longer-term investments, and longer-term debt never qualify, however large their volume.
 
@@ -1153,11 +1153,11 @@ Coca-Cola's retained earnings, which it calls reinvested earnings, went from \$7
 
 <Picture name="bond" />
 
-Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. To find cash paid for interest, start with interest expense, remove the noncash part (subtract amortization of a bond discount, add amortization of a premium), and adjust for the change in interest payable (subtract an increase, add a decrease). Interest that was capitalized into the cost of an asset is left out of the disclosure, because the cash paid for it is part of the asset's cost, an investing outflow. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
+Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. To find cash paid for interest, start with interest expense, remove the noncash part (subtract amortization of a bond discount, add amortization of a premium), and adjust for the change in interest payable (subtract an increase, add a decrease). Interest that was capitalized into the cost of an asset is left out of the disclosure, because the cash paid for it is part of the asset's cost, an investing outflow. Under FASB's income tax disclosure update, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
 
 <Picture name="stock-for-warehouse" />
 
-**Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, obtaining right-of-use (ROU) assets in exchange for new operating lease liabilities (required as supplemental noncash information under ASC 842-20-50-4(g)), issuing stock for land or other assets, and exchanging one noncash asset for another.
+**Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, obtaining right-of-use (ROU) assets in exchange for new operating lease liabilities (required as supplemental noncash lease information), issuing stock for land or other assets, and exchanging one noncash asset for another.
 
 Grizzly Inc. acquires land valued at \$200,000 by issuing 10,000 shares of \$1 par common stock:
 

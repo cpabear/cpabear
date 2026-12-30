@@ -9,7 +9,7 @@ description: "Governmental accounting for FAR: funds, modified accrual, measurem
 
 State and local governments, such as cities, counties, school districts, and special-purpose districts like water authorities, follow standards set by the **Governmental Accounting Standards Board (GASB)**, not the Financial Accounting Standards Board (FASB). Government-owned hospitals and public universities follow GASB too. Governments report for a different reason than businesses do. Instead of measuring profit, governmental reporting demonstrates **accountability**: it shows that public money was raised and spent in line with laws, budgets, and donor or grantor restrictions. FAR tests two foundational ideas, the **measurement focus and basis of accounting** used in each kind of statement and the choice of the right **fund** for an activity, and this chapter covers both. Budgetary accounting, encumbrances, fund balance classifications, and the full reporting model are tested in BAR.
 
-The FAR references for this topic are the GASB Codification, the GASB Statements, and, starting with the 2027 blueprint, the Statements and Interpretations of the National Council on Governmental Accounting (NCGA). The NCGA was GASB's predecessor, and its pronouncements remain in effect unless GASB has superseded them. NCGA Statement 1, for example, set out the basic principles of fund accounting, and NCGA Interpretation 3 is the source of the 60-day rule for property tax revenue discussed below.
+The FAR references for this topic are the GASB Codification, GASB pronouncements, and, starting with the 2027 blueprint, the pronouncements of the National Council on Governmental Accounting (NCGA). The NCGA was GASB's predecessor, and its guidance remains in effect unless GASB has superseded it: its original pronouncements set out the basic principles of fund accounting and established the 60-day rule for property tax revenue discussed below.
 
 ## Fund Accounting {/* #fund-accounting */}
 
@@ -200,7 +200,7 @@ The government-wide statements use the economic resources focus and the accrual 
 
 <Picture name="hammock" />
 
-The when-due rule for bond principal and interest is one case of a broader principle (GASB Interpretation 6). A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources, and a government is normally expected to use those resources for liabilities that have **matured**, meaning they have come due for payment. The same rule therefore covers **claims and judgments**, **compensated absences** such as unused vacation, and similar long-term obligations. The fund reports what came due during the year, including any amount due but still unpaid at year-end, such as vacation pay owed to an employee who retired in December. The rest waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole obligation as an expense and a liability when it is incurred.
+The when-due rule for bond principal and interest is one case of a broader GASB principle. A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources, and a government is normally expected to use those resources for liabilities that have **matured**, meaning they have come due for payment. The same rule therefore covers **claims and judgments**, **compensated absences** such as unused vacation, and similar long-term obligations. The fund reports what came due during the year, including any amount due but still unpaid at year-end, such as vacation pay owed to an employee who retired in December. The rest waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole obligation as an expense and a liability when it is incurred.
 
 Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, in three yearly installments of \$300,000, the first due and paid in December, Year 1. The General Fund reports a \$300,000 expenditure for Year 1 and no liability. Governmental activities report a \$900,000 expense and a \$600,000 liability at year-end.
 
@@ -454,7 +454,7 @@ Because fiduciary resources belong to others, here the employees in the pension 
 
 ## Choosing the Right Fund {/* #choosing-the-right-fund */}
 
-A government should use the **General Fund** unless a law, contract, GASB standard, or sound financial administration calls for a separate fund. NCGA Statement 1 adds that it should establish only the minimum number of funds consistent with its legal and operating requirements. The exam often describes an activity and asks which fund records it:
+A government should use the **General Fund** unless a law, contract, GASB standard, or sound financial administration calls for a separate fund. NCGA guidance adds that it should establish only the minimum number of funds consistent with its legal and operating requirements. The exam often describes an activity and asks which fund records it:
 
 | Activity | Fund |
 |---|---|
@@ -471,7 +471,7 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 
 <Picture name="library-gift" />
 
-Two contrasts trip up candidates. A **permanent fund** holds the government's own resources, such as a donor's gift, when only the earnings may be spent, while a **private-purpose trust fund** holds resources in trust for others. Older materials often give a scholarship trust as the classic private-purpose trust, but under GASB 84 gifts a government receives come from voluntary nonexchange transactions, which are never fiduciary activities. A donated scholarship fund therefore goes in a governmental fund: a permanent fund when only the earnings may be spent, or a special revenue fund when the gift itself may be. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
+Two contrasts trip up candidates. A **permanent fund** holds the government's own resources, such as a donor's gift, when only the earnings may be spent, while a **private-purpose trust fund** holds resources in trust for others. Older materials often give a scholarship trust as the classic private-purpose trust, but under GASB fiduciary fund rules, gifts a government receives come from voluntary nonexchange transactions, which are never fiduciary activities. A donated scholarship fund therefore goes in a governmental fund: a permanent fund when only the earnings may be spent, or a special revenue fund when the gift itself may be. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
 
 For an activity that is not in the table, two questions narrow the choice to one of the three categories. After that, the fund's purpose decides:
 
@@ -507,13 +507,13 @@ A resident gives Bear City \$1,500,000 of investments. The gift agreement requir
 - General fund
   > The general fund reports resources that are not required to be reported in another fund. Resources legally restricted so that only their earnings may be spent belong in a permanent fund.
 - Private-purpose trust fund
-  > A private-purpose trust fund holds resources in trust for others. A gift the city receives comes from a voluntary nonexchange transaction, which GASB 84 never treats as a fiduciary activity, and the library is the city's own program.
+  > A private-purpose trust fund holds resources in trust for others. A gift the city receives comes from a voluntary nonexchange transaction, which GASB fiduciary fund rules never treat as a fiduciary activity, and the library is the city's own program.
 - Special revenue fund
   > A special revenue fund holds restricted resources that will be spent for the specified purpose. Here the principal may never be spent; only its earnings may.
 - [o] Permanent fund
   > The principal must be kept intact, and only the earnings may be spent, on a program of the city itself. That is what a permanent fund reports.
 
-Two questions sort out the fund: whose resources are they, and may the principal be spent? A gift the city receives is its own resource, so it goes in a governmental fund, never a fiduciary fund; GASB 84 excludes voluntary nonexchange transactions such as donations from fiduciary activities. When only the earnings may be spent, as here, that governmental fund is a permanent fund. Had the donor let the city spend the gift itself on library books, it would be a special revenue fund.
+Two questions sort out the fund: whose resources are they, and may the principal be spent? A gift the city receives is its own resource, so it goes in a governmental fund, never a fiduciary fund; GASB fiduciary fund rules exclude voluntary nonexchange transactions such as donations from fiduciary activities. When only the earnings may be spent, as here, that governmental fund is a permanent fund. Had the donor let the city spend the gift itself on library books, it would be a special revenue fund.
 
 </MultipleChoice>
 
@@ -661,7 +661,7 @@ In a governmental fund, the face amount of debt issued and any premium are other
 
 ## Looking Ahead to BAR {/* #looking-ahead-to-bar */}
 
-The BAR section builds on this foundation with budgetary accounting and encumbrances, fund balance classifications (nonspendable, restricted, committed, assigned, and unassigned), interfund activity, and the full financial reporting model, including the changes made by GASB Statement No. 103. Start with [Budgetary Accounting and Encumbrances](../../bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) and [Deriving Government-Wide Financial Statements](../../bar/governmental-transactions-and-items/deriving-government-wide-financial-statements.md).
+The BAR section builds on this foundation with budgetary accounting and encumbrances, fund balance classifications (nonspendable, restricted, committed, assigned, and unassigned), interfund activity, and the full financial reporting model, including GASB financial reporting model updates. Start with [Budgetary Accounting and Encumbrances](../../bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) and [Deriving Government-Wide Financial Statements](../../bar/governmental-transactions-and-items/deriving-government-wide-financial-statements.md).
 
 ## Review Questions {/* #review-questions */}
 
