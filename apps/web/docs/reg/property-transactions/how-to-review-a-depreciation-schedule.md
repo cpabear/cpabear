@@ -75,7 +75,7 @@ A schedule can also add up perfectly and still be wrong, because of what somebod
 ```drawing
 # What the law sets, and what people enter
 text: Two lists. The law sets the recovery period for each class, and there is no salvage value. Somebody enters the dates, the classes, the business-use percentages, and the elections.
-slide: reg/7.4/hook/4
+slide: reg/7.6/hook/4
 buckets h=220
 - ![law-books] The law sets
   - The years for each class
@@ -131,7 +131,7 @@ The error does not protect basis. Basis is reduced by the depreciation **allowed
 ```drawing
 # How many returns have the mistake?
 text: Panda's machine in two cases. If only the 2025 return left it out, Panda amends the 2025 return. If the 2024 and 2025 returns both left it out, Panda files Form 3115 with its 2026 return.
-slide: reg/7.4/older
+slide: reg/7.6/older
 buckets h=220
 - ![tax-return] Only 2025
   - Amend the 2025 return

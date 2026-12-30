@@ -185,6 +185,6 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
    for d in $(ls -dv videos/aud/*/); do [ -f "$d/captions.srt" ] || .venv/bin/python videos/narrate.py "$d" || break; done
    ```
 
-4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), FinCEN and Bittner (REG 2.2), Cohan, Ultramares, Kovel, Valero, and Osborne where they come up in REG, NVIDIA (REG 11.8), Ferelith (REG 10.6), NFL and AARP (REG 14.1), MAD (BAR 4.4), and JEDI (BAR 10.1).
+4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.5), FinCEN and Bittner (REG 2.2), Cohan, Ultramares, Kovel, Valero, and Osborne where they come up in REG, NVIDIA (REG 11.10), Ferelith (REG 10.6), NFL and AARP (REG 14.1), MAD (BAR 4.4), and JEDI (BAR 10.1).
 5. Render it again, since the voice changes its timing, and use that in place of the silent video.
 6. Commit its `captions.srt`, and take its number out of the lists above.

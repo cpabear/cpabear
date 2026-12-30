@@ -746,7 +746,7 @@ Line 18 is now \$220,000 + \$4,000 + \$18,000 - \$40,000 - \$12,000 = **\$190,00
 ```drawing
 # Moving items changes only page 1
 text: Ordinary business income and Schedule K, line 18, at three points. In the draft, they are $174,000 and $178,000. Once the gain, the contributions, and the Section 179 deduction are moved, ordinary business income is $208,000 and line 18 is still $178,000. Once the nondeductible items are taken out, they are $220,000 and $190,000.
-slide: reg/13.8/mone/6
+slide: reg/13.10/mone/6
 columns h=320 $
 - (legend) gray Ordinary business income
 - (legend) green Schedule K, line 18

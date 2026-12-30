@@ -506,7 +506,7 @@ In both penalties, the flat amount is a floor. It decides the penalty while the 
 ```drawing
 # A small fee still costs the flat amount
 text: Two lines that show the penalty for fees from $0 to $10,000. The §6694(a) penalty is $1,000 up to a fee of $2,000, and half of the fee above that. Marcus's $3,000 fee costs him $1,500. The §6694(b) penalty is $5,000 up to a fee of about $6,667, and 75% of the fee above that. Sarah's $10,000 fee costs her $7,500.
-slide: reg/1.3/flat/2
+slide: reg/1.4/flat/2
 chart h=640 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
 - line dark 0,5000 6667,5000 10000,7500 at=1100,6700 to=2100 ;; §6694(b): willful or reckless
 - line green 0,1000 2000,1000 10000,5000 at=5700,1200 to=7300 ;; §6694(a): unreasonable position

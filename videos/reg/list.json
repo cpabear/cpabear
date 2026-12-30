@@ -48,8 +48,22 @@
   },
   {
     "number": "1.3",
+    "title": "Conflicts, fees, records, and written advice",
+    "folder": "1-3-conflicts-fees-records-and-written-advice",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One week in a tax office, with a letter, a fee, a box of records, and a memo to judge",
+    "question": "",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising"
+    ]
+  },
+  {
+    "number": "1.4",
     "title": "Preparer penalties, line by line",
-    "folder": "1-3-preparer-penalties",
+    "folder": "1-4-preparer-penalties",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Table filled in: the fee, half or three quarters of it, the flat amount, the larger one circled",
@@ -64,9 +78,23 @@
     ]
   },
   {
-    "number": "1.4",
+    "number": "1.5",
+    "title": "Who counts as a preparer",
+    "folder": "1-5-who-counts-as-a-preparer",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Everyone who touched one return, sorted into signing, nonsigning, and neither, with the steps each one missed",
+    "question": "",
+    "chapter": "Ethics and Responsibilities in Tax Practice",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer",
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695"
+    ]
+  },
+  {
+    "number": "1.6",
     "title": "State boards: the license, the permit, and discipline",
-    "folder": "1-4-state-boards-license-permit-and-discipline",
+    "folder": "1-6-state-boards-license-permit-and-discipline",
     "type": "lesson",
     "minutes": 10,
     "visual": "State board, AICPA, and federal regulators in columns, with each power dropped into one",
@@ -82,9 +110,9 @@
     ]
   },
   {
-    "number": "1.5",
+    "number": "1.7",
     "title": "From audit to court",
-    "folder": "1-5-irs-audit-to-tax-court",
+    "folder": "1-7-irs-audit-to-tax-court",
     "type": "lesson",
     "minutes": 10,
     "visual": "Hand-drawn road from the first letter to the courts, forking at pay first or petition",
@@ -99,9 +127,9 @@
     ]
   },
   {
-    "number": "1.6",
+    "number": "1.8",
     "title": "How long the IRS has: three years, six years, or forever",
-    "folder": "1-6-statute-of-limitations-on-assessment",
+    "folder": "1-8-statute-of-limitations-on-assessment",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Timeline from the filing date, stretched when the 25% test is met",
@@ -286,8 +314,22 @@
   },
   {
     "number": "3.3",
+    "title": "Who is bound? Six cases",
+    "folder": "3-3-who-is-bound-six-cases",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "The same triangle six times, with a line to whoever owes the money",
+    "question": "",
+    "chapter": "Agency",
+    "sources": [
+      "/textbook/reg/business-law/agency#liability-to-third-parties",
+      "/textbook/reg/business-law/agency#torts"
+    ]
+  },
+  {
+    "number": "3.4",
     "title": "Offer and acceptance, by mail",
-    "folder": "3-3-offer-and-acceptance-by-mail",
+    "folder": "3-4-offer-and-acceptance-by-mail",
     "type": "lesson",
     "minutes": 9,
     "visual": "Timeline of letters crossing: each marked when sent and when received",
@@ -300,9 +342,9 @@
     ]
   },
   {
-    "number": "3.4",
+    "number": "3.5",
     "title": "Consideration: settling a debt for less",
-    "folder": "3-4-consideration-and-settling-a-debt",
+    "folder": "3-5-consideration-and-settling-a-debt",
     "type": "lesson",
     "minutes": 10,
     "visual": "A balance scale: what each side gives up, for a debt in dispute and one that is not",
@@ -314,9 +356,9 @@
     ]
   },
   {
-    "number": "3.5",
+    "number": "3.6",
     "title": "Void, voidable, or not in writing",
-    "folder": "3-5-void-voidable-or-not-in-writing",
+    "folder": "3-6-void-voidable-or-not-in-writing",
     "type": "lesson",
     "minutes": 10,
     "visual": "One contract document stamped void, voidable, or unenforceable as the facts change",
@@ -331,9 +373,23 @@
     ]
   },
   {
-    "number": "3.6",
+    "number": "3.7",
+    "title": "Strangers with rights in the contract",
+    "folder": "3-7-strangers-with-rights-in-the-contract",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two names on a contract, and a third person who steps in from outside",
+    "question": "",
+    "chapter": "Contracts",
+    "sources": [
+      "/textbook/reg/business-law/contracts#the-parol-evidence-rule",
+      "/textbook/reg/business-law/contracts#third-party-rights"
+    ]
+  },
+  {
+    "number": "3.8",
     "title": "When a contract is finished: performance and discharge",
-    "folder": "3-6-contract-performance-and-discharge",
+    "folder": "3-8-contract-performance-and-discharge",
     "type": "lesson",
     "minutes": 10,
     "visual": "Questions in order, Yes or No, from full performance to impossibility",
@@ -346,9 +402,9 @@
     ]
   },
   {
-    "number": "3.7",
+    "number": "3.9",
     "title": "A builder walks away: breach and damages",
-    "folder": "3-7-breach-of-contract-and-damages",
+    "folder": "3-9-breach-of-contract-and-damages",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Bridge from the contract price to the damages, one cost or saving at a time",
@@ -361,9 +417,9 @@
     ]
   },
   {
-    "number": "3.8",
+    "number": "3.10",
     "title": "Goods change the rules: firm offers and the battle of the forms",
-    "folder": "3-8-ucc-firm-offers-and-the-battle-of-the-forms",
+    "folder": "3-10-ucc-firm-offers-and-the-battle-of-the-forms",
     "type": "lesson",
     "minutes": 10,
     "visual": "Purchase order and invoice side by side, with the terms that clash marked",
@@ -378,9 +434,9 @@
     ]
   },
   {
-    "number": "3.9",
+    "number": "3.11",
     "title": "Who bears the loss when the goods burn",
-    "folder": "3-9-risk-of-loss-when-the-goods-burn",
+    "folder": "3-11-risk-of-loss-when-the-goods-burn",
     "type": "lesson",
     "minutes": 9,
     "visual": "A truck on a road from seller to buyer, with the point where the risk passes",
@@ -393,9 +449,9 @@
     ]
   },
   {
-    "number": "3.10",
+    "number": "3.12",
     "title": "Warranties and remedies: covering the loss",
-    "folder": "3-10-ucc-warranties-and-cover-damages",
+    "folder": "3-12-ucc-warranties-and-cover-damages",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Bar in parts: contract price, cover price, and the gap the seller pays",
@@ -407,6 +463,20 @@
       "/textbook/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-merchantability",
       "/textbook/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose",
       "/textbook/reg/business-law/sales-article-of-the-ucc#buyers-remedies"
+    ]
+  },
+  {
+    "number": "3.13",
+    "title": "What a seller or a buyer can do about a breach",
+    "folder": "3-13-what-a-seller-or-a-buyer-can-do-about-a-breach",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One order that goes wrong at four moments, with the remedies open at each",
+    "question": "",
+    "chapter": "Sales Article of the UCC",
+    "sources": [
+      "/textbook/reg/business-law/sales-article-of-the-ucc#sellers-remedies",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance"
     ]
   },
   {
@@ -689,8 +759,22 @@
   },
   {
     "number": "6.7",
+    "title": "Three years of capital losses",
+    "folder": "6-7-three-years-of-capital-losses",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two columns, short and long, netted three years in a row, with what is left carried on",
+    "question": "",
+    "chapter": "Gains and Losses",
+    "sources": [
+      "/textbook/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock",
+      "/textbook/reg/property-transactions/gains-and-losses#nonbusiness-bad-debts"
+    ]
+  },
+  {
+    "number": "6.8",
     "title": "Selling a home",
-    "folder": "6-7-selling-a-home",
+    "folder": "6-8-selling-a-home",
     "type": "worked problem",
     "minutes": 10,
     "visual": "The gain as a bar in parts: excluded, taxed at up to 25%, and taxed as capital gain",
@@ -702,9 +786,9 @@
     ]
   },
   {
-    "number": "6.8",
+    "number": "6.9",
     "title": "Losses that never count: relatives, personal property, and hobbies",
-    "folder": "6-8-losses-that-never-count",
+    "folder": "6-9-losses-that-never-count",
     "type": "worked problem",
     "minutes": 10,
     "visual": "A sister's sale to her brother, then his sale, on one price line, with the lost loss shaded",
@@ -754,8 +838,22 @@
   },
   {
     "number": "7.3",
+    "title": "When fourth-quarter purchases change the year",
+    "folder": "7-3-when-fourth-quarter-purchases-change-the-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A year of purchases on a timeline, with the last quarter weighed against the rest",
+    "question": "",
+    "chapter": "Cost Recovery, Depreciation, and Amortization",
+    "sources": [
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-alternative-depreciation-system"
+    ]
+  },
+  {
+    "number": "7.4",
     "title": "A car used for work and for home",
-    "folder": "7-3-vehicles-business-use-and-recapture",
+    "folder": "7-4-vehicles-business-use-and-recapture",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Chart of business use by year against the 50% line, with recapture where it falls below",
@@ -768,9 +866,23 @@
     ]
   },
   {
-    "number": "7.4",
+    "number": "7.5",
+    "title": "Amortize it over 15 years, or not at all",
+    "folder": "7-5-amortize-it-over-15-years-or-not-at-all",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "What one buyer paid for a business, item by item, with the years each one takes",
+    "question": "",
+    "chapter": "Cost Recovery, Depreciation, and Amortization",
+    "sources": [
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles",
+      "/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures"
+    ]
+  },
+  {
+    "number": "7.6",
     "title": "Simulation: review a depreciation schedule",
-    "folder": "7-4-review-a-depreciation-schedule",
+    "folder": "7-6-review-a-depreciation-schedule",
     "type": "simulation",
     "minutes": 11,
     "visual": "The exam view, exhibits first",
@@ -780,6 +892,20 @@
       "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule",
       "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years",
       "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist"
+    ]
+  },
+  {
+    "number": "7.7",
+    "title": "Clear the messages on a depreciation schedule",
+    "folder": "7-7-clear-the-messages-on-a-depreciation-schedule",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A schedule beside its invoices, with each message pinned to a line and cleared",
+    "question": "",
+    "chapter": "Review Exercise: Depreciation Schedule",
+    "sources": [
+      "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software",
+      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years"
     ]
   },
   {
@@ -1071,6 +1197,34 @@
     ]
   },
   {
+    "number": "9.10",
+    "title": "When losses are bigger than income",
+    "folder": "9-10-when-losses-are-bigger-than-income",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One big loss, with what this year may use and what moves on to the next",
+    "question": "",
+    "chapter": "Loss Limitations",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/loss-limitations#computing-an-individuals-nol",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l"
+    ]
+  },
+  {
+    "number": "9.11",
+    "title": "Vacation homes and hobbies",
+    "folder": "9-11-vacation-homes-and-hobbies",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A calendar of rented and personal days, and the expenses in the order that they come off",
+    "question": "",
+    "chapter": "Loss Limitations",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year",
+      "/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183"
+    ]
+  },
+  {
     "number": "10.1",
     "title": "How the tax is stacked",
     "folder": "10-1-how-the-tax-is-stacked",
@@ -1168,6 +1322,34 @@
     ]
   },
   {
+    "number": "10.7",
+    "title": "Match the return to its W-2s and 1099s",
+    "folder": "10-7-match-the-return-to-its-w-2s-and-1099s",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A stack of forms, with a line from each box to its line on the return",
+    "question": "",
+    "chapter": "How to Review Form 1040",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match",
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b"
+    ]
+  },
+  {
+    "number": "10.8",
+    "title": "Check the losses on a draft return",
+    "folder": "10-8-check-the-losses-on-a-draft-return",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A draft return whose losses are crossed out and put right, one by one",
+    "question": "",
+    "chapter": "Review Exercise: Form 1040",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/reviewing-form-1040#exercise-2-avery-losses",
+      "/textbook/reg/taxation-of-individuals/reviewing-form-1040#review-checklist"
+    ]
+  },
+  {
     "number": "11.1",
     "title": "Permanent or temporary",
     "folder": "11-1-permanent-or-temporary-book-tax-differences",
@@ -1183,8 +1365,22 @@
   },
   {
     "number": "11.2",
+    "title": "Differences that take a second look",
+    "folder": "11-2-differences-that-take-a-second-look",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Four accounts, each with a book side and a tax side that meet or never do",
+    "question": "",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/book-tax-differences#stock-options",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#equity-method-investments"
+    ]
+  },
+  {
+    "number": "11.3",
     "title": "From book income to taxable income: Schedule M-1",
-    "folder": "11-2-book-income-to-taxable-income-schedule-m-1",
+    "folder": "11-3-book-income-to-taxable-income-schedule-m-1",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Bridge from net income per books to taxable income, one line of Schedule M-1 at a time",
@@ -1199,9 +1395,23 @@
     ]
   },
   {
-    "number": "11.3",
+    "number": "11.4",
+    "title": "Find the differences in a trial balance",
+    "folder": "11-4-find-the-differences-in-a-trial-balance",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A trial balance read line by line, with the support that decides each one",
+    "question": "",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#temporary-differences"
+    ]
+  },
+  {
+    "number": "11.5",
     "title": "Simulation: review a draft Schedule M-1",
-    "folder": "11-3-review-a-draft-schedule-m-1",
+    "folder": "11-5-review-a-draft-schedule-m-1",
     "type": "simulation",
     "minutes": 11,
     "visual": "The exam view, exhibits first",
@@ -1213,9 +1423,9 @@
     ]
   },
   {
-    "number": "11.4",
+    "number": "11.6",
     "title": "A corporation's gifts: the floor and the cap",
-    "folder": "11-4-corporate-charitable-contributions",
+    "folder": "11-6-corporate-charitable-contributions",
     "type": "worked problem",
     "minutes": 10,
     "visual": "One gift as a bar between two lines, the 1% floor and the 10% cap",
@@ -1227,9 +1437,9 @@
     ]
   },
   {
-    "number": "11.5",
+    "number": "11.7",
     "title": "The dividends-received deduction",
-    "folder": "11-5-dividends-received-deduction",
+    "folder": "11-7-dividends-received-deduction",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Three corporations in a chain, with ownership on each link, then three cases in a table",
@@ -1242,9 +1452,9 @@
     ]
   },
   {
-    "number": "11.6",
+    "number": "11.8",
     "title": "NOLs, capital losses, and the order of the limits",
-    "folder": "11-6-nols-capital-losses-and-the-order-of-the-limits",
+    "folder": "11-8-nols-capital-losses-and-the-order-of-the-limits",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Step strip of the order, over a table that fills one deduction at a time",
@@ -1258,9 +1468,9 @@
     ]
   },
   {
-    "number": "11.7",
+    "number": "11.9",
     "title": "Pay, bad debts, and the interest limit",
-    "folder": "11-7-corporate-pay-bad-debts-and-interest",
+    "folder": "11-9-corporate-pay-bad-debts-and-interest",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Income statement as a document, with three expenses marked and cut to what the tax law allows",
@@ -1273,9 +1483,9 @@
     ]
   },
   {
-    "number": "11.8",
+    "number": "11.10",
     "title": "The corporation's tax, credits, and payments",
-    "folder": "11-8-corporate-tax-credits-and-payments",
+    "folder": "11-10-corporate-tax-credits-and-payments",
     "type": "worked problem",
     "minutes": 12,
     "visual": "Bridge from the 21% tax through credits and four payments to the balance due",
@@ -1373,8 +1583,22 @@
   },
   {
     "number": "12.6",
+    "title": "When partnership debt changes a partner's basis",
+    "folder": "12-6-when-partnership-debt-changes-a-partners-basis",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One stack of debt, cut into new shares each time that something changes",
+    "question": "",
+    "chapter": "Limited Partnership",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/limited-partnership#basis-and-liabilities",
+      "/textbook/reg/taxation-of-entities/general-partnership#partners-tax-basis-outside-basis"
+    ]
+  },
+  {
+    "number": "12.7",
     "title": "Simulation: review a draft Form 1065",
-    "folder": "12-6-review-a-draft-form-1065",
+    "folder": "12-7-review-a-draft-form-1065",
     "type": "simulation",
     "minutes": 12,
     "visual": "The exam view, exhibits first",
@@ -1387,9 +1611,23 @@
     ]
   },
   {
-    "number": "12.7",
+    "number": "12.8",
+    "title": "Clear the messages on a draft Form 1065",
+    "folder": "12-8-clear-the-messages-on-a-draft-form-1065",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A draft Form 1065 with a message pinned to each line, and the paper that clears it",
+    "question": "",
+    "chapter": "Review Exercise: Forms 1120-S and 1065",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#exercise-2-grizzly-partners-form-1065",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message"
+    ]
+  },
+  {
+    "number": "12.9",
     "title": "How an LLC is taxed",
-    "folder": "12-7-how-an-llc-is-taxed",
+    "folder": "12-9-how-an-llc-is-taxed",
     "type": "lesson",
     "minutes": 10,
     "visual": "Decision tree from the number of members to the return that gets filed",
@@ -1452,8 +1690,22 @@
   },
   {
     "number": "13.4",
+    "title": "Separately stated or not? Twenty items",
+    "folder": "13-4-separately-stated-or-not-twenty-items",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Twenty cards dropped into two trays, for an S corporation and for a partnership",
+    "question": "",
+    "chapter": "Review Exercise: Forms 1120-S and 1065",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#interest-expense-business-or-investment"
+    ]
+  },
+  {
+    "number": "13.5",
     "title": "Stock basis, in order",
-    "folder": "13-4-s-corporation-stock-basis-in-order",
+    "folder": "13-5-s-corporation-stock-basis-in-order",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Bridge from opening to closing stock basis, with the order numbered along the top",
@@ -1465,9 +1717,9 @@
     ]
   },
   {
-    "number": "13.5",
+    "number": "13.6",
     "title": "Lending to your own S corporation: debt basis",
-    "folder": "13-5-s-corporation-debt-basis",
+    "folder": "13-6-s-corporation-debt-basis",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Two tanks, stock and debt, that a loss drains in order and income refills in reverse",
@@ -1482,9 +1734,23 @@
     ]
   },
   {
-    "number": "13.6",
+    "number": "13.7",
+    "title": "A shareholder's basis over three years",
+    "folder": "13-7-a-shareholders-basis-over-three-years",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two accounts side by side, stock and debt, over three years",
+    "question": "",
+    "chapter": "S Corporation",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis",
+      "/textbook/reg/taxation-of-entities/s-corporation#repayment-of-a-shareholder-loan-with-reduced-basis"
+    ]
+  },
+  {
+    "number": "13.8",
     "title": "The accumulated adjustments account and distributions",
-    "folder": "13-6-accumulated-adjustments-account-and-distributions",
+    "folder": "13-8-accumulated-adjustments-account-and-distributions",
     "type": "worked problem",
     "minutes": 10,
     "visual": "One distribution poured down through four layers, each with its own tax result",
@@ -1497,9 +1763,9 @@
     ]
   },
   {
-    "number": "13.7",
+    "number": "13.9",
     "title": "Salary, benefits, or distribution",
-    "folder": "13-7-s-corporation-salary-benefits-or-distribution",
+    "folder": "13-9-s-corporation-salary-benefits-or-distribution",
     "type": "lesson",
     "minutes": 11,
     "visual": "The same $100,000 paid to an owner two ways, as bars with the payroll tax marked",
@@ -1513,9 +1779,9 @@
     ]
   },
   {
-    "number": "13.8",
+    "number": "13.10",
     "title": "Clear the messages on a draft Form 1120-S",
-    "folder": "13-8-clear-the-messages-on-a-draft-form-1120-s",
+    "folder": "13-10-clear-the-messages-on-a-draft-form-1120-s",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Draft return as a document, with each software message pinned to a line and cleared",

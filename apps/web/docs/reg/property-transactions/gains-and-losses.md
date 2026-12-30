@@ -451,7 +451,7 @@ A tenant who lives in a house for 2 years, then buys it, moves out, and sells it
 ```drawing
 # The two years can be different years
 text: A timeline of the 5 years before the sale. The seller lives in the house as a tenant for 2 of them, from the end of year 1 to the end of year 3, then buys it, moves out, and owns it for the last 2.
-slide: reg/6.7/tests/4
+slide: reg/6.8/tests/4
 timeline 0..5 pad=110
 - 0 5 years before
 - 1 Rents it ;; Moves in
@@ -522,7 +522,7 @@ Time after the owner moves out does not count if it falls within the 5 years bef
 ```drawing
 # The years before it was their home are taxed
 text: A timeline of the 8 years that Hana and Theo owned the house. For the first 4, from January 2019, it was a vacation home. From January 2023 until the sale in December 2026, it was their home. So 4 of 8 years, or half of the gain, is taxed.
-slide: reg/6.7/before/2
+slide: reg/6.8/before/2
 timeline 0..8 pad=110
 - 0 January 2019 ;; They buy it
 - 4 January 2023 ;; They move in
@@ -632,7 +632,7 @@ A loss on a sale or exchange between **related parties** is disallowed. Related 
 ```drawing
 # Up, down, and to the side, but no farther
 text: A family tree around the seller. In green, the seller's related parties: parents and grandparents, brothers and sisters, a spouse, and children and grandchildren. In gray, the relatives who do not count: aunts and uncles, nieces and nephews, and in-laws.
-slide: reg/6.8/family/2
+slide: reg/6.9/family/2
 svg h=460
 <path d="M960 104V205M960 285V390M600 285V390M1010 245H1240M1335 245H1570M600 205V155H960M355 60H915" fill="none" stroke="var(--line)" stroke-width="4" />
 <g><icon name="user" x="960" y="217" size="56" /><text x="916" y="259" text-anchor="end" font-weight="500">The seller</text></g>
@@ -668,7 +668,7 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 ```drawing
 # Priya's result depends on two numbers
 text: A line of prices in three zones. Below $60,000, what Priya paid, she has a loss of her own. Between $60,000 and $80,000, her father's basis, she has no gain or loss, as at $65,000. Above $80,000, she has a gain: at $90,000, a gain of $10,000.
-slide: reg/6.8/prices/4
+slide: reg/6.9/prices/4
 svg h=465
 <g><text x="840" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
 <g><text x="1410" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="1410 62" to="1410 128" class="green" bend="0" />

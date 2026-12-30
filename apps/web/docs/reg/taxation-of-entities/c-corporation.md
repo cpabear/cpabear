@@ -122,7 +122,7 @@ Corporations have one important exception. Stock or securities of an **affiliate
 ```drawing
 # When a worthless subsidiary is an ordinary loss
 text: Two questions, in order. Does the parent own at least 80% of the votes and the value? If not, the loss is a capital loss. Are over 90% of the subsidiary's receipts other than passive income? If not, it is a capital loss. If both answers are yes, the loss is ordinary.
-slide: reg/11.7/stock/3
+slide: reg/11.9/stock/3
 fork
 - Does the parent own at least 80% // of the votes and the value? | No > Capital loss
 - Are over 90% of the subsidiary's receipts // other than passive income? | No > Capital loss
@@ -197,7 +197,7 @@ What happens to the first \$8,000 depends on how large the gift is. If Kodiak ga
 ```drawing
 # Three gifts, one floor, and one cap
 text: Three gifts by Kodiak against a floor of $8,000 and a cap of $80,000. A gift of $5,000 is all under the floor and is lost. A gift of $50,000 gives a deduction of $42,000, and $8,000 is lost. A gift of $100,000 gives a deduction of $72,000, and $28,000 carries forward: $8,000 under the floor and $20,000 over the cap.
-slide: reg/11.4/over/3
+slide: reg/11.6/over/3
 svg h=560
 <text x="0" y="36" font-weight="500">Gift</text><text x="308" y="36" text-anchor="middle" font-weight="500">Floor: $8,000</text><text x="1010" y="36" text-anchor="middle" font-weight="500">Cap: $80,000</text><path d="M308 56V540" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><path d="M1010 56V540" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" />
 <g><text x="0" y="152">$5,000</text></g><bar x="230" y="110" width="49" class="hatch" /><g><text x="1250" y="130">No deduction</text><text class="ax" x="1250" y="178">$5,000 lost</text></g>
@@ -237,7 +237,7 @@ When a corporation gives property rather than cash, the first step is to measure
 ```drawing
 # What a gift of property counts for
 text: Four gifts of property. Inventory counts at its basis, or its value if that is lower. Stock held for over a year counts at its full value. A painting that the charity puts to an unrelated use counts at its basis. So does property for a private nonoperating foundation, unless it is publicly traded stock.
-slide: reg/11.4/property/2
+slide: reg/11.6/property/2
 cards h=200
 - ![shop] Inventory ;; Its basis, or its value if that is lower
 - ![share-price] Stock held for // over a year ;; __Its full value__
@@ -353,7 +353,7 @@ Polar's three cases are three points on one line. Below \$65,000 of income, the 
 ```drawing
 # The deduction drops where the loss ends
 text: A line of Polar's deduction by its income before the DRD. It is $65,000 while income is under $65,000, drops to $42,250 at $65,000, rises to $65,000 at $100,000 of income, and stays there. Polar's three cases are on it: a $65,000 deduction at $60,000 of income, $52,000 at $80,000, and $65,000 at $140,000.
-slide: reg/11.5/picture/2
+slide: reg/11.7/picture/2
 chart h=540 x=0..160000 y=0..80000:20000 $ xt="0 $0, 60000 $60K, 80000 $80K, 100000 $100K, 140000 $140K"
 - line green 0,65000 65000,65000
 - line green 65000,42250 100000,65000 160000,65000
@@ -399,7 +399,7 @@ The **holding period** test stops a corporation from buying stock just before a 
 ```drawing
 # Two weeks around the date is not enough
 text: A timeline of 91 days, from 45 days before the ex-dividend date to 45 days after it. If Grizzly buys a week before the date and sells a week after, it holds the shares for 2 weeks of the 91 days, and it needs more than 45 days.
-slide: reg/11.5/hold/2
+slide: reg/11.7/hold/2
 timeline pad=0 0..91
 - span gray row=1 0..91 91 days: hold for more than 45 of them
 - span green row=2 38..52 2 weeks
@@ -534,7 +534,7 @@ At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin
 ```drawing
 # The 80% applies to what the older loss leaves
 text: Bear's income of $260,000 in three parts. The 2015 NOL takes off $60,000, in full. The 2022 NOL takes off $160,000, which is 80% of the other $200,000. The last $40,000 is taxed.
-slide: reg/11.6/piles/6
+slide: reg/11.8/piles/6
 stack max=260000 Bear's income before the NOL deduction: $260,000
 - gray 60000 $60,000 ;; The 2015 NOL
 - green 160000 $160,000 ;; The 2022 NOL: 80% of the other $200,000
@@ -700,7 +700,7 @@ The limit is figured separately for each category of income, such as passive inc
 ```drawing
 # The credit stops at the U.S. tax on the same income
 text: Two bars on one scale. Of Panda's U.S. tax of $420,000, $105,000 is on its foreign income, which is 25% of the total. Of the $140,000 of foreign tax that it paid, $105,000 is the credit, and $35,000 goes to other years.
-slide: reg/11.8/foreign/3
+slide: reg/11.10/foreign/3
 stack max=420000 U.S. tax before credits: $420,000
 - green 105000 $105,000 ;; On the 25% that // is foreign income
 - gray 315000 $315,000 ;; On the other 75%
@@ -742,7 +742,7 @@ For example, Grizzly Inc. had taxable income of \$1.3 million in 2024, so it is 
 ```drawing
 # What Grizzly saves in April, it pays in June
 text: Grizzly's four payments for 2026. April, $50,000. June, $90,000, which is $70,000 and the $20,000 it saved in April. September, $70,000. December, $70,000. Together they are $280,000.
-slide: reg/11.8/large/3
+slide: reg/11.10/large/3
 columns h=340 $
 - gray April | 50000
 - green June | 90000

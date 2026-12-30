@@ -87,7 +87,7 @@ At common law, an offer can be revoked at any time before acceptance unless the 
 ```drawing
 # A six-month promise is firm for three months
 text: A timeline of Polar Co.'s letter, which promises to hold the offer open for six months. The offer is firm for the first three months. For the last three, Polar can revoke it at any time before Bear Co. accepts.
-slide: reg/3.8/firm/3
+slide: reg/3.10/firm/3
 timeline 0..10
 - 1.4 w=320 The letter
 - 5 w=320 Three months ;; The most // the UCC allows
@@ -125,7 +125,7 @@ The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a defin
 ```drawing
 # Is the 8 a.m. delivery in the contract?
 text: Four questions in order about the term that Salmon added. Are both parties merchants? If not, it is only a proposal. Is Kodiak's offer open to new terms, is the change a minor one, and does Kodiak let it stand? A no to any of these keeps the term out. With four yes answers, delivery by 8 a.m. is part of the contract.
-slide: reg/3.8/out
+slide: reg/3.10/out
 fork
 - Are both parties merchants? | No > Only a proposal
 - Is the offer open to new terms? | No > The term stays out
@@ -371,7 +371,7 @@ Suppose Kodiak Inc. sells \$20,000 of conforming goods to Grizzly Inc., and the 
 ```drawing
 # The same fire under two contracts
 text: Two roads from Kodiak Inc. to Grizzly Inc., with a truck fire halfway. Under a shipment contract, the risk passed when the carrier got the goods, so Grizzly bears the $20,000 loss. Under a destination contract, the risk would have passed only on tender at the end of the road, so Kodiak bears it.
-slide: reg/3.9/road/2
+slide: reg/3.11/road/2
 svg w=1800 h=520
 <g><picture name="factory" x="150" y="350" width="270" height="235" /><text x="150" y="408" text-anchor="middle" font-weight="500">Kodiak Inc.</text></g>
 <g><picture name="warehouse" x="1640" y="350" width="270" height="235" /><text x="1640" y="408" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
@@ -406,7 +406,7 @@ If the seller had not been a merchant, the risk would have passed on tender, wit
 ```drawing
 # Who has the risk when the furniture burns?
 text: A timeline. Bear Co. calls to say that the furniture is ready, a fire destroys it that night, and the customer comes the next day. A merchant such as Bear Co. has the risk until the customer receives the goods. With a seller who is not a merchant, the customer has the risk from the call.
-slide: reg/3.9/pickup/2
+slide: reg/3.11/pickup/2
 timeline 0..10
 - 2 The call ;; The furniture is ready
 - 5.4 That night ;; A fire
@@ -559,7 +559,7 @@ This warranty arises when the seller has reason to know the buyer's **particular
 ```drawing
 # When a recommendation becomes a warranty
 text: Three questions in order. Did Kodiak have reason to know what Honey Security needed the product for? Did it have reason to know that Honey was relying on its advice? Did Honey rely on it? A no to any of them means there is no warranty of fitness, and with three yes answers, Product X has to do that job.
-slide: reg/3.10/hilltop/2
+slide: reg/3.12/hilltop/2
 stairs
 - Reason to know // the purpose? | No > No such warranty
 - Reason to know // of the reliance? | No > No such warranty
@@ -757,7 +757,7 @@ When the **seller** breaches or repudiates, the buyer may:
 ```drawing
 # Panda owes what the breach added
 text: Two bars. Grizzly's contract with Panda was for $10,000, which it never paid. Buying elsewhere cost $12,300. Of that, $10,000 is what Grizzly always had to pay, and Panda owes the other $2,300: $2,000 of higher price and $300 of extra shipping.
-slide: reg/3.10/cover/2
+slide: reg/3.12/cover/2
 stack max=12300 The contract with Panda: $10,000
 - gray 10000 $10,000 ;; Never paid
 stack max=12300 Buying elsewhere, with shipping: $12,300
@@ -772,7 +772,7 @@ Suppose Panda has until May 20 to deliver 50 pumps to Grizzly. It delivers the w
 ```drawing
 # The seller can cure while there is still time
 text: A timeline of May. Panda delivers the wrong pumps on May 1, and Grizzly rejects them on May 6. Delivery is due on May 20, so from May 6 to May 20 Panda may tell Grizzly that it will cure, and deliver the right pumps.
-slide: reg/3.10/reject/2
+slide: reg/3.12/reject/2
 timeline 0..22 pad=60
 - 1.6 w=300 May 1 ;; The wrong pumps
 - 7 w=380 May 6 ;; Grizzly rejects them
@@ -892,7 +892,7 @@ The UCC lets the parties limit remedies and exclude consequential damages, unles
 ```drawing
 # The customer keeps the guitar
 text: Salmon Entertainment gives its guitar to a music store for repair, and the store sells it to a customer by mistake. The customer, who bought in good faith, gets good title. Salmon has only a claim against the store.
-slide: reg/3.9/clock
+slide: reg/3.11/clock
 svg h=390
 <g><picture name="stage" x="200" y="255" width="260" height="230" /><text x="200" y="314" text-anchor="middle" font-weight="500">Salmon Entertainment</text><text x="200" y="362" text-anchor="middle" class="ax">Claim against the store</text></g>
 <g><picture name="shopkeeper" x="830" y="255" width="260" height="230" /><text x="830" y="314" text-anchor="middle" font-weight="500">Music store</text><text x="830" y="362" text-anchor="middle" class="ax">Sells guitars too</text></g>
@@ -948,7 +948,7 @@ The purchaser must act in good faith and must give **value**, which means any co
 ```drawing
 # Ben's title is weak, and Cara's is good
 text: A timeline. Ben pays Grizzly with a bad check and gets voidable title, which Grizzly could still undo. Then Cara buys the tractor for a fair price in good faith and gets good title. When Grizzly learns of the check, it is too late to take the tractor back.
-slide: reg/3.9/clock/3
+slide: reg/3.11/clock/3
 timeline 0..10
 - 1.6 w=340 Ben buys it ;; With a bad check
 - 5 w=340 Cara buys it ;; For a fair price

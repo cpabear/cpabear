@@ -8,7 +8,7 @@ What the videos may say about real companies, courts, and official figures. Each
 - **People.** Where "Careful" says not to name somebody, that person is a private individual.
 - **Quotes from long SEC filings** were read in short pieces, so a long one may be joined from pieces that follow each other. Read it again at the source before a slide quotes more than one sentence.
 - **IRS Publications 4801 and 5385** are estimates that the IRS makes from samples, for tax year 2023, the newest there is. Say "about", round them, and give the year. There were about 160.6 million individual returns for 2023, which every percentage of "all returns" uses. The law has changed since, and "Careful" says where that matters.
-- **Look again before a video is recorded** at what was still open: Coca-Cola's appeal (1.5), FedEx's refund (2.6), the bills on wash sales and digital assets (6.4, 8.5), and Lehman's payments (4.5).
+- **Look again before a video is recorded** at what was still open: Coca-Cola's appeal (1.7), FedEx's refund (2.6), the bills on wash sales and digital assets (6.4, 8.5), and Lehman's payments (4.5).
 
 ## 0.1 How the REG exam works
 ### The AICPA's own pass rate (no logo)
@@ -59,12 +59,12 @@ What the videos may say about real companies, courts, and official figures. Each
 - What it shows: Why the CPA advises the client and cannot simply fix the return. The choice to amend is the client's.
 - Quote, exact: "an amended return is a creature of administrative origin and grace"
 - For the slide's source line: Badaracco v. Commissioner, Supreme Court, 1984
-- Careful: One line at most. The case is about something else (see 1.6). It does not say that a client may ignore an error: the penalties and interest stay.
+- Careful: One line at most. The case is about something else (see 1.8). It does not say that a client may ignore an error: the penalties and interest stay.
 - Source: https://static.case.law/us/464/cases/0386-01.json (opened, yes)
 
 No published IRS Office of Professional Responsibility case about failing to tell a client of an error was found.
 
-## 1.3 Preparer penalties
+## 1.4 Preparer penalties
 ### The meals that were free (no logo)
 - What happened: A CPA who specialized in tax returns for ship crews deducted the cost of their meals. Their employers had given them the meals for free. In 2000, the Tax Court ruled against two of the CPA's clients. The CPA stopped for ocean crews for a while, then claimed it again, and claimed it for tugboat and barge crews too. In 2009, a federal appeals court upheld an order of 2007 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
 - What it shows: An unreasonable position. The court found that it had less than a one in three chance of being upheld, that the good-faith defense failed, and that a court can order a preparer to stop.
@@ -91,7 +91,7 @@ No published IRS Office of Professional Responsibility case about failing to tel
 
 Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's pages refuse automated requests, and the suits were settled, so nothing was decided.
 
-## 1.4 State boards: license, permit, and discipline
+## 1.6 State boards: license, permit, and discipline
 ### Arthur Andersen loses its Texas license (no logo found)
 - What happened: Arthur Andersen was Enron's auditor. In November 2001, the Texas State Board of Public Accountancy opened an investigation. On August 16, 2002, it revoked the firm's license in Texas and fined it $1,000, the most the law allowed. Its executive director said that no national firm had ever lost its license before.
 - What it shows: Only a state board can take a license away. A firm needs its own license, apart from its CPAs', and the board can take it.
@@ -117,7 +117,7 @@ Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's
 - Careful: These were training exams, not the ethics exam or the CPA Exam. The $50 million also covered changing past audit work after the firm got stolen information about inspections, so do not say that it was for the training exams alone.
 - Source: https://www.sec.gov/news/press-release/2019-95 (opened, yes)
 
-## 1.5 From an IRS audit to Tax Court
+## 1.7 From an IRS audit to Tax Court
 ### Coca-Cola (logo: coca-cola)
 - What happened: On September 17, 2015, the IRS sent Coca-Cola a notice of deficiency for about $3.3 billion of tax for 2007 through 2009. That December, Coca-Cola went to Tax Court, without paying first. In 2020, the court ruled mostly for the IRS, and in August 2024 it set the tax at $2.7 billion. With interest, that came to about $6.0 billion, which Coca-Cola paid in September 2024 so that interest would stop. In October 2024, it appealed. The appeals court heard the case on June 25, 2026.
 - What it shows: The whole path: a notice of deficiency, a petition within 90 days, Tax Court without paying first, then the appeals court. And interest runs while you fight.
@@ -135,7 +135,7 @@ Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's
 - Careful: Say "proposed" or "is seeking". Nothing has been decided, and Microsoft disagrees. What it got were notices of proposed adjustment, which come before a 30-day letter or a notice of deficiency, so do not call them either. Microsoft said that up to $10 billion could come off for tax it has already paid.
 - Source: https://www.sec.gov/Archives/edgar/data/789019/000119312523254151/d530324d8k.htm (opened, yes); status: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R19.htm (opened, yes); the quote: https://blogs.microsoft.com/on-the-issues/2023/10/11/update-irs-audit/ (opened, yes)
 
-## 1.6 How long the IRS has
+## 1.8 How long the IRS has
 ### Honest too late (no logo)
 - What happened: Two partners in an electrical contracting business filed false returns for 1965 through 1969. In 1971, they filed honest amended returns and paid the tax. In 1977, the IRS sent them bills for fraud penalties. They said that three years had run since the honest returns. In 1984, the Supreme Court ruled for the IRS: after a fraudulent return, there is no time limit.
 - What it shows: Fraud means forever, and a later honest return does not start the clock.
@@ -148,8 +148,8 @@ Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's
 - What happened: The IRS had been auditing Microsoft's 2004 to 2006 tax years since 2007. The three years ran out long ago, but Microsoft agreed to several extensions. In November 2013, the IRS asked to move the deadline from June 30, 2014, to December 31, 2014, and in February 2014 Microsoft said yes. In 2026, Microsoft was still disputing the tax for those years.
 - What it shows: The taxpayer and the IRS can agree in writing to extend the time.
 - For the slide's source line: United States v. Microsoft, federal court in Washington state, 2015
-- Careful: The court wrote "agreed to several extensions"; do not give a number. Do not say how the later years (2007 to 2013) stayed open, since no source read says. If 1.5 uses Microsoft too, this can call back to it.
-- Source: https://static.case.law/f-supp-3d/154/cases/1134-01.json (154 F. Supp. 3d 1134; opened, yes); status in 2026: see 1.5
+- Careful: The court wrote "agreed to several extensions"; do not give a number. Do not say how the later years (2007 to 2013) stayed open, since no source read says. If 1.7 uses Microsoft too, this can call back to it.
+- Source: https://static.case.law/f-supp-3d/154/cases/1134-01.json (154 F. Supp. 3d 1134; opened, yes); status in 2026: see 1.7
 
 Dropped: United States v. Home Concrete (2012). It said that overstating basis does not open the six-year period, and in 2015 Congress changed the law so that it does. The chapter does not teach the point, and the case is no longer the law, so it would only confuse.
 
@@ -243,7 +243,7 @@ Nothing. The three clients are the cases, and a real one would take time from th
 ## 2.6 Which authority wins
 ### FedEx beats a Treasury regulation (logo: fedex)
 - What happened: The Treasury wrote a regulation that kept companies from taking a certain credit for foreign taxes. FedEx paid the tax, then sued for a refund. On December 7, 2026, a federal appeals court said that the Code allows the credit, so the regulation is unlawful. FedEx gets back more than $84.5 million.
-- What it shows: The Code beats a regulation that conflicts with it, even a final one. It is also a refund suit: pay first, then sue in district court (see 1.5).
+- What it shows: The Code beats a regulation that conflicts with it, even a final one. It is also a refund suit: pay first, then sue in district court (see 1.7).
 - Quote, exact: "our job as judges is to apply the law, not make policy"
 - For the slide's source line: FedEx Corp. v. United States, federal appeals court in Ohio, December 2026
 - Careful: **Three weeks old, so check it again before the video is published.** The government can still ask for another hearing or go to the Supreme Court. The vote was 2 to 1. It binds only the courts of the Sixth Circuit (Kentucky, Michigan, Ohio, and Tennessee). Do not say that regulations are weak: most stand, and the chapter calls them highly persuasive.
@@ -254,7 +254,7 @@ Nothing. The three clients are the cases, and a real one would take time from th
 - What it shows: The same rule in three words, which open the opinion.
 - Quote, exact: "Statutes trump regulations."
 - For the slide's source line: 3M Co. v. Commissioner, federal appeals court in St. Louis, 2025
-- Careful: The tax year was 2006. The government had until June 19, 2026, to ask the Supreme Court to hear it, and no request was found. Coca-Cola's appeal (1.5) argues over the same regulation in another court.
+- Careful: The tax year was 2006. The government had until June 19, 2026, to ask the Supreme Court to hear it, and no request was found. Coca-Cola's appeal (1.7) argues over the same regulation in another court.
 - Source: https://ecf.ca8.uscourts.gov/opndir/25/10/233772P.pdf (No. 23-3772, Oct. 1, 2025; opened, yes)
 
 ### Loper Bright (no logo)
@@ -392,7 +392,7 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Careful: A child was hurt, so no jokes. The court ordered a new trial and did not award money.
 - Source: https://static.case.law/ny/231/cases/0301-01.json (231 N.Y. 301; opened, yes)
 
-## 3.3 Offer and acceptance, by mail
+## 3.4 Offer and acceptance, by mail
 ### Pepsi and the Harrier jet (logo: pepsi)
 - What happened: In 1996, a Pepsi commercial offered prizes for Pepsi Points and ended with a fighter jet: "HARRIER FIGHTER 7,000,000 PEPSI POINTS". Points could also be bought for ten cents each. A man sent in 15 points, an order form, and a check for $700,008.50, and asked for the jet. Pepsi sent the check back. In 1999, a federal court in New York ruled for Pepsi, and in 2000 the appeals court agreed.
 - What it shows: An ad is usually not an offer, and the test is what a reasonable person would think. No reasonable person would take the jet as a real offer.
@@ -400,7 +400,7 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Quote, exact: "The Harrier jet in the Pepsi commercial is fanciful and is simply included to create a humorous and entertaining ad." (the letter that sent his check back, May 1996)
 - Quote, exact: "no objective person could reasonably have concluded that the commercial actually offered consumers a Harrier Jet" (the appeals court)
 - For the slide's source line: Leonard v. Pepsico, federal court in New York, 1999
-- Careful: The court also said that there was no signed writing, which is a point for video 3.5. The script already opens with this case, so check it against these facts. Do not say that he drank the Pepsi: he sent money.
+- Careful: The court also said that there was no signed writing, which is a point for video 3.6. The script already opens with this case, so check it against these facts. Do not say that he drank the Pepsi: he sent money.
 - Source: https://static.case.law/f-supp-2d/88/cases/0116-01.json (88 F. Supp. 2d 116; opened, yes) and https://static.case.law/f3d/210/cases/0088-01.json (210 F.3d 88, the appeal; opened, yes)
 
 ### The Carbolic Smoke Ball, the opposite result (no logo)
@@ -412,7 +412,7 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Careful: English law, but the point is the same as the chapter's. It was decided in December 1892 and printed in the 1893 reports, so both years are seen. No jokes about influenza.
 - Source: https://en.wikisource.org/wiki/Carlill_v_Carbolic_Smoke_Ball_Company (the judges' opinions; opened, yes). The Pepsi opinion above quotes the ad and compares the two cases.
 
-## 3.4 Consideration, and settling a debt for less
+## 3.5 Consideration, and settling a debt for less
 ### Con Edison and five $35 checks (logo: con-edison)
 - What happened: A Con Edison customer in New York thought that his electric bills for the summers of 1968, 1969, and 1970 were far too high. He wrote to the company's president, explained the dispute, and sent five checks for $35 each. Each said that it was payment in full. Con Edison cashed them and then sued him for the rest. In 1971, the court found that the meter had been right all along, and Con Edison still lost.
 - What it shows: When a debt is honestly disputed, cashing a check marked "paid in full" settles it. That is accord and satisfaction. It does not matter that the customer turned out to be wrong.
@@ -446,7 +446,7 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Careful: This is a services contract under common law. For goods, the UCC lets the parties change a deal in good faith without new consideration.
 - Source: https://static.case.law/f/117/cases/0099-01.json (117 F. 99; opened, yes)
 
-## 3.5 Void, voidable, or not in writing
+## 3.6 Void, voidable, or not in writing
 ### Facebook and the children's game money (logo: facebook)
 - What happened: According to the lawsuit, a boy asked his mother in 2011 to let him spend $20 on a Facebook game with her card. Facebook kept the card number, and he went on buying, thinking that he was spending game money. The charges came to several hundred dollars. Facebook argued that children cannot undo purchases that they have already enjoyed. In 2012, a federal court in California refused to throw out the children's claim.
 - What it shows: A minor's contract is voidable, by the minor. The minor may undo it, and the adult on the other side takes that risk.
@@ -472,13 +472,13 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Source: https://www.law.cornell.edu/uscode/text/15/7001 (Public Law 106-229, June 30, 2000; opened, yes). What counts as a signature is in https://www.law.cornell.edu/uscode/text/15/7006 ("an electronic sound, symbol, or process"), and the papers left out are in https://www.law.cornell.edu/uscode/text/15/7003 (both opened, yes)
 
 ### Pepsi's jet again, for the writing rule (logo: pepsi)
-- What happened: See 3.3. The court gave a second reason to rule for Pepsi: nothing in writing, signed by Pepsi, showed a deal to sell a jet.
+- What happened: See 3.4. The court gave a second reason to rule for Pepsi: nothing in writing, signed by Pepsi, showed a deal to sell a jet.
 - What it shows: A sale of goods for $500 or more needs a writing signed by the side being held to it.
 - For the slide's source line: Leonard v. Pepsico, federal court in New York, 1999
-- Careful: One line at most, since 3.3 tells the story.
-- Source: as in 3.3 (opened, yes)
+- Careful: One line at most, since 3.4 tells the story.
+- Source: as in 3.4 (opened, yes)
 
-## 3.6 When a contract is finished
+## 3.8 When a contract is finished
 ### The Gap and its rent in 2020 (logo: gap)
 - What happened: Gap rented space for a Gap and a Banana Republic on 59th Street in Manhattan. In March 2020 it closed its stores for the pandemic, and it stopped paying rent. It argued that the lease was over, because the pandemic had made it impossible or pointless. But from June 2020 it was allowed to hand orders to customers at the curb, and it did so there. In March 2021, a federal court in New York ruled for the landlord.
 - What it shows: Impossibility and frustration of purpose are narrow. If you can still perform, and it only costs more or earns less, you still owe.
@@ -507,7 +507,7 @@ No Section 7216 prosecution could be confirmed from a primary source.
 
 Dropped: Taylor v. Caldwell (the music hall that burned). I could not open the opinion.
 
-## 3.7 Breach of contract and damages
+## 3.9 Breach of contract and damages
 ### Tyson is ordered to buy IBP (logo: tyson-foods)
 - What happened: On January 1, 2001, Tyson, the chicken company, agreed to buy IBP, the country's biggest beef company, for $30 a share. It had just won an auction for it. Then both companies had a bad winter, and Tyson called the deal off. In June 2001, a Delaware court said that Tyson had no right to, and ordered it to go through with the purchase. Tyson acquired IBP that year.
 - What it shows: Specific performance. A court makes a party carry out the deal only when what was sold is unique and money would not make up for it, as with a whole company.
@@ -535,7 +535,7 @@ Dropped: Taylor v. Caldwell (the music hall that burned). I could not open the o
 
 Dropped: Twitter v. Musk (it never came to a decision, and it is about a living public figure). Adobe and Figma (as I understand it, the $1 billion fee was owed because regulators would not clear the deal and not for a breach, so it is not liquidated damages; I did not open a source).
 
-## 3.8 Goods change the rules
+## 3.10 Goods change the rules
 ### Gateway and the terms in the box (no logo found)
 - What happened: Gateway sold computers and put a page of terms in the box. The page said that keeping the computer for more than five days meant agreeing to it, including to settle fights by arbitration and not in court. A buyer sued. In 2000, a federal court in Kansas said that the terms in the box were not part of the deal.
 - What it shows: The battle of the forms when one side is not a merchant. Added terms are only proposals, and they stay out unless the buyer expressly agrees. Keeping the computer was not agreeing.
@@ -552,7 +552,7 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 - Careful: The court sent the warranty claims back. It did not say that the seller had broken a warranty. The program's seller was The Software Link, and not Wyse, whose name is in the case's title.
 - Source: https://static.case.law/f2d/939/cases/0091-01.json (939 F.2d 91; opened, yes)
 
-## 3.9 Who bears the loss when the goods burn
+## 3.11 Who bears the loss when the goods burn
 ### Amazon's terms and Apple's terms (logos: amazon, apple)
 - What happened: Amazon's terms say that everything it ships is sold under a shipment contract, so the risk passes to you when it hands the package to the carrier. Apple's terms say the opposite about risk: it passes to you when you have the product in your hands. Yet under Apple's terms, you own it from the moment the carrier picks it up.
 - What it shows: The usual rule is a shipment contract, and the contract can change it. Title and risk of loss can pass at different times.
@@ -572,7 +572,7 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 - Careful: News only. The shipping terms were not made public, so do not say that Volkswagen bore the risk under its contracts, or that the buyers did not. Say only that the company said its insurance covered it. NPR says that it was unclear how many cars were aboard, so say "could carry 4,000". Do not give a cause for the fire.
 - Source: https://www.npr.org/2022/03/01/1083790442/porsche-volkswagen-cargo-ship-sinks (opened, yes)
 
-## 3.10 Warranties and remedies
+## 3.12 Warranties and remedies
 ### Ford's shatterproof windshield (logo: ford)
 - What happened: In May 1930, a man in Washington State bought a new Ford. Ford's booklets said that its windshield would not shatter. That October, a pebble from a passing car hit it, and the glass flew into his eye. In 1932, the state's highest court said that he could rely on what Ford had printed.
 - What it shows: An express warranty. A statement of fact about the goods, in a brochure, is a promise that the seller has to keep.
@@ -937,7 +937,7 @@ Amazon and Whole Foods: dropped. Amazon says that goodwill is "generally not ded
 
 No company fits.
 
-## 6.7 Selling a home
+## 6.8 Selling a home
 
 ### $250,000, then and now (an official figure, no logo)
 - What happened: Congress set the $250,000 and $500,000 limits in 1997, for homes sold after May 6 of that year. They're still the same. In May 1997, the median price of a new house in the United States was $141,000. In November 2026, it was $411,800.
@@ -947,14 +947,14 @@ No company fits.
 - Careful: These are prices of NEW houses, so say "a new house". The limit is on the gain, not on the price, so don't compare them as if they were the same thing. Before 1997 there was a different rule, a one-time $125,000 for people 55 and older. The November figure is an early estimate, and Census revises those.
 - Source: https://www.law.cornell.edu/uscode/text/26/121 (the notes on the 1997 amendment; opened, yes), https://www.census.gov/construction/nrs/pdf/newressales.pdf (December 23, 2026; opened, yes), and https://fred.stlouisfed.org/series/MSPNHSUS (May 1997; the data; opened, yes)
 
-## 6.8 Losses that never count
+## 6.9 Losses that never count
 
 ### McWilliams: he sells, she buys (no logo)
 - What happened: In 1940 and 1941, a man looked after his wife's money as well as his own. Several times, he told his broker to sell a stock for one of them, and to buy the same number of shares of it for the other. It all went through the stock exchange, so they sold to strangers and bought from strangers, at the market price. They deducted the losses. In 1947, the Supreme Court said no.
 - What it shows: A loss on a sale to a related person doesn't count, even at a fair price. And you can't get around that by putting the stock exchange in the middle.
 - Quote, exact: "an absolute prohibition" (what the Court called the rule)
 - For the slide's source line: McWilliams v. Commissioner, U.S. Supreme Court, 1947
-- Careful: He had already told his broker that the purpose was to have losses for tax. The law then was an older section with the same rule. Watch the book question at the end of 6.8, where a sale to a stranger on an exchange is fine and the trouble is a wash sale. Both are right, but the difference has to be clear: in McWilliams the spouse bought the same stock at the same time.
+- Careful: He had already told his broker that the purpose was to have losses for tax. The law then was an older section with the same rule. Watch the book question at the end of 6.9, where a sale to a stranger on an exchange is fine and the trouble is a wash sale. Both are right, but the difference has to be clear: in McWilliams the spouse bought the same stock at the same time.
 - Source: https://static.case.law/us/331/cases/0694-01.json (opened, yes)
 
 ### The horses that made $1,500 (no logo)
@@ -993,7 +993,7 @@ No company fits.
 - Careful: It was a forecast, so say "expected". The release gives the law as the reason, and never says "bonus depreciation". So use Amazon if the voice needs that link.
 - Source: https://sec.gov/Archives/edgar/data/732717/000073271725000076/t-2qx2025exhibit991.htm (opened, yes)
 
-## 7.3 A car used for work and for home
+## 7.4 A car used for work and for home
 
 ### The Broadway star who kept no records (no logo)
 - What happened: George M. Cohan was a Broadway star who wrote and produced his own shows. He said that he had spent $55,000 on travel and entertaining, but he'd kept no records of it. The tax board gave him nothing. In 1930, a federal appeals court said that he had clearly spent something, so the board had to make an estimate. For years, people could estimate, and it was called the Cohan rule. Then Congress changed the law for things like travel and cars. Now you need records, or you get nothing.
@@ -1017,7 +1017,7 @@ No company fits.
 - Careful: Many pages still show only the 72.5 cents. The chapter on depreciation doesn't teach this rate, so it is a side note at most. The rate already includes depreciation, so nobody takes both. The rate for 2027 wasn't out on December 28, 2026.
 - Source: https://www.irs.gov/tax-professionals/standard-mileage-rates (opened, yes)
 
-## 7.4 Simulation: review a depreciation schedule
+## 7.6 Simulation: review a depreciation schedule
 
 ### Waste Management's garbage trucks (logo: wm)
 - What happened: In March 2002, the SEC sued the founder of Waste Management and five other former officers. It said that from 1992 to 1997, they had made profits look bigger than they were. One of the ways was depreciation: they said that the garbage trucks would last longer, and be worth more at the end, than they had any reason to think. The company had already corrected its profits by about $1.7 billion, in 1998. At the time, that was the largest correction ever.
@@ -1508,7 +1508,7 @@ No company fits.
 - Careful: these are deferred tax liabilities before deferred tax assets are taken off. The net amount was $3,443 million. The $7.8 billion is tax, not depreciation.
 - Source: https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R85.htm  (opened, yes)
 
-## 11.2 From book income to taxable income: Schedule M-1
+## 11.3 From book income to taxable income: Schedule M-1
 
 ### Amazon, 2025 (logo: amazon)
 - What happened: In 2025 Amazon reported $89.5 billion of income before income taxes from the United States. Its current federal income tax expense for the year was $1.2 billion. Another $11.1 billion of federal tax expense was deferred. Amazon says that accelerated depreciation reduces its U.S. taxable income, and that credits, mostly for research, reduce the tax itself.
@@ -1528,11 +1528,11 @@ No company fits.
 - Careful: as above. Use one of the two years, not both.
 - Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872419000004/R17.htm  (opened, yes)
 
-## 11.3 Simulation: review a draft Schedule M-1
+## 11.5 Simulation: review a draft Schedule M-1
 
-None. Nothing real is short enough to help here. If a line is wanted, point back to 11.2's Amazon figures.
+None. Nothing real is short enough to help here. If a line is wanted, point back to 11.3's Amazon figures.
 
-## 11.4 A corporation's gifts: the floor and the cap
+## 11.6 A corporation's gifts: the floor and the cap
 
 ### Most big companies give less than the new floor (logo: none)
 - What happened: CECP, an association of large companies, surveyed 152 companies about their 2025 giving. For the company in the middle, the giving that could be deducted was an estimated 0.39% of pre-tax profit. The new floor is 1% of taxable income. So CECP says roughly 4 in 5 of the companies would get no deduction at all at 2025 levels.
@@ -1558,7 +1558,7 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful, please read: the question of whether the most a corporation can deduct is 9% or 10% is NOT settled by this draft. Its words are: "Generally, the total amount deductible must exceed 1% of taxable income but cannot be more than 10% of taxable income (line 30)." That names a 10% ceiling and does not say that the floor lowers it to 9%. The chapter teaches at most 9%, following the staff of the Joint Committee on Taxation, and says that some read the law as allowing up to 10%. Keep the chapter's wording. We found no other IRS or Treasury guidance on the point. The draft is marked "DRAFT, NOT FOR FILING" and may change.
 - Source: https://www.irs.gov/pub/irs-dft/i1120--dft.pdf  (opened, yes)
 
-## 11.5 The dividends-received deduction
+## 11.7 The dividends-received deduction
 
 ### Berkshire Hathaway, on both sides of the 20% line (logos: berkshire-hathaway, coca-cola)
 - What happened: At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and received $816 million of dividends from it that year. It owned 22.1% of American Express and received $479 million.
@@ -1568,7 +1568,7 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: say what the table gives for each row, not what Berkshire deducted. It holds the shares through subsidiaries, many of them insurance companies, which have extra rules. The $460 million is tax saved, not the size of the deduction, and covers all of its dividends. For the 100% row, use an invented company. Do not use Berkshire's railroad, BNSF, though the letter says that it paid Berkshire $4.4 billion of dividends: companies that file one consolidated return leave such dividends out rather than deduct them, and we did not check how BNSF's are taxed. No logo was added for American Express: write its name.
 - Source: https://www.berkshirehathaway.com/letters/2025ltr.pdf  (opened, yes); tax note: https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/R118.htm  (opened, yes)
 
-## 11.6 NOLs, capital losses, and the order of the limits
+## 11.8 NOLs, capital losses, and the order of the limits
 
 ### Uber's two piles of losses (logo: uber)
 - What happened: At December 31, 2025, Uber had $43 million of federal net operating losses that start to expire in 2031. It had another $4.1 billion that never expire.
@@ -1587,7 +1587,7 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: the filing gives the amount. That the losses could not offset ordinary income is the chapter's rule, not something Amazon's note explains. An unused loss expires after 5 years.
 - Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872419000004/R17.htm  (opened, yes)
 
-## 11.7 Pay, bad debts, and the interest limit
+## 11.9 Pay, bad debts, and the interest limit
 
 ### Netflix stops paying bonuses (logo: netflix)
 - What happened: Netflix had built its cash bonus plan around the $1 million limit on deducting executive pay, because bonuses tied to performance used to be exempt from it. The tax reform of December 2017 ended that exception. The same month, Netflix said that all cash pay for its top executives in 2018 would be salary.
@@ -1614,7 +1614,7 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: the note gives no dollar amount for it. Use AMC for a number and Charter for the words, or one of the two.
 - Source: https://www.sec.gov/Archives/edgar/data/1091667/000109166726000017/R24.htm  (opened, yes)
 
-## 11.8 The corporation's tax, credits, and payments
+## 11.10 The corporation's tax, credits, and payments
 
 ### NVIDIA, from 21% to 15.1% (logo: nvidia)
 - What happened: In its fiscal year ended January 25, 2026, NVIDIA had $141.5 billion of income before income tax. At the flat 21% rate that is $29.7 billion of tax. Tax credits took off $1.9 billion, a lower rate on income from foreign customers took off $4.2 billion, and other items brought the expense to $21.4 billion. That is 15.1% of its income.
@@ -1707,11 +1707,11 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: the filing says "subject to some possible exceptions".
 - Source: as above  (opened, yes)
 
-## 12.6 Simulation: review a draft Form 1065
+## 12.7 Simulation: review a draft Form 1065
 
 None. Nothing real is short enough to help here.
 
-## 12.7 How an LLC is taxed
+## 12.9 How an LLC is taxed
 
 ### Chrysler Group LLC, both default rules in one company (logo: chrysler)
 - What happened: In 2013 the carmaker Chrysler was an LLC with two owners: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. With two owners, it was taxed as a partnership. Nearly all of the U.S. subsidiaries that Chrysler owned alone were LLCs, and for federal tax they were disregarded, as if they did not exist.
@@ -1766,17 +1766,17 @@ Google LLC was dropped: only press reports, not a filing, turned up for its chan
 
 None. No real case is as simple as the video's own example.
 
-## 13.4 Stock basis, in order
+## 13.5 Stock basis, in order
 
 ### What shareholders find hardest (no logo)
 - What happened: In 2009 the Government Accountability Office, which checks on federal agencies for Congress, reported on S corporations' tax mistakes. It found that some shareholders made mistakes in their basis when they took losses from the corporation. IRS officials and others told it that keeping track of basis was one of the hardest parts.
 - What it shows: the corporation does not do this sum for the shareholder. Each shareholder keeps the running total.
 - Quote, exact: "calculating and tracking basis was one of the biggest challenges for shareholders"
 - For the slide's source line: GAO, report on S corporations, December 2009
-- Careful: it is about tax years 2003 and 2004, so it is old. See the note on this source under 13.8.
+- Careful: it is about tax years 2003 and 2004, so it is old. See the note on this source under 13.10.
 - Source: https://www.gao.gov/products/gao-10-195  (opened, yes: the summary page, not the report)
 
-## 13.5 Lending to your own S corporation: debt basis
+## 13.6 Lending to your own S corporation: debt basis
 
 ### Maloof: signing for the bank's loan is not lending (no logo)
 - What happened: The owner of several S corporations wanted to deduct their losses. In 1993 his companies had borrowed $4 million from a bank. He had signed for the loan with them, guaranteed it, and pledged his stock and a life insurance policy. But the bank never asked him to pay, and he never did. In 2006 a federal appeals court ruled that the loan gave him no basis, and upheld more than $3 million of tax.
@@ -1787,7 +1787,7 @@ None. No real case is as simple as the video's own example.
 - Careful: a private person in a published opinion. Say no more about him than this, and "the owner" is better than the name except in the source line. One older case (Selfe, 1985) went the other way on unusual facts. The chapter follows the general rule. "Tax" here means the deficiencies that the court upheld.
 - Source: https://www.opn.ca6.uscourts.gov/opinions.pdf/06a0278p-06.pdf  (opened, yes, read in full)
 
-## 13.6 The accumulated adjustments account and distributions
+## 13.8 The accumulated adjustments account and distributions
 
 ### Skechers pays out its S years (logo: skechers)
 - What happened: Skechers, the shoe company, became an S corporation in May 1992. It ended that status just before it went public in June 1999. In 1999 it declared $35.4 million of distributions tied to its S years, and paid $21.0 million of that with money from its stock sale.
@@ -1806,7 +1806,7 @@ None. No real case is as simple as the video's own example.
 - Careful: $51.1 million is the plan's estimate, not the amount paid. Its S status ended on November 25, 2015. Its site refused a request for its logo, so write the name.
 - Source: https://www.sec.gov/Archives/edgar/data/1649744/000119312515371181/d70652ds1a.htm  (opened, yes); end of the status: https://www.sec.gov/Archives/edgar/data/0001649744/000164974417000010/dlth-20170129x10k.htm  (opened, yes)
 
-## 13.7 Salary, benefits, or distribution
+## 13.9 Salary, benefits, or distribution
 
 ### Watson: a $24,000 salary for an experienced CPA (no logo)
 - What happened: A CPA in Iowa worked through his own S corporation, where he was the only shareholder and employee. For each of 2002 and 2003 it paid him a salary of $24,000. In 2002 it also took in $203,651 of profit from the accounting firm, and in 2003 $175,470, and paid him what was left as distributions with no payroll tax. The courts found that his work was worth $91,044 a year. They treated the difference, $67,044 a year, as wages.
@@ -1817,14 +1817,14 @@ None. No real case is as simple as the video's own example.
 - Careful: a private person in a published opinion. Say "a CPA in Iowa", and use the name only in the source line. The $203,651 and $175,470 went from the firm to his corporation, not all of it to him: the corporation paid its costs first. The $23,431.23 covers both years. The case is under the plain rule in the chapter, and nothing in it conflicts.
 - Source: https://ecf.ca8.uscourts.gov/opndir/12/02/111589P.pdf  (opened, yes)
 
-## 13.8 Clear the messages on a draft Form 1120-S
+## 13.10 Clear the messages on a draft Form 1120-S
 
 ### Two out of three S corporation returns had a mistake (no logo)
 - What happened: In 2009 the Government Accountability Office reported on S corporation returns for tax years 2003 and 2004. About 68% of them misreported at least one item. The most common mistake was a deduction for an expense that did not qualify.
 - What it shows: why a return gets a review before it goes out.
 - Quote, exact: "The most frequent errors involved deducting ineligible expenses"
 - For the slide's source line: GAO, report on S corporations, December 2009
-- Careful: the returns are more than 20 years old, so say the years. "Misreported" covers small errors too. About this source: GAO's site refused a plain download (error 403), while the page opened in the web reader used for the rest of these notes. If that is not acceptable, drop this entry and the one in 13.4: neither video needs it.
+- Careful: the returns are more than 20 years old, so say the years. "Misreported" covers small errors too. About this source: GAO's site refused a plain download (error 403), while the page opened in the web reader used for the rest of these notes. If that is not acceptable, drop this entry and the one in 13.5: neither video needs it.
 - Source: https://www.gao.gov/products/gao-10-195  (opened, yes: the summary page, not the report)
 
 ## 14.1 Which exempt organization is it

@@ -442,7 +442,7 @@ A couple in Illinois bred Tennessee Walking Horses and reported a loss in every 
 ```drawing
 # Sixteen years of horses, and one profit
 text: Sixteen blocks, one for each year from 1994 to 2009. Only 1997 is green, for a profit of $1,500. The other fifteen years are losses.
-slide: reg/6.8/motive/4
+slide: reg/6.9/motive/4
 blocks 16 ;; 1994 | 2009
 - gray 3
 - green 1

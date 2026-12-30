@@ -473,7 +473,7 @@ On the form itself, the federal income tax has a line of its own, and Polar's ot
 ```drawing
 # Where Polar's amounts go on Schedule M-1
 text: Polar's Schedule M-1 for 2026. Line 1, net income per books, $400,000. Line 2, federal income tax, $100,000. Line 5, premiums and fines, $13,000. Line 6, the total so far, $513,000. Line 7, tax-exempt interest, $15,000. Line 8, extra tax depreciation, $25,000. Line 9, lines 7 and 8, $40,000. Line 10, line 6 less line 9, $473,000.
-slide: reg/11.2/less/4
+slide: reg/11.3/less/4
 [left 62]
 doc Schedule M-1 ;; Polar Co., 2026
 - 1. Net income per books | $400,000
@@ -605,7 +605,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 ```drawing
 # The return takes only what was written off
 text: A T account of Salmon's allowance. It starts at $40,000, goes up by $22,000 of expense, goes down by $12,000 written off, and ends at $50,000. The books deduct the $22,000, the return deducts the $12,000, and Salmon adds back the $10,000 between them.
-slide: reg/11.7/bad
+slide: reg/11.9/bad
 [left 60]
 tacct Salmon's allowance
 - right Start | 40,000

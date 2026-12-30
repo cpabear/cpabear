@@ -34,7 +34,7 @@ In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group L
 ```drawing
 # Both default rules in one company, in 2013
 text: Three stages, from owners to subsidiaries, at the end of 2013. Fiat, with 58.5%, and a health care trust, with 41.5%, owned Chrysler Group LLC. It had two members, so it was taxed as a partnership. It owned LLCs of its own, each with one member, so they were disregarded.
-slide: reg/12.7/hook/3
+slide: reg/12.9/hook/3
 svg w=1800 h=370
 <g><icon name="building-2" x="60" y="40" size="80" /><text x="130" y="72" font-weight="500">Fiat</text><text class="ax" x="130" y="120">58.5%</text></g>
 <g><icon name="heart-pulse" x="60" y="230" size="80" /><text x="130" y="262" font-weight="500">Health care trust</text><text class="ax" x="130" y="310">41.5%</text></g>
@@ -76,7 +76,7 @@ How the new member comes in decides whether anyone is taxed on the change (Rev. 
 ```drawing
 # Who gets the new member's money?
 text: Two ways to join an LLC that had one owner. If the money goes into the LLC, both are treated as contributing to a new partnership, with no gain or loss. If it goes to the original owner, the owner is treated as selling a share of each asset, which is taxable.
-slide: reg/12.7/two/5
+slide: reg/12.9/two/5
 buckets h=200
 - ![shop] The LLC
   - Both contribute to a new partnership
@@ -93,7 +93,7 @@ Elected classification works differently. An LLC that has elected to be taxed as
 ```drawing
 # Cub changes in the middle of its year
 text: A timeline of 2026. Through June 30, Cub's results go on Bear's Form 1120. Polar joins on July 1, and from then on Cub files its own Form 1065.
-slide: reg/12.7/two/2
+slide: reg/12.9/two/2
 timeline 0..12 pad=0
 - year gray 0..12 2026
 - 6 w=300 July 1 ;; Polar joins
@@ -147,7 +147,7 @@ Together with the defaults, that gives a domestic LLC four ways to be taxed.
 ```drawing
 # What an LLC files decides how it is taxed
 text: A tree for a domestic LLC. With no election, one member makes it disregarded, on the owner's return, and two or more make it a partnership, with Form 1065. Form 8832 makes it a C corporation, with Form 1120. Form 2553 makes it an S corporation, with Form 1120-S.
-slide: reg/12.7/elect
+slide: reg/12.9/elect
 tree
 - A domestic LLC
   - No election
@@ -280,7 +280,7 @@ Always identify how the LLC is taxed before analyzing basis, distributions, or o
 ```drawing
 # The loan adds to basis only in a partnership
 text: Two columns for one member's basis. Taxed as a partnership, it is $70,000: $30,000 of cash and $40,000, half of the LLC's loan. Taxed as an S corporation, it is only the $30,000 of cash.
-slide: reg/12.7/owners/4
+slide: reg/12.9/owners/4
 columns h=360 $ stacked
 - (legend) gray Cash contributed
 - (legend) green Half of the LLC's loan

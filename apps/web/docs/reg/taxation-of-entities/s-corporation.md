@@ -440,7 +440,7 @@ The 2% test looks through the family and across the whole year. A person is a mo
 ```drawing
 # Whose stock counts as yours
 text: Two groups of relatives. Stock owned by your spouse, your children and grandchildren, and your parents counts as yours. Stock owned by your brothers and sisters or your grandparents does not.
-slide: reg/13.7/two
+slide: reg/13.9/two
 buckets h=200
 - ![family] It counts as yours
   - Your spouse's
@@ -504,7 +504,7 @@ One timing rule matters in a year when losses and deductions (other than distrib
 ```drawing
 # The distribution goes first, and the loss can take AAA below zero
 text: AAA during a year with a loss. It starts at $40,000. The $30,000 distribution comes out first, and then the $50,000 loss, which takes AAA to negative $40,000 at the end of the year.
-slide: reg/13.6/lossy/2
+slide: reg/13.8/lossy/2
 bridge h=380 $ min=-40000
 - (start) AAA at the start | 40000
 - Paid out | -30000
@@ -549,7 +549,7 @@ AAA and stock basis start from different amounts and move differently. AAA falls
 ```drawing
 # Bear's $120,000 comes out in three layers
 text: A bar of the $120,000 distribution in the order it comes out. The first $60,000 is AAA, tax free. The next $40,000 is accumulated E&P, a dividend. The last $20,000 is remaining stock basis, tax free.
-slide: reg/13.6/deep
+slide: reg/13.8/deep
 stack max=120000 The distribution: $120,000
 - green 60000 $60,000 ;; 1. AAA: // tax free
 - dark 40000 $40,000 ;; 2. Accumulated E&P: // __=yellow a dividend__
@@ -616,7 +616,7 @@ Suppose a shareholder starts the year with \$30,000 of stock basis, receives \$1
 ```drawing
 # The order protects the distribution
 text: Two bars, each of the $18,000 distribution and the $20,000 loss, against $30,000 of basis. In the law's order, the $18,000 distribution is tax free, $12,000 of the loss is deducted, and $8,000 of the loss is suspended. In the wrong order, the $20,000 loss is deducted, $10,000 of the distribution is tax free, and $8,000 of it is taxed as a capital gain.
-slide: reg/13.4/orders/2
+slide: reg/13.5/orders/2
 stack max=38000 The law's order: cash first
 - gray 18000 $18,000 ;; Distribution, tax free
 - green 12000 $12,000 ;; Loss, deducted
@@ -702,7 +702,7 @@ Second, what matters is to whom the corporation owes the money, not where the mo
 ```drawing
 # The same bank's money, with two results
 text: Two ways for a bank's money to reach the corporation. When the bank lends to the corporation and the shareholder guarantees the loan, the corporation owes the bank, and there is no debt basis. When the bank lends to the shareholder, who lends the money to the corporation, the corporation owes the shareholder, and the loan is debt basis.
-slide: reg/13.5/owe/4
+slide: reg/13.6/owe/4
 svg h=640
 <g><picture name="bank" x="120" y="230" width="220" height="200" /><text x="120" y="282" text-anchor="middle">Bank</text></g>
 <g><picture name="drive-in" x="860" y="230" width="230" height="200" /><text x="860" y="282" text-anchor="middle">Corporation</text></g>
@@ -878,7 +878,7 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 ```drawing
 # With $5,000 of debt basis, two thirds of the repayment is gain
 text: Two bars. The $15,000 loan has $5,000 of debt basis and $10,000 that losses used up, two thirds of it. The $6,000 repayment splits the same way: $2,000 is tax free and $4,000 is gain.
-slide: reg/13.5/early/3
+slide: reg/13.6/early/3
 stack max=15000 Marcus's loan: $15,000
 - gray 5000 $5,000 ;; Debt basis
 - (hatch) 10000 $10,000 ;; Used up by losses

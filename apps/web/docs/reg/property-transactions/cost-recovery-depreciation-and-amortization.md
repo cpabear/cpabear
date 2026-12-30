@@ -609,7 +609,7 @@ Second, when business use falls to **50% or less** in a later year, the taxpayer
 ```drawing
 # When use falls, the excess comes back
 text: A line of Taylor's business use by year, against a line at 50%. It is 75% in 2025, when she deducts $30,000. It falls to 45% in 2026, so $27,000 goes back into her income, and she uses ADS from then on.
-slide: reg/7.3/years
+slide: reg/7.4/years
 chart h=440 x=0..4 y=0..100:50 % left=120 xt="0.7 2025, 2.4 2026"
 - hline gray 50
 - line dark 0.7,75 2.4,45

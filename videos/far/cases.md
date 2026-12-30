@@ -419,7 +419,7 @@ A customer's note against a loan made: no simple case. General Motors moved its 
 - Figures: from the note: assets of about $1.2 billion put into new entities that did business with the partnerships, and derivatives with a combined notional amount of about $2.1 billion. It also sold them dark fiber for $30 million in cash and a $70 million note, with a gross margin of $67 million.
 - Quote, exact: "Management believes that the terms of the transactions with the Related Party were reasonable compared to those which could have been negotiated with unrelated third parties."
 - For the slide's source line: Enron's Form 10-K for 2000, Note 16
-- Careful: Do not name the officer, and do not say that this sentence was found to be false: say only what the note said, and that the bankruptcy came within a year. The note's words are "whose general partner's managing member is a senior officer of Enron". The SEC's complaint gives the filing date as December 3, 2001, and other accounts give December 2, so say "December 2001". BAR 10.1 (variable interest entities) and REG 1.4 also use Enron, for other points.
+- Careful: Do not name the officer, and do not say that this sentence was found to be false: say only what the note said, and that the bankruptcy came within a year. The note's words are "whose general partner's managing member is a senior officer of Enron". The SEC's complaint gives the filing date as December 3, 2001, and other accounts give December 2, so say "December 2001". BAR 10.1 (variable interest entities) and REG 1.6 also use Enron, for other points.
 - Source: https://www.sec.gov/Archives/edgar/data/1024401/000102440101500010/ene10-k.txt (opened, yes), and for the bankruptcy https://www.sec.gov/litigation/complaints/comp17692.htm (opened, yes)
 
 ## 2.16 Simulation: correct a draft statement of cash flows
@@ -1997,7 +1997,7 @@ For the temporary side, point ahead to General Motors' warranties or Union Pacif
 - Figures: $ millions, 2024: income before income taxes and equity method investments 4,125; provision for (benefit from) income taxes (5,758), made up of current 269 and deferred (6,027); net income attributable to Uber 9,856. Valuation allowance (13,945) at the end of 2023 and (6,267) at the end of 2024. The release: $5.2 billion federal and $1.2 billion state, $6.4 billion in all.
 - Quote, exact: "In 2024, we released $5.2 billion of our valuation allowance on our U.S. federal deferred tax assets"
 - For the slide's source line: Uber's Form 10-K for 2024
-- Careful: 4,125 + 5,758 = 9,883, not 9,856: other small lines come between them, so do not show it as a sum. The allowance fell by more than $6.4 billion, for other reasons too. Uber still keeps an allowance on its California research credits and in the Netherlands. REG 11.6 uses Uber's loss carryforwards at the end of 2025: do not repeat those.
+- Careful: 4,125 + 5,758 = 9,883, not 9,856: other small lines come between them, so do not show it as a sum. The allowance fell by more than $6.4 billion, for other reasons too. Uber still keeps an allowance on its California research credits and in the Netherlands. REG 11.8 uses Uber's loss carryforwards at the end of 2025: do not repeat those.
 - Source: https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/R19.htm and R5.htm (opened, yes)
 
 ### General Motors, 2007: the doubt arrives (logo: general-motors)

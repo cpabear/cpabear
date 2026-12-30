@@ -57,7 +57,7 @@ An offer must be made with **intent to be bound** (judged objectively), must be 
 ```drawing
 # An offer has to pass three tests
 text: Three questions in order. Does it show an intent to be bound, judged objectively? Are its terms definite? Was it communicated to the offeree? A no to any of them means there is no offer, and three yes answers make an offer.
-slide: reg/3.3/offer/2
+slide: reg/3.4/offer/2
 stairs
 - Does it show // intent to be bound? | No > Not an offer
 - Are its terms // definite? | No > Not an offer
@@ -108,7 +108,7 @@ The mailbox rule has three limits. An offer may say that an acceptance counts on
 ```drawing
 # Grizzly's acceptance counts from the day it is mailed
 text: A timeline. Grizzly Inc. mails its acceptance on May 1, and the contract exists from that day. Panda's call to revoke the offer on May 2 comes too late, and it does not matter that the letter arrives only days later.
-slide: reg/3.3/dates
+slide: reg/3.4/dates
 timeline 0..10
 - 1.6 May 1 ;; Grizzly mails // its acceptance
 - 4.6 May 2 ;; Panda revokes // __=yellow too late__
@@ -172,7 +172,7 @@ An **unliquidated** debt is one whose existence or amount is disputed honestly a
 ```drawing
 # The same $6,000 payment, with two results
 text: Two bars for the same $8,000 bill. If Panda agrees that it owes the $8,000, a payment of $6,000 leaves $2,000 that Grizzly may still recover. If the bill is honestly disputed and the parties settle for $6,000, nothing more is owed.
-slide: reg/3.4/debt/3
+slide: reg/3.5/debt/3
 stack max=8000 Panda agrees that it owes $8,000
 - gray 6000 $6,000 ;; Paid
 - green 2000 $2,000 ;; Still owed
@@ -323,7 +323,7 @@ The year runs from the day the contract is made, not from the day the work start
 ```drawing
 # A one-year job can take longer than a year
 text: A timeline of two years. The parties agree on June 1, the job starts on October 1, and it ends on September 30 of the next year. One year from the agreement runs out on the next June 1, before the job ends, so the contract falls within the one-year rule.
-slide: reg/3.5/writing/3
+slide: reg/3.6/writing/3
 timeline 0..19.8
 - year gray 0..8.9 This year
 - year gray 8.9..19.8 Next year
@@ -469,7 +469,7 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 ```drawing
 # The notice decides whether Bear Co. pays twice
 text: Bear Co. pays Cub Painting $20,000. If it pays before it hears from Polar Bank, the payment counts, and the bank must collect from Cub. If it pays after the bank's notice, the payment does not count, and Bear still owes the bank $20,000.
-slide: reg/3.6/hand/3
+slide: reg/3.8/hand/3
 buckets h=190
 - ![cash] Paid before the notice
   - The payment counts
@@ -543,7 +543,7 @@ The table's three excuses for an event that nobody expected are easy to mix up. 
 ```drawing
 # What did the event take away?
 text: Three questions in order. Is it still possible to perform? If not, it is impossibility. Is the cost still reasonable? If not, it is commercial impracticability. Does the contract still have a purpose? If not, it is frustration of purpose. With three yes answers, the party must perform.
-slide: reg/3.6/purpose/5
+slide: reg/3.8/purpose/5
 fork
 - Is it still possible to perform? | No > Impossibility
 - Is the cost still reasonable? | No > Commercial impracticability
@@ -595,7 +595,7 @@ The injured party has a **duty to mitigate**: it must take reasonable steps to l
 ```drawing
 # Polar recovers only what it could not have avoided
 text: Two bars of the $6,000 that Polar paid over the $20,000 price. With no cheaper bid, all $6,000 is damages. If Polar turned down a $22,000 bid, its damages are $2,000, because it could have avoided the other $4,000.
-slide: reg/3.7/mitigate/3
+slide: reg/3.9/mitigate/3
 stack max=6000 $26,000 is the best bid
 - green 6000 $6,000 ;; Damages
 stack max=6000 Polar turned down a $22,000 bid
