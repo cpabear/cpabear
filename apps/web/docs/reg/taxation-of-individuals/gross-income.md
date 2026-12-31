@@ -487,7 +487,7 @@ An annuitant who dies before recovering the full investment through the exclusio
 
 ### Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
 
-<Picture name="university" />
+<Picture name="retirement-rollover-pipe" />
 
 A distribution before age 59½ from a traditional IRA or an employer plan such as a 401(k) is ordinary income, and it also bears a **10% additional tax** on the part included in gross income. A return of after-tax basis and a rollover completed within 60 days therefore escape it. Several exceptions apply to both kinds of account, among them death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one kind, and the exam likes to mix them up:
 

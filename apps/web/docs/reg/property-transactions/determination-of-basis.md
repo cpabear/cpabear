@@ -120,7 +120,7 @@ Since January 1, 2025, a taxpayer tracks digital asset basis wallet by wallet or
 
 ### Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
 
-<Picture name="shareholders" />
+<Picture name="stock-lots-drawer" />
 
 A **stock split** or a **nontaxable stock dividend** gives a shareholder more shares but no new investment, so it is not income and brings no new basis. Instead, the basis of the shares the shareholder already owned is spread over the old and new shares together:
 
@@ -168,7 +168,7 @@ A cost that creates or improves an asset is **capitalized**: added to basis and 
 | Additions to property | Supplies used up during the year |
 | A new roof, HVAC system, or structural change | Painting, patching, and cleaning |
 
-<Picture name="tool-cabinet" />
+<Picture name="repair-vs-roof-upgrade" />
 
 Two simplifying rules let taxpayers deduct small items:
 
@@ -442,7 +442,7 @@ A traditional IRA is income in respect of a decedent, so the rule giving inherit
 
 ### Property Owned Jointly by Spouses {/* #property-owned-jointly-by-spouses */}
 
-<Picture name="cabin-couple" />
+<Picture name="inherited-house-stepup" />
 
 When a married couple owns property as **joint tenants with right of survivorship** (or as tenants by the entirety), half of the property is included in the estate of the spouse who dies first, no matter which spouse paid for it. Only that half gets a new basis. The surviving spouse's basis is their own half of the original basis plus half of the fair market value at the date of death.
 

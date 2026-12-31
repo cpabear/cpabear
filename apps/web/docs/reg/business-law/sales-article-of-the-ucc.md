@@ -7,7 +7,7 @@ description: "UCC Article 2 sales: merchant rules, risk of loss, warranties, rem
 
 ## Overview {/* #overview */}
 
-<Picture name="packages" />
+<Picture name="goods-vs-services-split" />
 
 **Article 2 of the Uniform Commercial Code (UCC)**, the Sales Article, governs contracts for the sale of **goods**: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stocks, which remain under common law or other statutes. Article 2 was written to make trade easier, so it fills gaps and relaxes several strict common law rules, especially for **merchants**. This chapter follows a sale from formation through performance: forming the contract, the defenses that can block enforcement, delivery and risk of loss, warranties, remedies for breach, and the rule that protects buyers from merchants. The general contract rules it modifies are in [Contracts](./contracts.md).
 

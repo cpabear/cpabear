@@ -141,6 +141,45 @@
     ]
   },
   {
+    "number": "1.9",
+    "title": "Who can punish a CPA, and how",
+    "folder": "1-9-who-can-punish-a-cpa-and-how",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Four regulators around one bad return",
+    "chapter": "State Boards of Accountancy and Licensing",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#sanctions",
+      "/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators"
+    ]
+  },
+  {
+    "number": "1.10",
+    "title": "From the first notice to Appeals",
+    "folder": "1-10-from-the-first-notice-to-appeals",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Timeline of IRS notices, 30-day and 90-day clocks, and interest",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#math-error-notices",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#interest-on-underpayments-and-refunds"
+    ]
+  },
+  {
+    "number": "1.11",
+    "title": "Which court, and whose decision counts",
+    "folder": "1-11-which-court-and-whose-decision-counts",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Three trial courts, appeals circuits, and binding precedent",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "How sure do you have to be: return positions and disclosure",
     "folder": "2-1-return-positions-and-disclosure",
@@ -274,6 +313,32 @@
       "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications",
       "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney",
       "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers"
+    ]
+  },
+  {
+    "number": "2.10",
+    "title": "Five return positions",
+    "folder": "2-10-five-return-positions",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Five tax return positions measured against authority thresholds",
+    "chapter": "Federal Tax Procedures",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions",
+      "/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reasonable-cause-and-good-faith"
+    ]
+  },
+  {
+    "number": "2.11",
+    "title": "What a CPA may tell, and to whom",
+    "folder": "2-11-what-a-cpa-may-tell-and-to-whom",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Confidentiality exceptions, subpoenas, and working papers",
+    "chapter": "Legal Duties and Responsibilities",
+    "sources": [
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information",
+      "/textbook/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#working-papers"
     ]
   },
   {
@@ -480,6 +545,32 @@
     ]
   },
   {
+    "number": "3.14",
+    "title": "After the agency ends",
+    "folder": "3-14-after-the-agency-ends",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Ending an agency by act or law, and notice to third parties",
+    "chapter": "Agency",
+    "sources": [
+      "/textbook/reg/business-law/agency#termination-of-an-agency",
+      "/textbook/reg/business-law/agency#notice-to-third-parties"
+    ]
+  },
+  {
+    "number": "3.15",
+    "title": "Common law or the UCC?",
+    "folder": "3-15-common-law-or-the-ucc",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Same contract dispute compared under common law and UCC Article 2",
+    "chapter": "Sales Contracts (UCC Article 2)",
+    "sources": [
+      "/textbook/reg/business-law/sales-article-of-the-ucc#overview",
+      "/textbook/reg/business-law/sales-article-of-the-ucc#modifications"
+    ]
+  },
+  {
     "number": "4.1",
     "title": "Co-sureties: who pays how much",
     "folder": "4-1-co-sureties",
@@ -556,6 +647,19 @@
     "sources": [
       "/textbook/reg/business-law/debtor-creditor-relationships#distribution-of-the-debtors-property",
       "/textbook/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers"
+    ]
+  },
+  {
+    "number": "4.6",
+    "title": "Payments a bankruptcy trustee can take back",
+    "folder": "4-6-payments-a-bankruptcy-trustee-can-take-back",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "90-day and one-year lookback windows for trustee clawbacks",
+    "chapter": "Debtor-Creditor Relationships",
+    "sources": [
+      "/textbook/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers",
+      "/textbook/reg/business-law/debtor-creditor-relationships#the-automatic-stay"
     ]
   },
   {
@@ -653,6 +757,32 @@
       "/textbook/reg/business-law/business-structures#derivative-suits",
       "/textbook/reg/business-law/business-structures#limited-liability-and-piercing-the-veil",
       "/textbook/reg/business-law/business-structures#fiduciary-duties-of-managers"
+    ]
+  },
+  {
+    "number": "5.7",
+    "title": "Payroll deposits, and the penalty that lands on a person",
+    "folder": "5-7-payroll-deposits-and-the-penalty-that-lands-on-a-person",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Payroll deposit schedules and the 100% trust fund recovery penalty",
+    "chapter": "Government Regulation of Business",
+    "sources": [
+      "/textbook/reg/business-law/government-regulation-of-business#depositing-employment-taxes",
+      "/textbook/reg/business-law/government-regulation-of-business#the-trust-fund-recovery-penalty"
+    ]
+  },
+  {
+    "number": "5.8",
+    "title": "Forming and ending a business, side by side",
+    "folder": "5-8-forming-and-ending-a-business-side-by-side",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Formation filings, governance, and liquidation priority across entities",
+    "chapter": "Business Structures",
+    "sources": [
+      "/textbook/reg/business-law/business-structures#comparison-of-business-structures",
+      "/textbook/reg/business-law/business-structures#dissolution"
     ]
   },
   {
@@ -799,6 +929,45 @@
       "/textbook/reg/property-transactions/gains-and-losses#related-party-losses-267",
       "/textbook/reg/property-transactions/gains-and-losses#personal-use-property",
       "/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183"
+    ]
+  },
+  {
+    "number": "6.10",
+    "title": "The basis of shares, coins, and splits",
+    "folder": "6-10-the-basis-of-shares-coins-and-splits",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Stock lots, reinvested dividends, splits, and digital asset lots",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/textbook/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits",
+      "/textbook/reg/property-transactions/determination-of-basis#digital-assets"
+    ]
+  },
+  {
+    "number": "6.11",
+    "title": "Inherited jointly, or on another date",
+    "folder": "6-11-inherited-jointly-or-on-another-date",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Half step-up vs. full community step-up, alternate valuation date, and IRD",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/textbook/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses",
+      "/textbook/reg/property-transactions/determination-of-basis#alternative-valuation-date"
+    ]
+  },
+  {
+    "number": "6.12",
+    "title": "Capitalize or deduct?",
+    "folder": "6-12-capitalize-or-deduct",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Repairs vs. improvements, safe harbors, and loan costs",
+    "chapter": "Determination of Basis",
+    "sources": [
+      "/textbook/reg/property-transactions/determination-of-basis#capitalize-or-expense",
+      "/textbook/reg/property-transactions/determination-of-basis#loan-costs"
     ]
   },
   {
@@ -1053,6 +1222,32 @@
     ]
   },
   {
+    "number": "8.10",
+    "title": "Taking money out of retirement accounts",
+    "folder": "8-10-taking-money-out-of-retirement-accounts",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Rollovers, nondeductible IRA basis on Form 8606, and early-distribution exceptions",
+    "chapter": "Gross Income",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits",
+      "/textbook/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax"
+    ]
+  },
+  {
+    "number": "8.11",
+    "title": "Rent, prizes, and other income",
+    "folder": "8-11-rent-prizes-and-other-income",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Advance rent, prizes, gambling netting, unemployment, and tax benefit rule",
+    "chapter": "Gross Income",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/gross-income#rents",
+      "/textbook/reg/taxation-of-individuals/gross-income#other-common-inclusions"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "Adjustments: from gross income to AGI",
     "folder": "9-1-adjustments-from-gross-income-to-agi",
@@ -1226,6 +1421,32 @@
     ]
   },
   {
+    "number": "9.12",
+    "title": "Tips, overtime, seniors, and car loans",
+    "folder": "9-12-tips-overtime-seniors-and-car-loans",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Four 2025-2028 OBBBA temporary deductions, phase-outs, and Schedule 1-A",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028",
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#senior-deduction-2025-2028"
+    ]
+  },
+  {
+    "number": "9.13",
+    "title": "The QBI deduction above the income limits",
+    "folder": "9-13-the-qbi-deduction-above-the-income-limits",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "W-2 wage and UBIA guardrails, SSTBs, and phase-in mechanics",
+    "chapter": "Adjustments and Deductions",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction",
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c"
+    ]
+  },
+  {
     "number": "10.1",
     "title": "How the tax is stacked",
     "folder": "10-1-how-the-tax-is-stacked",
@@ -1348,6 +1569,45 @@
     "sources": [
       "/textbook/reg/taxation-of-individuals/reviewing-form-1040#exercise-2-avery-losses",
       "/textbook/reg/taxation-of-individuals/reviewing-form-1040#review-checklist"
+    ]
+  },
+  {
+    "number": "10.9",
+    "title": "Business expenses on Schedule C",
+    "folder": "10-9-business-expenses-on-schedule-c",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Schedule C deductions: meals, travel, home office, bad debts, and disallowed items",
+    "chapter": "Sole Proprietorship",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses",
+      "/textbook/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment"
+    ]
+  },
+  {
+    "number": "10.10",
+    "title": "Clear the messages on a return's deductions",
+    "folder": "10-10-clear-the-messages-on-a-returns-deductions",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Reconciling source documents against draft Form 1040 deduction messages",
+    "chapter": "Reviewing Form 1040",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/reviewing-form-1040#exercise-1-nina-and-owen-income-and-deductions",
+      "/textbook/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message"
+    ]
+  },
+  {
+    "number": "10.11",
+    "title": "One family's tax, from income to refund",
+    "folder": "10-11-one-familys-tax-from-income-to-refund",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Full Form 1040 tax stack from brackets and NIIT through credits and refund",
+    "chapter": "Tax Computation and Credits",
+    "sources": [
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends",
+      "/textbook/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits"
     ]
   },
   {
@@ -1500,6 +1760,32 @@
     ]
   },
   {
+    "number": "11.11",
+    "title": "Schedule M-3, column by column",
+    "folder": "11-11-schedule-m-3-column-by-column",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Four-column Schedule M-3 bridge from book income to taxable income",
+    "chapter": "Book-Tax Differences",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format",
+      "/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3"
+    ]
+  },
+  {
+    "number": "11.12",
+    "title": "Form 1120 from start to finish",
+    "folder": "11-12-form-1120-from-start-to-finish",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Full Form 1120 waterfall: gross income, charitable, DRD, NOL, tax, and payments",
+    "chapter": "C Corporation",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/c-corporation#putting-it-together",
+      "/textbook/reg/taxation-of-entities/c-corporation#the-basic-formula"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "Putting property into a partnership",
     "folder": "12-1-contributing-property-to-a-partnership",
@@ -1640,6 +1926,45 @@
       "/textbook/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes",
       "/textbook/reg/taxation-of-entities/limited-liability-company#elections",
       "/textbook/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis"
+    ]
+  },
+  {
+    "number": "12.10",
+    "title": "Partners' capital accounts, and amounts owed at year-end",
+    "folder": "12-10-partners-capital-accounts-and-amounts-owed-at-year-end",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Tax-basis capital accounts vs. outside basis and year-end related-party accruals",
+    "chapter": "Reviewing Forms 1120-S and 1065",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-capital-accounts",
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end"
+    ]
+  },
+  {
+    "number": "12.11",
+    "title": "Cash out of a partnership",
+    "folder": "12-11-cash-out-of-a-partnership",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Ordering rules and gain when cash distributions exceed outside basis",
+    "chapter": "General Partnership",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions",
+      "/textbook/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses"
+    ]
+  },
+  {
+    "number": "12.12",
+    "title": "An LLC that changes how it is taxed",
+    "folder": "12-12-an-llc-that-changes-how-it-is-taxed",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Single-to-multi-member conversions and check-the-box elections",
+    "chapter": "Limited Liability Company",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/limited-liability-company#tax-effect-of-changing-classification",
+      "/textbook/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes"
     ]
   },
   {
@@ -1797,6 +2122,19 @@
     ]
   },
   {
+    "number": "13.11",
+    "title": "The AAA and Schedule M-2",
+    "folder": "13-11-the-aaa-and-schedule-m-2",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Tracking AAA, OAA, and accumulated E&P through losses and distributions",
+    "chapter": "S Corporation",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account",
+      "/textbook/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year"
+    ]
+  },
+  {
     "number": "14.1",
     "title": "Which exempt organization is it",
     "folder": "14-1-types-of-exempt-organizations",
@@ -1857,6 +2195,32 @@
       "/textbook/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula",
       "/textbook/reg/taxation-of-entities/state-and-local-taxation#throwback-sales",
       "/textbook/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas",
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
+    ]
+  },
+  {
+    "number": "14.5",
+    "title": "Charities, foundations, and everyone else",
+    "folder": "14-5-charities-foundations-and-everyone-else",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Public charities, private foundations, other 501(c) groups, and prohibited acts",
+    "chapter": "Tax-Exempt Organizations",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#private-foundations",
+      "/textbook/reg/taxation-of-entities/tax-exempt-organizations#other-section-501c-organizations"
+    ]
+  },
+  {
+    "number": "14.6",
+    "title": "State tax: one business, several companies",
+    "folder": "14-6-state-tax-one-business-several-companies",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Unitary combined reporting, business vs. nonbusiness gains, and state adjustments",
+    "chapter": "State and Local Taxation",
+    "sources": [
+      "/textbook/reg/taxation-of-entities/state-and-local-taxation#combined-reporting",
       "/textbook/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income"
     ]
   }
