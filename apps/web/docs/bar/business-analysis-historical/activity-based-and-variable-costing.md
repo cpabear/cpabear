@@ -5,6 +5,8 @@ description: "Activity-based costing, and absorption and variable costing compar
 
 # Activity-Based, Absorption, and Variable Costing
 
+<Picture name="warehouse" />
+
 Every manufacturer chooses how to accumulate product costs, job by job or department by department, as [Job Order and Process Costing](./costing-methods.md) explains. It makes two other choices as well, and they are the subject of this chapter. The first is how finely to assign overhead. **Activity-based costing** traces overhead to the activities that cause it, such as setups and inspections, and then to the products and customers that use those activities, and it often shows that low-volume specialty products cost far more than a single volume-based rate suggests. The second is what to put in inventory. **Absorption costing**, which GAAP requires, inventories fixed manufacturing overhead, while **variable costing** expenses it as incurred. The two can report very different incomes in the same year, which matters to any manager whose bonus depends on reported profit.
 
 The BAR blueprint tests this in Area I, Group A, Topic 3, at the **Application** skill level: "Describe and use the different costing methods including absorption, variable, activity-based, process and job order costing." This chapter covers activity-based, absorption, and variable costing. Expect to allocate overhead with activity rates and to reconcile absorption and variable costing income.

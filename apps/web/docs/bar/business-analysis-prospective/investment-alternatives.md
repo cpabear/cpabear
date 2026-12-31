@@ -5,6 +5,8 @@ description: "Capital budgeting: NPV, IRR, payback, accounting rate of return, a
 
 # Investment Alternatives and Financial Valuation Decision Models
 
+<Picture name="coin-sprout" />
+
 Should the company buy the new machine, replace the old system, make the part or buy it, lease the equipment or own it? Each question is a choice between investment alternatives, and each is answered the same basic way: estimate the cash flows of each choice, adjust for the time value of money, and compare. This process of evaluating long-term investments is called **capital budgeting**.
 
 The BAR section tests whether you can calculate present values and net present value, compare alternatives with several metrics (payback, NPV, internal rate of return, economic value added, and cash flow analysis), and explain how a change in assumptions changes a valuation, including the inputs to the Black-Scholes option pricing model. This chapter reviews the time value of money, works through each decision model, applies them to make-or-buy and lease-or-buy decisions, and ends with a full comparison of two projects.

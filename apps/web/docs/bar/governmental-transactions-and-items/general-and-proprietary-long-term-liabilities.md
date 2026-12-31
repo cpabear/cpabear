@@ -5,6 +5,8 @@ description: "A government's bonds and other long-term liabilities, in the funds
 
 # General and Proprietary Long-Term Liabilities
 
+<Picture name="city-bond" />
+
 A government's long-term obligations go well beyond its bonds. It also owes its employees accumulated leave, its retirees pensions and health care, and claimants the settlements of lawsuits. Where each obligation is reported depends on which activities it belongs to. **General long-term liabilities** belong to governmental activities and appear only in the government-wide statements. **Proprietary long-term liabilities** belong to business-type activities and appear in both the proprietary fund statements and the government-wide statements.
 
 The BAR blueprint asks you to identify both kinds, recall the recognition and measurement rules for the net pension liability and for OPEB liabilities, calculate total indebtedness, and calculate net general long-term debt with journal entries for issuance, interest, premiums, and discounts. For 2027, the OPEB task covers plans administered through a trust and plans that are not. This chapter starts with debt, then covers pensions, OPEB, and compensated absences, where **GASB 101** replaced the old rules.

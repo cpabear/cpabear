@@ -5,6 +5,8 @@ description: "Voting interests and VIEs, noncontrolling interest, ownership chan
 
 # Consolidated Financial Statements
 
+<Picture name="two-books" />
+
 Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks the question that comes before them: **when** must an entity consolidate another, under the voting interest model or the variable interest entity model? The 2027 BAR blueprint (Area II, Group G) asks you to recall the basic consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, and variable interest entity). This chapter covers ASC 810: the two routes to control, the noncontrolling interest, and how changes in the parent's ownership are accounted for, and it ends with a short note on foreign subsidiaries. The same blueprint group also tests the functional currency and foreign currency translation adjustments, which have chapters of their own, [Foreign Currency Translation](./foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md).
 
 ---
@@ -138,6 +140,17 @@ An entity is a **VIE** if any of the following is true:
 | **Equity holders lack power** | The equity holders as a group cannot direct the activities that most significantly affect the entity's economic performance |
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
 | **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
+
+```drawing
+# Consolidation order: test the VIE model before counting votes
+text: A three-step decision flow: first ask whether the investor holds a variable interest (if no, apply the voting interest model); next ask whether the entity is a VIE (if no, apply the voting interest model); finally ask whether the investor is the primary beneficiary (if no, do not consolidate; if yes, consolidate).
+slide: bar/10.1/order
+flow
+- Does the investor hold a variable interest? | No > Go by the votes
+- Is the entity a variable interest entity (VIE)? | No > Go by the votes
+- Is the investor the primary beneficiary? | No > Do not consolidate
+- (end) Consolidate the VIE
+```
 
 <MultipleChoice id="MCQ-BAR-00636">
 

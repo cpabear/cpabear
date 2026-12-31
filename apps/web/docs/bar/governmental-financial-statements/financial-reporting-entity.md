@@ -5,6 +5,8 @@ description: "The primary government and its component units: blended, discretel
 
 # Financial Reporting Entity
 
+<Picture name="public-school" />
+
 A city government rarely acts alone. It may have a transit authority, a housing authority, a building authority that issues its bonds, and a foundation that raises money for its parks. Each is a legally separate organization, yet a reader of the city's annual report would be misled if the report ignored the ones the city effectively controls or stands behind. The **financial reporting entity** solves this problem: it is the **primary government** plus its **component units**, the legally separate organizations for which the primary government is financially accountable or whose exclusion would be misleading.
 
 The BAR section tests two decisions: whether an organization is a component unit, and if so, whether it is **blended** into the primary government's own statements or **discretely presented** beside them. The rules come from GASB Statement No. 14, as amended by later statements. This chapter defines the primary government, walks through the component unit criteria, explains the two presentation methods (including the GASB 103 change for major component units), and finishes with an example.

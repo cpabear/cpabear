@@ -5,6 +5,8 @@ description: "Recording a government's budget, amendments, encumbrances, and the
 
 # Budgetary Accounting and Encumbrances
 
+<Picture name="logbook" />
+
 In a business, a budget is a management plan. In a government, the budget is law. When a city council adopts the General Fund budget, its **appropriations** become the legal limit on what each department may spend, and spending beyond that limit can be illegal. Governments therefore build the budget into the accounting records themselves, a practice called **budgetary integration**, and they track purchase orders as **encumbrances** so that no department commits more than it has been given.
 
 The BAR blueprint asks you to recall the types of budgets governments use and to prepare journal entries for the original budget, the final (amended) budget, and encumbrances. This chapter takes those in order, then shows what happens at year-end, including how outstanding encumbrances are reported in fund balance.

@@ -5,6 +5,8 @@ description: "Cost-benefit and breakeven analysis, worked through one company's 
 
 # Planning Techniques
 
+<Picture name="ledger" />
+
 A budget is a single set of numbers, and every one of them is an estimate. Before management commits money to a plan, it needs to know whether the plan is worth doing, how much room for error it has, and which estimates could sink it. This page answers the first two questions. Cost-benefit analysis asks whether a proposal pays for itself. Breakeven analysis asks how far sales can fall before the plan loses money. The third question belongs to sensitivity analysis, what-if scenarios, and predictive analytics, which are covered in [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md).
 
 The BAR blueprint tests all five techniques in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: whether a project earns more than it costs, how much room for error a plan has, and how a change in cost structure shifts the risk.

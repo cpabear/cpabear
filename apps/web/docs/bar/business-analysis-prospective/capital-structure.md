@@ -5,6 +5,8 @@ description: "Debt and equity financing, WACC, CAPM, leverage, loan covenants, a
 
 # Capital Structure
 
+<Picture name="capital-mix-scale" />
+
 Every company has to pay for its assets somehow. **Capital structure** is the mix of **debt** and **equity** it uses to do so. The choice matters because it sets the company's cost of capital, its financial risk, its earnings per share, and how close it runs to the limits in its loan agreements.
 
 The BAR section tests whether you can calculate the cost of capital, work out how a change in capital structure affects leverage, liquidity, and loan covenants, compare ways of financing a new initiative, and interpret the effect on the financial statements. This chapter builds up in that order: the sources of capital and their costs, the weighted average cost of capital, leverage, solvency and liquidity measures, covenants, and the comparison of financing strategies. It closes with the theory behind an optimal capital structure.
@@ -202,6 +204,24 @@ $$
 $$
 
 Grizzly must earn at least **8.7%** on new investments of similar risk to create value for its shareholders. WACC is the discount rate used in the net present value analysis covered in [Investment Alternatives](investment-alternatives.md).
+
+```drawing
+# Grizzly Industries' capital mix at market value
+text: A stacked bar of Grizzly Industries' $10,000,000 total capital at market value: $4,000,000 of debt at 5.0% after tax (40%), $1,000,000 of preferred stock at 7.0% (10%), and $5,000,000 of common equity at 12.0% (50%), blending to an 8.7% WACC.
+slide: bar/5.1/stack
+stack max=10 Grizzly Industries, at market value: $10,000,000
+- gray 4 $4,000,000 ;; Debt (40%, 5.0% after tax)
+- green 5 $5,000,000 ;; Common equity (50%, 12.0%)
+- dark 1 $1M ;; Pref. (10%, 7.0%)
+[phone]
+svg h=340
+<text x="0" y="32" font-weight="500">Debt (40%, 5.0% after tax)</text><text x="816" y="32" text-anchor="end" font-weight="500">$4,000,000</text>
+<bar x="0" y="48" width="320" class="gray" height="36" />
+<text x="0" y="146" font-weight="500">Preferred (10%, 7.0%)</text><text x="816" y="146" text-anchor="end" font-weight="500">$1,000,000</text>
+<bar x="0" y="162" width="80" class="dark" height="36" />
+<text x="0" y="260" font-weight="500">Common equity (50%, 12.0%)</text><text x="816" y="260" text-anchor="end" font-weight="500">$5,000,000</text>
+<bar x="0" y="276" width="400" class="green" height="36" />
+```
 
 <MultipleChoice id="MCQ-BAR-00274">
 

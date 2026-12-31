@@ -5,6 +5,8 @@ description: "The functional currency, the current rate method, and the cumulati
 
 # Foreign Currency Translation
 
+<Picture name="ship" />
+
 When Bear Co. owns a subsidiary in London, the subsidiary keeps its books in pounds. Bear Co. reports in dollars, so before the subsidiary can be consolidated, every amount in its statements has to be restated in dollars. ASC 830, _Foreign Currency Matters_, says how. The method depends on which currency really drives the subsidiary's business, and that judgment decides whether the effect of exchange rate changes lands in net income or in other comprehensive income (OCI). For a company with large foreign operations, it can move reported earnings by millions with no change in how the business performs.
 
 The BAR blueprint tests this topic with two tasks at the **Application** level: "Calculate foreign currency translation adjustments (local currency to functional currency and/or functional currency to reporting currency) to prepare consolidated financial statements." and "Determine the appropriate presentation of foreign currency translation adjustments in the consolidated statement of comprehensive income." Both rest on a third task, at the **Remembering and Understanding** level: "Recall the basic functional currency concepts including the indicators to be considered when determining a subsidiary's functional currency."

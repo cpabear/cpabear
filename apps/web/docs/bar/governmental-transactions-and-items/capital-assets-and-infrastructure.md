@@ -5,6 +5,8 @@ description: "A government's capital assets: where to report them, depreciation,
 
 # Capital Assets and Infrastructure Assets
 
+<Picture name="gov-sbitas-cloud-bridge" />
+
 A city's largest resources are usually things it cannot easily sell: roads, bridges, water mains, fire stations, and the land under them. These are its **capital assets**, and **infrastructure** (long-lived assets that are stationary and can be preserved far longer than most assets, such as roads and sewer systems) is often the biggest share. How a government reports them depends on which statements you are looking at. The government-wide and proprietary fund statements capitalize and depreciate them, while the governmental funds treat their purchase as spending.
 
 The BAR blueprint asks you to identify the capital assets reported in the government-wide statements and to calculate net capital assets (land, buildings and improvements, machinery and equipment, and leases) with the journal entries for initial measurement, depreciation, and amortization. This chapter covers the categories of capital assets, how they are measured and depreciated, construction in progress, leases, the modified approach for infrastructure, and the note disclosures.

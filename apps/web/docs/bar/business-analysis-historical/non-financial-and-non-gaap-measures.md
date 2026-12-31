@@ -5,6 +5,8 @@ description: "Non-GAAP measures such as EBITDA and free cash flow, the balanced 
 
 # Non-Financial and Non-GAAP Measures of Performance
 
+<Picture name="scale" />
+
 GAAP statements give a standardized view of an entity's results, but they do not capture everything that matters. Depreciation choices change reported income without changing cash. A one-time restructuring charge can make one year look worse than the next. And many of a company's real strengths, such as its brand, its people, and the quality of its processes, never appear on the balance sheet at all.
 
 Two kinds of measures fill those gaps. **Non-GAAP financial measures** adjust GAAP numbers to show recurring operating performance or cash generation. **Non-financial measures** track customers, employees, and operations directly. The BAR section (Area I, Group A, Topic 2 of the blueprint) expects you to identify and interpret both, assemble them into a balanced scorecard, use them for benchmarking, and know their limits. This chapter covers non-GAAP measures and the SEC rules that govern them first, then non-financial measures, the balanced scorecard, benchmarking, and finally the limitations of non-GAAP measures.
@@ -51,6 +53,33 @@ $$
 | Depreciation | \$45,000 |
 | Amortization | \$15,000 |
 | **EBITDA** | **\$390,000** |
+
+```drawing
+# Bear Co.'s bridge from net income to EBITDA
+text: A bridge chart from Bear Co.'s net income of $240,000 up to EBITDA of $390,000 by adding back $30,000 of interest, $60,000 of taxes, $45,000 of depreciation, and $15,000 of amortization.
+slide: bar/1.6/up
+bridge h=420 $
+- (start) Net income | 240,000
+- Interest | +30,000
+- Taxes | +60,000
+- Depreciation | +45,000
+- Amortization | +15,000
+- (total) EBITDA | 390,000
+[phone]
+svg h=624
+<text x="0" y="32" font-weight="500">Net income</text><text x="816" y="32" text-anchor="end" font-weight="500">$240,000</text>
+<bar x="0" y="48" width="492" class="dark" height="34" />
+<text x="0" y="136">Interest</text><text x="816" y="136" text-anchor="end">+$30,000</text>
+<bar x="492" y="152" width="62" class="green" height="34" />
+<text x="0" y="240">Taxes</text><text x="816" y="240" text-anchor="end">+$60,000</text>
+<bar x="554" y="256" width="123" class="green" height="34" />
+<text x="0" y="344">Depreciation</text><text x="816" y="344" text-anchor="end">+$45,000</text>
+<bar x="677" y="360" width="92" class="green" height="34" />
+<text x="0" y="448">Amortization</text><text x="816" y="448" text-anchor="end">+$15,000</text>
+<bar x="769" y="464" width="31" class="green" height="34" />
+<text x="0" y="552" font-weight="500">EBITDA</text><text x="816" y="552" text-anchor="end" font-weight="500">$390,000</text>
+<bar x="0" y="568" width="800" class="dark" height="34" />
+```
 
 :::tip[Exam Tip]
 

@@ -5,6 +5,8 @@ description: "Lessor accounting for sales-type, direct financing, and operating 
 
 # Leases
 
+<Picture name="sale-leaseback-building" />
+
 FAR covers ASC 842 from the lessee's side: right-of-use assets, lease liabilities, and the split between finance and operating leases (see the FAR [Lease Accounting](../../far/special-topics-and-transactions/lease-accounting.md) chapter, which this chapter builds on). BAR turns the lease around and looks at it from the **lessor's** side, and it adds two kinds of judgment: accounting for a **sale and leaseback** and reading a **lease agreement** to decide how the lessee should account for it. The 2027 BAR blueprint (Area II, Group I) asks you to identify the lessor classification criteria, calculate lessor balances and lease income and prepare the lessor's entries, prepare the seller-lessee's entries in a sale and leaseback, and interpret an agreement to prepare the lessee's entries. This chapter takes those tasks in that order.
 
 ---

@@ -5,6 +5,8 @@ description: "Enterprise and internal service funds: the three statements and th
 
 # Proprietary Funds Financial Statements
 
+<Picture name="water-company" />
+
 Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed. (FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the fund types and measurement focuses that this chapter builds on.)
 
 The BAR blueprint expects you to recall the basic concepts of proprietary funds and to prepare all three of their statements from trial balance data: the statement of net position, the statement of revenues, expenses, and changes in fund net position, and the statement of cash flows. This chapter explains the two kinds of proprietary funds, then works through each statement using one utility. Pay close attention to the operating statement: **GASB 103** (testable since July 1, 2025) changed its format and the definitions of operating and nonoperating items.

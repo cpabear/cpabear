@@ -5,6 +5,8 @@ description: "MD&A for a government: where it fits in the ACFR, its five section
 
 # Management's Discussion and Analysis
 
+<Picture name="explains-books" />
+
 A government's financial statements are long and technical, and most of their readers are not accountants. **Management's discussion and analysis (MD&A)** is management's plain-language guide to them. It comes just before the basic financial statements in the annual comprehensive financial report (ACFR) and gives an objective, easily readable analysis of the government's financial activities, based on currently known facts, decisions, or conditions, comparing the current year with the prior year.
 
 The BAR section tests the objectives and components of MD&A. Those components changed recently. GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for fiscal years beginning after June 15, 2025, replaced the eight topics that GASB 34 required with **five sections**. This chapter explains where MD&A fits in the ACFR, walks through the five sections with examples, and closes with the limits on what MD&A may contain.

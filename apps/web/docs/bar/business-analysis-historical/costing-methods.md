@@ -5,6 +5,8 @@ description: "Job order and process costing: product costs, cost flows, equivale
 
 # Job Order and Process Costing
 
+<Picture name="factory-machine" />
+
 A company that makes things has to answer a deceptively simple question: what did each unit cost? The answer sets the value of inventory on the balance sheet and cost of goods sold on the income statement, and it is the starting point for pricing, bidding, and deciding which products to keep. No single method answers it for every business. A furniture shop that builds each order to a customer's design tracks costs job by job. An ice cream plant that runs the same product through the same tanks all month averages its costs over everything it made. Either one can refine how it spreads overhead, and either can choose whether fixed factory costs belong in inventory at all.
 
 The BAR blueprint tests this in Area I, Group A, Topic 3, at the **Application** skill level: "Describe and use the different costing methods including absorption, variable, activity-based, process and job order costing." This chapter covers job order and process costing. Expect to compute a predetermined overhead rate and the over- or underapplied balance, and to work equivalent units and a cost per unit.

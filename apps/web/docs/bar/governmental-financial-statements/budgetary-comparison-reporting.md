@@ -5,6 +5,8 @@ description: "Budgetary comparisons: which funds need one, GASB 103, and budget 
 
 # Budgetary Comparison Reporting
 
+<Picture name="notes-check" />
+
 For a government, the budget is more than a plan. Once the legislative body adopts it, the budget is law: appropriations set the legal limit on what the government may spend. Readers of a government's annual report therefore want to know whether the government raised and spent money as the budget allowed. **Budgetary comparison reporting** answers that question by setting the original budget, the final budget, and actual results side by side for the government's main operating funds.
 
 This chapter explains what the comparison is for, which funds need one, how the schedule is built under GASB Statement No. 103, and how budgetary amounts are reconciled to GAAP.

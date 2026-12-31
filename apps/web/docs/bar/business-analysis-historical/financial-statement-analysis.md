@@ -5,6 +5,8 @@ description: "Horizontal, vertical, and ratio analysis, DuPont, and comparing ac
 
 # Financial Statement Analysis
 
+<Picture name="dashboard-inspector" />
+
 Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill in Area I, Group A, Topic 1 of the blueprint (financial statement analysis). You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
 
 This chapter starts with the two basic ways to arrange the numbers (horizontal and vertical analysis), moves to the main families of ratios and the DuPont model, and then covers budget comparisons, transaction analysis, and the data an analyst needs.
@@ -26,6 +28,36 @@ $$
 $$
 \text{Percentage Change} = \frac{\text{Current Period} - \text{Prior Period}}{\text{Prior Period}} \times 100
 $$
+
+Not every big percentage move deserves investigation. Focus on lines that are material in **both** dollars and percent:
+
+```drawing
+# Pick the lines that are big both ways
+text: A four-quadrant materiality chart comparing dollar change vertically against percentage change horizontally. Wages (+$12,000, 6%) is big in dollars only and office supplies (+$2,000, 100%) is big in percent only, while shipping (+$24,000, 60%) and sales and cost of sales (+$200,000 and +$150,000) sit in the top-right quadrant as big both ways.
+slide: bar/1.1/which
+svg h=640
+<path class="gr" d="M330 290H1680M960 0V560" />
+<text x="0" y="110" font-weight="500">Big</text><text x="0" y="154" class="ax">in dollars</text>
+<text x="0" y="410" font-weight="500">Small</text><text x="0" y="454" class="ax">in dollars</text>
+<text x="380" y="620" font-weight="500">Small <tspan class="ax" font-weight="400">in percent</tspan></text>
+<text x="1010" y="620" font-weight="500">Big <tspan class="ax" font-weight="400">in percent</tspan></text>
+<g><circle cx="394" cy="100" r="14" fill="var(--quiet)" /><text x="426" y="113" font-weight="500">Wages</text><text x="426" y="157" class="ax">+$12,000, or 6%</text></g>
+<g><circle cx="1024" cy="400" r="14" fill="var(--quiet)" /><text x="1056" y="413" font-weight="500">Office supplies</text><text x="1056" y="457" class="ax">+$2,000, or 100%</text></g>
+<g><circle cx="1024" cy="60" r="14" fill="var(--green)" /><text x="1056" y="73" font-weight="500">Shipping</text><text x="1056" y="117" class="ax">+$24,000, or 60%</text></g>
+<g><circle cx="1024" cy="196" r="14" fill="var(--green)" /><text x="1056" y="209" font-weight="500">Sales, and their cost</text><text x="1056" y="253" class="ax">+$200,000 and +$150,000</text></g>
+[phone]
+svg h=680
+<path class="gr" d="M0 320H820M410 0V620" />
+<text x="0" y="34" class="sm" font-weight="500">Big in dollars, small %</text>
+<g><circle cx="18" cy="100" r="12" fill="var(--quiet)" /><text x="44" y="112" font-weight="500">Wages</text><text x="44" y="152" class="ax">+$12,000 (6%)</text></g>
+<text x="434" y="34" class="sm" font-weight="500">Big both ways</text>
+<g><circle cx="452" cy="100" r="12" fill="var(--green)" /><text x="478" y="112" font-weight="500">Shipping</text><text x="478" y="152" class="ax">+$24,000 (60%)</text></g>
+<g><circle cx="452" cy="218" r="12" fill="var(--green)" /><text x="478" y="230" font-weight="500">Sales &amp; COGS</text><text x="478" y="270" class="ax">+$200k / +$150k</text></g>
+<text x="0" y="370" class="sm" font-weight="500">Small both ways</text>
+<text x="0" y="426" class="ax">Skip unless unusual</text>
+<text x="434" y="370" class="sm" font-weight="500">Small in dollars, big %</text>
+<g><circle cx="452" cy="436" r="12" fill="var(--quiet)" /><text x="478" y="448" font-weight="500">Office supplies</text><text x="478" y="488" class="ax">+$2,000 (100%)</text></g>
+```
 
 **Example: Bear Co. Revenue Trend**
 

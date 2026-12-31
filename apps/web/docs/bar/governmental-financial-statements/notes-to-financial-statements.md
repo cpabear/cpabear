@@ -5,6 +5,8 @@ description: "Governmental note disclosures: capital assets, long-term liabiliti
 
 # Notes to Financial Statements
 
+<Picture name="notes" />
+
 A government's financial statements compress thousands of transactions into a few pages of totals. The notes explain those totals: which accounting policies produced them, what makes up the large balances, and what obligations and risks lie behind them. GASB treats the notes as part of the basic financial statements, so they are covered by the auditor's opinion just as the statements are.
 
 The BAR blueprint asks you to recall the disclosure requirements in three areas: significant accounting policies, capital assets (including infrastructure), and long-term liabilities. This chapter covers those three in depth, then surveys the other disclosures you should recognize, including several added by recent GASB statements.

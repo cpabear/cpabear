@@ -5,6 +5,8 @@ description: "Static and flexible budgets, and the standard cost variances for m
 
 # Variance Analysis
 
+<Picture name="tilted-scale" />
+
 A budget is a plan, and a variance is the gap between the plan and what happened. Variance analysis turns that gap into an explanation: how much came from selling fewer units, how much from paying more for materials, and how much from a crew that took longer than it should have. The explanation matters more than the number, because it tells managers where to look and who can fix the problem.
 
 The BAR blueprint tests this in Area I, Group A, Topic 3, at the **Analysis** skill level. This chapter covers the cost side of the first of its two tasks: "Derive the appropriate variance analysis method to measure the key cost drivers by analyzing business scenarios." Analysis means you will be given a business scenario and asked not just to compute a variance, but to choose the one that answers the question and to say what it means.
@@ -52,6 +54,33 @@ The flexible budget restates the budget for the 12,000 units actually made: vari
 | **Operating income** | **\$24,000** | **\$4,000 F** | **\$20,000** | **\$20,000 U** | **\$40,000** |
 
 Polar missed its static budget by \$16,000, and the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances described below would show where.
+
+```drawing
+# Polar Inc.'s operating income walk from static budget to actual
+text: A waterfall bridge walking Polar Inc.'s operating income from the static budget of $40,000 down $20,000 for lower sales volume, up $18,000 for higher selling price, down $9,000 for variable costs, and down $5,000 for fixed costs to actual operating income of $24,000.
+slide: bar/3.1/walk
+bridge h=470 $
+- (start) Static budget | 40,000
+- green Volume | -20,000
+- gray Price | +18,000
+- gray Variable costs | -9,000
+- gray Fixed costs | -5,000
+- (total) Actual | 24,000
+[phone]
+svg h=624
+<text x="0" y="32" font-weight="500">Static budget</text><text x="816" y="32" text-anchor="end" font-weight="500">$40,000</text>
+<bar x="0" y="48" width="800" class="dark" height="34" />
+<text x="0" y="136">Sales volume</text><text x="816" y="136" text-anchor="end">-$20,000</text>
+<bar x="400" y="152" width="400" class="green" height="34" />
+<text x="0" y="240">Selling price</text><text x="816" y="240" text-anchor="end">+$18,000</text>
+<bar x="400" y="256" width="360" class="gray" height="34" />
+<text x="0" y="344">Variable costs</text><text x="816" y="344" text-anchor="end">-$9,000</text>
+<bar x="580" y="360" width="180" class="gray" height="34" />
+<text x="0" y="448">Fixed costs</text><text x="816" y="448" text-anchor="end">-$5,000</text>
+<bar x="480" y="464" width="100" class="gray" height="34" />
+<text x="0" y="552" font-weight="500">Actual</text><text x="816" y="552" text-anchor="end" font-weight="500">$24,000</text>
+<bar x="0" y="568" width="480" class="dark" height="34" />
+```
 
 <MultipleChoice id="MCQ-BAR-00128">
 

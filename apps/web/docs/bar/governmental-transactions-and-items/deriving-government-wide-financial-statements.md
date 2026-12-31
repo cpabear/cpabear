@@ -5,6 +5,8 @@ description: "Converting fund statements to government-wide, and reconciling fun
 
 # Deriving Government-Wide Financial Statements and Reconciliation
 
+<Picture name="bridge" />
+
 Most governments do not keep a second set of books for the government-wide statements. They keep their governmental funds on the modified accrual basis all year, then convert those fund balances to accrual-basis amounts at year-end. The conversion adds what the funds leave out (capital assets, long-term debt, accrued interest, long-term obligations to employees) and removes what the funds include but an accrual statement would not (capital outlay and debt principal recorded as expenditures, bond proceeds recorded as financing sources).
 
 The BAR blueprint asks you to prepare the conversion worksheet and the two required reconciliations: total fund balances to net position, and net change in fund balances to change in net position. This chapter explains why each adjustment is needed, then works through both reconciliations for one county and shows the worksheet entries behind them.

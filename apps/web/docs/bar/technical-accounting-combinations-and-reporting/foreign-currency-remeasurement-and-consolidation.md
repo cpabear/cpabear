@@ -5,6 +5,8 @@ description: "Remeasurement by the temporal method, highly inflationary economie
 
 # Foreign Currency Remeasurement and Consolidation
 
+<Picture name="coin-swap" />
+
 [Foreign Currency Translation](./foreign-currency-translation.md) showed how a subsidiary whose functional currency is its local currency is translated into dollars, with the translation adjustment in other comprehensive income (OCI). Not every subsidiary fits that pattern. A Mexican subsidiary that sells mainly to U.S. customers and is financed in dollars by its parent keeps its books in pesos, but its business runs in dollars, so its functional currency is the dollar. Its statements are **remeasured** instead, to give the dollar amounts it would have reported had it kept its books in dollars from the start, and the exchange rate effect goes to net income. The same happens, whatever the indicators say, to a subsidiary in a highly inflationary economy. Because the two methods send exchange rate effects to different places, applying the wrong one misstates both net income and OCI.
 
 The BAR blueprint covers this in an **Application** task: "Calculate foreign currency translation adjustments (local currency to functional currency and/or functional currency to reporting currency) to prepare consolidated financial statements." Remeasurement is the step from the local currency to the functional currency, and translation is the step from the functional currency to the reporting currency.

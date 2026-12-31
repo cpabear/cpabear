@@ -5,6 +5,8 @@ description: "Nonspendable, restricted, committed, assigned, and unassigned fund
 
 # Fund Balances and Components
 
+<Picture name="coin-jar" />
+
 A governmental fund's balance sheet ends with **fund balance**: the difference between its assets plus deferred outflows and its liabilities plus deferred inflows. A single number is not very useful to a reader, though. A General Fund balance of \$4 million might be free to spend on anything, or it might be tied up in inventory, promised to a grantor, or set aside by the council for a new fire station. **GASB 54** answers that question by splitting fund balance into five classifications, based on how strictly the government is bound to spend the resources for particular purposes.
 
 The BAR blueprint asks you to calculate each of the five classifications (nonspendable, restricted, committed, assigned, and unassigned) and to prepare the related journal entries. This chapter defines each classification, explains the spending order and how each fund type uses the classifications, and then classifies a full General Fund balance.
@@ -486,6 +488,27 @@ The year's expenditures, including the \$250,000 of design costs, were closed to
 The rainy day amount does not meet the GASB 54 criteria for restricted or committed, so it remains part of unassigned fund balance.
 
 A good method for any fund balance question: start with the total, pull out the nonspendable amounts first, classify the spendable amounts by the source and strength of each constraint, and let unassigned be the residual.
+
+```drawing
+# Panda Township's five layers of General Fund balance
+text: Five stacked horizontal layers sorting Panda Township's $4,200,000 General Fund balance from most constrained to least constrained: Nonspendable $125,000 (not in spendable form), Restricted $880,000 (state law or federal grantor), Committed $1,000,000 (board ordinance), Assigned $350,000 (finance director earmark), and Unassigned $1,845,000 (residual, including the $400,000 informal rainy day balance).
+slide: bar/14.7/layers
+svg h=612
+<text x="0" y="34" class="sm" font-weight="500">Panda Township General Fund: $4,200,000</text><text x="920" y="34" class="sm" font-weight="500">Who could change it?</text>
+<g><rect x="0" y="60" width="860" height="104" style="fill:var(--line)" /><rect x="0" y="60" width="860" height="5" style="fill:var(--text)" /><text x="32" y="126" font-weight="500">Nonspendable</text><text x="828" y="126" text-anchor="end">$125,000</text><text x="920" y="126">Not in spendable form</text></g>
+<g><rect x="0" y="170" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="170" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="236" font-weight="500">Restricted</text><text x="828" y="236" text-anchor="end">$880,000</text><text x="920" y="236">State law or federal grantor</text></g>
+<g><rect x="0" y="280" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="280" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="346" font-weight="500">Committed</text><text x="828" y="346" text-anchor="end">$1,000,000</text><text x="920" y="346">The board, with another vote</text></g>
+<g><rect x="0" y="390" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="390" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="456" font-weight="500">Assigned</text><text x="828" y="456" text-anchor="end">$350,000</text><text x="920" y="456">Whoever made the earmark</text></g>
+<g><rect x="0" y="500" width="860" height="104" style="fill:var(--tint)" /><rect x="0" y="500" width="860" height="5" style="fill:var(--green)" /><text x="32" y="566" font-weight="500">Unassigned</text><text x="828" y="566" text-anchor="end">$1,845,000</text><text x="920" y="566">Residual (incl. $400k rainy day)</text></g>
+[phone]
+svg h=740
+<text x="0" y="34" class="sm" font-weight="500">Panda Township General Fund: $4,200,000</text>
+<g><rect x="0" y="58" width="820" height="122" style="fill:var(--line)" /><rect x="0" y="58" width="820" height="5" style="fill:var(--text)" /><text x="28" y="108" font-weight="500">Nonspendable</text><text x="792" y="108" text-anchor="end" font-weight="500">$125,000</text><text x="28" y="156" class="ax">Not in spendable form</text></g>
+<g><rect x="0" y="192" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="192" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="242" font-weight="500">Restricted</text><text x="792" y="242" text-anchor="end" font-weight="500">$880,000</text><text x="28" y="290" class="ax">State law or federal grantor</text></g>
+<g><rect x="0" y="326" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="326" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="376" font-weight="500">Committed</text><text x="792" y="376" text-anchor="end" font-weight="500">$1,000,000</text><text x="28" y="424" class="ax">The board, with another vote</text></g>
+<g><rect x="0" y="460" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="460" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="510" font-weight="500">Assigned</text><text x="792" y="510" text-anchor="end" font-weight="500">$350,000</text><text x="28" y="558" class="ax">Whoever made the earmark</text></g>
+<g><rect x="0" y="594" width="820" height="122" style="fill:var(--tint)" /><rect x="0" y="594" width="820" height="5" style="fill:var(--green)" /><text x="28" y="644" font-weight="500">Unassigned</text><text x="792" y="644" text-anchor="end" font-weight="500">$1,845,000</text><text x="28" y="692" class="ax">Residual (incl. $400k rainy day)</text></g>
+```
 
 ---
 

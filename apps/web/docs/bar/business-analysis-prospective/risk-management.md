@@ -5,6 +5,8 @@ description: "Risk concepts, the COSO ERM framework, ESG risk, hedging financial
 
 # Risk Management
 
+<Picture name="erm-climate-umbrella" />
+
 Every strategy carries risk. A new product may not sell, a key supplier may fail, interest rates may jump, or a customer may never pay. **Risk management** is the discipline of identifying such events, judging how likely and how serious they are, and deciding what to do about them. The goal is not to eliminate risk, which would mean doing nothing, but to keep it within limits the organization has chosen so it can pursue its strategy with confidence.
 
 The BAR section tests the COSO Enterprise Risk Management (ERM) framework, including its application to environmental, social, and governance (ESG) risks, along with practical tools: strategies for mitigating financial risks, SWOT analysis, and the effect of a proposed transaction on key performance measures. This chapter covers them in that order. The blueprint also lists strategies for managing working capital with these topics; a short section here introduces them, and [Working Capital Management](./working-capital-management.md) and [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) cover them in full.
@@ -495,7 +497,9 @@ Managing working capital is liquidity risk management in daily practice: decidin
 
 ## SWOT Analysis {/* #swot-analysis */}
 
-A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities, and Threats** to help it choose a strategy. Strengths and weaknesses are **internal**: they describe the entity itself. Opportunities and threats are **external**: they describe its environment.
+<Picture name="swot-compass-board" />
+
+A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities, and Threats** to help it choose a strategy. Strengths and weaknesses are **internal**: they describe capabilities and gaps inside the entity itself. Opportunities and threats are **external**: they describe shifts in the market, competition, or regulation outside the entity's direct control.
 
 | Factor | Source | Nature | Examples |
 |---|---|---|---|

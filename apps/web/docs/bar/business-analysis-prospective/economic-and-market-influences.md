@@ -5,6 +5,8 @@ description: "Supply and demand, inflation, interest rate and currency risk, and
 
 # Economic and Market Influences on Business
 
+<Picture name="globe" />
+
 No business operates in isolation. Demand for its products rises and falls, inflation changes what its inputs cost and what its debts are worth, and interest rates and exchange rates move the value of its investments and foreign sales. The BAR section expects you to **quantify** these effects (elasticity, real prices, rate and currency sensitivity, opportunity cost) and to **interpret** how market forces shape strategy, up to decisions to acquire or sell a business.
 
 This chapter starts with supply, demand, and elasticity, then covers inflation, interest rate and currency risk, and opportunity cost. It closes with how market forces shape strategy and how to compare acquisition and divestiture opportunities.

@@ -5,6 +5,8 @@ description: "Fiduciary funds: pension, investment, private-purpose, and custodi
 
 # Fiduciary Funds Financial Statements
 
+<Picture name="locked-fund" />
+
 Governments sometimes hold money that is not theirs to spend. A pension plan holds assets for retired employees. A county collects property taxes on behalf of school districts. A state holds unclaimed property in trust until its owners come forward. **Fiduciary funds** report these resources, which the government holds as a **trustee** or **custodian** for individuals, private organizations, or other governments.
 
 Because these resources cannot be used for the government's own programs, they are left out of the government-wide financial statements entirely and reported in their own two statements. This chapter covers how to tell whether an activity is fiduciary, the four types of fiduciary funds, the two required statements, and how to prepare them from a trial balance.

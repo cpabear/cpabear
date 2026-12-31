@@ -5,6 +5,8 @@ description: "Credit policy, factoring, EOQ, reorder points, and the cost of mis
 
 # Managing Receivables, Inventory, and Payables
 
+<Picture name="delivery-truck" />
+
 Receivables, inventory, and payables hold most of a company's working capital, and most of the decisions that change it are made there. Every credit term offered to a customer, every order placed with a supplier, and every day a bill is left unpaid moves cash into or out of the business. Each decision is a trade-off. Looser credit wins sales but ties up money and invites bad debts, larger inventories avoid stockouts but cost money to hold, and paying suppliers later keeps cash longer but can give up discounts worth far more than a bank loan costs.
 
 This chapter continues [Working Capital Management](./working-capital-management.md), which measures working capital, compares the conservative, matching, and aggressive strategies, and shows how the [cash conversion cycle](./working-capital-management.md#the-cash-conversion-cycle) turns days of receivables, inventory, and payables into dollars. The blueprint task is the same, at the **Analysis** skill level: "Compare various strategies for managing the working capital of an entity." Here the levers that shorten the cycle (collecting faster, holding less inventory, and paying later) get their prices. The chapter takes receivables, inventory, and payables in turn, including the short-term financing each one can provide and how to compare those sources by their effective rates. An integrated case then weighs six ways to fund a new product line and makes a recommendation, and the chapter closes with a summary, common traps, and practice questions.

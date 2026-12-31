@@ -5,6 +5,8 @@ description: "Sensitivity analysis, what-if scenarios, and predictive analytics 
 
 # Sensitivity, Scenarios, and Predictive Analytics
 
+<Picture name="telescope" />
+
 A positive net present value or a comfortable margin of safety says that a plan works if its estimates hold. This page asks what happens when they miss. Sensitivity analysis changes one assumption at a time to find which one matters most and where the decision flips. What-if scenarios change several assumptions together, around a coherent story such as a recession, and weigh the outcomes by their probabilities. Predictive analytics uses statistical models to forecast the inputs that the other techniques depend on, such as next year's sales volume.
 
 The BAR blueprint tests these three techniques, with cost-benefit and breakeven analysis, in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: which assumption to check first, whether a decision survives a bad year, and what management should conclude.

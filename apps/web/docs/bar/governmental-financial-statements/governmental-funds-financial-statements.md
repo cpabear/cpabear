@@ -5,6 +5,8 @@ description: "The five governmental fund types, modified accrual, and their two 
 
 # Governmental Funds Financial Statements
 
+<Picture name="four-envelopes" />
+
 The government-wide statements show the government's long-run financial health. The governmental fund statements answer a shorter-term question that taxpayers and legislators care about just as much: did the government raise enough this year to pay for what it spent this year? To answer it, these statements report only **current financial resources**, measured on the **modified accrual** basis. That focus on **fiscal accountability** makes them the main way a government shows it has complied with its budget and legal limits.
 
 The BAR section tests the concepts behind these statements and asks you to prepare the balance sheet and the statement of revenues, expenditures, and changes in fund balances from trial balances. This chapter covers the five governmental fund types, the measurement rules, the format of each statement, major fund reporting, the reconciliations to the government-wide statements, and a worked example.

@@ -5,6 +5,8 @@ description: "Goodwill and other indefinite-lived intangibles: impairment tests 
 
 # Indefinite-Lived Intangible Assets and Goodwill
 
+<Picture name="projector" />
+
 Most intangible assets wear out on a schedule: a patent expires, a customer contract ends. A few have no foreseeable end. A well-known trade name that can be renewed indefinitely, a broadcast license renewed routinely by regulators, and the goodwill bought in an acquisition can all keep producing cash flows for as long as anyone can predict. Because there is no useful life to spread their cost over, these assets are **not amortized**. Instead, they are carried at cost and tested for **impairment** at least once a year.
 
 The BAR blueprint asks you to recall the impairment indicators for goodwill and other indefinite-lived intangibles and to calculate their carrying amounts (initial measurement, subsequent measurement, and impairment) with journal entries. Because BAR may test differences between public and private companies, this chapter also covers the private company alternative for goodwill. It starts with what makes an intangible indefinite-lived, then covers initial measurement, the impairment tests, and the special situations of reclassification and disposal. Finite-lived intangibles, which are amortized, are a FAR topic covered in [Intangible Assets](../../far/assets/intangible-assets.md).

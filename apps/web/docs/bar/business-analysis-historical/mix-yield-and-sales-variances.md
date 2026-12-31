@@ -5,6 +5,8 @@ description: "Materials mix and yield variances, and sales price, volume, mix, a
 
 # Mix, Yield, and Sales Variances
 
+<Picture name="shopkeeper" />
+
 [Variance Analysis](./variance-analysis.md) split the static budget variance into a sales volume variance and a flexible budget variance, and broke the cost side down into price and quantity variances for materials, labor, and overhead. This chapter carries the analysis one step further on each side and then puts the variances to work. On the cost side, when a product blends inputs that can substitute for one another, the quantity variance splits into a mix variance and a yield variance. On the revenue side, sales variances explain why revenue or contribution margin missed the budget: the prices charged, the number of units sold, and, for a company with several products, the mix of products sold. These are the variances that tell a manager whether a price cut paid off, or why a sales team that hit its unit target still left profit short.
 
 The BAR blueprint tests this in Area I, Group A, Topic 3, with two tasks at the **Analysis** skill level: "Derive the appropriate variance analysis method to measure the key cost drivers by analyzing business scenarios," and "Interpret sales results by performing price, volume and mix analysis." Analysis means you will be given a business scenario and asked not just to compute a variance, but to choose the one that answers the question and to say what it means.

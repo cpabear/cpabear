@@ -5,6 +5,8 @@ description: "Derived tax, imposed, government-mandated, and voluntary nonexchan
 
 # Nonexchange Revenue Transactions
 
+<Picture name="postbox" />
+
 When a city sells water, the customer gets water and the city gets cash of about equal value. That is an **exchange transaction**. Most government revenue does not work that way. A property owner who pays \$5,000 of tax does not receive \$5,000 of services in return, and a federal agency that gives a city a grant receives nothing of equal value back. These are **nonexchange transactions**, and they make up most of the revenue of governmental funds. **GASB 33** groups them into four classes and sets out when each one produces an asset and when it produces revenue.
 
 The BAR blueprint asks you to calculate nonexchange revenue, with journal entries, under both the accrual basis (government-wide statements) and the modified accrual basis (governmental funds). This chapter introduces the four classes, then covers the accrual rules, the "available" test that modified accrual adds, and full examples for sales taxes, property taxes, and a grant.

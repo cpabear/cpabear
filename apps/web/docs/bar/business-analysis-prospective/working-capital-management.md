@@ -5,6 +5,8 @@ description: "Working capital strategies, the cash conversion cycle, and managin
 
 # Working Capital Management
 
+<Picture name="working-capital-pipes" />
+
 A company can be profitable and still run out of cash. Credit sales become receivables that customers have not paid yet, inventory waits in a warehouse to be sold, and suppliers expect to be paid on schedule. **Working capital management** is the day-to-day work of deciding how much to keep in cash, receivables, and inventory, how quickly to pay suppliers, and how to finance the difference. Every one of those choices trades liquidity against profitability. A large cushion of current assets makes the business safer but earns little, and a lean one earns more but leaves less room for error.
 
 The BAR blueprint tests this at the **Analysis** skill level: "Compare various strategies for managing the working capital of an entity." Expect a scenario with two or three alternatives and numbers to work: which option frees the most cash, which costs the least per dollar, and what each does to liquidity and returns. The formulas are only the start. The question usually ends by asking which option you would recommend, and why.

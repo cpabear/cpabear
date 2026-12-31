@@ -5,6 +5,8 @@ description: "Required supplementary information: budgets, pensions, OPEB, and i
 
 # Required Supplementary Information
 
+<Picture name="three-folders" />
+
 Some information is too important to leave out of a government's annual report but does not belong in the financial statements themselves. A ten-year history of the pension liability, a comparison of actual spending with the legal budget, and the measured condition of the road network all fall into this group. GASB calls it **required supplementary information (RSI)**. GAAP requires it to accompany the basic financial statements, but it is not part of them. Statements issued without it can still be presented fairly in accordance with GAAP, although the auditor's report points out what is missing. The auditor applies only limited procedures to RSI.
 
 The BAR blueprint asks you to recall the objectives and components of RSI other than MD&A (MD&A has [its own chapter](managements-discussion-and-analysis.md)). This chapter explains where RSI sits in the annual comprehensive financial report (ACFR), then covers each component: budgetary comparison schedules, pension schedules, OPEB schedules (for plans administered through a trust and plans that are not), and the schedules required when a government uses the modified approach for infrastructure.

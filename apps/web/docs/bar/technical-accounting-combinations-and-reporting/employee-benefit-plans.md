@@ -5,6 +5,8 @@ description: "Pension and 401(k) plan financial statements: net assets, changes,
 
 # Financial Statements of Employee Benefit Plans
 
+<Picture name="retired" />
+
 A pension plan is a separate legal entity, usually a trust, that holds assets for employees and pays them benefits. It issues its own financial statements, separate from those of the employer that sponsors it. These plan-level statements answer a participant's basic question: are there enough assets to pay the benefits? **ASC 960** covers defined benefit pension plans and **ASC 962** covers defined contribution pension plans. The 2027 BAR blueprint (Area II, Group K) asks you to identify the required statements for each kind of plan, recall the note disclosures, and prepare the two core statements: the **statement of net assets available for benefits** and the **statement of changes in net assets available for benefits**. This chapter explains how the two kinds of plan differ, walks through each statement with an example, and then covers the disclosures.
 
 ---
