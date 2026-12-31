@@ -17,7 +17,7 @@ note The data ;; @d Moved across successfully
 note @f1 The new system ;; @f2 Started to fail at once
 note @b1 Back to normal ;; @b2 In December
 [right]
-image @img bank-counter 4:3 ;; At a small bank branch, a teller turns a dark, blank screen toward a long line of patient customers and shrugs with both hands
+image @img teller 1:1 w=430
 ```
 
 Over one weekend in April 2018, a British bank called {TSB|T S B} moved its customers onto a new computer system. [d] And the data got there. One of its regulators looked into all of this later, and said that the data itself moved successfully. [f1] But the new system [f2] started to fail right away. The branches, the phones, the website, and the app all had trouble. [img] {TSB|T S B} had 5.2 million customers, and a significant share of them were affected. Could it go back to the old system? The regulator called that essentially impossible. [b1] It took until December [b2] before things were normal again. And the regulators fined it {£48.65 million|forty-eight point six five million pounds}. [title] In this video, we'll look at four ways to switch systems, and what each one leaves you when something goes wrong. Then we'll check that the data really came along.
@@ -118,11 +118,14 @@ So put all four on one picture. [ax1] Up is more risk, [ax2] and to the right is
 
 ```screen
 # Which way is this?
+[left 68]
 table What the company does | <The approach
 - @w1 One of 40 stores tries it for two months | <@w1b! Pilot
 - @w2 Payroll runs in both systems, and they compare | <@w2b! Parallel
 - @w3 Purchasing in spring, and the ledger in fall | <@w3b! Phased
 - @w4 The old one is switched off on Sunday night | <@w4b! Direct
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 Let's try a few. You say it before I do. [w1] A chain has 40 stores, and one of them tries the new system for two months. [pause 1.5] [w1b] That's a pilot. [w2] Payroll gets run in both systems, and somebody compares every check. [pause 1.5] [w2b] Parallel. [w3] Purchasing goes live in the spring, and the ledger in the fall. [pause 1.5] [w3b] That's phased. [w4] And the old one gets switched off on Sunday night. [pause 1] [w4b] That's direct.
@@ -140,6 +143,7 @@ table Added up | Old system | New system
 note @m1 If the count differs ;; One was lost, or doubled
 note @m2 If the dollars differ ;; An amount changed
 note @m3 If the hash total differs ;; A customer number changed
+image tracker 1:1 w=280
 ```
 
 Whichever way you go, the old data has to move into the new system. First, you clean it up. There's no point in moving customers who left ten years ago. Then you move it, and prove that it got there. [c1] Bear Co. has 4,800 unpaid invoices, so count them on both sides. [c1b] 4,800, and 4,800. [m1] If that were off, an invoice got lost, or came in twice. [c2] Now add up the dollars. [c2b] $2,150,000 on both sides. [m2] So no amount has changed. Is that enough? [pause 1.5] [c3] One more. Add up all of the customer numbers. That sum doesn't mean anything. It's only good for this. It's called a hash total. [c3b] And it's off by 720. [bad] [m3] So the invoices are all there, and the amounts are right, but at least one of them is on the wrong customer.
@@ -158,6 +162,7 @@ list numbers
 - @s2 The controller compares the balances, and signs
 - @s3 The old data stays, but nobody can change it
 - @s4 A few months later, look back
+image three-gates 1:1 w=280
 ```
 
 Here's what happened. [o] Invoice 20715 belonged to customer 48192. [n] In the new system, it's on customer 48912. [diff] Two digits traded places, and that's your 720. Nobody lost a dollar, but one customer is about to get a bill for $6,400 that isn't theirs. [s1] So you fix it, and run the totals again. [s2] Then the people who own the numbers, like the controller, compare the old closing balances with the new opening ones, and they sign. It shouldn't be IT. [s3] The old data gets kept, so that anybody can still look something up, but nobody can change it. [s4] And a few months later, somebody should ask if the new system does what it was bought to do. That's the post-implementation review.
@@ -166,12 +171,15 @@ Here's what happened. [o] Invoice 20715 belonged to customer 48192. [n] In the n
 
 ```screen
 # If the new system fails, what do you have?
+[left 66]
 recap
 - @r1 Direct | Nothing: highest risk, lowest cost
 - @r2 Parallel | All of it: lowest risk, highest cost
 - @r3 Pilot | Every other office
 - @r4 Phased | Every other piece
 - @r5 The data | A count, the dollars, and a hash total
+[right]
+image two-key-encryption 1:1 w=360
 ```
 
 So here's one question that sorts them out. If the new system fails, what do you have left? [r1] With direct, nothing. It's the riskiest and the cheapest. [r2] With parallel, you have the whole old system, still running. That's the safest, and you pay for it. [r3] With a pilot, only one place is in trouble. [r4] With phased, only one piece is. [r5] And whichever one you pick, prove the data with a count, a dollar total, and a hash total.
@@ -187,6 +195,7 @@ Here's one from the chapter, about a payroll system and a holiday weekend. Work 
 [left 34]
 note @a1 The approach ;; Direct cutover
 note @a2 What is left ;; Nothing
+image product-test 1:1 w=260
 [right]
 answers
 - @ok The new system may fail with no old system to fall back on

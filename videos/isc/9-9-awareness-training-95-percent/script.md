@@ -18,7 +18,7 @@ doc The training system ;; This year's security course
 - (total) @d3 Completion rate | 95%
 - @d4! Rosa Ramos | Not found
 [right]
-image @img fake-email 4:3 ;; A contractor with a visitor's badge types quickly at a borrowed desk, with a paper cup of coffee and somebody else's family pictures beside the screen
+image @img staff-class 1:1 w=430
 ```
 
 On Tuesday morning, Polar Inc. sent everybody a fake phishing email, to see who'd fall for it. [img] Rosa, who's helping with the new customer system, typed in her password in less than a minute. So you're the auditor, and you want to know what kind of training she had. You open the report from the training system. [d1] It has 300 people in it, [d2] and 285 of them finished the course. [d3] That's 95%, and it looks great. You type in her name. [d4] She isn't there. She didn't fail the course, and she isn't late. As far as this report knows, there's no Rosa. [title] In this video, we'll find out how many others it doesn't know about, and then ask if the training's doing any good.
@@ -27,10 +27,13 @@ On Tuesday morning, Polar Inc. sent everybody a fake phishing email, to see who'
 
 ```screen
 # The report counts the people it knows about
+[left 66]
 stack max=330 The training system's own list
 - @a1 green 285 285 ;; Finished
 - @a2 gray 15 15 ;; Not yet
 note @a3 The rule at Polar ;; Every employee, and every contractor, every year
+[right]
+image firewall-shield-wall 1:1 w=370
 ```
 
 The report isn't wrong. There are 300 people in that system. [a1] 285 finished, [a2] and 15 haven't yet. Divide, and you get 95%. But 95% of what? Of the people who were enrolled. And that isn't what you were asked. [a3] Polar's policy says that every employee, and every contractor, takes the course every year. So the number at the bottom has to be everybody that the policy covers, and the training system can't tell you that. It only knows the people somebody told it about.
@@ -148,11 +151,14 @@ Now suppose that everybody takes the course. Is everybody safer? You don't know 
 
 ```screen
 # Know what you want to find out, and then pick the test
+[left 66]
 recap
 - @r1 Is the course any good? | Read the training materials
 - @r2 Did everybody take it? | Compare it with HR and procurement
 - @r3 Where does it break? | Walk one person through
 - @r4 Did it change what people do? | Follow the clicks and the reports
+[right]
+image cicd-release-gate 1:1 w=360
 ```
 
 So you have four tests, and each one tells you something different. [r1] If you want to know whether the course is any good, read it. Is this year's kind of fake email in there? [r2] If you want to know who took it, compare it with a list from HR, and one from procurement. [r3] To see where the process breaks, walk one person through it. [r4] And to see if it changed what people do, follow the clicks and the reports over time.
@@ -168,6 +174,7 @@ Here's one from the chapter. Illini Entertainment has a yearly course, and a fak
 [left 32]
 note @a1 The question ;; Is it changing how people respond?
 note @a2 The evidence ;; What they did, quarter after quarter
+image test-center 1:1 w=260
 [right]
 answers
 - @ok Analyzing the trend in simulation click rates and reporting rates

@@ -11,7 +11,7 @@ question: MCQ-ISC-00549
 ```screen
 # Is this a good report?
 [left 52]
-image @img last-day 4:3 ;; Late afternoon in an almost empty office. A man in a coat sits at his laptop, with a cardboard box beside him that holds a plant, a mug, and a framed photo
+image @img dark-office 1:1 w=430
 [right]
 note @h1 On Friday ;; 500 customers on Hugo's laptop
 note @h2 On Monday ;; The report says, blocked: 3
@@ -40,12 +40,15 @@ The tool's called data loss prevention, or DLP. Think of it as a guard. A guard 
 
 ```screen
 # It looks inside, and then it follows a rule
+[left 66]
 doc Outgoing email ;; Friday, 4:05 p.m.
 - @q1 Attached | customers.xlsx
 - @q2 Social Security numbers found | 500
 - @q3 Most that one email can have | 10
 - @q4 Going to | Hugo, at home
 - @q5 (hl@q5) What the tool did | Blocked it, and told security
+[right]
+image keys 1:1 w=360
 ```
 
 At 4:05, Hugo tries the first door. [q1] He attaches the file to an email. What does the guard do? First, it looks inside. [q2] It finds 500 numbers that are written like Social Security numbers. [q3] And Larch has a rule. More than 10 in one email is too many. [q4] Then it looks at who's sending it, and where it's going. It's going to Hugo's own address, at home. [q5] So the tool blocks it, and it sends security an alert. It could also hold the email, or encrypt it. But all of that depends on the rule. Somebody had to say what the number looks like, and how many is too many. Say that next year Larch starts to keep passport numbers, too. If nobody writes a rule for those, the guard will hold the door open for them.
@@ -61,6 +64,7 @@ list numbers
 - @t3 4:50 ;; He makes a shared link in the cloud
 [right]
 countdown What does the guard see?
+image cloud-shared-layers 1:1 w=280
 ```
 
 So the email's stopped. He tries a USB stick, and he tries the printer, and the tool on the laptop stops both. That's 3, just like the report says. But it isn't five o'clock yet. [t1] At 4:30, he uploads the file to a website of his own. [t2] At 4:40, he puts a password on the file, and he emails it again. [t3] And at 4:50, he makes a link to the copy that's in the cloud. The report doesn't have any of these. Why not? [stop] Stop the video, and for each one, ask what the guard could see. [pause 8]
@@ -93,11 +97,14 @@ Ready? [m0] The first email was stopped, [m1] and so was the USB stick, [m2] and
 
 ```screen
 # Each gap has a different fix
+[left 68]
 table What got out | <What would have caught it
 - @f1 The web upload | <@f1b Look inside web traffic, or watch on the laptop
 - @f2 The file with a password | <@f2b Hold whatever the tool can't open
 - @f3 The shared link | <@f3b Cloud DLP
 - @f4 A photo of the screen | <@f4b A tool that reads words in pictures
+[right]
+image cloud-desk 1:1 w=350
 ```
 
 What would've caught them? [f1] For the upload, [f1b] Larch can open its own web traffic at the edge of the network, check it, and lock it again. People should know that it's doing that, and it usually leaves banks and doctors alone. Or it can watch on the laptop, where the file isn't locked yet. [f2] For the password, [f2b] don't try to read it. Hold any file that the tool can't open, until a person has looked at it. [f3] And for the link, [f3b] you need cloud DLP, because that's where the file was. [f4] Here's one more for the exam. A photo of a list is a picture, and the tool won't find a number in it, [f4b] unless it can read words in pictures. So you can't buy one of these and be done. You have to ask where the file was when it got out, and who was standing there.
@@ -106,11 +113,14 @@ What would've caught them? [f1] For the upload, [f1b] Larch can open its own web
 
 ```screen
 # Blocked 3 means it saw 3
+[left 64]
 list numbers
 - @a1 Which ways out does it watch? ;; Compare that with the ways there are
 - @a2 Do the rules match the data? ;; Check them against what Larch calls confidential
 - @a3 Does it work? ;; Send a made-up file out each way
 - @a4 Who reads the alerts? ;; @a5 ==Nobody did, until Monday==
+[right]
+image privacy-shredder-vault 1:1 w=390
 ```
 
 So you're the auditor, and they hand you that report. What do you do with it? [a1] Ask which ways out the tool watches, and compare that with the ways there are. [a2] Ask if the rules cover everything that Larch calls confidential. [a3] Then test it. Make up a file of fake numbers, send it out each way, and see what happens. [a4] And ask who reads the alerts. Because security got one at 4:05, about somebody on his last day, and then two more. The first thing to get out went at 4:30. [a5] If somebody had read those alerts, there was time to shut his account. Nobody did, until Monday.
@@ -119,12 +129,12 @@ So you're the auditor, and they hand you that report. What do you do with it? [a
 
 ```screen
 # It can stop only what it can see
-buckets
-- @b1 It can see
+buckets h=180
+- @b1 ![two-key-encryption] It can see
   - @b2 What passes by it
   - @b3 What it can open
   - @b4 What it has a rule for
-- @c1 It can't see
+- @c1 ![siem-log-radar] It can't see
   - @c2 A way out that nobody watches
   - @c3 Anything that's locked
   - @c4 New data with no rule
@@ -143,6 +153,7 @@ Here's one from the chapter. Kingfisher has a guard on its network, and files ar
 [left 38]
 note @w1 Where they copy it ;; On a laptop, at home
 note @w2 Where the guard is ;; At the office network
+image servers 1:1 w=260
 [right]
 answers
 - @x1 Network DLP rules that cover more kinds of sensitive customer data ;; More rules at a door they don't use

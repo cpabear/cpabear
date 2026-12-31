@@ -17,7 +17,7 @@ doc Last day at Polar ;; February 11
 - @h2 Badge | Returned
 - (hl@h3) Login off | @h4 17 days later
 [right]
-image @img goodbye-cake 4:3 ;; In an office kitchen, colleagues raise paper cups to somebody who already has their coat on. A laptop and a badge lie on the counter beside a cake with one slice left, and the phone in the coat pocket glows
+image @img revolving-door 1:1 w=430
 ```
 
 It's somebody's last day at Polar. [h1] They hand in the laptop, [h2] and the badge, and there's cake. [h3] And their login keeps working [h4] for another 17 days. [img] Nobody tried it. We know, because there's a record of every sign-in. So was there any harm done? [pause 1] No. And was anything wrong? Yes, and it's going to change the opinion. [title] In this video, we'll test 25 people who left Polar, put them on a calendar, and find out what the late ones have in common.
@@ -87,12 +87,15 @@ Now you know that the cause is systematic. It hit everybody who left while it wa
 
 ```screen
 # Good design, a bad day, and nothing behind it
+[left 68]
 table Ask | <And the answer
 - @en Is the design enough? | <@en1 Yes
 - @di Did it always work? | <@di1 No, 18 times
 - @w1 They handed in the laptop | <@w2 The code is on their own phone
 - @w3 Access is reviewed every quarter | <@w4 Too late for 24 hours
 - (hl@w6h) @w5 Nobody used the logins | <@w6 That's luck, and not a control
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 So put it through the questions. If the connector always worked, and somebody read the alert, would it be enough? [en] [en1] Yes. The design's good. [di] Did it always work? [di1] No. That's an operating deviation, 18 times over. And is the criterion still met? For that, something else has to turn those logins off in time. [w1] What about the laptop? They gave it back. [w2] But Polar's sign-in uses an app on your own phone, and you take that home. [w3] What about the review that managers do every quarter? [w4] That's far too slow for a promise of 24 hours. [w5] And nobody used the logins. Doesn't that count? [pause 1] [w6] No. [w6h] That's good luck, and luck isn't a control. So the criterion isn't met.
@@ -112,12 +115,15 @@ The criterion's {CC6.2|C C six point two}, about giving people logins and taking
 
 ```screen
 # Look for what the late ones share
+[left 66]
 recap
 - @c1 Put them on a calendar | They sit together
 - @c2 Find the cause | An upgrade, and an alert that nobody got
 - @c3 Get every item it touched | 18, instead of 15 more at random
 - @c4 Look for another control in time | None
 - @c5 Nobody got hurt | It doesn't change the answer
+[right]
+image cicd-release-gate 1:1 w=360
 ```
 
 So let's go back over it. [c1] Four late ones in 25, and on a calendar, they sit together. That's your hint that it's systematic, and it won't always be a month. [c2] Then find the cause. [c3] Get every item that it touched, [c4] and ask if any other control did the job in time. Here, nothing did. [c5] And whether anybody got hurt isn't the test.
@@ -133,6 +139,7 @@ Here's one from the chapters. It's Bear's help desk, and three tickets out of 25
 [left 38]
 note @k1 One cause that hits many items ;; @k2 Look for the same month, person, or place
 note @k3 Separate slips ;; @k4 Nothing in common
+image soc-trust-boundary 1:1 w=260
 [right]
 answers
 - @ok All 3 tickets were handled in the same office

@@ -68,15 +68,18 @@ svg h=680
 
 ```screen
 # They all agree, and they're all wrong
+[left 68]
 table Where you look | Amount
 - @a1 Sales order | $8,200
 - @a2 Invoice | $8,200
 - @a3 General ledger | $8,200
 - @a4 (hl@a4+0.5) 40 at the list price | $10,000
+[right]
+image sql-table-join 1:1 w=370
 --- @front
 # The place for a control is before the order is saved
 [left 48]
-image manager-approves-price 4:3 ;; A clerk sits at a computer with an order on the screen, and a manager leans in beside the clerk and points at one box on it
+image review-talk 1:1 w=430
 [right]
 list plain
 - @k1 The price comes from the list ;; The clerk doesn't type it
@@ -98,11 +101,14 @@ svg h=660
 <g data-at="all" data-fx="fade"><text x="984" y="490" font-weight="500">One wrong price on the list</text><text x="984" y="542">Every tent from now on</text></g>
 --- @who
 # So the list gets controls of its own
+[left 70]
 table Changed this week | <Who changed it | <Who approved it
 - @w1 New vendor | <Data team | <Purchasing manager
 - @w2 (hl@w2+0.8) Tent price, to $205 | <Sales clerk | <Nobody
 - @w3 Polar's credit limit | <Data team | <Credit manager
 note @call A vendor has a new bank account? ;; Call the number that's already on file
+[right]
+image tracker 1:1 w=350
 ```
 
 Now let's make it worse. [one] The clerk's mistake was on one order. That's 40 tents. [all] But say that somebody changes the price on the list. Now every tent that Grizzly sells is $205, until someone notices. [md] The price list is master data. So are the records for customers, vendors, and employees. They sit still, and every transaction uses them. That means that one change to master data can do as much damage as thousands of orders. [who] So it gets controls of its own. This is every change from one week, and somebody who doesn't make the changes reads it. [w1] There's a new vendor. The data team added it, and a manager approved it. That's how it should look. It's a small team, and they don't handle the orders that use what they change. [w2] And here's a tent price, changed by a sales clerk. Nobody approved it, so that's the one you'd ask about. [w3] The last one's fine. But some changes need more than a signature. [call] Say that an email asks you to send a vendor's money to a new bank account. You call the vendor, at the number you already had. Never the one in the email.
@@ -130,12 +136,15 @@ So how does Grizzly fix the order? Polar agrees that the price was $250. The eas
 
 ```screen
 # Stop it at the front, or follow it to the end
+[left 66]
 recap
 - @r1 One entry | Every module gets it
 - @r2 The modules agree | They could all be wrong
 - @r3 The best place for a control | Before it is saved
 - @r4 Master data | One change hits every transaction
 - @r5 Fixing it | Reverse it, then enter it again
+[right]
+image cicd-release-gate 1:1 w=360
 ```
 
 So here's what to remember. [r1] In an ERP system, you enter it once, and every module gets it. [r2] So the modules agreeing with each other doesn't prove much. [r3] The best place for a control is before it's saved. [r4] Master data needs the most care, because one change hits every transaction that uses it. [r5] And when something's wrong, you reverse it and enter it again.

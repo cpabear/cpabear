@@ -216,10 +216,13 @@ One more. When a kettle comes back, the warehouse sends the shop a message. [e1]
 
 ```screen
 # Three more names from the list
+[left 68]
 table Technique | <How to recognize it
 - @m1 Mobile code | <Comes from elsewhere, runs on your device
 - @m2 Covert channel | <Leaves by a path not meant for messages
 - @m3 Return-oriented programming | <Reuses code that's already in memory
+[right]
+image sql-table-join 1:1 w=350
 --- @m4
 # You don't have to read the code to ask
 svg h=294
@@ -258,6 +261,7 @@ Here's one from the chapter. As you read it, ask where the script ends up runnin
 note @n1 Where it was typed ;; In a comment
 note @n2 Where it runs ;; In each customer's browser
 note @n3 What comes after ;; Session hijacking
+image tracker 1:1 w=260
 [right]
 answers
 - @ok Cross-site scripting

@@ -36,6 +36,7 @@ svg h=250
 note @b Forms signed ;; None
 [right]
 note @c Buttons pressed ;; None
+image pipeline 1:1 w=280
 ```
 
 Yesterday, Kingfisher Industries changed its payment system [a] 14 times. If you learned change management the old way, you're probably nervous already. [b] Nobody signed a form for any of them. [c] Nobody pressed a button to send them out, either. So is this company out of control? It could be. Or it could be one of the best controlled systems that you'll ever look at. From the outside, you can't tell which. [title] In this video, we'll find out where the approval went, and what you should ask before you believe in it. And then we'll look at eight servers, and what happened when somebody missed one.
@@ -104,7 +105,7 @@ code Pipeline settings
 - @s_a review before merge:  required
 - @s_b (hl@off) stop if a test fails:  no
 [right]
-image @img lifted-gate 4:3 ;; A small parcel gate on a conveyor belt has a sign that says stop, and a developer holds its arm up with one hand while a crumpled parcel slides through underneath
+image @img cicd-release-gate 1:1 w=350
 --- @tl
 # The gate was off for 28 minutes
 timeline 0..60 pad=170
@@ -116,6 +117,7 @@ timeline 0..60 pad=170
 note @who Who can edit the settings? ;; @who2 All 30 developers
 [right]
 note @rev Who has to approve that? ;; @rev2 Nobody
+image cicd-release-gate 1:1 w=200
 ```
 
 Here's how. A gate isn't made of steel. It's a line in a settings file. [s_a] This line says that a review is required. [s_b] And this one says whether the pipeline stops when a test fails. [off] For a while yesterday, it said no. [img] Somebody was in a hurry, the test was in the way, and they turned it off. [tl] [t1] At 1:52, the gate goes off. [sp] [t2] At 2:05, change 4104 goes live. [t3] And at 2:20, the gate's back on. So if you'd looked at the settings last night, they would've been perfect. [who] Who can edit them? [who2] All 30 developers. [rev] And who has to approve that? [rev2] Nobody. Those three nice gates are only as good as that one file. So a change to the pipeline needs a second person, too, exactly like a change to the code.
@@ -146,12 +148,15 @@ Couldn't a careful person do this just as well? Here's what the {SEC|S E C} foun
 
 ```screen
 # How one server got through
+[left 68]
 table What happened | <What the SEC noted
 - @m1 One server was missed | <@m1b No second person reviewed it
 - @m2 Nobody noticed | <@m2b No written rule asked for a review
 - @m3 97 emails before the open | <@m3b Nobody acted on them
 - @m4 New code taken off the other seven | <@m4b It got worse
 note @pipe What a pipeline adds ;; @pipe2 It copies to all eight, and checks all eight
+[right]
+image conveyor 1:1 w=370
 ```
 
 None of this was exotic. [m1] One server was missed, [m1b] and no second person reviewed the work. [m2] Nobody noticed, [m2b] and Knight had no written procedure that required a review. [m3] Before the market opened, its own system sent out 97 emails about the error. [m3b] They weren't set up as alerts, and nobody acted on them. [m4] Then, while people were trying to fix it, they took the new code off the seven servers that were fine. [m4b] And that made it worse. That's what the {SEC|S E C} found. Now here's our own point. [pipe] This is the kind of job that a pipeline is good at. [pipe2] It copies to all eight, it checks all eight, and it does it the same way every time.
@@ -160,11 +165,14 @@ None of this was exotic. [m1] One server was missed, [m1b] and no second person 
 
 ```screen
 # Before you trust a pipeline
+[left 66]
 recap
 - @r1 Approval | Somebody else, before the merge
 - @r2 Tests | A failed test stops the change
 - @r3 The pipeline itself | Edits need approval, too
 - @r4 The trail | Every review, test, and release
+[right]
+image checklist 1:1 w=360
 ```
 
 So when somebody shows you a pipeline, ask four things. [r1] Does somebody other than the author approve it, before it's merged? [r2] Does a failed test really stop it? [r3] Who can change the pipeline, and who approves that? [r4] And does it log everything? If all four are good, then nobody has to press a button. And that isn't a deficiency.
@@ -180,6 +188,7 @@ Here's one from the chapter. It's Polar Inc. now, and its changes go live with n
 [left 34]
 note @a1 A person ;; Not the author
 note @a2 Before it is live ;; So, at the merge
+image staff-class 1:1 w=260
 [right]
 answers
 - @ok When the code is merged, by a reviewer other than its author

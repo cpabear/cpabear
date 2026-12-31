@@ -1,10 +1,10 @@
 # Where the series stands
 
-As of December 31, 2026. All 644 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 31, 2026. All 657 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
 **Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 81 are written: 20 in AUD, 22 in FAR, 19 in REG, and all 20 in BAR. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 94 are written: 20 in AUD, 22 in FAR, 19 in REG, all 20 in BAR, and all 13 in ISC. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
@@ -16,9 +16,9 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 | AUD | 120 | 1 | 119 | None | None (Rob: $13) |
 | REG | 119 | 1 | 118 | None | None (Rob: $14) |
 | BAR | 114 | 5 | 109 | None | 139,000 (+20 Rob: $2.50) |
-| ISC | 78 | 78 | None | None | None |
+| ISC | 91 | 78 | 13 | None | None (Rob: $1.50) |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **644** | **91** | **553** | **None** | **255,000** |
+| **All** | **657** | **91** | **566** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -154,6 +154,21 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 12. Public companies and benefit plans | 6 of 6 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6 | 6,200 (+2 Rob) |
 | 13. A government's statements | 9 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8, 13.9, 13.10 | 10,700 (+2 Rob) |
 | 14. A government's transactions | 9 of 9 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 | 12,000 (+1 Rob) |
+
+### ISC: 13 expansion videos with Rob, about 119,800 characters, or about $1.50
+
+All 78 original ISC videos already have Rob's voice. The 13 new expansion lessons below use `voice: Rob` in the modern format and wait for voicing until the project's owner says so.
+
+| Unit | To voice | Videos | Characters |
+|---|---:|---|---:|
+| 1. Infrastructure, the cloud, and ERP systems | 2 of 8 | 1.7, 1.8 | 17,900 |
+| 2. Availability | 1 of 6 | 2.6 | 8,900 |
+| 3. Change management | 2 of 7 | 3.6, 3.7 | 18,400 |
+| 6. Business processes | 1 of 5 | 6.5 | 9,000 |
+| 8. Threats and attacks | 1 of 6 | 8.6 | 9,900 |
+| 9. Defenses, and how to test them | 3 of 13 | 9.11, 9.12, 9.13 | 27,300 |
+| 10. Confidentiality, privacy, and incident response | 1 of 10 | 10.10 | 9,600 |
+| 11. Planning a SOC engagement | 2 of 11 | 11.10, 11.11 | 18,700 |
 
 ### TCP: 74 videos, about 116,000 credits
 

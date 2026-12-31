@@ -29,7 +29,7 @@ Koala Inc. bought a system that watches its network for break-ins. [saw] At 2:10
 ```screen
 # The same report, on two exams
 [left 44]
-image @img server-room 4:3 ;; A CPA with a notebook in a small server room, asking an engineer a question
+image @img servers 1:1 w=430
 [right]
 note @aud AUD ;; Here is a report on somebody's controls. Can you rely on it?
 note @isc ISC ;; You test the controls, and you write the report.
@@ -46,10 +46,10 @@ stack max=100 The middle of each range in the blueprint
 - @a1 gray 40 35-45% ;; Systems and data
 - @a2 gray 40 35-45% ;; Security and privacy
 - @a3 gray 20 15-25% ;; SOC engagements
-cards
-- @q1 :cloud: Who patches it? ;; Koala, or its cloud provider
-- @q2 :shield-alert: What would stop it? ;; The control that fits the attack
-- @q3 :file-check: What did the tests find? ;; It's in the provider's SOC 2 report
+cards h=180
+- @q1 ![cloud-shared-layers] :cloud: Who patches it? ;; Koala, or its cloud provider
+- @q2 ![siem-log-radar] :shield-alert: What would stop it? ;; The control that fits the attack
+- @q3 ![cloud-desk] :file-check: What did the tests find? ;; It's in the provider's SOC 2 report
 ```
 
 The AICPA writes the exam, and its blueprint for 2027 has three areas. Let's take Koala's bad night through all three. That payroll server runs at a cloud provider. [a1] The first area is systems and data: the cloud, backups, changes to programs, and databases. [q1] It asks whose job it was to keep that server patched. [a2] The second is security, confidentiality, and privacy, and it's just as big. [q2] It asks which control would have stopped the attack. [a3] The third is SOC engagements. That's short for System and Organization Controls. [q3] An auditor tests the provider's controls, and writes a report on them. It's the smallest area, but it builds on the other two.
@@ -167,12 +167,15 @@ The blueprint also says how hard the questions push. [rem] In ISC, 55 to 65% is 
 
 ```screen
 # Learn the words in pairs
+[left 68]
 table These two | The question that tells them apart
 - @p1 Detection or prevention | Does it block anything?
 - @p2 Design or operation | Could it ever have worked?
 - @p3 IaaS or PaaS | Who patches the operating system?
 - @p4 Carve-out or inclusive | Are the vendor's controls in the report?
 text @page Keep ==@page2 one page of pairs==, and add to it as you go.
+[right]
+image data-center 1:1 w=350
 ```
 
 That's twice now that one word decided the answer. So learn the words of ISC in pairs, along with the question that tells them apart. [p1] You have two already: does it block anything, [p2] and could it ever have worked? [p3] There's another pair waiting for you in the cloud, [p4] and one in the SOC report. [page] Keep one page for them, [page2] and when a video gives you a new pair, write it down with its question.
@@ -181,11 +184,14 @@ That's twice now that one word decided the answer. So learn the words of ISC in 
 
 ```screen
 # The series follows the three areas
+[left 68]
 table Units | What they teach
 - @u1 1 to 6 | Systems: the cloud, backups, changes, databases, processes
 - @u2 7 to 10 | Security and privacy: rules, attacks, defenses, breaches
 - @u3 11 and 12 | SOC: planning the engagement, testing, and the report
 text @aud New to controls? ==@aud2 Watch Unit 6 of AUD first.==
+[right]
+image three-folders 1:1 w=350
 ```
 
 This series follows the ISC textbook on cpabear.com, with a few topics moved. [u1] Units 1 to 6 are systems and data. Start here, because you can't protect a system until you know how it works. [u2] Units 7 to 10 are security and privacy: what the rules ask for, then the attacks, the defenses, and what a company does after a breach. [u3] And units 11 and 12 are SOC engagements, from taking the job to writing the report. [aud] If controls are new to you, or it's been a while, [aud2] watch Unit 6 of our AUD series first.
@@ -209,12 +215,15 @@ And here's how to use each lesson. [w] Watch it, and when a question comes up, s
 
 ```screen
 # The ISC exam, and your plan
+[left 66]
 recap
 - @r1 Time | @r1 Four hours, in four windows a year
 - @r2 Questions | @r2 82 multiple choice, 6 simulations
 - @r3 Score | @r3 Questions 60%, simulations 40%
 - @r4 Words | @r4 In pairs, with a question for each
 - @r5 A control | @r5 Could it work, and did it?
+[right]
+image test-center 1:1 w=360
 ```
 
 Here it is on one screen. [r1] You get four hours, and there are four windows a year. [r2] There are 82 multiple-choice questions and six simulations, [r3] and the questions count for more. [r4] Learn the words in pairs. [r5] And whenever you see a control, ask two things. Could it work? And did it?

@@ -11,7 +11,7 @@ question: MCQ-ISC-00071
 ```screen
 # The database is gone, and there are four backups
 [left 54]
-image four-backups 4:3 ;; An IT worker on the phone looks at a shelf with four labeled backup cartridges, while a dark, dead server stands open behind them
+image disaster-hot-site 1:1 w=430
 [right]
 list plain
 - @s Sunday night
@@ -128,13 +128,17 @@ list
 - @p4 How many if they are differential?
 [right]
 countdown Count the backups
+image servers 1:1 w=280
 --- @done
 # Six backups, or two
+[left 68]
 table  | <Incremental | <Differential
 - @a Start with | <Sunday's full | <Sunday's full
 - @b Then add | <@b1 Monday to Friday, in order | <@b2 Friday's
 - (total) @c1 To restore on Saturday | <6 | <@c2 2
 - (quiet) @tu To restore on Tuesday | <2 | <2
+[right]
+image hourglass 1:1 w=340
 ```
 
 Your turn. It's the same Polar, [p1] with a full backup on Sunday night [p2] and a smaller one every other night. But this time, the database fails on Saturday morning. [p3] How many backups do you restore if the small ones are incremental? [p4] And how many if they're differential? [stop] Stop the video here, and count them. [pause 8] [done] Both of them start in the same place, [a] with Sunday's full backup. [b] With incrementals, [b1] you add Monday, Tuesday, Wednesday, Thursday, and Friday. [c1] That's six. [b2] With differentials, you add only Friday's, [c2] so it's two. It never takes more than two. [tu] And what if it failed on Tuesday morning? Then it's two either way, because only one small backup exists. Every day after that, the incremental plan needs one more.
@@ -156,7 +160,7 @@ list numbers
 - @a2 Is there a copy somewhere else?
 - @a3 Has anyone restored one?
 [right]
-image test-restore 4:3 ;; An IT worker and an auditor watch a spare computer load a backup, and the auditor ticks a line on a clipboard
+image system-setup 1:1 w=430
 ```
 
 There's one problem that none of these plans can fix. [tl] Polar's last backup ran on Wednesday night. [fail] Suppose that the database failed at 10 o'clock on Thursday morning. [gap] Everything that people entered in between is gone, and it doesn't matter which plan Polar picked. If that's more than Polar can afford to lose, it doesn't need a different type of backup. [often] It needs to back up more often. [aud] So if you're the one checking this, don't stop at the type. [a1] Ask how much work the company can afford to lose. That's its recovery point objective, and the backups have to run at least that often. [a2] Ask where the copies are, since a backup in the same building burns down with the building. [a3] And ask when somebody last restored one. A log can tell you that the backup ran. Only a test restore tells you that it works.
@@ -165,11 +169,14 @@ There's one problem that none of these plans can fix. [tl] Polar's last backup r
 
 ```screen
 # Find the last full backup, then ask what comes after
+[left 66]
 recap
 - @r1 Full | Restore it alone
 - @r2 Incremental | The last full, then every one since, in order
 - @r3 Differential | The last full, then only the latest
 - @r4 Work since the last backup | Lost with any type
+[right]
+image alarm-watch 1:1 w=360
 ```
 
 So whenever you get one of these, find the last full backup first. [r1] If that's the newest one, you're done. [r2] If the rest are incremental, you add every one since then, in order. [r3] If they're differential, you add only the latest one. [r4] And whatever happened after the last backup, you'll have to enter again.
@@ -188,6 +195,7 @@ list numbers
 - @n2 Sunday's incremental
 - @n3 Monday's incremental
 - @n4 Tuesday's incremental
+image data-center 1:1 w=260
 [right]
 answers
 - @ok Saturday's full backup and all three incrementals, in order

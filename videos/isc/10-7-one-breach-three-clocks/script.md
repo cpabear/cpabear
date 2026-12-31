@@ -11,7 +11,7 @@ question: MCQ-ISC-00584
 ```screen
 # Who has to be told, and by when?
 [left 52]
-image @img hospital-monday 4:3 ;; A hospital office on a Monday morning with a round wall clock at ten o'clock. Three people stand around one desk, two of them already on the phone and the third looking up at the clock
+image @img alarm-watch 1:1 w=430
 [right]
 note @h1 Records ;; 2,600 patients
 note @h2 Cards ;; Copied as people typed them
@@ -39,10 +39,13 @@ Before you look at any clock, ask whose data it is. [n1] 2,100 of these patients
 
 ```screen
 # The GDPR gives you 72 hours
+[left 64]
 blocks 72 ;; Monday, 10:00 a.m. | Thursday, 10:00 a.m.
 - @b1 green 72
 note @b2 Tell the authority ;; Within 72 hours of becoming aware
 note @b3 Tell the patients ;; Without undue delay, when the risk to them is high
+[right]
+image privacy-shredder-vault 1:1 w=390
 ```
 
 The GDPR's is the short one. You have 72 hours. [b1] That's hours, and not working days, so it's Thursday, March 4, at 10 in the morning. What starts it? It isn't when the attack began. It's when you become aware of it. [b2] And who has to be told? The supervisory authority. In Ireland, that's the Data Protection Commission. You could skip that only if the breach is unlikely to be a risk to anybody, and these are health records. [b3] When the risk to people is high, you have to tell them as well, without undue delay. But what if it's Wednesday night, and you still don't know how they got in? You tell the authority what you know, and you send the rest when you've got it. The law lets you do it in pieces. It doesn't let you wait until you've got them all.
@@ -51,11 +54,14 @@ The GDPR's is the short one. You have 72 hours. [b1] That's hours, and not worki
 
 ```screen
 # HIPAA gives you 60 days, at the most
+[left 68]
 table Who hears about it | <Why | When
 - @p1 Each patient | <All 2,600 of them | @p1b By April 30
 - @p2 HHS | <500 people or more | @p2b At the same time
 - @p3 The media in Illinois | <More than 500 in one state | @p3b By April 30
 - @p4 The media in Indiana | <Only 380 | @p4b No need
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 HIPAA's is longer. [p1] You have to tell each patient, without unreasonable delay, [p1b] and no later than 60 days after you discover the breach. That's Friday, April 30. Is 60 days what you're aiming for? No. That's the outside limit. If you've got everything that you need on day 10, you send the letters on day 10. [p2] Then there's the Department of Health and Human Services, or HHS. This breach has 500 people in it, or more, [p2b] so HHS hears at the same time as the patients. [p3] And then you count again, one state at a time. If it's more than 500 people in one state, you have to tell the news there. Illinois has 2,100, [p3b] so yes. [p4] Indiana has 380. [p4b] So those patients get their letters, but nobody has to call the newspaper.
@@ -64,11 +70,11 @@ HIPAA's is longer. [p1] You have to tell each patient, without unreasonable dela
 
 ```screen
 # Under 500, only the government can wait
-buckets
-- @s1 500 people or more
+buckets h=180
+- @s1 ![two-key-encryption] 500 people or more
   - @s1 The patients ;; Within 60 days
   - @s2 HHS ;; At the same time
-- @s3 Fewer than 500
+- @s3 ![siem-log-radar] Fewer than 500
   - @s3 The patients ;; Within 60 days
   - @s4 HHS ;; ==@s5 Within 60 days after the year ends==
 note @s6 Encrypted, and the key's safe? ;; Then HIPAA asks for no notice at all
@@ -80,9 +86,12 @@ What if it had been only 200 patients? [s1] We've done the big one. The patients
 
 ```screen
 # PCI DSS tells you to have a plan
+[left 64]
 note @c1 No deadline ;; For telling the people whose cards they were
 note @c2 A response plan ;; It has to say who tells the card brands and the bank
 note @c3 A question about the page ;; Who checks the scripts that run on it?
+[right]
+image card 1:1 w=390
 ```
 
 And the cards? [c1] PCI DSS doesn't set any deadline for telling the people whose cards they were. It isn't a law, and it's between Grizzly and its bank. [c2] What it wants is a plan, made before any of this, that includes telling the card brands, and the bank that handles Grizzly's card payments. So on Monday, Grizzly opens the plan, and it calls the bank. How fast? As fast as its plan says, and its contract. [c3] And the bank will have a question. PCI DSS says that you have to manage what runs on your payment page. So how did somebody else's script get there?
@@ -111,6 +120,7 @@ list plain
 - @e3 Monday, March 1 ;; The privacy office finds out
 [right]
 countdown When does HIPAA's clock start?
+image filing-cabinet 1:1 w=280
 --- @done
 # The hospital knew when the clerk knew
 timeline 0..67 pad=240
@@ -146,6 +156,7 @@ Here's one from the chapter. It's a health plan, and the date's in March. Look a
 [left 38]
 note @w1 How many? ;; 300, so fewer than 500
 note @w2 Who's being told? ;; ==@w3 HHS, and not the patients==
+image policy-office 1:1 w=260
 [right]
 answers
 - @x1 Within 72 hours after discovering the breach ;; That's the GDPR

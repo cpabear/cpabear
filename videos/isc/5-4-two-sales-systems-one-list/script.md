@@ -43,7 +43,7 @@ Here's what Panda has. [s] The online store has 640 customers, [e] and the whole
 ```screen
 # Each system has its own idea of a customer
 [left 50]
-image one-cafe-two-books 4:3 ;; Two open address books on a desk, one worn and one new, with the same cafe in both under two different numbers
+image two-books 1:1 w=430
 [right]
 note @i1 Online store: S-2204 ;; Dates as MM/DD/YYYY
 note @i2 ERP system: 10873 ;; Dates as YYYY-MM-DD
@@ -76,10 +76,13 @@ svg h=430
 <g data-at="x4" data-fx="fade"><icon name="scale" x="1460" y="84" size="60" /><text x="1460" y="264" text-anchor="middle" font-weight="500">Check</text><text x="1460" y="316" class="ax" text-anchor="middle"><tspan data-at="x4+1.2" data-fx="ink" data-hide="1">Does it still add up?</tspan></text></g>
 --- @ways
 # There are other ways, and by hand is the riskiest
+[left 68]
 table  | <What happens to the data
 - @v1 Data virtualization | <It stays where it is, and you see it together
 - @v2 An API | <The systems swap it as things happen
 - @v3 By hand, in a spreadsheet | <People copy it, with the highest risk of error
+[right]
+image tracker 1:1 w=350
 ```
 
 This work has a name that you'll see on the exam. [x1] You extract the data, which means that you copy it out of both systems. [x2] You transform it, and that's the dates and the customer numbers. [x3] And you load it into one place. Extract, transform, load, or ETL. [x4] Then there's one more step that people skip. You go back and check it against where it came from. [ways] ETL is the most common way, but it isn't the only one. [v1] With data virtualization, the data stays where it is, and you just see it all together. [v2] With an {API|A P I}, the systems pass data to each other as things happen. [v3] And you can always copy it by hand into a spreadsheet, which has the most risk of a mistake. Whichever one you use, that last check is the same.
@@ -141,12 +144,15 @@ Look at the mapping table first. The store's sales were matched to it with an in
 
 ```screen
 # The total can come out too high, too
+[left 68]
 table What is different | <For example
 - @f1 Format | <The month first, or the year first
 - @f2 Duplicates | <One customer under two numbers
 - @f3 Quality | <Blank fields, or old records
 - @f4 Timing | <One list is from Friday, and the other from Monday
 - (hl@why) @f5 Meaning | <A total with the sales tax in it, and one without
+[right]
+image data-center 1:1 w=350
 ```
 
 When two systems don't agree, there are five places to look. We've seen two of them. [f1] One is the format, like the dates. [f2] Another is duplicates, like our 40 customers. [f3] The data itself could be poor. [f4] Or the timing's off, because the two lists were pulled on different days. [f5] And the last one is the sneakiest. Both systems have something called a sale, but they don't mean the same thing by it. [why] Say that the store counts what the customer paid, with the sales tax. The ledger doesn't, because the tax isn't Panda's money. So now the total comes out too high, and nobody typed anything wrong.
@@ -181,11 +187,14 @@ svg h=600
 </g>
 --- @pair
 # A date can be valid and still be wrong
+[left 70]
 table Shipped on | <Valid? | <Accurate?
 - @p1 February 30 | <No | <No
 - (hl@p4) @p2 February 3 | <Yes | <No
 - @p3 February 13 | <Yes | <Yes
 note @truck What really happened ;; The truck left on February 13
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 Putting two systems together also shows you how good the data was. [rec] Here's one customer record, and I've put something wrong on every line. [u] This customer is in the system a second time, under another number. That's uniqueness. [val] The {ZIP|zip} code is letters, so it doesn't follow the rule for a {ZIP|zip} code. That's validity. [com] The tax ID is blank. That's completeness. [con] It's active here, and closed in the other system. That's consistency. [tim] The balance is from last Friday, and people use it every day. That's timeliness. [acc] And the terms say 30 days, but the contract says 60. That's accuracy. [pair] Two of those are easy to mix up. Valid means that it follows the rules. Accurate means that it's true. [p1] A shipping date of February 30 isn't valid, because there's no such day. [p2] February 3 is a perfectly good date, so the computer takes it. [truck] But the truck left on the 13th. [p4] So it's valid, and it's wrong. [p3] Only the 13th is both. And if both systems say the 3rd, they're consistent, and they're both wrong.
@@ -194,6 +203,7 @@ Putting two systems together also shows you how good the data was. [rec] Here's 
 
 ```screen
 # Combine it, then check it against the source
+[left 68]
 recap
 - @r1 The formats | Change one system to fit the other
 - @r2 The mapping table | A row for every customer
@@ -201,6 +211,8 @@ recap
 - @r4 Too low | Something was dropped
 - @r5 Too high | Counted twice, or tax left in
 - @r6 Valid | Follows the rules, but may not be true
+[right]
+image cicd-release-gate 1:1 w=340
 ```
 
 So before anybody uses the combined data, [r1] get the formats to match. [r2] Make sure that every customer has a row in the mapping table. [r3] And check that the total still agrees with the general ledger. [r4] If it's too low, something was dropped. [r5] If it's too high, something was counted twice, or the two systems mean different things. [r6] And remember that valid only means that it follows the rules.

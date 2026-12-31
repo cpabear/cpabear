@@ -5,6 +5,8 @@ description: "SQL joins, string functions, and checking a query for relevance an
 
 # SQL Joins and Query Review
 
+<Picture name="sql-table-join" />
+
 The queries in [SQL Queries](./sql-queries.md) each read one table. Audit populations rarely come from one table: an invoice's customer, a payment's vendor, and a journal entry's approver each sit in a table of their own, and the query that brings them together decides which rows make it into the data set. This chapter continues the same ISC blueprint task, at the **Application** skill level: "Examine a standard SQL query (common commands, clauses, operators, aggregate functions and string functions) to determine whether the retrieved data set is relevant and complete."
 
 The chapter starts with joins, which can drop or repeat rows without any warning, along with subqueries and `UNION`. It then covers the string functions that make messy text comparable and the commands that change data or structure, which matter for controls. A checklist for relevance and completeness then brings together everything in both chapters, and three audit-style worked examples apply it. The chapter ends with the differences between SQL dialects and practice questions. It assumes you can read a single-table query: `SELECT`, `WHERE`, `GROUP BY` and `HAVING`, the aggregate functions, and the way NULL behaves, all covered in SQL Queries.
@@ -40,6 +42,8 @@ Two rows are planted to show how queries go wrong. Invoice 5007 points to custom
 
 ## Combining Tables with Joins {/* #combining-tables-with-joins */}
 
+<Picture name="tracker" />
+
 Accounting data is spread across tables on purpose (that is what normalization does), so most useful queries join them. A **join** matches rows in two tables on a related column, usually a foreign key to a primary key. The join type decides what happens to rows that have no match, and that is a completeness question every time.
 
 ### Inner Joins {/* #inner-joins */}
@@ -62,6 +66,34 @@ WHERE i.Status = 'Open'
 | 5008 | Panda Industries | 6000 |
 
 There are six open invoices, but only five come back. Invoice 5007 points to customer 199, who has no row in Customers, so the inner join drops it without any warning. The result totals \$106,000. The Invoices table alone shows \$110,000 open. A reviewer who **reconciles the record count and control total** of the result to the source table finds the \$4,000 gap at once; a reviewer who only reads the result never will. And the missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.
+
+```drawing
+# An inner join drops orphan invoice 5007 without warning
+text: A bridge of Bear Co.'s open invoices. The Invoices table holds 6 open invoices totaling $110,000. An inner join to Customers drops invoice 5007 for $4,000 because customer 199 does not exist, leaving 5 open invoices totaling $106,000. Reconciling the row count and control total exposes the $4,000 gap.
+[left 58]
+bridge h=420 $
+- (start) Invoices // (6 open) | 110000
+- green Dropped 5007 // (cust 199) | -4000
+- (total) INNER JOIN // (5 open) | 106000
+[right]
+cap Control total check
+table Source | Rows | Total
+- Invoices (open) | 6 | $110,000
+- INNER JOIN result | 5 | $106,000
+- (total) Unmatched gap | -1 | -$4,000
+note No error message ;; The missing $4,000 invoice is billed to an unknown customer
+[phone]
+bridge h=380 $
+- (start) Invoices // (6 open) | 110000
+- green Dropped // 5007 | -4000
+- (total) INNER JOIN // (5 open) | 106000
+table Source | Rows | Total
+- Invoices (open) | 6 | $110,000
+- INNER JOIN result | 5 | $106,000
+- (total) Unmatched gap | -1 | -$4,000
+```
+
+<Picture name="two-forms" />
 
 A join can also **add** rows. An inner join pairs each row with every matching row in the other table, so when the column joined to is not unique on the other side, rows repeat. If Grizzly Inc. had two contacts in a CustomerContacts table, a join from Invoices to that table would return each Grizzly invoice twice, and a total of the result would count \$75,000 of invoices as \$150,000. Before trusting a total built on a join, check that the column joined to is unique in the second table, as a primary key is. When it is not, the result's record count and control total will not agree with the source table, which is one more reason to reconcile them.
 
@@ -145,6 +177,20 @@ This is an inner join written another way, and it returns the same seven rows; i
 
 A Cartesian product is easy to spot once you look for it: the row count is the product of the two tables' counts, and every total is a multiple of the true one. Reconciling the record count and control total to the source table catches it at once. The same thing happens when a query joins three tables and connects only two of them: every row of the result is repeated once for each row of the unconnected table.
 
+```drawing
+# Leaving out the join condition multiplies every invoice by every customer
+text: A column chart comparing Bear Co.'s 8 invoices totaling $131,500 against a query joining Invoices and Customers with no matching condition. Without a join condition, every invoice pairs with all 5 customers, producing 8 times 5 equals 40 rows and inflating SUM(Amount) fivefold to $657,500.
+[left 52]
+columns h=420 $
+- gray Invoices table // (8 rows) | 131500
+- green Missing ON // (40 rows) | 657500
+[right]
+cap Cartesian product math
+eq 8 invoices | × 5 customers | **= 40 rows**
+eq $131,500 | × 5 | **= $657,500**
+note Spot it by reconciling ;; Row counts multiply and totals become an exact multiple of the source table
+```
+
 <MultipleChoice id="MCQ-ISC-00249">
 
 Bear Co.'s Customers and Invoices tables hold these rows:
@@ -197,6 +243,8 @@ The `FROM` clause lists both tables, but no condition links an invoice to its cu
 
 ### Left Joins and Finding Unmatched Records {/* #left-joins-and-finding-unmatched-records */}
 
+<Picture name="sorting" />
+
 A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
 
 A left join followed by a test for NULL is the standard way to find unmatched records, one of the most useful queries in auditing:
@@ -210,6 +258,46 @@ WHERE c.CustomerID IS NULL
 ```
 
 This returns invoice 5007 (customer 199, \$4,000). Reversing the tables finds customers with no invoices: `FROM Customers AS c LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID WHERE i.InvoiceID IS NULL` returns Sun Bear Sporting. The same pattern finds payments to vendors not on the approved vendor list, payroll checks for people not in the employee master file, and shipments with no invoice.
+
+```drawing
+# How LEFT JOIN with IS NULL isolates orphan invoice 5007
+text: A two-step diagram of Bear Co.'s unmatched-invoice query. First, LEFT JOIN from Invoices to Customers keeps all 8 invoices: 7 rows match customers 101 through 104 ($127,500), and orphan invoice 5007 ($4,000) keeps its row with NULL in every Customers column. Second, WHERE c.CustomerID IS NULL discards the 7 matched rows and returns only invoice 5007.
+svg h=360
+<rect x="0" y="12" width="540" height="332" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
+<text x="24" y="60" font-weight="500">1. LEFT JOIN (all 8 invoices)</text>
+<rect x="24" y="88" width="492" height="106" rx="8" fill="var(--building)" />
+<text x="44" y="132" font-weight="500">7 matched ($127,500)</text>
+<text x="44" y="174" class="ax">Invoices 5001-5006, 5008</text>
+<rect x="24" y="212" width="492" height="108" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="44" y="256" font-weight="500">Orphan 5007 ($4,000)</text>
+<text x="44" y="298" class="ax">c.CustomerID is NULL</text>
+<path d="M558 178H644M630 166L644 178L630 190" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="660" y="90" width="460" height="176" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
+<text x="890" y="148" text-anchor="middle" font-weight="500">2. WHERE filter</text>
+<text x="890" y="196" text-anchor="middle">c.CustomerID IS NULL</text>
+<text x="890" y="242" text-anchor="middle" class="ax">Drops the 7 matched rows</text>
+<path d="M1138 178H1224M1210 166L1224 178L1210 190" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1240" y="90" width="440" height="176" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1460" y="148" text-anchor="middle" font-weight="500">Result: 1 exception</text>
+<text x="1460" y="196" text-anchor="middle">Invoice 5007 ($4,000)</text>
+<text x="1460" y="242" text-anchor="middle" class="ax">Customer 199 missing</text>
+[phone]
+svg h=680 w=760
+<rect x="16" y="12" width="728" height="236" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
+<text x="44" y="58" font-weight="500">1. LEFT JOIN (all 8 invoices)</text>
+<rect x="44" y="80" width="672" height="68" rx="8" fill="var(--building)" />
+<text x="64" y="126">7 matched invoices ($127,500)</text>
+<rect x="44" y="162" width="672" height="68" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="64" y="208">Invoice 5007: c.CustomerID is NULL</text>
+<path d="M380 258V316M368 302L380 316L392 302" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="16" y="328" width="728" height="128" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
+<text x="380" y="382" text-anchor="middle" font-weight="500">2. WHERE c.CustomerID IS NULL</text>
+<text x="380" y="428" text-anchor="middle" class="ax">Discards the 7 matched rows</text>
+<path d="M380 466V524M368 510L380 524L392 510" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="16" y="536" width="728" height="128" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="380" y="588" text-anchor="middle" font-weight="500">Result: Invoice 5007 ($4,000)</text>
+<text x="380" y="634" text-anchor="middle" class="ax">Orphan billed to missing customer 199</text>
+```
 
 Left joins also matter for summaries. This query totals sales for every customer, including those with none:
 
@@ -228,6 +316,8 @@ ORDER BY Total DESC
 | Panda Industries | 2 | 15500 |
 | Kodiak Partners | 1 | 7000 |
 | Sun Bear Sporting | 0 | NULL |
+
+<Picture name="test-center" />
 
 Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceID`, which is NULL for it. `COUNT(*)` would have counted the row itself and shown 1. Notice also what this query does **not** show: invoice 5007, because it starts from Customers. The left table decides which rows are guaranteed to appear.
 
@@ -319,6 +409,8 @@ The left join keeps Sun Bear Sporting as a row with NULL in every invoice column
 
 ### Right and Full Outer Joins {/* #right-and-full-outer-joins */}
 
+<Picture name="data-center" />
+
 A **right join** keeps every row of the second table instead of the first; any right join can be rewritten as a left join by swapping the tables. A **full outer join** keeps every row from both tables, matched where possible, which suits a two-way comparison such as reconciling a subledger to a bank file: unmatched items on either side appear with NULLs on the other.
 
 | Join | Rows returned | Typical use |
@@ -327,6 +419,43 @@ A **right join** keeps every row of the second table instead of the first; any r
 | `LEFT JOIN` | All rows from the left table, plus matches | Keeping the whole population; finding unmatched records |
 | `RIGHT JOIN` | All rows from the right table, plus matches | Same as a left join with the tables swapped |
 | `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
+
+```drawing
+# How each join retains rows from Bear Co.'s Invoices and Customers
+text: Comparing INNER, LEFT, RIGHT, and FULL OUTER joins from Invoices (8 rows, $131,500) to Customers (5 rows). INNER JOIN keeps 7 matched rows ($127,500). LEFT JOIN keeps 8 rows ($131,500) by keeping orphan invoice 5007 ($4,000). RIGHT JOIN also returns 8 rows, but only $127,500, because it drops invoice 5007 and keeps Sun Bear Sporting with a NULL invoice. FULL OUTER JOIN keeps all 9 rows ($131,500).
+svg h=500
+<rect x="0" y="14" width="28" height="28" rx="4" fill="#a7adb5" />
+<text x="42" y="40" class="sm">7 matched ($127,500)</text>
+<rect x="460" y="14" width="28" height="28" rx="4" fill="var(--green)" />
+<text x="502" y="40" class="sm">+1 orphan 5007 ($4,000)</text>
+<rect x="970" y="14" width="28" height="28" rx="4" fill="var(--text)" />
+<text x="1012" y="40" class="sm">+1 Sun Bear (NULL amount)</text>
+<text x="0" y="138" font-weight="500">INNER JOIN</text>
+<bar x="330" y="96" width="630" height="56" class="gray" />
+<bar x="970" y="96" width="180" height="56" class="hatch" />
+<text x="1190" y="138">7 rows, $127,500</text>
+<text x="0" y="246" font-weight="500">LEFT JOIN</text>
+<bar x="330" y="204" width="630" height="56" class="gray" />
+<bar x="970" y="204" width="90" height="56" class="green" />
+<bar x="1068" y="204" width="82" height="56" class="hatch" />
+<text x="1190" y="246" font-weight="500">8 rows, $131,500</text>
+<text x="0" y="354" font-weight="500">RIGHT JOIN</text>
+<bar x="330" y="312" width="630" height="56" class="gray" />
+<bar x="970" y="312" width="90" height="56" class="dark" />
+<bar x="1068" y="312" width="82" height="56" class="hatch" />
+<text x="1190" y="354">8 rows, $127,500</text>
+<text x="0" y="462" font-weight="500">FULL OUTER</text>
+<bar x="330" y="420" width="630" height="56" class="gray" />
+<bar x="970" y="420" width="90" height="56" class="green" />
+<bar x="1068" y="420" width="90" height="56" class="dark" />
+<text x="1190" y="462" font-weight="500">9 rows, $131,500</text>
+[phone]
+table Join (Invoices to Customers) | Rows | Total
+- INNER JOIN ;; 7 matched only | 7 | $127,500
+- (hl) LEFT JOIN ;; + orphan 5007 ($4,000) | 8 | $131,500
+- RIGHT JOIN ;; + Sun Bear (NULL amount) | 8 | $127,500
+- FULL OUTER ;; + both unmatched rows | 9 | $131,500
+```
 
 <MultipleChoice id="MCQ-ISC-00252">
 
@@ -504,6 +633,8 @@ What does the query return?
 
 #### Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
 
+<Picture name="tilted-scale" />
+
 A subquery can also return a single value, which the outer query uses as if it had been typed into the condition. This is how a query compares each row with a total or an average, which `WHERE` cannot do on its own:
 
 ```sql
@@ -552,6 +683,8 @@ SELECT c.CustomerName
 FROM Customers AS c
 WHERE NOT EXISTS (SELECT 1 FROM Invoices AS i WHERE i.CustomerID = c.CustomerID)
 ```
+
+<Picture name="sorter" />
 
 For Sun Bear Sporting the subquery finds no invoice, so `NOT EXISTS` is true and the customer is returned; for every other customer it finds at least one. What the subquery selects does not matter (`SELECT 1` and `SELECT *` behave the same); only whether it finds a row.
 
@@ -607,6 +740,8 @@ The outer query reads Customers, and `EXISTS` keeps a customer if the subquery f
 </MultipleChoice>
 
 ### Stacking Results with UNION {/* #stacking-results-with-union */}
+
+<Picture name="conveyor" />
 
 A join sets tables side by side; **`UNION`** stacks the results of two queries one above the other. It is how an analyst combines current and archived records, or the payments of two divisions that use separate systems, into one population:
 
@@ -690,6 +825,8 @@ What does the query return?
 
 ## String Functions {/* #string-functions */}
 
+<Picture name="four-envelopes" />
+
 Text fields are where data from different people and systems disagrees: extra spaces, inconsistent capitals, dashes in some ID numbers and not others. **String functions** clean or take apart text so that values that mean the same thing compare as equal.
 
 | Function | Purpose | Example | Result |
@@ -721,6 +858,8 @@ String functions most often appear in a join condition or a `WHERE` clause, wher
 | 12 | Avery Kim | 85 Elm St |
 | 13 | Riley Diaz | 9 pine ave |
 
+<Picture name="three-gates" />
+
 Joining on `v.Address = e.Address` finds **no matches**, and the test appears to pass. The addresses differ only in capitals and a trailing space (Den Builders' address was keyed with a space at the end), so cleaning both sides first changes the answer:
 
 ```sql
@@ -736,6 +875,24 @@ INNER JOIN Employees AS e
 | Cub Consulting | Riley Diaz |
 
 Both matches need follow-up. Even the cleaned query would miss "12 Oak Street" written out in full, which is why real tests also standardize abbreviations or use fuzzy matching. The lesson for the exam: an exact text comparison on data entered by people is a completeness risk.
+
+```drawing
+# Cleaning text with UPPER and TRIM uncovers both hidden address matches
+text: Comparing Bear Co.'s vendor and employee addresses before and after string cleaning. Raw text comparison finds zero matches because Den Builders has a trailing space and Cub Consulting uses different capitalization. Applying UPPER(TRIM(...)) standardizes both sides to 12 OAK ST and 9 PINE AVE, flagging Den Builders with Morgan Lee and Cub Consulting with Riley Diaz.
+table Vendor and employee | Raw text | Cleaned key | Raw vs. cleaned
+- Den Builders // Morgan Lee | "12 Oak St " // "12 OAK ST" | 12 OAK ST | 0 raw / [g:Match]
+- Cub Consulting // Riley Diaz | "9 Pine Ave" // "9 pine ave" | 9 PINE AVE | 0 raw / [g:Match]
+note Still not exhaustive ;; UPPER and TRIM miss abbreviations such as "St" vs. "Street", so also check REPLACE or fuzzy matches
+[phone]
+buckets
+- Den Builders and Morgan Lee
+  - Raw text ;; "12 Oak St " vs. "12 OAK ST" (0 matches)
+  - UPPER(TRIM()) ;; Both become "12 OAK ST" ([g:Match])
+- Cub Consulting and Riley Diaz
+  - Raw text ;; "9 Pine Ave" vs. "9 pine ave" (0 matches)
+  - UPPER(TRIM()) ;; Both become "9 PINE AVE" ([g:Match])
+note Still not exhaustive ;; Standardize abbreviations or use fuzzy matching to catch "St" vs. "Street"
+```
 
 String functions also test data quality directly. A U.S. taxpayer identification number has nine digits, so this query finds vendors whose number is malformed or missing:
 
@@ -818,6 +975,8 @@ Which vendors does the query return?
 
 ### Searching Descriptions for Keywords {/* #searching-descriptions-for-keywords */}
 
+<Picture name="cloud-desk" />
+
 Journal entry testing often includes a keyword search: entries whose descriptions contain words such as "reverse", "adjust", "correct", or "plug", which can point to top-side adjustments or management override. In SQL that is a `LIKE` pattern with `%` on both sides, so the word can appear anywhere in the text, applied to the description after `UPPER` (or `LOWER`), so that capitals do not matter:
 
 ```sql
@@ -875,6 +1034,8 @@ Which `WHERE` clause returns entries 901 through 904 and no others?
 UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Grizzly Inc. only
 UPDATE Customers SET CreditLimit = 75000;                         -- changes every customer
 ```
+
+<Picture name="robot-test" />
 
 The second statement differs only by a missing clause, and it raises every customer's credit limit. That is one reason only database administrators, working under change control, should be able to run data changes directly in production, and why the database log should record who did.
 
@@ -952,6 +1113,8 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 ### Transactions: COMMIT and ROLLBACK {/* #transactions-commit-and-rollback */}
 
+<Picture name="cicd-release-gate" />
+
 Many business events change more than one row. Moving \$5,000 from one account to another takes two `UPDATE` statements, and if the system fails after the first, the books no longer balance. A **transaction** groups statements so that they succeed or fail as a unit: either every change is made or none is, a property called **atomicity**.
 
 ```sql
@@ -1008,6 +1171,8 @@ The first transaction commits Grizzly Inc.'s new \$75,000 limit, raising the tot
 
 ## Examining a Query for Relevance and Completeness {/* #examining-a-query-for-relevance-and-completeness */}
 
+<Picture name="explains-books" />
+
 A data set is **relevant** if it is the population the procedure needs: the right table, the right columns, the right period, and the right kind of transaction. It is **complete** if nothing that belongs in that population was left out. Work through a query in processing order:
 
 1. **Start from the objective.** Write down the population in words before reading the SQL, for example "every 2026 sales invoice, of any status."
@@ -1018,6 +1183,17 @@ A data set is **relevant** if it is the population the procedure needs: the righ
 6. **Reconcile the output.** Compare the record count and control total (such as the sum of Amount) to an independent source: the general ledger, a system report, or a count from the source table. This is the step that catches what the reading missed.
 
 The three examples below apply the checklist.
+
+```drawing
+# Four review gates for a relevant and complete SQL data set
+text: A four-gate review sequence for SQL audit queries. First, verify the authoritative table and join type, or an inner join drops orphan rows such as invoice 5007. Second, check WHERE filters, date bounds, credit signs, and NULL handling, or credits and NULL credit limits drop out. Third, clean text with UPPER and TRIM before matching, or messy keys hide duplicates. Fourth, reconcile row counts and control totals to the general ledger or source table, or silent gaps go uncaught. Passing all four gives a relevant and complete data set.
+fork branch=860 | phone: fork branch=190
+- Right source and join type? ;; Authoritative table; LEFT JOIN keeps full population | No > Drops orphans (invoice 5007)
+- WHERE signs, dates, and NULLs right? ;; Check credit signs, date ends, and IS NULL | No > Drops credits or NULL rows
+- Text cleaned before matching? ;; Use UPPER, TRIM, and REPLACE on keyed text | No > Misses duplicates and matches
+- Reconciles to control total? ;; Agree row count and sum to GL or source | No > Silent gap goes uncaught
+- (end) Relevant and complete data set
+```
 
 <MultipleChoice id="MCQ-ISC-00266">
 
@@ -1068,6 +1244,8 @@ WHERE AccountCode LIKE '4%'
   AND PostDate BETWEEN '2026-01-01' AND '2026-12-31'
   AND Amount > 0
 ```
+
+<Picture name="ledger" />
 
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
 
@@ -1169,6 +1347,8 @@ Every column in `GROUP BY` becomes part of the definition of a duplicate. Adding
 </MultipleChoice>
 
 #### Near Duplicates with a Self-Join {/* #near-duplicates-with-a-self-join */}
+
+<Picture name="two-books" />
 
 Grouping finds payments that agree exactly on every grouping column. To find payments that are merely alike, such as the same vendor and amount under any invoice number, a query joins the Payments table to **itself**. Each copy gets its own alias, so the query can compare one payment, p1, with another, p2:
 

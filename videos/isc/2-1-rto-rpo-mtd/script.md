@@ -91,7 +91,7 @@ So who came up with 12 hours? Koala did a business impact analysis. It listed wh
 ```screen
 # Two plans: one for the business, one for the systems
 [left 50]
-image phone-orders 4:3 ;; Three people at a tea company take orders by phone and write them on paper, while the computer screens behind them are dark
+image phonecall 1:1 w=430
 [right]
 note @bcp Business continuity plan ;; Keep the business going // People, processes, places
 note @drp Disaster recovery plan ;; Bring the technology back // Servers, networks, data
@@ -114,11 +114,14 @@ svg h=700
 <g data-at="rto" data-hide="1" data-fx="fade"><path d="M1294 30V620" fill="none" stroke="var(--text)" stroke-width="5" stroke-dasharray="16 12" /><text x="1320" y="52" font-weight="500">RTO, 12 hours</text></g>
 --- @pay
 # Being ready costs money all year
+[left 68]
 table Site | <What you pay for all year | <Cost
 - @p1 Hot | <A second copy of everything | <Highest
 - @p2 Warm | <The hardware and connections | <Moderate
 - @p3 Cold | <The space | <Lowest
 - @p4 Cloud | <==@p5 Mainly storage== | <The rest only when you use it
+[right]
+image cloud-shared-layers 1:1 w=340
 ```
 
 And if the building's flooded, where is that? The recovery plan has to name a place, and what's already there decides how soon you can start. [hot] A hot site has everything, up to date and ready to take over. That's minutes to hours. [cloud] Cloud-based recovery keeps copies with a provider, and starts them up when you need them. That can be minutes to hours, too. [warm] A warm site has the hardware and the connections, but you still have to load the systems and the data, so it's hours to days. [cold] And a cold site is a room with power and cooling. Everything else has to be delivered. That's days to weeks. [rto] So which ones can Koala count on to be back in 12 hours? [pause 1] [in] Only the first two. A warm site might make it, but you can't promise that. [pay] So why doesn't everybody have a hot site? Because you pay for it on every day that nothing happens. [p1] Hot costs the most, [p2] warm is in the middle, [p3] and cold costs the least. [p4] In the cloud, you pay mainly for storage, [p5] until the day you turn it on.
@@ -149,10 +152,13 @@ table tight System | RPO | RTO | MTD | Copied every
 countdown Find both of them
 --- @done
 # Check the copies, and then check the MTD
+[left 68]
 table  | <Compare | <And you find
 - @a1 Payroll | <RPO 24, RTO 12 | <@a1b Fine: two different things
 - @a2 Shipping | <RPO 1, copied every 4 | <@a2b ==@a2b Copied too seldom==
 - @a3 Purchasing | <RTO 48, MTD 36 | <@a3b ==@a3b Back too late==
+[right]
+image hourglass 1:1 w=340
 ```
 
 Now you try it, with three more systems at Koala. [y1] You've got the three numbers for each, [y2] and how often it's copied. [y3] Two of them have a problem. [stop] Stop the video here, and find both. [pause 8] [done] [a1] Payroll looks odd, because it can lose a day of data, but it has to be back in half a day. [a1b] That's fine. One's about data and the other's about time, so neither one limits the other. [a2] Shipping can lose only one hour, and it's copied every four. [a2b] So it isn't copied often enough. [a3] And purchasing gets 48 hours to come back, but the damage is severe after 36. [a3b] You could meet that objective, and still be too late.
@@ -161,11 +167,14 @@ Now you try it, with three more systems at Koala. [y1] You've got the three numb
 
 ```screen
 # Three numbers, and what each one decides
+[left 66]
 recap
 - @r1 RPO: how much you can lose | How often you copy
 - @r2 RTO: how long you can wait | Where you recover
 - @r3 MTD: when the damage is severe | The longest the RTO can be
 - @r4 Business impact analysis | Where all three come from
+[right]
+image alarm-watch 1:1 w=360
 ```
 
 So that's three numbers. [r1] The {RPO|R P O} looks back at the data, and it decides how often you copy. [r2] The {RTO|R T O} looks ahead at the clock, and it decides what kind of place you need. [r3] The {MTD|M T D} is the limit that the {RTO|R T O} has to stay inside. [r4] And all three come out of the business impact analysis.

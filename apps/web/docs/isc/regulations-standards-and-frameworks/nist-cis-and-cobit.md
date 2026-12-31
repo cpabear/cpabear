@@ -5,6 +5,8 @@ description: "The NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls
 
 # NIST, CIS, and COBIT Frameworks
 
+<Picture name="privacy-shredder-vault" />
+
 Laws such as HIPAA and the GDPR say what an organization must protect, but they say little about how to organize the work. That is the job of frameworks: published structures that an organization adopts to decide what its security and privacy program should achieve, which controls to put in place, and how its board and management should govern technology. Most are voluntary, yet they are everywhere in practice. A CISO's report to the board, a company's security policies, and the control lists that auditors test all tend to speak their language, so a CPA who advises on or tests a security program needs to recognize them.
 
 This chapter covers the five frameworks in the ISC References. It continues [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks.md), which covers the two laws and the industry standard and has an overview table of all eight sources. Like those three, the frameworks are tested only from the sections of each source listed in the blueprint References, and the chapter serves five blueprint tasks, each at the **Remembering and Understanding** level:
@@ -20,6 +22,8 @@ The chapter takes the three NIST publications first: the Cybersecurity Framework
 ---
 
 ## NIST Cybersecurity Framework (CSF) {/* #nist-cybersecurity-framework-csf */}
+
+<Picture name="law-scale" />
 
 The **NIST Cybersecurity Framework (CSF)**, published by the National Institute of Standards and Technology, is a voluntary, risk-based framework for managing cybersecurity risk. The current version, **CSF 2.0**, was released in February 2024. It broadened the framework's audience from critical infrastructure to organizations of every size and sector, and it added a sixth function, Govern. The framework has three parts:
 
@@ -57,9 +61,83 @@ NIST CSF 2.0 has three parts. The CSF Core is a taxonomy of cybersecurity outcom
 | **Respond (RS)** | Actions regarding a detected incident are taken | Incident management, analysis, reporting and communication, mitigation |
 | **Recover (RC)** | Assets and operations affected by an incident are restored | Recovery plan execution, recovery communication |
 
+<Picture name="board" />
+
 The functions are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern also took over activities that CSF 1.1 had placed under Identify, including risk management strategy and **cybersecurity supply chain risk management**: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.
 
 CSF 2.0 also gathered improvement into one place. Identify now includes an **Improvement** Category: improvements to the organization's cybersecurity risk management processes, procedures, and activities are identified across all six Functions, from evaluations, from security tests and exercises, and from lessons learned after incidents. CSF 1.1 had listed improvements separately under Respond and under Recover.
+
+```drawing
+# NIST CSF 2.0 Core: Govern informs five concurrent cybersecurity Functions
+text: Architecture of the six NIST CSF 2.0 Core Functions. Across the top sits Govern (GV), added in CSF 2.0, which establishes strategy, policy, roles, oversight, and cybersecurity supply chain risk management and continuously informs the other five Functions. Below Govern, five Functions operate concurrently rather than in sequence: Identify (ID, covering asset management, risk assessment, and Improvement), Protect (PR, safeguards such as access control, training, and data security), Detect (DE, continuous monitoring and adverse event analysis), Respond (RS, incident handling, mitigation, and reporting), and Recover (RC, restoring assets and operations and recovery communication).
+svg h=564
+<rect x="4" y="4" width="1672" height="162" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="compass" x="62" y="30" size="54" class="green" />
+<text x="110" y="68" font-weight="500">Govern (GV) - added in CSF 2.0</text>
+<text class="sm" x="110" y="114" fill="var(--on-tint)">Strategy, policy, roles, oversight, and supply chain risk management</text>
+<text class="sm" x="110" y="150" font-weight="500">Sits at the center and informs every other Function continuously</text>
+<path d="M164 170V218M154 206L164 218L174 206" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M502 170V218M492 206L502 218L512 206" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M840 170V218M830 206L840 218L850 206" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1178 170V218M1168 206L1178 218L1188 206" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1516 170V218M1506 206L1516 218L1526 206" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="226" width="320" height="248" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="search" x="164" y="250" size="46" />
+<text x="164" y="336" text-anchor="middle" font-weight="500">Identify (ID)</text>
+<text class="ax sm" x="164" y="382" text-anchor="middle">Asset inventory,</text>
+<text class="ax sm" x="164" y="420" text-anchor="middle">risk assessment,</text>
+<text class="sm" x="164" y="458" text-anchor="middle" fill="var(--green-text)" font-weight="500">Improvement</text>
+<rect x="342" y="226" width="320" height="248" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="shield" x="502" y="250" size="46" />
+<text x="502" y="336" text-anchor="middle" font-weight="500">Protect (PR)</text>
+<text class="ax sm" x="502" y="382" text-anchor="middle">Access control,</text>
+<text class="ax sm" x="502" y="420" text-anchor="middle">training, data,</text>
+<text class="ax sm" x="502" y="458" text-anchor="middle">platform security</text>
+<rect x="680" y="226" width="320" height="248" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="eye" x="840" y="250" size="46" />
+<text x="840" y="336" text-anchor="middle" font-weight="500">Detect (DE)</text>
+<text class="ax sm" x="840" y="382" text-anchor="middle">Continuous</text>
+<text class="ax sm" x="840" y="420" text-anchor="middle">monitoring and</text>
+<text class="ax sm" x="840" y="458" text-anchor="middle">event analysis</text>
+<rect x="1018" y="226" width="320" height="248" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="zap" x="1178" y="250" size="46" />
+<text x="1178" y="336" text-anchor="middle" font-weight="500">Respond (RS)</text>
+<text class="ax sm" x="1178" y="382" text-anchor="middle">Containment,</text>
+<text class="ax sm" x="1178" y="420" text-anchor="middle">mitigation, and</text>
+<text class="ax sm" x="1178" y="458" text-anchor="middle">incident reporting</text>
+<rect x="1356" y="226" width="320" height="248" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="rotate-ccw" x="1516" y="250" size="46" />
+<text x="1516" y="336" text-anchor="middle" font-weight="500">Recover (RC)</text>
+<text class="ax sm" x="1516" y="382" text-anchor="middle">Backup restore,</text>
+<text class="ax sm" x="1516" y="420" text-anchor="middle">recovery plan,</text>
+<text class="ax sm" x="1516" y="458" text-anchor="middle">communication</text>
+<rect x="4" y="496" width="1672" height="62" rx="10" fill="var(--building)" />
+<text class="sm" x="840" y="538" text-anchor="middle">All six Functions operate concurrently and continuously, not in sequence (G-I-P-D-R-R)</text>
+[phone]
+svg h=1040 w=760
+<rect x="4" y="4" width="752" height="194" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="56" font-weight="500">Govern (GV) - added in CSF 2.0</text>
+<text class="sm" x="28" y="106" fill="var(--on-tint)">Strategy, policy, roles, oversight, and</text>
+<text class="sm" x="28" y="146" fill="var(--on-tint)">supply chain risk; informs all five below</text>
+<path d="M380 202V238M368 226L380 238L392 226" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="248" width="752" height="122" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="296" font-weight="500">Identify (ID)</text>
+<text class="ax sm" x="28" y="344">Assets, risk assessment, and Improvement</text>
+<rect x="4" y="388" width="752" height="122" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="436" font-weight="500">Protect (PR)</text>
+<text class="ax sm" x="28" y="484">Access control, training, data security</text>
+<rect x="4" y="528" width="752" height="122" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="576" font-weight="500">Detect (DE)</text>
+<text class="ax sm" x="28" y="624">Continuous monitoring and event analysis</text>
+<rect x="4" y="668" width="752" height="122" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="716" font-weight="500">Respond (RS)</text>
+<text class="ax sm" x="28" y="764">Containment, mitigation, reporting</text>
+<rect x="4" y="808" width="752" height="122" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="856" font-weight="500">Recover (RC)</text>
+<text class="ax sm" x="28" y="904">Restore operations and communicate</text>
+<rect x="4" y="950" width="752" height="82" rx="10" fill="var(--building)" />
+<text class="sm" x="380" y="1002" text-anchor="middle">All 6 run concurrently (not in sequence)</text>
+```
 
 :::tip[Exam Tip]
 
@@ -148,6 +226,8 @@ The CSF Tiers run from Tier 1, Partial, to Tier 4, Adaptive, and describe how ri
 
 #### Supplier Risk and Information Sharing Across the Tiers {/* #supplier-risk-and-information-sharing-across-the-tiers */}
 
+<Picture name="plan" />
+
 The Tier table above sums up each Tier in a phrase. CSF 2.0 describes each one more fully, along two lines: cybersecurity risk **governance**, which is how the organization sets and applies its risk strategy and priorities (the work of Govern), and cybersecurity risk **management**, which is how it carries out the other five Functions. Two parts of the management description change in ways that are easy to observe, so they help place an organization on the scale: how it shares cybersecurity information internally, and how it handles the risks that come from its suppliers and from the products and services it buys.
 
 | Tier | Sharing Cybersecurity Information | Supplier Risk |
@@ -158,6 +238,66 @@ The Tier table above sums up each Tier in a phrase. CSF 2.0 describes each one m
 | **4 Adaptive** | Constantly shared throughout the organization and with authorized third parties | Uses real-time or near real-time information to understand and act on them consistently |
 
 For example, Polar Inc.'s IT staff pass threat news to other departments in occasional emails, and Polar knows its cloud host could expose it to attack, but no contract says what the host must do. On these two lines Polar is at Tier 2. Once it writes security requirements into its supplier contracts, has a risk council review its key suppliers, and sends threat reports to every department on a regular schedule, it reaches Tier 3.
+
+```drawing
+# NIST CSF 2.0 Implementation Tiers: from Partial (1) to Adaptive (4)
+text: Four ascending steps showing the NIST CSF 2.0 Implementation Tiers. Tier 1 (Partial) is ad hoc and reactive, with no process for internal sharing and little awareness of supplier risks. Tier 2 (Risk Informed) has management-approved practices that are not yet organization-wide policy, informal sharing, and awareness of supplier risk without formal rules, where Polar Inc. starts. Tier 3 (Repeatable, highlighted green) has formal organization-wide policies updated regularly, routine sharing across the organization, and written supplier requirements monitored by a risk council, where Polar moves. Tier 4 (Adaptive) continuously adapts using predictive indicators, real-time supplier information, and constant sharing internally and with authorized third parties. Tiers are not grades; an organization chooses the Tier that fits its risks and resources.
+svg h=564
+<rect x="4" y="8" width="820" height="122" rx="10" fill="var(--track)" />
+<text class="sm" x="28" y="58" font-weight="500">Tiers measure practice rigor, not Core outcomes</text>
+<text class="ax sm" x="28" y="102">Pick the Tier that fits risks and resources (not a score)</text>
+<text x="16" y="294" font-weight="500">Tier 1: Partial</text>
+<text class="ax sm" x="16" y="334">Ad hoc and reactive</text>
+<rect x="4" y="352" width="404" height="204" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="ax sm" x="26" y="404">No sharing process;</text>
+<text class="ax sm" x="26" y="446">generally unaware of</text>
+<text class="ax sm" x="26" y="488">supplier risks</text>
+<text x="438" y="214" font-weight="500">Tier 2: Risk Informed</text>
+<text class="ax sm" x="438" y="254">Approved, not yet policy</text>
+<rect x="426" y="272" width="404" height="284" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="ax sm" x="448" y="324">Informal sharing;</text>
+<text class="ax sm" x="448" y="366">aware of supplier risks</text>
+<text class="ax sm" x="448" y="408">without formal action</text>
+<text class="sm" x="448" y="512" font-weight="500">Polar Inc. starts here</text>
+<text x="860" y="134" font-weight="500" fill="var(--green-text)">Tier 3: Repeatable</text>
+<text class="ax sm" x="860" y="174">Formal policy, updated</text>
+<rect x="848" y="192" width="404" height="364" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="870" y="244" fill="var(--on-tint)">Routine sharing across</text>
+<text class="sm" x="870" y="286" fill="var(--on-tint)">the organization;</text>
+<text class="sm" x="870" y="338" fill="var(--on-tint)">written supplier rules</text>
+<text class="sm" x="870" y="380" fill="var(--on-tint)">and risk council review</text>
+<text class="sm" x="870" y="512" font-weight="500">Polar reaches Tier 3</text>
+<text x="1282" y="54" font-weight="500">Tier 4: Adaptive</text>
+<text class="ax sm" x="1282" y="94">Continuous, predictive</text>
+<rect x="1270" y="112" width="406" height="444" rx="10" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text class="ax sm" x="1292" y="164">Constant internal and</text>
+<text class="ax sm" x="1292" y="206">authorized third-party</text>
+<text class="ax sm" x="1292" y="248">information sharing;</text>
+<text class="ax sm" x="1292" y="302">near real-time supplier</text>
+<text class="ax sm" x="1292" y="344">risk monitoring and</text>
+<text class="ax sm" x="1292" y="386">lessons-learned updates</text>
+[phone]
+svg h=880 w=760
+<rect x="4" y="8" width="752" height="100" rx="10" fill="var(--track)" />
+<text class="sm" x="24" y="52" font-weight="500">Pick the Tier that fits risks and resources</text>
+<text class="ax sm" x="24" y="90">Measures practice rigor, not Core outcomes</text>
+<rect x="4" y="130" width="540" height="162" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="24" y="180" font-weight="500">Tier 1: Partial</text>
+<text class="ax sm" x="24" y="226">Ad hoc and reactive; no sharing</text>
+<text class="ax sm" x="24" y="266">process; unaware of supplier risks</text>
+<rect x="4" y="312" width="610" height="162" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="24" y="362" font-weight="500">Tier 2: Risk Informed</text>
+<text class="ax sm" x="24" y="408">Approved but not org-wide policy;</text>
+<text class="ax sm" x="24" y="448">informal sharing (Polar starts here)</text>
+<rect x="4" y="494" width="680" height="174" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="24" y="544" font-weight="500">Tier 3: Repeatable</text>
+<text class="sm" x="24" y="590" fill="var(--on-tint)">Formal policy, routine sharing, written</text>
+<text class="sm" x="24" y="632" fill="var(--on-tint)">supplier rules and council (Polar's goal)</text>
+<rect x="4" y="688" width="752" height="182" rx="10" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="24" y="738" font-weight="500">Tier 4: Adaptive</text>
+<text class="ax sm" x="24" y="784">Continuous adaptation with predictive data,</text>
+<text class="ax sm" x="24" y="826">real-time supplier alerts, third-party sharing</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00388">
 
@@ -177,6 +317,8 @@ CSF 2.0 describes each Tier's risk management practices, including how the organ
 </MultipleChoice>
 
 ### Organizational Profiles {/* #organizational-profiles */}
+
+<Picture name="checklist" />
 
 A **Current Profile** describes the Core outcomes an organization is achieving now. A **Target Profile** describes the outcomes it wants to achieve. The gap between them becomes the action plan. CSF 2.0 also describes **Community Profiles**, shared baselines that a sector or other group develops for organizations with similar needs.
 
@@ -207,7 +349,88 @@ CSF 2.0 sets out five steps for creating and using an Organizational Profile:
 4. **Analyze the gaps and create an action plan.** Compare the Current and Target Profiles and develop a prioritized plan for closing the differences, such as a risk register or a plan of action and milestones.
 5. **Implement the action plan and update the Profile.** Carry out the plan to move toward the Target Profile, and update the Profile as the work proceeds.
 
+<Picture name="customer-cards" />
+
 Because cybersecurity risk management never ends, an organization repeats the steps as needed. For example, Bear Co. scopes a Profile to its online store, gathers the store's policies and business impact analysis, and documents its current and target outcomes. The comparison shows that customer data is backed up but restores have never been tested, so the action plan assigns quarterly restore tests to the IT manager, with a deadline. Once the tests are running, Bear updates its Current Profile, and the next gap analysis starts from there.
+
+```drawing
+# Current Profile vs. Target Profile: gaps across CSF Functions drive the action plan
+text: Horizontal gap bars comparing Bear Co.'s illustrative Current Profile with its Target Profile across all six NIST CSF 2.0 Functions. Gray bars show current outcomes achieved, green bars show the gap to each Function's Target Profile marker, and Recover has the widest gap because backups are not yet tested for restoration. The bottom strip summarizes the five steps to build and use a Profile: scope, gather information, create Current and Target Profiles, analyze gaps into a prioritized action plan, and implement and update.
+svg h=610
+<rect x="260" y="10" width="32" height="24" rx="4" fill="var(--road)" />
+<text class="ax sm" x="306" y="34">Current Profile (achieved now)</text>
+<rect x="820" y="10" width="32" height="24" rx="4" fill="var(--green)" />
+<text class="sm" x="866" y="34" font-weight="500">Gap to Target Profile (action plan)</text>
+<text x="0" y="104" font-weight="500">Govern (GV)</text>
+<bar x="260" y="68" width="680" height="44" class="gray" />
+<bar x="948" y="68" width="140" height="44" class="hatch" />
+<path d="M1092 60V120" stroke="var(--text)" stroke-width="4" />
+<text class="ax sm" x="1116" y="102">Small policy gap</text>
+<text x="0" y="176" font-weight="500">Identify (ID)</text>
+<bar x="260" y="140" width="650" height="44" class="gray" />
+<bar x="918" y="140" width="130" height="44" class="hatch" />
+<path d="M1052 132V192" stroke="var(--text)" stroke-width="4" />
+<text class="ax sm" x="1076" y="174">Asset inventory update</text>
+<text x="0" y="248" font-weight="500">Protect (PR)</text>
+<bar x="260" y="212" width="560" height="44" class="gray" />
+<bar x="828" y="212" width="300" height="44" class="green" />
+<path d="M1132 204V264" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="1156" y="246">Expand MFA coverage</text>
+<text x="0" y="320" font-weight="500">Detect (DE)</text>
+<bar x="260" y="284" width="540" height="44" class="gray" />
+<bar x="808" y="284" width="220" height="44" class="hatch" />
+<path d="M1032 276V336" stroke="var(--text)" stroke-width="4" />
+<text class="ax sm" x="1056" y="318">Alert tuning</text>
+<text x="0" y="392" font-weight="500">Respond (RS)</text>
+<bar x="260" y="356" width="590" height="44" class="gray" />
+<bar x="858" y="356" width="190" height="44" class="hatch" />
+<path d="M1052 348V408" stroke="var(--text)" stroke-width="4" />
+<text class="ax sm" x="1076" y="390">Playbook drills</text>
+<text x="0" y="464" font-weight="500" fill="var(--green-text)">Recover (RC)</text>
+<bar x="260" y="428" width="380" height="44" class="gray" />
+<bar x="648" y="428" width="480" height="44" class="green" />
+<path d="M1132 420V480" stroke="var(--green)" stroke-width="5" />
+<text class="sm" x="1156" y="462" fill="var(--green-text)" font-weight="500">Priority: quarterly restore tests</text>
+<rect x="0" y="514" width="1676" height="86" rx="10" fill="var(--track)" />
+<text class="sm" x="28" y="568"><tspan font-weight="500">5 steps:</tspan> 1. Scope | 2. Gather info | 3. Create Profiles | 4. Analyze gaps and plan | 5. Implement and update</text>
+[phone]
+svg h=790 w=760
+<rect x="4" y="8" width="28" height="22" rx="4" fill="var(--road)" />
+<text class="ax sm" x="44" y="30">Current achieved</text>
+<rect x="354" y="8" width="28" height="22" rx="4" fill="var(--green)" />
+<text class="sm" x="394" y="30" font-weight="500">Gap to Target</text>
+<text class="sm" x="4" y="96" font-weight="500">Govern</text>
+<bar x="210" y="64" width="340" height="38" class="gray" />
+<bar x="558" y="64" width="76" height="38" class="hatch" />
+<path d="M638 56V110" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="4" y="168" font-weight="500">Identify</text>
+<bar x="210" y="136" width="325" height="38" class="gray" />
+<bar x="543" y="136" width="70" height="38" class="hatch" />
+<path d="M617 128V182" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="4" y="240" font-weight="500">Protect</text>
+<bar x="210" y="208" width="280" height="38" class="gray" />
+<bar x="498" y="208" width="160" height="38" class="green" />
+<path d="M662 200V254" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="4" y="312" font-weight="500">Detect</text>
+<bar x="210" y="280" width="270" height="38" class="gray" />
+<bar x="488" y="280" width="115" height="38" class="hatch" />
+<path d="M607 272V326" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="4" y="384" font-weight="500">Respond</text>
+<bar x="210" y="352" width="295" height="38" class="gray" />
+<bar x="513" y="352" width="100" height="38" class="hatch" />
+<path d="M617 344V398" stroke="var(--text)" stroke-width="4" />
+<text class="sm" x="4" y="456" font-weight="500" fill="var(--green-text)">Recover</text>
+<bar x="210" y="424" width="190" height="38" class="gray" />
+<bar x="408" y="424" width="250" height="38" class="green" />
+<path d="M662 416V470" stroke="var(--green)" stroke-width="5" />
+<rect x="4" y="502" width="752" height="104" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="28" y="548" font-weight="500">Bear Co.'s top gap: Recover (RC)</text>
+<text class="sm" x="28" y="588" fill="var(--on-tint)">Action plan: quarterly restore tests</text>
+<rect x="4" y="624" width="752" height="156" rx="10" fill="var(--track)" />
+<text class="sm" x="28" y="670" font-weight="500">5 Profile steps (repeat as risks change):</text>
+<text class="ax sm" x="28" y="714">1. Scope  2. Gather info  3. Create Profiles</text>
+<text class="ax sm" x="28" y="756">4. Analyze gaps and plan  5. Implement</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00390">
 
@@ -259,6 +482,8 @@ The CSF states outcomes, and NIST supplements it with online resources. Informat
 
 ## NIST Privacy Framework {/* #nist-privacy-framework */}
 
+<Picture name="filing-cabinet" />
+
 The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0 was issued in January 2020. NIST released version 1.1 in final form on December 8, 2026; it keeps the five Core Functions and calls the other two parts Organizational Profiles and Tiers, as the CSF does. The 2027 Blueprint uses version 1.0's names, so study those.
 
 The framework's starting point is the overlap between privacy and cybersecurity. Cybersecurity risk comes from threats to the confidentiality, integrity, or availability of systems and data. Privacy risk comes from **data processing** that causes problems for individuals, such as surveillance, discrimination, or loss of trust. The two overlap in **cybersecurity-related privacy events**, such as a breach exposing personal data. But privacy risk can arise without any security failure: data processed exactly as designed can still harm the people it describes.
@@ -282,6 +507,67 @@ The Core has five functions:
 | **Protect-P** | Put data processing safeguards in place to prevent cybersecurity-related privacy events |
 
 Protect-P covers the security safeguards that protect privacy. For detecting, responding to, and recovering from cybersecurity-related privacy events, the Privacy Framework points organizations to the CSF's Detect, Respond, and Recover functions, which is one reason the two frameworks are designed to be used together.
+
+```drawing
+# Where the NIST Privacy Framework meets NIST CSF 2.0
+text: Diagram showing how the NIST Privacy Framework and NIST CSF 2.0 overlap. On the left, privacy risk from data processing without a security breach is addressed by Identify-P, Govern-P, Control-P, and Communicate-P. In the green overlap at the center, cybersecurity-related privacy events such as a breach of personal data are addressed by Protect-P alongside CSF Protect, and when a breach occurs the Privacy Framework hands off to CSF Detect, Respond, and Recover. On the right, pure cybersecurity threats to confidentiality, integrity, or availability sit in NIST CSF 2.0 (Govern, Identify, Detect, Respond, and Recover).
+svg h=536
+<rect x="4" y="48" width="590" height="440" rx="16" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<rect x="1086" y="48" width="590" height="440" rx="16" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<rect x="556" y="12" width="568" height="512" rx="16" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="32" y="106" font-weight="500">Privacy risk only</text>
+<text class="ax sm" x="32" y="148">Harm from data processing</text>
+<text class="ax sm" x="32" y="184">even with no breach</text>
+<text class="sm" x="32" y="250" font-weight="500">Identify-P</text>
+<text class="ax sm" x="210" y="250">Map data risks</text>
+<text class="sm" x="32" y="308" font-weight="500">Govern-P</text>
+<text class="ax sm" x="210" y="308">Privacy policy</text>
+<text class="sm" x="32" y="366" font-weight="500">Control-P</text>
+<text class="ax sm" x="210" y="366">User choices</text>
+<text class="sm" x="32" y="424" font-weight="500">Communicate-P</text>
+<text class="ax sm" x="292" y="424">Notices</text>
+<text x="840" y="72" text-anchor="middle" font-weight="500">Shared overlap</text>
+<text class="sm" x="840" y="116" text-anchor="middle" fill="var(--on-tint)">Cybersecurity-related</text>
+<text class="sm" x="840" y="156" text-anchor="middle" fill="var(--on-tint)">privacy events (breaches)</text>
+<rect x="592" y="188" width="496" height="120" rx="12" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
+<text x="840" y="240" text-anchor="middle" font-weight="500">Protect-P and Protect (PR)</text>
+<text class="ax sm" x="840" y="284" text-anchor="middle">Safeguards to prevent breaches</text>
+<rect x="592" y="332" width="496" height="156" rx="12" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
+<text x="840" y="384" text-anchor="middle" font-weight="500">Breach response handoff</text>
+<text class="ax sm" x="840" y="426" text-anchor="middle">Privacy points to CSF:</text>
+<text class="sm" x="840" y="466" text-anchor="middle" fill="var(--green-text)" font-weight="500">Detect, Respond, and Recover</text>
+<text x="1152" y="106" font-weight="500">Cybersecurity risk (CIA)</text>
+<text class="ax sm" x="1152" y="148">Threats to systems and data</text>
+<text class="ax sm" x="1152" y="184">(NIST CSF 2.0)</text>
+<text class="sm" x="1152" y="250" font-weight="500">Govern / Identify</text>
+<text class="ax sm" x="1440" y="250">Strategy</text>
+<text class="sm" x="1152" y="308" font-weight="500">Detect (DE)</text>
+<text class="ax sm" x="1376" y="308">Find attacks</text>
+<text class="sm" x="1152" y="366" font-weight="500">Respond (RS)</text>
+<text class="ax sm" x="1396" y="366">Contain</text>
+<text class="sm" x="1152" y="424" font-weight="500">Recover (RC)</text>
+<text class="ax sm" x="1396" y="424">Restore</text>
+[phone]
+svg h=950 w=760
+<rect x="4" y="8" width="752" height="314" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="58" font-weight="500">Privacy risk only (data processing)</text>
+<text class="sm" x="28" y="114" font-weight="500">Identify-P:</text><text class="ax sm" x="220" y="114">Understand processing risks</text>
+<text class="sm" x="28" y="168" font-weight="500">Govern-P:</text><text class="ax sm" x="220" y="168">Privacy governance and policy</text>
+<text class="sm" x="28" y="222" font-weight="500">Control-P:</text><text class="ax sm" x="220" y="222">User preferences and deletion</text>
+<text class="sm" x="28" y="276" font-weight="500">Communicate-P:</text><text class="ax sm" x="296" y="276">Notices and feedback</text>
+<rect x="4" y="346" width="752" height="270" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="396" font-weight="500">Overlap: cybersecurity-related privacy</text>
+<text class="sm" x="28" y="446" fill="var(--on-tint)">Protect-P + CSF Protect prevent breaches</text>
+<text class="sm" x="28" y="498" fill="var(--on-tint)">For breach detection and recovery, Privacy</text>
+<text class="sm" x="28" y="538" fill="var(--on-tint)">points to CSF Detect, Respond, Recover</text>
+<text class="sm" x="28" y="592" font-weight="500">Example: attacker steals customer addresses</text>
+<rect x="4" y="640" width="752" height="302" rx="14" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="690" font-weight="500">Cybersecurity risk (NIST CSF 2.0)</text>
+<text class="ax sm" x="28" y="742">Protects CIA of all systems and data</text>
+<text class="sm" x="28" y="798" font-weight="500">Detect (DE):</text><text class="ax sm" x="240" y="798">Spot attacks and anomalies</text>
+<text class="sm" x="28" y="852" font-weight="500">Respond (RS):</text><text class="ax sm" x="266" y="852">Contain and mitigate</text>
+<text class="sm" x="28" y="906" font-weight="500">Recover (RC):</text><text class="ax sm" x="266" y="906">Restore from backups</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00392">
 
@@ -319,6 +605,8 @@ The Privacy Framework separates two kinds of risk. Cybersecurity risk comes from
 
 ### Privacy Risk Assessment {/* #privacy-risk-assessment */}
 
+<Picture name="three-folders" />
+
 Because privacy problems fall on the people the data describes, the Privacy Framework measures privacy risk from their side. It defines **privacy risk** as the likelihood that individuals will experience problems resulting from data processing, and the impact should they occur. Processing is broken into **data actions**, the operations in the data life cycle, such as collection, retention, logging, use, disclosure, sharing, transmission, and disposal. A data action that could cause an adverse effect for individuals, such as embarrassment, discrimination, or economic loss, is a **problematic data action**. Those problems can in turn cost the organization, through noncompliance costs, lost customers, or harm to its reputation, and connecting the two lets it manage privacy risk alongside its other enterprise risks.
 
 A privacy risk assessment finds the problematic data actions, estimates how likely and how serious the problems would be, and helps the organization weigh the benefits of the processing against its risks. The framework describes four ways to respond:
@@ -329,6 +617,8 @@ A privacy risk assessment finds the problematic data actions, estimates how like
 | **Transfer or share** | Use contracts to transfer or share the risk with other organizations, or privacy notices and consent mechanisms to share it with individuals |
 | **Avoid** | Decide that the risks outweigh the benefits, and forgo or end the processing |
 | **Accept** | Decide that problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed |
+
+<Picture name="zero-trust-keycard" />
 
 For example, Grizzly Inc. plans to use purchase histories to infer which customers are expecting a baby and mail them coupons. Its assessment flags the inference as a problematic data action, since a coupon arriving at a shared home could reveal a pregnancy to others. Grizzly could mitigate the risk by showing the offers only inside each customer's password-protected account, share it by explaining the inference and asking customers to opt in, or avoid it by dropping the plan.
 
@@ -469,6 +759,8 @@ SP 800-53 groups its controls into 20 families, each named for the job its contr
 
 ### Organization-Defined Parameters {/* #organization-defined-parameters */}
 
+<Picture name="three-gates" />
+
 A catalog written for federal agencies, state governments, and private companies alike cannot fix every number in advance. So many SP 800-53 controls leave blanks, called **organization-defined parameters**, which each organization fills in to fit its own risks and the requirements it must meet. They appear in brackets in two forms. An **assignment** asks the organization to supply a value, such as a number, a time period, or a frequency. A **selection** asks it to choose one or more options from a list the control provides. Once the organization sets the values, they become part of the control statement, and the control is assessed against the completed statement. Setting them is part of tailoring controls to the organization: it adapts a control without changing the base control or adding an enhancement.
 
 The control on unsuccessful logon attempts (AC-7) shows both forms. It requires a system to enforce a limit of "[Assignment: organization-defined number] consecutive invalid logon attempts by a user during a [Assignment: organization-defined time period]." When the limit is exceeded, the system must automatically take one or more actions from a selection that includes locking the account for an organization-defined time period, locking it until an administrator releases it, delaying the next logon prompt, and notifying the system administrator.
@@ -495,6 +787,8 @@ Many SP 800-53 controls contain organization-defined parameters, written in brac
 ---
 
 ## CIS Controls v8.1 {/* #cis-controls-v81 */}
+
+<Picture name="policy-office" />
 
 The **CIS Controls**, published by the Center for Internet Security, are a prioritized set of security actions that defend against the most common attacks. Version 8.1, released in 2024, kept the 18 Controls of version 8 and added a **Govern** security function to align with NIST CSF 2.0. Each Control contains specific actions called safeguards. The References cover each Control's overview and its "Why is this Control critical?" explanation.
 
@@ -528,6 +822,49 @@ The safeguards are grouped into three **Implementation Groups (IGs)** so an orga
 | **IG3** | Organizations with security specialists and data subject to regulatory oversight | IG1 and IG2 plus advanced safeguards |
 
 Each group builds on the one before it, so think of IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.
+
+```drawing
+# CIS Controls v8.1 Implementation Groups build on each other
+text: Three nested layers showing how CIS Controls v8.1 Implementation Groups accumulate. At the core is IG1 (essential cyber hygiene), the minimum baseline for small teams with limited IT and security staff. Around IG1 sits IG2 (intermediate), which includes all IG1 safeguards plus safeguards for organizations with more complex IT and sensitive customer data. Around both sits IG3 (advanced), which includes all IG1 and IG2 safeguards plus advanced protections for organizations with security specialists and regulated data. All 18 Controls map to NIST CSF 2.0's six Functions, including Govern added in v8.1.
+svg h=510
+<rect x="4" y="8" width="1672" height="424" rx="16" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<rect x="30" y="34" width="1084" height="372" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<rect x="56" y="60" width="516" height="320" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="88" y="122" font-weight="500">IG1: Essential hygiene</text>
+<text class="sm" x="88" y="172" fill="var(--on-tint)">Small teams, limited IT</text>
+<text class="sm" x="88" y="212" fill="var(--on-tint)">and security expertise</text>
+<path d="M88 242H540" stroke="var(--green)" stroke-width="2" />
+<text class="sm" x="88" y="290" font-weight="500">Minimum starting point</text>
+<text class="sm" x="88" y="330">for every organization</text>
+<text x="606" y="122" font-weight="500">IG2: Intermediate</text>
+<text class="ax sm" x="606" y="172">Complex IT systems and</text>
+<text class="ax sm" x="606" y="212">sensitive customer data</text>
+<path d="M606 242H1082" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="606" y="290" font-weight="500">IG1 safeguards plus</text>
+<text class="sm" x="606" y="330">higher-risk controls</text>
+<text x="1148" y="122" font-weight="500">IG3: Advanced</text>
+<text class="ax sm" x="1148" y="172">Security specialists and</text>
+<text class="ax sm" x="1148" y="212">data under regulation</text>
+<path d="M1148 242H1644" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="1148" y="290" font-weight="500">IG1 + IG2 safeguards</text>
+<text class="sm" x="1148" y="330">plus advanced defenses</text>
+<text class="ax sm" x="840" y="484" text-anchor="middle">All 18 CIS Controls v8.1 map to NIST CSF 2.0's six Functions (Govern added in v8.1)</text>
+[phone]
+svg h=760 w=760
+<rect x="4" y="8" width="752" height="678" rx="16" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<rect x="26" y="30" width="708" height="456" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<rect x="48" y="52" width="664" height="224" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="74" y="106" font-weight="500">IG1: Essential cyber hygiene</text>
+<text class="sm" x="74" y="156" fill="var(--on-tint)">Small teams with limited IT staff</text>
+<text class="sm" x="74" y="208" font-weight="500">Baseline included in IG2 and IG3</text>
+<text x="52" y="338" font-weight="500">IG2: IG1 + Intermediate</text>
+<text class="ax sm" x="52" y="388">More complex IT and sensitive data;</text>
+<text class="ax sm" x="52" y="430">adds safeguards for higher risk exposure</text>
+<text x="30" y="544" font-weight="500">IG3: IG1 + IG2 + Advanced</text>
+<text class="ax sm" x="30" y="594">Security specialists and regulated data;</text>
+<text class="ax sm" x="30" y="636">adds advanced technical defenses</text>
+<text class="ax sm" x="380" y="736" text-anchor="middle">18 Controls mapped to NIST CSF 2.0 Functions</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00401">
 
@@ -564,6 +901,8 @@ The CIS Controls separate finding known weaknesses from testing defenses the way
 </MultipleChoice>
 
 ### Controls That Are Easy to Confuse {/* #controls-that-are-easy-to-confuse */}
+
+<Picture name="explains-books" />
 
 A few Controls sit side by side and sound alike. Their overviews and "Why is this Control critical?" sections draw the lines between them.
 
@@ -775,6 +1114,8 @@ COBIT 2019 builds a governance system from seven components that must work toget
 
 ### Design Factors and Focus Areas {/* #design-factors-and-focus-areas */}
 
+<Picture name="review-talk" />
+
 COBIT 2019 offers a core model of 40 governance and management objectives, but it does not expect every enterprise to give them equal weight. Two concepts adapt the model to the enterprise.
 
 **Design factors** are factors that can influence the design of an enterprise's governance system and position it for success in its use of I&T. COBIT lists 11: enterprise strategy, enterprise goals, risk profile, I&T-related issues, threat landscape, compliance requirements, role of IT, sourcing model for IT, IT implementation methods, technology adoption strategy, and enterprise size. Four of them describe how the enterprise uses IT and are easy to mix up:
@@ -826,6 +1167,8 @@ COBIT 2019 adapts its core model in two ways. Design factors, such as the enterp
 
 ### The Goals Cascade {/* #the-goals-cascade */}
 
+<Picture name="courthouse" />
+
 Stakeholder needs, such as "grow without breaking the law," are too broad to tell an enterprise which of COBIT's 40 objectives deserve the most attention. The **goals cascade** translates them in steps:
 
 1. **Stakeholder drivers and needs.** Drivers such as changes in strategy, in regulation, or in technology shape what stakeholders need from the enterprise.
@@ -834,6 +1177,78 @@ Stakeholder needs, such as "grow without breaking the law," are too broad to tel
 4. **Governance and management objectives.** The enterprise gives priority to the objectives that serve its most important alignment goals.
 
 Enterprise goals are also one of the 11 design factors, so the cascade is one way an enterprise tailors its governance system. For example, Bear Co.'s shareholders and regulators need it to comply with a growing body of privacy and financial reporting rules, so its board makes compliance with external laws and regulations a top enterprise goal. That goal cascades to the alignment goal of I&T compliance and support for business compliance with external laws and regulations, which leads Bear to emphasize objectives such as MEA03, Managed Compliance With External Requirements.
+
+```drawing
+# COBIT 2019 goals cascade into governance (EDM) and management (APO, BAI, DSS, MEA)
+text: Two-part diagram of COBIT 2019. Across the top, the four-step goals cascade translates stakeholder drivers and needs into 13 enterprise goals, then into 13 alignment goals for I&T, and finally into 40 prioritized governance and management objectives. Below, those objectives split into two distinct layers: Governance by the board in the EDM domain (Evaluate, Direct, and Monitor), and Management in four domains that plan, build, run, and monitor: APO (Align, Plan, and Organize), BAI (Build, Acquire, and Implement), DSS (Deliver, Service, and Support), and MEA (Monitor, Evaluate, and Assess).
+svg h=600
+<rect x="4" y="8" width="368" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="188" y="60" text-anchor="middle" font-weight="500">1. Stakeholder needs</text>
+<text class="ax sm" x="188" y="108" text-anchor="middle">Strategy, laws, tech</text>
+<path d="M382 75H426M412 63L426 75L412 87" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="436" y="8" width="368" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="620" y="60" text-anchor="middle" font-weight="500">2. Enterprise goals</text>
+<text class="ax sm" x="620" y="108" text-anchor="middle">13 business goals</text>
+<path d="M814 75H858M844 63L858 75L844 87" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="868" y="8" width="368" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="1052" y="60" text-anchor="middle" font-weight="500">3. Alignment goals</text>
+<text class="ax sm" x="1052" y="108" text-anchor="middle">13 I&amp;T delivery goals</text>
+<path d="M1246 75H1290M1276 63L1290 75L1276 87" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1300" y="8" width="376" height="134" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="1488" y="60" text-anchor="middle" font-weight="500">4. COBIT objectives</text>
+<text class="sm" x="1488" y="108" text-anchor="middle" fill="var(--on-tint)">40 prioritized objectives</text>
+<path d="M1488 148V200M1476 186L1488 200L1500 186" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="210" width="1672" height="122" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="36" y="260" font-weight="500">Governance (Board of Directors): EDM</text>
+<text class="sm" x="36" y="306" fill="var(--on-tint)">Evaluate stakeholder needs, Direct priorities and risk limits, Monitor results against direction</text>
+<path d="M460 338V394M448 380L460 394L472 380" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text class="ax sm" x="486" y="378">Direction and priorities</text>
+<path d="M1210 394V338M1198 352L1210 338L1222 352" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text class="ax sm" x="1184" y="378" text-anchor="end">Performance reports</text>
+<rect x="4" y="404" width="1672" height="188" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="36" y="452" font-weight="500">Management (Executive and IT): Plan, Build, Run, Monitor</text>
+<rect x="22" y="476" width="396" height="96" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="220" y="518" text-anchor="middle" font-weight="500">APO (Plan)</text>
+<text class="ax" style="font-size:28px" x="220" y="556" text-anchor="middle">Align, Plan, Organize</text>
+<rect x="434" y="476" width="396" height="96" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="632" y="518" text-anchor="middle" font-weight="500">BAI (Build)</text>
+<text class="ax" style="font-size:28px" x="632" y="556" text-anchor="middle">Build, Acquire, Implement</text>
+<rect x="846" y="476" width="396" height="96" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="1044" y="518" text-anchor="middle" font-weight="500">DSS (Run)</text>
+<text class="ax" style="font-size:28px" x="1044" y="556" text-anchor="middle">Deliver, Service, Support</text>
+<rect x="1258" y="476" width="396" height="96" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="1456" y="518" text-anchor="middle" font-weight="500">MEA (Monitor)</text>
+<text class="ax" style="font-size:28px" x="1456" y="556" text-anchor="middle">Monitor, Evaluate, Assess</text>
+[phone]
+svg h=1040 w=760
+<rect x="4" y="8" width="752" height="72" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="380" y="56" text-anchor="middle" font-weight="500">1. Stakeholder drivers and needs</text>
+<path d="M380 86V112M368 100L380 112L392 100" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="120" width="752" height="72" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="380" y="168" text-anchor="middle" font-weight="500">2. Enterprise goals (13 business goals)</text>
+<path d="M380 198V224M368 212L380 224L392 212" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="232" width="752" height="72" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="380" y="280" text-anchor="middle" font-weight="500">3. Alignment goals (13 I&amp;T goals)</text>
+<path d="M380 310V336M368 324L380 336L392 324" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="344" width="752" height="72" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="380" y="391" text-anchor="middle" font-weight="500">4. 40 Governance / management objectives</text>
+<path d="M380 422V456M368 444L380 456L392 444" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="466" width="752" height="148" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="514" font-weight="500">Governance (Board): EDM</text>
+<text class="sm" x="28" y="558" fill="var(--on-tint)">Evaluate needs, Direct priorities,</text>
+<text class="sm" x="28" y="596" fill="var(--on-tint)">Monitor results against direction</text>
+<path d="M380 620V656M368 644L380 656L392 644" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="666" width="752" height="366" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="714" font-weight="500">Management (Plan, Build, Run, Monitor)</text>
+<rect x="24" y="734" width="712" height="62" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="44" y="776" font-weight="500">APO:</text><text class="ax sm" x="150" y="776">Align, Plan, and Organize</text>
+<rect x="24" y="808" width="712" height="62" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="44" y="850" font-weight="500">BAI:</text><text class="ax sm" x="150" y="850">Build, Acquire, and Implement</text>
+<rect x="24" y="882" width="712" height="62" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="44" y="924" font-weight="500">DSS:</text><text class="ax sm" x="150" y="924">Deliver, Service, and Support</text>
+<rect x="24" y="956" width="712" height="62" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
+<text x="44" y="998" font-weight="500">MEA:</text><text class="ax sm" x="150" y="998">Monitor, Evaluate, and Assess</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00414">
 
@@ -856,6 +1271,8 @@ COBIT 2019's goals cascade turns stakeholder drivers and needs into enterprise g
 
 ## How the Frameworks Fit Together {/* #how-the-frameworks-fit-together */}
 
+<Picture name="law-books" />
+
 The five frameworks do not compete. Each answers a different question, and many organizations use several at once. It helps to sort them by level. **COBIT 2019** works at the level of enterprise **governance**: how the board and management govern and manage information and technology as a whole, of which cybersecurity is one part. The **NIST CSF** works at the level of **outcomes**: it describes what a cybersecurity program should achieve, and the **Privacy Framework** does the same for privacy, but neither says exactly which controls to use. **SP 800-53** and the **CIS Controls** work at the level of **controls**: they supply the specific safeguards that produce those outcomes, SP 800-53 as a comprehensive catalog to select from and the CIS Controls as a short, prioritized list.
 
 | Framework | Main Question It Answers | Level | How It Scales |
@@ -865,6 +1282,8 @@ The five frameworks do not compete. Each answers a different question, and many 
 | **NIST SP 800-53 Rev. 5** | Which security and privacy controls protect our systems? | Controls | Baselines (in SP 800-53B) and tailoring |
 | **CIS Controls v8.1** | Which safeguards should we put in place first? | Controls | Implementation Groups IG1-IG3 |
 | **COBIT 2019** | How should the enterprise govern and manage I&T? | Governance | Design factors tailor the governance system |
+
+<Picture name="siem-log-radar" />
 
 The frameworks are built to connect. The CSF calls its links to other documents **Informative References**, and NIST publishes mappings from CSF outcomes to SP 800-53 controls, among others. The CIS Controls assign each safeguard to one of the CSF's security functions, which is why version 8.1 added Govern, and CIS publishes a mapping of v8.1 to CSF 2.0. The Privacy Framework shares the CSF's structure and relies on the CSF's Detect, Respond, and Recover functions for privacy events caused by security failures. COBIT's principle that a framework should be **aligned to major standards** means it is designed to sit alongside the others, and its governance objectives meet the CSF where the CSF's Govern function sets strategy, roles, policy, and oversight.
 

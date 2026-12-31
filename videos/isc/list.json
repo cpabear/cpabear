@@ -110,6 +110,33 @@
     ]
   },
   {
+    "number": "1.7",
+    "title": "Servers, systems, and devices",
+    "folder": "1-7-servers-systems-and-devices",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Four infrastructure layers under Kodiak Corp.'s general ledger: OS hardening doc, hypervisor-vs-container diagram, five-device network path, and offline laptop and BYOD container controls",
+    "chapter": "IT Infrastructure",
+    "sources": [
+      "/textbook/isc/information-systems/it-infrastructure#operating-systems",
+      "/textbook/isc/information-systems/it-infrastructure#end-user-devices",
+      "/textbook/isc/information-systems/it-infrastructure#key-components-of-it-architecture"
+    ]
+  },
+  {
+    "number": "1.8",
+    "title": "Test the controls over processing",
+    "folder": "1-8-test-processing-controls",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Five-step PI1.1 to PI1.5 data trail for Kingfisher Industries, run-to-run bridge, hourly-rate limit doc, two-question design-vs-operation fork, and four SOC 2 Type 2 findings",
+    "chapter": "Enterprise and Accounting Information Systems",
+    "sources": [
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#output-controls"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "RTO, RPO, and MTD: two clocks from one outage",
     "folder": "2-1-rto-rpo-mtd",
@@ -183,6 +210,20 @@
       "/textbook/isc/information-systems/availability#business-impact-analysis-bia",
       "/textbook/isc/information-systems/availability#data-backup-types",
       "/textbook/isc/information-systems/availability#recovery-considerations"
+    ]
+  },
+  {
+    "number": "2.6",
+    "title": "Test the availability controls",
+    "folder": "2-6-test-availability-controls",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Capacity headroom bar for Panda Industries under A1.1, five-step BIA trail and broken-row table, alternate-site comparison, four-level recovery testing trail, and quarterly restore test evidence doc",
+    "chapter": "Availability",
+    "sources": [
+      "/textbook/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement",
+      "/textbook/isc/information-systems/availability#business-impact-analysis-bia",
+      "/textbook/isc/information-systems/availability#alternate-processing-sites"
     ]
   },
   {
@@ -264,6 +305,33 @@
     "sources": [
       "/textbook/isc/information-systems/change-management#configuration-parameters",
       "/textbook/isc/information-systems/change-management#selecting-parameters-for-acquired-software"
+    ]
+  },
+  {
+    "number": "3.6",
+    "title": "Patches, emergencies, and small IT teams",
+    "folder": "3-6-patches-emergencies-small-teams",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Grid of 40 servers with 6 missed patches lit, a firewall wall isolating unpatchable gear, Panda's 25% emergency bar, Kodiak's catalog check, and a decision fork of small-team log reviews",
+    "chapter": "Change Management",
+    "sources": [
+      "/textbook/isc/information-systems/change-management#when-a-patch-cannot-be-applied",
+      "/textbook/isc/information-systems/change-management#compensating-controls-in-small-it-departments",
+      "/textbook/isc/information-systems/change-management#emergency-changes"
+    ]
+  },
+  {
+    "number": "3.7",
+    "title": "Follow one change from request to release",
+    "folder": "3-7-one-change-request-to-release",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Timeline catching late pre-deploy approvals, a three-environment trail with masked test data, a step-by-step audit evidence table, Bear's hash-total check, and a bridge showing Panda's $45,000 conversion gap",
+    "chapter": "Change Management",
+    "sources": [
+      "/textbook/isc/information-systems/change-management#walking-through-the-change-management-process",
+      "/textbook/isc/information-systems/change-management#data-conversion-controls"
     ]
   },
   {
@@ -478,6 +546,19 @@
     ]
   },
   {
+    "number": "6.5",
+    "title": "The process on paper, and what staff do",
+    "folder": "6-5-process-on-paper-and-staff",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Stairs classifying walkthrough gaps into four buckets, an ERP event-log code block for process mining, an improvement filter leading to RPA, a cost bridge of Grizzly's $296,000 discount benefit, and a hard-stop vs. soft-warning control matrix",
+    "chapter": "Enterprise and Accounting Information Systems",
+    "sources": [
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures",
+      "/textbook/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais"
+    ]
+  },
+  {
     "number": "7.1",
     "title": "Who HIPAA covers, and what it lets out",
     "folder": "7-1-who-hipaa-covers",
@@ -631,6 +712,19 @@
     ]
   },
   {
+    "number": "8.6",
+    "title": "Cloud, IoT, and phones: model the threats",
+    "folder": "8-6-cloud-iot-mobile-threats",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Cloud shared-responsibility setup doc, flat vs. isolated IoT VLAN diagram, evil-twin mobile buckets, four-step threat-modeling trail, and STRIDE property table for Kingfisher Industries",
+    "chapter": "Threats and Attacks",
+    "sources": [
+      "/textbook/isc/security/threats-and-attacks#cloud-iot-and-mobile-risks",
+      "/textbook/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "One request meets the firewall",
     "folder": "9-1-request-meets-the-firewall",
@@ -774,6 +868,45 @@
     ]
   },
   {
+    "number": "9.11",
+    "title": "Wireless networks, VPNs, and hardened machines",
+    "folder": "9-11-wireless-vpns-and-hardening",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Office Wi-Fi and rogue access point diagram, full vs. split-tunnel VPN routing fork, Polar Inc. new-server hardening checklist, and allowlisting endpoint control table",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/textbook/isc/security/mitigation#wireless-network-security",
+      "/textbook/isc/security/mitigation#system-hardening"
+    ]
+  },
+  {
+    "number": "9.12",
+    "title": "What the logs show",
+    "folder": "9-12-what-the-logs-show",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Passive IDS vs. inline IPS traffic diagram, six-line correlated SIEM attack log mapped onto an overnight timeline, and Kodiak Corp. log integrity review doc",
+    "chapter": "Security Mitigation",
+    "sources": [
+      "/textbook/isc/security/mitigation#log-analysis-and-siem",
+      "/textbook/isc/security/mitigation#intrusion-detection-and-prevention"
+    ]
+  },
+  {
+    "number": "9.13",
+    "title": "Scans, penetration tests, and deadlines",
+    "folder": "9-13-scans-pentests-and-deadlines",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Unauthenticated vs. authenticated scan buckets, SOC 2 scope and independence fork, six Polar Inc. critical findings plotted against a 15-day SLA bar chart, and late risk-acceptance timeline",
+    "chapter": "Security Testing",
+    "sources": [
+      "/textbook/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests",
+      "/textbook/isc/security/security-testing#testing-remediation-deadlines"
+    ]
+  },
+  {
     "number": "10.1",
     "title": "Two keys: seal it or sign it",
     "folder": "10-1-two-keys-seal-or-sign",
@@ -907,6 +1040,19 @@
     "sources": [
       "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan",
       "/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan"
+    ]
+  },
+  {
+    "number": "10.10",
+    "title": "Walk through a privacy process",
+    "folder": "10-10-walk-through-a-privacy-process",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Privacy walkthrough across P1 through P8 at Bear Co., pairing a consent log and opt-out sync break, a 90-day retention and legal hold timeline, a five-step erasure ticket, and a design-vs-operating decision fork",
+    "chapter": "Confidentiality and Privacy",
+    "sources": [
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8",
+      "/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walkthroughs-of-confidentiality-and-privacy-procedures"
     ]
   },
   {
@@ -1049,6 +1195,34 @@
       "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints",
       "/textbook/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description",
       "/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one"
+    ]
+  },
+  {
+    "number": "11.10",
+    "title": "The nine description criteria",
+    "folder": "11-10-nine-description-criteria",
+    "type": "lesson",
+    "minutes": 11,
+    "visual": "Criterion-by-criterion map of SOC 2 DC1 through DC9 on Bear Co.'s payroll system, contrasting five system components and boundaries, a DC4 incident fork and disclosure card, IaaS vs. PaaS cloud layers, invalid DC8 excuses, and a Type 2 before-and-after change timeline",
+    "chapter": "The System Description",
+    "sources": [
+      "/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one",
+      "/textbook/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries"
+    ]
+  },
+  {
+    "number": "11.11",
+    "title": "Before the SOC work starts",
+    "folder": "11-11-before-the-soc-work-starts",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Pre-fieldwork and pre-signing SOC workflow at Polar Inc. with a three-party independence SVG, a five-report written assertion table, an allowed-vs-impaired readiness assessment split, a 40-termination qualitative materiality stack, and a representation-refusal fork",
+    "chapter": "Planning and Performing SOC Engagements",
+    "sources": [
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#readiness-assessments",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#materiality",
+      "/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations"
     ]
   },
   {

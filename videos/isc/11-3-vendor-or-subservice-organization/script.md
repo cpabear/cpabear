@@ -12,7 +12,7 @@ links: Planning and Performing SOC Engagements: the chapter, its practice questi
 ```screen
 # Polar's servers are in somebody else's building
 [left 54]
-image lights-out 4:3 ;; A large plain building in a storm, with every window dark, and one guard outside with a flashlight
+image dark-office 1:1 w=430
 [right]
 note @own Owned by Polar? ;; No
 note @run Run by Polar? ;; No
@@ -60,6 +60,7 @@ svg h=600
 note @cso CSOCs ;; Controls that Polar counts on Kingfisher to have
 note @tst Do you test them? ;; No
 note @mon What do you test? ;; How Polar checks on Kingfisher
+image cloud-shared-layers 1:1 w=210
 ```
 
 So Kingfisher's in the picture. Now, how do you show it? Management picks one of two ways, and it picks separately for each company. [out] The first is the carve-out method. Kingfisher's controls stay outside the report. [nm] Polar's description still names it and says what it does. [cso] And it lists the controls that Polar's counting on, called complementary subservice organization controls. [cs1] Kingfisher keeps strangers out of the building. [cs2] It protects the servers from fire, flooding, and power loss. [tst] You don't test any of those. [mon] What you do test is the way that Polar checks on them, since that's Polar's own control. This is the usual way with a big hosting company, [door] since it won't open its doors for the auditors of every customer. And if Polar's customers want to know more about Kingfisher, [ownr] they ask for Kingfisher's own {SOC|sock} report. In that one, Kingfisher is the service organization, [cust] and Polar's just a customer. The names go with the report, and not with the company.
@@ -82,6 +83,7 @@ svg h=600
 note @sg Two assertions ;; Polar's, and the subsidiary's
 note @ind You are independent of both ;; Of Polar, and of the subsidiary
 note @why Why would it say yes? ;; It belongs to Polar
+image cloud-desk 1:1 w=280
 ```
 
 The second is the inclusive method. [in] The other company comes inside. [i1] Management describes Polar's controls, and you test them. [i2] It describes the subsidiary's, too, and you test those as well, all in one report. [i3] Kingfisher can stay carved out in that same report. But this way asks for more. [sg] The subsidiary's management has to sign its own assertion. [ind] And you have to be independent of the subsidiary, the way that you are of Polar. With a carve-out, you don't. [why] So it only works with a company that's willing to open up, and that's usually one in the same group.
@@ -117,15 +119,16 @@ doc Letter from Polar ;; November 14
 [right]
 note @r1 Has anything changed there? ;; @r2 No
 note @r3 So what is new? ;; @r4 The deviations that you just found
+image soc-trust-boundary 1:1 w=280
 --- @when
 # Look at what came just before the letter
 timeline 0..12 pad=150
 - @w1 0 January ;; Method agreed
 - @w2 9.9 w=300 Late October ;; Deviations found
 - @w3 10.45 ^ November 14 ;; The letter
-buckets
-- @no You say no ;; A change needs a reasonable justification
-- @wd If Polar won't let you finish ;; Withdraw, where the law lets you
+buckets h=180
+- @no ![cicd-release-gate] You say no ;; A change needs a reasonable justification
+- @wd ![sql-table-join] If Polar won't let you finish ;; Withdraw, where the law lets you
 ```
 
 Now it's November, and you're in the middle of testing. A letter comes in. [sig] Polar would like to carve out the subsidiary after all. Management picks the method, so can it do that? Ask why. [r1] Did something change at the subsidiary? [r2] No, nothing. [r3] So what's new? [r4] You are. You've just found deviations there, in who can get into the bank files. [when] Put it on a line. [w1] In January, everybody agreed on the inclusive method. [w2] Late in October, you found the deviations. [w3] And two weeks later, here's the letter. If the subsidiary's carved out now, those deviations disappear from the report. [no] A change like this needs a reasonable justification, and hiding what you found isn't one. So you say no. [wd] And if Polar won't let you finish the job that it agreed to, you withdraw, where the law lets you.
@@ -154,6 +157,7 @@ list numbers
 - @v3 A doctor looks at the hard claims ;; Kodiak's staff go over each one again
 [right]
 countdown Which ones are subservice organizations?
+image audit 1:1 w=280
 --- @ans
 # Only the first one gets two yeses
 table  | <Part of the service? | <Controls needed? |
@@ -175,6 +179,7 @@ Now it's Bear's turn. It runs payroll, it has four vendors, and three of them ha
 [left 30]
 note @w1 Part of the service? ;; Two of them are
 note @w2 Are its controls needed? ;; One vendor's are
+image four-envelopes 1:1 w=260
 [right]
 answers
 - @x1 A cleaning company that services Bear Co.'s offices each night ;; Not part of the service

@@ -17,7 +17,7 @@ doc Your report on Kodiak ;; SOC 2 Type 2
 - @r2 Date of the report | September 4
 - @r3 (hl@fk) Weekly reviews | No exceptions
 [right]
-image @img phone-call 4:3 ;; A desk phone ringing in a dark office, with a cleaner's cart in the corridor behind it
+image @img phonecall 1:1 w=430
 ```
 
 You've finished a {SOC 2|sock two} report on Kodiak, which handles insurance claims. [r1] It covers January to June, [r2] it's dated September 4, [r3] and in your tests, there was a signature on every weekly review of who has access. It's now October 20, [img] and your phone rings. It's a person who used to work there. "Those weekly reviews," they say. "Nobody did them. [fk] We made up the signatures the night before you came." So what do you do? The job's finished. Is it still your problem? [title] In this video, we'll put four pieces of news on one line, and see that what you have to do depends on where each one lands.
@@ -94,6 +94,7 @@ doc Letter from Kodiak's management ;; September 4
 [right]
 note @x2 If the line stays out ;; Usually, no clean opinion
 note @x3 What is left ;; Qualify it, disclaim, or withdraw
+image firewall-shield-wall 1:1 w=280
 ```
 
 On the last day, management signs a letter. These are the written representations, and you need them every time. They're dated the same day as your report. [l1] Management stands by its assertion. [l2] The description is its own responsibility. [l3] It gave you everything that you asked for. [l4] It told you about every incident, [l5] and about whatever happened after June 30. So the letter comes back, [x1] and somebody's crossed out a line. Kodiak won't say that it told you about every incident. How would that make you feel about everything else it's told you? [x2] That's a limit on your scope. So you talk to management, and you ask yourself if you can still trust the rest. If the line stays out, you usually can't give a clean opinion. [x3] It might be qualified, it might be a disclaimer, or you might walk away. In the end, Kodiak puts the line back, and you sign.
@@ -132,6 +133,7 @@ list numbers
 [right]
 note @nn Not first ;; A letter to every client
 note @nn2 Not ever ;; "The report's out, so it's too late"
+image soc-trust-boundary 1:1 w=280
 ```
 
 So what do you do about the call? You might want to write to every client tonight. [nn] Not yet. Right now, all you have is one person's word. [f1] First, you talk to Kodiak's management. [f2] You find out if it's true, and if it would have changed your report. [f3] If it would have, somebody has to tell the people who are relying on it, and you work on that with Kodiak. You may have to revise the report, too. [f4] And if Kodiak won't help, you act on your own, usually with a lawyer, so that nobody goes on trusting it. [nn2] What you can't do is say that the report's out, so it's too late.
@@ -147,12 +149,16 @@ list numbers
 - @v3 April 3: a client says that Year 1's access list was fake
 [right]
 countdown What does each one do to your report?
+image zero-trust-keycard 1:1 w=280
 --- @ans
 # Find when it was already true
+[left 68]
 table You learn of it | <Already true in | <So
 - @a1 January 9 | October, Year 1 | ==@a1+0.8 It can change your opinion==
 - @a2 January 28 | January, Year 2 | Disclose it, if readers would be misled
 - @a3 April 3 | Year 1 | Ask Panda, and find out if it's true
+[right]
+image three-gates 1:1 w=340
 ```
 
 Try it with Panda. Its period is all of Year 1, and you'll date your report February 20. [v1] On January 9, you learn that the backups stopped running in October. [v2] On January 28, Panda buys a rival, and moves all of that company's clients onto its system. [v3] And on April 3, a client tells you that the access list you looked at was a fake. What does each one do to your report? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The backups stopped in October, and that's inside the period. So it can change the description, and your opinion. [a2] Panda bought the rival in January, after the period. Your opinion stays the same, but readers may need to know. [a3] And the list was fake all along, but you heard about it after your report. So you go to Panda, and you find out if it's true.
@@ -168,6 +174,7 @@ Here's Bear, with its year ended December 31, and a report dated March 6. You're
 [left 30]
 note @w1 The right stretch ;; January 1 to March 6, Year 2
 note @w2 The right job ;; Look for news
+image four-envelopes 1:1 w=260
 [right]
 answers
 - @x1 Read internal audit reports issued through December 31, Year 1 ;; It stops too soon

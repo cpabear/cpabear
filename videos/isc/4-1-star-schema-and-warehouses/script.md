@@ -16,7 +16,7 @@ chart h=560 x=9..17 y=0..600:200 xt="9 9 a.m., 11 11, 14 2 p.m., 17 5"
 - @day line dark 9,310 10,420 11,470 12,520 13,500 14,140 15,450 16,480 17,430 at=9.3,570 ;; Sales rung up each hour
 - @two dot green 14,140 at=14.4,60 ;; 140
 [right]
-image line-at-the-register 4:3 ;; A long line at a bike shop's register, and a cashier staring at a frozen screen
+image register 1:1 w=430
 text @asked One question, about five years
 ```
 
@@ -68,6 +68,7 @@ table Sale | <Changed today? | <Date on the row | <Picked up?
 - (hl@n4) 38112 | <@n3 Yes | <@n3 March 2 | <@n4 Missed
 [right]
 note @chk Compare with the registers ;; The number of rows, and the total
+image sql-table-join 1:1 w=280
 ```
 
 So how does it get there? In three steps, usually overnight. [ex] First, you extract it. You take the rows out of the registers, the website, and anything else you've got. [tr] Then you transform it, which means that you clean it. [tr2] Three systems wrote Colorado three ways, so now it's one. [dup] And this sale came over twice, so one of them goes. [lo] Then you load it into the warehouse. Extract, transform, load, or ETL. And as an auditor, you'd want to see [cnt] that somebody counted. Four rows came out, one was a copy, and three went in. [some] Now, Koala doesn't copy five years of sales every night. It takes only the rows that changed. How does it know? It looks at the date on each row. [n1] This one hasn't changed, so leave it. [n2] This one has a new date, so take it. [n3] But somebody fixed this one with a program that didn't update the date. [n4] So it gets left behind. A safer way is change data capture, which reads the database's own list of changes. And either way, [chk] compare the count and the total with the source.
@@ -85,10 +86,13 @@ svg h=640
 <g data-at="mt" data-fx="fade"><text x="1460" y="534" text-anchor="middle" font-weight="500">Data mart</text><text x="1460" y="586" text-anchor="middle" class="ax">One department's part</text></g>
 --- @order
 # Load first, and you have to watch what's raw
+[left 68]
 table  | <ETL | <ELT
 - Cleaned | <@e1 Before it goes in | <@e2 After it's in
 - What's inside | <@e3 Clean data | <@e4 Clean data, and raw data
 - Reports use | <@e5 All of it | <@e6 Only ==@e6+1 what's been checked==
+[right]
+image data-center 1:1 w=340
 ```
 
 A warehouse isn't the only place to put it. [lk] A data lake takes everything just as it is. Web logs, photos, recordings of phone calls. You don't clean it, and you don't decide what it's for until somebody uses it. [wh] In a warehouse, you do that work first, so the reports can count on it. [mt] And a data mart is one part of the warehouse, for one department. If finance only needs the sales and the budget, it gets those, and its reports run faster. [order] In a lake, the steps come in a different order. You load first, and transform later. So it's {ELT|E L T}. [e1] [e2] That's handy when you want to try something new, because the raw data's still there. [e3] [e4] But so are its mistakes. [e5] [e6] So you keep the raw tables apart, you limit who can open them, and you let the reports use only what's been checked.
@@ -195,12 +199,15 @@ One more thing, and it's the one that catches people. What does one row stand fo
 
 ```screen
 # Where the data goes, and how it's laid out
+[left 66]
 recap
 - @r1 Runs the business | One row at a time
 - @r2 Answers questions | A warehouse, loaded and counted
 - @r3 In the middle | The numbers that you add up
 - @r4 On the points | What describes them
 - @r5 The grain | What one row stands for
+[right]
+image tracker 1:1 w=360
 ```
 
 So here's the path. [r1] The registers write one row at a time. [r2] The big questions go to a warehouse, and somebody counts what was loaded. [r3] In the middle are the numbers that you'd add up. [r4] Around it is everything that describes them. [r5] And before you use a table, know what one row stands for, because you can't take it apart.

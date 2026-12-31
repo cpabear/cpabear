@@ -16,7 +16,7 @@ doc Control AC-7 ;; NIST SP 800-53
 - @h2 Within | ______
 - @h3 Then | ______
 [right]
-image @img third-try 4:3 ;; A man at his desk before sunrise, one hand on the keyboard and the other counting on his fingers, squints at a screen with a padlock on it
+image @img checklist 1:1 w=430
 ```
 
 [img] Three wrong passwords, and you're locked out. Or is it five? At Bear Co., somebody has to decide. So Bear opens NIST's big catalog of controls, and finds the right one. Limit how many times in a row somebody can get the password wrong. Limit it to what? [h1] It's blank. [h2] And so is the next line, [h3] and the one after that. Did they forget? [title] In this video, we'll fill in the blanks, and find out what an auditor does with the answer. Then we'll look at a much shorter list, for a company that only wants to know what to do first.
@@ -56,10 +56,10 @@ Now an auditor comes to Bear. Which number does she test, five, or three, or wha
 
 ```screen
 # Some have to use it, and anybody can
-buckets
-- @w1 U.S. federal systems
+buckets h=180
+- @w1 ![law-books] U.S. federal systems
   - @w2 Required, under FISMA
-- @w3 Everybody else
+- @w3 ![law-scale] Everybody else
   - @w4 Voluntary
 note @w5 Whoever you are, the choosing is yours ;; Select, tailor, implement, assess, monitor
 ```
@@ -110,12 +110,15 @@ Even 18 is a lot for a small company, so CIS breaks each Control into small step
 
 ```screen
 # From the goal down to the control
+[left 66]
 recap
 - @r1 The Cybersecurity Framework | What should be true
 - @r2 SP 800-53 | A catalog, with blanks you fill in
 - @r3 An auditor | Tests your numbers
 - @r4 CIS Controls | 18, for the most common attacks
 - @r5 Implementation Groups | The basics, then more, then more
+[right]
+image board 1:1 w=360
 ```
 
 So here's what to keep. [r1] The framework from the last video says what should be true. [r2] {SP 800-53|S P eight hundred, fifty-three} is a catalog of controls, and you fill in the blanks. [r3] An auditor tests what you filled in. [r4] The CIS Controls are a shorter list, 18 of them, against the most common attacks. [r5] And the Implementation Groups tell you how far to go.

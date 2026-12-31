@@ -19,7 +19,7 @@ doc Payroll ;; Polar Inc., pay for one month
 - @h1 Opened by | Dev, sales
 - @h2 Allowed to? | ==@h3 Yes==
 [right]
-image @img open-payroll 4:3 ;; A salesperson at a desk leans back from the screen with raised eyebrows, one hand over their mouth, while the office goes on around them
+image @img zero-trust-keycard 1:1 w=430
 ```
 
 Dev works in sales at Polar Inc. On Monday, Dev clicked on a file, just to see what it was, [p] and found out what everybody in the company gets paid. [img] [h1] Nobody stole a password. Nobody broke in. And {IT|I T} didn't make a mistake. [h2] The system checked whether Dev was allowed to open that file, [h3] and the answer was yes. So who said yes? [title] In this video, we'll take five people and five files, and fill in the same grid three times, with a different way of deciding each time. The exam has a name for each one.
@@ -308,12 +308,15 @@ How would you check any of this? Don't start with the policy. Start with the fil
 
 ```screen
 # Find who decides, and you have the model
+[left 66]
 recap
 - @r1 The owner of the file | Discretionary (DAC)
 - @r2 The job | Role-based (RBAC)
 - @r3 A label and a clearance | Mandatory (MAC)
 - @r4 Which information | Need to know
 - @r5 How much you can do | Least privilege
+[right]
+image keys 1:1 w=360
 ```
 
 So when you get one of these, find out who's deciding. [r1] If it's the person who owns the file, it's discretionary. [r2] If it comes with the job, it's role-based. [r3] If it's a label and a clearance, and nobody can change it, it's mandatory. [r4] Then, which information you can see is need to know. [r5] And how much you can do with it is least privilege.
@@ -329,6 +332,7 @@ Here's one from the chapter. It's an architecture firm with a shared drive, and 
 [left 32]
 note @a1 Who decides ;; The architect who made the file
 note @a2 What went wrong ;; People can open contracts that they don't need
+image cabinet-guard 1:1 w=260
 [right]
 answers
 - @ok Discretionary access control; need to know

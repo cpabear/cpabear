@@ -78,6 +78,7 @@ note @d1 4. After February, nobody does the controls ;; @d2 You tested them all,
 note @d3 5. In week two, Kodiak locks you out ;; @d4 No records, no staff, and no reason
 [right]
 countdown Which opinion does each one get?
+image signs-report 1:1 w=280
 --- @e0
 # 4. You know, and it's bad nearly everywhere
 svg h=366
@@ -96,10 +97,13 @@ The last two are worse, so you try them. [d1] Fourth Kodiak: there's a layoff in
 
 ```screen
 # Two questions give you the word
+[left 68]
 table  | <It stays in one place | <It reaches nearly everything
 - @f1 You have the evidence, and it's wrong | <@f2 Qualified | <@f3 Adverse
 - @f4 You couldn't get the evidence | <@f5 Qualified | <@f6 Disclaimer
 note @f7 In both cases, it has to be material ;; @f8 And if you found something before they locked you out, you still report it
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 So once a gate says no, there are two questions. What do you have, and how far does it go? [f1] If you have the evidence, and it shows that something's wrong, [f2] and it stays in one place, such as one criterion, that's qualified. [f3] If it reaches nearly everything, that's adverse. The word for that is pervasive. [f4] If you couldn't get the evidence, [f5] and it's only for one small part, that's qualified, too. [f6] And if it could reach nearly everything, you disclaim. [f7] All of this is for things that are material. And in a disclaimer, you don't list the tests that you did do, because they could draw attention away from the disclaimer. [f8] But if you'd already found a problem, you still have to say so.
@@ -143,6 +147,7 @@ Here's one from the chapters. Polar has a problem with {CC8.1|C C eight point on
 [left 36]
 note @k1 How far does it go? ;; @k2 One criterion, so qualified
 note @k3 On what? ;; @k4 The controls themselves
+image torn-report 1:1 w=260
 [right]
 answers
 - @x1 Unmodified, on management's revised assertion, since it is now accurate ;; Admitting it doesn't fix it

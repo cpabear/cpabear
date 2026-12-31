@@ -16,7 +16,7 @@ doc Panda ;; To Cub Bakery
 - @g0 Your contract has ended
 - @g1 Data deleted | Within 90 days
 [right]
-image @g2 baker-and-laptop 4:3 ;; A baker in a floury apron pushes a laptop shut with one elbow, with a tray of warm rolls in both hands
+image @g2 privacy-shredder-vault 1:1 w=430
 --- @l0
 # Nobody added Cub Bakery
 svg h=430
@@ -40,6 +40,7 @@ doc Deletion ticket ;; Polar
 note @c1 C1.2: confidential information ;; @c2 Is it gone when you said it would be?
 note @c3 P4.3: personal information ;; @c4 Polar runs payroll now, so it has some
 note @s1 Don't stop at the ticket ;; @s2 Search the system for the customer
+image cicd-release-gate 1:1 w=280
 ```
 
 Polar makes the same promise, 90 days. [t1] When a contract ends, the billing system opens a ticket, [t2] with a date on it. An engineer runs a script that deletes the customer's data, [t3] attaches the log to show that it ran, [t4] and closes the ticket. That one control answers for two criteria. [c1] {C1.2|C one point two} is about getting rid of confidential information, such as a customer's prices. [c2] Is it gone when you said it would be? [c3] {P4.3|P four point three} is about getting rid of personal information. By now, Polar runs payroll for its customers, too. [c4] So it holds things about their employees, and its report covers privacy as well. You pick 25 of the 180 customers whose date came up that year, and you look at their tickets. Is that enough? [s1] No. A ticket only says that somebody closed it. [s2] So you type each customer's name into the live system, and see what comes up.
@@ -69,6 +70,7 @@ doc Legal hold ;; For one of the two customers
 [right]
 note @m1 The manager says so ;; @m2 That's a start, and not evidence
 note @m3 The control did its job ;; @m4 Not a deviation, and not bad design
+image filing-cabinet 1:1 w=280
 ```
 
 You ask the manager. "Oh, two of those are on legal hold." You know what that is, from 10.4. When there's a lawsuit, the company's lawyer can order it [hx] to keep something past its date. And Polar's control has a place for that. If there's a hold, the script waits. [m1] But so far, you only have the manager's word. [m2] So you ask for the notices, and you read them. [d1] Each customer's in a lawsuit, and there's a subpoena. [d2] Who approved the hold? [d2h] The general counsel, the only one who can. [d3] And when? [d3h] Before the data was due to be deleted. That matters. If it was signed the week after you asked, it wouldn't explain why nobody deleted anything back then. [d4] [d4h] And both are in the register of holds. [m3] So the control did exactly what it should. [m4] Those two are neither one, not a bad day, and not bad design.
@@ -125,10 +127,13 @@ So was that a bad day? Ask the question from 12.1. If the script ran perfectly o
 
 ```screen
 # Four customers whose data was still there
+[left 70]
 table  | <Why | <What it is
 - @r1 Two at Polar | <A real legal hold | <Neither one
 - @r2 One at Polar | <The script never ran | <A bad day
 - @r3 Cub Bakery | <Nothing reached the backups | <Bad design
+[right]
+image tracker 1:1 w=350
 ```
 
 So that's four customers whose data was still there, and three different answers. [r1] Two had a legal hold, and you saw the notices, so the control worked. [r2] One got skipped, once, and that's an operating deviation. [r3] And at Panda, the script was never going to reach the backups, so that's a design deficiency. It looks the same on the screen every time. You have to ask why it's there.

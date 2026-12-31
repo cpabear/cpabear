@@ -15,7 +15,7 @@ links: Reporting on SOC Engagements: the chapter, a simulation on writing test r
 note @g1 You want to hire Illini Security ;; @g1+0.6 To watch your computers at night
 note @g2 An alarm at 2 a.m.? ;; @g2+0.6 They'll be awake
 [right]
-image @g0 dentist-after-hours 4:3 ;; A dentist in scrubs sits alone at the front desk after closing, with a thick report open under the lamp and one finger on a single line
+image @g0 report 1:1 w=430
 --- @h0
 # How bad is "minor"?
 [left 50]
@@ -27,6 +27,7 @@ list plain
 - @q1 One alarm, or half of them?
 - @q2 Five minutes late, or six hours?
 - @q3 Who decided that it's minor?
+image soc-trust-boundary 1:1 w=280
 ```
 
 Come around to the other side of the desk for a minute. [g0] You run a dental office, and you're about to hire [g1] Illini Security to watch your computers at night. If an alarm goes off [g2] at two in the morning, they'll be awake. [h0] [h1] You're reading their {SOC 2|sock two} report, and on page 61, there's the line about alarms. [h2] "Minor exception noted." [q1] So did they miss one alarm, or half of them? [q2] Were they five minutes late, or six hours? [q3] And who decided that it's minor? You can't tell. Would you sign? [title] In this video, you'll go back to your own side of the desk, and write that line the way it should've been written.
@@ -101,6 +102,7 @@ doc Results, as drafted
 note @w1+0.3 How minor? ;; @w1+0.9 1 out of 25, or 12?
 note @w2+0.3 That's a conclusion ;; @fw The reader wants the facts
 note @w3+0.3 Who says so? ;; @w3+0.9 Management, and not you
+image signs-report 1:1 w=280
 ```
 
 And now the last column. There are three sentences in it, and all three have to go. [s1] "Minor exception noted." [w1] You know what's wrong with that one, because you were the dentist. There's no number in it. [s2] "It was isolated, and not significant." [w2] That's a conclusion. You do have to think about that, but it goes into your opinion. [fw] Here, you give the facts, and the reader decides what they mean to them. For a dentist, six hours at night might be everything. [s3] "Management has since corrected the issue." [w3] Did you test that? No. It's what management told you. And even if it's true, it doesn't change what happened in April.
@@ -128,6 +130,7 @@ doc Section V: Other information ;; Management's response
 [right]
 note @m3 Your opinion doesn't cover this ;; @m4 But you do read it
 note @m6 Your results say 2 ;; @m7 So ask them to correct it
+image torn-report 1:1 w=280
 ```
 
 Illini would like to answer. That's fair. But it doesn't go in your column. It goes in a section of its own, usually the fifth, called other information. [m1] "We now have two analysts on every night shift." Good for them. [m3] And your report says that your opinion doesn't cover that section. So can you skip it? [m4] No, you still read it, and check it against the rest of the report. [m2] "The one alarm that was opened late did no harm." Wait. [m5] One? [m6] You found two. [m7] So you ask management to correct it, before the report goes out.
@@ -144,6 +147,7 @@ doc People who left Illini Security
 - @y4 How late | 25 hours, and 48 hours
 [right]
 countdown Write one sentence
+image scale 1:1 w=280
 --- @z0
 # Exception noted
 doc Results
@@ -175,6 +179,7 @@ Here's one from the chapters. This time nothing went wrong, and the result says,
 [left 38]
 note @a1 A review, every week, all year ;; @a2 You need proof that it was done
 note @a3 Asking alone is never enough ;; @a4 Asking and looking can be
+image two-key-encryption 1:1 w=260
 [right]
 answers
 - @x1 Inquired of the security manager about how the weekly review is performed ;; Only a talk

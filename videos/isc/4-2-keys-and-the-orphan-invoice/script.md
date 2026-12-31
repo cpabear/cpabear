@@ -139,7 +139,7 @@ svg h=560
 --- @test
 # Don't stop at the rule, look at the rows
 [left 56]
-image open-gate 4:3 ;; A guard checks one driver's papers at a closed gate, while a truck drives through an open gate right behind them
+image open-gate 1:1 w=430
 [right]
 list numbers
 - @t1 Is there a rule?
@@ -199,11 +199,14 @@ And here's something that a good key won't catch. [a] This is Polar, customer {1
 
 ```screen
 # Does the number point to somebody?
+[left 66]
 recap
 - @p1 Primary key | Names one row, and never repeats
 - @p2 Foreign key | Points to a row in another table
 - @p3 Composite key | Two or more fields name a row
 - @p4 Orphan | Points to nobody
+[right]
+image tracker 1:1 w=360
 ```
 
 So here's what to look for. [p1] A primary key names one row, so it can't repeat. [p2] A foreign key points to a row in another table, and it can repeat all it wants. [p3] Sometimes it takes more than one field to name a row. [p4] And an orphan points to somebody who isn't there. To find one, don't read the rule. Test the rows.
@@ -216,11 +219,14 @@ Now you try one, from the chapter. This time, it's Polar's own orders, and Polar
 
 ```screen
 # Follow each number, and see who's there
+[left 64]
 answers
 - @x1 A customer account with no orders in the past two years ;; A customer doesn't need an order
 - @x2 An order for a walk-in cash sale with a NULL CustomerID ;; This company allows it
 - @ok An order whose CustomerID matches no customer record ;; It points to somebody who isn't there
 - @x3 Forty orders that all carry the same CustomerID ;; A foreign key can repeat
+[right]
+image sql-table-join 1:1 w=390
 ```
 
 Follow each number, and see if there's somebody at the end of it. [ok] An order whose customer number matches no customer record is an orphan. That's your answer. [x1] The customer with no orders is fine. The rule only goes one way. An order needs its customer, but a customer doesn't need an order. [x2] The walk-in sale has a null there, and Polar has decided to allow that. It isn't pointing to the wrong customer. It isn't pointing at all. [x3] And 40 orders with the same customer number? That's just a good customer.

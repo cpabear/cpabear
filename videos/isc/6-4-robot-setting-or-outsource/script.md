@@ -24,7 +24,7 @@ The robot always looks great in the demo. [p1] It's only a piece of software, bu
 ```screen
 # Could a robot fill in the spreadsheet?
 [left 50]
-image @img robot-and-the-pile 4:3 ;; A cheerful little robot prints page after page onto a dusty, tilting stack of paper, while two office workers walk right past it
+image @img robot-test 1:1 w=430
 [right]
 list numbers
 - @e1 Is it a control?
@@ -111,12 +111,15 @@ Now, the controls. [r1] The robot logs in, just like a person. So it needs a log
 
 ```screen
 # So who should buy the robot?
+[left 64]
 list
 - @w1 A lot of it
 - @w2 The same way every time
 - @w3 Rules, not judgment
 - @w4 Screens that aren't about to change
 note @w5 Two systems that can't be connected ;; Where a robot earns its money
+[right]
+image cicd-release-gate 1:1 w=390
 ```
 
 So is the robot ever the right answer? Sure. [w1] It's good when there's a lot of work, [w2] when it's done the same way every time, [w3] and when it follows rules, so nobody has to use judgment. [w4] And the screens have to stay put. [w5] It's at its best between two systems that can't be connected any other way. Polar's match didn't need one, because the order, the receipt, and the invoice were all in one system.
@@ -133,14 +136,18 @@ table A robot for Koala |
 - @k4 To build it | $20,000
 [right]
 countdown How far ahead in three years?
+image sql-table-join 1:1 w=280
 --- @done
 # $70,000 ahead in three years
+[left 68]
 bridge h=400 $
 - @c1 (start) By hand | 48,000
 - @c2 People, 20% | -9,600
 - @c3 The robot's fee | -8,400
 - (total) @c4 Saved a year | 30,000
 eq @c5 3 × $30,000 | @c6 - $20,000 | @c7 **= $70,000**
+[right]
+image plan 1:1 w=370
 ```
 
 Here's one for you. Koala Inc. checks its expense reports by hand, [k1] and that costs $48,000 a year. [k2] A robot could do all but 20 percent of them. [k3] It costs $8,400 a year, [k4] and $20,000 to build. How far ahead is Koala after three years? [stop] Stop the video here, and work it out. [pause 8] [done] [c1] Start with what it costs today. [c2] People still check 20 percent, so that's $9,600. [c3] Add the robot's fee, [c4] and Koala saves $30,000 a year. [c5] Three years of that is $90,000. [c6] Take off the $20,000, [c7] and it's $70,000 ahead.
@@ -149,11 +156,14 @@ Here's one for you. Koala Inc. checks its expense reports by hand, [k1] and that
 
 ```screen
 # Before you buy a robot
+[left 66]
 recap
 - @z1 First | Throw out what nobody needs
 - @z2 Then | Try the system you already own
 - @z3 Compare | Three years of savings, less the start
 - @z4 And ask | What new control does it need?
+[right]
+image conveyor 1:1 w=360
 ```
 
 So before you buy a robot, [z1] throw out the steps that nobody needs. [z2] Then see what your own system can already do. [z3] Compare three years of savings, less what it costs to start. [z4] And ask what new control each one needs, because there's always one.

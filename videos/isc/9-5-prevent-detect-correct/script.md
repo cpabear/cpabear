@@ -17,7 +17,7 @@ list
 - (x@h2b) @h2 The email filter
 - (x@h3b) @h3 The firewall
 [right]
-image @img morning-after 4:3 ;; Early morning in an office: people hang up their coats and sit down to work, and an engineer is asleep with their head on the desk
+image @img siem-log-radar 1:1 w=430
 ```
 
 On Wednesday morning, everybody at Bear Co. comes in, sits down, and gets to work. That's strange, because at 11:38 the night before, a program started locking every file it could find. [img] The only person who looks any different is an engineer, asleep at the desk. So what saved Bear? [h1] It wasn't the training. [h1b] Somebody opened the email. [h2] It wasn't the filter, [h2b] because the filter let that email in. [h3] And the firewall [h3b] didn't see a thing. [title] In this video, we'll go through that one night from the first click to the last file, and sort every control by the job it did. The exam likes to ask you which job is which.
@@ -67,6 +67,7 @@ code Tuesday night, the file server
 [right]
 note @n1 No person does this ;; 412 files in one minute, at 11:38 at night
 note @n2 The log did not stop it ;; It told somebody, and that is a detective control
+image search 1:1 w=280
 ```
 
 Now it's 11:38. [g0] This is from the log on the file server. One of these lines should worry you. Can you see it? [pause 3] [odd] An account in purchasing changed 412 files, in one minute. [n1] The person who owns that account is at home, asleep. And nobody can change 412 files in a minute, even wide awake. Bear has a system that collects the logs from everywhere, and looks for things like this. It's called a {SIEM|sim}, for security information and event management. The filter knew about the email, and the file server knew about the files. The {SIEM|sim} puts the two side by side, and at 11:41, it wakes somebody up. [n2] Notice that it didn't stop anything. It told somebody. That's what detective means, and it's only worth something if somebody's listening.
@@ -121,16 +122,17 @@ list numbers
 - @s6 Restoring from last night's backup
 [right]
 countdown Prevent, detect, or correct?
+image disaster-hot-site 1:1 w=280
 --- @ans
 # Ask when it acts
-buckets
-- @v1 Preventive ;; Before
+buckets h=180
+- @v1 ![firewall-shield-wall] Preventive ;; Before
   - @v1 Encryption
   - @v1+0.8 Removing software
-- @v2 Detective ;; During or after
+- @v2 ![zero-trust-keycard] Detective ;; During or after
   - @v2 The audit trail
   - @v2+0.8 Intrusion detection
-- @v3 Corrective ;; After
+- @v3 ![siem-log-radar] Corrective ;; After
   - @v3 The response plan
   - @v3+0.8 The restore
 note @av Anti-malware software does all three ;; @av2 So go by the action, and not by the name of the tool
@@ -142,10 +144,13 @@ Your turn. Here are six more. [s1] Somebody reviews the audit trail. [s2] The cu
 
 ```screen
 # Three jobs, and what an auditor asks to see
+[left 66]
 recap
 - @r1 Preventive: keep it from happening | @r1b The settings, on every machine
 - @r2 Detective: find out | @r2b Who got the alert, and what they did
 - @r3 Corrective: limit it, and repair | @r3b The last time a restore was tested
+[right]
+image servers 1:1 w=360
 ```
 
 Here's the short version, with something for the auditor in each one. [r1] A preventive control keeps it from happening. [r1b] So look at the settings, and look at every machine, not only one. [r2] A detective control finds out. [r2b] Ask who got the alert, when, and what they did about it. [r3] And a corrective control limits the damage, and repairs it. [r3b] Ask to see the last restore that somebody really tested.
@@ -161,6 +166,7 @@ Here's one from the chapter. It's Bear again, on another day, with other compute
 [left 32]
 note @a1 What they want now ;; Stop the files from running and spreading
 note @a2 When that is ;; After the malware got in
+image tracker 1:1 w=260
 [right]
 answers
 - @ok Quarantining the infected files; corrective

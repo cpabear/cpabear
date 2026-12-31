@@ -63,6 +63,7 @@ table Pair | <What is different
 - @p5 B, E, and I | <On their own
 [right]
 note @one Then ask of each question ;; What is one row of the answer: a vendor, a payment, or an invoice?
+image sql-table-join 1:1 w=280
 ```
 
 Eleven queries is a lot of reading. So don't match anything yet. Read the library once, and look for twins. [p1] A and H, you've seen. [p2] C and F are the same, except that one's an inner join, and the other's a left join. [p3] D and G both look for more than $250,000, but one adds up a vendor's payments, and the other looks at one payment at a time. [p4] And J and K count two different things. [p5] That leaves B, E, and I on their own. So for most of these questions, you aren't choosing from eleven. You're choosing from two. [one] Then, for each question, ask what one row of the answer would be. A vendor? A payment? Or an invoice?
@@ -78,6 +79,7 @@ list numbers
 - @no Answer all eight before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image two-forms 1:1 w=280
 ```
 
 Now try it yourself. [go] Open the simulation from the link below. [time] Take about 18 minutes, [no] and answer all eight before you look. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -137,11 +139,14 @@ Row 6 wants the invoices that were paid more than once. One row is an invoice, a
 ```screen
 strip 2
 # Query A asks for a row that cannot exist
+[left 70]
 table After the join | <Year is 2? | <Payment is null?
 - @k1 A Year 2 payment | <Yes | <No
 - @k2 Only a Year 1 payment | <No | <No
 - @k3 No payment at all | <Unknown | <Yes
 note @never Query A needs yes and yes ;; No row ever has both
+[right]
+image tracker 1:1 w=350
 --- @fix
 strip 2
 # Query H asks the year first, and then looks for the gaps
@@ -194,6 +199,7 @@ code Query I
 [right]
 note @mill It returns payment 7 ;; $6,000, to Mill Printing
 note @why Vendor 499 isn't here ;; With no vendor record, there's no status to test
+image three-folders 1:1 w=280
 ```
 
 Row 5 asks for payments to a vendor that isn't in the vendor file. It's C or F, and you know this one. [ci] C is an inner join, so first it drops every payment with no match, and then it goes looking for payments with no match. [c0] They're already gone. [fl] F is a left join. It keeps them, [f1] and there's payment 8, for $4,500, to a vendor that nobody has on file. Can that even happen here? Yes. The schema says that the payments come from the bank's file, and the database doesn't make sure that the vendor exists. So row 5 is F. [inact] But don't start thinking that an inner join is always wrong. Row 8 wants the Year 2 payments to vendors who are now inactive. [ij] Query I uses an inner join, [mill] and it finds what we want. [why] It leaves out vendor 499, but that's fine. With no vendor record, you can't say that it's inactive. [s2] Finding that one was F's job.
@@ -252,10 +258,13 @@ table tight Row | <The question | <Query
 --- @left
 strip done 3
 # The four left over run without an error
+[left 68]
 table Left over | <What comes back
 - @ac A and C | <Nothing, every time
 - @ee E | <The blank Tax IDs, but not the NULL ones
 - @kk K | <A 1 where there should be a zero
+[right]
+image data-center 1:1 w=370
 ```
 
 So here's the whole thing. [all] H, D, G, F. [rest] Then B, none, I, and J. Take a moment, and check yours. [pause 5] [left] Now look at which queries were left over. A, C, E, and K. Not one of them would've given you an error. [ac] A and C come back empty, [ee] E is missing some rows, [kk] and K has some numbers that are off by one. If you'd run any of those and handed over the result, it would've looked finished.
@@ -264,12 +273,15 @@ So here's the whole thing. [all] H, D, G, F. [rest] Then B, none, I, and J. Take
 
 ```screen
 # Five habits for a list of queries
+[left 66]
 recap
 - @r1 Look for twins | Most of the library is pairs
 - @r2 Picture one row | A vendor, a payment, or an invoice
 - @r3 Find the condition | In the join, or after it
 - @r4 Look for NULL | Tested with IS, and skipped by COUNT
 - @r5 Read the schema | It says what can go wrong
+[right]
+image card 1:1 w=360
 ```
 
 Here's what to take to the next one. [r1] Look for the twins, and find the one thing that's different. [r2] Picture one row of the answer. That tells you whether to group, and by what. [r3] When there's a left join, look at where the condition is, because after the join, it can throw out the very rows that you kept. [r4] Watch for null. You test it with is, and a count of one column skips it. [r5] And read the schema, because it tells you which problems are possible. That's how we knew that a payment could have no vendor.

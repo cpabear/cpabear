@@ -17,7 +17,7 @@ doc Polar Ledger ;; Your books, in the cloud
 - @p2 Your bank transactions, posted completely and correctly every day
 - @p3 Nobody sees your books unless you say so
 [right]
-image @img bakery-books 4:3 ;; The owner of a small bakery, after closing time, does the books on a laptop at the counter
+image @img bakery 1:1 w=430
 ```
 
 Polar sells accounting software that runs in the cloud, and its website makes three promises. [p1] It'll be running 99.95 percent of every month. [p2] Your bank transactions will be posted completely and correctly, every day. [p3] And nobody sees your books unless you say so. [img] Say you own a bakery, and you're about to move your whole business onto it. You'd like somebody to check those promises first. But check them against what? [title] In this video, we'll draw the criteria for a {SOC 2|sock two} as a tree, hang Polar's three promises on it, and see how much of the tree they bring in.
@@ -106,6 +106,7 @@ svg h=700
 [right]
 note @av Availability, A1 ;; @av1 Can customers use it when they need it?
 note @tr The trunk is still there ;; @tr1 A branch never stands alone
+image disaster-hot-site 1:1 w=280
 ```
 
 Now for the branches. There are four, and they're gray, because nobody has asked for them yet. Hang up the first promise. [av] It's about whether the system's running, so it brings in availability. [av1] That's three more criteria, and they ask if customers can use the system when they need it. [tr] And look at what happened to the trunk. Nothing. [tr1] A branch comes on top of the common criteria, and it never replaces them. A site can't stay up if any stranger can walk in and switch it off.
@@ -144,6 +145,7 @@ svg h=700
 [right]
 note @pi Processing integrity, PI1 ;; @pi1 Is what comes out complete, accurate, and on time?
 note @tw Up all year ;; @tw1 And a payment is still posted twice
+image servers 1:1 w=280
 ```
 
 The second promise: bank transactions, posted completely and correctly. Is that availability, too? [pause 1] [pi] No. This one's processing integrity, with five criteria. [pi1] It asks if what comes out of the system is complete, accurate, and on time. [tw] The exam likes to mix up these two, so keep a picture of it. The software can be up all year, without a single minute of downtime, [tw1] and still post the bakery's rent twice. The system was available. The processing was wrong.
@@ -182,6 +184,7 @@ svg h=700
 [right]
 note @co Confidentiality, C1 ;; @co1 Is it kept from the wrong people?
 note @in It doesn't have to be about people ;; @in1 Books, prices, business plans
+image alarm-watch 1:1 w=280
 --- @new
 # Somebody in sales adds a fourth promise
 [left 54]
@@ -193,6 +196,7 @@ doc Polar Ledger ;; Your books, in the cloud
 [right]
 note @c12 Confidentiality again ;; @c12b C1.2: get rid of it, as you said you would
 note @pub On the website ;; @pub1 So it's a service commitment, too
+image cloud-shared-layers 1:1 w=280
 ```
 
 And the third: nobody sees your books unless you say so. [co] That's confidentiality. It has only two criteria. [co1] The first one asks if you know what's confidential, and keep it safe. We'll get to the second. [in] It covers any information that's been marked confidential, [in1] such as a customer's books, its prices, or its plans for next year. [new] Then, in the spring, somebody in sales adds a line to the website. [new1] If you leave, we delete your data within 90 days. Which branch does that belong on? [pause 1] [c12] It's confidentiality again. [c12b] The second of its two criteria is about getting rid of information, the way you said you would. [pub] And it doesn't matter that nobody asked the auditors first. Polar has published it, [pub1] so it's a commitment, and now somebody has to have a control for it.
@@ -233,6 +237,7 @@ svg h=700
 note @pv Privacy, P1 to P8 ;; @pv1 Personal information about individuals
 note @who Who decides? ;; @who1 Polar's management
 note @pay When it adds payroll ;; @pay1 It holds people's names and pay
+image hourglass 1:1 w=280
 ```
 
 So what's the last branch? [pv] That's privacy, and it has eight groups of its own. [pv1] It's about people: what you collect about them, whether they were told, and how you get rid of it. [pr] The bakery's prices aren't about a person, so they're confidential, but they don't belong here. And right now, Polar holds very little about individual people. [who] So its management decides to leave privacy out, and it's allowed to. [who1] Management picks the branches, and it goes by what it has promised. [pay] But say that Polar starts running payroll for the bakery. [pay1] Then it has every baker's name, and address, and pay. If it makes promises about those, it's time to add the branch.
@@ -249,6 +254,7 @@ doc CC6: access ;; Points of focus that come with it
 [right]
 note @cr The criterion ;; @cr1 It has to be met
 note @po A point of focus ;; @po1 It helps you decide
+image zero-trust-keycard 1:1 w=280
 ```
 
 One more thing on the tree. Each criterion comes with a short list, called points of focus. [k1] [k2] They're things that often matter for that criterion. [k3] Now say that one of them doesn't fit, [k3a] because Polar doesn't keep anything on paper. Did it miss the criterion? [pause 1] No. [cr] [cr1] It's the criterion that has to be met. [po] [po1] The points of focus are there to help you think about it, and a company can meet a criterion without every one of them.
@@ -264,6 +270,7 @@ list numbers
 - @d3 A support agent sends one bakery's prices to another bakery
 [right]
 countdown Which branch is each one on?
+image soc-trust-boundary 1:1 w=280
 --- @ans
 # Each bad day breaks a different promise
 table What happened | Branch | The promise
@@ -285,6 +292,7 @@ This one's from the book, and it's about Polar again. This time, its customers c
 [left 32]
 note @b1 The branch: A1 ;; Promised, so it's in
 note @b2 The trunk: CC1 to CC9 ;; It's in every SOC 2
+image audit 1:1 w=260
 [right]
 answers
 - @x1 Criteria A1.1 to A1.3, without the common criteria ;; A branch with no trunk

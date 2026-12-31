@@ -35,7 +35,7 @@ Somebody at Bear Co. asked its database a question, [q] and this is how you ask 
 ```screen
 # The first line you read is nearly the last to run
 [left 50]
-image kitchen 4:3 ;; A waiter reads an order at a kitchen window, while the cook inside is still taking vegetables out of a refrigerator
+image cook 1:1 w=430
 [right]
 note @ask On the order ;; What's on the plate comes first
 note @cook In the kitchen ;; The plate comes last
@@ -241,6 +241,7 @@ One more thing about {WHERE|where}, because plain English can fool you here. Say
 
 ```screen
 # Rows are lost in the first four steps
+[left 68]
 recap
 - @r1 FROM, and any JOIN | Reads the tables
 - @r2 ==@rule WHERE== | Drops rows
@@ -249,6 +250,8 @@ recap
 - @r5 SELECT | Works out the columns
 - @r6 DISTINCT | Takes out repeats
 - @r7 ORDER BY | Sorts what is left
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 Here's the order to know for the exam. [r1] {FROM|From}, with any join, reads the tables. [r2] {WHERE|Where} drops rows. [r3] {GROUP BY|Group by} gathers what's left, [r4] and {HAVING|having} drops whole groups. [r5] Then {SELECT|select} works out the columns. [r6] {DISTINCT|Distinct}, which we didn't use, takes out repeats, [r7] and {ORDER BY|order by} sorts. If you only keep one thing, keep this. [rule] {WHERE|Where} filters rows, [rule2] and {HAVING|having} filters totals.

@@ -5,12 +5,16 @@ description: "Comparing the process people follow to the one on paper, and choos
 
 # Reconciling and Improving Processes
 
+<Picture name="test-center" />
+
 A process model shows how a process is supposed to work. This chapter is about the two jobs that come after reading one: finding out how the process really runs and where it departs from its documentation, and deciding what to change. Internal auditors, IT auditors, and external auditors do the first with a walkthrough, tracing real transactions through the process and sorting each difference they find by what it means for control. The second weighs the ways to improve a process, from dropping a step to configuring the ERP system, adding software bots, outsourcing, or replacing a system, by their costs and benefits and by the controls each one needs.
 
 The ISC blueprint tests two tasks here, both under enterprise and accounting information systems:
 
 - **Analysis**: "Reconcile the actual sequence of steps and the information, documents, tools and technology used in a key business process of an accounting information system (e.g., sales, cash collections, purchasing, disbursements, human resources, payroll, production, treasury, fixed assets, general ledger, reporting) to the documented process (e.g., flowchart, business process diagram, narrative)."
 - **Application**: "Determine potential changes to business processes to improve the performance of an accounting information system (e.g., robotic process automation, outsourcing, system changes)."
+
+<Picture name="staff-class" />
 
 This chapter builds on [Business Process Models](./business-process-models.md), which draws the process in three notations and reads the drawings for improvements. It explains how a walkthrough reconciles the observed process to the documented one, how to classify each difference it finds, what a walkthrough cannot show, and how process mining extends it to every transaction. It then compares the ways to improve a process, with their costs, benefits, and controls, and closes with the full case, in which you reconcile a documented process to walkthrough notes and redesign it, followed by a summary and practice questions.
 
@@ -19,6 +23,8 @@ The running case continues from [Business Process Models](./business-process-mod
 ---
 
 ## Reconciling the Observed Process to the Documented Process {/* #reconciling-the-observed-process-to-the-documented-process */}
+
+<Picture name="plan" />
 
 Documentation drifts: people leave, systems change, volume grows, and shortcuts become habits. The reconciliation task compares the process as it really runs (its steps, information, documents, tools, and technology) with the documented process, whether that is a flowchart, a business process diagram (often in BPMN), or a **narrative** that describes the steps, controls, and people in words.
 
@@ -71,6 +77,8 @@ A walkthrough selects a real transaction, or one for each significant variation,
 
 ### Deciding What Each Difference Means {/* #deciding-what-each-difference-means */}
 
+<Picture name="software-box" />
+
 Not every difference is a problem, and problems differ in kind. Two questions sort them. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?
 
 | Classification | Test | Response |
@@ -83,6 +91,16 @@ Not every difference is a problem, and problems differ in kind. Two questions so
 A control gap is a deficiency in **design** and a deviation a failure in **operation**, the distinction drawn in [Evaluating SOC 2® Controls](../soc-engagements/evaluating-soc-2-controls.md#telling-them-apart). One difference can be both: an approval given by email instead of in the system is a deviation, and if the system lets the invoice be released without it, that is a control gap too.
 
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs of \$15,000 or more, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$15,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
+
+```drawing
+# How to classify a difference found in a walkthrough
+text: A three-question decision path for sorting differences between a documented process and an observed walkthrough. First, if the difference does not affect a control, it is an inefficiency to eliminate, combine, or automate. Second, if it affects a control but an acceptable replacement still covers the risk, it is a documentation update requiring updated records and testing of the new control. Third, if the risk is left uncovered and the documented control was never designed, never put in place, or would fail even if performed, it is a control gap in design. If a well-designed control exists but people skipped or bypassed it, it is a deviation in operation.
+fork branch=860 | phone: fork branch=190
+- Does the difference affect a control? | No > Inefficiency (eliminate)
+- Is the risk left uncovered? ;; No acceptable replacement | No > Documentation update
+- Would the documented control work? ;; Designed and put in place | No > Control gap (design)
+- (end) Deviation (operation): enforce and test frequency
+```
 
 <MultipleChoice id="MCQ-ISC-00310">
 
@@ -119,6 +137,8 @@ Two questions sort a finding: does it affect a control, and would the control as
 </MultipleChoice>
 
 #### Compensating Controls {/* #compensating-controls */}
+
+<Picture name="search" />
 
 Before deciding how much a control gap or deviation matters, look for a **compensating control**: another control that addresses the same risk, often a detective one later in the process. A compensating control does not erase the finding. The gap or deviation is still recorded and still fixed, but the risk it leaves is lower, because an error or fraud that gets past the weakness would probably be caught elsewhere.
 
@@ -162,6 +182,8 @@ A compensating control lowers the severity of a weakness without erasing it. The
 
 ### What a Walkthrough Does Not Show {/* #what-a-walkthrough-does-not-show */}
 
+<Picture name="checklist" />
+
 A walkthrough shows how a process works and whether a control has been implemented. It does not show that the control operated throughout a period: one invoice matched correctly in November says nothing about the other 17,999 that year. That takes testing a sample over the period, or testing an automated control along with the IT general controls that keep it from changing. A walkthrough that finds a deviation, though, already shows the control failed at least once; the next question is how often.
 
 <MultipleChoice id="MCQ-ISC-00314">
@@ -201,6 +223,8 @@ A walkthrough shows how a process works and whether a control has been implement
 ### Process Mining {/* #process-mining */}
 
 A walkthrough traces one transaction down each path; **process mining** looks at every transaction. Process mining software reads the **event log** that an ERP system writes as it works and rebuilds the process from it. Each event needs three fields: a **case ID** that ties the event to one transaction (an invoice number, say), the **activity** performed (invoice recorded, invoice matched, invoice approved, payment released), and a **timestamp**. Most logs also carry the user ID that performed the activity, which shows who did each step.
+
+<Picture name="review-talk" />
 
 From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
 
@@ -244,6 +268,8 @@ A walkthrough traces one transaction down each path and shows how people work an
 
 ## Choosing Improvements {/* #choosing-improvements */}
 
+<Picture name="bills" />
+
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
 - **Eliminate steps.** Remove what adds nothing: a report nobody reads, a spreadsheet that duplicates the system. Confirm first that the step is not a control, and eliminate before you automate, since automating a useless step only makes it faster.
@@ -259,6 +285,17 @@ Once the problems are known, the Application task asks what to change. Consider 
 | RPA | A bot account of its own with [least privilege](../security/mitigation.md#least-privilege-zero-trust-allowlisting-and-need-to-know); change management over the bot's rules; monitoring of its output and exceptions |
 | Outsource | Due diligence and service levels; a SOC 1® Type 2 report; the [complementary user entity controls](../soc-engagements/planning-and-performing-soc-engagements.md#complementary-user-entity-controls-cuecs) it assumes |
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
+
+```drawing
+# When a task fits RPA instead of elimination, human judgment, or ERP setup
+text: A four-step suitability filter for robotic process automation. First, ask whether the step adds business or control value; if not, eliminate it before automating. Second, ask whether the task is repetitive, high-volume, rule-based, and uses structured data on stable screens; if it needs judgment or changing screens, keep it with people or redesign it. Third, ask whether the ERP system lacks a native setting or direct interface; if the ERP can do it directly, configure the ERP so the control stays in the system of record. Tasks passing all three tests are strong candidates for RPA, paired with a dedicated bot account, rule change control, and output monitoring.
+stairs | phone: fork branch=190
+- Does the step // add value? | No > Eliminate it first
+- High-volume, // rule-based, stable? | No > Keep human judgment
+- No native ERP // feature or link? | No > Configure the ERP
+- (end) Good fit // for RPA
+note Bot controls still required ;; Dedicated least-privilege bot ID, vaulted credentials, rule change control, and exception monitoring
+```
 
 <MultipleChoice id="MCQ-ISC-00318">
 
@@ -296,6 +333,8 @@ RPA bots perform repetitive, rule-based tasks through screens and files the way 
 
 ### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
+<Picture name="explains-books" />
+
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
 - **A. RPA.** A bot performs the match. 85% of invoices match, and clerks work the other 225 a month at 6 minutes each and still key every invoice: 1,770 hours a year. The bot costs \$20,000 to build and \$12,000 a year.
@@ -310,6 +349,36 @@ Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 inv
 | C. Outsourcing | \$81,600 | \$50,400 | \$15,000 | \$136,200 |
 
 Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefit is three years of savings less the one-time cost. All three pay back within six months (A in 4.9, B in 5.3, C in 3.6), so payback does not decide. Option B saves the most, and it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP system. Option A leaves the keying and adds a bot to maintain that does what the ERP can do itself. Option C saves less and makes Polar depend on a provider whose controls it must still monitor. Exam questions rarely turn on arithmetic alone: the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.
+
+```drawing
+# ERP configuration cuts annual cost the most and leads on 3-year net benefit
+text: Two column charts comparing Polar Inc.'s invoice-processing options against the $132,000 manual baseline. On annual operating cost, RPA lowers cost to $82,800, outsourcing to $81,600, and ERP configuration to $40,800. Over three years after subtracting one-time setup costs ($20,000 for RPA, $40,000 for ERP, $15,000 for outsourcing), ERP configuration delivers a $233,600 net benefit versus $136,200 for outsourcing and $127,600 for RPA.
+[left 55]
+cap Annual cost (C = outsourcing)
+columns h=400 $ max=140000
+- dark Manual | 132000
+- gray A. RPA | 82800
+- green B. ERP // config | 40800
+- gray C. Provider | 81600
+[right]
+cap 3-year net benefit (less setup)
+columns h=400 $ max=250000
+- gray A. RPA // (4.9 mo) | 127600
+- green B. ERP config // (5.3 mo) | 233600
+- gray C. Outsource // (3.6 mo) | 136200
+[phone]
+cap Annual cost (C = outsourcing)
+columns h=360 $ max=140000
+- dark Manual | 132000
+- gray A. RPA | 82800
+- green B. ERP | 40800
+- gray C. Provider | 81600
+cap 3-year net benefit (payback in months)
+columns h=360 $ max=250000
+- gray A. RPA // (4.9 mo) | 127600
+- green B. ERP config // (5.3 mo) | 233600
+- gray C. Outsource // (3.6 mo) | 136200
+```
 
 <MultipleChoice id="MCQ-ISC-00320">
 
@@ -367,6 +436,8 @@ Each annual saving is \$120,000 less the option's annual cost. Payback is the on
 
 #### Benefits Beyond Clerk Time {/* #benefits-beyond-clerk-time */}
 
+<Picture name="sorter" />
+
 The comparison above counts only clerk hours and fees, but a faster, better-controlled process often brings other benefits that can be measured. The largest is often **early-payment discounts**. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so an invoice that takes two weeks to approve loses the discount. Others are duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work, though saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.
 
 Count a benefit only if it follows from the change and can be estimated reasonably, and count it for every option that produces it.
@@ -399,9 +470,35 @@ Three years of \$107,000 is \$321,000; less the \$25,000 setup cost, the 3-year 
 
 ### Blocking and Warning Controls {/* #blocking-and-warning-controls */}
 
+<Picture name="cicd-release-gate" />
+
 Configuring a control in the ERP system raises a design choice: should the system **block** the transaction or only **warn** the user? A blocking control, often called a hard stop, will not let the transaction go on until the condition is met, such as refusing to release an invoice over \$10,000 until the manager's approval is recorded. A warning control, or soft stop, shows a message that the user can acknowledge before carrying on, such as a notice that an invoice's vendor, amount, and date match an invoice already recorded.
 
 Warnings have their place where legitimate exceptions are common and a block would stop good work: a vendor may really send two invoices for the same amount on the same day. But a warning is only as strong as the review of the overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings. A block needs less follow-up, provided no one can get around it: a block that a user's role can override is in effect a warning without a review. That is what the Polar Inc. case below shows, where the system was meant to block release without approval but the clerks' role allowed an override.
+
+```drawing
+# Every process improvement shifts control risk and requires matching safeguards
+text: A control impact matrix comparing four improvement designs. An ERP hard block stops unauthorized transactions automatically, but needs change management over tolerances and role restrictions so clerks cannot override it. An ERP soft warning allows valid exceptions to continue, so it depends on logging every override and having an independent reviewer check the log. An RPA bot performs repetitive steps consistently, but requires a dedicated least-privilege bot account, vault-stored credentials, rule change control, and exception monitoring. Outsourcing shifts execution to a service provider while responsibility stays with the company, requiring due diligence, a SOC 1 Type 2 report, and complementary user entity controls.
+table Improvement | What changes | Primary risk | Required safeguard
+- ERP hard block | Stops invalid postings automatically | Role override or altered tolerance | Change control over config; remove overrides
+- ERP soft warning | Alerts user but allows posting | Unchecked user overrides | Override log plus independent review
+- RPA bot | Software runs rules across screens | Shared login, screen drift, silent errors | Dedicated least-privilege bot ID; monitor output
+- Outsourcing | Service organization runs process | Reliance on third-party controls | SOC 1 Type 2 report plus user controls (CUECs)
+[phone]
+buckets
+- ERP hard block ;; Stops invalid postings automatically
+  - Risk ;; Role override or unauthorized tolerance change
+  - Safeguard ;; Change control over config; remove overrides
+- ERP soft warning ;; Alerts user but allows posting
+  - Risk ;; Users click past valid warnings unchecked
+  - Safeguard ;; Log every override; independent log review
+- RPA bot ;; Software executes rules through screens
+  - Risk ;; Shared credentials, screen changes, silent errors
+  - Safeguard ;; Least-privilege bot ID, rule change control, monitoring
+- Outsourcing ;; Provider executes while company stays accountable
+  - Risk ;; Unverified provider controls or skipped user controls
+  - Safeguard ;; Due diligence, SOC 1 Type 2 report, perform CUECs
+```
 
 <MultipleChoice id="MCQ-ISC-00323">
 
@@ -504,6 +601,8 @@ A flowchart follows each transaction: its documents, inputs, processing, decisio
 
 ### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
+<Picture name="report" />
+
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
 1. Invoices arrive as PDFs. The clerk first logs each one in a shared spreadsheet, the "AP log" (vendor, invoice number, PO, amount, due date), then keys the same fields into the ERP system: about 3 minutes for the log and 5 for the ERP. She says the log "is how we know what came in." No one else uses it; the ERP's open-invoice report shows the same fields.
@@ -569,6 +668,20 @@ Two questions sort a difference: does it affect a control, and would the control
 **5. Check signing.** The documented control is gone because the process it controlled is gone. Dual approval in the bank portal is a reasonable replacement, so the finding is out-of-date documentation, but the new control has never been assessed, and it has a weakness: the file sits in a shared folder where it could be altered, and nobody agrees the batch to the ERP. **Recommendation:** rewrite step 6 and the flowchart for ACH, agree the batch's count and total to the ERP proposal before the treasurer approves (or send the file from the ERP to the bank over a secured connection), restrict the folder, and test the new controls.
 
 Difference 6 is a reminder to record what agrees as well as what does not.
+
+```drawing
+# Polar Inc.'s October walkthrough exposed wide gaps between paper and practice
+text: Three stacked bars showing how far Polar Inc.'s observed October practices departed from its documented controls. First, only 300 of 1,500 invoices (20%, over $5,000) received a three-way match, leaving 1,200 invoices (80%, $1.8 million a month) unmatched. Second, of 120 invoices over $10,000, the AP manager approved 78 (65%) in the ERP while clerks released 42 (35%) by override after emailed approval. Third, of 38 vendor master changes, Purchasing made 27 (71%) while AP clerks made 11 (29%), including 2 bank account changes.
+stack max=1500 Three-way match (documented: 100% of 1,500 invoices)
+- gray 300 300 matched ;; 20% (over $5,000)
+- green 1200 1,200 unmatched (80%) ;; $1.8M a month skipped ($21.6M/yr)
+stack max=120 Approvals over $10,000 (documented: 100% manager in ERP)
+- gray 78 78 manager in ERP (65%) ;; Documented control
+- green 42 42 clerk overrides (35%) ;; Approved by email
+stack max=38 Vendor master changes (documented: 100% Purchasing)
+- gray 27 27 Purchasing (71%) ;; View-only for AP
+- green 11 11 AP clerks (29%) ;; Includes 2 bank changes
+```
 
 <MultipleChoice id="MCQ-ISC-00328">
 
@@ -642,9 +755,37 @@ flowchart TB
     style APR fill:transparent
 ```
 
+<Picture name="conveyor" />
+
 Compare it with the documented flowchart. The manual input symbol is gone, because invoice data is captured once. The match has moved from the clerk's lane to the ERP lane and covers every invoice, leaving the clerk only the exceptions. Approvals stay in the system, and the check has become an ACH file approved by a second person at the bank. The vendor master stays in Purchasing, as designed; the ERP roles now enforce it.
 
 The numbers support the change. The clerks now spend 230 hours a month on this work (75 on the log, 125 on ERP entry, 30 on matching), less than the documented 275 only because 120 hours of matching are skipped. The improved process takes 47.5 hours and matches every invoice. With the module's \$18,000 a year, it costs \$40,800 a year against \$110,400 today, a saving of \$69,600 that repays the \$40,000 setup in about 7 months. [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md#improving-the-performance-of-an-ais) covers the same kinds of change from the AIS side.
+
+```drawing
+# Polar Inc.'s ERP redesign cuts annual AP cost by $69,600 while matching every invoice
+text: A cost bridge from Polar Inc.'s observed annual accounts payable cost of $110,400 (230 clerk hours a month) to its improved ERP process cost of $40,800 (47.5 clerk hours a month plus the module fee). Eliminating the spreadsheet log saves $36,000 (75 hours a month), invoice auto-capture saves $48,000 (100 hours a month), and automated matching saves $3,600 (7.5 hours a month) while expanding coverage from 20% to 100% of PO invoices. Adding the $18,000 annual ERP module fee yields $40,800 a year, a net annual saving of $69,600 that repays the $40,000 setup in about 7 months.
+bridge h=440 $
+- (start) Observed // today | 110400
+- green Drop AP log // (-75 hrs/mo) | -36000
+- green Auto-capture // (-100 hrs/mo) | -48000
+- green Auto-match // (-7.5 hrs/mo) | -3600
+- gray ERP module // annual fee | +18000
+- (total) Improved // ERP process | 40800
+[phone]
+svg h=640 w=760
+<text x="0" y="34" font-weight="500">Observed today (230 hrs/mo)</text><text x="756" y="34" text-anchor="end" font-weight="500">$110,400</text>
+<bar x="0" y="50" width="756" height="34" class="dark" />
+<text x="0" y="138">Drop AP log (-75 hrs/mo)</text><text x="756" y="138" text-anchor="end" fill="var(--green-text)">-$36,000</text>
+<bar x="509" y="154" width="247" height="34" class="green" />
+<text x="0" y="242">Auto-capture (-100 hrs/mo)</text><text x="756" y="242" text-anchor="end" fill="var(--green-text)">-$48,000</text>
+<bar x="181" y="258" width="328" height="34" class="green" />
+<text x="0" y="346">Auto-match (-7.5 hrs/mo)</text><text x="756" y="346" text-anchor="end" fill="var(--green-text)">-$3,600</text>
+<bar x="156" y="362" width="25" height="34" class="green" />
+<text x="0" y="450">ERP module annual fee</text><text x="756" y="450" text-anchor="end">+$18,000</text>
+<bar x="156" y="466" width="123" height="34" class="gray" />
+<text x="0" y="556" font-weight="500">Improved ERP (47.5 hrs/mo)</text><text x="756" y="556" text-anchor="end" font-weight="500">$40,800</text>
+<bar x="0" y="572" width="279" height="34" class="dark" />
+```
 
 <MultipleChoice id="MCQ-ISC-00330">
 
