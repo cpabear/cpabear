@@ -11,7 +11,7 @@ links: Leases: the chapter, its practice questions, and a simulation
 ```screen
 # Which of these go into the liability?
 [left 40]
-image freezer 4:3 ;; A warehouse manager reading a contract on a clipboard in front of a tall industrial freezer with its door open
+image warehouse 1:1 w=440
 [right]
 doc Equipment lease ;; Grizzly Inc., lessor. Polar Inc., lessee.
 - @a Rent | $50,000 a year
@@ -27,12 +27,15 @@ Polar Inc. is about to lease a big freezer from Grizzly, and the contract just l
 
 ```screen
 # Ask five questions, in this order
+[left 64]
 list numbers
 - @q1 Is there a lease? ;; An identified asset, and control
 - @q2 What is the rent for? ;; The freezer, or a service
 - @q3 How long is it? ;; Count the options that are nearly certain
 - @q4 What will Polar pay? ;; Fixed, indexed, or by use
 - @q5 Which kind is it? ;; Then measure it
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 In FAR, you were given the term and the payments, and you did the math. Here, finding them is the job. So ask five questions, and keep them in order. [q1] Is there a lease in here at all? [q2] What is the money for? [q3] How long does the lease last? [q4] What will Polar have to pay? [q5] And which kind of lease is it? The first one's quick. This freezer has a serial number, and Grizzly can't swap it for another one. Only Polar uses it, and Polar decides how. So that's a lease.
@@ -41,12 +44,15 @@ In FAR, you were given the term and the payments, and you did the math. Here, fi
 
 ```screen
 # Part of the payment is for a service
+[left 66]
 stack max=56000 Polar pays Grizzly $56,000 a year
 - @l green 50000 $50,000 ;; The freezer
 - @s gray 6000 $6,000 ;; Repairs
 list plain
 - @s1 Repairs are a service ;; Expense them as you get them
 - @s2 Unless you choose to combine them ;; Then all $56,000 is a lease payment
+[right]
+image sale-leaseback-building 1:1 w=380
 ```
 
 Next, what's the money for? Polar pays Grizzly $56,000 a year. [l] $50,000 of that is for the freezer. [s] And $6,000 is for repairs. [s1] Repairs aren't a freezer. They're a service, so they're a separate piece, and Polar expenses them as it gets them. [s2] There's a shortcut that you're allowed to take. For a whole class of equipment, you can choose not to split them, and then all $56,000 counts as lease payments. Look for a sentence that says so. If you don't see one, take the service out.
@@ -122,6 +128,7 @@ table
 - @f5 PV of $1, 6% | 0.704961
 [right]
 countdown
+image currency-option-floor 1:1 w=290
 ```
 
 Now you do the math. [f1] [f2] You have the rent, and the $5,000. [f3] You have 6 years. Polar doesn't know the rate that Grizzly used, so it uses its own borrowing rate, 6%. [f4] This is the factor for the yearly payments, [f5] and this is the one for a single amount at the end. What's the liability? [stop] Stop the video here, and work it out. [pause 8]
@@ -130,16 +137,22 @@ Now you do the math. [f1] [f2] You have the rent, and the $5,000. [f3] You have 
 
 ```screen
 # The liability is $249,391
+[left 66]
 stack max=300000 The freezer is worth $300,000
 - @a green 245866 $245,866 ;; Rent
 - @b dark 3525 $3,525 ;; Guarantee
 - @c (hatch) 50609
 text @e $245,866 + $3,525 = **$249,391**
+[right]
+image forecast-hedge-shield 1:1 w=380
 --- @kind
 # Two more years make it a finance lease
+[left 70]
 table | With 4 years | With 6 years
 - @k Share of the freezer's 7 years | @k4 57% | @k6 86%
 - (hl@k6+1) @m Kind of lease | @k4 Operating | @k6 Finance
+[right]
+image npv-cash-ladder 1:1 w=360
 ```
 
 [a] $50,000 times the annuity factor is $245,866. [b] $5,000 times the other one is $3,525. [e] Together, that's $249,391, for the liability, and for the right-of-use asset. [c] It's less than the freezer is worth, and that makes sense, because Polar gives it back. [kind] So what kind of lease is it? [k] [m] Look at the term again. [k4] If you'd stopped at 4 years, that's 57% of the freezer's life, and you'd probably have called it an operating lease. [k6] But 6 years out of 7 is 86%. So it's a finance lease. One clause about renewing changed the payments, and it changed the kind of lease, too.
@@ -165,10 +178,13 @@ You've seen this part in FAR, so quickly. [c] Polar pays $50,000. [a] 6% of the 
 
 ```screen
 # Two companies read one guarantee
+[left 68]
 table The $20,000 guarantee | Counts
 - @g1 Polar, in its liability | $5,000
 - @g2 Grizzly, in its receivable | $20,000
 - @g3 Both, in the 90% test | $20,000
+[right]
+image cash 1:1 w=380
 ```
 
 One trap before we finish. [g1] Polar puts $5,000 of the guarantee in its liability, because that's what it'll probably owe. [g2] But Grizzly puts the whole $20,000 in its receivable. It'll get that much either way, some of it in freezer, and the rest in cash. [g3] And when either one does the 90% test, it uses the full $20,000. So when you see a guarantee, first ask whose books you're on.

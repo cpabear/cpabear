@@ -11,7 +11,7 @@ question: MCQ-BAR-00919
 ```screen
 # Why can the city spend so little of it?
 [left 48]
-image treasurer 4:3 ;; A city treasurer at a desk in city hall, turning a computer screen to show the mayor an account balance, with a pothole repair crew outside the window
+image locked-fund 1:1 w=440
 [right]
 table Panda City | Millions
 - @a In its accounts | $60
@@ -57,9 +57,12 @@ flow
 - (end) @f Fiduciary
 --- @pen
 # For a pension, the trust decides
+[left 68]
 table Money for retired workers | Fund
 - @p1 In a trust that the city cannot take back | Pension trust fund
 - @p2 Set aside, with no trust | The city's own funds
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 So how do you know that money belongs in a purse? [q1] First, does the city control it? That means it holds the money, or can say how it's used. [n1] If it doesn't, there's nothing to report. [q2] Next, where did it come from? [n2] If it's the city's own taxes or fees, or a grant or a gift to the city, then it's the city's money. There's one exception, and we'll get to it. [q3] And who is it for? It can be in a trust, where the city isn't one of the people who benefit. Or, with no trust, it can be for outsiders, as long as the city stays out of it. [n3] If the city picks who gets it, or watches how it's spent, or adds money of its own, it's the city's program. [f] If the money makes it past all three, it's fiduciary. [pen] Pensions have a shorter test. [p1] The money has to be in a real trust, one that the city can't take back, and that its creditors can't reach. [p2] Without that, it stays in the city's own funds, even if everybody calls it retirement money.
@@ -78,6 +81,7 @@ list plain
 - @o In older books ;; ~~Private-purpose trust fund~~
 - @w Now, if only earnings may be spent ;; Permanent fund
 - @s If the gift itself may be spent ;; Special revenue fund
+image cash 1:1 w=310
 --- @grant
 # A grant to pass on can go either way
 cap State grant for a library district
@@ -116,11 +120,15 @@ stack max=14 Taxes collected for the hospital district, $14 million
 note @y Payable now ;; A liability
 [right]
 note @n Not payable yet ;; Net position, restricted for the district
+image city-safety-hub 1:1 w=310
 --- @out
 # The purses stay out of the big statements
+[left 70]
 table In the accounts | Fund statements | Government-wide
 - @o1 The city's own $8 million | Yes | Yes
 - @o2 The four purses, $52 million | Yes | ==@o3 No==
+[right]
+image government 1:1 w=360
 ```
 
 The custodial fund has the same two statements. [p] The city collected $14 million for the hospital district, and it's paid $13 million of that. [l] There's $1 million left in the purse. What is it? [y] If the district has a right to it now, then it's a liability. [n] If it isn't payable yet, then it's net position, restricted for the district. Before the rules changed, this fund never had any net position. It was called an agency fund, and everything in it was a liability. [out] And here's the point that the exam likes best. [o1] The city's own money is in the fund statements, and in the government-wide statements. [o2] The purses are only in the fund statements. [o3] They're never in the government-wide ones, because the city can't use that money for anything it does.
@@ -136,12 +144,16 @@ list numbers
 - Money for retiree health care, with no trust
 [right]
 countdown
+image bank 1:1 w=290
 --- @done
 # Only the taxes belong to someone else
+[left 68]
 table What it is | Fund
 - @t1 Grant for shelters that the city picks | The city's own fund
 - (hl@t2) @t2 Taxes collected for the county | Custodial fund
 - @t3 Retiree money with no trust | The city's own fund
+[right]
+image coins 1:1 w=380
 ```
 
 Try three quick ones. Which of these is fiduciary? [stop] Stop the video here, and work it out. [pause 8] [done] [t1] The first one isn't. The city picks the shelters, so it's involved, and the grant is its own. [t2] The second one is. The taxes were always the county's. [t3] And the third one isn't. There's no trust, so the city could still change its mind and use it.

@@ -11,7 +11,7 @@ question: MCQ-BAR-00313
 ```screen
 # The analyst said no
 [left 46]
-image bottles 4:3 ;; Glass bottles of apple cider moving along a small bottling line in an old brick building, with one worker checking them
+image npv-cash-ladder 1:1 w=440
 [right]
 table A new bottling machine | Today's value
 - @in Cash it brings in | $212,609
@@ -54,12 +54,15 @@ The old machine needs one more step, and it's the one that the exam loves. [p] S
 
 ```screen
 # It takes $205,000 to start
+[left 68]
 bridge h=440 $
 - @a (start) New machine, installed | 200000
 - @b Working capital | +20000
 - @c Old machine, after tax | -15000
 - @d (total) Day one | 205000
 note @n The study is not here ;; It was gone before this decision began
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 So now we can add up day one. [a] The machine is $200,000, installed and ready to run. [b] Add the $20,000 for bottles and caps. [c] Take away the $15,000 that Kodiak gets for the old machine, after tax. [d] It takes $205,000 to start. [n] And the study isn't here.

@@ -11,10 +11,13 @@ links: Foreign Currency Translation: the chapter, practice questions, and a simu
 
 ```screen
 # The same company, in two currencies
+[left 70]
 table Cub's trial balance | In euros | In dollars
 - @d Debits | 1,120,000 | @d2 $1,257,000
 - @c Credits | 1,120,000 | @c2 $1,305,000
 - (total) @o Off by | 0 | @o2 $48,000
+[right]
+image globe 1:1 w=360
 ```
 
 Cub {SARL|sarl} makes skis in Lyon, in France, and its books are in euros. [d] At the end of the year, its debits are 1,120,000 euros. [c] Its credits are the same, [o] so it balances. Then Cub's parent, Grizzly Inc., puts every line into dollars. [d2] Now the debits come to $1,257,000, [c2] and the credits come to $1,305,000. [o2] It's off by 48,000. Somebody looks for the mistake all afternoon. There isn't one. Every rate is right, and so is every calculation. [title] In this video, we'll translate Cub's books, line by line, and you'll see what that $48,000 is, and where it goes.
@@ -68,6 +71,7 @@ table tight | Euros | At 1.16
 - (total) @i5 Net income | 100,000 | $116,000
 [right]
 note @exc One big sale on one day? ;; Use that day's rate
+image factory 1:1 w=310
 ```
 
 Next, the income statement. The rule is to use the rate on the day that you earned it or spent it. But Cub sells skis every day, so an average for the year is good enough. [i1] Revenue comes to $580,000. [i2] Cost of goods sold, [i3] depreciation, [i4] and the other expenses all get the same $1.16. [i5] So net income is $116,000. [trap] Watch these two. Even cost of goods sold and depreciation get the average. That's going to change in the next video, so if you've seen a rule about historical rates for these, that's the other method. [exc] There's one exception. If Cub sold a piece of land in March, that gain happened on one day, so it gets that day's rate.
@@ -84,6 +88,7 @@ table
 - @e4 (total) December 31 | ?
 [right]
 countdown
+image cash 1:1 w=290
 ```
 
 Now, the line with no rate. Retained earnings was built up over years, and every year had its own rate. So you don't translate it. You carry it forward, in dollars. [e1] Last year's report ended with $145,000, so that's where you start. [e2] Add this year's income, the $116,000 that you just found. [e3] Then take off the dividend. It was 20,000 euros, when the euro was worth $1.15. [e4] So what's retained earnings in dollars at the end of the year? [stop] Stop the video here, and work it out. [pause 8]
@@ -141,7 +146,7 @@ You can also get to 37 directly, and some questions only give you enough to do i
 ```screen
 # The $37,000 goes to OCI, not net income
 [left 46]
-image ski-shop 4:3 ;; A ski maker waxing new skis in a mountain workshop, while an exchange rate board on the wall flips to a lower number
+image ski-shop 1:1 w=440
 [right]
 table tight Grizzly reports
 - @o1 Net income from Cub | $116,000

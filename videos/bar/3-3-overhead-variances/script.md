@@ -11,7 +11,7 @@ question: MCQ-BAR-00142
 ```screen
 # Where did $580 of overhead go?
 [left 50]
-image idle 4:3 ;; A bamboo crate workshop with the lights on and half of its benches empty, one worker at the far end
+image empty-warehouse 1:1 w=440
 [right]
 table Overhead, last week | Total
 - @sp Spent | $2,080
@@ -25,11 +25,14 @@ Panda Industries is still making bamboo crates. [sp] Last week, it spent $2,080 
 
 ```screen
 # Fixed overhead gets a rate, too
+[left 70]
 table  | Variable overhead | Fixed overhead
 - @b In the budget | @b1 $10 an hour | @b2 $1,400 a week
 - @h Planned labor hours | | @h2 70
 - (hl@r2) @r Rate per labor hour | @r1 $10 | @r2 $20
 eq @a Put into crates: | @a1 50 hours × $30 | @a2 **= $1,500**
+[right]
+image budget-blueprint-desk 1:1 w=360
 ```
 
 In the last video, we did materials and labor. Overhead is different, because you can't see it in a crate. So Panda puts it there with a rate. It goes by labor hours, and each crate should take half an hour. [b] Variable overhead, like glue and power, [b1] should run $10 for each labor hour, [r1] so that's its rate. Fixed overhead, like the rent, [b2] is $1,400 a week, however many hours people work. So how do you turn a lump sum into a rate? [h] You divide it by a plan. Panda planned to make 140 crates, [h2] and that's 70 hours. [r] So $1,400 over 70 [r2] is $20 an hour. That 70 is called the denominator level, and we'll need it again. [a] What really got made? 100 crates. At half an hour each, they're allowed 50 hours. [a1] 50 hours, at $10 plus $20, [a2] is $1,500. That's what went into the crates. In job costing, we used the hours that people really worked. With standard costs, you use the hours that the crates were allowed.
@@ -131,13 +134,17 @@ table tight Panda, this week |
 - @t5 Fixed overhead rate | $20 an hour
 [right]
 countdown Find the volume variance
+image trend 1:1 w=290
 --- @go
 # Favorable, and nobody saved a dollar
+[left 68]
 table Fixed overhead, this week | Total
 - @g1 Budget | $1,400
 - @g2 Applied: 75 hours allowed × $20 | $1,500
 - (total) @g3 Volume variance | $100 F
 note @g4 78 hours worked doesn't matter here ;; Overhead goes in with the hours allowed
+[right]
+image plan 1:1 w=380
 ```
 
 Here's one for you. This week, it's busy. [t1] Panda makes 150 crates. [t2] Each one is still allowed half an hour, [t3] and the crew works 78 hours. [t4] The budget is still $1,400 of fixed overhead, [t5] at $20 an hour. What's the volume variance, and which way does it go? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] Start with the budget, $1,400. [g2] 150 crates are allowed 75 hours, and at $20, they take $1,500 with them. [g3] That's $100 more than the budget, so it's favorable. Panda used more of the workshop than it planned. But the rent didn't go down. [g4] And if you used the 78 hours, that's the trap. Overhead goes into crates with the hours they're allowed, not the hours that people worked.

@@ -20,6 +20,7 @@ doc Moon Bear Boats ;; Balance sheet
 [right]
 cap @a3 What Grizzly paid
 big @a3 $1,260,000
+image city-bond 1:1 w=310
 ```
 
 Moon Bear Boats makes small wooden boats, and it's for sale. [a1] Here's its balance sheet. The boats, the shipyard, some goodwill, and a loan. [a2] It adds up to $570,000 of equity. [a3] And Grizzly Inc. just paid $1,260,000 for it. That's more than double. So did Grizzly make a terrible deal? Not really. It just isn't buying what's on this page. [title] In this video, we'll measure what Grizzly paid, and then what it really got. Those are two bars, and most of the time there's a gap between them.
@@ -28,6 +29,7 @@ Moon Bear Boats makes small wooden boats, and it's for sale. [a1] Here's its bal
 
 ```screen
 # The first bar: everything the seller gets
+[left 68]
 stack max=1400 What Grizzly paid: $1,260,000
 - @b1 gray 800 $800,000 ;; Cash
 - @b2 gray 400 $400,000 ;; Shares
@@ -35,6 +37,8 @@ stack max=1400 What Grizzly paid: $1,260,000
 table Not in the bar | Where it goes
 - @b4 Bankers and lawyers, $50,000 | @b4b Expense
 - @b5 Cost of issuing the shares, $10,000 | @b5b Less paid-in capital
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Start with the price. It's everything that Grizzly gives to the seller, and you measure it on the day that Grizzly takes control. [b1] There's $800,000 in cash. [b2] There are 10,000 shares of Grizzly, at $40 each. That's what they trade for on that day, not on the day that they signed the deal. [b3] And if the boats sell well in the next two years, the seller gets more. That promise is worth $60,000 today, so it counts today. Now watch what's not in the bar. [b4] Grizzly paid $50,000 to its bankers and lawyers. The seller didn't get that. [b4b] So it's an expense. [b5] It also cost $10,000 to issue the new shares. [b5b] That one comes out of paid-in capital.
@@ -59,7 +63,7 @@ Now what did Grizzly get? Go line by line, and forget the old amounts. [c1] The 
 ```screen
 # It needs a legal right, or a buyer of its own
 [left 44]
-image shipyard 4:3 ;; Boat builders working together on a wooden boat in a lakeside shipyard, one of them holding a drawing
+image ship 1:1 w=440
 [right]
 table The asset | On its own line?
 - @d1 The name | Yes, a legal right
@@ -74,19 +78,25 @@ How do you know what gets its own line? There are two ways in. [d1] One is a con
 
 ```screen
 # The gap is goodwill
+[left 66]
 stack max=1400 What Grizzly paid: $1,260,000
 - @e1 gray 1260 $1,260,000 ;; To the seller
 stack max=1400 What Grizzly got: $1,100,000
 - @e2 gray 1100 $1,100,000 ;; Net assets at fair value
 - @e3 green 160 $160,000 ;; Goodwill
 text @e4 Goodwill is only **what is left over**
+[right]
+image funded-research-lab 1:1 w=380
 --- @m0
 # Every mistake ends up in goodwill
+[left 68]
 table If you | Goodwill comes out at
 - @m1 Put the bankers in the price | $210,000
 - @m2 Miss the name and the patents | $510,000
 - @m3 Count the old goodwill | $40,000
 - (total) @m4 Get both bars right | $160,000
+[right]
+image currency-option-floor 1:1 w=380
 ```
 
 Now put the two bars together. [e1] Grizzly paid $1,260,000. [e2] It got net assets worth $1,100,000. [e3] The gap is $160,000, and that's goodwill. [e4] You never go out and measure goodwill. You measure everything else, and goodwill is what's left over. [m0] So if you make a mistake anywhere else, it ends up in here. [m1] Put the $50,000 for the bankers in the price, and goodwill is $210,000. [m2] Miss the name and the patents, because they weren't on the old books, and it jumps to $510,000. [m3] Count the old goodwill as something that you got, and it drops to $40,000. That's how the wrong answers on the exam are made. [m4] So get both of the bars right first, and the goodwill will take care of itself.
@@ -95,6 +105,7 @@ Now put the two bars together. [e1] Grizzly paid $1,260,000. [e2] It got net ass
 
 ```screen
 # Both bars go into one entry
+[left 66]
 journal Grizzly buys Moon Bear Boats
 - @j1 Dr Identifiable assets | 1,350,000
 - (hl@j2) @j2 Dr Goodwill | 160,000
@@ -102,6 +113,8 @@ journal Grizzly buys Moon Bear Boats
 - @j4 Cr Cash | 800,000
 - @j5 Cr Common stock and paid-in capital | 400,000
 - @j6 Cr Earn-out liability | 60,000
+[right]
+image bond 1:1 w=380
 ```
 
 Here's the entry. [j1] Debit the assets at fair value. That's the boats, the shipyard, the name, and the patents, $1,350,000. [j2] Debit goodwill, $160,000. [j3] Grizzly takes over the debt. [j4] Then credit what it paid. The cash, [j5] the shares, at $40 each, [j6] and the earn-out, because Grizzly may still have to pay that. The $50,000 for the bankers has an entry of its own.
@@ -118,16 +131,21 @@ table tight Grizzly buys a small marina | Amount
 - @f4 Repairs promised to customers, found later | $30,000
 [right]
 countdown
+image bank 1:1 w=290
 --- @done
 # This time, the gap is on the other side
+[left 66]
 stack max=760 What Grizzly got: $670,000
 - @g1 gray 670 $670,000 ;; $900,000 - $230,000
 stack max=760 What Grizzly paid: $600,000
 - @g2 gray 600 $600,000 ;; Cash
 - @g3 green 70 $70,000 ;; Gain
 text @g4 It is called a **bargain purchase**
+[right]
+image cash 1:1 w=380
 --- @g5
 # Check again before you take the gain
+[left 66]
 list numbers
 - @g6 Look again ;; Did you miss something that it owes?
 - @g7 Then take what is left ;; In income, on the first day
@@ -136,6 +154,8 @@ journal Grizzly buys the marina
 - @k2 Cr Liabilities | 230,000
 - @k3 Cr Cash | 600,000
 - (hl@k4) @k4 Cr Gain on bargain purchase | 70,000
+[right]
+image coins 1:1 w=380
 ```
 
 Now a different deal. The owner of a marina is sick, and has to sell it fast. [f1] Grizzly pays $600,000 in cash. [f2] The assets are worth $900,000, [f3] and the marina owes $200,000. [f4] Then Grizzly looks through everything one more time, and it finds $30,000 of repairs that the marina had promised to its customers. What does Grizzly record? [stop] Stop the video here, and work it out. [pause 8] [done] The marina really owes $230,000, [g1] so Grizzly got $670,000 of net assets. [g2] It only paid $600,000. [g3] The gap is $70,000, but now it's on the other side. There's no such thing as negative goodwill. [g4] It's a gain, and the deal is called a bargain purchase. [g5] But before you can take the gain, [g6] you have to look again. Why? Because nobody likes to sell something for less than it's worth. If it looks like you got a bargain, maybe you missed something that it owes. Here, Grizzly did. Without that second look, the gain would've been $100,000. [g7] Whatever is left goes straight to income, on the first day. [k1] So the entry has the assets at $900,000, [k2] the liabilities at $230,000, with the repairs, [k3] and the cash. [k4] And the gain makes it balance.

@@ -49,12 +49,16 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 
 ```screen
 # Two exhibits have cash, and one has the rules
+[left 68]
 table left Exhibit | What it tells you
 - @p1 Supplier quote and volumes | What Larkhill stops paying: $8.60 a set
 - @p2 Engineering estimates | What it starts paying
 - @p3 Capital budgeting policy | Tax, dates, and factors
+[right]
+image cash 1:1 w=360
 --- @skip
 # What changes if Larkhill makes the poles?
+[left 64]
 doc Engineering Estimates
 - @s1 Equipment | $800,000 or $1,700,000
 - @s2 Variable cost, each set | $5.40 or $3.00
@@ -62,6 +66,8 @@ doc Engineering Estimates
 - @s4 Raw tube on hand | $50,000
 - ~~@s5x Factory overhead, each set~~ | ~~@s5x $0.90~~
 - ~~@s6x Empty floor space~~ | ~~@s6x No other use~~
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 Before you calculate anything, ask what each exhibit is for. [p1] The supplier quote tells you what Larkhill stops paying, $8.60 a set, and how many sets it needs. [p2] The engineering estimates tell you what it starts paying. [p3] And the policy has the rules. The tax rate is 25%, the cost of capital is 10%, and there's a table of factors. [skip] Then go through the estimates, and ask the question from 5.4. Does this change? [s1] The equipment does. [s2] So do the tube and the labor, [s3] and the new fixed costs. [s4] And $50,000 has to go into raw tube. Now, the overhead. The exhibit says that the plant's total overhead wouldn't change. The poles would just get a share of it. [s5x] So leave out the 90 cents. [s6x] The floor space is empty, and nobody else wants it, so that costs nothing, either.
@@ -77,6 +83,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image capital-mix-scale 1:1 w=290
 ```
 
 Now try it yourself. It's worth much more if you do. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and fill in every cell before you look at the correct answers. The spreadsheet in the toolbar will save you a lot of typing. [stop] Stop the video here, and come back when you're done. [pause 8]

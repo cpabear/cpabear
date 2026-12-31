@@ -5,6 +5,8 @@ description: "Derived tax, imposed, government-mandated, and voluntary nonexchan
 
 # Nonexchange Revenue Transactions
 
+<Picture name="postbox" />
+
 When a city sells water, the customer gets water and the city gets cash of about equal value. That is an **exchange transaction**. Most government revenue does not work that way. A property owner who pays \$5,000 of tax does not receive \$5,000 of services in return, and a federal agency that gives a city a grant receives nothing of equal value back. These are **nonexchange transactions**, and they make up most of the revenue of governmental funds. **GASB 33** groups them into four classes and sets out when each one produces an asset and when it produces revenue.
 
 The BAR blueprint asks you to calculate nonexchange revenue, with journal entries, under both the accrual basis (government-wide statements) and the modified accrual basis (governmental funds). This chapter introduces the four classes, then covers the accrual rules, the "available" test that modified accrual adds, and full examples for sales taxes, property taxes, and a grant.
@@ -60,7 +62,58 @@ For the last two classes, the key is the **eligibility requirements**:
 
 **Purpose restrictions are not eligibility requirements.** A grant that must be spent on road repairs is recognized as revenue as soon as the eligibility requirements are met, even if no road has been repaired yet. The purpose restriction shows up as restricted net position (or restricted fund balance), not as delayed revenue.
 
+<Picture name="contract" />
+
 The **provider** of a government-mandated or voluntary transaction, such as a state that gives grants to its cities, applies the same eligibility requirements from the other side. It recognizes an expense (and a liability, if it has not yet paid) when all eligibility requirements are met, which is the same point at which the recipient recognizes revenue.
+
+```drawing
+# GASB 33's four nonexchange classes: asset trigger, revenue trigger, and traps
+text: Two-by-two visual comparison of GASB 33's four nonexchange revenue classes on the accrual basis. Derived Tax Revenues (sales, income, motor fuel taxes): asset and revenue when the underlying exchange occurs (net of refunds); early cash is a liability. Imposed Nonexchange Revenues (property taxes, fines): asset when an enforceable legal claim (lien date) arises; property tax revenue in the period for which levied, fines when enforceable; early cash is a deferred inflow. Government-Mandated Nonexchange (state-required funded programs): asset and revenue when all eligibility requirements (recipient characteristics, time, reimbursement) are met. Voluntary Nonexchange (applied grants, private donations): same eligibility requirements plus contingencies (such as matching gifts). Purpose restrictions do not delay revenue recognition in any class.
+svg h=540
+<path class="gr" d="M840 16V482M20 250H1660" />
+<circle cx="48" cy="56" r="13" fill="var(--text)" />
+<text x="76" y="68" font-weight="600">1. Derived Tax Revenues</text>
+<text x="76" y="114" class="ax sm">Sales, income, motor fuel taxes</text>
+<text x="76" y="160" class="sm">Trigger: underlying exchange occurs</text>
+<text x="76" y="206" class="sm">Early cash: Liability (net of refunds)</text>
+<circle cx="888" cy="56" r="13" fill="var(--green)" />
+<text x="916" y="68" font-weight="600">2. Imposed Nonexchange</text>
+<text x="916" y="114" class="ax sm">Property taxes, fines, penalties</text>
+<text x="916" y="160" class="sm">Asset: lien date; Rev.: levy period (or fine)</text>
+<text x="916" y="206" class="g sm">Early cash: Deferred Inflow of Resources</text>
+<circle cx="48" cy="306" r="13" fill="var(--quiet)" />
+<text x="76" y="318" font-weight="600">3. Government-Mandated</text>
+<text x="76" y="364" class="ax sm">Higher govt. requires &amp; funds program</text>
+<text x="76" y="410" class="sm">Trigger: all eligibility reqs met</text>
+<text x="76" y="456" class="ax sm">Traits, time, or reimbursement reqs</text>
+<circle cx="888" cy="306" r="13" fill="var(--green)" />
+<text x="916" y="318" font-weight="600">4. Voluntary Nonexchange</text>
+<text x="916" y="364" class="ax sm">Applied grants, private donations</text>
+<text x="916" y="410" class="sm">Trigger: all eligibility reqs + contingencies</text>
+<text x="916" y="456" class="g sm">Purpose restrictions do NOT delay rev.</text>
+<text x="840" y="524" text-anchor="middle" class="ax sm">Modified accrual adds one extra test for all four classes: resources must also be available.</text>
+[phone]
+svg h=680 w=820
+<circle cx="16" cy="36" r="11" fill="var(--text)" />
+<text x="42" y="46" font-weight="600">1. Derived Tax (sales, income, fuel)</text>
+<text x="42" y="88" class="sm">Trigger: underlying exchange occurs</text>
+<text x="42" y="128" class="ax sm">Early cash: Liability (Unearned Revenue)</text>
+<path class="gr" d="M0 162H816" />
+<circle cx="16" cy="204" r="11" fill="var(--green)" />
+<text x="42" y="214" font-weight="600">2. Imposed (property tax, fines)</text>
+<text x="42" y="256" class="sm">Asset: lien date; Rev.: levy period (or fine)</text>
+<text x="42" y="296" class="g sm">Early cash: Deferred Inflow of Resources</text>
+<path class="gr" d="M0 330H816" />
+<circle cx="16" cy="372" r="11" fill="var(--quiet)" />
+<text x="42" y="382" font-weight="600">3. Government-Mandated</text>
+<text x="42" y="424" class="sm">Trigger: traits, time &amp; reimbursement met</text>
+<text x="42" y="464" class="ax sm">Purpose restrictions do NOT delay revenue</text>
+<path class="gr" d="M0 498H816" />
+<circle cx="16" cy="540" r="11" fill="var(--green)" />
+<text x="42" y="550" font-weight="600">4. Voluntary (grants, donations)</text>
+<text x="42" y="592" class="sm">Trigger: all eligibility reqs + contingencies</text>
+<text x="42" y="632" class="g sm">Modified accrual adds availability test</text>
+```
 
 <MultipleChoice id="MCQ-BAR-01180">
 
@@ -94,6 +147,22 @@ Cash sometimes arrives before the revenue can be recognized. What to record depe
 An advance on a cost-reimbursement grant is a **liability**, not a deferred inflow. Deferred inflows arise only when the one thing missing is the passage of time (or, in the governmental funds, availability).
 
 :::
+
+```drawing
+# Early cash received before recognition: Liability or Deferred Inflow?
+text: Decision stairs for classifying nonexchange cash received before revenue can be recognized. Gate 1 asks whether it is a derived tax received before the underlying exchange occurs: if yes, record a Liability (Unearned Revenue). Gate 2 asks whether any non-time eligibility requirement (such as incurring reimbursable costs or meeting a contingency) is still unmet: if yes, record a Liability (Unearned Revenue). If neither applies and only a time requirement or future property tax levy period is unmet, record a Deferred Inflow of Resources (with permanent and term endowments as the exception, recognized as revenue when received with restricted net position).
+stairs
+- Derived tax received before // the underlying exchange? | Yes > Liability (Unearned) | No
+- Non-time eligibility req. unmet // (reimbursement / contingency)? | Yes > Liability (Unearned) | No
+- (end) Deferred Inflow // (only time or levy period unmet)
+small Exception: permanent and term endowments are revenue when received (restricted net position).
+[phone]
+fork branch=190
+- Derived tax before underlying exchange? | Yes > Liability (Unearned) | No
+- Non-time eligibility requirement unmet? | Yes > Liability (Unearned) | No
+- (end) Deferred Inflow of Resources
+small Only time (or fund availability) creates a Deferred Inflow; endowments are revenue when received.
+```
 
 <MultipleChoice id="MCQ-BAR-01181">
 
@@ -166,6 +235,8 @@ Modified accrual applies the accrual rule first and then the availability test, 
 
 ## Derived Tax Revenue: Sales Tax {/* #derived-tax-revenue-sales-tax */}
 
+<Picture name="signing" />
+
 Bear City imposes a 2% sales tax. December 20X4 taxable sales are \$15,000,000, so retailers owe \$300,000, which they remit in January 20X5. Bear City's availability period for sales taxes is 60 days.
 
 The revenue belongs to 20X4 because the sales happened in December. Because the cash arrives within 60 days, it is also available, so the entry is the same in the government-wide statements and the General Fund:
@@ -233,6 +304,8 @@ To Panda City, a share of a state sales tax is a government-mandated or voluntar
 
 ### Income Taxes {/* #income-taxes */}
 
+<Picture name="delivery-truck" />
+
 An income tax is also a derived tax revenue: it is imposed on exchanges between other parties, such as an employer paying wages or a business earning profits. The underlying exchange is the **earning of the income**, so on the accrual basis a government recognizes income tax revenue in the period in which taxpayers earn the income, net of the refunds it expects to pay on that income. When the cash arrives does not matter. Tax withheld from December wages and remitted in January is revenue of the year the wages were earned, and so is the balance taxpayers pay with their returns after year-end. Withholding that exceeds the tax due is not revenue, because the government expects to refund it. Cash received before the income is earned, such as an estimated payment toward next year's tax, is a liability.
 
 For example, Bear City levies a 1% tax on income earned in the city. On Year 2 income, employers withhold and remit \$4,800,000 during Year 2 and another \$400,000 in January, Year 3, taxpayers pay \$300,000 more with their returns in April, Year 3, and the city expects to refund \$250,000 of overwithholding. Year 2 income tax revenue on the accrual basis is \$4,800,000 + \$400,000 + \$300,000 - \$250,000 = \$5,250,000. In the General Fund the revenue must also be available. With a 60-day availability period, the April payments are a deferred inflow of resources at year-end, and fund revenue is \$4,950,000.
@@ -296,6 +369,8 @@ On the accrual basis, property taxes are revenue of the period for which they ar
 
 ### Example {/* #example */}
 
+<Picture name="tax-return" />
+
 Bear City levies \$10,000,000 of property taxes for fiscal year 20X5 (July 1, 20X4 to June 30, 20X5). It expects 2% (\$200,000) to be uncollectible. Collections are:
 
 - \$9,200,000 during fiscal 20X5
@@ -351,6 +426,30 @@ Cr. Property Tax Revenue[r] 100,000
 
 A shortcut for the modified accrual amount: levy, less estimated uncollectible, less the amount collected after the availability period. Here, \$10,000,000 - \$200,000 - \$100,000 = \$9,700,000.
 
+```drawing
+# Bear City's 60-day availability window splits $9.8M net levy across years
+text: Timeline of Bear City's FY 20X5 property tax levy ($10,000,000 gross less 2% or $200,000 uncollectible = $9,800,000 net levy, for July 1, 20X4 to June 30, 20X5). During FY 20X5, $9,200,000 is collected and recognized as revenue on both bases. Between July 1 and August 29, 20X5 (within the 60-day availability window), $500,000 is collected and recognized as FY 20X5 revenue on both bases, bringing General Fund FY 20X5 revenue to $9,700,000. The final $100,000 collected after August 29, 20X5 falls outside the 60-day window: it is FY 20X5 revenue in the government-wide statements ($9,800,000 total), but a Deferred Inflow (Unavailable Revenue) at June 30, 20X5 in the General Fund, becoming General Fund revenue in FY 20X6 when collected.
+timeline 0..14
+- span gray row=1 0..8.4 FY 20X5 levy period ($9.2M collected)
+- span green row=2 8.4..11.2 60 days ($500k)
+- span gray row=1 11.2..14 Past 60d ($100k)
+- 0 ^ Levy date ;; $10.0M ($200k allow.)
+- 4.2 During FY 20X5 ;; $9.2M collected (Rev.)
+- 8.4 ^ Jun 30, 20X5 ;; Fiscal year-end
+- 9.8 Jul 1-Aug 29 ;; $500k: FY 20X5 Rev.
+- 12.6 ^ After Aug 29 ;; $100k: Fund DI (GW Rev.)
+small Gov-Wide FY 20X5: **$9,800,000** (net levy)  |  General Fund FY 20X5: **$9,700,000** (+ $100k Deferred Inflow)
+[phone]
+timeline upright 0..14
+- year gray 0..9 FY 20X5 (Jul 1 - Jun 30)
+- year green 9..14 FY 20X6
+- 0 Levy date ;; $10.0M gross - $200k allowance = $9.8M net
+- 4.5 During FY 20X5 ;; $9.2M collected (Revenue on both bases)
+- 9 Jun 30, 20X5 ;; Fiscal year-end cutoff
+- 10.1 Jul 1 - Aug 29 (<= 60 days) ;; $500k collected: FY 20X5 Revenue (Fund total $9.7M)
+- 12.7 After Aug 29 (> 60 days) ;; $100k: Fund Deferred Inflow (FY 20X6 Fund Rev.; FY 20X5 GW Rev.)
+```
+
 <MultipleChoice id="MCQ-BAR-01187">
 
 For its fiscal year ended June 30, Year 2, Grizzly County levied \$6,000,000 of property taxes, with 2% estimated to be uncollectible. It collected \$5,400,000 during the year and \$240,000 from July 1 through August 29, within 60 days after year-end, and expects \$240,000 later. In June, Year 2, it also received \$90,000 of taxes levied for fiscal Year 3. What amount should Grizzly report as property tax revenue in its general fund for fiscal Year 2?
@@ -391,6 +490,8 @@ Fines are imposed nonexchange revenues, recognized when the government has an en
 
 ### The Lien Date and Next Year's Levy {/* #the-lien-date-and-next-years-levy */}
 
+<Picture name="aging-piles" />
+
 Two dates matter for property taxes, and they need not fall in the same year. Revenue belongs to the period **for which the taxes are levied**. The receivable, though, is recognized when the government first has an **enforceable legal claim** to the taxes, a date usually set by law and often called the **lien date** (some laws call it the assessment date), or when cash is received, if that comes first.
 
 When the lien date comes before the year for which the taxes are levied, the government has a receivable before it has revenue. It records the receivable, net of the estimated uncollectible amount, with an equal deferred inflow of resources, on both the accrual and the modified accrual basis. Suppose Bear City, with a December 31 year-end, levies \$8,000,000 of property taxes for Year 2, the lien attaches on November 1, Year 1, and the city expects 1% to be uncollectible:
@@ -427,6 +528,8 @@ The county's enforceable legal claim arose on December 1, Year 1, so it records 
 
 ### Example: A Cost-Reimbursement Grant {/* #example-a-cost-reimbursement-grant */}
 
+<Picture name="government" />
+
 Kodiak County is awarded a \$2,000,000 federal grant to build low-income housing, a voluntary nonexchange transaction. The county already meets the required characteristics. The grant may be used only in fiscal 20X6 (a time requirement), and the county is reimbursed only for eligible costs it has incurred (a reimbursement requirement).
 
 **Fiscal 20X5: the county receives a \$500,000 advance.** Neither the time requirement nor the reimbursement requirement is met. Because a requirement other than time is unmet, the advance is a **liability** on both bases:
@@ -456,6 +559,30 @@ Dr. Cash[a] 700,000
 Cr. Intergovernmental Receivable[a] 700,000
 ```
 
+```drawing
+# Reimbursement grant timing: Kodiak County's $2.0M federal housing grant
+text: Decision stairs and stacked allocation bar for Kodiak County's $2,000,000 voluntary federal housing cost-reimbursement grant (usable only in FY 20X6). Gate 1: Recipient meets required characteristics (Yes). Gate 2: Time requirement met when FY 20X6 arrives (No in FY 20X5). Gate 3: Eligible costs incurred ($1,200,000 in FY 20X6; before costs are incurred, the $500,000 cash advance received in FY 20X5 is Unearned Revenue, a liability, not a deferred inflow). Once all three gates pass in FY 20X6, Kodiak recognizes $1,200,000 of Grant Revenue ($500,000 clearing the FY 20X5 advance plus $700,000 billed and collected), while $800,000 of the $2,000,000 award remains unrecognized until additional allowable costs are incurred.
+stairs
+- Meets required recipient // characteristics? | No > No asset or rev.
+- Time requirement met // (FY 20X6 arrived)? | No > Wait (DI if only time)
+- Eligible costs incurred // ($1,200k in FY 20X6)? | No > Liability ($500k adv.)
+- (end) Grant Revenue // ($1,200k in FY 20X6)
+stack max=2000000 Kodiak County's $2,000,000 grant status in FY 20X6
+- dark 500000 $500k ;; FY 20X5 advance earned
+- green 700000 $700k ;; Billed & collected
+- (hatch) 800000 $800k ;; Unrecognized award left
+[phone]
+fork branch=190
+- Meets recipient characteristics? | No > No revenue
+- Time requirement (FY 20X6) met? | No > Wait
+- Eligible costs incurred ($1,200k)? | No > Liability ($500k adv.)
+- (end) Recognize $1,200k Grant Revenue
+stack max=2000000 Kodiak $2,000,000 housing grant (FY 20X6)
+- dark 500000 $500k ;; Advance earned
+- green 700000 $700k ;; Billed & collected
+- (hatch) 800000 $800k ;; Unearned award left
+```
+
 <MultipleChoice id="MCQ-BAR-01190">
 
 Kodiak County's \$2,000,000 federal grant reimburses allowable costs of a housing program and has no time requirement. In fiscal Year 1, the county received a \$500,000 advance and incurred no allowable costs. In fiscal Year 2, it incurred \$1,200,000 of allowable costs, applied the advance, and billed the other \$700,000. It received \$450,000 of that within its 90-day availability period and expects \$250,000 five months after year-end. What amount should Kodiak report as grant revenue in its special revenue fund for fiscal Year 2?
@@ -474,6 +601,8 @@ A reimbursement requirement is an eligibility requirement, so the advance was a 
 </MultipleChoice>
 
 ### Example: A Time Requirement Only {/* #example-a-time-requirement-only */}
+
+<Picture name="packages" />
 
 In June 20X5, Bear City receives \$300,000 from the state that may be spent only in fiscal 20X6, with no other conditions. All requirements except time are met, so the city records a **deferred inflow** on both bases and recognizes the revenue in fiscal 20X6.
 
@@ -559,6 +688,8 @@ On-behalf payments for fringe benefits and salaries are reported by the employer
 </MultipleChoice>
 
 ### Endowments and Donated Capital Assets {/* #endowments-and-donated-capital-assets */}
+
+<Picture name="buses" />
 
 Two kinds of gifts from private donors need a closer look.
 

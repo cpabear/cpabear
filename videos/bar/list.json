@@ -147,6 +147,33 @@
     ]
   },
   {
+    "number": "1.9",
+    "title": "Read a dashboard without being fooled",
+    "folder": "1-9-reading-a-dashboard-without-being-fooled",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A monthly sales trend and scatter plot beside a billing extract reconciled to the general ledger",
+    "chapter": "Financial Statement Analysis",
+    "sources": [
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis"
+    ]
+  },
+  {
+    "number": "1.10",
+    "title": "Productivity, benchmarks, and the measures in MD&A",
+    "folder": "1-10-productivity-benchmarks-and-mda-measures",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Partial labor productivity beside total factor productivity at constant prices, then peer benchmarks normalized to EBITDAR",
+    "chapter": "Non-Financial and Non-GAAP Measures of Performance",
+    "sources": [
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "Fixed, variable, or mixed: the high-low method",
     "folder": "2-1-cost-behavior-and-high-low",
@@ -437,6 +464,20 @@
     ]
   },
   {
+    "number": "4.7",
+    "title": "Can you trust the forecast?",
+    "folder": "4-7-can-you-trust-the-forecast",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Multiple regression output table with t-stats and p-values marked, followed by MAD and forecast bias bars",
+    "chapter": "Sensitivity, Scenarios, and Predictive Analytics",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy"
+    ]
+  },
+  {
     "number": "5.1",
     "title": "What capital costs: the weighted average",
     "folder": "5-1-weighted-average-cost-of-capital",
@@ -561,6 +602,21 @@
     "sources": [
       "/textbook/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model",
       "/textbook/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value"
+    ]
+  },
+  {
+    "number": "5.9",
+    "title": "The cheapest mix of debt and equity",
+    "folder": "5-9-the-cheapest-mix-of-debt-and-equity",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Marginal cost of capital step chart at the retained earnings break point, beside a trade-off curve for debt tax shields and distress costs",
+    "chapter": "Capital Structure",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital",
+      "/textbook/bar/business-analysis-prospective/capital-structure#adjusting-for-project-risk",
+      "/textbook/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory",
+      "/textbook/bar/business-analysis-prospective/capital-structure#the-pecking-order-theory"
     ]
   },
   {
@@ -699,6 +755,62 @@
     ]
   },
   {
+    "number": "6.9",
+    "title": "From a SWOT table to a decision",
+    "folder": "6-9-from-a-swot-table-to-a-decision",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Sloth Security four-quadrant SWOT grid mapped directly into the four SO, WO, ST, and WT cells of a TOWS matrix",
+    "chapter": "Risk Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/risk-management#swot-analysis",
+      "/textbook/bar/business-analysis-prospective/risk-management#worked-example-sloth-security",
+      "/textbook/bar/business-analysis-prospective/risk-management#from-swot-to-strategy-the-tows-matrix"
+    ]
+  },
+  {
+    "number": "6.10",
+    "title": "The ERM framework, and ESG risks",
+    "folder": "6-10-the-erm-framework-and-esg-risks",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "The five COSO ERM components running across one company with a water-scarcity ESG risk tracked through each step",
+    "chapter": "Risk Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
+      "/textbook/bar/business-analysis-prospective/risk-management#prioritizing-risks",
+      "/textbook/bar/business-analysis-prospective/risk-management#esg-risk-management"
+    ]
+  },
+  {
+    "number": "6.11",
+    "title": "How much working capital is enough?",
+    "folder": "6-11-how-much-working-capital-is-enough",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Panda Industries conservative, matching, and aggressive financing layers beside lockbox float savings and concentration banking sweeps",
+    "chapter": "Working Capital Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#managing-cash"
+    ]
+  },
+  {
+    "number": "6.12",
+    "title": "What you give up: special orders and suppliers",
+    "folder": "6-12-special-orders-and-suppliers",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bear Co. special order at idle capacity versus full capacity, followed by sourcing and Porter five-forces responses",
+    "chapter": "Economic and Market Influences on Business",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#market-influences-on-business-strategy",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces"
+    ]
+  },
+  {
     "number": "7.1",
     "title": "The trade name first, then goodwill",
     "folder": "7-1-trade-name-and-goodwill-impairment",
@@ -782,6 +894,21 @@
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd",
       "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense"
+    ]
+  },
+  {
+    "number": "7.6",
+    "title": "Research someone else pays for, or that you buy",
+    "folder": "7-6-funded-research-and-acquired-iprd",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A funding fork splitting loan liability from contract revenue, followed by business combination versus asset acquisition for IPR&D",
+    "chapter": "Research and Development Costs",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
     ]
   },
   {
@@ -896,6 +1023,35 @@
     ]
   },
   {
+    "number": "8.8",
+    "title": "A contract with everything in it",
+    "folder": "8-8-a-multi-element-revenue-contract",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A multi-element allocation stack, a three-way contract modification fork, and a functional versus symbolic license split",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property"
+    ]
+  },
+  {
+    "number": "8.9",
+    "title": "Vesting in steps, and options priced again",
+    "folder": "8-9-graded-vesting-and-option-modifications",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Graded vesting tranches stacked by year next to straight-line expense, and an option repricing bridge",
+    "chapter": "Stock Compensation (Share-Based Payments)",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#modifications",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "A business, or just a group of assets?",
     "folder": "9-1-business-or-asset-acquisition",
@@ -963,6 +1119,20 @@
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "An acquisition with everything in it",
+    "folder": "9-5-a-full-business-acquisition",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A complete goodwill bridge with NCI, deferred tax liabilities on fair value step-ups, and a measurement-period adjustment",
+    "chapter": "Business Combinations",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations"
     ]
   },
   {
@@ -1210,6 +1380,48 @@
     ]
   },
   {
+    "number": "11.10",
+    "title": "Hedging a purchase that has not happened",
+    "folder": "11-10-hedging-a-forecasted-purchase",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A timeline following a copper forward gain through AOCI into inventory sales, plus when discontinued hedge AOCI reclassifies",
+    "chapter": "Derivatives and Hedge Accounting",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting"
+    ]
+  },
+  {
+    "number": "11.11",
+    "title": "The lessor's operating lease, and a sublease",
+    "folder": "11-11-lessor-operating-leases-and-subleases",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Straight-line lessor rent beside variable sales rent, and a sublease classification fork measured against the underlying asset",
+    "chapter": "Leases",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#operating-leases",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#variable-lease-payments-for-a-lessor",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#subleases"
+    ]
+  },
+  {
+    "number": "11.12",
+    "title": "A sale and leaseback that fails",
+    "folder": "11-12-failed-sale-and-leaseback",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A financing mirror between seller-lessee and buyer-lessor, plus off-market price adjustments above and below fair value",
+    "chapter": "Leases",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "One number's trip through a 10-K: S-X, S-K, and XBRL",
     "folder": "12-1-regulation-s-x-s-k-and-xbrl",
@@ -1275,6 +1487,36 @@
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example",
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable",
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Segment notes and MD&A",
+    "folder": "12-5-segment-notes-and-mda",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A segment expense disclosure layout with CODM reconciliation, major-customer 10% bars, and the three pillars of SEC Item 303 MD&A",
+    "chapter": "Public Company Reporting Topics",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "A pension plan's own statements, worked",
+    "folder": "12-6-a-pension-plans-own-statements",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Side-by-side plan statements separating net assets available for benefits from accumulated plan benefits, with a funding bridge",
+    "chapter": "Financial Statements of Employee Benefit Plans",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit-1",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-accumulated-plan-benefits",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits"
     ]
   },
   {
@@ -1417,6 +1659,34 @@
       "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation",
       "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#donated-capital-assets",
       "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position"
+    ]
+  },
+  {
+    "number": "13.9",
+    "title": "A general fund from its trial balance",
+    "folder": "13-9-a-general-fund-from-its-trial-balance",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Grizzly County General Fund operating statement and closing entry feeding straight into the balance sheet and five GASB 54 fund balance layers",
+    "chapter": "Governmental Funds Financial Statements",
+    "sources": [
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#step-1-statement-of-revenues-expenditures-and-changes-in-fund-balance",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#step-2-balance-sheet"
+    ]
+  },
+  {
+    "number": "13.10",
+    "title": "The government-wide statements from trial balances",
+    "folder": "13-10-government-wide-statements-from-trial-balances",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Five worksheet conversion entries turning Bear County fund expenditures into full-accrual expenses, plus the internal service fund look-back bridge",
+    "chapter": "Government-Wide Financial Statements",
+    "sources": [
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#example-preparing-government-wide-statements-from-trial-balances",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-worksheet",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments"
     ]
   },
   {
@@ -1564,6 +1834,22 @@
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#borrowing-and-building",
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant",
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example"
+    ]
+  },
+  {
+    "number": "14.9",
+    "title": "Leases, subscriptions, and refunded bonds",
+    "folder": "14-9-leases-subscriptions-and-refunded-bonds",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Side-by-side fund versus government-wide accounting for GASB 87 leases, GASB 96 cloud SBITAs, and refunded bonds in NICA",
+    "chapter": "Capital Assets and Infrastructure Assets",
+    "sources": [
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87",
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds"
     ]
   }
 ]

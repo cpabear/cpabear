@@ -33,15 +33,18 @@ This is about Under Armour, the sportswear company. In 2021, the SEC found that 
 
 ```screen
 # Two companies, one revenue line
+[left 68]
 columns h=400 $ max=560000
 - @q gray Quarter 1 | 400,000
 - @q+0.2 gray Quarter 2 | 410,000
 - @q+0.4 gray Quarter 3 | 405,000
 - @jump green Quarter 4 | 540,000
+[right]
+image contract 1:1 w=380
 --- @who
 # Every sale leaves a second mark
 [left 40]
-image monitor 4:3 ;; A guard at night in front of a wall of small camera screens
+image alarm-watch 1:1 w=440
 [right]
 table | Bills | A sale moves
 - @k Kodiak | On shipment | @k1 Receivables
@@ -71,12 +74,15 @@ svg h=600
 <ellipse cx="1120" cy="250.8" rx="46" ry="46" fill="none" stroke="var(--text)" stroke-width="4" pathLength="1000" style="stroke-dasharray:1000 1000" data-at="ring" data-fx="draw" data-d="0.9" />
 --- @days
 # But the orders didn't
+[left 70]
 table | Quarter 3 | Quarter 4
 - @o Orders shipped | 40 | @o1 41
 - @r Receivables | $178,000 | $313,000
 - @v Revenue | $405,000 | $540,000
 - (hl@d1+0.6) @d Days sales outstanding | 40 | @d1 53
 text @f Receivables ÷ revenue × 91 days
+[right]
+image signing 1:1 w=360
 ```
 
 Start with Kodiak. [rev] Here's its revenue for the first three quarters, [rec] and here are its receivables. [up1] In the fourth quarter, revenue goes up by $135,000. [up2] And so do the receivables. [ring] So none of the new revenue has been collected. That could still be fine, if Kodiak sold a lot in December. [days] So look at the orders. [o] It shipped 40 in the third quarter, [o1] and 41 in the fourth. There's no rush of new business here. [r] Now see how long the customers take to pay. That's days sales outstanding. [f] You divide the receivables [v] by the revenue, and multiply by the 91 days in a quarter. [d] It was 40 days, [d1] and now it's 53. Customers don't all start to pay late in the same quarter. It's more likely that some of these receivables aren't real yet.
@@ -143,10 +149,13 @@ Now Grizzly. [rev] For three quarters, it bills about as much as it earns, so th
 
 ```screen
 # A January credit can point to a December mistake
+[left 68]
 table Credit given in January | December revenue
 - @m1 For goods that nobody ordered | @m1a Take it out
 - @m2 For normal returns, already estimated | @m2a No change
 - @m3 For goods damaged in January // in the customer's warehouse | @m3a No change
+[right]
+image eoq-order-cycle 1:1 w=360
 ```
 
 There's one more report to read, and it comes out after the year is over. It lists the credits that a company gave its customers in January. If a lot of them go with sales from late December, look closer. For each one, ask what was already true on December 31. [m1] Say that the customer never ordered the goods. [m1a] That was true in December, so the sale comes out. [m2] What about normal returns? [m2a] If they're within the estimate that the company made at year-end, nothing changes. [m3] And here, the goods got wet in January, in the customer's own warehouse. In December, they were fine. [m3a] So December's revenue stays.
@@ -155,11 +164,14 @@ There's one more report to read, and it comes out after the year is over. It lis
 
 ```screen
 # Each kind of error moves something else
+[left 68]
 table What went wrong | What you'll see
 - @r1 Billed before the goods shipped | @r1a Receivables up
 - @r2 A sale that nobody ordered | @r2a Receivables up, then a credit
 - @r3 Recorded before it was earned | @r3a Contract liability down
 - @r4 Nothing: it's real growth | @r4a Orders and bills up too
+[right]
+image store 1:1 w=380
 ```
 
 So here's what each one leaves behind. [r1] If somebody bills too early, [r1a] the receivables go up, and so do the days to collect. [r2] It's the same for a sale that nobody ordered, [r2a] and you may see a credit in January. [r3] If revenue is recorded before it's earned, [r3a] the contract liability goes down, and the bills don't move. [r4] And if the growth is real, [r4a] the orders and the bills go up too. Find the one that fits. Then go to the documents and prove it.

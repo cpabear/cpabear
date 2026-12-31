@@ -11,7 +11,7 @@ question: MCQ-BAR-00025
 ```screen
 # Cub's president calls it a record year
 [left 42]
-image letter 4:3 ;; A company president on the stage of a movie theater with a gold trophy, and one investor in the front row frowning at a sheet of paper
+image letter 1:1 w=440
 [right]
 table | Last year | This year
 - @roe Return on equity | 18% | @roe2 31.5%
@@ -35,6 +35,7 @@ list
 - @s1 Borrowed $1,000,000 at 6%
 - @s2 Bought back its own stock
 - @s3 Total assets are the same
+image capital-mix-scale 1:1 w=290
 ```
 
 Here's what happened. [b1] Cub had $4 million of assets. Half came from lenders and suppliers, and half from the owners. [s1] At the start of the year, it borrowed another million, at 6%. [s2] And it used all of that money to buy back its own stock. [b2] So look at the balance sheet now. [s3] The total hasn't changed. It's the same theaters and the same seats. But now the owners have $1 million in the company, not two, and everybody else has three. Return on equity is net income divided by equity. The bottom of that fraction was just cut in half.
@@ -88,12 +89,16 @@ Now put this year beside it. [tax] The tax rate [tax2] didn't change. [int] Inte
 
 ```screen
 # It worked because the loan is cheap
+[left 66]
 stack max=9 What $100 of Cub's assets earn in a year, after tax
 - @earn green 9 $9.00
 stack @cost max=9 What $100 of the new loan costs, after tax
 - @cost gray 4.5 $4.50
+[right]
+image city-bond 1:1 w=380
 --- @bad
 # In a bad year, the loan still has to be paid
+[left 68]
 stack max=180 Interest for the year
 - @i1 gray 120 $120,000 ;; Before the new loan
 - @i2 green 60 $60,000 ;; On the new loan
@@ -101,6 +106,8 @@ stack max=180 Interest for the year
 table If operating income is $150,000 | Before taxes
 - @w1 Without the loan | @w1b $30,000
 - (hl@w3) @w2 With the loan | @w2b ($30,000)
+[right]
+image bond 1:1 w=380
 ```
 
 Why did it work at all? Compare two numbers. [earn] After tax, Cub's assets earned 9% before the new loan. That's $360,000 on $4 million. [cost] The loan is at 6%, but interest is deductible, and Cub's tax rate is 25%. So it costs 4.5%. When the assets earn more than the loan costs, the owners keep the difference, and there's less equity to divide it by. So return on equity goes up. But that works in both directions. [bad] Say that a bad year comes, and operating income drops from $600,000 [line] to 150. [i1] Before, interest was $120,000. [w1] Cub would still have made [w1b] $30,000. [i2] Now interest is 180. [w2] So with the loan, the same bad year [w2b] is a loss. [w3] That's the risk that the president didn't mention.
@@ -122,12 +129,15 @@ A buyback can move earnings per share, too, but that isn't automatic. [n] Cub ea
 
 ```screen
 # At McDonald's, equity is below zero
+[left 68]
 bridge h=430 $
 - @m1 (start) Retained earnings | 66,834
 - @m2 gray Everything else | +6,744
 - @m3 Treasury stock, at cost | -77,375
 - @m4 (total) green Total equity | -3,797
 small In millions, at December 31, 2024
+[right]
+image npv-cash-ladder 1:1 w=380
 ```
 
 If you take this far enough, the number stops meaning anything. Here's a real balance sheet, from McDonald's, at the end of 2024. [m1] It had $66.8 billion of retained earnings. [m2] Everything else in equity added almost seven. [m3] And it had $77.4 billion of treasury stock, which is what it paid for its own shares. [m4] So its equity was below zero, by $3.8 billion. If you divide income by a negative number, you get a negative return, for a company with $66.8 billion of past profits. That doesn't tell you anything. So when equity is tiny, or negative, don't use return on equity. Look at the margin, or at the return on assets.

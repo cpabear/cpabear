@@ -11,7 +11,7 @@ question: MCQ-BAR-00285
 ```screen
 # The better plan depends on the year
 [left 42]
-image bakery 4:3 ;; The owner of a busy bakery looking through a window at the empty shop next door, with a For Rent sign on its glass
+image bakery 1:1 w=440
 [right]
 svg h=580
 <g data-at="good"><column x="30" y="62" width="180" height="351" class="green" /></g>
@@ -33,11 +33,14 @@ Bear Co. runs a bakery, and it needs $1,000,000 to open a second one. It can bor
 
 ```screen
 # One plan adds interest, and the other adds shares
+[left 70]
 table For $1,000,000 | Borrow at 8% | Sell stock at $20
 - @i New interest, each year | @i1 $80,000 | @i2 $0
 - @s New shares | @s1 0 | @s2 50,000
 - @t Shares in all | @t1 200,000 | @t2 250,000
 note @opp Each plan has a cost ;; @opp2 Interest shrinks the top, and new shares grow the bottom
+[right]
+image city-bond 1:1 w=360
 ```
 
 In FAR, you worked out earnings per share after the shares were already sold. Here, you do it before, to decide whether to sell them. Bear has 200,000 shares today, and no debt. Look at what each plan changes. [i] If it borrows $1,000,000 at 8%, [i1] it pays $80,000 of interest every year. [i2] If it sells stock, there's no interest. [s] But there are more owners. [s1] Borrowing doesn't add any shares. [s2] Selling stock at $20 adds 50,000 of them. [t] So it's [t1] 200,000 shares, [t2] or 250,000. [opp] Either way, something works against you. Earnings per share is a fraction. [opp2] Interest makes the top smaller, and new shares make the bottom bigger. The question is which one hurts less.
@@ -61,11 +64,14 @@ Let's work the good year. [e] Bear expects $600,000 of operating income, once th
 
 ```screen
 # A new owner costs more than the lender
+[left 66]
 stack max=9 A year's cost of each $20 raised by borrowing: $1.20
 - @debt gray 6 6% ;; Interest at 8%, after tax
 stack max=9 A year's cost of each $20 raised by selling stock: $1.80
 - @eq green 9 9% ;; Earnings that go to the new share
 note @when In a good year, the lender gets no more ;; @when2 The new shareholder does
+[right]
+image bond 1:1 w=380
 ```
 
 Why did that happen? Think about $20 of the money. If Bear borrows it, it pays 8%, and after the tax savings, that's really 6%. [debt] So that $20 costs $1.20 a year. If Bear gets the $20 by selling a share, the new owner gets a full share of the earnings. [eq] In a good year, that's $1.80. That's 9% of what they paid. [when] And here's the part to remember. The lender costs $1.20 no matter how well Bear does. [when2] The new owner's share goes up and down with the business. So in a slow year, the new owner is the cheap one.
@@ -114,14 +120,18 @@ table Bear Co. | Amount
 - @f3 New money needed | $1,000,000
 [right]
 countdown Where do the lines cross now?
+image banker 1:1 w=290
 --- @done
 # The old interest belongs on both sides
+[left 70]
 table | Borrow | Sell stock
 - (hl@both) @old Interest on the old debt | $40,000 | $40,000
 - @new Interest on the new debt | 80,000 | 0
 - (total) @tot Interest in all | $120,000 | $40,000
 eq @s1 5 × (EBIT - $120,000) = 4 × (EBIT - $40,000)
 eq @s2 EBIT **= $440,000**
+[right]
+image loan 1:1 w=360
 ```
 
 Now let's change one fact. [f1] Say that Bear already has a loan of $500,000, [f2] and it pays $40,000 of interest on it. [f3] Everything else is the same. Where do the lines cross now? [stop] Stop the video here, and work it out. [pause 8] [done] The key is the old interest. Which plan does it belong to? [old] Both of them. [both] Bear pays that $40,000 whether it borrows more or not. [new] Only the new $80,000 belongs to one plan. [tot] So it's $120,000 on one side, and $40,000 on the other. [s1] Then it's the same steps as before, [s2] and you get $440,000. That's exactly $40,000 more than before, because Bear has to earn the old interest first, before anything else starts.

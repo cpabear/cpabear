@@ -10,7 +10,7 @@ question: MCQ-BAR-00292
 
 ```screen
 # One skater in ten stayed home
-image rink 21:9 w=1180 ;; A large indoor ice rink on a slow evening, brightly lit and freshly smoothed, with only a handful of skaters on it and rows of empty seats
+image loan 1:1 w=440
 [left 50]
 note @s Sales fell 10% ;; @e Earnings per share fell 45%
 [right]
@@ -125,6 +125,7 @@ table | Amount
 - @f4 Margin on each $1 of sales | $0.45
 [right]
 countdown How far can sales fall?
+image bond 1:1 w=290
 --- @done
 # Koala had room for a 5.6% drop
 [left 57]

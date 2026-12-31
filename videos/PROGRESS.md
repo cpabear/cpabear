@@ -1,10 +1,10 @@
 # Where the series stands
 
-As of December 30, 2026. All 624 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 31, 2026. All 644 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
 **Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 61 are written: 20 in AUD, 22 in FAR, and 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 81 are written: 20 in AUD, 22 in FAR, 19 in REG, and all 20 in BAR. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
@@ -15,10 +15,10 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 | FAR | 134 | 1 | 133 | None | None (Rob: $16) |
 | AUD | 120 | 1 | 119 | None | None (Rob: $13) |
 | REG | 119 | 1 | 118 | None | None (Rob: $14) |
-| BAR | 94 | 5 | 89 | None | 139,000 |
+| BAR | 114 | 5 | 109 | None | 139,000 (+20 Rob: $2.50) |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **624** | **91** | **533** | **None** | **255,000** |
+| **All** | **644** | **91** | **553** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -135,25 +135,25 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 13. S corporations | 10 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 13.10 | 91,800 |
 | 14. Exempt organizations and states | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 35,400 |
 
-### BAR: 89 videos, about 139,000 credits
+### BAR: 109 videos (89 older at about 139,000 credits, plus 20 new `voice: Rob` expansion lessons at about $2.50)
 
 | Unit | To voice | Videos | Credits |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 1,400 |
-| 1. Reading a company's results | 7 of 8 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.8 | 10,200 |
+| 1. Reading a company's results | 9 of 10 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.8, 1.9, 1.10 | 10,200 (+2 Rob) |
 | 2. What a product costs | 7 of 7 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7 | 11,100 |
 | 3. Variances | 4 of 5 | 3.1, 3.3, 3.4, 3.5 | 6,900 |
-| 4. Budgets, forecasts, and what-ifs | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 9,500 |
-| 5. Raising money and spending it | 8 of 8 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8 | 12,900 |
-| 6. Risk, working capital, and the economy | 8 of 8 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 | 12,000 |
-| 7. Intangibles, software, and research | 5 of 5 | 7.1, 7.2, 7.3, 7.4, 7.5 | 8,200 |
-| 8. Revenue contracts and stock compensation | 7 of 7 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7 | 10,300 |
-| 9. Buying a business | 4 of 4 | 9.1, 9.2, 9.3, 9.4 | 6,200 |
+| 4. Budgets, forecasts, and what-ifs | 7 of 7 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 | 9,500 (+1 Rob) |
+| 5. Raising money and spending it | 9 of 9 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9 | 12,900 (+1 Rob) |
+| 6. Risk, working capital, and the economy | 12 of 12 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12 | 12,000 (+4 Rob) |
+| 7. Intangibles, software, and research | 6 of 6 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6 | 8,200 (+1 Rob) |
+| 8. Revenue contracts and stock compensation | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 10,300 (+2 Rob) |
+| 9. Buying a business | 5 of 5 | 9.1, 9.2, 9.3, 9.4, 9.5 | 6,200 (+1 Rob) |
 | 10. Groups and foreign subsidiaries | 6 of 6 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 | 9,700 |
-| 11. Derivatives and leases | 7 of 9 | 11.1, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9 | 11,200 |
-| 12. Public companies and benefit plans | 4 of 4 | 12.1, 12.2, 12.3, 12.4 | 6,200 |
-| 13. A government's statements | 7 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8 | 10,700 |
-| 14. A government's transactions | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 12,000 |
+| 11. Derivatives and leases | 10 of 12 | 11.1, 11.2, 11.3, 11.6, 11.7, 11.8, 11.9, 11.10, 11.11, 11.12 | 11,200 (+3 Rob) |
+| 12. Public companies and benefit plans | 6 of 6 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6 | 6,200 (+2 Rob) |
+| 13. A government's statements | 9 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8, 13.9, 13.10 | 10,700 (+2 Rob) |
+| 14. A government's transactions | 9 of 9 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9 | 12,000 (+1 Rob) |
 
 ### TCP: 74 videos, about 116,000 credits
 

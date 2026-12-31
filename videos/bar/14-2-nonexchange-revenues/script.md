@@ -18,7 +18,7 @@ table Checks in the last week of December | Amount
 - @c3 An advance on a job training grant | 50,000
 - @c4 State aid that can't be spent until next year | 40,000
 [right]
-image mail-table 4:3 ;; A clerk at a city hall desk in late December, with four opened envelopes and four checks laid out in a row
+image four-envelopes 1:1 w=440
 ```
 
 It's the last week of December, and four checks arrive at city hall in Panda Bay. [c1] The first is sales tax that the stores collected in November. [c2] The second is from a homeowner who's paying next year's property tax early. [c3] The third is an advance on a grant for job training. [c4] And the last one is aid from the state, to be spent next year. All four have cleared the bank. But only one of them is revenue this year. [title] In this video, you'll learn how a government tells which is which, and what it does with the other three.
@@ -62,16 +62,22 @@ In FAR, you saw a property tax counted in two ways. Let's do that again, one ste
 
 ```screen
 # The bills go out, and it's already net
+[left 66]
 journal The tax bills go out
 - @j1 Dr Property taxes receivable | 800,000
 - @j2 Cr Allowance for uncollectible taxes | 16,000
 - @j3 Cr Property tax revenue | 784,000
+[right]
+image working-capital-pipes 1:1 w=380
 --- @late
 # The fund moves the late money out
+[left 66]
 journal December 31, in the fund only
 - @k1 Dr Property tax revenue | 64,000
 - @k2 Cr Deferred inflow: unavailable revenue | 64,000
 eq @e1 $800,000 | @e2 - $16,000 | @e3 - $64,000 | @k3 **= $720,000**
+[right]
+image cash 1:1 w=380
 ```
 
 Here's how that looks in the entries. [j1] When the bills go out, debit the receivable for all $800,000. [j2] Put the $16,000 in an allowance. [j3] The rest is revenue, and it's already net. There's no bad debt expense here. [late] At year-end, [k1] the fund takes the late $64,000 back out of revenue, [k2] and puts it in a deferred inflow. It's called unavailable revenue. The homeowners still owe it, so the receivable stays. When the money comes in next year, the fund moves it into revenue then. If you want the fund's number in a hurry, [e1] take the bills, [e2] subtract what won't be paid, [e3] and subtract what comes in too late. [k3] Here, that's $720,000.
@@ -95,17 +101,23 @@ Sales tax belongs to the sale. [s1] In December, shoppers in Panda Bay buy $3 mi
 
 ```screen
 # You earn it by spending it
+[left 66]
 text @rule The job training grant pays back **costs that qualify**
 text @lia Until then, the $50,000 advance is a **liability**
 stack max=120000 Year 2 costs, and Year 2 revenue: $120,000
 - @adv gray 50000 $50,000 ;; Covered by the advance
 - @rec green 70000 $70,000 ;; The government owes it
+[right]
+image city-safety-hub 1:1 w=380
 --- @ent
 # Revenue follows the spending
+[left 66]
 journal Year 2, after $120,000 of classes
 - @g1 Dr Unearned revenue | 50,000
 - @g2 Dr Grant receivable | 70,000
 - @g3 Cr Grant revenue | 120,000
+[right]
+image coins 1:1 w=380
 ```
 
 Now let's look at that grant. The federal government will pay Panda Bay back for what it spends on job training, [rule] as long as the costs qualify. So the city has to spend before the money is its own. In December, it got a $50,000 advance, and it hadn't trained anybody yet. If it never does, it has to send that back. [lia] So the advance is a liability, called unearned revenue. In Year 2, the city spends $120,000 on classes. Now the requirement is met, for exactly that much. [adv] $50,000 of it uses up the advance, [rec] and the government owes the city the other $70,000. [ent] In the entry, [g1] the liability goes away, [g2] the receivable goes on, [g3] and revenue is $120,000. It follows the spending, and not the checks.
@@ -114,13 +126,13 @@ Now let's look at that grant. The federal government will pay Panda Bay back for
 
 ```screen
 # A purpose doesn't hold up the revenue
-buckets
-- @q Holds up the revenue
+buckets h=180
+- @q ![contract] Holds up the revenue
   - @q1 The city has to qualify
   - @q2 The year has to come
   - @q3 The city has to spend first
   - @q4 A donor's condition has to be met
-- @p Doesn't hold it up
+- @p ![gov-sbitas-cloud-bridge] Doesn't hold it up
   - @p1 It can only be used for ==roads==
   - @p2 Show it as **restricted**
 ```
@@ -137,11 +149,14 @@ flow
 - @f3 (end) Record a liability
 --- @back
 # One is revenue, and three have to wait
+[left 70]
 table The check | What's missing | What it is
 - @b1 Sales tax, November | Nothing | @b1 **Revenue**
 - @b2 Property tax, next year | Only time | @b2 Deferred inflow
 - @b3 Training advance | The spending | @b3 Liability
 - @b4 State aid, next year | Only time | @b4 Deferred inflow
+[right]
+image government 1:1 w=360
 ```
 
 So what do you do with cash that comes too early? [f1] First, see if it has met its own rule. If it has, it's revenue. [f2] If it hasn't, ask what you're waiting for. If you only need time to pass, it's a deferred inflow. [f3] If somebody still has to do something, it's a liability. [back] Let's go back to the four checks. [b1] The shoppers bought those things in November, so the sales tax is revenue. [b2] The homeowner's check only has to wait for January, so it's a deferred inflow. [b3] The training advance has to be earned, so it's a liability. [b4] And the state aid is waiting for next year, and nothing else. That's a deferred inflow.

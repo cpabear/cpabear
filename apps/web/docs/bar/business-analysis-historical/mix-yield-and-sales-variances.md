@@ -5,6 +5,8 @@ description: "Materials mix and yield variances, and sales price, volume, mix, a
 
 # Mix, Yield, and Sales Variances
 
+<Picture name="shopkeeper" />
+
 [Variance Analysis](./variance-analysis.md) split the static budget variance into a sales volume variance and a flexible budget variance, and broke the cost side down into price and quantity variances for materials, labor, and overhead. This chapter carries the analysis one step further on each side and then puts the variances to work. On the cost side, when a product blends inputs that can substitute for one another, the quantity variance splits into a mix variance and a yield variance. On the revenue side, sales variances explain why revenue or contribution margin missed the budget: the prices charged, the number of units sold, and, for a company with several products, the mix of products sold. These are the variances that tell a manager whether a price cut paid off, or why a sales team that hit its unit target still left profit short.
 
 The BAR blueprint tests this in Area I, Group A, Topic 3, with two tasks at the **Analysis** skill level: "Derive the appropriate variance analysis method to measure the key cost drivers by analyzing business scenarios," and "Interpret sales results by performing price, volume and mix analysis." Analysis means you will be given a business scenario and asked not just to compute a variance, but to choose the one that answers the question and to say what it means.
@@ -14,6 +16,8 @@ The chapter starts with materials mix and yield variances and the same split for
 ---
 
 ## Materials Mix and Yield Variances {/* #materials-mix-and-yield-variances */}
+
+<Picture name="factory" />
 
 When a product blends inputs that can substitute for one another, such as grains in a cereal, chemicals in a compound, or senior and junior staff on an engagement, the materials quantity variance can be split further. The **mix variance** measures the cost of using the inputs in a different proportion than the standard recipe. The **yield variance** measures the cost of using more or less total input than the standard allows for the output achieved. The blueprint does not name these variances, and they appear less often than the basic ones, so learn the idea and one example.
 
@@ -36,6 +40,42 @@ $$
 The yield variance is (10,500 - 10,000) × \$4.00 = **\$2,000 U**. Together they equal the materials quantity variance of **\$625 F**: oats (6,825 - 6,000) × \$2 = \$1,650 U, and honey (3,675 - 4,000) × \$7 = \$2,275 F.
 
 Sun Bear saved \$2,625 by using less honey than the recipe calls for, but it took 500 more pounds of input to make the same granola, which cost \$2,000. The net saving is \$625, before asking whether customers notice the difference. The same split works for labor: a labor mix variance for staffing a job with more senior workers than planned, and a labor yield variance for the total hours.
+
+```drawing
+# A cheaper oat-heavy mix saved $2,625, but 500 extra input pounds cost $2,000
+text: Three-column materials mix and yield variance diagram for Sun Bear Foods making 8,000 pounds of granola. Column 1 is actual input at actual mix and standard prices: 6,825 lbs oats ($2) plus 3,675 lbs honey ($7) = $39,375 (10,500 lbs in a 65% / 35% mix). Column 2 is actual total input (10,500 lbs) at standard 60% / 40% mix and standard prices: 6,300 lbs oats plus 4,200 lbs honey = $42,000 (10,500 x $4.00 weighted-average standard price). Column 3 is standard input allowed for 8,000 lbs output (80% yield = 10,000 lbs) at standard mix and prices = $40,000. Comparing Column 1 to Column 2 gives the $2,625 favorable mix variance; comparing Column 2 to Column 3 gives the $2,000 unfavorable yield variance; together they equal the $625 favorable materials quantity variance.
+svg h=510
+<rect x="20" y="20" width="490" height="204" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="265" y="64" text-anchor="middle" font-weight="600" class="sm">Actual mix at SP</text>
+<text x="265" y="106" text-anchor="middle" class="ax sm">10,500 lbs (65% / 35%)</text>
+<text x="265" y="148" text-anchor="middle" class="ax sm">6,825 x $2 + 3,675 x $7</text>
+<text x="265" y="200" text-anchor="middle" font-weight="600" class="g">$39,375</text>
+<rect x="595" y="20" width="490" height="204" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="840" y="64" text-anchor="middle" font-weight="600" class="sm">Actual total at std mix</text>
+<text x="840" y="106" text-anchor="middle" class="ax sm">10,500 lbs (60% / 40%)</text>
+<text x="840" y="148" text-anchor="middle" class="ax sm">10,500 lbs x $4.00 avg</text>
+<text x="840" y="200" text-anchor="middle" font-weight="600">$42,000</text>
+<rect x="1170" y="20" width="490" height="204" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1415" y="64" text-anchor="middle" font-weight="600" class="sm">Std allowed (8k output)</text>
+<text x="1415" y="106" text-anchor="middle" class="ax sm">10,000 lbs (80% yield)</text>
+<text x="1415" y="148" text-anchor="middle" class="ax sm">10,000 lbs x $4.00 avg</text>
+<text x="1415" y="200" text-anchor="middle" font-weight="600">$40,000</text>
+<path d="M265 224V280H832V224" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M848 224V280H1415V224" stroke="var(--text)" stroke-width="4" fill="none" />
+<text x="548" y="328" text-anchor="middle" font-weight="600" class="g">Mix variance: $2,625 F</text>
+<text x="548" y="368" text-anchor="middle" class="ax sm">More cheap oats, less $7 honey</text>
+<text x="1132" y="328" text-anchor="middle" font-weight="600">Yield variance: $2,000 U</text>
+<text x="1132" y="368" text-anchor="middle" class="ax sm">+500 extra lbs x $4.00 std avg</text>
+<path d="M548 390V426H1132V390" stroke="var(--green)" stroke-width="4" fill="none" />
+<text x="840" y="480" text-anchor="middle" font-weight="600" class="g">Total Materials Quantity Variance: $625 F ($39,375 vs $40,000)</text>
+[phone]
+table Benchmark (at standard prices) | Lbs | Cost
+- Actual mix (65/35) | 10,500 | $39,375
+- Actual total at std mix (60/40) | 10,500 | $42,000
+- Std allowed (80% yield) | 10,000 | $40,000
+eq Mix **$2,625 F** | + Yield $2,000 U | = **Qty $625 F**
+small Cheaper oat-heavy blend saved $2,625, offset by $2,000 for 500 extra pounds
+```
 
 <MultipleChoice id="MCQ-BAR-00158">
 
@@ -73,6 +113,8 @@ The mix variance compares the actual quantity of each input with what it would h
 
 ### Labor Mix and Yield Variances {/* #labor-mix-and-yield-variances */}
 
+<Picture name="factory-machine" />
+
 The mix and yield split works for any inputs that can substitute for each other, and in service businesses the inputs are often hours of staff at different pay grades. The **labor mix variance** measures the cost of staffing with a different proportion of grades than the standard calls for, and the **labor yield variance** measures the cost of using more or fewer total hours than the output allows. The formulas are the materials formulas, with hours in place of pounds and standard wage rates in place of standard prices, and together the two variances make up the labor efficiency variance.
 
 Kodiak Partners, a tax practice, staffs its returns 40% with senior staff at a standard rate of \$60 an hour and 60% with junior staff at \$30, a weighted-average standard rate of \$42, and allows 10 hours per return. In March it prepared 300 returns using 1,550 senior hours and 1,550 junior hours, 3,100 hours against the 3,000 allowed. At the standard mix, 3,100 hours would have been 1,240 senior and 1,860 junior hours:
@@ -81,6 +123,39 @@ Kodiak Partners, a tax practice, staffs its returns 40% with senior staff at a s
 - **Labor yield variance** = (3,100 - 3,000) × \$42 = **\$4,200 U**
 
 Together they equal the \$13,500 unfavorable labor efficiency variance: senior staff (1,550 - 1,200) × \$60 = \$21,000 U and junior staff (1,550 - 1,800) × \$30 = \$7,500 F. Leaning on senior staff cost \$9,300, and it did not save time: the returns still took 100 hours more than standard. Paying more or less than the standard rate per hour is a separate matter, measured by the labor rate variance.
+
+```drawing
+# Heavier senior staffing ($9,300 U) and 100 extra hours ($4,200 U) drove $13,500 U
+text: Labor mix and yield breakdown for Kodiak Partners' 300 tax returns in March. Standard hours allowed are 3,000 hours in a 40% senior ($60/hr) and 60% junior ($30/hr) mix ($42 weighted-average standard rate, $126,000 standard cost). Actual hours were 3,100 split 50% senior (1,550 hrs) and 50% junior (1,550 hrs), costing $139,500 at standard rates. Using 100 extra total hours adds $4,200 U (labor yield variance: 100 x $42), and staffing 310 more senior hours than the standard 40% share of 3,100 hours adds $9,300 U (labor mix variance: $18,600 U senior minus $9,300 F junior), totaling $13,500 U labor efficiency variance.
+[left 46]
+stack max=3100 Standard allowed: 3,000 hrs ($126,000)
+- gray 1200 1,200 ;; Senior (40%)
+- green 1800 1,800 ;; Junior (60%)
+stack max=3100 Actual worked: 3,100 hrs ($139,500 at SR)
+- dark 1550 1,550 ;; Senior (50%)
+- gray 1550 1,550 ;; Junior (50%)
+small Weighted-avg standard rate = 40% x $60 + 60% x $30 = $42/hr
+[right]
+cap Labor efficiency walk ($13,500 U total)
+bridge h=370 $ min=120000
+- (start) Std cost // (3,000 h) | 126,000
+- gray Yield (U) // +100 hrs | +4,200
+- dark Mix (U) // more Sr. | +9,300
+- (total) Actual hrs // at SR | 139,500
+small Mix: (1,550 - 1,240) x $60 + (1,550 - 1,860) x $30 = $9,300 U
+[phone]
+stack max=3100 Standard (3,000 hrs): 40% Sr / 60% Jr
+- gray 1200 1,200 Sr
+- green 1800 1,800 Jr
+stack max=3100 Actual (3,100 hrs): 50% Sr / 50% Jr
+- dark 1550 1,550 Sr
+- gray 1550 1,550 Jr
+bridge h=360 $ min=120000
+- (start) Std cost | 126,000
+- gray Yield U | +4,200
+- dark Mix U | +9,300
+- (total) Act at SR | 139,500
+```
 
 <MultipleChoice id="MCQ-BAR-00160">
 
@@ -102,6 +177,8 @@ The mix variance compares each grade's actual hours with its share of the actual
 ---
 
 ## Sales Variances: Price, Volume, Mix, and Quantity {/* #sales-variances-price-volume-mix-and-quantity */}
+
+<Picture name="budget-blueprint-desk" />
 
 When revenue or contribution margin differs from the budget, management wants to know **why**. Sales variances split the difference into three drivers: the prices charged, the number of units sold, and the mix of products sold. The flexible budget comparison in [Variance Analysis](./variance-analysis.md#worked-example-polar-inc) has already isolated the first two for Polar Inc.: an \$18,000 favorable sales price variance and a \$20,000 unfavorable sales volume variance.
 
@@ -126,6 +203,8 @@ $$
 $$
 \text{Sales Quantity Variance} = (\text{Total Actual Units} - \text{Total Budgeted Units}) \times \text{Budgeted Mix \%} \times \text{Budgeted CM per Unit}
 $$
+
+<Picture name="workshop" />
 
 In all of these, a positive result is favorable. Some questions measure the volume variance in revenue terms, multiplying by the budgeted price instead of the budgeted CM. Read the requirement to see which one is asked for. When industry data is available, the quantity variance can be split once more, into a **market size variance** (the whole market grew or shrank) and a **market share variance** (the company won or lost share of it).
 
@@ -165,9 +244,45 @@ The budgeted mix was 60% Alpha and 40% Beta. The actual mix was 50% of each.
 | **Quantity:** (11,000 - 10,000) × budget % × budgeted CM | 1,000 × 60% × \$16 = \$9,600 F | 1,000 × 40% × \$30 = \$12,000 F | \$21,600 F |
 | **Volume (mix + quantity):** (actual - budgeted units) × budgeted CM | (5,500 - 6,000) × \$16 = \$8,000 U | (5,500 - 4,000) × \$30 = \$45,000 F | \$37,000 F |
 
+<Picture name="conveyor" />
+
 To check the result, budgeted CM was (6,000 × \$16) + (4,000 × \$30) = \$216,000. Actual CM was 5,500 × (\$42 - \$24) + 5,500 × (\$58 - \$30) = \$99,000 + \$154,000 = \$253,000, where \$24 and \$30 are the budgeted variable costs. The \$37,000 increase equals the price variance (\$0) plus the volume variance (\$37,000). A shortcut confirms the quantity variance: the budgeted average CM was \$216,000 ÷ 10,000 = \$21.60 per unit, and 1,000 extra units × \$21.60 = \$21,600.
 
 The story is now clear. The price changes canceled out. Bear Co. sold 1,000 more units than planned, worth \$21,600, and it shifted its sales toward Beta, the product with the higher margin, worth another \$15,400.
+
+```drawing
+# Volume (+$21,600) and a richer Beta mix (+$15,400) lifted contribution margin
+text: Bear Co.'s multi-product sales variance walk from $216,000 budgeted contribution margin to $253,000 actual contribution margin (+$37,000 favorable). Selling 1,000 more units than budgeted at the $21.60 weighted-average budgeted CM adds $21,600 favorable (sales quantity variance). Shifting the sales mix from 60% Alpha / 40% Beta to 50% Alpha / 50% Beta toward higher-margin Beta ($30 vs. $16) adds $15,400 favorable (sales mix variance). Price variances canceled to $0 ($11,000 F on Alpha offset by $11,000 U on Beta).
+[left 56]
+cap Contribution margin walk ($216k to $253k)
+bridge h=380 $ min=190000
+- (start) Budget // CM | 216,000
+- green Quantity // (F) | +21,600
+- green Mix // (F) | +15,400
+- (total) Actual // CM | 253,000
+small Price variances net to $0: Alpha +$11,000 F (+$2 x 5.5k) and Beta -$11,000 U (-$2 x 5.5k)
+[right]
+stack max=100 Budgeted mix (10,000 units)
+- gray 60 60% Alpha ;; ($16 CM)
+- dark 40 40% Beta ;; ($30 CM)
+stack max=100 Actual mix (11,000 units)
+- gray 50 50% Alpha ;; (5,500 u)
+- green 50 50% Beta ;; (5,500 u)
+small Mix shifted +10 pp toward Beta ($30 vs $16 CM)
+[phone]
+bridge h=360 $ min=190000
+- (start) Budget | 216,000
+- green Qty (F) | +21,600
+- green Mix (F) | +15,400
+- (total) Actual | 253,000
+stack max=100 Budget mix: 60% Alpha / 40% Beta
+- gray 60 60% Alpha
+- dark 40 40% Beta
+stack max=100 Actual mix: 50% Alpha / 50% Beta
+- gray 50 50% Alpha
+- green 50 50% Beta
+small Price variances canceled out (+$11k Alpha, -$11k Beta)
+```
 
 :::tip[Exam Tip]
 
@@ -225,6 +340,8 @@ The sales quantity variance is (total actual units - total budgeted units) × bu
 
 ### Market Size and Market Share Variances {/* #market-size-and-market-share-variances */}
 
+<Picture name="mixers" />
+
 The sales quantity variance says that a company sold more or fewer units than planned, but not why. When industry data is available, it splits into a **market size variance**, the effect of the whole market growing or shrinking, and a **market share variance**, the effect of winning or losing a share of it. The first is largely outside management's control; the second measures how the company did against its competitors.
 
 $$
@@ -238,6 +355,39 @@ $$
 The budgeted average CM per unit is the one used for the quantity variance, weighted by the budgeted mix, so the two variances add up to the sales quantity variance. As with the other sales variances, a positive result is favorable.
 
 Suppose Bear Co.'s budget of 10,000 units assumed a 10% share of a 100,000-unit market. The market actually grew to 120,000 units, and Bear's 11,000 units were a share of about 9.2%. At Bear's budgeted average CM of \$21.60, the market size variance is (120,000 - 100,000) × 10% × \$21.60 = **\$43,200 F**, and the market share variance is (11,000 - 12,000) × \$21.60 = **\$21,600 U**, since a 10% share of the actual market would have been 12,000 units. Together they equal the \$21,600 favorable quantity variance. The story changes: Bear's extra sales came from a growing market, and it actually lost ground to its competitors.
+
+```drawing
+# Bear Co.'s market grew (+$43,200 F), masking a loss of market share (-$21,600 U)
+text: Three-level variance decomposition tree of Bear Co.'s $37,000 favorable sales volume variance. Level 1 is Sales Volume Variance of $37,000 F (11,000 actual units vs. 10,000 budgeted). Level 2 splits it into Sales Mix Variance of $15,400 F (more higher-margin Beta) and Sales Quantity Variance of $21,600 F (+1,000 units at $21.60 budgeted average CM). Level 3 splits Sales Quantity into Market Size Variance of $43,200 F (industry grew from 100,000 to 120,000 units; +2,000 units at 10% budgeted share x $21.60) and Market Share Variance of $21,600 U (Bear's share fell from 10.0% to 9.2%; 11,000 actual vs. 12,000 expected = -1,000 units x $21.60).
+svg h=480
+<rect x="460" y="16" width="760" height="106" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="840" y="60" text-anchor="middle" font-weight="600" class="sm">Sales Volume Variance</text>
+<text x="840" y="100" text-anchor="middle" class="g sm">$37,000 F (11,000 actual vs 10,000 budget)</text>
+<path d="M840 122V156M340 156H1220M340 156V184M1220 156V184" stroke="var(--text)" stroke-width="3" fill="none" />
+<rect x="60" y="186" width="560" height="114" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="340" y="234" text-anchor="middle" font-weight="600" class="sm">Sales Mix Variance</text>
+<text x="340" y="276" text-anchor="middle" class="g sm">$15,400 F (shift to 50% Beta)</text>
+<rect x="940" y="186" width="560" height="114" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1220" y="234" text-anchor="middle" font-weight="600" class="sm">Sales Quantity Variance</text>
+<text x="1220" y="276" text-anchor="middle" class="g sm">$21,600 F (+1,000 u x $21.60)</text>
+<path d="M1220 300V332M880 332H1410M880 332V358M1410 332V358" stroke="var(--text)" stroke-width="3" fill="none" />
+<rect x="635" y="360" width="490" height="108" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="880" y="404" text-anchor="middle" font-weight="600" class="sm">Market Size: $43,200 F</text>
+<text x="880" y="444" text-anchor="middle" class="g sm">+20k mkt x 10% x $21.60</text>
+<rect x="1160" y="360" width="500" height="108" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1410" y="404" text-anchor="middle" font-weight="600" class="sm">Market Share: $21,600 U</text>
+<text x="1410" y="444" text-anchor="middle" class="ax sm">-1k u x $21.60 (9.2% share)</text>
+<text x="320" y="408" text-anchor="middle" class="ax sm">10% of 120k actual market = 12,000 u</text>
+<text x="320" y="448" text-anchor="middle" class="ax sm">Bear sold 11,000 u (lost 1,000 to rivals)</text>
+[phone]
+table Sales volume breakdown | Units | CM impact
+- Market size (100k to 120k) | +2,000 | $43,200 F
+- Market share (10% to 9.2%) | -1,000 | $21,600 U
+- (total) Sales quantity | +1,000 | $21,600 F
+- Sales mix (shift to Beta) | 0 | $15,400 F
+- (double) Sales volume | +1,000 | $37,000 F
+small All volume branches use budgeted average CM ($21.60/unit)
+```
 
 <MultipleChoice id="MCQ-BAR-00164">
 
@@ -275,6 +425,8 @@ The market size variance is (300,000 - 250,000) × 12% × \$20 = \$120,000 favor
 
 ### Judging a Price Cut {/* #judging-a-price-cut */}
 
+<Picture name="bamboo-saw" />
+
 A price change moves two variances at once, so they have to be read together. A price cut produces an unfavorable sales price variance on every unit sold, and, if it works, a favorable sales volume variance on the extra units it wins. Revenue alone cannot say which is larger, because each extra unit also carries its variable cost.
 
 Suppose Moon Bear Outdoors budgeted to sell 10,000 sleeping bags at \$60, with a variable cost of \$36, for a budgeted contribution margin of \$24 a bag. To win a new big-box customer, the sales manager cut the price to \$55, and Moon Bear sold 13,000 bags at the budgeted variable cost. The sales manager points to revenue of \$715,000, up 19% from the \$600,000 budgeted. Did the price cut pay off?
@@ -287,7 +439,39 @@ The question is whether the volume the cut won was worth the margin it gave up, 
 | Sales volume | (13,000 - 10,000) × \$24 | \$72,000 F |
 | **Net effect on contribution margin** | | **\$7,000 F** |
 
+<Picture name="warehouse" />
+
 Contribution margin rose from \$240,000 to 13,000 × \$19 = \$247,000, so the cut paid off, but by \$7,000, nothing like the \$115,000 increase in revenue. Revenue overstates the gain because each extra bag carries its \$36 variable cost, and every bag, including the 10,000 Moon Bear expected to sell anyway, now earns \$5 less. Selling about 370 fewer bags, or taking on more than \$7,000 of new fixed costs to serve the customer, such as added warehouse space, would have turned the result unfavorable. The price variance alone would have condemned the decision, and revenue alone would have overpraised it; only the two variances together answer the question.
+
+```drawing
+# Revenue jumped $115,000, but contribution margin rose only $7,000
+text: Side-by-side comparison of Moon Bear Outdoors' price cut from $60 to $55 per sleeping bag (boosting volume from 10,000 to 13,000 bags at $36 variable cost). On the left, revenue climbs $115,000 from $600,000 to $715,000 (+19%). On the right, a waterfall bridge shows contribution margin rising only $7,000, from $240,000 budgeted up $72,000 for the favorable volume variance (3,000 extra bags at $24 budgeted CM) and down $65,000 for the unfavorable price variance ($5 cut across all 13,000 bags), ending at $247,000.
+[left 40]
+cap Revenue (+19%)
+columns h=370 $
+- gray Budget // (10k x $60) | 600,000
+- dark Actual // (13k x $55) | 715,000
+small Revenue jumped +$115,000, ignoring $36/bag variable cost
+[right]
+cap Contribution margin walk (+$7,000 net)
+bridge h=370 $ min=200000
+- (start) Budget // CM | 240,000
+- green Volume // (F) | +72,000
+- dark Price // (U) | -65,000
+- (total) Actual // CM | 247,000
+small Volume +$72k (3k x $24) minus price -$65k (13k x $5) = +$7k
+[phone]
+cap Contribution margin walk (+$7,000 net)
+bridge h=360 $ min=200000
+- (start) Budget | 240,000
+- green Vol (F) | +72,000
+- dark Price (U) | -65,000
+- (total) Actual | 247,000
+table Metric | Budget | Actual
+- Revenue | $600,000 | $715,000
+- Contribution margin | $240,000 | $247,000
+small Revenue rose $115,000, but variable costs and the $5 cut left only +$7,000 profit
+```
 
 <MultipleChoice id="MCQ-BAR-00166">
 
@@ -348,6 +532,8 @@ A variance is charged to the manager who could have influenced it, which is not 
 
 ### Interrelated Variances {/* #interrelated-variances */}
 
+<Picture name="tool-cabinet" />
+
 Variances often have one cause that shows up in several places. Panda's labor variances in [Variance Analysis](./variance-analysis.md#direct-labor-variances) are a small example. The \$525 favorable rate variance suggests a crew paid less than standard, perhaps a less experienced one. The same crew took 50 hours longer than standard, which cost \$900 of labor efficiency and, because overhead is applied on labor hours, \$400 of variable overhead efficiency. Judged together, the cheaper crew cost Panda \$775 (\$900 + \$400 - \$525).
 
 The classic chain starts in purchasing. Cheap, lower-grade materials produce a favorable price variance, then an unfavorable quantity variance as more material is scrapped, and an unfavorable labor efficiency variance as workers struggle with it or rework it. A purchasing manager judged only on the price variance is rewarded for a decision that cost the company money. Evaluate linked variances together, and judge the decision that caused them.
@@ -397,6 +583,8 @@ Favorable is an arithmetic label: it says actual cost was below standard or budg
 </MultipleChoice>
 
 ### When to Investigate {/* #when-to-investigate */}
+
+<Picture name="overtime" />
 
 Investigating every variance costs more than it saves, so managers use **management by exception**. A variance is worth investigating when it is material (beyond a threshold set both as a percentage of the standard and as a dollar amount), when it recurs or trends in one direction even if each month is small, when it is controllable so that the investigation can lead to action, and when the likely benefit of correcting the cause exceeds the cost of investigating. Some companies set statistical control limits from a variance's normal fluctuation and investigate only what falls outside them. Large favorable variances deserve a look too: they may reveal a standard that is out of date, or a saving that other departments could copy.
 
@@ -448,6 +636,8 @@ An investigation is worthwhile when p × net saving > cost of investigating. The
 
 ## Choosing the Right Variance: Scenario Cases {/* #choosing-the-right-variance-scenario-cases */}
 
+<Picture name="ledger" />
+
 The Analysis task asks you to work backward from a business question to the variance that answers it. Name the cost driver the question is about, then choose the variance that isolates that driver and holds everything else at standard or budget.
 
 | The question is about | Use |
@@ -481,6 +671,8 @@ Name the cost driver the question is about, then choose the variance that isolat
 ### Case 1: A Supplier Raises Its Price {/* #case-1-a-supplier-raises-its-price */}
 
 **Grizzly Inc.** makes steel shelving and sets a standard price of \$2.40 per pound of steel. In March its main supplier raised the price to \$2.55. Grizzly bought 40,000 lbs and used 38,000 lbs, and the standard quantity allowed for March output was 37,500 lbs. The controller asks how much the price increase cost Grizzly this month, and whether the production manager should answer for it.
+
+<Picture name="shifts" />
 
 The question is about the price paid, so the answer is the materials price variance, measured at purchase because that is when the higher price was paid: 40,000 × (\$2.55 - \$2.40) = **\$6,000 U**. It belongs to purchasing, or, if the increase is market-wide and lasting, to the standard itself, which should be updated. The production manager answers only for the quantity variance, (38,000 - 37,500) × \$2.40 = **\$1,200 U**, which is priced at standard so that the supplier's increase cannot leak into it. If the controller wanted only the price effect on the steel used, the variance at use would be 38,000 × \$0.15 = \$5,700 U.
 
@@ -537,6 +729,8 @@ Split the crew's effect into the variances it caused. The 2,000 units allow 3,00
 
 **Kodiak Inc.** budgets fixed manufacturing overhead of \$240,000 a quarter and applies it at \$20 per machine hour, based on a denominator of 12,000 machine hours. In the third quarter demand fell. The output Kodiak made allowed 10,500 standard machine hours, and actual fixed overhead was \$241,500. Kodiak applied 10,500 × \$20 = \$210,000, leaving \$31,500 of fixed overhead underapplied. The CFO asks whether the plant manager overspent.
 
+<Picture name="three-workers" />
+
 Split the underapplied amount into its two drivers:
 
 - **Fixed overhead spending variance** = \$241,500 - \$240,000 = **\$1,500 U**. This is everything the plant manager overspent, less than 1% of the budget.
@@ -572,6 +766,8 @@ Total units are on budget, so the sales quantity variance is zero. The question 
 | Standard | (87% - 80%) × 10,000 × \$20 | \$14,000 F |
 | Deluxe | (13% - 20%) × 10,000 × \$50 | \$35,000 U |
 | **Total** | | **\$21,000 U** |
+
+<Picture name="bike-line" />
 
 The whole \$21,000 shortfall is mix. The budgeted mix earned an average contribution margin of \$26 per cooler, and the actual mix earned \$23.90. A unit target rewarded the sales team for selling whichever cooler was easier to sell. A target set in contribution margin, or a separate target for Deluxe coolers, would tie the team to profit.
 

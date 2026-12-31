@@ -11,11 +11,14 @@ links: This simulation, more like it, and the chapter
 
 ```screen
 # The same flag, and two different answers
+[left 70]
 table | Ardent | Belmont
 - @a Recorded | December 18 | December 27
 - @b Invoiced? | Yes | Yes
 - @c Shipped by year-end? | No | No
 - (total) @d Year 2 revenue | @d1! $240,000 | @d2! $0
+[right]
+image contract 1:1 w=360
 ```
 
 Look at two sales at Northgate Industrial Supply. [a] Both of them were recorded in December. [b] Both customers got an invoice. [c] And nobody can find a shipping record for either one, so a computer flagged them both. You might guess that both are mistakes. [d] But one is fine just the way it is, [d1] all $240,000 of it. [d2] And the other shouldn't be there at all. The data can't tell you which is which. You have to open the contract. [title] We'll do that five times in this simulation, and at the end, we'll see how much of Northgate's great quarter is left.
@@ -45,17 +48,23 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 
 ```screen
 # The answers are in the last exhibit
+[left 68]
 table left Exhibit | What it's for
 - @p1 Revenue dashboard | Shows that something is wrong
 - @p2 Exceptions report | Names five sales, and why
 - (hl@p3+0.6) @p3 Contract file notes | Tells you what each deal says
+[right]
+image dashboard-inspector 1:1 w=380
 --- @dash
 # The fourth quarter grew without new orders
+[left 70]
 table | Quarter 3 | Quarter 4
 - @q1 Revenue, in thousands | $5,100 | $6,480
 - @q2 Orders received | 398 | 405
 - @q3 Days sales outstanding | 40 | 53
 text @cred Credit checks: all five customers **approved**
+[right]
+image signing 1:1 w=360
 ```
 
 Start with what each exhibit is for. [p1] The dashboard shows you that something is wrong. [p2] The exceptions report gives you five sales, and the test that caught each one. [p3] And the contract notes tell you what was agreed. That's where the answers are, so most of your time goes there. [dash] Take one quick look at the dashboard. [q1] Revenue is up 27% on the third quarter. [q2] Orders hardly moved, [q3] and it's taking 13 days longer to collect. You've seen that pattern in the last video. One more thing, at the bottom of the notes. [cred] Northgate checked the credit of all five customers, and approved them. So there's one conclusion that you can cross off now, the one that says collection isn't probable.
@@ -71,6 +80,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image packages 1:1 w=290
 ```
 
 Now try it on your own first. You'll remember it much better. [go] Open it from the link below. [time] Give yourself about 15 minutes, [no] and fill in every cell before you look at the correct answers. For each sale, ask who had control on December 31. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -81,11 +91,14 @@ Now try it on your own first. You'll remember it much better. [go] Open it from 
 strip 1
 strip done 1 @res $240,000
 # Ardent's pumps never left, but they were sold
+[left 68]
 table To record a sale before it ships | Ardent
 - @c1 The customer has a good reason | @c1a Yes
 - @c2 The goods are set apart | @c2a Yes
 - @c3 They're ready to go | @c3a Yes
 - @c4 The seller can't use them | @c4a Yes
+[right]
+image delivery-truck 1:1 w=380
 ```
 
 Welcome back. The first one is Ardent. It bought 400 pumps, and they're still in Northgate's warehouse. Northgate sent the bill, but it's holding the goods. That's called bill-and-hold, and you met it in FAR. The seller can record the sale before it ships, but only if four things are true. [c1] The customer needs a good reason to wait. [c1a] Ardent asked for this in a letter, because its new distribution center opens in March. [c2] The goods have to be set apart. [c2a] These have Ardent's name on them, in their own locked bay. [c3] They have to be ready to go, [c3a] and they were finished on December 15. [c4] And the seller can't use them, or give them to somebody else. [c4a] The contract says so. That's four out of four. So this sale was recorded correctly, [res] and the answer is the full $240,000. Did the January payment date bother you? It doesn't matter here. Control passed in December.
@@ -96,10 +109,13 @@ Welcome back. The first one is Ardent. It bought 400 pumps, and they're still in
 strip 2
 strip done 2 @res $0
 # Belmont's valves were never really Belmont's
+[left 70]
 table | Ardent | Belmont
 - @b1 A good reason to wait | Yes | @b1a Yes
 - @b2 Set apart | Yes | @b2a No
 - (hl@b4a+0.5) @b4 Kept from other customers | Yes | @b4a No
+[right]
+image graded-vesting-stairs 1:1 w=360
 ```
 
 Belmont looks just the same at first. [b1] It asked for a later delivery too, [b1a] because its plant isn't finished. [b2] But look at where the valves are. [b2a] They're in the general warehouse, with everything else. [b4] And the note says that when stock runs short, [b4a] the manager gives them to other customers, and puts new ones back later. So on December 31, Northgate could do whatever it wanted with them. Belmont didn't control anything. The conclusion is that the bill-and-hold criteria aren't met, and the revenue comes on delivery, in February of Year 3. [res] So for Year 2, you type a zero.
@@ -137,6 +153,7 @@ doc Contract with Delancey
 list
 - @v1 December 22 ;; Shipped
 - @v2 January 14 ;; Accepted, in Year 3
+image store 1:1 w=310
 ```
 
 The fourth is a packaging line for Delancey. [v1] It shipped on December 22. But there's an acceptance clause, so ask the question from 8.2. Could the seller have run the test before it shipped? [u1] The line has to run at 1,200 packages an hour, [u2] for five days in a row, [u3] in Delancey's own plant. Northgate can't do that at home, so the acceptance isn't a formality. Delancey gets control when it says yes, [v2] and that was January 14 of Year 3. [res] So this one is a zero, too. Did you think about recording it over time? [u4] It's a standard model, and Northgate can't collect anything before the customer accepts it. So no.
@@ -152,10 +169,13 @@ table What the license is for | The customer gets | Revenue
 - @n2 Finished software, or a film | @n2b A right to use | @n2a When the license begins
 --- @name
 # Everton has had the name for three months
+[left 64]
 blocks 36 ;; October, Year 2 | September, Year 5
 - @m green 3
 eq @e $360,000 × 3/36 | @e1 **= $30,000**
 note @l The other $330,000 is a contract liability ;; Even though the fee is nonrefundable
+[right]
+image shop 1:1 w=400
 ```
 
 The last one is a license. Everton paid $360,000 to put Northgate's name on its own tools for three years. There are two kinds of license. [n1] A name or a logo is worth something only as long as the owner keeps it in good shape. Northgate keeps advertising it, so Everton has [n1b] a right to access. [n1a] The revenue is spread over the license period. [n2] Now, finished software is different, and so is a film. They work without any more help from the owner, so [n2b] that's a right to use, [n2a] and the revenue usually comes at the start. [name] This is a name. [m] By December 31, three of the 36 months have gone by. [e] So take three thirty-sixths of $360,000, [e1] and that's $30,000. [l] The other $330,000 is a contract liability. The note also says that the fee is nonrefundable. That's there to tempt you. Northgate gets to keep the cash, but it hasn't earned it yet.
@@ -173,11 +193,14 @@ table tight | On the books | Year 2 revenue
 - (total) @t6 Total | $1,250,000 | $330,000
 --- @back
 # The great quarter was a normal one
+[left 68]
 columns h=430 $ max=6900
 - @w1 gray Quarter 3 | 5,100
 - @w2 gray Quarter 4, on the books | 6,480
 - @w3 green Quarter 4, corrected | 5,560
 small Revenue in thousands
+[right]
+image option-shares 1:1 w=380
 ```
 
 Here are all five. [t1] Ardent stays. [t2] Belmont goes out, [t3] Coastal keeps $60,000, [t4] Delancey goes out, [t5] and Everton keeps $30,000. [t6] Northgate had recorded $1,250,000, and only $330,000 of it belongs in Year 2. That's $920,000 too much. The simulation doesn't ask for this, but look at what it does to the dashboard. [back] [w1] The third quarter was about $5.1 million. [w2] The fourth looked like 6.5, and that was 27% more. [w3] Take out the $920,000, and it's less than 5.6. So the quarter grew by 9%. That's much closer to what the orders told us.

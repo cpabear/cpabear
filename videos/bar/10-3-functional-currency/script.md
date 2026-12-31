@@ -22,11 +22,14 @@ Kodiak {Kft.|K F T} makes bike frames in Budapest. [books] Its accountant keeps 
 
 ```screen
 # Each currency has a name
+[left 70]
 table | It is the currency of | For Kodiak
 - @n1 Local | Its books | Forint
 - (hl@key) @n2 Functional | Its business | Euro
 - @n3 Reporting | The parent's statements | Dollar
 note @same Usually, local and functional are the same ;; A shop in Paris keeps its books in euros, and lives on euros
+[right]
+image currency-option-floor 1:1 w=360
 ```
 
 In FAR, one sale or one purchase was in a foreign currency. Here, it's a whole company. So start with the names. [n1] The local currency is the one the books are kept in. Forints. [n2] The functional currency is the one the business runs on. It's the currency that the subsidiary mainly earns, and mainly spends. For Kodiak, that's the euro. [n3] And the reporting currency is the one in the parent's consolidated statements. For a U.S. parent, that's the dollar. [same] Most of the time, the first two are the same. A shop in Paris keeps its books in euros, and lives on euros. [key] But everything you do next depends on the middle one, so that's the one to look for.
@@ -52,7 +55,7 @@ How do you find it? There are six signs, and they all ask the same thing. Does t
 ```screen
 # No single sign decides it
 [left 46]
-image frame-shop 4:3 ;; A small bike frame workshop in Budapest, with a worker loading finished frames onto a truck that has a road map of Germany on its side
+image old-bike-factory 1:1 w=440
 [right]
 table Kodiak's signs point to
 - @m1 Customers | Euro
@@ -108,9 +111,12 @@ table tight Prices, year by year
 - (total) @p4 Over three years | @p4 Up 103%
 --- @do
 # About 100% over three years changes the rule
+[left 64]
 note @do Remeasure it as if its functional currency were the dollar ;; Whatever the six signs say
 note @real MercadoLibre did this on July 1, 2018 ;; Its Argentine subsidiaries went from the peso to the dollar
 small @real Source: MercadoLibre, Form 10-Q, September 30, 2018
+[right]
+image forecast-hedge-shield 1:1 w=400
 ```
 
 There's one case where the six signs don't matter. Say that a subsidiary buys a building for 5 million of its local currency, [b1] when that's worth $1 million. Then prices there go wild, and the currency drops from 20 cents to 5. [b2] Translate the building at today's rate, and it's $250,000. It's the same building. It didn't shrink. The currency did. So there's a rule for a highly inflationary economy. That's one where prices go up by about 100% or more over three years. And you compound it. [p1] Up 25%, [p2] up 25% again, [p3] then up 30%. Add those, and you get 80. [p4] But multiply them, and prices have more than doubled. [do] Then you stop using the local currency. You remeasure, as if the functional currency were the parent's reporting currency. For us, that's the dollar. So the gain or loss goes to net income. [real] MercadoLibre did this in 2018, when Argentina crossed the line. From July 1, its subsidiaries there went from the peso to the dollar.
@@ -119,9 +125,12 @@ There's one case where the six signs don't matter. Say that a subsidiary buys a 
 
 ```screen
 # A new functional currency starts today
+[left 64]
 note @c1 Only if the facts really change ;; A sales office grows into a business of its own
 note @c2 From that day forward ;; You do not restate earlier years
 note @c3 The old adjustment stays in equity ;; It is not a gain or loss today
+[right]
+image option-shares 1:1 w=400
 ```
 
 Can the functional currency change? [c1] Yes, but only if the facts really change. Say that a small sales office, paid for by the parent, grows into a business of its own. [c2] Then you use the new one from that day on, and you leave the earlier years alone. [c3] What if it goes the other way, and a local business turns into an arm of the parent? The translation adjustment that built up before then stays in equity. Changing the currency isn't a reason to put it in net income.
@@ -147,11 +156,14 @@ Here's one from the book. It's a Canadian subsidiary with a U.S. parent. You jus
 
 ```screen
 # Each choice describes something, but only one is it
+[left 64]
 answers
 - @ok The currency in which it mainly generates and spends cash
 - @x1 The currency in which it keeps its books ;; The local currency
 - @x2 The currency in which Bear Co. presents its consolidated statements ;; The reporting currency
 - @x3 The currency in which most of its borrowings are denominated ;; One sign out of six
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 [ok] It's the one that it mainly earns and spends. That's the business. [x1] The currency of its books is the local currency. For a Canadian company, that's often the same one, but it doesn't have to be. [x2] The currency of the consolidated statements is the reporting currency. [x3] And the currency that it borrows in is just one of the signs. If you picked that, you let one fact decide for you.

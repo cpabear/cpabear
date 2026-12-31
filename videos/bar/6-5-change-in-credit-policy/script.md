@@ -11,7 +11,7 @@ question: MCQ-BAR-00384
 ```screen
 # "Give them 60 days, and we'll sell 10% more"
 [left 48]
-image pitch 4:3 ;; A sales manager happily drawing a line that goes up on a whiteboard, while an accountant beside the board looks at a calculator with one eyebrow raised
+image working-capital-pipes 1:1 w=440
 [right]
 table The plan |
 - @a Time to pay | 60 days, not 30
@@ -39,10 +39,13 @@ First, what is Panda changing? A credit policy has four parts. [s] Standards are
 
 ```screen
 # $3,650,000 of sales leaves $730,000
+[left 66]
 stack max=3650000 New sales
 - @v gray 2920000 $2,920,000 ;; Variable costs, 80%
 - @m green 730000 $730,000 ;; Contribution margin
 note @f Fixed costs do not change ;; So leave them out
+[right]
+image factory 1:1 w=380
 ```
 
 Start with the good news. Panda sells another $3,650,000 of gear. But it has to buy that gear, ship it, and pay a commission on it. [v] That takes 80 cents of every dollar. [m] What's left is the contribution margin, 20%, and that's $730,000. [f] The rent and the salaries don't change, so leave them out. So the most that this plan can add is $730,000. Not 3.6 million. Now everything else has to come out of that.
@@ -80,11 +83,14 @@ svg h=450
 text @big Most of the wait is for sales that Panda ==@big+1 already had==
 --- @x1
 # Then find what that wait costs
+[left 68]
 table What the wait costs |
 - @x1 More receivables | $3,750,000
 - @x2 Panda's cost in them, at 80% | $3,000,000
 - (total) @x3 At 10% a year | $300,000
 note @x4 If a question uses the whole receivable ;; Follow the question
+[right]
+image cash 1:1 w=380
 ```
 
 Here's the one that people miss. When somebody owes you money, you've already paid for the goods, and you're waiting. [now] Today, Panda waits 45 days, and it sells $100,000 a day, so customers owe it $4,500,000. With the plan, they'll take about 75 days. [new] The new sales are this thin strip on top, just $750,000. [old] But look at this. The customers that Panda already has get 60 days, too. They were paying just fine, and now they'll take another 30 days. That's $3,000,000, [big] and it didn't buy a single new sale. [x1] So receivables go up by $3,750,000. [x2] Panda didn't spend all of that. Its cost is 80%, so it has another $3,000,000 tied up. [x3] It wants to earn 10% on its money, so waiting costs $300,000 a year. [x4] If a question puts the rate on the whole receivable, just follow the question.
@@ -93,6 +99,7 @@ Here's the one that people miss. When somebody owes you money, you've already pa
 
 ```screen
 # The plan sells more, and it loses $108,000
+[left 66]
 stack max=838000 What it adds
 - @p1 green 730000 $730,000 ;; Margin
 stack max=838000 What it costs
@@ -100,6 +107,8 @@ stack max=838000 What it costs
 - @p3 dark 300000 $300,000 ;; Waiting
 - @p4 gray 100000 $100,000 ;; Collections
 note @p5 $730,000 - $838,000 = ==@p5+1.5 ($108,000)== ;; @p6 Stop after the bad debts, and it looks like a gain of $292,000
+[right]
+image budget-blueprint-desk 1:1 w=380
 ```
 
 Now put it all together. [p1] It adds $730,000. [p2] Bad debts take $438,000. [p3] Waiting takes $300,000. [p4] And the extra collection work is $100,000. [p5] The costs win, by $108,000. So Panda should say no. [p6] And here's the classic mistake. If you count the margin and the bad debts, and then you stop, it's a gain of $292,000. That number's going to be one of your choices, and it says yes to a bad plan.
@@ -117,14 +126,18 @@ table 1/10, net 30 |
 - @f5 Return | 10%
 [right]
 countdown Does income go up, or down?
+image coins 1:1 w=290
 --- @done
 # This plan adds $15,000, if the estimate is right
+[left 68]
 table 1/10, net 30 | Change in income
 - @w1 Discounts: 1% × 40% × $36,500,000 | ($146,000)
 - @w2 Bad debts: 0.2% × $36,500,000 | 73,000
 - @w3 Less waiting: 10% × $880,000 | 88,000
 - (total) @w4 In all | $15,000
 note @w5 Without the drop in bad debts ;; It loses $58,000
+[right]
+image plan 1:1 w=380
 ```
 
 The sales manager comes back with a new idea. Go the other way. Offer a 1% discount to anybody who pays within 10 days. [f1] Sales stay the same. [f2] Customers with 40% of the sales take it. [f3] Bad debts drop a little, [f4] and because the money comes in sooner, Panda has $880,000 less tied up. [f5] It still wants 10%. So does this one make money? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] The discount costs $146,000. Only 40% of the sales get it, so if you got $365,000, you gave it to everybody. [w2] Bad debts go down by $73,000. [w3] And Panda saves 10% of $880,000, which is $88,000. [w4] It comes out ahead by $15,000. That's close, so ask what it depends on. [w5] If the bad debts don't really go down, it's a loss.

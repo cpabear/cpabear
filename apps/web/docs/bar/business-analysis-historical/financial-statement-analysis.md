@@ -5,6 +5,8 @@ description: "Horizontal, vertical, and ratio analysis, DuPont, and comparing ac
 
 # Financial Statement Analysis
 
+<Picture name="dashboard-inspector" />
+
 Preparing financial statements is only half the job. A CPA is also expected to read them: to see what changed, explain why, and judge what the change means for the entity's performance and risk. The BAR section tests exactly that skill in Area I, Group A, Topic 1 of the blueprint (financial statement analysis). You will compare current results with prior periods and budgets, compute and interpret ratios, trace a transaction through the statements and notes, and use the outputs of data analytics to explain results.
 
 This chapter starts with the two basic ways to arrange the numbers (horizontal and vertical analysis), moves to the main families of ratios and the DuPont model, and then covers budget comparisons, transaction analysis, and the data an analyst needs.
@@ -27,6 +29,36 @@ $$
 \text{Percentage Change} = \frac{\text{Current Period} - \text{Prior Period}}{\text{Prior Period}} \times 100
 $$
 
+Not every big percentage move deserves investigation. Focus on lines that are material in **both** dollars and percent:
+
+```drawing
+# Pick the lines that are big both ways
+text: A four-quadrant materiality chart comparing dollar change vertically against percentage change horizontally. Wages (+$12,000, 6%) is big in dollars only and office supplies (+$2,000, 100%) is big in percent only, while shipping (+$24,000, 60%) and sales and cost of sales (+$200,000 and +$150,000) sit in the top-right quadrant as big both ways.
+slide: bar/1.1/which
+svg h=640
+<path class="gr" d="M330 290H1680M960 0V560" />
+<text x="0" y="110" font-weight="500">Big</text><text x="0" y="154" class="ax">in dollars</text>
+<text x="0" y="410" font-weight="500">Small</text><text x="0" y="454" class="ax">in dollars</text>
+<text x="380" y="620" font-weight="500">Small <tspan class="ax" font-weight="400">in percent</tspan></text>
+<text x="1010" y="620" font-weight="500">Big <tspan class="ax" font-weight="400">in percent</tspan></text>
+<g><circle cx="394" cy="100" r="14" fill="var(--quiet)" /><text x="426" y="113" font-weight="500">Wages</text><text x="426" y="157" class="ax">+$12,000, or 6%</text></g>
+<g><circle cx="1024" cy="400" r="14" fill="var(--quiet)" /><text x="1056" y="413" font-weight="500">Office supplies</text><text x="1056" y="457" class="ax">+$2,000, or 100%</text></g>
+<g><circle cx="1024" cy="60" r="14" fill="var(--green)" /><text x="1056" y="73" font-weight="500">Shipping</text><text x="1056" y="117" class="ax">+$24,000, or 60%</text></g>
+<g><circle cx="1024" cy="196" r="14" fill="var(--green)" /><text x="1056" y="209" font-weight="500">Sales, and their cost</text><text x="1056" y="253" class="ax">+$200,000 and +$150,000</text></g>
+[phone]
+svg h=680
+<path class="gr" d="M0 320H820M410 0V620" />
+<text x="0" y="34" class="sm" font-weight="500">Big in dollars, small %</text>
+<g><circle cx="18" cy="100" r="12" fill="var(--quiet)" /><text x="44" y="112" font-weight="500">Wages</text><text x="44" y="152" class="ax">+$12,000 (6%)</text></g>
+<text x="434" y="34" class="sm" font-weight="500">Big both ways</text>
+<g><circle cx="452" cy="100" r="12" fill="var(--green)" /><text x="478" y="112" font-weight="500">Shipping</text><text x="478" y="152" class="ax">+$24,000 (60%)</text></g>
+<g><circle cx="452" cy="218" r="12" fill="var(--green)" /><text x="478" y="230" font-weight="500">Sales &amp; COGS</text><text x="478" y="270" class="ax">+$200k / +$150k</text></g>
+<text x="0" y="370" class="sm" font-weight="500">Small both ways</text>
+<text x="0" y="426" class="ax">Skip unless unusual</text>
+<text x="434" y="370" class="sm" font-weight="500">Small in dollars, big %</text>
+<g><circle cx="452" cy="436" r="12" fill="var(--quiet)" /><text x="478" y="448" font-weight="500">Office supplies</text><text x="478" y="488" class="ax">+$2,000 (100%)</text></g>
+```
+
 **Example: Bear Co. Revenue Trend**
 
 | Year | Revenue | Dollar Change | % Change |
@@ -34,6 +66,8 @@ $$
 | 20X1 | \$800,000 | N/A | N/A |
 | 20X2 | \$920,000 | \$120,000 | 15.0% |
 | 20X3 | \$1,012,000 | \$92,000 | 10.0% |
+
+<Picture name="swot-compass-board" />
 
 Bear Co.'s revenue grew each year, but the rate of growth slowed from 15% to 10%. The numbers alone cannot say why. An analyst would look for a cause, such as market saturation, pricing pressure, or a deliberate change in strategy.
 
@@ -70,6 +104,8 @@ $$
 $$
 
 With 20X1 as the base, Bear Co.'s revenue indexes are 100.0, 115.0 (\$920,000 ÷ \$800,000), and 126.5 (\$1,012,000 ÷ \$800,000). Indexing every line to the same base shows which items grew faster than others. Bear Co.'s cost of goods sold was \$460,000 in 20X1 and \$607,000 in 20X3, an index of 132.0 against revenue's 126.5. Cost of goods sold grew faster than revenue, so the gross margin fell, from 42.5% to 40.0%.
+
+<Picture name="contract" />
 
 Two cautions. First, a change in an index is measured in points of the base year, not as a percentage of the prior year. Bear Co.'s revenue index rose 11.5 points from 20X2 to 20X3, but revenue grew 10.0% that year (\$92,000 ÷ \$920,000). Only a change from the base year reads directly as a percentage. Second, a base year with a zero or negative amount, such as a net loss, makes the indexes meaningless, so the base year should be a typical one with a positive amount.
 
@@ -139,6 +175,8 @@ Horizontal analysis gives the Year 2 amounts: revenue of \$800,000 × 1.25 = \$1
 
 ## Key Financial Ratios {/* #key-financial-ratios */}
 
+<Picture name="working-capital-pipes" />
+
 A ratio condenses two numbers into one that is easy to compare across periods and entities. The exam groups ratios into four families: **liquidity, profitability, solvency, and activity (efficiency)**.
 
 FAR tests whether you can calculate these ratios, and the FAR chapter on [Financial Ratio Analysis](../../far/specialized-reporting/financial-ratio-analysis.md) covers each one in detail, along with market measures such as earnings per share and the price-earnings ratio. BAR builds on that base. Expect to be asked what a ratio, or a change in it, says about the entity, and what probably caused it.
@@ -168,6 +206,42 @@ $$
 $$
 \text{Cash Ratio} = \frac{60{,}000}{150{,}000} = 0.40
 $$
+
+```drawing
+# Stripping out inventory and prepaids drops Polar below 1.0x coverage
+text: Nested liquidity comparison for Polar Inc. against $150,000 of current liabilities. Total current assets of $240,000 ($60,000 cash, $80,000 receivables, $70,000 inventory, and $30,000 prepaids) clear the $150,000 threshold for a 1.60 current ratio. Removing $100,000 of inventory and prepaids leaves $140,000 of quick assets (cash plus receivables), falling $10,000 short of current liabilities for a 0.93 quick ratio. Cash alone ($60,000) gives a 0.40 cash ratio.
+[left 54]
+stack max=240000 Current ($240k)
+- green 60000 $60k ;; Cash
+- dark 80000 $80k ;; Rec.
+- gray 100000 $100k ;; Inv. & prepaids
+- (mark) 150000 $150k CL
+stack max=240000 Quick ($140k)
+- green 60000 $60k ;; Cash
+- dark 80000 $80k ;; Receivables
+- (mark) 150000
+stack max=240000 Cash ($60k)
+- green 60000 $60k ;; Cash
+- (mark) 150000
+[right]
+cap Liquidity ratios (assets / $150k CL)
+columns h=390
+- gray Current // ratio | 1.60
+- dark Quick // ratio | 0.93
+- green Cash // ratio | 0.40
+small Dashed line = $150,000 current liabilities (1.00 coverage)
+[phone]
+stack max=240000 Current ($240k)
+- green 60000 $60k ;; Cash
+- dark 80000 $80k ;; AR
+- gray 100000 $100k ;; Inv + prep
+- (mark) 150000 $150k CL
+table Liquidity ratio | Numerator | Result
+- Current ratio | $240,000 | 1.60
+- Quick (acid-test) | $140,000 | 0.93
+- Cash ratio | $60,000 | 0.40
+small Inventory ($70k) and prepaids ($30k) explain the drop below 1.00
+```
 
 :::warning
 
@@ -277,6 +351,8 @@ $$
 \text{Times Interest Earned} = \frac{180{,}000}{45{,}000} = 4.0\text{x}
 $$
 
+<Picture name="trend" />
+
 Grizzly earns four dollars of operating income for every dollar of interest. That is a comfortable cushion, but lenders often write a minimum coverage ratio into loan covenants, so the analyst should compare 4.0x with any covenant in the debt agreement.
 
 <MultipleChoice id="MCQ-BAR-00006">
@@ -368,6 +444,8 @@ Average inventory is (\$170,000 + \$230,000) ÷ 2 = \$200,000. Inventory turnove
 
 ### Comparing LIFO and FIFO Companies {/* #comparing-lifo-and-fifo-companies */}
 
+<Picture name="warehouse" />
+
 Ratios built on inventory depend on the cost flow method. When prices are rising, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. Compared with an identical FIFO company, a LIFO company reports higher cost of goods sold, a lower gross margin, and lower inventory, so its inventory turnover looks faster and its current ratio weaker, though nothing about its operations differs.
 
 To compare the two, an analyst restates the LIFO company on a FIFO basis with the **LIFO reserve** it discloses, the excess of inventory at FIFO (or current cost) over inventory at LIFO. FIFO inventory is LIFO inventory plus the reserve. FIFO cost of goods sold is LIFO cost of goods sold minus the year's increase in the reserve (or plus a decrease), and pretax income on a FIFO basis is higher by the same increase.
@@ -382,6 +460,34 @@ Grizzly Inc. uses LIFO. Its inventory was \$460,000 at the start of 20X3 and \$5
 | Inventory turnover: \$2,320,000 ÷ \$580,000 | 4.0 |
 
 On a FIFO basis Grizzly turns its inventory 4.0 times, not 5.0. Comparing its reported 5.0 with a FIFO competitor's turnover would credit Grizzly with an efficiency that comes only from its accounting method.
+
+```drawing
+# Adding the LIFO reserve raises Grizzly's inventory and lowers turnover from 5.0x to 4.0x
+text: Restating Grizzly Inc. from LIFO to FIFO using its LIFO reserve (rising from $60,000 at the start of 20X3 to $140,000 at year-end, an $80,000 increase). Beginning inventory rises from $460,000 to $520,000 and ending inventory rises from $500,000 to $640,000, lifting average inventory from $480,000 to $580,000. Subtracting the $80,000 reserve increase lowers COGS from $2,400,000 to $2,320,000. Together, lower COGS and higher average inventory drop Grizzly's inventory turnover from 5.0 times (LIFO) to 4.0 times (FIFO).
+[left 52]
+stack max=640000 Beginning inventory ($460k LIFO + $60k reserve = $520k FIFO)
+- gray 460000 $460k ;; LIFO inv.
+- green 60000 $60k
+stack max=640000 Ending inventory ($500k LIFO + $140k reserve = $640k FIFO)
+- gray 500000 $500k ;; LIFO inv.
+- green 140000 $140k ;; Reserve
+small Average inventory rises from $480k to $580k; COGS drops $80k ($2,400k to $2,320k)
+[right]
+cap Inventory turnover (times per year)
+columns h=370
+- dark Reported // LIFO | 5.0
+- green Restated // FIFO | 4.0
+small Same operations: FIFO lowers numerator (-$80k) and raises denominator (+$100k)
+[phone]
+stack max=640000 Ending inventory: $500k LIFO + $140k reserve
+- gray 500000 $500k ;; LIFO
+- green 140000 $140k ;; Reserve
+table Restated metric | LIFO | FIFO
+- Avg. inventory | $480,000 | $580,000
+- Cost of goods sold | $2,400,000 | $2,320,000
+- (total) Inventory turnover | 5.0x | 4.0x
+small LIFO reserve grew $80,000 ($60k to $140k), cutting FIFO COGS by $80,000
+```
 
 <MultipleChoice id="MCQ-BAR-00009">
 
@@ -439,6 +545,8 @@ graph LR
     EM --> L["Leverage"]
 ```
 
+<Picture name="capital-mix-scale" />
+
 Revenue and average assets cancel out when the three terms are multiplied, leaving net income over average equity. The equity multiplier is the leverage term: the more of the assets financed with debt, the higher it is. When a question gives the debt-to-equity ratio instead, convert it. Assets equal liabilities plus equity, so the equity multiplier is 1 + debt-to-equity: a company with a debt-to-equity ratio of 0.8 has an equity multiplier of 1.8.
 
 <MultipleChoice id="MCQ-BAR-00011">
@@ -492,7 +600,54 @@ $$
 | Equity Multiplier | 2.00x | 2.00x |
 | **ROE** | **19.2%** | **22.0%** |
 
+<Picture name="scale" />
+
 Kodiak Partners' ROE rose from 19.2% to 22.0%. The improvement came from higher profitability (margin up from 8% to 10%), which more than offset a small decline in asset efficiency (turnover down from 1.20x to 1.10x). Leverage did not change, so the higher ROE does not reflect added financial risk.
+
+```drawing
+# DuPont splits Kodiak's ROE jump into margin, turnover, and unchanged leverage
+text: Branching DuPont decomposition of Kodiak Partners' return on equity rising from 19.2% in 20X2 to 22.0% in 20X3 (+2.8 percentage points). ROE multiplies three drivers: Net Profit Margin rose from 8.0% to 10.0% (the main favorable driver), Asset Turnover dipped from 1.20x to 1.10x (a modest efficiency drag), and the Equity Multiplier stayed flat at 2.00x (no added leverage risk). Beneath Net Profit Margin, the five-component model further splits margin into Tax Burden (Net Income / EBT), Interest Burden (EBT / EBIT), and Operating Margin (EBIT / Revenue).
+svg h=500
+<rect x="460" y="18" width="760" height="110" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="840" y="64" text-anchor="middle" font-weight="600">Return on Equity (ROE)</text>
+<text x="840" y="106" text-anchor="middle" class="g">20X2: 19.2%  to  20X3: 22.0% (+2.8 pp)</text>
+<path d="M840 128V164M280 164H1400M280 164V194M840 164V194M1400 164V194" stroke="var(--text)" stroke-width="3" fill="none" />
+<rect x="40" y="196" width="480" height="132" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="280" y="242" text-anchor="middle" font-weight="600" class="sm">Net Profit Margin</text>
+<text x="280" y="280" text-anchor="middle" class="g sm">8.0% to 10.0% (+2.0 pp)</text>
+<text x="280" y="314" text-anchor="middle" class="ax sm">Driver of higher ROE</text>
+<text x="560" y="274" text-anchor="middle" font-weight="600">x</text>
+<rect x="600" y="196" width="480" height="132" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="840" y="242" text-anchor="middle" font-weight="600" class="sm">Asset Turnover</text>
+<text x="840" y="280" text-anchor="middle" font-weight="500" class="sm">1.20x to 1.10x (-0.10x)</text>
+<text x="840" y="314" text-anchor="middle" class="ax sm">Slight efficiency drag</text>
+<text x="1120" y="274" text-anchor="middle" font-weight="600">x</text>
+<rect x="1160" y="196" width="480" height="132" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1400" y="242" text-anchor="middle" font-weight="600" class="sm">Equity Multiplier</text>
+<text x="1400" y="280" text-anchor="middle" font-weight="500" class="sm">2.00x to 2.00x (flat)</text>
+<text x="1400" y="314" text-anchor="middle" class="ax sm">No extra debt leverage</text>
+<path d="M280 328V364M200 364H1260M200 364V390M730 364V390M1260 364V390" stroke="var(--quiet)" stroke-width="2.5" stroke-dasharray="8 6" fill="none" />
+<rect x="40" y="392" width="320" height="90" rx="10" fill="none" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="200" y="432" text-anchor="middle" font-weight="500" class="sm">Tax burden</text>
+<text x="200" y="468" text-anchor="middle" class="ax sm">Net Income / EBT</text>
+<text x="465" y="446" text-anchor="middle" class="ax">x</text>
+<rect x="570" y="392" width="320" height="90" rx="10" fill="none" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="730" y="432" text-anchor="middle" font-weight="500" class="sm">Interest burden</text>
+<text x="730" y="468" text-anchor="middle" class="ax sm">EBT / EBIT</text>
+<text x="995" y="446" text-anchor="middle" class="ax">x</text>
+<rect x="1100" y="392" width="320" height="90" rx="10" fill="none" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="1260" y="432" text-anchor="middle" font-weight="500" class="sm">Operating margin</text>
+<text x="1260" y="468" text-anchor="middle" class="ax sm">EBIT / Revenue</text>
+<text x="1540" y="448" text-anchor="middle" class="ax sm">5-step split</text>
+[phone]
+eq ROE = Margin | x Turnover | x Multiplier
+table DuPont driver | 20X2 | 20X3
+- Net profit margin | 8.0% | 10.0%
+- Asset turnover | 1.20x | 1.10x
+- Equity multiplier | 2.00x | 2.00x
+- (total) ROE | 19.2% | 22.0%
+small Margin gains (+2.0 pp) drove ROE higher with leverage unchanged at 2.00x
+```
 
 <MultipleChoice id="MCQ-BAR-00012">
 
@@ -586,6 +741,8 @@ $$
 \text{Variance} = \text{Actual Result} - \text{Budgeted Amount}
 $$
 
+<Picture name="budget-blueprint-desk" />
+
 A variance is **favorable** if it increases income (more revenue or less expense) and **unfavorable** if it decreases income. In the table below, favorable variances are shown as positive amounts and unfavorable variances in parentheses, so the column adds to the change in operating income.
 
 **Example: Sloth Security Budget vs. Actual**
@@ -601,6 +758,31 @@ A variance is **favorable** if it increases income (more revenue or less expense
 Sloth Security beat its operating income budget by \$12,000. Revenue came in \$25,000 over plan because of a new corporate client signed in the third quarter. Labor ran \$15,000 over budget because of the overtime needed to serve that client. The two variances are linked, so management should judge them together: the new client added \$10,000 of income after its labor cost.
 
 A good variance explanation always gives both the direction of the change and a plausible cause. "Revenue went up" is not an explanation; "revenue went up because of a new client" is. Focus on variances that are **material** in both dollar and percentage terms. A \$500 variance on a \$2,000,000 line item rarely deserves a paragraph.
+
+```drawing
+# Sloth Security's new client drove a $12,000 favorable operating income variance
+text: Waterfall bridge walking Sloth Security's operating income from the $122,000 budget to the $134,000 actual result. Higher service revenue adds $25,000 favorable ($425,000 actual vs. $400,000 budget), overtime labor subtracts $15,000 unfavorable ($215,000 vs. $200,000), lower supplies add $2,000 favorable ($28,000 vs. $30,000), and rent is on budget at $48,000 ($0 variance). The linked revenue and labor variances show the new corporate client netted $10,000 of profit.
+bridge h=420 $ min=100000
+- (start) Budget // income | 122,000
+- green Revenue // (F) | +25,000
+- dark Labor // (U) | -15,000
+- green Supplies // (F) | +2,000
+- (total) Actual // income | 134,000
+small Rent was on budget ($48,000, $0 variance). Linked client effect: +$25,000 revenue - $15,000 labor = +$10,000 net.
+[phone]
+svg h=520
+<text x="0" y="32" font-weight="500">Budget operating income</text><text x="816" y="32" text-anchor="end" font-weight="500">$122,000</text>
+<bar x="0" y="48" width="664" class="dark" height="34" />
+<text x="0" y="136">Revenue (F)</text><text x="816" y="136" text-anchor="end" class="g">+$25,000</text>
+<bar x="664" y="152" width="136" class="green" height="34" />
+<text x="0" y="240">Labor overtime (U)</text><text x="816" y="240" text-anchor="end">-$15,000</text>
+<bar x="718" y="256" width="82" class="gray" height="34" />
+<text x="0" y="344">Supplies (F)</text><text x="816" y="344" text-anchor="end" class="g">+$2,000</text>
+<bar x="718" y="360" width="12" class="green" height="34" />
+<text x="0" y="448" font-weight="500">Actual operating income</text><text x="816" y="448" text-anchor="end" font-weight="500">$134,000</text>
+<bar x="0" y="464" width="730" class="dark" height="34" />
+small Rent variance: $0. Linked new-client profit: +$25k rev - $15k labor = +$10k.
+```
 
 <MultipleChoice id="MCQ-BAR-00016">
 
@@ -631,6 +813,8 @@ Polar's policy requires a variance to be material on both measures. Sales revenu
 ---
 
 ## Impact of Transactions on Financial Statements {/* #impact-of-transactions-on-financial-statements */}
+
+<Picture name="calculator-tape" />
 
 The exam often describes a transaction and asks how it affects the statements, the notes, or a ratio. A simple routine works for any transaction:
 
@@ -700,6 +884,8 @@ Interest expense on bonds issued at a discount equals the cash coupon plus the d
 
 ### Events Reported Only in the Notes {/* #events-reported-only-in-the-notes */}
 
+<Picture name="handover" />
+
 Step 4 of the routine matters because some events change no amount in the statements and appear only in the notes, where a ratio computed from the statements will never find them. Two rules decide most cases. Under ASC 450, a loss contingency is accrued when the loss is probable and can be reasonably estimated, disclosed without accrual when it is reasonably possible, and generally not reported when it is remote. Under ASC 855, an event after the balance sheet date but before the statements are issued (or available to be issued) is **recognized** if it gives evidence about a condition that existed at the balance sheet date, such as a customer's bankruptcy that follows a financial decline already under way at year-end. It is **disclosed but not recognized** if the condition arose after that date, such as a fire, a bond issue, or an acquisition.
 
 | Item | Reporting |
@@ -708,6 +894,8 @@ Step 4 of the routine matters because some events change no amount in the statem
 | Loss contingency, reasonably possible | Disclosed only |
 | Subsequent event, condition existed at the balance sheet date | Recognized in the statements |
 | Subsequent event, condition arose after the balance sheet date | Disclosed only, when needed to keep the statements from being misleading |
+
+<Picture name="empty-warehouse" />
 
 Bear Co.'s year ends December 31. On February 10, before its statements are issued, a flood destroys a warehouse holding \$300,000 of inventory. The flood came after year-end, so the December 31 balance sheet still shows the warehouse and the inventory, and Bear discloses the nature of the event and an estimate of the loss. An analyst who computes Bear's current ratio from that balance sheet should read the note: unless insurance covers the loss, \$300,000 of those current assets no longer exists.
 
@@ -744,6 +932,8 @@ Before you analyze anything, decide what data you need and check that it is comp
 | **Format** | Data types and encoding (numeric, text, date) | Currency values in USD, dates in YYYY-MM-DD |
 | **Source** | Where the data comes from (ERP system, general ledger, external feeds) | General ledger trial balance export |
 
+<Picture name="funded-research-lab" />
+
 The financial statements and notes are themselves a key source. Segment disclosures break results down by reportable segment, including the significant segment expenses that public entities have disclosed since ASU 2023-07 (see [Public Company Reporting Topics](../technical-accounting-combinations-and-reporting/public-company-reporting-topics.md)). For public business entities, a new note on expense disaggregation (ASU 2024-03) will show how much of each relevant expense caption is inventory purchases, employee compensation, depreciation, and intangible asset amortization, and will disclose total selling expenses. That note first applies to annual periods beginning after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
 ### Analytical Outputs {/* #analytical-outputs */}
@@ -777,9 +967,13 @@ Analytics supports judgment; it does not replace it. A scatter plot can show tha
 
 ### Checking Data Before the Analysis {/* #checking-data-before-the-analysis */}
 
+<Picture name="notes-check" />
+
 An analysis is only as good as its data, so before working with an extract from a system, the analyst tests two things. **Completeness** means every record that should be there is there, once: no invoices dropped by a filter or a cutoff, and none counted twice. **Accuracy** means the values in each record are right: the amounts, dates, customers, and codes match what happened.
 
 Completeness is tested against something outside the extract. The analyst agrees the extract's record count and dollar total to an independent control total, such as the general ledger account it should support, looks for gaps in document numbers, and searches for duplicates. Accuracy is tested record by record: by comparing a sample of records with source documents, recomputing amounts, and running format and range checks that flag, for example, dates outside the period or negative quantities. A test that starts from the records in the extract can show that they are right, but it cannot find records that are missing.
+
+<Picture name="signing" />
 
 Bear Co.'s analyst extracts all of its 20X3 sales invoices from the billing system to analyze sales by customer. The extract totals \$9,850,000, but the sales account in the general ledger shows \$9,910,000. Before going further, the analyst traces the \$60,000 difference: a gap in the invoice numbers shows that the extract stopped a day early and missed the invoices of December 31. Analyzed as it was, the extract would have understated sales to every customer billed that day.
 
@@ -815,6 +1009,20 @@ Completeness is tested against a source outside the extract: a control total, a 
 - **Skipping the reasonableness check.** If a current ratio comes out at 15.0, recheck the inputs before you move on.
 
 :::
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Horizontal and vertical analysis** | Dollar change = Current - Prior; % change divides by the **earlier year**; common-size divides income statement lines by net sales and balance sheet lines by total assets | Spotting lines that are material in both dollars and percent, and normalizing size differences across companies |
+| **Liquidity and activity** | Current ratio = CA ÷ CL; Quick ratio excludes inventory and prepaids; AR turnover = Net credit sales ÷ Avg. AR; Inventory turnover = COGS ÷ Avg. inventory | Tracing how a single transaction (buyback, borrowing, inventory write-down) moves a ratio up or down |
+| **DuPont ROE decomposition** | 3-step: Net profit margin × Asset turnover × Equity multiplier; 5-step splits margin into tax burden, interest burden, and EBIT margin | Explaining *why* ROE changed (operations vs. asset efficiency vs. financial leverage) |
+| **ROI and residual income** | ROI = Operating income ÷ Avg. operating assets; RI = Operating income - (Required return × Avg. operating assets) | Why a high-ROI division might reject a profitable project under ROI that it would accept under RI |
+| **Method comparability and data checks** | Convert LIFO to FIFO using the LIFO reserve; reconcile data extracts to general ledger control totals | Adjusting ratios before benchmarking rivals, and checking extract completeness and accuracy |
+
+---
 
 ## Review Questions {/* #review-questions */}
 

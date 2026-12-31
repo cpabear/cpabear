@@ -5,6 +5,8 @@ description: "Nonspendable, restricted, committed, assigned, and unassigned fund
 
 # Fund Balances and Components
 
+<Picture name="coin-jar" />
+
 A governmental fund's balance sheet ends with **fund balance**: the difference between its assets plus deferred outflows and its liabilities plus deferred inflows. A single number is not very useful to a reader, though. A General Fund balance of \$4 million might be free to spend on anything, or it might be tied up in inventory, promised to a grantor, or set aside by the council for a new fire station. **GASB 54** answers that question by splitting fund balance into five classifications, based on how strictly the government is bound to spend the resources for particular purposes.
 
 The BAR blueprint asks you to calculate each of the five classifications (nonspendable, restricted, committed, assigned, and unassigned) and to prepare the related journal entries. This chapter defines each classification, explains the spending order and how each fund type uses the classifications, and then classifies a full General Fund balance.
@@ -30,6 +32,8 @@ The first classification is about form; the other four, together called **spenda
 ## The Classifications in Detail {/* #the-classifications-in-detail */}
 
 ### Nonspendable {/* #nonspendable */}
+
+<Picture name="warehouse" />
 
 Nonspendable fund balance includes amounts that are **not in spendable form**, such as inventory and prepaid items, and amounts that are **legally or contractually required to be maintained intact**, such as the principal of a permanent fund. Long-term receivables and property acquired for resale are also nonspendable, unless the proceeds when collected or sold are already restricted, committed, or assigned. In that case, they go in that classification instead.
 
@@ -94,6 +98,8 @@ Restricted fund balance carries constraints the government cannot remove on its 
 </MultipleChoice>
 
 ### Committed {/* #committed */}
+
+<Picture name="government" />
 
 Committed fund balance is constrained by **formal action** (an ordinance or resolution) of the government's highest level of decision-making authority, typically the city council or county board. Only the same body, through the same type of action, can remove or change the commitment. The action must be taken **before year-end**, although the exact amount may be determined after year-end.
 
@@ -169,6 +175,36 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 :::
 
+```drawing
+# General Fund vs. other governmental funds: where Unassigned can be positive
+text: Two-panel diagram contrasting GASB 54 unassigned fund balance rules. In the General Fund, all five classifications may appear, positive residual balances are reported as Unassigned, and assignments may never push Unassigned below $0. In Special Revenue, Capital Projects, Debt Service, and Permanent funds, positive residual balances are reported as Assigned (or Restricted/Committed), never positive Unassigned; Unassigned appears in those funds only as a negative deficit when spending exceeds restricted, committed, and assigned resources.
+svg h=380
+<rect x="20" y="24" width="790" height="330" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="54" y="80" font-weight="600">General Fund</text>
+<text x="54" y="138" class="sm">Uses all five GASB 54 classifications</text>
+<text x="54" y="196" class="g sm">Positive residual: Unassigned (ONLY fund)</text>
+<text x="54" y="250" class="sm">Assignments cannot push Unassigned below $0</text>
+<text x="54" y="304" class="ax sm">Deficit (if any): Negative Unassigned</text>
+<rect x="870" y="24" width="790" height="330" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="904" y="80" font-weight="600">Other Governmental Funds</text>
+<text x="904" y="138" class="ax sm">Special Rev., Cap. Proj., Debt Serv., Perm.</text>
+<text x="904" y="196" class="sm">Positive residual: Assigned (not Unassigned)</text>
+<text x="904" y="250" class="sm">Restricted or Committed holds constrained funds</text>
+<text x="904" y="304" font-weight="500">Deficit ONLY: Negative Unassigned</text>
+[phone]
+svg h=560 w=820
+<rect x="20" y="20" width="780" height="240" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="48" y="68" font-weight="600">General Fund</text>
+<text x="48" y="116" class="sm">Uses all 5 GASB 54 classifications</text>
+<text x="48" y="164" class="g sm">ONLY fund with positive Unassigned</text>
+<text x="48" y="216" class="ax sm">Assignments cannot push Unassigned &lt; $0</text>
+<rect x="20" y="286" width="780" height="252" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="48" y="334" font-weight="600">Other Governmental Funds</text>
+<text x="48" y="380" class="ax sm">Special Rev., Cap. Proj., Debt Serv., Perm.</text>
+<text x="48" y="428" class="sm">Positive residual goes to Assigned</text>
+<text x="48" y="482" class="sm" font-weight="600">Deficit ONLY: Negative Unassigned</text>
+```
+
 <MultipleChoice id="MCQ-BAR-01086">
 
 In Year 2, Polar County's library special revenue fund spent more than the resources restricted, committed, and assigned to it, leaving a deficit fund balance of \$25,000. The county's general fund has unassigned fund balance of \$1,400,000. How should Polar report the \$25,000 deficit in the library fund's balance sheet?
@@ -190,12 +226,61 @@ Only the General Fund reports a positive unassigned fund balance. Another govern
 
 ## Spending Order {/* #spending-order */}
 
+<Picture name="statehouse" />
+
 When an expenditure qualifies for more than one classification, which resources are used first? The answer comes in two steps.
 
 - **Restricted or unrestricted first?** GASB 54 leaves this to the government's own policy. Most governments spend restricted amounts first, so that money with outside strings attached is used for its purpose before general resources.
 - **Within unrestricted amounts**, GASB 54 sets a default that applies when the government has no policy: **committed** amounts are spent first, then **assigned**, then **unassigned**. The more constrained money goes first.
 
 A government may adopt a different policy, for example spending unassigned before assigned. If an exam question states a policy, follow it; if it does not, assume restricted first and then the GASB 54 default. Either way, the policy is disclosed in the notes.
+
+```drawing
+# GASB 54 spending order: policy choice first, then default within unrestricted
+text: Two-step flow diagram of GASB 54 spending order when an expenditure qualifies for multiple fund balance classifications. Step 1 is the government's disclosed policy choice between restricted and unrestricted resources (most governments spend restricted first). Step 2 applies within unrestricted resources: unless the government adopts another policy, the GASB 54 default spends the most constrained amounts first, moving in order from 1. Committed, to 2. Assigned, to 3. Unassigned.
+svg h=380
+<rect x="20" y="34" width="490" height="270" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="50" y="88" font-weight="600">Step 1: Restricted first?</text>
+<text x="50" y="146" class="sm">Policy choice (in notes)</text>
+<text x="50" y="198" class="g sm">Typical: Restricted first</text>
+<text x="50" y="250" class="ax sm">Then Unrestricted layers</text>
+<path d="M524 169H584" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M568 156L586 169L568 182" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="600" y="34" width="1060" height="270" rx="14" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
+<text x="634" y="84" font-weight="600">Step 2: GASB 54 default within Unrestricted (if no policy)</text>
+<rect x="634" y="120" width="290" height="148" rx="12" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" />
+<text x="779" y="182" text-anchor="middle" font-weight="600">1. Committed</text>
+<text x="779" y="226" text-anchor="middle" class="ax sm">Most constrained</text>
+<path d="M936 194H986" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M970 181L988 194L970 207" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="998" y="120" width="290" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="1143" y="182" text-anchor="middle" font-weight="600">2. Assigned</text>
+<text x="1143" y="226" text-anchor="middle" class="ax sm">Intended use</text>
+<path d="M1300 194H1350" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M1334 181L1352 194L1334 207" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1362" y="120" width="268" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="1496" y="182" text-anchor="middle" font-weight="600">3. Unassigned</text>
+<text x="1496" y="226" text-anchor="middle" class="ax sm">Residual last</text>
+<text x="840" y="356" text-anchor="middle" class="ax sm">If an exam question specifies a different policy, always follow the stated policy.</text>
+[phone]
+svg h=580 w=820
+<rect x="20" y="20" width="780" height="136" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="48" y="68" font-weight="600">Step 1: Restricted vs. Unrestricted</text>
+<text x="48" y="116" class="g sm">Policy choice (typical: Restricted first)</text>
+<path d="M410 162V200" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M398 186L410 202L422 186" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="410" y="240" text-anchor="middle" font-weight="600">Step 2: GASB 54 Default (Unrestricted)</text>
+<rect x="80" y="264" width="660" height="72" rx="10" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" />
+<text x="410" y="312" text-anchor="middle" font-weight="600">1. Committed (most constrained)</text>
+<path d="M410 340V370" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M400 358L410 372L420 358" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="80" y="378" width="660" height="72" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="410" y="426" text-anchor="middle" font-weight="600">2. Assigned (intended use)</text>
+<path d="M410 454V484" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M400 472L410 486L420 472" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="80" y="492" width="660" height="72" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
+<text x="410" y="540" text-anchor="middle" font-weight="600">3. Unassigned (residual last)</text>
+```
 
 <MultipleChoice id="MCQ-BAR-01087">
 
@@ -235,6 +320,8 @@ The city's policy puts restricted resources first, so the \$40,000 grant is spen
 | **Permanent fund** | Nonspendable (the principal) and restricted (the spendable earnings) |
 
 ### Special Revenue Funds {/* #special-revenue-funds */}
+
+<Picture name="paving" />
 
 The table's entry for special revenue funds carries a condition that decides whether the fund can exist at all. GASB 54 defines a special revenue fund by its revenue, not its purpose. One or more specific revenue sources that are **restricted or committed** to a purpose other than debt service or capital projects must be the fund's foundation, and they must be expected to continue to provide a **substantial portion** of its inflows. A state motor fuel tax that state law dedicates to road maintenance qualifies, and so does a hotel tax that the council commits to tourism by ordinance.
 
@@ -290,6 +377,21 @@ Many governments keep a "rainy day" amount for emergencies or revenue shortfalls
 
 The last row is the one candidates miss. A stabilization amount that is only informally earmarked, or whose conditions for use are routine, is **not** assigned. It stays in unassigned fund balance. GASB 54 gives an example of a routine condition: an arrangement that lets the government use the money to offset an anticipated revenue shortfall does not qualify as committed, even if the governing body created it by ordinance, because budget shortfalls can be expected to occur routinely. By contrast, a specific condition that is not expected to recur routinely, such as a declared emergency, can support a commitment.
 
+```drawing
+# How GASB 54 classifies a rainy day stabilization arrangement
+text: Decision stairs for classifying stabilization arrangements under GASB 54. Gate 1 asks whether an external party, constitutional provision, or enabling legislation requires the set-aside: if yes, it is Restricted; if no, proceed. Gate 2 asks whether the highest decision-making authority set it by formal action for specific, non-routine circumstances (such as a declared emergency, not an ordinary revenue shortfall): if yes, it is Committed; if no, it stays Unassigned in the General Fund and is never reported as Assigned. Minimum fund balance policies likewise stay Unassigned and are disclosed in the notes.
+stairs
+- Required by outside party, // constitution, or enabling law? | Yes > Restricted | No
+- Highest-authority formal action // + non-routine trigger? | Yes > Committed | No
+- (end) Unassigned // (never Assigned)
+small Routine budget shortfalls and minimum fund balance policies remain in Unassigned fund balance.
+[phone]
+fork branch=190
+- Outside party, constitution, or enabling law? | Yes > Restricted | No
+- Formal action + non-routine trigger? | Yes > Committed | No
+- (end) Stays Unassigned (never Assigned)
+```
+
 <MultipleChoice id="MCQ-BAR-01090">
 
 Bear City's council, its highest level of decision-making authority, set aside \$1,000,000 of general fund balance by ordinance. The money may be used in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
@@ -308,6 +410,8 @@ GASB 54 classifies stabilization amounts by the source of the constraint, but it
 </MultipleChoice>
 
 ### Minimum Fund Balance Policies and Disclosures {/* #minimum-fund-balance-policies-and-disclosures */}
+
+<Picture name="forecast-hedge-shield" />
 
 Instead of setting aside a stabilization amount, many governments adopt a **minimum fund balance policy**, such as a rule that the general fund keep fund balance equal to at least two months of operating expenditures. The policy sets a floor for the fund as a whole rather than setting money aside for a specific purpose, so it creates no classification of its own. It moves nothing out of unassigned fund balance; the government describes the policy in the notes instead.
 
@@ -427,6 +531,8 @@ Total fund balance is \$1,500,000 + \$400,000 = \$1,900,000; the reclassificatio
 
 ### Adjusting Classifications at Year-End {/* #adjusting-classifications-at-year-end */}
 
+<Picture name="courthouse" />
+
 Each classification is a balance, not a flow. At year-end it must equal the amount that meets its definition on that date, so a reclassification entry moves only the difference between what the account already holds and what it should hold. This matters when the year's revenues, expenditures, and other financing sources and uses are closed to unassigned fund balance, as in this book's examples. Spending committed or assigned resources then reduces unassigned fund balance first, and the year-end entry moves the amount spent out of the committed or assigned account and back to unassigned.
 
 Suppose Panda Township's General Fund begins Year 2 with \$75,000 of nonspendable fund balance for supplies and \$300,000 committed by ordinance to a new playground. During Year 2 the township spends \$120,000 of the playground money, and supplies on hand fall to \$60,000. After the actual accounts are closed, nonspendable must come down to \$60,000 and committed to \$180,000:
@@ -438,6 +544,28 @@ Cr. Fund Balance (Unassigned)[e] 135,000
 ```
 
 If supplies had risen instead, the entry would debit unassigned and credit nonspendable for the increase. Like every reclassification, these entries leave total fund balance unchanged.
+
+```drawing
+# Panda Township's year-end reclassification shifts $135,000 back to Unassigned
+text: Paired stacked bars and equation showing Panda Township's Year 2 year-end fund balance adjusting entry. Before adjusting, Nonspendable holds $75,000 (supplies) and Committed holds $300,000 (playground ordinance), totaling $375,000 of those constrained layers. After spending $120,000 on the playground and using $15,000 of supplies (both closed initially to Unassigned), the adjusting entry debits Nonspendable $15,000 (down to $60,000) and debits Committed $120,000 (down to $180,000), crediting Unassigned $135,000 so each layer equals its year-end balance while total fund balance stays unchanged.
+stack max=375000 Before year-end adjustment ($375,000 in constrained layers)
+- dark 75000 $75,000 ;; Nonspendable
+- gray 300000 $300,000 ;; Committed (playground)
+stack max=375000 After adjusting entry ($135,000 released back to Unassigned)
+- dark 60000 $60,000 ;; Nonspendable
+- gray 180000 $180,000 ;; Committed
+- green 135000 $135,000 ;; Credited to Unassigned
+eq -$15,000 ;; Nonspendable | -$120,000 ;; Committed | = **+$135,000** ;; To Unassigned (total FB unchanged)
+[phone]
+stack max=375000 Before adjustment: $75k Nonspendable + $300k Committed
+- dark 75000 $75k ;; Nonspendable
+- gray 300000 $300k ;; Committed
+stack max=375000 After adjustment: $135k moves back to Unassigned
+- dark 60000 $60k ;; Nonspendable (-$15k)
+- gray 180000 $180k ;; Committed (-$120k)
+- green 135000 $135k ;; Credited to Unassigned
+small Total fund balance is unchanged by every reclassification entry.
+```
 
 <MultipleChoice id="MCQ-BAR-01094">
 
@@ -483,9 +611,32 @@ The year's expenditures, including the \$250,000 of design costs, were closed to
 | **Unassigned** | \$4,200,000 - \$125,000 - \$880,000 - \$1,000,000 - \$350,000 (includes the \$400,000 rainy day amount) | **\$1,845,000** |
 | **Total fund balance** | | **\$4,200,000** |
 
+<Picture name="city-bond" />
+
 The rainy day amount does not meet the GASB 54 criteria for restricted or committed, so it remains part of unassigned fund balance.
 
 A good method for any fund balance question: start with the total, pull out the nonspendable amounts first, classify the spendable amounts by the source and strength of each constraint, and let unassigned be the residual.
+
+```drawing
+# Panda Township's five layers of General Fund balance
+text: Five stacked horizontal layers sorting Panda Township's $4,200,000 General Fund balance from most constrained to least constrained: Nonspendable $125,000 (not in spendable form), Restricted $880,000 (state law or federal grantor), Committed $1,000,000 (board ordinance), Assigned $350,000 (finance director earmark), and Unassigned $1,845,000 (residual, including the $400,000 informal rainy day balance).
+slide: bar/14.7/layers
+svg h=612
+<text x="0" y="34" class="sm" font-weight="500">Panda Township General Fund: $4,200,000</text><text x="920" y="34" class="sm" font-weight="500">Who could change it?</text>
+<g><rect x="0" y="60" width="860" height="104" style="fill:var(--line)" /><rect x="0" y="60" width="860" height="5" style="fill:var(--text)" /><text x="32" y="126" font-weight="500">Nonspendable</text><text x="828" y="126" text-anchor="end">$125,000</text><text x="920" y="126">Not in spendable form</text></g>
+<g><rect x="0" y="170" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="170" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="236" font-weight="500">Restricted</text><text x="828" y="236" text-anchor="end">$880,000</text><text x="920" y="236">State law or federal grantor</text></g>
+<g><rect x="0" y="280" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="280" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="346" font-weight="500">Committed</text><text x="828" y="346" text-anchor="end">$1,000,000</text><text x="920" y="346">The board, with another vote</text></g>
+<g><rect x="0" y="390" width="860" height="104" style="fill:var(--track)" /><rect x="0" y="390" width="860" height="5" style="fill:var(--quiet)" /><text x="32" y="456" font-weight="500">Assigned</text><text x="828" y="456" text-anchor="end">$350,000</text><text x="920" y="456">Whoever made the earmark</text></g>
+<g><rect x="0" y="500" width="860" height="104" style="fill:var(--tint)" /><rect x="0" y="500" width="860" height="5" style="fill:var(--green)" /><text x="32" y="566" font-weight="500">Unassigned</text><text x="828" y="566" text-anchor="end">$1,845,000</text><text x="920" y="566">Residual (incl. $400k rainy day)</text></g>
+[phone]
+svg h=740
+<text x="0" y="34" class="sm" font-weight="500">Panda Township General Fund: $4,200,000</text>
+<g><rect x="0" y="58" width="820" height="122" style="fill:var(--line)" /><rect x="0" y="58" width="820" height="5" style="fill:var(--text)" /><text x="28" y="108" font-weight="500">Nonspendable</text><text x="792" y="108" text-anchor="end" font-weight="500">$125,000</text><text x="28" y="156" class="ax">Not in spendable form</text></g>
+<g><rect x="0" y="192" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="192" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="242" font-weight="500">Restricted</text><text x="792" y="242" text-anchor="end" font-weight="500">$880,000</text><text x="28" y="290" class="ax">State law or federal grantor</text></g>
+<g><rect x="0" y="326" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="326" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="376" font-weight="500">Committed</text><text x="792" y="376" text-anchor="end" font-weight="500">$1,000,000</text><text x="28" y="424" class="ax">The board, with another vote</text></g>
+<g><rect x="0" y="460" width="820" height="122" style="fill:var(--track)" /><rect x="0" y="460" width="820" height="5" style="fill:var(--quiet)" /><text x="28" y="510" font-weight="500">Assigned</text><text x="792" y="510" text-anchor="end" font-weight="500">$350,000</text><text x="28" y="558" class="ax">Whoever made the earmark</text></g>
+<g><rect x="0" y="594" width="820" height="122" style="fill:var(--tint)" /><rect x="0" y="594" width="820" height="5" style="fill:var(--green)" /><text x="28" y="644" font-weight="500">Unassigned</text><text x="792" y="644" text-anchor="end" font-weight="500">$1,845,000</text><text x="28" y="692" class="ax">Residual (incl. $400k rainy day)</text></g>
+```
 
 ---
 
@@ -500,6 +651,8 @@ Fund balance (governmental funds) and net position (government-wide) are differe
 | **Components** | Nonspendable, restricted, committed, assigned, unassigned | Net investment in capital assets, restricted, unrestricted |
 
 Committed and assigned fund balance have no counterpart in net position. Constraints imposed by the government's own governing body are not restrictions, so in the government-wide statements those amounts are part of **unrestricted** net position. See [Net Position and Components](net-position-and-components.md). The required reconciliation from total governmental fund balances to governmental activities net position is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
+
+<Picture name="empty-warehouse" />
 
 Nonspendable fund balance splits between the two. Inventory and prepaid items are nonspendable only because of their form; no outside party restricts them, so they are part of unrestricted net position. The principal of a permanent fund must be kept intact under the terms of a donor or a law, so it is restricted net position, reported as **nonexpendable**.
 
@@ -531,6 +684,18 @@ Ignore capital assets, long-term liabilities, and other reconciling items. What 
 Of the \$1,780,000 of total fund balance, restricted net position is the grant (\$200,000), the permanent fund principal (\$500,000, nonexpendable), and the permanent fund's earnings (\$30,000), or \$730,000. Everything else is unrestricted: \$1,780,000 - \$730,000 = \$1,050,000. Committed and assigned fund balance have no counterpart in net position, and nonspendable fund balance is restricted only when an outside party or a law requires the resources to be kept intact.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Classification (GASB 54) | Constraint source | Where it can be positive |
+|---|---|---|
+| **Nonspendable** | Not in spendable form (inventory, prepaids) or legally/contractually required to stay intact (permanent fund principal) | Any governmental fund |
+| **Restricted** | External parties (creditors, grantors, contributors), constitutional provisions, or enabling legislation | Any governmental fund |
+| **Committed** | Formal action by the government's **highest level of decision-making authority** before year-end (requires the same formal action to remove) | Any governmental fund |
+| **Assigned** | Management's intended use (or residual positive balance in non-General governmental funds) | Any governmental fund |
+| **Unassigned** | Residual balance with no constraint | Positive **only in the General Fund**; negative unassigned can appear in any governmental fund with a deficit |
 
 ---
 

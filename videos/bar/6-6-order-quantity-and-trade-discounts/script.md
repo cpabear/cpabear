@@ -19,6 +19,7 @@ doc Invoice: 2,000 tents ;; To Panda Industries
 [right]
 note @q A 2% discount ;; It looks too small to bother with
 note @d Waiting for day 30 ;; ==@d+1 Costs 37% a year==
+image working-capital-pipes 1:1 w=310
 ```
 
 [a] Panda Industries just got a bill for some tents. It's $50,000. [b] If Panda pays by day 10, it's only $49,000. [c] If not, the whole thing's due on day 30. [q] So that's 2%, and somebody in accounting says, let's just keep the money for a few more weeks. [d] That's like borrowing at 37% a year. We'll see why. But first, there's a question that comes before the bill. Why did Panda order 2,000 tents, and not 1,000, or 4,000? [title] In this video, we'll work out how much to order, when to order it, and which day to pay for it.
@@ -87,12 +88,16 @@ table The offer |
 - @f4+1 To order and hold, at 4,000 | $12,500
 [right]
 countdown Should Panda take the offer?
+image warehouse 1:1 w=290
 --- @done
 # The EOQ is not the answer when the price changes
+[left 68]
 table Orders of 4,000 | A year
 - @w1 Saved: 1% × $25 × 40,000 | $10,000
 - @w2 More to order and hold | (2,500)
 - (total) @w3 Panda is ahead by | $7,500
+[right]
+image eoq-order-cycle 1:1 w=380
 ```
 
 The supplier calls. [f1] If Panda orders at least 4,000 at a time, it'll take 1% off the price. [f2] The tents cost $25, [f3] and Panda buys 40,000 a year. [f4] And you just saw what 4,000 at a time costs to order and hold. So should Panda do it? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] 1% of $25 is only a quarter, but on 40,000 tents, that's $10,000. [w2] The bigger orders cost $2,500 more. [w3] So yes, take it. Panda's ahead by $7,500. The formula assumes that the price is the same for every order. When it isn't, compare the totals.
@@ -139,11 +144,14 @@ Now back to that bill. [d0] It came on day 0. [d10] On day 10, Panda can pay $49
 
 ```screen
 # The bank is a lot cheaper than the supplier
+[left 68]
 columns h=430 $
 - @k1 green Bank line | 6.67%
 - @k2 Skip it, and pay on day 60 | 14.90%
 - @k3 Skip it, and pay on day 30 | 37.24%
 note @k4 Pay on day 10 ;; Not on day 4, and not on day 60
+[right]
+image cash 1:1 w=380
 ```
 
 But what if Panda doesn't have the money on day 10? Then it should borrow it. [k1] The bank charges 6.67%, once you count the balance that it makes Panda keep there. [k3] That's a lot less than 37. So borrow, take the discount, and pay the bank back later. [k2] What about just paying late? If Panda skips the discount and doesn't pay until day 60, the rate goes down to about 15%. That's still twice what the bank wants, and the supplier will remember it. [k4] And don't go too far the other way. If you're taking the discount, pay on day 10. Paying on day 4 doesn't save another penny.

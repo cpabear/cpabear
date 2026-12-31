@@ -11,7 +11,7 @@ question: MCQ-BAR-00139
 ```screen
 # The variance is zero, so is everything fine?
 [left 50]
-image workshop 4:3 ;; Two workers building bamboo crates at a long bench, one quick and one studying the instructions, a stack of finished crates behind them
+image workshop 1:1 w=440
 [right]
 table Labor for 100 crates | Cost
 - @std It should have cost | $900
@@ -80,10 +80,13 @@ svg h=640
 <text data-at="buyer" data-fx="fade" x="100" y="90"><tspan font-weight="500">The buyer</tspan><tspan dx="14" class="ax">Agrees to the price</tspan></text>
 --- @trap
 # So the quantity variance uses the standard price
+[left 68]
 table For the quantity variance | Total
 - @t1 60 pounds × $5 standard | $300
 - (hl@t3) @t2 60 pounds × $6 actual | $360
 note @t4 The corner is counted twice ;; $360 + $360 = $720, not $660
+[right]
+image budget-blueprint-desk 1:1 w=380
 ```
 
 There's one more piece to talk about. [c] It's this corner. The 60 extra pounds, times the extra dollar, is $60. So is that a quantity problem, or a price problem? It could be either one. But we have to put it somewhere, and it goes with the price. Here's why that makes sense. [shop] The people in the workshop decide how much bamboo gets used. [buyer] Somebody else agrees to the price. So if the market price jumps, that shouldn't change the workshop's number. [trap] So the quantity variance always uses the standard price. [t1] 60 pounds at $5. [t2] If you use the $6 that Panda paid, you get $360. [t3] That's the wrong answer that the exam likes to put in front of you. [t4] Add it to the price variance, and you're at $720. Panda was only $660 over. You counted the corner twice.
@@ -125,6 +128,7 @@ list
 - @n2 The efficiency variance ;; The strip on the side
 [right]
 countdown Draw the rectangle
+image plan 1:1 w=290
 ```
 
 Now let's go back to that zero, and you can do this one. [f1] Panda was allowed 50 hours, at $18 an hour. [f2] The crew took 60 hours, and it was paid $15. The two strips have other names when it's labor. [n1] The one on top is the rate variance, [n2] and the one on the side is the efficiency variance. The idea is the same. [stop] Stop the video here, and work it out. [pause 8]
@@ -158,12 +162,15 @@ Start with the rectangle that Panda was allowed. 50 hours at $18 is $900. [e] Th
 
 ```screen
 # Unfavorable is a debit, and favorable is a credit
+[left 66]
 journal Labor for 100 crates
 - @wip Dr Work in process | 900
 - @eff Dr Labor efficiency variance | 180
 - @rate Cr Labor rate variance | 180
 - @pay Cr Wages payable | 900
 note @raw Materials work the same way ;; @raw2 Raw materials at purchase: 400 × $5 = $2,000
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 So how does this get into the books? [wip] Work in process gets what the crates should have cost, 50 hours at $18. [pay] Wages payable gets what Panda really owes, 60 hours at $15. They're both $900 here, but that's only because of the zero. [eff] The variances get accounts of their own. An unfavorable one is a debit, like an expense. [rate] A favorable one is a credit. [raw] Materials work the same way. [raw2] If the price variance is taken at purchase, raw materials goes on the books at the standard price. That's 400 pounds at $5, or $2,000, even though Panda paid $2,400 for them.

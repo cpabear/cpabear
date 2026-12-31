@@ -12,7 +12,7 @@ links: Working Capital Management: the chapter, its practice questions, and a si
 ```screen
 # Panda makes money, and it cannot find it
 [left 48]
-image warehouse 4:3 ;; A warehouse stacked to the ceiling with tents and coolers, and in front of it a manager at a small desk, looking into an empty cash box
+image warehouse 1:1 w=440
 [right]
 table Panda Industries |
 - @a Operating income | $3,000,000
@@ -85,6 +85,7 @@ table The plan | From | To | Cash freed
 - @d3 Pay suppliers later | 40 | 60 | 
 [right]
 countdown Days saved × what one day is worth
+image coins 1:1 w=290
 ```
 
 Panda has three ways to do it. [d1] It can get its customers to pay sooner, in 34 days, not 45. That's 11 days, and they're the tall ones. [d1b] 11 times $100,000 is $1,100,000. [d2] It can keep fewer tents around, and go from 90 days to 60. [d3] Or it can pay its suppliers later, on day 60 and not on day 40. How much cash would those two free up? [stop] Stop the video here, and work it out. [pause 8]
@@ -126,12 +127,15 @@ table To get a day back | You may have to
 
 ```screen
 # 20% more sales takes $1,600,000 more cash
+[left 66]
 stack max=9600000 Tied up today
 - @g1 gray 8000000 $8,000,000
 stack max=9600000 With 20% more sales, and the same 95 days
 - @g2 gray 8000000 $8,000,000
 - @g3 green 1600000 $1,600,000 ;; More to finance
 note @g4 This need does not go away ;; So pay for it with long-term money
+[right]
+image cash 1:1 w=380
 ```
 
 What happens if Panda has a great year? [g1] Say that sales go up 20%, and the days don't change. [g2] There are still 95 strips, but every one of them is 20% taller. [g3] So Panda needs another $1,600,000, just to stay where it is. That's how a company can grow itself right out of cash. [g4] And that money isn't coming back next month. It's tied up for as long as the sales stay that high.
