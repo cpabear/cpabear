@@ -12,7 +12,7 @@ links: Net Position and Components: the chapter, practice questions, and a simul
 ```screen
 # $10 million later, nothing moved
 [left 50]
-image firehouse-opening 4:3 ;; A new brick firehouse on opening day, with a fire engine half out of the door and a few families looking on
+image fire-station 1:1 w=440
 [right]
 table Bear Creek, in millions | Net position
 - @a Before the bonds | $30
@@ -54,12 +54,15 @@ Now let's do the firehouse. [d1] Before the bonds, Bear Creek has $40 million of
 
 ```screen
 # The cash and its debt stay together
+[left 68]
 table Restricted, in millions | Amount
 - @g1 The gift for parks | $2
 - @g2 Bond money in the bank | 3
 - @g3 The debt that goes with it | (3)
 - (total) @g4 Restricted | $2
 note @g5 Put both in the same part ;; @g6 They cancel, so the unspent money adds ==nothing==
+[right]
+image city-bond 1:1 w=380
 ```
 
 So what happens to that $3 million, and the debt that we left out? They go together. [g1] Restricted already has the $2 million for parks. [g2] The bond money can only be used for the firehouse, so it's restricted, too. [g3] And the debt that goes with it lands in the same place, [g4] so restricted is still $2 million. [g5] The exam likes to split those two up. It might put the cash in restricted, and leave the debt behind. [g6] If you keep them together, they cancel. That's why borrowing money doesn't make a city any richer, and building with it doesn't make it poorer.
@@ -94,12 +97,12 @@ svg h=590
 
 ```screen
 # Ask what the money paid for
-buckets
-- @y Goes with capital assets
+buckets h=180
+- @y ![npv-cash-ladder] Goes with capital assets
   - @y1 Bonds for a building it owns
   - @y2 A premium on those bonds
   - @y3 A lease for police cars
-- @n Lowers unrestricted
+- @n ![gov-sbitas-cloud-bridge] Lowers unrestricted
   - @n1 Borrowing to cover a deficit
   - @n2 What it owes for pensions
   - @n3 Debt for something it doesn't own
@@ -111,11 +114,14 @@ The hard part is knowing which debt goes with the capital assets. Forget what th
 
 ```screen
 # Unrestricted can be less than zero
+[left 68]
 bridge h=430 $ Unrestricted, in millions
 - @h1 (start) Free cash | 7
 - @h2 Pensions | -5
 - @h3 (total) Today | 2
 note @i1 The council's pool money ;; @i2 Committed in the fund, but ==unrestricted== here
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Let's look at that last $2 million. [h1] Bear Creek has $7 million of cash that nobody has a claim on. [h2] It also owes $5 million for pensions, [h3] so only 2 is left. If the pension liability had been 12, unrestricted would be minus 5. Lots of governments look like that. It doesn't mean that they're out of cash. It means that they've made promises that they haven't put money away for. [i1] One more trap. In the last video, a council set aside money for a pool, and we called it committed. [i2] Here, there's no such thing. A council can change its own mind, so that money is unrestricted. Only outsiders and the law can make it restricted.

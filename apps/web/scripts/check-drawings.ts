@@ -89,7 +89,7 @@ const styles = [
     .map((from) => postcss([bookStyles]).process(readFileSync(from, "utf8"), { from }).css),
 ].join("\n");
 const FONTS =
-  "https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap";
+  "https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=JetBrains+Mono:ital,wght@0,400..600;1,400..600&display=swap";
 const pageOf = (drawn: Drawn[], theme: string, columns: number, width: number): string => `<!doctype html>
 <html data-theme="${theme}"><head><meta charset="utf-8"><link rel="stylesheet" href="${FONTS}"><style>${styles}
 body { width: ${columns * (width + 40)}px; columns: ${columns}; column-gap: 0; }

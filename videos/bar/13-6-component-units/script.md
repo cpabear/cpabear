@@ -11,7 +11,7 @@ question: MCQ-BAR-01028
 ```screen
 # Which of the five go in the report?
 [left 50]
-image council 4:3 ;; A mayor at a long table in a small town hall, shaking hands with the head of the water authority, while four other visitors wait behind with folders
+image government 1:1 w=440
 [right]
 table Cub Lake | Boards
 - @a City picks the members | 3
@@ -52,12 +52,15 @@ Here they are. [w] The water authority sells water to homes and shops, and the m
 
 ```screen
 # First, is it a separate body at all?
+[left 70]
 table | Recreation commission | Water authority
 - @r1 Has a board | Yes | Yes
 - @r2 Owns property | No | Yes
 - @r3 Can sue, and be sued | No | Yes
 - (total) @r4 So it is | Part of the city | Separate
 note @s1 The school district ;; Elected board, and its own budget, taxes, and debt, so ==@s2 its own report==
+[right]
+image city-bond 1:1 w=360
 ```
 
 So here's the first question. Is it legally separate? Cub Lake also has a recreation commission. [r1] It has a board and a name, so it looks like the others. [r2] But it can't own a pool. [r3] It can't sue anyone, either. [r4] So it isn't separate. It's just part of the city, and its money goes in the city's own funds. No more questions needed. The five on our map are all separate. [s1] And the school district goes one step further. Voters elect its board, and it sets its own budget, taxes, and debt, without asking the city. That makes it a primary government, just like the city. [s2] It puts out its own report, so it's out of this one.
@@ -66,11 +69,14 @@ So here's the first question. Is it legally separate? Cub Lake also has a recrea
 
 ```screen
 # Picking the board is only half of it
+[left 70]
 table | Water authority | Hospital
 - @a1 City picks most of the board | 5 of 7 | 4 of 7
 - @a2 City has control | Approves the rates | No
 - @a3 City shares the money or the debt | No | No
 - (total) @a4 Component unit | Yes | @a5 No, only a note
+[right]
+image bond 1:1 w=360
 --- @more
 # There are two other ways in
 stack w=1500
@@ -80,6 +86,7 @@ stack w=1500
 note @dep It needs the city's approval ;; For its budget, taxes, or debt, plus a tie of money
 [right]
 note @mis Leaving it out would mislead ;; The parks foundation
+image loan 1:1 w=310
 ```
 
 The second question is the big one. Does the city answer for it? If it does, it's called a component unit. [a1] It starts with who picks most of the board, but that's only half. The city also needs control, or a tie of money. [a2] Control means that it can fire the members whenever it likes, approve the budget or the rates, overrule the board, or choose the managers. The city approves what the water authority charges, so there's control. With the hospital, the city can fire a member only for misconduct, and that isn't control. [a3] A tie of money means that the city can get what the board earns, or has to cover its losses or its debt. Neither one has a tie like that. [a4] But one of the two is enough, so the water authority is in. [a5] The hospital isn't. It's called a related organization, and it only gets a note. That's the one of our three that stays out. [more] There are two other ways in, even if the city picks nobody. [dep] One is a board that needs the city's approval for its budget, taxes, or debt, and also has a tie of money. [mis] The other is one that you can't leave out without misleading people. That's the parks foundation. [m1] Almost everything it raises is for the city's parks, the city can get at most of it, and it's a lot of money for the city. [m2] So it's in.
@@ -100,12 +107,15 @@ svg h=190
 note @c4 In effect ;; The lenders are lending to the city
 --- @ways
 # Any one of these four blends it
+[left 64]
 list numbers
 - @b1 Same board as the city ;; And a tie of money, or city staff run it
 - @b2 It serves only the city
 - @b3 The city's money repays its debt
 - @b4 A nonprofit whose only member is the city
 note @none The water authority ;; None of the four, so it is set beside the city
+[right]
+image banker 1:1 w=400
 ```
 
 So three are in: water, parks, and the building authority. The third question is how to show each one. Most of them are set beside the city. But some are really the city, under another name, and those are blended right in. [c1] Look at the building authority. It borrowed to build a library, [c2] the city pays rent for it, [c3] and the rent pays back the bonds. [c4] So the lenders are really lending to the city. [ways] Any one of four things will do it. [b1] It has the same board as the city, and there's a tie of money, or the city's own staff run it. [b2] It works only for the city, or almost only. [b3] The city's money will pay back almost all its debt. [b4] Or it's a nonprofit corporation, and the city is its only member. The building authority has the first three. [none] The water authority has its own board, serves the public, and pays its own debt. So it has none.
@@ -133,9 +143,12 @@ svg h=500
 <text class="ax" x="1290" y="464" data-at="out" data-fx="fade">nothing for the schools</text>
 --- @pay
 # The same $1 million, seen two ways
+[left 68]
 table Cub Lake pays $1 million to | It is
 - @y1 The building authority | Money moved inside the city
 - @y2 The water authority | An expense, as if to an outsider
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Now we can draw it. [in] The building authority goes inside. Its funds become the city's funds, so it's in both sets of statements. The city still has just one general fund. If the authority has one, it becomes a special revenue fund. [side] The water authority and the parks foundation go beside the city. That's called discretely presented. A foundation like this one goes there, even if helping the city is all it does. These two are only in the government-wide statements, to the right of the city's total, and each major one gets its own column. [out] And the last two are out, except for the note. [pay] It changes how you see money that moves between them, too. Say the city pays out $1 million. [y1] If it goes to the building authority, it just moved inside the city. [y2] If it goes to the water authority, it's an expense in the government-wide statements, as if the city had paid a stranger.
@@ -152,6 +165,7 @@ list
 - It sells tickets, and pays its own debt
 [right]
 countdown
+image bank 1:1 w=290
 --- @done
 # The arena goes beside the city
 flow

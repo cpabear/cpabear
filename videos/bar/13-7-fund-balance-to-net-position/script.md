@@ -12,7 +12,7 @@ years: as recorded
 ```screen
 # One city, one day, and two answers
 [left 50]
-image budget-office 4:3 ;; A city budget director at a tall office window, a thick annual report open in both hands, with bridges and rooftops outside
+image statehouse 1:1 w=440
 [right]
 cap New York City, June 30, 2025
 table
@@ -27,12 +27,12 @@ New York City's annual report for June 30, 2025, has two numbers in it that don'
 
 ```screen
 # Fund balance is only what can be spent soon
-buckets
-- @f In the funds
+buckets h=180
+- @f ![city-safety-hub] In the funds
   - @f1 Cash
   - @f2 Taxes that come in soon
   - @f3 Bills that are due
-- @g Left out
+- @g ![government] Left out
   - @g1 Buildings and roads
   - @g2 Bonds
   - @g3 Promises to workers
@@ -65,6 +65,7 @@ Here's Grizzly County, on June 30. [s] Its governmental funds have $12.4 million
 
 ```screen
 # The funds got the cash, but they do not show the debt
+[left 68]
 bridge h=430 $
 - @s (start) So far | 65.4
 - @b Bonds payable | -28
@@ -72,6 +73,8 @@ bridge h=430 $
 - @i Accrued interest | -0.54
 - @so (total) So far | 35.66
 note @pay When it repays principal ;; @pay2 Fund balance goes down, and net position stays the same
+[right]
+image city-bond 1:1 w=380
 ```
 
 [s] Next, what did it borrow? When Grizzly sold its bonds, the funds took in the cash, and fund balance went up. But you won't find the debt anywhere in the funds. So take it out here. [b] $28 million of bonds. [p] The bonds sold for more than their face amount, and $1.2 million of that premium is left. It's part of the debt, so it comes out, too. [i] Then there's interest. A fund records interest when it's due. But some of it has built up since the last payment, $540,000, and the county owes that already. [so] Now we're down to $35.66 million. [pay] And think about what happens when the county pays back some principal. The fund spends cash, [pay2] so fund balance goes down. But the county has less cash and less debt, so its net position doesn't move. Remember that one.
@@ -107,6 +110,7 @@ timeline 0..6 pad=170
 note @t1 In the funds ;; A deferred inflow
 [right]
 note @t1b Government-wide ;; Revenue, ==@t1c so add $860,000==
+image contract 1:1 w=200
 --- @early
 # If both sets agree, there is no line
 table Property taxes | In the funds | Government-wide
@@ -122,18 +126,21 @@ Two more, and both of them add. The first one is property taxes. [y] At year-end
 ```screen
 # The garage works for the county, so bring it in
 [left 50]
-image garage 4:3 ;; A mechanic in a county garage under a raised police car, with a snowplow waiting at the open door
+image truck-repair 1:1 w=440
 [right]
 list plain
 - @w0 The garage sends each department a bill ;; It is an internal service fund
 - @w1 Police cars, park trucks, snowplows ;; All governmental activities
 --- @last
 # Two small bars, and we are there
+[left 68]
 bridge h=440 $
 - @s (start) So far | 23.91
 - @t Late property taxes | +0.86
 - @g Garage's net position | +1.23
 - @e (total) Net position | 26
+[right]
+image courthouse 1:1 w=380
 ```
 
 The last one is easy to miss. Say that Grizzly has a garage that fixes the trucks for every department, [w0] and it sends them a bill. That's an internal service fund. Its statements are with the proprietary funds, so none of it is in the $12.4 million that we started with. But who does it work for? [w1] The police, the parks, the roads. Those are governmental activities, so that's where it goes. [last] So let's finish the bridge. [s] We were at $23.91 million. [t] Add the late taxes, $860,000. [g] Then add the garage's whole net position, $1.23 million. [e] And we're there. The county's net position is $26 million.

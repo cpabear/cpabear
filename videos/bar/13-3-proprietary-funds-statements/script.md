@@ -11,7 +11,7 @@ question: MCQ-BAR-00904
 ```screen
 # Where does the interest go?
 [left 45]
-image water-tower 4:3 ;; A utility worker in a hard hat at the foot of a new water tower, reading a pressure gauge, with a small town behind the fence
+image water-company 1:1 w=440
 [right]
 table Interest paid, $600,000 | Category
 - @a By a company | Operating
@@ -42,6 +42,7 @@ In FAR, you saw that a proprietary fund counts like a business, on full accrual.
 
 ```screen
 # The first stop is operating income
+[left 68]
 bridge h=440 $
 - @r (start) Water bills | 9
 - @p Pay | -3
@@ -49,6 +50,8 @@ bridge h=440 $
 - @d Depreciation | -1.6
 - @o (total) Operating income | 2
 small @w Koala Bay Water Utility, in millions
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Let's do the year. [r] Koala Bay's customers were billed $9 million. [p] Pay was $3 million, [s] supplies and power were $2.4 million, [d] and depreciation was $1.6 million. [o] So operating income is $2 million. [w] That's the part that looks like any other business.
@@ -127,8 +130,10 @@ table Koala Bay Water Utility | Millions
 - Payables went up | 0.1
 [right]
 countdown
+image bank 1:1 w=290
 --- @done
 # Start from operating income
+[left 68]
 bridge h=400 $
 - @o (start) Operating income | 2
 - @d Depreciation | +1.6
@@ -136,6 +141,8 @@ bridge h=400 $
 - @p Payables | +0.1
 - @c (total) Operating cash | 3.4
 note @trap Did you get $3.6 million? ;; That starts from the increase in net position
+[right]
+image cash 1:1 w=380
 ```
 
 The utility also has to show how its income turned into that cash. Try it. You have five numbers, and you need four of them. How much cash did operations bring in? [stop] Stop the video here, and work it out. [pause 8] [done] A company would start from net income. A proprietary fund starts from operating income. [o] So, $2 million. [d] Add depreciation, because no cash went out for it. [r] Take off $300,000, because customers owe more than they did a year ago. [p] And add $100,000, because the utility hasn't paid some of its suppliers yet. [c] That's $3.4 million, the same as in the jar. [trap] The increase in net position was the extra number. The interest and the grant are in it, and they belong in other jars.
@@ -144,6 +151,7 @@ The utility also has to show how its income turned into that cash. Try it. You h
 
 ```screen
 # No cash, no jar
+[left 68]
 table tight Koala Bay's cash flows | Millions
 - @a Operating | $3.4
 - @b Noncapital financing | (0.5)
@@ -151,6 +159,8 @@ table tight Koala Bay's cash flows | Millions
 - @d Investing | 0.1
 - (total) @e Increase in cash | $1.2
 note @l A $200,000 pump truck, on a lease ;; ==@l2 A separate schedule==, because no cash moved
+[right]
+image coins 1:1 w=380
 ```
 
 Put the four together. [a] $3.4 million in, [b] half a million out, [c] 1.8 out, [d] and 100,000 in. [e] Cash went up by $1.2 million. One more thing. [l] Say that the utility also got a pump truck this year, on a long lease. It has a new asset and a new debt, but on that day, no cash changed hands. So which jar is it? None of them. [l2] It goes in a separate schedule, for noncash activities. The four jars only hold cash.

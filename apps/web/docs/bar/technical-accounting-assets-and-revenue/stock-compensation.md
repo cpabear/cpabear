@@ -5,6 +5,8 @@ description: "Stock options, restricted stock, and SARs: fair value, expense ove
 
 # Stock Compensation (Share-Based Payments)
 
+<Picture name="graded-vesting-stairs" />
+
 Companies pay employees with stock because it ties pay to the company's success and conserves cash. The accounting question is how to put a cost on something that may be worth a lot or nothing, and that the employee earns only over several years. **ASC 718** answers in three moves: **measure** the award at fair value, **classify** it as equity or a liability, and **recognize** the cost over the period the employee works to earn it. The 2027 BAR blueprint (Area II, Group D) asks you to recall the key concepts (grant date, vesting conditions, valuation inputs and models) and to prepare journal entries from a given fair value for both equity-classified and liability-classified awards. This chapter covers the vocabulary first, then equity awards, liability awards, valuation inputs and the private company expedients, forfeitures, modifications, and profits interests.
 
 ---
@@ -64,6 +66,25 @@ How an award vests changes how its cost is measured and recognized.
 
 The contrast between the last two rows is a favorite exam point. If a performance target turns out to be unreachable, previously recognized cost is reversed. If a market target is missed, nothing is reversed, because the chance of missing it was already priced into the fair value.
 
+```drawing
+# Vesting conditions: only missed service or performance targets reverse cost
+text: Three-column comparison of ASC 718 vesting conditions and their reversal rules. Service condition (work 3 years): not in grant-date fair value, recognized evenly over the 3-year service period, and reversed if the employee leaves before vesting. Performance condition (revenue above $10 million): not in grant-date fair value, recognized only while meeting the target is probable with cumulative catch-ups, and reversed in full if the target is missed. Market condition (share price reaches $50): built into grant-date fair value (such as via Monte Carlo simulation), recognized as service is provided, and never reversed if the share price target is missed (reversed only if the employee fails a service condition).
+buckets
+- Service condition ;; Work 3 years
+  - Fair value ;; Not built into grant-date FV
+  - Recognition ;; Spread over 3-year service period
+  - If missed ;; **Reverse cost** on early departure
+- Performance condition ;; Revenue > $10 million
+  - Fair value ;; Not built into grant-date FV
+  - Recognition ;; Expense only while probable (catch-up)
+  - If missed ;; **Reverse all cost** to zero
+- Market condition ;; Share price reaches $50
+  - Fair value ;; [g:Built into grant-date FV]
+  - Recognition ;; Expense as employee provides service
+  - If missed ;; [g:Do not reverse] (priced in at grant)
+small Market-condition cost reverses only if the employee fails a service condition and forfeits the award.
+```
+
 <MultipleChoice id="MCQ-BAR-00543">
 
 On January 1, Year 1, Polar Inc. grants managers 12,000 stock options that vest on December 31, Year 3, if the managers are still employed and Polar's share price has reached \$60. The grant-date fair value, from a Monte Carlo simulation that reflects the target, is \$6 per option. Polar accounts for forfeitures as they occur. The only manager to leave, in Year 2, held 1,000 of the options. The target is missed, and each option is worth \$2 at the end of Year 3. What total compensation cost should Polar recognize over Years 1 through 3?
@@ -100,7 +121,9 @@ A revenue target is a performance condition. It is not built into the \$10 grant
 
 ### Awards to Nonemployees {/* #awards-to-nonemployees */}
 
-Companies also pay consultants, suppliers, and other nonemployees with shares and options. Since ASU 2018-07, ASC 718 measures these awards much as it measures employee awards: an equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward.
+<Picture name="scale" />
+
+Companies also pay consultants, suppliers, and other nonemployees with shares and options. Under **ASC 718**, these awards are measured much as employee awards are: an equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward.
 
 What differs is when the cost is recognized. A nonemployee provides goods or services rather than employment, so there is no requisite service period. Instead, the grantor recognizes the cost in the same period and in the same manner as if it had paid cash for the goods or services. If it would have capitalized a cash purchase, the cost is an asset; if it would have expensed one, the cost is an expense; and the cost is recognized when the goods are received or as the services are performed. The grantor may also elect, award by award, to use an option's contractual term as its expected term when it values a nonemployee award.
 
@@ -131,6 +154,8 @@ An equity-classified award to a nonemployee is measured at its grant-date fair v
 </MultipleChoice>
 
 ### Employee Stock Purchase Plans {/* #employee-stock-purchase-plans */}
+
+<Picture name="shares" />
 
 Many companies let employees buy shares through payroll withholding, usually at a discount. An employee stock purchase plan (ESPP) falls within ASC 718, but a plan that gives employees nothing more than any shareholder could get is **noncompensatory**, and no cost is recognized for it. A plan is noncompensatory only if it meets all three of these conditions:
 
@@ -180,6 +205,8 @@ An ESPP is noncompensatory only if (1) any discount is no more than 5% or is jus
 
 ## Equity-Classified Awards {/* #equity-classified-awards */}
 
+<Picture name="self-appraisal" />
+
 An award is **equity-classified** when it will be settled by issuing the entity's own shares. Stock options and restricted stock units are the usual examples. Fair value is measured **once, at the grant date**, and is never remeasured, however much the share price moves afterward. Each period's cost is credited to an equity account (additional paid-in capital).
 
 ### Example: Bear Co. Stock Options {/* #example-bear-co-stock-options */}
@@ -228,6 +255,8 @@ Over the vesting period, Polar debits compensation expense and credits APIC (sto
 </MultipleChoice>
 
 ### Example: Bear Co. Restricted Stock Units {/* #example-bear-co-restricted-stock-units */}
+
+<Picture name="tilted-scale" />
 
 A **restricted stock unit (RSU)** entitles the employee to receive a share when it vests, with no exercise price. Its grant-date fair value is generally the share price on the grant date.
 
@@ -288,6 +317,25 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 
 Both methods recognize \$180,000 in total; graded attribution simply front-loads it. The election is only for awards with service conditions alone: graded-vesting awards with performance or market conditions must use graded attribution.
 
+```drawing
+# Straight-line vs. graded attribution on a $180,000 three-year RSU grant
+text: A grouped column chart comparing annual compensation expense on a $180,000 three-year RSU grant vesting one-third each year: straight-line recognizes $60,000 in Years 1, 2, and 3, while graded attribution front-loads $110,000 in Year 1, $50,000 in Year 2, and $20,000 in Year 3.
+slide: bar/8.9/graded
+columns h=440 $k
+- (legend) gray Straight-line (policy option)
+- (legend) green Graded (tranche-by-tranche)
+- Year 1 | 60 | 110
+- Year 2 | 60 | 50
+- Year 3 | 60 | 20
+[phone]
+columns h=440 $k
+- (legend) gray Straight-line
+- (legend) green Graded
+- Yr 1 | 60 | 110
+- Yr 2 | 60 | 50
+- Yr 3 | 60 | 20
+```
+
 <MultipleChoice id="MCQ-BAR-00550">
 
 On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. One-fourth of the RSUs vest on December 31 of each of Years 1 through 4 if the employee is still employed. The award has only a service condition, Grizzly expects no forfeitures, and it has elected graded (accelerated) attribution. What amount should Grizzly recognize as compensation cost for the RSUs for Year 2?
@@ -307,6 +355,8 @@ Total cost is 8,000 × \$30 = \$240,000, or \$60,000 for each of the four tranch
 
 ### Income Tax Effects {/* #income-tax-effects */}
 
+<Picture name="option-shares" />
+
 Compensation cost is recognized over the service period, but the tax deduction usually comes later and in a different amount. For a nonqualified stock option, the employer deducts the option's intrinsic value when the employee exercises it; for an RSU, it deducts the value of the shares when they are delivered. Because these awards ordinarily produce a deduction, the cost recognized for them creates a deductible temporary difference. The employer recognizes a **deferred tax asset** equal to the cost recognized times the tax rate, and it does not adjust that asset for later changes in the share price. Incentive stock options (ISOs) ordinarily produce no deduction for the employer, so no deferred tax asset is recognized for them; a tax benefit arises only if an employee later makes a disqualifying disposition of the shares.
 
 At settlement, the actual deduction is compared with the cost recognized. If the deduction is larger, the extra tax benefit (an **excess tax benefit**) reduces income tax expense in that period. If it is smaller, or the award expires unexercised, the shortfall (a **tax deficiency**) increases income tax expense. Neither goes to additional paid-in capital.
@@ -320,6 +370,54 @@ Cr. Income Tax Benefit[cx] 5,000
 ```
 
 By the end of Year 4, the deferred tax asset is \$20,000. If employees exercise when the share price is \$45, Bear Co. deducts the \$200,000 intrinsic value, (\$45 - \$25) × 10,000, for a tax benefit of \$50,000. That benefit uses up the \$20,000 deferred tax asset, and the \$30,000 excess tax benefit reduces income tax expense in the year of exercise.
+
+```drawing
+# Tax windfalls and shortfalls flow to income tax expense, never APIC
+text: Flow diagram of income tax accounting for Bear Co.'s 10,000 nonqualified stock options at a 25% tax rate. Over Years 1 to 4, $80,000 of book compensation cost builds a $20,000 deferred tax asset ($5,000 per year), unadjusted for stock price swings. At exercise when Bear's share price is $45 ($25 strike), the $200,000 intrinsic value tax deduction produces a $50,000 actual tax benefit. That closes the $20,000 deferred tax asset and generates a $30,000 excess tax benefit (windfall) that reduces income tax expense. Conversely, if the actual tax benefit falls below the $20,000 deferred tax asset (or options expire), the tax deficiency (shortfall) increases income tax expense. Neither windfalls nor shortfalls go to APIC.
+svg h=430
+<rect x="20" y="130" width="360" height="164" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="200" y="182" text-anchor="middle" font-weight="600">Vesting (Yrs 1-4)</text>
+<text x="200" y="224" text-anchor="middle" class="ax sm">$80k cost × 25%</text>
+<text x="200" y="266" text-anchor="middle" font-weight="500">DTA = $20,000</text>
+<path d="M390 212H476" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M458 199L478 212L458 225" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="488" y="130" width="460" height="164" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="718" y="182" text-anchor="middle" font-weight="600">Exercise at $45</text>
+<text x="718" y="224" text-anchor="middle" class="ax sm">$200k deduction ($20 × 10k)</text>
+<text x="718" y="266" text-anchor="middle" font-weight="500">Tax benefit = $50,000</text>
+<path d="M956 184H1024V104H1104" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linejoin="round" />
+<path d="M1086 91L1106 104L1086 117" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1116" y="28" width="544" height="154" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1388" y="76" text-anchor="middle" fill="var(--green)" font-weight="600">Windfall (benefit > DTA)</text>
+<text x="1388" y="118" text-anchor="middle" font-weight="500">+$30,000 excess benefit</text>
+<text x="1388" y="158" text-anchor="middle" fill="var(--green)" class="sm">Reduces income tax expense</text>
+<path d="M956 240H1024V312H1104" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linejoin="round" />
+<path d="M1086 299L1106 312L1086 325" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1116" y="234" width="544" height="154" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1388" y="282" text-anchor="middle" font-weight="600">Shortfall (benefit &lt; DTA)</text>
+<text x="1388" y="324" text-anchor="middle" class="ax sm">Lower stock price or expiry</text>
+<text x="1388" y="364" text-anchor="middle" font-weight="500" class="sm">Increases income tax expense</text>
+<text x="840" y="420" text-anchor="middle" class="ax sm">Both windfalls and shortfalls go to income tax expense, never APIC</text>
+[phone]
+svg h=610 w=820
+<rect x="30" y="16" width="760" height="106" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="410" y="58" text-anchor="middle" font-weight="600">Vesting (Yrs 1-4): $20,000 DTA</text>
+<text x="410" y="100" text-anchor="middle" class="ax sm">$80k book cost × 25% (no price true-up)</text>
+<path d="M410 126V162" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M398 148L410 164L422 148" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="30" y="172" width="760" height="106" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="410" y="214" text-anchor="middle" font-weight="600">Exercise at $45: $50,000 benefit</text>
+<text x="410" y="256" text-anchor="middle" class="ax sm">$200k deduction × 25% closes $20k DTA</text>
+<path d="M410 282V318" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M398 304L410 320L422 304" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="30" y="328" width="760" height="106" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="410" y="370" text-anchor="middle" fill="var(--green)" font-weight="600">Windfall (+$30,000): benefit > DTA</text>
+<text x="410" y="412" text-anchor="middle" class="sm">Reduces income tax expense (never APIC)</text>
+<rect x="30" y="456" width="760" height="106" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="410" y="498" text-anchor="middle" font-weight="600">Shortfall (if benefit &lt; DTA or expiry)</text>
+<text x="410" y="540" text-anchor="middle" class="ax sm">Increases income tax expense (never APIC)</text>
+<text x="410" y="598" text-anchor="middle" class="ax sm">All settlement differences hit income tax expense</text>
+```
 
 <MultipleChoice id="MCQ-BAR-00551">
 
@@ -358,6 +456,8 @@ Total cost was 3,000 × \$40 = \$120,000, and Grizzly recognized a deferred tax 
 ---
 
 ## Liability-Classified Awards {/* #liability-classified-awards */}
+
+<Picture name="calendar" />
 
 An award is **liability-classified** when the entity must, or can be required to, settle it in **cash** or other assets. Cash-settled **stock appreciation rights (SARs)** and phantom stock plans are the common examples. Shares the employee can put back to the company for cash within six months after the shares are issued are also liabilities, because the employee never bears the risks and rewards of owning them for a reasonable period.
 
@@ -398,6 +498,8 @@ Cash-settled SARs are liability-classified, so they are remeasured at each repor
 
 ### Example: Polar Inc. Cash-Settled SARs {/* #example-polar-inc-cash-settled-sars */}
 
+<Picture name="shareholders" />
+
 On January 1, Year 1, Polar Inc. grants employees 6,000 cash-settled SARs with a base price of \$30. Each SAR pays the excess of the share price over \$30. The SARs cliff-vest after 3 years. Fair values per SAR are:
 
 | Date | Fair value per SAR |
@@ -434,6 +536,42 @@ Cr. Cash[a] 60,000
 
 Total cost for a liability award is not known until settlement. If the fair value falls, the cumulative cost falls with it, and the entity records a credit to compensation expense. If the SARs had stayed outstanding after vesting, Polar Inc. would keep remeasuring the full liability each period, with every change going to expense.
 
+```drawing
+# Cash-settled SARs remeasure at every reporting date until settled
+text: Timeline and bar chart for Polar Inc.'s 6,000 cash-settled stock appreciation rights ($30 base price, 3-year cliff vesting). The $7 grant-date fair value on January 1, Year 1 is not used. At December 31, Year 1 (1/3 vested, $9 fair value), cumulative liability is $18,000 and Year 1 expense is $18,000. At December 31, Year 2 (2/3 vested, $11 fair value), cumulative liability rises to $44,000, creating $26,000 of Year 2 expense ($44,000 minus $18,000). At December 31, Year 3 (3/3 vested, $10 fair value, $40 share price), cumulative liability reaches $60,000, Year 3 expense is $16,000 ($60,000 minus $44,000), and Polar pays $60,000 cash.
+timeline 0..3 pad=180
+- 0 Jan 1, Yr 1 ;; Grant FV $7 (unused)
+- 1 Dec 31, Yr 1 ;; FV $9; liab. $18k
+- 2 Dec 31, Yr 2 ;; FV $11; liab. $44k
+- 3 Dec 31, Yr 3 ;; FV $10; pay $60k
+- span gray 0..1 Yr 1: 1/3 vested (+$18k)
+- span green 1..2 Yr 2: 2/3 vested (+$26k)
+- span dark 2..3 Yr 3: 3/3 vested (+$16k)
+columns h=320 $
+- (legend) gray Cumulative SAR liability
+- (legend) green Period compensation expense
+- Year 1 // ($9 × 6k × 1/3) | 18000 | 18000
+- Year 2 // ($11 × 6k × 2/3) | 44000 | 26000
+- Year 3 // ($10 × 6k × 3/3) | 60000 | 16000
+small Remeasured every reporting period (quarterly or annually) until cash settlement; post-vesting FV drops credit expense.
+[phone]
+timeline upright 0..3
+- 0 Jan 1, Yr 1 ;; Grant FV $7 (not used)
+- span gray 0..1 Year 1: 1/3 vested (+$18k expense)
+- 1 Dec 31, Yr 1 ;; FV $9; liability $18,000
+- span green 1..2 Year 2: 2/3 vested (+$26k expense)
+- 2 Dec 31, Yr 2 ;; FV $11; liability $44,000
+- span dark 2..3 Year 3: 3/3 vested (+$16k expense)
+- 3 Dec 31, Yr 3 ;; FV $10; settled for $60,000 cash
+columns h=330 $
+- (legend) gray Cumulative liability ($k)
+- (legend) green Year expense ($k)
+- Yr 1 | 18 | 18
+- Yr 2 | 44 | 26
+- Yr 3 | 60 | 16
+small Dollar amounts in thousands ($k). Remeasured every period until cash settlement.
+```
+
 <MultipleChoice id="MCQ-BAR-00554">
 
 On January 1, Year 1, Bear Co. grants employees 9,000 cash-settled stock appreciation rights (SARs) that cliff-vest on December 31, Year 4. Bear expects no forfeitures. The fair value of each SAR is \$5 on January 1, Year 1, \$6 on December 31, Year 1, and \$7 on December 31, Year 2. What amount should Bear recognize as compensation expense for the SARs for Year 2?
@@ -459,9 +597,13 @@ Cr. SAR Liability[l] 18,000
 
 ### Settlement Choices and Share Withholding {/* #settlement-choices-and-share-withholding */}
 
+<Picture name="share-price" />
+
 Some awards can be settled either in shares or in cash, and their classification depends on who makes the choice. If the **employee** can demand cash, the employer cannot avoid paying it, so the award is a liability. If the **employer** chooses, the award is equity, unless the employer's practice makes cash the real substance: an employer that nominally may settle in shares but usually settles in cash, or that settles in cash whenever an employee asks, has a substantive liability and classifies the award as one.
 
 A related rule covers taxes. When an award vests or is exercised, the employer must withhold the employee's income tax, and many plans let it keep some of the shares (net share settlement) and pay the tax in cash. Withholding does not make an award a liability as long as the shares withheld are worth no more than the tax at the maximum statutory rate in the employee's applicable jurisdictions. If the plan allows withholding above that amount, the whole award is a liability. In the statement of cash flows, the cash the employer remits to the tax authority for withheld shares is a **financing** outflow, because it is in substance a repurchase of the employer's own shares.
+
+<Picture name="weigh-dates" />
 
 For example, suppose Polar Inc.'s SARs let Polar settle in either cash or shares, but Polar has settled every SAR ever exercised in cash. The SARs are liability-classified and remeasured at each reporting date, exactly like the cash-settled SARs above.
 
@@ -518,6 +660,60 @@ The intuition is that an option holder gains from upside but has limited downsid
 
 Black-Scholes-Merton assumes a single exercise date and constant inputs. A **binomial (lattice) model** handles early exercise and assumptions that change over time. A **Monte Carlo simulation** is common for awards with market conditions, such as total shareholder return targets, where the payoff depends on the path of the share price.
 
+```drawing
+# Four inputs push option fair value up; two pull it down
+text: Diverging horizontal sensitivity chart showing how an increase in each of the six Black-Scholes-Merton or binomial model inputs moves stock option fair value. Four inputs raise fair value: higher current share price (more intrinsic upside), higher expected volatility (wider upside with floored downside), longer expected term (more time to rise above strike), and higher risk-free interest rate (lower present value of the strike price paid later). Two inputs lower fair value: higher exercise (strike) price (higher cost to buy each share) and higher expected dividends (dividends go to shareholders, not option holders).
+svg h=530
+<text x="640" y="42" text-anchor="middle" class="ax" font-weight="500">Lowers option fair value</text>
+<text x="1060" y="42" text-anchor="middle" fill="var(--green)" font-weight="500">Raises option fair value</text>
+<path d="M840 64V462" stroke="var(--text)" stroke-width="3" fill="none" />
+<path class="gr" d="M60 330H1620" />
+<text x="814" y="111" text-anchor="end" font-weight="500">Current share price</text>
+<bar x="844" y="80" width="280" height="38" class="green" />
+<text x="1148" y="111" class="ax sm">More intrinsic upside</text>
+<text x="814" y="173" text-anchor="end" font-weight="500">Expected volatility</text>
+<bar x="844" y="142" width="260" height="38" class="green" />
+<text x="1128" y="173" class="ax sm">Wider upside, capped loss</text>
+<text x="814" y="235" text-anchor="end" font-weight="500">Expected term</text>
+<bar x="844" y="204" width="220" height="38" class="green" />
+<text x="1088" y="235" class="ax sm">More time above strike</text>
+<text x="814" y="297" text-anchor="end" font-weight="500">Risk-free interest rate</text>
+<bar x="844" y="266" width="180" height="38" class="green" />
+<text x="1048" y="297" class="ax sm">Lower PV of strike price</text>
+<text x="532" y="387" text-anchor="end" class="ax sm">Higher cost to buy share</text>
+<bar x="556" y="356" width="280" height="38" class="dark" />
+<text x="866" y="387" font-weight="500">Exercise (strike) price</text>
+<text x="552" y="449" text-anchor="end" class="ax sm">Holders miss dividends</text>
+<bar x="576" y="418" width="260" height="38" class="dark" />
+<text x="866" y="449" font-weight="500">Expected dividends</text>
+<text x="840" y="514" text-anchor="middle" class="ax sm">Direction of option fair value when each input increases (all else equal)</text>
+[phone]
+svg h=540 w=820
+<text x="432" y="40" text-anchor="middle" class="ax sm" font-weight="500">Lowers FV</text>
+<text x="648" y="40" text-anchor="middle" fill="var(--green)" class="sm" font-weight="500">Raises FV</text>
+<path d="M535 62V476" stroke="var(--text)" stroke-width="3" fill="none" />
+<path class="gr" d="M20 338H800" />
+<text x="290" y="106" text-anchor="end" class="sm" font-weight="500">Share price</text>
+<bar x="539" y="78" width="200" height="34" class="green" />
+<text x="756" y="106" fill="var(--green)" class="sm" font-weight="500">+</text>
+<text x="290" y="170" text-anchor="end" class="sm" font-weight="500">Volatility</text>
+<bar x="539" y="142" width="185" height="34" class="green" />
+<text x="741" y="170" fill="var(--green)" class="sm" font-weight="500">+</text>
+<text x="290" y="234" text-anchor="end" class="sm" font-weight="500">Expected term</text>
+<bar x="539" y="206" width="155" height="34" class="green" />
+<text x="711" y="234" fill="var(--green)" class="sm" font-weight="500">+</text>
+<text x="290" y="298" text-anchor="end" class="sm" font-weight="500">Risk-free rate</text>
+<bar x="539" y="270" width="125" height="34" class="green" />
+<text x="681" y="298" fill="var(--green)" class="sm" font-weight="500">+</text>
+<text x="290" y="392" text-anchor="end" class="sm" font-weight="500">Exercise price</text>
+<bar x="351" y="364" width="180" height="34" class="dark" />
+<text x="334" y="392" text-anchor="end" class="ax sm" font-weight="500">-</text>
+<text x="290" y="456" text-anchor="end" class="sm" font-weight="500">Dividends</text>
+<bar x="366" y="428" width="165" height="34" class="dark" />
+<text x="349" y="456" text-anchor="end" class="ax sm" font-weight="500">-</text>
+<text x="410" y="520" text-anchor="middle" class="ax sm">Effect of raising each option input</text>
+```
+
 <MultipleChoice id="MCQ-BAR-00557">
 
 Bear Co. values employee stock options with the Black-Scholes-Merton model. It shortens the expected term from 6 years to 5 years and raises the expected dividend yield from 1% to 2%. What is the effect of each change on the estimated fair value of the options, respectively?
@@ -537,12 +733,14 @@ An option holder gains from upside and has limited downside, so anything that wi
 
 ### Practical Expedients for Nonpublic Entities {/* #practical-expedients-for-nonpublic-entities */}
 
+<Picture name="software-box" />
+
 A private company has no quoted share price and often no history of its own volatility, so ASC 718 gives a **nonpublic entity** (broadly, one whose equity does not trade in a public market) several simplifications. Each is an election, not a requirement.
 
 | Expedient | What it allows |
 | --- | --- |
 | **Calculated value** | If the entity cannot reasonably estimate its own expected volatility, it uses the historical volatility of an appropriate industry sector index instead |
-| **Current share price** (ASU 2021-07) | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
+| **Current share price** | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
 | **Expected term** | For a simple option, the entity may use the midpoint between the vesting date and the end of the contractual term |
 | **Intrinsic value for liabilities** | The entity may measure all liability-classified awards at intrinsic value, remeasured at each reporting date |
 
@@ -572,6 +770,8 @@ For a simple at-the-money option with only a service condition, a nonpublic enti
 ---
 
 ## Forfeitures {/* #forfeitures */}
+
+<Picture name="pay-stubs" />
 
 Employees who leave before vesting **forfeit** their awards, and cost is recognized only for awards that vest. For employee and nonemployee awards, the entity makes a policy election:
 
@@ -636,6 +836,8 @@ When an entity estimates forfeitures, a change in the estimate is recognized thr
 
 ## Modifications {/* #modifications */}
 
+<Picture name="old-computer" />
+
 A **modification** is any change to the terms of an award, such as lowering the exercise price of options that are underwater (a **repricing**) or extending the time to exercise. ASC 718 treats it as an exchange of the original award for a new one, and the extra value given to the employee is extra compensation:
 
 $$
@@ -663,6 +865,8 @@ A modification is treated as an exchange of the original award for a new one. Th
 
 ### Example: Bear Co. Reprices Its Options {/* #example-bear-co-reprices-its-options */}
 
+<Picture name="calculator-tape" />
+
 Return to Bear Co.'s 10,000 options (grant-date fair value \$8, exercise price \$25, 4-year cliff vesting, \$20,000 of cost a year). At the start of Year 3, after \$40,000 has been recognized, the share price has fallen well below \$25, and Bear Co. lowers the exercise price to \$15. Each option is worth \$2 immediately before the repricing and \$5 immediately after.
 
 $$
@@ -678,6 +882,33 @@ Cr. Additional Paid-In Capital (Stock Options)[e] 35,000
 ```
 
 Total cost over the four years is \$110,000: the original \$80,000 plus the \$30,000 of value the repricing added. If Bear Co. had instead **canceled** the options without granting anything in their place, it would have recognized the \$40,000 of unrecognized cost immediately.
+
+```drawing
+# Repricing adds $30,000 of incremental cost over Years 3 and 4
+text: Waterfall bridge and annual expense schedule for Bear Co.'s repricing of 10,000 stock options at the start of Year 3. Bear had already recognized $40,000 in Years 1 and 2, with $40,000 of original grant-date cost ($8 per option) remaining. Lowering the exercise price from $25 to $15 raises each option's fair value from $2 immediately before repricing to $5 immediately after, creating $30,000 of incremental cost ($3 times 10,000). Total 4-year cost rises from $80,000 to $110,000, and annual expense jumps from $20,000 in Years 1 and 2 to $35,000 in Years 3 and 4 ($70,000 remaining divided by 2 years).
+[left 54]
+bridge h=370 $
+- (start) Yrs 1-2 // booked | 40
+- Orig. // left | +40
+- green Added // ($5 - $2) | +30
+- (total) Total // cost | 110
+small In thousands ($k). Compare post-mod FV ($5) to pre-mod FV ($2), not grant FV ($8).
+[right]
+columns h=370 $
+- gray Yr 1 // orig. | 20000
+- gray Yr 2 // orig. | 20000
+- green Yr 3 // new | 35000
+- green Yr 4 // new | 35000
+small Years 3-4 expense: ($40k unrecognized + $30k incremental) ÷ 2 = $35k/yr
+[phone]
+bridge h=340 $
+- (start) Yrs 1-2 // booked | 40
+- Orig. // left | +40
+- green Added // +$3/opt | +30
+- (total) Total // cost | 110
+eq Remaining: $40k orig. | + $30k incr. | = $70k ÷ 2 yrs | = **$35k/yr**
+small In thousands ($k). Incremental cost uses post-mod FV ($5) minus pre-mod FV ($2).
+```
 
 <MultipleChoice id="MCQ-BAR-00562">
 
@@ -717,7 +948,7 @@ The repricing is a modification. Its incremental cost is (\$7 - \$3) × 6,000 = 
 
 ## Profits Interests {/* #profits-interests */}
 
-Partnerships and LLCs often pay employees with a **profits interest**: a right to share in the entity's future profits and growth in value, but not in the value that existed when the award was granted. The question is whether such an award is a share-based payment under Topic 718 or a profit-sharing or bonus arrangement under ASC 710 (Compensation, General). ASU 2024-01 (eligible for testing since January 1, 2025) answers it with an example of four cases that apply the ordinary ASC 718 scope test from the start of this chapter: an award is in scope if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.
+Partnerships and LLCs often pay employees with a **profits interest**: a right to share in the entity's future profits and growth in value, but not in the value that existed when the award was granted. The question is whether such an award is a share-based payment under **ASC 718** or a profit-sharing or bonus arrangement under general compensation rules. Under ASC 718's ordinary scope test from the start of this chapter, an award is in scope if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.
 
 | Award | In Topic 718? | Why |
 | --- | --- | --- |

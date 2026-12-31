@@ -11,7 +11,7 @@ question: MCQ-BAR-00579
 ```screen
 # The best thing Polar owns is not on its books
 [left 46]
-image boot 4:3 ;; A winter boot that heats itself, glowing softly, on a laboratory bench with a thermometer and tools around it
+image funded-research-lab 1:1 w=440
 [right]
 table The heated boot |
 - @h1 Spent on it this year | $450,000
@@ -133,6 +133,7 @@ table tight Polar, Year 1 | Cost
 - @f7 The patent lawyer | $25,000
 [right]
 countdown
+image cash 1:1 w=290
 --- @done
 # Five of the seven count, and one only in part
 bridge h=430 $

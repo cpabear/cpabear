@@ -25,7 +25,7 @@ Kodiak Corp. sells a trail map app to hikers. It expects to sell $2 million of i
 ```screen
 # A harder question than last time
 [left 50]
-image trail 4:3 ;; A hiker on a mountain trail at a fork in the path, looking at a map on a phone, with a signpost beside them
+image signpost 1:1 w=340
 [right]
 note @own Software for your own use ;; Has management committed the money?
 note @sell Software to sell ;; Can it even be built?
@@ -56,6 +56,7 @@ doc Microsoft's annual report ;; Fiscal year 2007
 - (hl@v4) @v3 Capitalized | About $120 million
 [right]
 note @w1 When is that? ;; @w2 "Generally shortly before the products are released to manufacturing"
+image dashboard-inspector 1:1 w=310
 ```
 
 How late can that be? Look at a real one. [v1] In its report for 2007, Microsoft wrote about Windows Vista and a new version of Office. [v2] It said that they reached technological feasibility in the second quarter of that year, [v3] and it capitalized about $120 million. [w1] When does that point come? Microsoft says that it's after all of the big risks have been solved, by coding and testing. [w2] And that's generally shortly before the products go to manufacturing. [v4] So the $120 million is only what it spent in that last stretch. Everything before it had already gone to expense. That's why many software companies have so little software on their balance sheets.
@@ -64,14 +65,14 @@ How late can that be? Look at a real one. [v1] In its report for 2007, Microsoft
 
 ```screen
 # Only the middle column gets amortized
-buckets
-- @b1 Before July 1 ;; R&D expense
+buckets h=180
+- @b1 ![funded-research-lab] Before July 1 ;; R&D expense
   - @c1 Planning and design ;; $150,000
   - @c2 Coding a first version ;; $250,000
-- @b2 July to December ;; Software, $360,000
+- @b2 ![gov-sbitas-cloud-bridge] July to December ;; Software, $360,000
   - @c3 Coding and testing ;; $310,000
   - @c4 The user guide ;; $50,000
-- @b3 After the release ;; Something else
+- @b3 ![patent-seal-vault] After the release ;; Something else
   - @c5 Boxed copies ;; $20,000 of inventory
   - @c6 Helping customers ;; $45,000 of expense
 ```
@@ -122,6 +123,7 @@ In Year 2, hikers find the app, and it sells $900,000. Now be careful, because y
 
 ```screen
 # At every year-end, can it still pay for itself?
+[left 66]
 stack max=900 Sales still to come: $900,000
 - @p1 gray 400 $400,000 ;; Costs still to come
 - @p2 green 500 $500,000 ;; Net realizable value
@@ -129,6 +131,8 @@ stack @q max=900 Cost still on the books
 - @q dark 135 $135,000
 - (hatch) @q2 365 ;; Room to spare
 text @q3 If the cost is higher, write it down, and **never write it back up**
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 There's one more step, and it comes at every balance sheet date. Can the app still pay for what's on the books? At the end of Year 2, Kodiak expects another $900,000 of sales. [p1] But it also has costs to come. Finishing updates, selling it, and helping the customers. Say that's $400,000. [p2] What's left is $500,000, and that's the net realizable value. [q] The app is on the books at $135,000. [q2] There's plenty of room, so nothing happens. [q3] If the cost were higher, Kodiak would write it down to the net realizable value. And it could never write it back up, even if sales came back.
@@ -146,6 +150,7 @@ table tight Kodiak, end of Year 3
 - @f5 Costs still to come | $120,000
 [right]
 countdown
+image workshop 1:1 w=290
 --- @done
 # First amortize, then test what is left
 [left 54]
@@ -158,6 +163,7 @@ table Year 3 | Amount
 [right]
 note @g2 Which one is bigger? ;; 60% is $81,000, and half is $67,500
 note @h1 Net realizable value ;; @h2 $160,000 - $120,000 = $40,000
+image factory-machine 1:1 w=310
 ```
 
 Now you do Year 3. A company gives away a map app that's just as good, and Kodiak's sales fall. [f1] It starts the year with $135,000 of cost, [f2] and two years left. [f3] It sells $240,000, [f4] and now it expects only $160,000 more. [f5] It still has $120,000 of costs to come. What's the amortization, and is there a write-down? [stop] Stop the video here, and work it out. [pause 8] [done] Amortize first. [g1] You have $135,000. Use the new estimate, so it's $240,000 out of $400,000, which is 60%. [g2] That's $81,000. By time, it's half, or $67,500. [g3] So you take $81,000, [g4] and $54,000 is left. Now test it. [h1] $160,000 of sales, less $120,000 of costs. [h2] The app can only bring in $40,000. [h3] So write off another $14,000, [h4] and it's on the balance sheet at $40,000. If you kept the old estimate, you'd have the wrong amortization. And if you forgot the costs, you'd think that $160,000 was plenty.

@@ -5,15 +5,21 @@ description: "The functional currency, the current rate method, and the cumulati
 
 # Foreign Currency Translation
 
+<Picture name="ship" />
+
 When Bear Co. owns a subsidiary in London, the subsidiary keeps its books in pounds. Bear Co. reports in dollars, so before the subsidiary can be consolidated, every amount in its statements has to be restated in dollars. ASC 830, _Foreign Currency Matters_, says how. The method depends on which currency really drives the subsidiary's business, and that judgment decides whether the effect of exchange rate changes lands in net income or in other comprehensive income (OCI). For a company with large foreign operations, it can move reported earnings by millions with no change in how the business performs.
 
 The BAR blueprint tests this topic with two tasks at the **Application** level: "Calculate foreign currency translation adjustments (local currency to functional currency and/or functional currency to reporting currency) to prepare consolidated financial statements." and "Determine the appropriate presentation of foreign currency translation adjustments in the consolidated statement of comprehensive income." Both rest on a third task, at the **Remembering and Understanding** level: "Recall the basic functional currency concepts including the indicators to be considered when determining a subsidiary's functional currency."
+
+<Picture name="globe" />
 
 The chapter starts with the functional currency, which decides whether a subsidiary's statements are translated or remeasured. It then works through translation under the current rate method with one running example, Bear Co.'s U.K. subsidiary Grizzly Ltd., and uses the same numbers to show how the translation adjustment is presented in comprehensive income, how a noncontrolling interest shares in it, and when it is released into net income. It closes with a summary, common traps, and practice questions. Remeasurement under the temporal method, which applies when the functional currency is the parent's currency or the economy is highly inflationary, is covered in [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md), along with the two-step case in which both methods apply and where these steps fit in the consolidation process. Foreign currency **transactions** (receivables and payables in a foreign currency, and their transaction gains and losses) are FAR material, covered in [Foreign Currency Issues](../../far/special-topics-and-transactions/foreign-currency-issues.md). When a parent must consolidate at all is covered in [Consolidated Financial Statements](./consolidated-financial-statements.md).
 
 ---
 
 ## Functional Currency {/* #functional-currency */}
+
+<Picture name="coin-swap" />
 
 Three currencies can be involved. The **local currency** is the one the subsidiary keeps its books in, usually the currency of the country where it operates. The **functional currency** is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. The **reporting currency** is the one the consolidated statements are presented in, which for a U.S. parent is the U.S. dollar. The local and functional currencies are usually the same, but not always.
 
@@ -86,6 +92,8 @@ Up to three currencies are involved. The local currency is the one the subsidiar
 
 ### Changing the Functional Currency {/* #changing-the-functional-currency */}
 
+<Picture name="two-wallets" />
+
 A subsidiary's functional currency changes only when significant changes in economic facts and circumstances clearly show that it has: a sales office that grows into a self-funded local business, say, or a local business that becomes an extension of the parent. The change is reported prospectively from the date it occurs, and statements for earlier periods are not restated. What happens on that date depends on the direction of the change:
 
 | Change | Nonmonetary assets | Cumulative translation adjustment |
@@ -126,9 +134,29 @@ When the functional currency changes from the reporting currency to a foreign cu
 | Revenues and expenses | Rates when recognized; a weighted-average rate in practice |
 | Dividends | Rate on the declaration date |
 
+<Picture name="cargo-plane" />
+
 Because net assets are translated at the current rate while equity is carried at historical rates, the translated balance sheet does not balance on its own. The difference is the **translation adjustment**. It is reported in **other comprehensive income (OCI)** each period and accumulates in **accumulated other comprehensive income (AOCI)**, where it is often called the **cumulative translation adjustment (CTA)**. It does not go to net income while the subsidiary is held, because it is an unrealized effect of rate changes on a long-term investment that will not be turned into cash any time soon.
 
 The direction of the adjustment is intuitive: when the foreign currency weakens against the dollar, the parent's investment in the subsidiary's net assets is worth fewer dollars, and the adjustment is a debit (a loss in OCI). When the foreign currency strengthens, the adjustment is a credit.
+
+```drawing
+# Current-rate method rate map: why a CTA plug balances equity
+text: Three-bucket rate map for translation under the current rate method (used when functional currency is the local currency). All assets and liabilities translate at the year-end current rate, so the entire net asset balance is exposed to exchange rate changes. Revenues and expenses translate at the weighted-average rate (or transaction-date rate for discrete items). Equity does not use the year-end rate: common stock and APIC stay at historical issue rates, dividends use the declaration-date rate, and retained earnings roll forward in dollars. Because net assets use the current rate while equity stays historical, the balancing plug is the cumulative translation adjustment (CTA) in OCI.
+buckets
+- [g:Current rate (Dec 31)] ;; Balance sheet net assets
+  - All assets (cash, inventory, PP&E, goodwill)
+  - All liabilities (payables, debt)
+  - Full net assets exposed to FX
+- Average rate ;; Income statement
+  - Revenues and expenses (including COGS & depreciation)
+  - Discrete gains/losses: transaction-date rate
+- Historical / rolled forward ;; Stockholders' equity
+  - Common stock & APIC: historical issue rate
+  - Dividends: declaration-date rate
+  - Retained earnings: rolled forward in dollars
+small Because net assets move at the current rate while equity stays historical, the plug is CTA in OCI
+```
 
 <MultipleChoice id="MCQ-BAR-00658">
 
@@ -193,6 +221,8 @@ Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency 
 | When common stock was issued | \$1.50 |
 | When dividends were declared | \$1.23 |
 
+<Picture name="pl86272-border" />
+
 Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £400,000, common stock £200,000, beginning retained earnings £300,000, revenues £500,000, expenses £420,000, and dividends declared £20,000. From last year's translation, beginning retained earnings were \$380,000 and beginning AOCI was a debit of \$55,000.
 
 **Step 1: Income statement at the average rate.** Revenues are £500,000 × \$1.22 = \$610,000, and expenses are £420,000 × \$1.22 = \$512,400, so net income is **\$97,600**.
@@ -222,6 +252,40 @@ Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £
 | **Translation adjustment** | | **(\$26,000)** |
 
 The loss makes sense: the pound weakened during the year, so Grizzly's net assets are worth fewer dollars. The dividend line is a small gain because the pounds paid out left the company at \$1.23, before the pound fell to \$1.20.
+
+```drawing
+# Grizzly Ltd.: balance-sheet CTA plug (-$81k) and Year 2 OCI proof (-$26k)
+text: Two-part visual of Bear Co. translating U.K. subsidiary Grizzly Ltd. into dollars. Left: at Dec 31, Year 2, translated net assets of $672,000 (£560,000 at $1.20) fall $81,000 below historical common stock ($300,000 at $1.50) plus rolled-forward retained earnings ($453,000), leaving a cumulative translation adjustment debit of $81,000 in AOCI. Right: direct proof of Year 2's $26,000 OCI translation loss (moving AOCI from -$55,000 to -$81,000): opening net assets lose $25,000 (£500k times -$0.05), Year 2 net income loses $1,600 (£80k times -$0.02), and dividends paid at $1.23 save $600 (-£20k times -$0.03).
+[left 52]
+cap Dec 31, Year 2 balance-sheet plug ($ thousands)
+bridge h=380 $
+- (start) Net assets // ($1.20) | 672
+- Common // stock ($1.50) | -300
+- Retained // earnings | -453
+- (total) green Ending // CTA (Dr) | -81
+small AOCI moves from -$55k debit to -$81k debit = -$26k Year 2 OCI
+[right]
+cap Direct proof of Year 2 OCI loss (-$26,000)
+table Source | Rate change | OCI effect
+- Beg. net assets (£500k) | $1.20 - $1.25 | -$25,000
+- Year 2 net income (£80k) | $1.20 - $1.22 | -$1,600
+- Dividends paid (-£20k) | $1.20 - $1.23 | +$600
+- (total) Year 2 translation loss | | -$26,000
+small Weaker pound ($1.25 to $1.20) shrinks net assets in dollars
+[phone]
+cap Dec 31 balance-sheet CTA plug ($ thousands)
+bridge h=320 $
+- (start) Net // assets | 672
+- Stock | -300
+- Ret. // earn. | -453
+- (total) green CTA | -81
+cap Year 2 OCI loss proof
+table Source | OCI effect
+- Beg. net assets (£500k x -$0.05) | -$25,000
+- Net income (£80k x -$0.02) | -$1,600
+- Dividends (-£20k x -$0.03) | +$600
+- (total) Year 2 translation loss | -$26,000
+```
 
 <MultipleChoice id="MCQ-BAR-00660">
 
@@ -267,6 +331,8 @@ The cumulative translation adjustment is the plug that makes the translated bala
 </MultipleChoice>
 
 ### Reading and Choosing Exchange Rates {/* #reading-and-choosing-exchange-rates */}
+
+<Picture name="currency-option-floor" />
 
 Two details about rates catch candidates who know the method. The first is how a rate is quoted. A **direct quote** states dollars per unit of foreign currency, such as \$1.25 per pound, and you multiply by it. An **indirect quote** states foreign currency per dollar, such as £0.80 per dollar, and you divide by it (£1,000 ÷ 0.80 = \$1,250), which is the same as multiplying by the direct rate, 1 ÷ 0.80 = \$1.25. The direction of a change flips too: a rising direct quote means the foreign currency strengthened, but a rising indirect quote means it weakened, because each dollar buys more of it. Converting indirect quotes to direct ones before you start avoids both mistakes.
 
@@ -388,6 +454,8 @@ The year's translation adjustment is a component of other comprehensive income, 
 
 ### When the Subsidiary Is Not Wholly Owned {/* #when-the-subsidiary-is-not-wholly-owned */}
 
+<Picture name="handover" />
+
 When a noncontrolling interest (NCI) owns part of a foreign subsidiary, it bears its share of the exchange rate effect, so its share of the translation adjustment is attributed to it, just like its share of net income (ASC 830-30-45-17). The consolidated statement of comprehensive income shows, on its face, net income and comprehensive income each split between the parent and the NCI.
 
 Suppose Bear Co. owns 80% of Grizzly instead of 100%, its own operations earn \$500,000 (excluding anything from Grizzly), and there are no intercompany items, goodwill, or fair value adjustments. The NCI's share of Grizzly's net income is 20% × \$97,600 = \$19,520, and its share of the translation loss is 20% × \$26,000 = \$5,200.
@@ -405,6 +473,32 @@ Suppose Bear Co. owns 80% of Grizzly instead of 100%, its own operations earn \$
 The NCI's comprehensive income is \$19,520 - \$5,200 = \$14,320, which is 20% of Grizzly's \$71,600. Bear Co.'s is \$578,080 - \$20,800 = \$557,280. Note that the full \$26,000 appears in consolidated OCI; the split happens only in the attribution lines below comprehensive income.
 
 On the balance sheet, the AOCI line in Bear Co.'s equity holds only Bear Co.'s 80% of the CTA: a debit of \$44,000 at the start of the year, plus its \$20,800 share of the year's loss, for \$64,800 at year-end. The NCI's 20% (a \$16,200 debit) is not in that line. It is part of the NCI balance, which is 20% × \$672,000 = \$134,400.
+
+```drawing
+# Consolidated OCI shows 100% first; only Bear's 80% sits in Bear's AOCI
+text: Attribution of Year 2 comprehensive income and cumulative translation adjustment when Bear Co. owns 80% of Grizzly Ltd. Consolidated statements report 100% of Grizzly's $97,600 net income (with Bear's $500,000 = $597,600) and 100% of Grizzly's $26,000 translation loss in OCI, totaling $571,600 comprehensive income. Below the total, Bear gets 80% of Grizzly ($557,280 comprehensive income) and NCI gets 20% ($14,320). On the balance sheet, the $81,000 debit CTA splits into $64,800 (80%) in Bear's AOCI and $16,200 (20%) inside the $134,400 NCI equity balance.
+[left 58]
+cap Year 2 comprehensive income split
+table tight Item | Bear | NCI | Total
+- Net income | $578,080 | $19,520 | $597,600
+- OCI translation | -20,800 | -5,200 | -26,000
+- (total) Comp. income | $557,280 | $14,320 | $571,600
+[right]
+cap Dec 31 debit CTA ($81,000)
+stack max=81000 Split on balance sheet
+- green 64800 $64.8k ;; Bear AOCI
+- dark 16200
+small NCI's 20% ($16,200 debit) sits inside NCI equity ($134,400), not in Bear's AOCI
+[phone]
+cap Year 2 split (80% Bear / 20% NCI)
+table Line | Bear | NCI
+- Net income | $578,080 | $19,520
+- OCI translation | -20,800 | -5,200
+- (total) Comp. income | $557,280 | $14,320
+stack max=81000 Dec 31 debit CTA ($81,000 total)
+- green 64800 $64,800 (80%) ;; Bear Co. AOCI
+- dark 16200 $16,200 (20%) ;; Inside NCI equity
+```
 
 <MultipleChoice id="MCQ-BAR-00666">
 
@@ -442,6 +536,8 @@ The NCI bears its share of the exchange rate effect, so its share of each year's
 
 ### Hedging a Net Investment {/* #hedging-a-net-investment */}
 
+<Picture name="forecast-hedge-shield" />
+
 A parent that owns a foreign subsidiary is exposed to the foreign currency through its whole net investment, and it can protect that exposure the way it would protect a receivable: by owing the same currency. If Bear Co. borrows pounds, a fall in the pound shrinks both Grizzly's net assets and the loan in dollars, so the loss on one is offset by a gain on the other.
 
 ASC 815 lets the parent designate a derivative, such as a forward contract to sell the currency, or a **nonderivative** financial instrument, such as a loan payable denominated in the subsidiary's functional currency, as a hedge of its net investment in the foreign operation. The designation needs formal documentation when the hedge begins. Once designated, the hedging instrument's exchange gains and losses go to OCI alongside the translation adjustment, accumulate in the CTA, and are released into net income with it when the subsidiary is sold or liquidated. Without the designation, the loan is an ordinary foreign currency transaction, and its gains and losses go to net income. Either way, the interest on the loan is an expense in net income.
@@ -455,6 +551,33 @@ Cr. OCI: Translation Adjustment[oci] 20,000
 ```
 
 Bear's OCI from Grizzly for Year 2 becomes the \$26,000 translation loss less the \$20,000 hedge gain, a net loss of \$6,000.
+
+```drawing
+# Net investment hedge puts the loan's $20,000 gain inside OCI to offset CTA
+text: Effect of Bear Co. borrowing £400,000 on Jan 1, Year 2 and designating the loan as a net investment hedge of Grizzly Ltd. as the pound falls from $1.25 to $1.20. Left: Grizzly's -$26,000 translation loss in OCI is offset by the +$20,000 FX gain on the £400,000 pound loan (£400,000 times $0.05), cutting Bear's net Year 2 OCI loss to -$6,000. Right: comparison showing that with formal hedge designation the $20,000 loan FX gain goes to OCI (CTA), whereas without designation it goes to net income while OCI stays at -$26,000.
+[left 52]
+cap Year 2 OCI with designated £400k loan hedge
+bridge h=350 $
+- (start) Grizzly // FX loss | -26000
+- green Loan hedge // gain (£400k) | +20000
+- (total) dark Net Year 2 // OCI loss | -6000
+small Hedge gain stays in CTA until Grizzly is sold or liquidated
+[right]
+cap Designated hedge vs. undesignated loan
+table Treatment | Year 2 NI | Year 2 OCI
+- Designated hedge ;; (documented) | $0 | -$6,000
+- Undesignated loan ;; (default) | +$20,000 | -$26,000
+small Loan interest expense goes to net income either way
+[phone]
+cap Year 2 OCI with £400k hedge
+bridge h=300 $
+- (start) Grizzly | -26000
+- green Loan gain | +20000
+- (total) dark Net OCI | -6000
+table Treatment | Yr 2 NI | Yr 2 OCI
+- Designated hedge | $0 | -$6,000
+- Undesignated loan | +$20,000 | -$26,000
+```
 
 <MultipleChoice id="MCQ-BAR-00668">
 
@@ -474,6 +597,8 @@ A nonderivative financial instrument denominated in the subsidiary's functional 
 </MultipleChoice>
 
 ### A Foreign Investee Under the Equity Method {/* #a-foreign-investee-under-the-equity-method */}
+
+<Picture name="equal-shares" />
 
 ASC 830 applies to any foreign entity whose results a company reports, not only to consolidated subsidiaries. An investor that accounts for a foreign investee by the equity method first translates (or remeasures) the investee's statements into dollars under the same rules, and only then applies the equity method to the dollar amounts. Its share of the investee's translated net income goes to its own net income, and its share of the investee's translation adjustment goes to its own OCI, with both added to the investment account. Dividends reduce the investment at the dollar amount received.
 
@@ -511,6 +636,8 @@ The equity method is applied to the investee's translated statements. Polar reco
 </MultipleChoice>
 
 ### Translating the Statement of Cash Flows {/* #translating-the-statement-of-cash-flows */}
+
+<Picture name="tilted-scale" />
 
 A translated statement of cash flows cannot be built from the changes in the translated balance sheet, because every balance sheet change in dollars mixes real cash flows with the effect of the rate change. ASC 830 instead translates each cash flow at the exchange rate when it occurred, and an appropriately weighted average rate may be used if the result is substantially the same. The effect of exchange rate changes on the cash held in foreign currency is then reported as a separate line in the reconciliation of the change in cash. It is not an operating, investing, or financing activity, because no cash moved.
 
@@ -565,6 +692,8 @@ Cash flows are translated at the exchange rates in effect when they occurred, an
 
 ## Releasing the Cumulative Translation Adjustment {/* #releasing-the-cumulative-translation-adjustment */}
 
+<Picture name="two-shops" />
+
 The CTA stays in AOCI for as long as the parent holds the foreign entity, because until then the exchange rate effect is unrealized. ASC 830-30-40-1 releases it when the investment is **sold** or the foreign entity is **completely or substantially completely liquidated**. The amount attributable to that entity is removed from AOCI and reported in net income as part of the gain or loss on the sale or liquidation, in the same period.
 
 Return to the 100%-owned case. On January 1, Year 3, while the rate is still \$1.20, Bear Co. sells Grizzly for \$700,000 in cash. In consolidation, Grizzly's net assets are carried at \$672,000 and its CTA is the \$81,000 debit. The price exceeds the carrying amount by \$28,000, but the \$81,000 of accumulated translation losses must now be recognized, so the net result is a **loss of \$53,000**:
@@ -591,7 +720,40 @@ The exam point is which events release the CTA:
 | Sale of a business or assets within a foreign entity, short of liquidating it | None |
 | Dividends from the subsidiary | None |
 
+<Picture name="two-books" />
+
 The rows on control follow the consolidation rules in [Changes in the Parent's Ownership Interest](./consolidated-financial-statements.md#changes-in-the-parents-ownership-interest). If Bear Co. sold only 20% of Grizzly and kept control, the sale would be an equity transaction with no gain or loss in net income, and none of the CTA would be released. Instead, 20% of the \$81,000 debit, or \$16,200, would be reattributed from Bear Co.'s AOCI to the NCI, with the offset in additional paid-in capital. If Bear Co. sold 60% and kept 40%, it would lose control and deconsolidate Grizzly, and the **entire** \$81,000 would be released into the gain or loss, even though Bear Co. keeps an equity method investment.
+
+```drawing
+# Releasing Grizzly's $81k debit CTA flips a $28k gain into a $53k loss
+text: Waterfall of Bear Co.'s Jan 1, Year 3 sale of Grizzly Ltd. for $700,000 cash alongside the CTA release rules. The $700,000 cash received minus $672,000 carrying amount of net assets equals a +$28,000 gain before CTA; releasing the entire $81,000 debit CTA from AOCI produces a -$53,000 net loss in net income, paired with a +$81,000 reclassification adjustment in Year 3 OCI (net comprehensive income effect +$28,000). CTA is released 100% only upon full sale, complete or substantially complete liquidation, or loss of control; partial sales keeping control reattribute a pro rata share to NCI with zero release to net income.
+[left 55]
+cap Sale of Grizzly Ltd., Jan 1, Year 3 ($ thousands)
+bridge h=380 $
+- (start) Cash // in | 700
+- Net // assets | -672
+- (total) dark Pre-CTA // gain | 28
+- green Debit // CTA | -81
+- (total) dark Net // loss | -53
+small Year 3 OCI shows +$81k reclassification (net CI effect = +$28k)
+[right]
+cap When CTA is released into net income
+table Event | CTA to net income
+- Full sale or full liquidation | 100% released
+- Loss of control (keep equity stake) | 100% released
+- Partial sale of sub, control kept | 0% (pro rata to NCI)
+- Partial sale of equity method | Pro rata released
+- Dividends or partial asset sale | 0% released
+[phone]
+cap Sale of Grizzly Ltd. ($ thousands)
+table Component | Amount
+- Cash proceeds | $700,000
+- Carrying amount of net assets | -672,000
+- Pre-CTA gain | +28,000
+- Release debit CTA from AOCI | -81,000
+- (total) Net loss in net income | -$53,000
+small Release 100% on full sale, liquidation, or loss of control; 0% if control is kept
+```
 
 <MultipleChoice id="MCQ-BAR-00672">
 

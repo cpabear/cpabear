@@ -11,7 +11,7 @@ question: MCQ-BAR-00090
 ```screen
 # 1,000 gallons, $12,200, and no easy answer
 [left 42]
-image paint 4:3 ;; A row of large paint mixing tanks in a factory, most of them full of blue paint, with two at the end still being stirred
+image wall-paint 1:1 w=440
 [right]
 table A gallon in April | Cost
 - @a $12,200 ÷ 1,000 worked on | @a2 $12.20
@@ -110,6 +110,7 @@ stack @s1 max=12.2 Costs to account for, $12,200
 eq @w1 800 × $13 | @w1b **= $10,400**
 [right]
 eq @w2 200 × $5 | @w2b + 100 × $8 | @w2c **= $1,800**
+image factory 1:1 w=310
 ```
 
 The last step is to put the $12,200 back onto the gallons. [w1] The 800 that were finished get $13 each. [w1b] [o1] That's $10,400, and it moves on to Canning. [w2] For the ones that are left, use the two counts again. 200 gallons have all of their materials, at $5. [w2b] And they hold 100 equivalent units of conversion, at $8. [w2c] [o2] That's $1,800. [s1] Now add them up, and you're back at $12,200. If you're not, don't go on. Go back and find it. And if somebody multiplies all 200 gallons by $13, they'll be $800 too high, because they've paid for work that nobody has done yet.
@@ -125,6 +126,7 @@ table tight 700 finished, 100 left | Count
 - @t3 Conversion, the 100 are 40% done | @u3! 740
 [right]
 countdown How many equivalent units of each?
+image factory-machine 1:1 w=290
 ```
 
 Now you try it, one department later. Canning got those 800 gallons from Mixing. It finished 700 of them, and 100 are still on the line, 40% done. And in Canning, there are three kinds of cost to count. [t1] The paint that came from Mixing, [t2] the cans, which go on at the very end, [t3] and the conversion. How many equivalent units are there of each? [stop] Stop the video here, and work it out. [pause 8] [u1] The paint has to be there before Canning can start, so it's all in, and that's 800. Transferred-in cost always works like a material that's added at the start. [u2] The cans come last, so only the 700 finished gallons have one. [u3] And conversion is 700, plus 40% of 100. 740.

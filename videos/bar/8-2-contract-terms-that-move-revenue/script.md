@@ -11,7 +11,7 @@ links: Revenue Recognition: the chapter, its practice questions, and a simulatio
 ```screen
 # 50% more freezers, but only 15% more revenue
 [left 46]
-image freezers 4:3 ;; Two delivery workers rolling a chest freezer down a truck ramp toward a grocery store
+image delivery-truck 1:1 w=440
 [right]
 table Sold to Koala | Quarter 2 | Quarter 3
 - @u Freezers | 200 | 300
@@ -56,11 +56,14 @@ svg h=560
 <g data-at="q4"><text x="1470" y="506" text-anchor="middle" font-weight="500">Quarter 4</text><text class="ax" x="1470" y="552" text-anchor="middle">$450,000</text></g>
 --- @entry
 # Bill $1,000 each, and set the rebate aside
+[left 66]
 journal Quarter 3
 - @ar Dr Accounts receivable | 300,000
 - @rev Cr Sales revenue | 230,000
 - @ref Cr Refund liability | 70,000
 note @no Leave the first two quarters alone ;; The estimate was reasonable when Polar made it
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Then in July, Koala buys another chain of stores. Now it'll need a lot more freezers, and Polar expects it to go well past 1,000. [q3] It takes 300 this quarter. Those are $900 each, [full] so that's $270,000. But what about the first 400? Polar recorded $1,000 for each of them, and now it expects to keep only $900. [back] That's $100 too much on every one, or $40,000. It comes out now, [net] and that leaves $230,000. There's your 15%. [q4] In the fourth quarter, there's nothing left to fix. Koala takes 500 more, at $900, and that's $450,000. [entry] Here's the entry for the third quarter. The invoices still say $1,000, [ar] so receivables go up by the full $300,000. [rev] Revenue is the $230,000. [ref] And $70,000 goes into a refund liability. That's $100 for each of the 700 freezers so far, because Polar expects to pay it back. [no] Now look at what Polar didn't do. It didn't go back and change the first two quarters. They were right, with the facts that it had. The whole change goes in the quarter when the estimate changed. And it can go the other way. If Polar had expected a rebate, and Koala then cut back, that quarter would get extra revenue.
@@ -93,12 +96,15 @@ doc Cold room agreement ;; Polar and Koala
 text @rule Is it ==@rule+2 probable that no significant reversal== will come?
 --- @signs
 # Four signs that a bonus is not safe yet
+[left 68]
 table What to look for | In this bonus
 - @k1 Things you can't control | Weather, and the price of power
 - @k2 A long wait | Two years
 - @k3 Little experience | The first one like it
 - @k4 A wide range | $0 to $80,000
 text @zero In the price on day one: ==@zero+0.4 $0==
+[right]
+image contract 1:1 w=380
 ```
 
 The third clause is a bonus. Koala bought the cold room together with two years of service. [bon] It'll also pay Polar up to $80,000 more, depending on how much money it saves on power. Polar would love to put that in the price. But first there's the constraint. [rule] An uncertain amount goes in only if it's probable that you won't have to reverse a significant part of it later. [signs] So look for the things that make a reversal more likely. [k1] The first is anything that you can't control, like the weather, or a market price. [k2] The second is a long wait to find out. [k3] The third is little experience with contracts like this one. [k4] And the fourth is a wide range of possible amounts. Polar has all four, [zero] so it starts with nothing.

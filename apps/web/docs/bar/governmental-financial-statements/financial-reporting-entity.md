@@ -5,6 +5,8 @@ description: "The primary government and its component units: blended, discretel
 
 # Financial Reporting Entity
 
+<Picture name="public-school" />
+
 A city government rarely acts alone. It may have a transit authority, a housing authority, a building authority that issues its bonds, and a foundation that raises money for its parks. Each is a legally separate organization, yet a reader of the city's annual report would be misled if the report ignored the ones the city effectively controls or stands behind. The **financial reporting entity** solves this problem: it is the **primary government** plus its **component units**, the legally separate organizations for which the primary government is financially accountable or whose exclusion would be misleading.
 
 The BAR section tests two decisions: whether an organization is a component unit, and if so, whether it is **blended** into the primary government's own statements or **discretely presented** beside them. The rules come from GASB Statement No. 14, as amended by later statements. This chapter defines the primary government, walks through the component unit criteria, explains the two presentation methods (including the GASB 103 change for major component units), and finishes with an example.
@@ -12,6 +14,8 @@ The BAR section tests two decisions: whether an organization is a component unit
 ---
 
 ## The Primary Government {/* #the-primary-government */}
+
+<Picture name="city-safety-hub" />
 
 Every state government and every general-purpose local government (such as a city, county, town, or village) is a **primary government**. A special-purpose government, such as a school district or a park district, is one only if it meets **all three** of these criteria:
 
@@ -69,6 +73,8 @@ The component unit criteria apply only to legally separate organizations. An org
 
 ## Component Unit Criteria {/* #component-unit-criteria */}
 
+<Picture name="government" />
+
 A legally separate organization is a **component unit** of a primary government if any of the following three conditions applies.
 
 **1. Financial accountability through appointment.** The primary government appoints a **voting majority** of the organization's governing board, **and** either:
@@ -89,6 +95,22 @@ flowchart TD
     C -->|No| D{"Misleading<br/>to exclude?"}
     D -->|Yes| CU
     D -->|No| N["Not a component unit<br/>(disclose if a related<br/>organization)"]
+```
+
+```drawing
+# Component-unit decision gate under GASB 14, 39, and 61
+text: Three-question decision gate determining whether an organization is a component unit. Step 1 asks whether the organization is legally separate with corporate powers (if no, it is part of the primary government's own funds). Step 2 asks whether the primary government appoints a voting majority of the board plus can impose its will or has a financial benefit or burden (if yes, it is a component unit). Step 3 asks whether the organization is fiscally dependent with a financial benefit or burden, or whether excluding it would be misleading under GASB 39 (if no, it is not a component unit, though disclosed if a related organization). Passing reaches a component unit, which is next tested for blending versus discrete presentation.
+stairs
+- Legally separate // (corporate powers)? | No > Primary govt. // (own funds)
+- Board majority + // will or benefit/burden? | Yes > Component unit // (test blending)
+- Fiscal dep. + tie, or // misleading to exclude? | No > Not a CU (note // if related org.)
+- (end) Component unit // (test blending)
+[phone]
+fork branch=210
+- Legally separate with corporate powers? | No > Primary govt.
+- Board majority + impose will or benefit/burden? | Yes > Component unit
+- Fiscal dependence + tie, or misleading to exclude? | No > Not a CU
+- (end) Component unit (next: test blending)
 ```
 
 <MultipleChoice id="MCQ-BAR-01024">
@@ -126,6 +148,8 @@ A legally separate organization is a component unit if the primary government ap
 </MultipleChoice>
 
 ### Imposing Will and Financial Benefit or Burden {/* #imposing-will-and-financial-benefit-or-burden */}
+
+<Picture name="statehouse" />
 
 Appointing a voting majority of an organization's board is not enough by itself. GASB 14 also requires either the ability to impose its will on the organization or a financial benefit or burden relationship, and it spells out what each means.
 
@@ -180,6 +204,8 @@ Bear City appoints a voting majority of the board. It cannot impose its will, be
 ---
 
 ## Blended Component Units {/* #blended-component-units */}
+
+<Picture name="courthouse" />
 
 Most component units are presented discretely, apart from the primary government. A component unit is **blended**, reported as though it were part of the primary government, only when it is so closely tied to the primary government that it is, in substance, part of it. That is the case when **any one** of these criteria is met:
 
@@ -245,6 +271,8 @@ A blended component unit is reported as though it were part of the primary gover
 
 ## Discretely Presented Component Units {/* #discretely-presented-component-units */}
 
+<Picture name="city-bond" />
+
 A component unit that meets none of the blending criteria is **discretely presented**: reported in the government-wide statements, but separately from the primary government, so readers can tell the two apart. Discretely presented component units do **not** appear in the fund financial statements.
 
 GASB Statement No. 103, effective for fiscal years beginning after June 15, 2025, changed how **major** component units are shown. Under GASB 34, a government could present major component unit information in the government-wide statements, in combining statements, or in condensed form in the notes. GASB 103 removed the notes option:
@@ -274,6 +302,56 @@ Discretely presented component units appear **only** in the government-wide stat
 | **Blended component unit** | Combined with the primary government | Reported as funds of the primary government |
 | **Discretely presented component unit** | Separate columns and rows | Not included |
 | **Fiduciary component unit** | Not included | Reported in the fiduciary fund statements |
+
+```drawing
+# Where blended, discretely presented, and fiduciary component units appear
+text: Financial statement placement of component units under GASB 103. In the government-wide statements, blended component units are combined inside the Primary Government columns (Governmental Activities and Business-Type Activities), while discretely presented component units sit to the right of Total Primary Government (each major component unit in its own column or supported by combining statements, never condensed in the notes; nonmajor units share one column). In the fund financial statements, blended component units appear as funds of the primary government (with any blended general fund reported as a special revenue fund), discretely presented component units are excluded, and fiduciary component units appear only in the fiduciary fund statements (excluded from government-wide).
+svg h=500
+<rect x="20" y="16" width="1640" height="236" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="48" y="60" font-weight="600">Government-Wide Statements (Net Position &amp; Activities)</text>
+<rect x="48" y="84" width="330" height="140" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="213" y="130" text-anchor="middle" class="sm" font-weight="600">Governmental</text>
+<text x="213" y="168" text-anchor="middle" class="ax sm">Primary funds</text>
+<text x="213" y="202" text-anchor="middle" class="g sm" fill="var(--green)">+ Blended CUs</text>
+<rect x="398" y="84" width="330" height="140" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="563" y="130" text-anchor="middle" class="sm" font-weight="600">Business-Type</text>
+<text x="563" y="168" text-anchor="middle" class="ax sm">Enterprise funds</text>
+<text x="563" y="202" text-anchor="middle" class="g sm" fill="var(--green)">+ Blended CUs</text>
+<rect x="748" y="84" width="236" height="140" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="866" y="142" text-anchor="middle" class="sm" font-weight="600">Total Primary</text>
+<text x="866" y="180" text-anchor="middle" class="sm" font-weight="600">Government</text>
+<path d="M1006 82V228" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
+<rect x="1028" y="84" width="604" height="140" rx="10" fill="none" stroke="var(--green)" stroke-width="3" />
+<text x="1330" y="126" text-anchor="middle" class="g sm" fill="var(--green)" font-weight="600">Discretely Presented CUs</text>
+<text x="1330" y="166" text-anchor="middle" class="ax sm">Major CUs | Nonmajor CUs</text>
+<text x="1330" y="204" text-anchor="middle" class="ax sm">GASB 103: columns or combining</text>
+<rect x="20" y="280" width="964" height="204" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="48" y="328" font-weight="600">Gov. &amp; Proprietary Fund Statements</text>
+<text x="48" y="376" class="sm">Primary funds + Blended CUs (as govt. funds)</text>
+<text x="48" y="418" class="ax sm">Blended CU general fund becomes special revenue</text>
+<text x="48" y="460" class="g sm" fill="var(--green)">Discretely presented CUs: NOT included</text>
+<rect x="1028" y="280" width="632" height="204" rx="14" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="1056" y="328" font-weight="600">Fiduciary Fund Statements</text>
+<text x="1056" y="376" class="sm">Primary fiduciary funds</text>
+<text x="1056" y="418" class="g sm" fill="var(--green)">+ Fiduciary Component Units</text>
+<text x="1056" y="460" class="ax sm">Excluded from government-wide</text>
+[phone]
+svg h=580 w=820
+<rect x="16" y="14" width="788" height="214" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="38" y="54" class="g" fill="var(--green)" font-weight="600">Government-Wide Statements</text>
+<text x="38" y="96" class="sm">Primary Govt. + Blended CUs</text>
+<text x="38" y="138" class="sm">Right columns: Discretely Presented CUs</text>
+<text x="38" y="176" class="ax sm">GASB 103: columns or combining statements</text>
+<text x="38" y="210" class="ax sm">(condensed notes option removed)</text>
+<rect x="16" y="248" width="788" height="152" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="38" y="288" font-weight="600">Gov. &amp; Proprietary Fund Statements</text>
+<text x="38" y="330" class="sm">Primary funds + Blended CUs (CU GF = SRF)</text>
+<text x="38" y="372" class="ax sm">Discretely presented CUs: NOT included</text>
+<rect x="16" y="420" width="788" height="146" rx="12" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="38" y="460" font-weight="600">Fiduciary Fund Statements</text>
+<text x="38" y="502" class="sm">Primary fiduciary + Fiduciary CUs</text>
+<text x="38" y="542" class="ax sm">Never in government-wide statements</text>
+```
 
 <MultipleChoice id="MCQ-BAR-01030">
 
@@ -311,11 +389,15 @@ Whether a component unit is major depends on the nature and significance of its 
 
 ### Transactions Between the Primary Government and Its Component Units {/* #transactions-between-the-primary-government-and-its-component-units */}
 
+<Picture name="locked-fund" />
+
 A primary government often pays subsidies to its component units, lends them money, or buys their services. How those transactions appear depends on how the component unit is presented.
 
 A **blended** component unit is part of the primary government, so its transactions with the primary government are reported like transactions between the primary government's own funds: as interfund activity in the fund statements and as internal activity in the government-wide statements.
 
 A **discretely presented** component unit sits outside the primary government's columns, so resource flows between the two are reported as if they were **external** transactions, as revenues and expenses. The exception is a flow that affects only the balance sheet, such as a loan or a loan repayment, which creates a receivable and a payable but no revenue or expense. Amounts receivable from and payable to discretely presented component units are reported on separate lines, apart from other receivables and payables, and they are not eliminated.
+
+<Picture name="aging-piles" />
 
 For example, Bear City pays a \$2,000,000 operating subsidy to its discretely presented Transit Authority and lends it \$500,000. In the government-wide statement of activities, the city reports the \$2,000,000 as an expense of the primary government, and the authority reports \$2,000,000 of revenue in its own rows. The loan is not an expense: the primary government's column of the statement of net position shows a \$500,000 receivable from component units, and the authority's column shows the payable.
 
@@ -386,11 +468,30 @@ A joint venture is a legally separate organization that two or more participants
 
 ### Reporting an Equity Interest in a Joint Venture {/* #reporting-an-equity-interest-in-a-joint-venture */}
 
+<Picture name="fire-station" />
+
 An **equity interest** in a joint venture is a participant's explicit, measurable right to the joint venture's net resources, such as a share of its net position set out in the joint venture agreement. A participating government reports that interest as an investment, an asset, in its government-wide statement of net position, and in a proprietary fund if one holds the interest.
 
 The measurement works like the equity method in business accounting. The government records its initial investment at cost. Each year it increases the investment by its share of the joint venture's increase in net position (or decreases it by its share of a decrease), whether or not that share is distributed, and reduces it by the distributions it receives. The investment is not remeasured to fair value.
 
 For example, Bear City pays \$4,000,000 for a 40% equity interest in the Bear Valley Landfill Authority, a joint venture. In the first year the authority's net position increases by \$1,000,000, and it distributes \$250,000 to the city. The city reports its investment at \$4,000,000 + (40% × \$1,000,000) - \$250,000 = \$4,150,000. The notes describe the joint venture, the city's ongoing financial interest or responsibility, and where the joint venture's own financial statements can be obtained.
+
+```drawing
+# Bear City's 40% equity interest in the Bear Valley Landfill Authority
+text: Equity-method rollforward bridge for Bear City's 40% joint venture equity interest in the Bear Valley Landfill Authority (in thousands of dollars). Starting from the $4,000k initial investment at cost, adding Bear City's 40% share of the authority's $1,000k increase in net position (+$400k) and subtracting the $250k cash distribution received (-$250k) produces the $4,150k ending investment reported in the government-wide statement of net position. The investment is not remeasured to fair value.
+bridge h=420 $
+- (start) Initial // investment | 4,000
+- green 40% share of // +$1,000k net pos. | +400
+- dark Distribution // received | -250
+- (total) green Ending equity // interest | 4,150
+small Amounts in thousands ($k); measured on an equity-method basis, never remeasured to fair value
+[phone]
+table Bear City 40% Joint Venture | Amount
+- Initial investment at cost | $4,000,000
+- Add: 40% share of $1,000,000 increase | +400,000
+- Less: Distribution received | (250,000)
+- (double) Ending investment reported | $4,150,000
+```
 
 <MultipleChoice id="MCQ-BAR-01035">
 
@@ -442,6 +543,16 @@ Bear City has relationships with four organizations:
 | Bear City Arts Foundation | No: the city appoints a majority but is not financially accountable, and the city cannot access the foundation's resources, so leaving it out is not misleading | **Related organization**: note disclosure only |
 | County Library District | No: the city does not appoint the board and the district is fiscally independent | Not part of the reporting entity |
 
+```drawing
+# Sorting Bear City's four organizations across the reporting boundary
+text: Four-card summary sorting Bear City's related entities into their GASB reporting outcomes. Bear City Parking Garage Corp. is a blended component unit (city council serves as board, serves the city exclusively, and city payments repay its debt). Bear City Transit Authority is a discretely presented component unit (city appoints 7 of 9 board members and guarantees its bonds, but it serves the public and repays debt from fares). Bear City Arts Foundation is a related organization disclosed only in the notes (city appoints 4 of 7 members with no impose-will power or financial benefit or burden). County Library District is outside the reporting entity (no city appointment and fiscally independent).
+cards
+- green :building-2: Parking Garage Corp. ;; **Blended CU** // Council is board; serves city only; city repays debt
+- green :bus: Transit Authority ;; **Discretely presented CU** // Appoints 7 of 9 + bond guarantee; serves public
+- :landmark: Arts Foundation ;; **Related organization** // Appoints 4 of 7; no will or tie; note disclosure only
+- :book-open: County Library District ;; **Outside entity** // No city appointment; fiscally independent
+```
+
 :::tip[Exam Tip]
 
 Work through component unit questions in order: (1) Is the organization legally separate? (2) Is the primary government financially accountable, or would exclusion be misleading? (3) If it is a component unit, does it meet any blending criterion? If not, it is discretely presented.
@@ -464,6 +575,18 @@ Bear City appoints none of the board of the Bear City Parks Foundation, a legall
 GASB 39 applies the "misleading to exclude" test to legally separate, tax-exempt organizations such as foundations. Such an organization is a discretely presented component unit when all three criteria are met: its resources are entirely or almost entirely for the direct benefit of the primary government, its component units, or its constituents; the primary government or its component units are entitled to, or can otherwise access, a majority of those resources; and those resources are significant to the primary government. The parks foundation meets all three, even though Bear City appoints none of its board. Had the city been unable to access most of those resources, the foundation would not be a component unit under this test.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key rule | Presentation |
+|---|---|---|
+| **Primary government** | State, general-purpose local government, or special-purpose government with a separately elected governing body, legal separation, and fiscal independence | Forms the core columns of the government-wide and fund statements |
+| **Component unit** | Legally separate organization for which the primary government is financially accountable (voting majority + impose will or financial benefit/burden; or fiscally dependent + benefit/burden), or whose exclusion would make statements misleading | Included in the reporting entity |
+| **Blended component unit** | Substantively identical governing body (+ benefit/burden or operational responsibility), provides services almost entirely to the primary government, debt is repaid almost entirely by the primary government, or NFP with the primary government as sole corporate member | Merged directly into the primary government's own fund and government-wide columns |
+| **Discretely presented component unit** | Default method for all component units that do not meet a blending criterion | Separate column(s) to the right of the primary government total on the government-wide statements; major component units shown in separate columns or combining statements (GASB 103 removed the notes-only option) |
+| **Joint ventures and related organizations** | Joint venture with ongoing financial interest/responsibility is reported as an equity investment; related organization (appointed board only, no impose will or benefit/burden) is disclosed in the notes only | Equity interest on statement of net position (joint venture); note disclosure only (related organization) |
 
 ---
 

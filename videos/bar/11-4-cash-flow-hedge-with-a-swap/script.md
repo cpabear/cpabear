@@ -11,7 +11,7 @@ years: as recorded
 ```screen
 # The contracts ended, but the cost did not
 [left 44]
-image fueling 4:3 ;; An airport worker in a yellow vest fueling a parked plane, checking the meter on the hose
+image plane 1:1 w=440
 [right]
 cap Southwest Airlines, June 30, 2025
 table
@@ -55,6 +55,7 @@ list plain
 - @get Polar gets SOFR ;; On the same $2,000,000
 - @hi At 5%, the swap brings in $20,000
 - @lo At 3%, it costs $20,000
+image loan 1:1 w=200
 ```
 
 So Polar goes to a bank, and it signs a swap on the same $2,000,000. [pay] Polar pays the bank a fixed 4%, [get] and the bank pays Polar {SOFR|so-fer}. Now watch what that does. [int] Here's the interest on the loan. It goes up when {SOFR|so-fer} goes up. At 5%, it's $100,000. [hi] But at 5%, the swap pays Polar the extra 1%, and that's $20,000. So Polar is back to $80,000. What if {SOFR|so-fer} drops to 3%? [lo] The interest is only $60,000, but now Polar owes the bank $20,000. So it's $80,000 again. [net] Whatever happens, Polar pays 4%. It gave up the chance of a lower rate, and it got a cost that it can count on.
@@ -63,10 +64,13 @@ So Polar goes to a bank, and it signs a swap on the same $2,000,000. [pay] Polar
 
 ```screen
 # The swap is worth something before it pays
+[left 68]
 table December 31, Year 1
 - @reset SOFR for Year 2 | 5%
 - @rec The swap will pay Polar, in a year | $20,000
 - @val (total) What that is worth today | $19,000
+[right]
+image working-capital-pipes 1:1 w=380
 --- @bad
 # In earnings, the gain lands in the wrong year
 [left 50]
@@ -116,6 +120,7 @@ list numbers
 - @n3 What is left in AOCI
 [right]
 countdown
+image banker 1:1 w=290
 ```
 
 Now you do Year 2. The loan is still $2,000,000. [f1] The rate is 5%. [f2] The swap starts the year at $19,000, [f3] and just before it settles, it's worth the full $20,000. So, three questions. [n1] How much cash does Polar get from the swap? [n2] What's its interest expense for the year? [n3] And what's left in AOCI at the end? [stop] Stop the video here, and work it out. [pause 8]
@@ -194,12 +199,15 @@ stack max=100000 The $100,000 gain
 note @no Not $2,000,000 ;; The cost is the price that Panda paid
 --- @rule
 # Ask when the hedged item reaches earnings
+[left 68]
 table What was hedged | The amount leaves AOCI
 - @r1 Interest on a loan | As the interest is recorded
 - @r2 A purchase of inventory | As the inventory is sold
 - @r3 A purchase of equipment | As it is depreciated
 - @r4 A purchase that probably will not happen | ==@r4+2 Right away==
 text @sw Southwest's $209 million is waiting for the fuel
+[right]
+image bond 1:1 w=380
 ```
 
 With interest, the wait ends when the interest is recorded. What if you hedge something that you're going to buy? Panda Industries hedges a purchase of copper. [g] By the day that it buys, the hedge has gained $100,000, and that's in AOCI. [p] Panda pays $2,100,000 for the copper, [inv] and that's what goes into inventory. [no] The gain doesn't come off the cost. And it doesn't go to earnings yet, because buying copper isn't an expense. [s] By December, Panda has sold the products that used 60% of it. So 60% of the gain, $60,000, goes to cost of goods sold. [w] The other $40,000 keeps waiting. [rule] So always ask the same question. When does the hedged item reach earnings? [r1] For a loan, it's as the interest is recorded. [r2] For inventory, it's as you sell it. [r3] For equipment, it's as you depreciate it. [r4] And if the purchase probably won't happen at all, there's nothing left to wait for, so the amount goes to earnings right away. [sw] So back to Southwest. Ending the contract didn't empty AOCI. That $209 million is a loss, and it's waiting for the fuel.

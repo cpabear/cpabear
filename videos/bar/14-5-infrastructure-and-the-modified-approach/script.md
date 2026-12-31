@@ -12,7 +12,7 @@ links: Capital Assets and Infrastructure Assets: the chapter, practice questions
 ```screen
 # Which county is wrong?
 [left 50]
-image road-crew 4:3 ;; A road crew repaving a two-lane country road in the morning, with hills behind and one lane open to traffic
+image paving 1:1 w=440
 [right]
 table Roads built for $60 million | Reported today
 - @k Kodiak County | $45 million
@@ -54,11 +54,14 @@ Here's how Sun Bear County does it. Every road gets a score out of 100, for thin
 
 ```screen
 # A promise isn't enough by itself
+[left 64]
 list numbers
 - @r1 Keep a list ;; @r1b Every road, up to date
 - @r2 Check the condition ;; @r2b At least every ==3 years==
 - @r3 Estimate the cost ;; @r3b Every year, to stay at the promised level
 - @r4 Keep the records ;; @r4b They show that the roads are at the level, or close to it
+[right]
+image city-safety-hub 1:1 w=400
 ```
 
 A county can't just say that its roads are fine. It needs a system for managing them. [r1] It keeps a list of everything it has, [r1b] and keeps that list up to date. [r2] It checks the condition of the roads, and gives them a score. [r2b] It has to do that at least every three years. [r3] And every year, it estimates [r3b] what it'll cost to keep them at the level that it promised. [r4] Then it needs the records [r4b] to show that the roads really are at that level, or about there. If you see a question where the last assessment was five years ago, stop right there. That county can't use this method.
@@ -97,11 +100,14 @@ The exam might ask you for a total called net capital assets. It's everything th
 
 ```screen
 # First, the last 3 assessments
+[left 70]
 table Assessment | Promised | Score
 - @a1 Year 4 | 70 | 76
 - @a2 Year 7 | 70 | 73
 - @a3 Year 10 | 70 | 75
 text @lv Remember **3 and 5**
+[right]
+image gov-sbitas-cloud-bridge 1:1 w=360
 --- @sp
 # Then the last 5 years of spending
 chart h=560 x=6..10 y=0..4:1 xt="6 Year 6, 7 Year 7, 8 Year 8, 9 Year 9, 10 Year 10"
@@ -141,6 +147,7 @@ table A flood hits a bridge | Amount
 - (total) @f4 Loss, 20% of $6,000,000 | $1,200,000
 [right]
 note @n Why not $3,000,000? ;; @n2 That's today's price for an older bridge
+image government 1:1 w=310
 ```
 
 Falling below the promise isn't the same thing as an impairment. That's for something big that nobody expected, like a flood. [f1] Say that a bridge is on the books at $6 million. [f2] Fixing the damage would cost $3 million, [f3] and a whole new bridge would cost 15. So the flood took out 20 percent of the bridge. [f4] Take 20 percent of the $6 million, and the loss is $1.2 million. [n] Why not use the $3 million? [n2] Because that's in today's prices, and the bridge on your books isn't. The exam likes to put that number in the choices.

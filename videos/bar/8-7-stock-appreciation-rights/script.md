@@ -16,7 +16,7 @@ table Kodiak's bonus plan | Expense
 - @b Year 2 | 18,000
 - (hl@c+0.6) @c Year 3 | @c1! (6,000)
 [right]
-image paychecks 4:3 ;; An accountant at a desk with a calculator, frowning at one line of a long printed report
+image pay-stubs 1:1 w=440
 ```
 
 Kodiak has a bonus plan for its engineers. [a] In the first year, it cost $12,000. [b] In the second year, $18,000. [c] And in the third year, everybody was still there, they all did their work, [c1] and the plan's expense was negative $6,000. It made Kodiak's profit go up. Did somebody type it in wrong? No. It's exactly what the rules ask for. [title] This plan pays cash, and the cash depends on the share price. So let's see how you record a cost when nobody knows what it'll be until the end.
@@ -59,9 +59,12 @@ table End of | Value of each | Service done | Liability | Expense
 note @g The $9 value on the grant date is never used ;; It's there to tempt you
 --- @where
 # Year 2 also fixes Year 1
+[left 66]
 stack $18,000 of expense in Year 2
 - @k1 gray 15 $15,000 ;; This year's work, at $15 each
 - @k2 green 3 $3,000 ;; Last year's work, up from $12 to $15
+[right]
+image contract 1:1 w=380
 ```
 
 So here's the work. The exam gives you the fair value of one right on each date. [m1] At the end of Year 1, it's $12, and one of the three years is done. 3,000 rights at $12 is $36,000, and a third of that [m1a] is $12,000. That's the liability. Nothing was there before, [m1b] so it's also the expense. [m2] At the end of Year 2, the value is $15, and two of the three years are done. 3,000 at $15 is $45,000, and two thirds of that [m2a] is $30,000. That's the new liability. It was 12, so it has to grow by 18, [m2b] and that's Year 2's expense. [g] You'll also see a value from the grant date. Here, it was $9. You don't need it, because this plan isn't measured once. [where] But why $18,000? [k1] $15,000 is for this year's work, a third of the plan at $15 each. [k2] The other $3,000 is for last year. Kodiak recorded that work at $12, and now it's going to cost $15. If you only do the first part, you get one of the wrong answers.
@@ -104,19 +107,25 @@ Now let's draw every year. [d1] Here's the liability at the end of Year 1, [e1] 
 
 ```screen
 # Up, down, and paid
+[left 66]
 journal End of Year 2
 - @j1 Dr Compensation expense | 18,000
 - @j1 Cr Liability for the rights | 18,000
 journal End of Year 3
 - @j2 Dr Liability for the rights | 6,000
 - @j2 Cr Compensation expense | 6,000
+[right]
+image pension-nest-egg 1:1 w=380
 --- @pay
 # In the end, the expense is the cash
+[left 66]
 journal Year 5, after the last $3,000
 - @j3 Dr Liability for the rights | 33,000
 - @j3 Cr Cash | 33,000
 eq @t1 12,000 + 18,000 | @t2 - 6,000 | @t3 + 6,000 | @t4 + 3,000 | @t5 **= $33,000**
 note @np A company that isn't public can use the intrinsic value ;; Share price - base price, measured every period
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 The entries follow the picture. [j1] When the liability goes up, debit compensation expense and credit the liability. [j2] When it goes down, turn the entry around. [pay] And on the day they're paid, [j3] the liability goes away, and so does the cash. Now add up all five years of expense. [t1] 12, and 18, [t2] minus 6, [t3] plus 6, [t4] plus 3. [t5] It's $33,000, and that's just what Kodiak paid. With stock options, the value of each one is settled on the first day. Here, you don't know it until the last one. Kodiak is a public company. [np] If it weren't, it could choose an easier way, and use the intrinsic value. That's just the share price minus the base price. But it would still have to measure it every period.

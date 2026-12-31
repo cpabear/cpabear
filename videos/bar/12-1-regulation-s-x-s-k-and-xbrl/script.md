@@ -10,7 +10,7 @@ bear: biplane
 ```screen
 # Three readers want the same $400,000,000
 [left 42]
-image annual-report 4:3 ;; An investor at a kitchen table reading a printed annual report, a laptop open to the same page beside it
+image exhibits 1:1 w=440
 [right]
 table Who is reading | What they want
 - @a An auditor | Is it right?
@@ -62,13 +62,17 @@ table Statement | Which periods?
 small @q1 Polar's year ends on December 31.
 [right]
 countdown
+image bank 1:1 w=290
 --- @done
 # The cash flows have no quarter of their own
+[left 68]
 table For June 30, Year 4 | Periods
 - @a1 Balance sheet | June 30, and last December 31
 - @a2 Income statement | 3 months and 6 months, for both years
 - (hl@a3+1) @a3 Cash flows | 6 months, for both years
 note @rev Reviewed, not audited ;; And they can be condensed
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 S-X has rules for quarterly reports, too. Say that Polar files a 10-Q for the quarter that ends on June 30, Year 4. Which periods go in each statement? [q1] Try the balance sheet, [q2] the income statement, [q3] and the cash flows. [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The balance sheet is at June 30, beside last December 31. It isn't last June 30, and that's the usual mistake. [a2] The income statement has the quarter, and the year so far, and the same two periods from last year. That's 3 months, and 6 months. [a3] The cash flows have only the year so far, so 6 months, for both years. There's no column for the quarter. [rev] And nobody audits these. An accountant reviews them, and they can be condensed.
@@ -77,12 +81,15 @@ S-X has rules for quarterly reports, too. Say that Polar files a 10-Q for the qu
 
 ```screen
 # The statements say how much, and MD&A says why
+[left 68]
 bridge h=400 $
 - @s (start) Year 2 | 320000000
 - @p Prices | +50000000
 - @n New stores | +30000000
 - @e (total) Year 3 | 400000000
 text @know Then, what management **knows is coming**
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 The second stop is where Polar explains itself. [s] The income statement shows $320,000,000, [e] and then $400,000,000. It doesn't say why. That's the job of management's discussion and analysis, or MD&A, and it's under S-K. [p] $50,000,000 came from higher prices. [n] $30,000,000 came from new stores. That's what an investor wants, because prices and stores don't mean the same thing for next year. [know] And MD&A looks ahead. If Polar knows about a trend, or an event, that's reasonably likely to change its results, it has to say so. A lease that's running out on its biggest store would be one.
@@ -91,10 +98,10 @@ The second stop is where Polar explains itself. [s] The income statement shows $
 
 ```screen
 # MD&A has three jobs
-cards
-- @l :wallet: Cash ;; Where it comes from, and what it has to pay for
-- @r :trending-up: Results ;; What changed, and why
-- @c :scale: Estimates ;; The uncertain ones, and how much they could move
+cards h=180
+- @l ![cash] :wallet: Cash ;; Where it comes from, and what it has to pay for
+- @r ![pension-nest-egg] :trending-up: Results ;; What changed, and why
+- @c ![retired] :scale: Estimates ;; The uncertain ones, and how much they could move
 text @old Five years of selected data? **Not anymore**
 ```
 
@@ -104,11 +111,14 @@ So MD&A has three jobs. [l] It covers cash: liquidity, where the money comes fro
 
 ```screen
 # S-K covers the rest of the story
+[left 64]
 list plain
 - @b The business ;; What Polar sells, who it competes with, its people
 - @r The risks ;; Lawsuits, risk factors, and cybersecurity
 - @p The people in charge ;; Their pay, the board, and deals with insiders
 note @trap Do not go by whether it has numbers ;; Pay tables are full of them
+[right]
+image coins 1:1 w=400
 ```
 
 MD&A is just one part of S-K. [b] There's also the description of the business: what Polar sells, who it competes with, and the people who work there. [r] There are the risks, the lawsuits, and how it manages cybersecurity. [p] And there are the people in charge: what they're paid, who's on the board, and any deals that they have with the company. [trap] Here's the trap. It's tempting to say that S-X is the numbers, and S-K is the words. That gets you most of the way. But a pay table is nothing but numbers, and it's S-K. So ask a better question. Is it part of the financial statements, with their notes and schedules? If not, it's S-K.

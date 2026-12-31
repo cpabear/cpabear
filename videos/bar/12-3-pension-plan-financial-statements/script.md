@@ -11,7 +11,7 @@ links: Financial Statements of Employee Benefit Plans: the chapter, its practice
 ```screen
 # The market falls 20% right after they retire
 [left 42]
-image two-retirees 4:3 ;; Two retired friends in folding chairs on a dock, fishing side by side on a quiet morning
+image pension-nest-egg 1:1 w=440
 [right]
 table | Before | After
 - @a Pension, a month | $2,000 | @a2 $2,000
@@ -24,12 +24,12 @@ Two friends retire on the same Friday. One worked at Grizzly, and the other work
 
 ```screen
 # One promises a check, and one promises a deposit
-buckets
-- @g Grizzly: defined benefit
+buckets h=180
+- @g ![retired] Grizzly: defined benefit
   - @g1 Promises $2,000 a month, later
   - @g2 If markets fall, Grizzly pays in more
   - @g3 **The plan reports that promise**
-- @k Koala: defined contribution
+- @k ![report] Koala: defined contribution
   - @k1 Promises 6% of pay, now
   - @k2 If markets fall, the account shrinks
   - @k3 **The plan has no promise to report**
@@ -66,6 +66,7 @@ list plain
 - @c1 Then, the changes ;; For the whole year
 - @c2 What came in ;; Contributions and earnings
 - @c3 What went out ;; Benefits and expenses
+image cash 1:1 w=290
 ```
 
 Every plan presents two statements, and Koala's do the same thing as Grizzly's. The first one is the statement of net assets available for benefits. It works like a balance sheet. [s1] The investments are there, at fair value. [s2] So is any contribution that the company owes the plan. [s3] You take off what the plan owes, like its own bills. [s4] Grizzly's plan has $9,000,000 left for benefits. [c1] The second one is the statement of changes in net assets. [c2] It shows what came in, [c3] and what went out. There's no statement of cash flows. A plan can add one, and it's a good idea if its money is in things that are hard to sell, like real estate. But neither plan has to.
@@ -74,6 +75,7 @@ Every plan presents two statements, and Koala's do the same thing as Grizzly's. 
 
 ```screen
 # Only Grizzly's plan has a promise to measure
+[left 66]
 stack max=10000000 What the plan has
 - @n gray 9000000 $9,000,000 ;; Net assets
 - @u (hatch) 1000000 $1,000,000 ;; Short
@@ -81,6 +83,8 @@ stack max=10000000 What it has promised so far
 - @v1 green 5500000 $5,500,000 ;; Already retired
 - @v2 green 3700000 $3,700,000 ;; Vested
 - @v3 green 800000 $800,000 ;; Not vested
+[right]
+image budget-blueprint-desk 1:1 w=380
 ```
 
 Now go back to that question. Is there enough? [n] For Grizzly's plan, $9,000,000 doesn't tell you, until you know what's been promised. So a defined benefit plan needs one more number. An actuary takes all the benefits that people have earned so far, and works out what they're worth today. It's called the actuarial present value of accumulated plan benefits. [v1] Part of it goes to people who are already retired. [v2] Part of it belongs to people who aren't being paid yet, but who've vested, so it's theirs even if they quit. [v3] And part of it isn't vested yet. It's $10,000,000 in all. [u] So the plan is $1,000,000 short. We say that it's underfunded. And Koala's plan? There's nothing to work out.
@@ -103,6 +107,7 @@ Here's a mistake that's easy to make. You see $9,000,000 of net assets, and $10,
 
 ```screen
 # The promise needs its own story
+[left 68]
 bridge h=430 $
 - @s (start) January 1 | 9700000
 - @e Earned | +620000
@@ -110,6 +115,8 @@ bridge h=430 $
 - @p Paid | -900000
 - @t (total) December 31 | 10000000
 small @m Changes to the plan, or to the assumptions, get lines of their own.
+[right]
+image city-bond 1:1 w=380
 ```
 
 The plan also has to show why that number changed. [s] The promises started the year at $9,700,000. [e] People worked another year, so they earned more. [i] Everybody's a year closer to being paid, so there's interest. [p] And $900,000 went out in checks. That's the same $900,000 that comes off net assets, on the other statement. [t] That's how you get to $10,000,000. [m] And if Grizzly had changed the plan, or if the actuary had changed an assumption, like how long people live, a reader would want to know. So if it's significant, it has to be shown.
@@ -140,13 +147,17 @@ list numbers
 - @t4 A required statement of cash flows
 [right]
 countdown
+image coins 1:1 w=290
 --- @done
 # The promise sorts most of them for you
+[left 68]
 table What you find | Whose report?
 - @a1 Notes receivable from participants | The 401(k)
 - @a2 How long people are expected to live | The pension plan
 - @a3 Benefits paid | Both
 - @a4 A required statement of cash flows | Neither
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Try sorting a few. Where would you expect to find each of these: in the pension plan's report, in the 401(k)'s, in both, or in neither one? [t1] Notes receivable from the participants. [t2] How long people are expected to live. [t3] Benefits paid. [t4] And a statement of cash flows that's required. [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The notes are loans that people took from their own accounts. You need an account for that, so it's the 401(k). [a2] How long people live matters if you've promised them a check for life. That's the pension plan. [a3] Both plans pay benefits. [a4] And neither one has to give you cash flows.
@@ -155,12 +166,12 @@ Try sorting a few. Where would you expect to find each of these: in the pension 
 
 ```screen
 # The notes follow the promise, too
-buckets
-- @p The pension plan adds
+buckets h=180
+- @p ![plan] The pension plan adds
   - @p1 The actuary's assumptions
   - @p2 How Grizzly funds it
   - @p3 Who is paid first if it ends
-- @k The 401(k) adds
+- @k ![exhibits] The 401(k) adds
   - @k1 How deposits are divided up
   - @k2 How people choose investments
   - @k3 What happens to forfeited money

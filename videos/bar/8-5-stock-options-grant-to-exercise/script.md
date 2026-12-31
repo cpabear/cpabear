@@ -10,7 +10,7 @@ links: Stock Compensation: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 42]
-image letter 4:3 ;; A store manager reading a letter at a kitchen counter, still wearing a green work apron
+image letter 1:1 w=440
 [right]
 doc Koala Inc. ;; Your stock options, January 1
 - @a Your price for a share | $20
@@ -32,11 +32,14 @@ chart h=540 x=0..40 y=0..20:10 $ xt="0 $0, 20 $20, 40 $40" right=60
 small Price of a share in three years, and your gain on each option
 --- @fair
 # Koala measures the options once, on day one
+[left 68]
 table left | Amount
 - @n Options granted | 12,000
 - @f Fair value of each option | $5
 - (total) @t Total cost | @t1 $60,000
 note @once It never changes after that ;; Even if the stock doubles, or drops to $3
+[right]
+image currency-option-floor 1:1 w=380
 ```
 
 Look at what could happen by the third year. [flat] If the stock is at $20 or less, you just don't use the option. You've lost nothing. [up] But if it goes to $30, you still pay $20, and [th] you're $10 ahead. If it goes to $40, you're $20 ahead. You can win, and you can't lose. A chance like that is worth something, even on the first day. That's its fair value. What you'd get if you used it right now is called the intrinsic value, and that's the zero. [fair] Koala's cost is the fair value. You won't have to calculate it on the exam, because they'll give it to you. [n] Koala granted 12,000 options to its managers, [f] and each one was worth $5 on the grant date. [t] So the total cost [t1] is $60,000. [once] And that $5 is final. Koala never measures these options again, whatever the stock does.
@@ -52,10 +55,13 @@ timeline 0..5 pad=60
 - @x 5 Exercise ;; Buy the shares
 --- @entry
 # The other side of the cost is equity
+[left 66]
 journal Year 1
 - @dr Dr Compensation expense | 20,000
 - @cr Cr Paid-in capital, stock options | 20,000
 eq @calc $60,000 ÷ 3 years **= $20,000 a year**
+[right]
+image npv-cash-ladder 1:1 w=380
 ```
 
 In FAR, when a company paid for something with its stock, it usually got it on the same day. Here, it gets it slowly. [g] The options are granted on January 1. [s] Then the managers have to stay for three years. That's the service period. [v] At the end of it, they've earned the options, and we say that they vest. When they all vest on the same day, it's called cliff vesting. [x] After that, they can use them whenever they like. That's called exercising the option. Koala gets the work during those three years, so that's when it records the cost. [entry] [calc] $60,000 over three years is $20,000 a year. [dr] Debit compensation expense. [cr] And the credit isn't cash, and it isn't a liability. Koala will settle this with its own shares, so it goes to equity, in paid-in capital for stock options. The expense takes equity down by $20,000, and this brings it back up. So the total doesn't move, but net income is lower.
@@ -98,16 +104,22 @@ That was one way to do it. Koala waited until somebody left. That's called accou
 
 ```screen
 # The share price is $35, and it isn't in the entry
+[left 66]
 journal Year 5, all 10,800 options
 - @j1 Dr Cash | 216,000
 - @j2 Dr Paid-in capital, stock options | 54,000
 - @j3 Cr Common stock, $1 par | 10,800
 - @j4 Cr Paid-in capital | 259,200
+[right]
+image working-capital-pipes 1:1 w=380
 --- @exp
 # If nobody uses the options, the expense stays
+[left 66]
 journal If they expire
 - Dr Paid-in capital, stock options | 54,000
 - Cr Paid-in capital | 54,000
+[right]
+image capital-mix-scale 1:1 w=380
 ```
 
 In Year 5, the stock is at $35, and the managers use all 10,800 options. [j1] They pay $20 a share, so Koala gets $216,000. [j2] The options are gone, so take their $54,000 out of paid-in capital. [j3] Then issue the shares. The par value is $1 each, so that's $10,800. [j4] And the rest goes to ordinary paid-in capital. Where's the $35? It isn't there. It's a nice day for the managers, but Koala's cost was settled on the first day. There's no gain or loss here, and no more expense. [exp] And what if the stock had stayed under $20, and the options ran out? Koala still got three years of work. So the expense stays, and the $54,000 just moves over inside equity.

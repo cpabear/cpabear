@@ -20,6 +20,7 @@ statement Panda Industries ;; Income statement | Year 1 | Year 2
 - (double) @s1 Operating income | $158,000 | $170,000
 [right]
 big @five 5 minutes ;; To explain the year to the board
+image factory-machine 1:1 w=290
 ```
 
 You work for Panda Industries, which makes backpacks. [s1] Here are its last two years. [five] The board is about to meet, and you have five minutes to explain what happened. Almost every line moved. [sup] Office supplies doubled. [ship] Shipping went up 60%. But sales and profit went up, too, so maybe there's nothing to explain. What do you talk about first? If you go down the page and read out every change, you'll use up your five minutes, and nobody will know anything new. [title] In this video, we'll fill in what changed, pick out the lines that need a reason, find the reason, and write it in a sentence.
@@ -81,7 +82,7 @@ Before you look for the reason, do one more thing. Panda is a bigger company thi
 ```screen
 # One new customer moved all three lines
 [left 44]
-image dock 4:3 ;; A delivery van full of backpacks at the back door of a big store before sunrise, a driver hurrying with a stack of boxes
+image open-dock 1:1 w=440
 [right]
 table tight | Old customers | New chain
 - @old Backpacks | 100,000 | @new 25,000
@@ -90,11 +91,14 @@ table tight | Old customers | New chain
 - @del Delivery | Weekly | @del2 Next day
 --- @linked
 # So judge the three changes together
+[left 68]
 bridge h=420 $
 - @b1 (start) Sales to the chain | 200,000
 - @b2 Cost of the backpacks | -150,000
 - @b3 More shipping | -24,000
 - @b4 (total) green What it added | 26,000
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 The numbers can't tell you why. They tell you where to go and ask. So you ask for sales by customer. [old] The old customers bought 100,000 backpacks, the same as last year. [new] But there's a new one, a chain of stores, and it bought 25,000. [price] Everybody else pays $10. [price2] The chain pays $8. [cost] And look at the cost. [cost2] It's still $6 for each backpack. So when somebody says that costs went up 25%, that isn't what went wrong. Panda made more backpacks, and sold some of them for less. [del] And the old customers get a delivery once a week. [del2] The chain wants it the next day. That's your shipping. So one customer moved all three lines. [linked] And when changes have the same cause, look at them together. [b1] The chain brought in $200,000. [b2] The backpacks cost 150. [b3] The fast delivery cost 24. [b4] That leaves $26,000. So the higher shipping bill wasn't waste. It bought a customer who's worth more than it costs.
@@ -103,16 +107,22 @@ The numbers can't tell you why. They tell you where to go and ask. So you ask fo
 
 ```screen
 # A direction is not a reason
+[left 64]
 list
 - (x@bad+0.6) @bad Shipping went up 60%.
 - (v@good+0.6) @good Shipping rose $24,000, or 60%, ==@because because the new chain wants next-day delivery==.
 countdown Write one for cost of goods sold
+[right]
+image workshop 1:1 w=380
 --- @mine
 # Did you blame the cost, or the volume?
+[left 64]
 list
 - (x@no+0.6) @no Cost of goods sold rose 25%, because our costs went up.
 - (v@yes+0.6) @yes Cost of goods sold rose $150,000, or 25%, ==@yes2 because we sold 25,000 more backpacks==.
 text @plus The margin fell ==@plus2 because the chain pays $8, not $10==.
+[right]
+image factory 1:1 w=400
 ```
 
 Now write it down. [bad] "Shipping went up 60%." That isn't a reason. The board can see that. [good] "Shipping rose $24,000, or 60%, [because] because the new chain wants next-day delivery." That has the direction, the size, and a cause that you checked. And make sure that the cause would really push the number that way. Now you try. [stop] Stop the video here, and write one sentence about cost of goods sold. [pause 8] [mine] [no] Did you say that costs went up? Each backpack still costs $6. [yes] It rose $150,000, [yes2] because Panda sold 25,000 more backpacks. [plus] And the margin fell for a different reason, [plus2] the $8 price. And now the board has something to decide: keep that price, or ask for a better one?

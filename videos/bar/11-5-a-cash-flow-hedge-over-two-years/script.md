@@ -12,7 +12,7 @@ links: This simulation and the chapter
 ```screen
 # One swap, one day, and two values
 [left 46]
-image dealer-quotes 4:3 ;; An accountant in the back office of a small hotel, holding two printed quotes side by side, the front desk in view through the open door
+image notes 1:1 w=440
 [right]
 table December 31, Year 2
 - @b Before it settles | $25,845 asset
@@ -76,6 +76,7 @@ list numbers
 - @no Finish every entry before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image forecast-hedge-shield 1:1 w=290
 ```
 
 Try the simulation yourself first. You'll get much more out of this. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and don't look at the correct answers until every entry is done. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -85,11 +86,14 @@ Try the simulation yourself first. You'll get much more out of this. [go] Open i
 ```screen
 strip 1
 # Entry 1: the swap costs nothing and is worth nothing
+[left 68]
 table January 1, Year 1
 - @up Paid up front | $0
 - @fv Fair value | $0
 - (total) @ans Entry | None
 note @not Not the $5,000,000 ;; @notx The notional amount is only there to multiply by
+[right]
+image currency-option-floor 1:1 w=380
 --- @two
 strip done 1 @oci $92,971 in OCI
 # Entry 2: the whole change goes to OCI
@@ -100,6 +104,7 @@ journal December 31, Year 1
 [right]
 note @v0 From $0 to $92,971 ;; The swap's new value
 note @no No settlement ;; 4% in, and 4% out
+image city-bond 1:1 w=310
 ```
 
 Welcome back. Entry 1 is the day the swap starts. [up] Ashgrove pays nothing for it, [fv] and it's worth nothing yet. [not] But there's a $5,000,000 notional amount in the exhibit, and it's tempting to record that. Don't. Nobody lends it, and nobody pays it. [notx] You multiply by it, and that's all. [ans] So check No Entry Required. [two] Entry 2 is December 31, Year 1. [v0] The swap was worth zero, and now it's worth $92,971. [dr] Debit the swap, because it's an asset now. And the credit? This is a cash flow hedge, so it goes to OCI, [oci] all of it. [no] There's no settlement to record, because {SOFR|so-fer} was 4% for Year 1, and 4% is what Ashgrove pays.
@@ -119,6 +124,7 @@ bridge h=440 $
 list plain
 - @w1 Year 2's cash is due ;; $50,000 coming in
 - @w2 Year 3 goes the other way ;; Ashgrove will pay
+image working-capital-pipes 1:1 w=290
 ```
 
 Now December 31, Year 2, the day with two quotes. Here's why there are two. Two things happen to the swap that day, one after the other. [s] It starts the year as an asset of $92,971. [m] First, its value changes. By the end of the year, it's down to $25,845, and that's the quote before the settlement. Why did it fall? A year ago, it looked like two good years. [w1] Now only one of them is left, and it's due today. [w2] And {SOFR|so-fer} for Year 3 is only 3.5%, so next year, Ashgrove will be the one that pays. [c] Then the bank pays what it owes for Year 2, $50,000, and that takes the swap below zero. [e] It's a liability of $24,155, and that's the second quote.
@@ -169,6 +175,7 @@ journal December 31, Year 2
 list plain
 - @w1 Same amount as the cash
 - @w2 Same line as the interest
+image bond 1:1 w=310
 ```
 
 Entry 5 is the one from our last video. The cash is in, but AOCI doesn't know that yet. Year 2's interest is now an expense, so the gain that was waiting for it comes out. [w1] How much? The same as the settlement. [d5] Debit OCI for $50,000. [c5] And the credit is to interest expense, [w2] because that's the line it was protecting. [a5b] Not to a gain, and not to cash again.
@@ -178,20 +185,26 @@ Entry 5 is the one from our last video. The cash is in, but AOCI doesn't know th
 ```screen
 strip 3
 # Interest expense comes to 5%, not 4%
+[left 68]
 table Interest expense for Year 2
 - @i1 The loan, at 5% + 1% | $300,000
 - @i2 From AOCI | (50,000)
 - (total) @i3 Net of the hedge | @i3a! $250,000
 note @i4 If you got $200,000 ;; @i5 You left out the 1% that Ashgrove pays on top of SOFR
+[right]
+image loan 1:1 w=380
 --- @oci2
 strip done 3 @a7 AOCI: -$24,155
 # OCI is for the year, and AOCI is what is left
+[left 68]
 table The swap in equity | Amount
 - @o1 Change in value, entry 3 | -67,126
 - @o2 Moved to interest expense, entry 5 | -50,000
 - (total) @o3 OCI for Year 2 | @o3a! ==@o3a+0.5 -117,126==
 - @o4 AOCI at the start of the year | 92,971
 - (total) @o5 AOCI at the end of the year | @a7! ==@a7+0.5 -24,155==
+[right]
+image banker 1:1 w=380
 ```
 
 Part 2 asks for three amounts. First, interest expense, net of the hedge. [i1] The loan is at {SOFR|so-fer} plus 1%, so that's 6% for Year 2, or $300,000. [i2] Take off the $50,000 from entry 5, [i3] and it's [i3a] $250,000. That's 5% of the loan: the 4% that the swap locked in, and the 1% on top, which Ashgrove always pays. [i4] If you got $200,000, [i5] you left out that 1%. [oci2] Next is OCI for Year 2. Two of your entries touched it. [o1] Entry 3 took it down by $67,126, [o2] and entry 5 took it down by another $50,000. [o3] Together, that's [o3a] negative $117,126. If you stopped at $67,126, you forgot that moving a gain out of OCI counts, too. [o4] Then AOCI. It started the year at $92,971. [o5] Take off the $117,126, [a7] and it's negative $24,155.
@@ -201,11 +214,14 @@ Part 2 asks for three amounts. First, interest expense, net of the hedge. [i1] T
 ```screen
 strip 4
 # What will Ashgrove pay in Year 3?
+[left 68]
 table The one payment that is left
 - @p1 Pays 4%, receives 3.5% | 0.5%
 - @p2 On $5,000,000 | $25,000
 - (total) @p3 Worth today, at 3.5% | ==@p3+2.5 $24,155==
 note @p4 AOCI matches the swap ;; @p5 Everything older has already gone to interest expense
+[right]
+image bank 1:1 w=380
 --- @flat
 strip done 4 @t3 $250,000 a year
 # The hedge did its job in every year

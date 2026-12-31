@@ -11,7 +11,7 @@ links: Derivatives and Hedge Accounting: the chapter, its practice questions, an
 ```screen
 # Bear paid back nothing, and owes less
 [left 44]
-image lender 4:3 ;; A borrower and a banker shaking hands across a desk, a signed loan agreement between them
+image banker 1:1 w=440
 [right]
 table Bear Co.'s note payable
 - @a Borrowed, January 1, Year 1 | $1,000,000
@@ -88,10 +88,13 @@ So there are two entries. First, the swap. [d1] Debit a loss for $18,000, [c1] a
 
 ```screen
 # In Year 2, the debt costs 6%
+[left 66]
 stack max=60000 Interest cost for Year 2: $60,000
 - @i gray 50000 $50,000 ;; To the lenders, at 5%
 - @s green 10000 $10,000 ;; To the bank
 text @six $60,000 ÷ $1,000,000 = **6%**, the market rate
+[right]
+image city-bond 1:1 w=380
 ```
 
 Now let's see if the hedge did what Bear wanted. In Year 2, [i] it pays its lenders $50,000. [s] And it pays the bank the difference between 6% and 5%, which is another $10,000. [six] That's $60,000 on $1,000,000, or 6%. And that's just what {SOFR|so-fer} is. Maybe that doesn't look like a win, with rates going up. But Bear didn't buy a low rate. It bought a rate that moves with the market, and this one did.
@@ -111,6 +114,7 @@ list numbers
 - @g3 Bear's interest cost for Year 2
 [right]
 countdown
+image bond 1:1 w=290
 ```
 
 Now you try it the other way. It's the same note and the same swap. [f1] [f2] But on December 31, {SOFR|so-fer} goes down to 4%. [f3] The swap is worth $19,000, and the note moves by the same amount. [g1] Is the swap an asset now, or a liability? [g2] What's the note's carrying amount? [g3] And what does the debt cost Bear in Year 2? [stop] Stop the video here, and work it out. [pause 8]
@@ -119,11 +123,14 @@ Now you try it the other way. It's the same note and the same swap. [f1] [f2] Bu
 
 ```screen
 # Now the note goes up
+[left 70]
 table December 31, Year 1 | SOFR at 6% | SOFR at 4%
 - @a The swap | Liability, $18,000 | @a2 Asset, $19,000
 - (hl@b2+0.6) @b The note | $982,000 | @b2 $1,019,000
 - @c Effect on earnings | $0 | @c2 $0
 - @d Cost of Year 2 | $60,000 | @d2 $40,000
+[right]
+image currency-option-floor 1:1 w=360
 ```
 
 At 4%, the bank pays 5% and gets only 4%, [a] so Bear is the one that's ahead. [a2] The swap is an asset of $19,000, and that's a gain. [b] And the note? Everybody else can borrow at 4%, so a note at 5% is a bad one to owe. [b2] It goes up to $1,019,000, and that's a loss. [c] [c2] They cancel again. [d] In Year 2, Bear pays its lenders $50,000, but it gets $10,000 from the bank. [d2] So the debt costs $40,000, or 4%. It follows the market both ways.

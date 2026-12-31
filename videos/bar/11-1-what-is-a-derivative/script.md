@@ -11,7 +11,7 @@ links: Derivatives and Hedge Accounting: the chapter, its practice questions, an
 ```screen
 # One of these four is a derivative
 [left 42]
-image drawer 4:3 ;; An accountant at a tidy desk with four signed contracts spread out, holding one of them up to the window to read it
+image contract 1:1 w=440
 [right]
 table Kodiak Corp. | Paid so far
 - @a A copper forward, with a bank | $0
@@ -35,6 +35,7 @@ chart h=560 x=3.7..4.3 y=-30000..30000:15000 $ xt="3.7 $3.70, 4 $4.00, 4.3 $4.30
 list plain
 - @under Underlying ;; The price of copper
 - @not Notional amount ;; 100,000 pounds
+image shield 1:1 w=290
 ```
 
 Start with the forward. On October 1, Kodiak and its bank agree on a price for March: 100,000 pounds of copper, at $4.00 a pound. Nobody pays anything. So what's that contract worth? [zero] On the first day, nothing. $4.00 is what anybody would have agreed to. [now] But by December 31, copper for March is at $4.30. Kodiak gets to pay 30 cents less than everybody else, on 100,000 pounds. So now the contract is worth about $30,000. [line] And if copper had dropped to $3.70, it'd be the other way around, and Kodiak would owe about that much. [under] The price that it follows is called the underlying. [not] The quantity is called the notional amount. The value is derived from something else, and that's where the word comes from.
@@ -72,12 +73,15 @@ So here are the three tests, and a derivative has to pass all of them. [r1] One:
 
 ```screen
 # What will Kodiak do with the copper?
+[left 70]
 table | Bank forward | Factory order
 - @p Price in March | <$4.00 | <$4.00
 - @q Pounds | <100,000 | <100,000
 - @w Then what? | It settles in cash | @w2 The factory uses it
 - (hl@so2) @so At fair value? | Yes | @so2 No
 note @nm! Normal purchases and normal sales
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 So look at the two copper contracts side by side. [p] The price is the same, [q] and so are the pounds. If the first one's a derivative, why isn't the second? [w] Ask what happens in March. The bank and Kodiak will settle up in cash. [w2] But the supplier will send a truck, and the factory will use what's on it. [so] A forward with a bank goes on the balance sheet at fair value. [so2] An order for something that you'll use in the normal course of business is left out of these rules, as long as the company documents it. [nm] It's called the normal purchases and normal sales exclusion. So when a question gives you a manufacturer, a raw material, and a fixed price, check whether it's really going to use the stuff.
@@ -86,11 +90,11 @@ So look at the two copper contracts side by side. [p] The price is the same, [q]
 
 ```screen
 # The forward has three relatives
-cards
-- @fo :handshake: Forward ;; A private promise to buy or sell
-- @fu :landmark: Futures ;; Trades on an exchange
-- @op :ticket: Option ;; A right, for a premium
-- @sw :arrow-left-right: Swap ;; Fixed interest for variable
+cards h=180
+- @fo ![currency-option-floor] :handshake: Forward ;; A private promise to buy or sell
+- @fu ![forecast-hedge-shield] :landmark: Futures ;; Trades on an exchange
+- @op ![option-shares] :ticket: Option ;; A right, for a premium
+- @sw ![city-bond] :arrow-left-right: Swap ;; Fixed interest for variable
 ```
 
 You'll see four kinds of derivatives on the exam. [fo] You know the forward. It's a private promise to buy or sell later. [fu] Futures do the same job, but they're standardized, they trade on an exchange, and they're settled every day. [op] An option isn't a promise. It's a right. You pay a premium for it, and if the price goes the wrong way, you just let it go. [sw] And an interest rate swap trades one kind of interest for another, fixed for variable, on an amount that never changes hands. We'll spend a few videos on that one.
@@ -108,6 +112,7 @@ doc Note payable ;; Kodiak Corp., January 1, Year 1
 list plain
 - @host Host contract ;; The loan
 - @emb Embedded derivative ;; The gold
+image bond 1:1 w=310
 --- @ask
 # Three questions decide if it comes out
 flow
@@ -133,6 +138,7 @@ list numbers
 - @g2 What the gold does to Year 1 earnings
 [right]
 countdown
+image cash 1:1 w=290
 ```
 
 You try this one. [f1] Kodiak gets $1,000,000. [f2] On that day, the gold feature is worth $40,000 to the lenders, so to Kodiak, it's a liability. [f3] By December 31, it's worth $65,000. [g1] So what does the note itself start at? [g2] And what does the gold do to earnings in Year 1? [stop] Stop the video here, and work it out. [pause 8]
@@ -141,16 +147,22 @@ You try this one. [f1] Kodiak gets $1,000,000. [f2] On that day, the gold featur
 
 ```screen
 # The derivative goes first, and the loan gets the rest
+[left 66]
 stack max=1000000 Cash from the lenders: $1,000,000
 - @host gray 960000 $960,000 ;; Note payable
 - @gold green 40000 $40,000 ;; Gold
 note @disc The $40,000 is a discount ;; It becomes interest expense, over the life of the note
+[right]
+image loan 1:1 w=380
 --- @up
 # Gold went up, so Kodiak has a loss
+[left 66]
 journal December 31, Year 1
 - @dr Dr Loss on embedded derivative | 25,000
 - @cr Cr Embedded derivative liability | 25,000
 text @earn All of it goes to **earnings**
+[right]
+image coin-swap 1:1 w=380
 ```
 
 Always measure the derivative first. [gold] That's $40,000, and it's a liability of its own. [host] The loan takes what's left, $960,000. [disc] Kodiak still owes the full $1,000,000 at the end. So that $40,000 is a discount on the note, and it turns into interest expense over the life of the loan. You know how that works from bonds in FAR. [up] Now the gold. By December 31, it went from $40,000 to $65,000, and Kodiak is on the losing side. [dr] That's a $25,000 loss, [cr] and a bigger liability. [earn] The loss goes right into earnings, because nobody has said that this is hedging anything.
@@ -159,11 +171,14 @@ Always measure the derivative first. [gold] That's $40,000, and it's a liability
 
 ```screen
 # What if the extra payment follows something else?
+[left 68]
 table The extra payment follows | Take it out?
 - @c1 The price of gold | Yes
 - @c2 Market interest rates | @c2n No, closely related
 - @c3 Kodiak's own sales | @c3n No, excluded
 - @c4 Kodiak's own EBITDA | @c4n No, excluded since 2027
+[right]
+image banker 1:1 w=380
 ```
 
 Now change one line of that loan. [c1] With gold, the extra payment comes out. [c2] What if it followed market interest rates? [c2n] That's closely related to a loan, so it usually stays in. [c3] And what if it followed Kodiak's own sales? [c3n] Then it stays in, too, for a different reason. A contract on one party's own sales is excluded, so it wouldn't be a derivative, even on its own. Starting with the 2027 exam, that list is longer. [c4] A payment tied to a company's own EBITDA, say, or to a regulatory approval, [c4n] is excluded now, too, as long as the contract doesn't trade on an exchange. But a market price, like gold, never gets that pass.

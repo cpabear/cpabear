@@ -11,7 +11,7 @@ question: MCQ-BAR-00187
 ```screen
 # A record month, and not enough cash
 [left 50]
-image toys 4:3 ;; A toy workshop packed to the ceiling with boxes ready to ship, and its owner looking into an almost empty cash drawer
+image toys 1:1 w=440
 [right]
 table Moon Bear's budget | November
 - @s Sales, up a third | $160,000
@@ -53,12 +53,15 @@ Now, the money going out. Moon Bear has to make the toys before it can sell them
 
 ```screen
 # November falls below the minimum
+[left 70]
 table  | October | November
 - @b Beginning cash | $44,000 | @b2 $22,000
 - @c Collected | 103,000 | @c2 130,000
 - @p Paid | (125,000) | @p2 (145,000)
 - (total) @e Before any loan | $22,000 | @e2 $7,000
 note @m Moon Bear wants at least $20,000 on hand ;; @m2 Compare with the minimum, not with zero
+[right]
+image city-bond 1:1 w=360
 ```
 
 Put them together, and go one month at a time. [b] October starts with $44,000. [c] Add what's collected, [p] take away what's paid, [e] and it ends with $22,000. [b2] That's where November starts. [c2] It collects $130,000, [p2] it pays $145,000, [e2] and it's down to $7,000. That's still a positive number, so is it fine? [m] No, because Moon Bear wants at least $20,000 on hand at the end of every month. If a store pays late, it still has to make payroll. [m2] So you compare with the minimum, and not with zero. This is the line where most of the mistakes happen.
@@ -98,10 +101,10 @@ svg h=600
 
 ```screen
 # The cash budget shows it months ahead
-cards
-- @a :hand-coins: Collect sooner ;; More than 40% right away
-- @b :calendar-clock: Pay later ;; 30 days from the lumber yard
-- @c :landmark: Borrow early ;; With $44,000 in the bank
+cards h=180
+- @a ![working-capital-pipes] :hand-coins: Collect sooner ;; More than 40% right away
+- @b ![cash] :calendar-clock: Pay later ;; 30 days from the lumber yard
+- @c ![bond] :landmark: Borrow early ;; With $44,000 in the bank
 ```
 
 So was it a bad plan? No. This is what growth does. You pay for the bigger month before the smaller one has finished paying you. The reason for the budget is that you can see it coming. In September, Moon Bear already knows about November. [a] So it can try to collect sooner. [b] It can ask the lumber yard for more time. [c] Or it can go to the bank now, while there's still $44,000 in the account. That's a much easier conversation than the one you'd have at the end of November.
@@ -119,14 +122,18 @@ table tight Koala Inc., May | Amount
 - @t5 Minimum cash | $10,000
 [right]
 countdown Loans come in $5,000 steps
+image banker 1:1 w=290
 --- @go
 # It borrows $15,000
+[left 68]
 table Koala Inc., May | Cash
 - @g1 Beginning and collected | $108,000
 - @g2 Operating costs, without depreciation | (70,000)
 - @g3 The loom | (40,000)
 - (total) @g4 Before any loan | ($2,000)
 eq @g5 $10,000 + $2,000 = $12,000 short, | @g6 **so borrow $15,000**
+[right]
+image loan 1:1 w=380
 ```
 
 You try one, with a different company. [t1] Koala starts May with $18,000, [t2] and it'll collect $90,000. [t3] Its operating costs are $74,000, and that includes $4,000 of depreciation. [t4] It's also buying a loom, for $40,000 in cash. [t5] It wants $10,000 on hand, and its bank lends in steps of $5,000, too. How much should it borrow? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] It has $108,000 to work with. [g2] Take out the depreciation, and the operating costs are $70,000. [g3] The loom counts in full, all $40,000. The income statement will spread it over years, but the cash goes out now. [g4] So it ends up at $2,000 below zero. [g5] It needs $12,000 to get back up to the minimum, [g6] and that means a loan of $15,000.

@@ -11,7 +11,7 @@ question: MCQ-BAR-00015
 ```screen
 # Why would a good manager turn this down?
 [left 50]
-image folder 4:3 ;; A manager in a honey bottling plant sliding a folder back across a desk to a disappointed engineer, shaking their head politely
+image pass-file 1:1 w=440
 [right]
 doc Proposal: a second bottling line ;; Bear Co., Honey division
 - @cost Cost | $1,000,000
@@ -26,12 +26,15 @@ Somebody at Bear Co. has a good idea: a second bottling line for its Honey divis
 
 ```screen
 # The division is graded on ROI
+[left 68]
 table tight The Honey division, last year
 - @a1 Sales | $5,000,000
 - @a2 Operating income | 500,000
 - @a3 Average operating assets | 2,000,000
 eq @m1 Margin 10% | @m2 × turnover 2.5 | @m3 **= ROI 25%**
 note @why No interest, and no taxes ;; The manager runs the plant, not the financing
+[right]
+image city-bond 1:1 w=380
 ```
 
 In FAR, you divided a company's income by its assets. In BAR, we do that for one division at a time, and it's called return on investment, or ROI. [a1] The Honey division had $5 million of sales, [a2] $500,000 of operating income, [a3] and $2 million of assets that it uses to run. [m1] Its margin is 10%. [m2] It sells two and a half times its assets every year. Multiply them, [m3] and ROI is 25%. [why] We use operating income, because the manager decides how to run the plant. Somebody else at Bear decides how much to borrow. And there are two ways to raise this number. Earn more on each jar, or sell as many jars with fewer assets.
@@ -85,17 +88,23 @@ So let's keep score another way. [sq] It's the same picture. [req] But this time
 
 ```screen
 # Now try it with a weak division
+[left 64]
 table | Candle division
 - @f1 It earns now | 8%
 - @f2 The project would earn | 10%
 - @f3 Bear requires | 12%
 countdown Would ROI say yes? Should Bear?
+[right]
+image trend 1:1 w=380
 --- @ans
 # ROI says yes to a bad project
+[left 64]
 list
 - (v@yes+0.4) @yes ROI goes up, because 10% beats 8%
 - (x@nope+0.4) @nope Residual income goes down, because 10% does not cover 12%
 text @cong A good score makes the manager and the company ==@cong2 want the same thing==.
+[right]
+image dashboard-inspector 1:1 w=400
 ```
 
 Here's one for you. Bear also makes candles, and that division isn't doing well. [f1] It earns 8%. [f2] Somebody brings it a project that earns 10. [f3] And Bear still requires 12. If the manager is graded on ROI, would they take it? And does Bear want them to? [stop] Stop the video here, and work it out. [pause 8] [ans] [yes] The manager takes it. 10% is better than 8, so it pulls the average up. [nope] But it doesn't cover the 12% that the money costs, so residual income goes down, and Bear is worse off. So ROI can be wrong in both directions. Turning down good projects, and taking bad ones. [cong] What you want is a score where the manager and the company [cong2] want the same thing. The exam calls that goal congruence.
@@ -110,12 +119,15 @@ table | Residual income | EVA
 - @e3 The rate is on | Operating assets | @e3b Debt plus equity
 --- @run
 # The Honey division, with the project
+[left 68]
 bridge h=430 $
 - @x1 (start) Operating income | 660,000
 - @x2 Tax at 25% | -165,000
 - @x3 9% of $3,000,000 | -270,000
 - @x4 (total) green EVA | 225,000
 text @noint Do not subtract interest: ==@noint2 the 9% already pays the lenders==
+[right]
+image bond 1:1 w=380
 ```
 
 The third way to keep score is economic value added, or EVA. It's residual income, with the details changed. [e1] The profit [e1b] is after tax. That's called NOPAT, for net operating profit after taxes. [e2] The rate [e2b] is what the company's money really costs, on average, from lenders and owners together. That's the weighted average cost of capital, and we'll work one out in unit 5. [e3] And you charge it on [e3b] the debt and equity that pay for the business. [run] So say that Bear's tax rate is 25%, its cost of capital is 9%, and the division uses $3 million of it. [x1] Start with $660,000. [x2] Take off the tax. [x3] Take off 9% of $3 million. [x4] And EVA is $225,000. [noint] The trap is interest. It's tempting to subtract it. [noint2] But the 9% already pays the lenders, so you'd be charging for them twice.

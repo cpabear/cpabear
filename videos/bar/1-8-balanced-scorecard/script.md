@@ -11,7 +11,7 @@ question: MCQ-BAR-00046
 ```screen
 # Here is an easy way to raise profit
 [left 42]
-image empty-class 4:3 ;; An empty training room at a security company, with chairs stacked on the tables and a half-erased whiteboard
+image empty-chairs 1:1 w=440
 [right]
 table If Sloth cuts training in half | First year
 - @cut Training cost | ($200,000)
@@ -35,6 +35,7 @@ timeline 0..13 pad=160 w=330
 note @a1 A lagging number ;; Tells you what already happened
 [right]
 note @a2 A leading number ;; Moves first, so you can still fix it
+image dashboard-inspector 1:1 w=200
 ```
 
 Nearly everything you measured in FAR had a dollar sign on it. Those numbers matter, but they're slow. Here's what happens at Sloth. [m0] The training gets cut in December. By June, there are new technicians who don't know the system, [m1] and they make more mistakes. [m2] In September, the contracts come up for renewal, and some customers leave. [m3] And it isn't until the next year that the sales are gone. [a1] Profit is a lagging number. It tells you about something that already happened. [lead] But all this time, other numbers were moving. [a2] Those are leading numbers. They move first, while you can still do something. They just don't have dollar signs, so nobody was looking at them.

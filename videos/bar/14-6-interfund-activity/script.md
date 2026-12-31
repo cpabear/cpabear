@@ -12,7 +12,7 @@ links: Interfund Activity and Transfers: the chapter, practice questions, and a 
 ```screen
 # How much of this did the city spend?
 [left 50]
-image city-hall-desks 4:3 ;; Three desks side by side in a city office, with a clerk at the first one passing an envelope to the clerk at the next
+image three-folders 1:1 w=440
 [right]
 table Panda Falls, one day in June | Amount
 - @a A loan to the water utility | $60,000
@@ -42,20 +42,26 @@ Every fund keeps its own books, so when money moves, both sides have to record i
 
 ```screen
 # A loan isn't revenue or spending
+[left 66]
 journal General Fund
 - @l1 Dr Due from water utility | 60,000
 - @l2 Cr Cash | 60,000
 journal Water utility
 - @l3 Dr Cash | 60,000
 - @l4 Cr Due to General Fund | 60,000
+[right]
+image city-bond 1:1 w=380
 --- @bill
 # A bill is revenue on one side
+[left 66]
 journal Water utility
 - @s1 Dr Due from General Fund | 40,000
 - @s2 Cr Charges for services | 40,000
 journal General Fund
 - @s3 Dr Expenditures | 40,000
 - @s4 Cr Due to water utility | 40,000
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 Let's start with the loan. [l1] The General Fund has a receivable, called due from, [l2] and less cash. [l3] The utility has cash, [l4] and a payable, called due to. Nobody has any revenue, and nobody has spent anything. But suppose everybody knows that the utility will never pay it back. Then it isn't a loan, whatever the paperwork says. The part that won't come back is a transfer. [bill] The water bill looks like any other sale. [s1] The utility sends the bill, [s2] and records revenue. [s3] The General Fund records an expenditure, [s4] and a payable until it pays. The price has to be what an outside customer would pay, or close to it.

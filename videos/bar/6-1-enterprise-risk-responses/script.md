@@ -12,7 +12,7 @@ links: Risk Management: the chapter, its practice questions, and a simulation
 ```screen
 # What if one of them gets a phone call?
 [left 50]
-image engineers 4:3 ;; Three engineers around one desk late in the evening, one of them looking down at a phone that has just started to ring
+image erm-climate-umbrella 1:1 w=440
 [right]
 table Sloth Security |
 - @a Its next bid | <A government contract
@@ -38,12 +38,15 @@ Where did this risk come from? Sloth did a SWOT analysis. Strengths, weaknesses,
 
 ```screen
 # COSO: risk is part of the strategy
+[left 68]
 table Component of ERM | The question that it answers
 - @g Governance and Culture | Who is responsible for risk?
 - @o Strategy and Objective-Setting | How much risk will we take?
 - (hl@now) @p Performance | What could go wrong, and what do we do?
 - @r Review and Revision | Is it still working?
 - @i Information, Communication, and Reporting | Do the right people know?
+[right]
+image swot-compass-board 1:1 w=360
 --- @app
 # The board sets the appetite, and managers set the limits
 [left 50]
@@ -95,6 +98,7 @@ svg h=620
 note @like Likelihood: high ;; 40% a year
 note @imp Impact: medium ;; $1,000,000
 note @inh Inherent risk ;; Before anyone does anything
+image currency-option-floor 1:1 w=290
 ```
 
 How bad is it? COSO asks two things. [like] How likely is it? Sloth thinks there's a 40% chance that it loses an engineer this year. That's high. [imp] And how much would it hurt? About $1,000,000, between the late work and finding somebody new. For Sloth, that's medium. [dot] So it goes here, in the row for high and the column for medium. That's a significant risk. You need both ratings. If something is very likely but hardly matters, it's over on the left, and you just keep an eye on it. [inh] And this is the inherent risk, before anybody does anything about it.
@@ -168,6 +172,7 @@ table If Sloth pays the bonuses |
 note @f4 Expected loss ;; Likelihood × impact
 [right]
 countdown Add the cost to the loss that is left
+image factory-machine 1:1 w=290
 ```
 
 So which one is worth it? Let's put a number on the bonuses. [f1] The bonuses cost $120,000 a year. [f2] The chance that somebody leaves drops from 40% to 10%. [f3] But if they do, it still costs $1,000,000. [f4] The expected loss is just the likelihood times the impact. So what does this answer cost in all, once you count the loss that's left? [stop] Stop the video here, and work it out. [pause 8]
@@ -190,10 +195,10 @@ note @res Residual risk ;; What is left after the response
 
 ```screen
 # ESG risks go through the same five components
-cards
-- @e :leaf: Environmental ;; Emissions, water, floods
-- @s :users: Social ;; Labor practices, data privacy
-- @g :landmark: Governance ;; Board independence, executive pay
+cards h=180
+- @e ![city-safety-hub] :leaf: Environmental ;; Emissions, water, floods
+- @s ![factory] :users: Social ;; Labor practices, data privacy
+- @g ![working-capital-pipes] :landmark: Governance ;; Board independence, executive pay
 note @same No process of their own ;; Same appetite, same map, same five responses
 ```
 

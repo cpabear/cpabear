@@ -46,11 +46,14 @@ Here it is, in our practice exam view. The link is below the video. [exh] There 
 
 ```screen
 # The email tells you how to do the math
+[left 68]
 table The email says | So you
 - @w1 Ratios with both statements use averages | Average two balance sheets
 - @w2 Total liabilities to equity | Count everything owed
 - @w3 Evaluate each deal on its own | Start over for each one
 - @w4 Ignore income taxes | Take a loss straight to equity
+[right]
+image npv-cash-ladder 1:1 w=360
 ```
 
 Before you touch the calculator, read the email. It isn't only background. It tells you how to do the math. [w1] When a ratio uses both statements, use the average of the opening and closing balances. [w2] The bank's second ratio uses total liabilities, not only the loans. [w3] Take each deal as if it's the only one, so don't stack the second on top of the first. [w4] And ignore taxes. In a simulation like this one, most wrong answers aren't bad arithmetic. They come from skipping one of these lines.
@@ -66,6 +69,7 @@ list numbers
 - @no Finish all three parts before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image dashboard-inspector 1:1 w=290
 ```
 
 Try it yourself first. [go] Open the simulation from the link below. [time] Give it about 18 minutes, [no] and finish all three parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -75,12 +79,15 @@ Try it yourself first. [go] Open the simulation from the link below. [time] Give
 ```screen
 strip 1
 # Two of the ratios need an average
+[left 70]
 table tight | Receivables | Inventory
 - @o1 Start of the year | $4,600,000 | @o1b $5,000,000
 - @o2 End of the year | 7,300,000 | @o2b 7,600,000
 - (total) @o3 Average | $5,950,000 | @o3b $6,300,000
 eq @d1 $5,950,000 ÷ $47,500,000 | @d1+0.5 × 365 | @d2 **= 45.7 days**
 eq @t1 $33,725,000 ÷ $6,300,000 | @t2 **= 5.35 times**
+[right]
+image eoq-order-cycle 1:1 w=360
 ```
 
 Part 1. Days sales outstanding is how long it takes to collect from a customer. It uses receivables, from the balance sheet, and sales, from the income statement. So you need an average. [o1] $4.6 million at the start, [o2] $7.3 million at the end, [o3] and that's $5.95 million. [d1] Divide by sales, times 365, [d2] and it's 45.7 days. Last year it was 37.4. If you got 56.1, you used the year-end balance. [o1b] Now do the same with inventory. [o2b] It went from 5 to 7.6, [o3b] so the average is $6.3 million. [t1] Inventory turnover starts with cost of goods sold, not sales, because inventory is carried at cost. [t2] So that's 5.35 times, down from 6.13. Customers pay more slowly, and the cabinets sit longer. Remember that for part 3.

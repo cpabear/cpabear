@@ -103,6 +103,10 @@
   /* Body text in chapters. Headings and interface text stay in Inter. */
   --cpab-font-body: "Source Serif 4", Georgia, Cambria, "Times New Roman",
     Times, serif;
+  /* Monospace text across the textbook, flashcards, Ask AI, drawings, and the
+     book's look of practice. The CPA exam's look keeps Courier New on purpose. */
+  --ifm-font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular,
+    Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --ifm-letter-spacing-base: -0.01em; /* for body text: slightly tight, less than headings */
   --ifm-letter-spacing-headings: -0.02em; /* for headings */
   /* Bold is semibold everywhere, headings included (Infima sets heading
@@ -215,6 +219,15 @@ h4,
 h5,
 h6 {
   letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+/* Keep monospace text crisp and literal: reset body tracking and disable
+   ligatures so SQL and formula operators such as <>, <=, >=, and != stay exact. */
+code,
+pre,
+kbd {
+  letter-spacing: 0;
+  font-variant-ligatures: none;
 }
 
 /* Site-wide rule: no all-caps labels. Docusaurus and Infima uppercase

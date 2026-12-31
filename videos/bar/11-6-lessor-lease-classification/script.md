@@ -11,7 +11,7 @@ links: Leases: the chapter, its practice questions, and a simulation
 ```screen
 # Who promises that it is worth $10,000?
 [left 42]
-image truck-return 4:3 ;; A driver handing the keys of a delivery truck back to a clerk in a company parking lot at the end of a long lease
+image truck-key 1:1 w=440
 [right]
 table Who promises? | Kodiak calls it
 - @a Panda | @a1! Sales-type
@@ -74,6 +74,7 @@ You know these five from FAR, because they're the lessee's tests, too. [t1] Does
 
 ```screen
 # The promise takes it over the line
+[left 66]
 stack max=100000 The truck is worth $100,000
 - @p gray 84247 $84,247 ;; Panda's rent, at present value
 - @g green 7473 $7,473 ;; The promise
@@ -81,6 +82,8 @@ stack max=100000 The truck is worth $100,000
 list plain
 - @f2 The rent ;; 5 payments of $20,000, at 6%
 - @g The promise ;; $10,000 in five years, at 6%
+[right]
+image forecast-hedge-shield 1:1 w=380
 ```
 
 The truck is worth $100,000. [f2] Panda pays $20,000 at the end of each of the 5 years, and the rate in the lease is 6%. [p] The present value of the rent is $84,247. That's 84% of the truck, so the rent alone doesn't get you to 90. [g] Now add the promise. $10,000, five years from now, is worth $7,473 today. Together, that's $91,720, or about 92%. So with the promise, it's over the line, and without it, it isn't. Now the only question is whose promise counts.
@@ -133,10 +136,13 @@ table tight | Years | Rent alone | With an insurer | Will it pay?
 countdown Name each lease
 --- @done
 # One gets out at gate 1, and one at gate 2
+[left 70]
 table | It comes down to | So it is
 - @a1 Crane | 80% of its life | Sales-type
 - @a2 Van | An insurer's promise | Direct financing
 - @a3 Trailer | Doubts about collecting | Operating
+[right]
+image currency-option-floor 1:1 w=360
 ```
 
 Now you're Kodiak. Here are three more leases, and none of them has a purchase option, or a transfer of title. [q1] A crane, for 8 of its 10 years. [q2] A van, where an insurance company's promise takes it from 70% to 95%, and you expect to collect. [q3] And a trailer, with the same numbers as the van, but you're not so sure that this customer will pay. What kind of lease is each one? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] The crane never needs the 90% test. 8 years out of 10 is 80% of its life, so it's out at gate 1, and it's sales-type. [a2] The van fails gate 1, because an insurer's promise doesn't count there. But it counts at gate 2, and you expect to be paid. That's direct financing. [a3] The trailer has the same promise, but not the second half. It's an operating lease.
@@ -145,10 +151,13 @@ Now you're Kodiak. Here are three more leases, and none of them has a purchase o
 
 ```screen
 # One rule can overrule the gates
+[left 64]
 text It goes back to operating if **both** are true
 list numbers
 - @l1 Some rent varies, but not with an index or a rate
 - @l2 You would book a loss on day one
+[right]
+image sale-leaseback-building 1:1 w=400
 ```
 
 There's one more rule, and it sits on top of everything. [l1] Say that some of the rent depends on something like miles driven, and not on an index or a rate. You can't count that rent in the present value. So a perfectly good lease [l2] can show a loss on the first day. When both of those are true, you call it an operating lease, whatever the gates said.

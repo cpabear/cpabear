@@ -31,7 +31,7 @@ Bear Co. had a good year. [s1] Its sales went from $800,000 [s2] to $1 million. 
 ```screen
 # The same lease, on two exams
 [left 44]
-image why 4:3 ;; An analyst at a meeting table, one finger on a line of a report, asking a company president a question
+image review-talk 1:1 w=440
 [right]
 note @far FAR ;; How much is the lease liability?
 note @bar BAR ;; Here is the contract. What kind of lease is it, and did the company record it correctly?
@@ -71,6 +71,7 @@ stack max=100 Your score
 - @tbs green 50 50% ;; Testlets 3 to 5
 --- @time
 # At our pace, you have 39 minutes left over
+[left 68]
 stack max=240 Four hours: 240 minutes
 - @m75 gray 75 75 ;; 50 questions
 - @m126 green 126 126 ;; 7 simulations
@@ -78,6 +79,8 @@ stack max=240 Four hours: 240 minutes
 table fit Our practice clock | Each one
 - @m75 A multiple-choice question | 90 seconds
 - @m126 A simulation | 18 minutes
+[right]
+image exam-desk 1:1 w=380
 ```
 
 You get four hours, and the questions come in five groups, called testlets. It's the same plan as FAR. [t1] Two testlets of multiple choice, with 25 questions in each. [t2] Then three of simulations: two, three, and two. [mcq] The 50 questions are half of your score, [tbs] and the seven simulations are the other half. [time] Now, the time. Our own practice clock gives you 90 seconds a question [m75] and that's 75 minutes. [m126] At 18 minutes for each simulation, you need about two more hours. [left] And you have 39 minutes left. The exam doesn't set a pace, so keep those minutes for the simulations. They have the most to read.
@@ -143,11 +146,14 @@ The blueprint also says how hard the questions push. [rem] Only 10 to 20% of BAR
 
 ```screen
 # The series starts where the points are
+[left 68]
 table Units | What they teach
 - @u1 1 to 6 | Analysis: results, costs, budgets, and raising and spending money
 - @u2 7 to 12 | Accounting: contracts, buying a business, hedges, and leases
 - @u3 13 and 14 | Governments: the statements, then the transactions
 text @sheet Keep ==@sheet2 one page of formulas==, and add to it as you go.
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 This series follows the BAR textbook on cpabear.com, and it goes in the order that we'd study in. [u1] Units 1 to 6 are business analysis. Start here. It's the biggest area, and it teaches you to ask why. [u2] Units 7 to 12 are technical accounting. If you just passed FAR, use it while it's fresh. [u3] Units 13 and 14 are governments, and they stand on their own. If you've forgotten what a fund is, watch the FAR videos on governments first. [sheet] And keep one page of formulas. [sheet2] BAR has a lot of them, and one page that you wrote yourself is easier to remember than ours.

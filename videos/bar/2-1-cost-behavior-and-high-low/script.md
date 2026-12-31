@@ -42,12 +42,15 @@ Every cost has a habit, and you find it by asking what happens when Polar makes 
 
 ```screen
 # Per gallon, the two trade places
+[left 70]
 table For a month | 4,000 gallons | 6,000 gallons
 - @r1 Rent, in total | $12,000 | $12,000
 - (hl@r3) @r2 Rent, per gallon | $3 | $2
 - @c1 Cream, in total | $16,000 | $24,000
 - @c2 Cream, per gallon | $4 | $4
 note @rr Only inside the relevant range ;; Past that, Polar needs a second factory
+[right]
+image factory 1:1 w=360
 ```
 
 Now here's something that trips people up. We've been talking about the total. Watch what happens when you divide by the gallon. [r1] The rent is $12,000 at 4,000 gallons, and at 6,000. [r2] But per gallon, it goes from $3 down to $2. [r3] So the fixed cost is the one that moves, because the same rent gets spread over more ice cream. [c1] Cream goes up in total, [c2] but it's $4 a gallon either way. So when you read a question, look for two words. Is it asking for the total, or for the cost per unit? [rr] And all of this holds only inside the relevant range. If Polar makes a lot more than usual, it'll need another building, and then even the rent isn't fixed.
@@ -80,13 +83,17 @@ So let's go back to the electricity. [all] Here's a whole year of Polar's bills.
 
 ```screen
 # First, the variable part
+[left 70]
 table  | Hours | Bill
 - @j1 July, the busiest | 900 | $3,700
 - @j2 January, the slowest | 300 | 1,900
 - (total) @j3 Difference | 600 | $1,800
 eq @e1 $1,800 ÷ 600 hours | @e2 **= $3 an hour**
+[right]
+image factory-machine 1:1 w=360
 --- @fix
 # Then what is left is fixed
+[left 66]
 stack @s1 max=3700 July, 900 hours
 - @s3 green 1000 $1,000 ;; Fixed
 - @s2 gray 2700 $2,700 ;; 900 × $3
@@ -94,6 +101,8 @@ stack @t1 max=3700 January, 300 hours
 - @t3 green 1000 $1,000 ;; Fixed
 - @t2 gray 900 $900 ;; 300 × $3
 text @form Any month: **$1,000 + $3 an hour**
+[right]
+image workshop 1:1 w=380
 ```
 
 You don't need a chart for this. It takes two steps. [j1] July had 900 hours, [j2] and January had 300. [j3] So July ran 600 hours longer, and it cost $1,800 more. What made the bill go up? It wasn't the fixed part, because that's the same in both months. It was only the hours. [e1] So divide $1,800 by 600 hours, [e2] and each hour costs $3. That's the variable rate. [fix] Now use it to find the fixed part. [s1] July's bill was $3,700. [s2] The 900 hours cost $3 each, so $2,700 of it is variable. [s3] What's left is $1,000. [t1] It doesn't matter which month you use. January's bill was $1,900. [t2] 300 hours is $900, [t3] and there's the same $1,000. And that's why three times the hours didn't mean three times the bill. [form] So if Polar plans to run the freezers for 600 hours, it should budget $1,000 plus $1,800, or $2,800.
@@ -103,7 +112,7 @@ You don't need a chart for this. It takes two steps. [j1] July had 900 hours, [j
 ```screen
 # The biggest bill is not the busiest month
 [left 44]
-image freezer-door 4:3 ;; A worker in an ice cream plant finds a freezer door propped open by a crate, with fog and frost spilling out over the floor
+image ice-cream 1:1 w=440
 [right]
 table January paired with | July | September
 - @hh Hours | 900 | 700
@@ -127,6 +136,7 @@ table Sorbet, for the year | Amount
 - (total) @m4 Loss | ($15,000)
 [right]
 countdown Should Polar drop it?
+image npv-cash-ladder 1:1 w=290
 ```
 
 One more question about fixed costs, because it matters when a company looks at one product at a time. Whose are they? Polar sells a line of sorbet. [m1] After its variable costs, it has $100,000 left over. That's its contribution margin, and we'll use that a lot in the next video. [m2] The line has its own ads and its own manager, for $70,000. [m3] And Polar gives it a share of the head office, $45,000. [m4] So on paper, it loses $15,000. If Polar drops the sorbet, and the ads and the manager go with it, does Polar's profit go up? [stop] Stop the video here, and work it out. [pause 8]
@@ -135,12 +145,15 @@ One more question about fixed costs, because it matters when a company looks at 
 
 ```screen
 # Polar would be $30,000 worse off
+[left 68]
 bridge h=470 $
 - @b1 (start) Contribution margin | 100000
 - @b2 Traceable fixed costs | -70000
 - @b3 (total) green Segment margin | 30000
 - @b4 Common fixed costs | -45000
 - @b5 (total) Loss on paper | -15000
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 It goes down. [b1] Without sorbet, Polar loses the $100,000. [b2] It saves the $70,000, because the ads and the manager are there only for the sorbet. Those are traceable fixed costs. [b3] So the line really brings in $30,000. That's called its segment margin, and it's the best measure of how a product line does over the long run. [b4] The head office is a common fixed cost. It'll still be there when the sorbet is gone, and the other flavors will just have to carry it. [b5] So the loss is only on paper. But be careful with the word traceable. If the line has a machine that nobody would buy, its depreciation goes on even after the sorbet stops. For a decision to drop something, count only the costs that would really go away.
