@@ -4723,6 +4723,217 @@
     ],
     "shows": "A polar bear stands beside a light gray and bright green globe placing white coins into separate bright green and charcoal baskets."
   },
+  "four-regulators-desk": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda CPA in round glasses and a bright green vest stands behind a light gray desk facing four raised white podiums holding a charcoal shield, a green-bordered license frame, a white gavel, and a green ribbon seal."
+  },
+  "notice-countdown-clocks": {
+    "shape": "wide",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray hoodie holds an opened white official envelope with a green strip beside a small bright green clock and a larger charcoal clock, with a stepped gray stone path leading to a white courthouse column."
+  },
+  "confidential-envelope-lock": {
+    "shape": "wide",
+    "bears": [
+      "panda",
+      "polar"
+    ],
+    "shows": "A giant panda CPA in a bright green vest holds a white client folder secured with a bright green padlock across a gray desk while a polar bear in a charcoal jacket presents a rolled parchment scroll tied with a charcoal ribbon."
+  },
+  "agency-closed-sign": {
+    "shape": "wide",
+    "bears": [
+      "panda",
+      "brown",
+      "polar"
+    ],
+    "shows": "Beside a white storefront with a charcoal awning, a brown bear hangs a blank bright green door tag while a giant panda walks away waving goodbye and a polar bear customer approaches holding a blank clipboard."
+  },
+  "goods-vs-services-split": {
+    "shape": "wide",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "An upright bright green divider separates a brown bear in a gray apron painting a white wall with a bright green roller on the left from a polar bear wheeling a hand truck stacked with white boxes sealed with green tape on the right."
+  },
+  "trustee-clawback-hook": {
+    "shape": "square",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear trustee in a charcoal jacket stands beside a charcoal basin and uses a bright green curved hook to pull a stack of white coins back down a gray stepped block."
+  },
+  "payroll-trust-vault": {
+    "shape": "square",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "A brown bear in a charcoal jacket holds a bright green key beside an open charcoal lockbox holding white paychecks and green coins while a giant panda accountant beside it holds a blank calendar pad."
+  },
+  "stock-lots-drawer": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda investor in a bright green vest opens a three-drawer light gray cabinet revealing bright green hexagonal tokens in the top drawer and rolled white certificates in the lower drawers."
+  },
+  "inherited-house-stepup": {
+    "shape": "wide",
+    "bears": [
+      "polar",
+      "brown"
+    ],
+    "shows": "A polar bear in a charcoal jacket and a brown bear in a gray sweater stand on either side of a miniature white house resting on a bright green pedestal stepped higher than a charcoal base block."
+  },
+  "repair-vs-roof-upgrade": {
+    "shape": "wide",
+    "bears": [
+      "brown",
+      "panda"
+    ],
+    "shows": "Beside two miniature white buildings, a brown bear in a gray apron patches a wall spot with a small trowel while a giant panda in a charcoal vest lifts a new bright green roof section onto the second building."
+  },
+  "retirement-rollover-pipe": {
+    "shape": "wide",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a gray hoodie turns a bright green valve on an arched green pipe connecting a dark charcoal jar to a white jar filled with white coins above an empty charcoal tray."
+  },
+  "qbi-wage-guardrail": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda accountant in round glasses and a bright green vest measures stacked white envelopes and a small gray machine beneath a horizontal bright green guardrail bar beside a stack of green coins."
+  },
+  "schedule-m3-three-columns": {
+    "shape": "wide",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear CFO in a charcoal jacket stands beside four upright slabs arranged left to right: a gray book, a white green-capped bridge slab, a charcoal bridge slab, and a bright green folder."
+  },
+  "llc-tax-hat-swap": {
+    "shape": "square",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray jacket lifts a bright green top hat beside a charcoal hat stand holding a white cap and a dark charcoal hat next to a white folder on a gray cube."
+  },
+  "closing-books-funnel": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda accountant in round glasses and a bright green vest pours blank white ledger slips from two light gray trays into a bright green funnel draining into an open dark charcoal chest filled with white coins."
+  },
+  "trial-balance-sorter": {
+    "shape": "wide",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear accountant in a light gray sweater sorts white and charcoal blocks from a central gray tray onto the two balanced pans of an isometric scale topped with a bright green beam."
+  },
+  "consolidation-elimination-scissors": {
+    "shape": "wide",
+    "bears": [
+      "polar",
+      "panda"
+    ],
+    "shows": "A polar bear in a charcoal jacket uses bright green scissors to cut a charcoal ribbon linking a larger white building and a smaller light gray building while a giant panda holds a unified white-and-green binder."
+  },
+  "nfp-liquidity-jar": {
+    "shape": "square",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear charity director in a light gray cardigan stands between an open white coin jar with a bright green rim filled with white coins and a locked dark charcoal endowment vault wrapped with a white ribbon."
+  },
+  "cash-to-accrual-bridge": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda accountant in a bright green vest slides white invoice envelopes across an arched bright green conveyor bridge linking a dark charcoal cash register to an open white ledger book."
+  },
+  "allowance-aging-buckets": {
+    "shape": "wide",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear accountant in a dark charcoal vest drops blank white invoice cards into four bins stepping from white to charcoal beside a tall stack of bright green coins."
+  },
+  "depletion-mine-fleet": {
+    "shape": "wide",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear in a white hard hat and charcoal vest stands between a terraced light gray quarry topped with bright green mineral cubes and a row of three miniature white cargo trucks."
+  },
+  "four-investment-folders": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda investor in a light gray jacket stands behind a gray shelf holding an open bright green folder with coin stacks, a white folder, a charcoal folder with a green padlock, and a gray folder beside a miniature white building."
+  },
+  "crypto-franchise-pedestal": {
+    "shape": "wide",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear in a dark charcoal jacket stands between a bright green hexagonal token on a white pedestal and a miniature white storefront with a green-and-white striped awning."
+  },
+  "troubled-debt-handshake": {
+    "shape": "wide",
+    "bears": [
+      "brown",
+      "polar"
+    ],
+    "shows": "Across a light gray table, a brown bear in a gray hoodie hands over a white property key while a polar bear banker in a charcoal jacket replaces a tall charcoal loan bar with a shorter bright green bar."
+  },
+  "contract-modification-fork": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda accountant in a bright green vest holds a white contract scroll at a three-way gray track switch branching to a bright green box, a white paved path, and a charcoal-and-green staircase."
+  },
+  "gift-card-breakage-tray": {
+    "shape": "wide",
+    "bears": [
+      "brown"
+    ],
+    "shows": "A brown bear shopkeeper in a gray apron stands behind a white counter holding a blank bright green gift card beside a display tray of green cards, a stack of white tokens, and a charcoal register."
+  },
+  "deferred-tax-rate-staircase": {
+    "shape": "wide",
+    "bears": [
+      "polar"
+    ],
+    "shows": "A polar bear tax accountant in glasses and a charcoal jacket stands beside three stepped light gray pedestals holding white, charcoal, and bright green bars under an ascending bright green stepped rail."
+  },
+  "lease-buildout-toolbox": {
+    "shape": "wide",
+    "bears": [
+      "panda"
+    ],
+    "shows": "A giant panda in a gray sweater inspects a cutaway white office suite with a bright green partition wall, a blank ribboned envelope on the desk, and a closed charcoal toolbox outside."
+  },
+  "error-correction-eraser": "A brown bear erasing a mark in an open ledger while a polar bear points at two side-by-side year calendars on the desk",
+  "notes-tieout-clipboard": "A giant panda holding a green magnifying glass while comparing a white financial statement binder to a dark footnote booklet linked by green tabs",
+  "pledged-inventory-crate": "A polar bear attaching a green padlock and tag to a strapped stack of shipping crates beside a purchase contract scroll",
+  "debt-covenant-calendar": "A brown bear holding a waiver envelope and checking a loan folder with a cracked green wax seal behind a twelve-month flip calendar",
+  "rou-asset-drift-scales": "A giant panda behind a tilted balance scale with a miniature white office building sitting higher than a stack of green rent coins",
+  "diluted-eps-pecking-order": "A brown bear lining up a stock option ticket, a preferred stock certificate, and a bond scroll across three ascending green podium steps",
   "five-audit-letters": "A giant panda auditor in glasses and a bright green vest stands behind a light gray desk holding a charcoal pen over five blank white envelopes sealed with green, white, and charcoal wax seals.",
   "second-partner-review": "At a light gray conference table, a polar bear reviewer in glasses inspects an open white audit binder with a bright green magnifying glass and rubber stamp while a giant panda auditor holds a white workpaper folder.",
   "top-down-control-funnel": "A brown bear auditor in a light gray jacket stands beside a tiered funnel narrowing from a wide dark charcoal top slab through a bright green filter ring onto neat white account cubes below.",

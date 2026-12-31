@@ -2,7 +2,7 @@
 
 Updated December 31, 2026. The notes behind this report, with all 246 proposed videos, are in [research_notes](../research_notes/CPA%20Bear%20video%20plan/).
 
-**Done so far:** all 84 AUD lessons (first 20 on December 29 and remaining 64 on December 31, 2026), the first 22 FAR lessons and 19 REG lessons (December 30, 2026), and all 20 BAR, 13 ISC, and 20 TCP expansion lessons (December 31, 2026) are written (178 of 246 expansion lessons). The tables below count the series as it was before them.
+**Done so far:** all 246 of 246 expansion lessons are written: all 84 AUD lessons (first 20 on December 29 and remaining 64 on December 31, 2026), all 62 FAR lessons (first 22 on December 30 and remaining 40 on December 31, 2026), all 47 REG lessons (first 19 on December 30 and remaining 28 on December 31, 2026), and all 20 BAR, 13 ISC, and 20 TCP expansion lessons (December 31, 2026). The tables below count the series as it was before them.
 
 ## Recommendation
 

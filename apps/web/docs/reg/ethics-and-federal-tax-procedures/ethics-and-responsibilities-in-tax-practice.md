@@ -600,6 +600,8 @@ The IRS **Office of Professional Responsibility (OPR)** enforces Circular 230. F
 | **Disbarment** | Loss of the right to practice; the practitioner may ask for reinstatement after 5 years |
 | **Monetary penalty** | Up to the gross income derived from the conduct; may be imposed on the practitioner, the firm, or both, alone or in addition to another sanction |
 
+<Picture name="four-regulators-desk" />
+
 Circular 230 gives examples of **disreputable conduct**, including a conviction for a federal tax crime or a crime involving dishonesty, giving false or misleading information to the IRS, misappropriating money a client gave the practitioner to pay its taxes, willfully failing to file one's own return, being suspended or disbarred as a CPA or attorney, and giving a false opinion knowingly, recklessly, or through gross incompetence.
 
 <MultipleChoice id="MCQ-REG-00011">

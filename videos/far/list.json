@@ -79,6 +79,45 @@
     ]
   },
   {
+    "number": "1.6",
+    "title": "Closing the books",
+    "folder": "1-6-closing-the-books",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Closing temporary accounts into retained earnings and contra accounts",
+    "chapter": "Types of Accounts",
+    "sources": [
+      "/textbook/far/foundations/types-of-accounts#closing-entries",
+      "/textbook/far/foundations/types-of-accounts#normal-balances-at-a-glance"
+    ]
+  },
+  {
+    "number": "1.7",
+    "title": "Fixing a wrong entry",
+    "folder": "1-7-fixing-a-wrong-entry",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Correcting entries and counterbalancing vs. non-counterbalancing errors",
+    "chapter": "Adjusting Journal Entries",
+    "sources": [
+      "/textbook/far/foundations/adjusting-journal-entries#correcting-entries-are-different",
+      "/textbook/far/foundations/adjusting-journal-entries#counterbalancing-errors"
+    ]
+  },
+  {
+    "number": "1.8",
+    "title": "From one trial balance to every statement",
+    "folder": "1-8-from-one-trial-balance-to-every-statement",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Adjusting a trial balance and tying every financial statement together",
+    "chapter": "Financial Statements",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/sample-financial-statements#bear-cos-financial-statements",
+      "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "The classified balance sheet: current or noncurrent?",
     "folder": "2-1-the-classified-balance-sheet-current-or-noncurrent",
@@ -314,6 +353,71 @@
     ]
   },
   {
+    "number": "2.18",
+    "title": "From a trial balance to a balance sheet",
+    "folder": "2-18-from-a-trial-balance-to-a-balance-sheet",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Sorting trial balance accounts into current and noncurrent sections",
+    "chapter": "Balance Sheet",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/balance-sheet#practice-problem",
+      "/textbook/far/financial-statement-presentation/balance-sheet#current-liabilities"
+    ]
+  },
+  {
+    "number": "2.19",
+    "title": "From a trial balance to an income statement",
+    "folder": "2-19-from-a-trial-balance-to-an-income-statement",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Multi-step income statement from net sales through discontinued operations",
+    "chapter": "Income Statement",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/income-statement#practice-problem",
+      "/textbook/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold"
+    ]
+  },
+  {
+    "number": "2.20",
+    "title": "Build the statement of changes in equity",
+    "folder": "2-20-build-the-statement-of-changes-in-equity",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Column-by-column equity rollforward across stock, dividends, OCI, and treasury stock",
+    "chapter": "Statement of Changes in Stockholders' Equity",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#conversions-and-retirements",
+      "/textbook/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding"
+    ]
+  },
+  {
+    "number": "2.21",
+    "title": "Do the notes agree with the statements?",
+    "folder": "2-21-do-the-notes-agree-with-the-statements",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Tying footnote schedules back to balance sheet, income statement, and ledger",
+    "chapter": "Notes to Financial Statements",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements",
+      "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
+    ]
+  },
+  {
+    "number": "2.22",
+    "title": "What one transaction does to the cash flow statement",
+    "folder": "2-22-what-one-transaction-does-to-the-cash-flow-statement",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Tracing six transactions across net income, indirect adjustments, and all three sections",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections",
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net"
+    ]
+  },
+  {
     "number": "3.1",
     "title": "What counts as cash",
     "folder": "3-1-what-counts-as-cash",
@@ -411,6 +515,32 @@
     ]
   },
   {
+    "number": "3.8",
+    "title": "A year in the allowance account",
+    "folder": "3-8-a-year-in-the-allowance-account",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "CECL aging schedule, write-offs, recoveries, and year-end credit loss entry",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/textbook/far/assets/cash-and-receivables#estimating-the-allowance",
+      "/textbook/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries"
+    ]
+  },
+  {
+    "number": "3.9",
+    "title": "A note taken for a sale",
+    "folder": "3-9-a-note-taken-for-a-sale",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Zero-interest and below-market notes receivable and nontrade receivables",
+    "chapter": "Cash and Receivables",
+    "sources": [
+      "/textbook/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note",
+      "/textbook/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables"
+    ]
+  },
+  {
     "number": "4.1",
     "title": "Whose inventory is it? Shipping terms and consignment",
     "folder": "4-1-whose-inventory-is-it-shipping-terms-and-consignment",
@@ -490,6 +620,19 @@
     "sources": [
       "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
       "/textbook/far/assets/inventory#rollforwards-and-count-reconciliations"
+    ]
+  },
+  {
+    "number": "4.7",
+    "title": "Discounts, purchase commitments, and pledged goods",
+    "folder": "4-7-discounts-purchase-commitments-and-pledged-goods",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Gross vs. net purchase discounts, loss on purchase commitments, and product financing",
+    "chapter": "Inventory",
+    "sources": [
+      "/textbook/far/assets/inventory#firm-purchase-commitments",
+      "/textbook/far/assets/inventory#purchase-discounts-gross-and-net-methods"
     ]
   },
   {
@@ -585,6 +728,32 @@
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
       "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
+    ]
+  },
+  {
+    "number": "5.8",
+    "title": "Gifts, bundles, trades, and slow payments",
+    "folder": "5-8-gifts-bundles-trades-and-slow-payments",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Initial cost of donated assets, basket purchases, exchanges, and deferred payment notes",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/textbook/far/assets/property-plant-and-equipment#donated-assets",
+      "/textbook/far/assets/property-plant-and-equipment#assets-bought-on-deferred-payment-terms"
+    ]
+  },
+  {
+    "number": "5.9",
+    "title": "Components, composite rates, and depletion",
+    "folder": "5-9-components-composite-rates-and-depletion",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Component replacement, group/composite depreciation, and natural resource depletion",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/textbook/far/assets/property-plant-and-equipment#component-and-composite-depreciation",
+      "/textbook/far/assets/property-plant-and-equipment#depletion-of-natural-resources"
     ]
   },
   {
@@ -714,6 +883,32 @@
     ]
   },
   {
+    "number": "6.10",
+    "title": "One investment, four methods",
+    "folder": "6-10-one-investment-four-methods",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Trading, AFS, HTM, and equity method compared side by side plus transfers",
+    "chapter": "Investments",
+    "sources": [
+      "/textbook/far/assets/investments#comparing-fair-value-and-the-equity-method",
+      "/textbook/far/assets/investments#transfers-between-categories"
+    ]
+  },
+  {
+    "number": "6.11",
+    "title": "Crypto assets, franchises, and costs that never become assets",
+    "folder": "6-11-crypto-assets-franchises-and-costs-that-never-become-assets",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Fair-value crypto accounting, franchise fees, and always-expensed costs",
+    "chapter": "Intangible Assets",
+    "sources": [
+      "/textbook/far/assets/intangible-assets#crypto-assets",
+      "/textbook/far/assets/intangible-assets#costs-that-are-always-expensed"
+    ]
+  },
+  {
     "number": "7.1",
     "title": "Accrued liabilities: wages, vacation, bonuses, self-insurance",
     "folder": "7-1-accrued-liabilities-wages-vacation-bonuses-self-insurance",
@@ -839,6 +1034,32 @@
     ]
   },
   {
+    "number": "7.10",
+    "title": "Payroll, sales tax, and property tax",
+    "folder": "7-10-payroll-sales-tax-and-property-tax",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Accrued employer payroll costs vs. collected sales tax and property tax accruals",
+    "chapter": "Current Liabilities",
+    "sources": [
+      "/textbook/far/liabilities/current-liabilities#payroll-taxes-and-deductions",
+      "/textbook/far/liabilities/current-liabilities#taxes-payable"
+    ]
+  },
+  {
+    "number": "7.11",
+    "title": "Current or long-term?",
+    "folder": "7-11-current-or-long-term",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Short-term refinancing rules, covenant violations, demand notes, and current maturities",
+    "chapter": "Current Liabilities",
+    "sources": [
+      "/textbook/far/liabilities/current-liabilities#current-portion-of-long-term-debt",
+      "/textbook/far/liabilities/current-liabilities#current-vs-non-current-classification"
+    ]
+  },
+  {
     "number": "8.1",
     "title": "Present value for FAR, in one lesson",
     "folder": "8-1-present-value-for-far-in-one-lesson",
@@ -934,6 +1155,32 @@
     ]
   },
   {
+    "number": "8.8",
+    "title": "Installment notes, and retiring part of a bond issue",
+    "folder": "8-8-installment-notes-and-retiring-part-of-a-bond-issue",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Amortizing level-payment installment notes and partial mid-period bond retirement",
+    "chapter": "Long-Term Liabilities and Bonds",
+    "sources": [
+      "/textbook/far/liabilities/long-term-liabilities-and-bonds#installment-notes",
+      "/textbook/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements"
+    ]
+  },
+  {
+    "number": "8.9",
+    "title": "Two troubled borrowers",
+    "folder": "8-9-two-troubled-borrowers",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Troubled debt restructuring by asset transfer vs. modified terms and the 10% extinguishment test",
+    "chapter": "Long-Term Liabilities and Bonds",
+    "sources": [
+      "/textbook/far/liabilities/long-term-liabilities-and-bonds#troubled-debt-restructuring",
+      "/textbook/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "Issuing stock: cash, property, services, and subscriptions",
     "folder": "9-1-issuing-stock-cash-property-services-and-subscriptions",
@@ -1012,6 +1259,19 @@
     "chapter": "Partnerships, LLCs, and S Corporations",
     "sources": [
       "/textbook/far/equity/partnerships#admitting-a-new-partner"
+    ]
+  },
+  {
+    "number": "9.7",
+    "title": "Rights, convertible and redeemable preferred, and book value per share",
+    "folder": "9-7-rights-convertible-and-redeemable-preferred-and-book-value-per-share",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Stock rights, convertible and mandatorily redeemable preferred stock, and book value per share",
+    "chapter": "Stockholders' Equity",
+    "sources": [
+      "/textbook/far/equity/stockholders-equity#converting-preferred-to-common",
+      "/textbook/far/equity/stockholders-equity#book-value-per-share"
     ]
   },
   {
@@ -1179,6 +1439,58 @@
     ]
   },
   {
+    "number": "10.13",
+    "title": "A customer who pays early, late, or with goods",
+    "folder": "10-13-a-customer-who-pays-early-late-or-with-goods",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Significant financing components, noncash consideration, and consideration payable to a customer",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#significant-financing-component",
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#noncash-consideration"
+    ]
+  },
+  {
+    "number": "10.14",
+    "title": "Three ways to change a contract",
+    "folder": "10-14-three-ways-to-change-a-contract",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Contract modifications: separate contract, prospective termination, and cumulative catch-up",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-modifications",
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-combination"
+    ]
+  },
+  {
+    "number": "10.15",
+    "title": "Sales that come back",
+    "folder": "10-15-sales-that-come-back",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Repurchase agreements (forward, call, put), material rights, loyalty points, and gift card breakage",
+    "chapter": "Revenue: Contract Costs and Special Arrangements",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#repurchase-agreements",
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#customer-options-and-gift-cards"
+    ]
+  },
+  {
+    "number": "10.16",
+    "title": "One hard contract, all five steps",
+    "folder": "10-16-one-hard-contract-all-five-steps",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Full ASC 606 five-step walkthrough combining equipment, license, support, upfront fee, and bonus",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price",
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#nonrefundable-upfront-fees"
+    ]
+  },
+  {
     "number": "11.1",
     "title": "Is it a lease, and which kind?",
     "folder": "11-1-is-it-a-lease-and-which-kind",
@@ -1274,6 +1586,45 @@
       "/textbook/far/special-topics-and-transactions/lease-accounting#lease-payments",
       "/textbook/far/special-topics-and-transactions/lease-accounting#lease-term",
       "/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception"
+    ]
+  },
+  {
+    "number": "11.8",
+    "title": "A lease with extras",
+    "folder": "11-8-a-lease-with-extras",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Lease vs. non-lease components, initial direct costs, incentives, and tenant improvement allowances",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/lease-accounting#lease-and-non-lease-components",
+      "/textbook/far/special-topics-and-transactions/lease-accounting#tenant-improvement-allowances"
+    ]
+  },
+  {
+    "number": "11.9",
+    "title": "Uneven rent, and a right-of-use asset that loses value",
+    "folder": "11-9-uneven-rent-and-a-right-of-use-asset-that-loses-value",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Operating lease straight-line expense with escalating rent and post-impairment ROU amortization",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset",
+      "/textbook/far/special-topics-and-transactions/lease-accounting#impairment-of-the-rou-asset"
+    ]
+  },
+  {
+    "number": "11.10",
+    "title": "Short leases, common control, and the maturity note",
+    "folder": "11-10-short-leases-common-control-and-the-maturity-note",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Short-term lease election, common-control leasehold improvements, and tying the maturity note to lease liabilities",
+    "chapter": "Lease Accounting",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception",
+      "/textbook/far/special-topics-and-transactions/lease-accounting#the-maturity-analysis"
     ]
   },
   {
@@ -1389,6 +1740,45 @@
     "sources": [
       "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#computing-tax-expense",
       "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes"
+    ]
+  },
+  {
+    "number": "12.9",
+    "title": "Which line gets the tax",
+    "folder": "12-9-which-line-gets-the-tax",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Intraperiod tax allocation across continuing ops, discontinued ops, OCI, and investee earnings",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation",
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings"
+    ]
+  },
+  {
+    "number": "12.10",
+    "title": "Deferred taxes over three years",
+    "folder": "12-10-deferred-taxes-over-three-years",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Scheduling temporary reversals across enacted future tax rates over three years",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates",
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example"
+    ]
+  },
+  {
+    "number": "12.11",
+    "title": "Check a draft tax provision and its note",
+    "folder": "12-11-check-a-draft-tax-provision-and-its-note",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Effective tax rate reconciliation, income taxes paid disclosure, and balance sheet DTA/DTL netting",
+    "chapter": "Accounting for Income Taxes",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#income-tax-disclosures-asu-2023-09",
+      "/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation"
     ]
   },
   {
@@ -1592,6 +1982,32 @@
     ]
   },
   {
+    "number": "14.6",
+    "title": "A consolidation worksheet from start to finish",
+    "folder": "14-6-a-consolidation-worksheet-from-start-to-finish",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Complete consolidation worksheet with CAR IN BIG, intercompany eliminations, and NCI",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#the-consolidation-worksheet",
+      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements"
+    ]
+  },
+  {
+    "number": "14.7",
+    "title": "When the parent uses the equity method",
+    "folder": "14-7-when-the-parent-uses-the-equity-method",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Eliminating parent equity-method entries plus consolidated cash flows and EPS",
+    "chapter": "Consolidated Financial Statements",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method",
+      "/textbook/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest"
+    ]
+  },
+  {
     "number": "15.1",
     "title": "How not-for-profit statements differ",
     "folder": "15-1-how-not-for-profit-statements-differ",
@@ -1747,6 +2163,45 @@
     ]
   },
   {
+    "number": "15.12",
+    "title": "Program, management, or fundraising",
+    "folder": "15-12-program-management-or-fundraising",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Functional expenses, joint cost allocation tests, special fundraising dinners, and membership dues",
+    "chapter": "Not-for-Profit Financial Statements",
+    "sources": [
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#joint-cost-allocation",
+      "/textbook/far/specialized-reporting/not-for-profit-contributions#fundraising-events"
+    ]
+  },
+  {
+    "number": "15.13",
+    "title": "What a not-for-profit can spend this year",
+    "folder": "15-13-what-a-not-for-profit-can-spend-this-year",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Liquidity and availability footnote, board-designated reserves, and college/hospital reporting",
+    "chapter": "NFP Statement of Financial Position",
+    "sources": [
+      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note",
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#industry-notes-colleges-and-health-care"
+    ]
+  },
+  {
+    "number": "15.14",
+    "title": "Twelve transactions, and the fund for each",
+    "folder": "15-14-twelve-transactions-and-the-fund-for-each",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Sorting twelve state and local government transactions into the right fund and measurement focus",
+    "chapter": "Governmental Accounting",
+    "sources": [
+      "/textbook/far/specialized-reporting/governmental-accounting#special-assessment-projects",
+      "/textbook/far/specialized-reporting/governmental-accounting#modified-accrual-in-practice"
+    ]
+  },
+  {
     "number": "16.1",
     "title": "Forms 10-K, 10-Q, and 8-K",
     "folder": "16-1-forms-10-k-10-q-and-8-k",
@@ -1853,6 +2308,71 @@
     "chapter": "Financial Ratio Analysis",
     "sources": [
       "/textbook/far/specialized-reporting/financial-ratio-analysis#variance-analysis-actual-vs-plan"
+    ]
+  },
+  {
+    "number": "16.9",
+    "title": "Diluted earnings per share, all at once",
+    "folder": "16-9-diluted-earnings-per-share-all-at-once",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Ranking options, convertible preferred, and convertible bonds in order, plus net-loss antidilution",
+    "chapter": "Public Company Reporting",
+    "sources": [
+      "/textbook/far/specialized-reporting/public-company-reporting#comprehensive-example",
+      "/textbook/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year"
+    ]
+  },
+  {
+    "number": "16.10",
+    "title": "Turn a year of cash records into accrual statements",
+    "folder": "16-10-turn-a-year-of-cash-records-into-accrual-statements",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Full cash-to-accrual conversion for revenue, COGS, operating expenses, and retained earnings",
+    "chapter": "Modified Cash Basis and Tax Basis",
+    "sources": [
+      "/textbook/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity",
+      "/textbook/far/specialized-reporting/modified-cash-basis#cost-of-goods-sold-from-cash-payments"
+    ]
+  },
+  {
+    "number": "16.11",
+    "title": "Prepare income tax basis statements",
+    "folder": "16-11-prepare-income-tax-basis-statements",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Income tax basis statements, proper titles, advance rent, nontaxable items, and lawsuit accruals",
+    "chapter": "Modified Cash Basis and Tax Basis",
+    "sources": [
+      "/textbook/far/specialized-reporting/modified-cash-basis#income-tax-basis",
+      "/textbook/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses"
+    ]
+  },
+  {
+    "number": "16.12",
+    "title": "What a transaction does to a ratio",
+    "folder": "16-12-what-a-transaction-does-to-a-ratio",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Direction-of-change analysis on current ratio, quick ratio, ROE, and debt-to-equity",
+    "chapter": "Financial Ratio Analysis",
+    "sources": [
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios",
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios"
+    ]
+  },
+  {
+    "number": "16.13",
+    "title": "Actual against plan: find the reason",
+    "folder": "16-13-actual-against-plan-find-the-reason",
+    "type": "worked",
+    "minutes": 10,
+    "visual": "Evaluating four candidate explanations for a budget-to-actual variance using the numbers",
+    "chapter": "Financial Ratio Analysis",
+    "sources": [
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#example-budget-variance-analysis",
+      "/textbook/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care"
     ]
   }
 ]

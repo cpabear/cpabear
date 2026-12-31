@@ -581,6 +581,8 @@ Deferred tax expense is the change in the deferred tax balances. At year-end, th
 
 ### Reversals at Different Enacted Rates {/* #reversals-at-different-enacted-rates */}
 
+<Picture name="deferred-tax-rate-staircase" />
+
 A deferred tax balance is measured at the enacted rate expected to apply to taxable income in the years the temporary difference reverses. When the law sets different rates for different future years, the reversals are scheduled: each year's reversal is multiplied by the rate enacted for that year, and the results are added. One rate for the whole balance is right only when the same rate applies to every year of reversal. The current year's rate matters only for current tax, unless it also applies to a year of reversal.
 
 Kodiak Corp. has a \$90,000 taxable temporary difference from depreciation at December 31, Year 1, which will reverse \$30,000 a year in Years 2, 3, and 4. Enacted rates are 21% for Year 2 and 25% for Year 3 and later:

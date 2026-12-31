@@ -759,7 +759,7 @@ A debtor may rescind a reaffirmation agreement by notifying the creditor at any 
 
 ### Preferences and Fraudulent Transfers {/* #preferences-and-fraudulent-transfers */}
 
-<Picture name="hourglass" />
+<Picture name="trustee-clawback-hook" />
 
 The trustee can recover certain transfers the debtor made before filing:
 
