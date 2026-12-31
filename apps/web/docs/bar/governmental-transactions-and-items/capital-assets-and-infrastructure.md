@@ -413,6 +413,27 @@ Training costs are expensed whatever the stage. The subscription asset equals th
 
 Bear City subscribes to a permitting system for five years. The present value of the payments is \$400,000, and the city pays \$90,000 at commencement. It also spends \$60,000 configuring and testing the system, \$15,000 choosing the vendor, and \$20,000 training staff. The subscription asset is \$400,000 + \$90,000 + \$60,000 = \$550,000, amortized at \$110,000 a year, and the \$35,000 spent choosing the vendor and training staff is expensed.
 
+```drawing
+# What enters Bear City's $550,000 GASB 96 subscription asset
+text: A waterfall bridge showing Bear City's initial GASB 96 subscription asset building from the $400,000 present value of subscription payments plus $90,000 paid at commencement and $60,000 of configuration and testing costs, reaching $550,000 (while $15,000 of vendor selection and $20,000 of staff training are expensed immediately).
+slide: bar/14.9/sbita/2
+bridge h=440 $k
+- (start) PV of subscription pmts | 400
+- green Upfront vendor payment | +90
+- green Config. & testing (initial) | +60
+- (total) Subscription asset | 550
+[phone]
+svg h=390
+<text x="0" y="34" font-weight="500">PV of subscription payments</text><text x="816" y="34" text-anchor="end" font-weight="500">$400k</text>
+<bar x="0" y="48" width="440" class="dark" height="32" />
+<text x="0" y="132">Upfront vendor payment</text><text x="816" y="132" text-anchor="end">+$90k</text>
+<bar x="440" y="146" width="99" class="green" height="32" />
+<text x="0" y="226">Config. &amp; testing (initial)</text><text x="816" y="226" text-anchor="end">+$60k</text>
+<bar x="539" y="240" width="66" class="green" height="32" />
+<text x="0" y="320" font-weight="500">Initial subscription asset</text><text x="816" y="320" text-anchor="end" font-weight="500">$550k</text>
+<bar x="0" y="334" width="605" class="dark" height="32" />
+```
+
 <MultipleChoice id="MCQ-BAR-01112">
 
 On January 1, Year 2, Grizzly County began a four-year cloud software subscription whose expected payments have a present value of \$300,000. At commencement, it paid the vendor \$75,000 and received a \$15,000 vendor incentive. It had already spent \$25,000 choosing the vendor and \$80,000 on configuration, coding, and testing, and it spent \$12,000 training employees. What amount should Grizzly report as the subscription asset at commencement in its government-wide statements?

@@ -700,6 +700,33 @@ Converting fund expenditures to full accrual expenses follows a checklist: capit
 
 The \$8,000,000 of capital outlay and the \$2,000,000 of principal are gone entirely: one became a capital asset and the other a reduction of debt.
 
+```drawing
+# Converting Bear County's $19.4M fund expenditures to $12.75M full-accrual expenses
+text: A waterfall bridge showing Bear County's combined governmental fund expenditures of $19,400,000 converted to $12,750,000 of government-wide expenses by removing $8,000,000 of capital outlay and $2,000,000 of bond principal, then adding $3,200,000 of depreciation and $150,000 of accrued interest.
+slide: bar/13.10/five/2
+bridge h=440 $k
+- (start) Total fund expenditures | 19,400
+- green Capitalize capital outlay | -8,000
+- green Remove bond principal | -2,000
+- dark Add depreciation | +3,200
+- dark Accrue year-end interest | +150
+- (total) Government-wide expenses | 12,750
+[phone]
+svg h=480
+<text x="0" y="34" font-weight="500">Total fund expenditures</text><text x="816" y="34" text-anchor="end" font-weight="500">$19,400k</text>
+<bar x="0" y="48" width="620" class="dark" height="28" />
+<text x="0" y="116">Capitalize capital outlay</text><text x="816" y="116" text-anchor="end">-$8,000k</text>
+<bar x="364" y="130" width="256" class="green" height="28" />
+<text x="0" y="196">Remove bond principal</text><text x="816" y="196" text-anchor="end">-$2,000k</text>
+<bar x="300" y="210" width="64" class="green" height="28" />
+<text x="0" y="276">Add depreciation</text><text x="816" y="276" text-anchor="end">+$3,200k</text>
+<bar x="300" y="290" width="102" class="gray" height="28" />
+<text x="0" y="356">Accrue year-end interest</text><text x="816" y="356" text-anchor="end">+$150k</text>
+<bar x="402" y="370" width="10" class="gray" height="28" />
+<text x="0" y="436" font-weight="500">Government-wide expenses</text><text x="816" y="436" text-anchor="end" font-weight="500">$12,750k</text>
+<bar x="0" y="450" width="408" class="dark" height="28" />
+```
+
 | Function | Expenses | Charges for Services | Operating Grants | Capital Grants | Net (Expense) Revenue |
 |---|---:|---:|---:|---:|---:|
 | General government | \$4,700,000 | \$1,800,000 | 0 | 0 | (\$2,900,000) |

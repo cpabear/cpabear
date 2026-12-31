@@ -1662,6 +1662,34 @@
     ]
   },
   {
+    "number": "13.9",
+    "title": "A general fund from its trial balance",
+    "folder": "13-9-a-general-fund-from-its-trial-balance",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Grizzly County General Fund operating statement and closing entry feeding straight into the balance sheet and five GASB 54 fund balance layers",
+    "chapter": "Governmental Funds Financial Statements",
+    "sources": [
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#step-1-statement-of-revenues-expenditures-and-changes-in-fund-balance",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#step-2-balance-sheet"
+    ]
+  },
+  {
+    "number": "13.10",
+    "title": "The government-wide statements from trial balances",
+    "folder": "13-10-government-wide-statements-from-trial-balances",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Five worksheet conversion entries turning Bear County fund expenditures into full-accrual expenses, plus the internal service fund look-back bridge",
+    "chapter": "Government-Wide Financial Statements",
+    "sources": [
+      "/textbook/bar/governmental-financial-statements/government-wide-financial-statements#example-preparing-government-wide-statements-from-trial-balances",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-worksheet",
+      "/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments"
+    ]
+  },
+  {
     "number": "14.1",
     "title": "A budget in the ledger",
     "folder": "14-1-budgetary-accounts-and-encumbrances",
@@ -1806,6 +1834,22 @@
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#borrowing-and-building",
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant",
       "/textbook/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example"
+    ]
+  },
+  {
+    "number": "14.9",
+    "title": "Leases, subscriptions, and refunded bonds",
+    "folder": "14-9-leases-subscriptions-and-refunded-bonds",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Side-by-side fund versus government-wide accounting for GASB 87 leases, GASB 96 cloud SBITAs, and refunded bonds in NICA",
+    "chapter": "Capital Assets and Infrastructure Assets",
+    "sources": [
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87",
+      "/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds",
+      "/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources",
+      "/textbook/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds"
     ]
   }
 ]
