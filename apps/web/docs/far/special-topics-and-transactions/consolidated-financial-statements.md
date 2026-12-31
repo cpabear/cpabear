@@ -65,6 +65,8 @@ Owning more than 50% of the voting stock creates a presumption of control, and a
 
 ## The Consolidation Worksheet {/* #the-consolidation-worksheet */}
 
+<Picture name="consolidation-elimination-scissors" />
+
 Consolidation happens in a worksheet, not in either company's books. Start with the parent's and the subsidiary's trial balances, add them line by line, and post **elimination entries** so that the totals show what the group would report if it were one company. Three kinds of eliminations come up:
 
 1. The **investment elimination**, which replaces the parent's investment account with the subsidiary's equity and records acquisition-date fair value adjustments, goodwill, and the NCI. It is shown in the [Business Combinations](./business-combinations.md) chapter.

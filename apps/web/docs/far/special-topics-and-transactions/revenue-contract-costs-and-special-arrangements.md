@@ -317,6 +317,18 @@ Dr. Contract liability[l]       5,000
     Cr. Revenue[r]                     5,000
 ```
 
+```drawing
+# Half the expected redemptions unlocks half the breakage
+text: Two bars for $10,000 of gift cards with 10% expected breakage. When customers redeem $4,500, half of the $9,000 expected to be used, Cub recognizes $500 of breakage in the same entry, leaving $5,000 as a contract liability.
+stack max=10000 Expected over the cards' life
+- gray 9000 $9,000 ;; Expected redemptions
+- green 1000 $1,000 ;; Expected breakage
+stack max=10000 After $4,500 is redeemed (half of $9,000)
+- gray 4500 $4,500 ;; Redeemed
+- green 500 $500 ;; Breakage recognized
+- (hatch) 5000 $5,000 ;; Contract liability left
+```
+
 <RealExample logos="starbucks" title="Gift cards that nobody will use">
 
 For a company with many cards, breakage is real money. Starbucks recognized about \$222 million of it as revenue in fiscal 2026, the sum of two amounts in its [Form 10-K](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/R29.htm). Like Cub, it recognizes the part it expects never to be used in proportion to what customers do use, and it does not wait for the cards to expire.

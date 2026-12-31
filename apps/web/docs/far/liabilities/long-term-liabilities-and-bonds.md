@@ -876,6 +876,8 @@ stack max=550000 The debt on Sloth's books: $550,000
 - (hatch) 110000 $110,000 ;; Never to be paid: // __the gain__
 ```
 
+<Picture name="troubled-debt-handshake" />
+
 Creditors no longer apply separate TDR accounting. U.S. GAAP eliminated separate creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
 
 <MultipleChoice id="MCQ-FAR-00433">

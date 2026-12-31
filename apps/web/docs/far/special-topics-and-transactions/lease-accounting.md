@@ -768,6 +768,8 @@ A short-term lease has a lease term of 12 months or less at commencement, counti
 
 ## Leasehold Improvements and Common Control Leases {/* #leasehold-improvements-and-common-control-leases */}
 
+<Picture name="lease-buildout-toolbox" />
+
 Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. U.S. GAAP establishes two distinct rules for leases between entities under **common control** (for example, two companies owned by the same parent), and the exam tests who may use each one:
 
 - **Leasehold improvement amortization (applies to ALL entities, both public and private):** In a common-control lease, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.
