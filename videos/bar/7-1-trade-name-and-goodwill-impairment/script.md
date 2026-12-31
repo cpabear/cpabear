@@ -11,7 +11,7 @@ question: MCQ-BAR-00457
 ```screen
 # Two write-downs in one quarter
 [left 46]
-image fridge 4:3 ;; A shopper at an open supermarket fridge, reaching past a well-known package for the cheaper one next to it
+image supermarket 1:1 w=440
 [right]
 table Kraft Heinz, end of 2018 | Loss
 - @g Goodwill | $7.1 billion
@@ -33,6 +33,7 @@ stack max=1100 On the books at $1,100,000
 note @tn2 Trade name ;; Tested by itself
 [right]
 note @gw2 Goodwill ;; Tested with its reporting unit
+image funded-research-lab 1:1 w=310
 ```
 
 Here's Polar Inc.'s frozen dinner business. Polar bought the whole thing a few years ago. [oth] There's a factory, some trucks, and a lot of dinners, less what it owes. That's $600,000. [tn] There's a trade name that people know, for $200,000. Polar can renew it for almost nothing, as long as it likes. [gw] And there's goodwill. That's what Polar paid on top of everything that it could put a name to. In FAR, you learned that neither of these gets amortized. They get tested instead, at least once a year. [tn2] The trade name can be sold, so it's tested by itself. [gw2] But nobody can buy goodwill without the business. So you test the whole business that it belongs to. That's called the reporting unit. It's an operating segment, or one level below that.
@@ -50,6 +51,7 @@ doc Frozen dinners ;; This year
 [right]
 note @no A sign is not a loss ;; It means that you look now
 note @year No signs? ;; You still test once a year
+image currency-option-floor 1:1 w=310
 ```
 
 Now Polar has a bad year. You don't wait for the annual test if something tells you that the value may have dropped. So read through the year, and look for signs. [s1] A rival brand opened in every store. [s1b] That's a tougher market. [s2] Cheese costs 30% more, [s2b] so that squeezes the profit. [s3] The biggest customer left. [s3b] That's one, too. [s4] And the founder retired. [s4b] Losing a key person counts. In a question, the signs could also be a falling share price, or a plan to sell part of the business. [no] But a sign isn't a loss. It only tells you to look, and to look now. [year] And it doesn't work the other way. If nothing bad happened, you still have to test once a year.
@@ -71,11 +73,14 @@ You may not need a number at all. For the trade name and for the goodwill, Polar
 
 ```screen
 # The trade name is one comparison
+[left 66]
 stack max=200 On the books
 - @c gray 200 $200,000
 stack max=200 What it would sell for today
 - @f green 140 $140,000
 - @l (hatch) 60 $60,000 ;; Impairment loss
+[right]
+image software-code-sprint 1:1 w=380
 --- @j1
 # There is no cash flow step
 [left 58]
@@ -84,6 +89,7 @@ journal The trade name
 - @j2 Cr Trade name | 60,000
 [right]
 note @cash Undiscounted cash flows? ;; @skip Only for assets that run out
+image working-capital-pipes 1:1 w=310
 ```
 
 With a year like that, Polar goes straight to the numbers, and it starts with the trade name. [c] It's on the books at $200,000. [f] Polar gets a valuation, and today the name would bring $140,000. [l] So the loss is $60,000. That's the entire test. [j1] Debit an impairment loss, [j2] and credit the trade name. [cash] Now, for a machine or a patent, there's a step before this one. You add up the undiscounted cash flows, and see if they cover the cost. [skip] Don't do that here. A trade name with no end in sight would nearly always pass, because its cash flows never stop. So if a question gives you undiscounted cash flows for a trade name like this, leave them alone.
@@ -114,6 +120,7 @@ journal The goodwill
 - @j2 Cr Goodwill | 140,000
 [right]
 note @old "Implied" goodwill? ;; @gone That second step is gone
+image patent-seal-vault 1:1 w=310
 ```
 
 Now the goodwill. [b1] The business was on the books at $1,100,000. [b2] But you've just taken $60,000 off the trade name. So before you compare anything, the unit is down to $1,040,000. That's its first step down. [fv] Next, what's the entire business worth today? Say that a buyer would pay $900,000 for it. [b3] The unit can't stay above that line, so it steps down again, and this time, it comes out of goodwill. [ent] How much? [m1] The unit's carrying amount, goodwill included, less its fair value. [m2] That's $140,000. [j1] Debit a goodwill impairment loss, [j2] and credit goodwill. It started at $300,000, so there's $160,000 left. [old] There used to be a second step here. You had to work out what the goodwill was worth by itself. [gone] That's gone. But the exam may still give you the fair value of the net assets, to see if you'll use it.
@@ -143,6 +150,7 @@ table tight After the trade name's loss | Amount
 - @f3 Fair value of the unit | $600,000
 [right]
 countdown How big is the goodwill loss?
+image lab 1:1 w=290
 --- @done
 # The loss stops when goodwill runs out
 stack max=1040 The unit on the books: $1,040,000
@@ -153,6 +161,7 @@ stack max=1040 The unit on the books: $1,040,000
 note @cap $440,000 is the gap ;; But there is only $300,000 of goodwill
 [right]
 note @up If the unit recovers ;; @up2 Goodwill stays where it is
+image forecast-hedge-shield 1:1 w=310
 ```
 
 Your turn. Same business, but let's make it a much worse year. [f1] After the trade name, the unit is at $1,040,000. [f2] It has $300,000 of goodwill in it. [f3] And this time, a buyer would pay only $600,000 for all of it. How big is the goodwill loss? [stop] Stop the video here, and work it out. [pause 8] [done] [p1] The gap is $1,040,000 less $600,000. [cap] That's $440,000. But Polar only has $300,000 of goodwill. [p3] So the loss is $300,000, and goodwill goes to zero. It can't go below that. [p2] The other $140,000 isn't recorded by this test. You don't push it onto the factory. If the factory is impaired, its own test will say so. [up] And say that things get better next year, and the business is worth twice as much. [up2] The goodwill stays where it is. You never write it back up, and the same goes for the trade name.

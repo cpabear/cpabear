@@ -1,6 +1,6 @@
 # The ISC series
 
-A series of 78 videos for the ISC section, about 12.1 hours in total. The average is 9.3 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
+A series of 91 videos for the ISC section (78 original voiced videos plus 13 expansion lessons in the modern Rob format), about 14.3 hours in total. The average is 9.3 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
 
 - **Lesson** (26 videos): one idea, a drawing that builds as you talk, and one question at the end.
 - **Worked problem** (47): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion. One question at the end.
@@ -17,19 +17,19 @@ The questions have short stems: a median of 47 words. 62 of the 72 are 55 words 
 | Unit | Videos | Minutes |
 |---|---:|---:|
 | 0. Start here | 1 | 6 |
-| 1. Infrastructure, the cloud, and ERP systems | 6 | 55 |
-| 2. Availability | 5 | 49 |
-| 3. Change management | 5 | 45 |
+| 1. Infrastructure, the cloud, and ERP systems | 8 | 75 |
+| 2. Availability | 6 | 59 |
+| 3. Change management | 7 | 66 |
 | 4. Data and databases | 4 | 38 |
 | 5. SQL and combined data | 5 | 50 |
-| 6. Business processes | 4 | 36 |
+| 6. Business processes | 5 | 46 |
 | 7. Laws and frameworks | 6 | 55 |
-| 8. Threats and attacks | 5 | 48 |
-| 9. Defenses, and how to test them | 10 | 94 |
-| 10. Confidentiality, privacy, and incident response | 9 | 85 |
-| 11. Planning a SOC engagement | 9 | 82 |
+| 8. Threats and attacks | 6 | 59 |
+| 9. Defenses, and how to test them | 13 | 124 |
+| 10. Confidentiality, privacy, and incident response | 10 | 96 |
+| 11. Planning a SOC engagement | 11 | 104 |
 | 12. Testing and reporting in a SOC engagement | 9 | 85 |
-| **Total** | **78** | **728** |
+| **Total** | **91** | **863** |
 
 Seven topics leave the book's order, each so that a viewer meets the idea it rests on first, or sees two halves of one subject together:
 
@@ -113,6 +113,8 @@ Real cases:
 | 1.4 | One wrong price, five modules | Lesson | 9 | One order's path through five modules, with a wrong price followed downstream until it reaches the general ledger | [ISC-00028](https://cpabear.com/ref/MCQ-ISC-00028) |  | [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#enterprise-resource-planning-erp-systems) |
 | 1.5 | Two companies, no paper: EDI and blockchain | Lesson | 9 | Two companies' systems joined by one line that carries an order, then a chain of four blocks in which one changed entry breaks every link after it | [ISC-00035](https://cpabear.com/ref/MCQ-ISC-00035) | TBS-ISC-00019 | [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais) |
 | 1.6 | Stop the bad record: edit checks and run-to-run totals | Worked problem | 10 | Order screen with six bad fields, each stopped by a different check, then payroll hours carried through three runs until one card goes missing | [ISC-00045](https://cpabear.com/ref/MCQ-ISC-00045) | TBS-ISC-00052 | [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity) |
+| 1.7 | Servers, systems, and devices | Lesson | 10 | Four infrastructure layers under Kodiak Corp.'s general ledger: OS hardening doc, hypervisor-vs-container diagram, five-device network path, and offline laptop and BYOD container controls |  |  | [IT Infrastructure](https://cpabear.com/textbook/isc/information-systems/it-infrastructure#operating-systems) |
+| 1.8 | Test the controls over processing | Worked problem | 10 | Five-step PI1.1 to PI1.5 data trail for Kingfisher Industries, run-to-run bridge, hourly-rate limit doc, two-question design-vs-operation fork, and four SOC 2 Type 2 findings |  |  | [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement) |
 
 ### 2. Availability
 
@@ -125,6 +127,7 @@ Real case for 2.3: GitLab, 2017: an engineer deleted about 300 GB from the live 
 | 2.3 | A mirror is not a backup | Lesson | 9 | Two disks side by side as a deletion crosses from one to the other, then a third copy, somewhere else, that still has the file | [ISC-00850](https://cpabear.com/ref/MCQ-ISC-00850) |  | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#mirroring-and-replication) |
 | 2.4 | What 99.9 percent allows | Worked problem | 8 | Bar of a 720-hour month with the allowed downtime cut from its end, then a line of running and repair time that gives MTBF and MTTR | [ISC-00070](https://cpabear.com/ref/MCQ-ISC-00070) | TBS-ISC-00053 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#measures-of-system-availability) |
 | 2.5 | Simulation: three backup schedules against the RPO and RTO | Simulation | 12 | The exam view, exhibits first |  | TBS-ISC-00063 | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#business-impact-analysis-bia) |
+| 2.6 | Test the availability controls | Worked problem | 10 | Capacity headroom bar for Panda Industries under A1.1, five-step BIA trail and broken-row table, alternate-site comparison, four-level recovery testing trail, and quarterly restore test evidence doc |  |  | [Availability](https://cpabear.com/textbook/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement) |
 
 ### 3. Change management
 
@@ -140,6 +143,8 @@ Real cases:
 | 3.3 | Direct, parallel, phased, or pilot: switching systems | Lesson | 10 | Old and new systems as bands on a timeline, drawn four ways, then the conversion totals for 4,800 invoices filled in line by line | [ISC-00109](https://cpabear.com/ref/MCQ-ISC-00109) | TBS-ISC-00073 | [Change Management](https://cpabear.com/textbook/isc/information-systems/change-management#system-conversion-approaches) |
 | 3.4 | Many small releases: the gates in a CI/CD pipeline | Lesson | 9 | Pipeline from left to right with a gate after each stage, then eight servers in a row, one of them still running the old code | [ISC-00113](https://cpabear.com/ref/MCQ-ISC-00113) | TBS-ISC-00064 | [Change Management](https://cpabear.com/textbook/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd) |
 | 3.5 | The setting that switched off a control | Worked problem | 8 | Price differences on a set of invoices plotted as dots, with the tolerance line drawn at 2 percent and then where the auditor found it, at 20 | [ISC-00101](https://cpabear.com/ref/MCQ-ISC-00101) | TBS-ISC-00009 | [Change Management](https://cpabear.com/textbook/isc/information-systems/change-management#configuration-parameters) |
+| 3.6 | Patches, emergencies, and small IT teams | Worked problem | 10 | Grid of 40 servers with 6 missed patches lit, a firewall wall isolating unpatchable gear, Panda's 25% emergency bar, Kodiak's catalog check, and a decision fork of small-team log reviews |  |  | [Change Management](https://cpabear.com/textbook/isc/information-systems/change-management#when-a-patch-cannot-be-applied) |
+| 3.7 | Follow one change from request to release | Worked problem | 11 | Timeline catching late pre-deploy approvals, a three-environment trail with masked test data, a step-by-step audit evidence table, Bear's hash-total check, and a bridge showing Panda's \$45,000 conversion gap |  |  | [Change Management](https://cpabear.com/textbook/isc/information-systems/change-management#walking-through-the-change-management-process) |
 
 ### 4. Data and databases
 
@@ -168,6 +173,7 @@ Real cases:
 | 6.2 | Find the step that holds up the rest | Worked problem | 8 | Columns for what three steps can handle in an hour, the lowest one capping the flow, then a 2,400-minute bar with 12 minutes of work in it | [ISC-00299](https://cpabear.com/ref/MCQ-ISC-00299) | TBS-ISC-00015 | [Business Process Models](https://cpabear.com/textbook/isc/data-management/business-process-models#reading-a-model-for-improvements) |
 | 6.3 | The process on paper and the process in the room | Worked problem | 10 | Polar's written steps and the steps seen on the floor in two strips, joined where they match and marked where they part | [ISC-00308](https://cpabear.com/ref/MCQ-ISC-00308) | TBS-ISC-00061 | [Reconciling and Improving Processes](https://cpabear.com/textbook/isc/data-management/reconciling-and-improving-processes#reconciling-the-observed-process-to-the-documented-process) |
 | 6.4 | A robot, a setting, or somebody else? | Worked problem | 9 | Three columns of cost and saving, one for each option, that net to a three-year figure, with the control each one changes named under it | [ISC-00048](https://cpabear.com/ref/MCQ-ISC-00048) | TBS-ISC-00062 | [Reconciling and Improving Processes](https://cpabear.com/textbook/isc/data-management/reconciling-and-improving-processes#choosing-improvements), [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais) |
+| 6.5 | The process on paper, and what staff do | Worked problem | 10 | Stairs classifying walkthrough gaps into four buckets, an ERP event-log code block for process mining, an improvement filter leading to RPA, a cost bridge of Grizzly's \$296,000 discount benefit, and a hard-stop vs. soft-warning control matrix |  |  | [Enterprise and Accounting Information Systems](https://cpabear.com/textbook/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures) |
 
 ### 7. Laws and frameworks
 
@@ -191,6 +197,7 @@ Real case for 8.4: Target, 2013: attackers used credentials stolen from a heatin
 | 8.3 | What the program took on trust: attack techniques | Lesson | 10 | Four small drawings of one online shop, each with the thing it trusted marked: the text, the length, the order of two steps, and the date of a message | [ISC-00443](https://cpabear.com/ref/MCQ-ISC-00443) |  | [Threats and Attacks](https://cpabear.com/textbook/isc/security/threats-and-attacks#types-of-attacks) |
 | 8.4 | The stages of an attack: Target, 2013 | Lesson | 10 | Strip of six stages filled in from a public report, with a mark at each stage where a control or a warning could have ended it | [ISC-00445](https://cpabear.com/ref/MCQ-ISC-00445) | TBS-ISC-00023 | [Threats and Attacks](https://cpabear.com/textbook/isc/security/threats-and-attacks#stages-of-a-cyber-attack) |
 | 8.5 | Who attacks Grizzly, and through which door? | Worked problem | 11 | Map of Grizzly's network with a door for vendors, customers, the cloud, phones, and connected devices, and a different attacker placed at each | [ISC-00427](https://cpabear.com/ref/MCQ-ISC-00427) | TBS-ISC-00024 | [Threats and Attacks](https://cpabear.com/textbook/isc/security/threats-and-attacks#types-of-threat-agents) |
+| 8.6 | Cloud, IoT, and phones: model the threats | Worked problem | 11 | Cloud shared-responsibility setup doc, flat vs. isolated IoT VLAN diagram, evil-twin mobile buckets, four-step threat-modeling trail, and STRIDE property table for Kingfisher Industries |  |  | [Threats and Attacks](https://cpabear.com/textbook/isc/security/threats-and-attacks#cloud-iot-and-mobile-risks) |
 
 ### 9. Defenses, and how to test them
 
@@ -211,6 +218,9 @@ Real cases:
 | 9.8 | Your phone, our data: the acceptable use policy | Worked problem | 8 | One-page policy marked up where it says nothing about personal phones, with the missing sentence written in at each mark | [ISC-00501](https://cpabear.com/ref/MCQ-ISC-00501) |  | [Security Mitigation](https://cpabear.com/textbook/isc/security/mitigation#technology-acceptable-use-policies) |
 | 9.9 | Is 95 percent of the staff trained? | Worked problem | 8 | The training system's list and the HR roster side by side, then two bars, 285 of 300 and 285 of 330, with the 30 missing people shaded | [ISC-00507](https://cpabear.com/ref/MCQ-ISC-00507) | TBS-ISC-00031 | [Security Testing](https://cpabear.com/textbook/isc/security/security-testing#security-awareness-training-programs) |
 | 9.10 | Write one finding, in five parts | Worked problem | 9 | Report page that fills in one part at a time, then the finding placed on a grid of likelihood against impact beside a second one | [ISC-01074](https://cpabear.com/ref/MCQ-ISC-01074) | TBS-ISC-00030 | [Security Testing](https://cpabear.com/textbook/isc/security/security-testing#security-assessment-reports) |
+| 9.11 | Wireless networks, VPNs, and hardened machines | Lesson | 10 | Office Wi-Fi and rogue access point diagram, full vs. split-tunnel VPN routing fork, Polar Inc. new-server hardening checklist, and allowlisting endpoint control table |  |  | [Security Mitigation](https://cpabear.com/textbook/isc/security/mitigation#wireless-network-security) |
+| 9.12 | What the logs show | Worked problem | 10 | Passive IDS vs. inline IPS traffic diagram, six-line correlated SIEM attack log mapped onto an overnight timeline, and Kodiak Corp. log integrity review doc |  |  | [Security Mitigation](https://cpabear.com/textbook/isc/security/mitigation#log-analysis-and-siem) |
+| 9.13 | Scans, penetration tests, and deadlines | Worked problem | 10 | Unauthenticated vs. authenticated scan buckets, SOC 2 scope and independence fork, six Polar Inc. critical findings plotted against a 15-day SLA bar chart, and late risk-acceptance timeline |  |  | [Security Testing](https://cpabear.com/textbook/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests) |
 
 ### 10. Confidentiality, privacy, and incident response
 
@@ -230,6 +240,7 @@ Real cases:
 | 10.7 | One breach, three clocks | Worked problem | 9 | Three timelines that start at the same Monday morning and run to three different deadlines | [ISC-00584](https://cpabear.com/ref/MCQ-ISC-00584) | TBS-ISC-00037 | [HIPAA, GDPR, and PCI DSS](https://cpabear.com/textbook/isc/regulations-standards-and-frameworks#one-organization-under-all-three), [Incident Response](https://cpabear.com/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track) |
 | 10.8 | The night the plan was tested | Worked problem | 10 | Funnel from 10,000 events to one incident, then the plan's hours above the real hours on one timeline, with each miss marked | [ISC-00579](https://cpabear.com/ref/MCQ-ISC-00579) | TBS-ISC-00038 | [Incident Response](https://cpabear.com/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents) |
 | 10.9 | Simulation: did they follow their own response plan? | Simulation | 12 | The exam view, exhibits first |  | TBS-ISC-00039 | [Incident Response](https://cpabear.com/textbook/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan) |
+| 10.10 | Walk through a privacy process | Worked problem | 11 | Privacy walkthrough across P1 through P8 at Bear Co., pairing a consent log and opt-out sync break, a 90-day retention and legal hold timeline, a five-step erasure ticket, and a design-vs-operating decision fork |  |  | [Confidentiality and Privacy](https://cpabear.com/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8) |
 
 ### 11. Planning a SOC engagement
 
@@ -244,6 +255,8 @@ Real cases:
 | 11.7 | Inside the line, or outside it? | Worked problem | 9 | Drawing of Bear's payroll system with a boundary round it and ten items placed inside or outside in turn | [ISC-00691](https://cpabear.com/ref/MCQ-ISC-00691) | TBS-ISC-00069 | [The System Description](https://cpabear.com/textbook/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it) |
 | 11.8 | Polar's draft description, marked up | Worked problem | 11 | Draft description marked up line by line against what the engagement team found, with the criterion each line breaks in the margin | [ISC-00671](https://cpabear.com/ref/MCQ-ISC-00671) | TBS-ISC-00049 | [Evaluating the System Description](https://cpabear.com/textbook/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria), [The System Description](https://cpabear.com/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one) |
 | 11.9 | Where does a complaint go? | Worked problem | 8 | Path of three reports, from a customer, a clerk, and a worried employee, to the person who acts, with the one that goes round the boss | [ISC-01138](https://cpabear.com/ref/MCQ-ISC-01138) |  | [Planning and Performing SOC Engagements](https://cpabear.com/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints), [The System Description](https://cpabear.com/textbook/isc/soc-engagements/the-system-description#managements-process-for-preparing-the-description) |
+| 11.10 | The nine description criteria | Lesson | 11 | Criterion-by-criterion map of SOC 2 DC1 through DC9 on Bear Co.'s payroll system, contrasting five system components and boundaries, a DC4 incident fork and disclosure card, IaaS vs. PaaS cloud layers, invalid DC8 excuses, and a Type 2 before-and-after change timeline |  |  | [The System Description](https://cpabear.com/textbook/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one) |
+| 11.11 | Before the SOC work starts | Worked problem | 11 | Pre-fieldwork and pre-signing SOC workflow at Polar Inc. with a three-party independence SVG, a five-report written assertion table, an allowed-vs-impaired readiness assessment split, a 40-termination qualitative materiality stack, and a representation-refusal fork |  |  | [Planning and Performing SOC Engagements](https://cpabear.com/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions) |
 
 ### 12. Testing and reporting in a SOC engagement
 

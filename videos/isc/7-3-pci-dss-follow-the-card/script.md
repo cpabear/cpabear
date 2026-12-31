@@ -11,7 +11,7 @@ question: MCQ-ISC-00364
 ```screen
 # What does the music have to do with it?
 [left 52]
-image @img behind-the-counter 4:3 ;; In a busy coffee shop, a woman with a clipboard kneels behind the counter and follows a cable with her finger, from the card terminal to a small tablet on a shelf
+image @img shopkeeper 1:1 w=430
 [right]
 note @h1 The card terminal ;; Reads 600 cards a day
 note @h2 The music tablet ;; Has never seen a card
@@ -42,6 +42,7 @@ doc Merchant agreement ;; Koala Coffee and its bank
 [right]
 note @m3 Not a law ;; The card brands and the banks enforce it, by contract
 note @m4 Version 4.0.1 ;; The exam's references call it v4.x
+image card 1:1 w=280
 ```
 
 Now, HIPAA is a law, and so is the GDPR. This one isn't. It's published by the PCI Security Standards Council, which the big card brands started. [m1] To take cards, you sign a contract with a bank. [m2] And it says that you'll meet PCI DSS. [m3] So nobody from the government is coming. But if you want to take cards, you don't get to say no. [m4] The version in force is {4.0.1|four point oh point one}. The exam's references call it version {4.x|four point x}.
@@ -103,14 +104,18 @@ list numbers
 - @f4 Nobody reads the logs
 [right]
 countdown Which requirement is each one?
+image zero-trust-keycard 1:1 w=280
 
 --- @a0
 # Four things she found, and what each one breaks
+[left 68]
 table What she found | Requirement
 - @a1 The password it came with | 2, secure settings
 - @a2 One sign-in for three people | 8, identify every user
 - @a3 (hl@a3+4) Saved card codes, encrypted | 3, stored data
 - @a4 Logs that nobody reads | 10, log and monitor
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 So by lunch, she's got four findings. [f1] The server still has the password that it came with. [f2] Three baristas share one sign-in. [f3] When somebody orders in the app, the server saves the three-digit code, and it's encrypted. [f4] And there are logs, but nobody ever looks at them. Which requirement does each one break? [stop] Stop the video, and see if you can place them. [pause 8] [a0] Ready? [a1] The password is requirement 2. It's a setting that nobody changed. [a2] The sign-in is requirement 8. If something goes wrong, you can't tell which of the three did it. [a3] The codes are requirement 3, and this is the one that catches people. It's stored data, and it's encrypted, so it sounds fine. But you can't keep those at all. [a4] And the logs are number 10.
@@ -119,11 +124,11 @@ So by lunch, she's got four findings. [f1] The server still has the password tha
 
 ```screen
 # How you prove it depends on who you are
-buckets
-- @p1 Koala Coffee, 900 shops
+buckets h=180
+- @p1 ![law-books] Koala Coffee, 900 shops
   - @p2 A Qualified Security Assessor
   - @p3 A Report on Compliance, every year
-- @p4 The bakery next door
+- @p4 ![law-scale] The bakery next door
   - @p5 Checks itself
   - @p6 A Self-Assessment Questionnaire
 note @p7 Who decides which? ;; The card brands and your bank, not PCI DSS
@@ -135,12 +140,15 @@ Why does Koala get a visit? [p1] Because it's big. It's got 900 shops. [p2] In g
 
 ```screen
 # Follow the number, and then look around it
+[left 66]
 recap
 - @r1 Whose rule is it? | The card brands', by contract
 - @r2 What can't you keep? | Chip, stripe, code, PIN
 - @r3 What's in scope? | Card systems, and what's connected
 - @r4 Is it stored, or moving? | Requirement 3, or 4
 - @r5 Who proves it? | An assessor, or you
+[right]
+image courthouse 1:1 w=360
 ```
 
 So here's what to keep. [r1] It's a contract, and not a law. [r2] You can never keep what's in the chip or on the stripe, or the code, or the PIN. [r3] What's in scope is the systems with card data, and whatever's connected to them. [r4] Requirement 3 is for a number that's stored, and requirement 4 is for one that's moving. [r5] And whether you need an assessor is up to the card brands and your bank.

@@ -32,11 +32,14 @@ Start with what's the same. Both of them have five sections. [s1] First, the aud
 
 ```screen
 # Before the opinion, see what it leaves out
+[left 66]
 doc Section I ;; Independent Service Auditor's Report, in both of them
 - @p1 Period | ==@p1h January 1 to June 30==
 - @p2 The company that hosts the system | ==@p2h Not examined==
 - @p3 Controls that customers must do | ==@p3h Not evaluated==
 - @p4 Controls can fail, and next year may be different |
+[right]
+image signs-report 1:1 w=360
 ```
 
 People turn to the opinion right away. Read the page before it first, because it tells you what the opinion doesn't cover. This part's nearly the same in both. [p1] The period is January to June. [p1h] So for July, you don't know anything yet. [p2] Another company hosts Kodiak's system, and it's carved out. [p2h] Nobody examined it, so you'd need a report on that one, too. [p3] Kodiak counts on its customers to do some things. That's you. [p3h] And the auditor didn't check if you do them. [p4] And it says that controls can fail, and that last spring doesn't tell you about next spring.
@@ -104,6 +107,7 @@ list numbers
 - @z4 "Kodiak says it's fixed. Did the auditor check?"
 [right]
 countdown Which section is it in?
+image soc-trust-boundary 1:1 w=280
 --- @za
 # Each question has its own section
 table Your boss asks | <Look in | <And you find
@@ -119,12 +123,15 @@ So now your boss has four questions. [z1] What do we have to do ourselves? [z2] 
 
 ```screen
 # What to check in either report
+[left 68]
 table | <Section | <What to look for
 - @r1 I | <The auditor's report | <The period, and "except for"
 - @r2 II | <Management's assertion | <The same points, signed
 - @r3 III | <The description | <What you have to do
 - @r4 IV | <Tests and results | <Every exception
 - @r5 V | <Other information | <Nobody gave an opinion on it
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 So here's how to read either one. [r1] In the auditor's report, look for the period, what's left out, and the words "except for." [r2] Management signs for the same points. [r3] In the description, find what you have to do. [r4] Read every exception, even if the opinion's clean. [r5] And take the last section for what it is, which is management talking.
@@ -140,6 +147,7 @@ Here's one from the chapters. This time it's Kingfisher, and it has two reports 
 [left 38]
 note @k1 In both ;; @k2 The controls, and who has to do each one
 note @k3 Only in one ;; @k4 The target that a SOC 2 is built around
+image audit 1:1 w=260
 [right]
 answers
 - @ok The principal service commitments and system requirements

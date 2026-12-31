@@ -48,7 +48,7 @@ svg h=580
 --- @what
 # One word would make it four
 [left 46]
-image robots 4:3 ;; A programmer at a laptop on a warehouse floor, testing new code on a small wheeled robot that is carrying a box
+image robot-test 1:1 w=440
 [right]
 table If the contract says | Obligations
 - @w1 "Rewritten" | 3
@@ -87,6 +87,7 @@ table | Sold alone | 90% of that | Bonus | Revenue
 - (total) @s4 Total | $800,000 | @d4 $720,000 | $30,000 | @r4 $750,000
 --- @ev
 # Old invoices can move the discount
+[left 66]
 stack @ev max=800 Sold alone: $800,000
 - @ev gray 500 $500,000 ;; Custom software
 - @ev gray 300 $300,000 ;; Course and support
@@ -94,6 +95,8 @@ stack @inv max=800 If Kodiak always sells that pair for $220,000
 - @inv+0.6 gray 500 $500,000 ;; @full Full price
 - @inv+0.6 green 220 $220,000
 - @inv+0.6 (hatch) 80 $80,000 off
+[right]
+image software-code-sprint 1:1 w=380
 ```
 
 Now split it. For that, you need the standalone selling prices. That's what Kodiak charges when it sells each one alone, and it isn't in the contract, either. [s1] The finished software would be $500,000, [s2] the course is $60,000, [s3] and the support is $240,000. [s4] That's $800,000. But Panda's fixed price is $720,000, so it's paying 90%. [d1] Without other evidence, everybody gives up the same 10%. [d2] [d3] [d4] The bonus is different. [b1] It depends only on how fast the software runs, and it has nothing to do with the course or the support. So the software gets all of it. [r1] That's $480,000 for the software, [r2] [r3] [r4] and the other two don't change. [ev] But look through the file before you move on. [inv] Say that Kodiak's old invoices show the course and the support sold together, all the time, for $220,000. That's $80,000 off, and it's the whole discount in this deal. [full] And the software always sells at full price. Then the discount belongs to that pair, and the software keeps all of its $500,000. Kodiak's file doesn't show that, so we'll stay with 90%.
@@ -156,12 +159,15 @@ Now let's change one line. [one] Here's what we have for the software, with Pand
 
 ```screen
 # Match each line to a decision
+[left 68]
 table What you read | What it decides
 - @r1 What one promise does to another | How many obligations
 - @r2 The bonus, and your record | The transaction price
 - @r3 What you charge others | The split
 - @r4 What happens if they cancel | Over time, or on one day
 - @r5 Progress and dates | How much goes in each year
+[right]
+image contract 1:1 w=380
 ```
 
 So here's how to read any contract. [r1] See what each promise does to the others, and you'll know how many obligations there are. [r2] A bonus, together with the seller's record, gives you the price. [r3] What the seller charges other customers gives you the split. [r4] The cancellation line tells you if revenue can come in over time. [r5] And the progress and the dates tell you how much belongs in each year.

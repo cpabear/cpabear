@@ -68,7 +68,7 @@ There's another word that sounds the same, and the exam knows it. That word is m
 ```screen
 # A second provider is a second one to watch
 [left 46]
-image two-provider-reports 4:3 ;; An IT manager sits at a desk with two thick reports open side by side, one hand on each, and looks from one to the other
+image two-books 1:1 w=430
 [right]
 list plain
 - @c1 Why have two? ;; Use what each one does best
@@ -124,12 +124,15 @@ Some moves never get to the board at all. Look at this expense report. [e1] Ther
 
 ```screen
 # COSO has five parts, and the board is in the first
+[left 68]
 table COSO's component | <In the cloud
 - @s1 (hl@resp) Governance and culture | <The board oversees it
 - @s2 Strategy and objective-setting | <The move fits the plan
 - @s3 Performance | <Find the risks, and act on them
 - @s4 Review and revision | <Notice when things change
 - @s5 Information, communication, and reporting | <Tell the people who decide
+[right]
+image cloud-shared-layers 1:1 w=350
 ```
 
 If you want all of this in a framework, COSO has one. In 2021, it took its framework for enterprise risk management, and applied it to the cloud. There are five parts. [s1] Governance and culture means that the board oversees how you use the cloud. [s2] Strategy means that the move fits the plan, and how much risk you'll take. [s3] Performance is where you find the risks and do something about them. That's most of our doors. [s4] Review and revision means that you notice when something changes, like a new price, or a new app on an expense report. [s5] And information, communication, and reporting means that the people who decide hear about it. The main idea fits in one sentence. [resp] You can outsource the technology, but the board and management are still responsible for it.
@@ -138,12 +141,15 @@ If you want all of this in a framework, COSO has one. In 2021, it took its frame
 
 ```screen
 # Whose building, how many, and who said yes
+[left 66]
 recap
 - @r1 Public | Anybody can rent there
 - @r2 Private | One company
 - @r3 Community | A group with the same rules
 - @r4 Hybrid | A mix of public and private
 - @r5 Multi-cloud | Two or more providers
+[right]
+image cloud-desk 1:1 w=360
 ```
 
 So here are the words again. [r1] Public means that anybody can rent there. [r2] Private means one company. [r3] Community means a group with the same rules. [r4] Hybrid is a mix of public and private. [r5] And multi-cloud is two or more providers. And whichever it is, somebody asked the five questions first.

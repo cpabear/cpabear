@@ -19,6 +19,7 @@ table 100 office chairs | Price | Total
 [right]
 note @on Was the control on? ;; @on2 Yes
 note @ran Did it run? ;; @ran2 Yes
+image sql-table-join 1:1 w=280
 ```
 
 Bear Co. ordered 100 office chairs. [po] They agreed on $40 each, so that's $4,000. [bill] Then the bill came, and it said $47. [diff] That's $700 too much. Now, Bear Co. has a control for exactly this. Before anything gets paid, the system compares the bill with the order. Nobody can forget to do it. So on this bill, [on] was the control turned on? [on2] It was. [ran] Did it run? [ran2] It did. [paid] And it said, that's fine, and paid all $4,700. [title] In this video, we'll find out how a control can be on, and do its job every single time, and stop almost nothing. Then we'll look at how you'd catch it.
@@ -34,7 +35,7 @@ doc Settings, accounts payable ;; Bear Co.
 - @a2 (hl@tol) Price can be off by | 2%
 text @cp Each is a configuration parameter
 [right]
-image @img cat-flap 4:3 ;; A front door is shut and locked with three heavy bolts, but its little cat flap has been cut so large that a cow is strolling through it
+image @img open-gate 1:1 w=430
 ```
 
 Here are a few of Bear Co.'s settings for paying bills. [a1] The system looks for a bill that came in twice. [a3] Anything over $10,000 needs a second approval. [a2] And the price on a bill can be off by 2%. Why let it be off at all? [pause 1] Because small differences are normal. Something got rounded, or there's a little shipping, and you don't want to stop every bill over a penny. [tol] So up to 2%, it pays. Over 2%, it stops, and a person has to look. That 2% is called the tolerance, [cp] and settings like these are called configuration parameters. This isn't programming. You go to a screen, you type a number, and you click save. [img] And from that second on, every bill gets measured against the new number.
@@ -87,6 +88,7 @@ doc Change history ;; Price can be off by
 [right]
 note @w1 Is it fraud? ;; @w2 Nobody knows yet
 note @x1 What to do now ;; @x2 Look again at every bill paid since then
+image cicd-release-gate 1:1 w=280
 ```
 
 Now open the history of that one setting. [h1] It used to say 2. [h2] It says 20. [h3] Somebody changed it on June 28, [h4] and it was an administrator in IT. [h5] The change ticket? [none] There isn't one. So there's no sign that anybody asked for it, approved it, or tested it. [w1] Was somebody stealing? [w2] You don't know. Maybe the bills were piling up, and somebody wanted them to go away. It doesn't change your answer. For six months, this control wasn't the one that Bear Co. thinks it has. [x1] So putting it back to 2% isn't enough. [x2] Somebody has to go back through every bill since June 28 that was more than 2% off.
@@ -116,6 +118,7 @@ doc Straight from the vendor ;; Before anybody decides
 [right]
 note @own1 Who decides? ;; @own2 The people who own the process
 note @then1 And then ;; @then2 Approve it, write it down, test it
+image plan 1:1 w=280
 ```
 
 One more way to end up here, and nobody has to change a thing. When you buy a system, it comes with settings already filled in. [d1] This one would let a price be off by 15%. [d2] It doesn't look for duplicates, [d3] and nothing needs a second approval. The vendor picked those so that it would run anywhere, on the first day, for everybody. They don't know what your company can live with. So before it goes live, [own1] somebody has to go through them. And it isn't IT, and it isn't the consultant. [own2] It's whoever owns the process. The accounts payable manager picks the limit, [then1] the controller approves it, [then2] it goes on the baseline, and it gets tested. And check them all again after an upgrade, because an upgrade can add new settings, or reset the ones you had.
@@ -124,11 +127,14 @@ One more way to end up here, and nobody has to change a thing. When you buy a sy
 
 ```screen
 # For any setting that a control depends on
+[left 66]
 recap
 - @r1 Selected | Did the process owner choose it?
 - @r2 Implemented | Is that what the system says?
 - @r3 Maintained | Did each change get approved?
 - @r4 Monitored | Does somebody compare it with the baseline?
+[right]
+image conveyor 1:1 w=360
 ```
 
 The exam has four words for this. [r1] Selected. Did the right person choose it? [r2] Implemented. Is that really what's in the system? [r3] Maintained. When it changed, did that go through change management? [r4] And monitored. Is anybody comparing it with the baseline? Changing a setting is a change like any other. It needs a ticket, even when it's only one number.
@@ -144,6 +150,7 @@ Here's one from the chapter. Grizzly's buying a new payables system, and the con
 [left 32]
 note @a1 The vendor ;; Knows the software
 note @a2 The owner ;; Knows the process
+image robot-test 1:1 w=260
 [right]
 answers
 - @ok Have process owners decide and approve each setting and record it in a baseline

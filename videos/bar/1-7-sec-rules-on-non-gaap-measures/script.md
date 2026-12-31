@@ -47,7 +47,7 @@ list
 - (v@yes) @yes A net loss without equal prominence
 note @pay $100,000 penalty ;; The findings neither admitted nor denied
 [right]
-image far-down 4:3 ;; An investor at a kitchen table with a printed press release, a finger running far down the page
+image newspaper 1:1 w=440
 ```
 
 In May 2018, {ADT|A D T}, the home security company, put out its results for the first quarter. [head] The headline gave one number, adjusted EBITDA, and said that it was up 7%. [nine] Next came nine highlights. And the net loss? You had to read down to [two] the second paragraph. {ADT|A D T} had lost $157 million, up from $141 million a year earlier. [six] The sixth paragraph had it, too. [sec] The SEC found that this broke its rules. [pay] {ADT|A D T} agreed to pay a $100,000 penalty, without admitting or denying the findings. [no] Now, the order doesn't say that any of those numbers was wrong. [yes] It says that the net loss didn't get equal billing. [title] In this video, we'll mark up a draft release together, one rule at a time, and you'll see what the SEC won't let a company say.
@@ -71,7 +71,7 @@ svg h=736
 <g data-at="ni" data-fx="fade"><text x="40" y="700">Net income</text><text x="740" y="700" text-anchor="end">$9 million</text></g>
 </g>
 [right]
-image red-pencil 4:3 ;; An accountant at an office table, marking a one-page draft with a red pencil, while a colleague from the press office looks on, worried
+image marked-return 1:1 w=440
 ```
 
 Here's a draft from Polar Inc., a public company. The same words will go in its annual report, so we'll hold them to all of the SEC's rules. [hd] Polar says that it had record EBITDA, of $39 million. [fc] It gives a cash flow figure per share. [out] It tells you what it left out. [ni] And at the bottom, there's net income, of $9 million. Every number here comes from Polar's own books. But five things on this page break a rule, or could mislead somebody. And a few things that should be on it aren't. See how many you can find before we get to them.
@@ -155,6 +155,7 @@ list
 - (v@perf) @perf Adjusted net income per share ;; A performance measure
 text @eps It reads like ==@eps+0.6 earnings per share==
 text @tot Polar can still give the total, $11 million
+image working-capital-pipes 1:1 w=200
 ```
 
 We've changed the headline and the name. Now look at the next line. [ps] Free cash flow per share. [liq] Free cash flow is a liquidity measure. It's about cash, not about profit. And a liquidity measure can't be given per share, no matter where Polar puts it or how well it explains it. [eps] $1.10 a share looks a lot like earnings per share, and it isn't earnings. [perf] Adjusted net income is different. It's a performance measure, so giving it per share can be fine. [fix] So the per share goes, [tot] and Polar just gives its free cash flow, $11 million, after its cash flow from operations.
@@ -189,12 +190,15 @@ table In millions | The draft | A fair version
 - (total) @tot Adjusted EBITDA | $39 | @tot2 $29
 --- @own
 # And the accounting has to stay GAAP's
+[left 66]
 stack max=36 Under GAAP
 - @gaap gray 12 $12 ;; Year 1
 - @gaap+0.3 gray 12 $12 ;; Year 2
 - @gaap+0.6 gray 12 $12 ;; Year 3
 stack max=36 In "adjusted revenue"
 - @mine green 36 $36 ;; All of it, the day it is billed
+[right]
+image contract 1:1 w=380
 ```
 
 Now a release can pass all of those rules and still be misleading. [eb] So let's go through what Polar changed. [rc] The restructuring charge can stay out. [adv] But look at the advertising. Polar pays for that in cash, every year, just to run the business. The SEC staff says that taking out a normal, recurring, cash operating expense can make a measure misleading. [adv2] So we don't add it back. [gain] And here's something that the release never mentions. Polar sold a warehouse this year, and there's a $6 million gain in its net income. So it took out the charge that hurt, and it kept the gain that helped. That's one-sided. [gain2] If one goes, they both go. [tot] So adjusted EBITDA isn't $39 million. [tot2] It's 29. [own] One more for the exam. A company can take an amount out, but it shouldn't make up its own accounting. Say that it sells a three-year subscription for $36. [gaap] GAAP spreads the revenue over the three years. [mine] If "adjusted revenue" counts all of it on the day that the bill goes out, the staff can call that misleading, too, no matter how well it's explained.
@@ -229,6 +233,7 @@ list ticks
 - (v@s1+0.4) @s1 The name is honest
 - (v@s4+0.4) @s4 Charges and gains both come out
 - (v@f+0.4) @f It says why the number helps
+image city-bond 1:1 w=290
 ```
 
 Here's the release with everything fixed. [a] Net income leads, and free cash flow comes after cash flow from operations. Then there's the first thing that was missing, the reconciliation. [b] It starts at net income, $9 million, and it shows every step. Taxes, interest, depreciation. [c] The charge comes out, [d] and so does the gain. [e] Now you can see where the $29 million comes from. [s1] Its name is adjusted EBITDA. Nothing is per share, and nothing is "one-time." [s4] And the adjustments go both ways. [f] The last thing that was missing is the reason. In a sentence or two, why does management think that this number helps investors? If Polar can't answer that, maybe it shouldn't be in here.

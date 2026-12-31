@@ -15,7 +15,7 @@ table One invoice | Time
 - @d5 From start to finish | 5 days
 - @m12 Real work | 12 minutes
 [right]
-image @img three-desks 4:3 ;; Three rows of desks in a busy accounting office: papers are piled high beside the last row, and everybody looks up at a manager who carries two empty chairs
+image @img team 1:1 w=430
 ```
 
 At Grizzly Inc., every invoice goes through three groups of people. One types it in, one matches it to the order, and one approves it. [img] All three are busy, all three want help, and Grizzly has the money to hire two people. Who gets them? And there's something strange here. [d5] It takes five working days for an invoice to get through. [m12] But if you add up all the work that anybody does on it, it's 12 minutes. So where does the rest of the week go? [title] In this video, you'll learn how to find the step that holds up the rest, how to measure the waiting, and which steps you should never cut.
@@ -77,14 +77,18 @@ table Step | Orders an hour
 - @k4 Ship them | 45
 [right]
 countdown How many an hour, now and with help?
+image tracker 1:1 w=280
 --- @done
 # Twice the credit checks, but not twice the orders
+[left 68]
 table Step | Now | With help
 - Enter the order | 50 | 50
 - @a1 Check credit | 20 | @a2 40
 - @a3 Pick the goods | 35 | 35
 - Ship them | 45 | 45
 - (total) @a1+0.8 The whole process | 20 | @a4 35
+[right]
+image three-folders 1:1 w=340
 ```
 
 Here's one for you. Koala Inc. ships orders in four steps. [k1] It can enter 50 an hour, [k2] check the credit on 20, [k3] pick the goods for 35, [k4] and ship 45. How many orders can it get out in an hour? And if it doubles the people who check credit, how many then? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] Today, it's 20. Checking credit is the bottleneck. [a2] Double that, and credit can handle 40. [a3] But picking can still only do 35. [a4] So the whole process goes from 20 to 35, not to 40.
@@ -108,12 +112,15 @@ Now, the other question. Why does one invoice take a week? [wk] Here are its fiv
 
 ```screen
 # Work faster, or wait less?
+[left 66]
 stack max=2400 Today
 - @b1 gray 2400 2,400 minutes
 stack @b2 max=2400 Everybody works twice as fast
 - @b2+0.4 gray 2394 2,394 minutes
 stack @b3 max=2400 The invoice waits two days less
 - @b3+0.4 green 1440 1,440 minutes, ==@b4! three days==
+[right]
+image plan 1:1 w=370
 ```
 
 So what would you change? [b1] Here's the week as it is. [b2] Say that everybody learns to work twice as fast. The 12 minutes become 6, and the week gets shorter by 6 minutes. Nobody would notice. [b3] Now leave the work alone, and take out two days of waiting. Maybe the approvers can do it on a phone, and don't have to get back to a desk first. That's 1,440 minutes, [b4] or three days. So when you read a process, don't just look at the boxes. Look at what happens between them.
@@ -135,11 +142,14 @@ svg h=600
 <g data-at="s5" data-fx="fade"><icon name="banknote" x="1580" y="26" size="72" /><text x="1580" y="148" text-anchor="middle">Pay</text></g>
 --- @act
 # Don't cut a control because the customer can't see it
+[left 68]
 table  | <What you do with it
 - @v1 Value-adding | <Keep it, and make it faster
 - (hl@v2h) @v2 Business value-adding | <Keep it, and make it cheaper
 - @v3 Non-value-adding | <Get rid of it
 note @trap Automate the match ;; And keep the approval, in the system
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 And what about the steps themselves? Could you just drop some? To decide, ask who each one is for: the customer of the process, the business, or nobody. [s1] Somebody types the invoice in. But the vendor already sent that data in a file. It has to be recorded, but nobody needs it typed again. [s2] Then it waits, twice. Nobody needs that either. [kn] Those are non-value-adding. [s3] The match is different. The vendor doesn't care about it, but Grizzly does, because it stops Grizzly from paying for goods that never came. [s4] It's the same with the approval. [kb] Those are called business value-adding. They don't do anything for the customer, but the business needs them to stay in control. [s5] And paying the right vendor the right amount, on time, is what the whole process is for. [kv] That's value-adding, the kind of work that the customer would pay for.
@@ -150,12 +160,15 @@ And what about the steps themselves? Could you just drop some? To decide, ask wh
 
 ```screen
 # Before you hire anybody
+[left 66]
 recap
 - @r1 How much gets through? | Only what the slowest step can do
 - @r2 Where does help count? | At the bottleneck, and nowhere else
 - @r3 And after that? | The next slowest step takes over
 - @r4 Why does it take so long? | Look for waiting, not for slow work
 - @r5 What can you cut? | Waste, but not a control
+[right]
+image data-center 1:1 w=360
 ```
 
 So before Grizzly hires anybody, here's what to ask. [r1] How much gets through? Only what the slowest step can handle. [r2] Where does help count? At the bottleneck. [r3] And after you fix it, find the next one. [r4] Why does it take so long? It's nearly always the waiting. [r5] And what can you cut? The waste. Never a control, just because it looks slow.

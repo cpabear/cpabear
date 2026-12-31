@@ -11,7 +11,7 @@ question: MCQ-BAR-00316
 ```screen
 # Save $3 on every seat?
 [left 50]
-image kayaks 4:3 ;; A small workshop with bright kayaks on racks, and one worker stitching a padded kayak seat at a sewing table
+image canoe-rack 1:1 w=440
 [right]
 table One kayak seat | Cost
 - @m Make it ourselves | $17
@@ -56,12 +56,15 @@ So let's put the two choices next to each other. [same] Down at the bottom, ther
 
 ```screen
 # Unless the empty room can earn something
+[left 66]
 stack max=15 Make the seat: $15
 - @m gray 12 $12 ;; Costs that go away
 - @r gray 3 $3 ;; Rent given up
 stack max=15 Buy the seat: $14
 - @b green 14 $14 ;; The supplier's price
 note @hi The most that Moon Bear should pay ;; @hi2 $15 a seat, where the two are equal
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Now let's change one thing. [m] Making a seat still costs $12. But if Moon Bear stops, there's a big empty room, and say that the shop next door would rent it for $60,000 a year. Does that belong here? Ask what changes. If Moon Bear keeps making seats, it never gets that rent. So making seats costs $60,000 more than we thought. Spread it over 20,000 seats, [r] and that's $3 each. It's called an opportunity cost. Nobody sends you a bill for it, but it counts. So making is really $15, [b] and buying is 14. Now buying wins. [hi] And that gives you the most that Moon Bear should ever pay a supplier. [hi2] At $15, the two are the same. The exam likes to ask for that number. Before you sign, though, ask a few things that aren't in dollars. Are the seats any good? Will they come on time? And who do you call if they don't?
@@ -113,13 +116,17 @@ table | Amount
 - @f5 Cost of buying, before the sale | $69,952
 [right]
 countdown Lease or buy?
+image sublease 1:1 w=290
 --- @done
 # Now buying wins
+[left 68]
 columns h=440 $ max=80000
 - @l Lease | 64152
 - @b0 Buy, with no sale | 69952
 - @b1 green Buy, then sell | 62395
 eq @s $12,000 × 75% × 0.839619 | @s2 **= $7,557 back**
+[right]
+image sale-leaseback-building 1:1 w=380
 ```
 
 Let's see how close that was. [f1] Say that the truck isn't worn out after all. Moon Bear can sell it for $12,000 after three years, [f2] and the whole $12,000 is taxed. [f3] Here's the factor for one payment. [f4] [f5] Lease or buy? [stop] Stop the video here, and work it out. [pause 8] [done] [l] The lease doesn't change. It's still 64. [b0] Buying was almost 70. [s] Now take the $12,000, keep 75% of it, and bring it back three years. [s2] That's $7,557. [b1] Buying drops to $62,395, and it wins. Only the owner gets to sell the truck. So when a question gives you a value at the end, it belongs on the buying side.

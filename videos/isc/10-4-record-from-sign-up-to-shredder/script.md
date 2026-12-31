@@ -12,7 +12,7 @@ years: as recorded
 ```screen
 # The movers sold the disks, the SEC said
 [left 52]
-image @img used-hard-drives 4:3 ;; A kitchen table with an open delivery box, and in it a few used computer hard drives in bubble wrap, bought online by somebody who has no idea what's on them
+image @img privacy-shredder-vault 1:1 w=430
 [right]
 note @h0 Thousands of devices ;; Sold by a moving company
 note @h1 About 15 million customers ;; In the whole case
@@ -25,11 +25,14 @@ note @h2 A $35 million penalty ;; Morgan Stanley Smith Barney, 2022
 
 ```screen
 # The safest record is the one you never take
+[left 66]
 doc Snow Cub Ski Rental ;; New customer, December, Year 1
 - @q1 Name and phone | Nora Lind, 555-0142
 - @q2 Boot size and weight | 8, and 140 pounds
 - @q3 Date of birth, for a coupon | ==@q4 Leave it out==
 - @q5 Label | Restricted
+[right]
+image staff-class 1:1 w=360
 ```
 
 Nora's renting skis for the first time, and the shop gives her a form. [q1] It needs her name and her phone number, in case she forgets to bring them back. [q2] It needs her boot size, and it needs her weight, because that's how you set the bindings, so that the ski lets go when she falls. If somebody types 1,400 in place of 140, the computer should say no. [q3] And then it asks for her date of birth. Why? So that they can send her a coupon. [q4] Leave that out. Nobody can steal what you don't have. For the rest, tell her what it's for, and ask her when you have to. [q5] Then put a label on it. Is it public, internal, confidential, or restricted? Restricted is for what would hurt the most if it got out, and personal data goes there. Everything after this depends on that label.
@@ -75,6 +78,7 @@ list plain
 - @t3 300 customers from that winter are due
 [right]
 countdown What should the job do?
+image two-key-encryption 1:1 w=280
 --- @done
 # A legal hold beats the schedule
 timeline 1..8 pad=150
@@ -115,11 +119,14 @@ So is it gone? Not yet. [o1] In Year 5, the shop bought a new server. The old on
 
 ```screen
 # 12 disks left, and 11 came with proof
+[left 68]
 table Old disks | <The list says | Count
 - @c1 Taken out of the server | <Serial number of each one | 12
 - @c2 Shredded | <A certificate for each one | 11
 - @c3 Nobody knows | <@c4 Where is it? | ==@c4 1==
 note @e1 If it's in the cloud, there's no disk to shred ;; @e2 So destroy every copy of the key
+[right]
+image cloud-shared-layers 1:1 w=340
 ```
 
 Now you're the auditor. The shop says that it had all the old disks shredded. What do you ask for? [c1] Ask for the list of disks that came out, by serial number. There are 12. [c2] Then ask for proof that each one was destroyed. There are 11 certificates. [c3] [c4] So where's the other one? It might be in a drawer, and it might be on an auction site. And if you only ask whether they shred their disks, they'll say yes. [e1] And what if her record's in the cloud? You can't shred a disk that belongs to somebody else. [e2] But if the data was always encrypted, and you kept the key somewhere else, you can destroy the key, and every copy of the key. Then nobody can read the data, wherever it is. That's called crypto-shredding.
@@ -128,12 +135,15 @@ Now you're the auditor. The shop says that it had all the old disks shredded. Wh
 
 ```screen
 # Every stage has a job
+[left 66]
 recap
 - @r1 Collect | Take less, check it, and label it
 - @r2 Store and use | Limit who can open it, and encrypt it
 - @r3 Archive | For as long as the schedule says
 - @r4 A legal hold | Beats the schedule, for that case only
 - @r5 Destroy | Every copy, with proof
+[right]
+image keys 1:1 w=360
 ```
 
 So here's one record's life. [r1] When you collect it, take less, check it, and label it. [r2] While you store it and use it, limit who can open it, and encrypt it. [r3] When you're done with it, archive it for as long as the schedule says. [r4] A legal hold beats the schedule, but only for what that case needs. [r5] And at the end, destroy every copy, and keep the proof.
@@ -149,6 +159,7 @@ Here's one from the practice set. Polar's payday file is going to another compan
 [left 38]
 note @w1 What's happening to it? ;; It's being sent out, to be used
 note @w2 What could go wrong? ;; Somebody reads it on the way
+image disaster-hot-site 1:1 w=260
 [right]
 answers
 - @ok Active use; encryption in transit

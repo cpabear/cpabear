@@ -29,7 +29,7 @@ Panda Industries wants a system to plan its deliveries, and it can't find one th
 ```screen
 # Panda is building it for itself
 [left 50]
-image dispatch 4:3 ;; A dispatcher at a large screen of delivery routes, a programmer beside them typing on a laptop, delivery vans in the yard outside the window
+image software-code-sprint 1:1 w=440
 [right]
 note @own Internal-use software ;; @plan No plan to sell it
 note @when When was it? ;; @what What was it for?
@@ -109,10 +109,10 @@ table Paid while it was being built | Expense | Software
 - (hl@k5b) @k5 A program that moves the records | | @k5b $10,000
 --- @three
 # Only three kinds of cost go in
-cards
-- @w1 :receipt-text: Outside costs ;; Programmers, materials, and services for the software
-- @w2 :users: Your own people ;; Pay and benefits, for their time on the project
-- @w3 :percent: Interest ;; While the software is being built
+cards h=180
+- @w1 ![gov-sbitas-cloud-bridge] :receipt-text: Outside costs ;; Programmers, materials, and services for the software
+- @w2 ![cash] :users: Your own people ;; Pay and benefits, for their time on the project
+- @w3 ![city-bond] :percent: Interest ;; While the software is being built
 ```
 
 Now for the second question, and this is the one that catches people. What was it for? Here are some more bills. Panda paid all of these in the middle stage. [k1] Head office charged the project for a share of its costs. [k1b] No. That's overhead, and it would be there anyway. [k2] A consultant came up with a new way to schedule the drivers. [k2b] That changes how the company works, not the software. [k3] Somebody typed in the old customer records. [k3b] That's data, and it's an expense, too. [k4] And some of the training started early. [k4b] Still no. Training is never software, no matter when it happens. [k5] There's one exception. Panda wrote a small program that moves the old records by itself. [k5b] That one is software, so its $10,000 goes in. [three] So the timing only opens the door. Then three kinds of cost can go through it. [w1] What you pay outsiders to make the software. [w2] What you pay your own people, with their benefits, for the hours that they really spend on it. [w3] And the interest while you're building it.
@@ -145,6 +145,7 @@ table tight Panda's system
 - @f4 Drivers start to use it | January 1, Year 2
 [right]
 countdown
+image software-box 1:1 w=290
 --- @done
 # Three months, even if nobody used it
 timeline 0..60 pad=60 w=320

@@ -103,6 +103,8 @@ Several recent GASB statements are now tested, most notably **GASB 103** (financ
 | **NCGA Statements and Interpretations** | Older governmental standards that remain in effect where GASB has not superseded them |
 | **COSO Enterprise Risk Management** | The framework for identifying, assessing, and responding to risk, including its ESG guidance |
 
+The exam tests how these standards work rather than obscure paragraph citations, so the chapters ahead teach the rules in plain English while introducing major top-level numbers (such as ASC 606, ASC 805, ASC 815, ASC 842, ASC 280, and GASB 34, 54, 87, and 103) where they help you recognize the standards used in practice.
+
 ---
 
 ## How to Approach BAR {/* #how-to-approach-bar */}

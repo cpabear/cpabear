@@ -5,6 +5,8 @@ description: "IT architecture and cloud computing: networks, servers, IaaS, PaaS
 
 # IT Infrastructure
 
+<Picture name="conveyor" />
+
 Every financial transaction a company records passes through hardware, software, and networks before it reaches the general ledger. That technology is the entity's **IT infrastructure**, and a CPA cannot judge a control without first knowing where it sits in that infrastructure. More and more of it now lives in the cloud, which changes who runs each layer and who is responsible for its controls.
 
 This chapter starts with the basic building blocks of IT architecture, then turns to cloud computing: the service models, the deployment models, the shared responsibility between a cloud provider and its customer, and the provider's own responsibilities. It ends with COSO's guidance on governing the use of cloud services. The exam tests this material mostly at the Remembering and Understanding level, so focus on what each component does and why it matters for controls.
@@ -16,6 +18,8 @@ This chapter starts with the basic building blocks of IT architecture, then turn
 **IT architecture** is the overall design of an organization's technology environment: what components exist, how they connect, and how information moves among them. The blueprint highlights four components: operating systems, servers, network infrastructure, and end-user devices.
 
 ### Operating Systems {/* #operating-systems */}
+
+<Picture name="old-computer" />
 
 An **operating system (OS)** is the software that manages a computer's hardware and provides services to the applications running on it. Windows, macOS, and Linux run most desktops and servers; iOS and Android run most mobile devices.
 
@@ -54,6 +58,25 @@ A **server** is a computer, or a program, that provides data or services to othe
 
 Virtualization saves hardware and makes new servers quick to create, but it concentrates risk. A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own. Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like the operating system of a physical server.
 
+```drawing
+# One physical host and hypervisor support every virtual server on them
+text: Virtualization architecture showing one physical host at the bottom, one hypervisor above it, three separate guest operating systems above the hypervisor, and three virtual servers on top (application server, web portal, and general ledger database). Compromising the physical host or hypervisor reaches all three servers, and four layers (the hypervisor plus all three guest operating systems) must be patched and secured.
+slide: isc/1.1/below
+svg h=520
+<g><rect x="480" y="432" width="1200" height="84" fill="var(--ahead)" /><text x="0" y="487">Physical host</text><text x="1080" y="487" text-anchor="middle" font-weight="500">One physical server</text></g>
+<g><rect x="480" y="346" width="1200" height="70" fill="var(--tint)" /><text x="0" y="394">Hypervisor</text><text x="1080" y="394" text-anchor="middle" class="sm">Controls all VMs above (patch &amp; restrict)</text></g>
+<g><rect x="480" y="260" width="374" height="70" fill="var(--tint)" /><rect x="893" y="260" width="374" height="70" fill="var(--tint)" /><rect x="1306" y="260" width="374" height="70" fill="var(--tint)" /><text x="0" y="308">Three guest OSs</text><text x="667" y="308" text-anchor="middle" class="sm">Guest OS 1</text><text x="1080" y="308" text-anchor="middle" class="sm">Guest OS 2</text><text x="1493" y="308" text-anchor="middle" class="sm">Guest OS 3</text></g>
+<g><rect x="480" y="64" width="374" height="180" fill="var(--building)" /><icon name="notebook-pen" x="667" y="114" size="80" /><text x="667" y="36" text-anchor="middle">Application server</text><rect x="893" y="64" width="374" height="180" fill="var(--building)" /><icon name="globe" x="1080" y="114" size="80" /><text x="1080" y="36" text-anchor="middle">Web server</text><rect x="1306" y="64" width="374" height="180" fill="var(--building)" /><icon name="database" x="1493" y="114" size="80" /><text x="1493" y="36" text-anchor="middle">GL database</text><text x="0" y="166">Three virtual servers</text></g>
+note Four layers to patch, not one ;; The hypervisor plus each virtual machine's own operating system
+[phone]
+svg w=760 h=470
+<g><rect x="0" y="54" width="240" height="146" fill="var(--building)" /><icon name="notebook-pen" x="120" y="92" size="68" /><text x="120" y="32" text-anchor="middle" class="sm" font-weight="500">App server</text><rect x="260" y="54" width="240" height="146" fill="var(--building)" /><icon name="globe" x="380" y="92" size="68" /><text x="380" y="32" text-anchor="middle" class="sm" font-weight="500">Web server</text><rect x="520" y="54" width="240" height="146" fill="var(--building)" /><icon name="database" x="640" y="92" size="68" /><text x="640" y="32" text-anchor="middle" class="sm" font-weight="500">GL database</text></g>
+<g><rect x="0" y="216" width="240" height="68" fill="var(--tint)" /><text x="120" y="262" text-anchor="middle" class="sm">Guest OS 1</text><rect x="260" y="216" width="240" height="68" fill="var(--tint)" /><text x="380" y="262" text-anchor="middle" class="sm">Guest OS 2</text><rect x="520" y="216" width="240" height="68" fill="var(--tint)" /><text x="640" y="262" text-anchor="middle" class="sm">Guest OS 3</text></g>
+<g><rect x="0" y="300" width="760" height="72" fill="var(--tint)" /><text x="380" y="348" text-anchor="middle" font-weight="500">Hypervisor (shared control layer)</text></g>
+<g><rect x="0" y="388" width="760" height="76" fill="var(--ahead)" /><text x="380" y="438" text-anchor="middle" font-weight="500">One physical host</text></g>
+note Four layers to patch, not one ;; The hypervisor plus each virtual machine's own operating system
+```
+
 <MultipleChoice id="MCQ-ISC-00002">
 
 Bear Co. moves its general ledger database server and its public web server onto one physical host in its data center. Each is now a virtual machine, and Bear's IT staff run the host, the hypervisor, and both virtual machines. Which of the following statements is correct?
@@ -72,6 +95,8 @@ Virtualization runs several virtual servers on one physical host under a hypervi
 </MultipleChoice>
 
 #### Containers {/* #containers */}
+
+<Picture name="cloud-desk" />
 
 A **container** is a lighter way to run several workloads on one machine. Instead of giving each workload a whole virtual computer with its own operating system, a container packages an application with only the libraries and settings it needs and runs it as an isolated process on a shared operating system. Containers start in seconds and use far less memory than virtual machines, so one host can run many of them, and the same container image runs the same way on a developer's laptop, in testing, and in production. Large deployments are managed by orchestration software, such as Kubernetes, that starts, stops, and moves containers across many hosts.
 
@@ -105,6 +130,8 @@ A virtual machine runs its own operating system under a hypervisor, while a cont
 - **Firewalls**, which allow or block traffic according to predefined rules.
 - **Load balancers**, which spread traffic across several servers so that no single server is overwhelmed.
 - **Wireless access points**, which connect wireless devices to the network.
+
+<Picture name="firewall-shield-wall" />
 
 You will not be asked to configure any of these, but you should know what each one does for control purposes. A firewall, for example, is a key preventive control: if **Polar Inc.**'s firewall is misconfigured, outsiders may reach its financial systems directly.
 
@@ -161,9 +188,34 @@ It helps to picture the whole environment as a stack of layers, each depending o
 | Virtualization | Hypervisors |
 | Physical hardware and facilities | Servers, storage, network equipment, data centers |
 
+<Picture name="cloud-shared-layers" />
+
 Each layer has its own controls. A database administrator who can change data directly in the DBMS, outside the application, can bypass the application's input controls just as an operating system administrator can, so access to the DBMS is restricted and its activity logged. The stack is also the key to the cloud service models below: each model is defined by how far up the stack the provider's responsibility reaches.
 
 **Example:** Kodiak Corp.'s general ledger application stores its data in a DBMS on a Linux server. In reviewing access, the auditor lists who holds administrator rights at each layer (the application, the DBMS, and the operating system), because a person with those rights at any of the three can change the ledger.
+
+```drawing
+# Six layers of the IT architecture stack
+text: Six stacked IT architecture layers from bottom to top: physical hardware and facilities (servers, storage, data centers), virtualization (hypervisors), operating system (Windows, Linux), middleware (DBMS, application servers, integration tools), application (ERP, payroll, CRM), and data (general ledger balances and customer records). Administrator access at the application, middleware, or operating system layers can directly alter the ledger data above.
+slide: isc/1.1/stack
+svg h=668
+<path d="M10 556L330 463L650 556L650 576L330 669L10 576Z" fill="#ffffff" /><g><path d="M20 556L330 468L640 556L330 644Z" fill="var(--building)" /><path d="M20 556L330 644L330 664L20 576Z" fill="var(--ahead)" /><path d="M330 644L640 556L640 576L330 664Z" fill="var(--line)" /><text x="690" y="569" font-weight="500">Hardware and facilities</text><text x="1110" y="569" class="ax">Servers, storage, data centers</text></g>
+<path d="M10 464L330 371L650 464L650 484L330 577L10 484Z" fill="#ffffff" /><g><path d="M20 464L330 376L640 464L330 552Z" fill="var(--building)" /><path d="M20 464L330 552L330 572L20 484Z" fill="var(--ahead)" /><path d="M330 552L640 464L640 484L330 572Z" fill="var(--line)" /><text x="690" y="477" font-weight="500">Virtualization</text><text x="1110" y="477" class="ax">Hypervisors running VMs</text></g>
+<path d="M10 372L330 279L650 372L650 392L330 485L10 392Z" fill="#ffffff" /><g><path d="M20 372L330 284L640 372L330 460Z" fill="var(--tint)" /><path d="M20 372L330 460L330 480L20 392Z" fill="var(--marker)" /><path d="M330 460L640 372L640 392L330 480Z" fill="var(--marker)" /><text x="690" y="385" font-weight="500">Operating system</text><text x="1110" y="385" class="ax">Windows, Linux</text></g>
+<path d="M10 280L330 187L650 280L650 300L330 393L10 300Z" fill="#ffffff" /><g><path d="M20 280L330 192L640 280L330 368Z" fill="var(--tint)" /><path d="M20 280L330 368L330 388L20 300Z" fill="var(--marker)" /><path d="M330 368L640 280L640 300L330 388Z" fill="var(--marker)" /><text x="690" y="293" font-weight="500">Middleware</text><text x="1110" y="293" class="ax">DBMS, application servers</text></g>
+<path d="M10 188L330 95L650 188L650 208L330 301L10 208Z" fill="#ffffff" /><g><path d="M20 188L330 100L640 188L330 276Z" fill="var(--tint)" /><path d="M20 188L330 276L330 296L20 208Z" fill="var(--marker)" /><path d="M330 276L640 188L640 208L330 296Z" fill="var(--marker)" /><text x="690" y="201" font-weight="500">Application</text><text x="1110" y="201" class="ax">ERP, payroll, CRM</text></g>
+<path d="M10 96L330 3L650 96L650 116L330 209L10 116Z" fill="#ffffff" /><g><path d="M20 96L330 8L640 96L330 184Z" fill="var(--building)" /><path d="M20 96L330 184L330 204L20 116Z" fill="var(--ahead)" /><path d="M330 184L640 96L640 116L330 204Z" fill="var(--line)" /><path d="M205 96L330 60.5L455 96L330 131.5Z" fill="#ffffff" /><path d="M252.5 96l77.5 -22" stroke="var(--road)" stroke-width="5" stroke-linecap="round" /><path d="M283.7 104.9l77.5 -22" stroke="var(--green)" stroke-width="5" stroke-linecap="round" /><path d="M314.9 113.7l77.5 -22" stroke="var(--road)" stroke-width="5" stroke-linecap="round" /><text x="690" y="109" font-weight="500">Data</text><text x="1110" y="109" class="ax">GL balances, customer records</text></g>
+small Green layers: administrator access at any of these three layers can alter the ledger directly.
+[phone]
+svg w=760 h=568
+<rect x="0" y="0" width="760" height="84" rx="6" fill="var(--building)" /><text x="24" y="38" class="sm" font-weight="500">6. Data</text><text x="24" y="72" class="ax sm">GL balances, customer records</text>
+<rect x="0" y="96" width="760" height="84" rx="6" fill="var(--tint)" /><text x="24" y="134" class="sm" font-weight="500">5. Application</text><text x="24" y="168" class="ax sm">ERP, payroll, and CRM software</text>
+<rect x="0" y="192" width="760" height="84" rx="6" fill="var(--tint)" /><text x="24" y="230" class="sm" font-weight="500">4. Middleware</text><text x="24" y="264" class="ax sm">DBMS, app servers, integration tools</text>
+<rect x="0" y="288" width="760" height="84" rx="6" fill="var(--tint)" /><text x="24" y="326" class="sm" font-weight="500">3. Operating system</text><text x="24" y="360" class="ax sm">Windows, Linux</text>
+<rect x="0" y="384" width="760" height="84" rx="6" fill="var(--building)" /><text x="24" y="422" class="sm" font-weight="500">2. Virtualization</text><text x="24" y="456" class="ax sm">Hypervisors running virtual machines</text>
+<rect x="0" y="480" width="760" height="84" rx="6" fill="var(--building)" /><text x="24" y="518" class="sm" font-weight="500">1. Hardware and facilities</text><text x="24" y="552" class="ax sm">Servers, storage, network, data centers</text>
+small Green layers: administrator access at any of these three layers can alter the ledger directly.
+```
 
 <MultipleChoice id="MCQ-ISC-00006">
 
@@ -250,9 +302,13 @@ Ask who manages what. Kodiak builds its own application on a ready-made platform
 
 #### Choosing a Service Model {/* #choosing-a-service-model */}
 
+<Picture name="servers" />
+
 The models trade control for convenience. Each step from IaaS toward SaaS hands more of the stack to the provider: the customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up. An organization chooses by asking which layers it must control itself.
 
 **IaaS** suits a company that needs to control the operating system and middleware, for example to install database software it already licenses, to apply a hardened configuration that a regulator or a customer's contract requires, or to move an existing application to the cloud without rewriting it. It also brings the most work, because the company patches, configures, and monitors everything above the virtualization layer. **PaaS** suits a company that writes its own applications and wants to stop managing servers, operating systems, and databases, accepting the provider's choices for those layers. **SaaS** suits a standard business need, such as payroll, email, or a general ledger, that a packaged application meets. The company configures the application and manages its users and data, but it cannot change the code or anything beneath it.
+
+<Picture name="data-center" />
 
 Choosing a model shifts operating work, not accountability. Every model leaves the customer responsible for its data, its users' access, and its configuration.
 
@@ -288,6 +344,36 @@ The **deployment model** describes who shares the cloud environment:
 
 **Example:** **Bear Co.** runs its CRM system in the public cloud but keeps its core financial reporting database in a private cloud because the database is subject to stricter regulatory requirements. This hybrid approach balances cost against control.
 
+```drawing
+# Public, private, community, and hybrid cloud deployment models
+text: Four cloud deployment models compared by who shares the infrastructure. A public cloud hosts many unrelated customers on shared infrastructure. A private cloud is dedicated to one organization. A hybrid cloud links a public cloud and a private cloud, as when Bear Co. keeps its CRM in the public cloud and its core financial database in a private cloud. A community cloud is shared only by organizations with common compliance requirements.
+slide: isc/1.3/map
+svg h=560
+<building x="0" y="0" width="760" height="420" /><building x="900" y="130" width="320" height="290" /><building x="1320" y="130" width="360" height="290" />
+<g><rect x="38" y="88" width="162" height="140" rx="8" fill="#ffffff" /><icon name="store" x="119" y="126" size="64" /></g>
+<g><rect x="212" y="88" width="162" height="140" rx="8" fill="#ffffff" /><icon name="hospital" x="293" y="126" size="64" /></g>
+<g><rect x="386" y="88" width="162" height="140" rx="8" fill="#ffffff" /><icon name="factory" x="467" y="126" size="64" /></g>
+<g><rect x="560" y="88" width="162" height="140" rx="8" fill="var(--tint)" /><icon name="users" x="641" y="126" size="64" class="green" /></g>
+<g><rect x="38" y="244" width="162" height="140" rx="8" fill="#ffffff" /><icon name="plane" x="119" y="282" size="64" /></g>
+<g><rect x="212" y="244" width="162" height="140" rx="8" fill="#ffffff" /><icon name="utensils" x="293" y="282" size="64" /></g>
+<g><rect x="386" y="244" width="162" height="140" rx="8" fill="#ffffff" /><icon name="graduation-cap" x="467" y="282" size="64" /></g>
+<g><rect x="560" y="244" width="162" height="140" rx="8" fill="#ffffff" /><icon name="truck" x="641" y="282" size="64" /></g>
+<g><rect x="970" y="206" width="180" height="140" rx="8" fill="var(--tint)" /><icon name="database" x="1060" y="244" size="64" class="green" /></g>
+<g><rect x="1338" y="206" width="104" height="140" rx="8" fill="#ffffff" /><icon name="landmark" x="1390" y="248" size="56" /></g>
+<g><rect x="1448" y="206" width="104" height="140" rx="8" fill="#ffffff" /><icon name="siren" x="1500" y="248" size="56" /></g>
+<g><rect x="1558" y="206" width="104" height="140" rx="8" fill="#ffffff" /><icon name="school" x="1610" y="248" size="56" /></g>
+<g><text x="380" y="486" text-anchor="middle" font-weight="500">Public</text><text x="380" y="536" text-anchor="middle" class="ax sm">Many unrelated customers</text></g>
+<g><text x="1060" y="486" text-anchor="middle" font-weight="500">Private</text><text x="1060" y="536" text-anchor="middle" class="ax sm">One organization only</text></g>
+<g><text x="1500" y="486" text-anchor="middle" font-weight="500">Community</text><text x="1500" y="536" text-anchor="middle" class="ax sm">Same compliance rules</text></g>
+<road y="158" from="772" to="888" class="green" /><text x="830" y="120" text-anchor="middle" font-weight="500">Hybrid</text>
+[phone]
+svg w=760 h=660
+<building x="0" y="0" width="210" height="140" /><rect x="20" y="46" width="76" height="72" rx="6" fill="#ffffff" /><icon name="store" x="58" y="60" size="42" /><rect x="114" y="46" width="76" height="72" rx="6" fill="var(--tint)" /><icon name="users" x="152" y="60" size="42" class="green" /><text x="236" y="62" font-weight="500">Public cloud</text><text x="236" y="110" class="ax sm">Many unrelated customers</text>
+<building x="0" y="170" width="210" height="140" /><rect x="52" y="216" width="106" height="72" rx="6" fill="var(--tint)" /><icon name="database" x="105" y="230" size="42" class="green" /><text x="236" y="232" font-weight="500">Private cloud</text><text x="236" y="280" class="ax sm">Dedicated to one organization</text>
+<building x="0" y="340" width="84" height="140" /><icon name="users" x="42" y="400" size="40" class="green" /><road y="420" from="92" to="118" class="green" /><building x="126" y="340" width="84" height="140" /><icon name="database" x="168" y="400" size="40" class="green" /><text x="236" y="402" font-weight="500">Hybrid cloud</text><text x="236" y="450" class="ax sm">Public CRM linked to private DB</text>
+<building x="0" y="510" width="210" height="140" /><rect x="14" y="556" width="56" height="72" rx="6" fill="#ffffff" /><icon name="landmark" x="42" y="572" size="36" /><rect x="77" y="556" width="56" height="72" rx="6" fill="#ffffff" /><icon name="siren" x="105" y="572" size="36" /><rect x="140" y="556" width="56" height="72" rx="6" fill="#ffffff" /><icon name="school" x="168" y="572" size="36" /><text x="236" y="572" font-weight="500">Community cloud</text><text x="236" y="620" class="ax sm">Shared compliance rules</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00010">
 
 Grizzly County and three neighboring counties contract with a provider to run a cloud environment that only local governments subject to the same state security policy may use. The counties move none of their other systems to the cloud. Which of the following deployment models is this?
@@ -306,6 +392,8 @@ The deployment model describes who shares the cloud. A public cloud is open to m
 </MultipleChoice>
 
 #### Multi-Cloud {/* #multi-cloud */}
+
+<Picture name="cicd-release-gate" />
 
 A term often confused with hybrid cloud is **multi-cloud**: using cloud services from two or more providers. A company that runs its ERP system on one provider's infrastructure, its data warehouse on a second provider's platform, and its email on a third provider's SaaS product is multi-cloud, even if it has no private cloud at all. Hybrid describes a mix of deployment models (public and private), while multi-cloud describes a mix of providers, so an organization can be one, the other, or both.
 
@@ -351,6 +439,8 @@ Multi-cloud lets an organization use each provider's strongest services, but it 
 
 ### The Shared Responsibility Model {/* #the-shared-responsibility-model */}
 
+<Picture name="explains-books" />
+
 When an organization moves to the cloud, responsibility for controls is divided between the provider and the customer. A common shorthand is that the CSP is responsible for **security of the cloud** (facilities, hardware, and the virtualization layer), while the customer is responsible for **security in the cloud** (its data, its users' access, and how it configures the services it uses). The dividing line moves with the service model:
 
 | Responsibility | On-Premises | IaaS | PaaS | SaaS |
@@ -363,6 +453,28 @@ When an organization moves to the cloud, responsibility for controls is divided 
 | Identity and access management | Customer | Customer | Customer | Customer |
 
 Two lessons follow. First, moving to the cloud never transfers all of the responsibility: even under SaaS, the customer decides who gets access and how its data is classified. Second, the customer still needs assurance over the controls the provider runs. It usually gets that assurance from the provider's **SOC reports**: a SOC 1® report for controls relevant to financial reporting, or a SOC 2® report for security, availability, and the other Trust Services categories. Those reports list **complementary user entity controls (CUECs)**, which are controls the provider assumes the customer will perform. When evaluating **Kingfisher Industries**' cloud environment, you would read the provider's SOC report and confirm that Kingfisher actually performs the CUECs and every other control that remains its responsibility.
+
+```drawing
+# The shared responsibility boundary rises from IaaS to PaaS to SaaS
+text: Four columns comparing On premises, IaaS, PaaS, and SaaS across six layers from bottom to top: hardware and facilities, virtualization, operating system, middleware, application, and data and access. On premises, the customer manages all six layers. Under IaaS, the CSP manages hardware and virtualization. Under PaaS, the CSP also manages the operating system and middleware. Under SaaS, the CSP runs the application as well, while data, user access, and configuration always remain with the customer.
+slide: isc/1.2/stairs
+svg h=624
+<text x="0" y="122">Data and access</text><text x="0" y="214">Application</text><text x="0" y="306">Middleware</text><text x="0" y="398">Operating system</text><text x="0" y="490">Virtualization</text><text x="0" y="582">Hardware and facilities</text>
+<g><text x="611" y="36" text-anchor="middle" font-weight="500">On premises</text><rect x="470" y="66" width="282" height="86" fill="var(--building)" /><rect x="470" y="158" width="282" height="86" fill="var(--building)" /><rect x="470" y="250" width="282" height="86" fill="var(--building)" /><rect x="470" y="342" width="282" height="86" fill="var(--building)" /><rect x="470" y="434" width="282" height="86" fill="var(--building)" /><rect x="470" y="526" width="282" height="86" fill="var(--building)" /><text x="611" y="122" text-anchor="middle">Customer</text></g>
+<g><text x="920" y="36" text-anchor="middle" font-weight="500">IaaS</text><rect x="779" y="66" width="282" height="86" fill="var(--building)" /><rect x="779" y="158" width="282" height="86" fill="var(--building)" /><rect x="779" y="250" width="282" height="86" fill="var(--building)" /><rect x="779" y="342" width="282" height="86" fill="var(--building)" /><text x="920" y="122" text-anchor="middle">Customer</text><rect x="779" y="434" width="282" height="86" fill="var(--tint)" /><rect x="779" y="526" width="282" height="86" fill="var(--tint)" /><text x="920" y="582" text-anchor="middle">CSP</text></g>
+<g><text x="1229" y="36" text-anchor="middle" font-weight="500">PaaS</text><rect x="1088" y="66" width="282" height="86" fill="var(--building)" /><rect x="1088" y="158" width="282" height="86" fill="var(--building)" /><text x="1229" y="122" text-anchor="middle">Customer</text><rect x="1088" y="250" width="282" height="86" fill="var(--tint)" /><rect x="1088" y="342" width="282" height="86" fill="var(--tint)" /><rect x="1088" y="434" width="282" height="86" fill="var(--tint)" /><rect x="1088" y="526" width="282" height="86" fill="var(--tint)" /><text x="1229" y="582" text-anchor="middle">CSP</text></g>
+<g><text x="1538" y="36" text-anchor="middle" font-weight="500">SaaS</text><rect x="1397" y="66" width="282" height="86" fill="var(--building)" /><text x="1538" y="122" text-anchor="middle">Customer</text><rect x="1397" y="158" width="282" height="86" fill="var(--tint)" /><rect x="1397" y="250" width="282" height="86" fill="var(--tint)" /><rect x="1397" y="342" width="282" height="86" fill="var(--tint)" /><rect x="1397" y="434" width="282" height="86" fill="var(--tint)" /><rect x="1397" y="526" width="282" height="86" fill="var(--tint)" /><text x="1538" y="582" text-anchor="middle">CSP</text></g>
+<path d="M470 615L765.5 615L765.5 431L1074.5 431L1074.5 247L1383.5 247L1383.5 155L1679 155" fill="none" stroke="var(--green)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+[phone]
+svg w=760 h=564
+<text x="0" y="112" class="sm">Data &amp; access</text><text x="0" y="194" class="sm">Application</text><text x="0" y="276" class="sm">Middleware</text><text x="0" y="358" class="sm">OS</text><text x="0" y="440" class="sm">Virtualization</text><text x="0" y="522" class="sm">Hardware</text>
+<g><text x="302" y="38" text-anchor="middle" class="sm" font-weight="500">Local</text><rect x="240" y="64" width="124" height="74" fill="var(--building)" /><rect x="240" y="146" width="124" height="74" fill="var(--building)" /><rect x="240" y="228" width="124" height="74" fill="var(--building)" /><rect x="240" y="310" width="124" height="74" fill="var(--building)" /><rect x="240" y="392" width="124" height="74" fill="var(--building)" /><rect x="240" y="474" width="124" height="74" fill="var(--building)" /><text x="302" y="112" text-anchor="middle" class="sm">Cust.</text></g>
+<g><text x="434" y="38" text-anchor="middle" class="sm" font-weight="500">IaaS</text><rect x="372" y="64" width="124" height="74" fill="var(--building)" /><rect x="372" y="146" width="124" height="74" fill="var(--building)" /><rect x="372" y="228" width="124" height="74" fill="var(--building)" /><rect x="372" y="310" width="124" height="74" fill="var(--building)" /><text x="434" y="112" text-anchor="middle" class="sm">Cust.</text><rect x="372" y="392" width="124" height="74" fill="var(--tint)" /><rect x="372" y="474" width="124" height="74" fill="var(--tint)" /><text x="434" y="522" text-anchor="middle" class="sm">CSP</text></g>
+<g><text x="566" y="38" text-anchor="middle" class="sm" font-weight="500">PaaS</text><rect x="504" y="64" width="124" height="74" fill="var(--building)" /><rect x="504" y="146" width="124" height="74" fill="var(--building)" /><text x="566" y="112" text-anchor="middle" class="sm">Cust.</text><rect x="504" y="228" width="124" height="74" fill="var(--tint)" /><rect x="504" y="310" width="124" height="74" fill="var(--tint)" /><rect x="504" y="392" width="124" height="74" fill="var(--tint)" /><rect x="504" y="474" width="124" height="74" fill="var(--tint)" /><text x="566" y="522" text-anchor="middle" class="sm">CSP</text></g>
+<g><text x="698" y="38" text-anchor="middle" class="sm" font-weight="500">SaaS</text><rect x="636" y="64" width="124" height="74" fill="var(--building)" /><text x="698" y="112" text-anchor="middle" class="sm">Cust.</text><rect x="636" y="146" width="124" height="74" fill="var(--tint)" /><rect x="636" y="228" width="124" height="74" fill="var(--tint)" /><rect x="636" y="310" width="124" height="74" fill="var(--tint)" /><rect x="636" y="392" width="124" height="74" fill="var(--tint)" /><rect x="636" y="474" width="124" height="74" fill="var(--tint)" /><text x="698" y="522" text-anchor="middle" class="sm">CSP</text></g>
+<path d="M240 552L368 552L368 388L500 388L500 224L632 224L632 142L760 142" fill="none" stroke="var(--green)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+small Gray: Customer (security in the cloud). Green: CSP (security of the cloud).
+```
 
 <MultipleChoice id="MCQ-ISC-00013">
 
@@ -400,6 +512,8 @@ The shared responsibility model splits the work: the provider secures the cloud 
 
 #### Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
 
+<Picture name="robot-test" />
+
 A provider's SOC report gives assurance only if it covers what the customer relies on, for the period the customer needs. Two gaps come up often in the cloud.
 
 The first is a **subservice organization**. Many SaaS and PaaS providers run their services on an IaaS provider's data centers and hardware, which makes the IaaS provider a subservice organization of the SaaS or PaaS provider. A SOC report can treat a subservice organization in one of two ways. Under the **inclusive method**, the subservice organization's controls are described and tested in the report. Under the **carve-out method**, they are left out, and the report lists the **complementary subservice organization controls (CSOCs)** that the provider assumes the subservice organization performs. The carve-out method is common in cloud reports, so a customer relying on a carve-out report from its SaaS provider also needs assurance over the IaaS provider, usually from the IaaS provider's own SOC report.
@@ -407,6 +521,21 @@ The first is a **subservice organization**. Many SaaS and PaaS providers run the
 The second is **timing**. A Type 2 report covers a stated period, often 12 months, that seldom ends on the customer's year-end. When it does not, the customer can ask the provider's management for a **bridge letter** (also called a gap letter) stating whether the system or its controls changed materially between the end of the report period and a later date. A bridge letter is management's own statement and is not examined by the service auditor, so it is weaker evidence than the report, and the customer may add procedures of its own for the gap, such as reviewing the provider's incident notices.
 
 **Example:** Bear Co.'s year ends December 31. Its SaaS payroll provider's SOC 1® Type 2 report covers October 1, Year 1, through September 30, Year 2, and carves out the IaaS provider that hosts the application. For Year 2, Bear obtains the IaaS provider's SOC report and a bridge letter from the payroll provider covering October 1 through December 31, Year 2, and confirms that it performs the complementary user entity controls both reports list.
+
+```drawing
+# Bear Co.'s SOC 1 report and bridge letter cover the full fiscal year
+text: Timeline from October 1, Year 1, to December 31, Year 2. Bear Co.'s fiscal year runs January 1 through December 31, Year 2. Its SaaS payroll provider's SOC 1 Type 2 report covers October 1, Year 1, through September 30, Year 2, leaving a three-month gap from October 1 through December 31, Year 2, covered by a management bridge letter alongside the carved-out IaaS provider's SOC report.
+timeline 0..15 pad=130 down=92
+- year gray 0..3 Year 1
+- year gray 3..15 Year 2
+- 0 w=220 Oct 1, Y1
+- 3 w=240 Jan 1, Y2 ;; Fiscal year
+- 12 w=240 Sep 30, Y2 ;; Report ends
+- 15 w=240 Dec 31, Y2 ;; Year-end
+- span gray 0..12 SaaS SOC 1 Type 2 report (12 months)
+- span green 12..15 Bridge letter
+- span gray row=2 3..15 Bear Co. Year 2 (plus carved-out IaaS SOC report)
+```
 
 <MultipleChoice id="MCQ-ISC-00015">
 
@@ -444,6 +573,8 @@ A Type 2 report covers a stated period, and Panda's report leaves the last six m
 
 ### Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
 
+<Picture name="contract" />
+
 The CSP's role is to deliver the service it sells, on the terms set out in its contract and service level agreement (SLA). Whatever the model, its responsibilities usually include:
 
 - **Operating and securing the layers it controls:** always the facilities, hardware, network, and virtualization layer, plus the operating system under PaaS and the application under SaaS.
@@ -473,6 +604,8 @@ Under SaaS the provider operates almost the whole stack: facilities, hardware, n
 
 ## COSO Guidance on Cloud Computing Governance {/* #coso-guidance-on-cloud-computing-governance */}
 
+<Picture name="law-scale" />
+
 The blueprint asks how the COSO frameworks address cloud computing governance, and the References limit that question to COSO's publication *Enterprise Risk Management for Cloud Computing* (2021). The guidance applies COSO's 2017 enterprise risk management (ERM) framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to the ongoing oversight of those services, working through the framework's five components and 20 principles one by one. It also offers a roadmap for adopting cloud computing and describes the roles and responsibilities involved. Its central message is that outsourcing the technology does not outsource accountability: the board and management remain responsible for governing the entity's use of the cloud, even though the provider operates it.
 
 In practice, cloud governance asks a handful of questions:
@@ -484,7 +617,30 @@ In practice, cloud governance asks a handful of questions:
 - **Unauthorized use.** Can business units sign up for cloud services without IT, legal, or finance knowing (sometimes called "shadow IT")?
 - **Ongoing monitoring.** Does management review SOC reports and service-level performance, and reassess cloud risks as the business and the provider change?
 
+<Picture name="board" />
+
 COSO's guidance organizes questions like these by the five components of the ERM framework: governance and culture (board oversight of cloud use), strategy and objective-setting (aligning cloud adoption with strategy and appetite), performance (identifying, assessing, and responding to cloud risks), review and revision (monitoring changes), and information, communication, and reporting (keeping decision makers informed). The [Mitigation](../security/mitigation.md) chapter applies the same framework to cyber risk.
+
+```drawing
+# COSO ERM applies five components across cloud governance
+text: Five linked stages showing how COSO Enterprise Risk Management for Cloud Computing governs cloud adoption and oversight: Governance and culture (board oversight and accountability), Strategy and objective-setting (aligning cloud use with risk appetite), Performance (assessing provider, lock-in, compliance, and shadow IT risks), Review and revision (monitoring SLAs and SOC reports as risks change), and Information, communication, and reporting (keeping leadership informed). Outsourcing technology does not outsource accountability.
+svg h=430
+<g><icon name="landmark" x="160" y="16" size="72" class="green" /><text x="160" y="196" text-anchor="middle" class="sm" font-weight="500">Governance</text><text x="160" y="236" text-anchor="middle" class="sm" font-weight="500">and culture</text><text x="160" y="280" text-anchor="middle" class="ax sm">Board oversight</text></g>
+<g><icon name="compass" x="500" y="16" size="72" /><text x="500" y="196" text-anchor="middle" class="sm" font-weight="500">Strategy and</text><text x="500" y="236" text-anchor="middle" class="sm" font-weight="500">objectives</text><text x="500" y="280" text-anchor="middle" class="ax sm">Fit risk appetite</text></g>
+<g><icon name="shield-alert" x="840" y="16" size="72" /><text x="840" y="196" text-anchor="middle" class="sm" font-weight="500">Performance</text><text x="840" y="236" text-anchor="middle" class="ax sm">Assess and respond</text><text x="840" y="276" text-anchor="middle" class="ax sm">to cloud risks</text></g>
+<g><icon name="refresh-cw" x="1180" y="16" size="72" /><text x="1180" y="196" text-anchor="middle" class="sm" font-weight="500">Review and</text><text x="1180" y="236" text-anchor="middle" class="sm" font-weight="500">revision</text><text x="1180" y="280" text-anchor="middle" class="ax sm">Monitor SLAs &amp; SOC</text></g>
+<g><icon name="file-chart-column" x="1520" y="16" size="72" /><text x="1520" y="196" text-anchor="middle" class="sm" font-weight="500">Information &amp;</text><text x="1520" y="236" text-anchor="middle" class="sm" font-weight="500">reporting</text><text x="1520" y="280" text-anchor="middle" class="ax sm">Inform decisions</text></g>
+<trail y="136" stops="160, 500, 840, 1180, 1520" />
+<arrow x="20" y="346" width="1640" class="green" text="Outsourcing technology does not outsource accountability" />
+[phone]
+list numbers
+- Governance and culture ;; Board oversight of cloud use
+- Strategy and objective-setting ;; Align cloud adoption with strategy and appetite
+- Performance ;; Identify, assess, and respond to cloud risks
+- Review and revision ;; Monitor SOC reports, SLAs, and changes
+- Information, communication, and reporting ;; Keep decision makers informed
+note Central message ;; Outsourcing technology does not outsource accountability
+```
 
 <MultipleChoice id="MCQ-ISC-00018">
 

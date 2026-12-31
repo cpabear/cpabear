@@ -16,7 +16,7 @@ note @h1 Yes ;; Until the morning it isn't true
 note @h2 No ;; Then what has she been doing?
 note @h3 It depends ;; On what?
 [right]
-image @img board-looks-up 4:3 ;; At the end of a long boardroom table, a woman stands beside a screen that shows only a question mark, and every director at the table has turned to look at her
+image @img board 1:1 w=430
 ```
 
 Bear Co.'s board has twenty minutes for cybersecurity. [img] So one of the directors looks at the chief information security officer, and asks, are we secure? [h1] If she says yes, she's one bad morning away from being wrong. [h2] If she says no, they'll want to know what she's been doing all year. [h3] And "it depends" is true, but nobody can vote on it. [title] In this video, we'll give her an answer that a board can use. It says where Bear is, where it wants to be, and what's missing in between. That's what the NIST Cybersecurity Framework is for.
@@ -72,6 +72,7 @@ list numbers
 - @e3 Create the Profile
 - @e4 Analyze the gaps, and plan
 - @e5 Implement, and update
+image firewall-shield-wall 1:1 w=260
 [right]
 doc @d1! Action plan ;; Bear Co., online store
 - @d1 Today | Backed up, never restored
@@ -86,12 +87,12 @@ Let's take one green square, and close it. The framework has five steps for this
 
 ```screen
 # The framework has three parts
-buckets
-- @t1 The Core
+buckets h=180
+- @t1 ![law-books] The Core
   - What should be true
-- @t2 Profiles
+- @t2 ![law-scale] Profiles
   - What's true here, now and later
-- @t3 Tiers
+- @t3 ![courthouse] Tiers
   - @t4 How rigorous you are
   - @t5 Not a grade
 ```
@@ -112,12 +113,15 @@ Now, would all of that protect Bear's customers? [c0] Here's cybersecurity risk.
 
 ```screen
 # The Privacy Framework has two of its own
+[left 68]
 table Cybersecurity Framework | Privacy Framework
 - @v1 Govern, Identify, Protect | Govern-P, Identify-P, Protect-P
 - @v2 (hl@v2+0.6) Not there | Control-P
 - @v3 (hl@v3+0.6) Not there | Communicate-P
 - @v4 Detect, Respond, Recover | Uses these same three
 note @v5 Study version 1.0's names ;; Framework Core, Framework Profiles, Framework Implementation Tiers
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 So NIST has a second one, the Privacy Framework. It's built the same way, with five functions, and a P after each name. [v1] Three of them you've already met. [v2] The new ones are what the app was missing. Control-P is about managing the data closely enough that customers can say what they want, and see it, or have it deleted. [v3] Communicate-P is about telling people what you do with it. [v4] And for finding a breach, and getting over it, you go back to the first framework. [v5] Watch the names of the parts. Version 1.1 of this one came out in December 2026, and it changed two of them. The 2027 blueprint still uses the names from version 1.0, so learn those.
@@ -126,12 +130,15 @@ So NIST has a second one, the Privacy Framework. It's built the same way, with f
 
 ```screen
 # "Here's where we are"
+[left 66]
 recap
 - @r1 Six functions | All at once, with Govern in the middle
 - @r2 The risk strategy | Govern, since version 2.0
 - @r3 Current and Target Profile | The gap is the plan
 - @r4 Three parts | Core, Profiles, Tiers
 - @r5 Privacy risk | Even when nobody breaks in
+[right]
+image tracker 1:1 w=360
 ```
 
 So here's what to keep. [r1] There are six functions, and they run together, with Govern in the middle. [r2] The strategy for risk has been in Govern since version 2.0. [r3] The Current Profile is where you are, the Target Profile is where you want to be, and the gap is your plan. [r4] The framework's three parts are the Core, the Profiles, and the Tiers. [r5] And privacy can go wrong when security doesn't.

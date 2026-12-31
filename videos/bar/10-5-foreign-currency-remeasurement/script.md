@@ -16,7 +16,7 @@ columns h=480 $
 - @s1 Selling tents | 5,000
 - @s2 green Owing rand | 55,000
 [right]
-image tents 4:3 ;; A small tent workshop in Cape Town, with two people sewing a bright orange tent, and a flat-topped mountain in the window
+image sewing-tent 1:1 w=440
 ```
 
 Koala Tents is in Cape Town, in South Africa. This year it added $60,000 to its parent's net income. Now, guess how much of that came from tents. [s1] $5,000. [s2] The other $55,000 came from owing money. Koala has a bank loan in rand, South Africa's currency. This year, the rand fell, and Koala made more from that than it did from a year of sewing. [title] In this video, you'll see how a company can gain when its own country's currency falls, and why this time the gain goes straight to net income.
@@ -25,12 +25,15 @@ Koala Tents is in Cape Town, in South Africa. This year it added $60,000 to its 
 
 ```screen
 # Koala's business runs on dollars
+[left 68]
 table | Koala Tents
 - @a1 Its books | Rand
 - @a2 Its customers | In the U.S., through Polar Inc.
 - @a3 Its cash | Goes to Polar
 - (total) @a4 Functional currency | Dollar
 note @aim What if the books had always been in dollars? ;; That is the balance sheet you want
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Last time, Cub sold skis in France, and lived on euros. Koala's different. [a1] It keeps its books in rand. [a2] But its parent, Polar Inc., designs the tents and sells them in the U.S., [a3] and the cash goes to Polar. [a4] So Koala's functional currency is the dollar. You don't translate it. You remeasure it. And that changes what you're trying to do. With Cub, you wanted to keep the French business looking like itself. With Koala, there isn't a separate business to protect. It's a workshop for Polar that happens to write things down in rand. [aim] So ask what the books would say if somebody had kept them in dollars from the first day. That one question gives you every rate.
@@ -99,6 +102,7 @@ table
 - (total) @t5 Equity | $440,000
 [right]
 countdown
+image npv-cash-ladder 1:1 w=290
 ```
 
 You've done this part before. It's a plug again. [t5] Net assets are $440,000, so equity has to be 440. [t1] The common stock is 3 million rand, at the old 8 cents, so $240,000. [t2] Retained earnings started the year at $140,000, from last year's report. There weren't any dividends. [t3] And there's the $5,000. [t4] So what's missing? You saw the number at the start. Now find it yourself, and say if it's a gain or a loss. [stop] Stop the video here, and work it out. [pause 8]
@@ -125,10 +129,13 @@ table
 
 ```screen
 # Ask what it has more of
+[left 70]
 table | The rand falls | The rand rises
 - @d1 It owes more rand than it has | @d1b Gain | @d1c Loss
 - @d2 It has more rand than it owes | @d2b! Loss | @d2c! Gain
 note @ni Koala's loan is really part of Polar's business ;; So the gain goes in net income: $5,000 + $55,000 = $60,000
+[right]
+image city-bond 1:1 w=360
 ```
 
 You can get the direction before you do any math. Only the monetary items matter, because the things don't move. [d1] If you owe more rand than you have, [d1b] a falling rand is good for you, [d1c] and a rising one hurts. [d2] What if you've got a pile of rand, and hardly any debt? [pause 1.5] [d2b] Then it's the other way around. [d2c] [ni] And why does this go in net income? Think about FAR. If Polar borrowed rand itself, from its office in Chicago, that gain would be in net income. Koala is just an arm of Polar, so its loan is treated the same way. $5,000 from tents, plus 55 from the rand, is $60,000.
@@ -170,11 +177,14 @@ Here's one from the book. Same idea, but in pesos. You'll see four items from a 
 
 ```screen
 # Which one is paid in pesos?
+[left 64]
 answers
 - @x1 Prepaid insurance covering Year 3 ;; Used up, not collected
 - @x2 Inventory carried at cost ;; A thing, at the rate when it was bought
 - @x3 Revenue collected in advance from customers ;; Settled with goods, not pesos
 - @ok A note payable due in pesos in Year 5
+[right]
+image eoq-order-cycle 1:1 w=400
 ```
 
 [x1] Start with the prepaid insurance. The pesos are already spent. All that's left is coverage, so it keeps its old rate. [x2] Inventory at cost is a thing. Old rate. [x3] Revenue collected in advance is the good trap, because it's a liability, and it feels like the loan. But the company will pay it back with goods, not with pesos. [ok] So it's the note payable. It's a fixed number of pesos, and it doesn't matter that it isn't due until Year 5. If you picked the advance from customers, you sorted by debits and credits. Sort by how it gets settled.

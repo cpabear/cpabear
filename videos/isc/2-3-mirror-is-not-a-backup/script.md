@@ -16,7 +16,7 @@ note @sec The spare copy ;; Cleared, to start it again
 note @gb The real database ;; About 300 GB deleted by mistake
 note @bak The backups ;; Not there
 [right]
-image @img no-backups 4:3 ;; Late at night, an engineer opens a cabinet with a sign that says backups, and every shelf in it is empty
+image @img disaster-hot-site 1:1 w=430
 [full]
 small Source: GitLab's own account, February 10, 2017
 ```
@@ -129,11 +129,14 @@ A backup also has to be old enough. [day] Polar keeps one for each of the last 1
 
 ```screen
 # At GitLab, the backups were failing, and nobody heard
+[left 68]
 table What it had | <What happened to it
 - @g1 A second database | <Already cleared
 - @g2 Regular backups | <Failing, and nothing was saved
 - @g3 Emails about the failures | <==@g3b Rejected==
 small Source: GitLab's own account, February 10, 2017
+[right]
+image sql-table-join 1:1 w=370
 --- @g4
 # What saved GitLab was made by hand, for something else
 timeline 0..6 pad=300
@@ -149,11 +152,14 @@ Now back to GitLab. [g1] Its second database was there to take over, and in its 
 
 ```screen
 # Ask what went wrong, the equipment or the data
+[left 66]
 recap
 - @r1 A disk or a building is lost | Go to the live copy
 - @r2 The data is wrong, deleted, or locked | Go back to a backup
 - @r3 The 3-2-1 rule | 3 copies, 2 types, 1 elsewhere
 - @r4 How long to keep them | Longer than it takes to notice
+[right]
+image servers 1:1 w=360
 ```
 
 So when something goes wrong, ask what it was. [r1] If you lost the equipment, a live copy gets you running again. [r2] If the data's wrong, a live copy is wrong, too, so you go back to a backup from before. [r3] Keep three copies, on two types of storage, with one somewhere else. [r4] And keep them for longer than it takes to notice.

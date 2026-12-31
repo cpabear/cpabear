@@ -11,7 +11,7 @@ question: MCQ-BAR-00856
 ```screen
 # How can both of these be true?
 [left 50]
-image fire-station 4:3 ;; A half-built fire station on a harbor street, two workers setting a roof beam, with an old red fire truck parked beside the fence
+image fire-station 1:1 w=440
 [right]
 table Polar Harbor's year | Millions
 - @b Spent beyond its revenues | $4.2
@@ -133,10 +133,13 @@ Let's finish the columns. [t1] The general fund sends $1.2 million to the debt s
 
 ```screen
 # One number has to pass both parts
+[left 70]
 table Fire station spending, in millions | Its share | It needs
 - @m1 $5.0 of $18.6 ;; All governmental funds | 27% | 10%
 - @m2 $5.0 of $22.0 ;; With enterprise funds | 23% | 5%
 note @gen The general fund is always major ;; @mgmt The town may also choose to show a fund as major
+[right]
+image npv-cash-ladder 1:1 w=360
 --- @yours
 # Is the library fund major?
 table In millions | Library | All governmental | With enterprise
@@ -145,10 +148,13 @@ table In millions | Library | All governmental | With enterprise
 countdown
 --- @back
 # Each part is passed, but by a different number
+[left 70]
 table Library fund | Needs 10% | Needs 5%
 - @a1 Assets | @a1 14%, yes | @a2 2.5%, no
 - @r1 Revenues | @r1 6%, no | @r2 5%, yes
 note @no Not major ;; ==@no2 The same number== has to pass both
+[right]
+image city-safety-hub 1:1 w=360
 ```
 
 On the real statement, only a major fund gets a column of its own. [gen] The general fund is always one. For the others, there's a size test. You take one number: assets, liabilities, revenues, or expenditures. Deferred outflows count with the assets, and deferred inflows with the liabilities. [m1] It has to be at least 10% of that number for all the governmental funds. The fire station's spending is 27%. [m2] And the same number has to be at least 5% for the governmental and enterprise funds together. That's 23%. So it's major. [mgmt] The town can also choose to show a fund as major, if it thinks that people care about it. [yours] Now you test one. This is the library fund, [a] with its assets [r] and its revenues. Its liabilities and expenditures are too small to pass. Is it major? [stop] Stop the video here, and work it out. [pause 8] [back] Let's see. [a1] Its assets are 14% of the governmental funds, so that passes, [a2] but only 2.5% with the enterprise funds, so that fails. [r1] Its revenues are 6%, which fails, [r2] and then 5%, which passes. [no] So it isn't major. It passed each part once, [no2] but never with the same number.

@@ -5,6 +5,8 @@ description: "Enterprise and internal service funds: the three statements and th
 
 # Proprietary Funds Financial Statements
 
+<Picture name="water-company" />
+
 Some government activities run like businesses. A water utility bills customers for what they use, a parking garage charges by the hour, and a central motor pool bills other departments for vehicles. Governments account for these activities in **proprietary funds**, which use the same **economic resources measurement focus** and **accrual basis** as a commercial enterprise. Proprietary fund statements therefore report capital assets, depreciation, and long-term debt directly, with no conversion needed. (FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the fund types and measurement focuses that this chapter builds on.)
 
 The BAR blueprint expects you to recall the basic concepts of proprietary funds and to prepare all three of their statements from trial balance data: the statement of net position, the statement of revenues, expenses, and changes in fund net position, and the statement of cash flows. This chapter explains the two kinds of proprietary funds, then works through each statement using one utility. Pay close attention to the operating statement: **GASB 103** (testable since July 1, 2025) changed its format and the definitions of operating and nonoperating items.
@@ -22,6 +24,8 @@ The two proprietary fund types differ in who the customer is.
 | **Columns in the fund statements** | Each major enterprise fund in its own column; nonmajor funds combined | All internal service funds combined in one column |
 | **Government-wide reporting** | Business-type activities | Usually folded into governmental activities |
 
+<Picture name="city-safety-hub" />
+
 An **enterprise fund** may be used for any activity that charges fees to external users, and it **must** be used when any one of these is true:
 
 1. The activity is financed with debt secured **solely** by a pledge of the net revenues from its own fees and charges.
@@ -37,6 +41,50 @@ Watch the word "solely" in the first test. If revenue bonds are also backed by t
 An **internal service fund** is never required. Management chooses to use one when it wants to accumulate the cost of a shared service and bill it back to the departments that use it. Because most internal service funds serve governmental departments, their assets and liabilities are normally reported in the governmental activities column of the government-wide statements. If an internal service fund mainly serves enterprise funds, it goes to business-type activities instead. The adjustments this requires are covered in [Deriving Government-Wide Financial Statements](../governmental-transactions-and-items/deriving-government-wide-financial-statements.md).
 
 Enterprise funds are subject to the **major fund** test. A fund is major if its assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenses are at least 10 percent of the enterprise fund total for that element **and** at least 5 percent of the combined governmental and enterprise fund total for the same element. A government may also present any fund it considers particularly important as major. Internal service funds are never major funds.
+
+```drawing
+# Enterprise funds vs. internal service funds: customers, columns, and roll-up
+text: Side-by-side structural comparison of the two proprietary fund types (both using the economic resources focus and full accrual basis). Enterprise funds serve the external public (water, airport, transit, golf), are mandatory when any one of three criteria is met (debt secured solely by net fee revenues, law requiring cost recovery, or pricing designed to recover full and capital costs), show each major fund in its own column (passing 10% of enterprise and 5% of combined governmental plus enterprise on the same element), and roll into Business-Type Activities government-wide. Internal service funds serve other departments or funds (motor pool, IT, self-insurance), are always optional, combine into one column (never major), and usually fold into Governmental Activities government-wide.
+svg h=440
+<rect x="20" y="18" width="800" height="404" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="52" y="68" class="g" fill="var(--green)" font-weight="600">Enterprise Funds (External Public)</text>
+<text x="52" y="116" class="sm" font-weight="500">Customers: Citizens &amp; external users</text>
+<text x="52" y="156" class="ax sm">Water/sewer, airport, transit, golf course</text>
+<path class="gr" d="M52 180H788" />
+<text x="52" y="220" class="sm" font-weight="500">Mandatory if ANY 1 of 3 met:</text>
+<text x="52" y="258" class="ax sm">- Debt backed SOLELY by net fee revenues</text>
+<text x="52" y="294" class="ax sm">- Law or pricing recovers full + cap. costs</text>
+<path class="gr" d="M52 316H788" />
+<text x="52" y="356" class="sm">Fund cols: Major separate (10% &amp; 5% test)</text>
+<text x="52" y="396" class="g sm" fill="var(--green)">Gov.-wide: Business-Type Activities</text>
+<rect x="860" y="18" width="800" height="404" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="892" y="68" font-weight="600">Internal Service Funds (Internal Users)</text>
+<text x="892" y="116" class="sm" font-weight="500">Customers: Other departments &amp; funds</text>
+<text x="892" y="156" class="ax sm">Motor pool, IT, printing, self-insurance</text>
+<path class="gr" d="M892 180H1628" />
+<text x="892" y="220" class="sm" font-weight="500">When used: Optional (never required)</text>
+<text x="892" y="258" class="ax sm">- Cost-reimbursement billing to funds</text>
+<text x="892" y="294" class="ax sm">- Self-insurance excess = transfer</text>
+<path class="gr" d="M892 316H1628" />
+<text x="892" y="356" class="sm">Fund cols: All combined in ONE column</text>
+<text x="892" y="396" class="ax sm">Gov.-wide: Governmental Act. (usually)</text>
+[phone]
+svg h=560 w=820
+<rect x="16" y="14" width="788" height="258" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="38" y="54" class="g" fill="var(--green)" font-weight="600">Enterprise Funds (External)</text>
+<text x="38" y="96" class="sm">Serves external public (water, transit)</text>
+<text x="38" y="136" class="sm">Mandatory: debt solely from fees, or</text>
+<text x="38" y="172" class="ax sm">law/pricing recovers full + cap. costs</text>
+<text x="38" y="212" class="sm">Major fund test: 10% Ent. &amp; 5% Comb.</text>
+<text x="38" y="250" class="g sm" fill="var(--green)">Gov.-wide: Business-Type Activities</text>
+<rect x="16" y="290" width="788" height="254" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="38" y="330" font-weight="600">Internal Service Funds (Internal)</text>
+<text x="38" y="372" class="sm">Serves other departments (motor pool, IT)</text>
+<text x="38" y="412" class="sm">Always optional (never required)</text>
+<text x="38" y="452" class="sm">Never major; combined in one column</text>
+<text x="38" y="492" class="ax sm">Gov.-wide: Gov. Activities (usually;</text>
+<text x="38" y="526" class="ax sm">BTA only if mainly serving enterprise)</text>
+```
 
 <MultipleChoice id="MCQ-BAR-00889">
 
@@ -83,6 +131,8 @@ An enterprise fund is major if one element (assets and deferred outflows, liabil
 
 ### Segment Information {/* #segment-information */}
 
+<Picture name="exhibits" />
+
 One enterprise fund often holds more than one activity. A city might account for its water and sewer systems in a single utility fund while each system has its own revenue bonds, backed only by its own fees. Each system's bondholders care about the results of the system that pays them, which the fund's column blends with the other system's. GASB answers with **segment information** in the notes.
 
 A **segment** is an identifiable activity, or group of activities, reported as or within an enterprise fund that meets two conditions:
@@ -122,6 +172,8 @@ A segment is an identifiable activity reported as or within an enterprise fund t
 
 ### Internal Service Funds for Self-Insurance {/* #internal-service-funds-for-self-insurance */}
 
+<Picture name="pension-nest-egg" />
+
 Many governments insure themselves against workers' compensation, liability, and property losses, and some account for the program in an internal service fund that charges each department a premium. GASB 10 limits what those charges may be. The total charged to other funds must be based on an actuarial method or on historical cost information, adjusted over a reasonable period so that the fund's revenues and expenses are about equal. It may also include a reasonable provision for expected future catastrophe losses.
 
 Charges within that limit are interfund services: operating revenue of the internal service fund and expenditures or expenses of the funds that pay them. Anything charged **above** the limit is not a price for insurance. The internal service fund and the paying funds both report the excess as a **transfer**, and under GASB 103 a transfer into the internal service fund is a noncapital subsidy, reported below operating income. A shortfall works the other way. A deficit in the fund need not be recovered in a single year, but if the charges do not recover the full cost of claims over a reasonable period, the deficit is charged back to the other funds as expenditures or expenses.
@@ -149,6 +201,8 @@ An internal service fund used for risk financing may charge other funds an amoun
 
 ## Measurement Focus and the Three Statements {/* #measurement-focus-and-the-three-statements */}
 
+<Picture name="fire-station" />
+
 Because proprietary funds use the economic resources focus and accrual basis, they record **expenses**, not expenditures. A proprietary fund records depreciation, capitalizes the equipment it buys, and reports the bonds it issues as liabilities. If you see "expenditures" on a proprietary fund statement, something is wrong.
 
 Proprietary funds present three statements:
@@ -162,6 +216,8 @@ The rest of this chapter prepares all three for the **Bear City Water Utility Fu
 ### Landfill Closure and Postclosure Care Costs {/* #landfill-closure-and-postclosure-care-costs */}
 
 A municipal landfill run as an enterprise fund shows accrual accounting at work. Federal and state rules require the owner to cap the landfill when it is full and then monitor and maintain the site for years afterward, often 30. Those closure and postclosure care costs are paid long after the tipping fees that should cover them are collected, so GASB 18 has the fund recognize them while the landfill is being used, not when they are paid.
+
+<Picture name="government" />
 
 Each year the fund estimates the **total current cost** of closure and postclosure care: what it would cost to buy all of the equipment, facilities, and services involved at today's prices. The estimate is not discounted, and it is updated each year for inflation and for changes in plans, technology, or regulations. The fund then recognizes an expense and a liability based on the share of the landfill's total capacity used so far:
 
@@ -201,6 +257,8 @@ Under GASB 18, an enterprise fund recognizes closure and postclosure care costs 
 ---
 
 ## Statement of Net Position {/* #statement-of-net-position */}
+
+<Picture name="working-capital-pipes" />
 
 The statement of net position must use a **classified** format, separating current from noncurrent assets and liabilities. (The government-wide statement of net position may instead list them in order of liquidity, but proprietary funds do not have that choice.) Net position is the residual:
 
@@ -297,6 +355,8 @@ Net investment in capital assets is the \$30,000,000 of net capital assets less 
 
 ### Deferred Amounts From Debt Refundings {/* #deferred-amounts-from-debt-refundings */}
 
+<Picture name="retired" />
+
 When interest rates fall, a utility often **refunds** its revenue bonds: it issues new bonds at the lower rate and uses the proceeds to retire the old ones, either by calling them or by placing the money with an escrow agent that will pay them off, which defeases them. Either way, the old bonds come off the statement of net position. The price paid to retire them (the **reacquisition price**) rarely equals their **net carrying amount**, the face amount adjusted for any unamortized premium or discount.
 
 A business would report that difference at once as a gain or loss on extinguishment. A proprietary fund does not. Because a refunding only replaces one borrowing with another, GASB reports the difference as a **deferred outflow of resources** when the reacquisition price is higher, or a **deferred inflow of resources** when it is lower, and recognizes it as a component of **interest expense** over the **shorter** of the remaining life of the old debt or the life of the new debt. Refundings reported in the government-wide statements follow the same rule.
@@ -353,6 +413,8 @@ The net carrying amount of the old bonds is the face amount plus the unamortized
 This statement separates the fund's day-to-day business from everything else. Before GASB 103, each government wrote its own policy for what counted as "operating," so similar utilities classified items differently. GASB 103 replaced those policies with a definition.
 
 ### Operating and Nonoperating Items Under GASB 103 {/* #operating-and-nonoperating-items-under-gasb-103 */}
+
+<Picture name="statehouse" />
 
 GASB 103 defines **nonoperating** revenues and expenses as a closed list of five categories:
 
@@ -451,6 +513,8 @@ The GASB 103 format starts with an operating loss of \$5,000,000 - \$5,600,000 =
 
 ### Example {/* #example */}
 
+<Picture name="firehouse" />
+
 During 20X5 the water utility transferred \$150,000 to the General Fund (a payment in lieu of taxes) and received \$600,000 of capital grants for a new main.
 
 **Bear City Water Utility Fund: Statement of Revenues, Expenses, and Changes in Fund Net Position, Year Ended December 31, 20X5**
@@ -484,6 +548,31 @@ During 20X5 the water utility transferred \$150,000 to the General Fund (a payme
 | **Fund net position, end of year** | **\$13,960,000** |
 
 Two classifications are worth a second look. **Interest expense** on the revenue bonds is nonoperating because it is a financing expense, even though the bonds paid for the utility's core plant. **Connection fees** that only recover the cost of hooking up a new customer are operating revenue; fees that also help pay for system capacity (often called system development or capital recovery fees) are capital contributions.
+
+```drawing
+# Bear City Water Utility: GASB 103 operating vs. nonoperating income waterfall
+text: Waterfall bridge of Bear City Water Utility Fund's GASB 103 Statement of Revenues, Expenses, and Changes in Fund Net Position for 20X5 (in thousands of dollars). Starting from $8,540k operating revenues ($8,200k charges for services plus $340k hookup connection fees) and subtracting $7,160k operating expenses (including $1,400k depreciation) yields $1,380k of operating income. Subtracting the $150k noncapital subsidy (transfer out to General Fund) produces the GASB 103 required subtotal of $1,230k (operating income and noncapital subsidies). Adding $685k of other nonoperating inflows ($600k capital contributions plus $85k investment income) and subtracting $525k of bond interest expense yields a $1,390k increase in fund net position ($12,570k to $13,960k).
+bridge h=440 $
+- (start) Oper. // rev. | 8,540
+- dark Oper. // exp. | -7,160
+- (total) green Oper. // income | 1,380
+- dark Noncap. // sub.* | -150
+- (total) Op. inc. // + sub. | 1,230
+- green Inv. & // cap. gr. | +685
+- dark Bond // int. | -525
+- (total) green Change // net pos. | 1,390
+small Amounts in thousands ($k); *transfer out to General Fund is a noncapital subsidy under GASB 103; capital grants (+$600k) and investment income (+$85k) sit in other nonoperating
+[phone]
+table Bear City Water Utility ($k) | Amount
+- Operating revenues | $8,540
+- Operating expenses (incl. $1,400k depr.) | (7,160)
+- (total) Operating income | $1,380
+- Noncapital subsidies (transfer out) | (150)
+- (total) Operating income + noncap. subs. | $1,230
+- Investment income + capital contrib. | +685
+- Interest expense on revenue bonds | (525)
+- (double) Increase in fund net position | $1,390
+```
 
 <MultipleChoice id="MCQ-BAR-00900">
 
@@ -544,6 +633,8 @@ Operating revenues are everything outside GASB 103's nonoperating categories. Th
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
+<Picture name="public-school" />
+
 Proprietary funds are the only funds that present a statement of cash flows. It differs from a FASB statement of cash flows in two ways: the **direct method** is required, and cash flows are sorted into **four** categories instead of three.
 
 | Category | What goes here |
@@ -562,6 +653,52 @@ The four categories move several items to different places than FASB uses. Most 
 | Interest paid on other debt | Noncapital financing | Operating |
 | Purchase of capital assets | Capital and related financing | Investing |
 | Operating grants received | Noncapital financing | Generally operating |
+
+```drawing
+# GASB 4-category cash flows (direct method) vs. FASB 3 categories
+text: Comparison diagram contrasting the four GASB proprietary fund cash flow categories (requiring the direct method plus an indirect reconciliation starting from operating income) against FASB's three commercial categories. Operating activities under GASB cover customer receipts, employee and supplier payments, and program loans (excluding interest paid, interest/dividends received, and operating grants). Noncapital Financing covers operating grants and subsidies, noncapital transfers, and noncapital debt principal and interest (moved out of FASB Operating). Capital and Related Financing covers acquiring or selling capital assets (FASB Investing), capital grants, and capital debt principal and interest (FASB Operating). Investing covers buying and selling investments plus interest and dividends received (FASB Operating).
+svg h=500
+<text x="24" y="42" class="g" fill="var(--green)" font-weight="600">GASB Proprietary (4 Categories - Direct)</text>
+<text x="1064" y="42" class="ax" font-weight="600">FASB Commercial (3 Categories)</text>
+<rect x="20" y="64" width="800" height="94" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="48" y="106" class="g" fill="var(--green)" font-weight="600">1. Operating (Direct + Op. Inc. Reconcil.)</text>
+<text x="48" y="142" class="ax sm">Customer cash, staff/suppliers, program loans</text>
+<rect x="20" y="174" width="800" height="94" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
+<text x="48" y="216" class="g" fill="var(--green)" font-weight="600">2. Noncapital Financing</text>
+<text x="48" y="252" class="sm">Op. grants, noncap. transfers &amp; debt/interest</text>
+<rect x="20" y="284" width="800" height="94" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
+<text x="48" y="326" class="g" fill="var(--green)" font-weight="600">3. Capital &amp; Related Financing</text>
+<text x="48" y="362" class="sm">Buy/sell cap. assets, cap. grants, cap. debt &amp; int.</text>
+<rect x="20" y="394" width="800" height="90" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="48" y="434" font-weight="600">4. Investing</text>
+<text x="48" y="468" class="sm">Buy/sell investments + interest &amp; dividends rec.</text>
+<rect x="1060" y="64" width="600" height="176" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" />
+<text x="1090" y="108" class="ax" font-weight="600">1. Operating (Direct or Indirect)</text>
+<text x="1090" y="150" class="ax sm">Includes interest paid, interest &amp;</text>
+<text x="1090" y="186" class="ax sm">dividends rec., &amp; operating grants</text>
+<text x="1090" y="222" class="ax sm">(reconciles from Net Income)</text>
+<rect x="1060" y="258" width="600" height="106" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" />
+<text x="1090" y="302" class="ax" font-weight="600">2. Investing</text>
+<text x="1090" y="342" class="ax sm">Includes PP&amp;E purchases &amp; sales</text>
+<rect x="1060" y="382" width="600" height="102" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" />
+<text x="1090" y="426" class="ax" font-weight="600">3. Financing</text>
+<text x="1090" y="464" class="ax sm">Debt &amp; equity principal only</text>
+<path d="M826 221L1052 152" stroke="var(--green)" stroke-width="3" fill="none" />
+<path d="M826 318L1052 310" stroke="var(--green)" stroke-width="3" fill="none" />
+<path d="M826 346L1052 182" stroke="var(--quiet)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M826 440L1052 206" stroke="var(--quiet)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<text x="940" y="114" text-anchor="middle" class="g sm" fill="var(--green)">Key shifts</text>
+<text x="940" y="150" text-anchor="middle" class="ax sm">vs. FASB</text>
+[phone]
+table Cash Flow Item | GASB Category | FASB
+- Customer &amp; staff cash | Operating (direct) | Operating
+- Operating grants rec. | Noncapital fin. | Operating
+- Noncap. debt interest | Noncapital fin. | Operating
+- Cap. asset buy / sell | Capital financing | Investing
+- Capital debt interest | Capital financing | Operating
+- Interest / div. rec. | Investing | Operating
+small GASB requires direct method + indirect reconciliation from Operating Income
+```
 
 <MultipleChoice id="MCQ-BAR-00902">
 
@@ -621,6 +758,27 @@ Noncapital financing activities include operating grants received, transfers to 
 
 The ending cash ties to the statement of net position. Significant noncash investing, capital, and financing activities, such as capital assets contributed by developers or acquired through a lease, are disclosed in a separate schedule rather than in the body of the statement.
 
+```drawing
+# Bear City Water Utility: four GASB cash flow categories ($1.37M to $2.45M cash)
+text: Waterfall bridge of Bear City Water Utility Fund's 20X5 Statement of Cash Flows across GASB's four required categories (in thousands of dollars). Starting from $1,370k beginning cash and cash equivalents, Operating Activities provide +$2,670k ($8,320k from customers minus $2,760k to employees and $2,890k to suppliers), Noncapital Financing uses -$150k (transfer to General Fund), Capital and Related Financing uses -$1,525k (+$600k capital grants and +$1,000k bond proceeds minus $2,100k capital acquisitions, $500k bond principal, and $525k bond interest), and Investing provides +$85k (interest received), resulting in a +$1,080k net increase to $2,450k ending cash (tying to the statement of net position).
+bridge h=440 $
+- (start) Beg. // cash | 1,370
+- green Operating // (direct) | +2,670
+- dark Noncap. // fin. | -150
+- dark Capital // & rel. fin. | -1,525
+- green Investing // (int. rec.) | +85
+- (total) green Ending // cash | 2,450
+small Amounts in thousands ($k); ending cash ($2,450k) ties to the Statement of Net Position; noncash items go in a separate schedule
+[phone]
+table Bear City Cash Flows ($k) | Amount
+- Beginning cash & equivalents | $1,370
+- Operating activities (direct) | +2,670
+- Noncapital financing (transfer) | (150)
+- Capital & related financing | (1,525)
+- Investing (interest received) | +85
+- (double) Ending cash (+$1,080k net) | $2,450
+```
+
 <MultipleChoice id="MCQ-BAR-00903">
 
 Grizzly County's transit fund, an enterprise fund, had the following cash flows in Year 2:
@@ -671,6 +829,8 @@ The statement of cash flows reports only cash receipts and payments. A significa
 
 ### Reconciliation of Operating Income to Operating Cash Flows {/* #reconciliation-of-operating-income-to-operating-cash-flows */}
 
+<Picture name="courthouse" />
+
 Even though the body uses the direct method, GASB also requires a reconciliation of **operating income** to net cash from operating activities. In effect you prepare both methods: direct in the statement, indirect in the schedule. Note that the reconciliation starts from operating income, not from the change in net position.
 
 | | Amount |
@@ -685,6 +845,29 @@ Even though the body uses the direct method, GASB also requires a reconciliation
 | **Net cash provided by operating activities** | **\$2,670,000** |
 
 The direct-method lines come from the same changes. Customers paid \$8,540,000 of revenue less the \$220,000 increase in receivables, or \$8,320,000. Employees were paid \$2,800,000 of personnel cost less the \$40,000 increase in accrued salaries, or \$2,760,000. Suppliers were paid the \$2,960,000 of purchased water, utilities, supplies, and repairs, less the \$30,000 drawn from inventory and the \$40,000 increase in payables, or \$2,890,000.
+
+```drawing
+# Bear City Water Utility: indirect reconciliation from operating income ($1.38M) to cash ($2.67M)
+text: Waterfall bridge of Bear City Water Utility Fund's required indirect reconciliation of operating income to net cash provided by operating activities (in thousands of dollars). Starting from $1,380k operating income (never from the $1,390k change in net position), adding back $1,400k of noncash depreciation, subtracting the $220k increase in accounts receivable, and adding the $30k decrease in inventories, $40k increase in accounts payable, and $40k increase in accrued salaries arrives at $2,670k net cash provided by operating activities, matching the direct-method body of the statement.
+bridge h=440 $
+- (start) Oper. // income | 1,380
+- green Depr. // add-back | +1,400
+- dark AR // increase | -220
+- green Inv. // decrease | +30
+- green AP // increase | +40
+- green Salaries // accrued | +40
+- (total) green Oper. // cash flow | 2,670
+small Amounts in thousands ($k); GASB reconciles from Operating Income (not change in net position) and matches the direct-method total
+[phone]
+table Operating Income to Cash ($k) | Amount
+- Operating income (not net change) | $1,380
+- Add: Depreciation (noncash) | +1,400
+- Less: Increase in accounts receivable | (220)
+- Add: Decrease in inventories | +30
+- Add: Increase in accounts payable | +40
+- Add: Increase in accrued salaries | +40
+- (double) Net operating cash flow | $2,670
+```
 
 <MultipleChoice id="MCQ-BAR-00905">
 
@@ -746,6 +929,8 @@ The direct method converts each expense to cash. Of the \$700,000 of supplies an
 
 ### Cash and Cash Equivalents {/* #cash-and-cash-equivalents */}
 
+<Picture name="city-bond" />
+
 The statement of cash flows explains the change in **cash and cash equivalents**, so its totals depend on what counts as each. GASB 9 defines **cash equivalents** as short-term, highly liquid investments that are readily convertible to known amounts of cash and so near their maturity that they present an insignificant risk of changes in value because of changes in interest rates. Generally, only investments with an **original maturity of three months or less** qualify. The three months are measured from the date the fund acquired the investment: a three-year Treasury note bought three months before it matures is a cash equivalent, but a one-year certificate of deposit bought eleven months ago is not, even though it now matures within a month.
 
 The statement includes cash and cash equivalents **whether or not their use is restricted**. A debt service reserve, cash held by a bond trustee, and customer deposits kept in a separate account all belong in the totals, so the beginning and ending amounts can be traced to the statement of net position, where restricted cash may sit on its own line. Buying and selling investments that are not cash equivalents are investing activities, and moving cash between restricted and unrestricted accounts is not a cash flow at all.
@@ -780,6 +965,8 @@ Cash equivalents are generally investments with an original maturity of three mo
 </MultipleChoice>
 
 ### Program Loans {/* #program-loans */}
+
+<Picture name="new-library" />
 
 In most proprietary funds, making and collecting loans is an investing activity, like buying a bond. GASB 9 makes an exception for **program loans**: loans that carry out the fund's purpose, such as low-interest home loans made by a housing loan fund or student loans made by a student loan fund. For a fund like that, lending is the business, so the cash it lends, the principal it collects, and the interest it receives on those loans are **operating** cash flows. Interest the same fund earns by investing idle cash in Treasury securities is still an investing inflow.
 

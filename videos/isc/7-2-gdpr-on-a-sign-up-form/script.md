@@ -17,7 +17,7 @@ doc Create your account ;; Cub Entertainment
 - @f3 Phone, for signing in | Required
 - @f4 I agree to everything | Ticked
 [right]
-image @img elena-signs-up 4:3 ;; A woman on a sofa in a Madrid apartment frowns at the tablet in her hands, with a movie paused on the television behind it
+image @img globe 1:1 w=430
 ```
 
 Cub Entertainment streams movies. Everybody who works there is in the United States, and so are its servers. This is what you fill in to sign up. [f1] Your email address. [f2] Your passport number, for some reason. [f3] Your phone number. [f4] And a box that's been ticked for you. [img] Elena filled it in last month, in Madrid. Now an advertiser keeps calling her phone, and she's asked Cub what it's doing with her data. Cub says that it's a U.S. company, so European law doesn't apply. Is that right? [title] In this video, we'll find out who the GDPR reaches, and then we'll mark up that form, one line at a time.
@@ -44,6 +44,7 @@ doc Cub's web page
 [right]
 note @n1 It opens in Madrid ;; That proves nothing
 note @n2 It's built to sell there ;; That puts Cub under the GDPR
+image two-key-encryption 1:1 w=280
 ```
 
 Be careful with one thing. [w1] Cub's website opens in Madrid. [n1] But so does nearly every website in the world, and that doesn't mean that they all have to follow the GDPR. You're looking for signs that the company means to do business there. [w2] The price is in euros. [w3] You can sign up in Spanish. A store might deliver to addresses in the EU. [n2] Put those together, and Cub isn't just visible in Spain. It's selling there.
@@ -62,6 +63,7 @@ doc Create your account ;; Cub Entertainment
 note @q1! Data minimization ;; Ask for only what you need
 note @q2! Purpose limitation ;; No new use that doesn't fit the first
 note @q3! Lawfulness, fairness, and transparency ;; Let her choose, and tell her the truth
+image staff-class 1:1 w=280
 ```
 
 So now the form. The GDPR has six principles, and Cub manages to break all of them. Three are on this page. See if you can find them. [pause 3] [p1] Start with the passport number. Cub streams movies. It doesn't need your passport for that. [q1] That's data minimization. It doesn't mean that you collect nothing. It means that you collect what the purpose needs, and stop. [p2] The phone number sounds reasonable. It's for signing in. But then Cub gave it to an advertiser. [q2] That's purpose limitation. You can't collect something for one reason, and then use it for another one that doesn't fit with it. [p3] And then the box. [q3] Everything you do with somebody's data has to be lawful, fair, and out in the open. Consent is one way to make it lawful, but it has to be freely given, specific, informed, and unambiguous. If the box was ticked for her, and it says everything, what exactly did she agree to? Consent isn't the only way, though. There are six lawful bases. Cub uses her email address to give her the service that she's paying for, and that's a contract. It doesn't need a box.
@@ -79,6 +81,7 @@ doc At the bottom of the page
 note @q4! Accuracy ;; Keep it right, and fix it quickly
 note @q5! Storage limitation ;; Keep it no longer than you need
 note @q6! Integrity and confidentiality ;; Keep it safe
+image zero-trust-keycard 1:1 w=280
 ```
 
 Most people never read the bottom of the page. The other three are down there. Take a look. [pause 3] [p4] Her details can't be changed. So if she moves, or somebody typed it wrong, it stays wrong. [q4] That breaks accuracy. Cub has to keep the data right, and correct it without delay. [p5] It keeps her account forever. [q5] That's storage limitation. When you don't need it anymore, you can't keep it in a form that says whose it is. Encrypting it doesn't help, because the problem isn't who can read it. The problem is that it's still there. [p6] And the staff can see her password. [q6] That's integrity and confidentiality, which means security. Notice that only one of the six is about security. You can lock data up perfectly, and still break the other five.
@@ -120,11 +123,11 @@ Cub's analysts have a good question. They want to know what people watch, and th
 
 ```screen
 # Cub decides, so Cub answers for it
-buckets
-- @c1 Cub Entertainment ;; The controller
+buckets h=180
+- @c1 ![law-books] Cub Entertainment ;; The controller
   - @c2 Decides why, and how
   - @c3 Has to show that it follows the six
-- @r1 Ursa Cloud ;; The processor
+- @r1 ![cloud-shared-layers] Ursa Cloud ;; The processor
   - @r2 Does what Cub tells it
   - @r3 Asks Cub before it hires another one
 ```
@@ -135,6 +138,7 @@ So who's responsible for all of this? [c1] Cub is the controller. [c2] It decide
 
 ```screen
 # Read the form, and ask six things
+[left 68]
 recap
 - @r1 Is it allowed, and does she know? | Lawfulness, fairness, and transparency
 - @r2 Is it used for what you said? | Purpose limitation
@@ -142,6 +146,8 @@ recap
 - @r4 Is it right? | Accuracy
 - @r5 Do you still need it? | Storage limitation
 - @r6 Is it safe? | Integrity and confidentiality
+[right]
+image law-scale 1:1 w=340
 ```
 
 Here they are in order. [r1] Did she agree, or is there some other lawful basis, and does she know what's going on? [r2] Is it used for what you said? [r3] Did you need it in the first place? [r4] Is it right? [r5] Do you still need it? [r6] And is it safe?

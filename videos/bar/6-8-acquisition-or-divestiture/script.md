@@ -12,7 +12,7 @@ links: Economic and Market Influences on Business: the chapter, its practice que
 ```screen
 # Can this be a good deal for Polar?
 [left 46]
-image handshake 4:3 ;; Two store owners on a sidewalk between their two shops, shaking hands, and one of them already looking past the other at the shop behind
+image handshake 1:1 w=440
 [right]
 table Sun Bear Sporting |
 - @a Its owners want | $11,500,000
@@ -59,11 +59,14 @@ So what's Sun Bear worth? One way is to look at what similar companies sell for.
 
 ```screen
 # The cash flows should tell the same story
+[left 70]
 table Sun Bear's cash, at 10% | In the future | Today
 - @d1 Years 1 to 3 | $1,200,000 a year | $2,984,222
 - @d2 Worth at the end of Year 3 | $12,000,000 | 9,015,778
 - (total) @d3 Whole business |  | $12,000,000
 note @d4 Terminal value is most of it ;; So ask where that number came from
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 A multiple is quick, but it's only as good as the companies that you picked. So check it with the cash. [d1] Polar thinks that Sun Bear will bring in $1,200,000 of free cash flow a year for three years. At 10%, that's worth a little under $3,000,000 today. [d2] And at the end of Year 3, it'd still have a business worth about $12,000,000. That's the terminal value, and you've got to discount it, too. [d3] Add them up, and it's $12,000,000. The two methods won't always agree this well. When they don't, find out why. [d4] And look at how much of it comes from that one number at the end. If somebody's too hopeful about Year 3, the whole answer's too high.
@@ -72,20 +75,26 @@ A multiple is quick, but it's only as good as the companies that you picked. So 
 
 ```screen
 # The premium has to be earned back
+[left 66]
 stack max=12000000 Worth to Polar
 - @s1 gray 10000000 $10,000,000 ;; By itself
 - @s2 green 2000000 $2,000,000 ;; Synergies
 stack max=12000000 The price
 - @s3 gray 10000000 $10,000,000
 - @s4 dark 1500000 $1,500,000 ;; Premium
+[right]
+image erm-climate-umbrella 1:1 w=380
 --- @g1
 # Half the synergies turns a gain into a loss
+[left 70]
 table  | As planned | Half of the plan
 - @g1 Worth by itself | $10,000,000 | $10,000,000
 - @g1+0.3 Synergies | 2,000,000 | @g2 1,000,000
 - @g1+0.6 Price | (11,500,000) | (11,500,000)
 - (total) @g1a Polar's gain | $500,000 | @g2+0.8 ($500,000)
 note @g3 Synergies are often too high ;; Compare a careful guess with the premium
+[right]
+image budget-blueprint-desk 1:1 w=360
 ```
 
 Now back to the $1,500,000. [s1] Sun Bear's worth $10,000,000 by itself. But Polar isn't going to run it by itself. It can close one of the two warehouses, and buy skis for both stores at a better price. [s2] Those savings are worth $2,000,000 today. They're called synergies. So to Polar, this company's worth $12,000,000. [s3] The price is 10, [s4] plus a premium of 1.5. [g1] It pays 11.5 for something that's worth 12, and [g1a] it's $500,000 ahead. That's how you can pay too much and still win. But here's the danger. Synergies are a guess, and people who want to do a deal guess high. [g2] If they turn out to be half of that, Polar just lost $500,000. [g3] So never ask, are there synergies? There always are, on paper. Ask if a careful guess is bigger than the premium.
@@ -102,14 +111,18 @@ table The rental division |
 - @f4 Offer from Kodiak Partners | $5,500,000
 [right]
 countdown Sell it, or keep it?
+image dashboard-inspector 1:1 w=290
 --- @done
 # Compare the offer with what it is worth to keep
+[left 66]
 stack max=6000000 Keep it: 6 × $800,000
 - @w1 gray 4800000 $4,800,000
 stack max=6000000 Sell it
 - @w2 gray 4800000 $4,800,000
 - @w2+0.4 green 700000 $700,000 ;; Better off
 note @w3 The $6,000,000 on the books ;; An old cost. It does not change what the division is worth.
+[right]
+image factory 1:1 w=380
 ```
 
 Your turn, and this time, Polar's the seller. It has a division that rents skis. [f1] Its EBITDA is $800,000, [f2] and businesses like it sell for about 6 times that. [f3] On Polar's books, it's $6,000,000. [f4] Kodiak Partners offers $5,500,000. Say that there's no debt, and forget about taxes. Should Polar sell it, or keep it? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] If Polar keeps it, it has something that's worth $4,800,000. [w2] If it sells, it has $5,500,000. So sell. It's $700,000 better off. [w3] Did the $6,000,000 bother you? Polar would have to show a loss of $500,000 on the sale. But that's an old cost, and the money's already spent. A loss on the books doesn't mean that it's a bad deal.
@@ -118,12 +131,15 @@ Your turn, and this time, Polar's the seller. It has a division that rents skis.
 
 ```screen
 # One spends cash, and the other one brings it in
+[left 70]
 table  | Buy Sun Bear | Sell the rentals
 - @c1 Cash today | <Pay $11,500,000 | <Get $5,500,000
 - @c2 Better off by | <$500,000 | <$700,000
 - @c3 It depends on | <Synergies | <The offer
 - @c4 The risk | <Paying too much | <Losing revenue
 note @c5 Other reasons to sell ;; It does not fit, it is struggling, or a regulator requires it
+[right]
+image cash 1:1 w=360
 ```
 
 So which one should Polar do? [c1] One takes a lot of cash, and the other one brings some in. [c2] The numbers are close. [c3] But the first one depends on savings that haven't happened yet, and the second one's just an offer that Polar can take. [c4] And they go wrong in different ways. When you buy, you can pay too much, or the two companies never really fit together. When you sell, you give up the revenue, and good people may leave. [c5] Price isn't the only reason to sell, either. Maybe the division doesn't fit the plan anymore, maybe it's not doing well, or maybe a regulator says that it has to go. And Polar could do both, and use the cash from the rentals to help pay for Sun Bear.

@@ -11,7 +11,7 @@ links: Financial Statements of Employee Benefit Plans: the chapter, its practice
 ```screen
 # Two loans, and only one of them matters
 [left 42]
-image car-loan 4:3 ;; A person at a kitchen table with a set of car keys, a calculator, and a one-page loan form from work
+image retired 1:1 w=440
 [right]
 table Koala Inc. 401(k) Plan
 - @a A new loan | $20,000
@@ -24,12 +24,15 @@ table Koala Inc. 401(k) Plan
 
 ```screen
 # On January 1, the plan has $5,000,000
+[left 66]
 stack max=5000000 Net assets available for benefits
 - @i gray 4800000 $4,800,000 ;; Investments
 - @n green 200000 $200,000 ;; Loans
 list plain
 - @q1 Additions ;; Money that is new to the plan
 - @q2 Deductions ;; Money that is gone for good
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 The last video had the big picture. A 401(k) presents its net assets, and what changed them. Now we'll do the second one, line by line. Koala's plan starts Year 2 with $5,000,000. [i] $4,800,000 of it is invested. [n] And $200,000 is out on loan to the people in the plan. Those are called notes receivable from participants. For everything that happens this year, ask one question. Did the plan, as a whole, get bigger or smaller? [q1] If it got bigger, it's an addition. [q2] If it got smaller, it's a deduction. And if money only moved around inside, it's neither.
@@ -56,6 +59,7 @@ table Year 2 additions | Amount
 
 ```screen
 # Forfeited money never leaves the plan
+[left 68]
 stack max=30000 One account: $30,000
 - @a gray 20000 $20,000 ;; Vested, and paid out
 - @b green 10000 $10,000 ;; Not vested, and stays
@@ -63,6 +67,8 @@ table Koala's share for the year | Amount
 - @f1 What the plan's formula says | $310,000
 - @f2 Paid with forfeited money | (10,000)
 - (total) @f3 What Koala puts in | $300,000
+[right]
+image cash 1:1 w=380
 ```
 
 Why $300,000? The plan's formula said $310,000. Here's what happened to the rest. Somebody left Koala with $30,000 in their account. [a] $20,000 of that was vested, so it was theirs, and the plan paid it out. [b] The other $10,000 had come from Koala, and it wasn't vested yet. So they gave it up. But look at where it went. Nowhere. It's still in the plan. So giving it up isn't an addition, and it isn't a deduction. [f1] Koala's plan uses that money to cover part of Koala's share, [f2] [f3] so Koala puts in $10,000 less. And you report only what Koala puts in. If you reported $310,000, you'd be counting that $10,000 twice.
@@ -71,12 +77,15 @@ Why $300,000? The plan's formula said $310,000. Here's what happened to the rest
 
 ```screen
 # Sold or not, the gain is one line
+[left 68]
 stack max=400000 Net appreciation: $400,000
 - @s gray 90000 $90,000 ;; Sold
 - @h gray 310000 $310,000 ;; Still held
 table Year 2 additions | Amount
 - @d Interest and dividends | $120,000
 - (hl@g+0.6) @g Net appreciation in fair value | $400,000
+[right]
+image city-bond 1:1 w=380
 ```
 
 Next, the investments. [d] They paid $120,000 of interest and dividends. They also went up. [s] Some were sold, for a gain of $90,000. [h] The ones that the plan still has went up by $310,000. On a company's income statement, you might've had to split those up. Here, you don't. [g] They go together, on one line, called net appreciation in fair value. The people in this plan want to know how their money did, and it did the same whether somebody sold or not.
@@ -93,6 +102,7 @@ table Loans in Year 2 | Amount
 - @q4 A loan in default | 10,000
 [right]
 countdown
+image loan 1:1 w=290
 --- @done
 # Only the interest and the default do
 svg h=520
@@ -111,12 +121,15 @@ Now the loans, and this part's yours. During the year, [q1] people borrowed $100
 
 ```screen
 # The default goes in with the benefits
+[left 68]
 table Year 2 deductions | Amount
 - @b1 Paid to people who left or retired | $480,000
 - (hl@b2+0.6) @b2 The loan in default | 10,000
 - (total) @b3 Benefits paid | $490,000
 - @e Administrative expenses | 30,000
 - (total) @t All deductions | $520,000
+[right]
+image bond 1:1 w=380
 ```
 
 That gives us the other half. [b1] The plan paid $480,000 to people who left or retired. [b2] Add the $10,000 loan, [b3] and benefits paid are $490,000. [e] It cost $30,000 to run the plan. The recordkeeper, the trustee, and the audit all have to be paid. [t] So $520,000 is gone for good.
@@ -150,12 +163,15 @@ Let's put it all together. [w1] What the investments earned goes first. [w2] The
 
 ```screen
 # The two statements have to agree
+[left 68]
 stack max=5955000 December 31, Year 2: $5,955,000
 - @i gray 5700000 $5,700,000 ;; Investments
 - @n green 255000 $255,000 ;; Receivables
 table The receivables | Amount
 - @l Loans: 200,000 + 100,000 - 60,000 - 10,000 | $230,000
 - @k Owed by Koala | 25,000
+[right]
+image pension-nest-egg 1:1 w=380
 ```
 
 Then check it against the other statement, the one with the net assets. [n] There are two receivables. [l] The loans started at $200,000. Add the new ones, and take off what was repaid, and the default. That's $230,000. If people still owed any interest, it'd go in here, too. [k] And there's the $25,000 that Koala hasn't sent yet. [i] The investments are $5,700,000. Together, that's $5,955,000. It ties.

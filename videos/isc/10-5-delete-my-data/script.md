@@ -11,7 +11,7 @@ question: MCQ-ISC-01096
 ```screen
 # It's safe, so why is it her business?
 [left 52]
-image @img stack-of-catalogs 4:3 ;; A small kitchen with one old red kettle on the stove, and beside it a tall, leaning stack of kitchen catalogs that all have the same name on the cover
+image @img three-folders 1:1 w=430
 [right]
 note @h1 What she did ;; Bought one kettle, 4 years ago
 note @h2 What she wrote ;; "Delete my data"
@@ -41,12 +41,15 @@ First, there are two words that sound the same, and they aren't. Confidentiality
 
 ```screen
 # Kingfisher wrote down what to do
+[left 68]
 table The procedure | <Because
 - @s1 1. Log it on the day it arrives | <@s1b The clock has started
 - @s2 2. Make sure it's really her | <@s2b You could tell a stranger about her
 - @s3 3. Delete it from every system | <@s3b There's always more than one
 - @s4 4. Tell everybody you gave it to | <@s4b They have a copy, too
 - @s5 5. Answer within one month | <@s5b The law says so
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 Kingfisher has customers in Europe, so the GDPR applies, and it's got a procedure for this. [s1] First, log the request on the day it arrives, [s1b] because that's when the clock starts. [s2] Second, if there's any real doubt, make sure that it's her. [s2b] If a stranger writes in and says he's Maren, and you send him her file, then you've just had a breach. [s3] Third, delete it, from every system that has it. [s3b] There's always more than one. [s4] Fourth, tell everybody that you gave it to, [s4b] because they've got a copy. The law only lets you skip that if it's impossible, or far too much work. [s5] And fifth, answer her, without undue delay, and within one month. [s5b] That's in the law. What if it's a hard one? You can take two more months. But you have to tell her that, and why, before the first month is up.
@@ -107,6 +110,7 @@ list
 - @c4 (v@c4+0.4) The catalog printer is told
 - @c5 (v@c5+0.4) The answer goes out
 - @c6 It was due by April 3
+image keys 1:1 w=250
 ```
 
 Now you're the auditor. You pick one request, and you follow it from start to finish. That's a walkthrough. And you've picked Maren's. [c1] Her email came in on March 3, and it was logged on March 3. So the clock's right. [c2] On the 4th, she signed in to her account, so they know that it's her. [c3] On the 10th, she was deleted from the customer database, and from the system that sends the emails. That's two. Ask how they know that there isn't a third. [c4] On the 17th, they told the company that prints and mails the catalogs. That's the one that people forget. If they'd forgotten it, she'd have been deleted, and she'd still get a catalog in April. [c5] On the 24th, they wrote back to her, and said that it was done. [c6] They had until April 3. So this one's fine.
@@ -124,6 +128,7 @@ doc Request from Jonas ;; Kingfisher's file
 - @j5 Answered | April 8
 [right]
 countdown What went wrong?
+image siem-log-radar 1:1 w=280
 --- @done
 # Four of the five steps went wrong
 table The procedure | <What they did | <The problem
@@ -171,10 +176,10 @@ So what do you write down? [f1] The procedure had the right steps in it, [f1m] a
 
 ```screen
 # She can't delete her side of a lawsuit
-buckets
-- @n1 Goes now ;; Nothing to do with the case
+buckets h=180
+- @n1 ![two-key-encryption] Goes now ;; Nothing to do with the case
   - @n1b Her name on the catalog list
-- @n2 Stays for now ;; The case needs it
+- @n2 ![privacy-shredder-vault] Stays for now ;; The case needs it
   - @n2b The unpaid bill
   - @n2b+0.8 The letters about it
 ```
@@ -185,12 +190,15 @@ Does Maren get everything deleted, whatever it is? No. Say that she never paid f
 
 ```screen
 # Follow one request to the end
+[left 66]
 recap
 - @r1 Confidentiality | Who can see it
 - @r2 Privacy | What you may do with it
 - @r3 The clock | One month, from the day it arrives
 - @r4 The copies | Tell everybody you gave it to
 - @r5 A legal claim | Keep what it needs, and nothing more
+[right]
+image filing-cabinet 1:1 w=360
 ```
 
 So here's what to look for. [r1] Confidentiality is about who can see it, [r2] and privacy is about what you may do with it. [r3] The clock is one month, and it starts on the day that the request arrives. [r4] Don't forget the copies that you gave to somebody else. [r5] And if there's a legal claim, keep what it needs, and nothing more.
@@ -206,6 +214,7 @@ Here's one from the practice set. A former client asks Bear to delete everything
 [left 36]
 note @w1 The engagement's files ;; The lawsuit needs them
 note @w2 The mailing list ;; The lawsuit doesn't
+image policy-office 1:1 w=260
 [right]
 answers
 - @x1 Erase all of her data, since the right to erasure overrides the hold ;; It doesn't reach what a claim needs

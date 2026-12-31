@@ -11,7 +11,7 @@ question: MCQ-BAR-00128
 ```screen
 # The plant is $3,600 under budget
 [left 50]
-image bonus 4:3 ;; A plant manager in a small lantern factory holds out a one-page report with a proud smile, half-empty shelves of camping lanterns behind them
+image report 1:1 w=440
 [right]
 table Lanterns, June | Variable costs
 - @b Budget | $30,000
@@ -25,12 +25,15 @@ Kodiak Inc. makes camping lanterns. [b] In June, the plant had $30,000 in the bu
 
 ```screen
 # The budget was for 1,000 lanterns
+[left 70]
 table Kodiak, June | Budget | Actual
 - (hl@why) @u Lanterns made and sold | 1,000 | @u2 800
 - @p Price | $50 | @p2 $51
 - @v Variable cost of each one | $30 | @v2 $33
 - @f Fixed costs for the month | $12,000 | @f2 $12,500
 note @st A static budget stays at the planned volume ;; Whatever really happens
+[right]
+image budget-blueprint-desk 1:1 w=360
 ```
 
 In FAR, you compared actual results with the budget, and you marked each line favorable or unfavorable. Now we'll ask a question first. Was it a fair budget to compare with? Here's the plan for June. [u] Make and sell 1,000 lanterns, [p] at $50 each. [v] Each one should cost $30 for things like materials and labor. [f] And the fixed costs, like rent, are $12,000 for the month. So what happened? [u2] Kodiak sold 800. [p2] It got $51 for each one, [v2] each one cost $33, [f2] and fixed costs were $12,500. [why] Now look at the first line. The $30,000 in the manager's report was for 1,000 lanterns. The plant made 800. Of course it spent less. [st] A budget that stays at the planned volume is called a static budget. And next to one of those, you can look careful just by making less.
@@ -125,8 +128,10 @@ table tight Kodiak, July |
 text @f The report says $3,400 over budget
 [right]
 countdown How much is the plant's?
+image dashboard-inspector 1:1 w=290
 --- @go
 # Only $400 is the plant's
+[left 68]
 table tight What 1,100 lanterns should cost | Cost
 - @g1 1,100 × $30 | $33,000
 - @g2 Fixed costs | 12,000
@@ -134,6 +139,8 @@ table tight What 1,100 lanterns should cost | Cost
 stack @s max=3400 Over the static budget: $3,400
 - @s1 gray 3000 $3,000 ;; 100 more lanterns
 - @s2 green 400 $400 ;; Overspent
+[right]
+image trend 1:1 w=380
 ```
 
 Now you try one. In July, it goes the other way. [a] Kodiak plans 1,000 lanterns again, [b] and it makes 1,100. [c] The budget is still $30 a lantern, [d] plus $12,000 of fixed costs. [e] The plant spends $45,400 in total. [f] And the report says it's $3,400 over budget. How much of that is really the plant's? [stop] Stop the video here, and work it out. [pause 8] [go] Start with the flexible budget. [g1] 1,100 lanterns at $30 is $33,000. [g2] Fixed costs stay at $12,000. [g3] So July should've cost $45,000. The plant spent $45,400. [s] So out of the $3,400, [s1] $3,000 is just the cost of 100 more lanterns, [s2] and only $400 is overspending. June looked good, and it wasn't. July looks bad, and it's nearly perfect.

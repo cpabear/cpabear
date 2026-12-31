@@ -62,6 +62,7 @@ list numbers
 - @no Decide all ten before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image signs-report 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below. [time] Give it about 18 minutes, [no] and decide all ten before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -94,11 +95,14 @@ Now for those three sentences. Ferrisgate makes software that plans deliveries f
 ```screen
 strip done 1 @g3 Only Ferrisgate
 # Carved out doesn't mean left out
+[left 68]
 table The choices about Cirrane | <What's wrong with it
 - @g1 "... included tests of those controls" | <Nobody tested them
 - @g2 "... does not identify Cirrane" | <It has to, ==@nm even with a carve-out==
 - @g4 "We tested ...", without an assertion | <Nobody tested them
 - (hl@g3h) @g3 "... did not extend to Cirrane's controls" | <Nothing
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 For Cirrane, there are four versions, and it's worth looking at the ones that you shouldn't pick. [g1] The draft says that you tested its controls. You didn't. [g2] The next one says that because Cirrane's carved out, the description doesn't even name it. That's the trap. Carved out doesn't mean left out. [nm] The description still has to name Cirrane, and list the kinds of controls that Ferrisgate counts on it to have. [g4] The next one says that you tested them, but Cirrane didn't sign an assertion. You still didn't test them. [g3] So it's this one. [g3h] The examination didn't extend to Cirrane's controls. That's part one.
@@ -108,10 +112,13 @@ For Cirrane, there are four versions, and it's worth looking at the ones that yo
 ```screen
 strip 2
 # Somebody has to look every morning
+[left 64]
 list numbers
 - @e1 Every night, the backups are copied to a second region
 - @e2 Every morning, an engineer reads the report and signs it
 - @e3 Anything that failed runs again the same day
+[right]
+image soc-trust-boundary 1:1 w=390
 --- @e4
 strip 2
 # Nobody looked for 23 mornings
@@ -127,11 +134,14 @@ Part two is the exception. [e1] Every night, Ferrisgate copies its backups to a 
 ```screen
 strip 2
 # Four reasons to pick from, and the exhibits rule out three
+[left 68]
 table The reason | <What the exhibits say | <So
 - @h1 The design was bad | <The control is suitably designed | <No
 - @h2 The description is wrong | <It follows the criteria | <No
 - @h3 You couldn't get evidence | <You looked at all 23 days | <No
 - (hl@h4h) @h4 It didn't operate | <Not from September 8 to 30 | <@h4h Yes
+[right]
+image data-center 1:1 w=340
 ```
 
 So what does the paragraph before the opinion say? It's four versions again, and they're the gates from 12.7. [h1] The draft says that the design was bad. Was it? If that engineer had been there every morning, it would've worked, and the exhibit says that it's suitably designed. [h2] Is the description wrong? The memo says that it isn't. [h3] Were you unable to get the evidence? You looked at all 23 days. You know exactly what happened. [h4] So the control didn't operate effectively throughout the period. [h4h] That's the one to pick.
@@ -192,6 +202,7 @@ There are two passages left. The first is who may use the report. [u1] The draft
 
 ```screen
 # Three stay, six change, and one goes
+[left 68]
 stack max=10 Ten passages
 - @t1 gray 3 Keep 3
 - @t2 green 6 Change 6
@@ -200,6 +211,8 @@ table tight Keep | <Change | <Delete
 - @t1 The period | <@t2 Cirrane, the customers, Section V | <@t3 "Resolved"
 - @t1 The standards | <@t2 The reason, the opinion |
 - @t1 Who may use it | <@t2 The date |
+[right]
+image cicd-release-gate 1:1 w=340
 ```
 
 So that's all ten. [t1] Three were right, and you left them alone. [t2] Six needed another version. [t3] And one had to go. If you changed all ten, look again at those first three. On the exam, leaving a good sentence alone counts just as much as fixing a bad one.
@@ -208,11 +221,14 @@ So that's all ten. [t1] Three were right, and you left them alone. [t2] Six need
 
 ```screen
 # Before you sign anybody's draft
+[left 66]
 recap
 - @r1 For each claim | Who did that work, and where is it?
 - @r2 For each problem | Description, design, or operation?
 - @r3 For management's answers | Section V, and nowhere else
 - @r4 For the date | When did the last evidence come in?
+[right]
+image tracker 1:1 w=360
 ```
 
 Here's what to keep, for this kind of simulation, and for your first job. [r1] Whenever a report claims that you did something, find the work. [r2] When something went wrong, ask if it's the description, the design, or the operation, because each one has its own words. [r3] Keep management's answers to your findings in a section of their own. [r4] And for the date, look for the last piece of evidence.

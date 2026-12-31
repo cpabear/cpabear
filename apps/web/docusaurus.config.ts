@@ -163,6 +163,8 @@ const config: Config = {
     "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
     // Body text (see --cpab-font-body in src/css/custom.css)
     "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
+    // Monospace text: code, SQL queries, and logs (see --ifm-font-family-monospace in src/css/custom.css)
+    "https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400..600;1,400..600&display=swap",
     // The wordmark and the exam sections' codes (.cpab-wordmark and .cpab-code
     // in src/css/custom.css).
     // TODO: load only their letters, 8 KB (TODO.md has the link). For now, this

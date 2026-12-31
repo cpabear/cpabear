@@ -18,7 +18,7 @@ doc Email from Bear Co.
 - @e2 Servers | At Kingfisher
 - @e3 Can your firm start in January?
 [right]
-image @img locked-door 4:3 ;; A photo clipped to a folder: a heavy steel door with a keypad, and two people in hard hats next to it
+image @img zero-trust-keycard 1:1 w=430
 ```
 
 You're a partner at a CPA firm, and Bear has sent you an email. It wants a {SOC 1|sock one} report. [e1] It pays people for 640 employers, [e2] its servers are at Kingfisher's data center, [e3] and could you start in January? It's a good job, and you're about to say yes. Then you open the old files, [img] and you find a photo of a door. It's Kingfisher's door. Last year, your own firm designed the locks on it. [title] In this video, we'll find out if your firm can still take this job, and what it has to think about before the work starts.
@@ -64,12 +64,15 @@ So here's what the photo does. [ds] Your firm designed those locks. [in] If King
 
 ```screen
 # And if the old job was for Bear itself?
+[left 68]
 table What your firm did | <The threat
 - @t1 Set up Bear's user logins | @t1n Self-review
 - @t2 Approves Bear's program changes | @t2n Management participation
 - @t3 Recommends Bear in its ads | @t3n Advocacy
 - @t4 The partner and Bear's owner are old friends | @t4n Familiarity
 note @mg Deciding on Bear's controls, designing them, or running them ;; @mg2 That's management's job. No safeguard fixes it
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 Now, that line to Bear is always there. So what could cut it? Think about what your firm might have done for Bear. [t1] It set up Bear's user logins. You'd be checking your own work, [t1n] and that's a self-review threat. [t2] It approves Bear's program changes. Then you're doing part of Bear's job. [t2n] That's management participation. [t3] It recommends Bear in its ads. You're on Bear's side now, [t3n] and that's advocacy. [t4] Or the partner and Bear's owner are old friends, and it's hard to doubt a friend. [t4n] That's familiarity. [mg] The hardest line runs round management's job. If your firm decides on Bear's controls, or designs them, or runs them, [mg2] it isn't independent, and there's no safeguard that fixes it.
@@ -86,6 +89,7 @@ doc Second email from Bear
 note @s1b Only paper paychecks? ;; @s1c Hardly anybody gets one, so the report would help nobody
 note @s2b Don't ask the database team? ;; @s2c You need the people who have the evidence
 note @s3 So what do you answer? ;; @s4 No, unless Bear changes both
+image cicd-release-gate 1:1 w=210
 ```
 
 Say that you're independent. You still aren't done. The next day, there's a second email. [s1] Bear would like you to cover only the paper paychecks. [s1b] Most of these employers pay by direct deposit. [s1c] So a report on paper checks would tell their auditors almost nothing, and you don't take a job that's so narrow that it's no use to anybody. [s2] And its database team is busy, so please don't ask them for anything. [s2b] But they're the ones with the evidence. [s2c] Management has to give you all the information, and let you talk to the people that you need. [s3] So you explain what's missing, [s4] and you say no, unless Bear fixes both.
@@ -169,12 +173,16 @@ list numbers
 - @v3 Its management won't sign an assertion
 [right]
 countdown Which one still lets you say yes?
+image two-key-encryption 1:1 w=280
 --- @ans
 # Only the first one is all right
+[left 68]
 table What you find | <Can you take it? | <Why
 - @a1 You audit a customer | ==@a1+0.6 Yes== | Not in the report
 - @a2 You run its backups | No | You run one of its controls
 - @a3 No assertion | No | Management has to sign one
+[right]
+image tracker 1:1 w=340
 ```
 
 Try three more, with a new client. [v1] You audit the financial statements of one of its customers. [v2] Your staff run its backups every night. [v3] Or its management won't sign an assertion. Which one still lets you say yes? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] Auditing a customer is fine. You don't have to be independent of the customers. [a2] Running the backups isn't. That's one of its controls, and your own staff do it. [a3] And without an assertion, there's no engagement, even if everything else is perfect.
@@ -190,6 +198,7 @@ Here's Polar again, with four things that you might find in the firm's files. Al
 [left 30]
 note @w1 Ask what your firm is ;; Its designer, its staff, its salesperson, or its friend
 note @w2 The customers, and the fee? ;; You don't need them
+image keys 1:1 w=260
 [right]
 answers
 - @x1 Firm staff designed the access review process the team now tests ;; Self-review

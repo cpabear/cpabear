@@ -17,7 +17,7 @@ doc Change request 4417 ;; Grizzly Inc., billing
 - @b If paid within 10 days
 - @c It ran, with no errors
 [right]
-image @img four-beetles 4:3 ;; A pleased developer leans back from a laptop with both hands behind their head, and does not notice four small beetles walking off the keyboard toward an open door
+image @img cicd-release-gate 1:1 w=430
 ```
 
 Grizzly Inc. wants its customers to pay faster. So the billing manager asks for one small change to the billing program. [a] Give people 2% off, [b] if they pay within 10 days. A developer writes it, and runs it. [c] No errors, no warnings. So can it go live? Not yet. [img] There are four mistakes in it. And if you ran that same check a hundred times, it'd tell you the same thing a hundred times. No errors. [title] In this video, we'll send this change through four tests. Each one is there for a different kind of mistake, and you'll see what each one catches.
@@ -36,13 +36,17 @@ svg h=290
 note @no Programmers stay out ;; They cannot change production
 [right]
 note @else Somebody else moves it ;; Once it is tested and approved
+image conveyor 1:1 w=200
 --- @same
 # Staging is the real thing, without real people's data
+[left 68]
 table A test invoice | <In production | <In staging
 - @ver Software | <Version 9.2 | <Version 9.2
 - @m3 Amount | <$1,000 | <$1,000
 - @m1 Customer | <Cub Entertainment | <==@m1+0.8 Customer 0417==
 - @m2 Bank account | <4471 9920 8306 | <==@m2+0.8 0000 0000 0000==
+[right]
+image checklist 1:1 w=260
 ```
 
 AUD followed one change from the request to the day it went live, and said that it gets tested in a copy of the system. Here, we'll open up that one step. A careful company keeps three copies. [dev] In development, programmers write the change. [stg] In staging, other people try to break it. [prd] And production is the real thing, with real customers in it. [no] Programmers shouldn't be able to touch that one. [else] Somebody else moves the change over, once it's been tested and approved. [same] Now, staging should be as close to production as you can get it, [ver] down to the same version of the same software. If it isn't, passing there doesn't tell you much. [m3] You want realistic amounts, too. But some things you don't copy as they are. [m1] The names [m2] and the bank accounts get masked, because a lot of people can get into staging, and none of them needs to see those.
@@ -82,6 +86,7 @@ svg h=250
 note @alone Each one alone ;; Passes its own test
 [right]
 note @tog The two together ;; @off Off by $1,980
+image pipeline 1:1 w=280
 ```
 
 In staging, the quality assurance team takes over. People call them {QA|Q A}. They join the pieces up. [send] Billing works out a discount of $20, and sends it to the general ledger. [cents] But Billing counts in cents, so what it sends is 2,000. [read] The ledger counts in dollars. It reads 2,000, and records a discount of $2,000. So which one's broken? [pause 1.5] [alone] Neither. Test either of them alone, and it passes. [tog] The mistake is in the gap between them, [off] so you only see it when one hands something to the other. That's an integration test.
@@ -99,6 +104,7 @@ timeline 0..12 pad=190
 note @spec The specification ;; Customer statements ready by 6 a.m.
 [right]
 note @one With one invoice ;; @many Nobody would ever notice
+image cicd-release-gate 1:1 w=280
 ```
 
 Then {QA|Q A} tests the whole system at once. They compare it with the specification, which is the written list of everything that the system has to do. [spec] One line on Grizzly's list says that the customer statements have to be ready by 6 in the morning. So {QA|Q A} loads a full month of invoices, [t1] and starts the run at 10 at night. [t2] Six o'clock comes, and it's still going. [t3] It finishes at 9:30. [late] The discount is right now, and so is the ledger. But looking up every payment date has made the whole thing slow. [one] And with one invoice, [many] who'd ever know? You need the complete system, doing as much work as it'll really have to do.
@@ -171,6 +177,7 @@ table Test | Before | After
 - @o3 (hl@fail) Credit memos | Pass | @o3b! Fail
 [right]
 note @reg Not a fifth level ;; You can run it at any of the four
+image sql-table-join 1:1 w=280
 ```
 
 So the developer fixes day 10, [fx] [fx2] and now it passes. Are we done? [pause 1] Not yet, because that fix is a change, too. So {QA|Q A} pulls out all the tests that the system passed last quarter, and runs them again. [o1] [o1b] Invoice numbers are fine. [o2] [o2b] Sales tax is fine. [o3] And credit memos? [o3b] [fail] They worked this morning, and now every one of them is 2% too small. That's a regression test. You rerun the old tests, to see if the change broke something that used to work. [reg] It isn't a fifth step after the others. You can do it at any level, whenever something changes.
@@ -188,6 +195,7 @@ doc Change 4532 ;; Test results
 [right]
 note @bad2! Nobody in billing tried it ;; @ask IT graded its own work
 note @date1 Check the dates, too ;; @date2 Criteria first, and then the program
+image three-gates 1:1 w=280
 ```
 
 Now you're the auditor, on another change like this one. Here's its ticket. What's wrong with it? [k1] The developer ran the unit test. [k2] {QA|Q A} did the next one, [k3] and the one after that. [k4] And the IT manager signed the acceptance. [pause 1.5] [bad] It's the last line. [bad2] Every test was done, in the right order, in the right place. But nobody in billing ever tried it. [ask] So the people who asked for the change never got to look. [date1] And check the date on the acceptance criteria. [date2] If somebody wrote them after the program was built, they'll describe whatever got built.
@@ -196,12 +204,15 @@ Now you're the auditor, on another change like this one. Here's its ticket. What
 
 ```screen
 # Match the test to its question
+[left 66]
 recap
 - @r1 Does this piece work? | Unit
 - @r2 Do the pieces agree? | Integration
 - @r3 Does it all meet the specification? | System
 - @r4 Is it what the business asked for? | Acceptance
 - @r5 Does the old stuff still work? | Regression
+[right]
+image product-test 1:1 w=360
 ```
 
 On the exam, you'll usually get a short story, and you have to name the test. So ask what somebody's trying to find out. [r1] If it's one piece, it's a unit test. [r2] If it's one piece handing something to another, that's integration. [r3] The whole system against its specification is a system test. [r4] The users, and what they asked for, that's acceptance. [r5] And if they're running old tests again after a change, it's regression.
@@ -217,6 +228,7 @@ Here's one from the chapter. It's Bear Co. this time, and a new sales tax module
 [left 42]
 note @a1 Tested already ;; The tax module, alone
 note @a2 Being tested now ;; Tax, passed to receivables and the ledger
+image system-setup 1:1 w=260
 [right]
 answers
 - @ok Integration testing

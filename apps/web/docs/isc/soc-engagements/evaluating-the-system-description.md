@@ -5,17 +5,19 @@ description: "Comparing a SOC 2 or SOC 1 system description to its criteria, wit
 
 # Evaluating the System Description
 
-[The System Description](./the-system-description.md) explains what management's description of a service organization's system must contain: the minimum elements AT-C section 320 sets for a SOC 1® description, the nine SOC 2® description criteria in DC section 200, and how the service auditor builds its own understanding of the system and its boundaries. This chapter puts those pieces to work. The service auditor compares the draft description with its criteria, one criterion at a time, and decides whether each difference is a misstatement, whether it is material, and what happens to the report if management will not correct it. The stakes are real: a description that leaves out a vendor, an incident, or a change goes out in a report that customers and their auditors rely on, and it quietly narrows what the opinion covers.
+[The System Description](./the-system-description.md) explains what management's description of a service organization's system must contain: the minimum elements the attestation standards set for a SOC 1® description, the nine SOC 2® description criteria in DC section 200, and how the service auditor builds its own understanding of the system and its boundaries. This chapter puts those pieces to work. The service auditor compares the draft description with its criteria, one criterion at a time, and decides whether each difference is a misstatement, whether it is material, and what happens to the report if management will not correct it. The stakes are real: a description that leaves out a vendor, an incident, or a change goes out in a report that customers and their auditors rely on, and it quietly narrows what the opinion covers.
+
+<Picture name="soc-trust-boundary" />
 
 The ISC blueprint tests this at the **Application** level: "Prepare a comparison of management's system description to suitable criteria in a SOC 1® engagement or to the description criteria in a SOC 2® engagement."
 
-The chapter starts with the comparison itself: the worksheet, the four kinds of description misstatement, and how materiality, intent, scope limitations, and management's corrections shape the opinion on the description. The centerpiece is a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison for **Bear Co.** Each row of a worksheet applies a criterion explained in [The SOC 2® Description Criteria, One by One](./the-system-description.md#the-soc-2-description-criteria-one-by-one) or [The SOC 1® Criteria in AT-C Section 320](./the-system-description.md#the-soc-1-criteria-in-at-c-section-320), and the expectations the draft is measured against come from [Understanding the System and Its Boundaries](./the-system-description.md#understanding-the-system-and-its-boundaries). The report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
+The chapter starts with the comparison itself: the worksheet, the four kinds of description misstatement, and how materiality, intent, scope limitations, and management's corrections shape the opinion on the description. The centerpiece is a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison for **Bear Co.** Each row of a worksheet applies a criterion explained in [The SOC 2® Description Criteria, One by One](./the-system-description.md#the-soc-2-description-criteria-one-by-one) or [The SOC 1® Description Criteria](./the-system-description.md#the-soc-1-criteria-in-at-c-section-320), and the expectations the draft is measured against come from [Understanding the System and Its Boundaries](./the-system-description.md#understanding-the-system-and-its-boundaries). The report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
 
 ---
 
 ## Comparing the Description to the Criteria {/* #comparing-the-description-to-the-criteria */}
 
-The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the AT-C 320.15 elements and .25 matters for SOC 1®. Work it in this order:
+The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the minimum SOC 1® description elements and fair-presentation matters. Work it in this order:
 
 1. **Set expectations** from your understanding: the vendors that belong under DC7, the incidents under DC4, the changes under DC9.
 2. **Map the draft**, noting which passage answers each criterion. A criterion with no passage is already a finding.
@@ -23,6 +25,54 @@ The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SO
 4. **Look for omissions** by comparing the draft with your expectations.
 5. **Look for overstatements**: controls never implemented, components that do not exist, claims that cannot be evaluated, and criteria declared not relevant without a valid reason.
 6. **Conclude** on each row, ask management to correct each misstatement, and accumulate those not corrected, other than clearly trivial ones, to evaluate together.
+
+```drawing
+# Six-step workflow for comparing a draft description to criteria
+text: Six steps in order for evaluating a draft SOC system description. Step 1: Set expectations from your understanding (vendors for DC7, incidents for DC4, changes for DC9). Step 2: Map the draft, matching passages to each criterion. Step 3: Corroborate statements of fact (components, controls, vendor roles). Step 4: Look for omissions by comparing the draft against expectations. Step 5: Look for overstatements (unimplemented controls, nonexistent components, unverifiable claims, invalid "not relevant" claims). Step 6: Conclude on each row, request corrections, and accumulate uncorrected misstatements (other than clearly trivial) to evaluate together.
+svg h=420
+<rect x="10" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<circle cx="52" cy="64" r="24" fill="var(--text)" />
+<text x="52" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">1</text>
+<text x="92" y="75" font-weight="500" style="font-size:34px">Set expectations</text>
+<text x="36" y="132" class="ax" style="font-size:30px">Vendors, incidents, changes</text>
+<road y="98" from="498" to="588" />
+<rect x="605" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<circle cx="647" cy="64" r="24" fill="var(--text)" />
+<text x="647" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">2</text>
+<text x="687" y="75" font-weight="500" style="font-size:34px">Map the draft</text>
+<text x="631" y="132" class="ax" style="font-size:30px">Match passages to DC1-DC9</text>
+<road y="98" from="1093" to="1183" />
+<rect x="1200" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<circle cx="1242" cy="64" r="24" fill="var(--text)" />
+<text x="1242" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">3</text>
+<text x="1282" y="75" font-weight="500" style="font-size:34px">Corroborate facts</text>
+<text x="1226" y="132" class="ax" style="font-size:30px">Verify controls and vendors</text>
+<rect x="10" y="236" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<circle cx="52" cy="286" r="24" fill="var(--text)" />
+<text x="52" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">4</text>
+<text x="92" y="297" font-weight="500" style="font-size:34px">Find omissions</text>
+<text x="36" y="354" class="ax" style="font-size:30px">Draft vs. your expectations</text>
+<road y="320" from="498" to="588" />
+<rect x="605" y="236" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<circle cx="647" cy="286" r="24" fill="var(--text)" />
+<text x="647" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">5</text>
+<text x="687" y="297" font-weight="500" style="font-size:34px">Spot overclaims</text>
+<text x="631" y="354" class="ax" style="font-size:30px">Unbuilt controls and puffery</text>
+<road y="320" from="1093" to="1183" class="green" />
+<rect x="1200" y="236" width="470" height="168" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<circle cx="1242" cy="286" r="24" fill="var(--green)" />
+<text x="1242" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">6</text>
+<text x="1282" y="297" font-weight="500" style="font-size:34px">Conclude</text>
+<text x="1226" y="354" style="font-size:30px">Amend or evaluate together</text>
+[phone]
+list numbers
+- Set expectations ;; Vendors (DC7), incidents (DC4), changes (DC9)
+- Map the draft ;; Match passages to each criterion; blanks are findings
+- Corroborate facts ;; Verify components, controls, and vendor roles
+- Look for omissions ;; Compare the draft against your expectations
+- Look for overstatements ;; Unbuilt controls, puffery, invalid exclusions
+- Conclude ;; Request corrections; accumulate uncorrected items
+```
 
 A **description misstatement** is a difference between the description and the criteria, including an omission. The SOC 2® guide gives four kinds:
 
@@ -32,6 +82,16 @@ A **description misstatement** is a difference between the description and the c
 | **Omission of necessary information** | A missing commitment, CUEC, CSOC, incident, change, or subsequent event |
 | **Change without reasonable justification** | Switching a subservice organization from the inclusive to the carve-out method partway through the engagement without good reason |
 | **Misstatement of fact** | A control described that has not been implemented |
+
+```drawing
+# Four kinds of description misstatements
+text: Four cards summarizing the four kinds of SOC 2 description misstatements. Inappropriate information includes unverifiable claims like "world-class security" or out-of-scope controls. Omission of necessary information leaves out a commitment, CUEC, CSOC, incident, change, or subsequent event. Unjustified change switches a vendor from inclusive to carve-out without good reason. Misstatement of fact describes a control that was never implemented.
+cards
+- :megaphone: Inappropriate info ;; Unverifiable puffery ("world-class") // or out-of-scope controls
+- :file-minus: Omitted info ;; Missing commitment, CUEC, // CSOC, incident, or change
+- :shuffle: Unjustified change ;; Switching inclusive to carve-out // partway without good reason
+- :file-x: Misstatement of fact ;; Control written in policy // but never implemented
+```
 
 <MultipleChoice id="MCQ-ISC-00710">
 
@@ -69,6 +129,8 @@ The service auditor asks management to correct each description misstatement it 
 
 ### Materiality and the Effect on the Report {/* #materiality-and-the-effect-on-the-report */}
 
+<Picture name="disaster-hot-site" />
+
 Because the description is mostly narrative, materiality is mostly qualitative: is there a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's specified parties? Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional. The SOC 2® guide's examples show the range: omitting the CSOCs for a carved-out vendor that runs the back office is material, while omitting physical controls over a site storing encrypted backup tapes is not, because the encryption protects the data. ([Materiality](./planning-and-performing-soc-engagements.md#materiality) covers the controls.)
 
 Most misstatements end with an amended description. If management refuses to amend a material misstatement, the service auditor modifies the **opinion on the description** and describes the matter in a paragraph before the opinion:
@@ -80,7 +142,25 @@ Most misstatements end with an amended description. If management refuses to ame
 | A subservice organization omitted altogether | Often pervasive, because it distorts DC3, DC5, and DC7 at once |
 | An applicable Trust Services criterion omitted | Disclaimer of opinion, or withdrawal |
 
-The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; AT-C 320 also requires the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
+The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
+
+```drawing
+# How an uncorrected description issue shapes the opinion
+text: A four-step decision fork for evaluating a description misstatement or omitted criterion. First, did management amend the draft before issuance? If yes, issue an unmodified opinion with no mention of the draft error. Second, is an applicable Trust Services criterion omitted? If yes, disclaim an opinion or withdraw from the engagement. Third, is the uncorrected misstatement material (alone or aggregated with others)? If no, issue an unmodified opinion. Fourth, is the misstatement pervasive across the description (such as omitting a subservice organization, distorting DC3, DC5, and DC7 at once)? If yes, issue an adverse opinion on the description (and on design and operating effectiveness too). If no, issue a qualified opinion on the description ("except for").
+fork branch=760
+- Did management amend the draft // before report issuance? | Yes > Unmodified opinion ;; Corrected draft errors leave no trace
+- Is an applicable Trust Services // criterion omitted? | Yes > Disclaimer or withdrawal ;; Missing criterion is not merely qualified
+- Is the uncorrected misstatement // material (alone or in aggregate)? | No > Unmodified opinion ;; Immaterial issues do not modify
+- Is the effect pervasive across // the description (e.g., omitted vendor)? | Yes > Adverse opinion ;; All three opinions become adverse
+- (end) Qualified opinion on the description ("except for")
+[phone]
+fork branch=190
+- Amended before issuance? | Yes > Unmodified (no mention in report)
+- Applicable criterion omitted? | Yes > Disclaimer or withdrawal
+- Material alone or in aggregate? | No > Unmodified opinion
+- Pervasive across description? | Yes > Adverse (all opinions adverse)
+- (end) Qualified opinion ("except for")
+```
 
 <MultipleChoice id="MCQ-ISC-00712">
 
@@ -117,6 +197,8 @@ Materiality for the description is mostly qualitative: is there a substantial li
 </MultipleChoice>
 
 #### Intentional Misstatements {/* #intentional-misstatements */}
+
+<Picture name="four-envelopes" />
 
 Whether a misstatement was intentional is one of the qualitative factors listed above, and it can outweigh size. A misstatement management made on purpose, such as deleting an incident from the draft to protect contract renewals, is more likely to be material than the same omission made by oversight, because the description was shaped to influence the users who rely on it.
 
@@ -160,6 +242,8 @@ A deliberate misstatement matters beyond the misstatement itself. Even after the
 
 #### Scope Limitations on the Description {/* #scope-limitations-on-the-description */}
 
+<Picture name="signs-report" />
+
 Sometimes the problem is not a misstatement the service auditor has found but evidence it cannot get. If management will not let the service auditor see the help desk records, or a year's records were lost when a system was replaced, the service auditor cannot tell whether the description's disclosures are complete. That is a **scope limitation**. A misstatement is a known difference between the description and the criteria; a scope limitation leaves an unknown, and the opinion is worded to match.
 
 When the service auditor cannot obtain sufficient appropriate evidence about part of the description and other procedures do not fill the gap, it considers how far the possible effects reach. If they could be material but are confined to a specific part of the description, it expresses a qualified opinion: except for the possible effects of the matter, the description is presented in accordance with the criteria. If they could be both material and pervasive, it disclaims an opinion. When management imposes the limitation, the service auditor also considers whether to withdraw from the engagement, if law or regulation permits, because a refusal says something about management's cooperation as well.
@@ -185,11 +269,27 @@ The service auditor has not found a misstatement; it lacks evidence about whethe
 
 #### When Management Corrects the Description {/* #when-management-corrects-the-description */}
 
+<Picture name="torn-report" />
+
 Most description misstatements end with an amended description, and once management corrects one, it leaves no trace in the service auditor's report. The opinion addresses the description as finally presented, so a misstatement fixed before the report is issued is not mentioned in the opinion, in a paragraph before it, or anywhere else in the service auditor's report. Users read the corrected description and have no need to know what the draft said.
 
 Deviations in a Type 2 report work differently. The service auditor's description of tests of controls and results reports the deviations it found, even when management later fixed the control and even when the service auditor concluded that the criteria were met despite them. The results describe what happened during the period, and a control fixed in November did not operate as designed in March. Management may explain its corrective action in its own words, as other information that the opinion does not cover, but the deviation stays in the results.
 
 **Example:** Honeycomb & Hollow LLP's comparison of a client's draft found an advertising claim and an omitted CUEC, and management corrected both. Testing found two quarterly access reviews performed late, after which management added a reminder in its ticketing system. The report says nothing about the advertising claim or the CUEC, and it lists the two late reviews in the results of tests.
+
+```drawing
+# Corrected draft errors vanish; fixed control deviations stay
+text: Two columns contrasting how the service auditor's report handles issues management corrects. Left column: a description misstatement corrected before issuance (removing an advertising claim and adding a missing CUEC) leaves no trace anywhere in the report because the opinion addresses the final description. Right column: a control deviation fixed later in the period (two late quarterly access reviews followed by a November ticketing reminder) remains in Section IV test results even when the criterion was met; management may explain its fix in Section V other information.
+buckets
+- Amended description misstatement ;; Corrected before report issuance
+  - Advertising claim removed and missing CUEC added
+  - Opinion addresses the final, amended description
+  - __Leaves no trace__ in the service auditor's report
+- Remediated control deviation ;; Control fixed later in the period
+  - Two late quarterly access reviews; reminder added in November
+  - Section IV reports what actually happened during the period
+  - __=yellow Both late reviews stay__ in Section IV test results ;; Management may describe its fix in Section V
+```
 
 <MultipleChoice id="MCQ-ISC-00717">
 
@@ -254,6 +354,30 @@ The opinion on the description addresses the description as finally presented, s
 | **DC9** | No changes (11) | CAB replaced on July 1 (3) | Not met |
 | **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
 
+```drawing
+# Polar Inc.'s draft description beside what the team found
+text: Polar Ledger's draft description excerpts marked against DC1 through DC9 alongside the team's findings. Services (DC1) and the 99.95% commitment (DC2) agree. Bank-grade security must come out. Support tools belong inside (DC3). Weekly monitoring is 50 hours by Polar and 118 hours (70.2%) by omitted vendor Sun Bear Security (DC7). Production changes were 146 through the CAB and 310 (68.0%) through the July 1 pipeline (DC5 and DC9). The firewall review was never performed (DC5), two CUECs are missing (DC6), CC6.4 remains relevant through Kingfisher (DC8), and the 9-hour (540-minute) March 10 outage exceeded the 22 minutes allowed at 99.95% (DC4).
+[left 52]
+doc Polar Ledger draft ;; Marked up
+- Cloud accounting; 99.95% uptime | OK
+- ~~Bank-grade security~~ | Out
+- Support tools outside boundaries | DC3
+- Polar monitors alerts 24/7 | DC7
+- Pipeline all year; no changes | DC5, DC9
+- Quarterly firewall review | DC5
+- Only 1 CUEC listed | DC6
+- No significant incidents | DC4
+- CC6.4 not relevant | DC8
+[right]
+stack max=168 Weekly monitoring: 168 hours
+- gray 50 50 hrs ;; Polar
+- green 118 118 hrs ;; Sun Bear (70.2%, DC7)
+stack max=456 Production changes: 456 total
+- gray 146 146 ;; CAB
+- green 310 310 ;; Pipeline (Jul-Dec, DC9)
+note March 10 outage (DC4) ;; 540 min down vs. 22 min allowed at 99.95% (98.79% uptime)
+```
+
 ### Solution {/* #solution */}
 
 **DC1 and DC2: met.** The services and commitments agree with what customers actually receive. The March outage shows the availability commitment was missed, but DC2 asks only that it be disclosed.
@@ -310,6 +434,8 @@ DC2 asks only that the principal service commitments and system requirements be 
 
 ### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
 
+<Picture name="firewall-shield-wall" />
+
 Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
 
 The remaining misstatement is **material**: 24 people can view customer ledgers through a path the report would not cover, which bears directly on the access commitment users of a security report rely on. It is **not pervasive**: it is confined to the support function, and the rest of the description now meets the criteria. The result is a **qualified opinion on the description**, with a paragraph before the opinion such as:
@@ -365,7 +491,7 @@ Outsourcing an activity does not make its criterion irrelevant: Polar's descript
 
 **Bear Co.** is having a SOC 1® Type 2 examination for October 1, 2025 to September 30, 2026. Besides processing payroll for 640 clients, it calculates, deposits, and files payroll taxes for 544 of them (85.0%). Its draft description states six control objectives (client input, master file changes, payroll calculation, direct deposits and output reports, logical access, and program changes), carves out Kingfisher Industries with CSOCs, and lists one CUEC: user entities reconcile payroll registers to their general ledger each pay period. The service auditor finds that Bear Co. reviews Kingfisher's SOC report each year and that the change log shows no significant changes.
 
-| AT-C 320 Criterion | The Draft Says | Finding | Conclusion |
+| SOC 1® Description Element | The Draft Says | Finding | Conclusion |
 |---|---|---|---|
 | Item 1: Services | Payroll processing | Tax service for 85.0% of clients not described | Not met |
 | Item 7 and .25a: Control objectives | Six, none for taxes | Taxes affect clients' payroll tax liabilities and expense | Not reasonable in the circumstances |
@@ -373,9 +499,25 @@ Outsourcing an activity does not make its criterion irrelevant: Polar's descript
 | Item 7 and .25c: CUECs | Reconcile payroll registers | Agrees with the design | Met |
 | Changes (Type 2) | None | Agrees with the change log | Met |
 
+<Picture name="audit" />
+
 The tax service is the serious finding: it produces amounts in most clients' financial statements, so leaving it out omits information user auditors need and leaves the control objectives incomplete. Bear Co. adds the service and an objective such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with the related controls for the service auditor to evaluate and test, and it describes its monitoring of Kingfisher. Had it refused, the service auditor would have modified the opinion on fair presentation. Notice what the SOC 1® comparison did not need (incidents, commitments, criteria declared not relevant) and what it needed instead: a judgment on whether management's own control objectives fit the services.
 
 The same judgment works in the other direction. A SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting, so the description must cover the services that feed clients' financial statements and the records behind them, but it need not cover a service that produces nothing for them. The tax service had to come in because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete.
+
+```drawing
+# SOC 1 vs. SOC 2 description comparisons: what changes
+text: Two columns comparing SOC 1 and SOC 2 description evaluations. SOC 1 (Bear Co.) focuses on services feeding user entities' internal control over financial reporting, requires management's control objectives to be reasonable (including IT general controls), and omits non-financial services without declaring them not relevant. SOC 2 (Polar Inc.) evaluates against DC1 through DC9, requires principal service commitments and system requirements (DC2), system incidents (DC4), significant changes (DC9), and accounting for all applicable Trust Services Criteria (DC8).
+buckets
+- SOC 1 (Bear Co.) ;; Controls relevant to clients' ICFR
+  - Cover every service feeding financial statements ;; Payroll plus the 85.0% tax service
+  - Judge management's control objectives ;; Must be reasonable, including IT general controls
+  - Omit non-financial services cleanly ;; No "not relevant" criterion needed
+- SOC 2 (Polar Inc.) ;; Nine description criteria (DC1-DC9)
+  - Disclose commitments and requirements ;; DC2: stated promises, such as 99.95% uptime
+  - Disclose incidents and changes ;; DC4 (outages and breaches) and DC9 (pipeline switch)
+  - Keep outsourced criteria relevant ;; DC8: point to Kingfisher's CSOCs for CC6.4
+```
 
 <MultipleChoice id="MCQ-ISC-00722">
 
@@ -412,6 +554,8 @@ A SOC 1® description must cover the services likely to be relevant to user enti
 </MultipleChoice>
 
 ### Control Objectives for IT General Controls {/* #control-objectives-for-it-general-controls */}
+
+<Picture name="zero-trust-keycard" />
 
 Four of Bear Co.'s six control objectives follow the payroll itself: client input, master file changes, payroll calculation, and direct deposits and output reports. The other two, logical access and program changes, follow the IT environment the payroll runs in, and they are there for a reason. Much of Bear Co.'s processing is automated: the application checks each upload, calculates pay, and builds the direct deposit file. An automated control keeps working the same way only if no one can change the program without authorization and no one can reach the programs and data without permission. If either fails, the automated controls under the business process objectives cannot be relied on.
 

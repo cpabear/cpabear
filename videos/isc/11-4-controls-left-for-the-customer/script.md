@@ -18,7 +18,7 @@ doc Sign-ins ;; Polar Ledger, May 4
 - @l3 Code from their phone | Correct
 - @l4 (hl@l4) Changed | A bank account
 [right]
-image @img late-login 4:3 ;; At night, in a kitchen, a person with a laptop looks over one shoulder at a dark window
+image @img cloud-shared-layers 1:1 w=430
 ```
 
 Illini Entertainment keeps its books in Polar's software. Its bookkeeper quit in March. And in May, somebody signs in to Illini's books. [l1] It's the bookkeeper. [l2] The password's right. [l3] The code from their phone is right, too. [l4] And they change the bank account that one of Illini's vendors gets paid at. [img] Now, Polar has a {SOC 2|sock two} report with a clean opinion, and the way that people read it, only the right people get in. So did Polar's controls fail? Did the auditors miss something? [title] In this video, we'll build the wall round those books one row at a time, and see which bricks were never Polar's to lay.
@@ -100,6 +100,7 @@ doc A new control at Polar
 [right]
 note @m1 Is that on the list? ;; @m2 No, so management adds it
 note @m3 What you ask about the list ;; @m4 Is it complete, accurate, and relevant?
+image four-envelopes 1:1 w=280
 ```
 
 So does that mean that you just skip them? No. You don't test the controls, but you do look hard at the list. [n1] Say that Polar starts a new control. Every month, each customer gets a list of the people who can open its books. That sounds good. [n2] But what does it assume? [n3] That somebody at the customer reads it. If nobody does, it's only an email. [m1] So is that on the list of things customers have to do? [m2] If it isn't, the list isn't complete, and you ask management to add it. [m3] That's your part here: [m4] is the list complete, is it accurate, and does it belong there?
@@ -119,6 +120,7 @@ doc Polar's SOC 2 report
 [right]
 note @cl Still a clean opinion? ;; Yes, nearly every report has these
 note @wh Who has to act? ;; The customer
+image report 1:1 w=280
 ```
 
 If you open Polar's report, you'll find them in three places. [p1] Management lists them in the description. [p2] Your own report says that you didn't evaluate them. [p3] And then there's the opinion itself. The controls operated effectively, [iff] if customers applied theirs. That "if" does a lot of work. [cl] Does it make this a qualified opinion? No. Nearly every {SOC|sock} report has controls like these, and a list of them isn't a problem. [wh] It's a message to the reader. Somebody at Illini should have read that page, and asked, "Who does this here?"
@@ -127,10 +129,10 @@ If you open Polar's report, you'll find them in three places. [p1] Management li
 
 ```screen
 # Which one holds up the wall?
-cards
-- @d1 :credit-card: Pay the bill ;; In the contract
-- @d2 :keyboard: Type in the right numbers ;; A customer's responsibility
-- @d3 green :user-x: Remove people who leave ;; @d3b A CUEC
+cards h=180
+- @d1 ![soc-trust-boundary] :credit-card: Pay the bill ;; In the contract
+- @d2 ![cloud-shared-layers] :keyboard: Type in the right numbers ;; A customer's responsibility
+- @d3 ![audit] green :user-x: Remove people who leave ;; @d3b A CUEC
 ```
 
 Now, don't put everything on that list. Customers have to do lots of things. [d1] They pay the bill. That's in the contract, and it has nothing to do with controls. [d2] They type in the right numbers. That's a responsibility, and they're usually told about it in the contract or the manual. But Polar's controls don't lean on it. [d3] They remove people who leave. That one's different, because Polar's sign-in only keeps out the wrong people if somebody tells it who they are. So ask whether the wall falls short without it. If it does, [d3b] it's a {CUEC|C U E C}.
@@ -163,13 +165,17 @@ list numbers
 - @t4 Polar tells Kingfisher who has left
 [right]
 countdown In Polar's report, which ones do you test?
+image dark-office 1:1 w=280
 --- @ans
 # In Polar's report, you test what Polar does
+[left 68]
 table The control | What it is | You
 - @a1 The guard checks badges | CSOC | Don't test
 - @a2 Illini goes over its users | CUEC | Don't test
 - @a3 Polar locks the account | Polar's own | ==@a3+0.5 Test==
 - @a4 Polar tells Kingfisher | @a4b Polar's own | @a4b ==@a4b+0.5 Test==
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 Here are four controls. [t1] Kingfisher's guard checks every badge. [t2] Illini goes over its list of users every quarter. [t3] Polar locks an account after five wrong passwords. [t4] And Polar tells Kingfisher who's left. You're writing Polar's report. Which ones do you test? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The guard works for Kingfisher, so that's listed, and not tested. [a2] The list of users is Illini's, so that's a {CUEC|C U E C}, and you don't test it, either. [a3] Locking the account is Polar's, so you do. [a4] And the last one's the trap. It shows up in Kingfisher's report as something for customers. But the customer is Polar, so in this report, [a4b] it's Polar's own control, and you test it.
@@ -186,6 +192,7 @@ This one's about Bear, and its payroll system. Kingfisher runs Bear's data cente
 note @w1 A subservice organization? ;; Kingfisher
 note @w2 Bear itself? ;; Two of them
 note @w3 A user entity? ;; An employer
+image zero-trust-keycard 1:1 w=260
 [right]
 answers
 - @x1 Kingfisher restricts physical access to its data center ;; A CSOC

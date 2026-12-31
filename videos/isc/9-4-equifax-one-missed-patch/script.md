@@ -15,7 +15,7 @@ years: as recorded
 note @n 145.5 million people ;; At least that many
 note @p A weakness that was already public ;; And there was a patch for it
 [right]
-image @img five-doors 4:3 ;; A long office corridor with five doors in a row, each left standing open a little, and a room full of filing cabinets at the far end
+image @img three-gates 1:1 w=430
 [full]
 small Source: U.S. Government Accountability Office, GAO-18-559, August 2018
 ```
@@ -52,6 +52,7 @@ timeline 0..143 pad=150
 note @list Patching ;; @list The notice went to an old list
 [right]
 note @scan Scanning ;; @miss It missed the dispute site
+image firewall-shield-wall 1:1 w=280
 --- @fix
 # A patch is not done until somebody checks
 [left 50]
@@ -61,7 +62,7 @@ list numbers
 - @x3 Set a deadline
 - @x4 Check that the patch is on
 [right]
-image who-answered 4:3 ;; An IT manager at a whiteboard goes down a list of computers, each with a name beside it, and stops at the one row with no name
+image checklist 1:1 w=430
 ```
 
 [mar] On March 8, a government team warned the public about a weakness in a common piece of web software. Equifax got the notice, and passed it on to its system administrators. [list] But Equifax officials said that the list of people to send it to was out of date. The people who should have installed the patch never got the notice. [scan] About a week later, the company scanned its network. That's the second layer, and it's a good one. [miss] But the scan didn't find the weakness on the website where people dispute their credit reports. [may] On May 13, attackers began to take data through that site. [jul] Nobody found them until July 29. [days] That's about 76 days. [fix] So what would have caught this? Not a better email. [x1] You need a list of every system, [x2] with an owner for each one, [x3] and a deadline that depends on how serious the weakness is. [x4] And then somebody has to check that the patch is really on. If one owner never answers, that's your warning. Nobody has to wait for the scan.
@@ -150,12 +151,15 @@ Suppose that you're the one testing controls like these. What do you look at? [e
 
 ```screen
 # What failed, and what would have caught it
+[left 66]
 recap
 - @r1 The notice went to an old list | An owner for every system
 - @r2 The scan missed a site | A check that the patch is on
 - @r3 The certificate expired | An alarm when a control stops
 - @r4 48 more databases were in reach | Segmentation
 - @r5 Passwords were readable | Encryption and least privilege
+[right]
+image cicd-release-gate 1:1 w=360
 ```
 
 Let's go through it once more. [r1] The notice went to an old list, so give every system an owner. [r2] The scan missed a site, so check each system for the patch. [r3] A certificate expired, so make sure that something tells you when a control stops. [r4] One website led to 48 more databases, and segmentation limits that. [r5] And passwords were stored where they could be read, so encrypt them, and give access only to people who need it. That's least privilege.
@@ -171,6 +175,7 @@ Here's one from the chapter, about a company with a single layer. Panda Industri
 [left 40]
 note @a1 The firewall ;; It guards the edge
 note @a2 Behind it ;; Nothing, for now
+image sql-table-join 1:1 w=260
 [right]
 answers
 - @ok Encryption of the customer data in the database

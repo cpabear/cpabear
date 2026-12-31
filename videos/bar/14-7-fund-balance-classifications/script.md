@@ -12,7 +12,7 @@ links: Fund Balances and Components: the chapter, practice questions, and a simu
 ```screen
 # Could the city give it all back?
 [left 50]
-image diner-newspaper 4:3 ;; A folded local newspaper on a diner counter beside a cup of coffee, with a front-page photo of city hall
+image newspaper 1:1 w=440
 [right]
 doc Grizzly Falls General Fund ;; Balance sheet, December 31
 - @a Fund balance | $5,000,000
@@ -40,13 +40,13 @@ Here's that $5 million, sorted. [n] At the top, there's $100,000 of supplies and
 
 ```screen
 # The city can't change these by itself
-buckets
-- @a Restricted
+buckets h=180
+- @a ![gov-sbitas-cloud-bridge] Restricted
   - @a1 A lender or a donor
   - @a2 Another government's law
   - @a3 A constitution
   - @a4 The law that created the tax
-- @b Nonspendable
+- @b ![city-safety-hub] Nonspendable
   - @b1 Supplies and prepaid items
   - @b2 Long-term loans to be repaid
   - @b3 Money that has to stay whole
@@ -58,11 +58,14 @@ Let's look closer at the top two, because the city can't change either one by it
 
 ```screen
 # Committed takes a formal vote
+[left 70]
 table | Committed | Assigned
 - @c1 Who decides | The top body | It, or someone it picks
 - @c2 How | Ordinance or resolution | No formal vote needed
 - @c3 By when | Before ==year-end== | No vote to take
 - @c4 Examples | A new pool | Open orders, next year's gap
+[right]
+image software-code-sprint 1:1 w=360
 ```
 
 The next two are easy to mix up, because the city chose both of them. [c1] For committed, look for the highest body that the city has, like the council. For assigned, it can be the council, or anybody that the council has given the job to. [c2] Committed takes a formal vote, like an ordinance. Assigned only takes a plan. [c3] And the vote has to happen before the year ends. They can work out the exact amount later. [c4] Two things usually go in assigned. One is ordinary money that's set aside for open orders. The other is money that next year's budget is already counting on to cover a gap. But there's a limit. You can't assign so much that unassigned drops below zero.
@@ -71,11 +74,14 @@ The next two are easy to mix up, because the city chose both of them. [c1] For c
 
 ```screen
 # Rainy day money is never just assigned
+[left 68]
 table How it was set up | Layer
 - @r1 A state law requires it | @r1 Restricted
 - @r2 An ordinance, for a declared disaster | @r2 Committed
 - @r3 An ordinance, for any budget shortfall | @r3 **Unassigned**
 - @r4 An informal policy | @r4 **Unassigned**
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Now for the one that people miss. Lots of cities keep some money for a rainy day. It sounds like a plan, so you'd think that it's assigned. It isn't. [r1] If the law requires it, it's restricted. [r2] If the council passes an ordinance, and it says that the money is only for something rare, like a declared disaster, it's committed. [r3] But what if it's for any year when money's a little short? That happens all the time, so it doesn't count, even with an ordinance. [r4] And if it's just an informal policy, it doesn't count either. Both of those stay in unassigned. Grizzly Falls has $500,000 like that, and it's part of the $2.4 million.
@@ -94,6 +100,7 @@ table Grizzly Falls General Fund | Amount
 - (total) @k6 Unassigned | $2,400,000
 [right]
 note @o In any other fund ;; @o2 The leftover is ==assigned==
+image software-box 1:1 w=310
 ```
 
 If you have to calculate these, don't try to find unassigned. It's whatever is left. [k1] Start with the total. [k2] Take out what isn't spendable. [k3] Take out what's restricted, [k4] then committed, [k5] then assigned. [k6] And there's the $2.4 million. If you have a rainy day amount left over, leave it where it is. [o] This is just for the General Fund, though. It's the only one that can have a positive unassigned amount. [o2] In a road fund, say, the leftover is assigned to roads, because that's why the fund is there. If another fund has unassigned at all, it's a negative number. It means that the fund spent more than it had.
@@ -117,10 +124,13 @@ Suppose that a different city gets a road bill for $550,000. [a] It has money fo
 
 ```screen
 # The total never changes
+[left 66]
 journal The council votes for the pool
 - @j1 Dr Fund balance: unassigned | 1,200,000
 - @j2 Cr Fund balance: committed | 1,200,000
 text @j3 No revenue, no expenditure, and the same $5,000,000
+[right]
+image government 1:1 w=380
 ```
 
 When the city changes its mind, you'll need an entry. The council votes to set aside money for the pool. [j1] Debit unassigned, [j2] and credit committed. If the council cancels the pool, turn that around. [j3] Nothing came in, and nothing went out. At year-end, each layer has to match what it should have. If supplies went from $45,000 to $60,000, you'd only move the $15,000.

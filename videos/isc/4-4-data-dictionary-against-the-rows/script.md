@@ -35,7 +35,7 @@ svg h=640
 --- @two
 # A list that nobody updates stops being true
 [left 56]
-image dusty-binder 4:3 ;; A dusty binder of rules sits high on a shelf, and nobody in the busy office below looks up at it
+image two-kinds 1:1 w=430
 [right]
 list plain
 - @act Active ;; Built into the database, so it keeps up
@@ -113,11 +113,14 @@ Start with the boxes. [q1] The dictionary says more than zero. [q2] So negative 
 
 ```screen
 # One total, and two mistakes hiding in it
+[left 68]
 bridge h=520 $
 - @b1 (start) All the order lines | 34,000
 - @b2 No vendor to list | -12,000
 - @b3 Listed twice | +400
 - @b4 (total) Report by vendor | 22,400
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 Those last two do something else. [b1] Add up every line on every order, and you get $34,000. But if you ask for a report by vendor, it says $22,400. That's $11,600 less, and there's nothing on the list for $11,600. Where did it go? [b2] The report leaves out the $12,000, because it doesn't have a vendor to put it under. [b3] And it counts $400 of labels twice, because order 7003 has two vendors. [b4] So when a report doesn't agree with the lines, don't look for one mistake.
@@ -193,11 +196,14 @@ That's six. And you know what's strange? [five] You could've found five of them 
 
 ```screen
 # Four things to say about each one
+[left 66]
 recap
 - @p1 What's the rule? | One vendor for each tax ID
 - @p2 What could go wrong? | The same bill gets paid twice
 - @p3 Has it happened? | Two vendors share one already
 - @p4 What's the fix? | Merge them, then add the rule
+[right]
+image data-center 1:1 w=360
 ```
 
 So for each thing you find, say four things. [p1] What's the rule? [p2] What could go wrong if nobody follows it? [p3] Has it happened already? That's what the rows are for. [p4] And how do you fix it? The rows first, and then the rule.
@@ -210,18 +216,24 @@ Now one from the chapter. This time it's Grizzly. Its dictionary has a rule abou
 
 ```screen
 # Fix the old ones, and stop the new ones
+[left 68]
 table | <The 14 you have | <The next one
 - @k1 Add the rule, and leave the rows | <Still no date | <Stopped
 - @k2 Say that the date's optional | <Still no date | <Gets in
 - @k3 Make the screen ask for it | <Still no date | <Gets in from a file
 - (hl@k5) @k4 Find the dates, then add the rule | <Fixed | <Stopped
+[right]
+image tracker 1:1 w=340
 --- @choices
 # Only one of them does both
+[left 64]
 answers
 - @x1 Declare InvoiceDate `NOT NULL` and leave the 14 existing rows as they are ;; The 14 still have no date
 - @x2 Change the dictionary to say that InvoiceDate is optional ;; Now the dictionary's wrong, too
 - @ok Supply the 14 dates from shipping records, then declare `NOT NULL`
 - @x3 Have the billing screen require a date on each new invoice ;; A file doesn't use the screen
+[right]
+image cicd-release-gate 1:1 w=390
 ```
 
 You need two things here. You need to fix the 14, and you need to stop the next one. [k1] If you add the rule and leave the rows, the 14 still don't have a date. And most databases won't even take the rule. [k2] If you say the date's optional, you've just changed the rule to match the mistake. An invoice with no date doesn't belong to any month. [k3] If the screen asks for it, that helps with whatever's typed on the screen. But a file from another system goes right around it. [k4] Or you find the 14 dates in the shipping records, and then you add the rule. [k5] That's the only one that does both. [choices] [ok] So supply the dates, and then declare it not null. [x1] [x2] [x3] The other three all leave you with 14 invoices that have no date.

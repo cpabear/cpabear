@@ -40,11 +40,14 @@ So forget the front door for a minute. What else is connected to Grizzly? [m1] T
 
 ```screen
 # Did Grizzly ever let this person in?
+[left 68]
 table Who | <Internal or external? | <For a government?
 - @w1 Left in June, and can still sign in | @w5! Internal | @w5! No
 - @w2 Sent the price list to the wrong person | @w6! Internal | @w6! No
 - @w3 Stole a sales rep's password | @w7! External | @w7! No
 - @w4 Is paid by another country | @w8! External | @w8! Yes
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 Now, who's coming? The exam wants you to ask two things about anybody. Are they internal or external, and are they working for a government? Try these four. [w1] Somebody left Grizzly in June, and they can still sign in. [w2] Somebody works there, and emails the price list to the wrong person. [w3] Somebody steals a sales rep's password. [w4] And somebody's paid by another country to get the design of a new fabric. [pause 2] [w5] The first one's internal, even though they've left, because Grizzly gave them that access. [w6] The second one is, too. An insider doesn't have to mean any harm. [w7] The third one's using a real employee's account, but Grizzly never let that person in, so they're external. [w8] And the last one is external, and backed by a nation-state.
@@ -61,6 +64,7 @@ doc @v1 Software update ;; For the warehouse system
 [right]
 note @v3 Who does this ;; An ==@v4 advanced persistent threat==
 note @v5 What helps ;; Limit what that software can reach
+image dark-office 1:1 w=280
 --- @u0
 # What happened at 11 o'clock?
 [left 56]
@@ -77,6 +81,7 @@ svg h=440 w=900
 note @u4! What it is ;; Distributed denial of service
 note @u5! Who does this ;; ==@u6 Hacktivists==, for a cause
 note @u7! What helps ;; Limits on each visitor
+image broken-pipe 1:1 w=280
 ```
 
 Let's go door by door. I'll put one kind of attacker at each, so that you can tell them apart. That's only our example, since any of them could try any door. [v1] At the vendors' door, there's an update for the warehouse software. It's from the right company, and the signature's fine. [v2] But somebody got into that company first, and added something. You'd never see it from here. [v3] Whoever did that is very good, and very patient. [v4] It's called an advanced persistent threat, or {APT|A P T}. They're often backed by a government, and they want to get in, and stay hidden for a long time. [v5] You can't check every line of an update. But you can decide what that software is allowed to reach. [u0] Next are the customers. [u1] It's the first day of the spring sale. [u2] At eleven, look at the visits. [u3] Now look at the orders. [pause 2] [u4] That's not a crowd. It's a flood of fake visits, so that real customers can't get in. It's distributed denial of service, or DDoS. [u5] And that morning, a group posts that Grizzly should stop buying its cotton from a certain supplier. They don't want money, or data. They want people to notice. [u6] They're hacktivists. [u7] It helps to limit how many requests you'll take from one visitor, though a big flood comes from thousands of them.
@@ -93,10 +98,11 @@ doc @c1 Storage settings ;; In Grizzly's cloud account
 note @c4! Whose job it was ;; ==@c5 Grizzly's==, and not just once
 note @c6 Who finds it ;; A ==@c7 script kiddie==
 note @c8 If they only write to tell you ;; ==@c9 A gray hat==
+image cloud-shared-layers 1:1 w=280
 --- @f0
 # The phone was still signed in
 [left 48]
-image @f1 trade-show-phone 4:3 ;; At a crowded trade show, a phone lies on a café table beside a cold coffee, and two people from the next booth are pulling out the chairs
+image @f1 phonecall 1:1 w=430
 [right]
 note @f2 Who finds it ;; A ==@f3 competitor==
 note @f4 What helps ;; Encryption, and a way to wipe it
@@ -138,11 +144,14 @@ And now we're back at the camera. What would anybody want with it? They weren't 
 
 ```screen
 # You just built a threat model
+[left 64]
 list numbers
 - @t1 What are we working on?
 - @t2 What can go wrong?
 - @t3 What are we going to do about it?
 - @t4 Did we do a good enough job?
+[right]
+image firewall-shield-wall 1:1 w=390
 --- @s0
 # STRIDE is six ways for it to go wrong
 table What happens | <STRIDE calls it | <It breaks
@@ -188,6 +197,7 @@ Here's one from the chapter. Remember the two questions, and ask them one at a t
 [left 42]
 note @q1 Did Bear let them in? ;; Yes, through the contractor
 note @q2 For a government? ;; No, for money
+image zero-trust-keycard 1:1 w=260
 [right]
 answers
 - @x1 External; nation-state sponsored ;; Wrong on both questions

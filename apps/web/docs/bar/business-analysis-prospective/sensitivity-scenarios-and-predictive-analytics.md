@@ -5,11 +5,15 @@ description: "Sensitivity analysis, what-if scenarios, and predictive analytics 
 
 # Sensitivity, Scenarios, and Predictive Analytics
 
+<Picture name="telescope" />
+
 A positive net present value or a comfortable margin of safety says that a plan works if its estimates hold. This page asks what happens when they miss. Sensitivity analysis changes one assumption at a time to find which one matters most and where the decision flips. What-if scenarios change several assumptions together, around a coherent story such as a recession, and weigh the outcomes by their probabilities. Predictive analytics uses statistical models to forecast the inputs that the other techniques depend on, such as next year's sales volume.
 
 The BAR blueprint tests these three techniques, with cost-benefit and breakeven analysis, in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: which assumption to check first, whether a decision survives a bad year, and what management should conclude.
 
 This page builds on [Planning Techniques](./planning-techniques.md), which teaches cost-benefit and breakeven analysis, and continues its running case, [Bear Co. Considers Automation](./planning-techniques.md#the-running-case-bear-co-considers-automation). Bear Co. makes two insulated coolers, the Standard (a \$120 price and an \$80 variable cost) and the Premium (\$240 and \$150), and budgets 10,000 coolers a year in a 60/40 mix, with fixed costs of \$360,000 and a 25% income tax rate. It is considering an automated line that costs \$600,000 installed and would last five years with no salvage value, so straight-line depreciation is \$120,000 a year. The line would cut direct labor by \$30 a cooler and needs a service contract and a technician that together cost \$90,000 a year. Bear Co. requires a 10% return.
+
+<Picture name="capital-mix-scale" />
 
 Planning Techniques found that the line adds \$187,500 a year of after-tax cash flow, for an NPV of \$110,773 at 10% (3.79079 is the present value factor for a five-year ordinary annuity at 10%). Automation raises fixed costs to \$570,000 and the weighted-average contribution margin from \$60 to \$90 a cooler, so breakeven rises from 6,000 to 6,333 coolers, operating income at the budgeted 10,000 coolers rises from \$240,000 to \$330,000, and the degree of operating leverage rises from 2.50 to 2.73. The two plants earn the same operating income at 7,000 coolers, the indifference point. And the factors the NPV leaves out would have to cost Bear Co. more than about \$39,000 a year before tax to reverse the decision.
 
@@ -18,6 +22,8 @@ This page ranks Bear Co.'s assumptions and finds where the decision flips; build
 ---
 
 ## Sensitivity Analysis {/* #sensitivity-analysis */}
+
+<Picture name="npv-cash-ladder" />
 
 Sensitivity analysis changes **one assumption at a time**, holds the others at their base values, and watches the result. It answers three questions: how much does the result move, which assumption moves it most, and how far can an assumption move before the decision changes? For Bear Co., the result is the NPV of automating, and every assumption enters through one formula, where Q is annual volume:
 
@@ -58,6 +64,8 @@ At 27,000 tickets, the annual after-tax cash flow is 27,000 × \$6 × 75% + \$30
 
 ### Ranking the Assumptions: A Tornado Table {/* #ranking-the-assumptions-a-tornado-table */}
 
+<Picture name="factory" />
+
 Equal percentage changes treat every assumption as equally uncertain, and they are not. Bear Co.'s engineers can measure labor time per cooler closely, but next year's volume depends on the economy and on dealers. A better ranking moves each assumption across its own plausible range, listed below from the unfavorable end to the favorable end, and sorts the results by the **swing** between the two ends. Drawn as a bar chart, the widest bar sits on top and the chart looks like a tornado, which gives the method its name.
 
 | Assumption | Range tested | NPV, unfavorable end | NPV, favorable end | Swing |
@@ -69,6 +77,79 @@ Equal percentage changes treat every assumption as equally uncertain, and they a
 | Service contract | \$100,000 to \$85,000 | \$82,342 | \$124,988 | \$42,646 |
 
 Read the table from the top. Volume's swing is three times the next one, and **volume is the only assumption whose plausible range crosses zero**. Any other assumption could land at its worst value and the project would still have a positive NPV. Management should check the volume forecast first, then the labor savings, and spend little effort on the service contract.
+
+```drawing
+# Tornado ranking: only volume's plausible range crosses the $0 flip line
+text: Horizontal tornado chart ranking Bear Co.'s five automation assumptions by their plausible NPV swing around the $110,773 base-case NPV. Annual volume (7,500 to 11,500 coolers) swings NPV by $341k from -$102.5k to +$238.7k and is the only bar crossing the dashed $0 decision-flip line. Labor savings ($28 to $32) swing NPV by $114k ($53.9k to $167.6k), discount rate (12% to 8%) by $73k ($75.9k to $148.6k), investment ($650k to $580k) by $57k ($70.2k to $127.0k), and service contract ($100k to $85k) by $43k ($82.3k to $125.0k).
+svg h=540
+<path class="gr" d="M540 60V474M1020 60V474M1260 60V474" />
+<path d="M780 60V474" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
+<path d="M1046 60V474" stroke="var(--green)" stroke-width="3" fill="none" />
+<path d="M420 474H1380" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="780" y="40" text-anchor="middle" class="sm" font-weight="600">$0 flip</text>
+<text x="1046" y="40" text-anchor="middle" class="g sm">Base $110.8k</text>
+<text x="1660" y="40" text-anchor="end" class="ax sm">NPV swing</text>
+<text x="365" y="90" text-anchor="end" font-weight="600" class="sm">Annual volume</text>
+<text x="365" y="128" text-anchor="end" class="ax sm">7,500 to 11,500</text>
+<rect x="534" y="76" width="512" height="40" rx="5" fill="var(--text)" />
+<rect x="1046" y="76" width="307" height="40" rx="5" fill="var(--green)" />
+<text x="518" y="106" text-anchor="end" class="sm" font-weight="600">-$102k</text>
+<text x="1366" y="90" class="g sm">+$239k</text>
+<text x="1660" y="90" text-anchor="end" class="g">$341k</text>
+<text x="1660" y="128" text-anchor="end" class="g sm">crosses $0</text>
+<text x="365" y="172" text-anchor="end" class="sm">Labor savings</text>
+<text x="365" y="210" text-anchor="end" class="ax sm">$28 to $32 / cooler</text>
+<rect x="909" y="158" width="137" height="40" rx="5" fill="var(--text)" />
+<rect x="1046" y="158" width="136" height="40" rx="5" fill="var(--green)" />
+<text x="1660" y="188" text-anchor="end" class="sm">$114k</text>
+<text x="365" y="254" text-anchor="end" class="sm">Discount rate</text>
+<text x="365" y="292" text-anchor="end" class="ax sm">12% to 8%</text>
+<rect x="962" y="240" width="84" height="40" rx="5" fill="var(--text)" />
+<rect x="1046" y="240" width="91" height="40" rx="5" fill="var(--green)" />
+<text x="1660" y="270" text-anchor="end" class="sm">$73k</text>
+<text x="365" y="336" text-anchor="end" class="sm">Investment</text>
+<text x="365" y="374" text-anchor="end" class="ax sm">$650k to $580k</text>
+<rect x="949" y="322" width="97" height="40" rx="5" fill="var(--text)" />
+<rect x="1046" y="322" width="39" height="40" rx="5" fill="var(--green)" />
+<text x="1660" y="352" text-anchor="end" class="sm">$57k</text>
+<text x="365" y="418" text-anchor="end" class="sm">Service contract</text>
+<text x="365" y="456" text-anchor="end" class="ax sm">$100k to $85k</text>
+<rect x="978" y="404" width="68" height="40" rx="5" fill="var(--text)" />
+<rect x="1046" y="404" width="34" height="40" rx="5" fill="var(--green)" />
+<text x="1660" y="434" text-anchor="end" class="sm">$43k</text>
+<text x="540" y="518" text-anchor="middle" class="ax">-$100k</text>
+<text x="780" y="518" text-anchor="middle" font-weight="600">$0</text>
+<text x="1020" y="518" text-anchor="middle" class="ax">+$100k</text>
+<text x="1260" y="518" text-anchor="middle" class="ax">+$200k</text>
+[phone]
+svg h=420 w=820
+<path class="gr" d="M275 56V356M555 56V356M695 56V356" />
+<path d="M415 56V356" stroke="var(--text)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M570 56V356" stroke="var(--green)" stroke-width="2.5" fill="none" />
+<path d="M205 356H765" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="415" y="40" text-anchor="middle" class="sm" font-weight="600">$0 flip</text>
+<text x="570" y="40" text-anchor="middle" class="g sm">Base $111k</text>
+<text x="188" y="96" text-anchor="end" class="sm" font-weight="600">Volume</text>
+<rect x="272" y="72" width="298" height="32" rx="4" fill="var(--text)" />
+<rect x="570" y="72" width="179" height="32" rx="4" fill="var(--green)" />
+<text x="188" y="156" text-anchor="end" class="sm">Labor</text>
+<rect x="490" y="132" width="80" height="32" rx="4" fill="var(--text)" />
+<rect x="570" y="132" width="80" height="32" rx="4" fill="var(--green)" />
+<text x="188" y="216" text-anchor="end" class="sm">Rate</text>
+<rect x="521" y="192" width="49" height="32" rx="4" fill="var(--text)" />
+<rect x="570" y="192" width="53" height="32" rx="4" fill="var(--green)" />
+<text x="188" y="276" text-anchor="end" class="sm">Invest.</text>
+<rect x="513" y="252" width="57" height="32" rx="4" fill="var(--text)" />
+<rect x="570" y="252" width="23" height="32" rx="4" fill="var(--green)" />
+<text x="188" y="336" text-anchor="end" class="sm">Service</text>
+<rect x="530" y="312" width="40" height="32" rx="4" fill="var(--text)" />
+<rect x="570" y="312" width="20" height="32" rx="4" fill="var(--green)" />
+<text x="275" y="396" text-anchor="middle" class="ax sm">-$100k</text>
+<text x="415" y="396" text-anchor="middle" class="sm" font-weight="600">$0</text>
+<text x="555" y="396" text-anchor="middle" class="ax sm">+$100k</text>
+<text x="695" y="396" text-anchor="middle" class="ax sm">+$200k</text>
+small Swings: Volume $341k (crosses $0), Labor $114k, Rate $73k, Investment $57k, Service $43k
+```
 
 <MultipleChoice id="MCQ-BAR-00237">
 
@@ -97,6 +178,8 @@ A tornado ranking sorts the assumptions by the swing in NPV between the two ends
 </MultipleChoice>
 
 ### Where the Decision Flips {/* #where-the-decision-flips */}
+
+<Picture name="cash" />
 
 The most useful sensitivity result is often a breakeven of a different kind: the value of each assumption at which the NPV is exactly zero. For volume, the annual after-tax cash flow must reach \$600,000 ÷ 3.79079 = \$158,278, so:
 
@@ -166,6 +249,8 @@ At the quoted price, the annual cash flow is \$75,000 of after-tax savings plus 
 
 ## What-If Scenarios {/* #what-if-scenarios */}
 
+<Picture name="factory-machine" />
+
 Sensitivity analysis moves one assumption and freezes the rest. Real outcomes rarely behave that way: a recession lowers volume, pushes buyers toward the cheaper model, and loosens the labor market all at once. **What-if scenario analysis** changes several assumptions together, each set built around a coherent story.
 
 ### Base, Best, and Worst Cases {/* #base-best-and-worst-cases */}
@@ -182,6 +267,8 @@ Bear Co.'s worst case is a recession: fewer coolers, a mix that shifts to 70/30,
 | **NPV of automating** | **(\$145,106)** | **\$110,773** | **\$304,103** |
 | Operating income, current plant | \$52,500 | \$240,000 | \$330,000 |
 | Operating income, automated plant | \$52,500 | \$330,000 | \$488,000 |
+
+<Picture name="scale" />
 
 Three readings stand out. The decision does not survive the worst case. Automation widens the range of operating income, to \$52,500 to \$488,000 from \$52,500 to \$330,000, as its higher operating leverage predicts. And the mix shift lowers operating income under either plant but does not change the NPV of automating, because the labor saving is the same on both models. A scenario can include assumptions that matter for the budget but not for the decision, and the analyst should say which are which.
 
@@ -258,6 +345,8 @@ The expected NPV is 0.30 × (-\$120,000) + 0.50 × \$60,000 + 0.20 × \$230,000 
 
 #### Measuring Dispersion: Standard Deviation and the Coefficient of Variation {/* #measuring-dispersion-standard-deviation-and-the-coefficient-of-variation */}
 
+<Picture name="dashboard-inspector" />
+
 An expected value says nothing about how widely the outcomes spread around it, and the spread is the risk. The **standard deviation** measures it: square each outcome's difference from the expected value, weight the squares by their probabilities, add them, and take the square root.
 
 $$
@@ -271,6 +360,59 @@ CV = \frac{\sigma}{E(\text{NPV})}
 $$
 
 **Example (Bear Co.):** Automation's three NPVs differ from the expected \$95,136 by -\$240,242 in the worst case, \$15,637 in the base case, and \$208,967 in the best case. Squaring those differences, weighting them 25%, 50%, and 25%, adding, and taking the square root gives a standard deviation of about \$159,600, so the CV is \$159,600 ÷ \$95,136 = 1.68. A smaller project with an expected NPV of \$40,000 and a standard deviation of \$50,000 swings less in dollars, and it also carries less risk per dollar, with a CV of 1.25.
+
+```drawing
+# Expected NPV is +$95,136, but wide spread puts Bear Co.'s CV at 1.68
+text: Bear Co.'s three scenario NPVs plotted around the $0 axis with probabilities: Worst case (25% probability, recession) at -$145.1k, Base case (50%) at +$110.8k, and Best case (25%, strong economy) at +$304.1k. A horizontal dashed green line marks the probability-weighted expected NPV of $95,136 (-$36.3k + $55.4k + $76.0k). The right panel summarizes dispersion: standard deviation is $159,600 and the coefficient of variation is 1.68, compared with 1.25 for a smaller project ($40k expected NPV, $50k standard deviation) that carries less risk per dollar.
+svg h=480
+<path class="gr" d="M180 92H1060M180 191H1060M180 389H1060" />
+<path d="M180 290H1060" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M180 60V420" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M180 227H1060" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
+<text x="158" y="102" text-anchor="end" class="ax">+$300k</text>
+<text x="158" y="201" text-anchor="end" class="ax">+$150k</text>
+<text x="158" y="300" text-anchor="end" font-weight="600">$0</text>
+<text x="158" y="399" text-anchor="end" class="ax">-$150k</text>
+<rect x="280" y="290" width="140" height="96" rx="6" fill="var(--text)" />
+<rect x="540" y="217" width="140" height="73" rx="6" fill="var(--green)" />
+<rect x="800" y="89" width="140" height="201" rx="6" fill="var(--green)" />
+<text x="350" y="272" text-anchor="middle" class="sm" font-weight="600">Worst (25%)</text>
+<text x="350" y="424" text-anchor="middle" font-weight="600">-$145.1k</text>
+<text x="610" y="198" text-anchor="middle" class="g">+$110.8k</text>
+<text x="610" y="328" text-anchor="middle" class="sm" font-weight="600">Base (50%)</text>
+<text x="870" y="72" text-anchor="middle" class="g">+$304.1k</text>
+<text x="870" y="328" text-anchor="middle" class="sm" font-weight="600">Best (25%)</text>
+<text x="196" y="212" class="g sm">E(NPV) = $95k</text>
+<rect x="1104" y="64" width="556" height="366" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1382" y="114" text-anchor="middle" class="g">Expected value and risk</text>
+<text x="1382" y="168" text-anchor="middle" class="sm">E(NPV) = -$36.3k + $55.4k + $76k</text>
+<text x="1382" y="212" text-anchor="middle" font-weight="600">= $95,136</text>
+<path d="M1152 242H1612" stroke="var(--line)" stroke-width="2" />
+<text x="1382" y="290" text-anchor="middle" class="sm">Std. dev. (sigma) = $159,600</text>
+<text x="1382" y="336" text-anchor="middle" class="g sm">Bear Co. CV = 1.68</text>
+<text x="1382" y="388" text-anchor="middle" class="ax sm">Smaller project: CV = 1.25</text>
+[phone]
+svg h=400 w=820
+<path class="gr" d="M150 76H760M150 162H760M150 334H760" />
+<path d="M150 248H760" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M150 50V364" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M150 194H760" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<text x="136" y="86" text-anchor="end" class="ax sm">+$300k</text>
+<text x="136" y="172" text-anchor="end" class="ax sm">+$150k</text>
+<text x="136" y="256" text-anchor="end" class="sm" font-weight="600">$0</text>
+<text x="136" y="344" text-anchor="end" class="ax sm">-$150k</text>
+<rect x="210" y="248" width="110" height="83" rx="5" fill="var(--text)" />
+<rect x="405" y="185" width="110" height="63" rx="5" fill="var(--green)" />
+<rect x="600" y="74" width="110" height="174" rx="5" fill="var(--green)" />
+<text x="265" y="232" text-anchor="middle" class="sm">Worst 25%</text>
+<text x="265" y="366" text-anchor="middle" class="sm" font-weight="600">-$145k</text>
+<text x="460" y="168" text-anchor="middle" class="g sm">+$111k</text>
+<text x="460" y="282" text-anchor="middle" class="sm">Base 50%</text>
+<text x="655" y="58" text-anchor="middle" class="g sm">+$304k</text>
+<text x="655" y="282" text-anchor="middle" class="sm">Best 25%</text>
+<text x="166" y="182" class="g sm">E(NPV) $95k</text>
+small E(NPV) = $95,136 | Std. dev. = $159,600 | Bear CV = 1.68 vs. 1.25 for smaller project
+```
 
 <MultipleChoice id="MCQ-BAR-00243">
 
@@ -308,11 +450,71 @@ The coefficient of variation is the standard deviation divided by the expected v
 
 #### Decision Trees and the Value of Information {/* #decision-trees-and-the-value-of-information */}
 
+<Picture name="trend" />
+
 A **decision tree** lays out a choice in the order it unfolds: a decision, then the uncertain outcomes that can follow it, each with a probability and a payoff. To solve it, work backward from the payoffs. At each uncertain point, take the expected value of the outcomes; at each decision, choose the branch with the highest expected value.
 
 Trees make it easy to put a price on information. Information is valuable when it could change the decision. The **expected value of perfect information** (EVPI) is the expected value of deciding after learning the outcome, less the expected value of deciding now. It is the most the company should pay for a perfectly reliable forecast, and because real forecasts are imperfect, it is a ceiling on what any forecast is worth.
 
 **Example (Bear Co.):** Bear is deciding whether to launch a new cooler line. There is a 40% chance the line succeeds, with an NPV of \$500,000, and a 60% chance it fails, with an NPV of -\$200,000. Launching has an expected NPV of 0.40 × \$500,000 + 0.60 × (-\$200,000) = \$80,000, better than the \$0 of not launching, so Bear would launch. A market test that revealed the outcome for certain would let Bear launch only if the line will succeed, for an expected NPV of 0.40 × \$500,000 = \$200,000. The EVPI is \$200,000 - \$80,000 = \$120,000, which equals the expected loss the test lets Bear avoid, 0.60 × \$200,000. If such a test costs \$30,000, buying it leaves Bear with an expected NPV of \$170,000, well above the \$80,000 of launching blind.
+
+```drawing
+# A perfect market test is worth up to $120k (EVPI) by avoiding the 60% failure loss
+text: Decision tree for Bear Co.'s new cooler line (40% chance of +$500k NPV, 60% chance of -$200k NPV). On top, deciding blind yields an $80k expected NPV for launching versus $0 for not launching, so Bear would launch. Below, with a perfect market test, Bear launches only on the 40% success signal (+$500k) and stops on the 60% failure signal ($0), giving a $200k gross expected NPV. The expected value of perfect information (EVPI) is $200k minus $80k = $120k, equal to the 60% times $200k expected loss avoided. Paying $30k for the test leaves a $170k net expected NPV.
+svg h=530
+<text x="40" y="32" class="ax sm">Without test (blind)</text>
+<rect x="60" y="122" width="38" height="38" fill="var(--tint)" stroke="var(--text)" stroke-width="3" />
+<path d="M98 132L220 104H358" stroke="var(--green)" stroke-width="4" fill="none" />
+<text x="230" y="92" text-anchor="middle" class="g sm">Launch</text>
+<circle cx="378" cy="104" r="20" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
+<path d="M398 98L510 68H640" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<text x="550" y="56" text-anchor="middle" class="g sm">40% Succeed</text>
+<text x="656" y="76" class="g sm">+$500k</text>
+<path d="M398 110L510 142H640" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="555" y="132" text-anchor="middle" class="sm">60% Fail</text>
+<text x="656" y="150" class="sm">-$200k</text>
+<path d="M98 150L220 206H640" stroke="var(--line)" stroke-width="3" fill="none" />
+<text x="230" y="194" text-anchor="middle" class="ax sm">Do not launch</text>
+<text x="656" y="214" class="ax sm">$0</text>
+<rect x="874" y="64" width="272" height="90" rx="10" fill="var(--page)" stroke="var(--text)" stroke-width="2.5" />
+<text x="1010" y="102" text-anchor="middle" font-weight="600" class="sm">Blind best: $80k</text>
+<text x="1010" y="138" text-anchor="middle" class="ax sm">$200k - $120k</text>
+<path d="M40 256H1146" stroke="var(--line)" stroke-width="2" stroke-dasharray="10 8" fill="none" />
+<text x="40" y="296" class="g sm">With perfect market test (act after seeing outcome)</text>
+<circle cx="79" cy="404" r="20" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M99 396L220 352H358" stroke="var(--green)" stroke-width="4" fill="none" />
+<text x="238" y="336" text-anchor="middle" class="g sm">40% Test: Succeed</text>
+<rect x="358" y="333" width="38" height="38" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M396 352H640" stroke="var(--green)" stroke-width="4" fill="none" />
+<text x="518" y="336" text-anchor="middle" class="g sm">Launch</text>
+<text x="656" y="360" class="g sm">+$500k</text>
+<path d="M99 412L220 456H358" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="268" y="444" text-anchor="middle" class="ax sm">60% Test: Fail</text>
+<rect x="358" y="437" width="38" height="38" fill="var(--page)" stroke="var(--text)" stroke-width="2.5" />
+<path d="M396 456H640" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="518" y="442" text-anchor="middle" class="ax sm">Stop (no launch)</text>
+<text x="656" y="464" class="ax sm">$0 (stopped)</text>
+<rect x="874" y="352" width="272" height="96" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1010" y="390" text-anchor="middle" class="g sm">Gross: $200k</text>
+<text x="1010" y="428" text-anchor="middle" class="sm" font-weight="600">Net: $170k</text>
+<rect x="1184" y="64" width="476" height="412" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1422" y="114" text-anchor="middle" class="g">EVPI calculation</text>
+<text x="1422" y="172" text-anchor="middle" class="sm">With perfect info: $200k</text>
+<text x="1422" y="218" text-anchor="middle" class="ax sm">Less blind launch: -$80k</text>
+<text x="1422" y="272" text-anchor="middle" class="g">EVPI ceiling = $120k</text>
+<text x="1422" y="316" text-anchor="middle" class="ax sm">(60% x $200k avoided)</text>
+<path d="M1228 348H1616" stroke="var(--line)" stroke-width="2" />
+<text x="1422" y="396" text-anchor="middle" class="sm" font-weight="600">Test costs $30k (buy it)</text>
+<text x="1422" y="440" text-anchor="middle" class="g sm">Net E(NPV) = $170k (+$90k)</text>
+[phone]
+table tight Strategy | Action by outcome | E(NPV)
+- Launch blind | Always launch | $80k
+- Do not launch | Never launch | $0
+- Perfect info (gross) | Launch only on 40% win | $200k
+- Buy test ($30k) | Net after test fee | **$170k**
+eq $200k with info | - $80k blind | = **$120k EVPI**
+small EVPI ($120k) = 60% x $200k loss avoided; paying $30k beats blind launch by $90k
+```
 
 <MultipleChoice id="MCQ-BAR-00245">
 
@@ -378,6 +580,8 @@ Sensitivity analysis changes one assumption at a time and holds the rest at thei
 
 ### Monte Carlo Simulation {/* #monte-carlo-simulation */}
 
+<Picture name="calculator-tape" />
+
 Three scenarios are a coarse picture of risk. **Monte Carlo simulation** fills in the picture. Instead of one estimate or three cases, the analyst gives each uncertain input a probability distribution: volume might center on 10,000 coolers with most outcomes between 8,000 and 12,000, and the labor saving might fall anywhere from \$27 to \$33 a cooler. The analyst also specifies which inputs move together, such as volume and mix in a recession. A computer then draws a value for every input, computes the NPV, and repeats the process thousands of times. The output is a distribution of NPVs, from which the analyst can read the average, the spread, and the probability of any result, such as a negative NPV.
 
 Suppose Bear Co. runs 10,000 trials and 1,700 of them produce a negative NPV. The estimated probability that automation fails to earn its 10% return is about 17%. The three scenarios gave only a rough version of that answer: one case in four, the worst case, was negative, but the scenarios say nothing about the many outcomes between the cases.
@@ -404,6 +608,8 @@ Scenario analysis shows a few coherent stories. Monte Carlo simulation draws eac
 ---
 
 ## Predictive Analytics {/* #predictive-analytics */}
+
+<Picture name="budget-blueprint-desk" />
 
 Predictive analytics uses historical data and statistical or machine-learning models to predict an outcome that is not yet known. It follows **descriptive** analytics (what happened) and **diagnostic** analytics (why), and it comes before **prescriptive** analytics (what to do about it). The two models you will meet most often are **regression**, which predicts a number such as next year's unit sales, and **classification**, which predicts a category such as whether a dealer will leave. Simple regression (intercept, slope, correlation, and $R^2$) is introduced in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md#forecasting-techniques). This section reads a full regression output and uses it to test the assumption the sensitivity analysis flagged: Bear Co.'s volume.
 
@@ -518,6 +724,8 @@ The t statistic is each coefficient divided by its standard error: 6.0 for machi
 
 ### Using the Model to Predict {/* #using-the-model-to-predict */}
 
+<Picture name="plan" />
+
 The sales team's 2027 plan adds 10 dealers (to 310) and raises advertising by \$24,000 (to \$400,000), with the same reps. A regression with an intercept reproduces the total of the data it was fitted on, so the model's 2027 forecast is the 2026 total plus the predicted effect of the changes:
 
 $$
@@ -572,6 +780,25 @@ A regression with an intercept reproduces the total of the data it was fitted on
 
 **Extrapolation.** A model is reliable only within the range of its data. Change the territory above to 25 dealers and the model returns 621 coolers, but nothing in data drawn from 6 to 15 dealers says the relationship stays linear that far out; dealers crowded into one territory may take sales from each other. The same caution applies across time: a model fitted on one year's territories says nothing about a recession that lowers sales everywhere at once.
 
+```drawing
+# Stay inside the relevant range of the data
+text: A line chart of Bear Co.'s territory cooler sales against dealer count from 0 to 25 dealers, highlighting the relevant range of 6 to 15 dealers in green where the fitted line runs from 175 to 352 coolers, with gray extrapolated segments down to the 57-cooler intercept at 0 dealers and out to 25 dealers.
+slide: bar/4.7/predict/2
+chart h=480 x=0..25 y=0..500:100 coolers xt="0 0, 6 6, 15 15, 25 25 dealers"
+- area green 6,0 6,500 15,500 15,0 at=10.5,70 ;; Relevant range (6 to 15)
+- line dark 6,175 15,352 at=9,440 ;; Fitted line
+- line gray 0,57 6,175 at=2.5,240 ;; Extrapolated
+- line gray 15,352 25,500 at=20.5,220 ;; Extrapolated
+- dot gray 0,57
+[phone]
+chart h=460 x=0..25 y=0..500:100 coolers xt="0 0, 6 6, 15 15, 25 25"
+- area green 6,0 6,500 15,500 15,0 at=10.5,70 ;; Data range
+- line dark 6,175 15,352 at=9,440 ;; Fitted
+- line gray 0,57 6,175 at=2.5,260 ;; Outside
+- line gray 15,352 25,500 at=20.5,220 ;; Outside
+- dot gray 0,57
+```
+
 **Correlation is not causation.** The advertising coefficient says territories with bigger budgets sold more, not that the budgets caused the sales. If Bear Co. sets each territory's budget from its past sales, strong territories get more advertising because they are strong, and the coefficient overstates what an extra \$24,000 will buy. A controlled test, raising advertising in some comparable territories and not in others, is the way to find out.
 
 **Overfitting.** Adding a variable never lowers R Square and almost always raises it, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
@@ -619,6 +846,8 @@ Correlation is not causation. Because Kodiak sets advertising from each territor
 
 #### Drivers That Move Together: Multicollinearity {/* #drivers-that-move-together-multicollinearity */}
 
+<Picture name="calendar" />
+
 A regression works out each driver's coefficient from the times that driver changes while the others do not. When two drivers almost always rise and fall together, the data give it almost nothing to go on, and it cannot tell their effects apart. This is **multicollinearity**. Bear Co.'s model separates dealers and advertising cleanly because its territories' budgets vary independently of their dealer counts. Had Bear set every territory's budget at a fixed amount per dealer, the two drivers would move in lockstep, and the model could not say how much of a territory's sales came from its dealers and how much from its advertising.
 
 The symptoms are distinctive. R Square is high and the model as a whole fits well, yet the correlated drivers have large standard errors and low t statistics, so neither looks significant on its own. Their coefficients can take signs that make no business sense and can swing sharply when a few observations are added or dropped.
@@ -643,6 +872,8 @@ A high R Square with low t statistics and a coefficient whose sign makes no sens
 </MultipleChoice>
 
 ### Classification Models {/* #classification-models */}
+
+<Picture name="call-loan" />
 
 A classification model predicts a category. Bear Co.'s sales team uses one to score each dealer's risk of dropping the line, since lost dealers mean lost volume. Tested against what actually happened to its 300 dealers in 2026, the model's results were:
 
@@ -690,6 +921,8 @@ Precision and recall trade off against each other: flagging more customers catch
 
 #### Choosing a Cutoff: The Cost of Each Error {/* #choosing-a-cutoff-the-cost-of-each-error */}
 
+<Picture name="aging-piles" />
+
 A classification model usually produces a score, such as each dealer's estimated chance of leaving, and the user chooses the cutoff above which a case is flagged. Lowering the cutoff flags more cases. Every case flagged before is still flagged, so recall can only rise, but the added flags are cases the model is less sure of, so precision usually falls. Raising the cutoff does the reverse. No cutoff is right in general: the best one depends on what each kind of error costs.
 
 The model can be wrong in two ways. A **false positive** flags a case that turns out fine, such as a visit to a dealer who would have stayed. A **false negative** misses a real case, such as a dealer who leaves without a visit. Compare cutoffs by their total cost:
@@ -699,6 +932,56 @@ $$
 $$
 
 **Example (Bear Co.):** Suppose a sales visit costs \$1,000 and keeps a dealer who would otherwise leave, and each lost dealer costs Bear \$20,000 of contribution margin. At the current cutoff, the model flags 45 dealers and misses 9 who leave, for a total cost of 45 × \$1,000 + 9 × \$20,000 = \$225,000. At a lower cutoff, it flags 70 dealers and catches 33 of the 36 who would leave, missing only 3, for a total cost of 70 × \$1,000 + 3 × \$20,000 = \$130,000. Precision falls from 60% to 47% (33 ÷ 70), but recall rises from 75% to 92% (33 ÷ 36): the 25 extra visits cost \$25,000 and save 6 dealers worth \$120,000. When a miss costs far more than a false alarm, a lower cutoff pays.
+
+```drawing
+# Lowering the cutoff cuts Bear Co.'s total cost from $225k to $130k
+text: Bear Co.'s classification model tested on 300 dealers (36 left, 264 stayed). On the left, the 2x2 confusion matrix at the current cutoff shows 27 true positives, 18 false positives, 9 false negatives, and 246 true negatives, yielding 60% precision, 75% recall, and 91% accuracy (vs. 88% if nobody is flagged). On the right, stacked cost bars compare the current cutoff ($45k visits plus $180k for 9 missed dealers = $225k) against a lower cutoff (70 flags, 47% precision, 92% recall: $70k visits plus $60k for 3 misses = $130k), saving $95k net because $25k in extra visits saves 6 dealers worth $120k.
+svg h=480
+<text x="420" y="52" text-anchor="middle" font-weight="600" class="sm">Left (36)</text>
+<text x="670" y="52" text-anchor="middle" class="ax sm">Stayed (264)</text>
+<text x="280" y="154" text-anchor="end" font-weight="600" class="sm">Flagged (45)</text>
+<text x="280" y="294" text-anchor="end" class="ax sm">Not flagged (255)</text>
+<rect x="300" y="80" width="240" height="130" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="420" y="144" text-anchor="middle" class="g">27</text>
+<text x="420" y="186" text-anchor="middle" class="g sm">True positive</text>
+<rect x="550" y="80" width="240" height="130" rx="10" fill="var(--page)" stroke="var(--line)" stroke-width="2.5" />
+<text x="670" y="144" text-anchor="middle" font-weight="600">18</text>
+<text x="670" y="186" text-anchor="middle" class="ax sm">False positive</text>
+<rect x="300" y="220" width="240" height="130" rx="10" fill="var(--page)" stroke="var(--text)" stroke-width="3" />
+<text x="420" y="284" text-anchor="middle" font-weight="600">9</text>
+<text x="420" y="326" text-anchor="middle" class="sm">False negative</text>
+<rect x="550" y="220" width="240" height="130" rx="10" fill="var(--page)" stroke="var(--line)" stroke-width="2.5" />
+<text x="670" y="284" text-anchor="middle" class="ax">246</text>
+<text x="670" y="326" text-anchor="middle" class="ax sm">True negative</text>
+<text x="545" y="398" text-anchor="middle" class="g sm">Precision: 60%  |  Recall: 75%</text>
+<text x="545" y="444" text-anchor="middle" class="ax sm">Accuracy: 91% (88% if none flagged)</text>
+<text x="1280" y="52" text-anchor="middle" font-weight="600">Visit + missed-dealer cost by cutoff</text>
+<text x="900" y="114" class="sm" font-weight="600">Current cutoff (60% prec., 75% recall)</text>
+<text x="1650" y="114" text-anchor="end" font-weight="600">$225k</text>
+<rect x="900" y="130" width="122" height="48" rx="6" fill="var(--green)" />
+<rect x="1026" y="130" width="486" height="48" rx="6" fill="var(--text)" />
+<text x="900" y="210" class="g sm">$45k visits (45)</text>
+<text x="1650" y="210" text-anchor="end" class="sm">$180k missed (9 x $20k)</text>
+<text x="900" y="276" class="g sm">Lower cutoff (47% prec., 92% recall)</text>
+<text x="1650" y="276" text-anchor="end" class="g">$130k</text>
+<rect x="900" y="292" width="190" height="48" rx="6" fill="var(--green)" />
+<rect x="1094" y="292" width="160" height="48" rx="6" fill="var(--text)" />
+<text x="900" y="372" class="g sm">$70k visits (70)</text>
+<text x="1268" y="372" class="sm">$60k missed (3 x $20k)</text>
+<rect x="900" y="404" width="760" height="58" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="1280" y="442" text-anchor="middle" class="g sm">+$25k visits saves 6 dealers ($95k net)</text>
+[phone]
+stack max=240 Current cutoff (45 flags, 9 missed): $225k
+- green 45 $45k ;; Visits
+- dark 180 $180k ;; Missed (9 x $20k)
+stack max=240 Lower cutoff (70 flags, 3 missed): $130k best
+- green 70 $70k ;; Visits
+- dark 60 $60k ;; Missed (3 x $20k)
+table tight Cutoff | Prec. | Recall | Cost
+- Current (45) | 60% | 75% | $225k
+- Lower (70) | 47% | 92% | **$130k**
+small Accuracy (91%) hides rare-event misses; lowering the cutoff spends $25k to save $120k
+```
 
 <MultipleChoice id="MCQ-BAR-00259">
 
@@ -738,6 +1021,8 @@ Total cost is the number of flags times the cost of investigating each, plus the
 
 ## Reviewing a Planning Analysis {/* #reviewing-a-planning-analysis */}
 
+<Picture name="eoq-order-cycle" />
+
 Whether you prepared an analysis or someone else did, work through it in this order before drawing a conclusion:
 
 1. **Frame the decision as a comparison.** State the alternatives and include only the costs and benefits that differ between them. Sunk costs stay out.
@@ -751,6 +1036,8 @@ Whether you prepared an analysis or someone else did, work through it in this or
 ---
 
 ## Integrated Case: Bear Co.'s Recommendation {/* #integrated-case-bear-cos-recommendation */}
+
+<Picture name="contract" />
 
 Bear Co.'s controller must recommend whether to automate. She has every result above and in [Planning Techniques](./planning-techniques.md), and one new fact: if Bear Co. prefers, the vendor will price the service contract at \$9 per cooler instead of \$90,000 a year. These are the questions the board will ask, with her analysis.
 

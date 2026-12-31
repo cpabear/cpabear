@@ -5,6 +5,8 @@ description: "Disaster recovery, business continuity, RTO and RPO, backup types,
 
 # Availability
 
+<Picture name="disaster-hot-site" />
+
 A system that is accurate and secure but down during month-end close is not much use. **Availability** is the ability of an information system to be up and usable when it is needed. For a company that bills customers, pays suppliers, and closes its books through its systems, even a few hours of downtime can mean lost revenue, missed deadlines, and broken promises to customers.
 
 This chapter covers how organizations plan for disruptions (business resiliency, continuity plans, disaster recovery plans, and recovery sites), how they keep copies of data and systems (mirroring, replication, and backups), how they decide what to protect first (business impact analysis), and how availability is measured. It ends with how a service auditor evaluates availability controls in a SOC 2® engagement. Expect both recall questions and scenarios that ask whether a backup strategy meets the organization's recovery objectives.
@@ -19,6 +21,8 @@ This chapter covers how organizations plan for disruptions (business resiliency,
 |---|---|---|---|
 | **Business continuity plan (BCP)** | The whole organization | Keeping critical business functions running during and after a disruption: people, processes, facilities | How does **Bear Co.** keep paying employees if its main office floods? |
 | **Disaster recovery plan (DRP)** | IT systems and data | Restoring technology (servers, networks, databases, applications) after a disruption | How does **Bear Co.** restore its ERP system and database after a server failure? |
+
+<Picture name="servers" />
 
 The DRP is usually a component of the BCP: the continuity plan says which business functions must keep going, and the recovery plan says how the technology behind them comes back.
 
@@ -71,6 +75,29 @@ A DRP also says **where** processing will resume if the primary site is lost. Th
 
 The site must match the recovery objectives set in the business impact analysis, covered below: a system that must be back within 4 hours cannot rely on a cold site.
 
+```drawing
+# Recovery sites trade ongoing cost against recovery time
+text: Recovery-time range and ongoing cost comparison of four alternate processing sites against a 4-hour RTO target. Hot sites (highest cost) and cloud-based recovery (pay mainly storage until needed) resume in minutes to hours and meet a 4-hour RTO. Warm sites (moderate cost) take hours to days, and cold sites (lowest cost) take days to weeks.
+slide: isc/2.1/sites
+svg h=680
+<g><text x="0" y="88" font-weight="500">Hot site</text><text x="0" y="138" class="ax sm">Current systems &amp; data | Highest cost</text><bar x="740" y="70" width="320" height="56" class="green" /></g>
+<g><text x="0" y="228" font-weight="500">Cloud-based recovery</text><text x="0" y="278" class="ax sm">Pay storage until used | Lower cost</text><bar x="740" y="210" width="320" height="56" class="green" /></g>
+<g><text x="0" y="368" font-weight="500">Warm site</text><text x="0" y="418" class="ax sm">Hardware, load data | Moderate cost</text><bar x="1072" y="350" width="290" height="56" class="gray" /></g>
+<g><text x="0" y="508" font-weight="500">Cold site</text><text x="0" y="558" class="ax sm">Space, power, cooling | Lowest cost</text><bar x="1374" y="490" width="290" height="56" class="gray" /></g>
+<path d="M720 604H1680" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="740" y="662" text-anchor="start" class="sm">Minutes</text><text x="1066" y="662" text-anchor="middle" class="sm">Hours</text><text x="1366" y="662" text-anchor="middle" class="sm">Days</text><text x="1672" y="662" text-anchor="end" class="sm">Weeks</text>
+<path d="M1110 24V604" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><text x="1132" y="48" font-weight="500" class="sm">4-hour RTO</text>
+[phone]
+svg w=760 h=590
+<g><text x="0" y="40" class="sm" font-weight="500">Hot site</text><text x="760" y="40" text-anchor="end" class="ax sm">Highest cost</text><bar x="0" y="56" width="240" height="44" class="green" /></g>
+<g><text x="0" y="168" class="sm" font-weight="500">Cloud-based recovery</text><text x="760" y="168" text-anchor="end" class="ax sm">Pay storage first</text><bar x="0" y="184" width="240" height="44" class="green" /></g>
+<g><text x="0" y="296" class="sm" font-weight="500">Warm site</text><text x="760" y="296" text-anchor="end" class="ax sm">Moderate cost</text><bar x="252" y="312" width="248" height="44" class="gray" /></g>
+<g><text x="0" y="424" class="sm" font-weight="500">Cold site</text><text x="760" y="424" text-anchor="end" class="ax sm">Lowest cost</text><bar x="512" y="440" width="248" height="44" class="gray" /></g>
+<path d="M0 520H760" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="0" y="574" class="sm">Min</text><text x="254" y="574" text-anchor="middle" class="sm">Hours</text><text x="508" y="574" text-anchor="middle" class="sm">Days</text><text x="760" y="574" text-anchor="end" class="sm">Weeks</text>
+<path d="M274 52V520" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="12 8" /><text x="292" y="88" class="sm" font-weight="500">4-hr RTO</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00060">
 
 Kodiak Corp.'s business impact analysis sets a recovery time objective of 4 hours for its billing system, which runs on virtual servers that can be copied to another location. Management wants the lowest-cost recovery arrangement that still meets the objective. Which arrangement best fits?
@@ -89,6 +116,8 @@ The recovery site must meet the recovery time objective first, and the cheapest 
 </MultipleChoice>
 
 ### Protecting the Primary Site {/* #protecting-the-primary-site */}
+
+<Picture name="data-center" />
 
 A recovery site is the answer to losing the primary site. **Environmental protections** make that loss less likely, and the SOC 2® availability criteria list them beside backups and recovery infrastructure. Power failures are among the most common causes of outages, so the core protections are layered:
 
@@ -173,6 +202,8 @@ Mirroring keeps an exact, real-time copy. Synchronous replication confirms each 
 
 ### Redundant Disks: RAID {/* #redundant-disks-raid */}
 
+<Picture name="alarm-watch" />
+
 Mirroring can also happen inside a single server. A **redundant array of independent disks (RAID)** spreads data across several disks so that the failure of one disk does not stop the system or lose data. The common levels trade protection against usable space:
 
 | Level | How It Works | Disk Failures It Survives | Space Given Up for Protection |
@@ -225,6 +256,8 @@ A RAID 5 array runs on after one disk fails, working out the missing data from p
 
 ## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
 
+<Picture name="hourglass" />
+
 A **business impact analysis (BIA)** identifies an organization's critical business functions and estimates what a disruption to each would cost. The BIA drives the rest of availability planning: what to protect, how fast it must come back, and how much to spend.
 
 The steps are:
@@ -244,6 +277,40 @@ Three metrics come out of the BIA:
 | **Maximum tolerable downtime (MTD)** | The total time a function can be unavailable before the damage becomes severe or irreversible | Bear Co.'s online sales system has an MTD of 72 hours |
 
 The RTO can be no longer than the MTD, and is usually set shorter, since recovery has to finish before the damage becomes intolerable.
+
+```drawing
+# RPO looks back from failure; RTO and MTD look forward
+text: Outage timeline centered on a system failure. Looking backward to the left of failure is the recovery point objective (RPO), the maximum acceptable data loss back to the last good backup. Looking forward to the right of failure is the recovery time objective (RTO), the longest acceptable time to restore the function, which must finish on or before the maximum tolerable downtime (MTD), when damage becomes severe or irreversible.
+slide: isc/2.1/clocks
+svg h=440
+<text x="345" y="40" text-anchor="middle" font-weight="500">Data loss (backward)</text>
+<text x="1080" y="40" text-anchor="middle" font-weight="500">Downtime (forward)</text>
+<arrow x="140" y="76" width="408" class="green" way="back" text="RPO" />
+<arrow x="572" y="76" width="558" class="green" text="RTO" />
+<arrow x="572" y="168" width="978" class="gray" text="MTD (outer limit)" />
+<path d="M0 286H1680" fill="none" stroke="var(--ahead)" stroke-width="4" />
+<g><path d="M140 272V300" stroke="var(--text)" stroke-width="4" /><text x="140" y="356" text-anchor="middle" font-weight="500">Last backup</text><text x="140" y="404" text-anchor="middle" class="ax sm">Recovery point</text></g>
+<g><path d="M560 56V308" stroke="var(--green)" stroke-width="6" /><text x="560" y="356" text-anchor="middle" font-weight="500">Disruption</text><text x="560" y="404" text-anchor="middle" class="ax sm">System fails</text></g>
+<g><path d="M1140 272V300" stroke="var(--text)" stroke-width="4" /><text x="1140" y="356" text-anchor="middle" font-weight="500">Restored</text><text x="1140" y="404" text-anchor="middle" class="ax sm">Target met</text></g>
+<g><path d="M1560 272V300" stroke="var(--text)" stroke-width="4" /><text x="1560" y="356" text-anchor="middle" font-weight="500">MTD limit</text><text x="1560" y="404" text-anchor="middle" class="ax sm">Severe damage</text></g>
+buckets
+- RPO sets backup frequency
+  - Back up or replicate at least as often as the RPO
+- RTO cannot exceed MTD
+  - Recovery must finish before damage becomes irreversible
+[phone]
+svg w=760 h=380
+<arrow x="40" y="40" width="196" class="green" way="back" text="RPO" />
+<arrow x="260" y="40" width="236" class="green" text="RTO" />
+<arrow x="260" y="130" width="440" class="gray" text="MTD" />
+<path d="M0 246H760" fill="none" stroke="var(--ahead)" stroke-width="4" />
+<path d="M40 232V260" stroke="var(--text)" stroke-width="4" /><text x="0" y="308" class="sm" font-weight="500">Backup</text><text x="0" y="352" class="ax sm">Data loss</text>
+<path d="M248 24V268" stroke="var(--green)" stroke-width="5" /><text x="248" y="308" text-anchor="middle" class="sm" font-weight="500">Failure</text>
+<path d="M506 232V260" stroke="var(--text)" stroke-width="4" /><text x="506" y="308" text-anchor="middle" class="sm" font-weight="500">Restored</text>
+<path d="M710 232V260" stroke="var(--text)" stroke-width="4" /><text x="760" y="308" text-anchor="end" class="sm" font-weight="500">MTD</text><text x="760" y="352" text-anchor="end" class="ax sm">Severe</text>
+note RPO sets backup frequency ;; Back up at least as often as the RPO
+note RTO cannot exceed MTD ;; Recovery finishes before damage turns severe
+```
 
 :::tip[Exam Tip]
 
@@ -298,6 +365,8 @@ The business impact analysis sets objectives for each function, and they must fi
 
 ## Measures of System Availability {/* #measures-of-system-availability */}
 
+<Picture name="system-setup" />
+
 Availability is usually measured against a **service level agreement (SLA)** between the organization and its IT provider, internal or external. Two measures named in the blueprint are the building blocks:
 
 - **Agreed service time** is the period during which the system is supposed to be available, such as 24 hours a day or business hours only.
@@ -312,6 +381,27 @@ $$
 **Example:** **Bear Co.**'s SLA with its cloud provider promises 99.9% availability, around the clock. A 30-day month has 720 hours, so the provider may be down for no more than 720 × 0.1% = 0.72 hours, about 43 minutes. If the system is down for 2 hours during month-end close, the provider has missed its commitment: actual availability is (720 - 2) ÷ 720 = 99.72%.
 
 Only time inside the agreed service time counts. If an SLA covers business hours only, an outage at 2 a.m. or maintenance scheduled for a Sunday is not downtime under it, and the denominator is the business hours, not every hour of the month.
+
+```drawing
+# Each extra nine cuts allowed downtime by 90%
+text: Allowed downtime across four availability targets in a 30-day (720-hour) month and a 365-day year. At 99% (two nines), allowed downtime is 7.2 hours per month (3.65 days per year). At 99.9% (three nines, Bear Co.'s SLA), allowed downtime falls to 43.2 minutes per month (8.76 hours per year). At 99.99% (four nines), it is 4.3 minutes per month (52.6 minutes per year). At 99.999% (five nines), it is 26 seconds per month (5.26 minutes per year).
+slide: isc/2.4/nines
+svg h=500
+<text x="0" y="34" class="ax sm">Target</text><text x="230" y="34" class="ax sm">Monthly downtime scale (30-day month)</text><text x="1350" y="34" text-anchor="end" class="ax sm">Per month</text><text x="1680" y="34" text-anchor="end" class="ax sm">Per year</text>
+<path class="gr" d="M0 54H1680" />
+<g><text x="0" y="128" font-weight="500">99%</text><bar x="230" y="84" width="840" height="62" class="gray" /><text x="1350" y="128" text-anchor="end">7.2 hours</text><text x="1680" y="128" text-anchor="end" class="ax">3.65 days</text></g>
+<g><text x="0" y="236" font-weight="500" style="fill:var(--green-text)">99.9%</text><bar x="230" y="192" width="84" height="62" lines="7" class="green" /><text x="1350" y="236" text-anchor="end" font-weight="500" style="fill:var(--green-text)">43.2 min</text><text x="1680" y="236" text-anchor="end" font-weight="500" style="fill:var(--green-text)">8.76 hours</text></g>
+<g><text x="0" y="344" font-weight="500">99.99%</text><rect x="230" y="300" width="9" height="62" fill="var(--text)" /><text x="1350" y="344" text-anchor="end">4.3 min</text><text x="1680" y="344" text-anchor="end" class="ax">52.6 min</text></g>
+<g><text x="0" y="452" font-weight="500">99.999%</text><rect x="230" y="408" width="3" height="62" fill="var(--text)" /><text x="1350" y="452" text-anchor="end">26 sec</text><text x="1680" y="452" text-anchor="end" class="ax">5.26 min</text></g>
+note Bear Co.'s 2-hour outage ;; (720 - 2) ÷ 720 = 99.72%, missing its 99.9% SLA (43.2 min limit)
+[phone]
+table tight Target | Per 30-day mo | Per year
+- 99% | 7.2 hours | 3.65 days
+- __99.9%__ | **43.2 min** | **8.76 hours**
+- 99.99% | 4.3 min | 52.6 min
+- 99.999% | 26 sec | 5.26 min
+note Bear Co.'s 2-hour outage ;; (720 - 2) ÷ 720 = 99.72%, missing its 99.9% SLA (43.2 min limit)
+```
 
 Two related measures describe reliability. **Mean time between failures (MTBF)** is the average time a system runs between failures (higher is better). **Mean time to repair (MTTR)** is the average time to restore it after a failure (lower is better).
 
@@ -334,6 +424,8 @@ Availability is (agreed service time - downtime) ÷ agreed service time. The SLA
 
 ### Availability from MTBF and MTTR {/* #availability-from-mtbf-and-mttr */}
 
+<Picture name="conveyor" />
+
 MTBF and MTTR combine into another way to state availability. Over a long period, a system alternates between running, on average for the MTBF, and being repaired, on average for the MTTR, so the share of time it is up is:
 
 $$
@@ -343,6 +435,27 @@ $$
 **Example:** **Kodiak Corp.**'s order system runs an average of 396 hours between failures and takes an average of 4 hours to restore. Its availability is 396 ÷ (396 + 4) = 396 ÷ 400 = 99%.
 
 The formula shows the two ways to raise availability. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Halving Kodiak's repair time to 2 hours raises availability to 396 ÷ 398, about 99.50%, exactly what doubling the MTBF to 792 hours would achieve (792 ÷ 796). Cutting repair time is often the cheaper route.
+
+```drawing
+# Kodiak Corp.'s availability alternates between MTBF and MTTR
+text: Reliability timeline for Kodiak Corp.'s order system over 2,000 hours (five 400-hour cycles), zooming into one cycle of 396 hours running (MTBF) and 4 hours repairing (MTTR). Availability equals MTBF divided by (MTBF plus MTTR), or 396 divided by 400 equals 99.00%. Halving MTTR to 2 hours raises availability to 99.50%, matching the effect of doubling MTBF to 792 hours.
+slide: isc/2.4/runs
+svg h=420
+<g><rect x="0" y="60" width="1680" height="76" fill="var(--building)" /></g>
+<g><rect x="328" y="60" width="8" height="76" fill="var(--green)" /><rect x="664" y="60" width="8" height="76" fill="var(--green)" /><rect x="1000" y="60" width="8" height="76" fill="var(--green)" /><rect x="1336" y="60" width="8" height="76" fill="var(--green)" /><rect x="1672" y="60" width="8" height="76" fill="var(--green)" /></g>
+<text x="0" y="36" font-weight="500">2,000 hours across 5 cycles</text><text x="1680" y="36" text-anchor="end" class="ax">5 failures, 20 total repair hours</text>
+<path d="M0 136H336L1680 266H0Z" fill="var(--quiet)" fill-opacity="0.09" />
+<g><rect x="0" y="266" width="1596" height="84" fill="var(--building)" /><text x="24" y="320" font-weight="500">396 hours running</text><text x="0" y="406" class="ax">MTBF: mean time between failures</text></g>
+<g><rect x="1596" y="266" width="84" height="84" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="1572" y="320" text-anchor="end" font-weight="500">4 hours repair</text><text x="1680" y="406" text-anchor="end" class="ax">MTTR: mean time to repair</text></g>
+eq 396 ÷ (396 + 4) | = **99.00%**
+small Halving MTTR to 2 hours (396 ÷ 398 = 99.50%) gives the same gain as doubling MTBF to 792 hours (792 ÷ 796 = 99.50%).
+[phone]
+stack max=400 One 400-hour cycle (Kodiak Corp.)
+- gray 396 396 hours ;; MTBF (running)
+- green 4 4 hrs ;; MTTR
+eq 396 ÷ (396 + 4) | = **99.00%**
+small Halving MTTR to 2 hours (99.50%) equals doubling MTBF to 792 hours (99.50%).
+```
 
 This figure describes how reliable a system is over time. Whether a provider met its SLA in a given month is still measured as shown above, from the downtime that fell within the agreed service time.
 
@@ -403,6 +516,41 @@ The difference is easiest to see over a week. Suppose **Polar Inc.** takes a ful
 
 If the system fails on Thursday morning, the incremental approach requires restoring Sunday's full backup and then Monday's, Tuesday's, and Wednesday's incrementals, in order. The differential approach requires only Sunday's full backup and Wednesday's differential.
 
+```drawing
+# Full, incremental, and differential backups: Sunday to Thursday restore
+text: Comparison of Full, Incremental, and Differential backups across Sunday through Wednesday when Polar Inc.'s system fails Thursday morning. Full backups copy everything each night, so Thursday restores only Wednesday's single full backup (1 set). Incremental backups copy only changes since the prior backup, so Thursday must restore Sunday's full backup plus Monday, Tuesday, and Wednesday incrementals in order (4 sets). Differential backups copy all changes since Sunday's full backup, growing each night, so Thursday restores only Sunday's full backup plus Wednesday's differential (2 sets).
+svg h=590
+<text x="410" y="34" text-anchor="middle" class="sm" font-weight="500">Sunday</text><text x="640" y="34" text-anchor="middle" class="sm" font-weight="500">Monday</text><text x="870" y="34" text-anchor="middle" class="sm" font-weight="500">Tuesday</text><text x="1100" y="34" text-anchor="middle" class="sm" font-weight="500">Wednesday</text><text x="1480" y="34" text-anchor="middle" class="sm" font-weight="500">Thu. restore</text>
+<path class="gr" d="M0 56H1680" />
+<text x="0" y="138" font-weight="500">Full</text><text x="0" y="180" class="ax sm">All data each night</text>
+<rect x="330" y="84" width="160" height="106" rx="6" fill="var(--building)" /><text x="410" y="148" text-anchor="middle" class="sm">Full</text>
+<rect x="560" y="84" width="160" height="106" rx="6" fill="var(--building)" /><text x="640" y="148" text-anchor="middle" class="sm">Full</text>
+<rect x="790" y="84" width="160" height="106" rx="6" fill="var(--building)" /><text x="870" y="148" text-anchor="middle" class="sm">Full</text>
+<rect x="1020" y="84" width="160" height="106" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="1100" y="148" text-anchor="middle" class="sm" font-weight="500">Full</text>
+<text x="1480" y="130" text-anchor="middle" font-weight="500">1 backup set</text><text x="1480" y="172" text-anchor="middle" class="ax sm">Wed full only</text>
+<path class="gr" d="M0 220H1680" />
+<text x="0" y="314" font-weight="500">Incremental</text><text x="0" y="356" class="ax sm">Since last backup</text>
+<rect x="330" y="256" width="160" height="106" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="410" y="320" text-anchor="middle" class="sm" font-weight="500">Full</text>
+<rect x="560" y="312" width="160" height="50" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="640" y="348" text-anchor="middle" class="sm" font-weight="500">Mon</text>
+<rect x="790" y="312" width="160" height="50" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="870" y="348" text-anchor="middle" class="sm" font-weight="500">Tue</text>
+<rect x="1020" y="312" width="160" height="50" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="1100" y="348" text-anchor="middle" class="sm" font-weight="500">Wed</text>
+<text x="1480" y="304" text-anchor="middle" font-weight="500">4 sets, in order</text><text x="1480" y="346" text-anchor="middle" class="ax sm">Sun + Mon + Tue + Wed</text>
+<path class="gr" d="M0 396H1680" />
+<text x="0" y="492" font-weight="500">Differential</text><text x="0" y="534" class="ax sm">Since last full</text>
+<rect x="330" y="432" width="160" height="106" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="410" y="496" text-anchor="middle" class="sm" font-weight="500">Full</text>
+<rect x="560" y="488" width="160" height="50" rx="6" fill="var(--building)" /><text x="640" y="524" text-anchor="middle" class="ax sm">Mon</text>
+<rect x="790" y="464" width="160" height="74" rx="6" fill="var(--building)" /><text x="870" y="512" text-anchor="middle" class="ax sm">M+T</text>
+<rect x="1020" y="438" width="160" height="100" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text x="1100" y="498" text-anchor="middle" class="sm" font-weight="500">M+T+W</text>
+<text x="1480" y="482" text-anchor="middle" font-weight="500">2 backup sets</text><text x="1480" y="524" text-anchor="middle" class="ax sm">Sun full + Wed diff</text>
+small Green boxes: the backup sets Polar Inc. must restore on Thursday morning.
+[phone]
+table tight Method | <Nightly copy | <Thu. restore
+- Full | <All data | <__1 set__ (Wed full)
+- Incremental | <Since prior night | <__4 sets__ (Sun + Mon + Tue + Wed)
+- Differential | <Since Sun full | <__2 sets__ (Sun full + Wed diff)
+note Trade-off ;; Fast nightly backups (incremental) mean slower, longer restore chains; differential balances both
+```
+
 <MultipleChoice id="MCQ-ISC-00071">
 
 Bear Co. takes a full backup of its general ledger database every Saturday night and an incremental backup every other night. The database is corrupted on Wednesday afternoon. Which backups must Bear restore to recover the data as of Tuesday night?
@@ -439,6 +587,8 @@ A differential backup copies everything changed since the last full backup, so i
 
 ### Recovery Considerations {/* #recovery-considerations */}
 
+<Picture name="robot-test" />
+
 Choosing a backup type is only part of the design. When evaluating a backup strategy, ask:
 
 - **Does the backup frequency meet the RPO?** With a 4-hour RPO, nightly backups leave a gap.
@@ -468,6 +618,8 @@ Evaluate a backup strategy against each recovery objective in turn. The recovery
 
 ### Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
 
+<Picture name="privacy-shredder-vault" />
+
 Two more questions shape a backup design: how many copies exist, and how far back they reach.
 
 A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** copies of important data (the production data and two backups), on at least **two** different types of storage, with at least **one** copy off site. Each number guards against a different failure: any single backup can turn out to be unusable, one type of storage can fail in the same way everywhere it is used, and one building can be lost. Many organizations now also keep one copy offline or immutable, meaning it cannot be changed or deleted for a set period, because ransomware looks for backups it can reach and encrypts them too.
@@ -475,6 +627,30 @@ A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** co
 **Retention** is how long each backup is kept, and it decides how far back the organization can go. A common rotation scheme, **grandfather-father-son**, keeps daily backups (the sons) for a week or two, weekly backups (the fathers) for a month or so, and monthly backups (the grandfathers) for a year or more, so a few dozen backup sets cover a long history. Retention must outlast the time it takes to **detect** a problem. If corrupted data goes unnoticed for three weeks and only seven daily backups are kept, every backup holds the corrupted data, and the last clean copy is gone.
 
 **Example:** **Polar Inc.** keeps 14 daily backups, 5 weekly backups, and 12 monthly backups. Data that was corrupted 20 days ago and is noticed today cannot come from any daily backup, since all 14 were taken after the corruption began, but a weekly backup taken before it can restore the data. The work entered since that backup must then be entered again.
+
+```drawing
+# Retention must outlast detection: Polar Inc.'s 20-day corruption
+text: Backup retention timeline for Polar Inc., which keeps 14 daily backups and 5 weekly backups. When data corruption that began 20 days ago is discovered today, all 14 daily backups and the two most recent weekly backups already hold the corrupted data. Only the weekly backup from 21 days ago is clean and ready to restore.
+slide: isc/2.3/days/2
+svg h=430
+<g><text x="0" y="52" font-weight="500">Daily (14)</text><circle cx="1580" cy="40" r="13" fill="var(--ahead)" /><circle cx="1540" cy="40" r="13" fill="var(--ahead)" /><circle cx="1500" cy="40" r="13" fill="var(--ahead)" /><circle cx="1460" cy="40" r="13" fill="var(--ahead)" /><circle cx="1420" cy="40" r="13" fill="var(--ahead)" /><circle cx="1380" cy="40" r="13" fill="var(--ahead)" /><circle cx="1340" cy="40" r="13" fill="var(--ahead)" /><circle cx="1300" cy="40" r="13" fill="var(--ahead)" /><circle cx="1260" cy="40" r="13" fill="var(--ahead)" /><circle cx="1220" cy="40" r="13" fill="var(--ahead)" /><circle cx="1180" cy="40" r="13" fill="var(--ahead)" /><circle cx="1140" cy="40" r="13" fill="var(--ahead)" /><circle cx="1100" cy="40" r="13" fill="var(--ahead)" /><circle cx="1060" cy="40" r="13" fill="var(--ahead)" /></g>
+<g><text x="0" y="142" font-weight="500">Weekly (5)</text><circle cx="1340" cy="130" r="13" fill="var(--ahead)" /><circle cx="1060" cy="130" r="13" fill="var(--ahead)" /><circle cx="780" cy="130" r="20" fill="var(--green)" /><circle cx="500" cy="130" r="13" fill="var(--text)" /><circle cx="220" cy="130" r="13" fill="var(--text)" /></g>
+<arrow x="820" y="200" width="800" class="gray" text="Corrupted data in every backup" />
+<path d="M0 340H1680" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M820 326V354M1620 326V354" stroke="var(--text)" stroke-width="4" /><text x="820" y="412" text-anchor="middle">20 days ago</text><text x="1620" y="412" text-anchor="middle">Today</text>
+<path d="M780 158V354" stroke="var(--green)" stroke-width="5" /><text x="748" y="236" text-anchor="end" font-weight="500">21 days ago: clean</text>
+note Keep backups longer than it takes to notice ;; Grandfather-father-son rotation: monthly, weekly, daily
+[phone]
+timeline upright 0..28
+- 0 28 days ago ;; Weekly backup (clean)
+- 7 21 days ago ;; __Weekly backup (newest clean)__
+- 8 20 days ago ;; Corruption begins
+- 14 14 days ago ;; Daily backups start
+- 28 Today ;; Corruption detected
+- span green 7..8 Newest clean restore point
+- span gray 8..28 All 14 daily and 2 recent weekly backups are corrupted
+note Grandfather-father-son ;; Monthly, weekly, and daily sets cover long history with few backups
+```
 
 <MultipleChoice id="MCQ-ISC-00074">
 
@@ -521,6 +697,8 @@ A backup is usable only if it was taken before the problem began, and among thos
 ---
 
 ## Availability Controls in a SOC 2® Engagement {/* #availability-controls-in-a-soc-2-engagement */}
+
+<Picture name="soc-trust-boundary" />
 
 When a SOC 2® engagement includes the availability category, the service auditor evaluates the service organization's controls over its **availability service commitments and system requirements**: in the Trust Services Criteria's words, whether information and systems are available for operation and use to meet the entity's objectives. Three criteria apply in addition to the common criteria:
 

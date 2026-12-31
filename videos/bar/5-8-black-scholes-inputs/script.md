@@ -11,7 +11,7 @@ question: MCQ-BAR-00318
 ```screen
 # The stock stayed put, and the option did not
 [left 50]
-image phone 4:3 ;; A person at a kitchen table at night, under one lamp, looking at a phone with a puzzled frown, an empty dinner plate pushed aside
+image option-shares 1:1 w=440
 [right]
 table Bear Co. | Morning | Night
 - @s The stock | $50.00 | @s2 $50.00
@@ -42,10 +42,13 @@ In FAR, when an option had a fair value, the question gave it to you. Here, you 
 
 ```screen
 # Part of the price is there already, and part is hope
+[left 66]
 stack max=10.23 The call when the stock is at $55: $10.23
 - @i gray 5 $5.00 ;; Intrinsic value
 - @t green 5.23 $5.23 ;; Time value
 note @z At $50, all $6.88 was time value ;; @z2 On the last day, there is no time value left
+[right]
+image currency-option-floor 1:1 w=380
 --- @ask
 # Your turn: how much is time value?
 [left 56]
@@ -55,11 +58,15 @@ table A different call | Amount
 - @f3 The option costs | $9.50
 [right]
 countdown
+image coin-swap 1:1 w=290
 --- @done
 # $2.50 is time value
+[left 66]
 stack max=9.5 The price of the call: $9.50
 - @a1 gray 7 $7.00 ;; $62 - $55
 - @a2 green 2.5 $2.50 ;; The rest
+[right]
+image forecast-hedge-shield 1:1 w=380
 ```
 
 One idea first, because it helps with all of them. Every option price has two parts. Suppose that Bear's stock is at $55, and the call costs $10.23. If you had to use it this minute, you'd buy at 50, and have something worth 55. [i] That's $5, and it's called intrinsic value. It can't go below zero, because you'd just walk away. [t] The other $5.23 is time value. You're paying for the chance that it gets better. [z] When the stock was at $50, there was nothing to gain that minute, so the whole price was time value. [z2] And every day, a little of it melts away. [ask] Your turn. [f1] A stock is at $62. [f2] You can buy it at $55, [f3] and the option costs $9.50. How much of that is time value? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] $62 less $55 is $7. [a2] The other $2.50 is time value.

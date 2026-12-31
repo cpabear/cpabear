@@ -5,6 +5,8 @@ description: "First, second, and third normal form, and how to review the struct
 
 # Normalization and Database Review
 
+<Picture name="sql-table-join" />
+
 A database can declare every integrity rule and document every field in its dictionary and still store the same fact in several places. When it does, the copies drift apart: a customer's credit limit is raised on one row but not on another, and the database gives two answers to one question. **Normalization** is the discipline of table design that prevents this. It is the third of the three tests in the ISC blueprint task, at the **Application** skill level: "Examine a relational database's structure to determine whether it applies data integrity rules, uses a data dictionary, and normalizes the data." The AUD blueprint also lists normalization among the components of a relational database that a candidate should be able to explain, at the **Remembering and Understanding** level.
 
 This chapter builds on [Relational Databases](./relational-databases.md), which covers tables, keys, relationships, the data integrity rules, and the data dictionary. It starts with the anomalies that redundant data causes and the first three normal forms that remove them, then shows when redundancy is deliberate and acceptable and how to judge dependencies from a few sample rows. It then combines normalization with the other two tests in a checklist for examining a database's structure, applies the checklist to Polar Inc.'s purchasing database, which has six planted problems, and closes with practice questions.
@@ -43,6 +45,24 @@ Storing everything in one table invites three kinds of **anomaly**:
 - **Insert anomaly.** A fact cannot be recorded until an unrelated fact exists. Sun Bear Sporting, an approved customer with no invoices yet, has no row to hold its credit limit.
 - **Delete anomaly.** Deleting one fact destroys another. Delete invoice 5006, Kodiak Partners' only invoice, because it was voided, and the file no longer knows that Kodiak exists.
 
+```drawing
+# Storing customer and invoice facts together invites three anomalies
+text: On the left, Bear Co.'s unnormalized sales spreadsheet showing four invoice rows. Polar Inc. appears twice with conflicting credit limits ($40,000 on invoice 5001 and $50,000 on invoice 5003). Invoice 5006 is struck through, erasing Kodiak Partners completely. On the right, the three anomalies: update anomaly (Polar's limit conflicts across rows), insert anomaly (Sun Bear Sporting cannot be saved without an invoice), and delete anomaly (voiding invoice 5006 wipes out Kodiak Partners).
+[left 52]
+cap Bear Co.'s unnormalized sales table
+table tight <Invoice | <Customer | Limit
+- <5001 | <Polar Inc. | __=yellow $40,000__
+- <5002 | <Grizzly Inc. | $60,000
+- <5003 | <Polar Inc. | __=yellow $50,000__
+- <~~5006~~ | <~~Kodiak Partners~~ | ~~$20,000~~
+small Sun Bear Sporting (no invoice yet) has no row at all
+[right]
+list
+- (!) Update anomaly ;; Polar's limit changed on 5003, not 5001
+- (!) Insert anomaly ;; Sun Bear Sporting has nowhere to live yet
+- (x) Delete anomaly ;; Voiding 5006 erases Kodiak Partners
+```
+
 <MultipleChoice id="MCQ-ISC-00198">
 
 Grizzly Inc. kept consulting billings in a single table with one row per billing, which repeated the client's name, address, and payment terms. When a clerk deleted a new client's only billing, the client's address and payment terms were lost too. Which of the following problems does this illustrate?
@@ -78,6 +98,8 @@ Storing facts about two kinds of things in one table invites update, insert, and
 </MultipleChoice>
 
 ### First Normal Form {/* #first-normal-form */}
+
+<Picture name="tracker" />
 
 A table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The Items column holds several products in one cell. Numbered columns such as Product1, Qty1, Product2, Qty2 are the same problem in another shape: the third product has nowhere to go. The fix is one row per invoice line, identified by the composite key (InvoiceID, ProductID):
 
@@ -130,6 +152,8 @@ Work up the forms. First normal form requires every field to hold one atomic val
 
 ### Second Normal Form {/* #second-normal-form */}
 
+<Picture name="two-forms" />
+
 A table is in **second normal form (2NF)** when it is in 1NF and every non-key field depends on the *whole* primary key. A field that depends on only part of a composite key is a **partial dependency**. A table with a single-field key cannot have one, so it is in 2NF as soon as it is in 1NF, unless some other combination of fields also identifies each row: strictly, the test applies to every [candidate key](./relational-databases.md#primary-and-candidate-keys), not only the one declared primary. That is why replacing a composite key with a system-assigned number cures nothing. The old fields still identify each row, and a field that depends on part of them still repeats. To test each field, ask what you need to know to determine it:
 
 | Field | Determined by | Dependency |
@@ -148,6 +172,52 @@ Each partial dependency moves to a table keyed by the part it depends on, so the
 | Invoices | InvoiceID | CustomerID, CustomerName, CreditLimit | 4 |
 
 Products now stores each name once, and it can hold a product before the product sells. UnitPrice stays in InvoiceLines, even though it looks like a copy of the product's price, because it is a different fact: the price charged on this invoice. If the tent's list price rises to \$420 next year, invoices 5001 to 5003 must still show the \$400 that was billed.
+
+```drawing
+# Full, partial, and transitive dependencies in Bear Co.'s 1NF table
+text: Three dependency patterns on Bear Co.'s 1NF table keyed by (InvoiceID, ProductID). First, full dependency (kept in InvoiceLines): both InvoiceID and ProductID together determine Quantity and UnitPrice. Second, partial dependencies (removed in 2NF): ProductID alone determines ProductName, and InvoiceID alone determines CustomerID. Third, transitive dependency (removed in 3NF): InvoiceID determines non-key CustomerID, which in turn determines CustomerName and CreditLimit.
+svg w=1680 h=530
+<text x="0" y="74" font-weight="500" style="fill:var(--on-tint)">Full dependency</text><text x="0" y="114" class="ax sm">Passes 2NF and 3NF</text>
+<rect x="370" y="22" width="440" height="106" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="590" y="68" text-anchor="middle" font-weight="500">(InvoiceID, ProductID)</text><text x="590" y="106" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Whole composite key</text>
+<path d="M826 75H974M958 63L974 75L958 87" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="990" y="22" width="420" height="106" rx="8" fill="var(--tint)" /><text x="1200" y="68" text-anchor="middle" font-weight="500">Quantity, UnitPrice</text><text x="1200" y="106" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Stays in InvoiceLines</text>
+<path d="M0 158H1670" stroke="var(--line)" stroke-width="2" />
+<text x="0" y="242" font-weight="500">Partial dependency</text><text x="0" y="282" class="ax sm">Fails 2NF (split out)</text>
+<rect x="370" y="188" width="230" height="106" rx="8" fill="var(--track)" /><text x="485" y="234" text-anchor="middle" font-weight="500">ProductID</text><text x="485" y="272" text-anchor="middle" class="ax sm">Part of key</text>
+<path d="M612 241H696M682 230L696 241L682 252" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="708" y="188" width="270" height="106" rx="8" fill="var(--track)" /><text x="843" y="234" text-anchor="middle" font-weight="500">ProductName</text><text x="843" y="272" text-anchor="middle" class="ax sm">Move to Products</text>
+<rect x="1030" y="188" width="220" height="106" rx="8" fill="var(--track)" /><text x="1140" y="234" text-anchor="middle" font-weight="500">InvoiceID</text><text x="1140" y="272" text-anchor="middle" class="ax sm">Part of key</text>
+<path d="M1262 241H1346M1332 230L1346 241L1332 252" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1358" y="188" width="290" height="106" rx="8" fill="var(--track)" /><text x="1503" y="234" text-anchor="middle" font-weight="500">CustomerID</text><text x="1503" y="272" text-anchor="middle" class="ax sm">Move to Invoices</text>
+<path d="M0 326H1670" stroke="var(--line)" stroke-width="2" />
+<text x="0" y="410" font-weight="500">Transitive chain</text><text x="0" y="450" class="ax sm">Fails 3NF (split out)</text>
+<rect x="370" y="356" width="240" height="106" rx="8" fill="var(--track)" /><text x="490" y="402" text-anchor="middle" font-weight="500">InvoiceID</text><text x="490" y="440" text-anchor="middle" class="ax sm">Primary key</text>
+<path d="M624 409H730M716 398L730 409L716 420" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="744" y="356" width="280" height="106" rx="8" fill="#fffb7c" /><text x="884" y="402" text-anchor="middle" font-weight="500" style="fill:var(--cpab-highlight-text)">CustomerID</text><text x="884" y="440" text-anchor="middle" class="sm" style="fill:var(--cpab-highlight-text)">Non-key field</text>
+<path d="M1038 409H1144M1130 398L1144 409L1130 420" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1158" y="356" width="490" height="106" rx="8" fill="var(--track)" /><text x="1403" y="402" text-anchor="middle" font-weight="500">CustomerName, CreditLimit</text><text x="1403" y="440" text-anchor="middle" class="ax sm">Move to Customers</text>
+<text x="0" y="510" class="ax sm">Rule: every non-key field must depend on the key, the whole key, and nothing but the key.</text>
+[phone]
+svg w=760 h=690
+<text x="10" y="36" font-weight="500" style="fill:var(--on-tint)">1. Full dependency</text><text x="750" y="36" text-anchor="end" class="ax sm">Keep in InvoiceLines</text>
+<rect x="10" y="56" width="356" height="96" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="188" y="96" text-anchor="middle" font-weight="500" class="sm">(InvoiceID, ProductID)</text><text x="188" y="134" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Whole key</text>
+<path d="M372 104H424M410 93L424 104L410 115" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="430" y="56" width="320" height="96" rx="8" fill="var(--tint)" /><text x="590" y="96" text-anchor="middle" font-weight="500" class="sm">Quantity, UnitPrice</text><text x="590" y="134" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Passes 2NF, 3NF</text>
+<path d="M10 184H750" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="232" font-weight="500">2. Partial dependency</text><text x="750" y="232" text-anchor="end" class="ax sm">Fails 2NF</text>
+<rect x="10" y="252" width="290" height="96" rx="8" fill="var(--track)" /><text x="155" y="292" text-anchor="middle" font-weight="500">ProductID</text><text x="155" y="330" text-anchor="middle" class="ax sm">Part of key alone</text>
+<path d="M308 300H372M358 289L372 300L358 311" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="380" y="252" width="370" height="96" rx="8" fill="var(--track)" /><text x="565" y="292" text-anchor="middle" font-weight="500">ProductName</text><text x="565" y="330" text-anchor="middle" class="ax sm">Move to Products table</text>
+<path d="M10 380H750" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="428" font-weight="500">3. Transitive chain</text><text x="750" y="428" text-anchor="end" class="ax sm">Fails 3NF</text>
+<rect x="10" y="448" width="186" height="96" rx="8" fill="var(--track)" /><text x="103" y="490" text-anchor="middle" font-weight="500">InvoiceID</text><text x="103" y="526" text-anchor="middle" class="ax sm">PK</text>
+<path d="M202 496H246M234 486L246 496L234 506" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="252" y="448" width="210" height="96" rx="8" fill="#fffb7c" /><text x="357" y="490" text-anchor="middle" font-weight="500" style="fill:var(--cpab-highlight-text)">CustomerID</text><text x="357" y="526" text-anchor="middle" class="sm" style="fill:var(--cpab-highlight-text)">Non-key</text>
+<path d="M468 496H512M500 486L512 496L500 506" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="518" y="448" width="232" height="96" rx="8" fill="var(--track)" /><text x="634" y="490" text-anchor="middle" font-weight="500">Name, Limit</text><text x="634" y="526" text-anchor="middle" class="ax sm">To Customers</text>
+<text x="10" y="608" class="ax sm">Every non-key field must depend on the key,</text>
+<text x="10" y="650" class="ax sm">the whole key, and nothing but the key.</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00202">
 
@@ -185,6 +255,8 @@ Repeated values are not always redundancy. ListPrice in Products is what Bear cu
 
 ### Third Normal Form {/* #third-normal-form */}
 
+<Picture name="sorting" />
+
 A table is in **third normal form (3NF)** when it is in 2NF and no non-key field depends on another non-key field. A chain such as InvoiceID determining CustomerID, and CustomerID determining CustomerName and CreditLimit, is a **transitive dependency**, and the 2NF Invoices table still has one:
 
 | InvoiceID | CustomerID | CustomerName | CreditLimit |
@@ -204,6 +276,29 @@ The fix moves the customer fields to a Customers table keyed by CustomerID and l
 | InvoiceLines | InvoiceID, ProductID | Quantity, UnitPrice | 8 |
 
 These are the sample database's tables; the live versions also carry the fields left out above (state, date, status, and list price). Polar Inc.'s credit limit is now stored once instead of four times, customers and products can exist before they have sales, and voiding Kodiak's invoice leaves Kodiak in Customers. Nothing was lost: joining the four tables on their keys rebuilds all eight rows of the 1NF table, which makes the split **lossless**. Higher normal forms exist (Boyce-Codd, fourth, and fifth normal form deal with rarer dependencies), but 3NF is the usual target for a transaction system and for exam questions.
+
+```drawing
+# Normalizing Bear Co.'s sales spreadsheet from 0NF to 3NF
+text: Four stages from left to right showing Bear Co.'s sales data normalized step by step. 0NF (unnormalized) holds 1 spreadsheet of 4 rows with multiple products packed into one Items cell. 1NF splits lists into atomic values: 1 table of 8 rows keyed by (InvoiceID, ProductID), with customer and product details repeated. 2NF removes partial dependencies, producing 3 tables: InvoiceLines (8 rows), Products (3 rows), and Invoices (4 rows). 3NF removes the transitive dependency from CustomerID to CustomerName and CreditLimit, producing 4 lossless tables: Customers (3), Invoices (4), Products (3), and InvoiceLines (8).
+svg w=1680 h=480
+<rect x="0" y="10" width="374" height="330" rx="8" fill="var(--track)" /><text x="187" y="58" text-anchor="middle" font-weight="500">0NF: Unnormalized</text><text x="187" y="96" text-anchor="middle" class="ax sm">1 spreadsheet (4 rows)</text><path d="M28 122H346" stroke="var(--line)" stroke-width="2" /><text x="28" y="168" class="sm">Items cell packs lists</text><text x="28" y="216" class="ax sm">Polar limit appears</text><text x="28" y="256" class="ax sm">twice ($40k and $50k)</text><text x="28" y="310" class="sm">Fix: make cells atomic</text>
+<path d="M386 175h34m-10-10l11 10l-11 10" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="432" y="10" width="374" height="330" rx="8" fill="var(--track)" /><text x="619" y="58" text-anchor="middle" font-weight="500">1NF: Atomic values</text><text x="619" y="96" text-anchor="middle" class="ax sm">1 wide table (8 rows)</text><path d="M460 122H778" stroke="var(--line)" stroke-width="2" /><text x="460" y="168" class="sm">1 row per invoice line</text><text x="460" y="216" class="ax sm">No repeating groups;</text><text x="460" y="256" class="ax sm">Polar repeats 4 times</text><text x="460" y="310" class="sm">Fix: split partial deps</text>
+<path d="M818 175h34m-10-10l11 10l-11 10" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="864" y="10" width="374" height="330" rx="8" fill="var(--track)" /><text x="1051" y="58" text-anchor="middle" font-weight="500">2NF: Whole key</text><text x="1051" y="96" text-anchor="middle" class="ax sm">3 tables (8, 3, 4 rows)</text><path d="M892 122H1210" stroke="var(--line)" stroke-width="2" /><text x="892" y="168" class="sm">InvoiceLines (8)</text><text x="892" y="212" class="sm">Products (3)</text><text x="892" y="256" class="sm">Invoices (4, has Cust)</text><text x="892" y="310" class="sm">Fix: split transitive dep</text>
+<path d="M1250 175h34m-10-10l11 10l-11 10" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1296" y="10" width="374" height="330" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="1483" y="58" text-anchor="middle" font-weight="500">3NF: Nothing but key</text><text x="1483" y="96" text-anchor="middle" class="sm" style="fill:var(--on-tint)">4 lossless tables</text><path d="M1324 122H1642" stroke="var(--line)" stroke-width="2" /><text x="1324" y="168" class="sm">Customers (3)</text><text x="1324" y="212" class="sm">Invoices (4)</text><text x="1324" y="256" class="sm">Products (3)</text><text x="1324" y="300" class="sm">InvoiceLines (8)</text>
+<rect x="0" y="370" width="1670" height="96" rx="8" fill="var(--tint)" /><text x="835" y="430" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Lossless split: joining all 4 tables on their keys rebuilds all 8 rows of the 1NF table</text>
+[phone]
+svg w=760 h=750
+<rect x="10" y="10" width="740" height="126" rx="8" fill="var(--track)" /><text x="34" y="52" font-weight="500">0NF: Unnormalized (1 sheet, 4 rows)</text><text x="34" y="96" class="ax sm">Items packed in one cell; limits conflict</text>
+<path d="M380 142v32m-9-10l9 10l9-10" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="180" width="740" height="126" rx="8" fill="var(--track)" /><text x="34" y="222" font-weight="500">1NF: Atomic values (1 table, 8 rows)</text><text x="34" y="266" class="ax sm">One row per line; PK (InvoiceID, ProductID)</text>
+<path d="M380 312v32m-9-10l9 10l9-10" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="350" width="740" height="126" rx="8" fill="var(--track)" /><text x="34" y="392" font-weight="500">2NF: No partial deps (3 tables)</text><text x="34" y="436" class="ax sm">InvoiceLines (8), Products (3), Invoices (4)</text>
+<path d="M380 482v32m-9-10l9 10l9-10" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="520" width="740" height="148" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="34" y="562" font-weight="500">3NF: No transitive deps (4 tables)</text><text x="34" y="606" class="sm" style="fill:var(--on-tint)">Customers (3), Invoices (4), Products (3),</text><text x="34" y="646" class="sm" style="fill:var(--on-tint)">InvoiceLines (8): lossless join rebuilds all 8</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00204">
 
@@ -241,11 +336,15 @@ Normalization moves fields into tables of their own, but it must not lose anythi
 
 #### Calculated Fields {/* #calculated-fields */}
 
+<Picture name="data-center" />
+
 A **calculated** (or derived) field holds a value that can be worked out from other stored data. Two kinds turn up in accounting tables, and normalization treats both as a fact stored a second time.
 
 The first is calculated from other fields in the same row. If InvoiceLines stored a LineTotal beside Quantity and UnitPrice, LineTotal would depend on two non-key fields rather than on the key, the same kind of dependency third normal form removes. Change the quantity on a line without changing its total, and the row disagrees with itself.
 
 The second is calculated from the calendar, such as an employee's age or an invoice's days outstanding. Stored, such a value is right only on the day it is computed. A DaysOutstanding field updated whenever an invoice is edited would show 10 for an invoice dated November 1 and last edited November 11, and it would still show 10 on December 31, when the invoice is 60 days old.
+
+<Picture name="sorter" />
 
 The cure for both is to calculate when reading: a query can work out `Quantity * UnitPrice`, or the days between InvoiceDate and the aging date, every time it runs. For values calculated from the row, many databases also offer a computed (generated) column, which the database maintains itself, so it cannot drift. A calculated value stored any other way is deliberate redundancy, acceptable only when it is documented and reconciled, like Bear Co.'s stored invoice totals in the next section.
 
@@ -287,6 +386,8 @@ Days outstanding is calculated from the calendar, so a stored value is right onl
 
 **Denormalization** stores some data redundantly on purpose, usually to make reading faster. A data warehouse's star schema keeps each dimension in one wide table so that reports need fewer joins (the [Database Schemas](./data-management.md#database-schemas) section of Data Management compares star and snowflake designs). Because those tables are loaded by a controlled ETL process and are not edited by users, the anomalies that come from changing one fact in several places do not arise.
 
+<Picture name="explains-books" />
+
 Transaction systems use deliberate redundancy too. Bear Co.'s Invoices table stores Amount, the invoice total, even though the lines already determine it, so that statements and agings do not have to add up lines every time. A stored total is safe only if it stays equal to its parts, and the examiner tests that with a reconciliation:
 
 ```sql
@@ -298,6 +399,23 @@ HAVING i.Amount <> SUM(l.Quantity * l.UnitPrice);
 ```
 
 For the four invoices with lines, it returns no rows. (It uses an inner join, so a complete test also looks for invoices with no lines at all.) When you find redundancy, the question is not "is this normalized?" but "is it deliberate, documented in the dictionary, and reconciled?" The same repetition that is sound in a read-only warehouse table is an anomaly waiting to happen in a table that clerks edit.
+
+```drawing
+# Normalization protects writes; deliberate denormalization speeds reads
+text: Two columns comparing normalized 3NF tables against deliberately denormalized tables, with a rule of thumb underneath. Normalized 3NF tables protect write integrity: each fact is stored once, preventing update anomalies when clerks edit rows, at the cost of more joins for reports. Denormalized tables speed reporting with fewer joins (as in star schemas or stored invoice totals), and are safe only when loaded by read-only ETL or reconciled regularly against source detail. Any redundancy must be deliberate, documented in the dictionary, and reconciled.
+buckets
+- Normalized (3NF) ;; Write integrity first
+  - Each fact stored in one place
+  - Safe when clerks insert and edit rows
+  - Prevents update, insert, and delete anomalies
+  - Reports need more table joins
+- Deliberate denormalization ;; Read speed first
+  - Fewer joins in star schemas and agings
+  - Read-only ETL loads, or stored totals like Invoices.Amount
+  - Unsafe if clerks edit repeated facts directly
+  - Reconcile stored totals to detail (plus orphan-line check)
+note The examiner's three-part test ;; Redundancy is acceptable only when it is __deliberate, documented, and reconciled__
+```
 
 <MultipleChoice id="MCQ-ISC-00208">
 
@@ -363,6 +481,8 @@ Denormalization stores data redundantly on purpose, usually to make reading fast
 
 The normal forms are tests of **dependencies**. One field determines another when each value of the first goes with exactly one value of the second: CustomerID determines CustomerName, and InvoiceID determines CustomerID. On the exam, as in practice, dependencies often have to be judged from a table layout and a few sample rows, and sample rows can do only half the job.
 
+<Picture name="test-center" />
+
 Rows can **disprove** a dependency. If two rows have the same value in one field and different values in another, the first does not determine the second. Bear Co.'s 1NF table shows the Trail Tent at \$400 on every line, but a single line billing it at \$380 would prove that ProductID does not determine UnitPrice.
 
 Rows cannot **prove** one. In the sample Products table, every product has a different list price, so ListPrice appears to determine ProductName, but nothing stops two products from sharing a price tomorrow. Whether a dependency holds is a business rule, and the place to confirm it is the data dictionary or the data's owner: does each item code have exactly one description, or can the description vary by warehouse? So the examiner uses the rows to rule dependencies out and the dictionary to rule them in, and only then decides which normal form a table breaks.
@@ -397,6 +517,8 @@ Sample rows can disprove a dependency but never prove one: two rows with the sam
 
 ## Examining a Database's Structure {/* #examining-a-databases-structure */}
 
+<Picture name="software-box" />
+
 The blueprint task combines the three tests. Work through them in this order:
 
 1. **Gather the evidence:** the schema (table definitions or a catalog listing), the data dictionary, an ER diagram if one exists, and read access to the data.
@@ -406,6 +528,28 @@ The blueprint task combines the three tests. Work through them in this order:
 5. **Data dictionary.** Does it exist, cover every field, agree with the schema, and name an owner for each table? Are its updates part of change management?
 6. **Normalization.** Look for fields holding lists, numbered repeating columns, fields that depend on part of a composite key, and fields that describe another non-key field. Ask whether each redundancy is deliberate, documented, and reconciled.
 7. **Conclude.** For each problem, state the rule it breaks, the error it allows, whether that error has already happened, and the fix: correct the data, then add the constraint or change the design so it cannot recur.
+
+```drawing
+# Seven steps to examine a relational database's structure
+text: A numbered seven-step review flow. Step 1: gather schema, data dictionary, ER diagram, and read access to live rows. Step 2: test entity integrity by checking declared primary keys and querying for duplicate or NULL keys. Step 3: test referential integrity by checking foreign key enforcement, left-joining for orphans, and flagging CASCADE deletes on financial transactions. Step 4: test domain integrity for types, NOT NULL, UNIQUE, CHECK, and lookup tables. Step 5: verify the data dictionary agrees with the schema and names owners. Step 6: check 1NF, 2NF, and 3NF and reconcile deliberate redundancy. Step 7: conclude and fix in order: clean existing data first, then add the constraint.
+recap
+- :folder-open: Gather evidence | Schema, dictionary, ER diagram, read access
+- :key-round: Entity integrity | PK declared? Query duplicate or NULL keys
+- :link: Referential integrity | Left-join for orphans; flag CASCADE deletes
+- :shield-check: Domain integrity | Types, NOT NULL, UNIQUE, CHECK, lookups
+- :book-open: Data dictionary | Covers all fields, matches schema, names owners
+- :layers: Normalization | Check 1NF, 2NF, 3NF; reconcile stored copies
+- :check-circle-2: Conclude and fix | __Clean data first__, then add constraint
+[phone]
+list numbers
+- Gather evidence ;; Schema, dictionary, ER diagram, read access
+- Entity integrity ;; PK declared? Query duplicate or NULL keys
+- Referential integrity ;; Left-join for orphans; flag CASCADE deletes
+- Domain integrity ;; Types, NOT NULL, UNIQUE, CHECK, lookups
+- Data dictionary ;; Matches schema and names table owners
+- Normalization ;; Check 1NF, 2NF, 3NF; reconcile stored copies
+- Conclude and fix ;; __Clean data first__, then add constraint
+```
 
 <MultipleChoice id="MCQ-ISC-00211">
 
@@ -426,6 +570,8 @@ The last step of an examination is to conclude on each finding: the rule it brea
 
 ### Rules That Span Rows or Tables {/* #rules-that-span-rows-or-tables */}
 
+<Picture name="tilted-scale" />
+
 Each kind of constraint tests one thing. A `CHECK` tests a condition on the fields of the row being saved, so it can do arithmetic with them and compare them, as in `CHECK (Quantity * UnitCost <= 100000)`, but in most databases it cannot look at other rows or other tables. `UNIQUE` and the primary key compare one value across rows, and a foreign key looks up one row in another table, but neither adds anything up. Many business rules need more than that:
 
 | Rule | Why no constraint applies it |
@@ -434,6 +580,8 @@ Each kind of constraint tests one thing. A `CHECK` tests a condition on the fiel
 | A customer's open invoices stay within its credit limit | It adds up rows and compares the total with another table |
 | A PO of \$15,000 or more is approved by the purchasing manager | The PO's total comes from its lines |
 | A payment is not dated before the invoice it pays | It compares the row with a row in another table |
+
+<Picture name="servers" />
 
 Rules like these are applied by the application or by a trigger, which can query other tables and refuse the change. An examiner treats both with the caution that [disabled constraints](./relational-databases.md#declared-is-not-the-same-as-enforced) call for: an application can be bypassed by imports and direct changes, and a trigger can be switched off, often for the same bulk loads and migrations. So for each such rule, the examiner finds out where it is applied and tests the data with a query, such as the reconciliation of stored totals under denormalization above, or the credit limit test in [SQL Joins and Query Review](./sql-joins-and-query-review.md#example-customers-over-their-credit-limit).
 
@@ -555,6 +703,8 @@ CREATE TABLE POLines (
 
 ### Solution {/* #solution */}
 
+<Picture name="price-list" />
+
 Each query below was run against these rows in SQLite, with foreign key enforcement off, as the auditor found the database.
 
 **1. PurchaseOrders has no primary key (entity integrity).** The dictionary calls PONumber the primary key, but the schema declares none. This query returns PO 7003, which appears twice, once for Tundra Supply and once for Glacier Freight:
@@ -577,7 +727,27 @@ LEFT JOIN Vendors AS v ON po.VendorID = v.VendorID
 WHERE v.VendorID IS NULL;
 ```
 
+<Picture name="old-computer" />
+
 An orphan behind a declared foreign key means enforcement was off when the row was saved; the database administrator confirms that it was switched off for the migration and never switched back on. PO 7004 is a \$12,000 consulting order (40 hours at \$300) to a vendor that never went through vendor approval or a TIN check, which is the profile of a fictitious vendor, and any report that joins orders to vendors leaves it out. A reconciliation catches the first two findings together: a report of orders by vendor built with inner joins totals \$22,400, while POLines totals \$34,000. The \$11,600 gap is PO 7004's \$12,000, which the report omits, less the \$400 of labels it counts twice. **Fix:** investigate PO 7004 before paying anything on it, turn enforcement on, and run the orphan check on every relationship.
+
+```drawing
+# Two integrity errors offset in Polar Inc.'s inner-join report
+text: A running total reconciling Polar Inc.'s POLines table to an inner-join report of orders by vendor. POLines totals $34,000. The inner join to Vendors drops orphan PO 7004 (-$12,000), and the duplicate PO 7003 number in PurchaseOrders causes its label line to be counted twice (+$400), leaving the report at $22,400, a net understatement of $11,600.
+bridge h=420 $
+- (start) POLines // total | 34,000
+- dark __=yellow Orphan PO 7004__ // dropped | -12,000
+- green Duplicate PO 7003 // counted twice | +400
+- (total) Inner-join // report | 22,400
+small Net gap of -$11,600 hides a -$12,000 omission partially masked by a +$400 double count.
+[phone]
+table tight Component | Amount
+- POLines total | $34,000
+- Orphan PO 7004 dropped | __=yellow -$12,000__
+- Duplicate PO 7003 double-counted | +$400
+- (total) Inner-join report | $22,400
+small Net understatement of $11,600 combines two separate integrity failures.
+```
 
 **3. A quantity violates its dictionary definition (domain integrity).** The dictionary requires a whole number greater than 0, the schema has no `CHECK`, and `SELECT * FROM POLines WHERE Quantity <= 0` returns line 2 of PO 7005: -300 boxes at \$4.00. PO 7005 orders 4,000 boxes for \$16,000, and the negative line nets \$1,200 off, leaving a total of \$14,800, just under the \$15,000 threshold. Whether it was a return keyed in the wrong place or a deliberate way around the threshold, the line let a \$16,000 order go out on the buyer's approval alone. **Fix:** add `CHECK (Quantity > 0)`, record returns through debit memos, and have the purchasing manager review PO 7005.
 
@@ -592,9 +762,13 @@ GROUP BY BuyerID
 HAVING COUNT(DISTINCT BuyerName) > 1;
 ```
 
+<Picture name="review-talk" />
+
 The query returns buyer 31, who is "Dana Cole" on POs 7001 and 7003 but "D. Cole" on PO 7004, the \$12,000 order to the unknown vendor. A review of purchasing by buyer name splits Dana Cole's activity in two. **Fix:** a Buyers table keyed by BuyerID, holding the name and approval limit, with BuyerID in PurchaseOrders declared a foreign key to it and BuyerName removed.
 
 **6. The dictionary's TaxID rule is missing from the schema.** The dictionary says TaxID is a required alternate key, one vendor record per TIN, but the schema declares it with neither `NOT NULL` nor `UNIQUE`. Grouping Vendors by TaxID with `HAVING COUNT(*) > 1` returns 36-5550001, shared by Tundra Supply (230) and Tundra Supply Inc. (240). Duplicate vendor records let the same invoice be paid once under each record, and they split the vendor's purchase history. These two also pay into different bank accounts, and vendor 240 is the one that received PO 7005. **Fix:** confirm the genuine bank account through a known contact, merge the records, declare `TaxID CHAR(10) NOT NULL UNIQUE` (the database refuses the constraint until the duplicate is gone), and compare dictionary and schema as part of change management.
+
+<Picture name="ledger" />
 
 Two features look odd but are sound. The composite key (PONumber, LineNumber) is right for a table of lines, and UnitCost is the price agreed for that order, a fact about the line rather than a copy of a catalog price.
 

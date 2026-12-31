@@ -89,6 +89,7 @@ list plain
 - @s5 Was it lost?
 - @s6 Did somebody take it?
 - @s7 Shipping papers: was it billed?
+image cloud-shared-layers 1:1 w=280
 ```
 
 There's another way to find something that isn't there, if your records are numbered. [s1] Bear's paychecks run from 5041 to 5351. A sequence check goes down the numbers, and looks for gaps and repeats. [s2] 5107 is missing. [s3] And nothing's there twice. So what happened to it? [s4] It might have been voided. [s5] It might be lost. [s6] Or somebody might have it. The report can't tell you that. It can only tell you to go and look. [s7] It works for other papers too. If there's a gap in the shipping documents, you might've sent something out and never billed for it. But if the report comes out every week, and nobody follows it up, it isn't much of a control.
@@ -98,7 +99,7 @@ There's another way to find something that isn't there, if your records are numb
 ```screen
 # Check it before it leaves, and watch where it goes
 [left 46]
-image payroll-on-the-printer 4:3 ;; A payroll report sits in the tray of a shared office printer, and a passing coworker glances down at the top page
+image pay-stubs 1:1 w=430
 [right]
 list plain
 - @o1 Is it all there? ;; Compare it with the run it came from
@@ -112,12 +113,15 @@ Now they've found the card, and payroll's finished. There are still three things
 
 ```screen
 # Input, processing, and output controls
+[left 66]
 recap
 - @r1 Going in | Six checks on each record
 - @r2 From run to run | The same totals, carried along
 - @r3 In the numbers | No gaps, and no repeats
 - @r4 Coming out | Compare it, and read it
 - @r5 After that | Only the right people see it
+[right]
+image servers 1:1 w=360
 ```
 
 So there are three places to look. [r1] Going in, you check each record, one box at a time. Those are input controls. [r2] On the way through, you carry the totals from run to run, [r3] and you look for gaps in the numbers. Those are processing controls. [r4] Coming out, you compare it with where it came from, and somebody reads it. [r5] And after that, only the right people see it. Those are output controls.

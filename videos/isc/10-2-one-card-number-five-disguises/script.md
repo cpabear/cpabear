@@ -11,7 +11,7 @@ question: MCQ-ISC-00539
 ```screen
 # They still have your number
 [left 52]
-image @img room-snacks 4:3 ;; A small hotel room with an open snack tray on the desk, one empty peanut packet on it, and through the window a taxi driving off with a suitcase on the roof
+image @img card 1:1 w=430
 [right]
 note @h1 Sunday ;; You check out
 note @h2 Tuesday ;; $9 for peanuts
@@ -110,14 +110,18 @@ list plain
 - @t5 The nightly copy ;; @t6 With the key in the same folder
 [right]
 countdown Which one gives up the number?
+image sql-table-join 1:1 w=280
 --- @done
 # Ask who can turn it back
+[left 68]
 table What the thief took | <How it's written | <Who can turn it back
 - @a1 Receipts | <@a1b Masked | <@a1c Nobody
 - @a2 Test system | <@a2b Scrambled | <@a2c Nobody
 - @a3 Unpaid list | <@a3b Hashed | <@a3c Nobody, but it can be guessed
 - @a4 Tokens | <@a4b Tokenized | <@a4c Only the vault
 - @a5 Nightly copy | <@a5b Encrypted | <@a5c ==@a6 Whoever has the key==
+[right]
+image tracker 1:1 w=340
 ```
 
 So let's test it. One night, somebody gets into the hotel's computers, and copies five things. [t1] The receipts, [t2] the test system, [t3] the list, [t4] the tokens, [t5] and the nightly copy. [t6] And whoever set up that copy left the key in the same folder. Which of the five gives the thief a card number? [stop] Stop the video, and decide. [pause 8] [done] [a1] The receipts are [a1b] masked, [a1c] and nobody can turn those back. [a2] The test numbers are [a2b] scrambled. [a2c] Nobody. [a3] The list is [a3b] hashed. [a3c] Nobody can work backward from that, but a thief can guess, and compare. It's slow, if there's a salt. [a4] The tokens can be turned back, [a4b] [a4c] but only by the vault, and the vault isn't at the hotel. [a5] And the nightly copy's [a5b] encrypted. [a5c] That sounds like the strongest one on the list. [a6] But the key was right beside it. So that's how the thief gets every number at once, and it wasn't the lock that failed.
@@ -126,9 +130,12 @@ So let's test it. One night, somebody gets into the hotel's computers, and copie
 
 ```screen
 # A token is not card data, and a locked number is
+[left 68]
 table The hotel holds | <Still card data? | <Why
 - @s1 Only tokens | <@s1b No | <@s1c It can't get the number back
 - @s2 Encrypted numbers, and the key | <@s2b Yes | <@s2c It can
+[right]
+image data-center 1:1 w=340
 ```
 
 This matters for the rules, too. If you take cards, you follow PCI DSS, and it covers every system that has card data. [s1] A system that has only tokens, and can't trade them in for card numbers, [s1b] [s1c] doesn't have any. Wall it off from the ones that do, and it can fall outside the rules. [s2] But an encrypted number is still a card number to anybody who can decrypt it. [s2b] [s2c] So locking it up is a good idea, and it doesn't get the hotel out of anything.
@@ -158,6 +165,7 @@ Here's one from the chapter. Polar keeps bank account numbers, and it uses them 
 [left 32]
 note @w1 The thief ;; Can't read it
 note @w2 The refund ;; @w3 ==Needs the whole number==
+image two-key-encryption 1:1 w=260
 [right]
 answers
 - @ok Encrypt them with AES and store the keys separately

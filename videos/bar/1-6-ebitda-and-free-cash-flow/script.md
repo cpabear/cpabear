@@ -10,10 +10,13 @@ question: MCQ-BAR-00029
 
 ```screen
 # All three are the same company, in the same year
+[left 68]
 columns h=470 $
 - @a Adjusted EBITDA | 500,000
 - @n gray Net income | 100,000
 - @f green Free cash flow | 30,000
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Sun Bear Co. rents electric bikes in a big city. How much did it make last year? That depends on who you ask. [a] The president says half a million dollars, adjusted. [n] The income statement says $100,000. [f] And if you ask how much cash was left to spend, it's $30,000. Nobody's lying. All three numbers come from the same books. But if you were thinking about lending Sun Bear some money, you'd want to know where the other $470,000 went. [title] In this video, we'll climb from net income up to EBITDA, and then back down to the cash, one step at a time.
@@ -48,6 +51,7 @@ bridge h=470 $
 note @q1 Closing a shop ;; Did it happen last year, too?
 note @q2 Paid in stock ;; It happens every year
 text @who The letters do not decide these. ==@who2 Management does.==
+image npv-cash-ladder 1:1 w=290
 ```
 
 The president's number is higher than that. So keep climbing. [c1] From $400,000, [c2] Sun Bear adds back $50,000 that it spent to close a shop. [c3] And $50,000 of pay that it gave its employees in stock. [c4] Now it's at half a million, and it's called adjusted EBITDA. [who] The letters gave us the first number. [who2] Management picked these. So look at each one, and ask if it's really unusual. [q1] Closing a shop might be. If Sun Bear closes one every year, it isn't. [q2] Paying people in stock isn't unusual at all. It happens every year, and those people would want cash if they didn't get the stock. The number may still be useful. But read the list before you use it.
@@ -56,11 +60,14 @@ The president's number is higher than that. So keep climbing. [c1] From $400,000
 
 ```screen
 # The same debt, measured three ways
+[left 70]
 table $1,200,000 of debt | Divided by | Leverage
 - (hl@which) @l1 Debt to EBITDA | $400,000 | @l1b 3.0x
 - @l2 Debt to adjusted EBITDA | 500,000 | @l2b 2.4x
 - @l3 Net debt to EBITDA | 400,000 | @l3b 2.5x
 note @lim The bank's limit is 2.75x ;; And its loan agreement says EBITDA, with no other adjustments
+[right]
+image city-bond 1:1 w=360
 ```
 
 Here's one place where the choice really matters. Banks often set a limit on a company's debt, compared to its EBITDA. Sun Bear owes $1.2 million. [l1] Divide it by EBITDA, [l1b] and that's 3 times. [l2] Divide it by adjusted EBITDA, [l2b] and it's only 2.4. [l3] Or take off the $200,000 of cash that it has in the bank first. That's called net debt, [l3b] and it gives you 2.5. [lim] The bank's limit is 2.75. So is Sun Bear in trouble, or not? You can't tell until you read the loan agreement. This one says EBITDA, with no other adjustments. [which] So it's 3 times, and Sun Bear is over the limit, no matter what the president's number says. On the exam, use the definition that you're given.
@@ -86,7 +93,7 @@ In FAR, you went from net income to cash from operations. We're making the same 
 ```screen
 # Is there enough for a $100,000 dividend?
 [left 44]
-image bikes 4:3 ;; Shiny new rental bikes being unloaded from a truck next to a heap of worn-out ones with bent wheels
+image tagged-bikes 1:1 w=440
 [right]
 list
 - (x@frx) @capx EBITDA of $400,000 says yes

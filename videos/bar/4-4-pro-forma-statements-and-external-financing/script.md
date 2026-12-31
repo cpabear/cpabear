@@ -11,7 +11,7 @@ question: MCQ-BAR-00198
 ```screen
 # Where will $210,000 come from?
 [left 50]
-image greenhouse 4:3 ;; The owner of a plant nursery stands in a crowded greenhouse, holding the plans for a second one
+image plan 1:1 w=440
 [right]
 table Next year's plan | Amount
 - @a Growth in sales | 25%
@@ -93,12 +93,15 @@ svg h=600
 
 ```screen
 # Growth in assets, less what pays for itself
+[left 68]
 bridge h=430 $
 - @a (start) More assets | 400,000
 - @b gray Payables grow | -100,000
 - @c gray Income it keeps | -90,000
 - @d (total) Still needed | 210,000
 text @e Use the **increase**, not the whole balance
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 You don't have to draw both sides on the exam. Just look at what changes. [a] Assets run at 80% of sales, and sales go up by $500,000. So assets go up by $400,000. [b] Payables run at 20%, so they bring in $100,000. [c] The company keeps $90,000 of its income. [d] What's left is $210,000. [e] Watch out for two things here. For assets and payables, use the increase in sales. But for the income, use all of next year's sales, because the whole year's profit is new money. And take out the dividends first.
@@ -107,11 +110,14 @@ You don't have to draw both sides on the exam. Just look at what changes. [a] As
 
 ```screen
 # Which decision closes the gap?
+[left 68]
 columns h=470 $
 - @a gray The plan | 210,000
 - @b2 gray No dividend | 150,000
 - @c2 green Room in the greenhouses | 10,000
 - @d2 gray Customers pay later | 272,500
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 So how could Sun Bear make that number smaller? [a] We're at $210,000. It could skip the dividend, and keep the other $60,000. [b2] Now it's $150,000. And what if the greenhouses weren't full? Then they wouldn't have to grow, and that's $200,000 it doesn't have to spend. [c2] It'd need only $10,000. So look for the words "full capacity" in a question. They change the answer more than anything else. It can go the other way, too. Say customers take longer to pay, and receivables end up at $312,500 instead of $250,000. [d2] Then it needs another $62,500. That's money sitting with the customers.
@@ -141,6 +147,7 @@ table tight Cub Co., next year | Amount
 - @t4 Holds its inventory for | 50 days
 [right]
 countdown Use a 365-day year
+image eoq-order-cycle 1:1 w=290
 --- @go
 # One day, times the number of days
 table Cub Co. | One day | Days | Balance

@@ -11,7 +11,7 @@ question: MCQ-BAR-00233
 ```screen
 # Sold every bike, and made nothing
 [left 50]
-image bikes 4:3 ;; A bike shop at the end of the season: the racks are empty, a few road bikes are left in the window, and the owner is staring at a calculator
+image bike-fair 1:1 w=440
 [right]
 table Kodiak Bikes | Plan | Actual
 - @a Bikes sold | 1,200 | 1,200
@@ -24,12 +24,15 @@ Kodiak Bikes planned to sell 1,200 bikes this year. [a] And it sold exactly 1,20
 
 ```screen
 # You need the mix to get one margin
+[left 70]
 table A bike | Kids' | Road
 - @a Price | $160 | $480
 - @b Variable cost | 100 | 300
 - (total) @c Contribution margin | $60 | $180
 eq @d Half of $60 + half of $180 | @e **= $120 a bike**
 eq @f $108,000 fixed ÷ $120 | @g **= 900 bikes to break even**
+[right]
+image city-safety-hub 1:1 w=360
 ```
 
 When we did breakeven, Koala had one hammock and one margin. Kodiak has two bikes. [a] A kids' bike sells for $160, and a road bike for $480. [b] Take out the variable costs, [c] and the kids' bike leaves $60, and the road bike leaves $180. The fixed costs are $108,000. So how many bikes does it take to break even? You can't say, until somebody tells you the mix. The plan was half and half. [d] So take half of $60, and half of $180. [e] The average bike brings in $120. [f] Divide that into the fixed costs, [g] and it's 900 bikes, 450 of each. Kodiak planned on 1,200, so there was plenty of room.
@@ -75,13 +78,17 @@ table tight Kodiak's extras | Helmet | Light
 - @t3 Fixed costs | $27,000 |
 [right]
 countdown Helmets, and lights
+image workshop 1:1 w=290
 --- @go
 # 300 bundles, and then unpack them
+[left 70]
 table Breakeven | Working | Units
 - @g1 One bundle | 2 × $30 + 3 × $10 | $90
 - @g2 Bundles | $27,000 ÷ $90 | 300
 - @g3 Helmets | 300 × 2 | 600
 - @g4 Lights | 300 × 3 | 900
+[right]
+image factory 1:1 w=360
 ```
 
 You try one. Kodiak has a corner of the shop for extras. [t1] A helmet has a margin of $30, and a light has $10. [t2] It sells 2 helmets for every 3 lights. [t3] The corner has fixed costs of $27,000. How many helmets, and how many lights, does it take to break even? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] A bundle is 2 helmets and 3 lights, and that's $90. [g2] $27,000 divided by $90 is 300 bundles. [g3] Now unpack them. 600 helmets, [g4] and 900 lights. If you used a plain average of the two margins, $20, you got 1,350 things to sell. That forgets that most of them are lights.
@@ -115,11 +122,14 @@ So that was the mix. Here's the other way that breakeven moves. Somebody offers 
 
 ```screen
 # Extra fixed costs, over the extra margin
+[left 70]
 eq @a $72,000 more fixed ÷ $60 more a bike | @b **= 1,200 bikes**
 table Profit at | People | Machine
 - @c 1,000 bikes | $12,000 | $0
 - (hl@d2) @d 1,200 bikes | $36,000 | $36,000
 - @e 1,500 bikes | $72,000 | $90,000
+[right]
+image factory-machine 1:1 w=360
 ```
 
 You don't need the chart to find it. [a] The machine costs $72,000 more a year, and it brings in $60 more on each bike. So how many bikes does it take to pay for itself? [b] 1,200. [c] At 1,000 bikes, you're better off with people. [d] At 1,200, it doesn't matter. [d2] You make $36,000 either way. [e] At 1,500, the machine's ahead by $18,000. And Kodiak's plan is 1,200. So the profit can't decide this one. Something else has to.

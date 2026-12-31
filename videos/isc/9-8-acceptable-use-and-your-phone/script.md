@@ -16,7 +16,7 @@ note @h1 On the phone, for work ;; Tour contracts, and what each artist gets pai
 note @h2 Also on the phone ;; Four years of family photos
 note @h3 The button ;; It erases everything
 [right]
-image @img taxi 4:3 ;; At night, a taxi pulls away from a concert hall, and a phone glows on its empty back seat
+image @img phonecall 1:1 w=430
 ```
 
 It's Friday night, and Theo has just left his phone in a taxi. It's his own phone. He pays the bill. [img] But he's a tour manager at Illini Entertainment, [h1] so his work email is on it, with the contracts, and what every artist on the tour gets paid. [h2] And so are four years of pictures of his kids. He calls {IT|I T}. They can send a command [h3] that erases the whole phone. Should they? [pause 1] Are they even allowed to? [title] In this video, we'll look for the answer in the one page that everybody signed, find out what it forgot to say, and write in the missing lines.
@@ -125,10 +125,13 @@ Let's play it again, with the new page. [v1] At 11, the phone leaves in the taxi
 
 ```screen
 # A signed page is not a protected phone
+[left 68]
 table Ask to see | <What it tells you
 - @t1 The signed policies | <People were told
 - @t2 Each phone's settings, in the tool | <The rule is really on
 - @t3 The last lost phone, start to finish | <It works at 11 p.m.
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 So now Illini has a good policy. Is that a control? [pause 1] Not by itself. [t1] Signatures tell you that people were told, and that matters. If somebody breaks the rules, the company can act, because the rules were clear. [t2] But a page can't lock a phone. The management tool can, so look in there. Does every phone that gets work email have a passcode, and encryption? [t3] And ask about the last phone that went missing. When was it reported, and when was it erased? If the answer's three days later, you've found something.
@@ -137,12 +140,15 @@ So now Illini has a good policy. Is that a control? [pause 1] Not by itself. [t1
 
 ```screen
 # Match the worry to the line in the policy
+[left 66]
 recap
 - @r1 Lost or stolen | Passcode, encryption, remote wipe
 - @r2 Work mixed with personal | A separate container
 - @r3 An old, unsafe phone | A minimum version, and updates
 - @r4 An app nobody checked | Approved apps only
 - @r5 "Can they see my photos?" | Say what you can and can't see
+[right]
+image staff-class 1:1 w=360
 ```
 
 On the exam, you'll get a worry, and you'll pick the line that answers it. [r1] If the phone's lost, it's the passcode, encryption, and a remote wipe. [r2] If work's mixed in with personal things, it's a container. [r3] If the phone's old, set a minimum version. [r4] If somebody uses an app that nobody checked, allow only the approved ones. [r5] And if people are worried about their privacy, write down what you can see, and what you can't.
@@ -158,6 +164,7 @@ Here's one from the chapter. Polar has a problem with phones, too. All four choi
 [left 32]
 note @a1 The worry ;; Work files, on an app maker's servers
 note @a2 The phone itself ;; Not lost, and not old
+image tracker 1:1 w=260
 [right]
 answers
 - @ok Allowing access to work data only through approved apps

@@ -11,7 +11,7 @@ question: MCQ-BAR-00161
 ```screen
 # Sold 20% more, and made less
 [left 46]
-image shop 4:3 ;; A busy winter sports shop: customers line up with snowshoes under their arms, and a wall of skis behind them is still full
+image shop 1:1 w=440
 [right]
 table January | Budget | Actual
 - @u Units sold | 1,000 | 1,200
@@ -51,6 +51,7 @@ Take the price first. [a] Every pair of snowshoes that went out the door brought
 
 ```screen
 # 240 buyers took snowshoes, not skis
+[left 66]
 stack @m1 max=1200 1,200 units, at the planned mix
 - @m1 gray 720 720 ;; Snowshoes, 60%
 - @m1+0.4 green 480 480 ;; Skis, 40%
@@ -58,6 +59,8 @@ stack @m2 max=1200 1,200 units, as they sold
 - @m2 gray 960 960 ;; Snowshoes, 80%
 - @m2+0.4 green 240 240 ;; Skis, 20%
 text @m3 Mix variance: 240 × $25 less = **$6,000 U**
+[right]
+image budget-blueprint-desk 1:1 w=380
 ```
 
 So volume helped by $2,000. But for 200 more units, that's not much. Something is eating it. Look at what people bought. [m1] The plan was 60% snowshoes and 40% skis. If 1,200 units had sold in that mix, 480 of them would be skis. [m2] But only 240 were. So 240 sales moved from skis to snowshoes. And each time that happens, what does Polar lose? It gets $30 when it could've had $55. That's $25. [m3] 240 times $25 is $6,000, unfavorable, and it's called the sales mix variance. Notice that it goes by margin, not by price. A favorable mix doesn't mean that you sold more expensive things. It means you sold more of the things that earn more.
@@ -66,12 +69,15 @@ So volume helped by $2,000. But for 200 more units, that's not much. Something i
 
 ```screen
 # 200 more units, at the average margin
+[left 68]
 eq @a $40,000 ÷ 1,000 units | @b **= $40 a unit**
 eq @c 200 more units × $40 | @d **= $8,000 F**
 table The volume variance | Variance
 - @e Mix | $6,000 U
 - @f Quantity | 8,000 F
 - (total) @g Volume | $2,000 F
+[right]
+image plan 1:1 w=380
 ```
 
 Now the other half. Forget which ones they were. Polar sold 200 more units than it planned. What's one more unit worth? [a] The plan was $40,000 on 1,000 units, [b] so it's $40, on average, at the planned mix. [c] 200 of those [d] is $8,000, favorable. That's the sales quantity variance. [e] So the mix took $6,000, [f] the quantity added $8,000, [g] and there's our $2,000. If a sales team hits its number of units, at the planned prices, and still comes up short, look at the mix.
@@ -121,12 +127,16 @@ table tight Polar, February | Budget | Actual
 - @t4 Average margin, planned | $40 |
 [right]
 countdown Market size and share
+image dashboard-inspector 1:1 w=290
 --- @go
 # 40 more units, and still losing ground
+[left 70]
 table February | Units | Variance
 - @g1 Market size: 10% of 1,000 more | 100 more | $4,000 F
 - @g2 Market share: 540, not 600 | 60 fewer | 2,400 U
 - (total) @g3 Sales quantity | 40 more | $1,600 F
+[right]
+image trend 1:1 w=360
 ```
 
 You try the next month. [t1] The whole market was supposed to buy 5,000 units, and it bought 6,000. [t2] Polar planned on 10% of it, and it got 9%. [t3] So it sold 540 units, when it had planned on 500. [t4] The planned average margin is still $40. How much was market size, and how much was market share? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] The market bought 1,000 more, and Polar's planned share of that is 100. At $40, that's $4,000, favorable. [g2] 10% of the real market would've been 600 units. It sold 540, so it's 60 short. $2,400, unfavorable. [g3] Together, that's 40 units, and $1,600. It's ahead of the plan, and it's falling behind its competitors, again.

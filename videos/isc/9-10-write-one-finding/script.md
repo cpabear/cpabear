@@ -19,6 +19,7 @@ doc Polar Inc. ;; Security assessment, Year 1
 [right]
 note @n1 Year 1 ;; 30 people never trained
 note @n2 Year 2 ;; 26 people never trained
+image firewall-shield-wall 1:1 w=280
 ```
 
 You found 30 people at Polar who'd never had the security training. [n1] So you wrote it up. [f1] "Some people aren't trained." Polar read it, [f2] put all 30 of them in a room on a Friday afternoon, and gave them the course. [f3] Then somebody marked it closed. A year later, you come back, and count again. [n2] There are 26 of them. They're different people, and it's the same problem. Did Polar do anything wrong? [pause 1] Not really. They fixed what you wrote down. So the trouble's in the sentence. [title] In this video, we'll write it again, in five parts, so that the right thing gets fixed. And then we'll decide how serious it is.
@@ -61,7 +62,7 @@ svg h=400
 <g data-at="y4" data-fx="fade"><text x="150" y="346" class="ax" style="font-size:46px">Why?</text><text x="290" y="346" style="font-size:46px">Procurement hires contractors</text></g>
 note @y5 Not a cause ;; "People were careless"
 [right]
-image @img why 4:3 ;; Two people at a whiteboard, with three arrows drawn down it
+image @img search 1:1 w=430
 ```
 
 Next is the cause, and that's the part that was missing. Why did it happen? Don't stop at the first answer. [img] [y1] Take Rosa, a contractor. She never got the course. Why? [y2] Because nobody enrolled her. That's true, but it doesn't help you. Why didn't they? [y3] Because the training system copies its names from HR, and she isn't there. And why not? [y4] Because contractors go through procurement, and procurement doesn't tell HR. Now you can stop, because somebody could change that on Monday. [y5] If you end up at "people were careless," keep going. You can't fix careless. But you can usually find out what was counting on them to be careful.
@@ -302,6 +303,7 @@ So let's go back, and send Polar the good one. [d1] It goes out in September. [d
 
 ```screen
 # Five questions, and then a rating
+[left 68]
 recap
 - @r1 Condition | What did we find?
 - @r2 Criteria | What should have happened?
@@ -309,6 +311,8 @@ recap
 - @r4 Effect | What could go wrong?
 - @r5 Recommendation | What should be done, and by whom?
 - @r6 Rating | Likelihood times impact
+[right]
+image zero-trust-keycard 1:1 w=340
 ```
 
 So here's the whole thing. [r1] The condition is what you found, with numbers. [r2] The criteria's the rule. [r3] The cause is why, [r4] and the effect is what could happen because of it. [r5] The recommendation fixes the cause, and it has somebody's name on it. [r6] And for the rating, it's how likely, times how bad.
@@ -324,6 +328,7 @@ Here's one from the practice set. Bear Co. has a server that still uses the pass
 [left 32]
 note @a1 Likelihood ;; How easy is it to get in?
 note @a2 Impact ;; What would they find?
+image siem-log-radar 1:1 w=260
 [right]
 answers
 - @ok The server holds the payroll records of every Bear employee

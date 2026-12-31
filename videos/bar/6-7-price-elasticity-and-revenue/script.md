@@ -12,7 +12,7 @@ links: Economic and Market Influences on Business: the chapter, its practice que
 ```screen
 # Both prices go up 20%
 [left 46]
-image dock 4:3 ;; Two lines at a ferry dock near sunset, one of tired commuters with backpacks, and one of couples taking pictures of the water
+image waiting-line 1:1 w=440
 [right]
 table Grizzly's ferries | Revenue
 - @a Commuter: $10 to $12 | @a2! Up $8,000
@@ -54,12 +54,15 @@ Revenue is price times quantity, so you can draw it as a box. [a0] The height is
 
 ```screen
 # Divide the change in quantity by the change in price
+[left 70]
 table  | Commuter ticket | Sunset cruise
 - @p Price | Up 20% | Up 20%
 - @q1 Quantity | @q1 Down 10% | @q2 Down 30%
 - (total) @e1 Elasticity | @e1 0.5 | @e2 1.5
 - @n1 In a word | @n1 Inelastic | @n2 Elastic
 note @why Can they do something else? ;; The more choices they have, the more elastic it is
+[right]
+image erm-climate-umbrella 1:1 w=360
 ```
 
 There's a number for who wins the fight. It's the price elasticity of demand. [p] You take the change in quantity, and you divide it by the change in price, both in percents. [q1] The commuters dropped 10%, so 10 over 20 [e1] is 0.5. [q2] The cruise dropped 30%, and 30 over 20 [e2] is 1.5. The real answers are negative, because one goes up and the other goes down, but people drop the sign and compare the number to 1. [n1] Under 1 is inelastic. People don't react very much, so a higher price brings in more. [n2] Over 1 is elastic. They react a lot, so a higher price brings in less. At exactly 1, revenue doesn't change at all. [why] And why are the commuters so calm about it? They have to get to work, and there's no other quick way across. Nobody has to look at a sunset from a boat.
@@ -76,12 +79,16 @@ table Sunset cruise |
 - @f4 New price | $45
 [right]
 countdown What does the cruise bring in now?
+image swot-compass-board 1:1 w=290
 --- @done
 # When demand is elastic, a cut can raise revenue
+[left 70]
 table Sunset cruise | Before | After
 - @w1 Price | $50 | $45
 - @w2 Riders | 1,000 | 1,150
 - (total) @w3 Revenue | $50,000 | $51,750
+[right]
+image contract 1:1 w=360
 ```
 
 So maybe Grizzly went the wrong way on the cruise. Say that it goes back to the start, [f1] $50, [f2] and 1,000 people, [f3] and the elasticity is still 1.5. [f4] And now it cuts the price to $45. How much does the cruise bring in? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] The price went down 10%. Multiply that by 1.5, and the number of riders goes up 15%. [w2] That's 1,150 people, [w3] and $51,750. It charges less, and it takes in more. That doesn't mean that it makes more, by the way. Those extra 150 people cost something to take along. Elasticity tells you about revenue, not profit.

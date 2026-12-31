@@ -5,9 +5,13 @@ description: "Cost behavior, the high-low method, breakeven and CVP analysis, an
 
 # Managerial and Cost Accounting
 
+<Picture name="factory" />
+
 Financial accounting reports to outsiders under GAAP. Managerial and cost accounting serves the people inside the business: it measures what products, services, and activities cost so that managers can plan, set prices, and control operations. Almost every tool it offers starts from one question: how does a cost behave when activity changes?
 
 The BAR blueprint covers managerial and cost accounting in Area I, Group A, Topic 3, with four representative tasks. This chapter serves the first, at the **Application** skill level: "Calculate fixed, variable and mixed costs." It also covers cost-volume-profit (CVP) analysis, which puts that cost behavior to work and whose breakeven calculations the blueprint also lists under budgeting and planning. The other three tasks have chapters of their own. [Job Order and Process Costing](./costing-methods.md) and [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md) cover the task to "Describe and use the different costing methods including absorption, variable, activity-based, process and job order costing," and [Variance Analysis](./variance-analysis.md) and [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md) cover the two Analysis tasks: deriving the right variance analysis for a business scenario, and interpreting sales results by price, volume, and mix.
+
+<Picture name="dashboard-inspector" />
 
 The chapter begins with how costs are classified, then shows how to split a mixed cost into its fixed and variable parts with the high-low method, and then uses those parts in CVP analysis to find the breakeven point, the volume needed for a target profit, and the margin of safety. It ends with short guides to the two chapters that follow and a summary of formulas.
 
@@ -27,6 +31,57 @@ Before choosing a costing method, you need to know how each cost behaves when ac
 | **Step-fixed** | Fixed over a range of activity, then jumps to a new level once a threshold is crossed | One supervisor per 30 employees; a second is hired at employee 31 |
 
 The **relevant range** is the band of activity over which these patterns hold. Outside it, a "fixed" cost such as rent may change because the company needs another building.
+
+```drawing
+# Four total-cost patterns inside the relevant range
+text: Two-by-two grid plotting total cost vertically against activity horizontally for four cost behaviors. Top left: Fixed cost stays flat at $120,000 (annual building lease), so fixed cost per unit falls as volume rises. Top right: Variable cost starts at $0 and rises straight at $4 per unit, so variable cost per unit stays constant. Bottom left: Mixed cost starts at a $500 base charge and slopes up at $0.08 per machine-hour. Bottom right: Step-fixed cost stays flat over each 30-employee band and jumps upward at 31 and 61 employees.
+svg h=540
+<text x="410" y="34" text-anchor="middle" font-weight="600" class="sm">Fixed cost (total flat; per unit falls)</text>
+<path d="M120 62V210H700" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M120 120H700" stroke="var(--green)" stroke-width="6" fill="none" />
+<text x="104" y="130" text-anchor="end" class="g sm">$120k</text>
+<text x="410" y="248" text-anchor="middle" class="ax sm">Activity (relevant range)</text>
+<text x="1250" y="34" text-anchor="middle" font-weight="600" class="sm">Variable cost (total slopes; per unit flat)</text>
+<path d="M960 62V210H1540" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M960 210L1540 76" stroke="var(--green)" stroke-width="6" fill="none" />
+<text x="1300" y="182" class="g sm">+$4 / unit</text>
+<text x="1250" y="248" text-anchor="middle" class="ax sm">Activity (units)</text>
+<text x="410" y="316" text-anchor="middle" font-weight="600" class="sm">Mixed cost (fixed base + variable slope)</text>
+<path d="M120 344V492H700" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M120 434H700" stroke="var(--quiet)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M120 434L700 356" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="120" cy="434" r="7" fill="var(--green)" />
+<text x="104" y="444" text-anchor="end" class="g sm">$500</text>
+<text x="540" y="470" class="ax sm">+$0.08 / hr</text>
+<text x="410" y="530" text-anchor="middle" class="ax sm">Machine-hours</text>
+<text x="1250" y="316" text-anchor="middle" font-weight="600" class="sm">Step-fixed cost (jumps at thresholds)</text>
+<path d="M960 344V492H1540" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M960 456H1150V410H1340V364H1540" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="miter" />
+<text x="1150" y="530" text-anchor="middle" class="ax sm">30</text>
+<text x="1340" y="530" text-anchor="middle" class="ax sm">60 employees</text>
+<text x="1055" y="442" text-anchor="middle" class="ax sm">1 sup.</text>
+<text x="1245" y="396" text-anchor="middle" class="ax sm">2 sup.</text>
+<text x="1440" y="352" text-anchor="middle" class="g sm">3 sup.</text>
+[phone]
+svg h=560 w=820
+<text x="210" y="32" text-anchor="middle" font-weight="600" class="sm">Fixed ($120k)</text>
+<path d="M50 56V210H370" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M50 120H370" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<text x="210" y="248" text-anchor="middle" class="ax sm">Per unit falls</text>
+<text x="610" y="32" text-anchor="middle" font-weight="600" class="sm">Variable ($4/u)</text>
+<path d="M450 56V210H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M450 210L770 74" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<text x="610" y="248" text-anchor="middle" class="ax sm">Per unit constant</text>
+<text x="210" y="322" text-anchor="middle" font-weight="600" class="sm">Mixed ($500 + $0.08/hr)</text>
+<path d="M50 348V502H370" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M50 444H370" stroke="var(--quiet)" stroke-width="2" stroke-dasharray="8 6" fill="none" />
+<path d="M50 444L370 364" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<text x="210" y="542" text-anchor="middle" class="ax sm">Base + variable</text>
+<text x="610" y="322" text-anchor="middle" font-weight="600" class="sm">Step-fixed (per 30)</text>
+<path d="M450 348V502H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M450 468H556V422H662V376H770" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<text x="610" y="542" text-anchor="middle" class="ax sm">Jumps at thresholds</text>
+```
 
 :::tip[Exam Tip]
 
@@ -115,6 +170,8 @@ A cost is relevant only if it differs between the alternatives. Making the brack
 
 ### Traceable and Common Fixed Costs {/* #traceable-and-common-fixed-costs */}
 
+<Picture name="exhibits" />
+
 The direct and indirect distinction matters most for fixed costs when a company reports by segment, such as a product line, a division, or a store. A **traceable fixed cost** exists because of the segment and would go away in time if the segment did: the product line's advertising, its manager's salary, equipment used only for it. A **common fixed cost** supports several segments and would remain if any one of them were dropped, such as headquarters rent or the chief executive's salary. A segment income statement in contribution format subtracts only the segment's traceable fixed costs:
 
 $$
@@ -123,7 +180,41 @@ $$
 
 Segment margin is the best measure of a segment's long-run profitability, because it charges the segment only with costs it causes. Allocating common costs as well can make a profitable segment look like a loser. Bear Co.'s canoe line has sales of \$400,000 and variable costs of \$260,000, a contribution margin of \$140,000. Its traceable fixed costs are \$90,000, so its segment margin is \$50,000. After \$70,000 of allocated common costs, the line shows a loss of \$20,000, but dropping it would cost Bear \$140,000 of contribution margin to save at most \$90,000, and the \$70,000 of common costs would simply be allocated to the other lines.
 
+<Picture name="trend" />
+
 A traceable cost is not always avoidable. Depreciation on equipment used only by the line is traceable, but if the equipment has no other use and no resale value, the cost is sunk and continues whether the line is kept or dropped. For a keep-or-drop decision, compare the contribution margin lost with the fixed costs that would actually be avoided.
+
+```drawing
+# Dropping Bear Co.'s canoe line would lose $50,000 of segment margin
+text: Contribution-format bridge for Bear Co.'s canoe line showing why allocated common costs mislead keep-or-drop decisions. Starting from $400,000 of sales, subtracting $260,000 of variable costs leaves $140,000 of contribution margin, and subtracting $90,000 of traceable fixed costs leaves a positive $50,000 segment margin. Subtracting $70,000 of allocated common fixed costs turns the report into a -$20,000 loss, yet those $70,000 of common costs remain if the line is dropped, so dropping the canoe line lowers total company profit by $50,000.
+[left 58]
+cap Canoe line profitability to segment margin
+bridge h=380 $
+- (start) Sales | 400,000
+- gray Variable // costs | -260,000
+- dark Traceable // fixed | -90,000
+- (total) green Segment // margin | 50,000
+small Contribution margin is $140,000 ($400k - $260k) before traceable fixed costs
+[right]
+buckets
+- Keep canoe line
+  - **Segment margin:** +$50,000 ;; Covers most of the $70k common costs
+  - **Reported after common:** -$20,000 ;; $50k - $70k allocated common
+- Drop canoe line
+  - **Segment margin lost:** -$50,000 ;; Lose $140k CM, save at most $90k
+  - **Common costs left:** -$70,000 ;; Shifts to other lines; company -$50k worse
+[phone]
+bridge h=360 $
+- (start) Sales | 400,000
+- gray Var. | -260,000
+- dark Trace. | -90,000
+- (total) green Margin | 50,000
+table Item | Keep | Drop
+- Segment margin | +$50,000 | $0
+- Common costs | -$70,000 | -$70,000
+- (total) Net impact | -$20,000 | -$70,000
+small Dropping the line cuts company profit by $50,000 because common costs remain
+```
 
 <MultipleChoice id="MCQ-BAR-00061">
 
@@ -202,6 +293,69 @@ The cost formula is **Total Utility Cost = \$900 + \$0.60 per machine-hour**. Us
 
 The method is quick, but it uses only two data points, so one unusual month can distort the estimate. Regression analysis uses every observation and is more accurate (see the [worked regression example](../business-analysis-prospective/budgeting-forecasting-and-projection.md#forecasting-techniques)). The exam tests both, with high-low appearing most often in calculations.
 
+```drawing
+# High-low fits the cost line through the lowest and highest activity months
+text: Scatter plot of Bear Co.'s six monthly utility cost observations and the high-low cost line ($900 fixed plus $0.60 per machine-hour). The line connects the lowest-activity month, May (1,600 hours, $1,860), and the highest-activity month, April (4,000 hours, $3,300), giving a slope of $1,440 divided by 2,400 hours = $0.60 per hour. Extending the line back to zero hours intercepts the vertical axis at $900 of fixed cost. At 3,000 budgeted hours, the formula predicts $900 + $1,800 = $2,700. Intermediate months (Jan, Feb, Mar, Jun) sit close to the line but do not set it.
+svg h=520
+<path class="gr" d="M200 60H1200M200 150H1200M200 240H1200M200 330H1200M200 420H1200" />
+<path d="M200 40V420H1200" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="176" y="72" text-anchor="end" class="ax">$3,600</text>
+<text x="176" y="162" text-anchor="end" class="ax">$2,700</text>
+<text x="176" y="252" text-anchor="end" class="ax">$1,800</text>
+<text x="176" y="342" text-anchor="end" class="g">$900</text>
+<text x="176" y="432" text-anchor="end" class="ax">$0</text>
+<text x="200" y="464" text-anchor="middle" class="ax">0</text>
+<text x="450" y="464" text-anchor="middle" class="ax">1,000</text>
+<text x="700" y="464" text-anchor="middle" class="ax">2,000</text>
+<text x="950" y="464" text-anchor="middle" font-weight="500">3,000</text>
+<text x="1200" y="464" text-anchor="middle" font-weight="500">4,000</text>
+<text x="700" y="510" text-anchor="middle" class="ax">Machine-hours (high-low picks May 1,600 and Apr 4,000 by activity)</text>
+<path d="M200 330L600 234" stroke="var(--green)" stroke-width="4" stroke-dasharray="10 8" fill="none" />
+<path d="M600 234L1200 90" stroke="var(--green)" stroke-width="6" fill="none" />
+<path d="M600 234H1200V90" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="6 6" fill="none" />
+<circle cx="700" cy="210" r="8" fill="var(--quiet)" />
+<circle cx="900" cy="162" r="8" fill="var(--quiet)" />
+<circle cx="1000" cy="134" r="8" fill="var(--quiet)" />
+<circle cx="1100" cy="114" r="8" fill="var(--quiet)" />
+<circle cx="200" cy="330" r="9" fill="var(--green)" />
+<circle cx="600" cy="234" r="10" fill="var(--green)" />
+<circle cx="1200" cy="90" r="10" fill="var(--green)" />
+<circle cx="950" cy="150" r="9" fill="var(--page, #ffffff)" stroke="var(--text)" stroke-width="4" />
+<text x="224" y="376" class="g sm">Fixed intercept: $900</text>
+<text x="220" y="196" class="g sm">Low: May (1,600, $1,860)</text>
+<text x="1224" y="96" class="g">High: Apr (4,000, $3,300)</text>
+<text x="1224" y="182" font-weight="500" class="sm">Rise: +$1,440</text>
+<text x="900" y="280" text-anchor="middle" font-weight="500" class="sm">Run: +2,400 hrs  =  $0.60/hr</text>
+<text x="932" y="114" text-anchor="end" class="sm">Budget (3,000): $2,700</text>
+[phone]
+svg h=480 w=820
+<path class="gr" d="M148 60H748M148 150H748M148 240H748M148 330H748M148 396H748" />
+<path d="M148 40V396H748" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="134" y="70" text-anchor="end" class="ax sm">$3.6k</text>
+<text x="134" y="160" text-anchor="end" class="ax sm">$2.7k</text>
+<text x="134" y="250" text-anchor="end" class="ax sm">$1.8k</text>
+<text x="134" y="340" text-anchor="end" class="g sm">$900</text>
+<text x="134" y="406" text-anchor="end" class="ax sm">$0</text>
+<text x="148" y="436" text-anchor="middle" class="ax sm">0</text>
+<text x="448" y="436" text-anchor="middle" class="ax sm">2k</text>
+<text x="748" y="436" text-anchor="middle" class="sm" font-weight="500">4k</text>
+<text x="448" y="474" text-anchor="middle" class="ax sm">Machine-hours</text>
+<path d="M148 320L388 228" stroke="var(--green)" stroke-width="3.5" stroke-dasharray="8 6" fill="none" />
+<path d="M388 228L748 90" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<path d="M388 228H748V90" stroke="var(--text)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<circle cx="448" cy="205" r="6" fill="var(--quiet)" />
+<circle cx="568" cy="159" r="6" fill="var(--quiet)" />
+<circle cx="628" cy="132" r="6" fill="var(--quiet)" />
+<circle cx="688" cy="113" r="6" fill="var(--quiet)" />
+<circle cx="148" cy="320" r="8" fill="var(--green)" />
+<circle cx="388" cy="228" r="8" fill="var(--green)" />
+<circle cx="748" cy="90" r="8" fill="var(--green)" />
+<text x="166" y="366" class="g sm">Fixed: $900</text>
+<text x="372" y="200" text-anchor="end" class="g sm">May $1,860</text>
+<text x="734" y="72" text-anchor="end" class="g sm">Apr $3,300</text>
+<text x="572" y="274" text-anchor="middle" class="sm">$1,440 / 2,400 = $0.60/hr</text>
+```
+
 <MultipleChoice id="MCQ-BAR-00063">
 
 Cub Co. recorded the following maintenance costs for the first five months of Year 2:
@@ -231,6 +385,8 @@ The high and low points are chosen by activity: April (9,000 hours, \$32,500) an
 
 ### High-Low With Per-Unit Data {/* #high-low-with-per-unit-data */}
 
+<Picture name="bike-packer" />
+
 Cost data sometimes comes as an average cost per unit at each activity level rather than as a total. The averages cannot go into the high-low formula directly. Average cost per unit falls as volume rises, because the fixed cost is spread over more units, so the difference between two averages is not the variable rate. Convert each average back to a total cost by multiplying it by its activity level, and then apply the high-low method to the totals.
 
 Bear Co.'s maintenance cost averaged \$5.00 per machine hour in a month with 10,000 hours and \$4.40 per hour in a month with 15,000 hours, its lowest and highest months of activity. The totals are \$50,000 and \$66,000, so the variable rate is \$16,000 ÷ 5,000 = \$3.20 per hour, and fixed cost is \$50,000 - (\$3.20 × 10,000) = \$18,000 a month. A month with 12,000 hours should cost \$18,000 + (\$3.20 × 12,000) = \$56,400, or \$4.70 an hour. Neither average is the variable rate, and multiplying 12,000 hours by either of them would misstate the budget.
@@ -255,6 +411,8 @@ Convert the averages to totals first: 2,000 × \$9.00 = \$18,000 and 3,200 × \$
 ---
 
 ## Cost-Volume-Profit (CVP) Analysis {/* #cost-volume-profit-cvp-analysis */}
+
+<Picture name="review-talk" />
 
 CVP analysis asks how operating income changes when volume, price, or costs change. It rests on the **contribution margin (CM)**: what remains of each sales dollar after variable costs, available first to cover fixed costs and then to provide profit.
 
@@ -316,6 +474,67 @@ Polar Inc. sells its product for \$50 per unit. Variable cost is \$30 per unit, 
 
 These results hold only under CVP's assumptions: costs are linear and can be split cleanly into fixed and variable, the selling price does not change with volume, and for a company with several products, the sales mix stays constant. When a question changes one of those facts, the breakeven point changes too. [Planning Techniques](../business-analysis-prospective/planning-techniques.md#breakeven-analysis-beyond-the-basics) takes CVP further, to breakeven for several products with a sales mix, after-tax profit targets, and operating leverage.
 
+```drawing
+# Breakeven, margin of safety, and target profit on Polar Inc.'s CVP chart
+text: Cost-volume-profit chart for Polar Inc. ($50 selling price, $30 variable cost, $20 contribution margin per unit, and $160,000 fixed costs). Total revenue rises from $0 to $600,000 at 12,000 units; total cost starts at the $160,000 fixed cost line and rises to $520,000 at 12,000 units. The lines cross at the breakeven point of 8,000 units and $400,000 of sales. At budgeted sales of 10,000 units ($500,000), the margin of safety is 2,000 units ($100,000, or 20% of sales) and operating income is $40,000. Reaching the $60,000 target profit requires 11,000 units ($550,000 of sales).
+svg h=540
+<polygon points="920,180 1280,60 1280,108" fill="var(--tint)" opacity="0.75" />
+<path class="gr" d="M200 60H1280M200 180H1280M200 300H1280M200 420H1280" />
+<path d="M920 180V420" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M1100 120V420" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M200 40V420H1280" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="176" y="72" text-anchor="end" class="ax">$600k</text>
+<text x="176" y="192" text-anchor="end" class="ax">$400k</text>
+<text x="176" y="312" text-anchor="end" class="ax">$200k</text>
+<text x="176" y="432" text-anchor="end" class="ax">$0</text>
+<text x="200" y="468" text-anchor="middle" class="ax">0</text>
+<text x="560" y="468" text-anchor="middle" class="ax">4,000</text>
+<text x="920" y="468" text-anchor="middle" font-weight="600">8,000</text>
+<text x="1100" y="468" text-anchor="middle" font-weight="500">10,000</text>
+<text x="1280" y="468" text-anchor="middle" class="ax">12,000</text>
+<text x="740" y="518" text-anchor="middle" class="ax">Units sold (11,000 units = $60,000 target profit)</text>
+<path d="M200 324H1280" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M200 324L1280 108" stroke="var(--text)" stroke-width="5" fill="none" />
+<path d="M200 420L1280 60" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="920" cy="180" r="10" fill="var(--green)" />
+<circle cx="1100" cy="120" r="8" fill="var(--green)" />
+<circle cx="1190" cy="90" r="8" fill="var(--text)" />
+<path d="M926 392H1094" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M940 382L924 392L940 402M1080 382L1096 392L1080 402" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1010" y="370" text-anchor="middle" class="g sm">Safety: 2k u</text>
+<text x="1302" y="72" class="g">Revenue ($50/u)</text>
+<text x="1302" y="122" font-weight="500">Total cost</text>
+<text x="1302" y="160" class="ax sm">$160k + $30/u</text>
+<text x="1302" y="336" class="ax">Fixed cost ($160k)</text>
+<text x="896" y="154" text-anchor="end" class="g sm">Breakeven: 8k u ($400k)</text>
+<text x="540" y="384" text-anchor="middle" class="ax sm">Loss zone</text>
+[phone]
+svg h=480 w=820
+<polygon points="560,180 768,60 768,108" fill="var(--tint)" opacity="0.75" />
+<path class="gr" d="M144 60H768M144 180H768M144 300H768M144 390H768" />
+<path d="M560 180V390" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M144 40V390H768" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="130" y="70" text-anchor="end" class="ax sm">$600k</text>
+<text x="130" y="190" text-anchor="end" class="ax sm">$400k</text>
+<text x="130" y="310" text-anchor="end" class="ax sm">$200k</text>
+<text x="130" y="400" text-anchor="end" class="ax sm">$0</text>
+<text x="144" y="432" text-anchor="middle" class="ax sm">0</text>
+<text x="352" y="432" text-anchor="middle" class="ax sm">4k</text>
+<text x="560" y="432" text-anchor="middle" class="sm" font-weight="600">8k</text>
+<text x="664" y="432" text-anchor="middle" class="sm" font-weight="500">10k</text>
+<text x="768" y="432" text-anchor="middle" class="ax sm">12k</text>
+<text x="456" y="472" text-anchor="middle" class="ax sm">Units sold</text>
+<path d="M144 306H768" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 6" fill="none" />
+<path d="M144 306L768 108" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<path d="M144 390L768 60" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<circle cx="560" cy="180" r="8" fill="var(--green)" />
+<circle cx="664" cy="125" r="7" fill="var(--green)" />
+<text x="542" y="156" text-anchor="end" class="g sm">BE: 8k ($400k)</text>
+<text x="756" y="346" text-anchor="end" class="ax sm">Fixed: $160k</text>
+<text x="310" y="246" text-anchor="middle" class="sm">Total cost</text>
+<text x="394" y="360" text-anchor="middle" class="g sm">Revenue</text>
+```
+
 <MultipleChoice id="MCQ-BAR-00066">
 
 Cub Co. sells its product for \$40 a unit. Variable cost is \$24 a unit, fixed costs are \$192,000 a year, and Cub expects to sell 15,000 units. Cub is considering cutting the price to \$36, which it expects would raise sales to 18,000 units, with no change in costs. What would Cub's margin of safety in sales dollars be at the new price?
@@ -351,6 +570,8 @@ The contribution margin is \$45 - \$27 = \$18 a lantern. To earn the target, the
 </MultipleChoice>
 
 ### The Contribution Format Income Statement {/* #the-contribution-format-income-statement */}
+
+<Picture name="factory-machine" />
 
 A traditional income statement groups costs by function: cost of goods sold, then selling and administrative expenses, with gross margin as the key subtotal. Each line mixes fixed and variable costs, so the statement cannot show how income responds to volume. The **contribution format** groups costs by behavior instead: sales less all variable costs, manufacturing and nonmanufacturing, gives the contribution margin, and the contribution margin less all fixed costs gives operating income. Here are both formats for Polar Inc. at 10,000 units, with production equal to sales. Its \$30 of variable cost per unit is \$24 of manufacturing cost and a \$6 sales commission, and its \$160,000 of fixed costs is \$100,000 of manufacturing overhead and \$60,000 of selling and administrative cost.
 
@@ -391,9 +612,78 @@ Regroup the costs by behavior. Variable costs are \$600,000 - \$200,000 = \$400,
 
 ### Breakeven When Fixed Costs Step Up {/* #breakeven-when-fixed-costs-step-up */}
 
+<Picture name="workshop" />
+
 The breakeven and target profit formulas assume one level of fixed costs. When a step-fixed cost, such as a second shift or another machine, raises fixed costs above some volume, compute the answer at each level of fixed costs and keep only a result that falls inside the range where that level applies. A result outside its own range is not a solution, and a company can have more than one breakeven point.
 
 Suppose Polar Inc. can make only 10,000 units a year on one shift, and a second shift would raise its fixed costs from \$160,000 to \$220,000. Breakeven on one shift is \$160,000 ÷ \$20 = 8,000 units, inside the one-shift range, so it holds. The \$60,000 target profit needs (\$160,000 + \$60,000) ÷ \$20 = 11,000 units on one shift, but one shift cannot make 11,000. With the second shift, it needs (\$220,000 + \$60,000) ÷ \$20 = 14,000 units, which is inside the two-shift range, so that is the answer. Note also that the second shift has its own breakeven point, \$220,000 ÷ \$20 = 11,000 units: at volumes just above 10,000, adding the shift would turn a \$40,000 profit into a loss.
+
+```drawing
+# A second shift drops profit by $60,000 at 10,000 units, creating two breakeven points
+text: Profit-volume chart for Polar Inc. ($20 contribution margin per unit) across 6,000 to 15,000 units when fixed costs step from $160,000 on one shift (up to 10,000 units) to $220,000 on two shifts. On one shift, operating income crosses $0 at 8,000 units (first breakeven) and peaks at $40,000 at 10,000 units; the dashed extension to 11,000 units for $60,000 profit is infeasible on one shift. Adding the second shift drops operating income by $60,000 to -$20,000 just above 10,000 units, crosses $0 again at 11,000 units (second breakeven), and reaches the $60,000 target profit at 14,000 units.
+svg h=500
+<path class="gr" d="M200 60H1280M200 140H1280M200 300H1280M200 380H1280" />
+<path d="M200 220H1280" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M200 40V380" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M680 60V380" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<text x="176" y="72" text-anchor="end" class="ax">+$80k</text>
+<text x="176" y="152" text-anchor="end" class="ax">+$40k</text>
+<text x="176" y="232" text-anchor="end" font-weight="600">$0</text>
+<text x="176" y="312" text-anchor="end" class="ax">-$40k</text>
+<text x="176" y="392" text-anchor="end" class="ax">-$80k</text>
+<text x="200" y="432" text-anchor="middle" class="ax">6k</text>
+<text x="440" y="432" text-anchor="middle" font-weight="500">8k</text>
+<text x="680" y="432" text-anchor="middle" font-weight="500">10k</text>
+<text x="800" y="432" text-anchor="middle" font-weight="500">11k</text>
+<text x="1160" y="432" text-anchor="middle" font-weight="500">14k</text>
+<text x="740" y="482" text-anchor="middle" class="ax">Annual units sold (Shift 1 cap: 10,000 units)</text>
+<path d="M200 300L680 140" stroke="var(--green)" stroke-width="6" fill="none" />
+<path d="M680 140L800 100" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="8 8" fill="none" />
+<path d="M680 140V260" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="6 6" fill="none" />
+<path d="M680 260L1280 60" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="440" cy="220" r="9" fill="var(--green)" />
+<circle cx="680" cy="140" r="9" fill="var(--green)" />
+<circle cx="680" cy="260" r="8" fill="var(--text)" />
+<circle cx="800" cy="220" r="9" fill="var(--green)" />
+<circle cx="1160" cy="100" r="9" fill="var(--green)" />
+<circle cx="800" cy="100" r="7" fill="none" stroke="var(--quiet)" stroke-width="3" />
+<text x="430" y="196" text-anchor="end" class="g sm">BE #1: 8k</text>
+<text x="660" y="122" text-anchor="end" font-weight="500" class="sm">+$40k max (1 shift)</text>
+<text x="816" y="88" class="ax sm">11k infeasible (1 shift)</text>
+<text x="702" y="294" font-weight="500" class="sm">-$60k step to -$20k</text>
+<text x="820" y="256" class="g sm">BE #2: 11k</text>
+<text x="1302" y="108" class="g">Target +$60k</text>
+<text x="1302" y="148" class="ax sm">at 14,000 units</text>
+[phone]
+svg h=480 w=820
+<path class="gr" d="M140 60H770M140 140H770M140 300H770M140 380H770" />
+<path d="M140 220H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M140 40V380" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M420 60V380" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<text x="126" y="70" text-anchor="end" class="ax sm">+$80k</text>
+<text x="126" y="150" text-anchor="end" class="ax sm">+$40k</text>
+<text x="126" y="230" text-anchor="end" font-weight="600" class="sm">$0</text>
+<text x="126" y="310" text-anchor="end" class="ax sm">-$40k</text>
+<text x="126" y="390" text-anchor="end" class="ax sm">-$80k</text>
+<text x="140" y="424" text-anchor="middle" class="ax sm">6k</text>
+<text x="280" y="424" text-anchor="middle" class="sm" font-weight="500">8k</text>
+<text x="420" y="424" text-anchor="middle" class="sm" font-weight="500">10k</text>
+<text x="490" y="424" text-anchor="middle" class="sm" font-weight="500">11k</text>
+<text x="700" y="424" text-anchor="middle" class="sm" font-weight="500">14k</text>
+<text x="455" y="468" text-anchor="middle" class="ax sm">Units sold</text>
+<path d="M140 300L420 140" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<path d="M420 140V260" stroke="var(--text)" stroke-width="3" stroke-dasharray="6 6" fill="none" />
+<path d="M420 260L770 60" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<circle cx="280" cy="220" r="8" fill="var(--green)" />
+<circle cx="420" cy="140" r="8" fill="var(--green)" />
+<circle cx="420" cy="260" r="7" fill="var(--text)" />
+<circle cx="490" cy="220" r="8" fill="var(--green)" />
+<circle cx="700" cy="100" r="8" fill="var(--green)" />
+<text x="266" y="196" text-anchor="end" class="g sm">BE 8k</text>
+<text x="440" y="294" class="sm">-$60k step</text>
+<text x="512" y="256" class="g sm">BE 11k</text>
+<text x="684" y="88" text-anchor="end" class="g sm">+$60k at 14k</text>
+```
 
 <MultipleChoice id="MCQ-BAR-00069">
 
@@ -415,6 +705,8 @@ The contribution margin is \$40 - \$25 = \$15 a board. On one shift, the target 
 ---
 
 ## Costing Methods {/* #costing-methods */}
+
+<Picture name="warehouse" />
 
 Knowing how costs behave is the first step. The next is attaching costs to the units a company makes. Job order costing does that for distinct jobs and process costing for continuous production, activity-based costing assigns overhead more accurately, and absorption and variable costing decide whether fixed manufacturing overhead becomes part of inventory. [Job Order and Process Costing](./costing-methods.md) covers the first two with worked cases, including the journal entries for a job shop and a full production cost report under the weighted average and FIFO methods, and [Activity-Based, Absorption, and Variable Costing](./activity-based-and-variable-costing.md) covers the rest, including income statements under absorption and variable costing.
 

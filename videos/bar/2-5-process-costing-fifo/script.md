@@ -17,6 +17,7 @@ columns h=470 $
 [right]
 note @n1 1,000 gallons of paint ;; 800 finished, 200 half done
 note @n2 $12,200 to account for ;; March's cost and April's
+image tagged-bikes 1:1 w=290
 ```
 
 Here's Kodiak's Mixing Department again, at the end of April. [n1] It worked on 1,000 gallons, [n2] and it has $12,200 to explain. In the last video, we used the weighted average, [w] and a gallon came to $13. Now somebody else takes the same tanks and the same bills, and uses FIFO. [f] They get $14. Nobody made a mistake. So which one is it? [title] In this video, we'll do April again, the FIFO way, and then we'll find the reason for that extra dollar.
@@ -32,6 +33,7 @@ stack @s0 max=12.2 To account for, $12,200
 note @wa Weighted average ;; Blends the months
 [right]
 note @fi FIFO ;; Keeps them apart
+image eoq-order-cycle 1:1 w=310
 ```
 
 [s0] It all comes down to 400 gallons. They were started in March, they came into April 75% done, [a] and they brought $3,800 of March's cost with them. [c] Then April spent another $8,400. Some of it went into finishing those 400, and the rest went into the 600 new ones. So when you ask what a gallon costs, whose costs do you mean? [wa] The weighted average doesn't ask. It blends the two months, and acts as if all of the work was done in April. [fi] FIFO does ask. It stands for first in, first out, and it says that March's work belongs to March. Leave it there, with March's $3,800, and look at April by itself.
@@ -62,12 +64,15 @@ So let's count only what April did. [c0] Take the conversion first. [c1] The dar
 
 ```screen
 # If you have one, you can get the other
+[left 66]
 stack @s1 max=1000 Materials: 1,000 for the weighted average
 - @s2 dark 400 400 ;; Done in March
 - @s3 green 600 600 ;; FIFO
 stack @s1 max=1000 Conversion: 900 for the weighted average
 - @s4 dark 300 300 ;; 400 × 75%
 - @s3 green 600 600 ;; FIFO
+[right]
+image warehouse 1:1 w=380
 ```
 
 And there's a quick way to check it. [s1] The weighted average counted all of the work that's in the tanks. That was 1,000 for materials, and 900 for conversion. Take away what was already done when the month began. [s2] That's all of the materials, for 400 gallons, [s4] and 75% of the conversion, which is 300. [s3] What's left is FIFO. 600, and 600. So if a question gives you one of the two answers, you can get to the other in one step.
@@ -114,6 +119,7 @@ columns h=470 $
 note @y1 Costs changed ;; From $6 to $9
 note @y2 A lot was in process ;; 400 of 1,000 gallons
 note @y3 To judge April ;; Use $9, not $8
+image factory 1:1 w=290
 ```
 
 So why are they different? Look at what conversion cost in each month. [w1] In March, it was $1,800 for 300 equivalent units. That's $6. [w3] In April, it was $9. [w2] And the weighted average landed in between, at $8. [y1] If April had cost $6, too, both methods would've said $6, and there'd be nothing to talk about. That's the first thing you need. Costs have to change. [y2] The second is a big beginning inventory. If only 10 gallons had come over from March, their old costs would've been a drop in the bucket. [y3] And this is what FIFO is good for. If you're Kodiak's plant manager, and you want to know how April went, $8 makes it look better than it was. April cost $9.
@@ -130,6 +136,7 @@ table tight Canning, in August | Gallons
 - (total) @p4! FIFO units of conversion | 1,520
 [right]
 countdown How many equivalent units did August add?
+image delivery-truck 1:1 w=290
 ```
 
 Try one yourself. It's August now, and we're in the Canning Department. [p1] It starts with 500 gallons that are 20% done. [p2] It starts and completes another 1,000. [p3] And at the end, it has 300 that are 40% done. How many equivalent units of conversion are there, the FIFO way? [stop] Stop the video here, and work it out. [pause 8] The first 500 were 20% done, so August did the other 80%. That's 400. Then 1,000, and then 40% of 300, which is 120. [p4] 1,520. If you got 1,220, you used the 20%, and that's July's work. For the gallons at the start, you want what was left to do. For the gallons at the end, you want what's been done.

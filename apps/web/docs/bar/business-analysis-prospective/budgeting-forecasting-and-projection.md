@@ -5,6 +5,8 @@ description: "The master budget, budgeting approaches, forecasting techniques, a
 
 # Budgeting, Forecasting, and Projection
 
+<Picture name="calendar" />
+
 Historical analysis asks what happened. Planning asks what will happen, and what the entity should do about it. Three related tools turn strategy into numbers. A **budget** sets targets for a future period. A **forecast** estimates future outcomes from historical data and statistical methods. A **projection** models results under one or more hypothetical ("what-if") assumptions.
 
 The BAR section tests whether you can prepare a budget from supportable assumptions, use forecasting techniques to model revenue, costs, and profit, run planning analyses such as sensitivity and breakeven, and judge a forecast's reasonableness with ratios and outside indices. This chapter starts with the data a plan is built on, then walks through the master budget, forecasting methods, and pro forma projections, and ends with the analysis of the results. The techniques that test a plan (cost-benefit analysis, breakeven analysis, sensitivity analysis, what-if scenarios, and predictive analytics) have two chapters of their own, [Planning Techniques](./planning-techniques.md) and [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md).
@@ -45,6 +47,8 @@ Exporting the orders from the ERP system is collecting. Checking each line again
 ---
 
 ## Budgeting Overview {/* #budgeting-overview */}
+
+<Picture name="budget-blueprint-desk" />
 
 A budget does four jobs at once. It forces **planning**, because management must put numbers on its goals. It aids **coordination**, because the sales plan drives the production plan, which drives purchasing and hiring. It supports **control**, because actual results can be measured against it. And it allows **performance evaluation**, through the variance analysis covered in [Variance Analysis](../business-analysis-historical/variance-analysis.md).
 
@@ -100,6 +104,8 @@ $$
 \text{Required Production} = \text{Budgeted Sales (units)} + \text{Desired Ending Inventory} - \text{Beginning Inventory}
 $$
 
+<Picture name="plan" />
+
 For example, if Bear Co. expects to sell 10,000 units in April, wants 2,000 units on hand at the end of April, and starts the month with 1,500, it must produce 10,000 + 2,000 - 1,500 = 10,500 units.
 
 The **direct materials budget** applies the same logic to raw materials, and the **direct labor budget** prices the hours needed:
@@ -132,6 +138,8 @@ The production budget comes first: 20,000 units to sell + 4,500 desired ending u
 </MultipleChoice>
 
 ### Worked Example: Bear Co. Cash Budget {/* #worked-example-bear-co-cash-budget */}
+
+<Picture name="ledger" />
 
 Bear Co. is preparing a cash budget for the second quarter (April through June) using these assumptions:
 
@@ -167,6 +175,44 @@ Bear Co. is preparing a cash budget for the second quarter (April through June) 
 | **Ending cash balance** | **\$53,000** | **\$102,000** | **\$177,000** |
 
 Bear Co. stays above its \$20,000 minimum every month, so it does not need to borrow. The growing balance suggests it will have excess cash by June to invest short term or use to repay debt. Notice two details that exam questions like to test: the 5% of sales that is never collected never appears as a receipt, and depreciation is excluded because it is not a cash payment.
+
+```drawing
+# Lagged collections feed a rising cash balance above the $20,000 floor
+text: Bear Co.'s second-quarter cash budget. On the left, monthly collections split into 60% of current-month sales and 35% of prior-month sales (5% is uncollectible): April $183,000 ($120,000 current plus $63,000 March), May $214,000 ($144,000 plus $70,000), and June $240,000 ($156,000 plus $84,000). On the right, ending cash climbs from $25,000 on April 1 to $53,000 in April, $102,000 in May, and $177,000 in June, staying above the $20,000 minimum every month.
+[left 52]
+stack max=250000 April collections: $183,000
+- green 120000 $120k ;; 60% Apr
+- gray 63000 $63k ;; 35% Mar
+stack max=250000 May collections: $214,000
+- green 144000 $144k ;; 60% May
+- gray 70000 $70k ;; 35% Apr
+stack max=250000 June collections: $240,000
+- green 156000 $156k ;; 60% Jun
+- gray 84000 $84k ;; 35% May
+small 5% uncollectible sales never enter collections; $5,000 monthly depreciation is excluded from disbursements
+[right]
+columns h=370 $
+- gray Apr 1 // beg. | 25000
+- green Apr 30 // end | 53000
+- green May 31 // end | 102000
+- green Jun 30 // end | 177000
+small Every month stays above the $20,000 minimum cash balance, so no borrowing is needed
+[phone]
+stack max=250000 April collections: $183,000
+- green 120000 $120k ;; 60% Apr sales
+- gray 63000 $63k ;; 35% Mar sales
+stack max=250000 May collections: $214,000
+- green 144000 $144k ;; 60% May sales
+- gray 70000 $70k ;; 35% Apr sales
+stack max=250000 June collections: $240,000
+- green 156000 $156k ;; 60% Jun sales
+- gray 84000 $84k ;; 35% May sales
+table tight Month | Cash in | Cash out | End cash
+- April | $183k | $155k | $53k
+- May | $214k | $165k | $102k
+- June | $240k | $165k | $177k
+small Minimum cash floor is $20,000; $5,000 depreciation and 5% bad debt are excluded
+```
 
 <MultipleChoice id="MCQ-BAR-00186">
 
@@ -204,11 +250,48 @@ May's collections come from three months of sales: 50% × \$400,000 = \$200,000 
 
 ### Financing Section of the Cash Budget {/* #financing-section-of-the-cash-budget */}
 
+<Picture name="notes-check" />
+
 Bear Co.'s cash balance never fell below its \$20,000 minimum, so its cash budget needed no financing. When a month does fall short, the cash budget adds a **financing section** that shows how the gap will be filled and, later, repaid. The steps are mechanical. First compute the **cash balance before financing**: beginning cash plus collections less every cash payment, including capital spending. Compare it with the minimum balance the company wants to keep. If it falls short, borrow enough to restore the minimum, rounded up to the borrowing increment the bank requires (often a multiple such as \$5,000 or \$10,000). Borrowing is usually assumed to happen at the start of the month. When a later month shows cash above the minimum, the excess repays the loan.
 
 Interest follows the loan agreement. A common arrangement is that interest accrues on the amount borrowed for as long as it is outstanding and is paid together with the principal. The cash budget then shows the interest as a disbursement in the month of repayment, not in the months it accrues.
 
 **Example (Cub Co.):** Cub Co. starts October with \$22,000, expects to collect \$150,000, and plans to pay out \$181,000. Its cash balance before financing is \$22,000 + \$150,000 - \$181,000 = -\$9,000. Cub wants at least \$20,000 on hand and borrows in multiples of \$5,000, so it needs \$29,000 and borrows \$30,000, ending October with \$21,000. If the loan, taken on October 1 at 12% a year, is repaid with its interest on December 31, December's financing section shows a repayment of \$30,000 and interest of \$30,000 × 12% × 3/12 = \$900.
+
+```drawing
+# Borrowing fills the gap in multiples; interest leaves cash at repayment
+text: Cub Co.'s cash budget financing section. Starting with $22,000, collecting $150,000, and paying $181,000 leaves -$9,000 before financing. To restore its $20,000 minimum balance, Cub needs $29,000 and borrows $30,000 on October 1 in $5,000 multiples, ending October with $21,000. Three months later on December 31, Cub repays $30,000 of principal plus $900 of accrued interest ($30,000 times 12% times 3/12), a $30,900 financing outflow.
+svg h=380
+<rect x="20" y="34" width="460" height="132" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="250" y="90" text-anchor="middle" font-weight="600">Before financing: -$9,000</text>
+<text x="250" y="136" text-anchor="middle" class="ax sm">$22k + $150k - $181k</text>
+<rect x="600" y="34" width="460" height="132" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="830" y="90" text-anchor="middle" class="g">Borrow $30,000 (Oct 1)</text>
+<text x="830" y="136" text-anchor="middle" class="sm">$29k gap; ends at $21k</text>
+<rect x="1180" y="34" width="480" height="132" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1420" y="90" text-anchor="middle" font-weight="600">Repay $30,900 (Dec 31)</text>
+<text x="1420" y="136" text-anchor="middle" class="ax sm">$30k principal + $900 interest</text>
+<path d="M492 100H586" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M568 87L588 100L568 113" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1072 100H1166" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M1148 87L1168 100L1148 113" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="250" y="232" width="1170" height="44" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="835" y="264" text-anchor="middle" class="g sm">3 months outstanding at 12%: $30,000 x 12% x 3/12 = $900 interest</text>
+<path d="M250 296H1420" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M250 284V308M640 288V304M1030 288V304M1420 284V308" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="250" y="346" text-anchor="middle" font-weight="500">Oct 1</text>
+<text x="640" y="346" text-anchor="middle" class="ax sm">Nov 1</text>
+<text x="1030" y="346" text-anchor="middle" class="ax sm">Dec 1</text>
+<text x="1420" y="346" text-anchor="middle" font-weight="500">Dec 31</text>
+[phone]
+table Step | Amount | Notes
+- Beg. + coll. - pay | -$9,000 | $22k + $150k - $181k
+- Need for $20k floor | $29,000 | $20,000 - (-$9,000)
+- Oct 1 borrow | $30,000 | Rounded to $5k multiple
+- Oct 31 ending cash | $21,000 | Above $20,000 floor
+- Dec 31 repayment | $30,900 | $30k + $900 interest
+small Interest is $30,000 x 12% x 3/12 = $900, paid in December with principal
+```
 
 <MultipleChoice id="MCQ-BAR-00188">
 
@@ -316,6 +399,8 @@ Incremental budgeting is quick, but because it starts from last year's numbers, 
 
 ## Forecasting Techniques {/* #forecasting-techniques */}
 
+<Picture name="contract" />
+
 Forecasting turns historical data into estimates of future revenue, cost, and profit. The techniques range from simple extrapolation to statistical models.
 
 **Trend analysis** extends a historical pattern. If Bear Co.'s revenue grew 8%, 9%, and 10% over the past three years, a simple trend projection might assume 10% to 11% growth next year.
@@ -341,6 +426,8 @@ Here $F$ is the forecast and $A$ is the actual result. With $\alpha = 0.3$, a pr
 $$
 Y = a + bX
 $$
+
+<Picture name="swot-compass-board" />
 
 $Y$ is the predicted value, $a$ is the intercept (the fixed component), $b$ is the slope (the variable rate), and $X$ is the activity level. Unlike the [high-low method](../business-analysis-historical/managerial-and-cost-accounting.md#separating-mixed-costs-the-high-low-method), regression uses every observation. Two statistics describe the fit. The **correlation coefficient** ($r$, from -1 to +1) shows the strength and direction of the relationship. The **coefficient of determination** ($R^2$, from 0 to 1) shows the share of the variation in $Y$ that $X$ explains. Regression assumes a linear relationship, so look at a scatter plot first. If the data curves, a straight line will mislead.
 
@@ -384,11 +471,68 @@ The next forecast is $\alpha$ times the latest actual plus $(1 - \alpha)$ times 
 
 ### Seasonal Indexes {/* #seasonal-indexes */}
 
+<Picture name="hourglass" />
+
 Many businesses sell more in some months or quarters than in others: a jacket maker in winter, a garden center in spring. A trend line or a moving average forecasts the level of sales, but it says nothing about how the year's sales will fall across the seasons. A **seasonal index** does. It compares each period with an average period: an index of 1.20 means the quarter typically runs 20% above an average quarter, and 0.80 means 20% below. The four quarterly indexes average 1.00, so they add up to 4.00.
 
 The index works in two directions. To **seasonalize** an annual forecast, divide it by the number of periods and multiply by the period's index. To **deseasonalize** actual results, divide them by the index. Deseasonalized figures strip out the normal seasonal swing, so they show whether the business is really growing or shrinking from one quarter to the next.
 
 **Example (Polar Inc.):** Polar Inc. forecasts Year 2 sales of \$8,000,000, an average of \$2,000,000 a quarter. Its seasonal indexes are 1.30 for the first quarter, 0.70 for the second, 0.60 for the third, and 1.40 for the fourth. The fourth-quarter forecast is \$2,000,000 × 1.40 = \$2,800,000. If first-quarter sales come in at \$2,470,000, well above the average quarter, deseasonalized sales are \$2,470,000 ÷ 1.30 = \$1,900,000, an annual rate of \$7,600,000. Sales are running 5% behind the forecast even though the quarter looks strong.
+
+```drawing
+# Seasonal indexes adjust quarterly forecasts and reveal hidden shortfalls
+text: Bar chart of Polar Inc.'s $8,000,000 annual sales forecast split across four quarters using seasonal indexes around the $2,000,000 quarterly average: Q1 $2.60M (index 1.30), Q2 $1.40M (0.70), Q3 $1.20M (0.60), and Q4 $2.80M (1.40). A callout shows that actual Q1 sales of $2.47M look strong against the $2.00M average, but dividing by the 1.30 index gives $1.90M deseasonalized, or a $7.60M annual pace (5% behind forecast).
+svg h=480
+<path class="gr" d="M180 80H1070M180 180H1070M180 280H1070M180 380H1070" />
+<rect x="240" y="120" width="130" height="260" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="450" y="240" width="130" height="140" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="660" y="260" width="130" height="120" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="870" y="100" width="130" height="280" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M180 180H1070" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M180 60V380H1070" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="158" y="92" text-anchor="end" class="ax">$3.0M</text>
+<text x="158" y="192" text-anchor="end" font-weight="500">$2.0M</text>
+<text x="158" y="292" text-anchor="end" class="ax">$1.0M</text>
+<text x="158" y="392" text-anchor="end" class="ax">$0</text>
+<text x="305" y="104" text-anchor="middle" class="g">$2.60M</text>
+<text x="515" y="224" text-anchor="middle" class="ax">$1.40M</text>
+<text x="725" y="244" text-anchor="middle" class="ax">$1.20M</text>
+<text x="935" y="84" text-anchor="middle" class="g">$2.80M</text>
+<text x="625" y="164" text-anchor="middle" class="sm" font-weight="500">Average quarter: $2.00M (1.00)</text>
+<text x="305" y="424" text-anchor="middle" font-weight="500">Q1 (1.30)</text>
+<text x="515" y="424" text-anchor="middle" class="ax">Q2 (0.70)</text>
+<text x="725" y="424" text-anchor="middle" class="ax">Q3 (0.60)</text>
+<text x="935" y="424" text-anchor="middle" font-weight="500">Q4 (1.40)</text>
+<text x="625" y="466" text-anchor="middle" class="ax sm">Seasonalized quarterly forecasts ($8.0M total)</text>
+<rect x="1120" y="76" width="540" height="304" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1390" y="128" text-anchor="middle" class="g">Deseasonalizing Q1 actuals</text>
+<text x="1390" y="182" text-anchor="middle" class="sm">Actual Q1 sales: $2,470,000</text>
+<text x="1390" y="232" text-anchor="middle" class="ax sm">Divide by Q1 index (1.30)</text>
+<text x="1390" y="286" text-anchor="middle" font-weight="600">$1,900,000 per avg. quarter</text>
+<text x="1390" y="340" text-anchor="middle" class="sm">$7.60M annual pace (5% behind)</text>
+[phone]
+svg h=420 w=820
+<path class="gr" d="M150 60H770M150 160H770M150 260H770M150 360H770" />
+<rect x="184" y="100" width="108" height="260" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="334" y="220" width="108" height="140" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="484" y="240" width="108" height="120" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="634" y="80" width="108" height="280" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M150 160H770" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V360H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">$3.0M</text>
+<text x="136" y="170" text-anchor="end" class="sm" font-weight="500">$2.0M</text>
+<text x="136" y="270" text-anchor="end" class="ax sm">$1.0M</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">$0</text>
+<text x="238" y="86" text-anchor="middle" class="g sm">$2.6M</text>
+<text x="388" y="206" text-anchor="middle" class="ax sm">$1.4M</text>
+<text x="538" y="226" text-anchor="middle" class="ax sm">$1.2M</text>
+<text x="688" y="66" text-anchor="middle" class="g sm">$2.8M</text>
+<text x="238" y="404" text-anchor="middle" class="sm" font-weight="500">Q1 (1.3)</text>
+<text x="388" y="404" text-anchor="middle" class="ax sm">Q2 (0.7)</text>
+<text x="538" y="404" text-anchor="middle" class="ax sm">Q3 (0.6)</text>
+<text x="688" y="404" text-anchor="middle" class="sm" font-weight="500">Q4 (1.4)</text>
+small Actual Q1 of $2.47M / 1.30 = $1.90M deseasonalized ($7.6M annual pace, 5% behind the $8.0M forecast)
+```
 
 <MultipleChoice id="MCQ-BAR-00194">
 
@@ -435,6 +579,8 @@ To deseasonalize, divide actual results by the seasonal index: \$2,000,000 ÷ 1.
 
 ### Learning Curves {/* #learning-curves */}
 
+<Picture name="factory" />
+
 When workers start a new product or process, each unit takes less time than the one before, as they learn the work and the process is refined. Budgeting labor at the time the first units took would overstate cost. A **learning curve** models the improvement. Under the **cumulative average-time model**, the version exam questions usually describe, each time cumulative output doubles, the average time per unit for all units made so far falls to a fixed percentage of the previous average. That percentage is the learning rate: on an 80% curve, the average falls by 20% with each doubling.
 
 The learning effect applies to costs driven by labor time, such as direct labor and overhead applied on labor hours. It does not apply to direct materials, which each unit uses in the same quantity however skilled the workers become.
@@ -449,6 +595,65 @@ The learning effect applies to costs driven by labor time, such as direct labor 
 | 8 | 512 | 4,096 |
 
 The table gives cumulative totals, so the hours for any added batches are a difference. After 2 batches, the next 2 take 2,560 - 1,600 = 960 hours, not 2 × 640 = 1,280. At \$40 an hour, the labor budget for those 2 batches is \$38,400.
+
+```drawing
+# Each doubling of output cuts cumulative average hours by 20%
+text: Cub Co.'s 80% cumulative average-time learning curve from 1 to 8 batches. Average labor hours per batch drop 20% each time cumulative output doubles: 1,000 hours at 1 batch (1,000 total), 800 at 2 batches (1,600 total), 640 at 4 batches (2,560 total), and 512 at 8 batches (4,096 total). A callout computes the incremental hours for batches 3 and 4 as the difference in cumulative totals: 2,560 minus 1,600 equals 960 hours, or $38,400 at $40 per hour.
+svg h=480
+<path class="gr" d="M180 80H1070M180 140H1070M180 200H1070M180 260H1070M180 320H1070M180 380H1070" />
+<path d="M180 56V380H1070" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="158" y="92" text-anchor="end" class="ax">1,000</text>
+<text x="158" y="152" text-anchor="end" class="ax">800</text>
+<text x="158" y="212" text-anchor="end" class="ax">600</text>
+<text x="158" y="272" text-anchor="end" class="ax">400</text>
+<text x="158" y="332" text-anchor="end" class="ax">200</text>
+<text x="158" y="392" text-anchor="end" class="ax">0</text>
+<text x="220" y="424" text-anchor="middle" font-weight="500">1</text>
+<text x="340" y="424" text-anchor="middle" font-weight="500">2</text>
+<text x="580" y="424" text-anchor="middle" font-weight="500">4</text>
+<text x="1060" y="424" text-anchor="middle" font-weight="500">8</text>
+<text x="625" y="466" text-anchor="middle" class="ax">Cumulative batches produced (doubling points)</text>
+<path d="M220 80 C265 110 300 128 340 140 C420 164 495 177 580 188 C740 207 900 218 1060 226" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linecap="round" />
+<circle cx="220" cy="80" r="9" fill="var(--green)" />
+<circle cx="340" cy="140" r="9" fill="var(--green)" />
+<circle cx="580" cy="188" r="9" fill="var(--green)" />
+<circle cx="1060" cy="226" r="9" fill="var(--green)" />
+<text x="238" y="68" font-weight="500" class="sm">1,000 hrs</text>
+<text x="364" y="128" font-weight="500" class="sm">800 hrs (x0.80)</text>
+<text x="598" y="170" font-weight="500" class="sm">640 hrs (x0.80)</text>
+<text x="1044" y="204" text-anchor="end" font-weight="500" class="sm">512 hrs (x0.80)</text>
+<text x="580" y="274" text-anchor="middle" class="ax sm">Totals: 1,000 / 1,600 / 2,560 / 4,096 hrs</text>
+<rect x="1120" y="76" width="540" height="304" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1390" y="128" text-anchor="middle" class="g">Next 2 batches (batches 3-4)</text>
+<text x="1390" y="182" text-anchor="middle" class="sm">4-batch total: 2,560 hrs</text>
+<text x="1390" y="232" text-anchor="middle" class="ax sm">Less 2-batch total: -1,600 hrs</text>
+<text x="1390" y="286" text-anchor="middle" font-weight="600">Incremental time: 960 hrs</text>
+<text x="1390" y="340" text-anchor="middle" class="sm">960 hrs x $40/hr = $38,400</text>
+[phone]
+svg h=420 w=820
+<path class="gr" d="M150 60H770M150 120H770M150 180H770M150 240H770M150 300H770M150 360H770" />
+<path d="M150 44V360H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">1,000</text>
+<text x="136" y="130" text-anchor="end" class="ax sm">800</text>
+<text x="136" y="190" text-anchor="end" class="ax sm">600</text>
+<text x="136" y="250" text-anchor="end" class="ax sm">400</text>
+<text x="136" y="310" text-anchor="end" class="ax sm">200</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">0</text>
+<text x="174" y="404" text-anchor="middle" class="sm" font-weight="500">1</text>
+<text x="256" y="404" text-anchor="middle" class="sm" font-weight="500">2</text>
+<text x="420" y="404" text-anchor="middle" class="sm" font-weight="500">4</text>
+<text x="748" y="404" text-anchor="middle" class="sm" font-weight="500">8</text>
+<path d="M174 60 C206 90 230 108 256 120 C310 144 360 157 420 168 C530 187 640 198 748 206" stroke="var(--green)" stroke-width="5.5" fill="none" stroke-linecap="round" />
+<circle cx="174" cy="60" r="8" fill="var(--green)" />
+<circle cx="256" cy="120" r="8" fill="var(--green)" />
+<circle cx="420" cy="168" r="8" fill="var(--green)" />
+<circle cx="748" cy="206" r="8" fill="var(--green)" />
+<text x="194" y="56" class="sm" font-weight="500">1,000</text>
+<text x="278" y="112" class="sm" font-weight="500">800</text>
+<text x="438" y="154" class="sm" font-weight="500">640</text>
+<text x="742" y="186" text-anchor="end" class="sm" font-weight="500">512 hrs</text>
+small Batches 3-4 take 2,560 - 1,600 = 960 incremental hours ($38,400 at $40/hr), not 2 x 640 = 1,280 hours
+```
 
 <MultipleChoice id="MCQ-BAR-00196">
 
@@ -471,6 +676,8 @@ Under the cumulative average-time model, the average time per batch falls to 80%
 
 ## Projection Techniques: Pro Forma Financial Statements {/* #projection-techniques-pro-forma-financial-statements */}
 
+<Picture name="three-folders" />
+
 Pro forma statements show what the financial statements will look like if a given set of assumptions holds. A typical build follows four steps:
 
 1. **Start with the sales forecast.** Apply a supportable growth rate to historical revenue.
@@ -487,6 +694,34 @@ $$
 $$
 
 **Example (Bear Co.):** Bear Co. had sales of \$4,000,000 this year and projects \$5,000,000 next year. It is at full capacity, its assets have run at 60% of sales, and its accounts payable and accruals at 15%. It expects a 5% net profit margin and pays out 40% of net income as dividends. Assets must grow by 60% × \$1,000,000 = \$600,000. Payables and accruals supply 15% × \$1,000,000 = \$150,000, and retained earnings supply \$5,000,000 × 5% × 60% = \$150,000. Bear Co. must raise the remaining \$300,000 by borrowing or issuing stock, and the projected balance sheet and cash flows should show which. A company with spare capacity does not need to grow its fixed assets, so its financing need is smaller.
+
+```drawing
+# Spontaneous liabilities and retained earnings cover half of Bear's asset growth
+text: Bear Co.'s external financing needed (EFN) when sales rise $1,000,000 from $4,000,000 to $5,000,000 at full capacity. Total assets must grow by $600,000 (60% of added sales). Spontaneous payables and accruals supply $150,000 (15% of added sales) and retained earnings supply $150,000 ($5,000,000 times 5% margin times 60% retention), leaving $300,000 of external financing to raise through debt or new stock.
+[left 48]
+stack max=600000 New assets required: $600,000 (60% of +$1M sales)
+- dark 600000 $600k ;; Asset growth at full capacity
+stack max=600000 Funding sources: $600,000
+- gray 150000 $150k ;; Payables
+- dark 150000 $150k ;; Retained
+- green 300000 $300k ;; External (EFN)
+small Retained earnings = $5M sales x 5% margin x 60% retention
+[right]
+bridge h=360 $
+- (start) dark Asset // growth | 600000
+- gray Payables // & accruals | -150000
+- gray Retained // earnings | -150000
+- (total) green EFN // plug | 300000
+small Spare fixed-asset capacity would shrink asset growth and lower EFN
+[phone]
+stack max=600000 New assets required: $600,000
+- dark 600000 $600k ;; 60% of +$1M sales
+stack max=600000 How Bear funds the $600,000
+- gray 150000 $150k ;; Spontaneous payables (15%)
+- dark 150000 $150k ;; Retained earnings ($5M x 5% x 60%)
+- green 300000 $300k ;; External financing needed (EFN)
+eq $600,000 | - $150,000 | - $150,000 | = **$300,000 EFN**
+```
 
 <MultipleChoice id="MCQ-BAR-00197">
 
@@ -506,6 +741,8 @@ Sales rise by \$1,000,000, to \$6,000,000. Only the assets that must grow with s
 </MultipleChoice>
 
 ### Projecting Working Capital with Turnover Ratios {/* #projecting-working-capital-with-turnover-ratios */}
+
+<Picture name="working-capital-pipes" />
 
 The percentage-of-sales method treats every balance as a fixed share of sales. Turnover ratios are a more precise way to project the working capital accounts, because they tie each balance to the flow that actually drives it. A projected balance is the year's flow divided by the turnover, or the flow per day times the number of days the balance represents:
 
@@ -539,6 +776,8 @@ Inventory is driven by cost of goods sold. With a 40% gross margin, cost of good
 ---
 
 ## Planning Techniques {/* #planning-techniques */}
+
+<Picture name="dashboard-inspector" />
 
 Once a base plan exists, management tests it before committing to it. Cost-benefit analysis asks whether a proposal is worth what it costs, breakeven analysis asks how far sales can fall before the plan loses money, sensitivity and what-if analysis ask which assumptions matter and what happens when several change together, and predictive analytics uses statistical models to forecast the inputs and flag risks. [Planning Techniques](./planning-techniques.md) and [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md) prepare and interpret each of them, running one decision at Bear Co. through them all.
 
@@ -597,6 +836,8 @@ Projected equity is \$4,800,000 - \$2,700,000 = \$2,100,000, so the projected de
 
 ### Measuring Forecast Accuracy {/* #measuring-forecast-accuracy */}
 
+<Picture name="weigh-dates" />
+
 The tests above judge a forecast before the period begins. Once actual results arrive, the analyst can also measure how good past forecasts have been, which shows whether the method deserves trust and whether it needs fixing. The **forecast error** for a period is actual minus forecast. Simply averaging the errors does not measure accuracy, because misses above and below cancel out. Two measures do different jobs.
 
 **Mean absolute deviation (MAD)** averages the errors without their signs. It measures accuracy: the typical size of a miss, in dollars or units. When two methods are compared over the same periods, the one with the lower MAD has been more accurate. (The mean absolute percentage error, or MAPE, does the same with each miss stated as a percentage of the actual result.)
@@ -643,6 +884,18 @@ The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$2
 - **Accepting unsupported assumptions.** Every growth rate and cost estimate should trace to evidence.
 
 :::
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Data preparation** | Clean, normalize, and check completeness (reconciling extracts to ledger control totals) before modeling | Spotting bad inputs, outliers, and stale assumptions before trusting a budget |
+| **Master budget sequence** | Sales budget first, then production (Units to produce = Sales + Ending FG - Beginning FG), direct materials, direct labor, overhead, operating expenses, and the cash budget | Working backward from unit sales to purchases and finding the month that needs short-term borrowing |
+| **Budget approaches** | Static (one volume), flexible (adjusted to actual volume), rolling (continuous horizon), zero-based (justify from zero) | Choosing the right budget type and separating volume variances from spending variances |
+| **Forecasting and accuracy** | Moving averages, exponential smoothing, regression ($y = a + bx$); measure error with MAD, MSE, and MAPE | Picking the forecasting method, computing forecast error, and spotting extrapolation outside the relevant range |
+| **Pro forma statements and EFN** | Project spontaneous assets/liabilities with sales (or turnover ratios), retain earnings after dividends, and plug the gap with external financing needed | Computing external financing needed (EFN) and checking balance sheet consistency |
 
 ---
 

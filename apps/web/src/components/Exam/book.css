@@ -338,6 +338,10 @@
   font: calc(13.5px * var(--cpab-text-scale)) / 1.55 var(--ifm-font-family-monospace);
 }
 
+.exam.exam--book .exam-prose code {
+  font-family: var(--ifm-font-family-monospace);
+}
+
 /* The first row of choices stays where it is once the rows gain their padding. */
 .exam.exam--book .exam-mcq__options {
   margin-left: 66px;

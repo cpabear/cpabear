@@ -5,6 +5,8 @@ description: "A government's bonds and other long-term liabilities, in the funds
 
 # General and Proprietary Long-Term Liabilities
 
+<Picture name="city-bond" />
+
 A government's long-term obligations go well beyond its bonds. It also owes its employees accumulated leave, its retirees pensions and health care, and claimants the settlements of lawsuits. Where each obligation is reported depends on which activities it belongs to. **General long-term liabilities** belong to governmental activities and appear only in the government-wide statements. **Proprietary long-term liabilities** belong to business-type activities and appear in both the proprietary fund statements and the government-wide statements.
 
 The BAR blueprint asks you to identify both kinds, recall the recognition and measurement rules for the net pension liability and for OPEB liabilities, calculate total indebtedness, and calculate net general long-term debt with journal entries for issuance, interest, premiums, and discounts. For 2027, the OPEB task covers plans administered through a trust and plans that are not. This chapter starts with debt, then covers pensions, OPEB, and compensated absences, where **GASB 101** replaced the old rules.
@@ -20,6 +22,8 @@ The BAR blueprint asks you to identify both kinds, recall the recognition and me
 | **Government-wide statement of net position** | Reported (governmental activities) | Reported (business-type activities) |
 | **Fund statements** | Not in the governmental funds, except amounts that have matured | Reported in the proprietary fund statement of net position |
 | **Examples** | General obligation bonds, lease liabilities, compensated absences, net pension and OPEB liabilities, claims and judgments | Revenue bonds, enterprise fund lease liabilities, landfill obligations of an enterprise fund |
+
+<Picture name="aging-piles" />
 
 A governmental fund uses the current financial resources measurement focus, so it reports a long-term obligation only when an amount **matures**, that is, becomes due and payable. A bond installment due today, or vacation pay owed to an employee who retired last month, is a fund liability. Everything else is a general long-term liability.
 
@@ -99,6 +103,8 @@ Governmental funds report short-term borrowings and long-term debt that has matu
 
 ### Claims and Judgments {/* #claims-and-judgments */}
 
+<Picture name="erm-climate-umbrella" />
+
 Like any business, a government is sued, and its employees are injured on the job. Many governments are also self-insured for some of these risks, paying claims from their own resources rather than buying insurance. GASB applies the familiar contingency test: a liability for a claim is recognized when it is **probable** that a liability has been incurred at the statement date and the amount can be **reasonably estimated**. If the estimate is a range, the government recognizes the best estimate within it or, when no amount in the range is better than any other, the **minimum**. A loss that is only **reasonably possible** is disclosed in the notes, not recognized.
 
 Two parts of the measurement matter most for a self-insured government. The liability includes claims **incurred but not reported (IBNR)** at the statement date, usually estimated from experience, because the injuries or damage have already happened. It also includes **claim adjustment expenses** that are specific and incremental to particular claims, such as fees for outside attorneys defending them. Other claim adjustment costs, such as the salaries of the risk management staff, may be included but need not be.
@@ -161,6 +167,8 @@ Government-wide, the liability includes all probable, estimable claims, includin
 ---
 
 ## Bonds: Government-Wide Entries {/* #bonds-government-wide-entries */}
+
+<Picture name="insurance" />
 
 At the government-wide level, bonds are recorded as liabilities, and interest is accrued as it is incurred. Premiums and discounts are reported with the bonds and amortized as adjustments to interest expense. GASB requires the effective interest method, but straight-line amortization is allowed when the results are not materially different, and exam problems often use it. Bond issuance costs (other than prepaid insurance) are expensed when incurred.
 
@@ -280,6 +288,8 @@ Year 1 interest expense is \$4,783,526 × 5% = \$239,176. The cash interest is \
 
 ## Bonds: Governmental Fund Entries {/* #bonds-governmental-fund-entries */}
 
+<Picture name="government" />
+
 In a governmental fund, no long-term liability is recorded. Debt proceeds and premiums are **other financing sources** (a discount is an other financing use), and principal and interest are **expenditures** when due.
 
 There is one optional exception to "when due." If a government has provided resources to its debt service fund during the year for principal and interest due early in the next year, not more than one month after year-end, it may report that expenditure and a fund liability in the year it provided the resources ([Expenditures and Expenses](expenditures-and-expenses.md#debt-service) works an example). Without both conditions, interest that has accrued but is not yet due is recorded only government-wide.
@@ -337,6 +347,8 @@ A governmental fund records no bond liability. It reports the face amount of the
 ---
 
 ## Complete Worked Example {/* #complete-worked-example */}
+
+<Picture name="contract" />
 
 Bear City's fiscal year ends December 31. On July 1, Year 1, it issues \$10,000,000 of 5%, 10-year general obligation serial bonds at 103, for proceeds of \$10,300,000. Interest is paid each January 1 and July 1. The \$300,000 premium is amortized straight-line over 20 periods (\$15,000 each), which does not differ materially from the effective interest method. The first \$1,000,000 principal installment is due July 1, Year 2.
 
@@ -424,6 +436,34 @@ Cr. Cash[a] 1,250,000
 
 On December 31, Year 2, after three periods of amortization (December 31, Year 1; July 1, Year 2; and December 31, Year 2), the **net general long-term debt** for this issue is \$9,000,000 of bonds plus \$255,000 of unamortized premium (\$300,000 less 3 × \$15,000), or \$9,255,000. (Older questions and the statistical section's debt ratios sometimes use "net" in a different sense: general bonded debt less the resources already set aside in debt service funds to repay it. Read the question for which meaning it intends.) Each reconciling difference between the two sets of entries (the proceeds, the principal payment, the accrued interest, and the premium amortization) becomes an item in the reconciliation described in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md).
 
+```drawing
+# Bear City's $10M bonds at 103: Governmental Funds vs. Government-Wide
+text: Side-by-side comparison of Bear City's $10,000,000 of 5%, 10-year general obligation serial bonds issued July 1, Year 1 at 103 ($10,300,000 proceeds, $300,000 premium amortized $15,000 per semiannual period, $250,000 semiannual coupon, $1,000,000 principal due July 1, Year 2). On the column chart (in thousands), December 31, Year 1 shows $0 fund expenditure versus $235,000 government-wide accrued interest expense ($250,000 less $15,000 premium amortization); July 1, Year 2 shows $1,250,000 fund debt-service expenditure ($1,000,000 principal plus $250,000 interest) versus $235,000 government-wide interest expense (the $1,000,000 principal reduces Bonds Payable). At December 31, Year 2, the funds report $0 bond liability while government-wide carries $9,255,000 ($9,000,000 face plus $255,000 unamortized premium).
+[left 48]
+columns h=380 $
+- (legend) dark Gov. Fund ($000)
+- (legend) green Gov-Wide ($000)
+- Dec 31 Yr 1 // Accrued int. | 0 | 235
+- Jul 1 Yr 2 // Pmt / Exp. | 1250 | 235
+small Jul 1 Yr 2 fund expenditure includes $1,000k principal + $250k interest
+[right]
+buckets
+- Governmental Funds ;; Modified accrual (no LT debt)
+  - Jul 1, Yr 1 issue ;; OFS Proceeds $10,000k + OFS Premium $300k
+  - Jan 1 & Jul 1, Yr 2 ;; Expenditures when due ($500k int. + $1,000k prin.)
+  - Dec 31, Yr 2 balance sheet ;; $0 bonds payable reported
+- Government-Wide ;; Accrual (liability + amortization)
+  - Jul 1, Yr 1 issue ;; Bonds Payable $10,000k + Premium $300k
+  - Semiannual interest ;; $250k coupon - $15k prem. amort. = $235k exp.
+  - Dec 31, Yr 2 carrying value ;; $9,000k face + $255k prem. = $9,255k
+[phone]
+table Bear City $10M bonds | Gov. Fund | Gov-Wide
+- Jul 1, Yr 1 issue | $10.3M OFS | $10.3M Liability
+- Dec 31, Yr 1 int. | $0 (not due) | $235k Expense
+- Jul 1, Yr 2 pmt. | $1,250k Exp. | $235k Exp. (-$1M debt)
+- Dec 31, Yr 2 debt | $0 on fund BS | $9,255k Carrying val.
+```
+
 <MultipleChoice id="MCQ-BAR-01135">
 
 Bear City's fiscal year ends December 31. At December 31, Year 2, its outstanding bonds include:
@@ -453,6 +493,8 @@ The city hall bonds were issued at 104, for a premium of \$6,000,000 × 4% = \$2
 
 ## Calculating Total Indebtedness {/* #calculating-total-indebtedness */}
 
+<Picture name="statehouse" />
+
 Total indebtedness in the government-wide statement of net position includes every long-term liability of both governmental and business-type activities, with bonds at their **carrying amount**: face value plus unamortized premium, or less unamortized discount. On the face of the statement, long-term liabilities are split between the amount **due within one year** and the amount **due in more than one year**; the long-term liability note gives the detail by type.
 
 **Grizzly County total indebtedness:**
@@ -470,6 +512,37 @@ Total indebtedness in the government-wide statement of net position includes eve
 | Net OPEB liability | 8,400,000 |
 | Landfill closure and postclosure care | 2,600,000 |
 | **Total indebtedness** | **\$95,060,000** |
+
+```drawing
+# Grizzly County's $95.06M total indebtedness and landfill capacity accrual
+text: Two-panel visual showing Grizzly County's $95,060,000 total primary-government indebtedness (general obligation bonds net of discount $44.10M, revenue bonds plus premium $18.36M, net pension and OPEB liabilities $20.90M, leases, compensated absences, and claims $9.10M, and landfill closure and postclosure care $2.60M) alongside the GASB 18 landfill capacity-filled accrual formula. Landfill closure and postclosure care liability accumulates proportionally as landfill capacity is filled: percentage of capacity used multiplied by estimated total current cost, minus closure costs already paid.
+[left 50]
+table Grizzly County debt ($M) | Carrying amt
+- GO bonds ($45.0M - $0.9M disc.) | $44.10
+- Revenue bonds ($18.0M + $0.36M prem.) | 18.36
+- Net pension ($12.5M) & OPEB ($8.4M) | 20.90
+- Leases, comp. absences & claims | 9.10
+- (hl) Landfill closure & postclosure | 2.60
+- (total) Total indebtedness | $95.06
+[right]
+eq Landfill Liability = (% Capacity Used × Total Est. Cost) | - Paid to Date
+stack max=100 Landfill accrual grows as capacity fills
+- green 40 40% filled ;; Accrued liability
+- (hatch) 60 60% unfilled ;; Future periods
+small Grizzly County has accrued $2.60M based on capacity used so far; bonds are carried net of discounts and premiums.
+[phone]
+table Grizzly County ($M) | Amount
+- GO bonds (net of disc.) | $44.10
+- Revenue bonds (+ prem.) | 18.36
+- Pension & OPEB | 20.90
+- Leases, leave & claims | 9.10
+- Landfill closure care | 2.60
+- (total) Total indebtedness | $95.06
+eq Landfill Liab. = (% Filled × Total Cost) - Paid
+stack max=100 Landfill capacity model
+- green 40 Capacity filled ;; Accrued liability
+- (hatch) 60 Unfilled ;; Future periods
+```
 
 <MultipleChoice id="MCQ-BAR-01136">
 
@@ -503,6 +576,8 @@ Total indebtedness includes the long-term liabilities of both governmental and b
 ### Amounts Due Within One Year {/* #amounts-due-within-one-year */}
 
 The government-wide statement of net position reports each long-term liability with an average maturity of more than one year in two parts: the amount **due within one year** and the amount **due in more than one year**. The first part is not simply the next year's cash payments. For bonds and notes, it is the principal due in the coming year; interest already accrued at year-end is reported separately as accrued interest payable, and interest for future periods is not yet a liability at all. For a lease, it is the principal portion of the next year's payments. For compensated absences and claims, it is the amount expected to be used or paid during the next year, estimated from experience.
+
+<Picture name="sale-leaseback-building" />
 
 For example, Grizzly County's governmental activities have \$20,000,000 of serial bonds, of which \$2,000,000 matures next year; a \$900,000 lease liability, whose payments next year total \$250,000, including \$45,000 of interest; and a \$1,500,000 compensated absences liability, of which \$600,000 is expected to be used or paid next year. The amount due within one year is \$2,000,000 + \$205,000 + \$600,000 = \$2,805,000, and the remaining \$19,595,000 is due in more than one year.
 
@@ -625,6 +700,30 @@ Employer contributions made **after the measurement date** but before year-end a
 
 :::
 
+```drawing
+# GASB 68 pension expense: what hits expense immediately vs. what is deferred
+text: Three-column comparison showing how GASB 68 routes pension items between immediate pension expense and deferred outflows or inflows of resources. Column 1 lists immediate expense items: service cost (+), interest on TPL (+), changes of benefit terms (+/-), projected investment earnings (-), employee contributions (-), and plan administrative expense (+). Column 2 lists items deferred and amortized over the average expected remaining service lives of all employees (active and inactive): experience gains and losses and changes of assumptions. Column 3 lists items deferred over a closed five-year period (actual vs. projected investment earnings) plus post-measurement-date employer contributions (deferred outflow until the next measurement date).
+buckets
+- Immediate Pension Expense ;; Recognized in full this year
+  - + Service cost & interest on TPL ;; Core annual liability growth
+  - +/- Changes of benefit terms ;; Never deferred under GASB 68
+  - - Projected return & ee. contrib. ;; Plus plan admin. expense (+)
+- Deferred: Avg. Remaining Service Life ;; Active + inactive employees
+  - Experience gains & losses ;; Actual vs. expected demographic events
+  - Assumption changes ;; Discount rate or mortality revisions
+  - Direction ;; TPL increase = Deferred Outflow; decrease = Deferred Inflow
+- Deferred: Closed 5 Yrs / Next Date ;; Investments & late contributions
+  - Actual vs. projected return ;; Amortized over a closed 5-year period
+  - Net shortfall or excess ;; Below projected = Outflow; above = Inflow
+  - Post-measurement employer contrib. ;; Deferred Outflow until next measurement date
+[phone]
+list plain
+- **Immediate pension expense** ;; +Service cost, +Interest on TPL, +/-Benefit changes, -Projected earnings, -Employee contributions, +Admin. expense.
+- **Deferred over avg. remaining service life** ;; Experience differences & assumption changes (TPL up = Deferred Outflow; TPL down = Deferred Inflow).
+- **Closed 5-year deferral** ;; Actual vs. projected investment earnings (shortfall = Deferred Outflow; excess = Deferred Inflow).
+- **Post-measurement employer contributions** ;; Deferred Outflow of Resources (reduces NPL at next measurement date).
+```
+
 <MultipleChoice id="MCQ-BAR-01140">
 
 Kodiak County sponsors a single-employer defined benefit pension plan administered through a qualifying trust. Its measurement date is its fiscal year-end. For Year 2, the actuary reports:
@@ -664,9 +763,35 @@ The net pension liability is the difference between two balances, and each chang
 | Increased or decreased by benefit changes, experience differences, and assumption changes | Increased by actual investment earnings, or decreased by investment losses |
 | Decreased by benefit payments, including refunds | Decreased by benefit payments, including refunds, and by administrative expense |
 
+<Picture name="pension-nest-egg" />
+
 Benefit payments reduce both balances equally, so they do not change the NPL. Every other item changes the NPL by its full amount at once, including the items that reach pension expense only over several years. The part of an experience difference, assumption change, or earnings difference not yet recognized in expense is the balance of the related deferred outflow or deferred inflow of resources. In a single-employer plan, employer contributions reduce the NPL but are not part of pension expense.
 
 For example, Bear City's total pension liability is \$50,000,000 and the plan's fiduciary net position \$40,000,000 at the start of the year, an NPL of \$10,000,000. During the year, service cost is \$1,500,000, interest is \$3,500,000, an assumption change adds \$1,000,000 to the total pension liability, and benefits paid are \$2,500,000. The plan receives \$2,000,000 of employer and \$600,000 of employee contributions, earns \$2,400,000 against projected earnings of \$2,800,000, and pays \$100,000 of administrative expense. The total pension liability ends at \$53,500,000 and the fiduciary net position at \$42,400,000, so the NPL is \$11,100,000. If the average remaining service life of all employees is five years, \$800,000 of the assumption change remains a deferred outflow, along with \$320,000 of the \$400,000 earnings shortfall.
+
+```drawing
+# Bear City's Net Pension Liability rollforward: $10.0M to $11.1M
+text: Waterfall bridge tracking Bear City's Net Pension Liability (Total Pension Liability minus Plan Fiduciary Net Position) from $10,000,000 ($50.0M TPL minus $40.0M FNP) to $11,100,000 ($53.5M TPL minus $42.4M FNP), in thousands. Liability-increasing items: service cost (+$1,500k), interest on TPL (+$3,500k), and assumption change (+$1,000k). Liability-reducing items: employer ($2,000k) plus employee ($600k) contributions (-$2,600k) and actual investment return ($2,400k) less plan administrative expense ($100k) (-$2,300k). Benefit payments ($2,500k) cut TPL and FNP equally with $0 effect on NPL. Ending deferred outflows hold $800k of the assumption change and $320k of the $400k earnings shortfall.
+bridge h=460 $
+- (start) Beg. NPL // (Jan 1) | 10000
+- dark Service // cost | +1500
+- dark Interest // on TPL | +3500
+- dark Assump. // change | +1000
+- green Employer & // ee. contrib. | -2600
+- green Actual ret. // net admin. | -2300
+- (total) End. NPL // (Dec 31) | 11100
+small Amounts in thousands ($000): Beg. $50.0M - $40.0M = $10.0M; End. $53.5M - $42.4M = $11.1M. Benefits paid ($2,500k) cut TPL & FNP equally.
+[phone]
+table Bear City NPL rollforward | $000
+- (label) Beginning NPL ($50.0M - $40.0M) | $10,000
+- + Service cost | +1,500
+- + Interest on TPL | +3,500
+- + Assumption change (full impact on NPL) | +1,000
+- - Employer ($2,000k) & ee. ($600k) contrib. | -2,600
+- - Actual return ($2,400k) net admin. ($100k) | -2,300
+- (total) Ending NPL ($53.5M - $42.4M) | $11,100
+small Deferred outflows at year-end: $800k assumption change + $320k earnings shortfall.
+```
 
 <MultipleChoice id="MCQ-BAR-01141">
 
@@ -736,6 +861,8 @@ The experience loss is recognized in pension expense over four years, so \$300,0
 2. Trust assets are **dedicated** to providing OPEB under the plan's terms.
 3. Trust assets are **legally protected** from the creditors of the employers, any nonemployer contributing entities, the plan administrator, and the plan members.
 
+<Picture name="retired" />
+
 Many governments do not have such a trust. They pay retiree health premiums from the General Fund as the bills come due ("pay-as-you-go"). The 2027 blueprint covers both cases. Money a government has merely set aside for retiree health care, in its own reserve or in a trust that fails any of the three criteria, does not count as plan assets: it does not reduce the liability, and the plan is accounted for as one not administered through a trust.
 
 | | Plan administered through a qualifying trust | Plan **not** administered through a qualifying trust |
@@ -747,6 +874,8 @@ Many governments do not have such a trust. They pay retiree health premiums from
 | **Benefit payments by the employer** | Contributions to the trust reduce the net liability | Payments to retirees as benefits come due reduce the total OPEB liability; they are not OPEB expense |
 | **Payments after the measurement date** | Contributions are deferred outflows | Benefit payments are deferred outflows |
 | **Governmental funds** | Liability and expenditures only for matured amounts | Liability only for benefit payments that are due and payable; expenditures equal the benefits paid plus the change in matured amounts |
+
+<Picture name="piggybank" />
 
 In both cases, changes of benefit terms go straight into OPEB expense, while experience differences and assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan. The practical difference shows up in the discount rate: a pay-as-you-go plan uses the municipal bond rate, which is lower than a typical expected return on investments and changes every year, so its liability tends to be larger and to swing with bond yields. A small employer whose plan has fewer than 100 members (active and inactive) may use a simplified **alternative measurement method** in place of a full actuarial valuation.
 
@@ -810,6 +939,28 @@ Cr. Cash[a] 400,000
 
 In the General Fund, the expenditure is the \$400,000 of benefits paid as they came due.
 
+```drawing
+# Kodiak County's non-trust Total OPEB Liability rollforward: $10.00M to $11.05M
+text: Waterfall bridge tracking Kodiak County's pay-as-you-go (non-trust) Total OPEB Liability from $10,000,000 to $11,050,000 (in thousands). Beginning TOL of $10,000k increases by service cost (+$500k), interest on TOL (+$350k), and a lower municipal bond rate assumption change (+$600k), and decreases by benefits paid directly to retirees (-$400k), ending at $11,050k. Government-wide OPEB expense is $950k ($500k service + $350k interest + $100k, one-sixth of the $600k assumption change), while $500k stays in Deferred Outflows and the General Fund records $400k of expenditures.
+bridge h=450 $
+- (start) Beg. // TOL | 10000
+- dark Service // cost | +500
+- dark Interest // on TOL | +350
+- dark Assump. // change | +600
+- green Benefits // paid | -400
+- (total) End. // TOL | 11050
+small Amounts in thousands ($000). OPEB expense = $950k ($500k + $350k + $100k amort.); $500k Deferred Outflow; Fund exp. = $400k.
+[phone]
+table Kodiak County non-trust OPEB | $000
+- (label) Beginning Total OPEB Liability | $10,000
+- + Service cost (immediate expense) | +500
+- + Interest on TOL (immediate expense) | +350
+- + Assumption change ($100k exp., $500k DO) | +600
+- - Benefits paid to retirees (Fund exp.) | -400
+- (total) Ending Total OPEB Liability | $11,050
+small No qualifying trust means no plan assets to subtract; benefits paid cut the liability.
+```
+
 <MultipleChoice id="MCQ-BAR-01145">
 
 Grizzly County provides retiree health care through a plan that is not administered through a trust, paying the benefits as they come due. Its measurement date is December 31, its fiscal year-end. For Year 2:
@@ -839,6 +990,8 @@ With no qualifying trust, there are no plan assets, so Grizzly reports its total
 
 ### Implicit Rate Subsidies {/* #implicit-rate-subsidies */}
 
+<Picture name="locked-fund" />
+
 A government can provide an OPEB without paying anything toward retirees' premiums. Many let retirees who are not yet eligible for Medicare stay in the health plan that covers active employees, paying the same blended premium the plan charges for everyone. Retirees are older and cost more, on average, than that blended rate, so part of their cost is carried by the premiums for active employees, which the government pays. This **implicit rate subsidy** is an OPEB. In measuring the total OPEB liability, projected benefit payments are based on retirees' expected claims costs, adjusted for age, less the premiums the retirees pay, so the subsidy is part of the liability. A government that also pays part of retirees' premiums directly has an explicit subsidy as well, and both are included.
 
 For example, Kodiak County is self-insured for health care and charges every participant a blended premium of \$9,000 a year. Its actuary estimates that a retiree aged 62 costs \$14,000 a year in claims. The county pays nothing toward retirees' premiums, but its projected benefit payments include about \$5,000 a year for each such retiree until Medicare eligibility, and its total OPEB liability includes the present value of those amounts attributed to past service.
@@ -867,6 +1020,8 @@ Letting retirees stay in the active employees' plan at a blended premium provide
 **GASB 101** (testable since January 1, 2024) replaced the old GASB 16 rules with one model for all types of leave. Under the old rules, sick leave was accrued only if it would be paid out at termination. Under GASB 101, sick leave that employees are expected to **use as time off** is a liability too.
 
 ### Recognition {/* #recognition-1 */}
+
+<Picture name="city-safety-hub" />
 
 A liability is recognized for:
 
@@ -907,6 +1062,8 @@ Under GASB 101, unused leave is a liability when it is attributable to services 
 </MultipleChoice>
 
 ### Measurement {/* #measurement-1 */}
+
+<Picture name="tax-return" />
 
 Unused leave is generally measured at each employee's **pay rate as of the statement date**. Leave that has been used but not paid is measured at the amount to be paid. Both include **salary-related payments** that are directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes.
 

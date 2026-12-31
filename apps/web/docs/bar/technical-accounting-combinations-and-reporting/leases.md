@@ -5,6 +5,8 @@ description: "Lessor accounting for sales-type, direct financing, and operating 
 
 # Leases
 
+<Picture name="sale-leaseback-building" />
+
 FAR covers ASC 842 from the lessee's side: right-of-use assets, lease liabilities, and the split between finance and operating leases (see the FAR [Lease Accounting](../../far/special-topics-and-transactions/lease-accounting.md) chapter, which this chapter builds on). BAR turns the lease around and looks at it from the **lessor's** side, and it adds two kinds of judgment: accounting for a **sale and leaseback** and reading a **lease agreement** to decide how the lessee should account for it. The 2027 BAR blueprint (Area II, Group I) asks you to identify the lessor classification criteria, calculate lessor balances and lease income and prepare the lessor's entries, prepare the seller-lessee's entries in a sale and leaseback, and interpret an agreement to prepare the lessee's entries. This chapter takes those tasks in that order.
 
 ---
@@ -47,6 +49,8 @@ A lessor first applies the same five criteria a lessee uses: ownership transfer,
 </MultipleChoice>
 
 ### Step 2: The Direct Financing Test {/* #step-2-the-direct-financing-test */}
+
+<Picture name="sublease" />
 
 If none of the five is met, the lease is a **direct financing lease** if **both** of these are true:
 
@@ -142,6 +146,8 @@ Both parties apply the same five criteria, but each discounts at its own rate. P
 
 ### Subleases {/* #subleases */}
 
+<Picture name="apartments" />
+
 A lessee that leases the asset on to someone else becomes an **intermediate lessor**: the original lease (the head lease) continues, and the new lease is a **sublease**. Unless the original lessor releases it from the head lease, the intermediate lessor keeps accounting for the head lease as a lessee and accounts for the sublease separately, as a lessor.
 
 The classification point is easy to miss. The intermediate lessor classifies the sublease by reference to the **underlying asset**, not to its right-of-use asset. The five criteria and the direct financing test compare the sublease with the asset's remaining economic life and fair value. Measured against the right-of-use asset, almost any sublease for the rest of the head lease would look like a sale of it.
@@ -193,6 +199,8 @@ The sublease is classified by reference to the equipment: seven years is 7 ÷ 9 
 
 ## Sales-Type Leases {/* #sales-type-leases */}
 
+<Picture name="warehouse" />
+
 A sales-type lease is treated much like a sale on credit. At commencement, the lessor **derecognizes** the asset, records a **net investment in the lease**, and recognizes any **selling profit or loss**.
 
 The net investment has two parts:
@@ -233,6 +241,8 @@ The lease receivable is the present value of the lease payments, including the r
 
 ### Example: Bear Co. Sales-Type Lease {/* #example-bear-co-sales-type-lease */}
 
+<Picture name="scale" />
+
 Bear Co. manufactures a machine at a cost of \$72,000 and leases it to Polar Inc. on January 1. The machine's fair value is \$86,590, the lease term is 5 years (equal to its economic life), payments of \$20,000 are due at the end of each year, the rate implicit in the lease is 5%, and the expected residual value is zero.
 
 Because the lease term equals the economic life, the lease-term criterion is met and the lease is sales-type. The lease receivable is the present value of the payments:
@@ -269,6 +279,42 @@ Cr. Net Investment in Lease[a] 15,670
 | **Total** | | **\$13,410** | **\$100,000** | | |
 
 Total interest income (\$13,410) is the total cash collected (\$100,000) minus the initial net investment (\$86,590). Over the lease, Bear Co. earns \$14,590 of selling profit plus \$13,410 of interest.
+
+```drawing
+# Bear Co.'s sales-type lease: Day-1 profit plus shrinking interest
+text: Visual breakdown of Bear Co.'s 5-year sales-type lease to Polar Inc. ($72,000 machine cost, $86,590 fair value and initial net investment, $20,000 annual payments at 5% implicit rate). Left: total $100,000 cash collected recovers $72,000 inventory cost and generates $28,000 total income ($14,590 Day-1 selling profit plus $13,410 interest income over 5 years). Right: stacked columns showing each $20,000 payment splitting into shrinking interest income ($4,330 in Year 1 down to $952 in Year 5) and growing principal reduction ($15,670 up to $19,048).
+[left 46]
+cap Where the $100,000 of payments goes
+stack max=100000 Total lease cash collected: $100,000
+- dark 72000 $72,000 ;; Cost recovered
+- green 14590 $14,590 ;; Day-1 profit
+- gray 13410
+small 5-year interest income: $13,410 ($100,000 - $86,590)
+eq $14,590 Day-1 profit | + $13,410 interest | = **$28,000 total**
+[right]
+cap Each $20,000 payment: interest falls, principal rises
+columns h=360 $ stacked
+- (legend) gray Principal reduction
+- (legend) green Interest income (5%)
+- Yr 1 | 15670 | 4330
+- Yr 2 | 16454 | 3546
+- Yr 3 | 17277 | 2723
+- Yr 4 | 18141 | 1859
+- Yr 5 | 19048 | 952
+[phone]
+cap Where the $100,000 of payments goes
+stack max=100000 Total cash: $100,000
+- dark 72000 $72,000 ;; Cost recovered
+- green 14590 $14,590 ;; Day-1 selling profit
+- gray 13410 $13,410 ;; 5-year interest income
+cap Annual $20,000 payment split (5% rate)
+table Year | Interest (5%) | Principal | Ending net inv.
+- Year 1 | $4,330 | $15,670 | $70,920
+- Year 2 | 3,546 | 16,454 | 54,466
+- Year 3 | 2,723 | 17,277 | 37,189
+- Year 4 | 1,859 | 18,141 | 19,048
+- Year 5 | 952 | 19,048 | 0
+```
 
 <MultipleChoice id="MCQ-BAR-00738">
 
@@ -319,6 +365,8 @@ After commencement, the lessor earns interest on the net investment with the eff
 
 ### Variation: An Unguaranteed Residual {/* #variation-an-unguaranteed-residual */}
 
+<Picture name="self-appraisal" />
+
 Now suppose the machine has a 7-year economic life and a fair value of \$94,425, and Bear Co. expects it to be worth \$10,000 when Polar returns it after the 5-year lease. No one guarantees that \$10,000. The payments and the 5% implicit rate are unchanged. The lease term is only 71% of the economic life, but the present value of the payments (\$86,590) is 92% of fair value, so the lease is still sales-type.
 
 | Item | Calculation | Amount |
@@ -342,6 +390,38 @@ Cr. Machinery Inventory[a] 72,000
 ```
 
 Interest income then accrues on the whole \$94,425 net investment, so the residual asset grows to \$10,000 by the end of the lease.
+
+```drawing
+# Unguaranteed residual leaves both revenue and COGS, keeping profit equal
+text: Decomposition of Bear Co.'s sales-type lease with a $10,000 unguaranteed residual ($7,835 present value at 5%). Left: the $94,425 net investment splits into $86,590 lease receivable (booked as sales revenue) plus $7,835 unguaranteed residual asset; similarly, the $72,000 inventory carrying amount splits into $64,165 COGS plus $7,835 retained residual basis. Right: waterfall showing $86,590 revenue minus $64,165 COGS equals $22,425 selling profit, identical to $94,425 fair value minus $72,000 cost.
+[left 52]
+cap Same $7,835 PV excluded from revenue and COGS
+stack max=94425 Net investment ($94,425 = FV)
+- dark 86590 $86,590 ;; Lease receivable (Revenue)
+- green 7835
+stack max=94425 Machine carrying amount ($72,000)
+- dark 64165 $64,165 ;; Cost of goods sold
+- green 7835
+small Green piece ($7,835) = PV of $10,000 unguaranteed residual (not sold)
+[right]
+cap Selling profit stays $22,425 either way
+bridge h=360 $
+- (start) Sales // revenue | 86590
+- Cost of // goods sold | -64165
+- (total) green Selling // profit | 22425
+small Matches FV - Cost ($94,425 - $72,000 = $22,425); interest accrues on full $94,425
+[phone]
+stack max=94425 Net investment ($94,425)
+- dark 86590 $86,590 ;; Lease receivable (Revenue)
+- green 7835 $7,835 ;; Unguaranteed residual PV
+stack max=94425 Inventory cost ($72,000)
+- dark 64165 $64,165 ;; COGS ($72,000 - $7,835)
+- green 7835 $7,835 ;; Residual kept by lessor
+bridge h=300 $
+- (start) Revenue | 86590
+- COGS | -64165
+- (total) green Profit | 22425
+```
 
 <MultipleChoice id="MCQ-BAR-00740">
 
@@ -394,6 +474,8 @@ The unguaranteed residual is left out of both revenue and cost of goods sold, be
 
 ### When Collection Is Not Probable {/* #when-collection-is-not-probable */}
 
+<Picture name="office" />
+
 Collectibility plays no part in the five sales-type criteria. A lease that meets one of them is a sales-type lease even when the lessor doubts it will be paid, but the doubt changes the accounting. If collection of the lease payments (plus any amount needed to satisfy a residual value guarantee) is not probable at commencement, the lessor does **not** derecognize the asset or recognize a selling profit. It keeps the asset on its books and records each payment it receives as a **deposit liability**:
 
 ```journal
@@ -426,6 +508,8 @@ The lease term is four of five years, 80% of the economic life, so the lease is 
 ---
 
 ## Direct Financing Leases {/* #direct-financing-leases */}
+
+<Picture name="truck-key" />
 
 A direct financing lease is accounted for like a sales-type lease, with one difference: the lessor **does not recognize a selling profit** at commencement. Any profit is deferred and included in the net investment, so it comes into income over the lease term through the interest rate. A selling **loss**, by contrast, is recognized at commencement. Initial direct costs are included in the net investment.
 
@@ -523,6 +607,8 @@ The present value of the payments alone is \$14,000 × 3.723248 = \$52,125, abou
 
 ## Operating Leases {/* #operating-leases */}
 
+<Picture name="contract" />
+
 In an operating lease, the lessor has not given up the asset in substance, so it **keeps the asset** on its balance sheet, keeps **depreciating** it, and recognizes **lease income on a straight-line basis** over the lease term (even if the payments are uneven). Initial direct costs are deferred and expensed over the lease term. If collection of the payments is not probable, lease income to date is limited to the lesser of the straight-line amount and the lease payments collected.
 
 <MultipleChoice id="MCQ-BAR-00745">
@@ -579,6 +665,8 @@ In an operating lease, the lessor keeps and depreciates the asset and recognizes
 
 ### Variable Lease Payments for a Lessor {/* #variable-lease-payments-for-a-lessor */}
 
+<Picture name="calendar" />
+
 Lessors often take part of the rent as a share of the lessee's sales or a charge for each hour of use. A lessor splits these variable payments the same way a lessee does. Variable payments that depend on an **index or rate**, such as the consumer price index, are lease payments, measured at the index or rate at commencement. Variable payments that depend on the lessee's **performance or usage** are not lease payments: they stay out of the straight-line calculation in an operating lease and out of the net investment in a sales-type or direct financing lease, and the lessor recognizes them as income in the period when the sales or the use that triggers them occurs. (If leaving them out would produce a selling loss in a sales-type or direct financing lease, the lease is operating instead, as [Step 3](#step-3-otherwise-operating) explains.)
 
 Suppose Polar Inc. leases a store to Panda Industries for four years under an operating lease, at \$90,000, \$100,000, \$110,000, and \$120,000 a year, plus 2% of Panda's annual sales above \$1,000,000. Panda's Year 1 sales are \$1,600,000. Polar's Year 1 lease income is the straight-line share of the fixed payments, \$420,000 ÷ 4 = \$105,000, plus the variable rent earned in Year 1, 2% × \$600,000 = \$12,000, for a total of \$117,000. Polar does not estimate Panda's sales for later years and spread them over the term; each year's variable rent is income in that year.
@@ -623,9 +711,28 @@ Bear Co. leases three assets on January 1. None transfers ownership, has a purch
 | Delivery van | 4-year lease, 10-year life; PV of payments is 73% of FV; a third party guarantees a residual that brings the PV to 98% of FV; collection probable | Direct financing |
 | Office furniture | 3-year lease, 15-year life; PV of payments is 36% of FV; no guarantee | Operating |
 
+```drawing
+# Lessor classification gate: Sales-type, Direct financing, or Operating
+text: Three-step stair decision gate for a lessor classifying Bear Co.'s three leases. Step 1 asks whether any of the five OWNES criteria is met (ownership transfer, purchase option, 75% lease term, 90% PV with lessee guarantee only, specialized asset): if Yes, it is a sales-type lease with Day-1 selling profit (Forklift: 6-year lease of 6-year life). Step 2 asks whether PV including a third-party residual guarantee is substantially all of fair value and collection is probable: if Yes, it is a direct financing lease with selling profit deferred into interest (Delivery van: 73% payments plus insurer guarantee = 98%). If neither is met, it is an operating lease where the lessor keeps and depreciates the asset (Office furniture: 36% PV).
+stairs
+- Any OWNES test // met? (lessee only) | Yes > Sales-type ;; Forklift: Day-1 profit
+- PV + 3rd-party // >= 90% & probable? | Yes > Direct financing ;; Van: defer profit
+- (end) Operating lease // (Office furniture)
+- (note) Keep & depreciate // asset; S/L rent
+small Variable usage payments that would trigger a Day-1 selling loss also force operating classification
+[phone]
+fork branch=190
+- Any OWNES test met? (lessee only) | Yes > Sales-type (Day-1 profit)
+- PV + 3rd-party >= 90% & probable? | Yes > Direct financing (defer profit)
+- (end) Operating lease ;; Keep & depreciate asset; S/L rent
+small Forklift = sales-type; Delivery van = direct financing; Office furniture = operating
+```
+
 ---
 
 ## Sale and Leaseback Transactions {/* #sale-and-leaseback-transactions */}
+
+<Picture name="cash-chest" />
 
 In a **sale and leaseback**, a company (the **seller-lessee**) sells an asset to another party (the **buyer-lessor**) and immediately leases it back. Companies do this to raise cash while keeping the use of the asset. The accounting turns on one question: did the buyer actually obtain **control** of the asset, so that the transfer is a **sale** under ASC 606?
 
@@ -669,6 +776,8 @@ If the transfer is a sale at fair value, the seller-lessee:
 
 ### Example: Bear Co. Sells and Leases Back Its Building {/* #example-bear-co-sells-and-leases-back-its-building */}
 
+<Picture name="tilted-scale" />
+
 On January 1, Bear Co. sells a building with a carrying amount of \$400,000 to Kodiak Partners for \$600,000, its fair value, and leases it back for 10 years at \$72,000 a year, paid at year-end. The building's remaining useful life is 30 years, and Bear Co.'s incremental borrowing rate is 6%. Kodiak obtains title, and Bear Co. has no repurchase option.
 
 To classify the leaseback, Bear Co. applies the lessee criteria. The lease term is 10 / 30 = 33% of the remaining life, and the present value of the payments is \$72,000 × 7.36009 = \$529,926, or 88% of fair value. Neither test is met, and the other three criteria do not apply (title stays with Kodiak, there is no purchase option, and the building is not specialized). The leaseback is therefore an **operating lease**, and the transfer qualifies as a sale. The gain is \$600,000 - \$400,000 = \$200,000.
@@ -685,6 +794,8 @@ Jan 1
 Dr. Right-of-Use Asset[a] 529,926
 Cr. Lease Liability[l] 529,926
 ```
+
+<Picture name="three-signers" />
 
 Because the leaseback is an operating lease with level payments, Bear Co. recognizes straight-line lease expense equal to the \$72,000 payment each year. (Behind that single expense, the liability accrues interest and the right-of-use asset is reduced by the difference.)
 
@@ -792,6 +903,21 @@ Cr. Financial Liability[l] 600,000
 
 Its "lease" payments are then split between interest expense and repayment of the liability, like payments on a loan.
 
+```drawing
+# Two red flags that turn a sale and leaseback into a financing
+text: A decision flow showing two tests for a sale and leaseback under ASC 842: first, if the leaseback is a finance lease for the seller-lessee (or sales-type for the buyer-lessor), it is a failed sale accounted for as a financing; second, if the seller retains a substantive repurchase option, it is also a failed sale; only if both answers are No does the transaction qualify as a sale measured from fair value.
+slide: bar/11.12/test
+flow
+- Would the leaseback be a finance lease for the seller-lessee? | Yes > Failed sale (financing)
+- Does the seller hold a substantive repurchase option? | Yes > Failed sale (financing)
+- (end) Qualifying sale (derecognize asset; measure gain from fair value)
+[phone]
+flow
+- Finance leaseback for seller? | Yes > Failed sale (loan)
+- Substantive repurchase option? | Yes > Failed sale (loan)
+- (end) Qualifying sale (gain from FV)
+```
+
 <MultipleChoice id="MCQ-BAR-00752">
 
 On January 1, Year 1, Grizzly Inc. sells its headquarters building, which has a carrying amount of \$2,000,000, to Kodiak Partners for \$3,000,000, its fair value, and leases it back for 25 years. The building's remaining economic life is 30 years, and the present value of the leaseback payments is 85% of its fair value. Kodiak obtains title, and Grizzly has no repurchase option. How should Grizzly account for the transaction?
@@ -833,6 +959,8 @@ The leaseback covers the building's entire remaining economic life, so it is a f
 </MultipleChoice>
 
 ### The Buyer-Lessor's Side {/* #the-buyer-lessors-side */}
+
+<Picture name="calculator-tape" />
 
 The same control question decides the buyer-lessor's accounting, and its answer always mirrors the seller-lessee's. If the transfer is a sale, the buyer-lessor records the purchase of the asset under the rules that normally apply to it (property, plant, and equipment for a building, say) and accounts for the leaseback as a lessor. The leaseback is usually an operating lease for the buyer-lessor, since a leaseback that would be a sales-type lease means there was no sale. Off-market terms are adjusted on the same basis as for the seller-lessee: if the buyer-lessor pays more than fair value, it records the asset at fair value and the excess as a loan receivable, the additional financing it has provided to the seller-lessee; if it pays less, the shortfall is treated as rent the seller-lessee has paid in advance.
 
@@ -884,6 +1012,8 @@ The transfer is a sale: Bear obtains title, Polar has no repurchase option, and 
 
 ## Interpreting a Lease Agreement (Lessee) {/* #interpreting-a-lease-agreement-lessee */}
 
+<Picture name="loan" />
+
 The final BAR task is to read an agreement and decide how the lessee should account for it. Five questions organize the analysis:
 
 1. **Is there a lease?** The contract must convey the right to control the use of an **identified asset** for a period of time. The customer must have the right to obtain substantially all of the asset's economic benefits and the right to direct its use. If the supplier can substitute another asset whenever it wants and would benefit from doing so, there is no identified asset.
@@ -891,6 +1021,8 @@ The final BAR task is to read an agreement and decide how the lessee should acco
 3. **What is the lease term?** The noncancelable period, plus periods covered by an option to **extend** that the lessee is reasonably certain to exercise, plus periods covered by an option to **terminate** that the lessee is reasonably certain **not** to exercise.
 4. **What are the lease payments?** Fixed payments (less lease incentives), variable payments that depend on an **index or rate** (measured using the index or rate at commencement), the exercise price of a purchase option the lessee is reasonably certain to exercise, termination penalties if the term reflects termination, and amounts probable of being owed under a residual value guarantee. Variable payments based on **usage or performance**, such as a percentage of sales, are excluded and expensed as incurred.
 5. **How is it classified and measured?** Apply the five criteria (finance or operating for the lessee), then measure the lease liability at the present value of the lease payments, using the rate implicit in the lease if readily determinable or otherwise the incremental borrowing rate.
+
+<Picture name="budget-blueprint-desk" />
 
 Two of these rules often trip candidates. A payment tied to an index such as the consumer price index is measured at the index level at commencement, with no forecast of later changes; those changes are recognized as they occur. And a purchase option that the lessee is reasonably certain to exercise makes its exercise price a lease payment, discounted like any other, and also makes the lease a finance lease.
 
@@ -988,6 +1120,58 @@ Cr. Right-of-Use Asset[a] 67,426
 
 Renewal and termination options are where agreements most often change the answer. Measured over the 7-year noncancelable term alone, this lease would cover only 58% of the machine's life; including the renewal that Bear Co. is reasonably certain to exercise turns it into a finance lease.
 
+```drawing
+# Finance lease front-loads expense; an operating lease stays flat at $96k
+text: Line chart comparing Bear Co.'s annual lease expense over the 10-year CNC milling machine lease ($674,264 initial liability and ROU asset at 7%, $96,000 annual payments). Under a finance lease, straight-line ROU amortization is $67,426 every year plus shrinking interest ($47,198 in Year 1 down to $6,282 in Year 10), so total expense is front-loaded from $114,624 in Year 1 down to $73,708 in Year 10. Under an operating lease, total expense stays flat at $96,000 every year. Both methods recognize the exact same $960,000 total expense over 10 years.
+svg h=556
+<polygon points="180,92 300,113 420,135 540,158 660,183 753,204 180,204" fill="var(--tint)" opacity="0.75" />
+<path class="gr" d="M180 60H1260M180 180H1260M180 300H1260M180 420H1260" />
+<path d="M180 44V420H1260" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="156" y="72" text-anchor="end" class="ax">$120k</text>
+<text x="156" y="192" text-anchor="end" class="ax">$100k</text>
+<text x="156" y="312" text-anchor="end" class="ax">$80k</text>
+<text x="156" y="424" text-anchor="end" class="ax">$60k</text>
+<text x="180" y="476" text-anchor="middle" class="ax">Yr 1</text>
+<text x="420" y="476" text-anchor="middle" class="ax">Yr 3</text>
+<text x="660" y="476" text-anchor="middle" class="ax">Yr 5</text>
+<text x="900" y="476" text-anchor="middle" class="ax">Yr 7</text>
+<text x="1140" y="476" text-anchor="middle" class="ax">Yr 9</text>
+<text x="1260" y="476" text-anchor="middle" class="ax">Yr 10</text>
+<text x="720" y="532" text-anchor="middle" class="ax">10-year lease term (total expense = $960,000 under either method)</text>
+<path d="M180 375H1260" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M180 204H1260" stroke="var(--text)" stroke-width="5" fill="none" />
+<path d="M180 92L300 113L420 135L540 158L660 183L780 210L900 239L1020 270L1140 303L1260 338" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linejoin="round" />
+<circle cx="180" cy="92" r="9" fill="var(--green)" />
+<circle cx="1260" cy="338" r="9" fill="var(--green)" />
+<text x="200" y="84" class="g sm">Yr 1: $114.6k</text>
+<text x="380" y="184" text-anchor="middle" class="g sm">Front-loaded excess</text>
+<text x="1284" y="214" font-weight="500">Operating ($96.0k flat)</text>
+<text x="1284" y="346" class="g">Finance (Yr 10: $73.7k)</text>
+<text x="1284" y="394" class="ax sm">ROU amort. ($67.4k/yr)</text>
+[phone]
+svg h=520 w=820
+<polygon points="150,92 220,113 290,135 360,158 430,183 484,204 150,204" fill="var(--tint)" opacity="0.75" />
+<path class="gr" d="M150 60H780M150 180H780M150 300H780M150 420H780" />
+<path d="M150 44V420H780" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="132" y="70" text-anchor="end" class="ax sm">$120k</text>
+<text x="132" y="190" text-anchor="end" class="ax sm">$100k</text>
+<text x="132" y="310" text-anchor="end" class="ax sm">$80k</text>
+<text x="132" y="422" text-anchor="end" class="ax sm">$60k</text>
+<text x="150" y="468" text-anchor="middle" class="ax sm">Yr 1</text>
+<text x="430" y="468" text-anchor="middle" class="ax sm">Yr 5</text>
+<text x="780" y="468" text-anchor="middle" class="ax sm">Yr 10</text>
+<text x="465" y="508" text-anchor="middle" class="ax sm">Total = $960k under both methods</text>
+<path d="M150 375H780" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
+<path d="M150 204H780" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<path d="M150 92L220 113L290 135L360 158L430 183L500 210L570 239L640 270L710 303L780 338" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
+<circle cx="150" cy="92" r="8" fill="var(--green)" />
+<circle cx="780" cy="338" r="8" fill="var(--green)" />
+<text x="172" y="84" class="g sm">Finance: $114.6k</text>
+<text x="772" y="186" text-anchor="end" class="sm" font-weight="500">Operating: $96k flat</text>
+<text x="772" y="320" text-anchor="end" class="g sm">Yr 10: $73.7k</text>
+<text x="172" y="408" class="ax sm">Dashed: $67.4k ROU amort.</text>
+```
+
 <MultipleChoice id="MCQ-BAR-00758">
 
 On January 1, Year 1, Bear Co. leases a machine from Grizzly Inc. for five years and is reasonably certain to exercise its option to renew for two more years at the same payments. Bear pays \$60,000 at the end of each year, including \$10,000 for Grizzly's maintenance services, plus 1% of the sales of products made on the machine. Bear has elected to combine lease and nonlease components for this class of equipment. The implicit rate is not readily determinable. Present value factors at Bear's 8% incremental borrowing rate are:
@@ -1029,6 +1213,8 @@ The lease term is the six-year noncancelable period plus the two-year renewal Gr
 </MultipleChoice>
 
 ### Judging Whether an Option Is Reasonably Certain {/* #judging-whether-an-option-is-reasonably-certain */}
+
+<Picture name="currency-option-floor" />
 
 Options to renew, terminate, or buy often decide the lease term, the lease payments, and even the classification, so the judgment of whether the lessee is **reasonably certain** to exercise one carries a lot of weight. Reasonably certain is a high threshold, and it rests on **economic incentives**, not on what management says it intends. The lessee weighs factors such as these:
 
@@ -1083,6 +1269,8 @@ Because Bear is reasonably certain to terminate, the lease term is the four year
 </MultipleChoice>
 
 ### Residual Value Guarantees: Lessee Versus Lessor {/* #residual-value-guarantees-lessee-versus-lessor */}
+
+<Picture name="aging-piles" />
 
 A residual value guarantee enters the lessee's and the lessor's numbers differently. The lessor includes the **full guaranteed amount** in its lease receivable, because it expects to receive that much in the end, from the asset or from the guarantor. The lessee includes in its lease payments only the amount **probable of being owed** under the guarantee: the shortfall it expects between the guaranteed value and the asset's expected value. For classification, though, the lessee's present value test counts the full guaranteed amount, as the lessor's does.
 

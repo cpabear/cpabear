@@ -5,6 +5,8 @@ description: "Capital budgeting: NPV, IRR, payback, accounting rate of return, a
 
 # Investment Alternatives and Financial Valuation Decision Models
 
+<Picture name="coin-sprout" />
+
 Should the company buy the new machine, replace the old system, make the part or buy it, lease the equipment or own it? Each question is a choice between investment alternatives, and each is answered the same basic way: estimate the cash flows of each choice, adjust for the time value of money, and compare. This process of evaluating long-term investments is called **capital budgeting**.
 
 The BAR section tests whether you can calculate present values and net present value, compare alternatives with several metrics (payback, NPV, internal rate of return, economic value added, and cash flow analysis), and explain how a change in assumptions changes a valuation, including the inputs to the Black-Scholes option pricing model. This chapter reviews the time value of money, works through each decision model, applies them to make-or-buy and lease-or-buy decisions, and ends with a full comparison of two projects.
@@ -92,6 +94,8 @@ Payments at the beginning of each period form an annuity due, and each one is di
 
 ### Perpetuities {/* #perpetuities */}
 
+<Picture name="sale-leaseback-building" />
+
 A **perpetuity** is an annuity that never ends: the same payment at the end of every period, forever. It is how analysts value a fixed preferred dividend, a ground lease with no end date, or the cash flows of a business beyond the years they forecast one by one. Payments far in the future are worth almost nothing today, so an endless stream has a finite present value:
 
 $$
@@ -152,6 +156,8 @@ $$
 NPV = \sum_{t=1}^{n} \frac{CF_t}{(1 + r)^t} - C_0
 $$
 
+<Picture name="capital-mix-scale" />
+
 $CF_t$ is the cash flow in period $t$, $r$ is the required rate of return (often the company's WACC), and $C_0$ is the initial investment. A positive NPV means the project earns more than the required return and should be accepted. A negative NPV means it should be rejected. At zero, the project earns exactly the required return.
 
 **Example (Polar Inc.):** Polar Inc. is considering a \$50,000 equipment purchase that will generate cash flows of \$15,000 a year for five years. The required rate of return is 10%.
@@ -161,6 +167,81 @@ NPV = 15{,}000 \times \frac{1 - (1.10)^{-5}}{0.10} - 50{,}000 = 15{,}000 \times 
 $$
 
 The NPV is positive, so Polar Inc. should accept the project.
+
+```drawing
+# Discounting at 10% shrinks later $15,000 inflows, still beating the $50,000 cost
+text: Present-value bar chart for Polar Inc.'s $50,000 equipment purchase generating $15,000 per year for five years at a 10% required return. Each year's nominal $15,000 cash flow shrinks further when discounted: Year 1 $13,636, Year 2 $12,397, Year 3 $11,270, Year 4 $10,245, and Year 5 $9,314. The five present values sum to $56,862 ($15,000 times 3.7908), exceeding the $50,000 initial outlay by $6,862 NPV (profitability index 1.137, IRR 15.2%).
+svg h=480
+<path class="gr" d="M170 60H1080M170 140H1080M170 220H1080M170 300H1080M170 380H1080" />
+<rect x="200" y="80" width="124" height="300" fill="var(--line)" opacity="0.45" />
+<rect x="376" y="80" width="124" height="300" fill="var(--line)" opacity="0.45" />
+<rect x="552" y="80" width="124" height="300" fill="var(--line)" opacity="0.45" />
+<rect x="728" y="80" width="124" height="300" fill="var(--line)" opacity="0.45" />
+<rect x="904" y="80" width="124" height="300" fill="var(--line)" opacity="0.45" />
+<rect x="200" y="107" width="124" height="273" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="376" y="132" width="124" height="248" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="552" y="155" width="124" height="225" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="728" y="175" width="124" height="205" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="904" y="194" width="124" height="186" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M170 80H1080" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
+<path d="M170 44V380H1080" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="150" y="72" text-anchor="end" class="ax">$16k</text>
+<text x="150" y="152" text-anchor="end" class="ax">$12k</text>
+<text x="150" y="232" text-anchor="end" class="ax">$8k</text>
+<text x="150" y="312" text-anchor="end" class="ax">$4k</text>
+<text x="150" y="392" text-anchor="end" class="ax">$0</text>
+<text x="614" y="64" text-anchor="middle" class="sm" font-weight="500">Nominal cash flow: $15,000/yr ($75,000 total)</text>
+<text x="262" y="160" text-anchor="middle" class="g sm">$13.6k</text>
+<text x="438" y="186" text-anchor="middle" class="g sm">$12.4k</text>
+<text x="614" y="208" text-anchor="middle" class="g sm">$11.3k</text>
+<text x="790" y="228" text-anchor="middle" class="g sm">$10.2k</text>
+<text x="966" y="248" text-anchor="middle" class="g sm">$9.3k</text>
+<text x="262" y="424" text-anchor="middle" font-weight="500">Yr 1</text>
+<text x="438" y="424" text-anchor="middle" font-weight="500">Yr 2</text>
+<text x="614" y="424" text-anchor="middle" font-weight="500">Yr 3</text>
+<text x="790" y="424" text-anchor="middle" font-weight="500">Yr 4</text>
+<text x="966" y="424" text-anchor="middle" font-weight="500">Yr 5</text>
+<text x="614" y="466" text-anchor="middle" class="ax sm">Shaded gray top = time value discounted at 10%</text>
+<rect x="1130" y="76" width="530" height="304" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1395" y="128" text-anchor="middle" class="g">Polar Inc. at 10% rate</text>
+<text x="1395" y="182" text-anchor="middle" class="sm">PV of 5 inflows: $56,862</text>
+<text x="1395" y="232" text-anchor="middle" class="ax sm">Initial outlay (Yr 0): -$50,000</text>
+<text x="1395" y="288" text-anchor="middle" font-weight="600">Net present value: +$6,862</text>
+<text x="1395" y="340" text-anchor="middle" class="sm">PI = 1.137 | IRR = 15.2% (Accept)</text>
+[phone]
+svg h=420 w=820
+<path class="gr" d="M150 60H770M150 135H770M150 210H770M150 285H770M150 360H770" />
+<rect x="174" y="79" width="96" height="281" fill="var(--line)" opacity="0.45" />
+<rect x="294" y="79" width="96" height="281" fill="var(--line)" opacity="0.45" />
+<rect x="414" y="79" width="96" height="281" fill="var(--line)" opacity="0.45" />
+<rect x="534" y="79" width="96" height="281" fill="var(--line)" opacity="0.45" />
+<rect x="654" y="79" width="96" height="281" fill="var(--line)" opacity="0.45" />
+<rect x="174" y="104" width="96" height="256" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<rect x="294" y="128" width="96" height="232" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<rect x="414" y="149" width="96" height="211" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<rect x="534" y="168" width="96" height="192" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<rect x="654" y="185" width="96" height="175" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<path d="M150 79H770" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V360H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">$16k</text>
+<text x="136" y="145" text-anchor="end" class="ax sm">$12k</text>
+<text x="136" y="220" text-anchor="end" class="ax sm">$8k</text>
+<text x="136" y="295" text-anchor="end" class="ax sm">$4k</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">$0</text>
+<text x="462" y="64" text-anchor="middle" class="sm" font-weight="500">Dashed: $15k/yr nominal</text>
+<text x="222" y="248" text-anchor="middle" class="g sm">$13.6</text>
+<text x="342" y="248" text-anchor="middle" class="g sm">$12.4</text>
+<text x="462" y="248" text-anchor="middle" class="g sm">$11.3</text>
+<text x="582" y="248" text-anchor="middle" class="g sm">$10.2</text>
+<text x="702" y="248" text-anchor="middle" class="g sm">$9.3k</text>
+<text x="222" y="400" text-anchor="middle" class="sm" font-weight="500">Yr 1</text>
+<text x="342" y="400" text-anchor="middle" class="sm" font-weight="500">Yr 2</text>
+<text x="462" y="400" text-anchor="middle" class="sm" font-weight="500">Yr 3</text>
+<text x="582" y="400" text-anchor="middle" class="sm" font-weight="500">Yr 4</text>
+<text x="702" y="400" text-anchor="middle" class="sm" font-weight="500">Yr 5</text>
+eq $56,862 PV | - $50,000 cost | = **+$6,862 NPV**
+small Profitability index = 1.137; IRR = 15.2% (beats 10% required return)
+```
 
 :::warning[Common Exam Pitfall]
 
@@ -193,6 +274,8 @@ The after-tax salvage value is \$10,000 × (1 - 25%) = \$7,500, received at the 
 </MultipleChoice>
 
 ### Estimating the Cash Flows {/* #estimating-the-cash-flows */}
+
+<Picture name="working-capital-pipes" />
 
 Exam questions often give revenues, costs, and depreciation instead of cash flows, so you have to build the cash flows yourself. They fall into three groups. The **initial outlay** is the purchase price, installation, and any added working capital, less the after-tax proceeds from selling an asset being replaced. The **annual operating cash flows** are the incremental cash revenues less cash expenses, after tax, plus the tax saved by depreciation. The **terminal cash flows** at the end are the after-tax salvage value and the recovery of working capital.
 
@@ -228,6 +311,8 @@ The initial outlay is the \$200,000 machine plus \$20,000 of working capital, \$
 
 ### Tax Depreciation and the Timing of Tax Savings {/* #tax-depreciation-and-the-timing-of-tax-savings */}
 
+<Picture name="npv-cash-ladder" />
+
 The depreciation tax shield comes from the depreciation a company deducts on its **tax return**, which need not match the depreciation in its financial statements. A company can use straight-line depreciation for its books and an accelerated method for taxes (in the United States, MACRS). Either way, the total deduction over the asset's life is its cost, so the undiscounted tax savings are the same. What changes is timing. Accelerated depreciation moves deductions, and the tax they save, into the early years, and money saved sooner is worth more. Faster tax depreciation therefore raises the present value of the tax shield, and with it the project's NPV, without changing the pretax cash flows at all.
 
 **Example (Polar Inc.):** Polar Inc. buys a \$240,000 machine with a three-year life and no salvage value. Its tax rate is 25%, and its required return is 10%. Straight-line depreciation of \$80,000 a year saves \$20,000 of tax a year, worth \$20,000 × 2.486852 = \$49,737 today. If Polar instead deducts \$120,000, \$80,000, and \$40,000 in Years 1 to 3, it saves \$30,000, \$20,000, and \$10,000 of tax:
@@ -237,6 +322,46 @@ $$
 $$
 
 Both schedules save \$60,000 of tax in total, but the accelerated one is worth \$1,578 more today, and the machine's NPV rises by the same amount.
+
+```drawing
+# Same $60,000 total tax savings, worth $1,578 more when accelerated
+text: Comparison of straight-line versus accelerated tax depreciation shields on Polar Inc.'s $240,000 machine at a 25% tax rate and 10% discount rate. Straight-line saves $20,000 of tax in each of Years 1, 2, and 3 ($49,737 present value). Accelerated saves $30,000 in Year 1, $20,000 in Year 2, and $10,000 in Year 3 ($51,315 present value). Both total $60,000 nominal, but pulling $10,000 of tax savings two years earlier raises NPV by $1,578.
+svg h=460
+<path class="gr" d="M170 80H1070M170 180H1070M170 280H1070M170 380H1070" />
+<rect x="230" y="180" width="110" height="200" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="350" y="80" width="110" height="300" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="520" y="180" width="110" height="200" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="640" y="180" width="110" height="200" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="810" y="180" width="110" height="200" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<rect x="930" y="280" width="110" height="100" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<path d="M170 56V380H1070" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="150" y="92" text-anchor="end" class="ax">$30k</text>
+<text x="150" y="192" text-anchor="end" class="ax">$20k</text>
+<text x="150" y="292" text-anchor="end" class="ax">$10k</text>
+<text x="150" y="384" text-anchor="end" class="ax">$0</text>
+<text x="285" y="164" text-anchor="middle" class="ax sm">$20k</text>
+<text x="405" y="64" text-anchor="middle" class="g sm">$30k</text>
+<text x="575" y="164" text-anchor="middle" class="ax sm">$20k</text>
+<text x="695" y="164" text-anchor="middle" class="g sm">$20k</text>
+<text x="865" y="164" text-anchor="middle" class="ax sm">$20k</text>
+<text x="985" y="264" text-anchor="middle" class="g sm">$10k</text>
+<text x="345" y="424" text-anchor="middle" font-weight="500">Year 1</text>
+<text x="635" y="424" text-anchor="middle" font-weight="500">Year 2</text>
+<text x="925" y="424" text-anchor="middle" font-weight="500">Year 3</text>
+<rect x="1120" y="76" width="540" height="304" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1390" y="128" text-anchor="middle" class="g">Present value at 10%</text>
+<text x="1390" y="182" text-anchor="middle" class="ax sm">Gray: Straight-line = $49,737</text>
+<text x="1390" y="232" text-anchor="middle" class="g sm">Green: Accelerated = $51,315</text>
+<text x="1390" y="286" text-anchor="middle" font-weight="600">Timing gain: +$1,578 NPV</text>
+<text x="1390" y="340" text-anchor="middle" class="ax sm">Both save $60,000 nominal tax</text>
+[phone]
+table tight Year | Straight-line | Accelerated
+- Year 1 | $20,000 | $30,000
+- Year 2 | $20,000 | $20,000
+- Year 3 | $20,000 | $10,000
+- (total) PV at 10% | $49,737 | $51,315
+small Both save $60,000 nominal; accelerated tax depreciation raises NPV by $1,578
+```
 
 <MultipleChoice id="MCQ-BAR-00303">
 
@@ -273,6 +398,8 @@ The IRR is the discount rate that makes a project's NPV exactly zero. It is the 
 $$
 0 = \sum_{t=1}^{n} \frac{CF_t}{(1 + IRR)^t} - C_0
 $$
+
+<Picture name="calculator-tape" />
 
 Accept the project if its IRR exceeds the required rate of return, and reject it if the IRR is lower. When the cash flows are an even annuity, you can find the IRR from the annuity factor. For Polar Inc.'s project, the factor is \$50,000 ÷ \$15,000 = 3.3333. The five-year annuity factors are 3.3522 at 15% and 3.2743 at 16%, so the IRR is a little over 15% (about 15.2%). That beats the 10% required return, which agrees with the positive NPV.
 
@@ -312,6 +439,8 @@ Both projects clear the 12% required return, so the question is which one to tak
 </MultipleChoice>
 
 ### Mutually Exclusive Projects with Unequal Lives {/* #mutually-exclusive-projects-with-unequal-lives */}
+
+<Picture name="hourglass" />
 
 Comparing NPVs assumes that the alternatives cover the same span of time. Suppose two machines can do the same job, one lasting three years and the other six, and the company will keep doing the job, replacing whichever machine it picks when it wears out. The six-year machine's NPV looks bigger partly because it runs twice as long. To compare the two fairly, convert each NPV into an **equivalent annual annuity** (EAA): the level amount, received every year of the project's own life, whose present value equals the NPV.
 
@@ -363,9 +492,69 @@ $$
 \text{Payback} = 2 + \frac{40{,}000 - 26{,}000}{16{,}000} = 2 + \frac{14{,}000}{16{,}000} = 2.875 \text{ years}
 $$
 
+<Picture name="calendar" />
+
 Payback is simple and highlights how quickly cash comes back, which matters to a cash-constrained company and serves as a rough risk screen. Its weaknesses are just as clear: it ignores everything after the payback date, and the simple version ignores the time value of money. The **discounted payback period** fixes the second problem by using the present values of the cash flows, but it still ignores cash flows after payback.
 
 At a 10% discount rate, the present values of Kodiak's four cash flows are \$10,909, \$11,570, \$12,021, and \$6,830. After three years they total \$34,500, so the discounted payback period is 3 + (\$40,000 - \$34,500) ÷ \$6,830 = **3.81 years**, nearly a year longer than simple payback. A project that never pays back in present value terms has a negative NPV.
+
+```drawing
+# Discounting at 10% pushes Kodiak's payback from 2.88 to 3.81 years
+text: Cumulative cash-flow recovery chart for Kodiak Partners' $40,000 investment across Years 0 to 4. Undiscounted cumulative cash flows ($12,000, $26,000, $42,000, $52,000) cross the $40,000 cost line at 2.88 years (2.875 years). Discounted at 10%, cumulative present values ($10,909, $22,479, $34,500, $41,330) recover the $40,000 outlay much later at 3.81 years and finish with $1,330 of NPV.
+svg h=500
+<path class="gr" d="M180 60H1080M180 170H1080M180 280H1080M180 390H1080" />
+<path d="M180 170H1080" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M827 170V390" stroke="var(--text)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M1036 170V390" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M180 44V390H1080" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="158" y="72" text-anchor="end" class="ax">$60k</text>
+<text x="158" y="182" text-anchor="end" font-weight="600">$40k</text>
+<text x="158" y="292" text-anchor="end" class="ax">$20k</text>
+<text x="158" y="384" text-anchor="end" class="ax">$0</text>
+<text x="180" y="434" text-anchor="start" class="ax">Yr 0</text>
+<text x="405" y="434" text-anchor="middle" class="ax">Yr 1</text>
+<text x="630" y="434" text-anchor="middle" class="ax">Yr 2</text>
+<text x="855" y="434" text-anchor="middle" class="ax">Yr 3</text>
+<text x="1080" y="434" text-anchor="end" class="ax">Yr 4</text>
+<text x="630" y="478" text-anchor="middle" class="ax">Project year (cost recovery threshold = $40,000)</text>
+<path d="M180 390L405 324L630 247L855 159L1080 104" stroke="var(--text)" stroke-width="4.5" fill="none" stroke-linejoin="round" />
+<path d="M180 390L405 330L630 266L855 200L1080 163" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
+<circle cx="827" cy="170" r="9" fill="var(--text)" />
+<circle cx="1036" cy="170" r="10" fill="var(--green)" />
+<circle cx="1080" cy="104" r="7" fill="var(--text)" />
+<circle cx="1080" cy="163" r="8" fill="var(--green)" />
+<text x="206" y="152" text-anchor="start" class="sm" font-weight="500">Initial outlay to recover: $40,000</text>
+<text x="810" y="346" text-anchor="end" class="sm" font-weight="500">2.88 yrs</text>
+<text x="1020" y="346" text-anchor="end" class="g sm">3.81 yrs</text>
+<text x="1104" y="110" font-weight="500">Simple: $52.0k (2.88 yrs)</text>
+<text x="1104" y="168" class="g">Discounted: $41.3k (3.81 yrs)</text>
+<text x="1104" y="226" class="g sm">NPV at Year 4: +$1,330</text>
+<text x="1104" y="274" class="ax sm">Gap: +0.93 yr from 10% rate</text>
+[phone]
+svg h=450 w=820
+<path class="gr" d="M150 70H750M150 170H750M150 270H750M150 370H750" />
+<path d="M150 170H750" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
+<path d="M582 170V370" stroke="var(--text)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M721 170V370" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M150 48V370H750" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="80" text-anchor="end" class="ax sm">$60k</text>
+<text x="136" y="180" text-anchor="end" class="sm" font-weight="600">$40k</text>
+<text x="136" y="280" text-anchor="end" class="ax sm">$20k</text>
+<text x="136" y="380" text-anchor="end" class="ax sm">$0</text>
+<text x="150" y="408" text-anchor="middle" class="ax sm">Yr 0</text>
+<text x="300" y="408" text-anchor="middle" class="ax sm">Yr 1</text>
+<text x="450" y="408" text-anchor="middle" class="ax sm">Yr 2</text>
+<text x="600" y="408" text-anchor="middle" class="ax sm">Yr 3</text>
+<text x="750" y="408" text-anchor="middle" class="ax sm">Yr 4</text>
+<text x="450" y="444" text-anchor="middle" class="ax sm">Project year</text>
+<path d="M150 370L300 310L450 240L600 160L750 110" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M150 370L300 315L450 258L600 198L750 163" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<circle cx="582" cy="170" r="8" fill="var(--text)" />
+<circle cx="721" cy="170" r="9" fill="var(--green)" />
+<text x="170" y="108" class="sm" font-weight="500">Black: Simple (2.88 yrs)</text>
+<text x="170" y="150" class="g sm">Green: Discounted (3.81 yrs)</text>
+small Cumulative PV crosses the $40,000 outlay at 3.81 years and ends at $41,330 (+$1,330 NPV)
+```
 
 <MultipleChoice id="MCQ-BAR-00306">
 
@@ -449,6 +638,8 @@ $$
 PI = \frac{PV \text{ of future cash flows}}{C_0}
 $$
 
+<Picture name="cash" />
+
 A PI above 1.0 means the project creates value (it is the same as a positive NPV). A PI below 1.0 means it does not.
 
 **Example (Polar Inc.):** From the NPV example, the PV of future cash flows is \$56,862 and the investment is \$50,000.
@@ -526,6 +717,8 @@ EVA = NOPAT - (WACC × invested capital) = \$900,000 - \$660,000 = \$240,000. NO
 
 ### EVA Versus Return on Investment {/* #eva-versus-return-on-investment */}
 
+<Picture name="scale" />
+
 Many companies judge division managers by **return on investment** (ROI), a percentage such as NOPAT divided by invested capital. ROI is easy to compare across divisions of different sizes, but it can steer a manager away from investments the company wants. A manager whose division already earns a high ROI will turn down a project that earns more than the cost of capital but less than the division's current return, because taking it would pull the average down.
 
 EVA does not have this problem. A project adds to EVA whenever its NOPAT exceeds its own capital charge, that is, whenever its return exceeds the WACC, whatever the division earns now. Because what raises EVA is also what creates value for the company, EVA promotes **goal congruence**: the manager's interest and the company's interest point the same way.
@@ -540,7 +733,33 @@ EVA does not have this problem. A project adds to EVA whenever its NOPAT exceeds
 | Capital charge at 12% | \$360,000 | \$480,000 |
 | EVA | \$240,000 | \$270,000 |
 
+<Picture name="aging-piles" />
+
 The project lowers ROI but raises EVA by \$30,000 (\$150,000 - 12% × \$1,000,000). It earns more than the capital it uses costs, so Polar is better off with it. A manager judged on ROI would reject it; a manager judged on EVA would accept it.
+
+```drawing
+# A 15% project drags ROI down from 20%, yet adds $30,000 of EVA
+text: Polar Inc.'s Southern division evaluating a $1,000,000 project earning $150,000 NOPAT (15.0% return) against a 12.0% WACC. On the left, ROI falls from 20.00% ($600,000 on $3,000,000) to 18.75% ($750,000 on $4,000,000) because 15.0% is below the division's existing 20.0%, tempting an ROI-judged manager to reject it. On the right, EVA rises by $30,000 ($150,000 NOPAT less $120,000 capital charge at 12%), from $240,000 to $270,000, aligning with shareholder value.
+[left 48]
+columns h=360
+- dark Without // project | 20.00%
+- green Project // alone | 15.00%
+- gray With // project | 18.75%
+small ROI falls (-1.25 pts), even though 15.0% beats the 12.0% WACC
+[right]
+bridge h=360 $
+- (start) gray Without // project | 240000
+- green Project // EVA | +30000
+- (total) green With // project | 270000
+small Project EVA = $150k NOPAT - (12% x $1M capital) = +$30,000
+[phone]
+table tight Metric | Without | Project | With
+- NOPAT | $600k | $150k | $750k
+- Capital | $3.0M | $1.0M | $4.0M
+- ROI | 20.00% | 15.00% | 18.75%
+- EVA (12% WACC) | $240k | +$30k | $270k
+small ROI rejects a value-creating project; EVA accepts any return above 12% WACC
+```
 
 <MultipleChoice id="MCQ-BAR-00310">
 
@@ -599,6 +818,8 @@ Of the common methods, only the accounting rate of return fails both tests: it u
 ---
 
 ## Relevant Costs: Make, Buy, or Replace {/* #relevant-costs-make-buy-or-replace */}
+
+<Picture name="tilted-scale" />
 
 Make-or-buy and system replacement decisions use the same principle: only **differential (incremental)** costs and revenues matter. Sunk costs, and fixed costs that will be incurred whichever option is chosen, are irrelevant.
 
@@ -665,6 +886,8 @@ The initial outlay is the cost of the new system less the after-tax proceeds fro
 </MultipleChoice>
 
 ### Annual and Terminal Cash Flows in a Replacement Decision {/* #annual-and-terminal-cash-flows-in-a-replacement-decision */}
+
+<Picture name="tax-return" />
 
 After the initial outlay, a replacement decision needs the **incremental** cash flows of each later year: what changes if the company replaces the old asset rather than keeping it. Two pieces make up each year's flow. The operating savings are taxed, so the company keeps them net of tax. And the new asset's depreciation replaces the old asset's, so only the **increase** in depreciation adds to the tax shield. Keeping the old asset would have gone on producing its own depreciation deductions, which the company gives up by selling it.
 
@@ -754,6 +977,8 @@ The after-tax lease payment is \$50,000 × 75% = \$37,500. Because leasing is a 
 
 ## Black-Scholes Option Pricing Model {/* #black-scholes-option-pricing-model */}
 
+<Picture name="graded-vesting-stairs" />
+
 The Black-Scholes model estimates the value of a European-style call option (one that can be exercised only at expiration). The exam does not ask you to solve the formula. It asks how a **change in one input** changes the option's value, with all other inputs held constant.
 
 | Input | Symbol | Effect on Call Value | Why |
@@ -802,6 +1027,8 @@ Most inputs move calls and puts in opposite directions, because a call pays off 
 </MultipleChoice>
 
 ### Intrinsic Value and Time Value {/* #intrinsic-value-and-time-value */}
+
+<Picture name="split-share" />
 
 An option's price can be split into two parts. **Intrinsic value** is what the option would be worth if it had to be exercised right now: the stock price minus the exercise price for a call, and the exercise price minus the stock price for a put. It is never less than zero, because the holder would simply not exercise. An option with intrinsic value is **in the money**; one whose exercise price equals the stock price is **at the money**; and one that would pay nothing if exercised now is **out of the money**.
 
@@ -862,9 +1089,72 @@ Grizzly Industries is choosing between two mutually exclusive projects. Each cos
 | IRR | 13.6% | 17.7% | Beta |
 | Payback | 2.83 years | 3.56 years | Alpha |
 
+<Picture name="bond" />
+
 Alpha pays back faster because its cash flows come early. Beta's larger later cash flows create far more value even after discounting. Because the projects are mutually exclusive, **Grizzly Industries should choose Project Beta**. This is the classic exam scenario showing why payback should not override NPV.
 
 The answer also depends on the assumptions. If Grizzly's required return rose to 14%, Alpha's NPV would turn negative (about -\$1,400) while Beta's would fall to about \$22,500. A higher discount rate shrinks distant cash flows the most, so projects whose cash arrives late, like Beta, are the most sensitive to the rate.
+
+```drawing
+# Beta creates more NPV at 12% and has a steeper rate sensitivity curve
+text: NPV profile curves for Grizzly Industries' mutually exclusive $200,000 projects across discount rates from 0% to 20%. Project Beta (late cash flows: $30k to $110k) starts higher at $150,000 NPV (0%) and drops more steeply, earning $36,082 NPV at Grizzly's 12% required return, $22,500 at 14%, and crossing zero at its 17.7% IRR. Project Alpha (early cash flows: $80k down to $20k) starts at $70,000 NPV (0%), slopes more gently to $6,712 at 12%, crosses zero at its 13.6% IRR, and turns negative (-$1,400) at 14%.
+svg h=520
+<path class="gr" d="M180 50H1140M180 122H1140M180 194H1140M180 266H1140M180 410H1140" />
+<path d="M180 338H1140" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M756 50V410" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
+<path d="M180 40V410" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="156" y="62" text-anchor="end" class="ax">$160k</text>
+<text x="156" y="134" text-anchor="end" class="ax">$120k</text>
+<text x="156" y="206" text-anchor="end" class="ax">$80k</text>
+<text x="156" y="278" text-anchor="end" class="ax">$40k</text>
+<text x="156" y="350" text-anchor="end" font-weight="600">$0</text>
+<text x="156" y="406" text-anchor="end" class="ax">-$40k</text>
+<text x="180" y="454" text-anchor="start" class="ax">0%</text>
+<text x="420" y="454" text-anchor="middle" class="ax">5%</text>
+<text x="660" y="454" text-anchor="middle" class="ax">10%</text>
+<text x="756" y="454" text-anchor="middle" class="g">12%</text>
+<text x="900" y="454" text-anchor="middle" class="ax">15%</text>
+<text x="1140" y="454" text-anchor="end" class="ax">20%</text>
+<text x="660" y="500" text-anchor="middle" class="ax">Discount rate (IRR is where each curve crosses $0 NPV)</text>
+<path d="M180 212L468 275L756 326L833 338L852 341L1140 379" stroke="var(--text)" stroke-width="4.5" fill="none" stroke-linejoin="round" />
+<path d="M180 68L468 185L756 273L852 298L1030 338L1140 360" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linejoin="round" />
+<circle cx="756" cy="273" r="9" fill="var(--green)" />
+<circle cx="756" cy="326" r="8" fill="var(--text)" />
+<circle cx="833" cy="338" r="8" fill="var(--text)" />
+<circle cx="1030" cy="338" r="9" fill="var(--green)" />
+<text x="756" y="36" text-anchor="middle" class="g sm">Required return: 12%</text>
+<text x="833" y="388" text-anchor="middle" class="sm" font-weight="500">13.6%</text>
+<text x="1030" y="316" text-anchor="middle" class="g sm">IRR 17.7%</text>
+<text x="1164" y="106" class="g">Beta (late cash flows)</text>
+<text x="1164" y="150" class="g sm">12% NPV: $36,082 | IRR 17.7%</text>
+<text x="1164" y="232" font-weight="500">Alpha (early cash flows)</text>
+<text x="1164" y="276" class="ax sm">12% NPV: $6,712 | IRR 13.6%</text>
+<text x="1164" y="346" class="ax sm">At 14%: Beta +$22.5k</text>
+<text x="1164" y="388" class="ax sm">At 14%: Alpha -$1.4k</text>
+[phone]
+svg h=460 w=820
+<path class="gr" d="M150 60H750M150 188H750M150 380H750" />
+<path d="M150 316H750" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M510 60V380" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V380" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">$160k</text>
+<text x="136" y="198" text-anchor="end" class="ax sm">$80k</text>
+<text x="136" y="326" text-anchor="end" class="sm" font-weight="600">$0</text>
+<text x="136" y="390" text-anchor="end" class="ax sm">-$40k</text>
+<text x="150" y="420" text-anchor="middle" class="ax sm">0%</text>
+<text x="510" y="420" text-anchor="middle" class="g sm">12%</text>
+<text x="750" y="420" text-anchor="middle" class="ax sm">20%</text>
+<text x="450" y="454" text-anchor="middle" class="ax sm">Discount rate</text>
+<path d="M150 204L330 260L510 305L558 316L750 352" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M150 76L330 180L510 258L681 316L750 336" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="510" cy="258" r="8" fill="var(--green)" />
+<circle cx="510" cy="305" r="7" fill="var(--text)" />
+<circle cx="558" cy="316" r="7" fill="var(--text)" />
+<circle cx="681" cy="316" r="8" fill="var(--green)" />
+<text x="742" y="102" text-anchor="end" class="g sm">Green: Beta ($36.1k at 12%, IRR 17.7%)</text>
+<text x="742" y="148" text-anchor="end" class="sm" font-weight="500">Black: Alpha ($6.7k at 12%, IRR 13.6%)</text>
+small Choose Beta (higher NPV and IRR); Alpha only wins on simple payback (2.83 vs. 3.56 yrs)
+```
 
 <MultipleChoice id="MCQ-BAR-00320">
 
@@ -882,6 +1172,18 @@ At Kodiak Partners' 10% required return, two mutually exclusive \$300,000 projec
 A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate cuts the value of distant cash flows the most. Late's NPV falls further than Early's, and its small lead at 10% is likely to disappear: Early may well have the higher NPV at 14%. That is why a project whose cash arrives late deserves a careful look at the discount rate before it is chosen.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Net present value (NPV)** | Present value of incremental after-tax cash inflows minus initial investment; accept if $\text{NPV} > 0$; ignore sunk costs and include working capital recovery and depreciation tax shields | Building year-by-year incremental cash flows and ranking mutually exclusive projects |
+| **IRR, payback, and PI** | IRR sets NPV = 0 (reinvestment assumed at IRR); Payback ignores cash flows after recovery and time value; PI = PV of future cash flows ÷ Initial investment | Explaining why NPV and IRR rankings conflict and using PI under capital rationing |
+| **Economic Value Added (EVA)** | $\text{EVA} = \text{NOPAT} - (\text{WACC} \times \text{Invested capital})$ | Aligning manager incentives with shareholder value creation better than ROI |
+| **Make, buy, replace, or lease** | Compare only future costs that differ between alternatives; include opportunity cost of freed capacity and after-tax lease payments vs. purchase + tax shield | Computing net dollar advantage of outsourcing, replacing equipment, or leasing |
+| **Black-Scholes inputs** | Call value rises with stock price, volatility, time to expiration, and risk-free rate, and falls with strike price and dividends; puts reverse stock/strike/rate/dividend direction (volatility and time still help) | Predicting the direction an option's value moves when one input changes |
 
 ---
 

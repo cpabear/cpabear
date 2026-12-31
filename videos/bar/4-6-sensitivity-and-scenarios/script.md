@@ -11,7 +11,7 @@ question: MCQ-BAR-00242
 ```screen
 # Is the plane worth $99,000, or isn't it?
 [left 50]
-image plane 4:3 ;; A small sightseeing plane on a grass runway under a gray sky, and a ticket booth with nobody in line
+image plane 1:1 w=440
 [right]
 table The plane | Worth
 - @a If the plan is right | $99,000
@@ -24,6 +24,7 @@ Grizzly Air wants to buy a small plane, and sell sightseeing flights. Somebody m
 
 ```screen
 # The plan, with all five guesses
+[left 68]
 table tight The plan | In dollars
 - @a 2,500 passengers a year × $70 | $175,000
 - @c Fixed costs a year | (50,000)
@@ -31,6 +32,8 @@ table tight The plan | In dollars
 - @e Five years of it, in today's money, at 8% | $499,000
 - @f Price of the plane | (400,000)
 - (total) @g Net present value | $99,000
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 Here's the plan. [a] 2,500 passengers a year, and each one brings in $70 after the fuel. [c] The pilot and the hangar are $50,000 a year. [d] So the plane makes $125,000 a year, for five years. [e] Money that comes later is worth less, so you bring it back to today, at a discount rate of 8%. That's $499,000. [f] The plane costs $400,000. [g] What's left is the net present value, or NPV, $99,000. We'll do that calculation step by step in the next unit. For now, all you need is this: above zero, you buy the plane. Below zero, you don't.
@@ -39,11 +42,14 @@ Here's the plan. [a] 2,500 passengers a year, and each one brings in $70 after t
 
 ```screen
 # A 10% miss, one guess at a time
+[left 68]
 table If only this one is 10% worse | Net present value
 - @a Passengers a year | $29,000
 - @b Margin on each one | $29,000
 - @c Fixed costs a year | $79,000
 note @d Is 10% the right amount for each of them? ;; @d2 It sets the ticket price. It can't set the weather.
+[right]
+image factory 1:1 w=380
 ```
 
 So let's be wrong on purpose. Change one number, leave all the others alone, and look at what happens. That's sensitivity analysis. [a] Take 10% off the passengers, and the $99,000 drops to $29,000. [b] Take 10% off the margin, and it's exactly the same, because you multiply the two together. [c] Raise the fixed costs by 10%, and it hardly moves. But there's a problem. [d] Is a 10% miss just as likely for all of them? [d2] Grizzly picks its own ticket price, and it knows what fuel costs. It doesn't know how many days it's going to rain. So give each number its own range, from as bad as it could reasonably get, to as good.
@@ -115,13 +121,17 @@ table tight Gift shop | Odds | Value
 - @t3 Best | 30% | $80,000
 [right]
 countdown Expected value, and the risk
+image erm-climate-umbrella 1:1 w=290
 --- @go
 # $31,000 on average, and a 20% chance of a loss
+[left 70]
 table Gift shop | Working | Amount
 - @g1 Worst | 20% × -$40,000 | ($8,000)
 - @g2 Base | 50% × $30,000 | 15,000
 - @g3 Best | 30% × $80,000 | 24,000
 - (total) @g4 Expected value | | $31,000
+[right]
+image budget-blueprint-desk 1:1 w=360
 ```
 
 You try one. Grizzly could also open a gift shop. [t1] There's a 20% chance that it loses $40,000, [t2] a 50% chance that it makes $30,000, [t3] and a 30% chance that it makes $80,000. What's the expected value? And what doesn't that number tell you? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] The worst case is minus $8,000. Don't lose that minus sign. [g2] The base case is $15,000, [g3] and the best case is $24,000. [g4] Together, $31,000. What it doesn't tell you is that there's a 20% chance of losing $40,000. You always have to say both.

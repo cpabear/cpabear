@@ -11,7 +11,7 @@ question: MCQ-BAR-00177
 ```screen
 # Did fewer cashews save $1,400?
 [left 50]
-image peanuts 4:3 ;; A worker in a small food factory tips a big sack of peanuts into a mixing bowl, with a nearly empty sack of cashews beside it
+image mixers 1:1 w=440
 [right]
 table Grizzly's trail mix | March
 - @mix Materials mix variance | $1,400 F
@@ -78,12 +78,15 @@ Here's how you'd work it on the exam. For the mix, take each ingredient by itsel
 
 ```screen
 # One decision made both of them
+[left 68]
 bridge h=430 $
 - @b (start) Allowed | 5,500
 - @y gray Yield | +1,100
 - @m green Mix | -1,400
 - @e (total) Used, at standard | 5,200
 text @k Saved: $300, ==@who before anybody tastes it==
+[right]
+image city-safety-hub 1:1 w=380
 ```
 
 So how should Grizzly's board read this? [b] The recipe allowed $5,500. [y] The extra pounds took it up, [m] and the cheaper mix brought it down. [e] You can't praise the manager for one and then blame somebody else for the other. It was one decision, and it made both of them. So put them together. [k] The change saved $300. [who] And that's before we ask if the customers want trail mix with fewer cashews. If they stop buying it, that won't show up in the materials variances at all. It'll be in sales.
@@ -114,13 +117,17 @@ table tight Packing, March | Allowed | Actual
 - @t4 Variable overhead | $10 an hour |
 [right]
 countdown Include the overhead
+image working-capital-pipes 1:1 w=290
 --- @go
 # Not once you count the overhead
+[left 70]
 table The crew decision | Working | Variance
 - @g1 Labor rate | 120 × $5 | $600 F
 - @g2 Labor efficiency | 20 × $25 | 500 U
 - (hl@g3h) @g3 Variable overhead efficiency | 20 × $10 | 200 U
 - (total) @g4 Together | | $100 U
+[right]
+image budget-blueprint-desk 1:1 w=360
 ```
 
 Now you be the judge. Grizzly also hired a new crew to do the packing. [t1] March's output was allowed 100 hours, and the new crew took 120. [t2] But the standard wage is $25, and they work for $20. [t3] So labor cost $2,400, when it should've cost $2,500. The manager says they've saved $100 already. [t4] Variable overhead is $10 for each labor hour. Did the crew pay off? [stop] Stop the video here, and work it out. [pause 8] [go] [g1] The lower wage saved $5 on each of 120 hours. $600, favorable. [g2] The 20 extra hours, at $25, cost $500. So far, the manager is right. It's $100 to the good. [g3] But those 20 hours brought overhead with them, at $10. [g3h] That's $200. [g4] So all together, the new crew cost Grizzly $100 more than standard. If they get faster with practice, it may still work out. So that's the next question to ask.
@@ -129,11 +136,14 @@ Now you be the judge. Grizzly also hired a new crew to do the packing. [t1] Marc
 
 ```screen
 # Favorable is arithmetic, not praise
+[left 68]
 table When this is favorable | It may be because
 - @b1 Materials price | @b1a Somebody bought a lower grade
 - @b2 Fixed overhead spending | @b2a Maintenance got put off
 - @b3 Production volume | @b3a It made more than anybody wants
 - @b4 Labor efficiency | @b4a The work was rushed, and comes back
+[right]
+image currency-option-floor 1:1 w=380
 ```
 
 So favorable is just arithmetic. It doesn't mean good. Here are four that the exam likes. [b1] A favorable price variance. [b1a] Did somebody buy a lower grade? [b2] Fixed overhead came in under budget. [b2a] Or did somebody put off the maintenance? You'll pay for that later. [b3] The volume variance is favorable. [b3a] But is Grizzly making more than anybody wants to buy? [b4] And the crew beat the standard hours. [b4a] Did they rush, and will the bags come back?

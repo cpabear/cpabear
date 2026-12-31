@@ -11,7 +11,7 @@ links: Leases: the chapter, its practice questions, and a simulation
 ```screen
 # Sold on Monday, and still there on Tuesday
 [left 46]
-image same-desk 4:3 ;; An employee at a desk by a window, coffee in hand, while outside a worker changes the owner's name on the sign in front of the building
+image sale-leaseback-building 1:1 w=440
 [right]
 table Polar's headquarters
 - @a Price, paid in cash | $500,000
@@ -87,17 +87,23 @@ Now the entries. [a] Cash comes in for $500,000. [b] The building leaves, at $30
 
 ```screen
 # The extra $60,000 is a loan
+[left 66]
 stack max=560000 Kodiak pays $560,000
 - @b gray 300000 $300,000 ;; Book value
 - @g green 200000 $200,000 ;; Gain
 - @x dark 60000 $60,000 ;; Loan
+[right]
+image city-bond 1:1 w=380
 --- @j1
 # So the gain does not move
+[left 66]
 journal The sale, at $560,000
 - @j1 Dr Cash | 560,000
 - @j1 Cr Building | 300,000
 - @j2 Cr Financial liability | 60,000
 - (hl@j3+0.6) @j3 Cr Gain | 200,000
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Now change one fact. The building's still worth $500,000, but Kodiak pays $560,000. Is the gain $260,000? Ask yourself why anybody would pay $60,000 too much. Kodiak isn't giving it away. It'll get that money back, in rent that's higher than it should be. So Polar has borrowed it. [b] The first $300,000 covers the building's carrying amount. [g] From there up to the fair value is the gain, $200,000, the same as before. [x] And the $60,000 on top is a loan. [j1] So here's the entry. The cash is $560,000, and the building goes out at $300,000. [j2] The $60,000 is a financial liability, [j3] and the gain doesn't move.
@@ -116,6 +122,7 @@ list numbers
 - @g2 What happens to the $30,000?
 [right]
 countdown
+image forecast-hedge-shield 1:1 w=290
 ```
 
 You try the other direction. [a] This time, Kodiak pays only $470,000. [b] The building is still worth $500,000, [c] and it's still on the books for $300,000. [g1] What's Polar's gain? [g2] And there's $30,000 that Polar didn't get. Where does that go? [stop] Stop the video here, and work it out. [pause 8]
@@ -132,6 +139,7 @@ journal The sale, at $470,000
 - (hl@d+0.6) @d Cr Gain | 200,000
 [right]
 note @w Why would you sell for less? ;; Because the rent will be lower
+image cash 1:1 w=310
 ```
 
 Why would Polar sell a building for $30,000 less than it's worth? [w] Because it's getting something for that. The rent will be lower. So it's really paid $30,000 of rent, before the lease even starts. [a] The cash is $470,000. [b] The $30,000 goes into the right-of-use asset, on top of what the lease puts there. [c] The building goes out at $300,000. [d] And the gain is $200,000. Again. So here's the thing to remember. The gain is always fair value, less carrying amount. The price only tells you if there's a loan on one side, or prepaid rent on the other.
@@ -149,6 +157,7 @@ list plain
 - @c The building ;; Stays, and depreciates
 - @d The rent ;; Interest, and paying back the loan
 - @e The gain ;; There is none
+image bond 1:1 w=310
 ```
 
 And what if the first deal isn't a sale? Say that Polar could buy the building back for a fixed price. Then Kodiak never got control, and Polar's just borrowed $500,000. [a] Debit cash, [b] and credit a financial liability for all of it. [c] The building stays on Polar's books, and Polar keeps depreciating it. [d] What the contract calls rent is really a loan payment, so it's part interest, and part paying back the loan. [e] And there's no gain, because nothing was sold. Kodiak's books are the mirror image. It has a receivable, and no building.

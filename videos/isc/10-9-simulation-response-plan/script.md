@@ -42,11 +42,14 @@ Here it is, in our practice exam view. The link's below the video. [exh] There a
 
 ```screen
 # A rule, a time, and an order
+[left 68]
 table Exhibit | <What to take from it
 - @x1 Incident response plan | <How fast, and counted from when
 - @x2 Ticket timeline | <When each thing really happened
 - @x3 Evidence log | <What was saved, and in what order
 note @d Declared and classified ;; April 7, 8:55 a.m.
+[right]
+image cicd-release-gate 1:1 w=370
 ```
 
 [x1] The plan gives you the rules. For each one, write down two things: how long they've got, and what it's counted from. [x2] The ticket has the real times, on a 24-hour clock. [x3] And the evidence log shows what they saved from the server, and when. [d] One time matters more than all the others. At 8:55 on April 7, the incident was declared, and somebody gave it a level. Nearly every clock in the plan starts there.
@@ -62,6 +65,7 @@ list numbers
 - @no Decide all eight before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image two-key-encryption 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below. [time] Give it about 18 minutes, [no] and decide all eight before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -164,6 +168,7 @@ strip 3
 # Is this sentence a finding at all?
 [left 54]
 text "Because the response team handled this incident well, the tabletop exercise planned for this year will be dropped."
+image privacy-shredder-vault 1:1 w=260
 [right]
 note @c1 What it is ;; A decision about the future
 note @c2 What the section's for ;; Did they follow the plan?
@@ -177,9 +182,12 @@ Read this one twice. [c1] It's a decision about next time. [c2] And this part of
 ```screen
 strip done 3 @e3 Two change, and one goes
 # July is too late to learn from April
+[left 64]
 eq @e1 April 14 | @e2 + 14 days | @e3 = **April 28**
 note @j The draft ;; At the quarterly meeting in July
 note @k The plan ;; Within 14 days after it's closed, and then to the audit committee
+[right]
+image conveyor 1:1 w=390
 ```
 
 And the last one. [j] The draft says that they'll meet in July, and talk about what they learned. [k] The plan says within 14 days after the incident's closed. [e1] It was closed on April 14, [e2] so add 14, [e3] and it's April 28. One choice counts the 14 days from when the audit committee gets the report. It's the same trick as the 63 minutes, the right number from the wrong day.
@@ -188,10 +196,13 @@ And the last one. [j] The draft says that they'll meet in July, and talk about w
 
 ```screen
 # The ticket raises questions that nobody asked you
+[left 68]
 table What the exhibits show | <What I would ask
 - @p1 A stolen login, found April 7 | <Did it still work until April 9?
 - @p2 The drawings were the customers' | <Who told the customers?
 - @p3 The security manager wrote the report | <Who else checked it?
+[right]
+image three-gates 1:1 w=350
 ```
 
 That's all eight. Two stay, five change, and one goes. The simulation stops there. But I'd still ask three things, and these are mine, so there's no answer key for them. [p1] They found the stolen login on the 7th, and the ticket says that access was removed on the 9th. What could the attacker still do for those two days? [p2] The drawings belonged to customers, and nothing here says that anybody's told them. [p3] And the person who wrote that it went well is the security manager. So somebody else has to check it, and that's you.
@@ -200,11 +211,14 @@ That's all eight. Two stay, five change, and one goes. The simulation stops ther
 
 ```screen
 # Four habits for any response plan
+[left 66]
 recap
 - @r1 Settle the level first | @r1b Some limits depend on it
 - @r2 Find what starts the clock | @r2b Declared, classified, or closed
 - @r3 Check the limit, not only the time | @r3b 4 hours, and not 8
 - @r4 Ask if it belongs | @r4b Some answers are "delete"
+[right]
+image filing-cabinet 1:1 w=360
 ```
 
 Here's what to keep for the next one. [r1] Settle the level first, [r1b] because some of the limits depend on it. [r2] For each deadline, find what starts the clock. [r2b] It might be when it's declared, or classified, or closed. [r3] Check the limit, and not only the time. [r3b] The 4 hours and 35 minutes was right all along. [r4] And ask if the sentence belongs there, [r4b] because sometimes the right answer is to take it out.

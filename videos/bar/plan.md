@@ -1,6 +1,6 @@
 # The BAR series
 
-A series of 94 videos for the BAR section, about 14.9 hours in total. The average is 9.5 minutes, and the longest is 11. The order follows the book, with six moves explained under Units.
+A series of 114 videos for the BAR section, about 18.2 hours in total (94 original videos plus 20 expansion lessons written in the modern `voice: Rob` format without end-of-video practice questions). The average is 9.5 minutes, and the longest is 11. The order follows the book, with six moves explained under Units.
 
 - **Lesson** (29 videos): one idea, a diagram that builds as you talk, and one question at the end.
 - **Worked problem** (60): a short rule, then one problem solved line by line, and one question at the end (11.4 asks a short problem of its own in place of a book question). These are 64% of the series.
@@ -15,21 +15,21 @@ The questions have short stems: a median of 50 words. 64 of the 87 are 55 words 
 | Unit | Videos | Minutes |
 |---|---:|---:|
 | 0. Start here | 1 | 6 |
-| 1. Reading a company's results | 8 | 75 |
+| 1. Reading a company's results | 10 | 95 |
 | 2. What a product costs | 7 | 65 |
 | 3. Variances | 5 | 48 |
-| 4. Budgets, forecasts, and what-ifs | 6 | 59 |
-| 5. Raising money and spending it | 8 | 79 |
-| 6. Risk, working capital, and the economy | 8 | 77 |
-| 7. Intangibles, software, and research | 5 | 47 |
-| 8. Revenue contracts and stock compensation | 7 | 67 |
-| 9. Buying a business | 4 | 40 |
+| 4. Budgets, forecasts, and what-ifs | 7 | 69 |
+| 5. Raising money and spending it | 9 | 89 |
+| 6. Risk, working capital, and the economy | 12 | 117 |
+| 7. Intangibles, software, and research | 6 | 57 |
+| 8. Revenue contracts and stock compensation | 9 | 87 |
+| 9. Buying a business | 5 | 50 |
 | 10. Groups and foreign subsidiaries | 6 | 56 |
-| 11. Derivatives and leases | 9 | 88 |
-| 12. Public companies and benefit plans | 4 | 37 |
-| 13. A government's statements | 8 | 77 |
-| 14. A government's transactions | 8 | 72 |
-| **Total** | **94** | **893** |
+| 11. Derivatives and leases | 12 | 118 |
+| 12. Public companies and benefit plans | 6 | 57 |
+| 13. A government's statements | 10 | 97 |
+| 14. A government's transactions | 9 | 82 |
+| **Total** | **114** | **1,093** |
 
 Six topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -59,8 +59,8 @@ FAR already has videos on many of these topics. A BAR video says in a sentence w
 
 | Area | Videos' share of the minutes | Exam range | Middle |
 |---|---:|---:|---:|
-| I. Business analysis | 45% | 40-50% | 45% |
-| II. Technical accounting and reporting | 38% | 35-45% | 40% |
+| I. Business analysis | 44% | 40-50% | 45% |
+| II. Technical accounting and reporting | 39% | 35-45% | 40% |
 | III. State and local governments | 17% | 10-20% | 15% |
 
 The first video is left out of that split. Every content group and topic in the BAR blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The one change for 2027, retiree health plans with and without a trust, has 14.4.
@@ -111,6 +111,8 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 1.6 | From net income to EBITDA to free cash flow | Worked problem | 9 | Bridge from net income up to EBITDA and adjusted EBITDA, then a second one down to free cash flow | [BAR-00029](https://cpabear.com/ref/MCQ-BAR-00029) | TBS-BAR-00009 | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda) |
 | 1.7 | What the SEC will not let a company say | Lesson | 9 | An earnings release marked up like an editor's draft, one rule for each mark | [BAR-00035](https://cpabear.com/ref/MCQ-BAR-00035) | TBS-BAR-00062 | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures) |
 | 1.8 | The balanced scorecard: training today, profit next year | Lesson | 9 | Four levels joined from the bottom up, with one measure climbing through them | [BAR-00046](https://cpabear.com/ref/MCQ-BAR-00046) | TBS-BAR-00010 | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#common-non-financial-measures) |
+| 1.9 | Read a dashboard without being fooled | Lesson | 10 | Truncated vs. zero-based axis, outlier check, and completeness reconciliation |  |  | [Financial Statement Analysis](https://cpabear.com/textbook/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs) |
+| 1.10 | Productivity, benchmarks, and the measures in MD&A | Lesson | 10 | Partial vs. total factor productivity columns, peer benchmarking steps, and lease normalization |  |  | [Non-Financial and Non-GAAP Measures of Performance](https://cpabear.com/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity) |
 
 ### 2. What a product costs
 
@@ -144,6 +146,7 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 4.4 | Pro forma statements and the money still missing | Worked problem | 10 | Next year's balance sheet as two stacks that do not match, with the gap filled by new debt | [BAR-00198](https://cpabear.com/ref/MCQ-BAR-00198) | TBS-BAR-00073 | [Budgeting, Forecasting, and Projection](https://cpabear.com/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements) |
 | 4.5 | Two ways breakeven moves: the mix and the machine | Worked problem | 10 | Two profit lines, labor and machine, that cross at the volume where the choice flips | [BAR-00233](https://cpabear.com/ref/MCQ-BAR-00233) |  | [Planning Techniques](https://cpabear.com/textbook/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix) |
 | 4.6 | How wrong can the plan be? Tornado, scenarios, and expected value | Worked problem | 10 | Tornado of bars, widest on top, then three outcomes weighted by their odds | [BAR-00242](https://cpabear.com/ref/MCQ-BAR-00242) |  | [Sensitivity, Scenarios, and Predictive Analytics](https://cpabear.com/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table) |
+| 4.7 | Can you trust the forecast? | Worked problem | 10 | Regression significance output, relevant-range chart, and MAD vs. bias |  |  | [Sensitivity, Scenarios, and Predictive Analytics](https://cpabear.com/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output) |
 
 ### 5. Raising money and spending it
 
@@ -157,6 +160,7 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 5.6 | Make, buy, or lease: only what differs | Worked problem | 10 | Two choices in columns, with every cost that is the same in both grayed out | [BAR-00316](https://cpabear.com/ref/MCQ-BAR-00316) | TBS-BAR-00015 | [Investment Alternatives and Financial Valuation Decision Models](https://cpabear.com/textbook/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace), [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost) |
 | 5.7 | Simulation: make or buy, with NPV, IRR, and payback | Simulation | 11 | The exam view, exhibits first |  | TBS-BAR-00064 | [Investment Alternatives and Financial Valuation Decision Models](https://cpabear.com/textbook/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv) |
 | 5.8 | What moves an option's price: Black-Scholes without the formula | Lesson | 9 | One option price with a slider for each input, moved one at a time | [BAR-00318](https://cpabear.com/ref/MCQ-BAR-00318) | TBS-BAR-00016 | [Investment Alternatives and Financial Valuation Decision Models](https://cpabear.com/textbook/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model) |
+| 5.9 | The cheapest mix of debt and equity | Lesson | 10 | MCC break-point step chart, pure-play risk adjustment, and trade-off vs. pecking order |  |  | [Capital Structure](https://cpabear.com/textbook/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital) |
 
 ### 6. Risk, working capital, and the economy
 
@@ -170,6 +174,10 @@ Real case for 1.7: ADT, December 2018: the headline of its first-quarter release
 | 6.6 | How much to order, and when to pay for it | Worked problem | 10 | Saw-tooth line of stock with the reorder point and safety stock marked, then the days a discount buys | [BAR-00404](https://cpabear.com/ref/MCQ-BAR-00404) | TBS-BAR-00071 | [Managing Receivables, Inventory, and Payables](https://cpabear.com/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#economic-order-quantity) |
 | 6.7 | Will a higher price raise revenue? | Lesson | 9 | Demand curve with a revenue rectangle under it that changes shape as the price moves | [BAR-00423](https://cpabear.com/ref/MCQ-BAR-00423) | TBS-BAR-00019 | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#supply-and-demand) |
 | 6.8 | Buy the competitor, or sell the division? | Worked problem | 10 | Bridge from EBITDA times a multiple to enterprise value, down to what the shares are worth | [BAR-00441](https://cpabear.com/ref/MCQ-BAR-00441) | TBS-BAR-00021 | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces) |
+| 6.9 | From a SWOT table to a decision | Lesson | 10 | Two-dimension SWOT grid, Sloth Security brief, and TOWS strategy matrix |  |  | [Risk Management](https://cpabear.com/textbook/bar/business-analysis-prospective/risk-management#swot-analysis) |
+| 6.10 | The ERM framework, and ESG risks | Lesson | 10 | Five COSO ERM components, heat-map prioritization, and ESG risk integration |  |  | [Risk Management](https://cpabear.com/textbook/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles) |
+| 6.11 | How much working capital is enough? | Worked problem | 10 | Seasonal financing strategies, interest savings bridge, lockboxes, and cash pooling |  |  | [Working Capital Management](https://cpabear.com/textbook/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries) |
+| 6.12 | What you give up: special orders and suppliers | Worked problem | 10 | Idle vs. full-capacity special order bridge, supplier risk, and Porter's Five Forces |  |  | [Economic and Market Influences on Business](https://cpabear.com/textbook/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity) |
 
 ### 7. Intangibles, software, and research
 
@@ -184,6 +192,7 @@ Real case for 7.4: Microsoft, fiscal year 2007: it decided that Windows Vista an
 | 7.3 | Software for your own use: three stages | Lesson | 9 | One project's invoices dropped into three trays, with only the middle one becoming an asset | [BAR-01480](https://cpabear.com/ref/MCQ-BAR-01480) | TBS-BAR-00024 | [Internally Developed Software](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages) |
 | 7.4 | Software to sell: amortize, then test | Worked problem | 10 | Two bars for each year, revenue ratio and straight line, with the taller one taken | [BAR-00497](https://cpabear.com/ref/MCQ-BAR-00497) | TBS-BAR-00066 | [Internally Developed Software](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility) |
 | 7.5 | Is it research and development? | Lesson | 9 | Laboratory on the left, factory on the right, and one cost at a time set down on either side | [BAR-00579](https://cpabear.com/ref/MCQ-BAR-00579) | TBS-BAR-00027 | [Research and Development Costs](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule) |
+| 7.6 | Research someone else pays for, or that you buy | Lesson | 10 | Funded R&D risk-transfer fork and acquired IPR&D in a business combo vs. asset purchase |  |  | [Research and Development Costs](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd) |
 
 ### 8. Revenue contracts and stock compensation
 
@@ -198,6 +207,8 @@ Real case for 8.3: Under Armour, May 2021: for six quarters in a row from the th
 | 8.5 | Stock options from grant to exercise | Worked problem | 10 | Service period as a timeline, with cost laid down each year and trued up when people leave | [BAR-00559](https://cpabear.com/ref/MCQ-BAR-00559) | TBS-BAR-00026 | [Stock Compensation (Share-Based Payments)](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#the-framework) |
 | 8.6 | Vesting conditions: which one is in the price? | Lesson | 9 | Three gates before the shares, one of them already counted in the fair value on day one | [BAR-01512](https://cpabear.com/ref/MCQ-BAR-01512) |  | [Stock Compensation (Share-Based Payments)](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions) |
 | 8.7 | Stock appreciation rights: a cost that moves every year | Worked problem | 9 | Liability column that rises and falls with the share price, with each year's expense as the change | [BAR-00554](https://cpabear.com/ref/MCQ-BAR-00554) | TBS-BAR-00041 | [Stock Compensation (Share-Based Payments)](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards) |
+| 8.8 | A contract with everything in it | Worked problem | 10 | Multi-element allocation stack, three-way modification fork, and IP license rules |  |  | [Revenue Recognition](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract) |
+| 8.9 | Vesting in steps, and options priced again | Worked problem | 10 | Graded vs. straight-line RSU columns, option repricing bridge, tax effects, and profits interests |  |  | [Stock Compensation (Share-Based Payments)](https://cpabear.com/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting) |
 
 ### 9. Buying a business
 
@@ -209,6 +220,7 @@ Real case for 9.4: Microsoft and Activision Blizzard: goodwill was \$50,989 mill
 | 9.2 | Goodwill, and the deal that was a bargain | Worked problem | 10 | Two stacks, the price paid and the net assets at fair value, with the gap named both ways | [BAR-01548](https://cpabear.com/ref/MCQ-BAR-01548) | TBS-BAR-00028 | [Business Combinations](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities) |
 | 9.3 | Buying 80 percent, and buying in steps | Worked problem | 10 | Whole company as one bar in parts: bought today, already held, and still owned by others | [BAR-00616](https://cpabear.com/ref/MCQ-BAR-00616) | TBS-BAR-00069 | [Business Combinations](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest) |
 | 9.4 | After the closing: earn-outs and the measurement period | Worked problem | 10 | Line with the closing date in the middle: facts from before go to goodwill, events after to income | [BAR-00629](https://cpabear.com/ref/MCQ-BAR-00629) | TBS-BAR-00038 | [Business Combinations](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration) |
+| 9.5 | An acquisition with everything in it | Worked problem | 10 | Full-goodwill bridge with NCI, step-up DTL impact, measurement period, and JV formation |  |  | [Business Combinations](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc) |
 
 ### 10. Groups and foreign subsidiaries
 
@@ -240,6 +252,9 @@ Real case for 11.4: Southwest Airlines: it terminated its remaining fuel hedges 
 | 11.7 | Sales-type or direct financing: profit now, or profit later | Worked problem | 10 | The same machine leased twice, with its profit in one bar on day one or spread along the term | [BAR-00743](https://cpabear.com/ref/MCQ-BAR-00743) | TBS-BAR-00078 | [Leases](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases) |
 | 11.8 | Sell the building and stay in it | Worked problem | 10 | One building between two owners: cash and title cross, and the price above fair value is split off | [BAR-00750](https://cpabear.com/ref/MCQ-BAR-00750) | TBS-BAR-00033 | [Leases](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions) |
 | 11.9 | Reading a lease as the lessee | Worked problem | 10 | Lease agreement with its clauses marked, each sent into the liability or left out | [BAR-00760](https://cpabear.com/ref/MCQ-BAR-00760) | TBS-BAR-00036 | [Leases](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee) |
+| 11.10 | Hedging a purchase that has not happened | Worked problem | 10 | Forecasted copper hedge timeline, AOCI-to-COGS bridge, option time value, and discontinued hedges |  |  | [Derivatives and Hedge Accounting](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase) |
+| 11.11 | The lessor's operating lease, and a sublease | Lesson | 10 | Straight-line rent-free lessor schedule, variable rent, and underlying-asset sublease test |  |  | [Leases](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/leases#operating-leases) |
+| 11.12 | A sale and leaseback that fails | Worked problem | 10 | Failed sale-leaseback mirror for seller and buyer, plus off-market price adjustments |  |  | [Leases](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale) |
 
 ### 12. Public companies and benefit plans
 
@@ -249,6 +264,8 @@ Real case for 11.4: Southwest Airlines: it terminated its remaining fuel hedges 
 | 12.2 | Which segments must be reported? | Worked problem | 9 | Table of five segments run through three tests, with the passes lit and the 75 percent bar filled | [BAR-00785](https://cpabear.com/ref/MCQ-BAR-00785) |  | [Public Company Reporting Topics](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach) |
 | 12.3 | Two pension plans, two sets of statements | Lesson | 9 | Two plans as columns, with who bears the risk on top and the statement only one of them has below | [BAR-00804](https://cpabear.com/ref/MCQ-BAR-00804) | TBS-BAR-00035 | [Financial Statements of Employee Benefit Plans](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#two-kinds-of-pension-plan) |
 | 12.4 | A year in a 401(k) plan | Worked problem | 9 | Statement of changes in net assets built from twelve months of plan transactions | [BAR-01643](https://cpabear.com/ref/MCQ-BAR-01643) | TBS-BAR-00037 | [Financial Statements of Employee Benefit Plans](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits) |
+| 12.5 | Segment notes and MD&A | Lesson | 10 | Expanded ASC 280 CODM expenses, 10% major-customer cutoff, Item 303 MD&A, and Inline XBRL |  |  | [Public Company Reporting Topics](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07) |
+| 12.6 | A pension plan's own statements, worked | Worked problem | 10 | All four ASC 960 defined benefit plan statements contrasted with a 401(k) plan |  |  | [Financial Statements of Employee Benefit Plans](https://cpabear.com/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit) |
 
 ### 13. A government's statements
 
@@ -264,6 +281,8 @@ Real case for 13.7: New York City, June 30, 2025: its governmental funds had \$5
 | 13.6 | Who belongs in the city's report? | Lesson | 9 | City at the center with five outside boards around it, each drawn in, set beside it, or left out | [BAR-01028](https://cpabear.com/ref/MCQ-BAR-01028) |  | [Financial Reporting Entity](https://cpabear.com/textbook/bar/governmental-financial-statements/financial-reporting-entity#the-primary-government) |
 | 13.7 | From fund balance to net position | Worked problem | 10 | Bridge from total fund balances to net position, one bar for each adjustment | [BAR-01043](https://cpabear.com/ref/MCQ-BAR-01043) | TBS-BAR-00070 | [Deriving Government-Wide Financial Statements and Reconciliation](https://cpabear.com/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed), [Governmental Funds Financial Statements](https://cpabear.com/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position) |
 | 13.8 | Simulation: from the change in fund balances to the change in net position | Simulation | 11 | The exam view, exhibits first |  | TBS-BAR-00044 | [Deriving Government-Wide Financial Statements and Reconciliation](https://cpabear.com/textbook/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments), [Governmental Funds Financial Statements](https://cpabear.com/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position) |
+| 13.9 | A general fund from its trial balance | Worked problem | 10 | Grizzly County operating statement, closing entry, balance sheet, and five GASB 54 layers |  |  | [Governmental Funds Financial Statements](https://cpabear.com/textbook/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund) |
+| 13.10 | The government-wide statements from trial balances | Worked problem | 10 | Bear County conversion entries, Statement of Activities, and fleet ISF look-back bridge |  |  | [Government-Wide Financial Statements](https://cpabear.com/textbook/bar/governmental-financial-statements/government-wide-financial-statements#example-preparing-government-wide-statements-from-trial-balances) |
 
 ### 14. A government's transactions
 
@@ -277,6 +296,7 @@ Real case for 13.7: New York City, June 30, 2025: its governmental funds had \$5
 | 14.6 | Money between funds: loaned, charged, given, or repaid | Lesson | 9 | Four funds with money moving between each pair, then the moves that cancel fading away | [BAR-01170](https://cpabear.com/ref/MCQ-BAR-01170) | TBS-BAR-00058 | [Interfund Activity and Transfers](https://cpabear.com/textbook/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity) |
 | 14.7 | Fund balance in five layers | Lesson | 9 | Fund balance as five layers, with a payment drawn from the top one it may use | [BAR-01784](https://cpabear.com/ref/MCQ-BAR-01784) | TBS-BAR-00060 | [Fund Balances and Components](https://cpabear.com/textbook/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications) |
 | 14.8 | Net position in three parts | Worked problem | 9 | One bar in three parts that shift as the city borrows, builds, and is given a grant | [BAR-01076](https://cpabear.com/ref/MCQ-BAR-01076) | TBS-BAR-00048 | [Net Position and Components](https://cpabear.com/textbook/bar/governmental-transactions-and-items/net-position-and-components#the-rule) |
+| 14.9 | Leases, subscriptions, and refunded bonds | Lesson | 10 | Side-by-side fund vs. government-wide GASB 87 leases, GASB 96 SBITAs, and refunding NICA |  |  | [Capital Assets and Infrastructure Assets](https://cpabear.com/textbook/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87) |
 
 ## Longer questions
 

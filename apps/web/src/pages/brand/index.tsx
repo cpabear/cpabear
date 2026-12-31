@@ -456,8 +456,9 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="type" title="Typefaces">
           <p>
-            Two open-source typefaces, and a third for the wordmark and the exam
-            sections' codes, all free to use under the SIL Open Font License.
+            Open-source typefaces for interface text, chapter text, code, and
+            the wordmark and exam sections' codes, all free to use under the SIL
+            Open Font License.
           </p>
           <div className={styles.pair}>
             <div>
@@ -480,7 +481,12 @@ export default function Brand(): React.JSX.Element {
             </div>
           </div>
           <p>
-            The six sections' codes, such as <SectionCode>FAR</SectionCode> and{" "}
+            Code, SQL queries, and logs use{" "}
+            <Link href="https://fonts.google.com/specimen/JetBrains+Mono">
+              JetBrains Mono
+            </Link>{" "}
+            with ligatures turned off so operators stay exact. The six sections'
+            codes, such as <SectionCode>FAR</SectionCode> and{" "}
             <SectionCode>AUD</SectionCode>, are always in{" "}
             <Link href="https://fonts.google.com/specimen/Archivo">Archivo</Link> Expanded, at the
             size and weight of the text around them. The wordmark is in Archivo too, at its

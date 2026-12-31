@@ -39,12 +39,15 @@ svg h=430
 text @flat Both on the same $5,000,000
 --- @t1
 # The SOFR that comes in cancels the SOFR that goes out
+[left 70]
 table What Grizzly pays | SOFR at 4% | SOFR at 8%
 - @t1 To its lender | 6% | 10%
 - @t2 From the swap bank | (4%) | (8%)
 - @t3 To the swap bank | 4% | 4%
 - (total) @t4 In all | 6% | 6%
 note @rule For any swap ;; Add what it pays, and subtract what it gets
+[right]
+image currency-option-floor 1:1 w=360
 ```
 
 The first way is to fix it, with a swap. [pay] Grizzly still pays its lender SOFR plus 2, just like before. That loan doesn't change at all. But now it makes a second deal, with a bank. [get] The bank pays Grizzly SOFR, whatever it is. [fix] And Grizzly pays the bank a flat 4%. [flat] Both of those are on the same $5,000,000 as the loan. Now add it all up. [t1] When SOFR is 4%, Grizzly pays 6. [t2] It gets 4 back, [t3] and it pays 4. [t4] That's 6%. And when SOFR is 8%, it pays its lender 10, it gets 8 back, it pays 4, and that's 6% again. The SOFR that comes in cancels the SOFR that goes out. [rule] On the exam, that's how you do any swap. Add everything that it pays, and subtract everything that it gets.
@@ -61,6 +64,7 @@ chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
 [right]
 note @up If SOFR goes up ;; The swap saves money
 note @dn If SOFR goes down ;; Grizzly still pays 6%
+image cash 1:1 w=290
 ```
 
 So what's the catch? Here's the loan with nothing done to it. [un] It costs more as SOFR goes up. [sw] And here's the loan with the swap. It's flat. [up] On the right side, that's great. [dn] But look at the left side. [lo] If SOFR drops to 2%, everybody else is paying 4%, and Grizzly is still paying 6. The swap didn't cost anything to sign, and that's what it costs. You give up the good years to get rid of the bad ones.
@@ -77,6 +81,7 @@ chart h=540 left=90 x=2..8 y=2..10:2 % xt="2 2%, 5 SOFR at 5%, 8 8%" right=60
 [right]
 note @pr The premium ;; 0.5%, or $25,000 a year
 note @most The most that it pays ;; 5% + 2% + 0.5% = ==@most+3 7.5%==
+image forecast-hedge-shield 1:1 w=290
 ```
 
 What if Grizzly thinks that rates might fall, and it wants to be there if they do? Then it buys a cap. [un] A cap is a kind of insurance on the rate. [pr] It pays a premium up front, and here that works out to half a percent for the year. [k] If SOFR goes above 5%, the seller pays Grizzly the difference. [cap] So the cost goes up with SOFR until it gets to 5, and then it stops. [most] The most that Grizzly can pay is 5, plus the 2, plus the half percent for the cap. That's 7.5%. And if SOFR drops to 2%, Grizzly pays 4.5. It keeps the good years. It just paid $25,000 for them.
@@ -112,6 +117,7 @@ table The deal | Terms
 - @f4 Or a collar | <3% to 5%, for $0
 [right]
 countdown What does each one cost, all in?
+image bond 1:1 w=290
 --- @done
 # No tool wins every time
 table All-in cost, if SOFR is | 2% | 4% | 6% | 8%
@@ -128,12 +134,15 @@ Your turn. Say that SOFR goes to 6%. [f1] Without a hedge, the loan would cost 8
 
 ```screen
 # Hedge the difference, not both sides
+[left 66]
 stack max=400000 A customer owes Grizzly €400,000
 - @rec gray 250000 €250,000 ;; Pays the supplier
 - @net green 150000 €150,000 ;; Net asset
 stack max=400000 Grizzly owes a supplier €250,000
 - @pay gray 250000 €250,000
 note @drop If the euro falls from $1.10 to $1.00 ;; €150,000 × $0.10 = $15,000 lost
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Interest rates aren't the only thing that moves. [rec] Grizzly has a customer in Germany that'll pay it 400,000 euros in 90 days. [pay] It also owes a supplier 250,000 euros on the same day. So how much is really at risk? Not 400,000. The first 250,000 comes in one door and goes out the other. [net] It's the 150,000 that's left. That's the net exposure, and Grizzly has more euros coming in than going out, so it's a net asset. [drop] If the euro falls by 10 cents, those euros bring in $15,000 less. So before you hedge anything in another currency, net it first.
@@ -161,11 +170,14 @@ note @fu Need oil instead? ;; Futures lock in that price
 
 ```screen
 # What does each one take from you?
+[left 70]
 table  | Interest rate | Foreign currency
 - @r1 Fix it, and give up the upside | <Swap | <Forward
 - @r2 Pay a premium, and keep the upside | <Cap | <Option
 - @r3 Give up part of the upside | <Collar | 
 note @r4 First, find out how much is at risk ;; Then ask which direction hurts
+[right]
+image city-bond 1:1 w=360
 ```
 
 So, when you see one of these, ask what it takes from you. [r1] A swap and a forward don't charge you anything, but they take the good outcomes along with the bad. [r2] A cap and an option charge a premium, and you keep the good outcomes. [r3] A collar is in between. It takes some of the good ones, and it doesn't charge a premium. [r4] And before any of that, work out how much is really at risk, and which direction would hurt you.

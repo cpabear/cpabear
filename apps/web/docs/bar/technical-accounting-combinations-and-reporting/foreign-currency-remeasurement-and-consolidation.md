@@ -5,9 +5,13 @@ description: "Remeasurement by the temporal method, highly inflationary economie
 
 # Foreign Currency Remeasurement and Consolidation
 
+<Picture name="coin-swap" />
+
 [Foreign Currency Translation](./foreign-currency-translation.md) showed how a subsidiary whose functional currency is its local currency is translated into dollars, with the translation adjustment in other comprehensive income (OCI). Not every subsidiary fits that pattern. A Mexican subsidiary that sells mainly to U.S. customers and is financed in dollars by its parent keeps its books in pesos, but its business runs in dollars, so its functional currency is the dollar. Its statements are **remeasured** instead, to give the dollar amounts it would have reported had it kept its books in dollars from the start, and the exchange rate effect goes to net income. The same happens, whatever the indicators say, to a subsidiary in a highly inflationary economy. Because the two methods send exchange rate effects to different places, applying the wrong one misstates both net income and OCI.
 
 The BAR blueprint covers this in an **Application** task: "Calculate foreign currency translation adjustments (local currency to functional currency and/or functional currency to reporting currency) to prepare consolidated financial statements." Remeasurement is the step from the local currency to the functional currency, and translation is the step from the functional currency to the reporting currency.
+
+<Picture name="patent-seal-vault" />
 
 The chapter starts with remeasurement under the temporal method, worked through with Bear Co.'s Mexican subsidiary Panda Industries. It then covers highly inflationary economies, the two-step case in which a subsidiary's books are remeasured into its functional currency and then translated, and where translation and remeasurement fit in the consolidation process, including goodwill, intercompany balances and profits, and a subsidiary bought during the year. It closes with a summary, common traps, and practice questions.
 
@@ -27,6 +31,8 @@ The chapter builds on the functional currency indicators and the current rate me
 | Revenues and most expenses | Average rate |
 | Cost of goods sold, depreciation, and amortization | Historical rates of the related assets |
 
+<Picture name="globe" />
+
 Cost of goods sold is usually remeasured in pieces: beginning inventory at the rates when it was bought, plus purchases at the rates when they were made (the average rate, if they were made evenly through the year), less ending inventory at its own historical rates. The ending inventory figure is the same one that appears in the remeasured balance sheet.
 
 The balancing figure is a **remeasurement gain or loss**, and it is reported in **net income**, not OCI, because a subsidiary whose functional currency is the dollar is in substance part of the parent's dollar business, and its local currency balances behave like the parent's own foreign currency receivables and payables. A subsidiary with more monetary liabilities than monetary assets gains when the local currency weakens (it owes fewer dollars) and loses when the currency strengthens.
@@ -43,6 +49,24 @@ The balancing figure is a **remeasurement gain or loss**, and it is reported in 
 **C**urrent rate method produces the **C**TA, which goes to O**C**I. **T**emporal method goes **T**o income.
 
 :::
+
+```drawing
+# Temporal method rate map: monetary moves, nonmonetary stays historical
+text: Three-bucket rate map for remeasurement under the temporal method (used when functional currency is the reporting currency or the economy is highly inflationary). Monetary items (cash, receivables, payables, debt) and assets carried at current fair value use the current balance-sheet rate and drive the remeasurement gain or loss. Nonmonetary items carried at cost (inventory, PP&E, intangibles, prepaids, deferred revenue, common stock, APIC) and their related expenses (COGS, depreciation, amortization) keep historical transaction-date rates. Revenues and most other operating expenses use the weighted-average rate. The balancing remeasurement gain or loss goes to net income.
+buckets
+- [g:Current rate (Dec 31)] ;; Exposed to FX swings
+  - Cash & accounts receivable
+  - Accounts payable & debt
+  - Assets carried at fair value
+- Historical rate ;; Locked at purchase/issue date
+  - Inventory at cost, PP&E, intangibles
+  - Prepaids, deferred revenue, stock
+  - COGS, depreciation & amortization
+- Average rate ;; Flows earned evenly
+  - Revenues & sales
+  - Most operating expenses
+small Balancing plug is a remeasurement gain or loss reported in net income (not OCI)
+```
 
 <MultipleChoice id="MCQ-BAR-00681">
 
@@ -88,6 +112,8 @@ Under the temporal method, monetary items (cash and amounts to be received or pa
 
 ### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
+<Picture name="two-wallets" />
+
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
 | Rate | Dollars per peso |
@@ -126,6 +152,42 @@ $$
 $$
 
 Ending retained earnings are \$297,500 + \$105,000 = \$402,500, and total equity is \$350,000 + \$402,500 = \$752,500. The gain makes sense: Panda owes more pesos (MXN 7,500,000 of monetary liabilities) than it holds (MXN 5,000,000 of monetary assets), and the peso weakened (the year-end rate of \$0.055 is below the average of \$0.058), so its net peso debt now costs fewer dollars.
+
+```drawing
+# Panda's net peso debt creates a $10,000 remeasurement gain in net income
+text: Two-part visual of Bear Co. remeasuring Mexican subsidiary Panda Industries from pesos into U.S. dollars. Left: Panda's monetary liabilities (MXN 7.5M: MXN 2.5M payables plus MXN 5.0M long-term debt) exceed monetary assets (MXN 5.0M: MXN 2.0M cash plus MXN 3.0M receivables) by a net monetary liability of MXN 2.5M; as the peso weakens to $0.055, owing pesos costs fewer dollars. Right: remeasured net assets of $752,500 minus common stock and beginning retained earnings ($647,500) minus pre-remeasurement income ($95,000) yields a $10,000 remeasurement gain in net income, lifting net income to $105,000.
+[left 46]
+cap Monetary exposure in pesos (MXN)
+stack max=7500000 Monetary assets: MXN 5.0M
+- gray 2000000 MXN 2.0M ;; Cash
+- dark 3000000 MXN 3.0M ;; AR
+stack max=7500000 Monetary liabilities: MXN 7.5M
+- gray 2500000 MXN 2.5M ;; AP
+- dark 5000000 MXN 5.0M ;; Long-term debt
+small Net monetary liability = MXN 2.5M; weaker peso ($0.055) means gain
+[right]
+cap Remeasurement plug into net income ($ thousands)
+bridge h=360 $
+- (start) Net assets // ($1,165 - $412.5) | 752.5
+- Stock & // beg. RE | -647.5
+- Income // pre-gain | -95.0
+- (total) green Remeas. // gain (NI) | 10.0
+small Total remeasured net income = $95,000 + $10,000 = $105,000
+[phone]
+cap Monetary position (MXN millions)
+stack max=7.5 Monetary assets: MXN 5.0M
+- gray 2.0 2.0M ;; Cash
+- dark 3.0 3.0M ;; AR
+stack max=7.5 Monetary liabilities: MXN 7.5M
+- gray 2.5 2.5M ;; AP
+- dark 5.0 5.0M ;; Debt
+cap Remeasurement gain plug
+table Item | Dollars
+- Remeasured net assets | $752,500
+- Less: Stock ($350k) + beg. RE ($297.5k) | -647,500
+- Less: Income before remeasurement | -95,000
+- (total) Remeasurement gain (in NI) | $10,000
+```
 
 <MultipleChoice id="MCQ-BAR-00683">
 
@@ -172,6 +234,8 @@ Because Cub's functional currency is the U.S. dollar, its Australian-dollar book
 
 ### Computing the Remeasurement Gain or Loss Directly {/* #computing-the-remeasurement-gain-or-loss-directly */}
 
+<Picture name="ship" />
+
 The remeasurement gain or loss can be found without building the whole balance sheet, because under the temporal method only monetary items are exposed to the rate. Everything else keeps a historical rate and cannot gain or lose. So the gain or loss comes from the **net monetary position** (monetary assets less monetary liabilities), and it is worked out the same way as the check on the translation adjustment: each part of the position is multiplied by the change in rate from the day it arose to year-end. The opening position is exposed for the whole year. Cash flows from operations, received and paid evenly, are exposed from the average rate. A purchase of equipment or inventory takes pesos out of the position at the rate on its date, so it removes that much exposure from then on.
 
 Suppose that in the year after the [example](#example-bear-co-remeasures-panda-industries), Panda begins with its net monetary liability of MXN 2,500,000 (MXN 7,500,000 of monetary liabilities less MXN 5,000,000 of monetary assets) at \$0.055. Its operations add a net MXN 3,000,000 to its monetary items evenly over the year, at an average rate of \$0.052, and in October it pays MXN 1,000,000 for equipment when the peso is worth \$0.051. The year-end rate is \$0.050.
@@ -204,9 +268,38 @@ Under the temporal method, only monetary items are exposed to rate changes, so t
 
 ### Assets Carried at Current Value {/* #assets-carried-at-current-value */}
 
+<Picture name="scale" />
+
 The temporal method takes its name from timing: each nonmonetary item is remeasured at the rate on the date of the price it is carried at. For an item carried at historical cost, that date is the purchase date. For an item carried at a current price, such as an equity security measured at fair value, it is the balance sheet date, so the item takes the current rate. Suppose Panda had bought shares for MXN 1,000,000 when the peso was worth \$0.060, and their fair value at year-end is MXN 1,200,000. They are remeasured at MXN 1,200,000 × \$0.055 = \$66,000, not at the \$0.060 purchase rate.
 
 The same idea makes lower of cost and net realizable value tricky. The test is applied in the functional currency, the dollar: cost at historical rates is compared with net realizable value at the current rate. A write-down can therefore be needed in dollars when none is needed in pesos, and a write-down in the peso books may have to be reversed in dollars if dollar NRV still exceeds dollar cost. Suppose the inventory in the Panda example, which cost MXN 4,000,000 at \$0.060 (\$240,000), had an NRV of MXN 4,200,000. In pesos there is no write-down. In dollars, NRV is MXN 4,200,000 × \$0.055 = \$231,000, so the inventory is written down by \$9,000 to \$231,000, and the loss goes to remeasured net income.
+
+```drawing
+# LCNRV is tested in dollars: no peso loss, but a $9,000 write-down
+text: Side-by-side comparison of Panda Industries' inventory lower of cost and net realizable value test in local pesos versus functional U.S. dollars. In pesos, cost (MXN 4,000,000) is below NRV (MXN 4,200,000), so no write-down is recorded in local books. In the functional currency (U.S. dollars), cost at the $0.060 historical rate is $240,000, while NRV at the $0.055 current rate is $231,000, requiring a $9,000 write-down in remeasured net income.
+[left 48]
+cap Local peso books (MXN millions)
+columns h=340
+- dark Cost // (MXN) | 4.0
+- gray NRV // (MXN) | 4.2
+small Cost < NRV in pesos: $0 write-down in local books
+[right]
+cap Functional currency test ($ thousands)
+columns h=340 $
+- dark Historical cost // (4.0M x $0.060) | 240
+- green Current NRV // (4.2M x $0.055) | 231
+small NRV < cost in dollars: write down $9,000 to $231,000 in NI
+[phone]
+cap Local pesos (no write-down)
+columns h=280
+- dark Cost (MXN M) | 4.0
+- gray NRV (MXN M) | 4.2
+cap Functional dollars ($9k write-down)
+columns h=280 $
+- dark Cost ($k) | 240
+- green NRV ($k) | 231
+small Cost uses $0.060 historical rate; NRV uses $0.055 current rate
+```
 
 <MultipleChoice id="MCQ-BAR-00686">
 
@@ -246,11 +339,42 @@ Under the temporal method, a nonmonetary item takes the rate on the date of the 
 
 ## Highly Inflationary Economies {/* #highly-inflationary-economies */}
 
+<Picture name="cargo-plane" />
+
 Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
 
 So ASC 830 overrides the indicators. The statements of a foreign entity in a **highly inflationary economy** are remeasured as if the functional currency were the reporting currency, using the temporal method, with the remeasurement gain or loss in net income. A highly inflationary economy is one with **cumulative inflation of approximately 100% or more over a three-year period**. The test is cumulative, so compound the annual rates: inflation of 30%, 25%, and 35% adds up to only 90%, but it compounds to 1.30 × 1.25 × 1.35 - 1 = 119%, which is highly inflationary. The 100% figure is a guide rather than a bright line, and the trend matters too. Under remeasurement, the building stays at \$1,000,000, less depreciation at the same historical rate.
 
+<Picture name="forecast-hedge-shield" />
+
 An economy's status can change, and the change is applied prospectively. When an economy becomes highly inflationary, the translated dollar amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis going forward, and the CTA already in AOCI stays there until a sale or liquidation; the change of method does not release it. When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis for translation.
+
+```drawing
+# Highly inflationary test compounds 3-year rates and stops the disappearing plant
+text: Two-part visual of ASC 830's highly inflationary economy rule. Left: annual inflation rates of 30%, 25%, and 35% sum to 90% (below 100%), but compound to 1.30 times 1.25 times 1.35 minus 1 equals 119%, triggering highly inflationary status (cumulative roughly 100% or more over 3 years) and forcing temporal remeasurement into the reporting currency. Right: a building bought for 10,000,000 LCU at $0.10 ($1,000,000) would shrink to $400,000 at a $0.04 current rate under translation, whereas temporal remeasurement preserves its $1,000,000 historical dollar cost.
+[left 50]
+cap 3-year inflation: 30%, 25%, and 35%
+columns h=340
+- gray Simple sum // (trap) | 90%
+- green Compounded // (1.30x1.25x1.35-1) | 119%
+small At or above 100% compounded: override indicators and remeasure
+[right]
+cap Building (10M LCU bought at $0.10; now $0.04)
+columns h=340 $
+- gray Current rate // ("disappearing") | 400000
+- green Temporal // (historical $) | 1000000
+small Remeasurement prevents hyperinflation from erasing fixed assets
+[phone]
+cap 3-year inflation (30%, 25%, 35%)
+columns h=280
+- gray Simple sum | 90%
+- green Compounded | 119%
+cap Building (10M LCU: $0.10 to $0.04)
+columns h=280 $
+- gray Translated | 400000
+- green Remeasured | 1000000
+small Compounded >= 100% forces temporal remeasurement prospectively
+```
 
 <MultipleChoice id="MCQ-BAR-00688">
 
@@ -326,6 +450,8 @@ When a subsidiary keeps its books in a local currency that is neither its functi
 
 ### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
+<Picture name="pl86272-border" />
+
 Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
 
 | Rate | Yen per HK\$ | U.S. dollars per yen |
@@ -347,6 +473,8 @@ Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars
 | Depreciation | (60,000) | ¥16.0 historical | (960,000) |
 | **Income before remeasurement gain** | **240,000** | | **4,140,000** |
 
+<Picture name="currency-option-floor" />
+
 Equity before the remeasurement item is ¥16,000,000 + ¥4,140,000 = ¥20,140,000, which is ¥1,100,000 less than net assets. The difference is a **remeasurement gain of ¥1,100,000** in net income, so Cub's net income in yen is ¥5,240,000. The gain arises because Cub held Hong Kong dollars while they rose against the yen: its HK\$400,000 of cash on January 1 gained ¥2 per HK\$ (¥800,000), and the HK\$300,000 of net cash it added during the year gained ¥1 per HK\$ over the average rate (¥300,000).
 
 **Step 2: Translate into U.S. dollars.** The yen statements are now translated as in the Grizzly example in [Foreign Currency Translation](./foreign-currency-translation.md#example-bear-co-translates-grizzly-ltd): all assets at the current rate, common stock at the historical rate, and net income, including the remeasurement gain, at the average rate.
@@ -362,6 +490,46 @@ Equity before the remeasurement item is ¥16,000,000 + ¥4,140,000 = ¥20,140,00
 Common stock and net income total \$167,300, which is \$18,620 more than net assets, so the translation adjustment is an **\$18,620 loss** in OCI. As a check, the yen fell \$0.0010 against the dollar on the opening net assets of ¥16,000,000 (\$16,000) and \$0.0005 below the average rate on the year's income of ¥5,240,000 (\$2,620).
 
 Cub therefore adds \$39,300 to consolidated net income, including the remeasurement gain of ¥1,100,000 × \$0.0075 = \$8,250, and an \$18,620 loss to OCI, for comprehensive income of \$20,680. The same year's rate movements land in two places: the Hong Kong dollar's rise against the functional currency in net income, and the functional currency's fall against the dollar in OCI.
+
+```drawing
+# Two-step conversion: remeasure to yen (NI), then translate to USD (OCI)
+text: Two-step conversion flow for Cub Entertainment (local books in Hong Kong dollars, functional currency in Japanese yen, Bear Co. reporting currency in U.S. dollars). Step 1 remeasures HK$ into yen under the temporal method (cash at ¥18 current, equipment and stock at ¥16 historical, revenues and cash expenses at ¥17 average), creating a ¥1,100,000 remeasurement gain in net income (total yen net income ¥5,240,000, net assets ¥21,240,000). Step 2 translates yen into U.S. dollars under the current rate method (net assets at $0.0070 current = $148,680, stock at $0.0080 historical = $128,000, net income at $0.0075 average = $39,300 including $8,250 of the remeasurement gain), creating an -$18,620 CTA loss in OCI and $20,680 comprehensive income.
+svg h=400
+<rect x="10" y="54" width="370" height="246" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="195" y="106" text-anchor="middle" font-weight="600">Local books (HK$)</text>
+<text x="195" y="156" text-anchor="middle" class="ax sm">Net assets: HK$1,240k</text>
+<text x="195" y="202" text-anchor="middle" class="ax sm">Pre-gain NI: HK$240k</text>
+<text x="195" y="248" text-anchor="middle" class="ax sm">Stock: HK$1,000k</text>
+<path d="M394 177H608" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M590 164L610 177L590 190" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="502" y="124" text-anchor="middle" class="g sm">1. Remeasure</text>
+<text x="502" y="156" text-anchor="middle" class="ax sm">(Temporal)</text>
+<text x="502" y="222" text-anchor="middle" class="g sm">+¥1,100k gain</text>
+<text x="502" y="256" text-anchor="middle" class="ax sm">to Net Income</text>
+<rect x="625" y="54" width="390" height="246" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="820" y="106" text-anchor="middle" font-weight="600">Functional (Yen ¥)</text>
+<text x="820" y="156" text-anchor="middle" class="ax sm">Net assets: ¥21,240k</text>
+<text x="820" y="202" text-anchor="middle" class="g sm">Net income: ¥5,240k</text>
+<text x="820" y="248" text-anchor="middle" class="ax sm">(incl. ¥1,100k gain)</text>
+<path d="M1029 177H1233" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M1215 164L1235 177L1215 190" stroke="var(--text)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1132" y="124" text-anchor="middle" font-weight="600" class="sm">2. Translate</text>
+<text x="1132" y="156" text-anchor="middle" class="ax sm">(Current rate)</text>
+<text x="1132" y="222" text-anchor="middle" font-weight="600" class="sm">-$18,620 CTA</text>
+<text x="1132" y="256" text-anchor="middle" class="ax sm">to OCI</text>
+<rect x="1250" y="54" width="420" height="246" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1460" y="100" text-anchor="middle" font-weight="600">Reporting (USD $)</text>
+<text x="1460" y="144" text-anchor="middle" class="ax sm">Net assets: $148,680</text>
+<text x="1460" y="186" text-anchor="middle" class="g sm">NI: $39,300 ($8,250 FX)</text>
+<text x="1460" y="228" text-anchor="middle" class="ax sm">OCI: -$18,620</text>
+<text x="1460" y="270" text-anchor="middle" class="ax sm">Comp. income: $20,680</text>
+<text x="840" y="360" text-anchor="middle" class="ax">Order never reverses: always remeasure into functional first, then translate into reporting</text>
+[phone]
+table Step | Method | Result (Cub Entertainment)
+- 1. HK$ to Yen | Remeasure (temporal) | +¥1,100k gain to NI (NI ¥5,240k)
+- 2. Yen to USD | Translate (current) | -$18,620 CTA loss to OCI
+- (total) Reporting USD | Both steps | NI $39,300; OCI -$18,620; CI $20,680
+```
 
 <MultipleChoice id="MCQ-BAR-00691">
 
@@ -416,6 +584,8 @@ Remeasure first, then translate. In the remeasurement into yen, equipment is non
 ---
 
 ## Translation in the Consolidation Process {/* #translation-in-the-consolidation-process */}
+
+<Picture name="handover" />
 
 Translation is not a separate report. It is one step in preparing the consolidated statements, and it comes before the eliminations. For each foreign subsidiary, the order is:
 
@@ -484,6 +654,8 @@ Both receivables are foreign currency transactions for Bear, because they are de
 
 ### Eliminating Intercompany Profit {/* #eliminating-intercompany-profit */}
 
+<Picture name="two-shops" />
+
 When a foreign subsidiary sells inventory to its parent at a profit and the parent still holds the goods at year-end, the unrealized profit must be eliminated in consolidation, as in any consolidation. The foreign currency question is which rate measures it. ASC 830 answers: the exchange rate on the date of the sale or transfer, with reasonable averages or approximations allowed. Later rate changes do not change the amount eliminated, because the profit was earned, and the parent's dollar cost fixed, on that date.
 
 Suppose Grizzly sells goods that cost it £60,000 to Bear Co. for £80,000 on November 1, Year 2, when the pound is worth \$1.21, and Bear still holds them at December 31. Bear recorded the goods at £80,000 × \$1.21 = \$96,800. The profit to eliminate is £20,000 × \$1.21 = \$24,200, not £20,000 at the \$1.20 year-end rate or the \$1.22 average, and the goods are carried in the consolidated balance sheet at \$96,800 - \$24,200 = \$72,600, which is Grizzly's cost of £60,000 at the same rate:
@@ -514,6 +686,8 @@ The profit on the intercompany sale is €200,000 - €150,000 = €50,000, and 
 </MultipleChoice>
 
 ### A Subsidiary Acquired During the Year {/* #a-subsidiary-acquired-during-the-year */}
+
+<Picture name="self-appraisal" />
 
 When a parent buys a foreign subsidiary partway through a year, the acquisition date becomes the starting point for everything. The subsidiary's identifiable net assets, fair value adjustments, and goodwill are translated at the spot rate on the acquisition date, and that rate becomes the historical rate for the equity eliminated against the parent's investment. Only the subsidiary's income after the acquisition enters consolidated net income, translated at the average rate for that part of the year, and the consolidated CTA for the subsidiary starts at zero on the acquisition date. Rate changes before the parent owned the subsidiary are not part of the group's results.
 

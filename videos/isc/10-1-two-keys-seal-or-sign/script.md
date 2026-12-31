@@ -11,7 +11,7 @@ question: MCQ-ISC-00537
 ```screen
 # The bid has to go by email
 [left 52]
-image @img ferry-for-sale 4:3 ;; An old wooden ferry tied up at a quiet dock with a For Sale sign on its rail, and on the pier a box with a slot in the lid, for envelopes
+image @img two-key-encryption 1:1 w=430
 [right]
 note @r1 A rival could read it ;; And bid $100 more
 note @r2 A rival could fake it ;; And bid in her name
@@ -90,6 +90,7 @@ list numbers
 - @t2 His bank account number ;; Only Wren can read it
 [right]
 countdown Pick a key for each
+image sql-table-join 1:1 w=280
 --- @done
 # Start with who should be able to open it
 table What Moss sends | <He locks it with | <It opens with
@@ -123,10 +124,13 @@ If two keys are so clever, why does anybody still use one? [f1] Because of the s
 
 ```screen
 # The lock is only as good as the key
+[left 68]
 table Ask this | <Because
 - @k1 Whose public key is it? | <@c1 A certificate ties a key to a name
 - @k2 Who can use the private key? | <@c2 A signature should point to one owner
 - @k3 Where is the key kept? | <@c3 Beside the data, it goes with the data
+[right]
+image tracker 1:1 w=350
 ```
 
 Now suppose you're the one who's checking all this. They'll tell you that everything's encrypted. What do you ask? [k1] First, whose public key is it? If the rival puts up a key and says that it's Moss's, Wren will seal her bid for the rival. [c1] That's why there are certificates. A certificate authority checks who somebody is, and then it signs a certificate that ties the key to the name. [k2] Next, who can use the private key? [c2] If three people in the office share it, a signature can't tell you which of them signed. [k3] And where's the key kept? [c3] If it's stored beside the data, then whoever steals the data gets the key, too.
@@ -135,11 +139,14 @@ Now suppose you're the one who's checking all this. They'll tell you that everyt
 
 ```screen
 # Start at the other end
+[left 66]
 recap
 - @r1 Seal: only one person can read it | Lock with that person's public key
 - @r2 Sign: everybody knows who sent it | Lock with your own private key
 - @r3 One shared key | Fast, for a lot of data
 - @r4 A pair of keys | Slower, for keys and signatures
+[right]
+image data-center 1:1 w=360
 ```
 
 So here's how to keep them apart. [r1] If only one person should be able to read it, that person's private key has to open it, so you lock it with their public key. [r2] If everybody should know that it came from you, you lock it with your own private key. [r3] One shared key is fast, but you've got to get it there. [r4] And a pair of keys is slower, so it's for sending keys, and for signing.
@@ -156,6 +163,7 @@ Here's one from the chapter. This time, it's Bear, with a price list for Polar. 
 note @w1 Who should read it? ;; Only Polar
 note @w2 What opens it? ;; @w2b Polar's private key
 note @w3 What locks it? ;; @w3b ==Polar's public key==
+image three-folders 1:1 w=260
 [right]
 answers
 - @x1 Bear's private key ;; That signs it, and anybody could read it

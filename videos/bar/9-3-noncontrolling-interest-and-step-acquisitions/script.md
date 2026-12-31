@@ -10,11 +10,14 @@ question: MCQ-BAR-00616
 
 ```screen
 # It looks like a gain of $40,000
+[left 66]
 stack max=1180 What Panda paid: $960,000
 - @a1 gray 960 $960,000 ;; For 80% of the shares
 stack max=1180 What the company's net assets are worth: $1,000,000
 - @a2 gray 1000 $1,000,000 ;; At fair value
 text @a3 So is it a bargain? **No. There is $180,000 of goodwill.**
+[right]
+image funded-research-lab 1:1 w=380
 ```
 
 Panda Industries just bought control of Cub Cinemas. [a1] It paid $960,000. [a2] And Cub's net assets are worth $1 million. So Panda paid less than they're worth. In the last video, that was a bargain, and you'd take a gain of $40,000. [a3] But here, there's no gain at all. There's $180,000 of goodwill. What's wrong with the picture? Panda only bought 80% of the shares. [title] In this video, we'll put the missing owners back in. And then we'll do it again, with a buyer who already had some of the shares.
@@ -24,7 +27,7 @@ Panda Industries just bought control of Cub Cinemas. [a1] It paid $960,000. [a2]
 ```screen
 # Panda owns 80%, but it runs 100%
 [left 48]
-image cinema 4:3 ;; The lobby of a small old cinema with a glowing sign, a manager in a suit talking to the staff at the popcorn counter
+image cinema 1:1 w=440
 [right]
 note @b1 Every screen, seat, and loan ;; All of it goes on Panda's statements
 note @b2 The other 20% ;; A line in equity, called the noncontrolling interest
@@ -51,12 +54,15 @@ So draw one bar for the whole company. Cub has 10,000 shares. [c1] Panda bought 
 
 ```screen
 # Compare the whole company with all of its net assets
+[left 66]
 stack max=1180 The whole company: $1,180,000
 - @d1 gray 960 $960,000 ;; Panda
 - @d1 gray 220 $220,000 ;; Others
 stack max=1180 What is inside: $1,000,000
 - @d2 gray 1000 $1,000,000 ;; Net assets at fair value
 - @d3 green 180 $180,000 ;; Goodwill
+[right]
+image patent-seal-vault 1:1 w=380
 ```
 
 And now you can compare. [d1] The whole company is worth $1,180,000. [d2] Its net assets are worth $1 million. [d3] So there's $180,000 of goodwill. Do you see what went wrong at the start? We compared the price for 80% with 100% of the net assets. That's like paying for eight slices, and then asking why you didn't get ten.
@@ -72,12 +78,15 @@ table | Panda | Others | Total
 note @e5 Not 80% and 20% of $180,000 ;; @e6 That would be $144,000 and $36,000
 --- @j0
 # All of the goodwill goes in, with all of the owners
+[left 66]
 journal Panda buys 80% of Cub
 - @j1 Dr Net assets | 1,000,000
 - @j2 Dr Goodwill | 180,000
 - @j3 Cr Cash | 960,000
 - @j4 Cr Noncontrolling interest | 220,000
 text @j5 The noncontrolling interest is **equity**, not a loan
+[right]
+image city-bond 1:1 w=380
 ```
 
 The exam may also ask whose goodwill it is. Do each owner by itself. [e1] Take what each part is worth, [e2] and take away its share of the net assets. [e3] Panda's part is $960,000 less $800,000. That's $160,000. [e4] For the others, it's $220,000 less $200,000, so $20,000. [e5] If you just split the $180,000 into 80 and 20, [e6] you'd give the others $36,000. That's too much, because Panda paid more for each share, so more of the goodwill is its own. [j0] Now the entry. [j1] The net assets go in at 100%, [j2] with all of the goodwill. [j3] Panda paid its cash, [j4] and the other owners get their $220,000. [j5] That's equity. Panda doesn't owe it to anybody. It just means that part of the company belongs to somebody else.

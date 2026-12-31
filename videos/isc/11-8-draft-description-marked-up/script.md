@@ -16,7 +16,7 @@ doc Draft description ;; Polar Ledger
 - @b No significant changes
 - @c Bank-grade security
 [right]
-image @img reading-the-draft 4:3 ;; Two auditors at a desk: one reads a typed page aloud, and the other looks from a computer log to the page with raised eyebrows
+image @img review-talk 1:1 w=430
 ```
 
 Here's how Polar describes its own system. [a] No incidents this year. [b] No changes. [c] Bank-grade security. It all sounds fine. Polar sells accounting software that 1,850 businesses run on, and those customers want a {SOC 2|sock two} report. [img] Before anybody can give them one, management has to describe the system in writing, and this is its draft. Then the auditors went and looked. [title] In this video, we'll read Polar's draft one line at a time, beside what the auditors found, and mark every line that has to change.
@@ -33,18 +33,19 @@ list numbers
 - @q1 Can anybody check it?
 - @q2 Is it true?
 - @q3 Is anything missing?
+image signs-report 1:1 w=280
 --- @nine
 # The nine criteria say what must be there
-buckets
-- @g1 The service
+buckets h=180
+- @g1 ![soc-trust-boundary] The service
   - @d1 DC1: services
   - @d2 DC2: main promises
   - @d3 DC3: what is inside
-- @g2 The controls
+- @g2 ![cloud-shared-layers] The controls
   - @d5 DC5: controls
   - @d6 DC6: customers' part
   - @d7 DC7: vendors
-- @g3 Easy to leave out
+- @g3 ![four-envelopes] Easy to leave out
   - @d4 DC4: incidents
   - @d8 DC8: not relevant
   - @d9 DC9: changes
@@ -67,6 +68,7 @@ doc Draft description, page 1
 note @sv Services ;; @sv1 The contracts agree
 note @up A promise to every customer ;; @up1 Stated, with a number
 note @bg Bank-grade security ;; @bg1 Nobody can test it
+image cloud-desk 1:1 w=280
 --- @tm
 # Who is watching at night?
 [left 54]
@@ -81,6 +83,7 @@ stack max=168 Hours in a week: 168
 - @own gray 50 50 ;; Polar
 - @sun green 118 118 ;; Sun Bear Security
 note @who DC7: vendors ;; @what Its job, and how Polar checks
+image servers 1:1 w=280
 --- @st
 # Support can open the customers' books
 [left 54]
@@ -91,7 +94,7 @@ doc Draft description, page 1
 - Our team watches alerts 24/7 | DC7
 - (hl@st1) Support tools are outside | @dc3! DC3
 [right]
-image @ag support-agent 4:3 ;; A support agent on the phone looks at a customer's ledger on the screen
+image @ag tracker 1:1 w=430
 note @n24 24 agents, 3,100 times ;; @in They belong inside the system
 ```
 
@@ -118,6 +121,7 @@ stack max=456 Changes in the year: 456
 - @old gray 146 146 ;; Board
 - @new green 310 310 ;; Pipeline
 note @jul DC9: July 1 ;; @ba How it worked before, and after
+image cicd-release-gate 1:1 w=210
 --- @fw
 # The review is in the policy, and nobody does it
 [left 54]
@@ -132,6 +136,7 @@ doc Draft description, page 2
 note @pol In the policy ;; Every quarter
 note @done Done this year ;; Never
 note @not Not a deviation ;; @mis A false statement
+image conveyor 1:1 w=210
 --- @ni
 # "It was not a security incident"
 [left 54]
@@ -180,6 +185,7 @@ list
 - @v2 Our policy forbids it
 - @v3 We have no control for it
 note @still DC8: it still applies ;; @met Through Kingfisher's controls
+image three-gates 1:1 w=210
 ```
 
 Page two. It starts with, "All changes go through our automated pipeline." [pl1] That's true today. But the auditors looked at all 456 changes. [old] The first 146 were approved by a board that met every week. [new] The other 310 went through the pipeline, [jul] which started on July 1. [dc5] So the line's wrong for half the year. [nc1] And so is the next one, "no significant changes." [dc9] This is a big one, and {DC9|D C nine} asks for it. [ba] Give the date, and say how it worked before and after.
@@ -209,12 +215,15 @@ So you give all of this to Polar, and ask for corrections. [t0] When Polar fixes
 
 ```screen
 # Read what is there, then look for what is not
+[left 66]
 recap
 - @r1 Can anybody check it? | Take out the advertising
 - @r2 Is it true? | Take out controls nobody performs
 - @r3 Who else is needed? | Vendors, customers, support
 - @r4 What happened this year? | Incidents and changes
 - @r5 Is it somebody else's job? | The criterion still applies
+[right]
+image dark-office 1:1 w=360
 ```
 
 Let's put it together. [r1] If nobody can check a line, it's advertising, so it goes. [r2] If a control exists only in a policy, it goes too. [r3] Ask who else the service depends on. That's how you find the vendors, the customers' part, and the support desk. [r4] Ask what happened during the year, and go and look at the logs yourself. [r5] And if the job was given to somebody else, the criterion still applies.
@@ -232,6 +241,7 @@ list
 - @k1 Parts that do not exist
 - @k2 Controls nobody performs
 - @k3 Claims nobody can check
+image two-key-encryption 1:1 w=260
 [right]
 answers
 - @x1 Payroll data is encrypted at rest using keys managed by the security team ;; Look at the settings
