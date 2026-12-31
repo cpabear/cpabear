@@ -193,6 +193,30 @@ Using annual averages, the three strategies produce these results:
 
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
+```drawing
+# Where Panda Industries' $340,000 net interest savings come from
+text: A waterfall bridge showing Panda Industries' annual net interest cost dropping from $720,000 under the conservative plan by $120,000 when moving to matching, by $160,000 from holding $2,000,000 fewer current assets at 8%, and by $60,000 from paying 6% instead of 8% on $3,000,000 of short-term debt, ending at $380,000 under the aggressive plan.
+slide: bar/6.11/three/4
+bridge h=440 $k
+- (start) Conservative net int. | 720
+- gray Move to Matching | -120
+- green Leaner assets ($2M × 8%) | -160
+- green Cheaper ST rate ($3M × 2%) | -60
+- (total) Aggressive net int. | 380
+[phone]
+svg h=450
+<text x="0" y="34" font-weight="500">Conservative net interest</text><text x="816" y="34" text-anchor="end" font-weight="500">$720k</text>
+<bar x="0" y="48" width="600" class="dark" height="32" />
+<text x="0" y="128">Move to Matching</text><text x="816" y="128" text-anchor="end">-$120k</text>
+<bar x="500" y="142" width="100" class="gray" height="32" />
+<text x="0" y="218">Leaner assets ($2M × 8%)</text><text x="816" y="218" text-anchor="end">-$160k</text>
+<bar x="367" y="232" width="133" class="green" height="32" />
+<text x="0" y="308">Cheaper ST rate ($3M × 2%)</text><text x="816" y="308" text-anchor="end">-$60k</text>
+<bar x="317" y="322" width="50" class="green" height="32" />
+<text x="0" y="398" font-weight="500">Aggressive net interest</text><text x="816" y="398" text-anchor="end" font-weight="500">$380k</text>
+<bar x="0" y="412" width="317" class="dark" height="32" />
+```
+
 <MultipleChoice id="MCQ-BAR-00360">
 
 Polar Inc.'s seasonal current assets are \$0 in the first quarter, \$1,000,000 in the second, \$3,000,000 in the third, and \$2,000,000 in the fourth, an average of \$1,500,000. Under a conservative strategy, Polar would finance the \$3,000,000 peak with 7% long-term debt all year and invest any unused funds in 4% Treasury bills. Short-term borrowing costs 5%. Using quarterly averages, what is the annual net interest cost of the conservative strategy?

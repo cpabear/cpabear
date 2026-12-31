@@ -147,6 +147,33 @@
     ]
   },
   {
+    "number": "1.9",
+    "title": "Read a dashboard without being fooled",
+    "folder": "1-9-reading-a-dashboard-without-being-fooled",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A monthly sales trend and scatter plot beside a billing extract reconciled to the general ledger",
+    "chapter": "Financial Statement Analysis",
+    "sources": [
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs",
+      "/textbook/bar/business-analysis-historical/financial-statement-analysis#checking-data-before-the-analysis"
+    ]
+  },
+  {
+    "number": "1.10",
+    "title": "Productivity, benchmarks, and the measures in MD&A",
+    "folder": "1-10-productivity-benchmarks-and-mda-measures",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Partial labor productivity beside total factor productivity at constant prices, then peer benchmarks normalized to EBITDAR",
+    "chapter": "Non-Financial and Non-GAAP Measures of Performance",
+    "sources": [
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking",
+      "/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "Fixed, variable, or mixed: the high-low method",
     "folder": "2-1-cost-behavior-and-high-low",
@@ -437,6 +464,20 @@
     ]
   },
   {
+    "number": "4.7",
+    "title": "Can you trust the forecast?",
+    "folder": "4-7-can-you-trust-the-forecast",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Multiple regression output table with t-stats and p-values marked, followed by MAD and forecast bias bars",
+    "chapter": "Sensitivity, Scenarios, and Predictive Analytics",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output",
+      "/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict",
+      "/textbook/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy"
+    ]
+  },
+  {
     "number": "5.1",
     "title": "What capital costs: the weighted average",
     "folder": "5-1-weighted-average-cost-of-capital",
@@ -561,6 +602,21 @@
     "sources": [
       "/textbook/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model",
       "/textbook/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value"
+    ]
+  },
+  {
+    "number": "5.9",
+    "title": "The cheapest mix of debt and equity",
+    "folder": "5-9-the-cheapest-mix-of-debt-and-equity",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Marginal cost of capital step chart at the retained earnings break point, beside a trade-off curve for debt tax shields and distress costs",
+    "chapter": "Capital Structure",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital",
+      "/textbook/bar/business-analysis-prospective/capital-structure#adjusting-for-project-risk",
+      "/textbook/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory",
+      "/textbook/bar/business-analysis-prospective/capital-structure#the-pecking-order-theory"
     ]
   },
   {
@@ -696,6 +752,62 @@
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces",
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target",
       "/textbook/bar/business-analysis-prospective/economic-and-market-influences#divestitures"
+    ]
+  },
+  {
+    "number": "6.9",
+    "title": "From a SWOT table to a decision",
+    "folder": "6-9-from-a-swot-table-to-a-decision",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Sloth Security four-quadrant SWOT grid mapped directly into the four SO, WO, ST, and WT cells of a TOWS matrix",
+    "chapter": "Risk Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/risk-management#swot-analysis",
+      "/textbook/bar/business-analysis-prospective/risk-management#worked-example-sloth-security",
+      "/textbook/bar/business-analysis-prospective/risk-management#from-swot-to-strategy-the-tows-matrix"
+    ]
+  },
+  {
+    "number": "6.10",
+    "title": "The ERM framework, and ESG risks",
+    "folder": "6-10-the-erm-framework-and-esg-risks",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "The five COSO ERM components running across one company with a water-scarcity ESG risk tracked through each step",
+    "chapter": "Risk Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles",
+      "/textbook/bar/business-analysis-prospective/risk-management#prioritizing-risks",
+      "/textbook/bar/business-analysis-prospective/risk-management#esg-risk-management"
+    ]
+  },
+  {
+    "number": "6.11",
+    "title": "How much working capital is enough?",
+    "folder": "6-11-how-much-working-capital-is-enough",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Panda Industries conservative, matching, and aggressive financing layers beside lockbox float savings and concentration banking sweeps",
+    "chapter": "Working Capital Management",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off",
+      "/textbook/bar/business-analysis-prospective/working-capital-management#managing-cash"
+    ]
+  },
+  {
+    "number": "6.12",
+    "title": "What you give up: special orders and suppliers",
+    "folder": "6-12-special-orders-and-suppliers",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Bear Co. special order at idle capacity versus full capacity, followed by sourcing and Porter five-forces responses",
+    "chapter": "Economic and Market Influences on Business",
+    "sources": [
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#market-influences-on-business-strategy",
+      "/textbook/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces"
     ]
   },
   {

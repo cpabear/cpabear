@@ -508,6 +508,35 @@ A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities,
 | **Opportunities** | External | Favorable | Growing market, favorable regulation, emerging technology |
 | **Threats** | External | Unfavorable | New competitors, economic downturn, changing customer preferences |
 
+```drawing
+# Two questions place every SWOT fact
+text: A two-by-two SWOT grid dividing factors by Internal (inside the firm) versus External (in the market) along the rows and Favorable versus Unfavorable along the columns: Strengths (internal, favorable), Weaknesses (internal, unfavorable), Opportunities (external, favorable), and Threats (external, unfavorable).
+slide: bar/6.9/sort
+svg h=560
+<path class="gr" d="M320 280H1560M940 10V520" />
+<text x="0" y="130" font-weight="500">Internal</text><text x="0" y="174" class="ax">Inside the firm</text>
+<text x="0" y="400" font-weight="500">External</text><text x="0" y="444" class="ax">In the market</text>
+<text x="630" y="556" text-anchor="middle" font-weight="500">Favorable</text>
+<text x="1250" y="556" text-anchor="middle" font-weight="500">Unfavorable</text>
+<g><circle cx="380" cy="110" r="14" fill="var(--green)" /><text x="412" y="122" font-weight="500">Strengths</text><text x="412" y="168" class="ax">Brand, patents, low costs</text></g>
+<g><circle cx="1000" cy="110" r="14" fill="var(--quiet)" /><text x="1032" y="122" font-weight="500">Weaknesses</text><text x="1032" y="168" class="ax">High turnover, aging gear</text></g>
+<g><circle cx="380" cy="380" r="14" fill="var(--green)" /><text x="412" y="392" font-weight="500">Opportunities</text><text x="412" y="438" class="ax">Growing market, new tech</text></g>
+<g><circle cx="1000" cy="380" r="14" fill="var(--quiet)" /><text x="1032" y="392" font-weight="500">Threats</text><text x="1032" y="438" class="ax">New rivals, downturns</text></g>
+[phone]
+svg h=540
+<text x="0" y="36" font-weight="500">Internal (inside the firm)</text>
+<circle cx="16" cy="84" r="12" fill="var(--green)" /><text x="42" y="94" font-weight="500">Strengths (favorable)</text>
+<text x="42" y="134" class="ax">Brand, patents, low costs</text>
+<circle cx="16" cy="188" r="12" fill="var(--quiet)" /><text x="42" y="198" font-weight="500">Weaknesses (unfavorable)</text>
+<text x="42" y="238" class="ax">High turnover, aging gear</text>
+<path class="gr" d="M0 274H816" />
+<text x="0" y="320" font-weight="500">External (in the market)</text>
+<circle cx="16" cy="368" r="12" fill="var(--green)" /><text x="42" y="378" font-weight="500">Opportunities (favorable)</text>
+<text x="42" y="418" class="ax">Growing market, new tech</text>
+<circle cx="16" cy="472" r="12" fill="var(--quiet)" /><text x="42" y="482" font-weight="500">Threats (unfavorable)</text>
+<text x="42" y="522" class="ax">New rivals, downturns</text>
+```
+
 ### Worked Example: Sloth Security {/* #worked-example-sloth-security */}
 
 Sloth Security is a mid-size cybersecurity firm deciding whether to expand into government contracts.

@@ -574,6 +574,25 @@ A regression with an intercept reproduces the total of the data it was fitted on
 
 **Extrapolation.** A model is reliable only within the range of its data. Change the territory above to 25 dealers and the model returns 621 coolers, but nothing in data drawn from 6 to 15 dealers says the relationship stays linear that far out; dealers crowded into one territory may take sales from each other. The same caution applies across time: a model fitted on one year's territories says nothing about a recession that lowers sales everywhere at once.
 
+```drawing
+# Stay inside the relevant range of the data
+text: A line chart of Bear Co.'s territory cooler sales against dealer count from 0 to 25 dealers, highlighting the relevant range of 6 to 15 dealers in green where the fitted line runs from 175 to 352 coolers, with gray extrapolated segments down to the 57-cooler intercept at 0 dealers and out to 25 dealers.
+slide: bar/4.7/predict/2
+chart h=480 x=0..25 y=0..500:100 coolers xt="0 0, 6 6, 15 15, 25 25 dealers"
+- area green 6,0 6,500 15,500 15,0 at=10.5,70 ;; Relevant range (6 to 15)
+- line dark 6,175 15,352 at=9,440 ;; Fitted line
+- line gray 0,57 6,175 at=2.5,240 ;; Extrapolated
+- line gray 15,352 25,500 at=20.5,220 ;; Extrapolated
+- dot gray 0,57
+[phone]
+chart h=460 x=0..25 y=0..500:100 coolers xt="0 0, 6 6, 15 15, 25 25"
+- area green 6,0 6,500 15,500 15,0 at=10.5,70 ;; Data range
+- line dark 6,175 15,352 at=9,440 ;; Fitted
+- line gray 0,57 6,175 at=2.5,260 ;; Outside
+- line gray 15,352 25,500 at=20.5,220 ;; Outside
+- dot gray 0,57
+```
+
 **Correlation is not causation.** The advertising coefficient says territories with bigger budgets sold more, not that the budgets caused the sales. If Bear Co. sets each territory's budget from its past sales, strong territories get more advertising because they are strong, and the coefficient overstates what an extra \$24,000 will buy. A controlled test, raising advertising in some comparable territories and not in others, is the way to find out.
 
 **Overfitting.** Adding a variable never lowers R Square and almost always raises it, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
