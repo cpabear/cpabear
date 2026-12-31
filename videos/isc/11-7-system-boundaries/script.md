@@ -12,7 +12,7 @@ links: The System Description: the chapter, its practice questions, and a simula
 ```screen
 # The report was clean, and the file still got out
 [left 50]
-image wrong-envelope 4:3 ;; A baker behind a counter holds up a sheet of paper and frowns at the name on it
+image soc-trust-boundary 1:1 w=430
 [right]
 note @b1 What got out ;; 30 people's bank accounts
 note @b2 Bear's SOC 2 report ;; Security: a clean opinion
@@ -126,6 +126,7 @@ list numbers
 - @v3 The company that cleans Bear's offices
 [right]
 countdown Where does each one go?
+image tracker 1:1 w=280
 --- @ans
 # All ten are on the map
 svg h=606
@@ -166,6 +167,7 @@ doc Description of Bear's payroll system
 note @q1 Would it have stopped the mistake? ;; No
 note @q2 What would it have done? ;; The bakery would have known to ask
 note @q3 Who should have seen to it? ;; Bear's management, and its auditors
+image cloud-shared-layers 1:1 w=280
 ```
 
 And that's what went wrong for the bakery. Bear was allowed to leave that team out. [p1] The description said what was inside, [p2] and it never said this. [q1] Now, a sentence doesn't stop a file from going to the wrong place. [q2] But the owner would have read it, and asked, "Then who checks that part?" [q3] Bear should've written it, and its auditors should've asked for it. The opinion only covers what's inside the line, so the reader has to know where that line is.
@@ -174,12 +176,15 @@ And that's what went wrong for the bakery. Bear was allowed to leave that team o
 
 ```screen
 # Look for five kinds of things inside
+[left 68]
 table Kind | <At Bear
 - @k1 Infrastructure | Kingfisher's servers, and the network
 - @k2 Software | The portal, and the payroll program
 - @k3 People | Operators, security staff, and the service line
 - @k4 Procedures | Shutting off a login when somebody leaves
 - @k5 Data | Hours, pay rates, and the bank file
+[right]
+image sql-table-join 1:1 w=370
 ```
 
 How do you know that you haven't forgotten something? For a {SOC 2|sock two}, there are five kinds of things to look for. We've got all of them already. [k1] Infrastructure is the servers and the network. [k2] Software is the portal and the program. [k3] People are the ones who run it, watch it, and answer the phone. [k4] Procedures are what they do, like shutting off a login when that notice comes. [k5] And data is the hours, the pay rates, and the bank file. If the draft only has the first two, it's described a pile of computers. It hasn't described a system.
@@ -195,6 +200,7 @@ This time, it's Grizzly, which stores documents in the cloud and promises to kee
 [left 32]
 note @w1 The service ;; Storing documents
 note @w2 The promise ;; Keeping them safe
+image data-center 1:1 w=260
 [right]
 answers
 - @x1 The website Grizzly uses to market the service to prospects ;; It sells the service

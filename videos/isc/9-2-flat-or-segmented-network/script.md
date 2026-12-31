@@ -16,7 +16,7 @@ note @h1 9:05 a.m. ;; Nora in sales opens an attachment
 note @h2 Noon ;; The machines in the factory stop
 note @h3 What Nora can open ;; Price lists and customer orders
 [right]
-image @img opened-attachment 4:3 ;; In a busy sales office, a woman frowns at her laptop, and nobody around her has noticed anything
+image @img firewall-shield-wall 1:1 w=430
 ```
 
 It's a Thursday morning at Kingfisher Industries. [h1] At 9:05, Nora in sales opens an invoice that isn't an invoice. [img] Nothing much happens. She closes it, and goes back to work. [h2] By noon, the machines in the factory have stopped. Now, Nora sells valves. [h3] She can open price lists and orders. She can't open anything in the factory, and she's never tried. So how did a laptop in sales stop a factory? [title] In this video, we'll draw Kingfisher's network two ways, count what one bad laptop can reach in each, and see what proof an auditor should ask for.
@@ -116,6 +116,7 @@ list numbers
 - @z1 Verify explicitly ;; Every request, every time
 - @z2 Least privilege ;; Only what the job needs
 - @z3 Assume breach ;; Somebody may already be in
+image zero-trust-keycard 1:1 w=280
 ```
 
 There's one more hole. The infected laptop is allowed through that door to the order system. Should it be? The old idea was a castle with a moat. Once you're inside, everybody trusts you. The newer idea is called zero trust. Nobody gets in just because of where they are. So at 9:20, Nora's laptop asks for the order list. [c1] Who is it? [c1b] [c1c] It's Nora, and she used a second factor. [c2] Is it part of her job? [c2b] [c2c] It is. [c3] Is the device healthy? [c3b] [c3c] No. The security software on it has already sent an alert. So the answer's no, even though it's really Nora. It comes down to three ideas. [z1] Verify explicitly, which means that every request gets checked. [z2] Least privilege: give people only the access that the job needs. [z3] And assume breach, so you build it as if somebody's already in. You can't buy zero trust in a box. It's a way to design everything else.
@@ -138,6 +139,7 @@ So now you're the auditor. Kingfisher hands you a diagram with five neat zones o
 
 ```screen
 # Ask how far it can get from here
+[left 68]
 recap
 - @r1 Flat network | One bad laptop can reach everything
 - @r2 Segments | Its own zone, and the open doors
@@ -145,6 +147,8 @@ recap
 - @r4 Microsegmentation | A policy for each workload
 - @r5 Zero trust | Check every request, even from inside
 - @r6 Evidence | Try the doors yourself
+[right]
+image shield 1:1 w=340
 ```
 
 So for any network, ask how far you can get from here. [r1] If it's flat, everywhere. [r2] With segments, you get your own zone, and whatever doors are open. [r3] Know the three walls, and what each one's for. [r4] Microsegmentation goes down to a single workload. [r5] Zero trust checks every request, wherever it comes from. [r6] And for evidence, try the doors.
@@ -160,6 +164,7 @@ Here's one from the chapter. Panda has 40 virtual machines and containers in the
 [left 32]
 note @a1 A group ;; Everything in it can still talk
 note @a2 One workload ;; Nothing next to it can reach in
+image cloud-shared-layers 1:1 w=260
 [right]
 answers
 - @ok Microsegmentation

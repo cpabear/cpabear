@@ -12,7 +12,7 @@ links: Availability: the chapter, its practice questions, and a simulation
 ```screen
 # The contract says 99.9%: how long can it be down?
 [left 50]
-image contract-and-clock 4:3 ;; At a small company's office, one person points to 99.9% in a contract, and another looks up at the clock on the wall
+image alarm-watch 1:1 w=430
 [right]
 cap @ask Your guess, in a month
 list plain
@@ -61,12 +61,15 @@ It helps to know the neighbors, too. [n2] At 99%, a system can be down for 7.2 h
 
 ```screen
 # One bad morning broke the promise
+[left 68]
 table Bear's order system | Hours
 - @a1 Agreed service time | 720
 - @a2 Down at month end | (2)
 - @a3 (total) Available | 718
 eq @b1 718 | ÷ 720 | @b2 = **99.72%**
 note @b3 The promise was 99.9%, so the provider missed it ;; @b4 "More than 99%" is true, and it hides that
+[right]
+image cloud-shared-layers 1:1 w=370
 ```
 
 Now let's test a real month. On the last day, while Bear was closing its books, the order system went down [a2] for two hours. Did the provider keep its promise? Start with the agreed service time, [a1] which is 720 hours. Take away the two hours. [a3] That leaves 718. [b1] Then divide by the agreed time, [b2] and it's 99.72%. [b3] So the provider missed it. One bad morning did that, and the other 29 days were perfect. Now, the provider's report might say [b4] that the system was up more than 99% of the time. That's true, and it doesn't tell you that they missed. So take the hours, and do the division yourself.
@@ -84,11 +87,14 @@ svg h=430
 countdown Did the provider keep its promise?
 --- @done
 # Sunday is outside the agreement
+[left 66]
 stack max=200 Agreed hours in the month
 - gray 197 197 hours available
 - dark 3 3 down
 eq @d1 197 ÷ 200 | @d2 = **98.5%**
 note @d3 The promise was 99%, so the provider missed it ;; @d4 Divide by 720 hours, and it looks like 99.6%
+[right]
+image cloud-desk 1:1 w=370
 ```
 
 Bear's payroll software comes from another company, and that contract's different. [hrs] It promises 99%, but only from 8 to 6, Monday to Friday. That's ten hours a day for 20 workdays, so 200 hours in the month. It went down twice. [tue] Once on a Tuesday, for three hours, [sun] and once on a Sunday, for six hours of maintenance. Did it keep the promise? [stop] Stop the video here, and work it out. [pause 8] [done] Nobody promised you Sunday, so those six hours don't count. The three on Tuesday do. [d1] So it was there for 197 of the 200 hours, [d2] and that's 98.5%. [d3] It promised 99, so it missed. [d4] Now, if you divided by the whole month, 720 hours, you got 99.6%, and you just let a broken promise go by. So before you divide anything, read which hours were agreed.
@@ -122,12 +128,12 @@ table What Bear could do | Runs for | Repair | Available
 small Hours, except the last column
 --- @how
 # Faster repairs are often the cheaper fix
-buckets
-- @f To fail less often
+buckets h=180
+- @f ![disaster-hot-site] To fail less often
   - @f1 Better hardware
   - @f2 Redundant parts
   - @f3 Careful changes
-- @q To repair faster
+- @q ![servers] To repair faster
   - @q1 An alert, right away
   - @q2 Spare parts and written steps
   - @q3 A second server that takes over
@@ -139,10 +145,13 @@ buckets
 
 ```screen
 # Check the hours, and then split the number
+[left 66]
 recap
 - @r1 What the promise allows | Agreed hours × (100% - promise)
 - @r2 What really happened | Hours available ÷ hours agreed
 - @r3 What to fix | MTBF ÷ (MTBF + MTTR)
+[right]
+image data-center 1:1 w=360
 ```
 
 Whenever somebody gives you a percentage, turn it back into time. [r1] Find what the promise allows, from the hours that were agreed. [r2] Test the month with the same hours, and count only the downtime that falls inside them. [r3] And if it's not good enough, split it into how often the system fails and how long the repair takes, and see which one's cheaper to change.

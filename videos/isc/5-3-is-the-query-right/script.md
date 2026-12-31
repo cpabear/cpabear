@@ -69,11 +69,14 @@ Start with the liabilities. Bear's system stores a debit as a positive number, a
 
 ```screen
 # Where you put the percent sign matters
+[left 70]
 table Pattern | <Reads as | <Finds
 - @p1 '2%' | <Starts with 2 | <2100 and 2500
 - @p2 '%2' | <Ends with 2 | <1202
 - @p3 '2_' | <2, then one more character | <21
 note @chart Then look at the chart of accounts ;; Does every liability account start with 2, and does anything else?
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 Before we leave that query, look at how it finds the liability accounts. It uses the word {LIKE|like}, and a pattern. [p1] The percent sign stands for any number of characters. So a 2 and then a percent sign means that it starts with 2, and after that, anything goes. [p2] Turn it around, and it means that it ends with 2. That finds the inventory here, and no liability at all. [p3] An underscore is different. It stands for exactly one character, so this one finds 21, and it misses a code with four digits. And even the right pattern depends on something that you can't see in the query. [chart] Does every liability account at Bear start with a 2, and does anything else? For that, you'd look at the chart of accounts.
@@ -117,7 +120,7 @@ Next, the credit manager. [code] The query asks for a limit under $25,000. [d1] 
 ```screen
 # You would say that these are the same place
 [left 50]
-image envelopes 4:3 ;; Two envelopes lie side by side on a desk with the same street address, one typed neatly and one in hurried capitals
+image two-forms 1:1 w=430
 [right]
 note @a1 Den Builders, a vendor ;; 12 Oak St
 note @a2 Morgan Lee, an employee ;; 12 OAK ST
@@ -248,6 +251,7 @@ So how would you have caught these? Not by reading the results, because every ro
 
 ```screen
 # Read the query against the question
+[left 68]
 recap
 - @r1 The question | What do you want, in plain words?
 - @r2 The tables | Are these the right ones?
@@ -255,6 +259,8 @@ recap
 - @r4 The WHERE line | Signs, patterns, and blanks
 - @r5 The groups | Do they add up the right thing?
 - @r6 The result | Do the count and total agree with the source?
+[right]
+image tracker 1:1 w=340
 ```
 
 So when somebody shows you a query, don't ask whether it runs. Go through these, in order. [r1] Say what you want, in plain words. [r2] Then look at the tables. [r3] Look at the joins, for rows they could drop or repeat. [r4] Look at the {WHERE|where} line, for a sign, a pattern, or a blank that throws out something you wanted. [r5] Check what the groups are adding up. [r6] And then take the count and the total, and compare them with something that didn't come from the query.

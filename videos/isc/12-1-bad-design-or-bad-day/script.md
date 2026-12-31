@@ -98,6 +98,7 @@ note @mgr "At night, nobody watches that queue" ;; @evr So every ticket that com
 [left 45]
 note @nv No day would have been good enough ;; @hr Not at night, with a promise of 1 hour
 note @mv Always ask why, and then sort ;; @cl Two late items can be one bad design
+image signs-report 1:1 w=260
 [right]
 svg h=470 w=850
 <rect data-at="d5+0.5" data-fx="sweep" data-hide="1" x="475.0" y="45.4" width="198.1" height="14.8" fill="var(--marker)" /><text x="0" y="58">Would it be enough,<tspan x="0" dy="46">if it always worked?</tspan></text><text x="0" y="248">Did it<tspan x="0" dy="46">always work?</tspan></text><text x="480" y="58" font-weight="500">Bad design</text><text x="480" y="104" class="ax">A design deficiency</text><text x="480" y="248" font-weight="500">A bad day</text><text x="480" y="294" class="ax">An operating deviation</text><text x="0" y="452" font-weight="500">Neither one</text><path d="M352 44H452M250 234H452M24 128V190M24 318V400" fill="none" stroke="var(--road)" stroke-width="3" aria-hidden="true" /><path d="M443 35L452 44L443 53" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M443 225L452 234L443 243" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 181L24 190L33 181" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M15 391L24 400L33 391" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="402" y="16" class="ax" text-anchor="middle">No</text><text x="350" y="206" class="ax" text-anchor="middle">No</text><text x="48" y="172" class="ax">Yes</text><text x="48" y="372" class="ax">Yes</text><path d="M352 44H452" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" stroke-dasharray="1000" data-at="d5" data-fx="draw" data-hide="1" data-d="0.5" /><g data-at="d5+0.45" data-fx="fade" data-hide="1"><path d="M443 35L452 44L443 53" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g><g><circle cx="690" cy="236" r="23" fill="var(--text)" /><text x="690" y="246.0" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:28px">1</text></g><g><circle cx="712" cy="46" r="23" fill="var(--text)" /><text x="712" y="56.0" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:28px">2</text></g><g><circle cx="240" cy="440" r="23" fill="var(--text)" /><text x="240" y="450.0" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:28px">3</text></g><g data-at="t5" data-fx="pop" data-hide="1"><circle cx="768" cy="46" r="23" fill="var(--text)" /><text x="768" y="56.0" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:28px">4</text></g>
@@ -126,11 +127,14 @@ So who cares which one it is? Whoever has to fix it, for a start. [bt] A new bat
 
 ```screen
 # Ask why, and then ask if it would be enough
+[left 66]
 recap
 - @c1 4 rules with no approval | A good control was skipped: a deviation
 - @c2 A patch day once a month | Too seldom for 7 days: design
 - @c3 A customer's old bookkeeper | Not Polar's control: neither
 - @c4 Late tickets, all at night | Nobody is there at night: design
+[right]
+image cicd-release-gate 1:1 w=360
 ```
 
 Let's go through them once more. [c1] Four rules with no approval. The control's good, and it was skipped, so that's an operating deviation. [c2] A patch day once a month. It was never missed, and it can't keep a promise of 7 days, so it's a design deficiency. [c3] The customer's old bookkeeper. That's not Polar's control, so it's neither. [c4] And the late tickets. They looked like deviations, until somebody asked why.
@@ -150,6 +154,7 @@ list
 - @k2 No control at all: no
 - @k3 A rule that is too weak: no
 - @k4 A good tool, turned off: yes
+image firewall-shield-wall 1:1 w=260
 [right]
 answers
 - @x1 Vulnerability scans cover Bear's servers but not its network devices ;; Perfect scans would still miss them

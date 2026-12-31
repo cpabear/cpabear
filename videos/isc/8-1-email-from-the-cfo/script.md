@@ -17,7 +17,7 @@ doc New message ;; Friday, 4:40 p.m.
 - @e3 Amount | $86,000
 - @e4 By | 5 p.m. today
 [right]
-image @img coat-half-on 4:3 ;; In an office that is emptying for the weekend, a woman with one arm already in her coat leans in to read an email on her screen
+image @img mailbox 1:1 w=430
 ```
 
 It's 4:40 on a Friday, and Fern already has one arm in her coat. [img] She pays the bills at Kodiak Corp. Then an email comes in. [e1] It's from Dana Brook, the chief financial officer. [e2] Kodiak's buying a building in Ohio, [e3] the deposit's $86,000, [e4] and it has to go out before 5. Fern's heard people talking about Ohio. So would you send the money? [pause 1.5] If you're thinking that it depends on the email, that's the trap. [title] In this video, we'll find everything that's wrong with this one. Then we'll take all of those clues away, and find the control that still works.
@@ -99,6 +99,7 @@ svg h=424 w=880
 [right]
 note @f1 What Fern can see ;; Nothing wrong
 note @f2 What still works ;; @f3 A call to the number on file
+image firewall-shield-wall 1:1 w=280
 ```
 
 [w1] It doesn't have to be an email. On Monday, they try again, [w2] and this time the phone rings. That's vishing, which is short for voice phishing. [w3] If it's a text message, it's smishing. [pre] And the story that goes with it, about a building in Ohio, is there to win your trust. Making up a story like that is called pretexting. [w4] Then there's the video call. [vid] On Tuesday, Fern joins one. Dana's there, with two people from the legal department, and all three of them tell her to go ahead. [f1] None of them is real. They were made by AI, and that's called a deepfake. Could you train Fern to spot it? Maybe. But a good one can get past anybody. [f2] So don't make her look harder. [f3] The number on file still goes to the real Dana.
@@ -107,11 +108,14 @@ note @f2 What still works ;; @f3 A call to the number on file
 
 ```screen
 # Check the request, not the message
+[left 68]
 flow
 - @q1 A new account, or a rush? | No > Pay it the usual way
 - @q2 Did somebody call the number on file? | No > Call it first
 - @q3 Did a second person approve it? | No > Wait for one
 - @q4 (end) Now it can go
+[right]
+image dark-office 1:1 w=320
 ```
 
 So here's what Kodiak should do. It stops asking whether the message looks real, and it asks what the message wants. [q1] If the money's going to somebody new, or the bank account has changed, or it's a wire that can't wait, it goes down this path. It doesn't matter who it's from. [q2] Somebody calls, at a number that Kodiak had before the message came. [q3] A second person has to approve it. [q4] And then it can go. That takes ten minutes. Training still matters, because it's how people learn to notice these, and to report them. But training only works if Fern's right every time. This works on the day that she isn't.
@@ -120,12 +124,15 @@ So here's what Kodiak should do. It stops asking whether the message looks real,
 
 ```screen
 # Four suppliers got a new bank account
+[left 68]
 table Supplier | <Who Kodiak called | <Where the number came from
 - @t1 Evergreen Supply | <Billing office | <Supplier file
 - @t2 Maple Print | <The owner | <The supplier's ==@m2 email==
 - @t3 Cub Motors | <Billing office | <Supplier file
 - @t4 Ridge Tools | <==@m1 Nobody== | <
 note @m3 Start from the changes ;; A list of calls will not show the one that nobody made
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 Now you're the auditor. Kodiak says that it calls back every time. How do you check? If you ask for a list of the calls, you'll get the calls that somebody made. [m3] So start from the other end. Ask the system for every bank account that was added or changed, and find out what happened with each one. Here are four. [t1] [t2] [t3] [t4] Two of them should bother you. Which two? [pause 5] [m1] Ridge Tools is the easy one. Nobody called. [m2] And the other one is Maple Print. Somebody did call, and somebody said yes. But the number came out of the email. So whoever wrote the email might have picked up the phone, too.
@@ -134,6 +141,7 @@ Now you're the auditor. Kodiak says that it calls back every time. How do you ch
 
 ```screen
 # Who it goes to, who it pretends to be, and how
+[left 68]
 recap
 - @r1 To everybody | Phishing
 - @r2 To one person, by name | Spear phishing
@@ -141,6 +149,8 @@ recap
 - @r4 From a boss or a supplier, for money | Business email compromise
 - @r5 By phone, by text, or on video | Vishing, smishing, or a deepfake
 - @r6 What still works | A call to the number on file
+[right]
+image staff-class 1:1 w=340
 ```
 
 So when you get one of these, sort it out in this order. Who does it go to? [r1] Everybody is phishing. [r2] One person, with real details, is spear phishing. [r3] And if that person's at the top, it's whaling. [r4] Then, who does it pretend to be, and what does it want? A boss or a supplier who wants money moved is business email compromise. [r5] Then look at how it came, because a call, a text, and a fake video each have a name of their own. [r6] And for all of them, somebody calls a number that you already had.
@@ -156,6 +166,7 @@ Here's one from the chapter. It's a different company, and this time the email's
 [left 30]
 note @k1 What it wants ;; Payments to // a new account
 note @k2 Who reads a reply ;; The attacker
+image cicd-release-gate 1:1 w=260
 [right]
 answers
 - @ok Business email compromise; calling the supplier at a number on file

@@ -17,7 +17,7 @@ note @h1 The phone number ;; Taken over, in an apparent SIM swap
 note @h2 The password ;; Reset, by whoever had the number
 note @h3 The second factor ;; Switched off since July 2023
 [right]
-image @img no-service 4:3 ;; A phone lies face up on an empty desk late in the evening, its screen lit, with no signal
+image @img zero-trust-keycard 1:1 w=430
 [full]
 small Source: SEC, SECGov X Account, January 2024
 ```
@@ -222,10 +222,10 @@ You're not going to be the attacker, so look at it from the other side. What's i
 
 ```screen
 # Two kinds of proof are better than two passwords
-cards
-- @k1 :brain: Something you know ;; A password, a PIN, a security question
-- @k2 :smartphone: Something you have ;; A phone, a smart card, a key
-- @k3 :scan-face: Something you are ;; A fingerprint, a face
+cards h=180
+- @k1 ![zero-trust-keycard] :brain: Something you know ;; A password, a PIN, a security question
+- @k2 ![sql-table-join] :smartphone: Something you have ;; A phone, a smart card, a key
+- @k3 ![firewall-shield-wall] :scan-face: Something you are ;; A fingerprint, a face
 note @b1 A password and a fingerprint ;; @b3 Know, and are: two different kinds
 ```
 
@@ -255,6 +255,7 @@ svg h=330
 [right]
 note @p3 A person ;; Sees Grizzly's logo, and types the code
 note @p4 A key ;; Sees a different site, and does nothing
+image tracker 1:1 w=280
 ```
 
 Here's why that matters. These are two addresses. [p1] One belongs to Grizzly, [p2] and one doesn't. Can you tell which? [pause 2] It's the first. In the second one, [dt] somebody changed a dot to a hyphen, and that makes it a different site. [p3] On a busy day, most of us would see the logo, and type in the code. [p4] A key doesn't look at the logo. It was set up with the first address, so on the second one, it has nothing to say. The person can be wrong, and it still holds. So if the question asks for the best protection against phishing, look for a security key, a passkey, or a smart card.
@@ -272,10 +273,13 @@ note @who The staff asked for it ;; @who2 And nobody switched it back on until t
 small Source: SEC, SECGov X Account, January 2024
 --- @ask
 # Ask these about any company
+[left 64]
 list numbers
 - @q1 Which accounts have it switched off, and who agreed to that?
 - @q2 Is there a date to switch it back on?
 - @q3 Which number, or which email, can reset the password?
+[right]
+image keys 1:1 w=390
 ```
 
 Now back to the SEC. [t1] In July 2023, its staff was having trouble getting into the account. [who] So they asked X to switch off the multi-factor authentication, and X did. [t4] And it stayed off [t2] [who2] until the account was taken over in January. [t3] Then the staff turned it back on. [ask] You don't need to be an engineer to catch that at your own client. [q1] Ask for a list of the accounts that have it switched off, and who agreed to it. [q2] Ask if there's a date when it goes back on. [q3] And ask what can reset the password. If a phone number can do it, then the account is only as safe as the phone number.
@@ -284,6 +288,7 @@ Now back to the SEC. [t1] In July 2023, its staff was having trouble getting int
 
 ```screen
 # From a guess to a key
+[left 68]
 recap
 - @r1 One account, many guesses | Lockout stops it
 - @r2 Many accounts, one guess | Count across accounts, and add MFA
@@ -291,6 +296,8 @@ recap
 - @r4 Know, have, are | Password, phone, fingerprint
 - @r5 Against a fake page | A key, a passkey, or a smart card
 - @r6 The evidence | Who has it switched off?
+[right]
+image data-center 1:1 w=340
 ```
 
 Here's what to take with you. [r1] Many guesses at one account, and the lock works. [r2] One guess at many accounts, and it doesn't, so count across all of them, and add a second factor. [r3] Two factors means two different kinds: [r4] something you know, something you have, or something you are. [r5] Against a fake page, you want a key. [r6] And in an audit, ask who has it switched off.
@@ -306,6 +313,7 @@ Here's one from the chapter. Kingfisher wants multi-factor authentication for it
 [left 32]
 note @a1 A smart card ;; Something you have
 note @a2 A PIN ;; Something you know
+image cabinet-guard 1:1 w=260
 [right]
 answers
 - @ok A smart card and a PIN

@@ -25,6 +25,7 @@ Bear runs payroll for 640 other companies. Every morning, somebody on its operat
 [left 48]
 note @tr The tolerable rate of deviation ;; @tw The highest rate at which a control can fail, and still count as effective
 note @te Here, about 1 in 10
+image signs-report 1:1 w=260
 [right]
 cap @hq The control really fails 1 day in 10
 svg h=225 w=830
@@ -57,6 +58,7 @@ doc Backup review ;; Bear Co., operations
 [right]
 note @i1 A one-time cause: isolated ;; @i2 Test more, and see if it happens again
 note @y1 A cause that hits every item: systematic ;; @y2 Find everything that it touched
+image disaster-hot-site 1:1 w=280
 ```
 
 Back to our empty line. You found one failure, so what's next? It isn't the calculator. It's the question from the last video: why? [ds] So you ask, and you check the answer. [dd] That day was a holiday. [dn] And nobody was on the schedule to do the review. On the other holidays, somebody was. This one time, it got missed. [dl] The backups did run, by the way. But the control is the review, and there's no evidence of a review, so it counts as a deviation. Now, there are two kinds of cause. [y1] Some causes hit everything they touch, like the empty desk at night in the last video. That's systematic. Then there's no point in testing 15 more at random. [y2] You go and find every single item that it touched. [i1] And some causes happen once, like this one. That's isolated. [i2] Then it's fair to test some more, and see whether it was really the only one.
@@ -115,12 +117,15 @@ One last thing. The auditors decided that Bear's control was effective. So can t
 
 ```screen
 # Why comes before how many
+[left 66]
 recap
 - @c1 Find out why | One time, or every time?
 - @c2 It happened once | Test more, and keep the first 25
 - @c3 It hits every item | Find everything that it touched
 - @c4 Another one turns up | 2 in 40 is too many
 - @c5 Whatever you decide | It goes in the report
+[right]
+image soc-trust-boundary 1:1 w=360
 ```
 
 So here's what you do with one failure in 25. [c1] First, find out why. [c2] If it happened once, test more, and keep the first 25 in the count. [c3] If the cause hits every item, don't sample. Find everything that it touched. [c4] If a second one turns up in the 40, the control didn't operate effectively. [c5] And whatever you decide, it goes in the report.
@@ -139,6 +144,7 @@ list
 - @k1 You can live with more failure
 - @k2 You expect less of it
 - @k3 The control runs less often
+image torn-report 1:1 w=260
 [right]
 answers
 - @x1 Expecting some deviations rather than none ;; Expect more, and test more

@@ -12,7 +12,7 @@ years: as recorded
 ```screen
 # Who decides to pull the plug?
 [left 52]
-image @img pharmacy-screens-down 4:3 ;; A small pharmacy in the early morning. The pharmacist is on the phone beside a blank computer screen, and three people are waiting at the counter with prescriptions in their hands
+image @img phonecall 1:1 w=430
 [right]
 note @h1 February 12, 2024 ;; Criminals get in
 note @h2 February 21 ;; Nobody knows how yet
@@ -47,6 +47,7 @@ list plain
 - @t3 1:15 a.m. ;; The payroll file is copied
 [right]
 countdown Pick a level
+image two-key-encryption 1:1 w=280
 --- @done
 # The level sets how fast you move
 table Level | <What it looks like | <What happens
@@ -62,6 +63,7 @@ One night in March, at 1:10 in the morning, [t1] there are 200 wrong passwords o
 
 ```screen
 # The plan says who does what
+[left 66]
 doc Honey Loaf's incident response plan ;; Page 3
 - @p1 Incident commander | Decides, and can shut things down
 - @p2 Lawyer | Says who has to be told
@@ -69,6 +71,8 @@ doc Honey Loaf's incident response plan ;; Page 3
 - @p4 On-call analyst | Cuts the attacker off
 - @p5 If the analyst doesn't answer | ==@p7 Blank==
 - @p6 If email isn't safe | Company phones, and an outside app
+[right]
+image firewall-shield-wall 1:1 w=360
 ```
 
 So the operator opens the plan. A plan like this says what counts as an incident, how bad each kind is, and how fast to move. And it says who. [p1] There's an incident commander, who decides. That's the person who can pull the plug. [p2] There's a lawyer, who says who has to be told, and by when. [p3] Somebody talks to the stores, so that nobody else does. [p4] And there's an analyst on call, who cuts the attacker off. [p6] It even says how to talk to each other, because if somebody's in your systems, they may be reading your email. That's called out-of-band communication. It's a good plan. The operator calls the analyst, and it rings, and it rings. [p5] So who's next? [p7] There isn't anybody. That line's blank.
@@ -122,12 +126,15 @@ That whole night fits into four phases. [a1] You prepare. That's the plan, and t
 
 ```screen
 # A plan is tested one way or the other
+[left 66]
 recap
 - @r1 An event | Anything that happens
 - @r2 An incident | It puts something at risk
 - @r3 The level | Sets how fast you move
 - @r4 The test | The plan's hours beside the real ones
 - @r5 A late step | Ask why, before you write it down
+[right]
+image siem-log-radar 1:1 w=360
 ```
 
 So here's what to keep. [r1] An event is anything that happens, [r2] and an incident puts something at risk. [r3] How bad it is decides how fast you move. [r4] To test it, take the plan's hours, and put the real ones beside them. [r5] And when something's late, ask why. It might be the person, and it might be the plan.
@@ -143,6 +150,7 @@ Here's one from the chapter. Kodiak has a plan. It's been approved, everybody's 
 [left 34]
 note @w1 What they know ;; What the plan says
 note @w2 What they don't know ;; ==@w3 If they can do it==
+image alarm-install 1:1 w=260
 [right]
 answers
 - @ok Run a tabletop exercise that walks the team through a scenario

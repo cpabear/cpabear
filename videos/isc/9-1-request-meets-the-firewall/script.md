@@ -37,7 +37,7 @@ svg h=580
 <g data-at="p4" data-fx="fade"><text x="0" y="520" font-weight="500">443</text><text x="130" y="520">Secure web pages</text></g>
 <g data-at="p5" data-fx="fade"><text x="0" y="578" font-weight="500">1433</text><text x="130" y="578">Koala's customer database</text></g>
 [right]
-image @img mailroom 4:3 ;; In an office mailroom, a clerk sorts sealed envelopes into pigeonholes by the address on the front, and opens none of them
+image @img firewall-shield-wall 1:1 w=430
 ```
 
 First, what does a firewall look at? When you ask a web site for something, your request travels in small pieces, called packets. [img] Think of each one as a sealed envelope. There's a message inside, and there's some writing on the front. The writing is called the header. [frm] It says where the packet came from, [to] and where it's going. [prt] And it gives a port, which is a number for the kind of service you want. [p4] {443|Four forty-three} is for secure web pages. [p5] {1433|Fourteen thirty-three} is for the kind of database that Koala uses. A simple firewall sorts the mail. It reads the front, and it never opens anything.
@@ -156,12 +156,15 @@ Now say you're testing this. What would you see? [f0] In the network firewall's 
 
 ```screen
 # Name the firewall by what it looks at
+[left 68]
 table Firewall | <What it looks at
 - @k1 Packet-filtering | <Each header, on its own
 - @k2 Stateful inspection | <The header, and the conversation
 - @k3 Application-level, or proxy | <The content, and it makes the call for you
 - @k4 Next-generation (NGFW) | <Also which app and which user, usually with an IPS
 - @k5 Web application (WAF) | <Web requests to one application
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 The exam describes a firewall, and you name it. So go by what it looks at. [k1] Each header, on its own: packet-filtering. [k2] The header, and whether there's a conversation: stateful. [k3] A proxy, or application-level firewall, reads the content, and it works as a go-between. It makes the call for you, so the two sides never talk directly. That's slower. [k4] A next-generation firewall does what the stateful one does, and it knows which application this is, and which user. It usually has an intrusion prevention system built in. [k5] And the {WAF|waff} reads web requests to one application.
@@ -170,12 +173,15 @@ The exam describes a firewall, and you name it. So go by what it looks at. [k1] 
 
 ```screen
 # From the outside of the envelope to the inside
+[left 66]
 recap
 - @r1 A header | Where from, where to, and which port
 - @r2 The rules | From the top, and the last one denies
 - @r3 Stateful | Did anybody ask for this reply?
 - @r4 A web application firewall | What does the request say?
 - @r5 The program itself | Still checks what people type
+[right]
+image tracker 1:1 w=360
 ```
 
 So here's what to keep. [r1] The header is the outside of the envelope. [r2] The rules go from the top, and the last one says no to everything else. [r3] A stateful firewall also asks if anybody wanted this reply. [r4] And if the attack is in the words of the request, you need the one that reads them. [r5] The program should still check what people type.
@@ -191,6 +197,7 @@ Here's one from the chapter. Polar has a customer portal behind a stateful firew
 [left 32]
 note @a1 The outside ;; Web traffic, on the port that has to stay open
 note @a2 The inside ;; A database command, in a search box
+image data-center 1:1 w=260
 [right]
 answers
 - @ok A web application firewall in front of the portal

@@ -12,7 +12,7 @@ links: Change Management: the chapter, its practice questions, and a simulation
 ```screen
 # Is anything wrong here?
 [left 48]
-image @img side-door 4:3 ;; In a lobby, a guard checks a visitor's name in a thick sign-in book, while behind the guard two people stroll in through a side door that is propped open
+image @img open-gate 1:1 w=430
 [right]
 list ticks
 - @a Five changes, five tickets
@@ -33,6 +33,7 @@ svg h=276
 note @who1 A person opens a ticket ;; @who2 If nobody does, there is no ticket
 [right]
 note @sys1 The system writes the log ;; @sys2 Every time, by itself
+image three-gates 1:1 w=200
 ```
 
 In AUD, we followed one change from start to finish. That shows you how a change should travel, but not whether another one went around the side. For that, you need two records of the same month. [tk] The first one is the tickets, and that's what people asked for. [who1] A person has to open a ticket. [who2] So if somebody doesn't bother, it's just not there, and nothing in the folder looks strange. [lg] The second is the deployment log. That's the list of what really changed in production. [sys1] The system writes that one, [sys2] and it writes it whether or not anybody asked first.
@@ -51,6 +52,7 @@ table Ticket | <Approved | <In log?
 [right]
 note @shows What this shows ;; @shows2 All five were approved
 note @miss What it cannot show ;; @miss2 A change with no ticket
+image cicd-release-gate 1:1 w=280
 ```
 
 So let's do what most people would do first. Take the folder, and go through it. [t1] The cost center report was approved. Is it in the log? [f1] It is. [t2] [f2] The sales tax rates, yes. [t3] [f3] The bank file, yes. [t4] [f4] [t5] [f5] And the last two are there, too. That's five out of five. [shows] So what have you learned? [shows2] That these five changes were approved, and that they went live. That's worth knowing. [miss] But think about the change that you're looking for, the one with no ticket. How would it ever get into your sample? [pause 1.5] It can't. [miss2] You're picking from the folder, and it isn't in the folder. You could test every ticket for ten years, and never see it.
@@ -109,11 +111,14 @@ Now we have to find out what they are. Start with October 12. [acct] The log say
 
 ```screen
 # October 31: was it an emergency?
+[left 68]
 table What the policy asks for | <What happened
 - @p1 A real emergency | <@p1b Yes, the month-end job failed
 - @p2 Somebody says yes, even by phone | <Yes, the on-call manager
 - @p3 A temporary account that logs everything | <Yes
 - (hl@exc) @p4 Tested and approved by the next business day | <@p4b! No
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 The other one's different. [p1] On October 31, at 8 at night, the month-end job crashed. [p1b] That's a real emergency, and nobody expects you to wait for a meeting. So Panda's policy has a faster way in. [p2] The on-call manager can say yes on the phone. [p3] Somebody gets a temporary account, and the system records everything that they do with it. That's fine so far. [p4] But by the next business day, the change has to be written up, tested, and properly approved. [p4b] And here, everybody went home, and forgot. So this one isn't somebody sneaking around. [exc] It's still an exception. The policy lets you do the paperwork late. It doesn't let you skip it.
@@ -132,6 +137,7 @@ table Ticket | <Approved | <Went live
 [right]
 note @late2! Two days too late ;; @late3 It was already running
 note @total 3 exceptions ;; @total2 In 7 changes
+image conveyor 1:1 w=280
 ```
 
 Don't throw out the other five yet. They have tickets, but look at the dates. [d1] Approved on the 2nd, live on the 3rd. [d2] Fine. [d3] Now the bank file. Can you see it? [pause 1.5] [late] It went live on the 14th, and it was approved on the 16th. [late2] So for two days, Panda sent files to the bank in a format that nobody had said yes to. [late3] By the time it was approved, there was nothing left to decide. [d4] [d5] The other two are fine. You could've caught that one from either side. The two with no ticket, you can only see from the log. [total] So that's three exceptions, [total2] out of seven changes.
@@ -160,6 +166,7 @@ list plain
 - @q1 It comes straight from the system
 - @q2 It covers the whole period
 - @q3 The people who make changes cannot edit it
+image siem-log-radar 1:1 w=260
 [right]
 doc October changes ;; A spreadsheet from IT
 - @no Cost center report | Approved
@@ -174,11 +181,14 @@ One more thing. All of this depends on the log. So before you use it, ask where 
 
 ```screen
 # Start where the problem would show up
+[left 66]
 recap
 - @r1 From the tickets | Were the approved changes made?
 - @r2 From the log | Was every change approved?
 - @r3 A match | Approved before it went live?
 - @r4 An emergency | Approved by the next business day?
+[right]
+image product-test 1:1 w=360
 ```
 
 So let's put it together. [r1] If you start with the tickets, you find out what happened to the changes that people asked for. [r2] If you start with the log, you find out if anybody asked for the changes that happened. [r3] When you do get a match, compare the dates. [r4] And an emergency can go first and get its approval later, but it still has to get it.
@@ -194,6 +204,7 @@ Here's one from the chapter. It's a different company, and the auditor suspects 
 [left 32]
 note @a1 Looking for ;; A change with no ticket
 note @a2 It shows up in ;; Production's own log
+image checklist 1:1 w=260
 [right]
 answers
 - @ok Trace changes in the production change log back to approved tickets

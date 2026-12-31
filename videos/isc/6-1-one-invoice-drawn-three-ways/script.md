@@ -11,7 +11,7 @@ question: MCQ-ISC-00295
 ```screen
 # One drawing won't answer all three
 [left 52]
-image @img one-sheet 4:3 ;; Three coworkers lean over one big sheet of paper on a table, with a half-drawn chart on it, and each of them points at a different corner
+image @img plan 1:1 w=430
 [right]
 list numbers
 - @q1 What if it doesn't match?
@@ -224,6 +224,7 @@ list
 - (v@k1) @k1 Each process
 - (v@k2) @k2 The stores it reads and writes
 - (v@k3) @k3 The entities outside
+image conveyor 1:1 w=260
 [right]
 answers
 - @x1 A context diagram of payroll ;; One box, and no stores

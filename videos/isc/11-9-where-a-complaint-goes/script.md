@@ -12,7 +12,7 @@ links: Planning and Performing SOC Engagements: the chapter and its practice que
 ```screen
 # "See a problem? Tell your shift supervisor."
 [left 54]
-image night-shift 4:3 ;; A nearly empty office at night: a clerk looks up from a screen at a poster on the wall, while a supervisor signs papers at the next desk
+image sticky-notes 1:1 w=430
 [right]
 note @h1 What the clerk sees ;; A signature for a review that nobody did
 note @h2 What the poster says ;; Tell your shift supervisor
@@ -80,12 +80,16 @@ list numbers
 - @v3 A web form that goes to the chief compliance officer, with no name on it
 [right]
 countdown Which one goes round the supervisor?
+image conveyor 1:1 w=280
 --- @ans
 # Only one of them skips the supervisor
+[left 70]
 table The idea | <Who gets it first | <Separate?
 - @a1 New ticket category | The supervisor | No
 - @a2 Weekly report | The supervisor | No
 - @a3 Web form | The compliance officer | ==@a3+1 Yes==
+[right]
+image cicd-release-gate 1:1 w=350
 ```
 
 Say that Bear didn't have a hotline yet, and three people had ideas. [v1] One wants a new category in the ticket system, called Concerns. [v2] One wants the supervisors to send every report up to a vice president, each week. [v3] And one wants a web form that goes to the chief compliance officer, with no name on it. Which one helps the night clerk? [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] Who fills in the tickets? The supervisor does. [a2] And who decides what goes up to the vice president? The supervisor, again. [a3] The form is the only one that goes round. It doesn't have to be a phone. It has to reach somebody outside that chain.
@@ -105,9 +109,9 @@ doc Support page for clients
 - @q2 Data got out? Write to security
 - @q3 (hl@q3) No answer? Use this form
 [full]
-buckets
-- @k1 CC2.2 ;; For people who work there
-- @k2 CC2.3 ;; For people outside
+buckets h=180
+- @k1 ![soc-trust-boundary] CC2.2 ;; For people who work there
+- @k2 ![cloud-shared-layers] CC2.3 ;; For people outside
 ```
 
 Bear can have the best hotline in the world, and it's worth nothing if the clerk's never heard of it. So Bear has to tell people. [p1] For its own staff, it's in the handbook. Start with your supervisor. [p2] If you can't, here's the hotline. [p3] You don't have to give your name, and nobody may punish you for calling. [k1] That's {CC2.2|C C two point two}, internal communication. [q1] Clients never see that handbook. They need a page of their own, for when the portal's down, [q2] for when they think that their data got out, [q3] and for when nobody's listening. [k2] That's {CC2.3|C C two point three}, external communication. On the exam, look at who's being told.
@@ -116,18 +120,24 @@ Bear can have the best hotline in the world, and it's worth nothing if the clerk
 
 ```screen
 # Each procedure answers its own question
+[left 68]
 table What you do | <What it tells you
 - @t1 Read the handbook and the support page | Are people told?
 - @t2 Ask who gets the reports, and watch them | Is somebody there?
 - @t3 Follow some reports to the end | Did they arrive, and did it get fixed?
 - @t4 Read the hotline's log | What happened to each call?
+[right]
+image sql-table-join 1:1 w=350
 --- @lg
 # The night clerk did call
+[left 66]
 doc Hotline log ;; June 3 to June 28
 - @g1 June 3, 2:40 a.m. | Pay run signed, but not reviewed
 - @g2 June 3, 9:00 a.m. | Sent to the audit committee's chair
 - @g3 June 11 | Internal audit finds 9 more nights
 - @g4 June 28 | New supervisor, and a second signature
+[right]
+image search 1:1 w=360
 ```
 
 Now you're the service auditor. How do you test all this? [t1] You read what people were given. That shows that they were told. [t2] You ask who gets the reports, and you watch them take one. [t3] You pick some reports, and follow each one to the end. Did it get to the right person, and did the thing get fixed? [t4] And you read the hotline's log. [lg] Here's Bear's, for June. [g1] At 2:40 in the morning, somebody calls. [g2] By nine, the chair of the audit committee has it. [g3] A week later, internal audit finds nine more nights like that one. [g4] And by the end of June, there's a new supervisor, and it takes two signatures. So that time, at least, the line worked.
@@ -143,9 +153,9 @@ doc Incident log ;; This year
 doc Credits paid to clients ;; This year
 - @m2 Outage, August 14 | 300 clients
 [full]
-buckets
-- @m3 The draft was written from the log ;; So it says that nothing happened
-- @m4 The complaints say something did ;; @m4b DC4 may need it in the description
+buckets h=180
+- @m3 ![siem-log-radar] The draft was written from the log ;; So it says that nothing happened
+- @m4 ![audit] The complaints say something did ;; @m4b DC4 may need it in the description
 ```
 
 But go back to the first one, the client who couldn't get into the portal. That looked fine, too. Operations fixed it. So you look for it in Bear's incident log. [m1] And there's nothing. Then you look at what Bear paid back to its clients this year. [m2] Three hundred of them got a credit for August 14. The service line heard about it, and operations fixed it, [m1b] and nobody told the person who keeps the log. [m3] That's a problem for the description, because management wrote its draft from that log, and from nothing else. [m4] If the outage was a significant failure to keep Bear's promise, [m4b] {DC4|D C four} says that it has to be in there. So a complaint has two places to go. Somebody has to fix it, and somebody has to write it down.
@@ -177,6 +187,7 @@ We're back at Polar. All four choices are good things for an auditor to do. The 
 [left 30]
 note @w1 Who? ;; Customers, so CC2.3
 note @w2 What about them? ;; How they learn where to report
+image tracker 1:1 w=260
 [right]
 answers
 - @x1 Inspect the employee handbook and security training materials ;; That's for Polar's own staff

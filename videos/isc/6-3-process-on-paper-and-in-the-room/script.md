@@ -11,7 +11,7 @@ question: MCQ-ISC-00308
 ```screen
 # The manual has six steps
 [left 52]
-image @img beside-the-clerk 4:3 ;; An auditor with an open binder on their lap sits beside a clerk's desk, and looks from the binder to the clerk's screen with raised eyebrows
+image @img review-talk 1:1 w=430
 [right]
 note @five Five of them are different ;; when somebody really does them
 note @fine And one of those isn't a problem
@@ -23,10 +23,13 @@ We asked a clerk at Polar Inc. how an invoice gets paid. We got the same six ste
 
 ```screen
 # Take one invoice from each path
+[left 70]
 table Vendor | <What for | Amount
 - @u Ursa Packaging | Shipping boxes | $14,600
 - @k Kodiak Freight | One delivery | $1,250
 note @ten Over $10,000 ;; A manager has to approve it
+[right]
+image sql-table-join 1:1 w=350
 ```
 
 This is a walkthrough. AUD showed you how one goes: you follow something real from the beginning to the end, and at every stop you ask, and then you look. So which invoice do you pick? Polar treats big ones and small ones differently, so one isn't enough. [u] We'll take Ursa Packaging's, for $14,600. That one's big, [ten] so a manager has to approve it. [k] And we'll take a little one from Kodiak Freight, for $1,250.
@@ -77,11 +80,14 @@ Both invoices come in by email. [s2] The clerk types each one into a spreadsheet
 
 ```screen
 # What do you call a difference?
+[left 68]
 table What you found | <What it's called
 - @n1 It's no control, and it costs time | Inefficiency
 - @n2 A good control, not followed | Deviation
 - @n3 No control, or one that can't work | Control gap
 - @n4 A new way that works | Documentation update
+[right]
+image tracker 1:1 w=370
 ```
 
 So what do you call each of these five? Two questions sort them out. First, does it touch a control? [n1] If it doesn't, and it only wastes time, it's an inefficiency. If it does, ask the second question. Would the control in the manual work, if people followed it? [n2] If it would, but they don't, that's a deviation. [n3] If there isn't a control there, or it couldn't work even if everybody followed it, that's a control gap. [n4] And sometimes the process changed for a good reason, and the risk is still covered. Then it's only the manual that's wrong.
@@ -90,13 +96,17 @@ So what do you call each of these five? Two questions sort them out. First, does
 
 ```screen
 # Does anybody use the spreadsheet?
+[left 68]
 table The spreadsheet |
 - @b1 Minutes for each invoice | 3
 - @b2 Invoices a month | 1,500
 - (total) @b3 Hours of typing a month | 75
 note @b4 $36,000 a year ;; ==@b5! For a list that the system already has==
+[right]
+image data-center 1:1 w=370
 --- @skip
 # Four out of five invoices were never matched
+[left 66]
 stack @c1 max=1500 By count: 1,500 invoices in October
 - @c1+0.4 green 1200 80% not matched
 - @c1+0.8 gray 300
@@ -104,6 +114,8 @@ stack @c2 max=7.8 By value: $7.8 million
 - @c2+0.4 green 1.8 23% not matched
 - @c2+0.8 gray 6
 note @c3 $5,000 or less ;; Nobody checks that the goods came
+[right]
+image plan 1:1 w=370
 ```
 
 Take the spreadsheet first. [b1] It's 3 minutes for each invoice, [b2] 1,500 times a month. [b3] That's 75 hours a month, [b4] or $36,000 a year. And who reads it? Only the clerk. [b5] The system already has a report with the same list. It isn't a control, so it's an inefficiency, and Polar should just stop.
@@ -132,17 +144,23 @@ Now, that email. The manager did say yes. So is it a problem? [d1] [o1] In Octob
 
 ```screen
 # The manual says that clerks can only look
+[left 68]
 table Vendor changes in October | Number
 - @v1 All of them | 38
 - @v2 Made by a clerk | 11
 - (hl@v5) @v3 To a bank account | 2
 note @v4 Call those two vendors now ;; At a number you looked up yourself
+[right]
+image three-folders 1:1 w=370
 --- @chk
 # The checks are gone, and so is their control
+[left 68]
 table  | <Who approves the money
 - @z1 In the manual | The controller signs each check
 - @z2 Now | The treasurer approves each batch
 note @z3 Still to do ;; Agree the bank's total to the system, and test it
+[right]
+image two-forms 1:1 w=370
 ```
 
 [v1] Next, the vendors. In October, there were 38 changes to the vendor file. [v2] Clerks made 11 of them, [v3] and two of those changed a bank account. The manual says that clerks can only look. But nobody ever set the system up that way. So there was never a control for anybody to follow, and that makes it a control gap, not a deviation. [v5] The same person can change where the money goes, and then release the invoice. [v4] And don't wait for the report. Call those two vendors now, at a number that you looked up yourself.
@@ -197,12 +215,16 @@ list numbers
 - @t3 Requests on paper ;; Approved in the system now
 [right]
 countdown Which of the four is it?
+image conveyor 1:1 w=280
 --- @done
 # Which of the four is it?
+[left 68]
 table What we found | <What it's called
 - @a1 No approval on a $24,000 order | Deviation
 - @a2 Nobody looks for split orders | Control gap
 - @a3 Requests aren't on paper now | Documentation update
+[right]
+image signs-report 1:1 w=370
 ```
 
 Here are three more, from Polar's purchasing. [t1] A buyer sent out a $24,000 order while the manager was on leave, and orders that big need the manager's approval. [t2] A buyer could split one big order into small ones, so nobody has to approve it, and nobody's looking for that. [t3] And the manual still says that requests are on paper, but they're approved in the system now, and that works better. [stop] Stop the video here, and name each one. [pause 8] [done] [a1] The first one's a deviation. The rule is good, and it wasn't followed. [a2] The second one's a control gap, because there's no control there at all. [a3] And the third one's only a documentation update.
@@ -211,12 +233,15 @@ Here are three more, from Polar's purchasing. [t1] A buyer sent out a $24,000 or
 
 ```screen
 # What do you do with each one?
+[left 66]
 recap
 - @r1 Inefficiency | Drop it, or automate it
 - @r2 Deviation | Ask why, and how often
 - @r3 Control gap | Build a control
 - @r4 Documentation update | Fix the manual, test the new control
 note @r5 One good invoice ;; Says nothing about ==@r6! the other 17,999==
+[right]
+image torn-report 1:1 w=360
 ```
 
 So here's what to do with each one. [r1] Drop an inefficiency, or let the system do it. [r2] For a deviation, ask why, and how often. [r3] For a gap, build a control. [r4] And for an old manual, write it again, and test what's new. [r5] And remember what a walkthrough can't tell you. If one invoice goes through perfectly, that says nothing about the other 17,999 that year. [r6] You'd have to test a sample.

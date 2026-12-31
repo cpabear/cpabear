@@ -12,7 +12,7 @@ links: Planning and Performing SOC Engagements: the chapter, its practice questi
 ```screen
 # Four people want a SOC report
 [left 46]
-image four-messages 4:3 ;; A payroll office on a Monday morning: one person at a desk holds up four letters, fanned out like a hand of cards, and looks puzzled
+image four-envelopes 1:1 w=430
 [right]
 list plain
 - @a "I audit one of your clients"
@@ -53,6 +53,7 @@ doc Income statement ;; Grizzly, Year 2
 [right]
 note @num Worked out by ;; Bear
 note @ask What the auditor asks ;; Are Bear's controls over it any good?
+image sticky-notes 1:1 w=280
 --- @open
 # A SOC 1 is about the customer's numbers
 [left 50]
@@ -66,6 +67,7 @@ doc SOC 1 report ;; Bear's payroll system
 [right]
 note @mgt Who sets the objective? ;; Bear's management
 note @may Who may read it? ;; Bear, its clients, and their auditors
+image audit 1:1 w=280
 ```
 
 [is] Here's Grizzly's income statement. Its own people worked out the sales, and the rent. [num] But they didn't work out the payroll. Bear did. [ask] So Grizzly's auditor wants to know if the controls behind that number are any good, and those controls aren't at Grizzly. They're at Bear. [open] That's a {SOC 1|sock one}. It covers the controls that matter to a customer's financial reporting, and if you open one up, this is what's inside. [obj] There's a goal, called a control objective. "Payroll changes are authorized." [tst] Then there's what you tested, [res] and what you found. [mgt] Now, who decided that this was the goal? Bear's own management. [may] And only three groups may read the report: Bear, its clients, and those clients' auditors. A company that might sign up isn't on that list.
@@ -74,10 +76,10 @@ note @may Who may read it? ;; Bear, its clients, and their auditors
 
 ```screen
 # The next one would hand over its people's data
-cards
-- @q1 :lock: Can a stranger get in? ;; @s1 Security, which is always covered
-- @q2 :calendar-check: Will it work on payday? ;; @s2 Availability, if Bear adds it
-- @q3 :contact: What happens to their details? ;; @s2+0.4 Privacy, if Bear adds it
+cards h=180
+- @q1 ![soc-trust-boundary] :lock: Can a stranger get in? ;; @s1 Security, which is always covered
+- @q2 ![disaster-hot-site] :calendar-check: Will it work on payday? ;; @s2 Availability, if Bear adds it
+- @q3 ![privacy-shredder-vault] :contact: What happens to their details? ;; @s2+0.4 Privacy, if Bear adds it
 --- @crit
 # In a SOC 2, Bear doesn't write the criteria
 [left 50]
@@ -144,9 +146,9 @@ timeline 0..10 pad=170
 - @t1 3 November 30 ;; Type 1
 - @t2 10 June 30 ;; Type 2
 - @t2a span green 4..10 Six months, tested
-buckets
-- @t1 Type 1 covers one day ;; @t1b The description, and the design
-- @t2 Type 2 covers a period ;; @t2b Those two, and whether it worked
+buckets h=180
+- @t1 ![cloud-shared-layers] Type 1 covers one day ;; @t1b The description, and the design
+- @t2 ![dark-office] Type 2 covers a period ;; @t2b Those two, and whether it worked
 --- @say
 # Bear says it first, and then you give an opinion on it
 [left 50]
@@ -197,12 +199,16 @@ list numbers
 - @p3 The auditor of another client
 [right]
 countdown Which report for each one?
+image report 1:1 w=280
 --- @ans
 # The question can be the same, and the report isn't
+[left 68]
 table Who is asking | What they get | Why
 - @a1 The regulator | SOC 2 | It knows the business
 - @a2 The fund | ==@a2+0.8 SOC 3== | It isn't a specified party
 - @a3 The client's auditor | SOC 1 | It's about the client's numbers
+[right]
+image sql-table-join 1:1 w=340
 ```
 
 And on Tuesday, there are three more. [p1] A regulator that oversees payroll companies asks how Bear keeps strangers out of its system. [p2] An investment fund that might buy Bear's shares asks the same thing. [p3] And the auditor of another client writes, about that client's payroll. [stop] Stop the video here, and work it out. [pause 8] [ans] [a1] The regulator can have the {SOC 2|sock two}, because it knows this business well enough to understand it. [a2] The fund asked the same question, but it isn't one of the parties that report is meant for, so it gets the {SOC 3|sock three}. [a3] And the auditor gets the {SOC 1|sock one}. So the subject matters, and so does the reader.
@@ -218,6 +224,7 @@ This one's from the book. It's about Polar, a company with accounting software i
 [left 40]
 note @w1 About customers' financial statements? ;; No, about security and uptime
 note @w2 Who will read it? ;; Anybody who opens the website
+image exhibits 1:1 w=260
 [right]
 answers
 - @x1 A SOC 1® Type 2 report ;; The wrong subject, and restricted

@@ -107,7 +107,7 @@ Take the email, where the provider does nearly everything. It's August, [n1] and
 ```screen
 # Get these five into the ==@deal contract==
 [left 46]
-image signing-the-cloud-contract 4:3 ;; Two managers sit across a table with a contract between them, and one of them points at a paragraph before signing
+image cloud-shared-layers 1:1 w=430
 [right]
 list
 - @o1 Patch and protect its own layers
@@ -123,12 +123,15 @@ The provider's side has a list too, and it's about the same whatever you buy. [o
 
 ```screen
 # Find the line, then the layer
+[left 66]
 recap
 - @r1 IaaS | You patch the operating system
 - @r2 PaaS | You bring the code
 - @r3 SaaS | You sign in
 - @r4 Always yours | Data, access, and settings
 - @r5 Always theirs | The building and the hardware
+[right]
+image cloud-desk 1:1 w=360
 ```
 
 So here's how to read one of these questions. First, what did they buy? [r1] With infrastructure, you still patch the operating system. [r2] With a platform, you bring the code. [r3] With software, you sign in and use it. [r4] Whatever you buy, the data, the access, and the settings are yours. [r5] And in any cloud, the building and the hardware are theirs. Then find the layer that the question's asking about, and see which side it's on.

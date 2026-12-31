@@ -42,11 +42,14 @@ Here it is in our practice exam view, and the link's below the video. [exh] Ther
 
 ```screen
 # What it can accept, what it has, and how fast it reads
+[left 68]
 table Exhibit | <What to take from it
 - @x1 Recovery Objectives | <RPO 2 hours, RTO 6 hours
 - @x2 Backup Schedules | <Which backups there are when it fails
 - @x3 Restore Test Results | <4 GB a minute, and 10 minutes a set
 note @min In minutes: 120 to lose, 360 to restore ;; @cl Every night at 2 a.m., copies go to the cloud
+[right]
+image cloud-shared-layers 1:1 w=370
 ```
 
 [x1] The first exhibit has the objectives. There are three systems in it, and you only want OrderHub: two hours for the {RPO|R P O}, and six for the {RTO|R T O}. [min] The answers are in minutes, so make that 120, and 360. [x2] The second one has the schedules. [cl] Read the paragraph under the table as well, because it says that the backups are copied to the cloud once a night. You'll want that in part 3. [x3] The third is a restore test, and that's where the speeds are.
@@ -62,6 +65,7 @@ list numbers
 - @no Finish all three parts before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image data-center 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below. [time] Give it about 18 minutes, [no] and finish all three parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -122,19 +126,25 @@ Now, how many minutes of orders are gone? Go back from 11:50 to the last backup.
 ```screen
 strip 1
 # The data to read is almost the same
+[left 70]
 table Gigabytes | Today | Proposed
 - @f1 Sunday's full backup | 600 | 600
 - @f2 Six days of changes, 48 a day | 288 | 288
 - @f3 11 incrementals, 4 each | - | @f3b 44
 - @f4 (total) Data to read | 888 | @f4b 932
+[right]
+image disaster-hot-site 1:1 w=350
 --- @r1
 strip done 1 @tot 322 and 393 minutes
 # More pieces take more time to put back
+[left 70]
 table Minutes | Today | Proposed
 - @r1 Read the data, at 4 GB a minute | @r1a 222 | @r1b 233
 - @r2 Add each set, at 10 minutes | @r2a 70 | @r2b 130
 - @r3 Check it at the end | 30 | 30
 - @tot (total) Minutes to restore | 322 | @totb 393
+[right]
+image servers 1:1 w=350
 ```
 
 The last row is the time to put it all back, and the restore test gives you three pieces for that. Start with the data. [f1] The full backup is 600 gigabytes. [f2] OrderHub changes by 2 an hour, so that's 48 a day, and 288 for the six days, whether it's in six incrementals or in one differential. [f3] The proposed schedule also has 11 small ones, [f3b] with 4 gigabytes in each. [f4] So today, you'd read 888 gigabytes, [f4b] and with the proposed schedule, 932. [r1] At 4 a minute, [r1a] that's 222 minutes, [r1b] or 233. Almost the same. [r2] But every set takes another 10 minutes to load. [r2a] Seven sets take 70. [r2b] Thirteen take 130. [r3] Then there's a half-hour check, [tot] and today's schedule takes 322 minutes, [totb] while the new one takes 393. So the schedule with more backups is the slower one to restore.
@@ -196,11 +206,14 @@ Part 3 goes back to the proposed schedule, on a Thursday. [t4] At 4:30 in the af
 ```screen
 strip done 3 @c4 Copy each one right away
 # Move each copy out of the room sooner
+[left 68]
 table The change | <After the attack
 - @c1 Another disk in the appliance | <Locked with the first
 - @c2 A full backup every night | <Still up to a day behind
 - @c3 Encrypt the backups | <Private, but not a second copy
 - @c4 (hl@c4b) Copy each one to the cloud when it finishes | <About 2 hours behind
+[right]
+image cloud-desk 1:1 w=350
 ```
 
 So which change would meet the {RPO|R P O}, even when the appliance is lost? [c1] A second disk in the same appliance gets locked with the first. [c2] A full backup every night still goes to the cloud once a night, so you could be a day behind. [c3] Encryption keeps people from reading a backup. It doesn't give you another one. [c4] But if each backup goes to the cloud as soon as it finishes, [c4b] you're never more than about two hours behind. The revised schedule needs this, too, since it uses the same nightly copy.
@@ -209,10 +222,13 @@ So which change would meet the {RPO|R P O}, even when the appliance is lost? [c1
 
 ```screen
 # The restore test only put 2 sets together
+[left 68]
 table tight What the test showed | <What you would ask
 - @p1 It restored 2 sets | <Would 7 go back together?
 - @p2 Its server went to another team | <What will the next test run on?
 - @p3 It ran on March 18 | <When is the next one?
+[right]
+image alarm-watch 1:1 w=350
 ```
 
 That's every answer. But there's something in the last exhibit that nobody asked you about. [p1] The test restored two sets, a full backup and Monday's incremental. Today's schedule can need seven, and the test never tried that. [p2] And since then, the test server's gone to another team. So what will the next test run on? [p3] I'd put both of those in the report, and I'd ask for a new test, with the schedule that they choose.
@@ -221,11 +237,14 @@ That's every answer. But there's something in the last exhibit that nobody asked
 
 ```screen
 # Four habits for any backup question
+[left 66]
 recap
 - @r1 List the sets first | @r1b 7, 13, and 4
 - @r2 Go back to the last backup | @r2b 1,370 minutes, or 50
 - @r3 Add time for each set | @r3b 322, 393, and 303
 - @r4 Ask where the copies are | @r4b Only the cloud was left
+[right]
+image hourglass 1:1 w=360
 ```
 
 Here's what to keep for the next one. [r1] List the sets you need before you calculate anything. [r1b] It was seven, 13, and four. [r2] For the lost data, go back to the last backup you can still use, [r2b] and to judge a schedule, take the worst moment. [r3] For the time, add up the data, and then add the minutes for each set, [r3b] because that's what sank the proposed schedule. [r4] And ask where the copies are, [r4b] because a backup next to the server can go down with it.

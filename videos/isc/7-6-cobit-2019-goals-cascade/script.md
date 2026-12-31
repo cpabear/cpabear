@@ -39,7 +39,7 @@ table The decision | Whose is it?
 - @q3 Did we meet our goals? | @w3! The board
 - @q4 Did the backup finish? | @w4! Management
 [right]
-image @img two-tables 4:3 ;; Directors study a map behind a glass wall, while a crew outside builds the bridge that's drawn on it
+image @img law-scale 1:1 w=430
 ```
 
 [img] Let's see if you can tell them apart. [q1] How much risk is Bear willing to take with its customers' data? [pause 1.5] [w1] That's the board. It sets the direction. [q2] Which backup software do we buy? [pause 1.5] [w2] That's management. If the board's picking software, something's gone wrong. [q3] Did we meet the goals we set for the year? [pause 1.5] [w3] The board. [q4] And did last night's backup finish? [pause 1.5] [w4] Management. Did you see that the last two are both about checking? That's the trap. The word monitor is on both sides. The board checks whether the company went where it was told to go. Management checks whether the work's getting done.
@@ -102,11 +102,14 @@ So which one do you open? [n1] The board wants to settle who sets the priorities
 
 ```screen
 # Down the page, one step at a time
+[left 66]
 recap
 - @r1 The board | Evaluate, direct, monitor
 - @r2 Management | Plan, build, run, monitor
 - @r3 The goals cascade | Needs, enterprise goals, alignment goals, objectives
 - @r4 The frameworks | Governance, outcomes, controls
+[right]
+image siem-log-radar 1:1 w=360
 ```
 
 So here's what to keep. [r1] The board evaluates, directs, and monitors. [r2] Management plans, builds, runs, and monitors. [r3] The cascade goes from needs, to enterprise goals, to alignment goals, to objectives. [r4] And COBIT is about governance, the two NIST frameworks are about outcomes, and the last two are about controls.
@@ -125,6 +128,7 @@ list numbers
 - @t2 ==@t2+0.6 Enterprise goals==
 - @t3 Alignment goals
 - @t4 Objectives
+image cloud-shared-layers 1:1 w=260
 [right]
 answers
 - @ok Alignment goals, such as managed I&T-related risk

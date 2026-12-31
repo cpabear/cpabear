@@ -89,7 +89,7 @@ svg h=590
 --- @who
 # A log helps only if all three are true
 [left 48]
-image reading-the-log 4:3 ;; A controller and an auditor at a desk read a long printed log together, and the auditor holds a pencil against one line
+image siem-log-radar 1:1 w=430
 [right]
 list numbers
 - @w1 It was turned on
@@ -132,12 +132,15 @@ Now here's what an auditor does with all of this. You ask Polar's controller how
 
 ```screen
 # Put each thing on its layer first
+[left 66]
 recap
 - @r1 Data | The numbers themselves
 - @r2 Application | People open it to do their jobs
 - @r3 Middleware | Works for the applications
 - @r4 Operating system | Runs one computer
 - @r5 Below that | Many systems on one machine
+[right]
+image cloud-shared-layers 1:1 w=360
 ```
 
 So when a question gives you a list of technology, put each thing on its layer first. [r1] The numbers are data. [r2] If people open it to do their jobs, it's an application. [r3] If it works for the applications, it's middleware, and the database management system is the one to remember. [r4] If it runs one computer, it's the operating system. [r5] And below that, it's the machine, and whatever splits it into many.

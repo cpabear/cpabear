@@ -18,7 +18,7 @@ doc Nightly import ;; Polar, February 18
 - @l3 Errors | None
 - @l4 Status | Complete
 [right]
-image @img calm-control-room 4:3 ;; Late at night in a small control room, an operator leans back with a mug in front of a wall of calm screens, while one empty tray sits unnoticed in a rack of full ones
+image @img disaster-hot-site 1:1 w=430
 ```
 
 Every night, banks send Polar their files, and by morning, those transactions are in the customers' books. Here's what the screen said one night in February. [l1] 39 files came in. [l2] The totals agree on all 39. [l3] No errors. [l4] Complete. [img] So what's wrong with it? [pause 1.5] Polar works with 40 banks. One of them sent nothing that night, and not one thing on this screen tells you that. [title] In this video, we'll take two controls at Polar from the test all the way to the opinion. One passed its test, and one failed it, and it won't end the way you'd think.
@@ -39,6 +39,7 @@ list
 - @c2 What Polar loaded: 3 records, $1,000
 note @q1 If they don't agree, the file waits ;; @q2 An analyst sorts it out within a business day
 note @t1 120 files waited, and you test 25 ;; @t2 No exceptions
+image card 1:1 w=280
 ```
 
 Polar makes a promise about those files. A customer's bank transactions will be in the ledger by six the next morning. And there's a control for it. [r1] Each file has a list of transactions, [tr] and on its last line, called the trailer, the bank writes how many there are, and what they add up to. [c1] When Polar loads the file, it compares that line [c2] with what it actually loaded. [q1] If they don't agree, the file goes into a queue, [q2] and an analyst has one business day to sort it out. So you test it. [t1] 120 files went into the queue that year. You pick 25 at random, and somebody dealt with every one of them on time. You check the program, too, and nobody changed it all year. [t2] No exceptions. It's a good control, and it did its job.
@@ -53,6 +54,7 @@ svg h=420 w=850
 [right]
 note @m1 39 files, and 39 checks ;; @m2 Every one of them passed
 note @m3 Nothing counts to 40 ;; @m4 So nothing can tell you that one is missing
+image report 1:1 w=280
 --- @log
 # It happened twice, and customers noticed first
 svg h=340
@@ -68,11 +70,14 @@ But a sample isn't your only evidence. You also read Polar's log of incidents, a
 
 ```screen
 # Did the check fail? No, and that's the problem
+[left 64]
 table
 - @v1 Did the check work? | <@v1a Every night
 - @v2 Would it ever see a missing file? | <@v2a No
 - @v3 Do customers compare with the bank? | <@v3a Once a month
 - (hl@v4) @v5 When does Polar promise the data? | <@v3b By 6 a.m. the next day
+[right]
+image sql-table-join 1:1 w=390
 --- @rep
 # No exceptions, and still a qualified opinion
 doc In the report, for criterion PI1.2
@@ -100,10 +105,10 @@ What would've caught it? One good control is to number the files. Each bank coun
 
 ```screen
 # Three criteria for availability
-cards
-- @a1 :gauge: A1.1 ;; Is there enough capacity?
-- @a2 :database-backup: A1.2 ;; Are there backups, and a place to recover?
-- @a3 :circle-play: A1.3 ;; Did anybody try it?
+cards h=180
+- @a1 ![soc-trust-boundary] :gauge: A1.1 ;; Is there enough capacity?
+- @a2 ![disaster-hot-site] :database-backup: A1.2 ;; Are there backups, and a place to recover?
+- @a3 ![signs-report] :circle-play: A1.3 ;; Did anybody try it?
 small @rq Polar restores a database every quarter, checks it, and the director signs.
 --- @qs
 # One of the four restore tests has no record
@@ -129,6 +134,7 @@ stack max=240 The promise: 4 hours
 [right]
 note @o1 Does it count? ;; @o2 In the description, tested by you, and it worked
 note @o3 In time? ;; @o4 The same quarter, and a bigger test
+image torn-report 1:1 w=280
 --- @rr
 # An exception, and still a clean opinion
 doc In the report, for criterion A1.3
@@ -145,11 +151,14 @@ Is the criterion met anyway? You look at every control that Polar has for it, an
 
 ```screen
 # The test result and the opinion are two different things
+[left 70]
 table  | <The bank file | <The restore test
 - @z1 The test found | <No exceptions | <1 missing in 4
 - @z2 The kind of problem | <Bad design | <A bad day
 - @z3 Anything else in time? | <No | <Yes, the exercise
 - (hl@z5) @z4 The opinion | <Qualified | <Unmodified
+[right]
+image servers 1:1 w=350
 ```
 
 Put the two side by side. [z1] The import check had a clean test. The restore had one missing. [z2] One's bad design, and the other's a bad day. [z3] Then the question that decides it. Did anything else do the job, in time? For the bank files, no. For the restore, yes. [z4] So the clean test ended in a qualified opinion, [z5] and the failed test ended in a clean one. You don't get the opinion from the test results. You get it by asking whether the criterion was met.
@@ -165,6 +174,7 @@ Here's one from the chapters. This time it's Bear, and it keeps an eye on how fu
 [left 38]
 note @k1 They compare use with a forecast ;; @k2 And add more when it passes 75%
 note @k3 Nothing has failed ;; @k4 They want room before they need it
+image alarm-watch 1:1 w=260
 [right]
 answers
 - @ok A1.1, monitoring and managing processing capacity

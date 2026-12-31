@@ -68,6 +68,7 @@ list plain
 - @h1 Before the first order ;; Both sides sign an agreement
 - @h2 Every message ;; Each side proves who it is
 - @h3 On the way ;; Encrypted, so it stays private
+image siem-log-radar 1:1 w=280
 ```
 
 So what do you show the auditor? You show the log. [g1] It says when the order came in, and who it came from. [g2] It says that the customer and the price were checked. [g3] It says that the answer went back, [g4] and that a sales order was made. It has to log both directions, what came in and what went out. And some of the protection comes earlier than that. [h1] Before the first order, the two companies sign a trading partner agreement, which says who's responsible for what. [h2] Each side proves who it is. [h3] And the messages are encrypted, so that nobody can read them or quietly change them on the way.
@@ -119,7 +120,7 @@ And there's more in the way. [n1] Polar has a copy of the whole chain, [n2] Griz
 ```screen
 # It shows that nobody changed it, not that it was true
 [left 46]
-image counting-the-truck 4:3 ;; A warehouse worker with a clipboard counts boxes of tents in the back of an open truck
+image watched-count 1:1 w=430
 [right]
 table tight Tents | Count
 - @m1 On the chain | 40
@@ -136,12 +137,15 @@ So is a blockchain always right? No. It's good at one thing. It shows that nobod
 
 ```screen
 # Match the control to the problem
+[left 66]
 recap
 - @r1 A stranger's order | Check who sent it
 - @r2 The same order twice | Reject a repeated number
 - @r3 An order that never came | Compare the counts
 - @r4 A changed block | The fingerprints don't match
 - @r5 A block that was never true | Compare it with the real thing
+[right]
+image cloud-shared-layers 1:1 w=360
 ```
 
 Let's match them up. [r1] A stranger's order gets stopped by checking who sent it. [r2] The same order twice gets stopped by its number. [r3] An order that never came shows up when you compare the counts. [r4] A block that somebody changed doesn't match the next one. [r5] And a block that was never true in the first place? You have to go and look at the real thing.

@@ -20,7 +20,7 @@ doc Tuesday's requests
 - @a6 A drug company
 - @a7 Hazel
 [right]
-image @img one-folder 4:3 ;; A clerk at a clinic's front desk hugs one thin folder, and seven hands reach for it over the counter
+image @img policy-office 1:1 w=430
 ```
 
 On Monday, Hazel saw a doctor at a clinic called Grizzly Health. By Tuesday, seven people want her record. [a1] A heart doctor. [a2] Her insurance company. [a3] Her son. [a4] The state health department. [a5] A university. [a6] A drug company. [a7] And Hazel herself. [img] She hasn't signed anything, and the clerk at the front desk has to answer all of them. Which ones can the clerk say yes to? And is there anybody that the clerk can't say no to? [title] In this video, we'll follow that one record out of the building, and see what HIPAA lets out, what it holds back, and what it insists on.
@@ -29,10 +29,10 @@ On Monday, Hazel saw a doctor at a clinic called Grizzly Health. By Tuesday, sev
 
 ```screen
 # HIPAA covers three kinds of organization
-cards
-- @c1 :umbrella: Health plans ;; They pay for care
-- @c2 :arrow-left-right: Clearinghouses ;; They put claims in a standard format
-- @c3 :stethoscope: Providers ;; If they send claims electronically
+cards h=180
+- @c1 ![policy-office] :umbrella: Health plans ;; They pay for care
+- @c2 ![law-books] :arrow-left-right: Clearinghouses ;; They put claims in a standard format
+- @c3 ![law-scale] :stethoscope: Providers ;; If they send claims electronically
 note @app An app that records your heart rate ;; @app2 Not one of the three, so HIPAA doesn't cover it
 ```
 
@@ -90,6 +90,7 @@ doc Authorization ;; Grizzly Health
 [right]
 note @w1 Most other uses ;; They need her written authorization
 note @w2 The word is authorization ;; HIPAA doesn't call it consent
+image privacy-shredder-vault 1:1 w=280
 ```
 
 That leaves the drug company. [s1] It'd like a list of patients with high blood pressure, [s2] so that it can advertise a new medicine to them. That isn't treatment, and it isn't payment, or running the clinic. It's marketing. [s3] So it gets nothing, until Hazel signs. [w1] That's the rule for most uses that aren't on the list. The patient has to authorize them in writing. [w2] And watch the word. HIPAA says authorization, and not consent. In the next video, you'll see a law that does say consent.
@@ -125,12 +126,15 @@ Everything so far comes from the Privacy Rule. [sp] It covers what people say, [
 
 ```screen
 # Who is asking, and why?
+[left 66]
 recap
 - @r1 Plans, clearinghouses, providers | Covered, with whoever works for them
 - @r2 Treatment, payment, operations | No signature
 - @r3 Family | A chance to object
 - @r4 Marketing | A signed authorization
 - @r5 The patient, and HHS | The clinic has to say yes
+[right]
+image contract 1:1 w=360
 ```
 
 So here's what to keep. [r1] HIPAA covers plans, clearinghouses, and providers, and the companies that handle records for them. [r2] Treatment, payment, and operations don't need a signature. [r3] For family, the patient gets a chance to object. [r4] Marketing needs a signed authorization. [r5] And only two can insist, the patient and HHS.

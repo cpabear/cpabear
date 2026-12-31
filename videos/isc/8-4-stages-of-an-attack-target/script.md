@@ -34,6 +34,7 @@ doc @p1 The 2013 Target data breach ;; Senate staff report, March 2014
 [right]
 note @p4 What it was built from ;; News reports and experts
 note @p5 What it wants to show ;; The chances that were missed
+image firewall-shield-wall 1:1 w=280
 ```
 
 First, how do we know any of this? [p1] In March 2014, the majority staff of a Senate committee wrote a report on it. [p2] About 40 million card accounts were exposed, [p3] and names, addresses, and phone numbers for up to 70 million customers. [p4] The staff worked from news stories, and from what security experts had found. They say themselves that the whole story might not be known yet. So you're going to hear "appears" and "reportedly" a lot, and you should. [p5] What they wanted to know is where somebody could've stopped it. That's our question, too.
@@ -49,11 +50,12 @@ svg h=430
 [right]
 note @s2 What the report says ;; The attacker may have just searched
 note @s3 What could help ;; Put less in public
+image broken-pipe 1:1 w=280
 --- @a0
 strip done 2 @a4 A second factor
 # They reportedly came in through a contractor
 [left 48]
-image @a1 small-office 4:3 ;; In the cramped front office of a heating and cooling company, with coils of copper pipe against the wall, somebody opens an email
+image @a1 dark-office 1:1 w=430
 [right]
 note @a2 What was stolen ;; A contractor's sign-in
 note @a3! What could have ended it ;; ==@a4 A second factor== at sign-in
@@ -156,6 +158,7 @@ note @f2 What it had ;; Firewalls, alarms, and more
 [right]
 note @f3 What to ask for ;; Last month's alerts
 note @f4 And for each one ;; ==@f5 Who looked, and what they did==
+image card 1:1 w=280
 ```
 
 Now here's what should bother an auditor. [f1] In September 2013, Target was certified as compliant with the card industry's standard, PCI DSS. Its chief financial officer told the Senate that. [f2] The same testimony listed what they had in place: firewalls, malware detection, intrusion detection, and more. It wasn't enough. So if you only ask whether there's an alarm, the answer is yes. [f3] Ask for last month's alerts instead. [f4] Pick a few of them, [f5] and find out who looked at each one, when, and what they did.
@@ -164,6 +167,7 @@ Now here's what should bother an auditor. [f1] In September 2013, Target was cer
 
 ```screen
 # Six stages, and each one is a chance to stop it
+[left 68]
 recap
 - @r1 Reconnaissance | Looks around
 - @r2 Gaining access | Gets in
@@ -171,6 +175,8 @@ recap
 - @r4 Maintaining access | Makes sure to come back
 - @r5 Network exploitation | Goes to the data, and takes it
 - @r6 Covering tracks | Cleans up
+[right]
+image three-gates 1:1 w=340
 --- @y0
 # The Cyber Kill Chain has seven steps
 [left 50]
@@ -201,6 +207,7 @@ Here's one from the chapter. It walks through a few stages, and then it asks abo
 [left 44]
 note @q1 What the new account does ;; Survives a password reset
 note @q2 What it reaches ;; Nothing new
+image phone-tower 1:1 w=260
 [right]
 answers
 - @ok Maintaining access

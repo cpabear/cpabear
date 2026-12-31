@@ -18,7 +18,7 @@ doc Rule 10, the last one ;; Harlow Brook's firewall
 - @v Service | Any
 - (hl@act+0.5) @act Action | Permit
 [right]
-image @img gate-at-night 4:3 ;; The security gate of an office building stands wide open at night, with nobody at the desk
+image @img open-gate 1:1 w=430
 ```
 
 Harlow Brook Medical Billing has a firewall with ten rules. The last one is for anything that the first nine don't cover. [s] Any source, [d] any destination, [v] any service. [act] And since August 2, what it says is, permit. [img] So if no other rule mentions you, come on in. Now it's September 30, and you're the {IT|I T} auditor who gets to read all ten. [title] Let's work the whole simulation, first one rule at a time, and then the way the firewall reads them, in order.
@@ -59,10 +59,13 @@ Here it is, in our practice exam view. The link is below the video. [exh] There 
 
 ```screen
 # One exhibit says what should be, and one says what is
+[left 68]
 table Exhibit | <What it gives you
 - @x1 Network Security Standard | <What should be true
 - @x2 Network Objects | <What the names mean
 - @x3 Firewall Rule Base | <What is true
+[right]
+image sql-table-join 1:1 w=370
 --- @map
 # Put the names on a map first
 svg h=562
@@ -91,6 +94,7 @@ list numbers
 - @no Finish both parts before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image keys 1:1 w=280
 ```
 
 Try it yourself first. [go] Open the simulation from the link below. [time] Give it about 18 minutes, [no] and finish both parts before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -190,10 +194,13 @@ table tight
 ```screen
 strip 2
 # The last rule should say no to everything
+[left 70]
 table Rule 10 | <The standard, 3.2 | <The firewall
 - @w Source, destination, service | <Any | <Any
 - @act Action | <@dn Deny | <==@pm Permit==
 note @aug Changed on August 2 ;; @days 59 days open, and counting
+[right]
+image tracker 1:1 w=350
 ```
 
 Now rule 10. [w] It says Any, Any, and Any, and in the last rule, that's right. It's there to catch whatever the other nine missed. [act] But look at what it does with them. [dn] The standard says, deny. That way, if you forget something, it's blocked. [pm] Here, it says permit. So if you forget something, it gets in. [aug] An engineer changed it on August 2, to track down a connection problem, and never changed it back. [days] By September 30, that's 59 days. So the finding is that the rules end without denying all other traffic.
@@ -238,16 +245,16 @@ table tight
 ```screen
 strip done 3 @tr Rules 1 and 10
 # Seven findings, and they are not equal
-buckets
-- @g1 Open to the internet ;; Fix today
+buckets h=180
+- @g1 ![zero-trust-keycard] Open to the internet ;; Fix today
   - @g1a Rule 6: remove it
   - @g1b Rule 10: back to deny
-- @g2 A weaker control ;; Fix soon
+- @g2 ![siem-log-radar] A weaker control ;; Fix soon
   - @g2a 3: turn the log on
   - @g2b 5: use the jump host
   - @g2c 7: no Telnet
   - @g2d 8: name the ports
-- @g3 Does nothing ;; Easy to fix
+- @g3 ![shield] Does nothing ;; Easy to fix
   - @g3a Rule 9: move it up
 --- @how
 # Then ask how rule 10 stayed that way
@@ -257,7 +264,7 @@ list numbers
 - @h2 Was it meant to be temporary?
 - @h3 Who checked afterward?
 [right]
-image one-line 4:3 ;; An auditor and a network engineer look at a long printed list, and the engineer points at the last line with one hand over their mouth
+image firewall-shield-wall 1:1 w=430
 ```
 
 [tr] That's every cell. But in a real review, you'd also say what matters most. [g1] Two of the seven open the inside to the whole internet. [g1a] Take rule 6 out, [g1b] and set rule 10 back to deny, today. [g2] Four of them make a control weaker. [g2a] Turn on the log for rule 3. [g2b] Send the {IT|I T} staff through the jump host. [g2c] Replace Telnet with something encrypted, [g2d] and give the vendor only the ports it needs. [g3] And one does nothing. [g3a] Move rule 9 to the top. [how] Then go one step further, because a bad rule is usually a sign of something else. Rule 10 had a ticket. [h1] So who approved that change? [h2] Was it supposed to be temporary, and who was going to change it back? [h3] And in 59 days, did anybody check? A firewall rule is a change like any other, and it needs the same controls.
@@ -266,12 +273,15 @@ image one-line 4:3 ;; An auditor and a network engineer look at a long printed l
 
 ```screen
 # Five habits for any list of rules
+[left 66]
 recap
 - @r1 Put the names on a map | @r1b Then ask about each line
 - @r2 Read the whole row | @r2b The log on rule 3
 - @r3 Find the requirement first | @r3b Port 22 was allowed
 - @r4 Read them in order | @r4b Rule 9 never ran
 - @r5 Use the count as evidence | @r5b Zero hits in 90 days
+[right]
+image search 1:1 w=360
 ```
 
 Here's what to take to the next one. [r1] Put the names on a map, [r1b] and ask whether each line should be there. [r2] Read the whole row, [r2b] all the way to the log. [r3] Before you call something wrong, find the requirement, [r3b] because port 22 looked bad, and it was fine. [r4] Read the rules in order, the way the firewall does, [r4b] or you'll miss the one that never runs. [r5] And when there's a count, [r5b] use it. It's evidence that nobody had to write for you.
