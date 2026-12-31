@@ -1,14 +1,14 @@
 # Where the series stands
 
-As of December 30, 2026. All 624 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 31, 2026. All 644 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. The 20 new TCP expansion scripts are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 61 are written: 20 in AUD, 22 in FAR, and 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 61 core lessons (20 in AUD, 22 in FAR, and 19 in REG) plus all 20 TCP expansion lessons are written. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 63 new ones: AUD 1.4 and 1.5, on assertions, and the 61 lessons of December 29 and 30, 2026. The AUD, FAR, and REG videos after a new one moved to later numbers.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 83 new ones: AUD 1.4 and 1.5, on assertions, the 61 core lessons of December 29 and 30, 2026, and the 20 TCP lessons of December 31, 2026. The AUD, FAR, and REG videos after a new one moved to later numbers; the 20 new TCP lessons were appended at the ends of their units without renumbering any existing TCP video.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
@@ -17,8 +17,8 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 | REG | 119 | 1 | 118 | None | None (Rob: $14) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
-| TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **624** | **91** | **533** | **None** | **255,000** |
+| TCP | 99 | 5 | 94 | None | 116,000 (plus 20 Rob: $2) |
+| **All** | **644** | **91** | **553** | **None** | **255,000 (plus Rob: $45)** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -54,7 +54,7 @@ All 78 ISC videos have Mistral's Voxtral Mini TTS 3.1, with its preset voice Rob
 - **The model is a public preview,** so it can change without notice. The section was voiced in one afternoon (December 26, 2026), so listen to a passage recorded later beside the ones around it.
 - **Disclosure.** Mistral's terms say its speech may not be passed off as a person's, so say wherever the videos are published that the voice is generated.
 
-## To voice: 492 videos, about 255,000 credits and $39
+## To voice: 553 videos, about 255,000 credits and $45
 
 A video whose present words are voiced has a `captions.srt` beside its `script.md`, and one that waits does not. This lists them, and it stays right when the tables below do not. Run it from the repository's root:
 
@@ -155,25 +155,25 @@ Some of these tell a story that isn't over, so look it up again before you voice
 | 13. A government's statements | 7 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.8 | 10,700 |
 | 14. A government's transactions | 8 of 8 | 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8 | 12,000 |
 
-### TCP: 74 videos, about 116,000 credits
+### TCP: 94 videos (74 legacy, about 116,000 credits; plus 20 new expansion scripts with Rob, about 172,500 characters, or $2)
 
-Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jones University v. United States*, a sensitive subject.
+Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jones University v. United States*, a sensitive subject. The 20 expansion scripts (`2.10`, `3.6`, `4.8` to `4.11`, `6.7`, `7.9` to `7.13`, `8.6`, `9.5`, `10.9` to `10.11`, `12.9` to `12.11`) have `voice: Rob` at their top, so `narrate.py` sends them to Mistral (about 172,500 characters total, or $2.24 at $13 per million characters).
 
-| Unit | To voice | Videos | Credits |
+| Unit | To voice | Videos | Credits / Rob chars |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 1,400 |
 | 1. Pay in stock, children, and work abroad | 5 of 6 | 1.2, 1.3, 1.4, 1.5, 1.6 | 8,200 |
-| 2. Year-end planning for individuals | 9 of 9 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9 | 14,600 |
-| 3. Loss limits | 5 of 5 | 3.1, 3.2, 3.3, 3.4, 3.5 | 7,700 |
-| 4. Gifts and family finances | 7 of 7 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7 | 10,700 |
+| 2. Year-end planning for individuals | 10 of 10 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10 (Rob) | 14,600 + 8,200 Rob |
+| 3. Loss limits | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 (Rob) | 7,700 + 8,600 Rob |
+| 4. Gifts and family finances | 11 of 11 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11 (4.8-4.11 Rob) | 10,700 + 35,200 Rob |
 | 5. C corporations and their shareholders | 7 of 8 | 5.1, 5.2, 5.3, 5.5, 5.6, 5.7, 5.8 | 10,800 |
-| 6. Groups and borders | 6 of 6 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6 | 9,700 |
-| 7. Owners of S corporations and partnerships | 8 of 8 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8 | 12,000 |
-| 8. Trusts and exempt organizations | 5 of 5 | 8.1, 8.2, 8.3, 8.4, 8.5 | 7,500 |
-| 9. Choosing, forming, and closing an entity | 3 of 4 | 9.1, 9.2, 9.4 | 5,400 |
-| 10. Planning for companies and their owners | 8 of 8 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8 | 13,200 |
+| 6. Groups and borders | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 (Rob) | 9,700 + 8,700 Rob |
+| 7. Owners of S corporations and partnerships | 13 of 13 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 7.12, 7.13 (7.9-7.13 Rob) | 12,000 + 43,700 Rob |
+| 8. Trusts and exempt organizations | 6 of 6 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6 (Rob) | 7,500 + 8,400 Rob |
+| 9. Choosing, forming, and closing an entity | 4 of 5 | 9.1, 9.2, 9.4, 9.5 (Rob) | 5,400 + 8,600 Rob |
+| 10. Planning for companies and their owners | 11 of 11 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11 (10.9-10.11 Rob) | 13,200 + 25,300 Rob |
 | 11. Exchanges and conversions | 4 of 4 | 11.1, 11.2, 11.3, 11.4 | 6,000 |
-| 12. Character of gain, and related parties | 6 of 8 | 12.1, 12.4, 12.5, 12.6, 12.7, 12.8 | 9,200 |
+| 12. Character of gain, and related parties | 9 of 11 | 12.1, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 12.10, 12.11 (12.9-12.11 Rob) | 9,200 + 25,900 Rob |
 
 ## How to voice them
 

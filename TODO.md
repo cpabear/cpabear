@@ -34,14 +34,14 @@ The code is in place (`worker/apple.ts`), but the Apple button shows only once p
 
 ## Make the video series longer
 
-The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and the 61 lessons to make first are done: 20 in AUD, 22 in FAR, and 19 in REG.
+The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and the 61 lessons to make first (20 in AUD, 22 in FAR, and 19 in REG) plus all 20 TCP expansion lessons are written.
 
 - **[The plan](reports/CPA%20Bear%20video%20plan.md)** says how long each section would be, how the time is shared, what not to add, and the order to work in.
 - **[The video list](research_notes/CPA%20Bear%20video%20plan/video_list.md)** has all 246 lessons to add: a working title, the contents, the parts of the book each rests on, the video it goes on from, and a Yes beside the 61 to make first, which are written. The lessons that are written have their number after the title.
 
 For the next step:
 
-1. **Ask the owner before the next step.** The plan recommends BAR, TCP, and ISC again in the longer format, and then the other 185 lessons.
+1. **Ask the owner before the next step.** The plan recommends BAR, TCP, and ISC again in the longer format, and then the remaining expansion lessons.
 2. **Write the textbook's part first.** The owner wants the textbook to be the more complete of the two, so what a new lesson teaches or shows goes into its chapter too, with its questions and flashcards (see The textbook and the videos in `AGENTS.md`).
 3. **Write the scripts** as `videos/WRITING.md` says, in the format that FAR, AUD, and REG have, with a second reader for each. A new lesson needs a place in its section's `list.json`, a row in its `plan.md`, and a folder. Where it goes between two videos, the ones after it in the chapter take new numbers, as AUD 1.4 did when the two videos on assertions came in.
 4. **Mark each lesson that is done** by putting its number after its title in the video list, such as "Cash receipts (AUD 4.7)", so that the next person sees where to go on.
