@@ -5,6 +5,8 @@ description: "SOC reports: opinions, carve-out and inclusive methods, CUECs, and
 
 # Reporting on SOC Engagements
 
+<Picture name="cloud-shared-layers" />
+
 All the planning and testing in a SOC engagement ends in a report, and the report is what users actually read. A user auditor deciding how much to rely on a payroll processor, or a customer deciding whether to trust a cloud provider with its data, will look first at the opinion, then at the system description, and then at the exceptions in the test results. The service auditor has to put each of those pieces together correctly.
 
 This chapter covers how complementary user entity controls and subservice organizations show up in the report, the types of opinions and when each is issued, how test results and exceptions are presented in a SOC 2® report, and the overall form and content of SOC 1® and SOC 2® reports. The tasks are at the Remembering and Understanding and Application levels: expect to explain report features and to choose or prepare the right content for a given situation.
@@ -18,6 +20,8 @@ This chapter covers how complementary user entity controls and subservice organi
 - **The system description** lists them, so users know what is expected of them.
 - **The service auditor's report** explains that the description includes CUECs, that the service auditor did not evaluate them, and that the control objectives or criteria can be achieved only if user entities perform them.
 - **The opinion itself is conditioned on them.** It says, in effect, that the controls were suitably designed (and, in a Type 2 report, operated effectively) to achieve the objectives **if** user entities applied the complementary controls assumed in the design.
+
+<Picture name="soc-trust-boundary" />
 
 The existence of CUECs does not cause a modified opinion; nearly every SOC report has them. Their effect falls on the users. A user auditor relying on a SOC 1® report must consider whether the client actually performs the CUECs relevant to its audit, and a SOC 2® user should check the same for its own operations.
 
@@ -74,6 +78,47 @@ A SOC 1® opinion is conditioned on user entities applying the complementary con
 
 CSOCs work like CUECs, one level over: they are controls the service organization assumes its **subservice organization** performs, disclosed but not tested. The carve-out method is the more common in practice, because many subservice organizations, especially large cloud providers, will not take part in their customers' examinations. The inclusive method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate.
 
+```drawing
+# Examination boundary: carve-out vs. inclusive reporting
+text: Two diagrams comparing the examination boundary under the carve-out and inclusive methods across the user entity, Bear Co. (service organization), and Kingfisher Industries (subservice organization). Under the carve-out method, the examination boundary wraps Bear Co. alone (one management assertion); Kingfisher's controls are excluded as CSOCs, and the opinion is conditioned on both CUECs and CSOCs, so users need Kingfisher's own SOC report. Under the inclusive method, the examination boundary wraps both Bear Co. and Kingfisher (written assertions from both managements); Kingfisher's controls are described and tested directly, and one report covers the chain, conditioned on CUECs.
+svg h=500
+<text x="0" y="34" font-weight="500">Carve-out method (most common)</text>
+<rect x="0" y="54" width="320" height="154" rx="8" fill="var(--track)" />
+<text x="160" y="114" text-anchor="middle" font-weight="500" style="font-size:32px">User entity</text>
+<text x="160" y="158" text-anchor="middle" class="ax" style="font-size:28px">CUECs assumed</text>
+<rect x="356" y="54" width="440" height="154" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
+<text x="576" y="104" text-anchor="middle" font-weight="500" style="font-size:32px">Bear Co. (examined)</text>
+<text x="576" y="148" text-anchor="middle" class="ax" style="font-size:27px">1 assertion; monitors vendor</text>
+<text x="576" y="186" text-anchor="middle" class="ax" style="font-size:27px">Tests Bear's controls only</text>
+<rect x="832" y="54" width="400" height="154" rx="8" fill="var(--track)" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 6" />
+<text x="1032" y="104" text-anchor="middle" font-weight="500" style="font-size:31px">Kingfisher (carved out)</text>
+<text x="1032" y="148" text-anchor="middle" class="ax" style="font-size:27px">CSOCs listed, not tested</text>
+<text x="1032" y="186" text-anchor="middle" class="ax" style="font-size:27px">Needs own SOC report</text>
+<text x="1264" y="114" font-weight="500" style="font-size:31px">Opinion conditioned on</text>
+<text x="1264" y="158" style="font-size:30px">CUECs and CSOCs</text>
+<path class="gr" d="M0 242H1680" fill="none" />
+<text x="0" y="294" font-weight="500">Inclusive method (both organizations participate)</text>
+<rect x="0" y="314" width="320" height="154" rx="8" fill="var(--track)" />
+<text x="160" y="374" text-anchor="middle" font-weight="500" style="font-size:32px">User entity</text>
+<text x="160" y="418" text-anchor="middle" class="ax" style="font-size:28px">CUECs assumed</text>
+<rect x="356" y="314" width="876" height="154" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="794" y="364" text-anchor="middle" font-weight="500" style="font-size:32px">Bear Co. + Kingfisher (both examined)</text>
+<text x="794" y="408" text-anchor="middle" style="font-size:29px">2 written assertions; vendor controls tested</text>
+<text x="794" y="446" text-anchor="middle" class="ax" style="font-size:28px">One report covers the entire chain</text>
+<text x="1264" y="374" font-weight="500" style="font-size:31px">Opinion covers both;</text>
+<text x="1264" y="418" style="font-size:30px">conditioned on CUECs</text>
+[phone]
+buckets
+- Carve-out method ;; Most common
+  - Examines Bear Co. only (1 assertion); tests monitoring of Kingfisher
+  - Kingfisher controls excluded; CSOCs listed in Section III
+  - Opinion conditioned on CUECs and CSOCs; users get Kingfisher's SOC report
+- Inclusive method ;; Requires vendor cooperation
+  - Examines Bear Co. and Kingfisher together (2 written assertions)
+  - Kingfisher's controls described and tested in Section IV
+  - One report covers both organizations; conditioned on CUECs
+```
+
 <MultipleChoice id="MCQ-ISC-00788">
 
 Bear Co. presents Kingfisher Industries, the subservice organization that hosts its payroll servers, using the inclusive method in its SOC 2® Type 2 report. Which of the following will the report include?
@@ -112,6 +157,8 @@ Under the carve-out method, Kingfisher's controls are excluded from the examinat
 
 ## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
 
+<Picture name="audit" />
+
 In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same matters as management's assertion: (1) the description (fairly presented in SOC 1®, or presented in accordance with the description criteria in SOC 2®), (2) the suitability of design of the controls, and, in a Type 2 report, (3) their operating effectiveness throughout the period.
 
 | Opinion | When It Is Issued |
@@ -120,6 +167,43 @@ In a SOC 1® or SOC 2® report, the service auditor's opinion addresses the same
 | **Qualified** | A material problem exists but is confined to a specific part of the report, such as one control objective or one criterion; the rest is fairly stated |
 | **Adverse** | The problems are both material and pervasive, so the description or the controls as a whole fail to meet the criteria |
 | **Disclaimer** | The service auditor cannot obtain sufficient appropriate evidence, and the possible effects are pervasive, so no opinion is expressed |
+
+```drawing
+# Three opinion gates in a SOC 2 Type 2 report
+text: Three gates in a SOC 2 Type 2 opinion: Gate 1 covers the System Description (DC1 through DC9), Gate 2 covers Suitability of Design (would controls meet criteria if performed perfectly?), and Gate 3 covers Operating Effectiveness throughout the period (omitted in Type 1 reports). A summary below shows how failures cascade: an uncorrected description misstatement modifies Gate 1 only (though any adverse opinion makes all three adverse); a design deficiency leaving a criterion unmet modifies both Gate 2 and Gate 3 in Type 2; operating deviations leaving a criterion unmet modify Gate 3 only; and passing all three yields an unmodified opinion even if Section IV reports immaterial or covered exceptions.
+svg h=540
+<path d="M160 198V96a95 95 0 0 1 190 0V198Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-linejoin="round" />
+<path d="M115 198H395" stroke="var(--text)" stroke-width="4" fill="none" />
+<icon name="scroll-text" x="255" y="74" size="80" />
+<text x="255" y="248" text-anchor="middle" font-weight="500">1. Description</text>
+<text x="255" y="290" text-anchor="middle" class="ax">Presented per DC1-DC9?</text>
+<path d="M745 198V96a95 95 0 0 1 190 0V198Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-linejoin="round" />
+<path d="M700 198H980" stroke="var(--text)" stroke-width="4" fill="none" />
+<icon name="ruler" x="840" y="74" size="80" />
+<text x="840" y="248" text-anchor="middle" font-weight="500">2. Design</text>
+<text x="840" y="290" text-anchor="middle" class="ax">Would controls meet criteria?</text>
+<path d="M1330 198V96a95 95 0 0 1 190 0V198Z" fill="none" stroke="var(--green)" stroke-width="4" stroke-linejoin="round" />
+<path d="M1285 198H1565" stroke="var(--text)" stroke-width="4" fill="none" />
+<icon name="calendar-check" x="1425" y="74" size="80" class="green" />
+<text x="1425" y="248" text-anchor="middle" font-weight="500">3. Operation (Type 2)</text>
+<text x="1425" y="290" text-anchor="middle" class="ax">Did controls work all period?</text>
+<path class="gr" d="M0 326H1680" fill="none" />
+<text x="0" y="378" font-weight="500">Description misstatement</text>
+<text x="640" y="378">Modifies Gate 1 only <tspan class="ax">(if adverse, all 3 become adverse)</tspan></text>
+<text x="0" y="432" font-weight="500">Design deficiency</text>
+<text x="640" y="432">Modifies Gate 2 and Gate 3 <tspan class="ax">(Type 1 stops at Gate 2)</tspan></text>
+<text x="0" y="486" font-weight="500">Operating deviation (unmet)</text>
+<text x="640" y="486">Modifies Gate 3 only <tspan class="ax">(met criteria stay unmodified)</tspan></text>
+[phone]
+cards
+- :scroll-text: 1. Description ;; Presented per DC1-DC9?
+- :ruler: 2. Design ;; Would controls meet criteria?
+- :calendar-check: 3. Operation (Type 2) ;; Did controls work all period?
+table tight Unmet issue | Opinions modified
+- Description misstatement | Gate 1 (adverse hits all 3)
+- Design deficiency | Gates 2 and 3 (Type 2)
+- Operating deviation | Gate 3 only
+```
 
 The causes of modification and their usual results:
 
@@ -130,11 +214,44 @@ The causes of modification and their usual results:
 | Deviations show that controls did not operate effectively enough to achieve an objective or meet a criterion (Type 2 only) | Qualified or adverse |
 | A scope limitation prevents the service auditor from obtaining sufficient evidence | Qualified or disclaimer, depending on pervasiveness |
 
+<Picture name="signs-report" />
+
 Keep the two pervasive outcomes apart. An **adverse** opinion means the service auditor obtained the evidence, and it shows that the description or the controls fail to meet the criteria with pervasive effects; a **disclaimer** means the service auditor could not obtain enough evidence to form an opinion at all. Pervasive control failures that the evidence documents call for an adverse opinion, not a disclaimer.
 
 A deviation in test results does **not** automatically modify the opinion. The question is whether, considering all the evidence (including other controls that address the same objective or criterion), the control objective was still achieved or the criterion still met. A Type 2 report often contains exceptions alongside an unmodified opinion.
 
 When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). The attestation examination standards require a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
+
+```drawing
+# Cause and pervasiveness: choosing the modified opinion
+text: Two-by-two matrix showing how cause and pervasiveness determine a modified SOC opinion. Row 1, evidence obtained showing a material misstatement or control failure: confined to one area leads to a qualified opinion ("except for the effects"), while pervasive leads to an adverse opinion. Row 2, inability to obtain sufficient evidence (scope limitation): confined possible effects lead to a qualified opinion ("except for the possible effects"), while pervasive possible effects lead to a disclaimer of opinion (omitting procedures performed, while still identifying any deficiencies found).
+svg h=420
+<text x="546" y="38" class="ax">Material, but confined</text>
+<text x="1126" y="38" class="ax">Material and pervasive</text>
+<rect x="0" y="62" width="518" height="160" rx="8" fill="var(--track)" />
+<text x="26" y="128" font-weight="500">Evidence obtained</text>
+<text x="26" y="176" class="ax" style="font-size:29px">Misstatement or control failure</text>
+<rect x="544" y="62" width="554" height="160" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="572" y="124" font-weight="500">Qualified opinion</text>
+<text x="572" y="172" class="ax" style="font-size:29px">"Except for the effects..."</text>
+<rect x="1124" y="62" width="548" height="160" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="1152" y="124" font-weight="500">Adverse opinion</text>
+<text x="1152" y="172" style="font-size:29px">Evidence proves pervasive failure</text>
+<rect x="0" y="246" width="518" height="160" rx="8" fill="var(--track)" />
+<text x="26" y="312" font-weight="500">Evidence not obtained</text>
+<text x="26" y="360" class="ax" style="font-size:29px">Scope limitation</text>
+<rect x="544" y="246" width="554" height="160" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="572" y="308" font-weight="500">Qualified opinion</text>
+<text x="572" y="356" class="ax" style="font-size:29px">"Except for the possible effects..."</text>
+<rect x="1124" y="246" width="548" height="160" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="2.5" />
+<text x="1152" y="308" font-weight="500">Disclaimer of opinion</text>
+<text x="1152" y="356" class="ax" style="font-size:29px">Omit procedures; report findings</text>
+[phone]
+table tight Cause | Confined | Pervasive
+- Misstatement or control failure | Qualified ("effects") | Adverse
+- Scope limitation (no evidence) | Qualified ("possible effects") | Disclaimer
+note Keep the pervasive pair apart ;; Adverse rests on evidence of failure; disclaimer means evidence could not be obtained.
+```
 
 <MultipleChoice id="MCQ-ISC-00790">
 
@@ -172,11 +289,31 @@ The cause and its pervasiveness decide the modification. A scope limitation, an 
 
 ### Emphasis-of-Matter Paragraphs {/* #emphasis-of-matter-paragraphs */}
 
+<Picture name="torn-report" />
+
 Not every paragraph the service auditor adds to the report modifies the opinion. The attestation examination standards let the service auditor add an **emphasis-of-matter paragraph** to draw users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that, in the service auditor's judgment, is so important that it is fundamental to users' understanding. The paragraph refers only to information already presented or disclosed, and adding it does not modify the opinion. A related **other-matter paragraph** points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.
 
 The limit lies in the condition. Emphasis can only point to something that is presented appropriately. If the description omits or misstates a matter that the criteria require, the description is misstated, and the remedy is a modified opinion, qualified or adverse depending on pervasiveness, not a paragraph of emphasis.
 
 **Example:** In June, **Polar Inc.** replaced its whole change management process with an automated pipeline. Its description discloses the change, as the description criteria require for significant changes during the period, and describes the controls before and after it. Honeycomb & Hollow LLP finds the description and the controls in order, but judges the change so central to how users should read the report that it adds an emphasis-of-matter paragraph pointing to the disclosure. The opinion is unmodified.
+
+```drawing
+# Emphasis-of-matter vs. other-matter vs. modified opinion
+text: A three-question decision fork for adding an explanatory paragraph or modifying the opinion. First, is the matter appropriately presented or disclosed under the criteria? If no, issue a modified opinion (qualified or adverse), because emphasis cannot cure an omission or misstatement. Second, is the matter already in the description or assertion? If no, use an other-matter paragraph (which covers the engagement, responsibilities, or report). Third, is the matter fundamental to users' understanding? If no, issue a standard unmodified report. If yes to all three, add an emphasis-of-matter paragraph referencing the existing disclosure; the opinion stays unmodified.
+fork branch=760
+- Is the matter appropriately presented // and disclosed under the criteria? | No > Modified opinion ;; Qualified or adverse (emphasis cannot cure an omission)
+- Is it already presented inside the // system description or assertion? | No > Other-matter paragraph ;; Engagement, responsibilities, or report matter
+- Is it fundamental to users' // understanding of the report? | No > Standard unmodified report ;; No added paragraph needed
+- (end) Emphasis-of-matter paragraph (unmodified opinion)
+note Key condition ;; Refers only to information already appropriately presented or disclosed.
+[phone]
+fork branch=190
+- Appropriately presented and disclosed? | No > Modified opinion (emphasis cannot fix omissions)
+- Inside the description or assertion? | No > Other-matter paragraph
+- Fundamental to users' understanding? | No > Standard unmodified report
+- (end) Emphasis-of-matter paragraph
+note Key condition ;; Unmodified opinion; refers only to existing disclosure.
+```
 
 <MultipleChoice id="MCQ-ISC-00792">
 
@@ -215,6 +352,8 @@ An emphasis-of-matter paragraph can only draw attention to a matter that is appr
 ---
 
 ## Preparing Test Results for a SOC 2® Report {/* #preparing-test-results-for-a-soc-2-report */}
+
+<Picture name="cicd-release-gate" />
 
 A SOC 2® Type 2 report includes the service auditor's **description of the tests of controls and the results**, usually as a separate section. The blueprint asks you to prepare these results, including when a test found an exception.
 
@@ -280,11 +419,28 @@ The four tests of controls are inquiry (asking), observation (watching the contr
 | CC7.2 | Security events are monitored with a SIEM tool that alerts on anomalies | Inspected the SIEM alert rules and, for a sample of 25 days, evidence that alerts were reviewed | No exceptions noted |
 | CC6.2 | Access is removed within 24 hours of an employee's termination | Inspected access removal records for a sample of 30 employees terminated during the period | **Exception noted:** For 3 of the 30 terminations sampled, access was removed 2 to 5 days after termination |
 
+<Picture name="report" />
+
 When an exception is found, the results should state **how many items were tested** and the **number and nature of the deviations**, factually and without minimizing them. The service auditor also investigates the cause of each deviation and considers its effect on whether the criterion was met; that evaluation shapes the opinion. [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md#writing-the-test-result) works through that evaluation and writes results for exceptions that do and do not change the opinion.
 
 **Management's responses** to exceptions, such as "we installed automated termination triggers on September 1," are management's statements, not the service auditor's findings. They do not belong in the service auditor's test results. If management wants to include them, they usually go in a separate section of other information provided by the service organization, which the service auditor reads for material inconsistencies but does not cover in the opinion.
 
 **Example:** The service auditor for **Illini Security**, a managed security provider, finds that 2 of 25 sampled terminations had access removed 25 to 48 hours after termination, against a 24-hour requirement. The results column reads: "Exception noted: For 2 of the 25 terminations sampled, access was removed between 25 and 48 hours after termination." The exception alone does not modify the opinion; the service auditor evaluates whether CC6.2 was still met.
+
+```drawing
+# Writing a Section IV test result: improper vs. proper entry
+text: Side-by-side comparison of an improper and proper SOC 2 Type 2 Section IV test results entry for Illini Security's CC6.2 access removal control. The improper entry uses minimizing language ("Minor exception noted"), embeds a conclusion ("isolated and not significant"), omits the number of items tested, and includes management's remediation ("Management has since automated triggers"), which belongs in Section V. The proper entry states facts only in the service auditor's voice: "Exception noted. For 2 of the 25 terminations sampled, access was removed between 25 and 48 hours after termination."
+[left 52]
+doc Improper entry ;; What to remove
+- ~~Minor exception noted~~ | Minimizes
+- ~~Not significant~~ | Conclusion
+- ~~Triggers now automated~~ | Section V
+note Why this fails ;; Omits sample size, embeds an opinion conclusion, and mixes management remediation into Section IV
+[right]
+doc Proper factual entry ;; Illini Security (CC6.2)
+- Exception noted. For __2 of the 25 terminations sampled__, access was removed __between 25 and 48 hours__ after termination.
+note Rules for every entry ;; State total items tested (including any sample extension), report every deviation even if the criterion was met, and keep management fixes in Section V
+```
 
 <MultipleChoice id="MCQ-ISC-00796">
 
@@ -318,6 +474,8 @@ SOC reports are commonly organized in the sections below. The numbering is conve
 | **III** | Description of the System | Services provided, classes of transactions, processing procedures, records and reports, control objectives and controls, CUECs, subservice organizations (with CSOCs under the carve-out method), and (Type 2) relevant changes to the system during the period |
 | **IV** | Control Objectives, Controls, and Tests | The control objectives and related controls; in a Type 2 report, the tests of controls and results |
 | **V** | Other Information (optional) | Information from management not covered by the opinion, such as responses to exceptions |
+
+<Picture name="exhibits" />
 
 The service auditor's report in Section I ends by restricting its use to the specified parties: management of the service organization, user entities of the system (as of the date, in a Type 1 report, or during some or all of the period, in a Type 2 report), and the auditors who audit those user entities' financial statements. These parties are expected to understand the system well enough to consider the report, together with information about the user entities' own controls, in assessing the risks of material misstatement. Prospective customers are not among them, unlike in a SOC 2® report, whose specified parties may include prospective user entities.
 
@@ -367,6 +525,49 @@ A SOC 1® report is commonly organized as the service auditor's report (Section 
 
 Section V is where management may put information that is not part of the description of the system during the period, such as its responses to exceptions or plans for future changes. The service auditor reads it for material inconsistencies with the description and the test results and asks management to correct any, but the opinion does not cover it, and the service auditor's report says that it expresses no opinion on that information.
 
+```drawing
+# Anatomy of a SOC report: Sections I through V
+text: The five conventional sections of a SOC 1 or SOC 2 report. Section I is the Independent Service Auditor's Report (written by the service auditor). Section II is Management's Assertion (written by management). Section III is the Description of the System (written by management, covered by the opinion). Section IV is Criteria or Objectives, Controls, Tests, and Results (controls by management; Type 2 tests and results by the service auditor, covered by the opinion). Section V is Optional Other Information (management responses and plans, not covered by the opinion; read only for material inconsistencies).
+svg h=560
+<rect x="10" y="10" width="1210" height="92" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="58" y="68" text-anchor="middle" font-weight="500">I</text>
+<text x="130" y="52" font-weight="500">Independent Service Auditor's Report</text>
+<text x="130" y="88" class="ax" style="font-size:31px">Scope, CUECs/CSOCs, limitations, opinion, restricted use</text>
+<text x="1250" y="66" class="ax">Service auditor</text>
+<rect x="10" y="118" width="1210" height="92" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="58" y="176" text-anchor="middle" font-weight="500">II</text>
+<text x="130" y="160" font-weight="500">Management's Assertion</text>
+<text x="130" y="196" class="ax" style="font-size:31px">Written assertion on description, design, and (Type 2) operation</text>
+<text x="1250" y="174" class="ax">Management</text>
+<rect x="10" y="226" width="1210" height="92" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="2.5" />
+<rect x="10" y="226" width="96" height="92" rx="8" fill="var(--tint)" />
+<text x="58" y="284" text-anchor="middle" font-weight="500">III</text>
+<text x="130" y="268" font-weight="500">Description of the System</text>
+<text x="130" y="304" class="ax" style="font-size:31px">Services, boundaries, controls, CUECs, CSOCs, incidents, changes</text>
+<rect x="10" y="334" width="1210" height="92" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="2.5" />
+<rect x="10" y="334" width="96" height="92" rx="8" fill="var(--tint)" />
+<text x="58" y="392" text-anchor="middle" font-weight="500">IV</text>
+<text x="130" y="376" font-weight="500">Criteria, Controls, Tests, and Results</text>
+<text x="130" y="412" class="ax" style="font-size:31px">Controls mapped to criteria; Type 2 tests and factual results</text>
+<path d="M1244 234H1264V418H1244" fill="none" stroke="var(--green)" stroke-width="4.5" />
+<text x="1286" y="314" font-weight="500">Covered by</text>
+<text x="1286" y="356" font-weight="500">the opinion</text>
+<text x="1286" y="398" class="ax" style="font-size:31px">Subject matter</text>
+<rect x="10" y="454" width="1210" height="92" rx="8" fill="var(--track)" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 6" />
+<text x="58" y="512" text-anchor="middle" font-weight="500">V</text>
+<text x="130" y="496" font-weight="500">Other Information (optional)</text>
+<text x="130" y="532" class="ax" style="font-size:31px">Management's responses to exceptions and future plans</text>
+<text x="1250" y="496" font-weight="500">No opinion</text>
+<text x="1250" y="532" class="ax" style="font-size:31px">Read for inconsistencies</text>
+[phone]
+table tight Section | Role and opinion coverage
+- I: Auditor's Report | Scope, limitations, opinion, restricted use
+- II: Assertion | Management's written assertion
+- (hl) III: Description | System, CUECs, CSOCs (covered by opinion)
+- (hl) IV: Tests and Results | Controls and Type 2 results (covered by opinion)
+- V: Other Information | Management responses (no opinion; read for conflicts)
+```
+
 <MultipleChoice id="MCQ-ISC-00799">
 
 After late removals of access were found in its SOC 2® Type 2 examination for Year 1, Polar Inc. installed automated termination triggers in February, Year 2. Management wants the report to explain that fix and to describe a data center move planned for Year 3. Where in the report should this information appear?
@@ -385,6 +586,8 @@ A SOC 2® opinion covers the description of the system during the period and the
 </MultipleChoice>
 
 #### When Other Information Is Inconsistent {/* #when-other-information-is-inconsistent */}
+
+<Picture name="scale" />
 
 Reading the other information is not a formality. If the service auditor finds that it is materially inconsistent with the description or the test results, or that it contains a material misstatement of fact, it asks management to correct it. If management refuses, the opinion is not modified, because the opinion does not cover the other information. The service auditor takes other action instead. Depending on the circumstances, it may describe the inconsistency in its own report, withhold the report until the information is corrected or removed, or withdraw from the engagement, usually after consulting legal counsel.
 
@@ -408,6 +611,8 @@ The service auditor reads the other information for material inconsistencies wit
 </MultipleChoice>
 
 #### Additional Subject Matter and Criteria {/* #additional-subject-matter-and-criteria */}
+
+<Picture name="checklist" />
 
 Some users want assurance on more than the Trust Services Criteria cover. A health insurer may want to know how a claims processor's controls address the requirements of the HIPAA Security Rule; a cloud customer may ask about the Cloud Security Alliance's Cloud Controls Matrix. Rather than arrange a separate engagement, a service organization can expand its SOC 2® examination to address **additional subject matter** or **additional criteria**, a report often called **SOC 2+**.
 
@@ -433,6 +638,8 @@ A service organization can expand its SOC 2® examination to address additional 
 </MultipleChoice>
 
 ### The Service Auditor's Report {/* #the-service-auditors-report */}
+
+<Picture name="notes-check" />
 
 Deciding the appropriate form and content of the report comes down to including the right elements. A SOC 2® Type 2 report from the service auditor typically contains:
 
@@ -485,6 +692,8 @@ Every SOC 2® service auditor's report includes a section on inherent limitation
 
 #### Restricted Use of a SOC 2® Report {/* #restricted-use-of-a-soc-2-report */}
 
+<Picture name="disaster-hot-site" />
+
 A SOC 2® report is restricted too, but its circle of specified parties is wider than a SOC 1® report's, because more kinds of readers have a stake in a service organization's security, availability, and the other categories. The restricted use paragraph in the AICPA's illustrative SOC 2® report names:
 
 - Management of the service organization.
@@ -517,6 +726,8 @@ The restricted use paragraph of a SOC 2® report names management of the service
 
 #### Dating the Report {/* #dating-the-report */}
 
+<Picture name="tilted-scale" />
+
 The date on the service auditor's report marks how far the service auditor's responsibility for events runs. The service auditor considers subsequent events up to that date, and management's written representations carry the same date. The report is dated no earlier than the date on which the service auditor has obtained sufficient appropriate evidence to support its opinion. That evidence includes management's final description and written assertion, since the opinion addresses the same matters as the assertion, as well as the completed tests and the service auditor's review of its own documentation.
 
 Two other dates are easy to confuse with the report date. The end of the period (or the as-of date of a Type 1 report) sets what the report covers, not when it is dated. And the date the tests are finished is too early if management's final description or assertion arrives later.
@@ -541,6 +752,8 @@ A service auditor's report is dated no earlier than the date on which the servic
 </MultipleChoice>
 
 #### What a Type 1 Report Leaves Out {/* #what-a-type-1-report-leaves-out */}
+
+<Picture name="signing" />
 
 A Type 1 report is built from the same elements, with differences that users sometimes miss. Its scope and opinion speak as of a date, not throughout a period, and they stop at the description and the suitability of design. The report also says so expressly: the service auditor states that it did not perform any procedures regarding the operating effectiveness of the controls and, accordingly, does not express an opinion on it. There is no description of tests of operating effectiveness and results; the section that would hold them lists the control objectives or criteria and the related controls only.
 

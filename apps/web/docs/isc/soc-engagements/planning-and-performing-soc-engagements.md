@@ -5,6 +5,8 @@ description: "SOC 1, SOC 2, and SOC 3: the parties, trust services criteria, ass
 
 # Planning and Performing SOC Engagements
 
+<Picture name="soc-trust-boundary" />
+
 Companies hand more and more of their work to outside providers: payroll to a payroll processor, servers to a cloud host, claims to a third-party administrator. Each customer, and each customer's auditor, needs to know whether the provider's controls work, but hundreds of customers cannot all inspect the same provider. A **System and Organization Controls (SOC) report** solves the problem: one independent CPA examines the provider's system and controls, and the report serves all of its customers.
 
 This chapter covers the work before and during a SOC examination. It starts with the parties and the types of SOC reports, then the Trust Services Criteria and management's assertions. It moves on to planning matters (independence, materiality, risk assessment, and subservice organizations), then the system itself: service commitments and system requirements, the system description (covered in depth in [The System Description](./the-system-description.md)), and complementary user entity controls. It ends with reporting mechanisms, testing operating effectiveness, written representations, and events after the period. The blueprint tests Area III at the Remembering and Understanding and Application levels. For SOC 1® engagements the exam covers planning, certain procedures, and reporting, but not the testing of controls over financial reporting itself.
@@ -51,7 +53,25 @@ The blueprint asks you to recall the purpose and intended users of four kinds of
 | **SOC 3®** | The same subject as SOC 2®, without the detailed description or tests | Trust Services Criteria | **General use**: anyone; often posted on a company's website |
 | **SOC for Cybersecurity** | An entity's whole cybersecurity risk management program; any entity, not just a service organization | Description criteria for the program, and control criteria such as the Trust Services Criteria | **General use**: boards, investors, analysts, business partners |
 
+<Picture name="audit" />
+
 SOC 1® engagements are performed under the AICPA attestation standards for reporting on controls at a service organization and the SOC 1® guide. SOC 2®, SOC 3®, and SOC for Cybersecurity engagements are attestation examinations under the general examination standards, with AICPA guides for each. The AICPA also offers SOC for Supply Chain, an examination of an entity's controls over a system that produces, manufactures, or distributes products, using the Trust Services Criteria. The blueprint does not list it.
+
+```drawing
+# Choosing the right SOC report by purpose and intended users
+text: Three questions sort the four SOC reports. First, is the subject an entity-wide cybersecurity risk management program rather than a service organization's system? If yes, use SOC for Cybersecurity, a general-use report for boards, investors, and partners. Second, if it is a service organization's system, are the controls relevant to user entities' internal control over financial reporting (ICFR)? If yes, use SOC 1, restricted to service organization management, user entities, and user auditors. Third, if it covers the Trust Services Criteria instead, do users need the detailed system description and tests of controls? If no, use SOC 3, a short general-use report suitable for a public website. If yes, use SOC 2, restricted to specified parties who understand the system.
+fork branch=760
+- Entity-wide cybersecurity // program (not a service system)? | Yes > **SOC for Cybersecurity** ;; General use: boards, investors, partners | No
+- Controls relevant to user // entities' financial reporting (ICFR)? | Yes > **SOC 1** ;; Restricted: management, users, user auditors | No
+- Need detailed description // and test results? | No > **SOC 3** ;; General use: short Trust Services report | Yes
+- (end) **SOC 2**: restricted to specified knowledgeable parties (TSC)
+[phone]
+fork branch=175
+- Entity-wide cyber program? | Yes > **SOC for Cybersecurity** ;; General use; any entity | No
+- About user entities' ICFR? | Yes > **SOC 1** ;; Restricted to users & auditors | No
+- Need detailed tests? | No > **SOC 3** ;; General use; short summary | Yes
+- (end) **SOC 2**: restricted to specified parties
+```
 
 SOC 1® and SOC 2® reports come in two types:
 
@@ -103,6 +123,8 @@ The intended users decide the report. SOC 1® and SOC 2® reports are restricted
 
 ### SOC for Cybersecurity Examinations {/* #soc-for-cybersecurity-examinations */}
 
+<Picture name="report" />
+
 A SOC for Cybersecurity examination asks a broader question than a SOC 2® examination. A SOC 2® report looks at one system that a service organization uses to serve its customers, and only specified parties may use it. A SOC for Cybersecurity report looks at how an entity of any kind manages cybersecurity risk across the whole organization, and it is a general-use report for anyone with an interest in that: the board, investors, analysts, lenders, and business partners.
 
 The report has three parts:
@@ -151,11 +173,62 @@ In a SOC for Cybersecurity examination, management selects the control criteria 
 
 ### Choosing Type 1 or Type 2 {/* #choosing-type-1-or-type-2 */}
 
+<Picture name="signs-report" />
+
 A Type 2 report needs history. The service auditor can test whether controls operated effectively throughout a period only after they have operated for one, so a new service organization, or one that has just launched a system or rebuilt its controls, has nothing yet for a Type 2 report to cover. That is why a service organization's first report is often a Type 1. Speaking as of a date, it tells users whether the description presents the system as designed and implemented on that date and whether the controls are suitably designed, and it can be issued soon after the controls are in place.
 
 A Type 1 report is a starting point, not a substitute. User auditors who plan to rely on controls, and customers who want to know that controls worked, need a Type 2 report, so the service organization moves to Type 2 once its controls have run for a period, usually 6 to 12 months. After that, each report usually picks up where the last one ended, so users have no gap in coverage.
 
 **Example:** **Kodiak Corp.** starts processing insurance claims for clients on a new system on September 1, Year 2. Its clients want a report before their year-end audits. Honeycomb & Hollow LLP can issue a SOC 1® Type 1 report as of November 30, Year 2. Kodiak then plans a Type 2 report for the six months ending June 30, Year 3, followed by a Type 2 report every year.
+
+```drawing
+# Type 1 (one date) vs. Type 2 (a tested period of time)
+text: Top timeline shows Kodiak Corp.'s progression: the new system launches September 1, Year 2; a Type 1 report covers a single point in time as of November 30, Year 2; a Type 2 report then covers a continuous six-month period from January 1 to June 30, Year 3, followed by annual Type 2 reports with no gap. Below, two cards compare scope and testing. Type 1 covers one date, gives an opinion on the system description and suitability of design, performs walkthroughs to confirm design and implementation, and cannot support control reliance. Type 2 covers 6 to 12 months, adds operating effectiveness, tests samples through inquiry, observation, inspection, and reperformance across the whole period, and supports control reliance by user auditors.
+svg h=656 w=1640
+<text x="10" y="34" font-weight="600">Kodiak Corp.'s progression from first report to ongoing reliance</text>
+<line x1="60" y1="180" x2="1580" y2="180" stroke="var(--text)" stroke-width="4" />
+<circle cx="150" cy="180" r="10" fill="var(--text)" />
+<text x="150" y="234" text-anchor="middle" font-weight="600">Sep 1, Yr 2</text><text class="ax sm" x="150" y="270" text-anchor="middle">System launches</text>
+<line x1="480" y1="108" x2="480" y2="180" stroke="var(--text)" stroke-width="4" />
+<circle cx="480" cy="180" r="14" fill="var(--text)" />
+<text x="480" y="98" text-anchor="middle" font-weight="600">Type 1 snapshot</text>
+<text x="480" y="234" text-anchor="middle" font-weight="600">Nov 30, Yr 2</text><text class="ax sm" x="480" y="270" text-anchor="middle">As of one date</text>
+<rect x="700" y="126" width="430" height="54" fill="var(--tint)" /><rect x="700" y="126" width="6" height="54" fill="var(--green)" />
+<text x="915" y="164" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Type 2 (6 months)</text>
+<text x="700" y="234" text-anchor="middle" font-weight="600">Jan 1, Yr 3</text>
+<text x="1130" y="234" text-anchor="middle" font-weight="600">Jun 30, Yr 3</text>
+<rect x="1142" y="126" width="438" height="54" fill="var(--track)" /><rect x="1142" y="126" width="6" height="54" fill="var(--quiet)" />
+<text x="1361" y="164" text-anchor="middle" font-weight="500">Annual Type 2 (no gap)</text>
+<text x="1510" y="234" text-anchor="middle" font-weight="600">Jun 30, Yr 4</text>
+<rect x="10" y="314" width="790" height="324" rx="10" fill="var(--track)" />
+<icon name="clock" x="62" y="348" size="46" /><text x="108" y="380" font-weight="600">Type 1: point in time (as of a date)</text>
+<text x="34" y="438">Scope: description + suitability of design</text>
+<text x="34" y="488">Testing: confirms design &amp; implementation</text>
+<text x="34" y="538">Operating effectiveness: NOT tested</text>
+<text class="ax sm" x="34" y="596">Helps understand controls; no reliance</text>
+<rect x="840" y="314" width="790" height="324" rx="10" fill="var(--tint)" />
+<icon name="shield-check" x="892" y="348" size="46" class="green" /><text x="938" y="380" font-weight="600" fill="var(--on-tint)">Type 2: period of time (6-12 months)</text>
+<text x="864" y="438">Scope: description + design + operation</text>
+<text x="864" y="488">Testing: samples across the whole period</text>
+<text class="sm" x="864" y="538">Methods: inquiry, inspect, observe, reperform</text>
+<text class="sm" x="864" y="596" fill="var(--on-tint)">Supports reducing control risk below max</text>
+[phone]
+svg h=740
+<rect x="8" y="8" width="804" height="340" rx="10" fill="var(--track)" />
+<text x="30" y="54" font-weight="600">Type 1: point in time (as of one date)</text>
+<text class="ax sm" x="30" y="100">Example: Kodiak Corp. as of Nov 30, Year 2</text>
+<text x="30" y="156">1. Covers description &amp; suitability of design</text>
+<text x="30" y="206">2. No tests of operating effectiveness</text>
+<text x="30" y="256">3. Starting point for a new system</text>
+<text class="ax sm" x="30" y="312">Cannot support control reliance by user auditors</text>
+<rect x="8" y="376" width="804" height="350" rx="10" fill="var(--tint)" />
+<text x="30" y="422" font-weight="600" fill="var(--on-tint)">Type 2: period of time (6-12 months)</text>
+<text class="ax sm" x="30" y="468">Example: Jan 1 to Jun 30, Year 3, then annually</text>
+<text x="30" y="524">1. Description, design, &amp; operation</text>
+<text x="30" y="574">2. Samples tested across whole period</text>
+<text x="30" y="624">3. Inquiry, inspect, observe, reperform</text>
+<text class="sm" x="30" y="684" fill="var(--on-tint)">Supports user auditor reliance on controls</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00611">
 
@@ -177,6 +250,8 @@ A Type 2 report covers operating effectiveness throughout a period, so it requir
 ---
 
 ## The Trust Services Criteria {/* #the-trust-services-criteria */}
+
+<Picture name="disaster-hot-site" />
 
 The **Trust Services Criteria (TSC)** are criteria issued by the AICPA's Assurance Services Executive Committee for evaluating controls over **security, availability, processing integrity, confidentiality, and privacy**. They are the measuring stick in SOC 2® and SOC 3® engagements, and they can serve as control criteria in SOC for Cybersecurity.
 
@@ -201,16 +276,65 @@ The Trust Services Criteria are not tied to SOC 2® reports. A practitioner can 
 
 ### How the Criteria Are Organized {/* #how-the-criteria-are-organized */}
 
-```mermaid
-graph LR
-    A["Trust Services<br/>Criteria"] --> B["Common criteria<br/>CC1-CC9"]
-    A --> C["Additional specific<br/>criteria"]
-    B --> B1["COSO-based criteria<br/>CC1-CC5"]
-    B --> B2["Supplemental criteria<br/>CC6-CC9"]
-    C --> C1["Availability A1"]
-    C --> C2["Processing integrity PI1"]
-    C --> C3["Confidentiality C1"]
-    C --> C4["Privacy P1-P8"]
+```drawing
+# Trust Services Criteria: security (CC1-CC9) is mandatory; four categories are optional
+text: A hierarchy rooted at the AICPA Trust Services Criteria. The left branch is the mandatory Security Common Criteria (CC1 through CC9), which apply in every SOC 2 engagement and split into two parts: CC1 through CC5 (restate COSO's 17 principles across control environment, communication, risk assessment, monitoring, and control activities) and CC6 through CC9 (supplemental criteria for logical and physical access, system operations, change management, and risk mitigation). The right branch shows the four optional additional categories added when relevant to service commitments: Availability (A1.1-A1.3), Processing integrity (PI1.1-PI1.5), Confidentiality (C1.1-C1.2), and Privacy (P1-P8).
+svg h=620 w=1640
+<rect x="480" y="10" width="680" height="72" rx="10" fill="var(--track)" stroke="var(--text)" stroke-width="2" />
+<text x="820" y="58" text-anchor="middle" font-weight="600">AICPA Trust Services Criteria (TSC)</text>
+<path d="M820 82 V114 M410 114 H1230 M410 114 V142 M1230 114 V142" fill="none" stroke="var(--quiet)" stroke-width="3" />
+<rect x="10" y="142" width="790" height="86" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="405" y="180" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Security / Common Criteria (CC1-CC9)</text>
+<text class="sm" x="405" y="214" text-anchor="middle">ALWAYS IN SCOPE in every SOC 2 engagement</text>
+<rect x="840" y="142" width="790" height="86" rx="10" fill="var(--track)" />
+<text x="1235" y="180" text-anchor="middle" font-weight="600">Additional Specific Criteria</text>
+<text class="ax sm" x="1235" y="214" text-anchor="middle">OPTIONAL: add categories matching commitments</text>
+<path d="M405 228 V254 M205 254 H605 M205 254 V276 M605 254 V276" fill="none" stroke="var(--green)" stroke-width="3" />
+<rect x="10" y="276" width="386" height="278" rx="10" fill="var(--tint)" />
+<text x="30" y="320" font-weight="600" fill="var(--on-tint)">CC1-CC5: COSO</text>
+<text class="ax sm" x="30" y="362">CC1  Control env. (1-5)</text>
+<text class="ax sm" x="30" y="400">CC2  Info &amp; comm. (1-3)</text>
+<text class="ax sm" x="30" y="438">CC3  Risk assess. (1-4)</text>
+<text class="ax sm" x="30" y="476">CC4  Monitoring (1-2)</text>
+<text class="ax sm" x="30" y="514">CC5  Control act. (1-3)</text>
+<rect x="414" y="276" width="386" height="278" rx="10" fill="var(--tint)" />
+<text class="sm" x="434" y="320" font-weight="600" fill="var(--on-tint)">CC6-CC9: Supplemental</text>
+<text class="ax sm" x="434" y="366">CC6  Access security</text>
+<text class="ax sm" x="434" y="410">CC7  System operations</text>
+<text class="ax sm" x="434" y="454">CC8  Change mgmt</text>
+<text class="ax sm" x="434" y="498">CC9  Risk mitigation</text>
+<path d="M1235 228 V254 M1035 254 H1435 M1035 254 V276 M1435 254 V276" fill="none" stroke="var(--quiet)" stroke-width="3" />
+<rect x="840" y="276" width="386" height="128" rx="10" fill="var(--track)" />
+<text x="862" y="324" font-weight="600">Availability (A1)</text>
+<text class="ax sm" x="862" y="368">A1.1-A1.3: uptime</text>
+<rect x="1244" y="276" width="386" height="128" rx="10" fill="var(--track)" />
+<text x="1266" y="324" font-weight="600">Processing (PI1)</text>
+<text class="ax sm" x="1266" y="368">PI1.1-PI1.5: accuracy</text>
+<rect x="840" y="426" width="386" height="128" rx="10" fill="var(--track)" />
+<text x="862" y="474" font-weight="600">Confidentiality (C1)</text>
+<text class="ax sm" x="862" y="518">C1.1-C1.2: disposal</text>
+<rect x="1244" y="426" width="386" height="128" rx="10" fill="var(--track)" />
+<text x="1266" y="474" font-weight="600">Privacy (P1-P8)</text>
+<text class="ax sm" x="1266" y="518">Notice, consent, rights</text>
+<text class="ax sm" x="10" y="600">Points of focus (2022) are guidance, not criteria: not every point needs a control.</text>
+[phone]
+svg h=950
+<rect x="8" y="8" width="804" height="124" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="30" y="54" font-weight="600" fill="var(--on-tint)">Mandatory: Security / Common Criteria</text>
+<text class="sm" x="30" y="98">CC1-CC9 apply in EVERY SOC 2 engagement</text>
+<rect x="8" y="152" width="804" height="148" rx="10" fill="var(--tint)" />
+<text x="30" y="198" font-weight="600" fill="var(--on-tint)">CC1-CC5: COSO 17 Principles</text>
+<text class="ax sm" x="30" y="240">CC1 Control env., CC2 Info/comm., CC3 Risk,</text>
+<text class="ax sm" x="30" y="278">CC4 Monitoring, CC5 Control activities</text>
+<rect x="8" y="318" width="804" height="148" rx="10" fill="var(--tint)" />
+<text x="30" y="364" font-weight="600" fill="var(--on-tint)">CC6-CC9: Supplemental Criteria</text>
+<text class="ax sm" x="30" y="406">CC6 Access, CC7 System operations,</text>
+<text class="ax sm" x="30" y="444">CC8 Change mgmt, CC9 Risk mitigation</text>
+<text x="10" y="520" font-weight="600">Optional categories (add by commitment)</text>
+<rect x="8" y="540" width="804" height="86" rx="8" fill="var(--track)" /><text x="30" y="594" font-weight="600">Availability (A1.1-A1.3)</text>
+<rect x="8" y="642" width="804" height="86" rx="8" fill="var(--track)" /><text x="30" y="696" font-weight="600">Processing integrity (PI1.1-PI1.5)</text>
+<rect x="8" y="744" width="804" height="86" rx="8" fill="var(--track)" /><text x="30" y="798" font-weight="600">Confidentiality (C1.1-C1.2)</text>
+<rect x="8" y="846" width="804" height="86" rx="8" fill="var(--track)" /><text x="30" y="900" font-weight="600">Privacy (P1-P8)</text>
 ```
 
 The **common criteria** apply in every SOC 2® engagement. They are the complete criteria for the security category and the foundation for every other category. They have two parts.
@@ -226,6 +350,8 @@ The **common criteria** apply in every SOC 2® engagement. They are the complete
 | **Control activities** | CC5.1-CC5.3 | Selecting control activities, general controls over technology, policies and procedures |
 
 **CC6 through CC9** are **supplemental criteria**. They add detail that COSO's principles do not spell out but that matters for security: CC6 for logical and physical access, CC7 for system operations (detecting and responding to security events), CC8 for change management, and CC9 for risk mitigation (business disruption and vendor risk).
+
+<Picture name="servers" />
 
 The **additional specific criteria** apply only when the related category is in scope: availability (A1.1-A1.3), processing integrity (PI1.1-PI1.5), confidentiality (C1.1-C1.2), and privacy (P1 through P8). The earlier chapters on [Availability](../information-systems/availability.md), [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md), and [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) describe these.
 
@@ -275,6 +401,8 @@ The common criteria have two parts. CC1 through CC5 restate COSO's 17 principles
 
 ### Matching Categories to Commitments {/* #matching-categories-to-commitments */}
 
+<Picture name="exhibits" />
+
 Security is always in a SOC 2® examination, but management decides which of the other four categories to add. The guide is the service organization's commitments: management usually adds a category when it has made commitments to users about it and users want assurance on them. Each category asks its own question:
 
 | Category | The Category Addresses Whether... |
@@ -309,6 +437,8 @@ Security is always covered, and management adds the other categories that match 
 ---
 
 ## Management's Assertions {/* #managements-assertions */}
+
+<Picture name="torn-report" />
 
 Service organization management prepares the system description and gives the service auditor a **written assertion** about it and about its controls. The assertion is a precondition of the engagement: if management refuses to provide one, the service auditor withdraws from the engagement where law or regulation permits. The service auditor's opinion addresses the same matters as the assertion. The assertions differ by report type:
 
@@ -357,6 +487,8 @@ Service organization management prepares the system description and gives the se
 </MultipleChoice>
 
 ### Accepting the Engagement {/* #accepting-the-engagement */}
+
+<Picture name="checklist" />
 
 Management's written assertion is one of several conditions the service auditor confirms before it accepts a SOC engagement. The AICPA attestation standards set out those engagement preconditions for both SOC 1® and SOC 2® examinations. The service auditor accepts only if:
 
@@ -408,6 +540,8 @@ Before accepting a SOC engagement, the service auditor confirms that it has the 
 
 ## Independence {/* #independence */}
 
+<Picture name="two-books" />
+
 The service auditor must be **independent of the service organization**, under the AICPA Code of Professional Conduct. The service auditor does not need to be independent of each user entity. For subservice organizations, the answer depends on the reporting method: under the **inclusive method**, the subservice organization's controls are part of what the service auditor reports on, so the service auditor should be independent of it as well; under the **carve-out method**, its controls are excluded and independence from it is not required.
 
 The usual threats to independence apply:
@@ -457,6 +591,8 @@ The service auditor must be independent of the service organization, here Bear C
 
 ### Readiness Assessments {/* #readiness-assessments */}
 
+<Picture name="scale" />
+
 Before a first SOC 2® examination, many service organizations hire a CPA firm for a **readiness assessment**: the firm compares the organization's controls with the Trust Services Criteria, points out gaps, and recommends fixes. It is an advisory service, not an attest engagement, so it ends in findings for management, not an opinion for users. A firm can perform the readiness assessment and later the examination for the same client, but only if the readiness work does not impair its independence.
 
 The AICPA Code's general requirements for nonattest services set the conditions. The firm must not assume any management responsibility, such as deciding which controls to adopt, designing or implementing them, or operating them. And the firm must be satisfied that management will:
@@ -490,6 +626,8 @@ A firm may perform a readiness assessment for a client and later examine it, but
 ---
 
 ## Materiality {/* #materiality */}
+
+<Picture name="tilted-scale" />
 
 In a SOC engagement, materiality relates to the **subject matter**, meaning the system description and the controls, not to the financial statements of any user entity. The service auditor asks whether a misstatement or omission in the description, or a control deficiency or deviation, would matter to the decisions of the report's users. Because much of a SOC subject matter cannot be measured in dollars, **qualitative** factors carry great weight; the AICPA's guidance on materiality for subject matters that cannot be quantitatively measured is part of the exam References.
 
@@ -590,6 +728,8 @@ The service auditor's risk assessment drives the nature, timing, and extent of i
 
 ## Subservice Organizations {/* #subservice-organizations */}
 
+<Picture name="three-signers" />
+
 A **subservice organization** is a vendor used by the service organization whose controls are necessary, together with the service organization's own controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®). Not every vendor qualifies. A vendor is a subservice organization when:
 
 1. It performs services that are **part of the service organization's system** provided to user entities; and
@@ -628,9 +768,61 @@ Management chooses one of two ways to present each subservice organization:
 | **Assertions** | Subservice organization management also provides a written assertion | Only service organization management asserts |
 | **Independence** | The service auditor should be independent of the subservice organization | Not required |
 
+<Picture name="signing" />
+
 The inclusive method gives users one report that covers the whole chain, but it requires the subservice organization to cooperate: to allow testing, to provide an assertion, and to accept the service auditor's access. Large providers such as major cloud hosts rarely agree, so the **carve-out method** is far more common in practice. Users of a carve-out report then obtain assurance about the subservice organization separately, usually from its own SOC report. The inclusive method is most practical when the subservice organization is closely related to the service organization, such as another member of the same corporate group, and agrees to take part.
 
 **Example:** If **Bear Co.** carves out **Kingfisher Industries**, Bear Co.'s description identifies Kingfisher, describes the hosting services it provides, and lists the CSOCs it assumes Kingfisher performs, such as restricting physical access to the data center and protecting servers against fire and power loss. The service auditor does not test those controls. It does test Bear Co.'s own controls over Kingfisher, such as Bear Co.'s annual review of Kingfisher's SOC 2® report.
+
+```drawing
+# Inclusive vs. carve-out: where the examination boundary stops
+text: Two side-by-side scope diagrams compare the inclusive method and the carve-out method. Under the inclusive method on the left, the examination scope wraps both Bear Co. (service organization) and its affiliate subservice organization: the service auditor tests both sets of controls, both managements provide written assertions and representations, and the service auditor must be independent of both. Under the carve-out method on the right, the examination scope wraps only Bear Co. and its vendor-monitoring controls, while Kingfisher Industries sits outside the testing boundary: Kingfisher's services and complementary subservice organization controls (CSOCs) are disclosed in Bear Co.'s description, its controls are not tested, independence from Kingfisher is not required, and users rely on Kingfisher's own SOC report.
+svg h=620 w=1640
+<text x="10" y="34" font-weight="600">Inclusive method (cooperating affiliate)</text>
+<text x="845" y="34" font-weight="600">Carve-out method (most common)</text>
+<rect x="10" y="56" width="786" height="546" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" stroke-dasharray="12 8" />
+<text class="sm" x="34" y="96" font-weight="600" fill="var(--on-tint)">EXAMINATION SCOPE (BOTH TESTED)</text>
+<rect x="34" y="118" width="738" height="122" rx="10" fill="var(--page)" />
+<icon name="building-2" x="82" y="156" size="46" class="green" /><text x="128" y="168" font-weight="600">Bear Co. (Service org)</text><text class="ax sm" x="128" y="210">Controls described &amp; tested; asserts</text>
+<rect x="34" y="260" width="738" height="122" rx="10" fill="var(--page)" />
+<icon name="server" x="82" y="298" size="46" class="green" /><text x="128" y="310" font-weight="600">Affiliate (Subservice org)</text><text class="ax sm" x="128" y="352">Controls described &amp; tested; also asserts</text>
+<text x="34" y="438" font-weight="600">Service auditor requirements:</text>
+<text class="ax sm" x="34" y="482">1. Tests controls at BOTH organizations</text>
+<text class="ax sm" x="34" y="522">2. Assertions &amp; rep letters from BOTH</text>
+<text class="ax sm" x="34" y="562">3. Independent of BOTH organizations</text>
+<rect x="845" y="56" width="785" height="270" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="869" y="96" font-weight="600" fill="var(--on-tint)">EXAMINATION SCOPE (TESTED)</text>
+<rect x="869" y="118" width="737" height="184" rx="10" fill="var(--page)" />
+<icon name="building-2" x="917" y="154" size="46" class="green" /><text x="963" y="168" font-weight="600">Bear Co. (Service org)</text>
+<text class="ax sm" x="963" y="210">Controls tested + vendor monitoring</text>
+<text class="ax sm" x="963" y="248">(e.g., review of Kingfisher's SOC report)</text>
+<text class="ax sm" x="963" y="284">Only Bear Co. asserts &amp; signs rep letter</text>
+<rect x="845" y="352" width="785" height="250" rx="14" fill="var(--track)" stroke="var(--road)" stroke-width="3" stroke-dasharray="10 8" />
+<text class="sm" x="869" y="392" font-weight="600">CARVED OUT (NOT TESTED)</text>
+<icon name="server" x="893" y="422" size="46" /><text x="939" y="446" font-weight="600">Kingfisher (Subservice org)</text>
+<text class="ax sm" x="869" y="494">Disclosed in Bear's description as CSOCs</text>
+<text class="ax sm" x="869" y="534">Independence from Kingfisher not required</text>
+<text class="ax sm" x="869" y="574">Users check Kingfisher's own SOC report</text>
+[phone]
+svg h=900
+<rect x="8" y="8" width="804" height="398" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="30" y="52" font-weight="600" fill="var(--on-tint)">Inclusive method (both in scope)</text>
+<rect x="28" y="74" width="764" height="86" rx="8" fill="var(--page)" /><text x="48" y="128" font-weight="600">Bear Co. + Affiliate subservice org</text>
+<text x="30" y="212">1. Both sets of controls are tested</text>
+<text x="30" y="260">2. Both managements assert &amp; sign reps</text>
+<text x="30" y="308">3. Auditor must be independent of BOTH</text>
+<text class="ax sm" x="30" y="366">Practical mainly for a cooperating affiliate</text>
+<rect x="8" y="434" width="804" height="214" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="30" y="478" font-weight="600" fill="var(--on-tint)">Carve-out: Bear Co. IN SCOPE</text>
+<text x="30" y="530">Bear's controls &amp; vendor monitoring tested</text>
+<text class="ax sm" x="30" y="578">Only Bear Co. asserts and signs rep letter</text>
+<text class="ax sm" x="30" y="618">Auditor checks Bear's review of vendor SOC</text>
+<rect x="8" y="672" width="804" height="214" rx="12" fill="var(--track)" stroke="var(--road)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="30" y="716" font-weight="600">Carve-out: Kingfisher EXCLUDED</text>
+<text x="30" y="768">Services &amp; CSOCs listed, NOT tested</text>
+<text class="ax sm" x="30" y="816">Independence from Kingfisher not required</text>
+<text class="ax sm" x="30" y="856">Users get assurance from Kingfisher's SOC</text>
+```
 
 :::tip[Exam Tip]
 
@@ -673,6 +865,8 @@ Under the carve-out method, the subservice organization's controls are excluded 
 </MultipleChoice>
 
 ### Choosing and Changing the Method {/* #choosing-and-changing-the-method */}
+
+<Picture name="handover" />
 
 Management chooses the method for each subservice organization separately, so one report can use both. A service organization might carve out a large cloud host that will not take part and present an affiliate that agrees to be tested by the inclusive method. The description then makes clear which subservice organizations are carved out, with their CSOCs, and which are included, with their controls, and the service auditor's report follows the same split.
 
@@ -717,6 +911,8 @@ A change in the terms of an engagement needs a reasonable justification, such as
 ---
 
 ## Service Commitments and System Requirements {/* #service-commitments-and-system-requirements */}
+
+<Picture name="system-setup" />
 
 In a SOC 2® engagement, the service organization's objectives are expressed as its **service commitments and system requirements**:
 
@@ -765,6 +961,8 @@ The Trust Services Criteria refer throughout to the "entity's objectives." In a 
 
 ## The System Description {/* #the-system-description */}
 
+<Picture name="policy-office" />
+
 The **system description** is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Management prepares it, and the service auditor evaluates whether it is fairly presented (SOC 1®, against criteria that must include the minimum elements in the SOC 1® attestation standards) or presented in accordance with the description criteria (SOC 2®, criteria DC1-DC9 in DC section 200). [The System Description](./the-system-description.md) covers its purpose and common sections, each criterion, and how the service auditor understands the system and its boundaries, and [Evaluating the System Description](./evaluating-the-system-description.md) works a comparison of a draft description with the criteria.
 
 ---
@@ -784,6 +982,61 @@ The **system description** is management's account of the system: the services, 
 Typical CUECs include managing the user entity's own user accounts in the service organization's application, notifying the service organization promptly when an authorized user leaves, reviewing and reconciling output reports, and keeping the devices used to reach the system secure.
 
 **Example:** **Illini Entertainment** uses **Polar Inc.**'s cloud accounting platform. Polar Inc.'s SOC 2® report lists a CUEC: user entities are responsible for removing access for their own employees who leave. If Illini Entertainment never removes departed employees' accounts, the resulting gap is Illini Entertainment's, not Polar Inc.'s, and Polar Inc.'s report does not cover it. The [Reporting on SOC Engagements](./reporting-on-soc-engagements.md) chapter describes how CUECs appear in the report.
+
+```drawing
+# Shared control wall: CSOCs, service organization controls, and CUECs
+text: A three-pillar diagram supporting a top beam labeled "Achieve control objectives and service commitments." Left pillar: Subservice organization (CSOCs), such as a carved-out cloud host's physical and power controls, disclosed in the description and not tested by the service auditor. Center pillar (highlighted in green): Service organization controls (Bear Co. or Polar Inc.), such as application access, change management, processing, and vendor monitoring, tested by the service auditor. Right pillar: User entity controls (CUECs), such as removing departed employees' portal accounts and reconciling output reports, disclosed in the description, not tested by the service auditor, and evaluated by each user entity and its user auditor.
+svg h=590 w=1640
+<rect x="10" y="10" width="1620" height="74" rx="10" fill="var(--track)" stroke="var(--text)" stroke-width="2" />
+<text x="820" y="58" text-anchor="middle" font-weight="600">Shared goal: achieve control objectives and service commitments</text>
+<rect x="10" y="106" width="520" height="394" rx="12" fill="var(--track)" />
+<icon name="server" x="270" y="136" size="50" />
+<text x="270" y="228" text-anchor="middle" font-weight="600">Subservice org (CSOCs)</text>
+<text class="ax sm" x="270" y="268" text-anchor="middle">Vendor (e.g., cloud host)</text>
+<line x1="38" y1="292" x2="502" y2="292" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="34" y="336">Physical &amp; environmental</text>
+<text class="sm" x="34" y="376">security (carved out)</text>
+<text class="ax sm" x="34" y="432">Disclosed in description;</text>
+<text class="ax sm" x="34" y="468">NOT tested (use vendor SOC)</text>
+<rect x="560" y="106" width="520" height="394" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<icon name="building-2" x="820" y="136" size="50" class="green" />
+<text x="820" y="228" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Service org controls</text>
+<text class="sm" x="820" y="268" text-anchor="middle" fill="var(--on-tint)">IN EXAMINATION SCOPE</text>
+<line x1="588" y1="292" x2="1052" y2="292" stroke="var(--green)" stroke-width="2" />
+<text class="sm" x="584" y="336">App access, change mgmt,</text>
+<text class="sm" x="584" y="376">processing, vendor review</text>
+<text class="sm" x="584" y="432" fill="var(--on-tint)" font-weight="600">Tested by service auditor</text>
+<text class="ax sm" x="584" y="468">Covered by opinion</text>
+<rect x="1110" y="106" width="520" height="394" rx="12" fill="var(--track)" />
+<icon name="users" x="1370" y="136" size="50" />
+<text x="1370" y="228" text-anchor="middle" font-weight="600">User entity (CUECs)</text>
+<text class="ax sm" x="1370" y="268" text-anchor="middle">Customer (e.g., Illini)</text>
+<line x1="1138" y1="292" x2="1602" y2="292" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="1134" y="336">Remove departed staff;</text>
+<text class="sm" x="1134" y="376">approve &amp; reconcile output</text>
+<text class="ax sm" x="1134" y="432">Disclosed in description;</text>
+<text class="ax sm" x="1134" y="468">NOT tested (user auditor)</text>
+<text class="ax sm" x="820" y="556" text-anchor="middle">All three layers must work together. A missed CUEC is the user entity's gap, not the service organization's.</text>
+[phone]
+svg h=800
+<rect x="8" y="8" width="804" height="72" rx="10" fill="var(--track)" stroke="var(--text)" stroke-width="2" />
+<text x="410" y="54" text-anchor="middle" font-weight="600">Shared goal: meet objectives &amp; commitments</text>
+<rect x="8" y="104" width="804" height="196" rx="10" fill="var(--track)" />
+<text x="30" y="150" font-weight="600">1. Subservice org controls (CSOCs)</text>
+<text class="ax sm" x="30" y="196">Carved-out vendor (e.g., physical security)</text>
+<text class="ax sm" x="30" y="236">Disclosed in description; NOT tested</text>
+<text class="ax sm" x="30" y="276">Users check vendor's own SOC report</text>
+<rect x="8" y="324" width="804" height="206" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="30" y="370" font-weight="600" fill="var(--on-tint)">2. Service org controls (IN SCOPE)</text>
+<text x="30" y="418">Access, changes, processing, monitoring</text>
+<text class="sm" x="30" y="464" fill="var(--on-tint)" font-weight="600">Tested by the service auditor</text>
+<text class="ax sm" x="30" y="504">Opinion assumes CSOCs &amp; CUECs operate</text>
+<rect x="8" y="554" width="804" height="196" rx="10" fill="var(--track)" />
+<text x="30" y="600" font-weight="600">3. User entity controls (CUECs)</text>
+<text class="ax sm" x="30" y="646">Remove departed staff; reconcile reports</text>
+<text class="ax sm" x="30" y="686">Disclosed in description; NOT tested</text>
+<text class="ax sm" x="30" y="726">User entity owns; user auditor checks</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00634">
 
@@ -822,6 +1075,8 @@ CUECs are controls that the service organization's management assumed user entit
 ---
 
 ## Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints {/* #reporting-mechanisms-for-failures-incidents-concerns-and-complaints */}
+
+<Picture name="notes-check" />
 
 The common criteria on communication (CC2.2 for internal communication and CC2.3 for external communication) expect the service organization to tell its personnel and its external users how to report **system failures, incidents, concerns, and other complaints**. The blueprint asks you to perform procedures to understand how it does so: inspecting policies, training materials, customer contracts, and the service organization's website; asking personnel and examining how reports are received and tracked; and tracing a sample of reported issues to see that they reached the right people and were resolved.
 
@@ -871,6 +1126,8 @@ The common criteria on communication expect the service organization to tell its
 
 Ordinary channels can fail exactly when they matter most. An employee who sees a supervisor bypass a control may not report it to that supervisor, and a customer whose complaints to the help desk go nowhere may give up. So the points of focus for the communication criteria (CC2.2 for personnel and CC2.3 for external parties) include **separate communication lines**: channels such as whistleblower hotlines that serve as a fail-safe, letting people report anonymously or confidentially when the normal channels are inoperative or ineffective.
 
+<Picture name="staff-class" />
+
 A separate line works only if it really is separate. Reports should reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, either directly or through an outside hotline provider; people inside and outside the organization must know the line exists; and they must trust that using it will not bring retaliation. To understand the mechanism, the service auditor inspects the policy and the places the line is communicated (the employee handbook, training, the website for external users), asks who receives reports and how they are escalated, and inspects the log of reports received through the line and what was done about each.
 
 **Example:** **Polar Inc.**'s staff report security concerns to their team leads. Polar also contracts with a hotline provider that takes anonymous reports by phone and web form and sends each one directly to the chair of Polar's audit committee. The hotline is the separate line: it still works if a team lead is the problem.
@@ -896,9 +1153,13 @@ The points of focus for CC2.2 (internal communication) and CC2.3 (external commu
 
 ## Testing Operating Effectiveness {/* #testing-operating-effectiveness */}
 
+<Picture name="test-center" />
+
 In a Type 2 engagement the service auditor has to show that each control in the description operated as designed **throughout the period**, not just on the day of a walkthrough. The exam does not test how a service auditor tests controls over financial reporting in a SOC 1® engagement, but the same approach produces the SOC 2® test results you may be asked to prepare or evaluate.
 
 The attestation standards state the core requirements, and the SOC 2® guide applies the same approach. Inquiry alone is never enough: the service auditor combines it with inspection, observation, or reperformance to learn how the control was applied, how consistently, and by whom or by what means. Testing covers the whole period, and evidence from prior years' examinations does not reduce it, even when combined with current evidence. If a control was replaced during the period, the service auditor also tests the old (superseded) control where it matters to the objectives. How many items to test depends mainly on how often the control operates and on how many deviations the service auditor can tolerate; firms set sample sizes in their own methodologies, so a daily control calls for a much larger sample than a quarterly one. An automated control can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.
+
+<Picture name="law-scale" />
 
 A **deviation** is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and then decides whether the deviations are within the expected rate and acceptable, whether more testing of that control or of other controls is needed, or whether the control did not operate effectively. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks. Whatever the conclusion, every deviation is reported in the description of tests, with the number of items tested and the number and nature of the deviations. In a SOC 1® engagement, the attestation standards add a step when the service auditor learns of fraud, noncompliance with laws or regulations, or uncorrected errors at the service organization that may affect user entities: it determines whether management has told the affected user entities, and if management has not and will not, it takes appropriate action, such as obtaining legal advice, telling those charged with governance, or modifying its opinion.
 
@@ -943,6 +1204,8 @@ A Type 2 report gives an opinion on whether controls operated effectively throug
 ---
 
 ## Management's Written Representations {/* #managements-written-representations */}
+
+<Picture name="cloud-desk" />
 
 The service auditor must obtain **written representations** from service organization management in every SOC 1® and SOC 2® engagement, usually in a representation letter. They are dated as of the **date of the service auditor's report**. Typical representations confirm that management:
 
@@ -994,6 +1257,8 @@ Written representations are required in every SOC 1® and SOC 2® engagement and
 
 ## Subsequent Events and Subsequently Discovered Facts {/* #subsequent-events-and-subsequently-discovered-facts */}
 
+<Picture name="office" />
+
 Two time windows follow the end of the period (or the as-of date of a Type 1 report), and the blueprint tests both.
 
 **Subsequent events** occur between the end of the period and the date of the service auditor's report. The service auditor asks management whether it knows of any events in that window that could significantly affect its assertion, and performs other procedures such as reading internal audit and regulatory reports and minutes. Subsequent events fall into two groups:
@@ -1006,6 +1271,21 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 **Subsequently discovered facts** become known to the service auditor **after the report date**: facts that, had they been known at that date, might have caused the auditor to revise the report. The service auditor has no duty to look for them, but if they come to light, the auditor discusses them with management, determines whether the report would have been affected, and, if so, works with management to inform users who may rely on the report. If management will not cooperate, the service auditor takes action (often with legal advice) to keep users from continuing to rely on the report.
 
 **Example:** **Polar Inc.**'s SOC 2® Type 2 report covers calendar year 2025, and the report is dated February 27, 2026. On January 15, 2026, Polar Inc. discovers that a privileged account was compromised in November 2025. This **subsequent event provides evidence about a condition during the period**, so the service auditor evaluates its effect on the description (a system incident under DC4) and on the opinion on access controls. If Polar Inc. instead moved to a new data center on January 20, 2026, that would be a **condition arising after the period**: it does not affect the opinion on 2025, but it may need to be disclosed.
+
+```drawing
+# Two windows after the SOC period: subsequent events vs. subsequently discovered facts
+text: A timeline for Polar Inc.'s 2025 SOC 2 Type 2 report. From January 1 to December 31, 2025 is the examination period. Between December 31, 2025 and the February 27, 2026 report date is the subsequent events window, when the service auditor actively inquires of management and reads minutes and reports: a November 2025 breach found on January 15 reflects a condition during the period (may change the description and opinion), whereas a January 20 data center move arose after the period (disclosed if users would be misled, without changing the 2025 opinion). After the February 27 report date, the service auditor has no duty to search, but must act on subsequently discovered facts that existed at the report date and would have changed the report.
+timeline 0..24 pad=0 down=88
+- year gray 0..11 2025 (Report period)
+- year gray 11..24 2026
+- 0 w=250 Jan 1, 2025 ;; Period begins
+- 11 w=280 Dec 31, 2025 ;; Period ends
+- 17.5 w=300 Feb 27, 2026 ;; Report date
+- span gray 0..11 Examination period
+- span green 11..17.5 Subsequent events
+- span dark 17.5..24 After report date
+small Subsequent events (active inquiry): existing condition (Nov breach found Jan 15) affects description/opinion; new condition (Jan 20 move) is disclosed if misleading. After report date (no duty to search): act on facts existing at report date.
+```
 
 <MultipleChoice id="MCQ-ISC-00643">
 

@@ -5,6 +5,8 @@ description: "Encryption, data loss prevention, data breaches, and controls over
 
 # Confidentiality and Privacy
 
+<Picture name="privacy-shredder-vault" />
+
 Every organization holds information it must not let out: merger plans, pricing, source code, and personal data about customers and employees. **Confidentiality** is about keeping sensitive information away from people who should not see it. **Privacy** is about respecting the rights of the people the information describes. The two overlap heavily, and both are Trust Services categories, which is why they sit together in the blueprint and in many SOC 2® reports.
 
 This chapter begins with encryption, the main technical tool for keeping data confidential, and then draws the line between confidentiality and privacy. It covers ways to protect confidential data while applications are built and tested, data loss prevention, and what a breach costs. It then sets out controls for each stage of handling confidential data, the SOC 2® confidentiality and privacy criteria, and walkthroughs of confidentiality and privacy procedures.
@@ -25,7 +27,45 @@ This chapter begins with encryption, the main technical tool for keeping data co
 | **Common algorithms** | AES (current standard); DES and 3DES are obsolete | RSA, elliptic curve cryptography (ECC) |
 | **Typical uses** | Encrypting stored data and bulk transfers | Exchanging keys, digital signatures, encrypted email |
 
+<Picture name="two-key-encryption" />
+
 With asymmetric encryption, the direction matters. To send someone a confidential message, encrypt it with the **recipient's public key**, so only the recipient's private key can open it. To sign a message, the sender uses the **sender's private key**, and anyone can verify the signature with the sender's public key.
+
+```drawing
+# Symmetric shared key vs. the two directions of an asymmetric key pair
+text: Three key flows. First, symmetric encryption uses one shared secret key such as AES to encrypt and decrypt bulk data quickly, though sharing the key safely is hard. Second, asymmetric confidentiality encrypts with the recipient's public key so only the recipient's private key can decrypt it. Third, a digital signature signs with the sender's private key so anyone with the sender's public key can verify origin and integrity, though it does not keep the message secret.
+svg h=680 w=1640
+<text x="10" y="36" font-weight="600">1. Symmetric encryption (shared secret)</text><text class="ax sm" x="1630" y="36" text-anchor="end">Fast for bulk data; key exchange is hard</text>
+<rect x="10" y="56" width="380" height="114" rx="10" fill="var(--track)" /><icon name="file-text" x="62" y="88" size="50" /><text x="108" y="106" font-weight="500">Sender</text><text class="ax sm" x="108" y="148">Plaintext</text>
+<arrow x="415" y="75" width="810" height="76" class="gray" text="Same secret key (AES) ;; Both ways" />
+<rect x="1250" y="56" width="380" height="114" rx="10" fill="var(--track)" /><icon name="unlock" x="1302" y="88" size="50" /><text x="1348" y="106" font-weight="500">Recipient</text><text class="ax sm" x="1348" y="148">Plaintext</text>
+<line x1="10" y1="205" x2="1630" y2="205" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="254" font-weight="600">2. Asymmetric confidentiality (recipient's key pair)</text><text class="ax sm" x="1630" y="254" text-anchor="end">Only the recipient can read it</text>
+<rect x="10" y="274" width="490" height="122" rx="10" fill="var(--tint)" /><icon name="lock" x="62" y="310" size="50" class="green" /><text x="108" y="324" font-weight="500">Sender encrypts</text><text class="ax sm" x="108" y="370">Recipient's public key</text>
+<arrow x="524" y="297" width="592" height="76" class="green" text="Ciphertext in transit" />
+<rect x="1140" y="274" width="490" height="122" rx="10" fill="var(--tint)" /><icon name="key-round" x="1192" y="310" size="50" class="green" /><text x="1238" y="324" font-weight="500">Recipient decrypts</text><text class="ax sm" x="1238" y="370">Recipient's private key</text>
+<line x1="10" y1="431" x2="1630" y2="431" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="480" font-weight="600">3. Digital signature (sender's key pair)</text><text class="ax sm" x="1630" y="480" text-anchor="end">Proves origin and integrity, not secrecy</text>
+<rect x="10" y="500" width="490" height="122" rx="10" fill="var(--track)" /><icon name="signature" x="62" y="536" size="50" /><text x="108" y="550" font-weight="500">Sender signs</text><text class="ax sm" x="108" y="596">Sender's private key</text>
+<arrow x="524" y="523" width="592" height="76" class="gray" text="Message + signature" />
+<rect x="1140" y="500" width="490" height="122" rx="10" fill="var(--track)" /><icon name="shield-check" x="1192" y="536" size="50" /><text x="1238" y="550" font-weight="500">Anyone verifies</text><text class="ax sm" x="1238" y="596">Sender's public key</text>
+[phone]
+svg h=790
+<rect x="8" y="8" width="804" height="222" rx="10" fill="var(--track)" />
+<icon name="key" x="56" y="36" size="46" /><text x="98" y="68" font-weight="600">1. Symmetric (AES)</text>
+<text x="34" y="130">One shared secret key encrypts and decrypts</text>
+<text class="ax sm" x="34" y="184">Fast for bulk data; key exchange is hard</text>
+<rect x="8" y="256" width="804" height="248" rx="10" fill="var(--tint)" />
+<icon name="lock" x="56" y="284" size="46" class="green" /><text x="98" y="316" font-weight="600">2. Asymmetric confidentiality</text>
+<text x="34" y="378">Encrypt: recipient's public key</text>
+<text x="34" y="428">Decrypt: recipient's private key</text>
+<text class="ax sm" x="34" y="478">Only the recipient can open the message</text>
+<rect x="8" y="530" width="804" height="248" rx="10" fill="var(--track)" />
+<icon name="signature" x="56" y="558" size="46" /><text x="98" y="590" font-weight="600">3. Digital signature</text>
+<text x="34" y="652">Sign: sender's private key</text>
+<text x="34" y="702">Verify: sender's public key</text>
+<text class="ax sm" x="34" y="752">Proves origin and integrity, not secrecy</text>
+```
 
 :::tip[Exam Tip]
 
@@ -97,6 +137,8 @@ A hash turns any input into a fixed-length output, and the input cannot be recov
 
 #### Storing Passwords as Salted Hashes {/* #storing-passwords-as-salted-hashes */}
 
+<Picture name="zero-trust-keycard" />
+
 One everyday use of hashing is storing passwords. A system should not keep passwords in plaintext, and it should not keep them encrypted either, since anyone who obtained the key could decrypt every one. Instead it stores a hash of each password. When a user signs in, the system hashes the password entered and compares the result with the stored hash, so it can check the password without ever keeping it.
 
 A plain hash is not enough, though. The same password always produces the same hash, so an attacker who steals the password table can see which users share a password and can look up common passwords in **rainbow tables**, precomputed lists of the hashes of millions of likely passwords. The defense is a **salt**: a random value, different for each user, that is combined with the password before hashing and stored beside the hash. The salt is not secret. Its job is to make every stored hash unique, so precomputed tables no longer match and the attacker must guess each user's password separately. Systems also use hashing functions designed for passwords, such as bcrypt, scrypt, Argon2, and PBKDF2, which are deliberately slow, so that each guess costs an attacker far more time than one SHA-256 calculation.
@@ -121,6 +163,8 @@ Systems store password hashes so that they can check a password without keeping 
 </MultipleChoice>
 
 ### Public Key Infrastructure (PKI) {/* #public-key-infrastructure-pki */}
+
+<Picture name="keys" />
 
 Asymmetric encryption only works if you can trust that a public key really belongs to the person or website it claims to. **Public key infrastructure (PKI)** provides that trust through **digital certificates**, electronic documents that bind a public key to an identity. A **certificate authority (CA)** verifies the identity and signs the certificate, sometimes relying on a **registration authority (RA)** to do the verification. Certificates that are compromised or no longer valid are revoked and listed on a **certificate revocation list (CRL)**.
 
@@ -169,7 +213,11 @@ Data has two states, each with its own controls. In transit, TLS authenticates t
 
 ### Key Management {/* #key-management */}
 
+<Picture name="disaster-hot-site" />
+
 Encryption turns the problem of protecting data into the problem of protecting keys: whoever holds a key can read the data, and whoever loses it loses the data. **Key management** covers a key's whole life. Keys are generated randomly, at the length the algorithm calls for, and distributed only through protected channels. They are stored apart from the data they protect, in a key management system or a **hardware security module (HSM)**, a tamper-resistant device that generates and stores keys and performs encryption inside itself, so the keys never leave it in readable form. They are **rotated**: replaced on a schedule, so that any one key protects a limited amount of data, and at once whenever a compromise is suspected, in which case the data is re-encrypted under the new key. They are backed up securely and separately, because data encrypted under a lost key cannot be recovered. And they are destroyed when they are no longer needed, along with every backup copy.
+
+<Picture name="bank-umbrella" />
 
 Key management also depends on **separation of duties**. The administrators who run a database should not also control the keys that protect it, or one person could read everything and hide having done so. Sensitive key operations often require **split knowledge**, so that no one person knows a whole key, and **dual control**, so that two people must act together.
 
@@ -244,6 +292,8 @@ Confidentiality is about keeping sensitive information from unauthorized access 
 
 ## Protecting Confidential Data in Applications {/* #protecting-confidential-data-in-applications */}
 
+<Picture name="alarm-watch" />
+
 The blueprint asks how confidential data is protected during the design, development, testing, and implementation of applications that use it. The main concern is that developers and testers need realistic data, but they should not see real Social Security numbers or card numbers. Several techniques help:
 
 | Method | What It Does | Reversible? | Typical Use |
@@ -266,6 +316,35 @@ Each stage of the development life cycle has its own job:
 | **Implementation** | Turn on dynamic masking and access controls in production, and extend data loss prevention monitoring to the new application |
 
 **Example:** **Polar Inc.** is building a new payroll application. Developers and testers never see real employee Social Security numbers: the security team supplies test data in which every number has been replaced with a token, so the application's logic can be tested without exposing actual values.
+
+```drawing
+# Which data-disguise methods can be reversed?
+text: Eight methods split into two groups. Reversible methods can recover the original value: encryption with the key, tokenization only through the token vault (which reduces PCI DSS scope), pseudonymization through a separate link table (still personal data under the GDPR), and dynamic masking (which hides characters on screen while keeping stored data intact). One-way methods cannot recover the original value: static masking, scrambling, hashing (for integrity checks and salted passwords), and anonymization (which permanently removes identifiers so privacy rules no longer apply).
+svg h=650 w=1640
+<rect x="10" y="10" width="790" height="66" rx="8" fill="var(--tint)" /><text x="34" y="54" font-weight="600" fill="var(--on-tint)">Reversible (original value can be recovered)</text>
+<rect x="840" y="10" width="790" height="66" rx="8" fill="var(--track)" /><text x="864" y="54" font-weight="600">One-way (cannot recover original value)</text>
+<line x1="820" y1="10" x2="820" y2="636" stroke="var(--road)" stroke-width="3" stroke-dasharray="10 10" />
+<rect x="10" y="96" width="790" height="118" rx="8" fill="var(--track)" /><icon name="lock" x="56" y="130" size="46" class="green" /><text x="98" y="144" font-weight="600">Encryption</text><text class="ax sm" x="98" y="188">Reversible with key; still in PCI DSS scope</text>
+<rect x="10" y="232" width="790" height="118" rx="8" fill="var(--tint)" /><icon name="key-round" x="56" y="266" size="46" class="green" /><text x="98" y="280" font-weight="600">Tokenization</text><text class="ax sm" x="98" y="324">Random token + vault; cuts PCI DSS scope</text>
+<rect x="10" y="368" width="790" height="118" rx="8" fill="var(--track)" /><icon name="link" x="56" y="402" size="46" /><text x="98" y="416" font-weight="600">Pseudonymization</text><text class="ax sm" x="98" y="460">Separate link; still personal data (GDPR)</text>
+<rect x="10" y="504" width="790" height="118" rx="8" fill="var(--track)" /><icon name="eye-off" x="56" y="538" size="46" /><text x="98" y="552" font-weight="600">Dynamic masking</text><text class="ax sm" x="98" y="596">Hides on screen; stored data stays intact</text>
+<rect x="840" y="96" width="790" height="118" rx="8" fill="var(--track)" /><icon name="eye" x="886" y="130" size="46" /><text x="928" y="144" font-weight="600">Static masking</text><text class="ax sm" x="928" y="188">Permanently replaces digits in test data</text>
+<rect x="840" y="232" width="790" height="118" rx="8" fill="var(--track)" /><icon name="refresh-cw" x="886" y="266" size="46" /><text x="928" y="280" font-weight="600">Scrambling (shuffling)</text><text class="ax sm" x="928" y="324">Mixes characters or swaps test values</text>
+<rect x="840" y="368" width="790" height="118" rx="8" fill="var(--track)" /><icon name="shield-check" x="886" y="402" size="46" /><text x="928" y="416" font-weight="600">Hashing (SHA-256)</text><text class="ax sm" x="928" y="460">Fixed digest for integrity and passwords</text>
+<rect x="840" y="504" width="790" height="118" rx="8" fill="var(--tint)" /><icon name="ban" x="886" y="538" size="46" class="green" /><text x="928" y="552" font-weight="600">Anonymization</text><text class="ax sm" x="928" y="596">Removes identity; leaves privacy scope</text>
+[phone]
+svg h=1090
+<rect x="8" y="8" width="804" height="58" rx="8" fill="var(--tint)" /><text x="30" y="48" font-weight="600" fill="var(--on-tint)">Reversible (original value recoverable)</text>
+<rect x="8" y="80" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="122" font-weight="600">Encryption</text><text class="ax sm" x="30" y="162">With key; still in PCI DSS scope</text>
+<rect x="8" y="194" width="804" height="100" rx="8" fill="var(--tint)" /><text x="30" y="236" font-weight="600">Tokenization</text><text class="ax sm" x="30" y="276">Only via vault; reduces PCI DSS scope</text>
+<rect x="8" y="308" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="350" font-weight="600">Pseudonymization</text><text class="ax sm" x="30" y="390">Via separate link; still personal data (GDPR)</text>
+<rect x="8" y="422" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="464" font-weight="600">Dynamic masking</text><text class="ax sm" x="30" y="504">Hides on screen; stored data stays intact</text>
+<rect x="8" y="554" width="804" height="58" rx="8" fill="var(--track)" /><text x="30" y="594" font-weight="600">One-way (cannot recover original)</text>
+<rect x="8" y="626" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="668" font-weight="600">Static masking</text><text class="ax sm" x="30" y="708">Permanently replaces digits in test data</text>
+<rect x="8" y="740" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="782" font-weight="600">Scrambling (shuffling)</text><text class="ax sm" x="30" y="822">Swaps values or mixes characters for testing</text>
+<rect x="8" y="854" width="804" height="100" rx="8" fill="var(--track)" /><text x="30" y="896" font-weight="600">Hashing (SHA-256)</text><text class="ax sm" x="30" y="936">Integrity checks and salted password storage</text>
+<rect x="8" y="968" width="804" height="100" rx="8" fill="var(--tint)" /><text x="30" y="1010" font-weight="600">Anonymization</text><text class="ax sm" x="30" y="1050">Removes identity forever; leaves privacy scope</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00546">
 
@@ -302,6 +381,8 @@ The methods differ in where they act and whether they can be reversed. Dynamic m
 </MultipleChoice>
 
 ### Tokenization and PCI DSS Scope {/* #tokenization-and-pci-dss-scope */}
+
+<Picture name="cabinet-guard" />
 
 The table above says that tokenization reduces PCI DSS scope. The reason lies in what a token is. A token is generated at random, so it has no mathematical relationship to the card number it replaces: no key or calculation turns a stolen token back into a card number. The only way back is through the token vault, which the tokenization system controls.
 
@@ -346,6 +427,35 @@ DLP tools work in three steps. They **inspect content** for patterns such as car
 
 DLP is only as good as its rules. It can protect only the kinds of data it has been configured to recognize, so its rules must track the organization's data classification scheme and be updated as new kinds of sensitive data appear.
 
+```drawing
+# Where DLP watches sensitive data and how it decides
+text: Three data loss prevention checkpoints on the left feed into a three-step engine on the right. Endpoint DLP watches data in use on laptops for USB copies, printing, and local uploads, even off the corporate network. Network DLP watches data in transit at the network perimeter for email, web uploads, and file transfers, using TLS inspection for encrypted connections. Cloud DLP watches data stored and shared inside SaaS and cloud services. Each checkpoint runs three steps: inspect content for patterns and labels, consider context such as sender and destination, and enforce policy by blocking, quarantining, encrypting, or alerting.
+svg h=570 w=1640
+<text x="10" y="34" font-weight="600">Three egress checkpoints</text><text x="850" y="34" font-weight="600">Three-step DLP engine</text>
+<rect x="10" y="56" width="740" height="146" rx="10" fill="var(--track)" /><icon name="laptop" x="62" y="102" size="50" /><text x="110" y="114" font-weight="600">Endpoint DLP (data in use)</text><text class="ax sm" x="110" y="154">Laptops: USB drives, printing, uploads</text><text class="ax sm" x="110" y="188">Works off-network before encryption</text>
+<rect x="10" y="224" width="740" height="146" rx="10" fill="var(--track)" /><icon name="network" x="62" y="270" size="50" /><text x="110" y="282" font-weight="600">Network DLP (data in transit)</text><text class="ax sm" x="110" y="322">Gateway: email, web, file transfers</text><text class="ax sm" x="110" y="356">Needs TLS inspection for HTTPS</text>
+<rect x="10" y="392" width="740" height="146" rx="10" fill="var(--track)" /><icon name="cloud" x="62" y="438" size="50" /><text x="110" y="450" font-weight="600">Cloud DLP (at rest and shared)</text><text class="ax sm" x="110" y="490">SaaS platforms and sharing links</text><text class="ax sm" x="110" y="524">Watches data moving between clouds</text>
+<pointer from="762 129" to="844 129" class="gray" bend="0" />
+<pointer from="762 297" to="844 297" class="gray" bend="0" />
+<pointer from="762 465" to="844 465" class="gray" bend="0" />
+<rect x="854" y="56" width="776" height="130" rx="10" fill="var(--track)" /><icon name="search" x="904" y="96" size="46" /><text x="948" y="114" font-weight="600">1. Inspect content</text><text class="ax sm" x="948" y="158">Match SSNs, card numbers, and labels</text>
+<pointer from="1242 190" to="1242 226" class="gray" bend="0" />
+<rect x="854" y="232" width="776" height="130" rx="10" fill="var(--track)" /><icon name="users" x="904" y="272" size="46" /><text x="948" y="290" font-weight="600">2. Consider context</text><text class="ax sm" x="948" y="334">Weigh sender, recipient, and channel</text>
+<pointer from="1242 366" to="1242 402" class="green" bend="0" />
+<rect x="854" y="408" width="776" height="130" rx="10" fill="var(--tint)" /><icon name="shield-alert" x="904" y="448" size="46" class="green" /><text x="948" y="466" font-weight="600">3. Enforce policy</text><text class="ax sm" x="948" y="510">Block, quarantine, encrypt, or alert</text>
+[phone]
+svg h=960
+<text x="10" y="34" font-weight="600">Three egress checkpoints</text>
+<rect x="8" y="54" width="804" height="118" rx="10" fill="var(--track)" /><text x="32" y="98" font-weight="600">Endpoint DLP (in use on device)</text><text class="ax sm" x="32" y="144">USB drives, printing, off-network laptops</text>
+<rect x="8" y="188" width="804" height="118" rx="10" fill="var(--track)" /><text x="32" y="232" font-weight="600">Network DLP (in transit at gateway)</text><text class="ax sm" x="32" y="278">Email, web uploads; needs TLS inspection</text>
+<rect x="8" y="322" width="804" height="118" rx="10" fill="var(--track)" /><text x="32" y="366" font-weight="600">Cloud DLP (at rest and shared)</text><text class="ax sm" x="32" y="412">SaaS sharing links and cloud-to-cloud moves</text>
+<pointer from="410 448" to="410 494" class="green" bend="0" />
+<text x="10" y="534" font-weight="600">Three-step DLP engine</text>
+<rect x="8" y="554" width="804" height="114" rx="10" fill="var(--track)" /><text x="32" y="598" font-weight="600">1. Inspect content</text><text class="ax sm" x="32" y="642">Match SSNs, card numbers, and data labels</text>
+<rect x="8" y="688" width="804" height="114" rx="10" fill="var(--track)" /><text x="32" y="732" font-weight="600">2. Consider context</text><text class="ax sm" x="32" y="776">Check who sends, to whom, and where</text>
+<rect x="8" y="822" width="804" height="118" rx="10" fill="var(--tint)" /><text x="32" y="866" font-weight="600">3. Enforce policy</text><text class="ax sm" x="32" y="912">Block, quarantine, encrypt, or alert</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00549">
 
 Kingfisher Industries' network DLP blocks outbound email and web uploads that contain customer account numbers. A review finds that sales staff often copy customer lists to USB drives from their company laptops while working at home, off the corporate network, and nothing records it. Which addition best addresses this gap?
@@ -364,6 +474,8 @@ DLP works only where it can see the data. Network DLP sits where traffic leaves 
 </MultipleChoice>
 
 ### What DLP Cannot See {/* #what-dlp-cannot-see */}
+
+<Picture name="firewall-shield-wall" />
 
 DLP inspects content, so it is blind to content it cannot read, and the largest blind spot is encryption. Most web traffic and much email now travel over TLS, and to a network DLP tool an encrypted session is unreadable: it can see where the traffic is going but not what it carries. The same is true of a file that the user encrypts, or puts in a password-protected archive, before sending it.
 
@@ -401,6 +513,8 @@ A data breach costs far more than the immediate cleanup:
 | **Operational** | Systems taken offline, disrupted operations, staff pulled from regular work |
 | **Reputational** | Lost customers, harder sales, negative press, a falling stock price |
 | **Insurance** | Higher premiums at renewal, deductibles, and disputes over coverage |
+
+<Picture name="siem-log-radar" />
 
 Industry studies put the average total cost of a breach in the millions of dollars. Organizations that encrypt sensitive data, detect breaches quickly, and have a tested response plan generally lose less, because less data is exposed and the incident is contained sooner.
 
@@ -460,6 +574,24 @@ $$\text{Value of a control} = \text{ALE before} - \text{ALE after} - \text{Annua
 
 The inputs are estimates, often rough ones, and a control can lower the SLE as well as the ARO, as encryption does when it removes notification costs. The method's value is that it states the cost of a control and the risk it removes in the same units.
 
+```drawing
+# Bear Co.'s controls cut expected annual loss by more than they cost
+text: A running total for Bear Co.'s customer database. Before controls, single loss expectancy of $2,000,000 ($4,000,000 asset value times 50% exposure factor) times an annualized rate of occurrence of 0.10 gives an annualized loss expectancy (ALE) of $200,000. After encryption and endpoint DLP lower the rate to 0.04, residual ALE is $80,000. Subtracting the $80,000 residual ALE and the $50,000 annual control cost leaves a net annual value of $70,000.
+bridge h=420 $
+- (start) ALE before // (ARO 0.10) | 200000
+- Residual ALE // (ARO 0.04) | -80000
+- Annual // control cost | -50000
+- (total) green Net annual // value | 70000
+small SLE = $4,000,000 × 50% = $2,000,000. The $120,000 risk reduction exceeds the $50,000 control cost.
+[phone]
+stack max=200 Before controls: $200,000 ALE
+- dark 200 $200,000 ;; Expected annual loss (ARO 0.10)
+stack max=200 After controls ($50,000 annual cost)
+- gray 80 $80,000 ;; Residual ALE
+- dark 50 $50,000 ;; Control cost
+- green 70 $70,000 ;; Net value
+```
+
 <MultipleChoice id="MCQ-ISC-00553">
 
 Kingfisher Industries values its payment records database at \$6,000,000. It estimates that a breach of the database would destroy 30% of that value, and it expects such a breach once every four years. Kingfisher's cyber insurance policy has a \$5,000,000 limit. What is Kingfisher's annualized loss expectancy for a breach of the database?
@@ -498,6 +630,8 @@ A control's value is the ALE before it, less the ALE after it, less its annual c
 
 ## Controls Over Confidential and Personal Data {/* #controls-over-confidential-and-personal-data */}
 
+<Picture name="three-folders" />
+
 The blueprint asks you to determine controls and data management practices to securely **collect, process, store, transmit, and delete** confidential data or data subject to privacy rules. Those five verbs map onto the data life cycle described in the [Data Management](../data-management/data-management.md) chapter:
 
 | Activity | Key Controls |
@@ -516,6 +650,8 @@ Controls start with **data classification**, because the organization cannot pro
 | **Internal** | Minor | Internal memos |
 | **Confidential** | Significant | Unreleased financial statements |
 | **Restricted** | Severe | Personal data, health information, trade secrets |
+
+<Picture name="filing-cabinet" />
 
 A **retention schedule** sets how long each class of data is kept: long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Privacy rules make the point directly: the GDPR's storage limitation principle and privacy criterion P4 both require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected from erasure during its retention period (C1.1) and destroyed when that period ends (C1.2).
 
@@ -557,11 +693,66 @@ Data classification comes first because every other control depends on it. A fou
 
 ### Legal Holds {/* #legal-holds */}
 
+<Picture name="policy-office" />
+
 A retention schedule says when data must be destroyed, but one thing overrides it: a **legal hold**, also called a litigation hold. When an entity is sued, or reasonably expects to be, or faces a government investigation, it must preserve the records that may be relevant, even if its schedule calls for destroying them. Destroying them anyway is **spoliation** of evidence, which can bring court sanctions and badly damage the entity's case.
 
 Legal counsel issues the hold, describing the matter, the records it covers, and the people who hold them. IT then exempts those records from automated deletion, and the hold is logged in a register. When the matter ends, counsel releases the hold, and the records go back on the normal schedule and are disposed of. A hold covers only the records relevant to the matter, not everything the entity keeps; holding everything would defeat the schedule and add the risks that come with keeping data too long. Privacy law allows for holds: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims. In a SOC 2® examination, records kept under an approved hold that the disposal control provides for are not a C1.2 deviation.
 
 **Example:** **Bear Co.**'s schedule calls for deleting client files 90 days after an engagement ends. When a former client sues Bear, its general counsel places a hold on that client's files. The deletion job skips them, and every other client's files are deleted on schedule.
+
+```drawing
+# Data lifecycle, legal hold override, and media sanitization
+text: Five data lifecycle stages run across the top: collect (classify, notice, consent), process (least privilege, logging), store (encrypt, retention schedule), transmit (TLS, VPN), and delete when retention ends. Before deletion, a legal hold override pauses automated disposal for only the records relevant to a lawsuit or investigation until counsel releases the hold, avoiding spoliation. At disposal, NIST SP 800-88 defines three sanitization levels: clear (overwriting; unreliable on SSDs), purge (crypto-shredding every copy of the key for cloud data, or degaussing magnetic media), and destroy (shredding or disintegrating physical media).
+svg h=726 w=1640
+<text x="10" y="34" font-weight="600">Data handling lifecycle (classify first)</text>
+<trail y="144" stops="140, 480, 820, 1160, 1500" />
+<icon name="file-text" x="140" y="64" size="50" /><text x="140" y="196" text-anchor="middle" font-weight="600">1. Collect</text><text class="ax sm" x="140" y="234" text-anchor="middle">Classify, notice</text>
+<icon name="cpu" x="480" y="64" size="50" /><text x="480" y="196" text-anchor="middle" font-weight="600">2. Process</text><text class="ax sm" x="480" y="234" text-anchor="middle">Least privilege</text>
+<icon name="database" x="820" y="64" size="50" /><text x="820" y="196" text-anchor="middle" font-weight="600">3. Store</text><text class="ax sm" x="820" y="234" text-anchor="middle">Encrypt, retain</text>
+<icon name="globe" x="1160" y="64" size="50" /><text x="1160" y="196" text-anchor="middle" font-weight="600">4. Transmit</text><text class="ax sm" x="1160" y="234" text-anchor="middle">TLS, VPN</text>
+<icon name="trash-2" x="1500" y="64" size="50" class="green" /><text x="1500" y="196" text-anchor="middle" font-weight="600">5. Delete</text><text class="ax sm" x="1500" y="234" text-anchor="middle">Retention ends</text>
+<pointer from="1500 248" to="1500 288" class="green" bend="0" />
+<rect x="10" y="294" width="1620" height="156" rx="10" fill="var(--tint)" />
+<icon name="gavel" x="62" y="346" size="50" class="green" />
+<text x="114" y="344" font-weight="600" fill="var(--on-tint)">Legal hold override (counsel suspends automated deletion)</text>
+<text class="ax sm" x="114" y="388">Preserves only records relevant to pending or expected litigation, preventing spoliation.</text>
+<text class="ax sm" x="114" y="426">Not a C1.2 deviation while approved; once counsel releases the hold, normal disposal resumes.</text>
+<text x="10" y="504" font-weight="600">Media sanitization at disposal (NIST SP 800-88)</text>
+<rect x="10" y="526" width="520" height="184" rx="10" fill="var(--track)" />
+<text x="34" y="574" font-weight="600">Clear</text><text class="ax sm" x="34" y="618">Overwrites stored data against</text><text class="ax sm" x="34" y="656">ordinary tools; unreliable on SSDs</text><text class="ax sm" x="34" y="694">and misses cloud backups</text>
+<rect x="560" y="526" width="520" height="184" rx="10" fill="var(--tint)" />
+<text x="584" y="574" font-weight="600" fill="var(--on-tint)">Purge (crypto-shredding)</text><text class="ax sm" x="584" y="618">Destroys every copy of keys</text><text class="ax sm" x="584" y="656">(cloud option) or degausses</text><text class="ax sm" x="584" y="694">magnetic tapes (not SSDs)</text>
+<rect x="1110" y="526" width="520" height="184" rx="10" fill="var(--track)" />
+<text x="1134" y="574" font-weight="600">Destroy</text><text class="ax sm" x="1134" y="618">Shreds, disintegrates, or</text><text class="ax sm" x="1134" y="656">incinerates owned media;</text><text class="ax sm" x="1134" y="694">works on SSDs and tapes</text>
+[phone]
+svg h=1030
+<text x="10" y="34" font-weight="600">Five data lifecycle stages</text>
+<rect x="8" y="54" width="804" height="226" rx="10" fill="var(--track)" />
+<text x="30" y="98">1. Collect: classify, notice, consent</text>
+<text x="30" y="140">2. Process: least privilege, audit logs</text>
+<text x="30" y="182">3. Store: encrypt, retention schedule</text>
+<text x="30" y="224">4. Transmit: TLS, VPN, secure transfer</text>
+<text x="30" y="266" font-weight="600">5. Delete: dispose when retention ends</text>
+<rect x="8" y="306" width="804" height="176" rx="10" fill="var(--tint)" />
+<text x="30" y="352" font-weight="600" fill="var(--on-tint)">Legal hold override</text>
+<text class="ax sm" x="30" y="396">Counsel suspends deletion only for records</text>
+<text class="ax sm" x="30" y="434">relevant to litigation; release resumes disposal</text>
+<text class="ax sm" x="30" y="470">Prevents spoliation; not a C1.2 deviation</text>
+<text x="10" y="534" font-weight="600">Media sanitization (NIST SP 800-88)</text>
+<rect x="8" y="556" width="804" height="136" rx="10" fill="var(--track)" />
+<text x="30" y="600" font-weight="600">Clear</text>
+<text class="ax sm" x="30" y="642">Overwrites data against ordinary tools;</text>
+<text class="ax sm" x="30" y="678">unreliable on SSDs and cloud replicas</text>
+<rect x="8" y="712" width="804" height="142" rx="10" fill="var(--tint)" />
+<text x="30" y="756" font-weight="600" fill="var(--on-tint)">Purge (crypto-shredding / degaussing)</text>
+<text class="ax sm" x="30" y="798">Destroy every key copy for cloud data;</text>
+<text class="ax sm" x="30" y="836">degaussing works on magnetic tapes only</text>
+<rect x="8" y="874" width="804" height="136" rx="10" fill="var(--track)" />
+<text x="30" y="918" font-weight="600">Destroy</text>
+<text class="ax sm" x="30" y="960">Shred or disintegrate owned physical media;</text>
+<text class="ax sm" x="30" y="996">works on both SSDs and magnetic tapes</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00557">
 
@@ -583,6 +774,8 @@ A legal hold suspends the retention schedule for records relevant to a lawsuit o
 ---
 
 ## SOC 2® Confidentiality and Privacy Criteria {/* #soc-2-confidentiality-and-privacy-criteria */}
+
+<Picture name="law-books" />
 
 In a SOC 2® engagement that includes these categories, the service auditor evaluates the service organization's controls against additional criteria, on top of the common criteria. The controls over classification, retention, and disposal described above are the ones the auditor maps to them.
 
@@ -625,6 +818,44 @@ The confidentiality category has two criteria: C1.1, identifying and maintaining
 | **P7** | Quality | Personal information is kept accurate, complete, and relevant |
 | **P8** | Monitoring and enforcement | The entity monitors compliance and handles privacy inquiries and complaints |
 
+```drawing
+# Confidentiality vs. privacy overlap and the AICPA Privacy Criteria (P1-P8)
+text: On the left, two overlapping circles compare confidentiality and privacy. Confidentiality alone covers sensitive business information such as trade secrets, merger plans, and source code under C1.1 and C1.2. The overlap covers personal data kept secret from unauthorized viewers. Privacy alone covers individual rights over personal data, such as notice, consent, use limits, and correction. On the right, the eight AICPA Privacy Criteria (P1 through P8) trace personal information across its life: P1 Notice, P2 Choice and consent, P3 Collection, P4 Use, retention, and disposal, P5 Access, P6 Disclosure and breach notification, P7 Quality, and P8 Monitoring and enforcement.
+svg h=620 w=1640
+<text x="10" y="34" font-weight="600">How confidentiality and privacy overlap</text><text x="774" y="34" font-weight="600">AICPA Privacy Criteria (P1-P8) lifecycle</text>
+<circle cx="222" cy="274" r="206" fill="var(--track)" fill-opacity="0.72" stroke="var(--quiet)" stroke-width="3" />
+<circle cx="508" cy="274" r="206" fill="var(--tint)" fill-opacity="0.78" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="150" y="198" text-anchor="middle" font-weight="600">Confidentiality</text><text class="ax sm" x="150" y="242" text-anchor="middle">Trade secrets</text><text class="ax sm" x="150" y="280" text-anchor="middle">Merger plans</text><text class="ax sm" x="150" y="318" text-anchor="middle">Source code</text><text class="ax sm" x="150" y="362" text-anchor="middle">(C1.1, C1.2)</text>
+<text class="sm" x="365" y="246" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Both</text><text class="sm" x="365" y="288" text-anchor="middle">Personal</text><text class="sm" x="365" y="324" text-anchor="middle">data secret</text>
+<text class="sm" x="580" y="198" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Privacy</text><text class="ax sm" x="580" y="242" text-anchor="middle">Notice, consent</text><text class="ax sm" x="580" y="280" text-anchor="middle">Use limits</text><text class="ax sm" x="580" y="318" text-anchor="middle">Access rights</text><text class="ax sm" x="580" y="362" text-anchor="middle">(P1-P8)</text>
+<rect x="10" y="506" width="720" height="96" rx="10" fill="var(--track)" />
+<text x="32" y="548" font-weight="600">Confidentiality (C1): C1.1 &amp; C1.2</text>
+<text class="ax sm" x="32" y="586">C1.1 retain &amp; protect; C1.2 dispose securely</text>
+<rect x="774" y="64" width="416" height="114" rx="8" fill="var(--tint)" /><text x="794" y="110" font-weight="600" fill="var(--on-tint)">P1  Notice</text><text class="ax sm" x="794" y="152">State privacy practices</text>
+<rect x="1214" y="64" width="416" height="114" rx="8" fill="var(--tint)" /><text x="1234" y="110" font-weight="600" fill="var(--on-tint)">P2  Choice &amp; consent</text><text class="ax sm" x="1234" y="152">Offer choices; consent</text>
+<rect x="774" y="204" width="416" height="114" rx="8" fill="var(--track)" /><text x="794" y="250" font-weight="600">P3  Collection</text><text class="ax sm" x="794" y="292">Only stated purposes</text>
+<rect x="1214" y="204" width="416" height="114" rx="8" fill="var(--track)" /><text x="1234" y="250" font-weight="600">P4  Use &amp; disposal</text><text class="ax sm" x="1234" y="292">Use, retain, dispose</text>
+<rect x="774" y="344" width="416" height="114" rx="8" fill="var(--track)" /><text x="794" y="390" font-weight="600">P5  Access</text><text class="ax sm" x="794" y="432">See and correct data</text>
+<rect x="1214" y="344" width="416" height="114" rx="8" fill="var(--tint)" /><text x="1234" y="390" font-weight="600" fill="var(--on-tint)">P6  Disclosure</text><text class="ax sm" x="1234" y="432">Sharing &amp; breach notice</text>
+<rect x="774" y="484" width="416" height="118" rx="8" fill="var(--track)" /><text x="794" y="530" font-weight="600">P7  Quality</text><text class="ax sm" x="794" y="572">Accurate &amp; complete</text>
+<rect x="1214" y="484" width="416" height="118" rx="8" fill="var(--track)" /><text x="1234" y="530" font-weight="600">P8  Monitoring</text><text class="ax sm" x="1234" y="572">Audit &amp; complaints</text>
+[phone]
+svg h=1060
+<text x="10" y="34" font-weight="600">Confidentiality vs. privacy</text>
+<rect x="8" y="54" width="804" height="106" rx="8" fill="var(--track)" /><text x="30" y="96" font-weight="600">Confidentiality only (C1.1-C1.2)</text><text class="ax sm" x="30" y="138">Trade secrets, merger plans, source code</text>
+<rect x="8" y="176" width="804" height="106" rx="8" fill="var(--tint)" /><text x="30" y="218" font-weight="600" fill="var(--on-tint)">Overlap: personal data kept secret</text><text class="ax sm" x="30" y="260">Customer SSNs, payroll, health records</text>
+<rect x="8" y="298" width="804" height="106" rx="8" fill="var(--track)" /><text x="30" y="340" font-weight="600">Privacy rights beyond secrecy (P1-P8)</text><text class="ax sm" x="30" y="382">Notice, consent, use limits, access, breach notice</text>
+<text x="10" y="460" font-weight="600">AICPA Privacy Criteria (P1-P8)</text>
+<rect x="8" y="480" width="392" height="126" rx="8" fill="var(--tint)" /><text x="28" y="528" font-weight="600" fill="var(--on-tint)">P1 Notice</text><text class="ax sm" x="28" y="572">State privacy practices</text>
+<rect x="420" y="480" width="392" height="126" rx="8" fill="var(--tint)" /><text x="440" y="528" font-weight="600" fill="var(--on-tint)">P2 Consent</text><text class="ax sm" x="440" y="572">Choice and consent</text>
+<rect x="8" y="624" width="392" height="126" rx="8" fill="var(--track)" /><text x="28" y="672" font-weight="600">P3 Collection</text><text class="ax sm" x="28" y="716">Only needed purposes</text>
+<rect x="420" y="624" width="392" height="126" rx="8" fill="var(--track)" /><text x="440" y="672" font-weight="600">P4 Use &amp; disposal</text><text class="ax sm" x="440" y="716">Use, retain, dispose</text>
+<rect x="8" y="768" width="392" height="126" rx="8" fill="var(--track)" /><text x="28" y="816" font-weight="600">P5 Access</text><text class="ax sm" x="28" y="860">See and correct data</text>
+<rect x="420" y="768" width="392" height="126" rx="8" fill="var(--tint)" /><text x="440" y="816" font-weight="600" fill="var(--on-tint)">P6 Disclosure</text><text class="ax sm" x="440" y="860">Sharing &amp; breach notice</text>
+<rect x="8" y="912" width="392" height="126" rx="8" fill="var(--track)" /><text x="28" y="960" font-weight="600">P7 Quality</text><text class="ax sm" x="28" y="1004">Accurate &amp; complete</text>
+<rect x="420" y="912" width="392" height="126" rx="8" fill="var(--track)" /><text x="440" y="960" font-weight="600">P8 Monitoring</text><text class="ax sm" x="440" y="1004">Compliance &amp; complaints</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00559">
 
 After an intrusion exposed 8,000 customers' records, Polar Inc. notified its regulator on time but never told the customers, although it had committed to do so within 30 days. Its privacy notice clearly describes how it collects and uses personal information. To which group of SOC 2® privacy criteria does this finding relate?
@@ -645,6 +876,8 @@ The privacy criteria follow personal information through its life. P1 deals with
 ---
 
 ## Walkthroughs of Confidentiality and Privacy Procedures {/* #walkthroughs-of-confidentiality-and-privacy-procedures */}
+
+<Picture name="hourglass" />
 
 The blueprint asks you to walk through an organization's procedures relevant to confidentiality and privacy and compare what you observe with the documented policy. The method is the same as for security walkthroughs (see [Security Testing](../security/security-testing.md)): select a procedure, read the policy, trace an instance through the process, ask the people involved, and compare. For confidentiality and privacy, good procedures to choose include how personal data is collected and consent recorded, how access to confidential data is granted and removed, how data is disposed of, and how breaches are escalated and reported.
 
@@ -676,6 +909,8 @@ A walkthrough compares the observed procedure with the documented requirement. K
 </MultipleChoice>
 
 ### Walking Through a Data Subject Request {/* #walking-through-a-data-subject-request */}
+
+<Picture name="servers" />
 
 Requests from people to see, correct, or erase their personal data make a good privacy procedure to walk through, because the requirements are specific and each step leaves a record. Privacy criterion P5 covers access and correction, and the GDPR sets out these rights, and how a controller must handle them, in Articles 12 to 22:
 

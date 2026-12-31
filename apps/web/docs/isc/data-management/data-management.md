@@ -5,6 +5,8 @@ description: "Data extraction, warehouses and lakes, star and snowflake schemas,
 
 # Data Management
 
+<Picture name="old-computer" />
+
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
 This chapter follows data through its life: how it is extracted, where it is stored, how the data life cycle is controlled, how relational databases are structured, how SQL queries retrieve it, and how data from different sources is integrated. Relational databases and SQL queries each have two chapters of their own ([Relational Databases](./relational-databases.md) and [Normalization and Database Review](./normalization-and-database-review.md); [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md)), so this chapter gives an overview of each. It finishes with a short note on business process models, which also have chapters of their own, [Business Process Models](./business-process-models.md) and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md). The application tasks here are practical: you may be shown a database design or a SQL query and asked whether the result is reliable.
@@ -21,6 +23,8 @@ This chapter follows data through its life: how it is extracted, where it is sto
 | **Query-based extraction** | A query, usually in SQL, retrieves specific records from a database | Pulling all journal entries over \$100,000 from the general ledger |
 | **API-based extraction** | A program requests data through an application programming interface (API) | Pulling transactions from a SaaS application through its API |
 | **ETL (extract, transform, load)** | An automated process extracts data from source systems, transforms it into a consistent format, and loads it into a target such as a data warehouse | A nightly job that loads sales from three regional systems into a central warehouse |
+
+<Picture name="data-center" />
 
 ETL is worth knowing step by step. **Extract** pulls the data from the sources. **Transform** cleans, validates, standardizes, and deduplicates it. **Load** writes it to the target. A weakness at any step, such as a transform step that never checks record counts against the source, makes the loaded data unreliable.
 
@@ -64,6 +68,8 @@ Before relying on extracted data, the auditor compares record counts and control
 
 ### ETL and ELT {/* #etl-and-elt */}
 
+<Picture name="warehouse" />
+
 ETL is not the only order the three steps can come in. In **ELT (extract, load, transform)**, raw data is extracted from the sources and loaded unchanged into the target, usually a cloud data warehouse or a data lake, and then transformed there, using the target's own processing power. The raw data stays in the target beside the cleaned version.
 
 | | ETL | ELT |
@@ -76,6 +82,41 @@ ETL is not the only order the three steps can come in. In **ELT (extract, load, 
 ELT suits large, varied data and analysts who want to try new transformations without going back to the sources, and it is how a data lake works: store first, structure when the data is used. Its control risk is the mirror image of its flexibility. Raw data, with its duplicates and errors, sits in the target before anyone validates it, so the target needs a clear separation between raw tables and validated ones, restricted access to the raw data, and a rule that reports draw only on the validated tables. Record counts and control totals still apply, now to each transformation run inside the target.
 
 **Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
+
+```drawing
+# ETL transforms before loading; ELT transforms inside the target
+text: Two pipelines side by side. In ETL, data is extracted from ERP, CRM, and external feeds, transformed and validated in a separate staging area, and loaded into the warehouse so it holds validated tables only. In ELT, data is extracted and loaded raw into a cloud warehouse or data lake, then transformed inside the target into validated reporting tables. Because raw tables sit inside the cloud target, access to them must be restricted and reports must draw only on validated tables.
+svg w=1680 h=530
+<text x="0" y="38" font-weight="500">ETL</text><text x="90" y="38" class="ax sm">Traditional data warehouse</text>
+<rect x="0" y="60" width="420" height="148" rx="8" fill="var(--track)" /><icon name="download" x="210" y="80" size="46" /><text x="210" y="160" text-anchor="middle" font-weight="500">1. Extract</text><text x="210" y="196" text-anchor="middle" class="ax sm">ERP, CRM, feeds</text>
+<road y="134" from="438" to="574" />
+<rect x="590" y="60" width="490" height="148" rx="8" fill="var(--track)" /><icon name="sliders-horizontal" x="835" y="80" size="46" /><text x="835" y="160" text-anchor="middle" font-weight="500">2. Transform in staging</text><text x="835" y="196" text-anchor="middle" class="ax sm">Clean, validate, deduplicate</text>
+<road y="134" from="1098" to="1234" />
+<rect x="1250" y="60" width="420" height="148" rx="8" fill="var(--track)" /><icon name="database" x="1460" y="80" size="46" /><text x="1460" y="160" text-anchor="middle" font-weight="500">3. Load</text><text x="1460" y="196" text-anchor="middle" class="ax sm">Validated tables only</text>
+<text x="0" y="280" font-weight="500">ELT</text><text x="90" y="280" class="ax sm">Cloud warehouse or data lake</text>
+<rect x="0" y="316" width="420" height="148" rx="8" fill="var(--track)" /><icon name="download" x="210" y="336" size="46" /><text x="210" y="416" text-anchor="middle" font-weight="500">1. Extract</text><text x="210" y="452" text-anchor="middle" class="ax sm">ERP, CRM, feeds</text>
+<road y="390" from="438" to="552" class="green" />
+<rect x="570" y="298" width="1100" height="228" rx="10" fill="none" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
+<rect x="592" y="316" width="456" height="148" rx="8" fill="var(--track)" /><icon name="hard-drive" x="820" y="336" size="46" /><text x="820" y="416" text-anchor="middle" font-weight="500">2. Load raw</text><text x="820" y="452" text-anchor="middle" class="ax sm">Raw copy; restrict access</text>
+<road y="390" from="1064" to="1178" class="green" />
+<rect x="1194" y="316" width="454" height="148" rx="8" fill="var(--tint)" /><icon name="check-circle-2" x="1421" y="336" size="46" class="green" /><text x="1421" y="416" text-anchor="middle" font-weight="500">3. Transform in target</text><text x="1421" y="452" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Validated reporting tables</text>
+<text x="1120" y="506" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Inside cloud target: keep raw and validated tables separate</text>
+[phone]
+svg w=760 h=840
+<text x="10" y="36" font-weight="500">ETL (traditional warehouse)</text>
+<rect x="10" y="56" width="740" height="84" rx="8" fill="var(--track)" /><text x="34" y="96" font-weight="500">1. Extract</text><text x="34" y="130" class="ax sm">Pull from ERP, CRM, and feeds</text>
+<path d="M380 146v32m-9-10l9 10l9-10" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="186" width="740" height="84" rx="8" fill="var(--track)" /><text x="34" y="226" font-weight="500">2. Transform in staging</text><text x="34" y="260" class="ax sm">Clean, validate, and deduplicate</text>
+<path d="M380 276v32m-9-10l9 10l9-10" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="316" width="740" height="84" rx="8" fill="var(--track)" /><text x="34" y="356" font-weight="500">3. Load into warehouse</text><text x="34" y="390" class="ax sm">Target holds validated tables only</text>
+<text x="10" y="456" font-weight="500">ELT (cloud warehouse or lake)</text>
+<rect x="10" y="476" width="740" height="84" rx="8" fill="var(--track)" /><text x="34" y="516" font-weight="500">1. Extract</text><text x="34" y="550" class="ax sm">Pull from ERP, CRM, and feeds</text>
+<path d="M380 566v32m-9-10l9 10l9-10" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="10" y="604" width="740" height="226" rx="10" fill="none" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
+<rect x="28" y="620" width="704" height="72" rx="8" fill="var(--track)" /><text x="50" y="667"><tspan font-weight="500">2. Load raw</tspan><tspan dx="18" class="ax sm">Restrict access</tspan></text>
+<path d="M380 698v24m-8-8l8 8l8-8" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="28" y="728" width="704" height="72" rx="8" fill="var(--tint)" /><text x="50" y="775"><tspan font-weight="500">3. Transform</tspan><tspan dx="18" class="sm" style="fill:var(--on-tint)">Validated tables</tspan></text>
+```
 
 <MultipleChoice id="MCQ-ISC-00117">
 
@@ -155,6 +196,8 @@ Organizations choose storage by what they need to do with the data. A warehouse 
 
 ### Operational Databases and Data Warehouses {/* #operational-databases-and-data-warehouses */}
 
+<Picture name="conveyor" />
+
 The storage types above hold data for analysis. The data starts in **operational databases**, the databases behind the ERP, CRM, and other systems that run the business. They are built for **online transaction processing (OLTP)**: many users entering and updating small transactions at the same time, such as one sales order or one payment, quickly and reliably. Their tables are normalized so that each fact is updated in one place. A data warehouse is built for **online analytical processing (OLAP)**: fewer users running large queries that read and summarize millions of rows, often across years.
 
 | | Operational database (OLTP) | Data warehouse (OLAP) |
@@ -168,6 +211,22 @@ The storage types above hold data for analysis. The data starts in **operational
 That is why analysis is moved off the operational database. A query that scans five years of sales competes with the people entering orders for the same database and slows their work, the operational system may keep only recent detail, and its data is not combined with data from the company's other systems.
 
 **Example:** Kodiak Corp.'s analysts ran a monthly margin analysis directly against the ERP database, and order entry slowed sharply each time it ran. Loading the data into the warehouse each night lets them run the analysis there without touching the ERP database.
+
+```drawing
+# Four data stores, from live orders to raw exploration
+text: Four columns comparing an operational database (OLTP), a data warehouse (OLAP), a data mart, and a data lake. An operational database handles many small inserts and updates on normalized tables for one live system. A data warehouse handles large read-only queries on historical, integrated data structured before loading. A data mart is a departmental subset of the warehouse for faster finance, sales, or HR reporting. A data lake stores raw structured, semi-structured, and unstructured data in native format and applies structure only when read.
+svg w=1680 h=420
+<rect x="0" y="10" width="396" height="400" rx="8" fill="var(--track)" /><rect x="0" y="10" width="396" height="8" rx="4" fill="var(--text)" /><icon name="zap" x="198" y="42" size="54" /><text x="198" y="138" text-anchor="middle" font-weight="500">Operational DB</text><text x="198" y="178" text-anchor="middle" class="ax sm">OLTP: live transactions</text><path d="M36 206H360" stroke="var(--line)" stroke-width="2" /><text x="36" y="252" class="sm">Many small writes</text><text x="36" y="302" class="sm">Normalized tables</text><text x="36" y="352" class="sm">Current, one system</text>
+<rect x="424" y="10" width="396" height="400" rx="8" fill="var(--tint)" /><rect x="424" y="10" width="396" height="8" rx="4" fill="var(--green)" /><icon name="database" x="622" y="42" size="54" class="green" /><text x="622" y="138" text-anchor="middle" font-weight="500">Data warehouse</text><text x="622" y="178" text-anchor="middle" class="sm" style="fill:var(--on-tint)">OLAP: central reports</text><path d="M460 206H784" stroke="var(--line)" stroke-width="2" /><text x="460" y="252" class="sm">Large read queries</text><text x="460" y="302" class="sm">Structured at load</text><text x="460" y="352" class="sm">Historical, integrated</text>
+<rect x="848" y="10" width="396" height="400" rx="8" fill="var(--track)" /><rect x="848" y="10" width="396" height="8" rx="4" fill="var(--green)" /><icon name="layers" x="1046" y="42" size="54" class="green" /><text x="1046" y="138" text-anchor="middle" font-weight="500">Data mart</text><text x="1046" y="178" text-anchor="middle" class="ax sm">One department</text><path d="M884 206H1208" stroke="var(--line)" stroke-width="2" /><text x="884" y="252" class="sm">Subset of warehouse</text><text x="884" y="302" class="sm">Faster team queries</text><text x="884" y="352" class="sm">Finance, sales, or HR</text>
+<rect x="1272" y="10" width="396" height="400" rx="8" fill="var(--track)" /><rect x="1272" y="10" width="396" height="8" rx="4" fill="var(--road)" /><icon name="waves" x="1470" y="42" size="54" class="gray" /><text x="1470" y="138" text-anchor="middle" font-weight="500">Data lake</text><text x="1470" y="178" text-anchor="middle" class="ax sm">Exploration and ML</text><path d="M1308 206H1632" stroke="var(--line)" stroke-width="2" /><text x="1308" y="252" class="sm">Raw native format</text><text x="1308" y="302" class="sm">Structured when read</text><text x="1308" y="352" class="sm">Logs, docs, recordings</text>
+[phone]
+svg w=760 h=700
+<rect x="10" y="10" width="740" height="154" rx="8" fill="var(--track)" /><rect x="10" y="10" width="10" height="154" rx="4" fill="var(--text)" /><text x="42" y="54" font-weight="500">Operational DB (OLTP)</text><text x="42" y="96" class="ax sm">Live transactions: many small writes</text><text x="42" y="136" class="sm">Normalized tables; current data, one system</text>
+<rect x="10" y="182" width="740" height="154" rx="8" fill="var(--tint)" /><rect x="10" y="182" width="10" height="154" rx="4" fill="var(--green)" /><text x="42" y="226" font-weight="500">Data warehouse (OLAP)</text><text x="42" y="268" class="sm" style="fill:var(--on-tint)">Enterprise reporting: large read queries</text><text x="42" y="308" class="sm">Structured before load; historical, integrated</text>
+<rect x="10" y="354" width="740" height="154" rx="8" fill="var(--track)" /><rect x="10" y="354" width="10" height="154" rx="4" fill="var(--green)" /><text x="42" y="398" font-weight="500">Data mart</text><text x="42" y="440" class="ax sm">One function: finance, sales, or HR</text><text x="42" y="480" class="sm">Subset of warehouse for faster team queries</text>
+<rect x="10" y="526" width="740" height="154" rx="8" fill="var(--track)" /><rect x="10" y="526" width="10" height="154" rx="4" fill="var(--road)" /><text x="42" y="570" font-weight="500">Data lake</text><text x="42" y="612" class="ax sm">Exploration and machine learning</text><text x="42" y="652" class="sm">Raw native format; structured when read</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00120">
 
@@ -190,6 +249,8 @@ Operational databases are built for online transaction processing: many users ma
 
 ## Database Schemas {/* #database-schemas */}
 
+<Picture name="cloud-desk" />
+
 A **database schema** is the logical design of a database: which tables exist and how they relate. Data warehouses commonly use one of two designs, both built around a **fact table** that holds the measurements (sales amounts, quantities) and **dimension tables** that describe them (date, product, customer, store).
 
 In a **star schema**, each dimension is a single table joined directly to the fact table, so the diagram looks like a star. This one holds Polar Inc.'s sales:
@@ -210,6 +271,44 @@ In a **snowflake schema**, the dimension tables are themselves normalized into s
 | Structure | Simpler, fewer tables | More tables and joins |
 | Query speed | Faster (fewer joins) | Slower (more joins) |
 | Storage and redundancy | More redundancy | Less redundancy, more efficient storage |
+
+```drawing
+# Star schema keeps category on Product; snowflake splits it out
+text: Star schema on the left and snowflake schema on the right for Polar Inc.'s sales. In the star schema, Sales fact joins directly to Date, Customer, Store, and a single Product table holding name and category, so totaling sales by category takes 1 join. In the snowflake schema, Product holds category_id and links to a separate Category sub-table, reducing repeated category names at the cost of 2 joins to reach category.
+svg w=1680 h=510
+<text x="0" y="38" font-weight="500">Star schema</text><text x="235" y="38" class="ax sm">Denormalized dimensions</text>
+<path d="M360 132V172M360 312V352M190 242H235M485 242H538" stroke="var(--road)" stroke-width="4" fill="none" />
+<rect x="260" y="68" width="200" height="64" rx="8" fill="var(--track)" /><text x="360" y="112" text-anchor="middle">Date</text>
+<rect x="0" y="210" width="190" height="64" rx="8" fill="var(--track)" /><text x="95" y="254" text-anchor="middle">Customer</text>
+<rect x="235" y="172" width="250" height="140" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="3" /><text x="360" y="220" text-anchor="middle" font-weight="500">Sales fact</text><text x="360" y="258" text-anchor="middle" class="ax sm">amount, qty</text><text x="360" y="294" text-anchor="middle" class="ax sm">4 foreign keys</text>
+<rect x="260" y="352" width="200" height="64" rx="8" fill="var(--track)" /><text x="360" y="396" text-anchor="middle">Store</text>
+<rect x="538" y="172" width="264" height="140" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="670" y="220" text-anchor="middle" font-weight="500">Product</text><text x="670" y="258" text-anchor="middle" class="sm" style="fill:var(--on-tint)">name, category</text><text x="670" y="294" text-anchor="middle" class="sm" style="fill:var(--on-tint)">repeats category</text>
+<text x="0" y="480" class="sm" style="fill:var(--on-tint)">1 join from Sales fact to Product reaches category</text>
+<path d="M830 16V494" stroke="var(--line)" stroke-width="2" />
+<text x="866" y="38" font-weight="500">Snowflake schema</text><text x="1205" y="38" class="ax sm">Normalized dimensions</text>
+<path d="M940 132L975 172M1125 132L1085 172M1030 312V352M1150 242H1202M1406 242H1456" stroke="var(--road)" stroke-width="4" fill="none" />
+<rect x="866" y="68" width="144" height="64" rx="8" fill="var(--track)" /><text x="938" y="112" text-anchor="middle">Date</text>
+<rect x="1028" y="68" width="190" height="64" rx="8" fill="var(--track)" /><text x="1123" y="112" text-anchor="middle">Customer</text>
+<rect x="910" y="172" width="240" height="140" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="3" /><text x="1030" y="220" text-anchor="middle" font-weight="500">Sales fact</text><text x="1030" y="258" text-anchor="middle" class="ax sm">amount, qty</text><text x="1030" y="294" text-anchor="middle" class="ax sm">4 foreign keys</text>
+<rect x="945" y="352" width="170" height="64" rx="8" fill="var(--track)" /><text x="1030" y="396" text-anchor="middle">Store</text>
+<rect x="1202" y="178" width="204" height="128" rx="8" fill="var(--track)" /><text x="1304" y="224" text-anchor="middle" font-weight="500">Product</text><text x="1304" y="262" text-anchor="middle" class="ax sm">name</text><text x="1304" y="294" text-anchor="middle" class="ax sm">category_id</text>
+<rect x="1456" y="178" width="216" height="128" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="1564" y="224" text-anchor="middle" font-weight="500">Category</text><text x="1564" y="262" text-anchor="middle" class="sm" style="fill:var(--on-tint)">category_id</text><text x="1564" y="294" text-anchor="middle" class="sm" style="fill:var(--on-tint)">stored once</text>
+<text x="866" y="480" class="sm">2 joins: Sales fact to Product to Category</text>
+[phone]
+svg w=760 h=620
+<text x="10" y="36" font-weight="500">Star schema</text><text x="240" y="36" class="ax sm">1 join to category</text>
+<path d="M296 132H356" stroke="var(--green)" stroke-width="4" fill="none" />
+<rect x="10" y="62" width="286" height="140" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="3" /><text x="153" y="110" text-anchor="middle" font-weight="500">Sales fact</text><text x="153" y="148" text-anchor="middle" class="ax sm">amount, qty</text><text x="153" y="184" text-anchor="middle" class="ax sm">4 foreign keys</text>
+<rect x="356" y="62" width="394" height="140" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="553" y="110" text-anchor="middle" font-weight="500">Product</text><text x="553" y="148" text-anchor="middle" class="sm" style="fill:var(--on-tint)">name and category</text><text x="553" y="184" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Faster; repeats category</text>
+<path d="M10 248H750" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="302" font-weight="500">Snowflake schema</text><text x="348" y="302" class="ax sm">2 joins to category</text>
+<path d="M222 400H268M474 400H520" stroke="var(--green)" stroke-width="4" fill="none" />
+<rect x="10" y="332" width="212" height="136" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="3" /><text x="116" y="390" text-anchor="middle" font-weight="500">Sales fact</text><text x="116" y="430" text-anchor="middle" class="ax sm">product_id</text>
+<rect x="268" y="332" width="206" height="136" rx="8" fill="var(--track)" /><text x="371" y="390" text-anchor="middle" font-weight="500">Product</text><text x="371" y="430" text-anchor="middle" class="ax sm">category_id</text>
+<rect x="520" y="332" width="230" height="136" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="635" y="390" text-anchor="middle" font-weight="500">Category</text><text x="635" y="430" text-anchor="middle" class="sm" style="fill:var(--on-tint)">stored once</text>
+<text x="10" y="534" class="ax sm">Normalizing Product into a Category table</text>
+<text x="10" y="576" class="ax sm">cuts redundancy but adds an extra join.</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00121">
 
@@ -249,9 +348,29 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
 
+<Picture name="sql-table-join" />
+
 So when a data set comes from a warehouse, check its grain against the question. An analysis of sales by customer needs a fact table whose grain includes the customer. A fact table at too coarse a grain cannot answer the question at all, while one at a finer grain than needed is simply summed with `GROUP BY`.
 
 **Example:** Kodiak Corp.'s sales data mart keeps one row per product per month, with the quantity and the sales amount. It can report sales by product or by product category, for any month, quarter, or year, but it cannot report sales by customer or by day. Those need the warehouse's sales line table, or a mart built at a finer grain.
+
+```drawing
+# A fact table can roll up above its grain, never split below it
+text: Three horizontal levels for Kodiak Corp.'s sales data mart. The middle band is the table's grain: one row per product per month, holding product_id, month_id, quantity, and amount. Above it, a green band shows coarser levels supported by summing with GROUP BY: product category, brand, quarter, or year. Below it, a gray band shows finer levels that cannot be answered because the detail was summed away before loading: sales by customer, sales representative, or day.
+svg w=1680 h=480
+<rect x="0" y="10" width="1668" height="122" rx="8" fill="var(--tint)" /><icon name="arrow-up-circle" x="62" y="44" size="54" class="green" /><text x="120" y="62" font-weight="500">Coarser levels: roll up with GROUP BY</text><text x="120" y="106" class="sm" style="fill:var(--on-tint)">Supported: by product category or brand; by quarter or year</text>
+<path d="M62 176V138M50 150L62 138L74 150" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><text x="120" y="168" class="sm" style="fill:var(--on-tint)">Always possible: sum rows upward</text>
+<rect x="0" y="182" width="1668" height="118" rx="8" fill="var(--track)" /><rect x="0" y="182" width="12" height="118" rx="4" fill="var(--text)" /><icon name="layers" x="62" y="214" size="54" /><text x="120" y="232" font-weight="500">Fact table grain: 1 row per product per month</text><text x="120" y="276" class="ax sm">Columns kept: product_id, month_id, quantity, sales_amount</text>
+<path d="M62 304V342M50 316L74 336M74 316L50 336" fill="none" stroke="var(--road)" stroke-width="4" stroke-linecap="round" /><text x="120" y="336" class="ax sm">Not possible: detail was summed away before loading</text>
+<rect x="0" y="348" width="1668" height="122" rx="8" fill="var(--track)" stroke="var(--line)" stroke-width="2" stroke-dasharray="10 8" /><icon name="ban" x="62" y="382" size="54" class="gray" /><text x="120" y="400" class="ax" font-weight="500">Finer levels: below the grain</text><text x="120" y="444" class="ax sm">Unavailable: by customer, sales representative, or day (need sales line table)</text>
+[phone]
+svg w=760 h=590
+<rect x="10" y="10" width="740" height="148" rx="8" fill="var(--tint)" /><text x="34" y="54" font-weight="500">Coarser: roll up with GROUP BY</text><text x="34" y="96" class="sm" style="fill:var(--on-tint)">Supported: by category or brand,</text><text x="34" y="136" class="sm" style="fill:var(--on-tint)">and by quarter or year</text>
+<path d="M46 212V164M34 176L46 164L58 176" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><text x="80" y="199" class="sm" style="fill:var(--on-tint)">Always possible: sum upward</text>
+<rect x="10" y="218" width="740" height="148" rx="8" fill="var(--track)" /><rect x="10" y="218" width="10" height="148" rx="4" fill="var(--text)" /><text x="40" y="262" font-weight="500">Grain: 1 row per product, month</text><text x="40" y="304" class="ax sm">Holds: product_id, month_id,</text><text x="40" y="344" class="ax sm">quantity, and sales_amount</text>
+<path d="M46 372V420M34 386L58 406M58 386L34 406" fill="none" stroke="var(--road)" stroke-width="4" stroke-linecap="round" /><text x="80" y="407" class="ax sm">Cannot split below grain</text>
+<rect x="10" y="426" width="740" height="148" rx="8" fill="var(--track)" stroke="var(--line)" stroke-width="2" stroke-dasharray="10 8" /><text x="34" y="470" class="ax" font-weight="500">Finer: below the grain</text><text x="34" y="512" class="ax sm">Unavailable: by customer, rep,</text><text x="34" y="552" class="ax sm">or day (summed away before load)</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00123">
 
@@ -288,6 +407,30 @@ Someone has to decide what these controls are and see that they run. That is the
 
 Disposition is the stage most often neglected. Deleting a file usually removes only the pointer to it, so the data can often be recovered until it is overwritten or the media is destroyed. The [Confidentiality and Privacy](../confidentiality-privacy-and-incident-response/confidentiality-and-privacy.md) chapter covers secure destruction methods.
 
+```drawing
+# Five stages of the data life cycle, backed by data governance
+text: Five sequential stages of the data life cycle from left to right, standing on a wide data governance base. Stage 1 is Creation, controlled by input validation and authorization. Stage 2 is Storage, controlled by access controls, encryption, and backups. Stage 3 is Active use, controlled by audit trails, processing integrity, and encryption in transit. Stage 4 is Archival, controlled by retention rules and tested retrieval. Stage 5 is Disposition, controlled by secure overwrite or media destruction and proof of destruction, paused whenever a legal hold applies. Data governance and data owners span all five stages.
+svg w=1680 h=480
+<rect x="0" y="10" width="302" height="270" rx="8" fill="var(--track)" /><icon name="file-plus" x="151" y="34" size="50" /><text x="151" y="124" text-anchor="middle" font-weight="500">1. Creation</text><text x="151" y="176" text-anchor="middle" class="ax sm">Input validation,</text><text x="151" y="218" text-anchor="middle" class="ax sm">authorization,</text><text x="151" y="260" text-anchor="middle" class="ax sm">quality checks</text>
+<path d="M312 145h22m-8-9l9 9l-9 9" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="342" y="10" width="302" height="270" rx="8" fill="var(--track)" /><icon name="database" x="493" y="34" size="50" /><text x="493" y="124" text-anchor="middle" font-weight="500">2. Storage</text><text x="493" y="176" text-anchor="middle" class="ax sm">Access controls,</text><text x="493" y="218" text-anchor="middle" class="ax sm">encryption,</text><text x="493" y="260" text-anchor="middle" class="ax sm">backups</text>
+<path d="M654 145h22m-8-9l9 9l-9 9" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="684" y="10" width="302" height="270" rx="8" fill="var(--track)" /><icon name="activity" x="835" y="34" size="50" /><text x="835" y="124" text-anchor="middle" font-weight="500">3. Active use</text><text x="835" y="176" text-anchor="middle" class="ax sm">Processing rules,</text><text x="835" y="218" text-anchor="middle" class="ax sm">audit trails,</text><text x="835" y="260" text-anchor="middle" class="ax sm">sharing controls</text>
+<path d="M996 145h22m-8-9l9 9l-9 9" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1026" y="10" width="302" height="270" rx="8" fill="var(--track)" /><icon name="archive" x="1177" y="34" size="50" /><text x="1177" y="124" text-anchor="middle" font-weight="500">4. Archival</text><text x="1177" y="176" text-anchor="middle" class="ax sm">Retention rules,</text><text x="1177" y="218" text-anchor="middle" class="ax sm">access limits,</text><text x="1177" y="260" text-anchor="middle" class="ax sm">tested retrieval</text>
+<path d="M1338 145h22m-8-9l9 9l-9 9" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1368" y="10" width="302" height="270" rx="8" fill="var(--track)" /><icon name="trash-2" x="1519" y="34" size="50" /><text x="1519" y="124" text-anchor="middle" font-weight="500">5. Disposition</text><text x="1519" y="176" text-anchor="middle" class="ax sm">Secure overwrite,</text><text x="1519" y="218" text-anchor="middle" class="ax sm">destruction proof,</text><text x="1519" y="260" text-anchor="middle" class="ax sm">legal hold check</text>
+<rect x="0" y="304" width="1670" height="164" rx="8" fill="var(--tint)" /><text x="835" y="366" text-anchor="middle" font-weight="500">Data governance, data owners, and data stewards</text><text x="835" y="424" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Owners approve access and retention; stewards maintain definitions; legal holds pause disposition</text>
+[phone]
+svg w=760 h=790
+<rect x="10" y="10" width="740" height="96" rx="8" fill="var(--track)" /><text x="34" y="50" font-weight="500">1. Creation or collection</text><text x="34" y="88" class="ax sm">Input validation, authorization, quality</text>
+<rect x="10" y="122" width="740" height="96" rx="8" fill="var(--track)" /><text x="34" y="162" font-weight="500">2. Storage</text><text x="34" y="200" class="ax sm">Access controls, encryption, backups</text>
+<rect x="10" y="234" width="740" height="96" rx="8" fill="var(--track)" /><text x="34" y="274" font-weight="500">3. Active use and sharing</text><text x="34" y="312" class="ax sm">Processing rules, audit trails, sharing</text>
+<rect x="10" y="346" width="740" height="96" rx="8" fill="var(--track)" /><text x="34" y="386" font-weight="500">4. Archival</text><text x="34" y="424" class="ax sm">Retention rules, access, tested retrieval</text>
+<rect x="10" y="458" width="740" height="96" rx="8" fill="var(--track)" /><text x="34" y="498" font-weight="500">5. Disposition</text><text x="34" y="536" class="ax sm">Secure overwrite (paused on legal hold)</text>
+<rect x="10" y="582" width="740" height="188" rx="8" fill="var(--tint)" /><text x="380" y="636" text-anchor="middle" font-weight="500">Data governance and data owners</text><text x="380" y="688" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Approve access and retention across every</text><text x="380" y="732" text-anchor="middle" class="sm" style="fill:var(--on-tint)">stage; stewards maintain daily quality</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00124">
 
 Grizzly Inc. is setting up data governance for its general ledger data. Under the new policy, one person will be accountable for that data set, including approving who may access it and how long it is kept. Who should fill this role?
@@ -323,6 +466,8 @@ The data life cycle runs from creation through storage and active use to archiva
 </MultipleChoice>
 
 ### Archives, Backups, and Legal Holds {/* #archives-backups-and-legal-holds */}
+
+<Picture name="disaster-hot-site" />
 
 Two life-cycle ideas are easy to confuse with their neighbors. The first is the difference between an archive and a backup. A **backup** is a copy of current data, kept so that systems can be restored after data is lost or corrupted. Backups are kept for a short time and then overwritten or expired on a rotation, so they are not a way to keep records for years, and restoring one to find a single old record is slow and uncertain. An **archive** holds the records themselves, moved out of active use into long-term storage for their retention period, indexed so that they can be found and retrieved, and protected from change. A company whose only copies of old records are rotating backups has no archive, however many backups it keeps.
 
@@ -368,6 +513,8 @@ A retention schedule sets when each class of data is destroyed, but a legal hold
 
 ## Relational Database Structure {/* #relational-database-structure */}
 
+<Picture name="tracker" />
+
 A **relational database** stores data in **tables** of records (rows) and fields (columns), linked through **primary and foreign keys**. The blueprint asks you to examine a database's structure to see whether it applies data integrity rules (entity, referential, and domain integrity, enforced by constraints), uses a data dictionary that agrees with the schema and the data, and normalizes its data so that each fact is stored in one place. [Relational Databases](./relational-databases.md) teaches the integrity rules and the data dictionary on a sample Bear Co. database, and [Normalization and Database Review](./normalization-and-database-review.md) teaches normalization, then works through the examination of a purchasing database with six planted problems.
 
 <MultipleChoice id="MCQ-ISC-00128">
@@ -392,6 +539,8 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 ## Structured Query Language (SQL) {/* #structured-query-language-sql */}
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
+
+<Picture name="servers" />
 
 The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own, [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md), which work through a sample database with the results of every query.
 
@@ -443,9 +592,31 @@ NULL marks a missing or unknown value. Any comparison with NULL, including `<>`,
 | **Timing** | Sources updated on different schedules, so their figures do not agree at a given moment |
 | **Meaning** | The same term defined differently, such as "revenue" in the sales system versus the general ledger |
 
+<Picture name="storage-units" />
+
 Integration can be done by **ETL** into a central repository (the most common approach), by **data virtualization** (leaving the data in place and presenting a combined view), by **API integration** (systems exchanging data in real time), or by **manual consolidation** in spreadsheets, which carries the highest risk of error. Whatever the method, reconcile the integrated result back to the sources, for example by comparing record counts and control totals.
 
 **Example:** **Panda Industries** wants 2025 gross margin by customer. Its online store system holds \$3,000,000 of 2025 sales and its ERP system holds \$7,000,000 of wholesale sales, for \$10,000,000 in total, which agrees with revenue in the general ledger. The two systems use different customer IDs and date formats, and 40 customers buy through both. The analyst converts the store's dates to the ERP format, builds a mapping table that links each store customer ID to its ERP customer number so that each of the 40 shared customers appears once, and then combines the data with product costs from the ERP system. Before anyone uses the margins, the analyst checks that the combined data set still totals \$10,000,000. If it showed \$9,800,000, the missing \$200,000 (perhaps sales to customers left out of the mapping table and dropped by an inner join) would have to be found first.
+
+```drawing
+# Reconciling Panda Industries' combined sales back to the ledger
+text: A running total in thousands of dollars. Online store sales of $3,000 thousand plus wholesale ERP sales of $7,000 thousand equal general ledger revenue of $10,000 thousand. If an inner join drops $200 thousand of sales to customers missing from the mapping table, the combined data set falls to $9,800 thousand, and the $200 thousand gap must be resolved before using the margins.
+bridge h=420 $
+- (start) Online // store | 3,000
+- Wholesale // ERP | +7,000
+- (total) General // ledger | 10,000
+- dark __=yellow Unmapped__ // dropped | -200
+- (total) Combined // data set | 9,800
+small In thousands of dollars. The $200,000 gap from unmapped customers must be found before relying on margins.
+[phone]
+table tight Source or adjustment | Amount
+- Online store sales | $3,000,000
+- Wholesale ERP sales | 7,000,000
+- (total) General ledger revenue | $10,000,000
+- Unmapped customers dropped | __=yellow -$200,000__
+- (total) Combined data set | $9,800,000
+small Reconcile to the $10,000,000 ledger total before relying on customer margins.
+```
 
 <MultipleChoice id="MCQ-ISC-00131">
 
@@ -535,6 +706,8 @@ Consistency asks whether the same data agrees across systems and records. A cust
 ---
 
 ## Business Process Models {/* #business-process-models */}
+
+<Picture name="test-center" />
 
 A **business process model** is a diagram of the steps, decisions, documents, data, and people in a process. The blueprint names three notations: flowcharts, which show the sequence of steps and decisions; data flow diagrams (DFDs), which show how data moves among sources, processes, and data stores; and diagrams in Business Process Model and Notation (BPMN), which show the work of each role in its own lane. It asks you to investigate a model for improvements, such as redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated. [Business Process Models](./business-process-models.md) explains each notation and gives a checklist for reading a model, and [Reconciling and Improving Processes](./reconciling-and-improving-processes.md) works a purchase-to-pay case from the documented process through a walkthrough to an improved design.
 

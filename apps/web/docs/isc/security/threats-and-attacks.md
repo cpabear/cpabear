@@ -5,6 +5,8 @@ description: "Threat agents, types of cyber-attack and their stages, cloud and I
 
 # Threats and Attacks
 
+<Picture name="firewall-shield-wall" />
+
 A control makes sense only against a threat. A firewall answers outsiders probing the network, security training answers phishing, and segregation of duties answers the insider who might misuse access. Before a CPA can judge whether an organization's security controls are adequate, the CPA has to know who might attack, how they attack, and what they are after.
 
 This chapter starts with the attackers themselves (threat agents), then the main types of attacks and the specific techniques they use, then the stages a cyber-attack typically moves through. It then looks at the risks specific to cloud, Internet of Things, and mobile environments, at threat modeling and the changing threat landscape (including AI-enabled attacks), and at how to determine the threats facing a particular organization. Most of this is tested at the Remembering and Understanding level, but expect scenario questions that ask you to identify the threat in a set of facts.
@@ -16,6 +18,8 @@ This chapter starts with the attackers themselves (threat agents), then the main
 A **threat agent**, also called a **threat actor**, is any person, group, or organization that could harm an organization's information systems. The blueprint classifies threat agents two ways: by their relationship to the organization (internal or external) and by their backing (nation-state sponsored or not).
 
 **Internal threats** come from people who have, or had, authorized access: employees, contractors, temporary workers, and business partners with system access. They are dangerous because they already hold credentials, know the systems, and can often walk into the building, so their activity looks normal. Not every insider means harm; a careless employee who emails the wrong file is an internal threat too. **External threats** come from people with no authorized access who try to get past the organization's defenses.
+
+<Picture name="law-scale" />
 
 The blueprint also uses **adversary**, **attacker**, and **hacker**. All three mean someone who tries to compromise a system; "adversary" is common in NIST publications. Hackers are sometimes sorted by intent: a **black-hat** hacker breaks in for gain or harm, a **white-hat** (ethical) hacker tests systems with the owner's permission, as a penetration tester does, and a **gray-hat** hacker probes without permission but without malicious intent. Permission is what separates a white hat from the rest.
 
@@ -73,11 +77,66 @@ Hackers are sorted by intent and by permission. A black hat breaks in for gain o
 
 ### Stolen Credentials and Recruited Insiders {/* #stolen-credentials-and-recruited-insiders */}
 
+<Picture name="zero-trust-keycard" />
+
 The internal or external label follows the person behind the activity, not the account the activity runs under. Many attacks look like insider activity because the attacker signs in with a real employee's username and password, stolen by phishing or bought after a breach elsewhere. That attacker never had an authorized relationship with the organization, so the threat agent is **external**. The employee whose password was taken did not attack anyone. If carelessness let the password go, as when an employee types it into a phishing page, the employee is also an unintentional internal threat, but the person using the password is still an outsider. The classification points to the controls: multi-factor authentication and alerts on sign-ins from unfamiliar devices or places answer stolen credentials, while background checks, least privilege, and segregation of duties answer people who hold access legitimately.
 
 The reverse case is the **recruited insider**. Criminal groups, competitors, and foreign intelligence services sometimes pay or pressure an employee to plant malware, copy data, or approve a payment. Two threat agents are then at work: the employee is an internal threat, because he acts through access the organization gave him, and the group that recruited him is an external one.
 
 **Example:** An attacker phishes the password of a **Grizzly Inc.** accounts payable clerk, signs in to the vendor master file as the clerk, and changes a vendor's bank account number. The change log shows the clerk's user ID, but the threat agent is external. Multi-factor authentication would have kept the stolen password from opening the account on its own.
+
+```drawing
+# Classifying threat agents: internal vs. external and state-sponsored vs. not
+text: Two-by-two matrix classifying threat agents along two blueprint questions: relationship to the organization (internal with authorized access vs. external with none) and backing (not nation-state sponsored vs. nation-state sponsored). Internal non-state includes careless or malicious employees, contractors with active access, and insiders recruited by criminals. External non-state (highlighted green) includes script kiddies, hacktivists, rivals, organized crime, and outsiders signing in with stolen employee credentials. Internal state-sponsored includes an insider recruited by foreign intelligence (putting both an internal and an external actor at work). External state-sponsored includes government cyber units and state-backed APTs. Bottom callout stresses that classification follows the person, not the user ID in the log.
+svg h=586
+<text x="634" y="42" text-anchor="middle" font-weight="500">Internal threat</text>
+<text class="ax sm" x="634" y="80" text-anchor="middle">Has or had authorized access</text>
+<text x="1335" y="42" text-anchor="middle" font-weight="500">External threat</text>
+<text class="ax sm" x="1335" y="80" text-anchor="middle">No authorized relationship</text>
+<text x="4" y="182" font-weight="500">Not nation-state</text>
+<text class="ax sm" x="4" y="222">sponsored</text>
+<rect x="302" y="102" width="664" height="184" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="330" y="154">Careless or malicious employees</text>
+<text class="sm" x="330" y="198">Contractors with unrevoked VPN</text>
+<text class="ax sm" x="330" y="246">Insiders recruited by criminals</text>
+<rect x="994" y="102" width="682" height="184" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="1022" y="154">Script kiddies, hacktivists, rivals</text>
+<text class="sm" x="1022" y="198">Organized crime and ransomware gangs</text>
+<text class="sm" x="1022" y="246" font-weight="500" fill="var(--on-tint)">Outsiders using stolen employee logins</text>
+<text x="4" y="388" font-weight="500">Nation-state</text>
+<text class="ax sm" x="4" y="428">sponsored</text>
+<rect x="302" y="308" width="664" height="172" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="330" y="362">Insider paid or pressured by a</text>
+<text class="sm" x="330" y="406">foreign intelligence agency</text>
+<text class="ax sm" x="330" y="450">(both internal + external actors)</text>
+<rect x="994" y="308" width="682" height="172" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="1022" y="362">Government cyber units and</text>
+<text class="sm" x="1022" y="406">state-sponsored APTs</text>
+<text class="ax sm" x="1022" y="450">(long-term stealth espionage or sabotage)</text>
+<rect x="4" y="502" width="1672" height="76" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="32" y="551"><tspan font-weight="500">Exam trap:</tspan> Label follows the person, not the user ID. An outsider using a stolen login is external.</text>
+[phone]
+svg h=950 w=760
+<rect x="4" y="4" width="752" height="184" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="52" font-weight="500">Internal, not state-sponsored</text>
+<text class="ax sm" x="28" y="102">Employees, former contractors with active</text>
+<text class="ax sm" x="28" y="142">VPN, or insiders recruited by criminals</text>
+<rect x="4" y="208" width="752" height="202" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="256" font-weight="500">External, not state-sponsored</text>
+<text class="sm" x="28" y="306" fill="var(--on-tint)">Script kiddies, hacktivists, organized crime,</text>
+<text class="sm" x="28" y="346" font-weight="500">and outsiders using stolen employee logins</text>
+<rect x="4" y="430" width="752" height="168" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="478" font-weight="500">Internal, nation-state sponsored</text>
+<text class="ax sm" x="28" y="528">Recruited insider backed by a foreign</text>
+<text class="ax sm" x="28" y="568">government (internal + external actors)</text>
+<rect x="4" y="618" width="752" height="168" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="666" font-weight="500">External, nation-state sponsored</text>
+<text class="ax sm" x="28" y="716">Government cyber units and stealth APTs</text>
+<text class="ax sm" x="28" y="756">targeting espionage or sabotage</text>
+<rect x="4" y="808" width="752" height="134" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="28" y="858" font-weight="500">Exam trap: label follows the person</text>
+<text class="sm" x="28" y="904" fill="var(--on-tint)">Stolen employee password = external threat</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00429">
 
@@ -135,6 +194,8 @@ Dumpster diving exploits what an organization throws away: printed reports, cont
 
 ### Distributed Denial of Service (DDoS) {/* #distributed-denial-of-service-ddos */}
 
+<Picture name="disaster-hot-site" />
+
 A **distributed denial of service (DDoS)** attack floods a server, application, or network with traffic from many sources at once, so legitimate users cannot reach it. The traffic usually comes from a **botnet**, a network of compromised computers and devices controlled by the attacker. A DDoS attack targets **availability** rather than stealing data, though attackers sometimes use one as a distraction while they attempt something else.
 
 <MultipleChoice id="MCQ-ISC-00431">
@@ -187,9 +248,74 @@ Malware types differ in how they spread. A virus needs a user to run the infecte
 
 #### Logic Bombs and Fileless Malware {/* #logic-bombs-and-fileless-malware */}
 
+<Picture name="dark-office" />
+
 Two more kinds of malware are built to avoid notice. A **logic bomb** is malicious code hidden inside a legitimate program that does nothing until a condition is met. The condition may be a date (a variant called a time bomb) or an event, such as the programmer's own name disappearing from the payroll file. When it fires, it deletes files, corrupts data, or stops systems. Logic bombs are usually planted by insiders who can change production code, such as programmers and administrators. The code has never been seen before, so antivirus software has no signature for it. The controls are therefore the ones over program changes: every change to production code is reviewed and approved by someone other than its author, developers cannot move their own changes into production, and access is removed promptly when someone leaves.
 
 **Fileless malware** writes no program file to disk. It runs in memory and works through tools already built into the operating system, such as PowerShell and other scripting tools that administrators use every day, so antivirus software that scans files for known signatures finds nothing to flag. Restarting the computer clears it from memory, which is why attackers often add a scheduled task or a registry setting that starts it again. The defenses watch behavior rather than files: endpoint detection and response (EDR) tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run.
+
+```drawing
+# How major malware types enter, spread, and evade detection
+text: Six cards comparing major malware types plus a bottom callout on signature-evading variants. A virus attaches to a legitimate file and needs user action to spread. A worm replicates itself automatically across networks through unpatched flaws. A Trojan horse disguises itself as useful software so the user installs it. Ransomware encrypts files and often steals copies for extortion, requiring offline backups plus outbound monitoring. Spyware and keyloggers secretly capture activity and credentials. A rootkit hides deep in the operating system to keep persistent hidden access. The bottom note highlights two stealthy variants antivirus file signatures miss: insider logic bombs (prevented by independent code change review) and memory-resident fileless malware (detected by behavior-watching EDR).
+svg h=610
+<rect x="4" y="4" width="536" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="bug" x="58" y="28" size="48" />
+<text x="102" y="64" font-weight="500">Virus</text>
+<text class="ax sm" x="32" y="120">Attaches to a program or file</text>
+<text class="sm" x="32" y="176" font-weight="500">Needs user action to spread</text>
+<rect x="572" y="4" width="536" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="network" x="626" y="28" size="48" />
+<text x="670" y="64" font-weight="500">Worm</text>
+<text class="ax sm" x="600" y="120">Self-replicating network malware</text>
+<text class="sm" x="600" y="176" font-weight="500">Spreads automatically via flaws</text>
+<rect x="1140" y="4" width="536" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="gift" x="1194" y="28" size="48" />
+<text x="1238" y="64" font-weight="500">Trojan horse</text>
+<text class="ax sm" x="1168" y="120">Disguised as legitimate software</text>
+<text class="sm" x="1168" y="176" font-weight="500">User installs it unknowingly</text>
+<rect x="4" y="248" width="536" height="220" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="lock" x="58" y="272" size="48" class="green" />
+<text x="102" y="308" font-weight="500">Ransomware</text>
+<text class="sm" x="32" y="364" fill="var(--on-tint)">Encrypts files + steals data</text>
+<text class="sm" x="32" y="420" font-weight="500">Offline backups + outbound DLP</text>
+<rect x="572" y="248" width="536" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="eye" x="626" y="272" size="48" />
+<text x="670" y="308" font-weight="500">Spyware / Keylogger</text>
+<text class="ax sm" x="600" y="364">Secretly records screens or keys</text>
+<text class="sm" x="600" y="420" font-weight="500">Steals logins and card numbers</text>
+<rect x="1140" y="248" width="536" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="terminal" x="1194" y="272" size="48" />
+<text x="1238" y="308" font-weight="500">Rootkit</text>
+<text class="ax sm" x="1168" y="364">Hides deep in operating system</text>
+<text class="sm" x="1168" y="420" font-weight="500">Keeps persistent hidden access</text>
+<rect x="4" y="494" width="1672" height="108" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="32" y="542"><tspan font-weight="500">Evades file signatures:</tspan> <tspan font-weight="500">Logic bombs</tspan> (insider code awaiting a trigger; stop with code review)</text>
+<text class="sm" x="32" y="584">and <tspan font-weight="500">Fileless malware</tspan> (runs in memory via PowerShell with no disk file; catch with EDR).</text>
+[phone]
+svg h=1090 w=760
+<rect x="4" y="4" width="752" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="52" font-weight="500">Virus</text>
+<text class="ax sm" x="28" y="102">Attaches to file; needs user action to spread</text>
+<rect x="4" y="156" width="752" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="204" font-weight="500">Worm</text>
+<text class="ax sm" x="28" y="254">Self-replicates across networks automatically</text>
+<rect x="4" y="308" width="752" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="356" font-weight="500">Trojan horse</text>
+<text class="ax sm" x="28" y="406">Disguised as useful software user installs</text>
+<rect x="4" y="460" width="752" height="148" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="508" font-weight="500">Ransomware</text>
+<text class="sm" x="28" y="556" fill="var(--on-tint)">Encrypts + steals data (offline backups + DLP)</text>
+<rect x="4" y="626" width="752" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="674" font-weight="500">Spyware and Keylogger</text>
+<text class="ax sm" x="28" y="724">Secretly monitors activity and captures keys</text>
+<rect x="4" y="778" width="752" height="134" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="826" font-weight="500">Rootkit</text>
+<text class="ax sm" x="28" y="876">Hides deep in OS for persistent secret access</text>
+<rect x="4" y="932" width="752" height="150" rx="10" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="28" y="980" font-weight="500">Evades antivirus file signatures:</text>
+<text class="ax sm" x="28" y="1024">Logic bombs (stop via change review) and</text>
+<text class="ax sm" x="28" y="1062">Fileless malware in memory (catch via EDR)</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00433">
 
@@ -243,6 +369,70 @@ Fileless malware runs in memory and uses tools already on the system, such as Po
 
 Social engineering is one of the most common ways attackers get in, and technical controls cannot fully stop it because it targets people. **Security awareness training**, together with procedures such as calling a vendor back at a known number before changing its bank details, is the key control.
 
+```drawing
+# Social engineering spectrum: from broad phishing lures to targeted impersonation
+text: Six social engineering attacks arranged from broad mass lures to highly targeted impersonation. Phishing sends mass emails posing as a trusted sender; smishing uses text messages; vishing uses voice calls posing as a bank or IT desk; spear phishing tailors emails with personal details; whaling targets senior executives; and business email compromise (BEC) and AI deepfakes impersonate an executive or vendor to redirect payments. The main procedural defense against BEC and impersonation is calling the vendor or executive back at a known number already on file.
+svg h=584
+<arrow x="4" y="8" width="1672" height="72" class="green" text="Broad mass lures ;; Narrow, high-value targeting and impersonation" />
+<rect x="4" y="108" width="536" height="216" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="mail" x="58" y="132" size="48" />
+<text x="102" y="168" font-weight="500">1. Phishing (Email)</text>
+<text class="ax sm" x="32" y="222">Mass messages posing as a</text>
+<text class="ax sm" x="32" y="262">trusted brand to steal logins</text>
+<text class="ax sm" x="32" y="302">or deliver malware</text>
+<rect x="572" y="108" width="536" height="216" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="message-square" x="626" y="132" size="48" />
+<text x="670" y="168" font-weight="500">2. Smishing (SMS)</text>
+<text class="ax sm" x="600" y="222">Text-message lures with</text>
+<text class="ax sm" x="600" y="262">urgent fake delivery, bank,</text>
+<text class="ax sm" x="600" y="302">or login links</text>
+<rect x="1140" y="108" width="536" height="216" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="phone" x="1194" y="132" size="48" />
+<text x="1238" y="168" font-weight="500">3. Vishing (Phone)</text>
+<text class="ax sm" x="1168" y="222">Voice call posing as a bank</text>
+<text class="ax sm" x="1168" y="262">fraud desk or IT support to</text>
+<text class="ax sm" x="1168" y="302">extract credentials</text>
+<rect x="4" y="352" width="536" height="224" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<icon name="target" x="58" y="376" size="48" />
+<text x="102" y="412" font-weight="500">4. Spear phishing</text>
+<text class="ax sm" x="32" y="466">Targeted email built from</text>
+<text class="ax sm" x="32" y="506">personal or company details</text>
+<text class="ax sm" x="32" y="546">to win the victim's trust</text>
+<rect x="572" y="352" width="536" height="224" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<icon name="users" x="626" y="376" size="48" />
+<text x="670" y="412" font-weight="500">5. Whaling (Executives)</text>
+<text class="ax sm" x="600" y="466">Spear phishing aimed at</text>
+<text class="ax sm" x="600" y="506">senior executives (CEO, CFO)</text>
+<text class="ax sm" x="600" y="546">with high approval authority</text>
+<rect x="1140" y="352" width="536" height="224" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="shield-alert" x="1194" y="376" size="48" class="green" />
+<text x="1238" y="412" font-weight="500">6. BEC and Deepfakes</text>
+<text class="sm" x="1168" y="466" fill="var(--on-tint)">Spoofed vendor or cloned CFO</text>
+<text class="sm" x="1168" y="506" fill="var(--on-tint)">redirects wire payments.</text>
+<text class="sm" x="1168" y="550" font-weight="500">Control: call back on file</text>
+[phone]
+svg h=1060 w=760
+<rect x="4" y="8" width="752" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="58" font-weight="500">1. Phishing (Mass email)</text>
+<text class="ax sm" x="28" y="108">Broad fake emails seeking logins or clicks</text>
+<rect x="4" y="176" width="752" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="226" font-weight="500">2. Smishing (Text message)</text>
+<text class="ax sm" x="28" y="276">Urgent SMS messages with malicious links</text>
+<rect x="4" y="344" width="752" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="394" font-weight="500">3. Vishing (Phone call)</text>
+<text class="ax sm" x="28" y="444">Voice caller posing as bank or IT support</text>
+<rect x="4" y="512" width="752" height="148" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="562" font-weight="500">4. Spear phishing (Targeted email)</text>
+<text class="ax sm" x="28" y="612">Tailored with personal or company details</text>
+<rect x="4" y="680" width="752" height="148" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="730" font-weight="500">5. Whaling (Senior executives)</text>
+<text class="ax sm" x="28" y="780">Spear phishing aimed at CEO or CFO</text>
+<rect x="4" y="848" width="752" height="202" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="898" font-weight="500">6. BEC and Deepfake impersonation</text>
+<text class="sm" x="28" y="948" fill="var(--on-tint)">Hijacked vendor email or cloned voice/video</text>
+<text class="sm" x="28" y="998" font-weight="500">Control: call back at a number on file</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00435">
 
 A man telephones a payroll clerk at Kingfisher Industries, falsely claims to work in the fraud department of Kingfisher's bank, and asks for the online banking password so that he can stop a fraudulent transfer. Which of the following types of social engineering attack is this?
@@ -279,7 +469,11 @@ Social engineering attacks are told apart by their medium. Baiting is the physic
 
 #### Pharming and Watering Hole Attacks {/* #pharming-and-watering-hole-attacks */}
 
+<Picture name="keys" />
+
 Two attacks reach their victims without sending them anything to fall for. In **pharming**, the attacker corrupts the lookup that turns a web address into the numeric address of a server. The attacker may change the records on a domain name system (DNS) server, plant false answers in a DNS server's cache, or alter the hosts file on the victim's own computer, which the computer checks before it asks DNS. The victim types the correct address of the bank and lands on a fake site that collects the password. The victim did nothing wrong, so training people to spot suspicious links does not help. The defenses protect the lookup itself: DNS Security Extensions (DNSSEC), which let a DNS server check that the answers it receives are genuine; tight control over who can change DNS records and hosts files; and teaching users to stop when the browser warns that a site's security certificate is not valid.
+
+<Picture name="broken-pipe" />
 
 A **watering hole attack** is named for a predator that waits where its prey comes to drink. The attacker compromises a legitimate website that the target group visits often, such as an industry association's site or a supplier's portal, and plants code that exploits flaws in visitors' browsers. The victims are infected simply by visiting a site they trust. The defenses are the ones against any malware delivered through the browser: prompt installation of browser security updates, web filtering that blocks known malicious content, and endpoint protection.
 
@@ -325,6 +519,8 @@ This is a watering hole attack: the attackers compromised a legitimate site that
 
 **Mobile device attacks** include malicious apps (often from unofficial app stores), interception of traffic on unsecured Wi-Fi, SMS-based attacks such as smishing, and **SIM swapping**, in which an attacker persuades a mobile carrier to move the victim's phone number to a new SIM card and then receives the victim's text-message login codes. Mobile risks are covered more fully below.
 
+<Picture name="cicd-release-gate" />
+
 The usual sign of a SIM swap is a phone that suddenly loses mobile service while it is still in the owner's hand. The defense is to send login codes through an authenticator app or a hardware security key, which are not tied to the phone number, rather than by text message, and to ask the carrier to require a PIN before moving the number.
 
 <MultipleChoice id="MCQ-ISC-00439">
@@ -349,6 +545,8 @@ In a SIM swapping attack, the attacker persuades the mobile carrier to move the 
 Many attacks aim at the password itself. In a **brute force attack**, the attacker tries every possible combination of characters; a **dictionary attack** narrows the guesses to common words and passwords and their usual variations. Against a live sign-in page, both make many guesses at one account, so **account lockout** after a few failed attempts stops them. Lockout does not help against an offline attack, in which the attacker has already stolen a file of hashed passwords and makes the guesses on the attacker's own computers.
 
 **Password spraying** is built to get around lockout. Instead of trying many passwords against one account, the attacker tries one common password, such as "Welcome1!", against hundreds or thousands of accounts, then waits before trying the next one. Each account sees only one or two failures, below the lockout threshold, and in a large organization a few users will have chosen the password being tried. **Credential stuffing**, covered later in this chapter, is different again: the attacker tries username and password pairs stolen from another site, betting that people reuse their passwords.
+
+<Picture name="cabinet-guard" />
 
 Because spraying stays under the limit for any one account, its defenses work across accounts: multi-factor authentication, so a guessed password is not enough on its own; screening new passwords against lists of common and breached passwords, so the passwords attackers try are never accepted in the first place; and monitoring for failed sign-ins spread across many accounts from the same source.
 
@@ -409,6 +607,85 @@ The blueprint lists specific **techniques** used to carry out cyber-attacks:
 
 Buffer overflows, SQL injection, and cross-site scripting all exploit software that trusts its input. **Input validation** and secure coding practices (such as parameterized database queries) prevent them. Other techniques need different defenses: timestamps and one-time tokens defeat replay attacks, and careful design of check-then-act logic prevents race conditions.
 
+```drawing
+# Where injection and technical attacks strike along a web request
+text: Four-stage request path from User browser through Network and perimeter, to Web app and memory, to the Database, showing where each major technical attack hits. In the user browser, XSS injects scripts that steal session tokens and CSRF tricks the logged-in browser into a forged action, prevented by input validation and output encoding. Across the network and perimeter, DDoS floods availability with botnet traffic while MitM and replay attacks intercept or resend valid messages, answered by TLS, timestamps, and one-time tokens. Inside the web app and memory, buffer overflows overwrite adjacent memory and race conditions exploit check-then-act gaps, answered by bounds checking and record locks. At the database, SQL injection inserts commands like ' OR 1=1 -- into queries, prevented by parameterized queries and input validation.
+svg h=600
+<rect x="28" y="8" width="340" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="globe" x="198" y="28" size="50" />
+<text x="198" y="128" text-anchor="middle" font-weight="500">User browser</text>
+<path d="M378 82H444M430 70L444 82L430 94" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="454" y="8" width="340" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="wifi" x="624" y="28" size="50" />
+<text x="624" y="128" text-anchor="middle" font-weight="500">Network / edge</text>
+<path d="M804 82H870M856 70L870 82L856 94" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="880" y="8" width="340" height="148" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="server" x="1050" y="28" size="50" />
+<text x="1050" y="128" text-anchor="middle" font-weight="500">App and memory</text>
+<path d="M1230 82H1296M1282 70L1296 82L1282 94" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1306" y="8" width="346" height="148" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="database" x="1479" y="28" size="50" class="green" />
+<text x="1479" y="128" text-anchor="middle" font-weight="500">Database</text>
+<path d="M198 164V222M186 208L198 222L210 208" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M624 164V222M612 208L624 222L636 208" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1050 164V222M1038 208L1050 222L1062 208" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1479 164V222M1467 208L1479 222L1491 208" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="4" y="232" width="396" height="358" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="28" y="280" font-weight="500">XSS</text>
+<text class="ax sm" x="28" y="320">Runs injected script</text>
+<text class="ax sm" x="28" y="356">in victim's browser</text>
+<text class="sm" x="28" y="416" font-weight="500">CSRF</text>
+<text class="ax sm" x="28" y="456">Sends forged request</text>
+<text class="ax sm" x="28" y="492">using live session</text>
+<text class="sm" x="28" y="556" fill="var(--green-text)" font-weight="500">Encode output, tokens</text>
+<rect x="428" y="232" width="396" height="358" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="452" y="280" font-weight="500">DDoS</text>
+<text class="ax sm" x="452" y="320">Botnet flood blocks</text>
+<text class="ax sm" x="452" y="356">availability</text>
+<text class="sm" x="452" y="416" font-weight="500">MitM and Replay</text>
+<text class="ax sm" x="452" y="456">Intercepts or resends</text>
+<text class="ax sm" x="452" y="492">valid login traffic</text>
+<text class="sm" x="452" y="556" fill="var(--green-text)" font-weight="500">TLS, one-time tokens</text>
+<rect x="854" y="232" width="396" height="358" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text class="sm" x="878" y="280" font-weight="500">Buffer overflow</text>
+<text class="ax sm" x="878" y="320">Overwrites adjacent</text>
+<text class="ax sm" x="878" y="356">memory with code</text>
+<text class="sm" x="878" y="416" font-weight="500">Race condition</text>
+<text class="ax sm" x="878" y="456">Exploits check-then-</text>
+<text class="ax sm" x="878" y="492">act timing gap</text>
+<text class="sm" x="878" y="556" fill="var(--green-text)" font-weight="500">Bounds check, locking</text>
+<rect x="1280" y="232" width="396" height="358" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="1304" y="280" font-weight="500">SQL injection</text>
+<text class="sm" x="1304" y="322" fill="var(--on-tint)">Input ' OR 1=1 --</text>
+<text class="sm" x="1304" y="362" fill="var(--on-tint)">rewrites SQL query</text>
+<text class="sm" x="1304" y="422" fill="var(--on-tint)">Bypasses login or</text>
+<text class="sm" x="1304" y="462" fill="var(--on-tint)">reads/alters records</text>
+<text class="sm" x="1304" y="526" font-weight="500">Parameterized queries</text>
+<text class="sm" x="1304" y="564" font-weight="500">and input validation</text>
+[phone]
+svg h=1060 w=760
+<rect x="4" y="8" width="752" height="236" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="56" font-weight="500">1. User browser: XSS and CSRF</text>
+<text class="ax sm" x="28" y="106">XSS runs injected script in victim browser;</text>
+<text class="ax sm" x="28" y="146">CSRF tricks live session into forged action</text>
+<text class="sm" x="28" y="206" fill="var(--green-text)" font-weight="500">Defense: encode output, CSRF tokens</text>
+<rect x="4" y="268" width="752" height="236" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="316" font-weight="500">2. Network: DDoS, MitM, Replay</text>
+<text class="ax sm" x="28" y="366">DDoS floods availability; MitM and replay</text>
+<text class="ax sm" x="28" y="406">intercept or resend captured messages</text>
+<text class="sm" x="28" y="466" fill="var(--green-text)" font-weight="500">Defense: TLS, timestamps, one-time tokens</text>
+<rect x="4" y="528" width="752" height="236" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="28" y="576" font-weight="500">3. App memory: Overflow and Race</text>
+<text class="ax sm" x="28" y="626">Buffer overflow overwrites memory; race</text>
+<text class="ax sm" x="28" y="666">condition exploits check-then-act gap</text>
+<text class="sm" x="28" y="726" fill="var(--green-text)" font-weight="500">Defense: bounds checks, record locking</text>
+<rect x="4" y="788" width="752" height="260" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="28" y="836" font-weight="500">4. Database: SQL injection</text>
+<text class="sm" x="28" y="886" fill="var(--on-tint)">Input ' OR 1=1 -- alters database query</text>
+<text class="sm" x="28" y="926" fill="var(--on-tint)">to bypass login or read/delete records</text>
+<text class="sm" x="28" y="986" font-weight="500">Defense: parameterized queries, validation</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00442">
 
 An attacker records a user's encrypted login message on Polar Inc.'s network and later, without decrypting it or learning the password, sends it to the server, which logs the attacker in as the user. Which technique did the attacker use, and which control would best defend against it, respectively?
@@ -445,9 +722,13 @@ Cross-site scripting (XSS) and SQL injection both exploit software that trusts i
 
 ### Race Conditions in Practice {/* #race-conditions-in-practice */}
 
+<Picture name="alarm-install" />
+
 A race condition is easiest to see in a worked case. Many programs check something and then act on what they found: check the balance, then approve the purchase. If two requests arrive at almost the same moment, both can pass the check before either one updates the record. This is called a time-of-check to time-of-use flaw, and the attacker's trick is to send many requests at once so that they race through the gap between the two steps.
 
 **Example:** **Panda Industries**' online store accepts gift cards. For each order, the program reads the card's balance, confirms that it covers the order, and then saves the new balance. An attacker holding a card with a \$100 balance sends five \$100 orders within the same fraction of a second. Each order reads the balance before any of the others has saved its deduction, so each sees \$100 and is approved. Each then saves a balance of \$0. Panda ships \$500 of goods for a \$100 card and loses \$400.
+
+<Picture name="siem-log-radar" />
 
 The weakness is in the program's logic, not in its input. Every order was well formed, so input validation finds nothing wrong. The fix is to make the check and the update one indivisible step, for example by locking the card's record so that a second order must wait until the first has finished, or by having the database deduct the amount in a single operation only if the balance still covers it. A reconciliation of gift card sales against card balances can detect the loss afterward, but only the locking prevents it. The same flaw can give away access rather than money, as when a program checks a user's rights to a file and the attacker swaps the file before the program opens it.
 
@@ -487,6 +768,75 @@ You may also see the **Lockheed Martin Cyber Kill Chain**, an older model that d
 
 Both models carry the same lesson: the earlier in the chain the defender detects and breaks the attack, the less damage it does. Reconnaissance is hard to detect, but an alert at the gaining-access or privilege-escalation stage can stop an attacker before any data leaves the building.
 
+```drawing
+# Six stages of a cyber-attack and where defenders break the chain
+text: Six-stage attack timeline showing Reconnaissance, Gaining access, Escalation of privileges, Maintaining access, Network exploitation, and Covering tracks. Early detection at Gaining access or Escalation of privileges stops the attacker before data leaves, using MFA, email filtering, patching, and least privilege. Later stages are countered by EDR, network segmentation, DLP, and real-time SIEM log forwarding. A gradient bar underneath shows that damage escalates sharply the further an attacker advances.
+svg h=600
+<trail y="114" stops="140, 420, 700, 980, 1260, 1540" />
+<icon name="search" x="140" y="34" size="54" class="gray" />
+<icon name="key-round" x="420" y="34" size="54" class="green" />
+<icon name="shield-alert" x="700" y="34" size="54" class="green" />
+<icon name="terminal" x="980" y="34" size="54" />
+<icon name="network" x="1260" y="34" size="54" />
+<icon name="flame" x="1540" y="34" size="54" />
+<text x="140" y="176" text-anchor="middle" font-weight="500">1. Recon</text>
+<text class="ax sm" x="140" y="218" text-anchor="middle">Scan targets,</text>
+<text class="ax sm" x="140" y="256" text-anchor="middle">gather names</text>
+<text x="420" y="176" text-anchor="middle" font-weight="500">2. Gain access</text>
+<text class="ax sm" x="420" y="218" text-anchor="middle">Phish or exploit</text>
+<text class="ax sm" x="420" y="256" text-anchor="middle">a weakness</text>
+<text x="700" y="176" text-anchor="middle" font-weight="500">3. Escalate</text>
+<text class="ax sm" x="700" y="218" text-anchor="middle">Gain admin</text>
+<text class="ax sm" x="700" y="256" text-anchor="middle">privileges</text>
+<text x="980" y="176" text-anchor="middle" font-weight="500">4. Maintain</text>
+<text class="ax sm" x="980" y="218" text-anchor="middle">Backdoors and</text>
+<text class="ax sm" x="980" y="256" text-anchor="middle">new accounts</text>
+<text x="1260" y="176" text-anchor="middle" font-weight="500">5. Exploit</text>
+<text class="ax sm" x="1260" y="218" text-anchor="middle">Lateral move,</text>
+<text class="ax sm" x="1260" y="256" text-anchor="middle">steal data</text>
+<text x="1540" y="176" text-anchor="middle" font-weight="500">6. Cover tracks</text>
+<text class="ax sm" x="1540" y="218" text-anchor="middle">Delete or alter</text>
+<text class="ax sm" x="1540" y="256" text-anchor="middle">local logs</text>
+<rect x="280" y="294" width="560" height="162" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text x="308" y="344" font-weight="500">Break the chain early</text>
+<text class="sm" x="308" y="390" fill="var(--on-tint)">MFA, email filtering,</text>
+<text class="sm" x="308" y="430" fill="var(--on-tint)">patching, least privilege</text>
+<rect x="864" y="294" width="812" height="162" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<text x="892" y="344" font-weight="500">Contain spread and preserve evidence</text>
+<text class="ax sm" x="892" y="390">EDR, network segmentation, DLP,</text>
+<text class="ax sm" x="892" y="430">and real-time SIEM log forwarding</text>
+<arrow x="4" y="492" width="1672" height="82" class="gray" text="Later detection raises damage ;; Stop the attacker before data leaves" />
+[phone]
+svg h=890 w=760
+<path d="M40 44V744" stroke="var(--ahead)" stroke-width="5" />
+<circle cx="40" cy="48" r="24" fill="var(--track)" stroke="var(--quiet)" stroke-width="3" />
+<text class="sm" x="40" y="59" text-anchor="middle" font-weight="500">1</text>
+<text x="88" y="48" font-weight="500">Reconnaissance</text>
+<text class="ax sm" x="88" y="88">Scan networks, gather employee names</text>
+<circle cx="40" cy="186" r="24" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="40" y="197" text-anchor="middle" font-weight="500">2</text>
+<text x="88" y="182" font-weight="500">Gaining access</text>
+<text class="sm" x="88" y="222" fill="var(--green-text)">Stop with MFA, email filtering, patching</text>
+<circle cx="40" cy="324" r="24" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<text class="sm" x="40" y="335" text-anchor="middle" font-weight="500">3</text>
+<text x="88" y="320" font-weight="500">Escalation of privileges</text>
+<text class="sm" x="88" y="360" fill="var(--green-text)">Stop with least privilege and PAM</text>
+<circle cx="40" cy="462" r="24" fill="var(--track)" stroke="var(--text)" stroke-width="3" />
+<text class="sm" x="40" y="473" text-anchor="middle" font-weight="500">4</text>
+<text x="88" y="458" font-weight="500">Maintaining access</text>
+<text class="ax sm" x="88" y="498">Backdoors, rootkits; catch with EDR</text>
+<circle cx="40" cy="600" r="24" fill="var(--track)" stroke="var(--text)" stroke-width="3" />
+<text class="sm" x="40" y="611" text-anchor="middle" font-weight="500">5</text>
+<text x="88" y="596" font-weight="500">Network exploitation</text>
+<text class="ax sm" x="88" y="636">Lateral movement; limit via segmentation</text>
+<circle cx="40" cy="738" r="24" fill="var(--track)" stroke="var(--text)" stroke-width="3" />
+<text class="sm" x="40" y="749" text-anchor="middle" font-weight="500">6</text>
+<text x="88" y="734" font-weight="500">Covering tracks</text>
+<text class="ax sm" x="88" y="774">Log deletion; defeat via real-time SIEM</text>
+<rect x="4" y="810" width="752" height="72" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text class="sm" x="380" y="856" text-anchor="middle" font-weight="500">Break the chain at Stage 2 or 3 to limit harm</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00445">
 
 An attacker enters Panda Industries' network with a phished password, uses an unpatched flaw to obtain administrator rights, creates an administrator account, and installs a hidden remote-access program. The account and the program still work after the help desk resets the password. Which of the following stages of a cyber-attack do they represent?
@@ -522,6 +872,8 @@ The Cyber Kill Chain's seven steps are reconnaissance, weaponization, delivery, 
 </MultipleChoice>
 
 ### Covering Tracks and Protecting Logs {/* #covering-tracks-and-protecting-logs */}
+
+<Picture name="privacy-shredder-vault" />
 
 The last stage, covering tracks, is aimed at the defender's memory. An attacker with administrator rights can delete or alter the logs on the systems the attacker controls, turn logging off, or change file timestamps, so that investigators cannot tell what was taken or how the attacker got in. Logs kept only on the system they describe are therefore weak evidence: whoever controls the system controls its logs.
 
@@ -597,6 +949,8 @@ The **Internet of Things (IoT)** is the network of physical devices, such as sen
 | **Insecure communication** | Devices may send data unencrypted |
 | **Physical exposure** | Devices installed in public places can be tampered with |
 
+<Picture name="shield" />
+
 The 2016 Mirai botnet showed the danger: it took over large numbers of cameras and routers that still used default passwords and used them to launch some of the largest DDoS attacks seen up to that time.
 
 Because many IoT devices cannot protect themselves, the main controls sit around them: change default credentials before a device goes into service, apply firmware updates when they exist, and put the devices on their own network segment, allowed to reach only the systems they need.
@@ -653,6 +1007,8 @@ Removing the manufacturer's restrictions on a phone, called jailbreaking or root
 
 #### Evil Twin Access Points {/* #evil-twin-access-points */}
 
+<Picture name="phone-tower" />
+
 The unsecured Wi-Fi risk has a sharper form. In an **evil twin** attack, the attacker sets up a wireless access point that broadcasts the same network name as a legitimate one, such as an airport's or a hotel's network, or even the company's own. Phones and laptops often join a familiar name automatically, and a stronger signal can draw them away from the real access point. Once a device connects, all its traffic passes through the attacker's equipment, a man-in-the-middle position from which the attacker can capture passwords, show fake sign-in pages, or alter downloads.
 
 A Wi-Fi password does not stop an evil twin when the attacker knows it, as with a hotel's posted password or an office password shared by every employee: the attacker sets up the twin with the same password. The controls instead protect the traffic and the choice of network. An always-on virtual private network (VPN), which mobile device management (MDM) can require on company devices, encrypts traffic from the device to the company whatever network carries it, and settings can stop devices from joining open networks automatically. For the company's own Wi-Fi, enterprise authentication with certificates (802.1X) has each device verify the network's certificate before it connects, so a twin without that certificate cannot pass itself off as the real network. Wireless intrusion detection can also spot an access point broadcasting the company's network name from where no company equipment should be.
@@ -687,6 +1043,8 @@ An evil twin imitates a legitimate network's name, and with a shared password it
 | **STRIDE** | Sorts threats into six types: **S**poofing, **T**ampering, **R**epudiation, **I**nformation disclosure, **D**enial of service, and **E**levation of privilege |
 | **PASTA** | The Process for Attack Simulation and Threat Analysis, a seven-stage method that ties threats to business risk |
 | **Attack trees** | Diagrams with the attacker's goal at the root and the ways to reach it as branches |
+
+<Picture name="servers" />
 
 Each STRIDE category is the opposite of a security property, which makes the categories easier to tell apart. **Spoofing** (pretending to be another user or system) defeats authentication. **Tampering** (changing data or code without authorization) defeats integrity. **Repudiation** (denying an action when the system cannot prove otherwise) defeats non-repudiation, which audit logs tied to authenticated users and digital signatures provide. **Information disclosure** defeats confidentiality, **denial of service** defeats availability, and **elevation of privilege** (gaining rights that were never granted) defeats authorization.
 
@@ -758,6 +1116,62 @@ At the Application level, the blueprint asks you to determine the specific threa
 | **IoT devices** | Default credentials, unpatched firmware, botnet recruitment | Network isolation, credential management, firmware updates |
 
 Always fit the analysis to the organization. A hospital's top threats (ransomware that halts patient care, theft of health records) differ from a bank's (wire fraud, account takeover) and from a manufacturer's (theft of designs, sabotage of production systems).
+
+```drawing
+# Four attack surfaces outside the traditional office perimeter
+text: Four panels showing characteristic threats and primary controls for cloud, IoT, mobile, and third-party vendor environments. Cloud faces misconfigured storage, shared responsibility gaps, and hijacked admin accounts, answered by configuration monitoring, MFA, and the provider's SOC report. IoT faces default passwords, unpatched firmware, and botnet recruitment, answered by changing defaults and isolating devices on their own network segment. Mobile and BYOD face unsecured Wi-Fi evil twins, lost devices, and jailbreaking, answered by MDM, encryption, remote wipe, and an always-on VPN. Third-party vendors and the supply chain face over-privileged vendor access and trojanized updates, answered by vendor risk assessments, least privilege, and API segmentation.
+svg h=564
+<rect x="4" y="4" width="816" height="262" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="cloud" x="64" y="30" size="56" />
+<text x="112" y="68" font-weight="500">Cloud environments</text>
+<text class="ax sm" x="36" y="132">Threats: public storage misconfiguration,</text>
+<text class="ax sm" x="36" y="172">shared responsibility gaps, hijacked admin</text>
+<text class="sm" x="36" y="232" fill="var(--green-text)" font-weight="500">Controls: config monitoring, MFA, SOC report</text>
+<rect x="860" y="4" width="816" height="262" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="cpu" x="920" y="30" size="56" />
+<text x="968" y="68" font-weight="500">Internet of Things (IoT)</text>
+<text class="ax sm" x="892" y="132">Threats: default factory credentials,</text>
+<text class="ax sm" x="892" y="172">unpatched firmware, botnet recruitment</text>
+<text class="sm" x="892" y="232" fill="var(--green-text)" font-weight="500">Controls: change defaults, network isolation</text>
+<rect x="4" y="298" width="816" height="262" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="smartphone" x="64" y="324" size="56" />
+<text x="112" y="362" font-weight="500">Mobile devices and BYOD</text>
+<text class="ax sm" x="36" y="426">Threats: evil twin Wi-Fi, lost or stolen</text>
+<text class="ax sm" x="36" y="466">phones, jailbreaking, data leakage</text>
+<text class="sm" x="36" y="526" fill="var(--green-text)" font-weight="500">Controls: MDM, encryption, wipe, VPN</text>
+<rect x="860" y="298" width="816" height="262" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="link" x="920" y="324" size="56" class="green" />
+<text x="968" y="362" font-weight="500">Vendors and supply chain</text>
+<text class="sm" x="892" y="426" fill="var(--on-tint)">Threats: compromised vendor access,</text>
+<text class="sm" x="892" y="466" fill="var(--on-tint)">insecure APIs, trojanized software updates</text>
+<text class="sm" x="892" y="526" font-weight="500">Controls: vendor reviews, least privilege</text>
+[phone]
+svg h=1060 w=760
+<rect x="4" y="4" width="752" height="244" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="cloud" x="56" y="26" size="50" />
+<text x="100" y="62" font-weight="500">Cloud environments</text>
+<text class="ax sm" x="28" y="120">Misconfiguration, shared responsibility</text>
+<text class="ax sm" x="28" y="158">gaps, hijacked cloud admin accounts</text>
+<text class="sm" x="28" y="216" fill="var(--green-text)" font-weight="500">Config monitoring, MFA, SOC report</text>
+<rect x="4" y="272" width="752" height="244" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="cpu" x="56" y="294" size="50" />
+<text x="100" y="330" font-weight="500">Internet of Things (IoT)</text>
+<text class="ax sm" x="28" y="388">Default passwords, unpatched firmware,</text>
+<text class="ax sm" x="28" y="426">limited power, botnet recruitment</text>
+<text class="sm" x="28" y="484" fill="var(--green-text)" font-weight="500">Change defaults, isolated segment</text>
+<rect x="4" y="540" width="752" height="244" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
+<icon name="smartphone" x="56" y="562" size="50" />
+<text x="100" y="598" font-weight="500">Mobile devices and BYOD</text>
+<text class="ax sm" x="28" y="656">Evil twin Wi-Fi, lost or stolen devices,</text>
+<text class="ax sm" x="28" y="694">jailbreaking, data leakage</text>
+<text class="sm" x="28" y="752" fill="var(--green-text)" font-weight="500">MDM, encryption, remote wipe, VPN</text>
+<rect x="4" y="808" width="752" height="244" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
+<icon name="link" x="56" y="830" size="50" class="green" />
+<text x="100" y="866" font-weight="500">Vendors and supply chain</text>
+<text class="sm" x="28" y="924" fill="var(--on-tint)">Over-privileged vendor access, insecure</text>
+<text class="sm" x="28" y="962" fill="var(--on-tint)">APIs, trojanized software updates</text>
+<text class="sm" x="28" y="1020" font-weight="500">Vendor reviews, least privilege, isolation</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00454">
 

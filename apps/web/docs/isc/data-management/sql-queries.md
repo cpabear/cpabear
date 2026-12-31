@@ -5,9 +5,13 @@ description: "SQL for the CPA exam: SELECT, WHERE, GROUP BY, HAVING, and aggrega
 
 # SQL Queries
 
+<Picture name="price-list" />
+
 Most audit data sets start life as a query. A list of journal entries to test, an aged receivables report, a file of vendor payments to scan for duplicates: someone wrote a few lines of **Structured Query Language (SQL)** to pull each one from a database. If the query asks for the wrong rows, the data set is wrong, and every procedure performed on it inherits the error without anyone noticing. A query that silently drops 3% of the population looks exactly like one that does not.
 
 That is why the ISC blueprint includes this task at the **Application** skill level: "Examine a standard SQL query (common commands, clauses, operators, aggregate functions and string functions) to determine whether the retrieved data set is relevant and complete." You will not be asked to write a program. You will be shown a query, often with a small table of data, and asked what it returns, whether that is the population the procedure needs, and what it leaves out.
+
+<Picture name="sql-table-join" />
 
 This chapter teaches you to read a query the way a reviewer does, starting with queries that read one table. It begins with a small sample database that every example uses, so you can check each result yourself. It then works through the parts of a query in the order they matter: selecting and sorting, filtering with `WHERE`, and summarizing with aggregate functions, and it closes with practice questions. [SQL Joins and Query Review](./sql-joins-and-query-review.md) continues with queries that combine tables, string functions that clean text, and the commands that change data or structure, then brings everything together in a checklist for relevance and completeness with three audit-style worked examples, and ends with the differences between SQL dialects. The database concepts behind both chapters are taught elsewhere: tables, keys, and integrity rules in [Relational Databases](./relational-databases.md), which builds this same sample database and explains its structure, and normalization in [Normalization and Database Review](./normalization-and-database-review.md). Read Relational Databases first if primary and foreign keys are new to you.
 
@@ -39,6 +43,8 @@ This chapter teaches you to read a query the way a reviewer does, starting with 
 | 5006 | 104 | 2026-12-31 | 7000 | Open |
 | 5007 | 199 | 2026-12-20 | 4000 | Open |
 | 5008 | 103 | 2027-01-04 | 6000 | Open |
+
+<Picture name="tracker" />
 
 CustomerID is the **primary key** of Customers: it identifies each customer. In Invoices, CustomerID is a **foreign key**: it points to the customer who was billed. Two rows are planted to show how queries go wrong, as real data often does:
 
@@ -176,6 +182,47 @@ A query is written in one order but processed in another. Knowing the processing
 
 When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
 
+```drawing
+# A query is written top to bottom, but the database runs FROM first
+text: Two columns comparing how a SQL query is written on the left (SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, ORDER BY) against the order the database processes it on the right. Steps 1 through 4 (FROM and JOIN, WHERE, GROUP BY, HAVING) are highlighted as the completeness zone where rows are filtered out. Step 5 (SELECT) computes columns and totals, step 6 (DISTINCT) removes duplicate output rows, and step 7 (ORDER BY) sorts the final result.
+svg w=1680 h=610
+<text x="0" y="38" font-weight="500">Order you write</text><text x="720" y="38" font-weight="500">Order the database runs</text><text x="1670" y="38" text-anchor="end" class="sm" style="fill:var(--on-tint)">Rows lost in steps 1 to 4</text>
+<rect x="706" y="54" width="964" height="316" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="0" y="64" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="106" font-weight="500">SELECT</text><text x="356" y="106" text-anchor="end" class="ax sm">#1</text>
+<rect x="0" y="140" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="182" font-weight="500">DISTINCT</text><text x="356" y="182" text-anchor="end" class="ax sm">#2</text>
+<rect x="0" y="216" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="258" font-weight="500">FROM / JOIN</text><text x="356" y="258" text-anchor="end" class="ax sm">#3</text>
+<rect x="0" y="292" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="334" font-weight="500">WHERE</text><text x="356" y="334" text-anchor="end" class="ax sm">#4</text>
+<rect x="0" y="368" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="410" font-weight="500">GROUP BY</text><text x="356" y="410" text-anchor="end" class="ax sm">#5</text>
+<rect x="0" y="444" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="486" font-weight="500">HAVING</text><text x="356" y="486" text-anchor="end" class="ax sm">#6</text>
+<rect x="0" y="520" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="562" font-weight="500">ORDER BY</text><text x="356" y="562" text-anchor="end" class="ax sm">#7</text>
+<path d="M386 247C550 247 540 105 718 105" fill="none" stroke="var(--green)" stroke-width="3.5" />
+<path d="M386 323C560 323 550 177 718 177" fill="none" stroke="var(--green)" stroke-width="3.5" />
+<path d="M386 399C570 399 560 249 718 249" fill="none" stroke="var(--green)" stroke-width="3.5" />
+<path d="M386 475C580 475 570 321 718 321" fill="none" stroke="var(--green)" stroke-width="3.5" />
+<path d="M386 95C530 95 510 417 718 417" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
+<path d="M386 171C520 171 500 489 718 489" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
+<path d="M386 551H718" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
+<text x="734" y="117" font-weight="500">1. FROM / JOIN</text><text x="1030" y="117" class="sm" style="fill:var(--on-tint)">Read and combine tables</text>
+<text x="734" y="189" font-weight="500">2. WHERE</text><text x="1030" y="189" class="sm" style="fill:var(--on-tint)">Keep or discard individual rows</text>
+<text x="734" y="261" font-weight="500">3. GROUP BY</text><text x="1030" y="261" class="sm" style="fill:var(--on-tint)">Collect rows into groups</text>
+<text x="734" y="333" font-weight="500">4. HAVING</text><text x="1030" y="333" class="sm" style="fill:var(--on-tint)">Keep or discard whole groups</text>
+<rect x="720" y="388" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="429" font-weight="500">5. SELECT</text><text x="1030" y="429" class="ax sm">Compute columns and totals</text>
+<rect x="720" y="460" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="501" font-weight="500">6. DISTINCT</text><text x="1030" y="501" class="ax sm">Remove duplicate output rows</text>
+<rect x="720" y="532" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="573" font-weight="500">7. ORDER BY</text><text x="1030" y="573" class="ax sm">Sort the final result</text>
+[phone]
+svg w=760 h=780
+<text x="10" y="36" font-weight="500">Execution order (steps 1 to 7)</text>
+<rect x="10" y="56" width="740" height="436" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="34" y="96" class="sm" style="fill:var(--on-tint)">Completeness zone: rows are lost here</text>
+<text x="34" y="152" font-weight="500">1. FROM / JOIN</text><text x="726" y="152" text-anchor="end" class="ax sm">written 3rd</text><text x="34" y="190" class="sm" style="fill:var(--on-tint)">Read and combine tables</text>
+<text x="34" y="246" font-weight="500">2. WHERE</text><text x="726" y="246" text-anchor="end" class="ax sm">written 4th</text><text x="34" y="284" class="sm" style="fill:var(--on-tint)">Filter individual rows</text>
+<text x="34" y="340" font-weight="500">3. GROUP BY</text><text x="726" y="340" text-anchor="end" class="ax sm">written 5th</text><text x="34" y="378" class="sm" style="fill:var(--on-tint)">Collect rows into groups</text>
+<text x="34" y="434" font-weight="500">4. HAVING</text><text x="726" y="434" text-anchor="end" class="ax sm">written 6th</text><text x="34" y="472" class="sm" style="fill:var(--on-tint)">Filter whole groups by totals</text>
+<rect x="10" y="512" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="560" font-weight="500">5. SELECT</text><text x="726" y="560" text-anchor="end" class="ax sm">written 1st (totals)</text>
+<rect x="10" y="602" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="650" font-weight="500">6. DISTINCT</text><text x="726" y="650" text-anchor="end" class="ax sm">written 2nd (dedupe)</text>
+<rect x="10" y="692" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="740" font-weight="500">7. ORDER BY</text><text x="726" y="740" text-anchor="end" class="ax sm">written 7th (sort)</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00226">
 
 Bear Co.'s Invoices table holds these rows:
@@ -252,6 +299,27 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
+```drawing
+# Missing parentheses let AND bind before OR and double the rows
+text: Side-by-side comparison of Bear Co.'s WHERE clause without and with parentheses. Without parentheses, AND binds before OR, so SQL reads Status = 'Open' OR (Status = 'Disputed' AND Amount > 10000) and returns 6 invoices totaling $110,000, including small open invoices of $7,000, $4,000, and $6,000. With parentheses around the two status tests, SQL keeps only the 3 invoices over $10,000: 5002, 5003, and 5005, totaling $93,000.
+[left 50]
+code Without parentheses
+- WHERE Status = 'Open'
+- (hl) > OR Status = 'Disputed'
+- (hl) > AND Amount > 10000
+small SQL reads: Open OR (Disputed AND > 10000)
+text Returns __=yellow 6 rows ($110,000)__
+small Includes $7,000, $4,000, and $6,000 open invoices
+[right]
+code With parentheses
+- (hl) WHERE (Status = 'Open'
+- (hl) > OR Status = 'Disputed')
+- > AND Amount > 10000
+small Tests status first, then applies Amount > 10000
+text Returns __3 rows ($93,000)__
+small Invoices 5002, 5003, and 5005 only
+```
+
 <MultipleChoice id="MCQ-ISC-00227">
 
 Bear Co.'s Invoices table holds these rows:
@@ -292,6 +360,8 @@ SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = '
 
 #### Excluding Several Values {/* #excluding-several-values */}
 
+<Picture name="two-books" />
+
 `NOT` and `<>` set a trap of their own when a query must leave out more than one value. Suppose an analyst wants the invoices that are neither paid nor disputed and writes `WHERE Status <> 'Paid' OR Status <> 'Disputed'`. In plain English that sounds right, but SQL tests each row against each condition. A paid invoice is not Disputed, so the second condition is true for it; a disputed invoice is not Paid, so the first is true for it. Every invoice with a status passes one test or the other, and the query returns all eight rows.
 
 To exclude several values, every test must hold at once, so the conditions are joined with `AND`:
@@ -327,6 +397,8 @@ The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (
 | `BETWEEN x AND y` | Matches a range, **including both endpoints** | `Amount BETWEEN 1000 AND 5000` |
 | `LIKE` | Matches a text pattern: `%` stands for any number of characters (including none) and `_` for exactly one | `CustomerName LIKE 'P%'` |
 
+<Picture name="robot-test" />
+
 `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, the names that begin with P. `CustomerName LIKE '%Inc.'` returns Polar Inc. and Grizzly Inc., the names that end in "Inc.". `AccountCode LIKE '4_0'` would match 400, 410, and 4X0, but not 4000. Whether `LIKE` treats capital and small letters as the same depends on the database's settings, so a pattern test on names should not assume it.
 
 Date ranges deserve special care. This query asks for December 2026 invoices:
@@ -349,6 +421,25 @@ That is right here, because InvoiceDate holds dates only. But many systems store
 
 ```sql
 WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
+```
+
+```drawing
+# Quick check: LIKE wildcards, operator precedence, and BETWEEN endpoints
+text: Decision reference table for SQL WHERE operators on Bear Co.'s data. Precedence runs NOT first, then AND, then OR, so wrap mixed tests in parentheses. LIKE with percent (%) matches zero or more characters (such as 'P%' matching Polar Inc. and Panda Industries, or '%Inc.' matching Polar Inc. and Grizzly Inc.). LIKE with underscore (_) matches exactly one character (such as '4_0' matching 400 and 410, not 4000). BETWEEN includes both endpoints, which suits numeric ranges but can drop December 31 afternoon timestamps unless replaced by a half-open range using less than January 1.
+table tight <Operator or pattern | <Bear Co. example | <Completeness watch-out
+- <NOT, then AND, then OR | <(Open OR Disputed) AND > 10k | <Add parentheses when mixing AND and OR
+- <LIKE 'P%' | <Polar Inc., Panda Industries | <% matches zero or more characters; case varies
+- <LIKE '%Inc.' | <Polar Inc., Grizzly Inc. | <Leading % matches any prefix before Inc.
+- <LIKE '4_0' | <400, 410, 4X0 (not 4000) | <_ matches exactly one character
+- <BETWEEN 7000 AND 18000 | <5001, 5003, 5004, 5006 | <Includes both endpoints (>= and <=)
+- <BETWEEN Dec 1 AND Dec 31 | <__=yellow Drops 12-31 14:30__ | <__Use < '2027-01-01'__ for timestamps
+[phone]
+table tight <Rule or pattern | <Key behavior
+- <NOT, AND, OR ;; Precedence order | <Wrap mixed AND/OR in parentheses
+- <LIKE 'P%' ;; Polar, Panda | <% matches zero or more characters
+- <LIKE '4_0' ;; 400, 410 (not 4000) | <_ matches exactly one character
+- <BETWEEN x AND y ;; Numeric range | <Includes both endpoints (>= and <=)
+- <BETWEEN dates ;; With timestamp | <__=yellow Drops 12-31 14:30__; __use < next day__
 ```
 
 <MultipleChoice id="MCQ-ISC-00229">
@@ -426,6 +517,8 @@ Which of the following `WHERE` clauses returns the same rows as `WHERE CustomerI
 - `WHERE CreditLimit < 25000` returns only Kodiak Partners. Sun Bear Sporting, whose limit is unknown, is not returned, even though a missing credit limit is a bigger control concern than a low one.
 - `WHERE CreditLimit = NULL` returns **nothing**. A control test written this way to find customers without a credit limit would report no exceptions and look clean.
 - `WHERE CreditLimit IS NULL` is the correct test; it returns Sun Bear Sporting. Its opposite is `IS NOT NULL`.
+
+<Picture name="data-center" />
 
 The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Status <> 'Paid'` would skip them, because NULL is not known to be different from 'Paid'. When a column can be empty, ask what the query does with the empty rows.
 
@@ -594,6 +687,35 @@ FROM Customers
 
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
 
+```drawing
+# Only COUNT(*) includes Sun Bear Sporting's NULL row
+text: On the left, Bear Co.'s five customers and their credit limits ($50,000, $60,000, $30,000, $20,000, and NULL for Sun Bear Sporting). On the right, five aggregate expressions run on CreditLimit: COUNT(*) returns 5 (every row), COUNT(CreditLimit) returns 4 (skips NULL, exposing 1 missing value), SUM returns $160,000, AVG(CreditLimit) divides $160,000 by 4 for $40,000, and AVG(COALESCE(CreditLimit, 0)) treats the NULL as 0 and divides by 5 for $32,000.
+[left 38]
+cap Bear Co. Customers
+table tight <Customer | Limit
+- <Polar Inc. | $50,000
+- <Grizzly Inc. | 60,000
+- <Panda Ind. | 30,000
+- <Kodiak | 20,000
+- <Sun Bear | __=yellow NULL__
+[right]
+cap How each aggregate handles NULL
+table tight <Expression | Result | <How NULL is treated
+- <COUNT(*) | 5 | <Counts every row (NULL included)
+- <COUNT(CreditLimit) | 4 | <Skips NULL; gap of 1 flags missing data
+- <SUM(CreditLimit) | $160,000 | <Adds the 4 values present
+- <AVG(CreditLimit) | __$40,000__ | <$160,000 ÷ 4 (skips NULL)
+- <AVG(COALESCE(..., 0)) | __=yellow $32,000__ | <$160,000 ÷ 5 (turns NULL into 0)
+[phone]
+cap Bear Co. Customers (4 limits, 1 NULL)
+table tight <Expression | Result
+- <COUNT(*) ;; Counts every row | 5
+- <COUNT(CreditLimit) ;; Skips NULL (1 missing) | 4
+- <SUM(CreditLimit) ;; Adds 4 limits | $160,000
+- <AVG(CreditLimit) ;; $160,000 ÷ 4 | __$40,000__
+- <AVG(COALESCE(..., 0)) ;; $160,000 ÷ 5 | __=yellow $32,000__
+```
+
 <MultipleChoice id="MCQ-ISC-00235">
 
 Kodiak Corp.'s Bonuses table holds these rows. A NULL bonus means the employee's bonus has not been set yet.
@@ -665,6 +787,8 @@ WHERE Amount < 10000
 
 #### Aggregates Over No Rows {/* #aggregates-over-no-rows */}
 
+<Picture name="two-forms" />
+
 When `WHERE` keeps no rows at all, a query with aggregate functions and no `GROUP BY` still returns one row, and the functions disagree about what to put in it. `COUNT` returns 0, because it counted and found nothing. `SUM`, `AVG`, `MIN`, and `MAX` return NULL, because there is nothing to add up, average, or compare. Bear Co. has no void invoices:
 
 ```sql
@@ -706,6 +830,8 @@ The largest invoice is \$45,000, so `WHERE Amount > 50000` keeps nothing. A quer
 
 ### GROUP BY and HAVING {/* #group-by-and-having */}
 
+<Picture name="sorting" />
+
 `GROUP BY` produces one result row per group instead of one for the whole table. Every column in the `SELECT` list must either be in the `GROUP BY` or sit inside an aggregate function. Standard SQL rejects a query that breaks this rule. A few products accept it, such as SQLite, and MySQL when its `ONLY_FULL_GROUP_BY` setting, on by default, is turned off, and show a value from any one row of each group, which can mislead a reviewer, because the result looks valid.
 
 ```sql
@@ -739,6 +865,29 @@ HAVING SUM(Amount) > 20000
 | 102 | 2 | 75000 |
 
 `WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
+
+```drawing
+# How WHERE, GROUP BY, and HAVING narrow Bear Co.'s eight invoices
+text: A four-stage narrowing funnel showing Bear Co.'s query step by step. Stage 1 (FROM Invoices) starts with all 8 invoices totaling $131,500. Stage 2 (WHERE Status = 'Open') drops paid invoice 5001 ($12,000) and disputed invoice 5004 ($9,500), leaving 6 open rows totaling $110,000. Stage 3 (GROUP BY CustomerID) collects those 6 rows into 5 customer groups: 102 ($75,000), 101 ($18,000), 104 ($7,000), 103 ($6,000), and 199 ($4,000). Stage 4 (HAVING SUM(Amount) > 20000) drops the four groups at or below $20,000 and keeps only 1 row: customer 102 with 2 invoices totaling $75,000.
+svg w=1680 h=640
+<rect x="20" y="10" width="1630" height="106" rx="8" fill="var(--track)" /><text x="52" y="54" font-weight="500">1. FROM Invoices</text><text x="1618" y="54" text-anchor="end" font-weight="500">8 rows | $131,500</text><text x="52" y="96" class="ax sm">All invoices: 5001 through 5008</text>
+<path d="M835 122v42m-10-12l10 12l10-12" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="154" class="ax sm">Drops 5001 (Paid, $12k) and 5004 (Disputed, $9.5k)</text>
+<rect x="160" y="172" width="1350" height="106" rx="8" fill="var(--track)" /><text x="192" y="216" font-weight="500">2. WHERE Status = 'Open'</text><text x="1478" y="216" text-anchor="end" font-weight="500">6 rows | $110,000</text><text x="192" y="258" class="ax sm">Filters individual rows before grouping: 5002, 5003, 5005, 5006, 5007, 5008</text>
+<path d="M835 284v42m-10-12l10 12l10-12" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="316" class="ax sm">Collects the 6 open rows by customer</text>
+<rect x="300" y="334" width="1070" height="106" rx="8" fill="var(--track)" /><text x="332" y="378" font-weight="500">3. GROUP BY CustomerID</text><text x="1338" y="378" text-anchor="end" font-weight="500">5 groups | $110,000</text><text x="332" y="420" class="ax sm">102: $75k   |   101: $18k   |   104: $7k   |   103: $6k   |   199: $4k</text>
+<path d="M835 446v42m-10-12l10 12l10-12" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="478" class="sm" style="fill:var(--on-tint)">Drops 4 groups at or below $20,000 (101 fell to $18k)</text>
+<rect x="440" y="496" width="790" height="126" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="835" y="546" text-anchor="middle" font-weight="500">4. HAVING SUM(Amount) &gt; 20000</text><text x="835" y="594" text-anchor="middle" class="sm" style="fill:var(--on-tint)">1 group kept: Customer 102 (2 invoices, $75,000)</text>
+[phone]
+svg w=760 h=750
+<rect x="10" y="10" width="740" height="118" rx="8" fill="var(--track)" /><text x="34" y="52" font-weight="500">1. FROM Invoices</text><text x="726" y="52" text-anchor="end" font-weight="500">8 rows</text><text x="34" y="96" class="ax sm">All invoices 5001 to 5008 ($131,500)</text>
+<path d="M46 134v42m-9-11l9 11l9-11" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="76" y="167" class="ax sm">Drops 5001 (Paid) &amp; 5004 (Disputed)</text>
+<rect x="30" y="182" width="700" height="118" rx="8" fill="var(--track)" /><text x="54" y="224" font-weight="500">2. WHERE Status = 'Open'</text><text x="706" y="224" text-anchor="end" font-weight="500">6 rows</text><text x="54" y="268" class="ax sm">Filters rows first ($110,000 open)</text>
+<path d="M66 306v42m-9-11l9 11l9-11" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="96" y="339" class="ax sm">Totals each customer's open rows</text>
+<rect x="40" y="354" width="680" height="132" rx="8" fill="var(--track)" /><text x="64" y="396" font-weight="500" class="sm">3. GROUP BY CustomerID</text><text x="696" y="396" text-anchor="end" font-weight="500" class="sm">5 groups</text><text x="64" y="438" class="ax sm">102: $75k | 101: $18k | 104: $7k</text><text x="64" y="472" class="ax sm">103: $6k | 199: $4k</text>
+<path d="M86 492v42m-9-11l9 11l9-11" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="116" y="525" class="sm" style="fill:var(--on-tint)">Drops 4 groups &lt;= $20,000</text>
+<rect x="70" y="540" width="620" height="136" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="380" y="588" text-anchor="middle" font-weight="500">4. HAVING SUM(Amount) &gt; 20000</text><text x="380" y="636" text-anchor="middle" class="sm" style="fill:var(--on-tint)">1 row kept: Cust 102 ($75,000)</text>
+<text x="10" y="724" class="ax sm">WHERE filters rows; HAVING filters totals.</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00238">
 
@@ -779,6 +928,8 @@ The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the
 </MultipleChoice>
 
 #### NULLs in Groups {/* #nulls-in-groups */}
+
+<Picture name="cloud-desk" />
 
 `GROUP BY` treats NULL differently from `WHERE`. A comparison with NULL is unknown, but when rows are grouped, all the rows with NULL in the grouping column go into **one** group, labeled NULL. (`DISTINCT` works the same way and lists NULL once.) So a summary by status keeps the rows that have no status, which is what an auditor wants, as long as the reader notices the NULL group rather than taking it for a blank line.
 
@@ -835,6 +986,8 @@ What does the result show for the claims with no approver?
 
 ### Grouping into Categories with CASE {/* #grouping-into-categories-with-case */}
 
+<Picture name="old-computer" />
+
 Many audit summaries sort rows into categories that no column holds: invoices by size, receivables by age. The **`CASE`** expression builds the category row by row. It tests its `WHEN` conditions in the order written, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value, or NULL when there is no `ELSE`.
 
 ```sql
@@ -858,7 +1011,34 @@ GROUP BY CASE WHEN Amount >= 20000 THEN 'Large'
 
 Invoice 5002 (\$45,000) also meets the Medium test, but `CASE` stops at the first true condition, so it is counted once, as Large. The order of the tests matters: with the Medium test written first, every invoice of \$10,000 or more would land in Medium, and the Large band would not appear at all. A comparison with NULL is unknown, not true, so a row with a NULL amount would skip every `WHEN` and fall to the `ELSE`.
 
+<Picture name="tilted-scale" />
+
 Two checks catch most `CASE` errors. Read the bands for overlaps and gaps the objective does not intend, and reconcile the band totals to the source table, here 8 invoices and \$131,500. A row that fits no band, in a `CASE` with no `ELSE`, lands in a NULL group, which the reconciliation shows. `CASE` can also total by condition in one pass: `SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END)` adds only the open amounts, so one query can show open and paid totals side by side.
+
+```drawing
+# Annotated CASE query and its reconciled output on Bear Co.'s invoices
+text: On the left, Bear Co.'s SQL query using CASE to sort invoices into Large ($20,000 or more), Medium ($10,000 to $19,999), and Small (under $10,000), with the highest threshold tested first because CASE stops at the first true WHEN. On the right, the matching output table: Large has 2 invoices totaling $75,000, Medium has 2 invoices totaling $30,000, and Small has 4 invoices totaling $26,500, reconciling to all 8 invoices and $131,500.
+[left 56]
+code Bear Co. size-band query
+- SELECT CASE
+- (hl) > WHEN Amount >= 20000 THEN 'Large'
+- > WHEN Amount >= 10000 THEN 'Medium'
+- > ELSE 'Small'
+- > END AS SizeBand,
+- > COUNT(*) AS Invoices,
+- > SUM(Amount) AS Total
+- FROM Invoices
+- GROUP BY CASE ... END
+small Highest cutoff comes first: CASE stops at the first true WHEN
+[right]
+cap Matching output table
+table tight <SizeBand | Invoices | Total
+- <__Large__ | 2 | $75,000
+- <Medium | 2 | 30,000
+- <Small | 4 | 26,500
+- (total) All rows | 8 | $131,500
+small Reconciles to all 8 invoices and $131,500 in the table
+```
 
 <MultipleChoice id="MCQ-ISC-00240">
 

@@ -5,6 +5,8 @@ description: "What a SOC 1 or SOC 2 system description must contain, and how its
 
 # The System Description
 
+<Picture name="soc-trust-boundary" />
+
 Every SOC 1® and SOC 2® report contains a long section written by the service organization, not the service auditor: the **description of the system**. It is the part of the report most users read. It tells a customer what the service is, what the provider promises, who can reach the data, which vendors take part, and which controls the customer must perform itself. It also sets the scope of the engagement, because the opinion on controls covers the controls the description states. A description that leaves out a vendor or a component quietly shrinks what the report covers, so the description is itself a subject of the opinion, and the service auditor compares it with its criteria one criterion at a time.
 
 The ISC blueprint tests the description at two skill levels:
@@ -18,6 +20,8 @@ This chapter covers what the description is and who relies on it, its common sec
 
 ## What the Description Is and Who Relies on It {/* #what-the-description-is-and-who-relies-on-it */}
 
+<Picture name="audit" />
+
 The description is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. **Service organization management** prepares it as the responsible party, and the **service auditor** evaluates it. The service auditor may answer management's questions, such as whether a vendor is a subservice organization, but should not draft the description: that would mean assuming a management responsibility and then evaluating its own work, which threatens independence.
 
 **User entities** read the description to understand the service, the risks it creates for them, and the complementary user entity controls (CUECs) they must perform. **User auditors** use a SOC 1® description to understand the part of a client's information system that runs at the service organization, as the auditing standards for service organizations require. **Other specified parties** of a SOC 2® report, such as business partners, prospective customers, and regulators, use it to judge the risks of dealing with the service organization. For all of them the description sets the scope, since the opinions on design and operating effectiveness cover the controls it states. It is also a subject matter of its own: an unmodified opinion on the description says nothing about whether the controls work.
@@ -30,6 +34,76 @@ The description is management's account of the system: the services, the infrast
 | **Content only it requires** | Classes of transactions, the records behind them, and the reports prepared for user entities | Principal commitments and requirements, the five system components, system incidents, and criteria that are not relevant |
 
 The 2022 revision of DC section 200 changed only the implementation guidance, not the nine criteria. The AICPA's late-2026 proposals to revise the criteria are not in effect, so study the 2018 criteria.
+
+```drawing
+# SOC 1 (8 minimum elements) vs. SOC 2 (DC1-DC9): what overlaps and what differs
+text: Three columns compare SOC 1 and SOC 2 system description criteria. Left column, SOC 1 only: opinion says "fairly presented"; management selects criteria (minimum 8 elements) stated in its assertion; built around management-specified control objectives whose reasonableness the auditor judges; uniquely covers classes of transactions, accounting records, user entity reports, and significant non-transaction events. Center column, shared by both: services provided, automated and manual procedures, implemented controls, CUECs, subservice organizations and carve-out or inclusive presentation, control environment and monitoring, and Type 2 changes during the period. Right column, SOC 2 only: opinion says "presented in accordance with DC section 200"; uses published AICPA criteria DC1 through DC9; built around service commitments and system requirements measured against the Trust Services Criteria; uniquely requires principal commitments (DC2), the five system components (DC3), system incidents (DC4), and criteria not relevant (DC8).
+svg h=620 w=1640
+<rect x="10" y="10" width="520" height="596" rx="12" fill="var(--track)" />
+<text x="34" y="58" font-weight="600">SOC 1 only (8 elements)</text>
+<line x1="34" y1="80" x2="506" y2="80" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="34" y="124" font-weight="600">Opinion wording</text>
+<text class="ax sm" x="34" y="160">"Fairly presented"</text>
+<text class="sm" x="34" y="214" font-weight="600">Criteria source</text>
+<text class="ax sm" x="34" y="250">Management's assertion</text>
+<text class="ax sm" x="34" y="286">(8-element minimum floor)</text>
+<text class="sm" x="34" y="340" font-weight="600">Built around</text>
+<text class="ax sm" x="34" y="376">Control objectives (auditor</text>
+<text class="ax sm" x="34" y="412">judges reasonableness)</text>
+<text class="sm" x="34" y="466" font-weight="600">Unique content</text>
+<text class="ax sm" x="34" y="502">Transaction classes, records,</text>
+<text class="ax sm" x="34" y="538">user reports, non-transaction</text>
+<text class="ax sm" x="34" y="574">events (item 4)</text>
+<rect x="560" y="10" width="520" height="596" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="584" y="58" font-weight="600" fill="var(--on-tint)">Shared by both reports</text>
+<line x1="584" y1="80" x2="1056" y2="80" stroke="var(--green)" stroke-width="2" />
+<text class="sm" x="584" y="126">1. Types of services provided</text>
+<text class="sm" x="584" y="176">2. Automated &amp; manual steps</text>
+<text class="sm" x="584" y="226">3. Implemented controls only</text>
+<text class="sm" x="584" y="276">4. CUECs at user entities</text>
+<text class="sm" x="584" y="326">5. Subservice orgs &amp; method</text>
+<text class="ax sm" x="584" y="366">(carve-out CSOCs or inclusive)</text>
+<text class="sm" x="584" y="420">6. Control env. &amp; monitoring</text>
+<text class="sm" x="584" y="470">7. Changes in period (Type 2)</text>
+<text class="ax sm" x="584" y="538">Prepared by management;</text>
+<text class="ax sm" x="584" y="580">subject to auditor's opinion</text>
+<rect x="1110" y="10" width="520" height="596" rx="12" fill="var(--track)" />
+<text x="1134" y="58" font-weight="600">SOC 2 only (DC1-DC9)</text>
+<line x1="1134" y1="80" x2="1606" y2="80" stroke="var(--line)" stroke-width="2" />
+<text class="sm" x="1134" y="124" font-weight="600">Opinion wording</text>
+<text class="ax sm" x="1134" y="160">"In accordance with DC 200"</text>
+<text class="sm" x="1134" y="214" font-weight="600">Criteria source</text>
+<text class="ax sm" x="1134" y="250">Published AICPA DC 200</text>
+<text class="ax sm" x="1134" y="286">(DC1-DC9; 2018 / 2022)</text>
+<text class="sm" x="1134" y="340" font-weight="600">Built around</text>
+<text class="ax sm" x="1134" y="376">Service commitments &amp;</text>
+<text class="ax sm" x="1134" y="412">system requirements (TSC)</text>
+<text class="sm" x="1134" y="466" font-weight="600">Unique content</text>
+<text class="ax sm" x="1134" y="502">Commitments (DC2), 5 system</text>
+<text class="ax sm" x="1134" y="538">components (DC3), incidents</text>
+<text class="ax sm" x="1134" y="574">(DC4), not relevant (DC8)</text>
+[phone]
+svg h=880
+<rect x="8" y="8" width="804" height="270" rx="10" fill="var(--track)" />
+<text x="30" y="54" font-weight="600">SOC 1 only (8 minimum elements)</text>
+<text class="ax sm" x="30" y="98">Opinion: "fairly presented" (assertion criteria)</text>
+<text class="ax sm" x="30" y="140">Built on management-specified control objectives</text>
+<text class="ax sm" x="30" y="182">Unique: transaction classes, accounting records,</text>
+<text class="ax sm" x="30" y="220">user reports, non-transaction events (item 4)</text>
+<text class="ax sm" x="30" y="258">Auditor evaluates objective reasonableness</text>
+<rect x="8" y="302" width="804" height="276" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="30" y="348" font-weight="600" fill="var(--on-tint)">Shared by both SOC 1 and SOC 2</text>
+<text x="30" y="396">1. Services, procedures &amp; controls</text>
+<text x="30" y="440">2. CUECs &amp; subservice orgs (CSOCs)</text>
+<text x="30" y="484">3. Control environment, risk &amp; monitoring</text>
+<text x="30" y="528">4. Significant changes during period (Type 2)</text>
+<rect x="8" y="602" width="804" height="266" rx="10" fill="var(--track)" />
+<text x="30" y="648" font-weight="600">SOC 2 only (AICPA DC1-DC9)</text>
+<text class="ax sm" x="30" y="692">Opinion: "in accordance with DC 200"</text>
+<text class="ax sm" x="30" y="734">Built on service commitments &amp; requirements</text>
+<text class="ax sm" x="30" y="776">Unique: commitments (DC2), 5 components (DC3),</text>
+<text class="ax sm" x="30" y="814">system incidents (DC4), not relevant (DC8)</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00661">
 
@@ -68,6 +142,8 @@ The two sets of criteria overlap: both ask for the services, the procedures, the
 ---
 
 ## Common Sections of a Description {/* #common-sections-of-a-description */}
+
+<Picture name="report" />
 
 No format is prescribed. Management may organize the description by the components of internal control, by the components of the system, or by a framework, as long as every required disclosure appears somewhere. In practice it is Section III of the report (see [Form and Content of SOC 1® and SOC 2® Reports](./reporting-on-soc-engagements.md#form-and-content-of-soc-1-and-soc-2-reports)) and follows a familiar order:
 
@@ -125,6 +201,8 @@ The description criteria say what a description must disclose, not how it is org
 
 ## The SOC 1® Description Criteria {/* #the-soc-1-criteria-in-at-c-section-320 */}
 
+<Picture name="exhibits" />
+
 In SOC 1® management chooses the criteria for its description and states them in its assertion, but the SOC 1® attestation standards set a floor. The criteria are suitable only if they include, at a minimum, whether the description presents how the system was designed and implemented, including, if applicable:
 
 1. The types of services provided, including, as appropriate, the classes of transactions processed.
@@ -176,6 +254,8 @@ The SOC 1® attestation standards require the description to include the minimum
 
 ### Transactions, Errors, and Other Events {/* #transactions-errors-and-other-events */}
 
+<Picture name="checklist" />
+
 Two of those minimum SOC 1® elements are easy to read past, and drafts often fall short on them. Item 2 follows each class of transactions through its whole life: initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. "Corrected as necessary" means the description also explains what happens when something goes wrong: how the system rejects or suspends an input that fails an edit check, who investigates it, and how the corrected item is resubmitted. A description that traces only the clean path leaves out the procedures that matter most to user auditors, because errors are where misstatements begin.
 
 Item 4 reaches beyond transactions altogether. Some amounts in user entities' financial statements come from events and conditions that the system captures on its own, with no transaction from the user entity behind them, such as interest that accrues each day or a rate that changes when an index moves. The description explains how the system captures each significant event or condition and how the result reaches the user entities' records and reports.
@@ -218,11 +298,53 @@ Item 4 asks how the system captures significant events and conditions other than
 
 ### Suitable and Available Criteria {/* #suitable-and-available-criteria */}
 
+<Picture name="notes-check" />
+
 Every examination needs criteria that are **suitable** and **available** to the intended users, and the description is measured against criteria like any other subject matter. Under the attestation standards, suitable criteria are **relevant** to the subject matter, **objective** (free from bias), **measurable** (they permit reasonably consistent evaluations), and **complete** (a description prepared under them does not leave out relevant factors that could reasonably be expected to affect users' decisions).
 
 SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description criteria in DC section 200 were developed by the AICPA's Assurance Services Executive Committee for this purpose and are published, so they are suitable and available to anyone who reads the report. In SOC 1®, management selects its own criteria, which is why the SOC 1® attestation standards set the floor described above: criteria that leave out an applicable element are not complete, and so not suitable. Management makes its criteria available by stating them in its written assertion, which appears in the report, and the service auditor's opinion says that the description is fairly presented "based on the criteria described in" that assertion.
 
 **Example:** **Bear Co.**'s draft SOC 1® assertion lists criteria that include every minimum SOC 1® element except item 6, because Bear Co. regards Kingfisher Industries as "just a landlord for our servers." Kingfisher's controls are needed to achieve Bear Co.'s control objectives, so criteria without item 6 would let the description omit a subservice organization that user auditors need to know about. The criteria are not complete, and Bear Co. must add the element before the service auditor can use them.
+
+```drawing
+# Suitable and available criteria: all four attributes must pass the gate
+text: Four attribute gates run across the top and feed into suitable criteria, paired with availability below. Gate 1, Relevant: relates to the subject matter. Gate 2, Objective: free from bias. Gate 3, Measurable: permits reasonably consistent evaluations. Gate 4, Complete (highlighted in green): leaves out no relevant factor that could affect users' decisions; in SOC 1, omitting any applicable minimum element (such as item 6 on subservice organizations) fails completeness and makes the criteria unsuitable. Below, availability shows how users access the criteria: SOC 2 criteria are published by the AICPA in DC section 200, while SOC 1 criteria are stated in management's written assertion inside the report.
+svg h=560 w=1640
+<text x="10" y="34" font-weight="600">Suitable criteria require all four attributes</text>
+<rect x="10" y="58" width="380" height="206" rx="10" fill="var(--track)" />
+<icon name="circle-check" x="58" y="88" size="44" /><text x="96" y="120" font-weight="600">1. Relevant</text>
+<text class="ax sm" x="30" y="172">Relates directly to the</text><text class="ax sm" x="30" y="210">subject matter being</text><text class="ax sm" x="30" y="246">evaluated</text>
+<rect x="424" y="58" width="380" height="206" rx="10" fill="var(--track)" />
+<icon name="scale" x="472" y="88" size="44" /><text x="510" y="120" font-weight="600">2. Objective</text>
+<text class="ax sm" x="444" y="172">Free from bias; avoids</text><text class="ax sm" x="444" y="210">subjective claims such</text><text class="ax sm" x="444" y="246">as marketing slogans</text>
+<rect x="838" y="58" width="380" height="206" rx="10" fill="var(--track)" />
+<icon name="clipboard-check" x="886" y="88" size="44" /><text x="924" y="120" font-weight="600">3. Measurable</text>
+<text class="ax sm" x="858" y="172">Permits reasonably</text><text class="ax sm" x="858" y="210">consistent evaluation</text><text class="ax sm" x="858" y="246">across practitioners</text>
+<rect x="1252" y="58" width="380" height="206" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<icon name="shield-check" x="1300" y="88" size="44" class="green" /><text x="1338" y="120" font-weight="600" fill="var(--on-tint)">4. Complete</text>
+<text class="sm" x="1272" y="172">Omits no key factor</text><text class="ax sm" x="1272" y="210">(SOC 1: all 8 applicable</text><text class="ax sm" x="1272" y="246">elements required)</text>
+<path d="M200 264 V300 M614 264 V300 M1028 264 V300 M1442 264 V300 M200 300 H1442 M820 300 V334" fill="none" stroke="var(--green)" stroke-width="3" />
+<path d="M810 322 L820 338 L830 322" fill="none" stroke="var(--green)" stroke-width="3" />
+<rect x="10" y="346" width="1622" height="196" rx="12" fill="var(--tint)" />
+<text x="34" y="394" font-weight="600" fill="var(--on-tint)">Plus: criteria must be AVAILABLE to intended users</text>
+<rect x="34" y="418" width="768" height="100" rx="8" fill="var(--page)" />
+<text x="56" y="460" font-weight="600">SOC 1 (management selects)</text><text class="ax sm" x="56" y="500">Stated in management's assertion in report</text>
+<rect x="838" y="418" width="768" height="100" rx="8" fill="var(--page)" />
+<text x="860" y="460" font-weight="600">SOC 2 (AICPA DC section 200)</text><text class="ax sm" x="860" y="500">Published by AICPA; suitable &amp; available to all</text>
+[phone]
+svg h=820
+<text x="10" y="34" font-weight="600">Suitable criteria: 4 mandatory attributes</text>
+<rect x="8" y="54" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="96" font-weight="600">1. Relevant</text><text class="ax sm" x="30" y="138">Relates directly to the subject matter</text>
+<rect x="8" y="174" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="216" font-weight="600">2. Objective</text><text class="ax sm" x="30" y="258">Free from bias; no advertising claims</text>
+<rect x="8" y="294" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="336" font-weight="600">3. Measurable</text><text class="ax sm" x="30" y="378">Permits reasonably consistent evaluations</text>
+<rect x="8" y="414" width="804" height="114" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2" /><text x="30" y="458" font-weight="600" fill="var(--on-tint)">4. Complete</text><text class="ax sm" x="30" y="502">Omits no applicable SOC 1 minimum element</text>
+<pointer from="410 534" to="410 568" class="green" bend="0" />
+<rect x="8" y="574" width="804" height="232" rx="10" fill="var(--tint)" />
+<text x="30" y="620" font-weight="600" fill="var(--on-tint)">And AVAILABLE to intended users</text>
+<text x="30" y="672" font-weight="600">SOC 1:</text><text class="ax sm" x="166" y="672">stated in management's assertion</text>
+<text class="ax sm" x="166" y="710">(included inside the report)</text>
+<text x="30" y="762" font-weight="600">SOC 2:</text><text class="ax sm" x="166" y="762">published in AICPA DC 200</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00669">
 
@@ -262,7 +384,54 @@ Criteria must be suitable and also available to the intended users. In a SOC 2®
 
 ## The SOC 2® Description Criteria, One by One {/* #the-soc-2-description-criteria-one-by-one */}
 
+<Picture name="two-books" />
+
 Under DC section 200, a description is ordinarily presented in accordance with the description criteria when it (a) describes the system actually implemented, (b) includes information about each criterion, to the extent relevant, and (c) does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions. It is **not** in accordance if it states or implies that IT components exist when they do not, states or implies that processes and controls have been implemented when they are not being performed, or contains statements that cannot be objectively evaluated, such as advertising claims. The nine criteria follow, grouped where they work together.
+
+```drawing
+# Map of the nine SOC 2 description criteria (DC1-DC9)
+text: A three-by-three grid organizing the nine SOC 2 description criteria in DC section 200. Row 1 defines the system: DC1 types of services (plus controller or processor role when privacy is in scope), DC2 principal service commitments and system requirements (stated directly, not just linked to contracts), and DC3 the five system components and clear boundaries. Row 2 covers incidents and controls: DC4 system incidents (nature, timing, extent, and disposition), DC5 applicable Trust Services Criteria and implemented controls (who, what, how, when), and DC6 complementary user entity controls (CUECs). Row 3 covers vendors, gaps, and changes: DC7 subservice organizations (carve-out CSOCs or inclusive controls, plus monitoring), DC8 criteria not relevant and why (never for missing controls or outsourcing), and DC9 significant changes during the period (Type 2 only). A footer notes that nonexistent components, unimplemented controls, or advertising claims fail DC 200.
+svg h=650 w=1640
+<rect x="10" y="10" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="34" y="54" font-weight="600" fill="var(--on-tint)">DC1  Services provided</text>
+<text class="ax sm" x="34" y="98">Types of services in scope;</text><text class="ax sm" x="34" y="136">processor vs. controller</text><text class="ax sm" x="34" y="170">(when privacy is in scope)</text>
+<rect x="560" y="10" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="584" y="54" font-weight="600" fill="var(--on-tint)">DC2  Principal commitments</text>
+<text class="ax sm" x="584" y="98">Service commitments &amp;</text><text class="ax sm" x="584" y="136">system requirements stated</text><text class="ax sm" x="584" y="170">(not just linked to contracts)</text>
+<rect x="1110" y="10" width="520" height="174" rx="10" fill="var(--tint)" />
+<text class="sm" x="1134" y="54" font-weight="600" fill="var(--on-tint)">DC3  Components &amp; boundary</text>
+<text class="ax sm" x="1134" y="98">5 components (Infra, Software,</text><text class="ax sm" x="1134" y="136">People, Procedures, Data);</text><text class="ax sm" x="1134" y="170">name excluded functions</text>
+<rect x="10" y="206" width="520" height="174" rx="10" fill="var(--tint)" />
+<text x="34" y="250" font-weight="600" fill="var(--on-tint)">DC4  System incidents</text>
+<text class="ax sm" x="34" y="294">Nature, timing, extent, &amp;</text><text class="ax sm" x="34" y="332">disposition of breaches or</text><text class="ax sm" x="34" y="366">outages (no exploit detail)</text>
+<rect x="560" y="206" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="584" y="250" font-weight="600" fill="var(--on-tint)">DC5  Criteria &amp; controls</text>
+<text class="ax sm" x="584" y="294">Implemented controls only:</text><text class="ax sm" x="584" y="332">who performs, what, how,</text><text class="ax sm" x="584" y="366">and when (testable detail)</text>
+<rect x="1110" y="206" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="1134" y="250" font-weight="600" fill="var(--on-tint)">DC6  User entity controls</text>
+<text class="ax sm" x="1134" y="294">CUECs assumed in system</text><text class="ax sm" x="1134" y="332">design (complete, accurate,</text><text class="ax sm" x="1134" y="366">and relevant to criteria)</text>
+<rect x="10" y="402" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="34" y="446" font-weight="600" fill="var(--on-tint)">DC7  Subservice orgs</text>
+<text class="ax sm" x="34" y="490">Carve-out (CSOCs) or</text><text class="ax sm" x="34" y="528">inclusive controls, plus</text><text class="ax sm" x="34" y="562">vendor monitoring controls</text>
+<rect x="560" y="402" width="520" height="174" rx="10" fill="var(--track)" />
+<text x="584" y="446" font-weight="600" fill="var(--on-tint)">DC8  Criteria not relevant</text>
+<text class="ax sm" x="584" y="490">Only when activity is outside</text><text class="ax sm" x="584" y="528">system (never for missing</text><text class="ax sm" x="584" y="562">controls or outsourcing)</text>
+<rect x="1110" y="402" width="520" height="174" rx="10" fill="var(--tint)" />
+<text x="1134" y="446" font-weight="600" fill="var(--on-tint)">DC9  Changes (Type 2 only)</text>
+<text class="ax sm" x="1134" y="490">Date of significant changes</text><text class="ax sm" x="1134" y="528">during period and system</text><text class="ax sm" x="1134" y="562">before vs. after change</text>
+<text class="ax sm" x="10" y="628">Fails DC 200 if description implies nonexistent components, unimplemented controls, or marketing claims.</text>
+[phone]
+svg h=1070
+<rect x="8" y="8" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="50" font-weight="600" fill="var(--on-tint)">DC1  Services provided</text><text class="ax sm" x="30" y="92">Services in scope; processor/controller role</text>
+<rect x="8" y="124" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="166" font-weight="600" fill="var(--on-tint)">DC2  Principal commitments</text><text class="ax sm" x="30" y="208">Stated directly (not just contract links)</text>
+<rect x="8" y="240" width="804" height="104" rx="8" fill="var(--tint)" /><text x="30" y="282" font-weight="600" fill="var(--on-tint)">DC3  Components &amp; boundaries</text><text class="ax sm" x="30" y="324">5 components; name excluded functions</text>
+<rect x="8" y="356" width="804" height="104" rx="8" fill="var(--tint)" /><text x="30" y="398" font-weight="600" fill="var(--on-tint)">DC4  System incidents</text><text class="ax sm" x="30" y="440">Nature, timing, extent &amp; disposition</text>
+<rect x="8" y="472" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="514" font-weight="600" fill="var(--on-tint)">DC5  Criteria &amp; controls</text><text class="ax sm" x="30" y="556">Implemented only: who, what, how, when</text>
+<rect x="8" y="588" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="630" font-weight="600" fill="var(--on-tint)">DC6  CUECs</text><text class="ax sm" x="30" y="672">Assumed controls at user entities</text>
+<rect x="8" y="704" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="746" font-weight="600" fill="var(--on-tint)">DC7  Subservice organizations</text><text class="ax sm" x="30" y="788">Carve-out CSOCs or inclusive + monitoring</text>
+<rect x="8" y="820" width="804" height="104" rx="8" fill="var(--track)" /><text x="30" y="862" font-weight="600" fill="var(--on-tint)">DC8  Criteria not relevant</text><text class="ax sm" x="30" y="904">Activity outside system (not missing control)</text>
+<rect x="8" y="936" width="804" height="104" rx="8" fill="var(--tint)" /><text x="30" y="978" font-weight="600" fill="var(--on-tint)">DC9  Significant changes (Type 2)</text><text class="ax sm" x="30" y="1020">Change date and before vs. after details</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00671">
 
@@ -386,9 +555,13 @@ The boundaries of a system are the specific aspects of its infrastructure, softw
 
 ### DC4: System Incidents {/* #dc4-system-incidents */}
 
+<Picture name="privacy-shredder-vault" />
+
 DC section 200 defines a **system event** as an occurrence that could disrupt operations and lead to a failure to achieve the commitments or requirements, and a **system incident** as an event that requires action by management to prevent or reduce that impact. ([Incident Response](../confidentiality-privacy-and-incident-response/incident-response.md#security-events-and-security-incidents) compares these terms with the usual security vocabulary.)
 
 **DC4** requires disclosure of incidents that (a) resulted from controls that were not suitably designed or operating effectively or (b) otherwise caused a significant failure to achieve a commitment or requirement, during the period (Type 2) or as of the date (Type 1). For each, the description gives its **nature**, its **timing**, and its **extent (or effect) and disposition**, without detail that would help an attacker. Signs that point toward disclosure include public disclosure required by law, fines, theft of sensitive information, and public knowledge of the incident. Incidents are not limited to breaches: an outage that caused a significant failure to meet an availability commitment is a system incident.
+
+<Picture name="scale" />
 
 Disclosing an incident makes the description right but does not cure the control failure behind it. The service auditor still evaluates whether the related criteria were met, and a disclosed incident often leads to a modified opinion on design or operating effectiveness.
 
@@ -506,6 +679,8 @@ DC7 applies when a subservice organization's controls are necessary, with the se
 
 #### Monitoring a Subservice Organization {/* #monitoring-a-subservice-organization */}
 
+<Picture name="handover" />
+
 Under either method, DC7 asks the description to cover the service organization's own monitoring of each subservice organization. Monitoring is a set of controls like any other, so it is described the way DC5 asks: who performs it, what it covers, how it works, and when. Under the carve-out method it matters even more, because the monitoring controls are often the only controls over the vendor's work that the service auditor tests.
 
 The most common monitoring control is a review of the vendor's own SOC report, but obtaining a report is not a control. A review that counts checks that the report covers the services the service organization uses and enough of its period, reads the opinion and any deviations, evaluates how the deviations affect the service organization and follows up on them, and confirms that the service organization performs the CUECs the vendor's report lists. When a vendor has no SOC report, monitoring takes other forms: periodic site visits, questionnaires answered with supporting evidence, regular meetings to review the vendor's performance against its service level agreement, testing by internal audit at the vendor, and watching outside sources such as complaints and news of incidents. A contract clause requiring the vendor to keep controls in place is not monitoring. It is a promise; monitoring is how the service organization learns whether the promise is kept.
@@ -531,11 +706,53 @@ Under either method, DC7 asks the description to cover the service organization'
 
 #### Shared Responsibility With a Cloud Provider {/* #shared-responsibility-with-a-cloud-provider */}
 
+<Picture name="cloud-shared-layers" />
+
 When a service organization runs its system on a public cloud, the cloud provider is usually a subservice organization, and the description has to draw the line between the provider's controls and the service organization's own. Cloud providers call that line the shared responsibility model, and it moves with the type of service. Under **infrastructure as a service (IaaS)**, the provider secures its data centers, hardware, network, and virtualization layer, while the customer is responsible for what it builds on top: operating systems and their patches, virtual networks and firewall rules, storage settings, encryption keys it manages, and who has access to all of it. Under **platform as a service (PaaS)**, the provider also runs and patches the operating system and the database or application platform, while the customer still controls its data, its code, and access to both.
 
 The line decides where each control goes in the description. Controls on the provider's side are presented under DC7, as CSOCs when the provider is carved out. Controls on the service organization's side are its own, described under DC5 and tested by the service auditor, even though they are performed in the provider's console. Two errors are common: treating everything that runs in the cloud as the provider's job, which leaves out controls the service organization must perform, and describing the provider's physical security as if the service organization performed it.
 
 **Example:** Grizzly Inc. runs its document storage service on IaaS virtual servers from a cloud provider that it presents by the carve-out method. Physical access to the provider's data centers and the security of its hypervisors are CSOCs. Grizzly's patching of its servers' operating systems and its quarterly review of who can administer its cloud account are Grizzly's own controls under DC5.
+
+```drawing
+# Cloud shared responsibility: moving from IaaS to PaaS shifts OS patching from DC5 to DC7
+text: Two five-layer cloud stacks sit side by side comparing Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) when the cloud provider is carved out. In both models, the top two layers (customer data, encryption keys, user access, and application code and virtual firewall settings) are the service organization's own controls under DC5 (tested by the service auditor), and the bottom two layers (hypervisor/virtualization and physical data centers, hardware, and power) are carved-out cloud provider CSOCs under DC7 (not tested). The middle layer, operating system and database platform patching, shifts across the dividing line: it is the service organization's own control under DC5 in IaaS, and moves down to a carved-out CSOC under DC7 in PaaS.
+svg h=620 w=1640
+<text x="10" y="34" font-weight="600">IaaS (virtual servers)</text>
+<text x="845" y="34" font-weight="600">PaaS (managed database / platform)</text>
+<rect x="10" y="60" width="785" height="88" rx="8" fill="var(--tint)" /><text x="34" y="114" font-weight="600" fill="var(--on-tint)">Data, own keys &amp; user access</text><text class="sm" x="772" y="114" text-anchor="end" fill="var(--on-tint)">DC5</text>
+<rect x="10" y="160" width="785" height="88" rx="8" fill="var(--tint)" /><text x="34" y="214" font-weight="600" fill="var(--on-tint)">App code &amp; virtual firewalls</text><text class="sm" x="772" y="214" text-anchor="end" fill="var(--on-tint)">DC5</text>
+<rect x="10" y="260" width="785" height="88" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="34" y="314" font-weight="600" fill="var(--on-tint)">OS &amp; database patching</text><text class="sm" x="772" y="314" text-anchor="end" font-weight="600" fill="var(--on-tint)">DC5</text>
+<line x1="10" y1="366" x2="795" y2="366" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 8" />
+<rect x="10" y="384" width="785" height="88" rx="8" fill="var(--track)" /><text x="34" y="438" font-weight="500">Virtualization / hypervisor</text><text class="ax sm" x="772" y="438" text-anchor="end">DC7 CSOC</text>
+<rect x="10" y="484" width="785" height="88" rx="8" fill="var(--track)" /><text x="34" y="538" font-weight="500">Physical data center &amp; power</text><text class="ax sm" x="772" y="538" text-anchor="end">DC7 CSOC</text>
+<rect x="845" y="60" width="785" height="88" rx="8" fill="var(--tint)" /><text x="869" y="114" font-weight="600" fill="var(--on-tint)">Data, own keys &amp; user access</text><text class="sm" x="1607" y="114" text-anchor="end" fill="var(--on-tint)">DC5</text>
+<rect x="845" y="160" width="785" height="88" rx="8" fill="var(--tint)" /><text x="869" y="214" font-weight="600" fill="var(--on-tint)">App code &amp; platform settings</text><text class="sm" x="1607" y="214" text-anchor="end" fill="var(--on-tint)">DC5</text>
+<line x1="845" y1="266" x2="1630" y2="266" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 8" />
+<rect x="845" y="284" width="785" height="88" rx="8" fill="var(--track)" stroke="var(--quiet)" stroke-width="3" /><text x="869" y="338" font-weight="600">OS &amp; database patching</text><text class="ax sm" x="1607" y="338" text-anchor="end" font-weight="600">DC7 CSOC</text>
+<rect x="845" y="384" width="785" height="88" rx="8" fill="var(--track)" /><text x="869" y="438" font-weight="500">Virtualization / hypervisor</text><text class="ax sm" x="1607" y="438" text-anchor="end">DC7 CSOC</text>
+<rect x="845" y="484" width="785" height="88" rx="8" fill="var(--track)" /><text x="869" y="538" font-weight="500">Physical data center &amp; power</text><text class="ax sm" x="1607" y="538" text-anchor="end">DC7 CSOC</text>
+<text class="sm" x="10" y="610" fill="var(--on-tint)">Green = Service org's own controls (DC5, tested)</text><text class="ax sm" x="1630" y="610" text-anchor="end">Gray = Carved-out provider CSOCs (DC7, not tested)</text>
+[phone]
+svg h=800
+<text x="10" y="34" font-weight="600">Always Service Org (DC5, tested)</text>
+<rect x="8" y="54" width="804" height="148" rx="10" fill="var(--tint)" />
+<text x="30" y="100" font-weight="600" fill="var(--on-tint)">Data, own keys, user access</text>
+<text class="ax sm" x="30" y="144">Application code, config, virtual firewalls</text>
+<text class="ax sm" x="30" y="182">Remains DC5 under both IaaS and PaaS</text>
+<text x="10" y="256" font-weight="600">The layer that moves (OS &amp; DB patching)</text>
+<rect x="8" y="276" width="804" height="110" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="30" y="320" font-weight="600" fill="var(--on-tint)">Under IaaS: Service Org (DC5)</text>
+<text class="ax sm" x="30" y="364">Customer patches virtual server OS</text>
+<rect x="8" y="402" width="804" height="110" rx="10" fill="var(--track)" stroke="var(--quiet)" stroke-width="2" />
+<text x="30" y="446" font-weight="600">Under PaaS: Cloud Provider (DC7 CSOC)</text>
+<text class="ax sm" x="30" y="490">Provider patches OS &amp; managed database</text>
+<text x="10" y="566" font-weight="600">Always Carved-out Provider (DC7 CSOC)</text>
+<rect x="8" y="586" width="804" height="156" rx="10" fill="var(--track)" />
+<text x="30" y="632" font-weight="600">Hypervisor &amp; virtualization layer</text>
+<text class="ax sm" x="30" y="676">Physical data center, hardware, power/fire</text>
+<text class="ax sm" x="30" y="716">Not tested by service org's auditor</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00684">
 
@@ -577,6 +794,45 @@ The shared responsibility line moves with the type of service. Under IaaS, the p
 
 **DC9** applies to Type 2 reports. It asks for the relevant details of significant changes to the system and controls during the period, including the **date** of each and how the system differed **before and after**. Examples include changes to the services, to IT and security personnel, to processes, architecture, and applications, to laws that affect the system requirements, and to the organizational structure. A Type 1 description has no DC9 disclosures: it presents the system as designed and implemented as of a specified date, so a change made before that date simply appears as part of the system.
 
+```drawing
+# How a mid-period system change appears in a Type 2 vs. Type 1 description (DC9)
+text: Two timelines compare how a significant system change on March 1 (such as replacing backup software or an approval workflow) is described in a SOC 2 Type 2 report versus a Type 1 report. In the top Type 2 timeline (covering January 1 through June 30), DC9 applies: the description must disclose the March 1 change date and describe how the system operated both before (January to February) and after (March to June), and the service auditor tests both controls across their active months. In the bottom Type 1 timeline (speaking as of June 30 alone), DC9 does not apply: the description presents only the new system in place on June 30, with no DC9 disclosure of what operated before March 1.
+svg h=560 w=1640
+<text x="10" y="34" font-weight="600" fill="var(--on-tint)">Type 2 description (period: Jan 1 - Jun 30)  -  DC9 REQUIRED</text>
+<rect x="10" y="64" width="540" height="86" rx="8" fill="var(--track)" />
+<text x="280" y="102" text-anchor="middle" font-weight="600">Before change (Jan 1 - Feb 28)</text>
+<text class="ax sm" x="280" y="136" text-anchor="middle">Old system / superseded control</text>
+<line x1="575" y1="54" x2="575" y2="174" stroke="var(--green)" stroke-width="5" />
+<rect x="600" y="64" width="1030" height="86" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="1115" y="102" text-anchor="middle" font-weight="600" fill="var(--on-tint)">After change (Mar 1 - Jun 30)</text>
+<text class="sm" x="1115" y="136" text-anchor="middle">New system / new control</text>
+<text x="575" y="212" text-anchor="middle" font-weight="600" fill="var(--on-tint)">Change date: Mar 1</text>
+<text class="ax sm" x="10" y="256">Disclose change date + before and after details (DC9); auditor tests both controls.</text>
+<line x1="10" y1="292" x2="1630" y2="292" stroke="var(--line)" stroke-width="2" />
+<text x="10" y="342" font-weight="600">Type 1 description (as of Jun 30)  -  NO DC9 DISCLOSURE</text>
+<line x1="10" y1="420" x2="1520" y2="420" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 8" />
+<circle cx="575" cy="420" r="9" fill="var(--quiet)" /><text class="ax sm" x="575" y="468" text-anchor="middle">Mar 1 change (prior history not covered)</text>
+<line x1="1520" y1="364" x2="1520" y2="452" stroke="var(--text)" stroke-width="5" />
+<circle cx="1520" cy="420" r="14" fill="var(--text)" />
+<text x="1520" y="492" text-anchor="end" font-weight="600">As of Jun 30</text>
+<text class="ax sm" x="10" y="536">Presents only the new system as of June 30; no DC9 disclosure of earlier system.</text>
+[phone]
+svg h=720
+<rect x="8" y="8" width="804" height="340" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2" />
+<text x="30" y="54" font-weight="600" fill="var(--on-tint)">Type 2 description (period of time)</text>
+<text class="sm" x="30" y="96" font-weight="600" fill="var(--on-tint)">DC9 disclosure IS required</text>
+<rect x="28" y="122" width="368" height="92" rx="8" fill="var(--page)" /><text x="48" y="162" font-weight="600">Before Mar 1</text><text class="ax sm" x="48" y="200">Old system/control</text>
+<rect x="424" y="122" width="368" height="92" rx="8" fill="var(--page)" /><text x="444" y="162" font-weight="600">After Mar 1</text><text class="ax sm" x="444" y="200">New system/control</text>
+<text class="ax sm" x="30" y="264">Must state change date and before vs. after.</text>
+<text class="ax sm" x="30" y="308">Auditor tests both across their active months.</text>
+<rect x="8" y="376" width="804" height="328" rx="10" fill="var(--track)" />
+<text x="30" y="422" font-weight="600">Type 1 description (as of one date)</text>
+<text class="ax sm" x="30" y="464" font-weight="600">NO DC9 disclosure</text>
+<rect x="28" y="492" width="764" height="92" rx="8" fill="var(--page)" /><text x="48" y="532" font-weight="600">Snapshot as of June 30 only</text><text class="ax sm" x="48" y="570">Presents only the new system in operation</text>
+<text class="ax sm" x="30" y="636">Prior system before March 1 is not described;</text>
+<text class="ax sm" x="30" y="676">changes before the date appear as current state.</text>
+```
+
 <MultipleChoice id="MCQ-ISC-00686">
 
 Bear Co. processes payroll for employers. The employers collect their employees' personal information, give them notice, and obtain their consent before sending it to Bear Co. Bear Co.'s draft SOC 2® description, covering privacy, lists criteria it considers not relevant. Which of the following reasons, if accurate, supports treating a criterion as not relevant?
@@ -613,6 +869,8 @@ DC9 asks for the relevant details of significant changes to the system and contr
 
 #### Not Relevant Versus Not Met {/* #not-relevant-versus-not-met */}
 
+<Picture name="test-center" />
+
 A third tempting reason for calling a criterion not relevant is that the service organization has no controls for it. That turns the test around. A criterion is **not relevant** when the activity or risk it addresses is not part of the system. It is **not met** when the activity is part of the system but the controls to address it are missing or do not work. A missing control is a finding about the controls: the service auditor evaluates it as a possible design deficiency, which can lead to modified opinions on the controls. Calling the criterion not relevant would hide that deficiency, so the DC8 statement is itself a description misstatement, and if management refuses to treat the criterion as relevant, an applicable criterion has been omitted, which leads to a disclaimer of opinion or withdrawal.
 
 The question to ask is whether the system does what the criterion is about. If the system stores confidential information, that information is eventually disposed of; if it keeps backups and a recovery plan, the plan is meant to be tested.
@@ -640,6 +898,8 @@ A criterion is not relevant only when the activity or risk it addresses is not p
 
 ## Understanding the System and Its Boundaries {/* #understanding-the-system-and-its-boundaries */}
 
+<Picture name="watched-count" />
+
 Before judging a description, the service auditor builds its own understanding of the system: the services, the components that provide them, how the system connects to other systems, where its boundaries lie, and how management prepared the description. That understanding is the yardstick: if the vendor list shows a provider the system depends on, the service auditor expects DC7 disclosures; if the change log shows a new platform, it expects DC9 disclosures.
 
 | Procedure | What It Shows |
@@ -649,6 +909,8 @@ Before judging a description, the service auditor builds its own understanding o
 | **Inspection** of network diagrams, asset inventories, the vendor list, and the incident and change logs | Components, interfaces, possible subservice organizations, incidents (DC4), and changes (DC9) |
 | **Reading** subservice organizations' SOC reports | Whether the assumed CSOCs operate there, and any CUECs that fall on the service organization |
 | **Observation** and **walkthroughs** | Whether the system and controls the description presents have been implemented |
+
+<Picture name="tilted-scale" />
 
 A subservice organization's own SOC report usually lists CUECs of its own. The service organization is that provider's user entity, so those controls fall on it: if it does not perform them, the provider's controls may not work as the service organization assumes. The service auditor looks for them among the service organization's controls for monitoring the provider.
 
@@ -705,7 +967,63 @@ Reading a subservice organization's SOC report helps the service auditor underst
 | 9. Bear Co.'s human resources system | Outside, but the termination notice it sends to IT is inside |
 | 10. Office cleaning company | Outside |
 
+<Picture name="signs-report" />
+
 One question decides each item: is it needed to provide the payroll service or to meet Bear Co.'s commitments? Items 1 and 2 are the software, data, and infrastructure of the service; Kingfisher's controls are not tested under the carve-out method, but its services are part of the system, so the description discloses them and lists the CSOCs. Items 3 and 4 mark the edges, where data arrives ready to process and leaves for the bank. Item 5 operates Bear Co.'s security controls, and item 6 is how clients report errors and security concerns, which criterion CC2.3 and the incident criteria depend on. Items 7 and 8 are legitimately out, but a reader could assume the examination covered them, so the description names them. Item 9 is split: the HR system is not part of the service, but its termination notice starts the procedure for removing a departing employee's access. Item 10 has nothing to do with the service.
+
+```drawing
+# Five system components inside Bear Co.'s boundary vs. what stays outside
+text: A system boundary diagram for Bear Co.'s payroll system. Inside the green boundary box on the left sit all five DC3 components needed to provide the service and meet commitments: Infrastructure (servers, SIEM, vulnerability scanner, plus Kingfisher's data center shown as a carved-out sub-box with CSOCs), Software (client portal, payroll app, databases), People (IT ops, security, client support line), Procedures (access removal triggered by HR's termination notice, change management, incident response), and Data (uploaded hours through direct deposit file sent to the bank). Outside the boundary on the right sit items not needed to provide the service: explicitly excluded functions that could confuse readers (client billing system and separate new-client data conversion), Bear Co.'s HR system (split so only the termination notice crosses inside), and edge or unrelated systems (employers' timekeeping, bank processing, and office cleaning).
+svg h=690 w=1640
+<rect x="10" y="10" width="1020" height="668" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="34" y="54" font-weight="600" fill="var(--on-tint)">INSIDE SYSTEM BOUNDARY (5 DC3 components)</text>
+<rect x="34" y="76" width="972" height="106" rx="8" fill="var(--page)" />
+<icon name="server" x="78" y="106" size="42" class="green" /><text x="120" y="118" font-weight="600">1. Infrastructure</text><text class="ax sm" x="120" y="158">Servers, SIEM, scanner; Kingfisher (carved out)</text>
+<rect x="34" y="198" width="972" height="98" rx="8" fill="var(--page)" />
+<icon name="layers" x="78" y="226" size="42" class="green" /><text x="120" y="238" font-weight="600">2. Software</text><text class="ax sm" x="120" y="276">Client portal, payroll app, production databases</text>
+<rect x="34" y="312" width="972" height="98" rx="8" fill="var(--page)" />
+<icon name="users" x="78" y="340" size="42" class="green" /><text x="120" y="352" font-weight="600">3. People</text><text class="ax sm" x="120" y="390">IT ops, security staff, client support line</text>
+<rect x="34" y="426" width="972" height="106" rx="8" fill="var(--page)" />
+<icon name="clipboard-check" x="78" y="456" size="42" class="green" /><text x="120" y="468" font-weight="600">4. Procedures</text><text class="ax sm" x="120" y="508">Access removal (HR notice), changes, IR</text>
+<rect x="34" y="548" width="972" height="108" rx="8" fill="var(--page)" />
+<icon name="database" x="78" y="580" size="42" class="green" /><text x="120" y="592" font-weight="600">5. Data</text><text class="ax sm" x="120" y="632">Uploaded hours through bank direct deposit file</text>
+<rect x="1066" y="10" width="564" height="668" rx="14" fill="var(--track)" stroke="var(--road)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="1090" y="54" font-weight="600">OUTSIDE THE BOUNDARY</text>
+<rect x="1090" y="76" width="516" height="176" rx="8" fill="var(--page)" />
+<text x="1112" y="114" font-weight="600">Name explicitly as outside</text>
+<text class="ax sm" x="1112" y="156">Client billing / invoicing</text>
+<text class="ax sm" x="1112" y="196">Separate client conversion</text>
+<text class="ax sm" x="1112" y="236">(avoids confusing readers)</text>
+<rect x="1090" y="272" width="516" height="176" rx="8" fill="var(--page)" />
+<text x="1112" y="310" font-weight="600">Split system (HR)</text>
+<text class="ax sm" x="1112" y="352">Bear's HR stays outside, but</text>
+<text class="ax sm" x="1112" y="392">its termination notice enters</text>
+<text class="ax sm" x="1112" y="432">to trigger access removal</text>
+<pointer from="1090 412" to="1014 478" class="green" bend="0" />
+<rect x="1090" y="468" width="516" height="188" rx="8" fill="var(--page)" />
+<text x="1112" y="508" font-weight="600">Edges &amp; unrelated items</text>
+<text class="ax sm" x="1112" y="552">Employers' timekeeping</text>
+<text class="ax sm" x="1112" y="592">Bank's own processing</text>
+<text class="ax sm" x="1112" y="632">Office cleaning company</text>
+[phone]
+svg h=980
+<rect x="8" y="8" width="804" height="540" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="30" y="52" font-weight="600" fill="var(--on-tint)">INSIDE BOUNDARY (5 DC3 components)</text>
+<rect x="28" y="74" width="764" height="82" rx="8" fill="var(--page)" /><text x="48" y="108" font-weight="600">1. Infrastructure</text><text class="ax sm" x="48" y="142">Servers, SIEM, Kingfisher (carved out)</text>
+<rect x="28" y="168" width="764" height="82" rx="8" fill="var(--page)" /><text x="48" y="202" font-weight="600">2. Software</text><text class="ax sm" x="48" y="236">Portal, payroll app, production DBs</text>
+<rect x="28" y="262" width="764" height="82" rx="8" fill="var(--page)" /><text x="48" y="296" font-weight="600">3. People</text><text class="ax sm" x="48" y="330">IT ops, security, client support line</text>
+<rect x="28" y="356" width="764" height="82" rx="8" fill="var(--page)" /><text x="48" y="390" font-weight="600">4. Procedures</text><text class="ax sm" x="48" y="424">Access removal (HR notice), changes, IR</text>
+<rect x="28" y="450" width="764" height="82" rx="8" fill="var(--page)" /><text x="48" y="484" font-weight="600">5. Data</text><text class="ax sm" x="48" y="518">Uploaded hours through bank transfer</text>
+<rect x="8" y="576" width="804" height="390" rx="12" fill="var(--track)" stroke="var(--road)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="30" y="620" font-weight="600">OUTSIDE THE BOUNDARY</text>
+<text x="30" y="672" font-weight="600">Name explicitly as outside:</text>
+<text class="ax sm" x="30" y="712">Client billing; separate new-client conversion</text>
+<text x="30" y="768" font-weight="600">Split system (HR):</text>
+<text class="ax sm" x="30" y="808">HR is out, except termination feed sent to IT</text>
+<text x="30" y="864" font-weight="600">Edges &amp; unrelated:</text>
+<text class="ax sm" x="30" y="904">Employers' timekeeping, bank's processing,</text>
+<text class="ax sm" x="30" y="942">and Bear Co.'s office cleaning company</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00691">
 
@@ -743,6 +1061,8 @@ One question decides each item: is it needed to provide the service or to meet t
 
 ### Management's Process for Preparing the Description {/* #managements-process-for-preparing-the-description */}
 
+<Picture name="torn-report" />
+
 The description is management's, and so is the work of getting it right. Management needs a process that gives it a reasonable basis for its assertion that the description meets the criteria, and the service auditor's understanding of the system includes how that process worked. A weak process makes misstatements more likely, so it calls for more corroboration.
 
 A sound process gathers each disclosure from the people and records that know it: commitments from the contracts and the legal team, incidents from the incident log and the security team, changes from the change records, vendors from procurement and the vendor list, and each control from the people who perform it. Someone outside the drafting team, such as the control owners or internal audit, then reviews the draft against the criteria before management signs its assertion.
@@ -769,6 +1089,8 @@ Management needs a process that gives it a reasonable basis for its assertion, a
 </MultipleChoice>
 
 ### Records That Reveal Incidents and Changes {/* #records-that-reveal-incidents-and-changes */}
+
+<Picture name="cloud-desk" />
 
 The incident log and the change log are management's own records of what went wrong and what changed, so a description built from them inherits their gaps: an outage nobody logged as an incident, or a reorganization that no change ticket records. To test whether the DC4, DC7, and DC9 disclosures are complete, the service auditor also reads records kept for other purposes, which can reveal events the logs miss:
 

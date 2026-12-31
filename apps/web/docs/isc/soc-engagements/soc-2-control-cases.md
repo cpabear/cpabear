@@ -5,9 +5,13 @@ description: "Four SOC 2 cases on processing integrity, availability, security, 
 
 # SOC 2® Control Cases
 
+<Picture name="disaster-hot-site" />
+
 The ISC blueprint asks you to detect deficiencies in the suitability of the design and deviations in the operation of controls in a SOC 2® engagement four times over, once each for processing integrity, availability, security, and confidentiality and privacy. [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md) sets out the method that all four share: whether a control would meet its criterion if performed perfectly, whether it actually operated that way all period, how deviations are investigated, how tolerable rates set sample sizes, and how a test result reaches the report. This chapter applies that method to four cases, one for each category, the way an exam simulation does, from a set of evidence to a conclusion.
 
 Each case opens with a table of the evidence the service auditor gathered: the control as described, the test performed, the population and sample, the exceptions, and what inquiry turned up. It then classifies the finding as a design deficiency, an operating deviation, or neither, decides whether the criterion is still met, and shows the effect on the report, often with the results entry written out. A short section after each case extends it to a related control in the same category.
+
+<Picture name="soc-trust-boundary" />
 
 All four cases are set in the engagement that [Evaluating SOC 2® Controls](./evaluating-soc-2-controls.md#the-engagement-polar-inc) describes. **Polar Inc.** sells Polar Ledger, a cloud accounting platform that 1,850 small and midsize businesses use to keep their books, import bank activity, run payroll, and produce financial reports, so it holds confidential business data and personal information about its customers' employees. **Honeycomb & Hollow LLP** performed its SOC 2® Type 2 examination for calendar year 2025, covering all five categories. The platform runs in two data centers operated by **Kingfisher Industries**, which Polar Inc. presents under the carve-out method. Each case tests one of Polar Inc.'s service commitments or system requirements:
 
@@ -18,7 +22,66 @@ All four cases are set in the engagement that [Evaluating SOC 2® Controls](./ev
 | 3 | Security | A departing user's access is disabled within 24 hours of termination | CC6.2 |
 | 4 | Confidentiality and privacy | Customer data is deleted within 90 days after a contract ends, unless it is on legal hold | C1.2 and P4.3 |
 
+<Picture name="audit" />
+
 Honeycomb & Hollow's sample sizes are the ones in [Tolerable Deviations and Sample Sizes](./evaluating-soc-2-controls.md#tolerable-deviations-and-sample-sizes): 25 items for a control that operates daily or more often, which may be extended by 15 when a single deviation has an isolated cause, 2 for a quarterly control, and a single test of each condition for an automated control. The [Summary Decision Table](./evaluating-soc-2-controls.md#summary-decision-table) shows where each case lands.
+
+```drawing
+# Four cases, one evaluation pipeline from evidence to opinion
+text: Synthesis diagram showing the four-step evaluation method applied across Polar Inc.'s four SOC 2 Type 2 cases. Step 1: Gather and corroborate evidence (population completeness, testing, and incident logs). Step 2: Classify the finding as a design deficiency, an operating deviation, or neither. Step 3: Evaluate whether the criterion is met, weighing tolerable rates, qualitative factors, and compensating controls. Step 4: Write the factual Section IV test result and determine the opinion effect. Below are the four cases: Case 1 PI1.2 (design deficiency despite clean test), Case 2 A1.3 (Q2 deviation covered by May 17 exercise), Case 3 CC6.2 (systematic February cluster qualifying operation), and Case 4 C1.2 and P4.3 (2 legal holds plus 1 isolated miss in 40, unmodified).
+svg h=426
+<rect x="10" y="14" width="356" height="148" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="34" y="62" font-weight="500" style="font-size:33px">1. Evidence</text>
+<text x="34" y="108" class="ax" style="font-size:29px">Test sample, logs,</text>
+<text x="34" y="144" class="ax" style="font-size:29px">and corroboration</text>
+<road y="88" from="380" to="434" />
+<rect x="448" y="14" width="356" height="148" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="472" y="62" font-weight="500" style="font-size:33px">2. Classify</text>
+<text x="472" y="108" class="ax" style="font-size:29px">Design, operation,</text>
+<text x="472" y="144" class="ax" style="font-size:29px">or neither</text>
+<road y="88" from="818" to="872" />
+<rect x="886" y="14" width="356" height="148" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="910" y="62" font-weight="500" style="font-size:33px">3. Criterion met?</text>
+<text x="910" y="108" class="ax" style="font-size:29px">Rates, cause, and</text>
+<text x="910" y="144" class="ax" style="font-size:29px">other controls</text>
+<road y="88" from="1256" to="1310" class="green" />
+<rect x="1324" y="14" width="346" height="148" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="1348" y="62" font-weight="500" style="font-size:33px">4. Report effect</text>
+<text x="1348" y="108" style="font-size:29px">Section IV facts</text>
+<text x="1348" y="144" style="font-size:29px">plus opinion impact</text>
+<path class="gr" d="M0 196H1680" fill="none" />
+<rect x="10" y="222" width="396" height="186" rx="8" fill="var(--track)" />
+<text x="34" y="268" font-weight="500" style="font-size:32px">Case 1: PI1.2</text>
+<text x="34" y="312" class="ax" style="font-size:27px">Clean test, missing file</text>
+<text x="34" y="352" class="ax" style="font-size:27px">Design deficiency</text>
+<text x="34" y="392" font-weight="500" style="font-size:28px">Qualified (design + op)</text>
+<rect x="430" y="222" width="396" height="186" rx="8" fill="var(--track)" />
+<text x="454" y="268" font-weight="500" style="font-size:32px">Case 2: A1.3</text>
+<text x="454" y="312" class="ax" style="font-size:27px">Q2 missed; May 17 DR</text>
+<text x="454" y="352" class="ax" style="font-size:27px">Covered in time</text>
+<text x="454" y="392" font-weight="500" style="font-size:28px">Unmodified + Sec. IV</text>
+<rect x="850" y="222" width="396" height="186" rx="8" fill="var(--track)" />
+<text x="874" y="268" font-weight="500" style="font-size:32px">Case 3: CC6.2</text>
+<text x="874" y="312" class="ax" style="font-size:27px">18 late in Feb cluster</text>
+<text x="874" y="352" class="ax" style="font-size:27px">Systematic failure</text>
+<text x="874" y="392" font-weight="500" style="font-size:28px">Qualified (op only)</text>
+<rect x="1270" y="222" width="400" height="186" rx="8" fill="var(--track)" />
+<text x="1294" y="268" font-weight="500" style="font-size:32px">Case 4: C1.2 / P4.3</text>
+<text x="1294" y="312" class="ax" style="font-size:27px">2 holds + 1/40 isolated</text>
+<text x="1294" y="352" class="ax" style="font-size:27px">Within tolerable rate</text>
+<text x="1294" y="392" font-weight="500" style="font-size:28px">Unmodified + Sec. IV</text>
+[phone]
+list numbers
+- Evidence ;; Corroborate sample, logs, and inquiry
+- Classify ;; Design deficiency, operating deviation, or neither
+- Criterion met? ;; Weigh tolerable rate, cause, and other controls
+- Report effect ;; Factual Section IV entry plus opinion impact
+table tight Case | Classification | Opinion
+- 1 (PI1.2) | Design deficiency | Qualified (design + op)
+- 2 (A1.3) | Covered deviation | Unmodified + exception
+- 3 (CC6.2) | Systematic deviation | Qualified (op only)
+- 4 (C1.2/P4.3) | 1/40 isolated | Unmodified + exception
+```
 
 ---
 
@@ -39,6 +102,47 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 **Is the criterion met? No.** For the first 273 days of the period, through September 30, Polar Inc. had no control over missing files, and the gap caused two actual failures of its commitment. The new alert covered only the last three months.
 
 **Report effect.** The import control's result reads "No exceptions noted," since the control did what it was designed to do. The two missing-file incidents are system incidents that DC4 requires the description to disclose, and the new alert is a change the description must also cover. The opinion is qualified, with a paragraph explaining that Polar Inc. had no control to detect bank files that were not received, so controls were not suitably designed to provide reasonable assurance that its commitments were achieved based on PI1.2. In this Type 2 report the "except for" reaches operating effectiveness too. The problem is confined to one criterion, so the opinion is not adverse.
+
+```drawing
+# Case 1 (PI1.2): clean trailer checks miss the 40th bank file
+text: Design gap diagram for Polar Inc.'s nightly bank feed import from 40 partner banks. Top path: the 39 files that arrive pass through the trailer record count and dollar total check (and all 25 sampled rejected files were resolved within 1 business day), so Section IV reports "No exceptions noted." Bottom path: the 40th bank file never arrives (bank outage on February 18 and address change on July 8) and bypasses the trailer check completely; for 273 days Polar had no missing-file alert, customers noticed 4 to 6 days later (455 affected), and a monthly customer CUEC is too late for the 6:00 a.m. next-day promise. Result: design deficiency qualifying both design and Type 2 operating effectiveness for PI1.2.
+svg h=450
+<rect x="10" y="144" width="290" height="150" rx="8" fill="var(--track)" />
+<text x="155" y="208" text-anchor="middle" font-weight="500" style="font-size:32px">40 partner banks</text>
+<text x="155" y="254" text-anchor="middle" class="ax" style="font-size:29px">Nightly files</text>
+<path d="M300 194H360V92H412M300 244H360V344H412" fill="none" stroke="var(--road)" stroke-width="3.5" />
+<path d="M403 83L412 92L403 101M403 335L412 344L403 353" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="420" y="18" width="560" height="150" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="446" y="66" font-weight="500" style="font-size:31px">39 arriving files: trailer check</text>
+<text x="446" y="110" class="ax" style="font-size:28px">Checks record counts and totals;</text>
+<text x="446" y="148" class="ax" style="font-size:28px">25 of 120 rejected files resolved</text>
+<path d="M980 92H1050" fill="none" stroke="var(--road)" stroke-width="3.5" />
+<path d="M1041 83L1050 92L1041 101" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1060" y="18" width="610" height="150" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="1086" y="66" font-weight="500" style="font-size:32px">Section IV test result</text>
+<text x="1086" y="110" style="font-size:29px">"No exceptions noted"</text>
+<text x="1086" y="148" class="ax" style="font-size:28px">Trailer check operated as built</text>
+<rect x="420" y="258" width="560" height="170" rx="8" fill="var(--track)" stroke="var(--green)" stroke-width="3" stroke-dasharray="9 6" />
+<text x="446" y="308" font-weight="500" style="font-size:31px">40th file never arrives (bypass)</text>
+<text x="446" y="354" style="font-size:29px">No missing-file alert (273 days)</text>
+<text x="446" y="398" class="ax" style="font-size:28px">Feb 18 and Jul 8; 455 customers hit</text>
+<path d="M980 344H1050" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M1041 335L1050 344L1041 353" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1060" y="258" width="610" height="170" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="1086" y="308" font-weight="500" style="font-size:32px">Design deficiency (PI1.2)</text>
+<text x="1086" y="354" style="font-size:29px">Qualified on design and operation</text>
+<text x="1086" y="398" class="ax" style="font-size:28px">Monthly CUEC too late for 6 a.m. SLA</text>
+[phone]
+buckets
+- 39 arriving files ;; Trailer check operates cleanly
+  - Record counts and totals match on every received file
+  - 25 of 120 rejected files resolved within 1 business day
+  - Section IV result: "No exceptions noted"
+- 40th missing file ;; Design gap bypasses check
+  - Feb 18 and Jul 8 files never arrived (455 customers affected)
+  - No missing-file alert for 273 days; monthly CUEC too slow for 6 a.m. promise
+  - Qualified opinion on PI1.2 design and Type 2 operation
+```
 
 <MultipleChoice id="MCQ-ISC-00771">
 
@@ -76,9 +180,13 @@ A control is suitably designed if, operating as described and assuming the CUECs
 
 ### Sequence Checks for Missing and Duplicate Files {/* #sequence-checks-for-missing-and-duplicate-files */}
 
+<Picture name="notes-check" />
+
 A trailer comparison checks each file against itself, so it cannot notice a file that never arrives or one that arrives twice. A common control for both is a sequence check. Each sender numbers its files consecutively, and the import job compares each file's number with the last one received from that sender. A gap (file 142 arrives after file 140) means a file is missing, and the job holds the later file until the missing one is found; a number already received means a duplicate, which the job rejects.
 
 The sequence check has one blind spot. It notices a missing file only when the next one arrives, so if a sender's files stop arriving, as one bank's did in Case 1 when it changed its transfer address, no later file arrives to reveal the gap. That is why a sequence check is usually paired with a schedule of expected files and an alert when a file has not arrived by its deadline, like the missing-file alert Polar added in October.
+
+<Picture name="plan" />
 
 Because the sequence check is automated, the service auditor tests it as it would any automated control: once for each condition it handles, a gap and a duplicate, provided the general IT controls over changes to it operated effectively all period.
 
@@ -130,6 +238,45 @@ Two of Polar Inc.'s controls address A1.3, which requires the entity to test its
 
 The result gives the number tested (all 4 quarters), the number and nature of the deviation, when it happened, and its cause as learned through inquiry. It does not call the exception minor, say that the annual exercise made up for it, or say the process has been fixed; the conclusion that A1.3 was met appears only in the opinion. Management's response goes in the other information section: "The April to June 2025 restore test was replaced by the May 17, 2025, disaster recovery exercise, which restored all production databases. Quarterly tests are now scheduled as recurring tickets." Honeycomb & Hollow finds it consistent with the results.
 
+```drawing
+# Case 2 (A1.3): Q2 restore miss covered by the May 17 failover exercise
+text: Timeline of Polar Inc.'s 2025 recovery testing under criterion A1.3. The quarterly database restore test was completed and signed in Q1 (Jan-Mar), Q3 (Jul-Sep), and Q4 (Oct-Dec), but missed in Q2 (Apr-Jun) during a backup tool migration, an operating deviation (1 of 4 quarters). On May 17 (inside Q2), Polar performed its described and separately tested annual disaster recovery exercise, failing over and restoring all 6 production databases in 3 hours 10 minutes (50 minutes inside the 4-hour objective). Because recovery was tested in every quarter, A1.3 is met and the opinion is unmodified, while the missed Q2 test is still reported in Section IV.
+svg h=500
+<text x="0" y="34" font-weight="500">Quarterly restore test (4 quarters tested)</text>
+<rect x="0" y="56" width="388" height="122" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="26" y="106" font-weight="500" style="font-size:34px">Q1 (Jan-Mar)</text>
+<text x="26" y="152" class="ax" style="font-size:30px">Done and signed</text>
+<rect x="430" y="56" width="388" height="122" rx="8" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="8 6" />
+<text x="456" y="106" font-weight="500" style="font-size:34px">Q2 (Apr-Jun)</text>
+<text x="456" y="152" font-weight="500" style="font-size:30px">Missed (1 of 4)</text>
+<rect x="860" y="56" width="388" height="122" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="886" y="106" font-weight="500" style="font-size:34px">Q3 (Jul-Sep)</text>
+<text x="886" y="152" class="ax" style="font-size:30px">Done and signed</text>
+<rect x="1290" y="56" width="386" height="122" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="1316" y="106" font-weight="500" style="font-size:34px">Q4 (Oct-Dec)</text>
+<text x="1316" y="152" class="ax" style="font-size:30px">Done and signed</text>
+<path d="M624 182V226" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M614 216L624 226L634 216" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="0" y="232" width="1676" height="136" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="32" y="284" font-weight="500" style="font-size:35px">Compensating coverage in Q2: May 17 annual disaster recovery failover exercise</text>
+<text x="32" y="336" style="font-size:31px">All 6 databases restored in 3 h 10 min (50 min inside 4-hour RTO); described, tested, and effective</text>
+<rect x="0" y="396" width="818" height="94" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="28" y="438" font-weight="500" style="font-size:34px">Section IV test results</text>
+<text x="28" y="476" class="ax" style="font-size:30px">Exception noted: 1 of 4 quarters missed (facts only)</text>
+<rect x="858" y="396" width="818" height="94" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="2.5" />
+<text x="886" y="438" font-weight="500" style="font-size:34px">Opinion on A1.3</text>
+<text x="886" y="476" style="font-size:30px">Unmodified (recovery tested in every quarter)</text>
+[phone]
+timeline 0..12
+- 1.5 Q1 (Jan-Mar) ;; Restore test signed
+- 4.5 Q2 (Apr-Jun) ;; Restore test missed (1 of 4)
+- 5 May 17 ;; Annual DR failover exercise: // all 6 databases in 3 h 10 min
+- 7.5 Q3 (Jul-Sep) ;; Restore test signed
+- 10.5 Q4 (Oct-Dec) ;; Restore test signed
+- span green 3..6 Covered by May 17 exercise (4-hour RTO met)
+note Report outcome ;; Section IV lists the Q2 exception; opinion on A1.3 stays unmodified
+```
+
 <MultipleChoice id="MCQ-ISC-00774">
 
 Each month, Bear Co.'s backup administrator reviews a report of failed backup jobs and reruns them (A1.2). Testing 2 of the 12 months, as its methodology calls for, the service auditor finds one review overlooked during a busy month-end close, though every job that month succeeded. What should it conclude about the monthly review?
@@ -148,6 +295,8 @@ Samples for controls that operate monthly, quarterly, or annually are small, so 
 </MultipleChoice>
 
 ### Testing Capacity Monitoring {/* #testing-capacity-monitoring */}
+
+<Picture name="servers" />
 
 Case 2 tests recovery under A1.3. The first availability criterion, A1.1, asks the entity to monitor and manage its processing capacity so it can meet demand, adding capacity when needed. A typical control sets a threshold, such as 80% of storage or processing capacity, and sends an alert when usage crosses it, so that the operations team can add capacity before it runs out.
 
@@ -203,6 +352,8 @@ The requirement that departing users lose access within 24 hours is tested again
 | **Exceptions** | 4 of the 25 (16%) were disabled 4, 9, 14, and 17 days after termination, all for people who left between February 11 and February 24, 2025. |
 | **Inquiry follow-up** | A February 10, 2025, HR system upgrade changed the format of the termination date, and the connector rejected every termination until IT fixed it on February 28. The daily failure alerts went to a distribution list deleted in a January email migration. |
 
+<Picture name="zero-trust-keycard" />
+
 Because the cause was known and bounded in time, Honeycomb & Hollow obtained all 18 terminations recorded from February 10 through February 26 rather than extend the sample. Every one was disabled on February 28, 2 to 18 days after termination, and 3 of the 18 had privileged access to production. Sign-in logs showed that none of the accounts was used after termination.
 
 **Classification: operating deviation.** Automatic disabling backed by a daily check for failures would meet the 24-hour requirement if it worked. It stopped working for 18 days, and the monitoring meant to catch that failure did not operate either. The cause is systematic within the window: every termination in it failed, 18 of the year's 210 (8.6%). The root cause also raises questions for change management (CC8.1) and monitoring (CC7.2).
@@ -216,6 +367,66 @@ Because the cause was known and bounded in time, Honeycomb & Hollow obtained all
 The opinion on operating effectiveness is qualified for CC6.2; the design opinion is not, because the design was suitable. The paragraph before the opinion might read:
 
 > **Basis for Qualified Opinion.** Polar Inc. states in its description that user access is disabled within 24 hours of termination. However, as noted in section IV, access for the 18 users whose employment ended from February 10 through February 26, 2025, including 3 users with privileged access, was not disabled until 2 to 18 days after termination. As a result, controls were not operating effectively throughout the period to provide reasonable assurance that Polar Inc.'s service commitments and system requirements were achieved based on the applicable trust services criterion CC6.2.
+
+```drawing
+# Case 3 (CC6.2): 25 sampled terminations reveal a February cluster
+text: Scatter plot of Polar Inc.'s 25 sampled employee terminations across 2025 by days until access was disabled. Twenty-one accounts were disabled within the 24-hour (1-day) requirement across the year. Four sampled accounts (16%) clustered between February 11 and February 24 with delays of 17, 14, 9, and 4 days, all disabled on February 28 after IT fixed a broken HR connector whose failure alerts had gone to a deleted distribution list. Scoping all 18 terminations from February 10 through February 26 revealed 18 late removals (including 3 privileged accounts), leading to a qualified opinion on operating effectiveness for CC6.2.
+svg h=480
+<rect x="316" y="42" width="88" height="348" fill="var(--marker)" />
+<path d="M160 390H1640" stroke="var(--text)" stroke-width="4" fill="none" />
+<path class="gr" d="M160 298H1640" fill="none" />
+<text x="140" y="310" class="ax" text-anchor="end">5 d</text>
+<path class="gr" d="M160 207H1640" fill="none" />
+<text x="140" y="219" class="ax" text-anchor="end">10 d</text>
+<path class="gr" d="M160 115H1640" fill="none" />
+<text x="140" y="127" class="ax" text-anchor="end">15 d</text>
+<text x="140" y="402" class="ax" text-anchor="end">0</text>
+<text x="160" y="446" class="ax">Jan</text>
+<text x="530" y="446" class="ax">Apr</text>
+<text x="900" y="446" class="ax">Jul</text>
+<text x="1270" y="446" class="ax">Oct</text>
+<text x="1640" y="446" class="ax" text-anchor="end">Dec</text>
+<circle cx="192" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="242" cy="376" r="11" fill="var(--quiet)" />
+<circle cx="290" cy="380" r="11" fill="var(--quiet)" />
+<circle cx="445" cy="378" r="11" fill="var(--quiet)" />
+<circle cx="498" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="556" cy="376" r="11" fill="var(--quiet)" />
+<circle cx="612" cy="380" r="11" fill="var(--quiet)" />
+<circle cx="670" cy="378" r="11" fill="var(--quiet)" />
+<circle cx="728" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="786" cy="376" r="11" fill="var(--quiet)" />
+<circle cx="848" cy="380" r="11" fill="var(--quiet)" />
+<circle cx="908" cy="378" r="11" fill="var(--quiet)" />
+<circle cx="968" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="1026" cy="376" r="11" fill="var(--quiet)" />
+<circle cx="1088" cy="380" r="11" fill="var(--quiet)" />
+<circle cx="1150" cy="378" r="11" fill="var(--quiet)" />
+<circle cx="1216" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="1285" cy="376" r="11" fill="var(--quiet)" />
+<circle cx="1368" cy="380" r="11" fill="var(--quiet)" />
+<circle cx="1465" cy="378" r="11" fill="var(--quiet)" />
+<circle cx="1570" cy="382" r="11" fill="var(--quiet)" />
+<circle cx="330" cy="78" r="14" fill="var(--green)" />
+<circle cx="342" cy="133" r="14" fill="var(--green)" />
+<circle cx="363" cy="225" r="14" fill="var(--green)" />
+<circle cx="383" cy="317" r="14" fill="var(--green)" />
+<path d="M404 148H456" stroke="var(--green)" stroke-width="4" fill="none" />
+<rect x="460" y="34" width="1180" height="236" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="2.5" />
+<text x="490" y="86" font-weight="500" style="font-size:33px">Systematic cluster (Feb 10-27): 4 of 25 sampled (16%)</text>
+<text x="490" y="138" style="font-size:31px">Feb 11 (17 d), Feb 14 (14 d), Feb 19 (9 d), Feb 24 (4 d); all off Feb 28</text>
+<text x="490" y="190" class="ax" style="font-size:30px">Cause: HR upgrade broke connector; alerts sent to deleted email list</text>
+<text x="490" y="242" font-weight="500" style="font-size:31px">Scoped all 18 leavers (3 privileged): Qualified on CC6.2 operation</text>
+<text x="1635" y="352" class="ax" text-anchor="end" style="font-size:32px">21 of 25 disabled within 24 hours</text>
+[phone]
+text Days until access was disabled (4 late items of 25 sampled, all cleared Feb 28)
+columns h=300 max=18
+- green Feb 11 | 17
+- green Feb 14 | 14
+- green Feb 19 | 9
+- green Feb 24 | 4
+note Systematic cluster (Feb 10-27) ;; HR upgrade broke connector and alerts went to a deleted list. All 18 leavers in window (3 privileged) were late; CC6.2 operation is qualified.
+```
 
 <MultipleChoice id="MCQ-ISC-00777">
 
@@ -235,6 +446,8 @@ Investigating a deviation's cause can reveal problems under other criteria. Here
 </MultipleChoice>
 
 ### Following Up an Access Review {/* #following-up-an-access-review */}
+
+<Picture name="explains-books" />
 
 In Case 3 the quarterly access review came too late to stand in for automatic removal, but it is a control in its own right, and testing it takes two steps. A periodic access review is detective: a manager reads a list of who has access and marks accounts that should not have it. Marking an account removes nothing. The control as usually described also requires every marked account to be removed or changed within a set time, and until that happens, the risk the review found is still open.
 
@@ -273,6 +486,8 @@ Polar Inc.'s commitment to delete customer data after a contract ends is tested 
 | **Exceptions** | Data remained for 3 of the 25 customers. |
 | **Inquiry follow-up** | Two of the 3 were on legal hold because of subpoenas in lawsuits involving those customers. For the third, whose contract ended February 3, 2025, the ticket was closed on May 2 with no script log, and the data was still there on August 25, 2025, 113 days after the May 4 deletion date. The engineer had worked two tickets together and ran the script for only one. |
 
+<Picture name="privacy-shredder-vault" />
+
 To learn whether the third item was isolated, Honeycomb & Hollow tested 15 more contracts, with no exceptions, and queried all 180 tickets for any closed without a script log, finding only this one.
 
 **Classification: neither for the legal holds; an operating deviation for the third item.** The control provides for legal holds, and the service auditor did not rely on the explanation alone: it inspected hold notices approved by the general counsel, dated before the deletion dates, and recorded in the register. Those two items show the control working as designed. The third is a suitably designed control that was not performed, with an isolated cause: 1 deviation in 40 contracts sampled (2.5%), and 1 ticket in 180 closed without a log.
@@ -284,6 +499,41 @@ To learn whether the third item was isolated, Honeycomb & Hollow tested 15 more 
 > Exception noted. For 1 of the 40 contracts sampled, the customer's data had not been deleted when inspected on August 25, 2025, 113 days after the deletion due date, and the deletion ticket had been closed without a script log. Inquiry of the data operations manager indicated that the engineer processed two deletion tickets together and ran the deletion script for only one of them.
 
 The legal holds are not exceptions, and the test description already says hold notices were inspected. If Polar Inc. deleted the data after the service auditor raised it, that belongs in management's response.
+
+```drawing
+# Case 4 (C1.2 and P4.3): sorting 3 retained accounts out of 25
+text: Triage of Polar Inc.'s 25 sampled ended contracts plus 15 extended contracts (40 total). Twenty-two of 25 were deleted on time within 90 days. Two of the 3 retained accounts had corroborated legal holds approved by general counsel before their due dates and recorded in the hold register, so they are neither design deficiencies nor deviations. One account had its ticket closed on May 2 with no script log and remained 113 days past due, an isolated operating deviation. Testing 15 more contracts (all clean) and querying all 180 tickets (only 1 missing a log) yields 1 deviation in 40 (2.5%), within the tolerable rate, so both C1.2 and P4.3 are met with an unmodified opinion and an exception in Section IV.
+svg h=420
+<rect x="8" y="130" width="276" height="160" rx="8" fill="var(--track)" />
+<text x="146" y="198" text-anchor="middle" font-weight="500">25 contracts</text>
+<text x="146" y="244" text-anchor="middle" class="ax" style="font-size:30px">sampled (of 180)</text>
+<path d="M284 210H336V62H382M336 210H382M336 210V352H382" fill="none" stroke="var(--road)" stroke-width="3.5" />
+<path d="M373 53L382 62L373 71M373 201L382 210L373 219M373 343L382 352L373 361" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="392" y="10" width="548" height="104" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="418" y="54" font-weight="500" style="font-size:34px">22 deleted on time</text>
+<text x="418" y="94" class="ax" style="font-size:29px">Within 90-day commitment</text>
+<rect x="392" y="158" width="548" height="104" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
+<text x="418" y="202" font-weight="500" style="font-size:34px">2 corroborated legal holds</text>
+<text x="418" y="242" class="ax" style="font-size:29px">GC approved before due date; in register</text>
+<rect x="392" y="300" width="548" height="110" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
+<rect x="392" y="300" width="548" height="52" rx="8" fill="var(--tint)" />
+<text x="418" y="338" font-weight="500" style="font-size:34px">1 closed with no script log</text>
+<text x="418" y="390" class="ax" style="font-size:29px">113 days late; isolated engineer error</text>
+<path d="M940 210H1014M940 355H1014" fill="none" stroke="var(--road)" stroke-width="3.5" />
+<path d="M1005 201L1014 210L1005 219M1005 346L1014 355L1005 364" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1024" y="158" width="648" height="104" rx="8" fill="var(--track)" />
+<text x="1050" y="202" font-weight="500" style="font-size:34px">Neither deficiency nor deviation</text>
+<text x="1050" y="242" class="ax" style="font-size:29px">Control allows holds; not an exception</text>
+<rect x="1024" y="294" width="648" height="116" rx="8" fill="var(--tint)" />
+<text x="1050" y="338" font-weight="500" style="font-size:33px">Extend +15 (0 more): 1 of 40 (2.5%)</text>
+<text x="1050" y="388" style="font-size:30px">Unmodified opinion; report in Section IV</text>
+[phone]
+table tight Sample outcome | Classification and result
+- 22 of 25 deleted on time | Clean (within 90 days)
+- 2 of 25 corroborated legal holds | Neither; control provides for GC-approved holds
+- (hl) 1 of 25 closed without log | Isolated deviation; extend +15 (all clean)
+note Final result (C1.2 and P4.3) ;; 1 of 40 (2.5%) within tolerable rate; unmodified opinion with Section IV exception
+```
 
 <MultipleChoice id="MCQ-ISC-00779">
 
@@ -321,11 +571,58 @@ When one control addresses two criteria, a failure of the control is still one d
 
 ### Deletion and Backup Copies {/* #deletion-and-backup-copies */}
 
+<Picture name="data-center" />
+
 A deletion commitment is tested against its own words. If a service organization promises to delete a customer's data "from all systems," the production databases are only part of what must be covered: backups, replicas, and exported files hold copies too. Backups are the hard part, because a backup is usually kept whole until it expires and cannot easily be edited to remove one customer.
 
 A service organization can design around this in several ways. It can state the commitment to match what it does, for example that data is deleted from production within 90 days and from backups when they expire, within 13 months, and describe that in its system description. It can encrypt each customer's data with that customer's own key and destroy the key at deletion, which leaves the backup copies unreadable (often called crypto-shredding). Or it can keep backups for a short enough time that they expire within the deadline. If none of these is in place and the commitment says every copy is deleted by the deadline, the control cannot meet the commitment even if every deletion script runs perfectly: a design deficiency for C1.2 and P4.3. A script that skipped one customer, as in Case 4, is a deviation; a script that was never meant to reach the backups is a gap in design.
 
 **Example:** **Panda Industries** promises to delete a customer's data from all systems, backups included, within 90 days after the contract ends, and it keeps nightly backups for 35 days. The last backup holding the data expires 35 days after the production data is deleted, so Panda's deletion script must run by day 55. A script scheduled for day 90 would leave copies until day 125: a design deficiency, however reliably the script runs.
+
+```drawing
+# Backup retention overlap: Day 90 fail vs. Day 55 cutoff
+text: Two timelines comparing deletion scripts under a 90-day "all systems including backups" promise with 35-day backup retention. Top: deleting production data on Day 90 leaves backup copies alive for 35 more days until Day 125, a design deficiency. Bottom: running the deletion script by Day 55 lets the last backup expire on Day 90. Three cards below summarize compliant designs: delete by Day 55 (or shorten retention), use crypto-shredding by destroying a per-customer encryption key, or align the commitment to state backups expire on schedule (such as 13 months).
+svg h=625
+<text x="0" y="36" font-weight="500">Design deficiency: script runs on Day 90</text>
+<text x="0" y="106" class="ax">Production</text>
+<bar x="240" y="64" width="900" height="60" class="gray" />
+<text x="0" y="190" class="ax">Backups</text>
+<bar x="240" y="148" width="900" height="60" class="gray" />
+<bar x="1146" y="148" width="350" height="60" class="green" />
+<text x="1512" y="190" font-weight="500">Day 125</text>
+<text x="1320" y="132" text-anchor="middle" font-weight="500">+35 days late</text>
+<path d="M1140 54V222" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<text x="1140" y="262" text-anchor="middle" class="ax">Day 90 deadline</text>
+<path class="gr" d="M0 302H1680" fill="none" />
+<text x="0" y="362" font-weight="500">Suitable design: script runs by Day 55</text>
+<text x="0" y="432" class="ax">Production</text>
+<bar x="240" y="390" width="550" height="60" class="gray" />
+<text x="0" y="516" class="ax">Backups</text>
+<bar x="240" y="474" width="550" height="60" class="gray" />
+<bar x="796" y="474" width="344" height="60" class="green" />
+<text x="968" y="458" text-anchor="middle" font-weight="500">35-day expiry</text>
+<path d="M1140 380V548" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M240 552H1660" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<text x="240" y="602" class="ax">Day 0 (contract ends)</text>
+<text x="790" y="602" text-anchor="middle" font-weight="500">Day 55</text>
+<text x="1140" y="602" text-anchor="middle" font-weight="500">Day 90 deadline</text>
+cards
+- :calendar-clock: Delete by Day 55 ;; Run script early, or shorten // backup retention
+- :key-round: Crypto-shredding ;; Destroy per-customer key so // backup copies are unreadable
+- :file-text: Align the commitment ;; Disclose backups expire on // schedule (e.g., 13 months)
+[phone]
+timeline 0..125
+- 0 Day 0 ;; Contract ends
+- 55 Day 55 ;; Cutoff to meet 90-day promise // with 35-day backups
+- 90 Day 90 ;; "All systems" deadline
+- 125 Day 125 ;; Backups expire if script // waited until Day 90
+- span gray 0..90 Production active if deleted Day 90
+- span green 90..125 35-day backup overlap (design gap)
+cards
+- :calendar-clock: Delete by Day 55 ;; Run script early, or shorten backup retention
+- :key-round: Crypto-shredding ;; Destroy per-customer key so backup copies are unreadable
+- :file-text: Align the commitment ;; State backups expire on schedule (e.g., 13 months)
+```
 
 <MultipleChoice id="MCQ-ISC-00781">
 
