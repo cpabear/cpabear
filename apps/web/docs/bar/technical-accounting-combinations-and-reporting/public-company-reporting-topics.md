@@ -93,33 +93,19 @@ Two details trip people up. The comparative balance sheet is the last annual one
 For example, Bear Co., whose fiscal year ends December 31, files its Form 10-Q for the quarter ended September 30, Year 2. It presents balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three months and the nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1.
 
 ```drawing
-# Regulation S-X comparative periods: Form 10-K vs. Bear Co.'s Q3 10-Q
-text: Side-by-side summary of Regulation S-X financial statement periods. Left: in an annual Form 10-K, regular filers present 2 years of balance sheets and 3 years of income, comprehensive income, cash flow, and equity statements; smaller reporting companies (Article 8) present 2 years of every statement. Right: in Bear Co.'s Form 10-Q for the quarter ended September 30, Year 2 (Article 10), the balance sheet compares September 30, Year 2 with December 31, Year 1 (prior fiscal year-end), the income statement shows both 3-month and 9-month periods for Year 2 and Year 1, and the cash flow statement shows 9-month year-to-date periods only (no 3-month column).
-[left 44]
-cap Annual Form 10-K (years required)
-columns h=340
-- (legend) dark Regular filer (Art. 3)
-- (legend) green Smaller reporting co. (Art. 8)
-- Balance // sheets | 2 | 2
-- Income, CI, // CF, Equity | 3 | 2
-small SRC relief cuts non-balance-sheet statements from 3 years to 2
-[right]
-cap Form 10-Q: Bear Co. Q3 (ended Sept 30, Year 2)
-table Statement | Periods presented (Art. 10)
-- Balance sheet | Sept 30, Yr 2 & [g:Dec 31, Yr 1] ;; (prior fiscal year-end)
-- Income & CI | 3 mo & 9 mo ended Sept 30 ;; (Yr 2 and Yr 1)
-- Cash flows | [g:9 mo YTD only] ended Sept 30 ;; (Yr 2 and Yr 1; no Q3-only)
-small Interim statements are reviewed (not audited) and may be condensed
+# Only income gets a three-month column
+text: What Bear Co.'s Form 10-Q for September 30, Year 2, covers in Year 2. The balance sheet is at two dates, December 31, Year 1, and September 30, Year 2. The income statement covers all nine months and the last three. The statement of cash flows covers the nine months only.
+svg h=510
+<text x="0" y="56">Balance sheet</text><circle cx="452" cy="44" r="13" fill="var(--text)" /><circle cx="1668" cy="44" r="13" fill="var(--text)" />
+<text x="0" y="178">Income statement</text><bar x="440" y="130" width="1240" class="gray" /><bar x="1267" y="222" width="413" class="green" /><text class="ax" x="1235" y="270" text-anchor="end">The quarter on its own</text>
+<text x="0" y="392">Cash flows</text><bar x="440" y="344" width="1240" class="gray" />
+<text class="ax" x="440" y="484">December 31, Year 1</text><text class="ax" x="1680" y="484" text-anchor="end">September 30, Year 2</text>
 [phone]
-cap Annual Form 10-K (years required)
-table Statement | Regular (Art. 3) | SRC (Art. 8)
-- Balance sheets | 2 year-ends | 2 year-ends
-- Income, CI, CF, Equity | 3 years | 2 years
-cap Bear Co. Q3 Form 10-Q (Sept 30, Yr 2)
-table Statement | Periods (Art. 10)
-- Balance sheet | Sept 30, Yr 2 & Dec 31, Yr 1
-- Income & CI | 3 mo & 9 mo (Yr 2 & Yr 1)
-- Cash flows | 9 mo YTD only (Yr 2 & Yr 1)
+svg h=720 w=760
+<text x="0" y="36">Balance sheet</text><circle cx="13" cy="84" r="12" fill="var(--text)" /><circle cx="747" cy="84" r="12" fill="var(--text)" />
+<text x="0" y="190">Income statement</text><bar x="0" y="220" width="760" class="gray" /><bar x="507" y="312" width="253" class="green" /><text class="ax" x="475" y="360" text-anchor="end">The quarter on its own</text>
+<text x="0" y="486">Cash flows</text><bar x="0" y="516" width="760" class="gray" />
+<text class="ax" x="0" y="650">December 31,</text><text class="ax" x="0" y="694">Year 1</text><text class="ax" x="760" y="650" text-anchor="end">September 30,</text><text class="ax" x="760" y="694" text-anchor="end">Year 2</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00774">
@@ -158,39 +144,18 @@ Under Article 10 of Regulation S-X, a Form 10-Q presents balance sheets at the e
 | 404 | Related-person transactions | Transactions with directors, officers, and major shareholders |
 | 407 | Corporate governance | Director independence, board committees, and the audit committee financial expert |
 
-<Picture name="ticker" />
+<Picture name="shield" />
 
 Two recent changes are worth knowing. Item 106, adopted in 2023, added annual cybersecurity disclosures to Form 10-K, together with a new Form 8-K Item 1.05 for material cybersecurity incidents. And the SEC's 2020 amendments **eliminated** Item 301 (selected financial data), so older materials that list a five-year selected data table are out of date.
 
 Some SEC rules you may read about are not in force, and proposals are not tested. The climate disclosure rules adopted in March 2024 (Regulation S-K Subpart 1500 and Regulation S-X Article 14) were stayed during litigation and never took effect; the SEC stopped defending them in 2025 and proposed rescinding them in May 2026. Also in May 2026, the SEC proposed letting companies file semiannual reports on a new Form 10-S instead of quarterly 10-Qs, and simplifying filer status categories. As of late 2026 none of these proposals has been adopted, so learn the current rules.
 
 ```drawing
-# Reg S-X governs the numbers; Reg S-K governs the words; 8-K sets a 4-day clock
-text: Overview of SEC reporting split between Regulation S-X and Regulation S-K plus the Form 8-K Item 1.05 cybersecurity clock. Regulation S-X covers financial statements, notes, periods (Articles 3 and 8), interim statements (Article 10), pro forma information (Article 11), and supporting schedules (Article 12). Regulation S-K covers nonfinancial disclosures around the statements: business (Item 101), risk factors (Item 105), annual cybersecurity governance (Item 106), MD&A (Item 303), market risk (Item 305), and executive compensation (Item 402); Item 301 selected financial data was eliminated. Material cybersecurity incidents trigger Form 8-K Item 1.05 within 4 business days of determining materiality.
-[left 54]
-buckets
-- Reg S-X ;; Financial statements
-  - Form, notes & periods (Art. 3 / 8)
-  - Interim 10-Q periods (Art. 10)
-  - Pro forma & schedules (Art. 11 / 12)
-- [g:Reg S-K] ;; Disclosures around them
-  - Business, risks & MD&A (101, 105, 303)
-  - Market risk & pay (305, 402)
-  - Annual cyber risk & board (106)
-small Item 301 (5-year selected data) was eliminated in 2020
-[right]
-cap Material cybersecurity incident clock
-timeline 0..4
-- span green 0..4 4 business days
-- 0 Day 0 ;; Determine incident // is material
-- 4 Day 4 ;; File Form 8-K // Item 1.05
-small Annual risk processes and board oversight go in Form 10-K (Reg S-K Item 106)
-[phone]
-table Regulation | What it governs
-- Reg S-X | Financial statements, notes, periods, pro forma, schedules
-- Reg S-K | Business (101), risks (105), cyber (106), MD&A (303), market risk (305), pay (402)
-- Form 8-K Item 1.05 | Material cyber incident: file within 4 business days of materiality determination
-small Reg S-K Item 301 (5-year selected data) was eliminated
+# One rule for the numbers, one for the words
+text: Regulation S-X governs the financial statements and their notes. Regulation S-K governs what surrounds them, such as the description of the business, the risk factors, and management's discussion and analysis.
+cards
+- ![ledger] Regulation S-X ;; The financial statements // and their notes
+- ![megaphone] Regulation S-K ;; The business, its risks, // and management's view
 ```
 
 <MultipleChoice id="MCQ-BAR-00775">
@@ -330,7 +295,7 @@ A taxonomy is a dictionary of standardized elements, with labels, references, ca
 
 ### Facts, Contexts, and Period Types {/* #facts-contexts-and-period-types */}
 
-<Picture name="gov-sbitas-cloud-bridge" />
+<Picture name="machine-tags" />
 
 Each amount tagged in a filing becomes an XBRL **fact**, and a fact carries more than an element and a number. It also has a **context**, which identifies the reporting entity, the period, and any dimension members (such as a segment), and, if the fact is a number, a **unit** such as U.S. dollars, shares, or dollars per share. The context is how software tells Polar Inc.'s Year 2 revenue for its Cloud segment apart from its Year 1 consolidated revenue, though both are tagged with the same Revenues element. Comparative amounts are tagged too, each with its own context.
 
@@ -339,31 +304,12 @@ The taxonomy also fixes certain attributes of each element. Its **data type** sa
 For example, Polar's inventory at December 31, Year 2, is tagged with an instant context dated December 31, Year 2, and its Year 2 revenues with a duration context running from January 1 to December 31, Year 2.
 
 ```drawing
-# Anatomy of an Inline XBRL fact: instant dates vs. duration spans
-text: Diagram comparing Polar Inc.'s two Inline XBRL facts embedded in one HTML filing (readable by humans and machines, using the FASB U.S. GAAP taxonomy). Left: Inventory is an instant period type tagged to a single point-in-time date (Dec 31, Year 2), monetary data type, USD unit, and debit balance type. Right: Revenues is a duration period type tagged to a span of time (Jan 1 to Dec 31, Year 2), monetary data type, USD unit, credit balance type, with a Segment dimension (Cloud) distinguishing it from consolidated revenue. Ending cash on the statement of cash flows is still an instant because period type follows what is measured.
-svg h=420
-<rect x="15" y="20" width="800" height="310" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<rect x="15" y="20" width="800" height="66" rx="14" fill="var(--tint)" stroke="none" />
-<text x="415" y="64" text-anchor="middle" font-weight="600">Instant fact: point in time</text>
-<text x="46" y="134" font-weight="600">Element:</text><text x="265" y="134" class="g">Inventory</text>
-<text x="46" y="184" font-weight="600">Context:</text><text x="265" y="184" class="ax sm">Polar Inc. | Dec 31, Yr 2 (1 date)</text>
-<text x="46" y="234" font-weight="600">Unit / Type:</text><text x="265" y="234" class="ax sm">USD | Monetary | Debit balance</text>
-<text x="46" y="286" class="ax sm">Balances: cash, inventory, assets, debt</text>
-<rect x="865" y="20" width="800" height="310" rx="14" fill="none" stroke="var(--green)" stroke-width="3" />
-<rect x="865" y="20" width="800" height="66" rx="14" fill="var(--tint)" stroke="none" />
-<text x="1265" y="64" text-anchor="middle" font-weight="600">Duration fact: span of time</text>
-<text x="896" y="134" font-weight="600">Element:</text><text x="1115" y="134" class="g">Revenues</text>
-<text x="896" y="184" font-weight="600">Context:</text><text x="1115" y="184" class="ax sm">Polar Inc. | Jan 1 to Dec 31, Yr 2</text>
-<text x="896" y="234" font-weight="600">Dimension:</text><text x="1115" y="234" class="ax sm">Cloud segment | USD | Credit</text>
-<text x="896" y="286" class="ax sm">Flows: revenue, net income, operating CF</text>
-<text x="840" y="388" text-anchor="middle" class="ax">Ending cash on the cash flow statement is still an instant; XBRL is not covered by the audit opinion</text>
-[phone]
-table Attribute | Instant (Inventory) | Duration (Revenues)
-- Period type | Single date (Dec 31, Yr 2) | Date range (Jan 1 to Dec 31)
-- Entity & axis | Polar Inc. | Polar Inc. (Cloud dimension)
-- Unit & balance | USD; Debit | USD; Credit
-- Examples | Cash, inventory, assets | Revenue, NI, depreciation
-small Ending cash on the cash flow statement is an instant; audit opinion does not cover XBRL tags
+# Inventory has a date, and revenue has a span
+text: Two facts that Polar Inc. tags for Year 2, along a line from January 1 to December 31. Its revenues are a duration that runs over the whole year. Its inventory is an instant, on December 31 alone.
+timeline 0..12
+- span green 0..12 Revenues: the whole year
+- 0 January 1
+- 12 December 31 ;; Inventory: this day alone
 ```
 
 <MultipleChoice id="MCQ-BAR-00781">
@@ -387,7 +333,7 @@ Every element in the taxonomy has a period type. Instants are balances measured 
 
 ## Segment Reporting (ASC 280) {/* #segment-reporting-asc-280 */}
 
-<Picture name="pcaob-board" />
+<Picture name="shops" />
 
 Investors in a diversified company want to know how each of its businesses is doing. **ASC 280** requires public entities to report information about their **operating segments**, in annual and interim statements, so readers can see the company the way its management sees it.
 
@@ -422,7 +368,7 @@ An operating segment engages in business activities from which it may earn reven
 
 ### Aggregation {/* #aggregation */}
 
-<Picture name="three-signers" />
+<Picture name="two-shops" />
 
 Before applying the quantitative tests, two or more operating segments **may be aggregated** into one if aggregation is consistent with the objective of ASC 280, the segments have **similar economic characteristics** (such as similar long-term gross margins), and they are similar in **each** of the following:
 
@@ -461,7 +407,7 @@ An operating segment is a **reportable segment**, and must be reported separatel
 | **Profit or loss** | Profit or loss, in absolute amount | The greater, in absolute amount, of (a) the combined profit of all segments that reported a profit, or (b) the combined loss of all segments that reported a loss |
 | **Assets** | Assets | The combined assets of all operating segments |
 
-<Picture name="contract" />
+<Picture name="stake" />
 
 Then a second check applies: the **external** revenue of the reportable segments must total at least **75% of consolidated revenue**. If it does not, the company adds more operating segments as reportable, even ones that fail every 10% test, until the 75% level is reached. Intersegment sales count in the 10% revenue test but not in this one. Operating segments that are not reportable are combined and shown as **"all other."** As a practical matter, once a company has more than about 10 reportable segments, it should consider whether the information has become too detailed.
 
@@ -554,35 +500,15 @@ Segments A through D are reportable, and E goes in "all other." The 75% check is
 The most common mistake on this test is to compare each segment with 10% of **net** profit. The comparison base is the larger of total profits or total losses, each taken separately.
 
 ```drawing
-# Bear Co.'s five segments: 10% profit-base trap and 75% revenue check
-text: Quantitative segment tests for Bear Co.'s five operating segments (total revenue $1,000,000, total assets $5,000,000). Left: the 10% profit or loss threshold uses the greater of combined profits ($200,000 from A, B, and C) or combined losses ($160,000 from D and E), setting the cutoff at $20,000 (not 10% of $40,000 net profit). Right: segments A through D meet the thresholds and account for $950,000 (95%) of consolidated external revenue, easily clearing the 75% ($750,000) sufficiency floor, so Segment E ($50,000, 5%) stays in all other.
-[left 48]
-cap 10% P/L test base (greater of profits or losses)
-columns h=340 $
-- green Combined profits // (A+B+C) | 200000
-- dark Combined losses // (D+E abs.) | 160000
-- gray Net profit // (trap!) | 40000
-small Greater base = $200,000, so 10% cutoff = $20,000 (abs. value)
-[right]
-cap 75% external revenue sufficiency test ($1.0M total)
-stack max=1000000
-- green 950000 $950k (95%) ;; Reportable: A, B, C, D
-- gray 50000
-- (mark) 750000 75% floor ($750k)
-small Segment E ($50k, 5%) goes to "all other"; 95% clears 75%
-small Cutoffs: Revenue >= $100k | Abs. P/L >= $20k | Assets >= $500k
-[phone]
-cap Profit/loss 10% test base
-columns h=280 $
-- green Profits | 200000
-- dark Losses | 160000
-- gray Net (trap) | 40000
-cap 75% external revenue test ($1.0M)
-stack max=1000000
-- green 950000 $950k (95%) ;; Reportable: A-D
-- gray 50000 $50k (5%) ;; E (all other)
-- (mark) 750000 75% ($750k)
-small Cutoffs: Rev >= $100k; Abs. P/L >= $20k; Assets >= $500k
+# The larger total sets the test, not the net
+text: The profits and losses of Bear Co.'s five segments, added up apart. Segments A, B, and C earned $120,000, $60,000, and $20,000, for $200,000. Segments D and E lost $150,000 and $10,000, for $160,000. The larger total is $200,000, so a segment needs a profit or a loss of at least 10% of it, $20,000.
+stack max=200000 Profits: $200,000, so the test is $20,000
+- green 120000 $120,000 ;; A
+- green 60000 $60,000 ;; B
+- green 20000 $20,000 ;; C
+stack max=200000 Losses: $160,000
+- gray 150000 $150,000 ;; D
+- gray 10000 $10,000 ;; E
 ```
 
 <MultipleChoice id="MCQ-BAR-00786">
@@ -642,7 +568,7 @@ The thresholds are 10% of combined revenue of \$9,000,000, or \$900,000; 10% of 
 
 ### Segments That Fall Below the Thresholds {/* #segments-that-fall-below-the-thresholds */}
 
-<Picture name="newspaper" />
+<Picture name="height-bar" />
 
 An operating segment that meets none of the 10% tests does not have to vanish into "all other." ASC 280 gives the company two ways to show it on its own.
 
@@ -671,7 +597,7 @@ Operating segments that meet none of the 10% tests may be combined into a report
 
 ### Changes in Reportable Segments {/* #changes-in-reportable-segments */}
 
-<Picture name="audit" />
+<Picture name="calendar" />
 
 The tests are applied every year, so a segment can cross a threshold in either direction, and a company can reorganize the way it manages its business. ASC 280 handles each case so that the years presented stay comparable:
 
@@ -723,7 +649,7 @@ A change in internal structure that changes the composition of the reportable se
 
 ### Significant Segment Expenses and Expanded Disclosures {/* #updated-requirements-asu-2023-07 */}
 
-<Picture name="signs-report" />
+<Picture name="receipts" />
 
 Expanded segment disclosure rules under **ASC 280** focus on giving investors visibility into each segment's major expenses. The 10% tests, the 75% test, and the aggregation criteria did not change. The main requirements:
 
@@ -830,7 +756,7 @@ A major customer is a single external customer that provides 10% or more of tota
 
 ### Measuring and Reconciling Segment Amounts {/* #measuring-and-reconciling-segment-amounts */}
 
-<Picture name="dashboard-inspector" />
+<Picture name="boss" />
 
 Segment amounts follow the management approach too. Each amount reported for a segment is the measure reported to the CODM, even when it differs from the way GAAP is applied in the consolidated statements. Adjustments and eliminations made in preparing the consolidated statements, and allocations of corporate revenues, expenses, gains, and losses, are included in segment profit or loss only if they are included in the measure the CODM uses. Likewise, a segment's assets include only the assets in the CODM's measure, and any amounts that are allocated must be allocated on a reasonable basis. So if the CODM reviews segment inventory at FIFO while the consolidated balance sheet uses LIFO, the segment note reports FIFO amounts.
 
@@ -850,26 +776,18 @@ For example, Bear Co.'s reportable segments earned \$900,000 of segment profit, 
 | **Consolidated income before income taxes** | **\$600,000** |
 
 ```drawing
-# Reconciling Bear Co.'s segment profit ($900k) to pretax income ($600k)
-text: Waterfall bridge reconciling Bear Co.'s reportable segment profit ($900,000) to consolidated income before income taxes ($600,000). Starting from $900,000 of reportable segment profit, add $60,000 from all other operating segments (presented on its own separate line), then subtract $250,000 of unallocated corporate headquarters expenses, $80,000 of interest expense left out of the CODM measure, and $30,000 elimination of unrealized intersegment profit in ending inventory, arriving at $600,000 consolidated pretax income.
-cap Bear Co. segment profit reconciliation ($ thousands)
-bridge h=420 $
-- (start) Reportable // segments | 900
-- green All other // (own line) | +60
-- Corporate // expenses | -250
-- Interest // expense | -80
-- Interseg. // profit elim. | -30
-- (total) dark Consol. // pretax inc. | 600
-small Reconciliations always end at consolidated income BEFORE income taxes (not net income)
+# The segments leave out costs that Bear still has
+text: Bear Co.'s segments earned $960,000 in all, $900,000 in the reportable segments and $60,000 in the others. Of that, $250,000 goes to corporate expenses, $80,000 to interest, and $30,000 is profit on sales between segments. That leaves $600,000 of income before taxes.
+stack max=960000 Profit of all the segments: $960,000
+- green 600000 $600,000 ;; Income before taxes
+- dark 250000 $250,000 ;; Corporate // expenses
+- gray 110000 $110,000 ;; Interest, and sales // between segments
 [phone]
-cap Segment profit reconciliation
-table Item | Amount
-- Reportable segment profit | $900,000
-- All other operating segments | +60,000
-- Unallocated corporate expenses | -250,000
-- Interest expense | -80,000
-- Intersegment inventory profit elim. | -30,000
-- (total) Consolidated pretax income | $600,000
+stack max=960000 Profit of all the segments: $960,000
+- green 600000 $600,000 ;; Income before taxes
+- dark 250000 $250,000 ;; Corporate expenses
+- gray 80000 $80,000 ;; Interest
+- gray 30000 $30,000 ;; Sales between segments
 ```
 
 <MultipleChoice id="MCQ-BAR-00794">

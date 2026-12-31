@@ -5,7 +5,7 @@ description: "Change management: environments, testing, conversion approaches, p
 
 # Change Management
 
-<Picture name="cicd-release-gate" />
+<Picture name="dominoes" />
 
 Information systems change constantly. Vendors release patches, developers fix bugs and add features, and administrators adjust configurations as the business grows. Each change is a chance to introduce an error, open a security hole, or knock a critical system offline. **Change management** is the set of processes and controls that govern how changes to systems are requested, approved, tested, put into production, and monitored afterward.
 
@@ -23,7 +23,7 @@ A sound change management process makes sure that every change to a system is:
 - **Segregated**, so that the person who writes a change is not the one who approves it and moves it into production.
 - **Reversible**, so that a failed change can be rolled back.
 
-<Picture name="conveyor" />
+<Picture name="open-gate" />
 
 Without these, an unauthorized change can slip in malicious code or errors, an untested change can corrupt data, and an undocumented change makes problems impossible to trace. The risks apply to hardware as much as to software: replacing a server or reconfiguring a firewall needs the same discipline as changing application code.
 
@@ -70,39 +70,55 @@ It also names the documentation that keeps the process accountable:
 | **Ticketing records** | The history of each change from request through approval, testing, deployment, and closure |
 | **Rollback procedures** | The steps for reversing a change that causes problems after deployment |
 
-<Picture name="pipeline" />
+<Picture name="notes-check" />
 
 These records are also the auditor's evidence, and the direction of a test matters. Ticketing records show the changes someone asked for; version control history and the production system's own change logs show the changes that were actually made. Selecting tickets and tracing each one to production shows whether ticketed changes were approved and tested, but it can never find a change that skipped the ticketing system. To find those, start from the system's record of changes and trace each one back to an approved ticket.
 
 ```drawing
-# Start from the production log to catch changes with no ticket
-text: Comparison of 5 approved tickets against 7 changes recorded in the production deployment log. Tracing backward from the production system's own deployment log to approved tickets matches 5 changes and exposes 2 unauthorized changes (Interest accrual on Oct 12 and Month-end job on Oct 31) that bypassed the ticketing system.
+# Only the system's own log shows the missing ticket
+text: Five changes in the system's own log, which lists every change that was made, each traced to an approved ticket. Four lead to a ticket, and one leads to none. A test that starts from the tickets, which list the changes that were asked for, could never find that one.
 slide: isc/3.2/back
-svg h=630
-<rect x="0" y="0" width="620" height="618" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect x="930" y="0" width="750" height="618" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<g><text x="40" y="60" font-weight="500">Tickets</text><text x="580" y="60" class="ax" text-anchor="end">Approved</text><path class="gr" d="M40 96H580" /><text x="40" y="168" class="ax">301</text><text x="140" y="168">Cost center report</text><text x="40" y="236" class="ax">302</text><text x="140" y="236">Sales tax rates</text><text x="40" y="372" class="ax">303</text><text x="140" y="372">Bank file format</text><text x="40" y="440" class="ax">304</text><text x="140" y="440">Faster posting</text><text x="40" y="508" class="ax">305</text><text x="140" y="508">Asset screen fix</text></g>
-<g><text x="970" y="60" font-weight="500">Deployment log</text><text x="1640" y="60" class="ax" text-anchor="end">System record</text><path class="gr" d="M970 96H1640" /></g>
-<g><text x="970" y="168" class="ax">Oct 3</text><text x="1104" y="168">Cost center report</text><path d="M904 156H654M670 142L650 156L670 170" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /></g>
-<g><text x="970" y="236" class="ax">Oct 7</text><text x="1104" y="236">Sales tax rates</text><path d="M904 224H654M670 210L650 224L670 238" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /></g>
-<rect x="1100" y="292" width="270" height="16" fill="var(--marker)" />
-<g><text x="970" y="304" class="ax">Oct 12</text><text x="1104" y="304">Interest accrual</text><path d="M904 292H712" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="674" cy="292" r="22" fill="var(--quiet)" /><path d="M665 283L683 301M683 283L665 301" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" /></g>
-<g><text x="970" y="372" class="ax">Oct 14</text><text x="1104" y="372">Bank file format</text><path d="M904 360H654M670 346L650 360L670 374" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /></g>
-<g><text x="970" y="440" class="ax">Oct 20</text><text x="1104" y="440">Faster posting</text><path d="M904 428H654M670 414L650 428L670 442" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /></g>
-<g><text x="970" y="508" class="ax">Oct 24</text><text x="1104" y="508">Asset screen fix</text><path d="M904 496H654M670 482L650 496L670 510" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /></g>
-<rect x="1100" y="564" width="256" height="16" fill="var(--marker)" />
-<g><text x="970" y="576" class="ax">Oct 31</text><text x="1104" y="576">Month-end job</text><path d="M904 564H712" fill="none" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><circle cx="674" cy="564" r="22" fill="var(--quiet)" /><path d="M665 555L683 573M683 555L665 573" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" /></g>
-<text x="775" y="62" text-anchor="middle" font-weight="500">5 of 7</text>
+svg h=292
+<icon name="file-code" x="680" y="0" size="68" />
+<path d="M680 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="680" y="200" size="68" />
+<icon name="file-code" x="900" y="0" size="68" />
+<path d="M900 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="900" y="200" size="68" />
+<icon name="file-code" x="1120" y="0" size="68" />
+<path d="M1120 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="1120" y="200" size="68" />
+<icon name="file-code" x="1340" y="0" size="68" class="green" />
+<path d="M1340 82V186" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
+<icon name="file-code" x="1560" y="0" size="68" />
+<path d="M1560 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="1560" y="200" size="68" />
+<text x="0" y="32" font-weight="500">The system&apos;s own log</text>
+<text class="ax" x="0" y="78">Every change that was made</text>
+<text x="0" y="232" font-weight="500">Approved tickets</text>
+<text class="ax" x="0" y="278">Every change that was asked for</text>
+<text x="1340" y="248" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
 [phone]
-table tight Production log | <Approved ticket?
-- Oct 3 Cost center report | <Ticket 301
-- Oct 7 Sales tax rates | <Ticket 302
-- Oct 12 Interest accrual | <__None (bypassed)__
-- Oct 14 Bank file format | <Ticket 303
-- Oct 20 Faster posting | <Ticket 304
-- Oct 24 Asset screen fix | <Ticket 305
-- Oct 31 Month-end job | <__None (bypassed)__
-note Audit direction matters ;; Tracing tickets forward misses changes that never had a ticket
+svg h=480 w=760
+<icon name="file-code" x="60" y="110" size="62" />
+<path d="M60 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="60" y="290" size="62" />
+<icon name="file-code" x="220" y="110" size="62" />
+<path d="M220 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="220" y="290" size="62" />
+<icon name="file-code" x="380" y="110" size="62" />
+<path d="M380 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="380" y="290" size="62" />
+<icon name="file-code" x="540" y="110" size="62" class="green" />
+<path d="M540 186V276" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
+<icon name="file-code" x="700" y="110" size="62" />
+<path d="M700 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
+<icon name="ticket-check" x="700" y="290" size="62" />
+<text x="0" y="32" font-weight="500">The system&apos;s own log</text>
+<text class="ax" x="0" y="78">Every change that was made</text>
+<text x="540" y="334" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
+<text x="0" y="418" font-weight="500">Approved tickets</text>
+<text class="ax" x="0" y="464">Every change that was asked for</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00085">
@@ -261,36 +277,40 @@ UAT is measured against **acceptance criteria**: the conditions a change must me
 **Example:** Grizzly Inc. asks for a change so that its billing system gives a 2% discount only on invoices paid within 10 days. When the request is approved, the billing manager writes the acceptance criteria in the ticket: an invoice paid on day 10 gets the discount, an invoice paid on day 11 does not, and the discount posts to the sales discounts account. After the QA team's system tests pass, the billing staff run those cases in staging, and the billing manager records the acceptance in the ticket.
 
 ```drawing
-# Four testing gates catch different defects from development to production
-text: Promotion and testing gates across Development, Staging (test / QA), and Production. Developers run unit testing in Development to catch single-module errors (such as a wrong discount rate). In Staging, the QA team runs integration testing (checking data passed to receivables and the ledger) and system testing (checking full-system performance and specs), followed by business users running user acceptance testing (UAT) against pre-agreed acceptance criteria (such as day 10 vs. day 11). Only after sign-off does an independent release manager promote the change to Production.
+# The people who asked for the change test it last
+text: The four levels of testing in order, with who runs each. Developers run unit tests on their own code. The quality assurance (QA) team runs integration and system testing. The users who asked for the change run acceptance testing, the last step, because only they can say whether it does what the business needs.
 slide: isc/3.1/strip
-svg h=580
-<text x="480" y="38" text-anchor="middle" font-weight="500">Development</text>
-<text x="1070" y="38" text-anchor="middle" font-weight="500">Staging / Test</text>
-<text x="1555" y="38" text-anchor="middle" font-weight="500">Production</text>
-<path class="gr" d="M726 8V460" /><path class="gr" d="M1422 8V460" />
-<g><bar x="598" y="70" width="44" height="118" lines="3" class="gray" /><bar x="598" y="244" width="44" height="42" lines="3" class="gray" /><bar x="598" y="342" width="44" height="42" lines="3" class="gray" /><bar x="598" y="440" width="44" height="20" lines="3" class="gray" /></g>
-<text x="620" y="518" class="sm" text-anchor="middle" font-weight="500">Unit</text><text x="620" y="562" class="ax sm" text-anchor="middle">Developer</text>
-<g><bar x="878" y="70" width="44" height="216" lines="3" class="gray" /><bar x="878" y="342" width="44" height="42" lines="3" class="gray" /><bar x="878" y="440" width="44" height="20" lines="3" class="gray" /></g>
-<text x="900" y="518" class="sm" text-anchor="middle" font-weight="500">Integration</text><text x="900" y="562" class="ax sm" text-anchor="middle">QA team</text>
-<g><bar x="1108" y="70" width="44" height="314" lines="3" class="gray" /><bar x="1108" y="440" width="44" height="20" lines="3" class="gray" /></g>
-<text x="1130" y="518" class="sm" text-anchor="middle" font-weight="500">System</text><text x="1130" y="562" class="ax sm" text-anchor="middle">QA team</text>
-<g><bar x="1338" y="70" width="44" height="390" lines="3" class="green" /></g>
-<text x="1360" y="518" class="sm" text-anchor="middle" font-weight="500">UAT</text><text x="1360" y="562" class="ax sm" text-anchor="middle">Billing users</text>
-<text x="0" y="130" class="sm">20% vs. 2% rate</text><road y="118" from="350" to="514" /><icon name="bug" x="556" y="90" size="54" class="green" />
-<text x="0" y="228" class="sm">Wrong GL posting</text><road y="216" from="350" to="794" /><icon name="bug" x="836" y="188" size="54" class="green" />
-<text x="0" y="326" class="sm">Batch too slow</text><road y="314" from="350" to="1024" /><icon name="bug" x="1066" y="286" size="54" class="green" />
-<text x="0" y="424" class="sm">Day 10 missed</text><road y="412" from="350" to="1254" /><icon name="bug" x="1296" y="384" size="54" class="green" />
-<icon name="store" x="1555" y="186" size="84" /><text x="1555" y="322" class="sm" text-anchor="middle" font-weight="500">Release mgr</text><text x="1555" y="366" class="ax sm" text-anchor="middle">Promotes clean</text>
-small Regression testing reruns earlier tests at any level to confirm existing features still work.
+svg h=240
+<trail y="110" stops="210, 630, 1050, 1470" />
+<icon name="code" x="210" y="0" size="68" />
+<text x="210" y="178" text-anchor="middle" font-weight="500">Unit testing</text>
+<text class="ax" x="210" y="226" text-anchor="middle">Developers</text>
+<icon name="puzzle" x="630" y="0" size="68" />
+<text x="630" y="178" text-anchor="middle" font-weight="500">Integration testing</text>
+<text class="ax" x="630" y="226" text-anchor="middle">The QA team</text>
+<icon name="monitor-check" x="1050" y="0" size="68" />
+<text x="1050" y="178" text-anchor="middle" font-weight="500">System testing</text>
+<text class="ax" x="1050" y="226" text-anchor="middle">The QA team</text>
+<icon name="user-check" x="1470" y="0" size="68" class="green" />
+<text x="1470" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
+<text class="ax" x="1470" y="226" text-anchor="middle">The users who asked</text>
 [phone]
-list numbers
-- Unit testing (Development) ;; Developer checks one component alone
-- Integration testing (Staging) ;; QA checks modules passing data together
-- System testing (Staging) ;; QA checks full system against specs
-- User acceptance testing (Staging) ;; Business owner verifies pre-agreed criteria and signs off
-- Promotion to Production ;; Independent release manager deploys; developers stay out
-small Regression testing reruns earlier tests at any level to confirm existing features still work.
+svg h=474 w=760
+<path d="M34 322V366" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
+<icon name="code" x="34" y="0" size="58" />
+<text x="104" y="36" font-weight="500">Unit testing</text>
+<text class="ax" x="104" y="82">Developers</text>
+<icon name="puzzle" x="34" y="126" size="58" />
+<text x="104" y="162" font-weight="500">Integration testing</text>
+<text class="ax" x="104" y="208">The QA team</text>
+<icon name="monitor-check" x="34" y="252" size="58" />
+<text x="104" y="288" font-weight="500">System testing</text>
+<text class="ax" x="104" y="334">The QA team</text>
+<icon name="user-check" x="34" y="378" size="58" class="green" />
+<text x="104" y="414" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
+<text class="ax" x="104" y="460">The users who asked</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00091">
@@ -326,39 +346,58 @@ When an organization replaces a system, it must decide how to move from the old 
 **Example:** **Kingfisher Industries** is replacing its legacy accounting system with a new ERP platform. Because the financial statements depend on it, management runs the two systems in **parallel** for three months, comparing outputs, before retiring the old system.
 
 ```drawing
-# Direct, parallel, pilot, and phased system conversion timelines
-text: Four system conversion timelines comparing the old system (gray) and new system (green). Direct cutover stops the old system and starts the new one at once (lowest cost, highest risk). Parallel runs both systems side by side and compares outputs before retiring the old one (highest cost, lowest risk). Pilot converts one location first and rolls out to the remaining locations later (moderate risk and cost). Phased introduces one module at a time across the organization (moderate risk and cost).
-svg h=640
-<text x="0" y="62" font-weight="500">Direct cutover</text><text x="0" y="102" class="ax sm">Lowest cost | Highest risk</text>
-<bar x="520" y="40" width="560" height="54" class="gray" /><path d="M1094 26V110" stroke="var(--text)" stroke-width="4" /><bar x="1108" y="40" width="572" height="54" class="green" />
-<path class="gr" d="M0 134H1680" />
-<text x="0" y="210" font-weight="500">Parallel</text><text x="0" y="250" class="ax sm">Highest cost | Lowest risk</text>
-<bar x="520" y="164" width="840" height="44" class="gray" /><bar x="860" y="220" width="820" height="44" class="green" />
-<path d="M852 156V276M1368 156V276" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" /><text x="1110" y="302" text-anchor="middle" class="ax sm">Both run &amp; compare</text>
-<path class="gr" d="M0 326H1680" />
-<text x="0" y="386" font-weight="500">Pilot</text><text x="0" y="424" class="ax sm">One location first</text><text x="0" y="458" class="ax sm">Moderate risk &amp; cost</text>
-<text x="504" y="388" text-anchor="end" class="ax sm">Site 1</text><bar x="526" y="356" width="320" height="40" class="gray" /><bar x="860" y="356" width="820" height="40" class="green" />
-<text x="504" y="446" text-anchor="end" class="ax sm">Rest</text><bar x="526" y="414" width="754" height="40" class="gray" /><bar x="1294" y="414" width="386" height="40" class="green" />
-<path class="gr" d="M0 482H1680" />
-<text x="0" y="542" font-weight="500">Phased</text><text x="0" y="580" class="ax sm">One module at a time</text><text x="0" y="614" class="ax sm">Moderate risk &amp; cost</text>
-<text x="504" y="532" text-anchor="end" class="ax sm">Mod 1</text><bar x="526" y="504" width="260" height="32" class="gray" /><bar x="800" y="504" width="880" height="32" class="green" />
-<text x="504" y="576" text-anchor="end" class="ax sm">Mod 2</text><bar x="526" y="548" width="554" height="32" class="gray" /><bar x="1094" y="548" width="586" height="32" class="green" />
-<text x="504" y="620" text-anchor="end" class="ax sm">Mod 3</text><bar x="526" y="592" width="854" height="32" class="gray" /><bar x="1394" y="592" width="286" height="32" class="green" />
-small Gray: old system. Green: new system. Pilot limits where it goes live; phased limits which parts go live.
+# Four ways to move from the old system to the new
+text: The old system in gray and the new one in green, over time. Direct: the old system stops and the new one starts at once. Parallel: the new system starts while the old one still runs, and the old one stops later. Pilot: one location changes over first, and the others later. Phased: the modules change over one at a time.
+svg h=556
+<text class="ax" x="500" y="30">Old system</text>
+<text x="1680" y="30" text-anchor="end" fill="var(--green-text)">New system</text>
+<text x="0" y="98" font-weight="500">Direct</text>
+<text class="ax" x="0" y="144">All at once</text>
+<bar x="500" y="64" width="576" height="88" class="gray" />
+<bar x="1090" y="64" width="590" height="88" class="green" />
+<text x="0" y="230" font-weight="500">Parallel</text>
+<text class="ax" x="0" y="276">Both run for a while</text>
+<bar x="500" y="196" width="836" height="38" class="gray" />
+<bar x="925" y="246" width="755" height="38" class="green" />
+<text x="0" y="362" font-weight="500">Pilot</text>
+<text class="ax" x="0" y="408">One location goes first</text>
+<bar x="500" y="328" width="411" height="38" class="gray" />
+<bar x="925" y="328" width="755" height="38" class="green" />
+<bar x="500" y="378" width="836" height="38" class="gray" />
+<bar x="1350" y="378" width="330" height="38" class="green" />
+<text x="0" y="494" font-weight="500">Phased</text>
+<text class="ax" x="0" y="540">One module at a time</text>
+<bar x="500" y="460" width="281" height="24" class="gray" />
+<bar x="795" y="460" width="885" height="24" class="green" />
+<bar x="500" y="492" width="576" height="24" class="gray" />
+<bar x="1090" y="492" width="590" height="24" class="green" />
+<bar x="500" y="524" width="871" height="24" class="gray" />
+<bar x="1385" y="524" width="295" height="24" class="green" />
 [phone]
-svg w=760 h=600
-<text x="0" y="34" class="sm" font-weight="500">Direct cutover</text><text x="760" y="34" text-anchor="end" class="ax sm">Low cost | High risk</text>
-<bar x="0" y="50" width="368" height="38" class="gray" /><path d="M380 44V94" stroke="var(--text)" stroke-width="4" /><bar x="392" y="50" width="368" height="38" class="green" />
-<text x="0" y="148" class="sm" font-weight="500">Parallel</text><text x="760" y="148" text-anchor="end" class="ax sm">High cost | Low risk</text>
-<bar x="0" y="164" width="540" height="32" class="gray" /><bar x="220" y="206" width="540" height="32" class="green" />
-<text x="0" y="298" class="sm" font-weight="500">Pilot (one site first)</text><text x="760" y="298" text-anchor="end" class="ax sm">Moderate</text>
-<bar x="0" y="314" width="220" height="30" class="gray" /><bar x="234" y="314" width="526" height="30" class="green" />
-<bar x="0" y="354" width="500" height="30" class="gray" /><bar x="514" y="354" width="246" height="30" class="green" />
-<text x="0" y="446" class="sm" font-weight="500">Phased (by module)</text><text x="760" y="446" text-anchor="end" class="ax sm">Moderate</text>
-<bar x="0" y="462" width="180" height="28" class="gray" /><bar x="194" y="462" width="566" height="28" class="green" />
-<bar x="0" y="500" width="380" height="28" class="gray" /><bar x="394" y="500" width="366" height="28" class="green" />
-<bar x="0" y="538" width="560" height="28" class="gray" /><bar x="574" y="538" width="186" height="28" class="green" />
-small Gray: old system. Green: new system.
+svg h=764 w=760
+<text x="0" y="34" font-weight="500">Direct</text>
+<text class="ax" x="760" y="34" text-anchor="end">All at once</text>
+<bar x="0" y="58" width="366" height="88" class="gray" />
+<bar x="380" y="58" width="380" height="88" class="green" />
+<text x="0" y="238" font-weight="500">Parallel</text>
+<text class="ax" x="760" y="238" text-anchor="end">Both run for a while</text>
+<bar x="0" y="262" width="533" height="38" class="gray" />
+<bar x="274" y="312" width="486" height="38" class="green" />
+<text x="0" y="442" font-weight="500">Pilot</text>
+<text class="ax" x="760" y="442" text-anchor="end">One location goes first</text>
+<bar x="0" y="466" width="260" height="38" class="gray" />
+<bar x="274" y="466" width="486" height="38" class="green" />
+<bar x="0" y="516" width="533" height="38" class="gray" />
+<bar x="547" y="516" width="213" height="38" class="green" />
+<text x="0" y="646" font-weight="500">Phased</text>
+<text class="ax" x="760" y="646" text-anchor="end">One module at a time</text>
+<bar x="0" y="670" width="176" height="24" class="gray" />
+<bar x="190" y="670" width="570" height="24" class="green" />
+<bar x="0" y="702" width="366" height="24" class="gray" />
+<bar x="380" y="702" width="380" height="24" class="green" />
+<bar x="0" y="734" width="556" height="24" class="gray" />
+<bar x="570" y="734" width="190" height="24" class="green" />
+small Gray is the old system, green is the new one.
 ```
 
 <MultipleChoice id="MCQ-ISC-00092">
@@ -380,13 +419,13 @@ The four approaches differ in how much is exposed at once. A direct cutover swit
 
 ### Data Conversion Controls {/* #data-conversion-controls */}
 
-<Picture name="product-test" />
+<Picture name="old-cards" />
 
 Whatever the approach, converting to a new system means moving data into it: master files such as customers, vendors, and employees, and the open balances and transactions the business still needs. Records lost, altered, or duplicated on the way in corrupt the new system from its first day, so the move needs controls of its own.
 
 Before the move, the old data is cleaned: duplicate and obsolete records are removed and known errors fixed, so problems are not carried over. During the move, the team compares control totals from the old system with the same totals computed in the new one, as with batch controls over any input. A **record count** that differs means records were dropped or duplicated. If the count agrees but the **dollar total** differs, amounts were altered. If both agree but a **hash total** differs (the sum of a field with no meaning as a total, such as customer numbers), identifying fields were changed. Before go-live, the business owners reconcile key balances, such as the old system's closing trial balance and subledger totals, to the new system's opening balances and sign off on the conversion. The old data is kept, read-only, so converted records can be checked later.
 
-<Picture name="system-setup" />
+<Picture name="review-talk" />
 
 The work does not end at go-live. A **post-implementation review**, held a few months later, asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
 
@@ -469,7 +508,7 @@ Patch management runs from monitoring and prioritizing through testing, scheduli
 
 ### When a Patch Cannot Be Applied {/* #when-a-patch-cannot-be-applied */}
 
-<Picture name="policy-office" />
+<Picture name="old-computer" />
 
 Sometimes the normal process cannot finish. The vendor may have stopped supporting the software, so no patch will ever come. A patch may break an application the business depends on. Or a medical device or factory controller may be certified by its maker only in its current configuration. Leaving the system exposed and saying nothing is not an acceptable answer.
 
@@ -498,7 +537,7 @@ When the normal patch process cannot finish, the risk still has to be managed. P
 
 ## Emergency Changes {/* #emergency-changes */}
 
-<Picture name="search" />
+<Picture name="fire-station" />
 
 Some changes cannot wait for the normal cycle: a production failure in the middle of month-end close, or a flaw that attackers are actively exploiting. A sound policy allows for these without letting "emergency" become a back door around the controls. It defines what qualifies as an emergency and who may authorize one, often a designated manager who can approve by phone. It grants any access needed to fix production through a temporary, logged emergency account (sometimes called a firefighter or break-glass account) rather than standing developer access. And it requires every emergency change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.
 
@@ -542,7 +581,7 @@ A sound emergency change policy defines what qualifies as an emergency, says who
 
 ### Standard Changes {/* #standard-changes */}
 
-<Picture name="law-scale" />
+<Picture name="three-folders" />
 
 Emergency changes are one of three categories that many organizations use, following the ITIL service management framework, to match the review a change gets to its risk. A **normal change** follows the full process described in this chapter: it is requested, assessed, approved, tested, and scheduled. Higher-risk normal changes often go to a **change advisory board (CAB)**, a group drawn from IT operations, security, development, and the business areas affected, which weighs the change's risk, timing, and effect on other systems before it is authorized. An **emergency change** takes the expedited route described above.
 
@@ -551,47 +590,47 @@ A **standard change** is a low-risk change that is made often, follows a documen
 Pre-authorization changes the auditor's question. A standard change with no individual approval is not an exception if its type is in the approved catalog and its documented procedure was followed. It is an exception if the change did not qualify, such as a change to the three-way match tolerance logged as "standard" to avoid review. When testing, the auditor inspects the approval of the catalog itself, then checks each sampled standard change against it.
 
 ```drawing
-# Standard, normal, and emergency change management paths
-text: Three ITIL change management paths matched to risk. Standard changes are low-risk, routine, and pre-authorized once in an approved catalog, then logged and run by documented procedure with no individual approval. Normal changes go through the full cycle of request, risk assessment and CAB review for higher-risk items, approval before deployment, testing in staging, and scheduled deployment. Emergency changes allow urgent phone authorization and temporary logged break-glass access, followed by mandatory next-day documentation, testing, and formal approval.
-svg h=540
-<text x="0" y="76" font-weight="500">Standard</text><text x="0" y="118" class="ax sm">Low risk, routine</text>
-<rect x="300" y="28" width="310" height="114" rx="8" fill="var(--tint)" /><text x="455" y="78" text-anchor="middle" class="sm" font-weight="500">Approved catalog</text><text x="455" y="118" text-anchor="middle" class="ax sm">Pre-authorized</text>
-<road y="85" from="622" to="682" />
-<rect x="694" y="28" width="290" height="114" rx="8" fill="var(--building)" /><text x="839" y="78" text-anchor="middle" class="sm" font-weight="500">Log ticket</text><text x="839" y="118" text-anchor="middle" class="ax sm">No extra approval</text>
-<road y="85" from="996" to="1056" />
-<rect x="1068" y="28" width="280" height="114" rx="8" fill="var(--building)" /><text x="1208" y="78" text-anchor="middle" class="sm" font-weight="500">Written steps</text><text x="1208" y="118" text-anchor="middle" class="ax sm">Known outcome</text>
-<road y="85" from="1360" to="1420" />
-<rect x="1432" y="28" width="248" height="114" rx="8" fill="var(--building)" /><text x="1556" y="96" text-anchor="middle" class="sm" font-weight="500">Deploy</text>
-<path class="gr" d="M0 176H1680" />
-<text x="0" y="264" font-weight="500">Normal</text><text x="0" y="306" class="ax sm">Full review cycle</text>
-<rect x="300" y="216" width="310" height="114" rx="8" fill="var(--building)" /><text x="455" y="266" text-anchor="middle" class="sm" font-weight="500">Request &amp; assess</text><text x="455" y="306" text-anchor="middle" class="ax sm">Scope and risk</text>
-<road y="273" from="622" to="682" />
-<rect x="694" y="216" width="290" height="114" rx="8" fill="var(--tint)" /><text x="839" y="266" text-anchor="middle" class="sm" font-weight="500">Approve (CAB)</text><text x="839" y="306" text-anchor="middle" class="ax sm">Before deploy</text>
-<road y="273" from="996" to="1056" class="green" />
-<rect x="1068" y="216" width="280" height="114" rx="8" fill="var(--tint)" /><text x="1208" y="266" text-anchor="middle" class="sm" font-weight="500">Test in staging</text><text x="1208" y="306" text-anchor="middle" class="ax sm">User sign-off</text>
-<road y="273" from="1360" to="1420" class="green" />
-<rect x="1432" y="216" width="248" height="114" rx="8" fill="var(--building)" /><text x="1556" y="284" text-anchor="middle" class="sm" font-weight="500">Schedule</text>
-<path class="gr" d="M0 364H1680" />
-<text x="0" y="452" font-weight="500">Emergency</text><text x="0" y="494" class="ax sm">Urgent outage</text>
-<rect x="300" y="404" width="310" height="114" rx="8" fill="var(--building)" /><text x="455" y="454" text-anchor="middle" class="sm" font-weight="500">Urgent auth</text><text x="455" y="494" text-anchor="middle" class="ax sm">On-call manager</text>
-<road y="461" from="622" to="682" />
-<rect x="694" y="404" width="290" height="114" rx="8" fill="var(--tint)" /><text x="839" y="454" text-anchor="middle" class="sm" font-weight="500">Break-glass ID</text><text x="839" y="494" text-anchor="middle" class="ax sm">Temp &amp; logged</text>
-<road y="461" from="996" to="1056" class="green" />
-<rect x="1068" y="404" width="220" height="114" rx="8" fill="var(--building)" /><text x="1178" y="472" text-anchor="middle" class="sm" font-weight="500">Fix live</text>
-<road y="461" from="1300" to="1360" class="green" />
-<rect x="1372" y="404" width="308" height="114" rx="8" fill="var(--tint)" /><text x="1526" y="454" text-anchor="middle" class="sm" font-weight="500">Next-day review</text><text x="1526" y="494" text-anchor="middle" class="ax sm">Test &amp; approve</text>
+# Approval comes once, each time, or afterward
+text: When three kinds of change are approved, with a badge for an approval and a rocket for a change that goes live. A standard change needs one approval of its type, in advance, and then each instance goes live without its own. A normal change is approved each time before it goes live. An emergency change goes live first, and its formal approval follows within a set period, such as the next business day.
+svg h=490
+<text x="0" y="34" font-weight="500">Standard change</text>
+<text class="ax" x="0" y="82"><tspan x="0">Its type is approved once,</tspan><tspan x="0" dy="44">in advance</tspan></text>
+<icon name="badge-check" x="720" y="24" size="72" class="green" />
+<icon name="rocket" x="945" y="24" size="72" />
+<icon name="rocket" x="1170" y="24" size="72" />
+<icon name="rocket" x="1395" y="24" size="72" />
+<icon name="rocket" x="1620" y="24" size="72" />
+<text x="0" y="210" font-weight="500">Normal change</text>
+<text class="ax" x="0" y="258"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
+<icon name="badge-check" x="720" y="200" size="72" class="green" />
+<icon name="rocket" x="945" y="200" size="72" />
+<icon name="badge-check" x="1395" y="200" size="72" class="green" />
+<icon name="rocket" x="1620" y="200" size="72" />
+<text x="0" y="386" font-weight="500">Emergency change</text>
+<text class="ax" x="0" y="434"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
+<icon name="rocket" x="720" y="376" size="72" />
+<icon name="badge-check" x="945" y="376" size="72" class="green" />
+small A badge is an approval, a rocket a change that goes live.
 [phone]
-buckets
-- Standard ;; Pre-authorized catalog
-  - Approved once by type in catalog
-  - Logged in a ticket; follows written procedure
-  - Control changes never qualify as standard
-- Normal ;; Full review cycle
-  - Request, assess risk (CAB for high risk)
-  - Approved and tested in staging before deploy
-- Emergency ;; Expedited + follow-up
-  - Urgent manager auth + temporary logged break-glass ID
-  - Next-day documentation, testing, and formal approval
+svg h=700 w=760
+<text x="0" y="34" font-weight="500">Standard change</text>
+<text class="ax" x="0" y="82"><tspan x="0">Its type is approved once,</tspan><tspan x="0" dy="44">in advance</tspan></text>
+<icon name="badge-check" x="34" y="146" size="60" class="green" />
+<icon name="rocket" x="184" y="146" size="60" />
+<icon name="rocket" x="334" y="146" size="60" />
+<icon name="rocket" x="484" y="146" size="60" />
+<icon name="rocket" x="634" y="146" size="60" />
+<text x="0" y="270" font-weight="500">Normal change</text>
+<text class="ax" x="0" y="318"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
+<icon name="badge-check" x="34" y="382" size="60" class="green" />
+<icon name="rocket" x="184" y="382" size="60" />
+<icon name="badge-check" x="484" y="382" size="60" class="green" />
+<icon name="rocket" x="634" y="382" size="60" />
+<text x="0" y="506" font-weight="500">Emergency change</text>
+<text class="ax" x="0" y="554"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
+<icon name="rocket" x="34" y="618" size="60" />
+<icon name="badge-check" x="184" y="618" size="60" class="green" />
+small A badge is an approval, a rocket a change that goes live.
 ```
 
 <MultipleChoice id="MCQ-ISC-00099">
@@ -615,7 +654,7 @@ Organizations match the review a change gets to its risk. Standard changes are l
 
 ## Configuration Parameters {/* #configuration-parameters */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="system-setup" />
 
 Much of a system's behavior is controlled not by code but by **configuration parameters**: settings chosen when the software is installed and adjusted afterward. In an ERP system these include the tolerance allowed in a three-way match, the dollar threshold that requires a second approval, password length and lockout rules, and which fields are mandatory. Changing one setting can switch a control on or off for every transaction, whether the software was developed in-house or bought from a vendor.
 
@@ -624,30 +663,28 @@ The blueprint asks you to test controls over how these parameters are **selected
 **Example:** **Bear Co.**'s ERP system is supposed to block payment of any invoice that differs from its purchase order by more than 2%. The auditor finds the tolerance set at 20%, changed six months ago by an administrator with no change ticket. The control over configuration parameters failed, and every payment since then went through a much weaker match than management intended.
 
 ```drawing
-# Raising Bear Co.'s match tolerance from 2% to 20% let overbilled invoices pass
-text: Scatter plot of Bear Co.'s paid invoice price variances against purchase orders over a 12-month year. From January through June, the approved 2% baseline tolerance keeps every paid invoice at or below 2%. In late June, an administrator raises the tolerance parameter to 20% with no change ticket, allowing numerous invoices between 2% and 20% over the purchase order to be paid automatically from July through December.
+# One setting went from 2% to 20% with no ticket
+text: The difference from the purchase order that Bear Co.'s ERP system lets through before it blocks a payment. The approved limit is 2%. Six months ago an administrator changed the setting to 20% with no change ticket, and it has stayed there until today.
 slide: isc/3.5/dots
-svg h=570
-<path d="M150 506H1680" fill="none" stroke="var(--quiet)" stroke-width="3" />
-<text x="213" y="558" class="ax sm" text-anchor="middle">Jan</text>
-<text x="465" y="558" class="ax sm" text-anchor="middle">Mar</text>
-<text x="716" y="558" class="ax sm" text-anchor="middle">May</text>
-<text x="968" y="558" class="ax sm" text-anchor="middle">Jul</text>
-<text x="1220" y="558" class="ax sm" text-anchor="middle">Sep</text>
-<text x="1471" y="558" class="ax sm" text-anchor="middle">Nov</text>
-<g><path d="M150 461H1680" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="474" font-weight="500">2%</text><text x="168" y="440" class="ax sm">Approved baseline</text></g>
-<g><path d="M150 66H1680" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /><text x="0" y="79" font-weight="500">20%</text><text x="168" y="44" class="ax sm">Unauthorized live setting (no ticket)</text></g>
-<path d="M905 84V506" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" /><text x="922" y="128" class="ax sm">Changed 6 months ago</text>
-<g><circle cx="182" cy="488" r="10" fill="var(--quiet)" /><circle cx="226" cy="476" r="10" fill="var(--quiet)" /><circle cx="257" cy="492" r="10" fill="var(--quiet)" /><circle cx="314" cy="484" r="10" fill="var(--quiet)" /><circle cx="364" cy="474" r="10" fill="var(--quiet)" /><circle cx="427" cy="492" r="10" fill="var(--quiet)" /><circle cx="471" cy="479" r="10" fill="var(--quiet)" /><circle cx="509" cy="487" r="10" fill="var(--quiet)" /><circle cx="565" cy="476" r="10" fill="var(--quiet)" /><circle cx="622" cy="490" r="10" fill="var(--quiet)" /><circle cx="679" cy="481" r="10" fill="var(--quiet)" /><circle cx="729" cy="492" r="10" fill="var(--quiet)" /><circle cx="767" cy="477" r="10" fill="var(--quiet)" /><circle cx="823" cy="485" r="10" fill="var(--quiet)" /><circle cx="867" cy="478" r="10" fill="var(--quiet)" /><circle cx="930" cy="486" r="10" fill="var(--quiet)" /><circle cx="1012" cy="477" r="10" fill="var(--quiet)" /><circle cx="1106" cy="492" r="10" fill="var(--quiet)" /><circle cx="1251" cy="480" r="10" fill="var(--quiet)" /><circle cx="1396" cy="482" r="10" fill="var(--quiet)" /><circle cx="1528" cy="476" r="10" fill="var(--quiet)" /></g>
-<g><circle cx="968" cy="412" r="13" fill="var(--green)" /><circle cx="1069" cy="346" r="13" fill="var(--green)" /><circle cx="1150" cy="394" r="13" fill="var(--green)" /><circle cx="1207" cy="245" r="13" fill="var(--green)" /><circle cx="1301" cy="308" r="13" fill="var(--green)" /><circle cx="1352" cy="112" r="13" fill="var(--green)" /><circle cx="1440" cy="204" r="13" fill="var(--green)" /><circle cx="1484" cy="96" r="13" fill="var(--green)" /><circle cx="1578" cy="164" r="13" fill="var(--green)" /><circle cx="1622" cy="88" r="13" fill="var(--green)" /></g>
-<text x="1664" y="294" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Paid automatically</text><text x="1664" y="336" text-anchor="end" class="ax sm">2% to 20% over PO</text>
+svg h=346
+<path d="M840 240H1680" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="14 12" />
+<path d="M0 240H840V10H1680" fill="none" stroke="var(--green)" stroke-width="6" />
+<path d="M0 276H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M840 268V284" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="216" font-weight="500">2%, the approved limit</text>
+<text x="872" y="60" font-weight="500" fill="var(--green-text)">20%, set by an administrator</text>
+<text class="ax" x="840" y="330" text-anchor="middle">Six months ago</text>
+<text class="ax" x="1680" y="330" text-anchor="end">Today</text>
 [phone]
-table tight Invoice vs. PO | <At 2% (baseline) | <At 20% (live)
-- 1.5% over PO | <Paid | <Paid
-- 8.0% over PO | <Blocked | <__Paid__
-- 17.5% over PO | <Blocked | <__Paid__
-- 23.0% over PO | <Blocked | <Blocked
-note Baseline monitoring ;; Comparing live settings to the approved baseline catches unauthorized parameter changes
+svg h=346 w=760
+<path d="M330 240H760" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="14 12" />
+<path d="M0 240H330V10H760" fill="none" stroke="var(--green)" stroke-width="6" />
+<path d="M0 276H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M330 268V284" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="216" font-weight="500">2%, approved</text>
+<text x="354" y="60" font-weight="500" fill="var(--green-text)">20%, the live setting</text>
+<text class="ax" x="330" y="330" text-anchor="middle">Six months ago</text>
+<text class="ax" x="760" y="330" text-anchor="end">Today</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00100">
@@ -669,7 +706,7 @@ Controls over configuration parameters combine prevention and detection. Restric
 
 ### Selecting Parameters for Acquired Software {/* #selecting-parameters-for-acquired-software */}
 
-<Picture name="keys" />
+<Picture name="software-box" />
 
 The blueprint's first verb, *select*, matters most when software is bought. A purchased ERP system or cloud application arrives with **vendor default settings**, chosen to make installation easy and to suit as many customers as possible, not to fit any one company's controls. Defaults may leave the duplicate invoice check off, set wide match tolerances, let users post journal entries without a second approval, leave audit logging off, or include an administrator account with a published password. A company that goes live on the defaults has let the vendor design its application controls.
 
@@ -729,7 +766,7 @@ The authorization policy asks whether each change was approved by an appropriate
 
 ### Continuous Integration and Continuous Deployment (CI/CD) {/* #continuous-integration-and-continuous-deployment-cicd */}
 
-<Picture name="broken-bridge" />
+<Picture name="cicd-release-gate" />
 
 Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
 
@@ -743,34 +780,40 @@ The control objectives do not change, but the controls move into the pipeline:
 **Example:** **Illini Security** runs automated unit and integration tests on every commit and deploys automatically when they pass. That design can be acceptable. The deficiency the auditor finds is that developers can merge their own code into the main branch without anyone else's review, so no independent person authorizes any change before it reaches production.
 
 ```drawing
-# CI/CD pipeline gates enforce separation of duties and testing
-text: Automated CI/CD pipeline from writing code to live deployment across three mandatory gates: independent peer review by someone other than the author before merge (enforcing separation of duties), automated unit and integration tests that block failing code, and regression and protected pipeline checks before automatic deployment to production. The pipeline logs every review, test, and release, and its own configuration requires approval to edit.
+# Every test passed, but nobody else saw the code
+text: Illini Security's pipeline in four steps. A developer writes the code, then merges it into the main branch with no review by anyone else, which is the deficiency. Automated tests run on every commit, and the change is deployed to production automatically when they pass. So no independent person authorizes any change before it is live.
 slide: isc/3.4/gates
-svg h=386
-<g><icon name="terminal" x="110" y="60" size="104" /><text x="110" y="236" text-anchor="middle" font-weight="500">Write</text></g>
-<g><icon name="git-merge" x="600" y="60" size="104" /><text x="600" y="236" text-anchor="middle" font-weight="500">Merge</text></g>
-<g><icon name="flask-conical" x="1090" y="60" size="104" /><text x="1090" y="236" text-anchor="middle" font-weight="500">Test</text></g>
-<g><icon name="server" x="1570" y="60" size="104" /><text x="1570" y="236" text-anchor="middle" font-weight="500">Production</text></g>
-<g><bar x="333" y="0" width="44" height="224" lines="3" class="green" /><text x="355" y="320" text-anchor="middle" class="sm" font-weight="500">Peer review</text><text x="355" y="364" text-anchor="middle" class="ax sm">Not the author</text></g>
-<g><bar x="823" y="0" width="44" height="224" lines="3" class="green" /><text x="845" y="320" text-anchor="middle" class="sm" font-weight="500">Automated tests</text><text x="845" y="364" text-anchor="middle" class="ax sm">Fail blocks build</text></g>
-<g><bar x="1313" y="0" width="44" height="224" lines="3" class="green" /><text x="1335" y="320" text-anchor="middle" class="sm" font-weight="500">Locked gates</text><text x="1335" y="364" text-anchor="middle" class="ax sm">Cannot bypass</text></g>
-<road y="112" from="194" to="307" />
-<road y="112" from="403" to="516" />
-<road y="112" from="684" to="797" />
-<road y="112" from="893" to="1006" />
-<road y="112" from="1174" to="1287" />
-<road y="112" from="1383" to="1486" />
-buckets
-- Full automated audit trail
-  - Logs every build, review, test result, and deployment
-- Protect the pipeline itself
-  - Editing pipeline config requires the same approval as code
+svg h=286
+<trail y="110" stops="210, 630, 1050, 1470" />
+<icon name="code" x="210" y="0" size="68" />
+<text x="210" y="178" text-anchor="middle" font-weight="500">Written</text>
+<text class="ax" x="210" y="226" text-anchor="middle">By a developer</text>
+<icon name="user-x" x="630" y="0" size="68" class="green" />
+<text x="630" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Merged</text>
+<text class="ax" x="630" y="226" text-anchor="middle"><tspan x="630">With no review by</tspan><tspan x="630" dy="46">anyone else</tspan></text>
+<icon name="list-checks" x="1050" y="0" size="68" />
+<text x="1050" y="178" text-anchor="middle" font-weight="500">Tested</text>
+<text class="ax" x="1050" y="226" text-anchor="middle"><tspan x="1050">Automatically, on</tspan><tspan x="1050" dy="46">every commit</tspan></text>
+<icon name="rocket" x="1470" y="0" size="68" />
+<text x="1470" y="178" text-anchor="middle" font-weight="500">Live</text>
+<text class="ax" x="1470" y="226" text-anchor="middle"><tspan x="1470">Deployed when the</tspan><tspan x="1470" dy="46">tests pass</tspan></text>
 [phone]
-list numbers
-- Write code ;; Developer submits changes on a branch
-- Gate 1: Peer review before merge ;; Reviewer other than the author approves (separation of duties)
-- Gate 2: Automated tests ;; Unit, integration, and regression tests block failures
-- Gate 3: Protected pipeline & deploy ;; Config changes need review; every step is logged
+svg h=474 w=760
+<path d="M34 322V366" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
+<icon name="code" x="34" y="0" size="58" />
+<text x="104" y="36" font-weight="500">Written</text>
+<text class="ax" x="104" y="82">By a developer</text>
+<icon name="user-x" x="34" y="126" size="58" class="green" />
+<text x="104" y="162" font-weight="500" fill="var(--green-text)">Merged</text>
+<text class="ax" x="104" y="208">With no review by anyone else</text>
+<icon name="list-checks" x="34" y="252" size="58" />
+<text x="104" y="288" font-weight="500">Tested</text>
+<text class="ax" x="104" y="334">Automatically, on every commit</text>
+<icon name="rocket" x="34" y="378" size="58" />
+<text x="104" y="414" font-weight="500">Live</text>
+<text class="ax" x="104" y="460">Deployed when the tests pass</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00103">
@@ -792,7 +835,7 @@ In a CI/CD pipeline the control objectives stay the same, but the controls are b
 
 ### Walking Through the Change Management Process {/* #walking-through-the-change-management-process */}
 
-<Picture name="test-center" />
+<Picture name="exhibits" />
 
 A walkthrough selects one change and follows it through the whole process to see whether the documented policy was followed:
 
@@ -828,7 +871,7 @@ A walkthrough traces one transaction, here one change, through the process and c
 
 ### Compensating Controls in Small IT Departments {/* #compensating-controls-in-small-it-departments */}
 
-<Picture name="cloud-desk" />
+<Picture name="software-code-sprint" />
 
 Segregation of duties assumes there are enough people to split the work. A company with a one- or two-person IT department often cannot keep the person who writes or installs a change from also moving it into production. When duties cannot be separated, the answer is a **compensating control**: usually a detective control, performed by someone independent of IT, that would catch an unauthorized change after the fact.
 

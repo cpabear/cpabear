@@ -5,7 +5,7 @@ description: "Voting interests and VIEs, noncontrolling interest, ownership chan
 
 # Consolidated Financial Statements
 
-<Picture name="two-books" />
+<Picture name="parent-child" />
 
 Consolidated statements present a parent and the entities it controls as if they were one company. FAR covers the mechanics of combining and eliminating (see the FAR [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md) chapter). BAR asks the question that comes before them: **when** must an entity consolidate another, under the voting interest model or the variable interest entity model? The 2027 BAR blueprint (Area II, Group G) asks you to recall the basic consolidation terms (controlling interest, noncontrolling interest, primary beneficiary, and variable interest entity). This chapter covers ASC 810: the two routes to control, the noncontrolling interest, and how changes in the parent's ownership are accounted for, and it ends with a short note on foreign subsidiaries. The same blueprint group also tests the functional currency and foreign currency translation adjustments, which have chapters of their own, [Foreign Currency Translation](./foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](./foreign-currency-remeasurement-and-consolidation.md).
 
@@ -54,7 +54,7 @@ The VIE analysis comes first: if the other entity is a VIE, the voting interest 
 
 ## The Voting Interest Model {/* #the-voting-interest-model */}
 
-<Picture name="scale" />
+<Picture name="shareholders" />
 
 Under the voting interest model, a parent consolidates an entity in which it owns **more than 50%** of the outstanding voting shares. Exactly 50% is not enough; a 50-50 joint venture is usually accounted for by the equity method. Below the consolidation threshold, the usual guide is that 20% to 50% gives significant influence (equity method) and less than 20% does not (fair value), although the facts can rebut either presumption. Even a majority owner does not consolidate if control does not actually rest with it, for example when the subsidiary is in legal reorganization or bankruptcy.
 
@@ -132,7 +132,7 @@ Under the voting interest model, a majority owner is presumed to control, but su
 
 ### Variable Interests and VIEs {/* #variable-interests-and-vies */}
 
-<Picture name="handover" />
+<Picture name="bank-umbrella" />
 
 A **variable interest** is a contractual, ownership, or other financial interest whose value changes as the entity's net assets change in value. Equity investments, loans and subordinated debt, guarantees of the entity's debt, residual value guarantees, and some fee arrangements can all be variable interests.
 
@@ -144,17 +144,6 @@ An entity is a **VIE** if any of the following is true:
 | **Equity holders lack power** | The equity holders as a group cannot direct the activities that most significantly affect the entity's economic performance |
 | **Equity holders lack economics** | The equity holders as a group do not absorb the entity's expected losses or receive its expected residual returns |
 | **Nonsubstantive voting rights** | Some investors' voting rights are out of proportion to their economic interests, and substantially all of the entity's activities involve or are conducted on behalf of an investor with disproportionately few votes |
-
-```drawing
-# Consolidation order: test the VIE model before counting votes
-text: A three-step decision flow: first ask whether the investor holds a variable interest (if no, apply the voting interest model); next ask whether the entity is a VIE (if no, apply the voting interest model); finally ask whether the investor is the primary beneficiary (if no, do not consolidate; if yes, consolidate).
-slide: bar/10.1/order
-flow
-- Does the investor hold a variable interest? | No > Go by the votes
-- Is the entity a variable interest entity (VIE)? | No > Go by the votes
-- Is the investor the primary beneficiary? | No > Do not consolidate
-- (end) Consolidate the VIE
-```
 
 <MultipleChoice id="MCQ-BAR-00636">
 
@@ -175,7 +164,7 @@ An entity is a VIE if its equity at risk is insufficient, if its equity holders 
 
 #### Measuring Equity at Risk {/* #measuring-equity-at-risk */}
 
-<Picture name="city-bond" />
+<Picture name="friend-loan" />
 
 The first condition in the table turns on how much **equity investment at risk** the entity has, and not all equity counts. Equity at risk includes equity investments that participate significantly in the entity's profits and losses, even if they carry no votes. It excludes amounts that the entity itself, or another party involved with it, provided to the equity investor, such as fees or other payments, and amounts financed for the investor, such as a loan from the entity. Money the entity hands to its own investors so they can buy its equity does not absorb the entity's losses, so it is not at risk.
 
@@ -184,22 +173,13 @@ Equity at risk of less than 10% of the entity's total assets is presumed insuffi
 Suppose Den Holdings LLC has total assets of \$10,000,000 and equity of \$1,200,000, but Den lent \$400,000 of that amount to one of its investors to buy the equity. Its equity at risk is \$800,000, or 8% of its total assets, so its equity is presumed insufficient, and Den is a VIE unless it can show otherwise.
 
 ```drawing
-# Financed equity is excluded, dropping Den Holdings below 10%
-text: Den Holdings LLC has $10,000,000 of total assets and $1,200,000 of reported equity, but $400,000 was lent by Den itself to an investor. Excluding the $400,000 financed by Den leaves $800,000 of equity at risk, or 8% of total assets, below the 10% ($1,000,000) sufficiency presumption, so Den is presumed to be a VIE.
-cap Den Holdings LLC: $1.2M equity vs. 10% of $10M assets
-stack max=1200000
-- green 800000 $800,000 (8%) ;; Equity at risk
-- (hatch) 400000 $400,000 ;; Financed by Den (excluded)
-- (mark) 1000000 10% threshold ($1.0M)
-eq $1,200,000 equity | - $400,000 Den loan | = **$800,000 at risk (8%)**
-small Below 10% of total assets: equity is presumed insufficient, so Den is presumed a VIE
-[phone]
-cap Den Holdings LLC ($10M assets)
-stack max=1200000
-- green 800000 $800k (8%) ;; Equity at risk
-- (hatch) 400000 $400k ;; Financed by Den (excluded)
-- (mark) 1000000 10% ($1M)
-small $800,000 is 8% of $10,000,000 total assets, below the 10% threshold (presumed VIE)
+# A loan to its own investor leaves Den short
+text: Den Holdings has $1,200,000 of equity, but Den lent $400,000 of it to the investor. That leaves $800,000 at risk. Equity at risk is presumed too small when it is less than 10% of the $10,000,000 of assets, which is $1,000,000.
+stack max=1200000 Equity on Den's books: $1,200,000
+- green 800000 $800,000 ;; At risk
+- (hatch) 400000 $400,000 ;; Lent by Den
+stack max=1200000 10% of Den's assets
+- gray 1000000 $1,000,000 ;; Less than this is presumed too little
 ```
 
 <MultipleChoice id="MCQ-BAR-00637">
@@ -221,7 +201,7 @@ Equity investment at risk includes equity that participates significantly in pro
 
 ### The Primary Beneficiary {/* #the-primary-beneficiary */}
 
-<Picture name="two-shops" />
+<Picture name="in-charge" />
 
 A VIE is consolidated by its **primary beneficiary**, the party that has **both**:
 
@@ -264,7 +244,7 @@ When a primary beneficiary first consolidates a VIE that is not a business, it m
 
 #### When Power Is Shared {/* #when-power-is-shared */}
 
-<Picture name="shareholders" />
+<Picture name="three-signers" />
 
 Sometimes two or more unrelated parties hold the power together. Power is **shared** when decisions about the activities that most significantly affect the VIE's economic performance require the consent of each of those parties. No single party then has the power, so **no party is the primary beneficiary**, and none of them consolidates the VIE. Each accounts for its own interest and makes the disclosures required of a party that holds a variable interest.
 
@@ -291,7 +271,7 @@ A VIE is consolidated by the party that has both the power to direct the activit
 
 ### Example: Bear Co. and Kodiak Receivables {/* #example-bear-co-and-kodiak-receivables */}
 
-<Picture name="bond" />
+<Picture name="aging-piles" />
 
 Kodiak Receivables LLC was formed to buy and collect a portfolio of receivables. Its equity is only 5% of its total assets, and the rest is borrowed. Bear Co. owns 30% of the equity, guarantees 80% of Kodiak's debt, and decides which receivables Kodiak buys and how they are collected.
 
@@ -306,46 +286,12 @@ Kodiak Receivables LLC was formed to buy and collect a portfolio of receivables.
 Bear Co. consolidates Kodiak even though it owns only 30% of the equity. On the exam, a VIE fact pattern usually features thin equity plus one party that supplies guarantees or management. Find the party that has both power and exposure.
 
 ```drawing
-# Primary beneficiary needs power and economics, not 51% votes
-text: Diagram of Bear Co. and Kodiak Receivables LLC. Kodiak is a VIE because equity is only 5% of total assets. Bear Co. holds only 30% of Kodiak's equity, yet satisfies both primary beneficiary prongs: Power (directs which receivables Kodiak buys and collects) and Economics (guarantees 80% of Kodiak's debt plus holds 30% equity). Bear Co. therefore consolidates 100% of Kodiak and reports the other investors' 70% as noncontrolling interest.
-svg h=380
-<rect x="20" y="34" width="490" height="126" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="265" y="88" text-anchor="middle" font-weight="600">1. Power</text>
-<text x="265" y="132" text-anchor="middle" class="ax sm">Directs buying &amp; collections</text>
-<rect x="20" y="210" width="490" height="126" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="265" y="264" text-anchor="middle" font-weight="600">2. Economics</text>
-<text x="265" y="308" text-anchor="middle" class="ax sm">80% guarantee + 30% equity</text>
-<path d="M510 97H580V185H655" stroke="var(--green)" stroke-width="4" fill="none" stroke-linejoin="round" />
-<path d="M510 273H580V185" stroke="var(--green)" stroke-width="4" fill="none" stroke-linejoin="round" />
-<path d="M637 172L657 185L637 198" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="670" y="106" width="380" height="158" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="860" y="164" text-anchor="middle" font-weight="600">Bear Co.</text>
-<text x="860" y="208" text-anchor="middle" class="g">Primary beneficiary</text>
-<text x="860" y="244" text-anchor="middle" class="ax sm">(Only 30% equity)</text>
-<path d="M1050 185H1165" stroke="var(--green)" stroke-width="4" fill="none" />
-<path d="M1147 172L1167 185L1147 198" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1180" y="106" width="480" height="158" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="1420" y="164" text-anchor="middle" font-weight="600">Consolidate 100%</text>
-<text x="1420" y="208" text-anchor="middle" class="ax sm">Kodiak Receivables LLC</text>
-<text x="1420" y="244" text-anchor="middle" class="ax sm">70% other equity as NCI</text>
-[phone]
-svg h=500 w=820
-<rect x="20" y="20" width="370" height="130" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="205" y="72" text-anchor="middle" font-weight="600" class="sm">1. Power</text>
-<text x="205" y="116" text-anchor="middle" class="ax sm">Buys &amp; collects</text>
-<rect x="430" y="20" width="370" height="130" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="615" y="72" text-anchor="middle" font-weight="600" class="sm">2. Economics</text>
-<text x="615" y="116" text-anchor="middle" class="ax sm">80% debt guarantee</text>
-<path d="M205 150V182H615V150M410 182V214" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linejoin="round" />
-<path d="M398 200L410 216L422 200" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="130" y="224" width="560" height="106" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="410" y="272" text-anchor="middle" font-weight="600" class="sm">Bear Co. = Primary beneficiary</text>
-<text x="410" y="310" text-anchor="middle" class="g sm">Both prongs met (even with 30% equity)</text>
-<path d="M410 330V368" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M398 354L410 370L422 354" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="90" y="378" width="640" height="104" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="410" y="424" text-anchor="middle" font-weight="600" class="sm">Consolidate 100% of Kodiak (VIE)</text>
-<text x="410" y="462" text-anchor="middle" class="ax sm">Report other investors' 70% as NCI</text>
+# Power and exposure count, not the 30%
+text: Kodiak Receivables and Bear Co. Bear decides which receivables Kodiak buys and how they are collected, and it guarantees 80% of Kodiak's debt. So Bear consolidates Kodiak although it owns only 30% of the equity.
+cards
+- ![boss] Power ;; Decides what Kodiak // buys and collects
+- ![loan] Exposure ;; Guarantees 80% // of Kodiak's debt
+- ![stake] Ownership ;; Only 30%, and Bear // __still consolidates__
 ```
 
 :::note[2027 update: acquiring a VIE]
@@ -373,7 +319,7 @@ Because Cub's equity at risk is insufficient, Cub is a VIE, and the VIE model ap
 
 ### Reassessment and Presentation of a VIE {/* #reassessment-and-presentation-of-a-vie */}
 
-<Picture name="equal-shares" />
+<Picture name="magnifier" />
 
 The two VIE questions are revisited on different schedules. Whether an entity is a VIE is decided when the reporting entity first becomes involved with it and is **reconsidered only when a specified event occurs**: the entity's governing documents or contractual arrangements change in a way that changes the adequacy or characteristics of its equity at risk; some or all of the equity investment is returned to the investors, leaving other interests exposed to the entity's expected losses; the entity takes on additional activities or assets that increase its expected losses; it receives additional equity at risk or curtails its activities in a way that reduces its expected losses; or the equity holders as a group lose the power to direct its most significant activities. Losses that exceed the entity's expected losses and wear away its equity are not, by themselves, a reason to reconsider. Who the **primary beneficiary** is, by contrast, is reassessed **on an ongoing basis**, because power and exposure can shift as facts change.
 
@@ -438,24 +384,13 @@ Bear Co. owns 80% of Sloth Security. This year, Bear Co.'s own operations earn \
 | **Net income attributable to Bear Co.** | **\$660,000** |
 
 ```drawing
-# Combine 100% of Sloth first, then split net income with the NCI
-text: Waterfall of Bear Co.'s consolidated net income with 80%-owned Sloth Security. Bear's own $500,000 net income plus 100% of Sloth's $200,000 net income gives $700,000 of consolidated net income. Subtracting the NCI's 20% share of Sloth ($40,000) leaves $660,000 attributable to Bear Co. ($500,000 own plus 80% of $200,000). Losses follow the same split even if they push NCI below zero.
-bridge h=420 $
-- (start) Bear Co. // own NI | 500000
-- Sloth // (100% NI) | +200000
-- (total) dark Consolidated // net income | 700000
-- NCI share // (20% of Sloth) | -40000
-- (total) green Attributable // to Bear Co. | 660000
-small NCI is shown in equity on the balance sheet; losses are attributed to NCI even below $0
-[phone]
-cap Net income split (in $ thousands)
-bridge h=320 $
-- (start) Bear // own | 500
-- Sloth // 100% | +200
-- (total) dark Total // NI | 700
-- NCI // 20% | -40
-- (total) green Bear // share | 660
-small Bear gets $500k own + 80% x $200k = $660k; NCI gets 20% x $200k = $40k
+# Outsiders share Sloth's profit, not Bear's
+text: Two bars. Bear Co.'s own operations earn $500,000, and all of it belongs to Bear's owners. Sloth Security earns $200,000, of which $160,000 belongs to Bear and $40,000, or 20%, to the noncontrolling interest. Bear's part comes to $660,000.
+stack max=500000 Bear's own profit
+- gray 500000 $500,000 ;; All Bear's
+stack max=500000 Sloth's profit: $200,000
+- gray 160000 $160,000 ;; Bear's 80%
+- green 40000 $40,000 ;; Others' 20%
 ```
 
 <MultipleChoice id="MCQ-BAR-00643">
@@ -500,7 +435,7 @@ Once a parent controls a subsidiary, it may buy more shares from the noncontroll
 
 ### Control Is Kept: An Equity Transaction {/* #control-is-kept-an-equity-transaction */}
 
-<Picture name="patent-seal-vault" />
+<Picture name="buy-back" />
 
 If the parent keeps control, the purchase or sale is a transaction between the owners of the consolidated group, not a sale of a business. The parent adjusts the NCI's carrying amount for the change in ownership and records any difference between the price and that adjustment in **additional paid-in capital**. There is **no gain or loss**, and goodwill and the subsidiary's net assets do not change.
 
@@ -594,36 +529,14 @@ Cr. Gain on Deconsolidation[g] 400,000
 The gain has two parts: \$300,000 on the shares sold (\$900,000 - 60% × \$1,000,000) and \$100,000 from remeasuring the retained 20% (\$300,000 - 20% × \$1,000,000). The contrast with the first example is the exam point: selling shares while keeping control never produces a gain or loss in net income, but losing control is treated as a sale, with the gain or loss in net income.
 
 ```drawing
-# Control kept goes to APIC; losing control puts a gain in net income
-text: Side-by-side comparison of Bear Co. selling shares of 80%-owned Sloth Security (net assets $1,000,000, NCI $200,000). Left: selling 10% for $130,000 while keeping 70% control is an equity transaction that increases NCI by $100,000 and credits $30,000 to APIC, with zero gain or loss in net income. Right: selling 60% for $900,000 and retaining 20% worth $300,000 loses control, so Bear deconsolidates and records a $400,000 gain in net income ($900,000 cash + $300,000 retained FV + $200,000 NCI - $1,000,000 net assets).
-[left 40]
-cap Keep control: sell 10% (80% to 70%)
-stack max=130000 Cash received: $130,000
-- dark 100000 $100k ;; NCI (+10%)
-- green 30000
-small Excess over NCI carrying amount ($30,000) goes to APIC
-small $0 gain or loss in net income; goodwill unchanged
-[right]
-cap Lose control: sell 60% ($ thousands)
-bridge h=380 $
-- (start) Cash // (60%) | 900
-- Retained // 20% FV | +300
-- NCI // removed | +200
-- Sloth net // assets | -1000
-- (total) green Gain // (NI) | 400
-small Gain = $300k on 60% sold + $100k remeasurement of 20% kept
-[phone]
-cap Keep control: sell 10% for $130k (equity only)
-stack max=130000 Allocation of $130,000 cash
-- dark 100000 $100k ;; Increase NCI
-- green 30000 $30k ;; Credit APIC ($0 NI)
-cap Lose control: sell 60% ($ thousands)
-bridge h=320 $
-- (start) Cash | 900
-- 20% FV | +300
-- NCI | +200
-- Net // assets | -1000
-- (total) green Gain | 400
+# The gain comes from the part sold and the part kept
+text: Bear Co. sells 60% of Sloth Security for $900,000, and that part's carrying amount is $600,000, for a gain of $300,000. It keeps 20%, which is worth $300,000 and has a carrying amount of $200,000, for a gain of $100,000. The whole gain is $400,000.
+stack max=900000 The 60% that Bear sells for $900,000
+- gray 600000 $600,000 ;; Carrying amount
+- green 300000 $300,000 ;; Gain
+stack max=900000 The 20% that Bear keeps, worth $300,000
+- gray 200000 $200,000 ;; Carrying amount
+- green 100000 $100,000 ;; Gain
 ```
 
 <MultipleChoice id="MCQ-BAR-00647">

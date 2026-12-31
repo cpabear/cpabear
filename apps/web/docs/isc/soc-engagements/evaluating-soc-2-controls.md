@@ -47,7 +47,7 @@ Every control gets the same two questions, in order. The first is about the cont
 
 ### Suitability of Design {/* #suitability-of-design */}
 
-<Picture name="siem-log-radar" />
+<Picture name="bike-design" />
 
 Design asks: if the control were performed perfectly, by the right person or system, every time, would that be enough? Precisely, a control is suitably designed if, operating as described, it would provide **reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria**, assuming that the complementary user entity and subservice organization controls (CUECs and CSOCs) in the description are performed. The service auditor identifies the risks to each commitment, links them to the controls meant to address them, and asks whether those controls would prevent the failure, or detect and correct it, in time. The evidence is inquiry, inspection of policies and settings, and a walkthrough confirming that the control is in place.
 
@@ -72,7 +72,7 @@ Ask first whether the control, operating exactly as described, would provide rea
 
 ### Operating Effectiveness {/* #operating-effectiveness */}
 
-<Picture name="signs-report" />
+<Picture name="product-test" />
 
 Operation asks whether the control actually worked as described, for every instance, throughout the period. The service auditor tests how the control was applied, how consistently, and by whom or by what means, always combining inquiry with inspection, observation, or reperformance. An **operating deviation** (the standards simply say "deviation") is an instance in which a suitably designed control did not operate as designed: it was skipped, performed late or by someone without the required authority, or, for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation. If Polar Inc.'s identity system, which disables accounts automatically within 24 hours of a termination, missed 3 accounts during the year, the design is fine and the 3 misses are deviations.
 
@@ -151,19 +151,12 @@ Ask: "If this control worked perfectly every time, would it meet the criterion?"
 The cause of a finding can move it from one row to another. When several deviations share a cause built into the process, such as contractor terminations that never reach the HR system and so never trigger access removal, the real problem is design: the control would miss every contractor even if it worked perfectly. That is why every deviation is investigated before it is classified.
 
 ```drawing
-# Design deficiency vs. operating deviation: two questions in order
-text: A two-step decision fork for classifying control findings. First, if the control worked perfectly every time, would it meet the criterion? If no, it is a design deficiency (a missing control, partial population coverage, too infrequent, or too weak). Second, did the control operate as described for every sampled item? If no, investigate the cause before classifying: it is an operating deviation (isolated or systematic), unless a cause built into the process (such as contractors excluded from the HR trigger) moves it back to a design deficiency. If yes to both, it is neither, even for built-in exceptions such as valid legal holds or approved emergency changes.
-fork branch=760
-- If the control worked perfectly every time, // would it meet the criterion? | No > Design deficiency ;; Missing, too slow, too weak, or partial scope
-- Did the control actually operate as // described for every item tested? | No > Investigate cause first ;; Operating deviation (or built-in design gap)
-- (end) Neither deficiency nor deviation (worked as designed)
-note Why cause comes before classification ;; A recurring failure built into the process (like contractors never entering HR) moves apparent deviations back to design deficiency. Built-in exceptions (such as valid legal holds or approved emergency changes) count as neither.
-[phone]
-fork branch=190
-- Would perfect execution meet the criterion? | No > Design deficiency (missing, slow, weak, partial)
-- Did it operate as described every time? | No > Investigate cause (deviation or hidden design flaw)
-- (end) Neither (worked as designed)
-note Watch the cause ;; A failure built into the process moves deviations back to design deficiency. Built-in exceptions (valid legal holds or emergency paths) count as neither.
+# Too weak by design, or a slip in use
+text: Three findings to sort. A monthly review of user lists could never remove access within 24 hours, even done perfectly, so it is a design deficiency. A system that disables accounts within 24 hours, and missed 3 of them, is an operating deviation. Data kept under an approved legal hold is neither, because the control provides for it.
+cards h=220
+- ![calendar] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
+- ![zero-trust-keycard] An automatic shutoff ;; Works in 24 hours, but // missed 3 accounts: // __operating deviation__
+- ![locked-files] A legal hold ;; Data kept as the control // provides: neither
 ```
 
 <MultipleChoice id="MCQ-ISC-00733">
@@ -202,7 +195,7 @@ The cause of a finding can move it from one classification to another. Three lat
 
 ### When the Control Never Had to Operate {/* #when-the-control-never-had-to-operate */}
 
-<Picture name="search" />
+<Picture name="fire-station" />
 
 Some controls act only when an event happens: approving an emergency change, escalating a critical security alert, rerunning a failed job. If the event never occurred during the period, the control never operated. That is neither an operating deviation, since nothing the control was meant to handle went unhandled, nor a design deficiency, since the control as designed would still meet the criterion. It is not a clean test result either. The service auditor cannot test the operation of something that never happened, so the results say what happened: the circumstances that call for the control did not occur, and its operating effectiveness was therefore not tested. "No exceptions noted" would tell readers that the control was tested and worked.
 
@@ -248,7 +241,7 @@ When the event that triggers a control never occurs, the service auditor cannot 
 
 ## Investigating Deviations {/* #investigating-deviations */}
 
-<Picture name="report" />
+<Picture name="search" />
 
 The attestation standards for SOC engagements set out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
@@ -275,43 +268,24 @@ The service auditor investigates the nature and cause of every deviation. When t
 
 ### Isolated or Systematic {/* #isolated-or-systematic */}
 
-<Picture name="test-center" />
+<Picture name="dominoes" />
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
 ```drawing
-# Deviation investigation path: isolated vs. systematic cause
-text: Decision diagram starting from a deviation found in testing. First, investigate the nature and cause (and if fraud by service organization personnel is involved, reassess all engagement risks). If the cause is isolated (a one-time slip, such as an interruption during a fire drill), extend the sample of 25 by 15 items to 40: 1 deviation in 40 supports the control, while 2 in 40 fails. If the cause is systematic (affecting every item in a month, office, employee's coverage, or system upgrade), do not extend the random sample; instead, identify and examine every affected item and check whether the pattern reveals a design deficiency.
-svg h=446
-<rect x="120" y="8" width="1440" height="92" rx="8" fill="var(--track)" />
-<text x="840" y="48" text-anchor="middle" font-weight="500">Deviation found: investigate nature and cause first</text>
-<text x="840" y="84" text-anchor="middle" class="ax" style="font-size:30px">Corroborate explanations; if intentional or fraud, reassess all engagement risks</text>
-<path d="M840 100V134H405V166M840 134H1275V166" fill="none" stroke="var(--road)" stroke-width="3.5" />
-<path d="M396 157L405 166L414 157M1266 157L1275 166L1284 157" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="10" y="174" width="790" height="258" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<rect x="10" y="174" width="790" height="66" rx="8" fill="var(--track)" />
-<text x="40" y="218" font-weight="500">Isolated cause</text>
-<text x="770" y="218" text-anchor="end" class="ax" style="font-size:29px">One-time slip</text>
-<text x="40" y="284" style="font-size:32px">Extend sample of 25 by 15 (to 40 total)</text>
-<text x="40" y="336" style="font-size:32px">0 more deviations (1 in 40) supports control</text>
-<text x="40" y="388" class="ax" style="font-size:30px">2 in 40 fails; report deviation either way</text>
-<rect x="880" y="174" width="790" height="258" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
-<rect x="880" y="174" width="790" height="66" rx="8" fill="var(--tint)" />
-<text x="910" y="218" font-weight="500">Systematic cause</text>
-<text x="1640" y="218" text-anchor="end" class="ax" style="font-size:29px">Window, staff, or site</text>
-<text x="910" y="284" style="font-size:32px">Do not extend the random sample</text>
-<text x="910" y="336" style="font-size:32px">Scope and test every item in affected period</text>
-<text x="910" y="388" class="ax" style="font-size:30px">Check if built-in gap is a design deficiency</text>
+# A cluster points to a systematic cause
+text: Two pictures of the items one control handled over 12 months. In the first, a single item fails, such as a ticket closed by mistake. The cause is isolated, and extending the sample helps confirm it. In the second, every item in one month fails. The cause is systematic, so the service auditor finds every item it touched.
+svg h=350
+<many name="file-text" count="48" across="12" x="0" y="0" size="44" step="58" green="19 19" />
+<text x="0" y="284" font-weight="500">Isolated</text><text class="ax" x="0" y="330">One slip: extend the sample</text>
+<many name="file-text" count="48" across="12" x="920" y="0" size="44" step="58" green="8 20 32 44" />
+<text x="920" y="284" font-weight="500">Systematic</text><text class="ax" x="920" y="330">One bad month: find every item</text>
 [phone]
-buckets
-- Isolated cause ;; One-time slip (e.g., fire drill interruption)
-  - Extend sample of 25 by 15 items (40 total)
-  - 1 in 40 supports the control; 2 in 40 fails
-  - Report the deviation in Section IV either way
-- Systematic cause ;; Clusters in a window, location, or staff role
-  - Do not extend the random sample
-  - Scope and inspect every affected item in full
-  - Check whether a built-in cause makes it a design deficiency
+svg h=800 w=760
+<many name="file-text" count="48" across="12" x="0" y="0" size="46" step="62" green="19 19" />
+<text x="0" y="300" font-weight="500">Isolated</text><text class="ax" x="0" y="346">One slip: extend the sample</text>
+<many name="file-text" count="48" across="12" x="0" y="430" size="46" step="62" green="8 20 32 44" />
+<text x="0" y="730" font-weight="500">Systematic</text><text class="ax" x="0" y="776">One bad month: find every item</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00738">
@@ -353,21 +327,13 @@ Samples are planned on the expectation of no deviations, so one deviation in 25 
 A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it is in the description, was tested and operated effectively, and addresses the risk **in time to meet the commitment**. A quarterly access review does not make up for a failure to remove access within 24 hours.
 
 ```drawing
-# Three gates for a compensating or redundant control
-text: Three sequential yes/no gates a compensating or redundant control must pass before it can carry a criterion. First, is the control stated in the system description? If no, the service auditor cannot rely on it. Second, was it tested and found operating effectively? If no, it cannot fill the gap. Third, does it address the same risk in time to meet the commitment? If no, it is too late or covers the wrong risk. Only if all three are yes can the criterion still be met, and the original deviation is still reported in Section IV.
+# Can another control fill the gap?
+text: Three questions about a redundant or compensating control. Is it in the description? Was it tested, and did it operate effectively? Does it address the risk in time to meet the commitment? If any answer is no, it does not count. If all are yes, it counts toward the criterion.
 stairs
-- In the system // description? | No > Cannot rely on it
-- Tested and // effective? | No > Cannot rely on it
-- Same risk, // in time? | No > Too late or wrong risk
-- (end) Criterion // still met
-- (note) Original deviation // stays in Section IV
-[phone]
-fork branch=190
-- Stated in the system description? | No > Cannot rely on it
-- Tested and operating effectively? | No > Cannot rely on it
-- Covers the same risk in time? | No > Too late or wrong risk
-- (end) Criterion can still be met
-note Still reported ;; The original control's deviation remains in Section IV test results.
+- Is it in the // description? | No > Does not count
+- Did it pass // its tests? | No > Does not count
+- Does it act // in time? | No > Does not count
+- (end) It counts // for the criterion
 ```
 
 <MultipleChoice id="MCQ-ISC-00740">
@@ -444,7 +410,7 @@ Whether a criterion is met is decided for the criterion as a whole, weighing the
 
 ### Deviations Found Outside the Sample {/* #deviations-found-outside-the-sample */}
 
-<Picture name="torn-report" />
+<Picture name="logbook" />
 
 A sample is not the service auditor's only evidence. It also reads what the service organization has found for itself: internal audit reports, monitoring results, the incident log, customer complaints, and reports from regulators. If any of these shows that a control failed during the period, the failure is a known deviation, and it counts even though it fell outside the items sampled and the sample came back clean. A clean sample estimates the rate of failures the service auditor has not seen; it cannot cancel one it has.
 
@@ -473,7 +439,7 @@ The service auditor considers all relevant evidence, including the service organ
 
 ## Tolerable Deviations and Sample Sizes {/* #tolerable-deviations-and-sample-sizes */}
 
-<Picture name="scale" />
+<Picture name="height-bar" />
 
 The **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective. The service auditor sets it, and the rate it expects (usually none), before testing; with how often the control operates, those choices set the sample size. A lower tolerable rate, a higher expected rate, or a more frequent control means a larger sample. Firms set sizes in their own methodologies. Honeycomb & Hollow's is typical:
 
@@ -490,37 +456,22 @@ Samples are planned on the expectation of no deviations. If a sample of 25 finds
 In plain terms, these sizes are built around tolerating about 1 failure in 10. If a control really failed 10% of the time, a random sample of 25 would come back clean only about 7% of the time. At 90% confidence, a clean sample of 25 shows that the population deviation rate is no more than 8.8%, and 1 deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples are built to tolerate. [Sampling for Tests of Controls](../../aud/audit-sampling/sampling-for-tests-of-controls.md#tolerable-deviation-rate) in AUD explains tolerable rates and the [upper deviation rate](../../aud/audit-sampling/sampling-for-tests-of-controls.md#step-2-determine-the-upper-deviation-rate). The exam tests the logic, not any firm's table.
 
 ```drawing
-# Sample rate vs. 90% upper deviation limit (10% tolerable rate)
-text: Four sample outcomes compared against a 10% tolerable deviation rate at 90% confidence. Zero deviations in 25 (0.0% sample rate) yields an 8.8% upper limit, under 10% (effective). One deviation in 25 (4.0% sample rate) leaves a 14.7% upper limit, over 10% (cannot stop; extend by 15 if isolated). One deviation in 40 (2.5% sample rate) yields a 9.4% upper limit, under 10% (effective). Two deviations in 40 (5.0% sample rate) leave a 12.8% upper limit, over 10% (not effective).
-svg h=480
-<text x="0" y="34" class="ax">Sample (rate)</text>
-<text x="530" y="34" text-anchor="end" class="ax">Upper limit</text>
-<text x="1140" y="34" text-anchor="middle" font-weight="500">10% tolerable</text>
-<text x="1440" y="34" class="ax">Conclusion</text>
-<path d="M1140 50V466" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<text x="0" y="114">0 in 25 <tspan class="ax">(0.0%)</tspan></text>
-<text x="530" y="114" text-anchor="end" font-weight="500">8.8%</text>
-<bar x="560" y="72" width="510" height="62" class="gray" />
-<text x="1440" y="114">Effective</text>
-<text x="0" y="218">1 in 25 <tspan class="ax">(4.0%)</tspan></text>
-<text x="530" y="218" text-anchor="end" font-weight="500">14.7%</text>
-<bar x="560" y="176" width="853" height="62" class="green" />
-<text x="1440" y="218" font-weight="500">Extend +15</text>
-<text x="0" y="322">1 in 40 <tspan class="ax">(2.5%)</tspan></text>
-<text x="530" y="322" text-anchor="end" font-weight="500">9.4%</text>
-<bar x="560" y="280" width="545" height="62" class="gray" />
-<text x="1440" y="322">Effective</text>
-<text x="0" y="426">2 in 40 <tspan class="ax">(5.0%)</tspan></text>
-<text x="530" y="426" text-anchor="end" font-weight="500">12.8%</text>
-<bar x="560" y="384" width="742" height="62" class="green" />
-<text x="1440" y="426" font-weight="500">Not effective</text>
+# Two deviations in 40 could mean a rate above 10%
+text: Three sample results at 90% confidence, against samples built to tolerate about 1 failure in 10. No deviations in 25 items show a rate of no more than 8.8%. One deviation in 40 shows no more than 9.4%. Two deviations in 40 leave open a rate as high as 12.8%, more than the samples tolerate.
+svg h=390
+<text x="1200" y="36" text-anchor="middle">Tolerable: about 10%</text>
+<path d="M1200 58V390" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+<text x="0" y="122">None in 25</text><bar x="300" y="72" width="792" class="gray" /><text x="1224" y="122">Up to 8.8%</text>
+<text x="0" y="234">1 in 40</text><bar x="300" y="184" width="846" class="gray" /><text x="1224" y="234">Up to 9.4%</text>
+<text x="0" y="346">2 in 40</text><bar x="300" y="296" width="888" class="gray" /><bar x="1212" y="296" width="240" class="green" /><text x="1476" y="346" fill="var(--green-text)">Up to 12.8%</text>
+small Deviations found in the sample, and the highest rate they leave open
 [phone]
-table tight Sample | Upper limit | Verdict
-- 0 in 25 (0.0%) | 8.8% | Effective
-- (hl) 1 in 25 (4.0%) | 14.7% | Extend +15
-- 1 in 40 (2.5%) | 9.4% | Effective
-- (hl) 2 in 40 (5.0%) | 12.8% | Not effective
-small Compare the 90% confidence upper limit, not the sample rate, against the 10% tolerable rate.
+svg h=490 w=760
+<text x="0" y="38">None in 25</text><bar x="0" y="60" width="501.6" class="gray" /><text x="760" y="38" text-anchor="end">Up to 8.8%</text>
+<text x="0" y="196">1 in 40</text><bar x="0" y="218" width="535.8" class="gray" /><text x="760" y="196" text-anchor="end">Up to 9.4%</text>
+<text x="0" y="354">2 in 40</text><bar x="0" y="376" width="558" class="gray" /><bar x="582" y="376" width="147.6" class="green" /><text x="760" y="354" text-anchor="end" fill="var(--green-text)">Up to 12.8%</text>
+<path d="M570 50V146M570 208V304M570 366V462" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+small The dashed line is the tolerable rate, about 10%.
 ```
 
 <MultipleChoice id="MCQ-ISC-00745">
@@ -559,26 +510,26 @@ If the review truly failed 10% of the time, the chance that 25 randomly chosen d
 
 ### Testing Automated Controls {/* #testing-automated-controls */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="factory-machine" />
 
 An automated control, such as a setting that rejects short passwords or a job that disables accounts when HR records a termination, does the same thing every time until someone changes it. So instead of drawing a sample, the service auditor tests it once for each condition it is meant to handle (a password one character too short is rejected; a recorded termination leads to a disabled account), often called a test of one. That single test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).
 
 When those general controls did not operate effectively, a test of one shows only that the control worked on the day it was tested. The service auditor then needs direct evidence about the rest of the period, such as the system's record of changes to the setting, or tests of the control at points spread across the period. Deviations in the general controls are reported under those controls and their criteria, not as deviations in the automated control.
 
 ```drawing
-# Testing an automated control: when a test of one covers the period
-text: A two-step decision fork for automated controls. First, did the automated control handle each condition properly in a test of one? If no, there is a design flaw or operating deviation in the control. Second, did IT general controls over changes (CC8.1) and logical access (CC6) operate effectively throughout the period? If no, the test of one proves only the day tested, so the service auditor obtains direct evidence across the period (such as change logs or tests at multiple dates) and reports ITGC deviations under CC8.1 or CC6. If yes to both, the test of one supports operating effectiveness for the full period without a sample of 25.
-fork branch=760
-- Did the control handle each condition // properly in a test of one? | No > Control failed ;; Design flaw or operating deviation
-- Did ITGCs over changes (CC8.1) and // access (CC6) operate effectively all period? | No > Direct evidence needed ;; Inspect change logs or test multiple dates
-- (end) Test of one covers the whole period (no sample of 25)
-note Reporting ITGC failures ;; Deviations in change or access controls are reported under CC8.1 or CC6, not under the automated control.
+# One test covers the period only if changes are controlled
+text: Two rows of 12 months with one test of an automated control in each. Where the general IT controls over changes operated effectively all period, the one test speaks for all 12 months. Where they did not, it shows only that the control worked on the day it was tested, and the rest of the period needs evidence of its own.
+svg h=420
+<text x="0" y="36">General IT controls worked all period: the test speaks for every month</text>
+<rect x="0" y="62" width="128" height="96" fill="var(--tint)" /><rect x="141" y="62" width="128" height="96" fill="var(--tint)" /><rect x="282" y="62" width="128" height="96" fill="var(--tint)" /><rect x="423" y="62" width="128" height="96" fill="var(--tint)" /><rect x="564" y="62" width="128" height="96" fill="var(--tint)" /><rect x="705" y="62" width="128" height="96" fill="var(--tint)" /><rect x="846" y="62" width="128" height="96" fill="var(--tint)" /><rect x="987" y="62" width="128" height="96" fill="var(--tint)" /><rect x="1128" y="62" width="128" height="96" fill="var(--tint)" /><rect x="1269" y="62" width="128" height="96" fill="var(--tint)" /><rect x="1410" y="62" width="128" height="96" fill="var(--tint)" /><rect x="1551" y="62" width="128" height="96" fill="var(--tint)" /><icon name="search-check" x="769" y="86" size="48" />
+<text x="0" y="270">They did not: it speaks for the day of the test</text>
+<rect x="0" y="296" width="128" height="96" fill="var(--track)" /><rect x="141" y="296" width="128" height="96" fill="var(--track)" /><rect x="282" y="296" width="128" height="96" fill="var(--track)" /><rect x="423" y="296" width="128" height="96" fill="var(--track)" /><rect x="564" y="296" width="128" height="96" fill="var(--track)" /><rect x="705" y="296" width="128" height="96" fill="var(--tint)" /><rect x="846" y="296" width="128" height="96" fill="var(--track)" /><rect x="987" y="296" width="128" height="96" fill="var(--track)" /><rect x="1128" y="296" width="128" height="96" fill="var(--track)" /><rect x="1269" y="296" width="128" height="96" fill="var(--track)" /><rect x="1410" y="296" width="128" height="96" fill="var(--track)" /><rect x="1551" y="296" width="128" height="96" fill="var(--track)" /><icon name="search-check" x="769" y="320" size="48" />
 [phone]
-fork branch=190
-- Did each condition pass a test of one? | No > Control failed (design or deviation)
-- Did ITGCs (CC8.1, CC6) operate all period? | No > Get direct evidence across the period
-- (end) Test of one covers the full period
-note Reporting ITGC failures ;; Report ITGC deviations under CC8.1 or CC6; no sample of 25 is needed when ITGCs hold.
+svg h=480 w=760
+<text x="0" y="36">General IT controls worked all period:</text><text x="0" y="82">the test speaks for every month</text>
+<rect x="0" y="108" width="56" height="84" fill="var(--tint)" /><rect x="64" y="108" width="56" height="84" fill="var(--tint)" /><rect x="128" y="108" width="56" height="84" fill="var(--tint)" /><rect x="192" y="108" width="56" height="84" fill="var(--tint)" /><rect x="256" y="108" width="56" height="84" fill="var(--tint)" /><rect x="320" y="108" width="56" height="84" fill="var(--tint)" /><rect x="384" y="108" width="56" height="84" fill="var(--tint)" /><rect x="448" y="108" width="56" height="84" fill="var(--tint)" /><rect x="512" y="108" width="56" height="84" fill="var(--tint)" /><rect x="576" y="108" width="56" height="84" fill="var(--tint)" /><rect x="640" y="108" width="56" height="84" fill="var(--tint)" /><rect x="704" y="108" width="56" height="84" fill="var(--tint)" /><icon name="search-check" x="348" y="126" size="48" />
+<text x="0" y="292">They did not: it speaks for</text><text x="0" y="338">the day of the test</text>
+<rect x="0" y="364" width="56" height="84" fill="var(--track)" /><rect x="64" y="364" width="56" height="84" fill="var(--track)" /><rect x="128" y="364" width="56" height="84" fill="var(--track)" /><rect x="192" y="364" width="56" height="84" fill="var(--track)" /><rect x="256" y="364" width="56" height="84" fill="var(--track)" /><rect x="320" y="364" width="56" height="84" fill="var(--tint)" /><rect x="384" y="364" width="56" height="84" fill="var(--track)" /><rect x="448" y="364" width="56" height="84" fill="var(--track)" /><rect x="512" y="364" width="56" height="84" fill="var(--track)" /><rect x="576" y="364" width="56" height="84" fill="var(--track)" /><rect x="640" y="364" width="56" height="84" fill="var(--track)" /><rect x="704" y="364" width="56" height="84" fill="var(--track)" /><icon name="search-check" x="348" y="382" size="48" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00747">
@@ -617,7 +568,7 @@ An automated control is tested once for each condition it is meant to handle, of
 
 ### Is the Population Complete? {/* #is-the-population-complete */}
 
-<Picture name="exhibits" />
+<Picture name="lost-records" />
 
 A sample can speak only for the population it was drawn from. If the list of terminations, changes, or tickets leaves some out, the missing items never had a chance of being selected, and a clean sample says nothing about them. So before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, and the service auditor obtains evidence about its reliability: it checks the period and filters of the query or report that produced the list, and compares the list with an independent source. Tracing items from the independent source into the list is what tests completeness. Case 3 in [SOC 2® Control Cases](./soc-2-control-cases.md#case-3-security) does this by agreeing the count of terminations in the HR system to payroll records.
 
@@ -661,7 +612,7 @@ When a control relies on a report produced by the service organization's system,
 
 ### Selecting the Items {/* #selecting-the-items */}
 
-<Picture name="staff-class" />
+<Picture name="lottery-balls" />
 
 The service auditor, not the service organization, chooses which items to test. It selects them from the whole population for the whole period, at random, systematically from a random start (every 10th change, say), or by another method that gives every item a chance of selection, so that the selection represents the population and the service organization cannot predict it. A set of items that management chooses, however well meant, is not a sample of the population: it shows only the items management chose to show.
 
@@ -694,7 +645,7 @@ A Type 2 SOC 2® report usually presents the service auditor's tests of controls
 
 ### Writing the Test Result {/* #writing-the-test-result */}
 
-<Picture name="checklist" />
+<Picture name="typing" />
 
 Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads "No exceptions noted." With deviations, the attestation standards and the SOC 2® guide require the result to state:
 
@@ -740,7 +691,7 @@ Each entry gives the criterion, the control as stated in the description, the te
 
 ### Management's Response {/* #managements-response */}
 
-<Picture name="tilted-scale" />
+<Picture name="letter-desk" />
 
 Management's explanations and fixes are its own statements, so they do not go in the results. If included in the report, they go in a separate section of other information provided by the service organization, usually the fifth. The service auditor reads it for material inconsistencies with the description and results, and asks management to correct any, but does not cover it in the opinion.
 
@@ -910,7 +861,7 @@ A described control that was never put in place is not a deviation. The descript
 
 ### Deviations at an Included Subservice Organization {/* #deviations-at-an-included-subservice-organization */}
 
-<Picture name="signing" />
+<Picture name="data-center" />
 
 The carve-out trap has a mirror image. Under the inclusive method, the subservice organization's relevant controls are part of the description, its management provides its own written assertion, and the service auditor tests its controls along with the service organization's. A failure at the subservice organization is then a deviation within the examination, not something outside it. The service auditor investigates its nature and cause, decides whether it is isolated or systematic, evaluates it with all the other controls that address the criterion, wherever they are performed, and reports it in the results like any other deviation. If the criterion is not met because of it, the opinion is modified just as it would be for a failure at the service organization itself.
 
@@ -919,37 +870,19 @@ So the first question about any failure at a vendor is how the vendor is present
 **Example:** **Bear Co.** presents Kingfisher Industries, which operates its data center, by the inclusive method. Kingfisher's quarterly review of who holds server room badges (CC6.4) is in Bear's description. Honeycomb & Hollow selects 2 of the 4 quarters and finds that one review was not performed. For a quarterly control, one miss means the control did not operate effectively, so the service auditor reports the exception and considers whether another tested control, at Bear or at Kingfisher, addressed physical access in time.
 
 ```drawing
-# Vendor control failure: carve-out vs. inclusive treatment
-text: A decision fork starting from a control failure at a subservice organization (such as Kingfisher Industries). Under the carve-out method, the vendor's controls are excluded as CSOCs, so the failure is not a deviation in the service organization's controls; the service auditor tests the service organization's monitoring of the vendor, and the opinion stays conditioned on the CSOCs. Under the inclusive method, the vendor's controls are described, asserted by vendor management, and tested, so the failure is a deviation inside the examination that is investigated, evaluated against the criterion, and reported in Section IV.
-svg h=420
-<rect x="340" y="10" width="1000" height="72" rx="8" fill="var(--track)" />
-<text x="840" y="58" text-anchor="middle" font-weight="500">A control fails at a subservice organization</text>
-<path d="M840 82V118H405V152M840 118H1275V152" fill="none" stroke="var(--road)" stroke-width="3.5" />
-<path d="M396 143L405 152L414 143M1266 143L1275 152L1284 143" fill="none" stroke="var(--road)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="10" y="158" width="790" height="250" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<rect x="10" y="158" width="790" height="66" rx="8" fill="var(--track)" />
-<text x="36" y="203" font-weight="500">Carve-out method</text>
-<text x="774" y="203" text-anchor="end" class="ax" style="font-size:30px">CSOCs excluded</text>
-<text x="36" y="268" style="font-size:33px">Not a deviation in Bear Co.'s controls</text>
-<text x="36" y="320" style="font-size:33px">Test Bear Co.'s monitoring of Kingfisher</text>
-<text x="36" y="372" class="ax" style="font-size:31px">Opinion remains conditioned on CSOCs</text>
-<rect x="880" y="158" width="790" height="250" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
-<rect x="880" y="158" width="790" height="66" rx="8" fill="var(--tint)" />
-<text x="906" y="203" font-weight="500">Inclusive method</text>
-<text x="1644" y="203" text-anchor="end" class="ax" style="font-size:30px">Included and asserted</text>
-<text x="906" y="268" style="font-size:33px">Deviation inside the examination</text>
-<text x="906" y="320" style="font-size:33px">Investigate and evaluate against criterion</text>
-<text x="906" y="372" class="ax" style="font-size:31px">Report in Section IV; modify opinion if unmet</text>
+# Is the vendor inside the examination?
+text: Two ways to present a vendor whose control failed. Under the carve-out method, only the company is inside the examination, and the service auditor tests how the company monitors the vendor. Under the inclusive method, the company and the vendor are both inside, so the vendor's failure is a deviation in the examination.
+svg h=370
+<rect x="0" y="0" width="340" height="230" fill="var(--building)" /><icon name="building-2" x="170" y="48" size="84" class="green" /><text x="170" y="188" text-anchor="middle">The company</text><icon name="server" x="550" y="48" size="84" class="gray" /><text x="550" y="188" text-anchor="middle">The vendor</text>
+<text x="0" y="308" font-weight="500">Carve-out</text><text class="ax" x="0" y="354">Test how the company watches the vendor</text>
+<rect x="920" y="0" width="720" height="230" fill="var(--building)" /><icon name="building-2" x="1090" y="48" size="84" /><text x="1090" y="188" text-anchor="middle">The company</text><icon name="server" x="1470" y="48" size="84" class="green" /><text x="1470" y="188" text-anchor="middle">The vendor</text>
+<text x="920" y="308" font-weight="500">Inclusive</text><text class="ax" x="920" y="354">The vendor's failure is a deviation</text>
 [phone]
-buckets
-- Carve-out method ;; Vendor controls excluded (CSOCs)
-  - Not a deviation in the service organization's controls
-  - Test the service organization's monitoring and follow-up
-  - Opinion remains conditioned on CSOCs
-- Inclusive method ;; Vendor controls included and asserted
-  - Deviation inside the examination, like the service organization's own
-  - Investigate cause and evaluate with all controls addressing the criterion
-  - Report in Section IV; modify opinion if criterion is unmet
+svg h=790 w=760
+<rect x="0" y="0" width="360" height="230" fill="var(--building)" /><icon name="building-2" x="190" y="48" size="84" class="green" /><text x="190" y="188" text-anchor="middle">The company</text><icon name="server" x="570" y="48" size="84" class="gray" /><text x="570" y="188" text-anchor="middle">The vendor</text>
+<text x="0" y="292" font-weight="500">Carve-out</text><text class="ax" x="0" y="338">Test how the company watches it</text>
+<rect x="0" y="430" width="760" height="230" fill="var(--building)" /><icon name="building-2" x="190" y="478" size="84" /><text x="190" y="618" text-anchor="middle">The company</text><icon name="server" x="570" y="478" size="84" class="green" /><text x="570" y="618" text-anchor="middle">The vendor</text>
+<text x="0" y="722" font-weight="500">Inclusive</text><text class="ax" x="0" y="768">The vendor's failure is a deviation</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00761">

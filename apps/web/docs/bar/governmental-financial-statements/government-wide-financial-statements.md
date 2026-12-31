@@ -58,61 +58,22 @@ A total column for the entire reporting entity (primary government plus componen
 **Fiduciary activities** (pension trust, investment trust, private-purpose trust, and custodial funds, plus any fiduciary component units) are **never** included. Those resources belong to others and cannot be used for the government's own programs.
 
 ```drawing
-# Government-wide column structure and internal service fund roll-up
-text: Architectural flow showing how fund groups map into the columns of the government-wide statements. The five governmental fund types feed Governmental Activities. Enterprise funds feed Business-Type Activities. Internal service funds roll up into Governmental Activities by default (because they usually serve governmental departments), or into Business-Type Activities if they predominantly serve enterprise funds. Governmental Activities and Business-Type Activities sum to the required Total Primary Government column. Discretely presented component units appear to the right in separate columns (or a total column backed by combining statements under GASB 103). Fiduciary funds are excluded entirely.
-svg h=480
-<rect x="20" y="18" width="330" height="114" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="185" y="64" text-anchor="middle" class="sm" font-weight="600">Governmental Funds</text>
-<text x="185" y="102" text-anchor="middle" class="ax sm">5 types (GRaSPP)</text>
-<rect x="380" y="18" width="340" height="114" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="550" y="64" text-anchor="middle" class="g sm" fill="var(--green)" font-weight="600">Internal Service Funds</text>
-<text x="550" y="102" text-anchor="middle" class="ax sm">Usually Gov. Act.</text>
-<rect x="750" y="18" width="330" height="114" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="915" y="64" text-anchor="middle" class="sm" font-weight="600">Enterprise Funds</text>
-<text x="915" y="102" text-anchor="middle" class="ax sm">External fee services</text>
-<rect x="1296" y="18" width="364" height="114" rx="12" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="1478" y="64" text-anchor="middle" class="ax sm" font-weight="600">Fiduciary Funds</text>
-<text x="1478" y="102" text-anchor="middle" class="ax sm">EXCLUDED (for others)</text>
-<path d="M185 134V226M915 134V226" stroke="var(--text)" stroke-width="3" fill="none" />
-<path d="M173 212L185 228L197 212M903 212L915 228L927 212" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M500 134L330 226" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M348 228L328 228L338 208" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M600 134L770 226" stroke="var(--quiet)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<text x="748" y="168" class="ax sm">if BTA</text>
-<rect x="20" y="236" width="1226" height="226" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="48" y="282" font-weight="600">Primary Government Columns</text>
-<rect x="48" y="306" width="376" height="132" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
-<text x="236" y="352" text-anchor="middle" class="sm" font-weight="600">Governmental</text>
-<text x="236" y="388" text-anchor="middle" class="ax sm">Gov. funds + most ISFs</text>
-<text x="236" y="422" text-anchor="middle" class="ax sm">Taxes &amp; grants</text>
-<rect x="450" y="306" width="376" height="132" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="638" y="352" text-anchor="middle" class="sm" font-weight="600">Business-Type</text>
-<text x="638" y="388" text-anchor="middle" class="ax sm">Enterprise funds</text>
-<text x="638" y="422" text-anchor="middle" class="ax sm">User charges</text>
-<rect x="852" y="306" width="366" height="132" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="1035" y="356" text-anchor="middle" class="sm" font-weight="600">Total Primary Govt.</text>
-<text x="1035" y="396" text-anchor="middle" class="g sm" fill="var(--green)">Required total column</text>
-<path d="M1270 240V460" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
-<rect x="1296" y="236" width="364" height="226" rx="14" fill="none" stroke="var(--green)" stroke-width="3" />
-<text x="1478" y="294" text-anchor="middle" class="g sm" fill="var(--green)" font-weight="600">Component Units</text>
-<text x="1478" y="342" text-anchor="middle" class="sm">Discretely presented</text>
-<text x="1478" y="388" text-anchor="middle" class="ax sm">Separate columns or</text>
-<text x="1478" y="424" text-anchor="middle" class="ax sm">combining (GASB 103)</text>
+# Internal service funds land with governmental activities
+text: Which funds go into which column of the government-wide statements. Governmental funds and most internal service funds go into governmental activities. Enterprise funds go into business-type activities. Fiduciary funds are left out.
+svg h=430
+<arrow x="0" y="10" width="800" height="84" class="gray" size="38" text="Governmental funds" />
+<arrow x="0" y="114" width="800" height="84" class="green" size="38" text="Internal service funds, usually" />
+<arrow x="0" y="250" width="800" height="84" class="gray" size="38" text="Enterprise funds" />
+<rect x="840" y="0" width="840" height="208" fill="var(--track)" /><rect x="840" y="240" width="840" height="104" fill="var(--track)" />
+<text x="1260" y="118" text-anchor="middle" font-weight="500">Governmental activities</text><text x="1260" y="306" text-anchor="middle" font-weight="500">Business-type activities</text>
+<text x="20" y="410" class="ax">Fiduciary funds</text><text x="1260" y="410" text-anchor="middle" class="ax">Left out</text>
 [phone]
-svg h=560 w=820
-<rect x="16" y="14" width="788" height="134" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="40" y="54" class="g" fill="var(--green)" font-weight="600">1. Governmental Activities</text>
-<text x="40" y="96" class="sm">5 Gov. fund types + most Internal Service Funds</text>
-<text x="40" y="132" class="ax sm">Financed mainly by taxes and grants</text>
-<rect x="16" y="166" width="788" height="118" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="40" y="206" font-weight="600">2. Business-Type Activities</text>
-<text x="40" y="248" class="sm">Enterprise funds (+ ISFs mainly serving BTA)</text>
-<rect x="16" y="302" width="788" height="110" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="40" y="342" font-weight="600">3. Total Primary Govt. (Required)</text>
-<text x="40" y="384" class="ax sm">Right side: Discretely Presented CUs (GASB 103)</text>
-<rect x="16" y="430" width="788" height="112" rx="12" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="40" y="472" class="ax" font-weight="600">Fiduciary Funds: EXCLUDED</text>
-<text x="40" y="514" class="ax sm">Reported only in fiduciary fund statements</text>
+svg h=660 w=760
+<text x="0" y="40" font-weight="500">Governmental activities</text>
+<rect x="0" y="62" width="760" height="180" fill="var(--track)" /><text x="28" y="130">Governmental funds</text><text x="28" y="200" font-weight="500" fill="var(--green-text)">Internal service funds, usually</text>
+<text x="0" y="318" font-weight="500">Business-type activities</text>
+<rect x="0" y="340" width="760" height="100" fill="var(--track)" /><text x="28" y="402">Enterprise funds</text>
+<text x="0" y="516" font-weight="500">Left out</text><path d="M0 540H760" stroke="var(--quiet)" stroke-width="3" /><text x="28" y="602" class="ax">Fiduciary funds</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00829">
@@ -180,7 +141,7 @@ Fiduciary funds are left out of the government-wide statements, so amounts owed 
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
-<Picture name="statehouse" />
+<Picture name="ledger" />
 
 FAR's [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) chapter introduces the two measurement focuses and bases of accounting; this section shows what they mean for the government-wide statements. Under the economic resources measurement focus, the statements report all assets and liabilities, current and long-term. Under the full accrual basis, revenues are recognized when earned (or, for nonexchange revenues, when the recognition requirements are met) and expenses when incurred, regardless of when cash changes hands. The differences from the governmental funds are easiest to see transaction by transaction:
 
@@ -227,7 +188,7 @@ $$
 \text{Assets} + \text{Deferred Outflows of Resources} - \text{Liabilities} - \text{Deferred Inflows of Resources} = \text{Net Position}
 $$
 
-<Picture name="working-capital-pipes" />
+<Picture name="two-books" />
 
 A balance sheet format (assets plus deferred outflows equal liabilities plus deferred inflows plus net position) is also allowed. Assets and liabilities may be listed in order of liquidity or classified as current and noncurrent. Long-term liabilities show separately the amounts due within one year and the amounts due later.
 
@@ -307,7 +268,7 @@ Restricted net position is subject to constraints imposed externally, by credito
 
 #### Liabilities Related to Restricted Assets {/* #liabilities-related-to-restricted-assets */}
 
-<Picture name="courthouse" />
+<Picture name="locked-fund" />
 
 Restricted net position is not simply the total of the restricted assets. Under GASB Statement No. 63, the restricted component is restricted assets **reduced by the liabilities and deferred inflows of resources related to those assets**. A liability relates to restricted assets if it arose from the same resource flow, or if it will be paid with those restricted assets.
 
@@ -387,34 +348,17 @@ Debt whose proceeds have not been spent on capital assets is excluded from net i
 Notice the **internal balances** line. Amounts owed between governmental and business-type activities appear as an asset in one column and a liability in the other, and they offset to zero in the total column. Only the net amount owed between the two activity types is reported, so amounts that business-type activities owe governmental activities are netted against amounts owed the other way. Balances between two funds of the same activity type (for example, two governmental funds) are eliminated entirely and do not appear at all.
 
 ```drawing
-# Bear City's $76.1M net position components and zero-netting internal balances
-text: Breakdown of Bear City's $76,100,000 total primary government net position and its internal balances. Governmental activities ($55.0M) consist of $42.5M net investment in capital assets, $5.5M restricted, and $7.0M unrestricted. Business-type activities ($21.1M) consist of $16.8M net investment in capital assets, $1.2M restricted, and $3.1M unrestricted. On the internal balances line, the $500k receivable in governmental activities and the ($500k) payable in business-type activities offset to $0 in the Total Primary Government column, whereas balances within the same activity type are eliminated and balances with fiduciary funds stay external.
-[left 54]
-stack max=55.0 Governmental Activities: $55.0M net position
-- dark 42.5 $42.5M ;; Net inv. in cap.
-- green 5.5
-- gray 7.0 $7.0M ;; Unrestricted
-stack max=55.0 Business-Type Activities: $21.1M net position
-- dark 16.8 $16.8M ;; Net inv.
-- green 1.2
-- gray 3.1 $3.1M ;; Unrestr.
-small Restricted net position is $5.5M (Gov.) and $1.2M (BTA); Total Primary Government = $76.1M
-[right]
-table Bear City Interfund Treatment | Gov. Act. | BTA | Total
-- Gov. vs. BTA (internal bal.) | +$500k | -$500k | $0
-- Same activity (e.g., GF-SRF) | Elim. | -- | $0
-- With fiduciary fund | External | -- | Stays
-small Internal balances net to $0 across the primary government; fiduciary balances are never eliminated
+# Little of Bear City's net position is free to spend
+text: Bear City's total net position of $76,100,000 in three parts. $59,300,000 is its net investment in capital assets, $6,700,000 is restricted, and only $10,100,000 is unrestricted.
+svg h=250
+<text x="0" y="38">Net investment in capital assets</text><bar x="560" y="0" width="870" height="56" class="gray" /><text x="1680" y="38" text-anchor="end" font-weight="500">$59,300,000</text>
+<text x="0" y="126">Restricted</text><bar x="560" y="88" width="98" height="56" class="gray" /><text x="1680" y="126" text-anchor="end" font-weight="500">$6,700,000</text>
+<text x="0" y="214" font-weight="500">Unrestricted</text><bar x="560" y="176" width="148" height="56" class="green" /><text x="1680" y="214" text-anchor="end" font-weight="500">$10,100,000</text>
 [phone]
-stack max=55.0 Governmental Activities: $55.0M
-- dark 42.5 $42.5M Net inv. in capital assets
-- green 5.5 $5.5M Restricted
-- gray 7.0 $7.0M Unrestricted
-stack max=55.0 Business-Type Activities: $21.1M
-- dark 16.8 $16.8M Net inv. in capital assets
-- green 1.2 $1.2M Restricted
-- gray 3.1 $3.1M Unrestricted
-small Internal balances (+$500k Gov. / -$500k BTA) net to $0 in Total Primary Government
+svg h=335 w=760
+<text x="0" y="34">Invested in capital assets</text><text x="760" y="34" text-anchor="end" font-weight="500">$59,300,000</text><bar x="0" y="52" width="760" height="40" class="gray" />
+<text x="0" y="152">Restricted</text><text x="760" y="152" text-anchor="end" font-weight="500">$6,700,000</text><bar x="0" y="170" width="86" height="40" class="gray" />
+<text x="0" y="270" font-weight="500">Unrestricted</text><text x="760" y="270" text-anchor="end" font-weight="500">$10,100,000</text><bar x="0" y="288" width="129" height="40" class="green" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00838">
@@ -448,7 +392,7 @@ The government-wide statements eliminate interfund balances within each activity
 
 ### Net (Expense) Revenue Format {/* #net-expense-revenue-format */}
 
-<Picture name="city-bond" />
+<Picture name="fire-station" />
 
 The statement of activities has a format found nowhere else in accounting. For each function or program, it subtracts the **program revenues** that the function generates from the function's **expenses**, giving its **net (expense) revenue**: the amount that must be covered by taxes and other general revenues. General revenues are then added at the bottom to reach the change in net position.
 
@@ -496,7 +440,7 @@ The statement of activities subtracts each function's program revenues (charges 
 
 #### Classifying Program Revenues {/* #classifying-program-revenues */}
 
-<Picture name="contract" />
+<Picture name="foundation-grant" />
 
 Two rules decide which function a program revenue belongs to. Charges for services belong to the function that **generates** them. Grants and contributions belong to the function whose purposes they are **restricted** to.
 
@@ -560,7 +504,7 @@ A grant is program revenue only when it is restricted to a function or program. 
 
 #### Direct and Indirect Expenses {/* #direct-and-indirect-expenses */}
 
-<Picture name="city-safety-hub" />
+<Picture name="garbage-truck" />
 
 The expenses column of the statement of activities must show, at a minimum, each function's **direct expenses**: the expenses specifically associated with a service, program, or department, and so clearly identifiable to a particular function. The salaries, supplies, and contracted services of the police department are direct expenses of public safety. Depreciation takes more judgment:
 
@@ -573,7 +517,7 @@ The expenses column of the statement of activities must show, at a minimum, each
 
 **Interest on general long-term debt** is generally an indirect expense, reported on its own line, as in Bear City's statement of activities below. It is included in a function's direct expenses only in the limited cases where borrowing is essential to creating or continuing the program and leaving the interest out would be misleading.
 
-<Picture name="broken-bridge" />
+<Picture name="layer-cake" />
 
 A government may also allocate indirect expenses, such as the costs of central administration, to the functions. If it does, the allocated amounts appear in a column of their own, separate from direct expenses, so readers can still see each function's direct expenses.
 
@@ -651,36 +595,20 @@ Depreciation of general infrastructure is not allocated among the functions. It 
 | Net position, beginning | 55,900,000 | 18,500,000 | 74,400,000 |
 | **Net position, ending** | **\$55,000,000** | **\$21,100,000** | **\$76,100,000** |
 
-<Picture name="locked-fund" />
+<Picture name="tax-return" />
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
 ```drawing
-# Bear City governmental activities: $15.7M net expense vs. $14.8M general revenues
-text: Two-part visual of Bear City's government-wide Statement of Activities for governmental activities (in millions of dollars). On the left, a waterfall bridge starts with $23.0M of total program expenses and subtracts $3.0M of charges for services, $1.8M of operating grants, and $2.5M of capital grants to arrive at $15.7M of net expense that must be covered by general revenues. On the right, a comparison shows $15.7M of net expense against $14.8M of net general revenues and transfers ($10.0M property taxes, $4.5M sales taxes, $0.8M unrestricted investment earnings, minus $0.5M transfer to business-type activities), leaving a ($0.9M) decrease in governmental net position ($55.9M to $55.0M).
-[left 62]
-bridge h=420 $
-- (start) Program // costs | 23.0
-- green Charges // services | -3.0
-- green Operat. // grants | -1.8
-- green Capital // grants | -2.5
-- (total) dark Net // expense | 15.7
-small Amounts in millions ($M); all taxes belong in general revenues, never program revenues
-[right]
-columns h=420 $
-- dark Net // expense | 15.7
-- green Gen. rev. // - trans. | 14.8
-small $14.8M ($10.0M prop. + $4.5M sales + $0.8M inv. - $0.5M trans.) leaves a -$0.9M change in net position
-[phone]
-table Bear City Gov. Activities ($M) | Amount
-- Total program expenses | $23.0
-- Less: Charges for services | (3.0)
-- Less: Operating grants | (1.8)
-- Less: Capital grants | (2.5)
-- (total) Net (expense) burden | ($15.7)
-- General revenues (taxes & inv.) | +15.3
-- Transfers out to BTA | (0.5)
-- (double) Change in net position | ($0.9)
+# Taxes fell $900,000 short of what the services needed
+text: Two bars on one scale for Bear City's governmental activities. The services cost $23,000,000. Charges cover $3,000,000 of that and grants cover $4,300,000, which leaves $15,700,000 for general revenues. General revenues, after transfers, came to $14,800,000, which is $900,000 short.
+stack max=23000000 The services cost $23,000,000
+- dark 15700000 $15,700,000 ;; Left for general revenues
+- gray 4300000 $4,300,000 ;; Grants
+- gray 3000000 $3,000,000 ;; Charges
+stack max=23000000 General revenues came to $14,800,000
+- green 14800000 $14,800,000 ;; Taxes and other revenues, after transfers
+- (hatch) 900000 $900,000 ;; Short
 ```
 
 <MultipleChoice id="MCQ-BAR-00844">
@@ -751,7 +679,7 @@ Bear County has the following year-end trial balance for its governmental funds 
 | Fund balance, beginning | | 2,800,000 |
 | **Totals** | **\$27,800,000** | **\$27,800,000** |
 
-<Picture name="four-envelopes" />
+<Picture name="calculator-tape" />
 
 Additional information:
 
@@ -838,30 +766,24 @@ Converting fund expenditures to full accrual expenses follows a checklist: capit
 The \$8,000,000 of capital outlay and the \$2,000,000 of principal are gone entirely: one became a capital asset and the other a reduction of debt.
 
 ```drawing
-# Converting Bear County's $19.4M fund expenditures to $12.75M full-accrual expenses
-text: A waterfall bridge showing Bear County's combined governmental fund expenditures of $19,400,000 converted to $12,750,000 of government-wide expenses by removing $8,000,000 of capital outlay and $2,000,000 of bond principal, then adding $3,200,000 of depreciation and $150,000 of accrued interest.
+# Capital outlay and principal are not expenses
+text: A running total from Bear County's fund expenditures to its expenses. Expenditures are $19,400,000. Taking out $8,000,000 of capital outlay and $2,000,000 of bond principal, then adding $3,200,000 of depreciation and $150,000 of accrued interest, gives expenses of $12,750,000.
 slide: bar/13.10/five/2
-bridge h=440 $k
-- (start) Total fund expenditures | 19,400
-- green Capitalize capital outlay | -8,000
-- green Remove bond principal | -2,000
-- dark Add depreciation | +3,200
-- dark Accrue year-end interest | +150
-- (total) Government-wide expenses | 12,750
+bridge h=420 lines=2 $
+- (start) Fund // expenditures | 19400000
+- Capital // outlay | -8000000
+- Bond // principal | -2000000
+- Depreciation | +3200000
+- Accrued // interest | +150000
+- (total) Expenses | 12750000
 [phone]
-svg h=480
-<text x="0" y="34" font-weight="500">Total fund expenditures</text><text x="816" y="34" text-anchor="end" font-weight="500">$19,400k</text>
-<bar x="0" y="48" width="620" class="dark" height="28" />
-<text x="0" y="116">Capitalize capital outlay</text><text x="816" y="116" text-anchor="end">-$8,000k</text>
-<bar x="364" y="130" width="256" class="green" height="28" />
-<text x="0" y="196">Remove bond principal</text><text x="816" y="196" text-anchor="end">-$2,000k</text>
-<bar x="300" y="210" width="64" class="green" height="28" />
-<text x="0" y="276">Add depreciation</text><text x="816" y="276" text-anchor="end">+$3,200k</text>
-<bar x="300" y="290" width="102" class="gray" height="28" />
-<text x="0" y="356">Accrue year-end interest</text><text x="816" y="356" text-anchor="end">+$150k</text>
-<bar x="402" y="370" width="10" class="gray" height="28" />
-<text x="0" y="436" font-weight="500">Government-wide expenses</text><text x="816" y="436" text-anchor="end" font-weight="500">$12,750k</text>
-<bar x="0" y="450" width="408" class="dark" height="28" />
+svg h=688 w=760
+<text x="0" y="34">Fund expenditures</text><text x="760" y="34" text-anchor="end" font-weight="500">$19,400,000</text><bar x="0" y="52" width="760" height="40" class="gray" />
+<text x="0" y="152">Capital outlay</text><text x="760" y="152" text-anchor="end" font-weight="500">-$8,000,000</text><bar x="447" y="170" width="313" height="40" class="dark" />
+<text x="0" y="270">Bond principal</text><text x="760" y="270" text-anchor="end" font-weight="500">-$2,000,000</text><bar x="368" y="288" width="78" height="40" class="dark" />
+<text x="0" y="388">Depreciation</text><text x="760" y="388" text-anchor="end" font-weight="500">+$3,200,000</text><bar x="368" y="406" width="125" height="40" class="green" />
+<text x="0" y="506">Accrued interest</text><text x="760" y="506" text-anchor="end" font-weight="500">+$150,000</text><bar x="494" y="524" width="10" height="40" class="green" />
+<text x="0" y="624">Expenses</text><text x="760" y="624" text-anchor="end" font-weight="500">$12,750,000</text><bar x="0" y="642" width="499" height="40" class="gray" />
 ```
 
 | Function | Expenses | Charges for Services | Operating Grants | Capital Grants | Net (Expense) Revenue |

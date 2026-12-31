@@ -15,7 +15,7 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made no
 
 ## Eligibility in Brief {/* #eligibility-in-brief */}
 
-<Picture name="equal-shares" />
+<Picture name="shareholders" />
 
 REG covers the requirements in depth; TCP assumes you know them. A corporation can elect and keep S status only if it is a **domestic** corporation with no more than **100 shareholders** (family members can count as one), only **eligible shareholders** (individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens), and **one class of stock** (differences in voting rights alone are allowed). An S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.
 
@@ -40,34 +40,21 @@ An S election terminates when the corporation stops meeting the eligibility rule
 
 When an election terminates partway through a year, the corporation's year splits in two (§1362(e)). The **S short year** runs from the first day of the year through the day before the termination date and is reported on Form 1120-S; the **C short year** begins on the termination date and is reported on Form 1120. Both returns are due on the due date of the C short-year return, including extensions, and the C short year's income is annualized to figure its tax.
 
-<Picture name="split-share" />
+<Picture name="weigh-dates" />
 
 The year's items are split between the two short years pro rata by days, unless the corporation elects to close its books on the termination date and assign each item to the period in which it actually arose. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. In one case, closing the books is not a choice: if 50% or more of the corporation's stock is sold or exchanged during the year, the daily method is unavailable, and actual results decide the split. Either way, the S short year's income is then allocated among its shareholders per share, per day, as in any S year.
 
 > **Example:** Grizzly Inc., a calendar-year S corporation, earns \$365,000 for 2026 and loses its election on April 1, the 91st day of the year. Under the default rule, the 90-day S short year gets \$90,000 and the 275-day C short year gets \$275,000. If Grizzly actually earned only \$60,000 through March 31, closing the books would move \$30,000 of income into the C short year, and if half of Grizzly's stock had been sold during 2026, the closing would be required.
 
 ```drawing
-# Losing S status on April 1 splits Grizzly's $365,000 year
-text: A timeline of 2026 and a column chart for Grizzly Inc., which earns $365,000 and loses its S election on April 1 (day 91). The S short year runs 90 days (January 1 through March 31, Form 1120-S) and the C short year runs 275 days (April 1 through December 31, Form 1120). Under the default daily pro-rata split, the S short year gets $90,000 and the C short year gets $275,000. Closing the books (elective with all consents, or mandatory if 50% or more of stock is sold during the year) assigns actual income: $60,000 to the S short year and $305,000 to the C short year, shifting $30,000 into the C short year.
-timeline pad=0 0..365
-- year gray 0..365 2026
-- span green 0..90 S short: 90 days
-- span gray 90..365 C short year: 275 days (Form 1120)
-- 90 w=420 April 1 (day 91) ;; Election terminates
-columns h=280 $
-- (legend) green S short year (Form 1120-S)
-- (legend) gray C short year (Form 1120)
-- Daily pro rata // (default) | 90000 | 275000
-- Close the books // (actual; required if 50%+ sold) | 60000 | 305000
-[phone]
-timeline upright 0..365
-- year gray 0..365 2026
-- span green 0..90 S short year: 90 days (Form 1120-S)
-- 90 April 1 (day 91) ;; Election terminates
-- span gray 90..365 C short year: 275 days (Form 1120)
-table Method ($365,000 total) | S short | C short
-- Daily pro rata (default) | $90,000 | $275,000
-- Close the books (actual) | 60,000 | 305,000
+# Closing the books moves $30,000 into the C year
+text: Grizzly's $365,000 of income for 2026, split between its S and C short years in two ways. By days, the S short year gets $90,000 and the C short year $275,000. If Grizzly closes its books on April 1, the S short year gets the $60,000 that it really earned, and the C short year $305,000.
+stack max=365000 Split by days
+- green 90000 $90,000 ;; S short year
+- gray 275000 $275,000 ;; C short year
+stack max=365000 Split by closing the books
+- green 60000 $60,000 ;; S short year
+- gray 305000 $305,000 ;; C short year
 ```
 
 <MultipleChoice id="MCQ-TCP-00328">
@@ -93,7 +80,7 @@ Cub's election ends on July 20, when Grizzly, an ineligible shareholder, acquire
 
 ### Adjustments and Their Order {/* #adjustments-and-their-order */}
 
-<Picture name="basis-two-way-tanks" />
+<Picture name="sock-on-shoe" />
 
 A shareholder starts with the stock's cost (or the basis carried over from a §351 contribution) and then adjusts it every year for the shareholder's pro rata share of the corporation's items. The order matters, because basis cannot go below zero:
 
@@ -119,24 +106,22 @@ One deduction has its own measure. When the corporation gives property to charit
 > | **Ending stock basis** | **\$82,000** |
 
 ```drawing
-# Alex's stock basis follows the four-step order
-text: A bridge of Alex's stock basis in Polar Inc. Starting from $75,000, Step 1 adds $42,000 of ordinary income ($40,000) and tax-exempt interest ($2,000) to reach $117,000. Step 2 subtracts the $30,000 cash distribution to reach $87,000, letting current-year income come out tax-free before losses. Step 3 (nondeductible expenses, $0 here) comes next. Step 4 subtracts the $5,000 charitable contribution to end at $82,000. Stock basis never drops below zero; excess losses move to debt basis or suspend.
-bridge h=380 $ min=0
-- (start) Beginning // basis | 75000
-- 1. Income & // tax-exempt | +42000
-- 2. Cash // distribution | -30000
-- 4. Charitable // deduction | -5000
-- (total) Ending // stock basis | 82000
-note Step 3 sits between distributions and losses ;; Nondeductible expenses reduce basis at Step 3 before losses at Step 4. Basis cannot drop below $0; excess losses go to debt basis, then carry forward.
+# Income goes in first, and deductions come out last
+text: Alex's stock basis in Polar over the year. It starts at $75,000. Income of $42,000 goes in first, the $30,000 distribution comes out next, and the $5,000 charitable contribution comes out last, which leaves $82,000.
+bridge h=380 $
+- (start) Start of // the year | 75000
+- Income | +42000
+- Distribution | -30000
+- Charitable // gift | -5000
+- (total) End of // the year | 82000
 [phone]
-table Alex's stock basis order | Amount
-- Beginning stock basis | $75,000
-- 1. Income & tax-exempt interest | +42,000
-- 2. Cash distribution | -30,000
-- 3. Nondeductible expenses | 0
-- 4. Charitable contribution | -5,000
-- (total) Ending stock basis | $82,000
-note Floor at $0 ;; Putting distributions before losses lets current income come out tax-free; excess losses move to debt basis, then suspend.
+stack max=117000 First in: $117,000
+- gray 75000 $75,000 ;; Start of the year
+- green 42000 $42,000 ;; Income
+stack max=117000 Then out
+- (hatch) 30000 $30,000 ;; Distribution
+- (hatch) 5000 $5,000 ;; Charitable gift
+- gray 82000 $82,000 ;; End of the year
 ```
 
 <MultipleChoice id="MCQ-TCP-00329">
@@ -246,30 +231,12 @@ Here S corporations differ sharply from partnerships. A partner's basis includes
 | **Shareholder pays on a guarantee** | Creates debt basis only when, and to the extent, the shareholder actually pays |
 
 ```drawing
-# Only a direct loan or payment on a guarantee creates debt basis
-text: Three funding paths to an S corporation. First, when a bank lends to the corporation and the shareholder guarantees the loan, the corporation owes the bank and the shareholder gets $0 debt basis. Second, when the shareholder lends directly to the corporation, the corporation owes the shareholder and debt basis equals the loan. Third, when the shareholder actually pays the bank under a guarantee, the corporation becomes indebted to the shareholder and debt basis arises when and to the extent paid.
-svg h=520
-<g><icon name="landmark" x="120" y="16" size="64" class="gray" /><text x="120" y="120" text-anchor="middle">Bank</text></g>
-<g><icon name="building-2" x="680" y="16" size="64" /><text x="680" y="120" text-anchor="middle">S corporation</text></g>
-<road y="48" from="190" to="590" />
-<text class="ax" x="390" y="102" text-anchor="middle">Guarantee</text>
-<g><text x="860" y="52" font-weight="500">Corporation owes the bank</text><text class="ax" x="860" y="100">$0 debt basis until paid</text></g>
-<g><icon name="user" x="120" y="196" size="64" class="green" /><text x="120" y="300" text-anchor="middle">Shareholder</text></g>
-<g><icon name="building-2" x="680" y="196" size="64" /><text x="680" y="300" text-anchor="middle">S corporation</text></g>
-<road y="228" from="190" to="590" class="green" />
-<text class="ax" x="390" y="282" text-anchor="middle">Direct loan</text>
-<g><text x="860" y="232" font-weight="500">Corporation owes the shareholder</text><text class="ax" x="860" y="280">Debt basis equals the loan</text></g>
-<g><icon name="user" x="120" y="376" size="64" class="green" /><text x="120" y="480" text-anchor="middle">Shareholder</text></g>
-<g><icon name="landmark" x="400" y="376" size="64" class="gray" /><text x="400" y="480" text-anchor="middle">Bank</text></g>
-<g><icon name="building-2" x="680" y="376" size="64" /><text x="680" y="480" text-anchor="middle">S corporation</text></g>
-<road y="408" from="190" to="330" class="green" />
-<road y="408" from="470" to="590" class="green" />
-<g><text x="860" y="412" font-weight="500">Shareholder pays on guarantee</text><text class="ax" x="860" y="460">Debt basis arises when paid</text></g>
-[phone]
-list
-- (x) Bank loan with shareholder guarantee ;; $0 debt basis (a promise is not an economic outlay)
-- (v) Direct shareholder loan to S corp ;; Debt basis equals the loan
-- (v) Actual payment to bank on guarantee ;; Debt basis arises when and to the extent paid
+# Only the shareholder's own money adds debt basis
+text: Three ways to fund an S corporation, and what each does to the shareholder's basis. A bank loan adds nothing, even if the shareholder guarantees it. A loan straight from the shareholder adds debt basis equal to the loan. A payment that the shareholder makes on a guarantee adds debt basis for the amount paid.
+cards h=220
+- ![bank-umbrella] A bank lends ;; No debt basis, even // with a guarantee
+- ![friend-loan] The shareholder lends ;; __Debt basis__ equal // to the loan
+- ![check] The guarantor pays ;; Debt basis for // the amount paid
 ```
 
 ### Using Debt Basis to Deduct Losses {/* #using-debt-basis-to-deduct-losses */}
@@ -295,30 +262,22 @@ The loss reduces stock basis first and then debt basis. Kim's direct loan gives 
 
 ### Restoring Debt Basis and Repayments {/* #restoring-debt-basis-and-repayments */}
 
-<Picture name="shareholders" />
+<Picture name="basis-two-way-tanks" />
 
 In a later year, the **net increase** (income less losses and distributions) restores **debt basis first**, up to its original amount, before increasing stock basis. If the loan is repaid during a year, that year's net increase restores debt basis effective immediately before the repayment. If the corporation repays the loan in full while debt basis is still reduced, the shareholder recognizes gain equal to the repayment minus the reduced debt basis. A partial repayment is gain in proportion: each dollar repaid carries the same fraction of gain as the loan as a whole (see REG's [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) chapter). The gain is capital if the loan is evidenced by a note, and ordinary if it is an open account advance: an advance with no separate written instrument, which the regulations treat, together with the shareholder's other such advances and repayments, as a single debt while the total owed at year-end is \$25,000 or less.
 
 > **Example:** Dana's stock basis in Bear Co. is \$10,000, and her debt basis is \$25,000 from a direct loan evidenced by a note. Bear Co. allocates a \$30,000 loss to her. The first \$10,000 reduces stock basis to zero, and the next \$20,000 reduces debt basis to \$5,000. If Bear Co. repays the full \$25,000 next year and has no net income that year to restore her debt basis, Dana recognizes a **\$20,000 capital gain** (\$25,000 - \$5,000).
 
 ```drawing
-# Losses cut stock basis first, then debt basis
-text: Two bars on a $35,000 scale for Dana's Bear Co. investment ($10,000 stock basis and $25,000 note). A $30,000 loss takes stock basis down by $10,000 to zero and cuts debt basis by $20,000, leaving $5,000 of debt basis. When Bear Co. repays the full $25,000 note next year with no net income to restore debt basis first, $5,000 is tax-free basis recovery and $20,000 is capital gain because the loan has a written note. In a profitable year, any net increase restores reduced debt basis up to face before increasing stock basis.
-stack max=35000 Dana's $35,000 total basis against a $30,000 loss
-- gray 10000 $10,000 ;; 1. Stock basis (to $0)
-- dark 20000 $20,000 ;; 2. Debt basis used
+# Debt basis that a loss used comes back as gain
+text: Dana's $35,000 of stock and debt basis in Bear Co., and the repayment of her loan, on one scale. The $30,000 loss uses all $10,000 of stock basis and $20,000 of debt basis, which leaves $5,000. When Bear Co. repays the $25,000 loan, $5,000 is tax-free and $20,000 is capital gain.
+stack max=35000 A $30,000 loss uses her basis
+- (hatch) 10000 $10,000 ;; Stock basis, used
+- (hatch) 20000 $20,000 ;; Debt basis, used
 - green 5000 $5,000 ;; Debt basis left
-stack max=35000 Next year: $25,000 note repaid with no net increase
+stack max=35000 Bear Co. repays her $25,000 loan
 - green 5000 $5,000 ;; Tax-free
-- (hatch) 20000 $20,000 ;; __=yellow Capital gain__ (written note)
-note Restoration priority in a profitable year ;; A net increase (income less losses and distributions) restores debt basis up to the $25,000 face before adding to stock basis.
-[phone]
-table Dana's stock and debt basis | Amount
-- Stock basis used by loss (ends at $0) | $10,000
-- Debt basis used by loss | 20,000
-- Remaining debt basis on $25,000 note | 5,000
-- (total) Capital gain on $25,000 repayment | $20,000
-note Restoration priority ;; A net increase restores reduced debt basis first, before increasing stock basis. Open account debt produces ordinary income on repayment.
+- gray 20000 $20,000 ;; Capital gain
 ```
 
 :::warning
@@ -367,7 +326,7 @@ In a year when the loan is repaid, the year's net income restores debt basis fir
 
 ### Cash Distributions {/* #cash-distributions */}
 
-<Picture name="two-books" />
+<Picture name="layer-cake" />
 
 For most S corporations, distributions are simple: they are tax-free to the extent of stock basis, and any excess is capital gain. The complication arises only when the corporation was once a C corporation and still has **accumulated earnings and profits (AE&P)** from those years. Then distributions come out in this order:
 
@@ -403,7 +362,7 @@ The year's \$40,000 of income comes first: it raises AAA to \$50,000 and Sam's s
 
 #### What AAA Leaves Out {/* #what-aaa-leaves-out */}
 
-<Picture name="shares" />
+<Picture name="ledger" />
 
 AAA looks like stock basis, but it is a corporate account, reported on Schedule M-2 of Form 1120-S, and it measures something narrower: roughly, the taxable income the shareholders have already been taxed on and not yet taken out. It moves with most of the items that move basis, with three differences that matter most when the corporation has AE&P (§1368(e)(1)). First, tax-exempt income and the expenses related to it never enter AAA. They still increase and decrease stock basis, and the corporation tracks them in the other adjustments account (OAA), but they cannot carry a distribution out ahead of AE&P. Second, contributions of money or property increase stock basis but not AAA, because they are not income at all. Third, AAA can go below zero: distributions cannot reduce it below zero, but losses can.
 
@@ -447,28 +406,26 @@ AAA starts at \$10,000 and rises by the \$20,000 of income to \$30,000; Jordan's
 
 ### Distributions of Noncash Property {/* #distributions-of-noncash-property */}
 
-<Picture name="loss-four-hurdles" />
+<Picture name="factory-machine" />
 
 An S corporation that distributes appreciated property recognizes **gain** as if it sold the property at FMV, just as a C corporation would. The difference is that the gain passes through to the shareholders and increases their stock basis before the distribution reduces it. Loss on depreciated property is **not** recognized. The shareholder's basis in the property is its **FMV**.
 
 > **Example:** Bear Co., an S corporation owned entirely by Jordan, distributes equipment (FMV \$45,000, adjusted basis \$20,000). Jordan's stock basis before the distribution is \$30,000. Bear Co. recognizes a \$25,000 gain (ordinary §1245 recapture, because the drop in basis came from depreciation), which passes through and raises Jordan's basis to \$55,000. The \$45,000 distribution then reduces it to **\$10,000**. Jordan's basis in the equipment is **\$45,000**.
 
 ```drawing
-# Inside gain raises stock basis before FMV comes out
-text: A bridge of Jordan's stock basis when Bear Co. distributes equipment worth $45,000 with an adjusted basis of $20,000. Starting from $30,000 of stock basis, Bear Co.'s $25,000 Section 1245 recapture gain passes through first to $55,000. The distribution then reduces stock basis by the equipment's $45,000 FMV to $10,000. Jordan takes the equipment at its $45,000 FMV. Depreciated property produces no recognized loss.
-bridge h=380 $ min=0
-- (start) Stock basis // before | 30000
-- Inside §1245 // gain passes through | +25000
-- Distribution // at FMV | -45000
-- (total) Ending // stock basis | 10000
-note Equipment basis to Jordan: $45,000 FMV ;; Bear Co. recognizes gain on appreciated property ($45,000 - $20,000 = $25,000), never loss on depreciated property.
+# The corporation's gain goes in before the value comes out
+text: Jordan's stock basis when Bear Co. distributes equipment to him. It starts at $30,000. Bear Co.'s $25,000 gain on the equipment goes in first and raises it to $55,000. Then the equipment's $45,000 of fair market value comes out, which leaves $10,000.
+bridge h=380 $
+- (start) Basis // before | 30000
+- Bear Co.'s // gain | +25000
+- Equipment's // value | -45000
+- (total) Basis // after | 10000
 [phone]
-table Jordan's stock basis | Amount
-- Stock basis before | $30,000
-- Inside §1245 gain ($45,000 - $20,000) | +25,000
-- Property distribution at FMV | -45,000
-- (total) Ending stock basis | $10,000
-note Equipment basis to Jordan: $45,000 FMV ;; Bear Co. recognizes gain on appreciated property, never loss on depreciated property.
+bridge h=380 $
+- (start) Before | 30000
+- Gain | +25000
+- Value | -45000
+- (total) After | 10000
 ```
 
 <MultipleChoice id="MCQ-TCP-00339">
@@ -530,7 +487,7 @@ Bear Co. recognizes gain as if it sold the land for its \$200,000 FMV (§336): \
 
 #### Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
 
-<Picture name="van" />
+<Picture name="office" />
 
 Property distributed in a liquidation often comes with a mortgage, and the liability enters the computation on both sides. At the corporate level, the property is treated as sold at its FMV, and if the shareholder assumes a liability or takes the property subject to it, the FMV is treated as no less than the liability (§336(b)). A building worth \$80,000 and subject to a \$100,000 nonrecourse mortgage is therefore treated as sold for \$100,000. At the shareholder level, the amount realized for the stock is the FMV of the money and property received minus the liabilities the shareholder assumes or takes the property subject to, because the shareholder will be the one to pay them. The shareholder's basis in the property is still its full FMV, since the liability is part of what the shareholder paid for it.
 
@@ -557,21 +514,19 @@ Kodiak recognizes gain as if it sold the land for its \$150,000 FMV (§336), a \
 
 ## Allocating Income After a Shareholder Sells {/* #allocating-income-after-a-shareholder-sells */}
 
-<Picture name="two-debts" />
+<Picture name="calendar" />
 
 When a shareholder sells stock during the year, the corporation's items are allocated **per share, per day**. The selling shareholder is treated as owning the stock on the day of the sale. If the seller's entire interest ends, the corporation and all affected shareholders can instead elect to **close the books** as of the sale date and allocate actual results to each period.
 
 > **Example:** Cub Entertainment, an S corporation with \$365,000 of ordinary income for the year, has one shareholder, Marcus. Marcus sells all of his stock to Pat on July 1, the 182nd day of the year. Under the per-day method, Marcus is allocated 182/365 × \$365,000 = **\$182,000**, and Pat is allocated 183/365 × \$365,000 = **\$183,000**.
 
 ```drawing
-# Selling on July 1 splits Cub's $365,000 year by days
-text: A timeline of 2026 for Cub Entertainment's $365,000 ordinary income. Marcus sells all of his stock to Pat on July 1, day 182. Under the default per-day rule, Marcus owns the stock on the sale day and is allocated 182/365, or $182,000. Pat is allocated the remaining 183/365, or $183,000. Because Marcus's entire interest ends, Cub and all affected shareholders could instead elect to close the books and allocate actual results to each period.
-timeline pad=0 0..365
-- year gray 0..365 2026
-- span green 0..182 Marcus (seller): days 1-182, $182,000
-- span gray 182..365 Pat (buyer): days 183-365, $183,000
-- 182 w=440 July 1 (day 182) ;; Seller owns the sale day
-note Closing-of-the-books election ;; When a seller's entire interest ends, the corporation and all affected shareholders may elect to allocate actual pre-sale and post-sale results instead.
+# The seller's share runs through the day of the sale
+text: Cub Entertainment's year of 365 days and $365,000 of income. Marcus sells his stock to Pat on July 1, day 182. Marcus is taxed on the 182 days through the sale, or $182,000. Pat is taxed on the 183 days after it, or $183,000.
+timeline 0..365 pad=60
+- span green 0..182 Marcus: $182,000
+- span gray 182..365 Pat: $183,000
+- 182 w=520 July 1, day 182 ;; Marcus sells to Pat
 ```
 
 <MultipleChoice id="MCQ-TCP-00343">
@@ -637,7 +592,7 @@ Polar earns \$4,000 a day (\$1,460,000 / 365), and 250 of its 1,000 shares carry
 
 ## Reviewing Stock and Debt Basis Schedules {/* #reviewing-stock-and-debt-basis-schedules */}
 
-<Picture name="review-talk" />
+<Picture name="notes-check" />
 
 The blueprint also asks you to review a shareholder's stock and debt basis schedules (Form 7203) against the K-1 and the documents behind them: loan notes, contribution records, and the statement of property distributed. Most errors break one of the rules above, such as losses taken before distributions, a guaranteed bank loan counted as debt basis, a property distribution at the corporation's basis instead of FMV, or a beginning debt basis that ignores last year's reduction. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a full review, with the corrected Form 7203.
 
@@ -667,7 +622,7 @@ Form 7203 belongs to the shareholder, not the corporation. Form 1120-S reports e
 3. disposes of any of the stock, whether or not there is a gain; or
 4. receives a repayment of a loan made to the corporation.
 
-<Picture name="weigh-dates" />
+<Picture name="old-folder" />
 
 In other years the form is not attached, but the shareholder still has to track basis, because each year's form starts from the last one's ending balances. That is why a reviewer asks for every earlier Form 7203, not just last year's, when a schedule has gaps. The form follows the order taught above: Part I for stock basis, Part II for debt basis, with a column for each loan, and Part III for the split of each loss and deduction item between the amount allowed and the amount carried forward.
 

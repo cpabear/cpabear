@@ -7,7 +7,7 @@ description: "Section 1231 gains and Section 1245 and 1250 depreciation recaptur
 
 ## Introduction {/* #introduction */}
 
-<Picture name="depreciation-recapture-bars" />
+<Picture name="truck-sale" />
 
 Selling a business asset raises two questions: how much gain or loss, and what kind. The amount is the familiar amount realized minus adjusted basis, as in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter. The character is where TCP goes beyond REG. Gain on depreciable property can be partly ordinary income (depreciation recapture), partly gain taxed at a maximum 25% rate, and partly long-term capital gain, while losses on the same kind of property can be fully ordinary.
 
@@ -46,7 +46,7 @@ Using a digital asset to pay for goods is a sale of the asset for the fair marke
 
 ### Holding Period {/* #holding-period */}
 
-<Picture name="van" />
+<Picture name="calendar" />
 
 Long-term capital gain treatment and §1231 both depend on holding property **more than one year**, so the count must be exact. The holding period starts the day after the property is acquired and includes the day it is sold. Property bought on March 10, 2026, and sold on March 10, 2027, has been held exactly one year, which is not more than one year; a sale on March 11, 2027, or later is long-term.
 
@@ -75,7 +75,7 @@ Avery's adjusted basis is \$50,000 - \$18,000 = \$32,000, so her gain is \$54,00
 
 ### Digital Assets Received as Income {/* #digital-assets-received-as-income */}
 
-<Picture name="obbba-cost-recovery-flow" />
+<Picture name="digital-coin" />
 
 A digital asset does not always start with a purchase. A taxpayer who receives one as payment for services, or as a reward for mining or staking, has **ordinary income** equal to its fair market value when the taxpayer gains control of it. For an independent contractor, or a miner in business, that income is also subject to self-employment tax. The amount included in income becomes the asset's basis, and the holding period starts the next day.
 
@@ -146,7 +146,7 @@ Section 1231 property is depreciable property and real property used in a trade 
 
 ### The §1231 Netting Process {/* #the-1231-netting-process */}
 
-<Picture name="marked-return" />
+<Picture name="scale" />
 
 Section 1231 property is technically excluded from the definition of a capital asset, but it gets the better of both treatments. At year end, all §1231 gains and losses (after recapture) are netted:
 
@@ -226,32 +226,14 @@ Without a limit, a taxpayer could sell loss assets in one year for ordinary loss
 > Nonrecaptured losses from Years 1 through 5: \$30,000 + \$10,000 - \$15,000 = **\$25,000**. Of the \$50,000 net §1231 gain in Year 6, **\$25,000** is ordinary income and **\$25,000** is long-term capital gain.
 
 ```drawing
-# Bear Co.'s 5-year §1231 lookback pulls $25,000 into ordinary income
-text: A 6-year bar chart for Bear Co.'s net Section 1231 results. Years 1 through 5 are the 5-year lookback window: losses of $30,000 in Year 1 and $10,000 in Year 2, $0 in Year 3, a $15,000 gain in Year 4 recaptured as ordinary income, and $0 in Year 5, leaving $25,000 of nonrecaptured losses. In Year 6, Bear Co.'s $50,000 net Section 1231 gain is split into $25,000 ordinary income (recapturing the rest of the prior losses) and $25,000 long-term capital gain.
-svg h=545
-<g><path d="M110 72V56H1130V72" fill="none" stroke="var(--quiet)" stroke-width="2.5" /><text class="ax sm" x="620" y="40" text-anchor="middle">5-year lookback window: $30,000 + $10,000 - $15,000 = $25,000 remaining</text></g>
-<g><path d="M76 320H1385" fill="none" stroke="var(--text)" stroke-width="3" /><text class="ax sm" x="62" y="331" text-anchor="end">$0</text></g>
-<g><rect x="110" y="322" width="140" height="120" fill="#d5d9de" /><path d="M110 442H250" stroke="#8a919b" stroke-width="5" /><text x="180" y="484" text-anchor="middle">-$30,000</text></g>
-<g><rect x="330" y="322" width="140" height="40" fill="#d5d9de" /><path d="M330 362H470" stroke="#8a919b" stroke-width="5" /><text x="400" y="404" text-anchor="middle">-$10,000</text></g>
-<g><text class="ax" x="620" y="302" text-anchor="middle">$0</text></g>
-<g><column x="770" y="260" width="140" height="60" class="dark" /><text x="840" y="242" text-anchor="middle">+$15,000</text><text class="ax sm" x="840" y="200" text-anchor="middle">Recaptured</text></g>
-<g><text class="ax" x="1060" y="302" text-anchor="middle">$0</text></g>
-<g><column x="1210" y="220" width="140" height="100" class="dark" /><text x="1372" y="264" font-weight="500">$25,000</text><text class="ax sm" x="1372" y="302">Ordinary lookback</text></g>
-<g><column x="1210" y="116" width="140" height="100" class="green" /><text x="1372" y="158" font-weight="500">$25,000</text><text class="ax sm" x="1372" y="196">LTCG</text></g>
-<g><text class="ax sm" x="180" y="534" text-anchor="middle">Year 1</text><text class="ax sm" x="400" y="534" text-anchor="middle">Year 2</text><text class="ax sm" x="620" y="534" text-anchor="middle">Year 3</text><text class="ax sm" x="840" y="534" text-anchor="middle">Year 4</text><text class="ax sm" x="1060" y="534" text-anchor="middle">Year 5</text><text class="ax sm" x="1280" y="534" text-anchor="middle">Year 6</text></g>
-[phone]
-svg w=820 h=510
-<g><text class="ax sm" x="410" y="36" text-anchor="middle">5-year lookback: $30k + $10k - $15k = $25k</text></g>
-<g><path d="M52 290H810" fill="none" stroke="var(--text)" stroke-width="3" /><text class="ax sm" x="42" y="300" text-anchor="end">$0</text></g>
-<g><rect x="70" y="292" width="84" height="114" fill="#d5d9de" /><path d="M70 406H154" stroke="#8a919b" stroke-width="5" /><text class="sm" x="112" y="446" text-anchor="middle">-$30k</text></g>
-<g><rect x="190" y="292" width="84" height="38" fill="#d5d9de" /><path d="M190 330H274" stroke="#8a919b" stroke-width="5" /><text class="sm" x="232" y="370" text-anchor="middle">-$10k</text></g>
-<g><text class="ax sm" x="352" y="274" text-anchor="middle">$0</text></g>
-<g><column x="430" y="233" width="84" height="57" class="dark" /><text class="sm" x="472" y="218" text-anchor="middle">+$15k</text><text class="ax sm" x="472" y="178" text-anchor="middle">Ord.</text></g>
-<g><text class="ax sm" x="592" y="274" text-anchor="middle">$0</text></g>
-<g><column x="670" y="195" width="84" height="95" class="dark" /><text class="sm" x="712" y="254" text-anchor="middle">$25k</text></g>
-<g><column x="670" y="96" width="84" height="95" class="green" /><text class="sm" x="712" y="155" text-anchor="middle">$25k</text><text class="ax sm" x="712" y="80" text-anchor="middle">LTCG</text></g>
-<g><text class="ax sm" x="112" y="498" text-anchor="middle">Yr 1</text><text class="ax sm" x="232" y="498" text-anchor="middle">Yr 2</text><text class="ax sm" x="352" y="498" text-anchor="middle">Yr 3</text><text class="ax sm" x="472" y="498" text-anchor="middle">Yr 4</text><text class="ax sm" x="592" y="498" text-anchor="middle">Yr 5</text><text class="ax sm" x="712" y="498" text-anchor="middle">Yr 6</text></g>
-small Year 6 ($50k): bottom $25k ordinary lookback, top $25k LTCG.
+# Old losses turn half of the gain ordinary
+text: Bear Co.'s net Section 1231 losses in Years 1 and 2 come to $40,000. Year 4's $15,000 gain already recaptured $15,000 of them, and $25,000 is left. Of the $50,000 gain in Year 6, $25,000 is therefore ordinary income and $25,000 is long-term capital gain.
+stack max=50000 Losses of Years 1 and 2: $40,000
+- dark 25000 $25,000 ;; Not yet recaptured
+- gray 15000 $15,000 ;; Recaptured in Year 4
+stack max=50000 Gain of Year 6: $50,000
+- dark 25000 $25,000 ;; Ordinary income
+- green 25000 $25,000 ;; Long-term capital gain
 ```
 
 :::caution
@@ -289,7 +271,7 @@ The lookback period for 2027 is 2022 through 2026. Polar deducted \$37,000 of ne
 
 ### Section 1231 Items from Partnerships and S Corporations {/* #section-1231-items-from-partnerships-and-s-corporations */}
 
-<Picture name="calculator-tape" />
+<Picture name="partners" />
 
 Partnerships and S corporations do not finish the §1231 analysis themselves. The entity computes recapture on its own sales, which reaches the owners as ordinary income, and then reports each owner's share of its §1231 gains and losses on Schedule K-1 as a separate item. Each owner nets that share with his or her own §1231 gains and losses for the year and applies the lookback rule to his or her own prior §1231 losses. A C corporation, by contrast, does the whole analysis on its own return.
 
@@ -337,7 +319,7 @@ Cub passes Dana's \$40,000 share of its §1231 gain through as a separate item, 
 
 ### The Rule {/* #the-rule */}
 
-<Picture name="roof-leak" />
+<Picture name="factory-machine" />
 
 Depreciation reduces ordinary income while the asset is used. If the asset is then sold at a gain, that gain exists largely because of the depreciation. **Section 1245** prevents the taxpayer from converting ordinary deductions into capital gain: gain is ordinary income to the extent of **all** depreciation and amortization taken.
 
@@ -362,29 +344,14 @@ Any gain **above** total depreciation is §1231 gain and joins the §1231 nettin
 > | \$140,000 | \$65,000 | \$45,000 (limited to depreciation) | \$20,000 |
 
 ```drawing
-# Section 1245 recaptures gain up to original cost; only the excess is §1231
-text: Two aligned bars on a $140,000 scale for Polar Inc.'s equipment (cost $120,000, depreciation $45,000, adjusted basis $75,000). A dashed vertical line marks the $120,000 original cost. Sold for $100,000, the entire $25,000 gain stays below original cost and is Section 1245 ordinary income. Sold for $140,000, the first $45,000 of gain up to original cost is Section 1245 ordinary income, and only the $20,000 above original cost is Section 1231 gain.
-stack max=140000 Sold for $100,000 ($25,000 gain, all below cost)
-- gray 75000 $75,000 ;; Adjusted basis
-- dark 25000 $25,000 ;; §1245 ordinary
-- (mark) 120000 Original cost ($120,000)
-stack max=140000 Sold for $140,000 ($65,000 gain, crosses original cost)
-- gray 75000 $75,000 ;; Adjusted basis
-- dark 45000 $45,000 ;; §1245 ordinary
-- green 20000 $20,000 ;; §1231 gain
-- (mark) 120000
-small Section 1245 recaptures all depreciation (regular MACRS, bonus, and §179) up to the gain realized.
-[phone]
-stack max=140000 Sold for $100,000 ($25,000 gain)
-- gray 75000 $75,000 ;; Adjusted basis
-- dark 25000 $25,000 ;; §1245 ordinary
-- (mark) 120000 Cost
-stack max=140000 Sold for $140,000 ($65,000 gain)
-- gray 75000 $75,000 ;; Adjusted basis
-- dark 45000 $45,000 ;; §1245 ordinary
-- green 20000 $20,000 ;; §1231 gain
-- (mark) 120000
-small Dashed line: $120,000 original cost. Section 1245 recaptures all depreciation (MACRS, bonus, and §179) up to the gain.
+# Only the gain above cost keeps its good rate
+text: Two sales of Polar Inc.'s equipment, which cost $120,000 and has a basis of $75,000. Sold for $100,000, the $25,000 gain is all ordinary income. Sold for $140,000, the $65,000 gain is $45,000 of ordinary income, equal to the depreciation, and $20,000 of Section 1231 gain, the part of the price above cost.
+columns h=520 $ stacked
+- (legend) gray Basis
+- (legend) dark Ordinary
+- (legend) green Section 1231
+- Sold for $100,000 | 75000 | 25000
+- Sold for $140,000 | 75000 | 45000 | 20000
 ```
 
 Recapture applies to **all** depreciation, whatever the method, and that includes **bonus depreciation** and **§179 expensing**. With 100% bonus depreciation now permanent for property acquired after January 19, 2025, this matters often. If Polar Inc. expenses an \$80,000 machine in full and later sells it for \$50,000, the entire \$50,000 gain is ordinary income.
@@ -456,7 +423,7 @@ Machine A's adjusted basis is \$100,000 - \$70,000 = \$30,000, so its gain is \$
 
 ### Gifts, Inheritances, and Recapture {/* #gifts-inheritances-and-recapture */}
 
-<Picture name="sale-day" />
+<Picture name="gift" />
 
 Recapture is triggered by a sale, exchange, or other disposition, but two common transfers are excepted, with opposite results.
 
@@ -544,7 +511,7 @@ The warehouse's adjusted basis is \$500,000 - \$150,000 = \$350,000, so the gain
 
 ### Bonus Depreciation and §179 on Real Property {/* #bonus-depreciation-and-179-on-real-property */}
 
-<Picture name="flooded-home" />
+<Picture name="new-roof" />
 
 Recapture on real property is not only a pre-1987 issue. **Qualified improvement property (QIP)**, the 15-year interior improvements to a nonresidential building, is §1250 property that is eligible for bonus depreciation. The regulations treat bonus depreciation as **not** straight-line, so when the building is sold, the depreciation claimed on the QIP in excess of straight-line is §1250 ordinary income. Real property improvements expensed under **§179**, such as a new roof or HVAC system on a nonresidential building, go further: they are §1245 property to the extent of the §179 deduction, so that amount is recaptured in full.
 
@@ -628,7 +595,7 @@ The building's adjusted basis is \$1,000,000 - \$400,000 = \$600,000, so its gai
 
 ### The Rule {/* #the-rule-2 */}
 
-<Picture name="truck-key" />
+<Picture name="office" />
 
 After any §1250 recapture, the rest of the gain on a building is §1231 gain. For individuals, and for partners and S corporation shareholders who receive their share of it, the part of that gain attributable to depreciation is **unrecaptured §1250 gain**, taxed at a **maximum rate of 25%** rather than 0%, 15%, or 20%.
 
@@ -657,26 +624,14 @@ Unrecaptured §1250 gain is **still §1231 gain**. It enters the §1231 netting 
 > All \$350,000 is §1231 gain. If Riley has no other §1231 transactions and no prior §1231 losses, \$250,000 is taxed at up to 25% and \$100,000 at the regular capital gain rates. If Grizzly Inc., a C corporation, had sold the same building, §291 would make 20% × \$250,000 = \$50,000 ordinary income, and the other \$300,000 would be §1231 gain.
 
 ```drawing
-# Price-line gain layers on a building: individual (Riley) vs. C corp (Grizzly)
-text: A price-line comparison of a commercial building costing $800,000 with $250,000 of straight-line depreciation (adjusted basis $550,000) sold for $900,000 ($350,000 total gain). For Riley (an individual), Section 1250 ordinary recapture is $0 because depreciation was straight-line; the $250,000 layer from adjusted basis up to original cost is unrecaptured Section 1250 gain taxed at up to 25%, and the $100,000 above original cost is regular Section 1231 long-term capital gain (0%, 15%, or 20%). For Grizzly Inc. (a C corporation), Section 291 makes 20% of the $250,000 depreciation ($50,000) ordinary income, and the remaining $300,000 is Section 1231 gain. If accelerated depreciation or QIP bonus depreciation exceeded straight-line, that excess would be Section 1250 ordinary recapture at the bottom layer first.
-svg h=540
-<g><text x="455" y="42" text-anchor="middle" font-weight="500">Riley (individual)</text><text x="1195" y="42" text-anchor="middle" font-weight="500">Grizzly Inc. (C corp)</text></g>
-<g><path d="M315 102H1308" fill="none" stroke="var(--line)" stroke-width="2" /><text x="295" y="100" text-anchor="end" font-weight="500">$900,000</text><text class="ax sm" x="295" y="138" text-anchor="end">Sale price</text></g>
-<g><path d="M315 210H1308" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="295" y="208" text-anchor="end" font-weight="500">$800,000</text><text class="ax sm" x="295" y="246" text-anchor="end">Original cost</text></g>
-<g><path d="M315 480H1308" fill="none" stroke="var(--text)" stroke-width="3" /><text x="295" y="478" text-anchor="end" font-weight="500">$550,000</text><text class="ax sm" x="295" y="516" text-anchor="end">Adjusted basis</text></g>
-<g><column x="345" y="102" width="220" height="106" class="green" /><text x="585" y="146" font-weight="500">$100,000</text><text class="ax sm" x="585" y="186">§1231 LTCG (0/15/20%)</text></g>
-<g><column x="345" y="214" width="220" height="266" class="gray" /><text x="585" y="336" font-weight="500">$250,000</text><text class="ax sm" x="585" y="376">Unrecaptured §1250 (max 25%)</text></g>
-<g><column x="1085" y="102" width="220" height="320" class="green" /><text x="1325" y="252" font-weight="500">$300,000</text><text class="ax sm" x="1325" y="292">§1231 gain</text></g>
-<g><column x="1085" y="426" width="220" height="54" class="dark" /><text x="1325" y="446" font-weight="500">$50,000</text><text class="ax sm" x="1325" y="486">§291 ordinary (20%)</text></g>
-small Straight-line depreciation gives $0 §1250 recapture. Any accelerated or QIP bonus excess over straight-line would sit at the bottom as §1250 ordinary income first.
-[phone]
-stack max=350000 Riley (individual): $350,000 gain
-- gray 250000 $250,000 ;; Unrecaptured §1250 (max 25%)
-- green 100000 $100,000 ;; §1231 LTCG (above $800k cost)
-stack max=350000 Grizzly Inc. (C corp): $350,000 gain
-- dark 50000 $50,000 ;; §291 ordinary (20% of $250k)
-- green 300000 $300,000 ;; §1231 gain
-small Basis $550,000, cost $800,000, sale price $900,000. Any excess over straight-line (such as QIP bonus) is §1250 ordinary recapture first.
+# Who sells the building decides the tax
+text: The same $350,000 gain on a building with $250,000 of straight-line depreciation. If Riley, an individual, sells it, $250,000 is taxed at up to 25% and $100,000 at 0%, 15%, or 20%. If Grizzly Inc., a C corporation, sells it, $50,000 is ordinary income and $300,000 is Section 1231 gain.
+stack max=350000 Riley sells it
+- gray 250000 $250,000 ;; Taxed at up to 25%
+- green 100000 $100,000 ;; At 0%, 15%, // or 20%
+stack max=350000 Grizzly Inc., a corporation, sells it
+- dark 50000 $50,000 ;; Ordinary
+- green 300000 $300,000 ;; Section 1231 gain
 ```
 
 :::tip[Exam Tip]
@@ -704,7 +659,7 @@ The building has no §1250 recapture, so its whole \$250,000 gain is §1231 gain
 
 ### Capital Losses and the 25% Layer {/* #capital-losses-and-the-25-layer */}
 
-<Picture name="note-swap" />
+<Picture name="share-drop" />
 
 A net §1231 gain that survives the netting and the lookback joins the taxpayer's other capital gains and losses on Schedule D, so a capital loss from another source, such as a loss on stock, can also affect how much of the gain is taxed at 25%. Which gain it reduces depends on the loss:
 
@@ -736,7 +691,7 @@ The warehouse produces a \$90,000 net §1231 gain, all long-term capital gain be
 
 ## Putting It Together: The Order of Operations {/* #putting-it-together-the-order-of-operations */}
 
-<Picture name="deed" />
+<Picture name="checklist" />
 
 When a taxpayer sells business property during the year, characterize the results in this order:
 
@@ -776,18 +731,13 @@ When a taxpayer sells business property during the year, characterize the result
 > The prior \$20,000 of §1231 losses is now fully recaptured, so none carries into future lookback years.
 
 ```drawing
-# Order of operations: Dana's $260,000 net gain to Form 4797 and Schedule D
-text: A 5-step pipeline applying the order of operations to Dana's three business asset sales ($65,000 equipment gain, $225,000 straight-line building gain with $150,000 depreciation, and $30,000 land loss, totaling $260,000). Step 1 pulls $65,000 of Section 1245 equipment recapture into ordinary income (Form 4797 Part III to Part II). Step 2 carries the remaining $225,000 building gain and $30,000 land loss to Section 1231 netting (Part I). Step 3 nets them to a $195,000 net Section 1231 gain (with $150,000 unrecaptured Section 1250 gain). Step 4 applies the 5-year lookback, moving $20,000 into ordinary income (Part II) and reducing the 25% layer first. Step 5 sends $175,000 to Schedule D: $130,000 unrecaptured Section 1250 gain (max 25%) and $45,000 regular long-term capital gain (0%, 15%, or 20%). A stacked bar summarizes the $260,000 split: $85,000 ordinary, $130,000 max 25%, and $45,000 regular LTCG.
-list numbers
-- Recapture first (Form 4797, Part III to Part II) ;; Equipment: **$65,000** §1245 ordinary; straight-line building: $0
-- Move remaining gains and losses to §1231 (Part I) ;; Building: +$225,000 ($150,000 25% layer); Land: -$30,000
-- Net all §1231 items (Part I, line 8) ;; **+$195,000** net §1231 gain (a net loss would end here as ordinary)
-- Apply 5-year lookback (Part I to Part II) ;; **$20,000** ordinary (comes out of the 25% layer first)
-- Carry remaining LTCG to Schedule D ;; **$130,000** at max 25% + **$45,000** at 0%, 15%, or 20%
-stack max=260000 Dana's $260,000 total net gain by tax bucket
-- dark 85000 $85,000 ;; Ordinary (§1245 + lookback)
-- gray 130000 $130,000 ;; Unrecaptured §1250 (max 25%)
-- green 45000 $45,000 ;; Regular LTCG (0/15/20%)
+# Two steps shrink Dana's capital gain
+text: Dana's net Section 1231 gain, step by step. The building's gain is $225,000. The land's loss takes away $30,000, and the lookback for old losses turns $20,000 into ordinary income. That leaves $175,000 of long-term capital gain.
+bridge h=420 $
+- (start) Building | 225000
+- Land loss | -30000
+- Old losses | -20000
+- (total) Capital gain | 175000
 ```
 
 <MultipleChoice id="MCQ-TCP-00698">
@@ -821,7 +771,7 @@ Recapture comes first. The equipment's \$50,000 gain is less than its depreciati
 
 ### The Rule {/* #the-rule-3 */}
 
-<Picture name="qsbs-exclusion-shield" />
+<Picture name="failed-store" />
 
 Investors in a small corporation that fails would normally have a capital loss, usable only against capital gains plus \$3,000 a year. **Section 1244** turns that loss into an **ordinary loss**, up to an annual limit, so it can offset salary and other ordinary income right away.
 
@@ -850,6 +800,16 @@ These amounts are fixed in the statute. Any loss above the annual limit is a cap
 
 If Sam and Priya, who file jointly, had invested \$40,000 each in §1244 stock that became worthless, their entire \$80,000 loss would be ordinary, because it is within the \$100,000 joint limit.
 
+```drawing
+# The limit cuts off Alex's loss, not Sam and Priya's
+text: Two losses on Section 1244 stock. Alex, who is single, loses $65,000: $50,000 is an ordinary loss, and $15,000 is a capital loss. Sam and Priya, who file jointly, lose $80,000, and all of it is ordinary, because their limit is $100,000.
+stack max=80000 Alex, single, loses $65,000
+- green 50000 $50,000 ;; Ordinary loss
+- gray 15000 $15,000 ;; Capital loss
+stack max=80000 Sam and Priya, joint, lose $80,000
+- green 80000 $80,000 ;; Ordinary loss
+```
+
 :::caution
 
 Watch for facts that knock out §1244: stock received for **services**, a corporation whose capitalization exceeded \$1,000,000 when the stock was issued, or shares **bought from another shareholder** rather than from the corporation.
@@ -875,7 +835,7 @@ Sam acquired his shares directly from Cub for money, and Cub's capitalization wa
 
 ### Worthless Stock {/* #worthless-stock */}
 
-<Picture name="sale" />
+<Picture name="worthless" />
 
 An investor whose stock becomes **completely worthless** has a loss without selling anything. The Code treats the stock as sold for nothing on the **last day of the taxable year** in which it becomes worthless. The loss is a capital loss unless §1244 applies, and the deemed sale date also sets the holding period: stock bought in September that becomes worthless the following April produces a long-term loss, because the holding period runs to December 31. A partial decline in value is not deductible until the stock is sold. Because it can be hard to tell when stock became worthless, a taxpayer has 7 years, rather than the usual 3, to claim a refund for a worthless securities loss.
 
@@ -938,22 +898,12 @@ The excluded gain on the newer stock is not an AMT preference. When a partial ex
 > **Example:** Casey buys newly issued QSBS from Grizzly Inc., a manufacturer, in September 2025 for \$1,000,000 and sells it in October 2029, more than 4 years but less than 5 years later, for \$5,000,000. The \$4,000,000 gain is well under the per-issuer cap. Of the gain, 75% (\$3,000,000) is excluded, and the remaining \$1,000,000 is taxed at a maximum 28%. Had Casey held the stock for at least 5 years, the entire gain would have been excluded.
 
 ```drawing
-# Small business stock: §1244 ordinary loss cap vs. §1202 QSBS gain exclusion
-text: Side-by-side comparison of Section 1244 and Section 1202. On the left, Alex's $65,000 Section 1244 stock loss (single filer) is split into $50,000 ordinary loss (the single annual cap; $100,000 if married filing jointly) and $15,000 capital loss. Section 1244 covers domestic C or S corporations with $1,000,000 or less of capitalization at issuance, for original holders who paid money or property (not services). On the right, Section 1202 QSBS exclusion tiers for stock acquired after July 4, 2025: 50% at 3 years, 75% at 4 years (Casey excludes $3,000,000 of a $4,000,000 gain and pays max 28% on $1,000,000), and 100% at 5 or more years. Section 1202 applies only to domestic C corporations with gross assets up to $75,000,000 (indexed after 2026), capped at the greater of $15,000,000 (indexed) or 10 times basis.
-[left 46]
-cap §1244 loss (when a small business fails)
-stack max=65000 Alex (single): $65,000 loss
-- green 50000 $50,000 ;; Ordinary (single cap)
-- gray 15000 $15,000 ;; Capital loss
-small MFJ cap: $100,000/year. C or S corp; capitalization up to $1,000,000; money or property only (not services).
-[right]
-cap §1202 QSBS exclusion (post-July 4, 2025 stock)
-columns h=280
-- (legend) green Excluded share of gain (C corp only)
-- 3 years | 50%
-- 4 years // (Casey: $3M) | 75%
-- 5+ years | 100%
-small Per-issuer cap: greater of $15M (indexed) or 10x basis. Gross assets up to $75M (indexed); taxable slice max 28%.
+# Each year past the third frees more of the gain
+text: The share of gain excluded on small business stock acquired after July 4, 2025. Held at least 3 years, 50%. Held at least 4 years, 75%, as Casey did, so $3,000,000 of the $4,000,000 gain is excluded. Held 5 years or more, 100%.
+columns h=420 max=100 lines=2
+- gray 3 years | 50%
+- green 4 years // Casey | 75%
+- gray 5 years // or more | 100%
 ```
 
 <MultipleChoice id="MCQ-TCP-00702">
@@ -992,7 +942,7 @@ Avery's gain is \$38,000,000 - \$3,000,000 = \$35,000,000. Polar's \$60 million 
 
 ### Rolling Over QSBS Gain (§1045) {/* #rolling-over-qsbs-gain-1045 */}
 
-<Picture name="equal-shares" />
+<Picture name="buy-back" />
 
 The §1202 exclusion rewards patience: stock acquired after July 4, 2025, earns nothing until it has been held 3 years, and older stock needs more than 5. An investor who sells QSBS sooner can still put off the gain under **§1045** by reinvesting in other QSBS. A noncorporate taxpayer who has held the stock more than 6 months may elect to recognize gain only to the extent the amount realized exceeds the cost of replacement QSBS bought within **60 days** of the sale. The gain not recognized reduces the basis of the replacement stock, so it is deferred rather than forgiven, and the replacement stock's holding period includes the old stock's, so the clock toward the §1202 exclusion keeps running.
 
@@ -1134,7 +1084,7 @@ Gross profit is \$500,000 - \$150,000 = \$350,000. The buyer assumes a \$250,000
 
 ### Depreciation Recapture Is Never Deferred {/* #depreciation-recapture-is-never-deferred */}
 
-<Picture name="seller-loan" />
+<Picture name="forklift" />
 
 All §1245 and §1250 recapture is recognized **in the year of sale**, even if no cash is received that year. Only the gain above the recapture can be spread over the payments. The recapture is added to basis when computing the gross profit percentage, so it is not taxed twice. Unrecaptured §1250 gain is different: it is not recapture, so it is spread over the payments like other §1231 gain, and the regulations treat it as received first, ahead of gain taxed at 0%, 15%, or 20%.
 
@@ -1153,16 +1103,14 @@ All §1245 and §1250 recapture is recognized **in the year of sale**, even if n
 > | **Total** | **\$300,000** | **\$80,000** (after rounding) | **\$120,000** | **\$200,000** |
 
 ```drawing
-# Installment sale with §1245 property: all recapture hits Year 1 (Quinn)
-text: Formula and stacked columns for Quinn's $300,000 installment sale of equipment with $100,000 adjusted basis and $120,000 depreciation. All $120,000 of Section 1245 recapture is ordinary income in Year 1. The remaining $80,000 of gain divided by the $300,000 contract price gives a 26.67% gross profit percentage, adding $26,667 of installment gain on each $100,000 payment. Total gain recognized is $146,667 in Year 1, $26,667 in Year 2, and $26,667 in Year 3.
-eq $80,000 remaining gain ÷ $300,000 contract price | **= 26.67%**
-columns h=380 $ stacked
-- (legend) green Installment gain (26.67% of $100,000 payment)
-- (legend) dark §1245 recapture (ordinary in Year 1)
-- Year 1 // ($146,667 total) | 26667 | 120000
-- Year 2 // ($26,667 total) | 26667
-- Year 3 // ($26,667 total) | 26667
-small Recapture ($120,000) is added to basis when computing the gross profit percentage so it is not taxed twice.
+# All of the recapture is taxed in Year 1
+text: Quinn's gain by year on an installment sale with three payments of $100,000. The $120,000 of depreciation recapture is all taxed in Year 1. The other $80,000 is spread evenly, about $26,667 in each of Years 1, 2, and 3.
+columns h=460 $ stacked
+- (legend) green Spread over the payments
+- (legend) dark Recapture
+- Year 1 | 26667 | 120000
+- Year 2 | 26667
+- Year 3 | 26667
 ```
 
 <MultipleChoice id="MCQ-TCP-00708">
@@ -1211,7 +1159,7 @@ The installment method reports a gain as payments arrive when at least one payme
 
 ### Related Party Installment Sales {/* #related-party-installment-sales */}
 
-<Picture name="note-for-cash" />
+<Picture name="land-deal" />
 
 Installment sales between family members invite a simple abuse: the seller defers gain while the related buyer resells the property for cash right away. Under the **second disposition rule** of §453(e), if a related buyer (as defined by the §267 and §318 attribution rules) resells the property within **2 years** of the first sale, the original seller is treated as receiving, at the time of the resale, the lesser of the resale price or the original contract price, minus the payments already received.
 
@@ -1268,7 +1216,7 @@ Jordan's sale qualifies: the land was leased to farmers for substantially all of
 
 ### Electing Out of the Installment Method {/* #electing-out-of-the-installment-method */}
 
-<Picture name="forest-lot" />
+<Picture name="tax-return" />
 
 The installment method applies automatically, but a seller may elect out of it and report the entire gain in the year of sale. The election is made by reporting the full gain on a timely filed return for that year, including extensions, and once made it can be revoked only with the IRS's consent. The buyer's note counts as part of the amount realized, so the principal the buyer pays later is generally a tax-free recovery of the note's basis. Interest on the note is still taxed as it is received or accrued.
 
@@ -1295,7 +1243,7 @@ Polar's gain is \$500,000 - \$150,000 = \$350,000. Under the installment method,
 
 ### Selling or Giving Away an Installment Note {/* #selling-or-giving-away-an-installment-note */}
 
-<Picture name="calendar" />
+<Picture name="note-for-cash" />
 
 The gain an installment sale defers rides on the buyer's note, so a seller who parts with the note gives up the deferral. Under §453B, when the holder sells, exchanges, gives away, or cancels an installment obligation, the deferred gain is recognized at once. The gain or loss is the difference between the note's basis and either the amount realized, for a sale or exchange, or the note's fair market value, for a gift or any other disposition. The note's basis is its unpaid balance less the gain that would be reported if it were paid in full, and the gain has the same character as the gain on the property originally sold. Canceling a note is a disposition too, and when the buyer is related to the seller, the note's value is treated as no less than its face amount, so forgiving a child's note triggers all of the deferred gain.
 
@@ -1330,7 +1278,7 @@ Avery's gross profit percentage is (\$600,000 - \$240,000) ÷ \$600,000 = 60%. A
 
 ## Reviewing Asset Disposition Schedules {/* #reviewing-asset-disposition-schedules */}
 
-<Picture name="family" />
+<Picture name="marked-return" />
 
 The blueprint also asks you to review a client's schedule of asset dispositions and the source data behind it, to confirm the amount and character of every gain and loss and to resolve the discrepancies tax software flags. The review applies this chapter's rules in order: find every disposition, confirm the amount realized and the tax basis, then apply the related party rules, recapture, §1231 netting, and the lookback. [How to Review Asset Disposition Schedules](./how-to-review-asset-disposition-schedules.md) shows how to work the review and maps each kind of disposition to Form 4797 and Schedule D, and [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md) works two full exercises with planted errors.
 

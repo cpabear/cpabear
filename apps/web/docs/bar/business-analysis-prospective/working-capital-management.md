@@ -11,7 +11,7 @@ A company can be profitable and still run out of cash. Credit sales become recei
 
 The BAR blueprint tests this at the **Analysis** skill level: "Compare various strategies for managing the working capital of an entity." Expect a scenario with two or three alternatives and numbers to work: which option frees the most cash, which costs the least per dollar, and what each does to liquidity and returns. The formulas are only the start. The question usually ends by asking which option you would recommend, and why.
 
-<Picture name="cash" />
+<Picture name="camp-gear" />
 
 This chapter and the next follow one company, **Panda Industries**, a distributor of outdoor gear, so the results connect. This chapter starts with the measures used to judge working capital and compares the three overall strategies (conservative, matching, and aggressive) side by side. It then works through the cash conversion cycle, which turns days of receivables, inventory, and payables into dollars, and the management of cash: float, lockboxes, concentration banking, and short-term investments. It closes with a summary, common traps, and practice questions. The other three parts of working capital, receivables, inventory, and payables, are in [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md), with the short-term financing each one can provide and an integrated case that brings the pieces together in a recommendation. The ratios themselves are defined in [Financial Statement Analysis](../business-analysis-historical/financial-statement-analysis.md#liquidity-ratios), and long-term financing and the cost of capital are in [Capital Structure](./capital-structure.md).
 
@@ -34,7 +34,7 @@ Here are Panda Industries' average current balances for 2026. All of its sales a
 | Short-term bank borrowing | \$2,000,000 |
 | **Current liabilities** | **\$6,000,000** |
 
-<Picture name="bank" />
+<Picture name="calculator-tape" />
 
 Panda's sales are \$36,500,000 and its cost of goods sold (COGS) is \$25,550,000, or 70% of sales. Commissions and freight add variable costs of 10% of sales, so its contribution margin is 20% of sales and its variable cost ratio is 80%. It also has \$10,000,000 of fixed assets, \$6,000,000 of long-term debt at 8%, and \$10,000,000 of equity. Operating income (EBIT) is \$3,000,000, and the tax rate is 25%.
 
@@ -106,7 +106,7 @@ The quick ratio is (cash + short-term investments + receivables) ÷ current liab
 
 ### Two Decisions: How Much to Hold and How to Finance It {/* #two-decisions-how-much-to-hold-and-how-to-finance-it */}
 
-<Picture name="teller" />
+<Picture name="signpost" />
 
 Every working capital strategy answers two questions. The first is about **investment**: how much to hold in current assets for a given level of sales. A relaxed policy carries extra cash, generous safety stock, and liberal credit terms. A restricted policy runs lean. The second is about **financing**: how to pay for those assets, and in particular how much short-term debt to use.
 
@@ -165,7 +165,7 @@ Every working capital strategy answers two questions. The investment decision se
 
 ### Comparing the Three Strategies at Panda Industries {/* #comparing-the-three-strategies-at-panda-industries */}
 
-<Picture name="swot-compass-board" />
+<Picture name="three-folders" />
 
 Here is how each strategy would look at Panda, with the same sales and operating income:
 
@@ -202,27 +202,22 @@ Using annual averages, the three strategies produce these results:
 The conservative plan pays \$800,000 of interest on \$10,000,000 of long-term debt and earns \$80,000 on an average \$2,000,000 of Treasury bills, for a net cost of \$720,000. The matching plan pays \$480,000 on long-term debt and \$120,000 on short-term debt. The aggressive plan pays \$80,000 and \$300,000.
 
 ```drawing
-# Where Panda Industries' $340,000 net interest savings come from
-text: A waterfall bridge showing Panda Industries' annual net interest cost dropping from $720,000 under the conservative plan by $120,000 when moving to matching, by $160,000 from holding $2,000,000 fewer current assets at 8%, and by $60,000 from paying 6% instead of 8% on $3,000,000 of short-term debt, ending at $380,000 under the aggressive plan.
+# The aggressive plan cuts Panda's interest by $340,000
+text: A running total of Panda Industries' net interest cost for a year. The conservative plan pays $720,000. Matching takes off $120,000. The aggressive plan then holds fewer current assets, which takes off $160,000, and borrows short term at a lower rate, which takes off $60,000. It pays $380,000.
 slide: bar/6.11/three/4
-bridge h=440 $k
-- (start) Conservative net int. | 720
-- gray Move to Matching | -120
-- green Leaner assets ($2M × 8%) | -160
-- green Cheaper ST rate ($3M × 2%) | -60
-- (total) Aggressive net int. | 380
+bridge h=420 $
+- (start) Conservative // plan | 720000
+- Matching // instead | -120000
+- Fewer // current assets | -160000
+- Lower rate, // short term | -60000
+- (total) Aggressive // plan | 380000
 [phone]
-svg h=450
-<text x="0" y="34" font-weight="500">Conservative net interest</text><text x="816" y="34" text-anchor="end" font-weight="500">$720k</text>
-<bar x="0" y="48" width="600" class="dark" height="32" />
-<text x="0" y="128">Move to Matching</text><text x="816" y="128" text-anchor="end">-$120k</text>
-<bar x="500" y="142" width="100" class="gray" height="32" />
-<text x="0" y="218">Leaner assets ($2M × 8%)</text><text x="816" y="218" text-anchor="end">-$160k</text>
-<bar x="367" y="232" width="133" class="green" height="32" />
-<text x="0" y="308">Cheaper ST rate ($3M × 2%)</text><text x="816" y="308" text-anchor="end">-$60k</text>
-<bar x="317" y="322" width="50" class="green" height="32" />
-<text x="0" y="398" font-weight="500">Aggressive net interest</text><text x="816" y="398" text-anchor="end" font-weight="500">$380k</text>
-<bar x="0" y="412" width="317" class="dark" height="32" />
+svg h=590 w=760
+<text x="0" y="36">Conservative plan</text><text x="760" y="36" text-anchor="end" font-weight="500">$720,000</text><bar x="0" y="54" width="760" height="40" class="gray" />
+<text x="0" y="156">Matching instead</text><text x="760" y="156" text-anchor="end" font-weight="500">-$120,000</text><bar x="633" y="174" width="127" height="40" class="green" />
+<text x="0" y="276">Fewer current assets</text><text x="760" y="276" text-anchor="end" font-weight="500">-$160,000</text><bar x="464" y="294" width="169" height="40" class="green" />
+<text x="0" y="396">Lower rate, short term</text><text x="760" y="396" text-anchor="end" font-weight="500">-$60,000</text><bar x="401" y="414" width="63" height="40" class="green" />
+<text x="0" y="516">Aggressive plan</text><text x="760" y="516" text-anchor="end" font-weight="500">$380,000</text><bar x="0" y="534" width="401" height="40" class="gray" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00360">
@@ -261,7 +256,7 @@ Current liabilities are \$2,500,000 of payables and accruals plus \$3,500,000 of
 
 ### Reading the Trade-Off {/* #reading-the-trade-off */}
 
-<Picture name="capital-mix-scale" />
+<Picture name="seesaw" />
 
 Moving from conservative to aggressive raises return on equity by about 2.6 percentage points and cuts the current ratio from 3.50 to 1.11. It helps to see where the extra return comes from. Against matching, the aggressive plan saves \$220,000 of interest: \$160,000 because it holds \$2,000,000 less in current assets and so needs \$2,000,000 less long-term debt at 8%, and \$60,000 because it pays 6% rather than 8% on the \$3,000,000 of permanent assets it finances short term. The conservative plan costs \$120,000 more than matching: \$80,000 from borrowing at 8% to hold Treasury bills that earn 4%, and \$40,000 from paying long-term rates on the seasonal need.
 
@@ -277,52 +272,18 @@ The risks run the other way, and the exam expects you to name them:
 No strategy is right for every company. Matching is the usual starting point. A company with stable demand, a strong credit rating, and dependable access to bank credit can lean aggressive. One with volatile sales, a weak balance sheet, or tight covenants should lean conservative. A good exam answer states the trade-off in both directions: the aggressive plan earns more, at the cost of refinancing, rate, and stockout risk, and a thinner margin under the covenants.
 
 ```drawing
-# Matching funds seasonal waves short term; aggressive rolls permanent needs
-text: Seasonal asset profile and financing cutoffs for Panda Industries across Q1 through Q4. Fixed assets stay at $10M, permanent current assets sit at $10M ($8M under the aggressive plan), and seasonal current assets peak at +$4M in Q3 (bringing total assets to $24M). Three horizontal long-term plus spontaneous financing cutoffs show Conservative at $24M (zero short-term debt, excess held in T-bills), Matching at $20M (self-liquidating short-term debt funds only the seasonal wave), and Aggressive at $15M ($3M of permanent assets rolled over short term even at the Q1 trough). The right panel compares current ratio, ROE, and +3% short-term rate sensitivity across the three strategies.
-svg h=500
-<path class="gr" d="M170 84H1000M170 140H1000M170 210H1000M170 280H1000" />
-<rect x="170" y="280" width="830" height="140" fill="var(--line)" opacity="0.45" />
-<rect x="170" y="140" width="830" height="140" fill="var(--tint)" />
-<path d="M170 140L250 140L480 112L710 84L940 112L1000 140Z" fill="var(--green)" opacity="0.22" />
-<path d="M170 140L250 140L480 112L710 84L940 112L1000 140" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M170 84H1000" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
-<path d="M170 140H1000" stroke="var(--green)" stroke-width="4.5" fill="none" />
-<path d="M170 210H1000" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
-<path d="M170 54V420H1000" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="152" y="94" text-anchor="end" class="ax">$24M</text>
-<text x="152" y="150" text-anchor="end" class="g">$20M</text>
-<text x="152" y="220" text-anchor="end" font-weight="600">$15M</text>
-<text x="152" y="290" text-anchor="end" class="ax">$10M</text>
-<text x="152" y="414" text-anchor="end" class="ax">$0</text>
-<text x="250" y="460" text-anchor="middle" class="ax">Q1 (low)</text>
-<text x="480" y="460" text-anchor="middle" class="ax">Q2</text>
-<text x="710" y="460" text-anchor="middle" class="g">Q3 (peak)</text>
-<text x="940" y="460" text-anchor="middle" class="ax">Q4</text>
-<text x="190" y="68" class="ax sm">Conservative ($24M: $0 ST)</text>
-<text x="840" y="68" text-anchor="middle" class="sm" font-weight="600">Seasonal peak (+$4M)</text>
-<text x="190" y="178" class="g sm">Matching LT ($20M)</text>
-<text x="984" y="178" text-anchor="end" class="ax sm">Perm. CA ($10M)</text>
-<text x="190" y="252" class="sm" font-weight="600">Aggressive LT ($15M: $3M ST rollover)</text>
-<text x="585" y="362" text-anchor="middle" class="ax sm">Fixed assets ($10M)</text>
-<rect x="1044" y="54" width="620" height="404" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1354" y="102" text-anchor="middle" class="g">Liquidity vs. return trade-off</text>
-<text x="1078" y="156" font-weight="600" class="sm">Conservative</text>
-<text x="1632" y="156" text-anchor="end" class="sm">CR 3.50, ROE 17.1%</text>
-<text x="1078" y="196" class="ax sm">$0 ST debt; +3% rate hit = $0</text>
-<text x="1078" y="250" class="g sm">Matching</text>
-<text x="1632" y="250" text-anchor="end" class="g sm">CR 2.00, ROE 18.0%</text>
-<text x="1078" y="290" class="ax sm">$2M ST avg; +3% = -$45k NI</text>
-<text x="1078" y="344" font-weight="600" class="sm">Aggressive</text>
-<text x="1632" y="344" text-anchor="end" class="sm">CR 1.11, ROE 19.7%</text>
-<text x="1078" y="384" class="ax sm">$5M ST avg; +3% = -$112.5k NI</text>
-<path d="M1078 406H1632" stroke="var(--line)" stroke-width="2" />
-<text x="1354" y="440" text-anchor="middle" class="sm" font-weight="600">Aggressive fails 1.50 CR covenant</text>
+# The aggressive plan never gets out of short-term debt
+text: Panda's short-term borrowing over the year. Under matching, it is zero in the first quarter, $2,000,000 in the second, $4,000,000 at the third-quarter peak, and $2,000,000 in the fourth. Under the aggressive plan, it is $3,000,000 higher all year, so $3,000,000 is still owed at the seasonal low.
+chart h=480 x=1..4 y=0..8000000:2000000 $ xt="1 First quarter, 2 Second, 3 Third, 4 Fourth"
+- line green 1,3000000 2,5000000 3,7000000 4,5000000 ;; Aggressive
+- line dark 1,0 2,2000000 3,4000000 4,2000000 ;; Matching
+- dot green 1,3000000 at=1.02,5000000 ;; $3,000,000
 [phone]
-table tight Strategy | Avg ST | CR | ROE
-- Conservative | $0 | 3.50 | 17.1%
-- Matching | $2.0M | 2.00 | 18.0%
-- Aggressive | $5.0M | 1.11 | **19.7%**
-small Aggressive keeps $3M ST debt even at Q1 trough, breaches a 1.50 CR covenant, and loses $112.5k NI if ST rates jump 3%
+chart h=520 x=1..4 y=0..8:2 $ xt="1 First, 2 Second, 3 Third, 4 Fourth"
+- line green 1,3 2,5 3,7 4,5 at=1.2,7 ;; Aggressive plan
+- line dark 1,0 2,2 3,4 4,2 at=2.8,1 ;; Matching
+- dot green 1,3 at=1.05,4.4 ;; $3
+small Short-term debt by quarter, in millions
 ```
 
 :::tip[Exam Tip]
@@ -448,59 +409,14 @@ The cycle falls from 95 days to 34 (34 + 60 - 60), a cut of 61 days, and release
 Each lever has a price. Collecting faster usually means offering a cash discount, holding less inventory means more frequent orders and more stockouts, and paying later can cost discounts and supplier goodwill. [Managing Receivables, Inventory, and Payables](./managing-receivables-inventory-and-payables.md) prices each lever, and its [integrated case](./managing-receivables-inventory-and-payables.md#integrated-case-funding-pandas-new-product-line) decides which are worth it.
 
 ```drawing
-# Cutting Panda's CCC from 95 to 34 days frees $4.6M at two daily rates
-text: Comparison of Panda Industries' current 95-day cash conversion cycle (90 days inventory plus 45 days receivables minus 40 days payables, tying up $8.0M) and target 34-day cycle (60 days inventory plus 34 days receivables minus 60 days payables). The right panel shows why each lever converts at its own daily rate: cutting DSO by 11 days at $100k daily sales frees $1.1M, cutting DIO by 30 days at $70k daily COGS frees $2.1M, and stretching DPO by 20 days at $70k daily COGS frees $1.4M, totaling $4.6M ($276k annual interest saved at 6%).
-svg h=480
-<text x="60" y="50" font-weight="600">Current cycle: 95-day CCC ($8.0M tied up)</text>
-<rect x="60" y="68" width="585" height="44" rx="6" fill="var(--text)" />
-<text x="352" y="98" text-anchor="middle" fill="var(--page)" class="sm">DIO: 90 days ($6.3M)</text>
-<rect x="649" y="68" width="293" height="44" rx="6" fill="var(--green)" />
-<text x="795" y="98" text-anchor="middle" fill="var(--page)" class="sm">DSO: 45d ($4.5M)</text>
-<rect x="60" y="122" width="260" height="44" rx="6" fill="var(--line)" stroke="var(--text)" stroke-width="2" />
-<text x="190" y="152" text-anchor="middle" class="sm">DPO: 40d</text>
-<rect x="324" y="122" width="618" height="44" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="633" y="152" text-anchor="middle" class="g sm">Cash tied up: 95 days (Day 40-135)</text>
-<text x="60" y="234" class="g">Target cycle: 34-day CCC (-61 days, frees $4.6M)</text>
-<rect x="60" y="252" width="390" height="44" rx="6" fill="var(--text)" />
-<text x="255" y="282" text-anchor="middle" fill="var(--page)" class="sm">DIO: 60 days</text>
-<rect x="454" y="252" width="221" height="44" rx="6" fill="var(--green)" />
-<text x="564" y="282" text-anchor="middle" fill="var(--page)" class="sm">DSO: 34d</text>
-<rect x="60" y="306" width="390" height="44" rx="6" fill="var(--line)" stroke="var(--text)" stroke-width="2" />
-<text x="255" y="336" text-anchor="middle" class="sm">DPO: 60 days</text>
-<rect x="454" y="306" width="221" height="44" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="564" y="336" text-anchor="middle" class="g sm">34d CCC</text>
-<path d="M60 392H970" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="60" y="432" text-anchor="start" class="ax sm">Day 0</text>
-<text x="320" y="432" text-anchor="middle" class="ax sm">Day 40</text>
-<text x="450" y="432" text-anchor="middle" class="ax sm">Day 60</text>
-<text x="671" y="432" text-anchor="middle" class="g sm">Day 94</text>
-<text x="942" y="432" text-anchor="end" class="ax sm">Day 135</text>
-<rect x="1050" y="52" width="610" height="390" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1355" y="102" text-anchor="middle" class="g">Not all days have the same value</text>
-<text x="1090" y="160" class="sm">DSO (-11d x $100k sales)</text>
-<text x="1620" y="160" text-anchor="end" font-weight="600" class="sm">$1.1M</text>
-<text x="1090" y="212" class="sm">DIO (-30d x $70k COGS)</text>
-<text x="1620" y="212" text-anchor="end" font-weight="600" class="sm">$2.1M</text>
-<text x="1090" y="264" class="sm">DPO (+20d x $70k COGS)</text>
-<text x="1620" y="264" text-anchor="end" font-weight="600" class="sm">$1.4M</text>
-<path d="M1090 294H1620" stroke="var(--line)" stroke-width="2" />
-<text x="1090" y="340" class="g">Total cash freed</text>
-<text x="1620" y="340" text-anchor="end" class="g">$4.6M</text>
-<text x="1355" y="388" text-anchor="middle" class="sm">Saves $276k/yr in interest at 6%</text>
-<text x="1355" y="424" text-anchor="middle" class="ax sm">Trap: 61d x $100k ($6.1M) is wrong</text>
-[phone]
-stack max=135 Current: 95-day CCC (135d operating cycle)
-- gray 40 40d ;; DPO
-- dark 95 95d ;; Cash tied up
-stack max=135 Target: 34-day CCC (94d operating cycle)
-- gray 60 60d ;; DPO
-- green 34 34d ;; Cash tied up
-table tight Lever | Days x daily rate | Cash freed
-- DSO (45 to 34) | 11d x $100k sales | $1.1M
-- DIO (90 to 60) | 30d x $70k COGS | $2.1M
-- DPO (40 to 60) | 20d x $70k COGS | $1.4M
-- (total) Total freed | -61d CCC | **$4.6M**
-small Convert DSO at sales/day ($100k) and DIO/DPO at COGS/day ($70k); $4.6M saves $276k/yr at 6%
+# Panda pays for 34 days of the cycle instead of 95
+text: Two bars on one scale. Now goods and receivables take 135 days to turn into cash: suppliers fund 40 days, and Panda funds the other 95. With the targets, the cycle takes 94 days: suppliers fund 60, and Panda funds 34.
+stack max=135 Now: 135 days from receiving goods to cash
+- gray 40 40 days ;; Suppliers' money
+- green 95 95 days ;; Panda's money
+stack max=135 With the targets: 94 days
+- gray 60 60 days ;; Suppliers' money
+- green 34 34 days ;; Panda's money
 ```
 
 <MultipleChoice id="MCQ-BAR-00366">
@@ -575,34 +491,13 @@ Growth ties up another \$1,600,000, even though suppliers fund \$560,000 more of
 A few businesses run a negative cycle, because they collect from customers before they pay suppliers. A retailer that is paid by card within 2 days, holds 20 days of inventory, and pays suppliers in 45 days has a cycle of 20 + 2 - 45 = -23 days. Its payables exceed its receivables and inventory combined, so suppliers finance its operations and then some, and growth releases cash instead of using it.
 
 ```drawing
-# Positive-CCC growth ties up +$1.6M at Panda; a -23d cycle releases cash
-text: Comparison of how sales growth affects working capital cash under positive versus negative cash conversion cycles. On the left, a bridge shows Panda Industries' net working capital investment (in thousands) rising from $8,000k to $9,600k when sales grow 20% at unchanged days: receivables rise $900k (45 days), inventory rises $1,260k (90 days), and payables spontaneously fund $560k (40 days), tying up $1,600k of permanent cash. On the right, stacks contrast Panda's +95-day cash gap (where growth consumes cash) with a negative-CCC retailer (20 days inventory plus 2 days receivables minus 45 days payables = -23 days), where supplier credit exceeds operating assets so growth releases cash.
-[left 56]
-bridge h=380 $
-- (start) dark Now // net WC | 8000
-- dark AR // (+45d) | +900
-- dark Inv. // (+90d) | +1260
-- green AP // (+40d) | -560
-- (total) dark After // +20% | 9600
-small In $ thousands: +20% growth ties up +$1,600k permanently (needs LT funds)
-[right]
-stack max=135 Panda: +95d CCC (growth uses cash)
-- gray 40 40d ;; DPO
-- dark 95 95d ;; Cash out
-stack max=55 Retailer: -23d CCC (growth frees cash)
-- green 22 22d ;; Op. cycle
-- gray 23 23d ;; Extra AP
-small Panda needs +$1.6M for +20% growth; the -23d retailer generates cash as it grows
-[phone]
-table tight Panda (+20% growth) | Now | +20% change
-- Receivables (45d) | $4.50M | +$0.90M
-- Inventory (90d) | $6.30M | +$1.26M
-- Payables (40d) | -$2.80M | -$0.56M
-- (total) Net WC ($9.60M) | $8.00M | **+$1.60M**
-stack max=55 Contrast: -23d retailer frees cash as it grows
-- green 22 22d ;; Op. cycle
-- gray 23 23d ;; Extra AP
-small Positive CCC (+95d) drains cash during growth; negative CCC (-23d) releases cash
+# This retailer is paid 23 days before it pays
+text: A timeline of one purchase by the retailer with a negative cycle. The goods arrive on day 0 and are sold on day 20. The card payment arrives on day 22. The supplier is paid on day 45, so for 23 days the retailer holds the supplier's money.
+timeline 0..45
+- 0 Goods arrive ;; Day 0
+- 22 Customers' cards pay ;; Day 22
+- 45 Supplier is paid ;; Day 45
+- span green 22..45 23 days of the supplier's money
 ```
 
 <MultipleChoice id="MCQ-BAR-00368">
@@ -643,7 +538,7 @@ Sales per day rise by \$10,000, to \$110,000, and cost of goods sold per day by 
 
 ## Managing Cash {/* #managing-cash */}
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="safe" />
 
 Cash earns nothing, so the goal is to hold as little as the business can safely run on, to bring money in quickly, and to invest the rest. Companies hold cash to pay bills as they come due, as a precaution against surprises, and sometimes because a bank requires a compensating balance. The [cash budget](./budgeting-forecasting-and-projection.md#worked-example-bear-co-cash-budget) shows how much is needed month by month.
 
@@ -662,65 +557,18 @@ Panda receives \$100,000 a day, as about 50 checks averaging \$2,000, and it tak
 A lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Here the break-even is about 1.9 days, so the bank's estimate has some room for error.
 
 ```drawing
-# Panda's lockbox clears its 1.9-day break-even, adding $3,525 a year
-text: Cost-benefit chart for Panda Industries' lockbox ($100,000 daily receipts, 6% interest rate, $6,000 fixed fee plus $0.30 per check across 18,250 checks = $11,475 total annual fees). Annual interest saved rises linearly at $6,000 per day of float cut and crosses the flat $11,475 fee line at the 1.9-day break-even. At the bank's estimated 2.5-day float reduction, $250,000 of freed cash saves $15,000 a year, yielding a $3,525 net annual benefit with a 0.6-day cushion.
-svg h=480
-<path class="gr" d="M180 54H1080M180 138H1080M180 222H1080M180 306H1080M180 390H1080" />
-<path d="M180 40V390H1080" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="64" text-anchor="end" class="ax">$24k</text>
-<text x="156" y="148" text-anchor="end" class="ax">$18k</text>
-<text x="156" y="232" text-anchor="end" class="ax">$12k</text>
-<text x="156" y="316" text-anchor="end" class="ax">$6k</text>
-<text x="156" y="384" text-anchor="end" class="ax">$0</text>
-<text x="180" y="432" text-anchor="start" class="ax">0 days</text>
-<text x="405" y="432" text-anchor="middle" class="ax">1.0</text>
-<text x="630" y="432" text-anchor="middle" class="ax">2.0</text>
-<text x="855" y="432" text-anchor="middle" class="ax">3.0</text>
-<text x="1080" y="432" text-anchor="end" class="ax">4.0 days</text>
-<text x="630" y="472" text-anchor="middle" class="ax">Collection float days saved (from 5.0 days)</text>
-<path d="M180 229H1080" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M180 390L1080 54" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<path d="M610 229V390" stroke="var(--text)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M742 229V390" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<path d="M742 180V229" stroke="var(--green)" stroke-width="7" fill="none" />
-<circle cx="610" cy="229" r="8" fill="var(--text)" />
-<circle cx="742" cy="180" r="9" fill="var(--green)" />
-<circle cx="742" cy="229" r="6" fill="var(--text)" />
-<text x="198" y="212" class="sm">Total fees: $11,475/yr</text>
-<text x="626" y="272" class="sm" font-weight="600">Break-even: 1.9 days</text>
-<text x="722" y="152" text-anchor="end" class="g sm">2.5 days saved: +$3,525 net</text>
-<text x="960" y="72" text-anchor="end" class="g sm">$6k/day benefit</text>
-<rect x="1120" y="64" width="540" height="332" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1390" y="114" text-anchor="middle" class="g">Panda lockbox check</text>
-<text x="1390" y="168" text-anchor="middle" class="sm">Cash freed: 2.5d x $100k = $250k</text>
-<text x="1390" y="216" text-anchor="middle" class="g sm">Interest saved (6%): $15,000 / yr</text>
-<text x="1390" y="264" text-anchor="middle" class="ax sm">Fees ($6k + $5,475): -$11,475</text>
-<path d="M1168 292H1612" stroke="var(--line)" stroke-width="2" />
-<text x="1390" y="338" text-anchor="middle" class="g">Net benefit: +$3,525 / yr</text>
-<text x="1390" y="378" text-anchor="middle" class="ax sm">0.6d cushion over 1.9d break-even</text>
+# The lockbox pays once it saves 1.9 days
+text: A line chart of what Panda's lockbox saves in a year by the days of float it cuts. Each day saves $6,000 of interest. The fees are $11,475 at any level, so the lockbox breaks even at about 1.9 days. At the 2.5 days that the bank expects, it saves $15,000.
+chart h=460 x=0..3 y=0..18000:6000 $ xt="0 0, 1 1 day, 2 2 days, 3 3 days"
+- line dark 0,11475 3,11475 at=0.3,14300 ;; Fees: $11,475 a year
+- line green 0,0 3,18000 at=1.2,3200 ;; Interest saved
+- (ring) dot dark 1.91,11475 at=1.98,8400 ;; Breaks even at 1.9 days
+- dot green 2.5,15000 at=1.7,16400 ;; $15,000 at 2.5 days
 [phone]
-svg h=410 w=820
-<path class="gr" d="M150 56H760M150 124H760M150 192H760M150 260H760M150 328H760" />
-<path d="M150 42V328H760" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="66" text-anchor="end" class="ax sm">$24k</text>
-<text x="136" y="134" text-anchor="end" class="ax sm">$18k</text>
-<text x="136" y="202" text-anchor="end" class="ax sm">$12k</text>
-<text x="136" y="270" text-anchor="end" class="ax sm">$6k</text>
-<text x="136" y="324" text-anchor="end" class="ax sm">$0</text>
-<text x="150" y="368" text-anchor="start" class="ax sm">0d</text>
-<text x="303" y="368" text-anchor="middle" class="ax sm">1d</text>
-<text x="455" y="368" text-anchor="middle" class="ax sm">2d</text>
-<text x="608" y="368" text-anchor="middle" class="ax sm">3d</text>
-<text x="760" y="368" text-anchor="end" class="ax sm">4d</text>
-<path d="M150 198H760" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M150 328L760 56" stroke="var(--green)" stroke-width="5" fill="none" />
-<path d="M531 158V198" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="442" cy="198" r="7" fill="var(--text)" />
-<circle cx="531" cy="158" r="8" fill="var(--green)" />
-<text x="166" y="182" class="sm">Fees: $11.5k</text>
-<text x="458" y="236" class="sm" font-weight="600">1.9d break-even</text>
-<text x="516" y="128" text-anchor="end" class="g sm">2.5d: +$3.5k</text>
-small 2.5d x $100k = $250k freed x 6% = $15,000 benefit vs. $11,475 fees = +$3,525 net
+chart h=520 x=0..3 y=0..18000:6000 $ xt="0 0, 1 1 day, 2 2 days, 3 3 days"
+- line dark 0,11475 3,11475 at=0.1,14300 ;; Fees: $11,475
+- line green 0,0 3,18000 at=1.3,2700 ;; Interest saved
+- dot dark 1.91,11475 at=2.05,8600 ;; 1.9 days
 ```
 
 <MultipleChoice id="MCQ-BAR-00370">
@@ -792,7 +640,7 @@ Net float is disbursement float minus collection float, and it equals the availa
 
 **Concentration banking** gathers deposits from many local or regional accounts into one central account each day, by automated transfer. Panda deposits at four regional banks, each of which ends the day with about \$150,000 of idle balances. If daily sweeps let it run the four accounts with \$100,000 in total, it frees \$500,000, worth \$20,000 a year at a 4% Treasury bill rate. Pooling also gives the treasurer one balance to invest and one to borrow against.
 
-<Picture name="tilted-scale" />
+<Picture name="moves-cash" />
 
 A **zero-balance account (ZBA)** works on the payment side. Panda's payroll and divisional disbursement accounts are kept at zero; each day the bank moves exactly enough from the master account to cover the checks presented. No idle balances sit in the many accounts, yet each purpose keeps its own records.
 
@@ -853,7 +701,7 @@ Cash beyond operating needs should earn a return, but in instruments chosen for 
 
 #### Comparing After-Tax Yields {/* #comparing-after-tax-yields */}
 
-<Picture name="factory" />
+<Picture name="city-bond" />
 
 Short-term investments are not all taxed alike, so compare their yields after tax. Interest on most municipal securities, issued by state and local governments, is exempt from federal income tax, so a tax-exempt instrument can yield less than a taxable one and still earn more. Interest on commercial paper, certificates of deposit, and most money market funds is fully taxable. Either formula puts the two on the same footing, where $t$ is the tax rate:
 

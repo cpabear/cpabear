@@ -66,7 +66,7 @@ MD&A is management's objective, easily readable analysis of the government's fin
 
 ### When MD&A Is Omitted {/* #when-mda-is-omitted */}
 
-<Picture name="government" />
+<Picture name="empty-page" />
 
 Because MD&A is RSI rather than part of the basic financial statements, a problem with it does not change the auditor's opinion on those statements. If a government issues its statements without MD&A, the statements can still be presented fairly in accordance with GAAP, and the opinion on them is not modified for the omission. Instead, the auditor's report says, in its section on required supplementary information, that management has omitted MD&A, that GASB requires it and considers it an essential part of financial reporting, and that the opinion on the basic financial statements is not affected by the missing information. The same section is used when MD&A is presented but departs materially from GASB's requirements, or when the auditor cannot complete the limited procedures: the auditor describes the problem there, and the opinion on the basic statements stands.
 
@@ -91,13 +91,13 @@ Because MD&A is required supplementary information rather than part of the basic
 
 ### Component Units and Special-Purpose Governments {/* #component-units-and-special-purpose-governments */}
 
-<Picture name="statehouse" />
+<Picture name="government" />
 
 MD&A focuses on the **primary government**, and whenever it discusses component units, it must keep their information distinct from the primary government's. Whether to discuss a particular discretely presented component unit at all is a matter of professional judgment, based on two things: how significant it is compared with all of the government's discretely presented component units together, and how closely it is related to the primary government. When a component unit issues its own financial statements, MD&A can refer readers to them rather than analyze the component unit in detail.
 
 That separately issued report has an MD&A of its own, because MD&A is required of special-purpose governments as well as of general-purpose governments such as cities and counties. A **special-purpose government engaged only in business-type activities**, such as a water authority or a transit district, presents only the statements required for enterprise funds (a statement of net position; a statement of revenues, expenses, and changes in fund net position; and a statement of cash flows) with their notes, preceded by MD&A and followed by any other RSI.
 
-<Picture name="courthouse" />
+<Picture name="parking-lot" />
 
 For example, Panda City's MD&A discusses its parking authority, a discretely presented component unit that is large compared with the city's other component units and depends on the city for operating subsidies, and refers readers to the authority's separately issued report for detail. That report opens with the parking authority's own MD&A.
 
@@ -163,55 +163,19 @@ flowchart TD
 | Combining statements for nonmajor funds | After the RSI | Supplementary information |
 
 ```drawing
-# ACFR order: MD&A is the only RSI placed before the basic financial statements
-text: Left-to-right sequence of the Annual Comprehensive Financial Report (ACFR). The Introductory Section (transmittal letter, org chart; unaudited other information) comes first. The Financial Section opens with the Independent Auditor's Report, followed immediately by MD&A (the only RSI before the statements; limited procedures, no opinion), then the Basic Financial Statements and Notes (government-wide, fund statements, and notes; covered by the audit opinion), then Other RSI (budgetary comparisons, 10-year pension/OPEB, and modified approach schedules; limited procedures), and finally Supplementary Information (combining nonmajor fund statements; optional in-relation-to opinion). The Statistical Section (10-year trends; unaudited) closes the report.
-svg h=380
-<rect x="20" y="70" width="196" height="250" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
-<text x="118" y="138" text-anchor="middle" class="ax sm" font-weight="600">Introductory</text>
-<text x="118" y="178" text-anchor="middle" class="ax sm">Transmittal</text>
-<text x="118" y="218" text-anchor="middle" class="ax sm">letter</text>
-<text x="118" y="278" text-anchor="middle" class="ax sm">Unaudited</text>
-<rect x="236" y="16" width="1208" height="346" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="264" y="60" font-weight="600">Financial Section (Fixed Order)</text>
-<rect x="264" y="84" width="184" height="250" rx="10" fill="none" stroke="var(--line)" stroke-width="2.5" />
-<text x="356" y="144" text-anchor="middle" class="sm" font-weight="600">Auditor's</text>
-<text x="356" y="182" text-anchor="middle" class="sm" font-weight="600">Report</text>
-<text x="356" y="242" text-anchor="middle" class="ax sm">Opens</text>
-<text x="356" y="278" text-anchor="middle" class="ax sm">section</text>
-<rect x="466" y="84" width="214" height="250" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="573" y="140" text-anchor="middle" class="g" fill="var(--green)" font-weight="600">MD&amp;A</text>
-<text x="573" y="182" text-anchor="middle" class="g sm" fill="var(--green)">RSI (before)</text>
-<text x="573" y="238" text-anchor="middle" class="ax sm">Limited</text>
-<text x="573" y="274" text-anchor="middle" class="ax sm">procedures</text>
-<rect x="698" y="84" width="290" height="250" rx="10" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="843" y="136" text-anchor="middle" class="sm" font-weight="600">Basic Financial</text>
-<text x="843" y="174" text-anchor="middle" class="sm" font-weight="600">Statements</text>
-<text x="843" y="218" text-anchor="middle" class="ax sm">GW, Funds, Notes</text>
-<text x="843" y="274" text-anchor="middle" class="g sm" fill="var(--green)">Audited opinion</text>
-<rect x="1006" y="84" width="212" height="250" rx="10" fill="none" stroke="var(--green)" stroke-width="2.5" />
-<text x="1112" y="140" text-anchor="middle" class="g sm" fill="var(--green)" font-weight="600">Other RSI</text>
-<text x="1112" y="182" text-anchor="middle" class="ax sm">Budget, Pen.,</text>
-<text x="1112" y="218" text-anchor="middle" class="ax sm">OPEB, Infra.</text>
-<text x="1112" y="274" text-anchor="middle" class="ax sm">Limited proc.</text>
-<rect x="1236" y="84" width="184" height="250" rx="10" fill="none" stroke="var(--line)" stroke-width="2.5" />
-<text x="1328" y="140" text-anchor="middle" class="sm" font-weight="600">Other SI</text>
-<text x="1328" y="182" text-anchor="middle" class="ax sm">Combining</text>
-<text x="1328" y="218" text-anchor="middle" class="ax sm">nonmajor</text>
-<text x="1328" y="274" text-anchor="middle" class="ax sm">In relation to</text>
-<rect x="1464" y="70" width="196" height="250" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
-<text x="1562" y="138" text-anchor="middle" class="ax sm" font-weight="600">Statistical</text>
-<text x="1562" y="178" text-anchor="middle" class="ax sm">10-year</text>
-<text x="1562" y="218" text-anchor="middle" class="ax sm">trends</text>
-<text x="1562" y="278" text-anchor="middle" class="ax sm">Unaudited</text>
+# MD&A comes before the statements it explains
+text: The order of a government's financial section. The auditor's report comes first, then MD&A, then the financial statements and their notes. The rest of the required supplementary information comes after the notes.
+svg h=330
+<rect x="110" y="10" width="200" height="230" fill="var(--track)" /><path d="M140 56h140M140 90h140M140 125h140M140 159h140M140 194h80" stroke="var(--quiet)" stroke-width="4" /><text x="210" y="300" text-anchor="middle">Auditor's report</text>
+<rect x="530" y="10" width="200" height="230" fill="var(--tint)" /><path d="M560 56h140M560 90h140M560 125h140M560 159h140M560 194h80" stroke="var(--green)" stroke-width="4" /><text x="630" y="300" text-anchor="middle" font-weight="500">MD&amp;A</text>
+<rect x="950" y="10" width="200" height="230" fill="var(--track)" /><path d="M980 56h140M980 90h140M980 125h140M980 159h140M980 194h80" stroke="var(--quiet)" stroke-width="4" /><text x="1050" y="300" text-anchor="middle">Statements and notes</text>
+<rect x="1370" y="10" width="200" height="230" fill="var(--track)" /><path d="M1400 56h140M1400 90h140M1400 125h140M1400 159h140M1400 194h80" stroke="var(--quiet)" stroke-width="4" /><text x="1470" y="300" text-anchor="middle">Other RSI</text>
 [phone]
-list numbers
-- **Introductory Section** ;; Transmittal letter, org chart (unaudited)
-- **Auditor's Report** ;; Opens the Financial Section
-- **MD&A (RSI before statements)** ;; Limited procedures; no audit opinion
-- **Basic Financial Statements & Notes** ;; Audited (covered by opinion)
-- **Other RSI (after notes)** ;; Budgetary, pension/OPEB, modified approach
-- **Other Supplementary Info** ;; Combining nonmajor funds (in-relation-to)
-- **Statistical Section** ;; 10-year trend tables (unaudited)
+svg h=700 w=760
+<rect x="20" y="0" width="130" height="150" fill="var(--track)" /><path d="M40 30h91M40 52h91M40 75h91M40 97h91M40 120h52" stroke="var(--quiet)" stroke-width="4" /><text x="200" y="88">Auditor's report</text>
+<rect x="20" y="178" width="130" height="150" fill="var(--tint)" /><path d="M40 208h91M40 230h91M40 253h91M40 276h91M40 298h52" stroke="var(--green)" stroke-width="4" /><text x="200" y="266" font-weight="500">MD&amp;A</text>
+<rect x="20" y="356" width="130" height="150" fill="var(--track)" /><path d="M40 386h91M40 408h91M40 431h91M40 454h91M40 476h52" stroke="var(--quiet)" stroke-width="4" /><text x="200" y="444">Statements and notes</text>
+<rect x="20" y="534" width="130" height="150" fill="var(--track)" /><path d="M40 564h91M40 586h91M40 609h91M40 632h91M40 654h52" stroke="var(--quiet)" stroke-width="4" /><text x="200" y="622">Other RSI</text>
 ```
 
 :::warning[Common Misconception]
@@ -239,7 +203,7 @@ The financial section of the ACFR holds the auditor's report, MD&A (RSI), the ba
 
 ### The Statistical Section {/* #the-statistical-section */}
 
-<Picture name="city-bond" />
+<Picture name="trend" />
 
 The third section of the ACFR, the **statistical section**, is easy to confuse with MD&A, because both put the year's results in context. The difference is time span and purpose. MD&A analyzes the current year against the prior year. The statistical section, governed by GASB 44, presents detailed information, mostly in ten-year trends, to help readers assess the government's economic condition. It is neither RSI nor part of the basic financial statements, and the auditor does not audit it. Its schedules fall into five categories:
 
@@ -304,26 +268,23 @@ Under GASB 103, MD&A is limited to the topics in five sections:
 Two topics that GASB 34 placed in MD&A were moved out. The analysis of **budget variances** now appears in the notes to RSI, next to the budgetary comparison schedules. The discussion of infrastructure reported under the **modified approach** also moved to the notes to RSI. Older study materials that list eight MD&A topics, including those two, describe the superseded GASB 34 rules.
 
 ```drawing
-# GASB 103 focuses MD&A on five sections and moves two topics to notes to RSI
-text: Two-column comparison under GASB 103. The left column lists the five required sections that belong inside MD&A: (1) Overview of the Financial Statements, (2) Financial Summary (two-year condensed government-wide comparisons), (3) Detailed Analyses (explaining why government-wide and major fund balances changed), (4) Significant Capital Asset and Long-Term Financing Activity (including leases, PPPs, SBITAs, and credit ratings), and (5) Currently Known Facts, Decisions, or Conditions (never forecasts). The right column lists topics excluded or moved out of MD&A: budget variances (now in notes to RSI), modified approach infrastructure discussion (now in notes to RSI), nonmajor fund analyses (not required), and 10-year trends (Statistical Section).
+# Two topics have moved out of MD&A
+text: What MD&A covers under GASB 103, and what it no longer covers. Five topics are in it: an overview of the statements, the financial summary, the detailed analyses, capital assets and long-term financing, and currently known facts. Two topics moved to the notes to RSI: budget variances and infrastructure under the modified approach.
 buckets
-- **Inside MD&A (5 GASB 103 sections)** ;; Objective, fact-based analysis of primary govt.
-  - 1. Overview of the basic statements ;; How GW, fund statements, and notes differ
-  - 2. Financial Summary ;; Condensed 2-year GW net position & activities
-  - 3. Detailed Analyses ;; Why GW and each major fund changed
-  - 4. Capital Assets & Long-Term Financing ;; Additions, debt, leases/PPPs/SBITAs, ratings
-  - 5. Currently Known Facts & Decisions ;; Known future impacts (never forecasts)
-- **Outside MD&A (moved or excluded)** ;; Common 2027 CPA Exam traps
-  - Budget variance explanations ;; Moved to **Notes to RSI** (GASB 103)
-  - Modified approach infrastructure ;; Moved to **Notes to RSI** (GASB 103)
-  - Nonmajor fund analysis ;; Dropped from final GASB 103 standard
-  - Ten-year financial & tax trends ;; Belongs in the **Statistical Section**
-  - Letter of transmittal & org chart ;; Belongs in the **Introductory Section**
+- Still in MD&A
+  - Overview of the statements
+  - Financial summary
+  - Detailed analyses
+  - Capital assets and financing
+  - Currently known facts
+- Moved to the notes to RSI
+  - Budget variances
+  - Infrastructure under the modified approach
 ```
 
 ### Section 1: Overview of the Financial Statements {/* #section-1-overview-of-the-financial-statements */}
 
-<Picture name="locked-fund" />
+<Picture name="signpost" />
 
 This section orients the reader. It explains what the government-wide statements, the fund statements, and the notes each show, and how they differ: for example, that the government-wide statements use full accrual accounting and report capital assets and long-term debt, while the governmental fund statements focus on current financial resources.
 
@@ -377,30 +338,20 @@ The financial summary presents **condensed information from the government-wide 
 | **Net position, ending** | **\$56,000,000** | **\$55,000,000** | **\$22,100,000** | **\$20,600,000** |
 
 ```drawing
-# Panda City's two-year condensed summary: operating growth and net position
-text: Side-by-side two-year comparison from Panda City's MD&A Financial Summary (in millions of dollars). On the left, Governmental Activities total revenues rose from $22.05M in the prior year to $23.70M in the current year (+$1.65M, driven by +$0.5M property taxes and +$0.5M capital grants), outpacing total expenses which rose from $21.50M to $22.20M (+$0.70M, driven by public safety). On the right, ending net position grew by +$1.0M for Governmental Activities ($55.0M to $56.0M) and +$1.5M for Business-Type Activities ($20.6M to $22.1M).
-[left 50]
-columns h=380 $
-- (legend) gray Prior Year
-- (legend) green Current Year
-- Gov. // Revenues | 22.05 | 23.70
-- Gov. // Expenses | 21.50 | 22.20
-small Revenues +$1.65M vs. Expenses +$0.70M (amounts in $M)
-[right]
-columns h=380 $
-- (legend) gray Prior Year
-- (legend) green Current Year
-- Gov. Net // Position | 55.0 | 56.0
-- BTA Net // Position | 20.6 | 22.1
-small Ending net position: Gov. +$1.0M (+1.8%), BTA +$1.5M (+7.3%)
+# Panda City's revenues pulled ahead of its expenses
+text: Panda City's governmental activities over two years. Revenues rose from $22,050,000 to $23,700,000, and expenses rose from $21,500,000 to $22,200,000, so the gap between them grew.
+chart h=460 x=1..2 y=21000000..24000000:1000000 $ xt="1 Prior year, 2 Current year"
+- line green 1,22050000 2,23700000 ;; Revenues
+- line dark 1,21500000 2,22200000 ;; Expenses
+- dot green 1,22050000 at=1.03,22650000 ;; $22,050,000
+- dot green 2,23700000 at=1.65,23620000 ;; $23,700,000
+- dot dark 1,21500000 at=1.03,21250000 ;; $21,500,000
+- dot dark 2,22200000 at=1.8,21600000 ;; $22,200,000
 [phone]
-table Panda City Summary ($M) | Prior | Current
-- Gov. total revenues | $22.05 | $23.70
-- Gov. total expenses | 21.50 | 22.20
-- Gov. change in net pos. | 0.15 | 1.00
-- (total) Gov. ending net pos. | $55.00 | $56.00
-- BTA change in net pos. | 1.08 | 1.50
-- (double) BTA ending net pos. | $20.60 | $22.10
+chart h=520 x=1..2 y=21..24:1 $ xt="1 Prior year, 2 Current year"
+- line green 1,22.05 2,23.7 at=1.1,23.2 ;; Revenues
+- line dark 1,21.5 2,22.2 at=1.5,21.35 ;; Expenses
+small In millions
 ```
 
 <MultipleChoice id="MCQ-BAR-00969">
@@ -422,7 +373,7 @@ Under GASB 103, the financial summary presents condensed information derived fro
 
 ### Section 3: Detailed Analyses {/* #section-3-detailed-analyses */}
 
-<Picture name="four-envelopes" />
+<Picture name="magnifier" />
 
 The numbers in the financial summary are only the starting point. GASB 103 stresses that the analysis should explain **why** balances and results changed, and how much, not merely restate the amounts or percentages. It has two parts.
 
@@ -475,7 +426,7 @@ The detailed analyses in MD&A include an analysis of each major fund: here the g
 
 ### Section 4: Significant Capital Asset and Long-Term Financing Activity {/* #section-4-significant-capital-asset-and-long-term-financing-activity */}
 
-<Picture name="patent-seal-vault" />
+<Picture name="new-bridge" />
 
 This section describes the year's significant **capital asset activity** (additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets) and significant **long-term financing activity** (new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits that could affect planned facilities or services). It may summarize the capital asset and long-term liability notes and refer readers to them for detail.
 
@@ -497,31 +448,21 @@ This section describes the year's significant **capital asset activity** (additi
 A short narrative would then explain the main items, for example that the \$5,000,000 of new governmental debt was a bond issue for the Main Street bridge, and whether the city's credit rating changed.
 
 ```drawing
-# Panda City Section 4: governmental capital assets and long-term debt activity
-text: Two waterfall bridges summarizing Panda City's governmental capital asset and long-term financing activity (in millions of dollars). On the left, net governmental capital assets move from $82.0M beginning balance plus $6.5M additions, minus $0.3M disposals and $3.2M depreciation and amortization, to $85.0M ending balance. On the right, governmental long-term liabilities move from $40.0M beginning balance plus $5.0M new debt (Main Street bridge bond issue), minus $2.5M repayments, to $42.5M ending balance. Business-type capital assets also rose from $30.5M to $32.0M, and long-term liabilities from $14.5M to $15.2M.
-[left 55]
-bridge h=400 $
-- (start) Beg. cap. // assets | 82.0
-- green Add. | +6.5
-- dark Disp. | -0.3
-- dark Depr. & // amort. | -3.2
-- (total) green End. cap. // assets | 85.0
-small Governmental capital assets, net ($M)
-[right]
-bridge h=400 $
-- (start) Beg. LT // liab. | 40.0
-- dark New debt // & adds | +5.0
-- green Repay. | -2.5
-- (total) dark End. LT // liab. | 42.5
-small Governmental long-term liabilities ($M)
+# One bond issue explains the rise in the city's debt
+text: A running total of Panda City's governmental long-term liabilities. They begin at $40,000,000. The bonds for the Main Street bridge add $5,000,000, and repayments take off $2,500,000. They end at $42,500,000.
+bridge h=420 lines=2 min=30000000 $
+- (start) Beginning // balance | 40000000
+- Main Street // bridge bonds | +5000000
+- Repayments | -2500000
+- (total) Ending // balance | 42500000
+small The columns start at $30,000,000.
 [phone]
-table Panda City Gov. Activity ($M) | Cap. Assets | LT Liab.
-- Beginning balance | $82.0 | $40.0
-- Additions / new debt | +6.5 | +5.0
-- Disposals / repayments | (0.3) | (2.5)
-- Depr. & amortization | (3.2) | --
-- (double) Ending balance | $85.0 | $42.5
-small Also disclose credit rating changes and leases, PPPs, and SBITAs here
+svg h=452 w=760
+<text x="0" y="34">Beginning balance</text><text x="760" y="34" text-anchor="end" font-weight="500">$40,000,000</text><bar x="0" y="52" width="507" height="40" class="gray" />
+<text x="0" y="152">Main Street bridge bonds</text><text x="760" y="152" text-anchor="end" font-weight="500">+$5,000,000</text><bar x="507" y="170" width="253" height="40" class="green" />
+<text x="0" y="270">Repayments</text><text x="760" y="270" text-anchor="end" font-weight="500">-$2,500,000</text><bar x="633" y="288" width="127" height="40" class="dark" />
+<text x="0" y="388">Ending balance</text><text x="760" y="388" text-anchor="end" font-weight="500">$42,500,000</text><bar x="0" y="406" width="633" height="40" class="gray" />
+small The bars start at $30,000,000.
 ```
 
 <MultipleChoice id="MCQ-BAR-00972">
@@ -543,7 +484,7 @@ Under GASB 103, MD&A has five sections: an overview of the financial statements,
 
 ### Section 5: Currently Known Facts, Decisions, or Conditions {/* #section-5-currently-known-facts-decisions-or-conditions */}
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="telescope" />
 
 The final section looks ahead, but only on the basis of what management **currently knows** when the statements are issued. It is not a forecast. It describes facts, decisions, or conditions expected to significantly affect financial position or to make future results differ significantly from this year's. GASB 103's examples include:
 
@@ -595,7 +536,7 @@ The final section of MD&A describes facts, decisions, or conditions that managem
 
 ## Limits on MD&A Content {/* #limits-on-mda-content */}
 
-<Picture name="three-folders" />
+<Picture name="letter" />
 
 MD&A has firm boundaries. Information must relate to the topics in the five sections. A government may add detail about those topics, but information that does not relate to them belongs elsewhere, such as in the letter of transmittal or in other supplementary information.
 

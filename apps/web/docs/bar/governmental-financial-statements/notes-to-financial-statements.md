@@ -23,7 +23,7 @@ If a question asks whether an item is part of the basic financial statements, th
 
 :::
 
-<Picture name="pension-nest-egg" />
+<Picture name="checklist" />
 
 GASB does not prescribe the order of the notes, but the **summary of significant accounting policies** comes first in practice. Most governments then follow with cash and investments, receivables, capital assets, long-term liabilities, pensions and OPEB, interfund balances and transfers, and commitments and contingencies.
 
@@ -62,45 +62,13 @@ The first note gives the reader the framework for everything that follows. It de
 The availability period deserves a closer look because it drives modified accrual revenue. For **property taxes**, "available" generally means collected within 60 days after year-end; a longer period is allowed only in unusual circumstances, and the period and the reasons for it must be disclosed. For other revenues, such as grants and charges, each government sets its own period (60 days, 90 days, and one year are all seen in practice) and discloses it.
 
 ```drawing
-# Governmental note disclosure hierarchy inside the basic financial statements
-text: Three-tier visual map of required governmental note disclosures, which are part of the audited basic financial statements (distinct from RSI after the notes). Tier 1 is Note 1, Summary of Significant Accounting Policies (reporting entity, basis of presentation, measurement focus and basis, revenue availability period such as 60 days for property taxes, capital asset and modified approach policies, and fund balance spending order). Tier 2 holds the two core blueprint rollforwards: Capital Assets and Infrastructure (with GASB 104 lease, PPP, SBITA, and held-for-sale detail) and Long-Term Liabilities (rollforward, due within one year, GASB 101 net compensated absences, debt service schedule, short-term and conduit debt). Tier 3 covers Deposit and Investment risk tiers (custodial credit, credit rating, concentration, interest rate, foreign currency, fair value level) alongside Pensions/OPEB sensitivity and recent GASB 100, 102, 103, and 105 notes.
-svg h=480
-<rect x="20" y="16" width="1640" height="118" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="50" y="62" class="g" fill="var(--green)" font-weight="600">Tier 1 - Note 1: Summary of Significant Accounting Policies (Always First)</text>
-<text x="50" y="106" class="sm">Reporting entity | Basis | Measurement focus | 60-day availability | Cap. assets &amp; fund bal.</text>
-<rect x="20" y="156" width="804" height="146" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="50" y="202" font-weight="600">Tier 2A: Capital Assets &amp; Infrastructure</text>
-<text x="50" y="244" class="sm">Rollforward by class; depr. by function</text>
-<text x="50" y="282" class="ax sm">GASB 104: leases, PPPs, SBITAs, held for sale</text>
-<rect x="856" y="156" width="804" height="146" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="886" y="202" font-weight="600">Tier 2B: Long-Term Liabilities &amp; Debt</text>
-<text x="886" y="244" class="sm">Rollforward + due within 1 year; debt service</text>
-<text x="886" y="282" class="ax sm">GASB 101 net comp. abs.; short-term &amp; conduit</text>
-<rect x="20" y="324" width="804" height="140" rx="14" fill="none" stroke="var(--line)" stroke-width="2.5" />
-<text x="50" y="370" font-weight="600">Tier 3A: Deposits &amp; Investments Risk Tiers</text>
-<text x="50" y="410" class="ax sm">Custodial credit, credit quality, concentration,</text>
-<text x="50" y="446" class="ax sm">interest rate, foreign currency, fair value level</text>
-<rect x="856" y="324" width="804" height="140" rx="14" fill="none" stroke="var(--line)" stroke-width="2.5" />
-<text x="886" y="370" font-weight="600">Tier 3B: Pensions/OPEB &amp; Recent GASB</text>
-<text x="886" y="410" class="ax sm">+/-1% discount/trend sensitivity (not RSI)</text>
-<text x="886" y="446" class="ax sm">GASB 100, 102, 103, 105 &amp; GASB 77</text>
-[phone]
-svg h=560 w=820
-<rect x="16" y="14" width="788" height="126" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="38" y="54" class="g" fill="var(--green)" font-weight="600">1. Accounting Policies (Note 1)</text>
-<text x="38" y="94" class="sm">Entity, basis, availability (60d),</text>
-<text x="38" y="128" class="ax sm">capital assets &amp; fund balance policies</text>
-<rect x="16" y="156" width="788" height="124" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="38" y="196" font-weight="600">2. Capital Assets (incl. GASB 104)</text>
-<text x="38" y="236" class="sm">Rollforward, depr. by function, separate</text>
-<text x="38" y="270" class="ax sm">lease/PPP/SBITA &amp; held-for-sale detail</text>
-<rect x="16" y="296" width="788" height="124" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="38" y="336" font-weight="600">3. Long-Term Liabilities &amp; Debt</text>
-<text x="38" y="376" class="sm">Rollforward + current portion, maturity</text>
-<text x="38" y="410" class="ax sm">schedule, short-term &amp; conduit debt</text>
-<rect x="16" y="436" width="788" height="110" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" />
-<text x="38" y="476" font-weight="600">4. Risk, Pensions &amp; Recent GASB</text>
-<text x="38" y="518" class="ax sm">Cash/inv. risks; GASB 100/102/103/105</text>
+# Property taxes get 60 days to arrive
+text: When property taxes count as available under modified accrual. Taxes collected within 60 days after the year ends are available, so they can be this year's revenue. Taxes collected later are not available.
+timeline 0..120
+- 20 Year ends
+- 80 Day 60
+- span green 20..80 Collected here: available
+- span gray 80..120 Later: not available
 ```
 
 <MultipleChoice id="MCQ-BAR-00940">
@@ -179,26 +147,18 @@ Here is a condensed rollforward for governmental activities. The lease asset row
 Notice that the \$1,800,000 decrease in construction in progress matches the \$1,800,000 increase in buildings: a finished project moves from one class to another.
 
 ```drawing
-# Governmental capital assets rollforward: $98.5M beginning to $102.4M ending net
-text: Waterfall bridge of the governmental activities capital asset note rollforward (in millions of dollars). Starting from $98.5M beginning net capital assets ($93.5M owned plus $5.0M lease assets net), adding $7.8M of net new owned capital additions ($9.6M gross additions less the $1.8M reclassification from construction in progress to buildings) and $2.0M of new GASB 104 lease assets, then subtracting $0.4M net book value of disposals ($1.5M cost minus $1.1M accumulated depreciation removed), $4.2M of owned-asset depreciation, and $1.3M of lease asset amortization yields $102.4M ending net capital assets.
-bridge h=440 $
-- (start) Beg. net // assets | 98.5
-- green Owned // adds* | +7.8
-- green Lease // adds | +2.0
-- dark Net // disp. | -0.4
-- dark Owned // depr. | -4.2
-- dark Lease // amort. | -1.3
-- (total) green End. net // assets | 102.4
-small Amounts in millions ($M); *owned adds exclude the $1.8M CIP-to-buildings transfer; lease assets & amortization shown separately under GASB 104
+# A finished project moves from one class to another
+text: One building in the capital asset note. While it is being built, its cost is in construction in progress. When it is finished, $1,800,000 comes out of construction in progress and goes into buildings.
+svg h=420
+<picture name="excavator" x="300" y="290" width="300" height="240" /><picture name="new-library" x="1380" y="290" width="330" height="270" />
+<arrow x="600" y="150" width="480" height="92" class="green" size="38" text="$1,800,000" />
+<text x="300" y="352" text-anchor="middle" font-weight="500">Construction in progress</text><text x="1380" y="352" text-anchor="middle" font-weight="500">Buildings</text>
+<text x="300" y="400" text-anchor="middle" class="ax">A decrease</text><text x="1380" y="400" text-anchor="middle" class="ax">An increase</text>
 [phone]
-table Governmental Capital Assets ($M) | Amount
-- Beginning net capital assets | $98.5
-- Add: New owned assets (excl. CIP xfer) | +7.8
-- Add: New lease assets (GASB 104) | +2.0
-- Less: Disposals (net of $1.1M acc. depr.) | (0.4)
-- Less: Depreciation (owned assets) | (4.2)
-- Less: Amortization (lease assets) | (1.3)
-- (double) Ending net capital assets | $102.4
+svg h=560 w=760
+<picture name="excavator" x="140" y="210" width="230" height="180" /><picture name="new-library" x="140" y="510" width="250" height="210" />
+<text x="320" y="120" font-weight="500">Construction in progress</text><text x="320" y="170">-$1,800,000</text>
+<text x="320" y="410" font-weight="500">Buildings</text><text x="320" y="460" fill="var(--green-text)" font-weight="500">+$1,800,000</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00942">
@@ -248,7 +208,7 @@ GASB 104 requires separate disclosure, by major class of underlying asset, of le
 
 ### The Modified Approach {/* #the-modified-approach */}
 
-<Picture name="warehouse" />
+<Picture name="new-bridge" />
 
 A government may elect the **modified approach** for an infrastructure network or subsystem instead of depreciating it. It must keep an up-to-date inventory, assess condition at least every three years, estimate each year what it will cost to preserve the assets at a condition level it has set, and document that the assets are being preserved at or above that level. Preservation costs are then expensed, and only additions and improvements are capitalized. The accounting is covered in [Capital Assets and Infrastructure](../governmental-transactions-and-items/capital-assets-and-infrastructure.md).
 
@@ -302,7 +262,7 @@ Governments generally capitalize works of art and historical treasures, but they
 
 ### Impaired and Idle Capital Assets {/* #impaired-and-idle-capital-assets */}
 
-<Picture name="scale" />
+<Picture name="broken-bridge" />
 
 A capital asset is impaired when its service utility declines significantly and unexpectedly, for example because of physical damage, a change in law or environmental factors, technological obsolescence, a change in how or how long the asset will be used, or a stoppage of construction. GASB 42 sets out how to measure the loss; the notes then tell readers about it. If an impairment loss is not apparent from the face of the statements, the notes give a general description of the loss, its amount, and where it is classified in the statements. They also give the amount and classification of any related insurance recovery that is not apparent from the statements.
 
@@ -339,7 +299,7 @@ GASB 42 requires disclosure of the carrying amount of impaired capital assets th
 
 ## Long-Term Liabilities {/* #long-term-liabilities */}
 
-<Picture name="new-bridge" />
+<Picture name="bond" />
 
 The long-term liability note mirrors the capital asset note. It contains a rollforward for each type of long-term liability (beginning balance, increases, decreases, ending balance) and, importantly, the **amount due within one year**. That last column is how a reader finds the current portion, because the government-wide statement of net position may show long-term liabilities in just two lines: due within one year and due in more than one year. The rollforward is presented separately for governmental and business-type activities.
 
@@ -356,7 +316,7 @@ The long-term liability note mirrors the capital asset note. It contains a rollf
 
 The compensated absences row shows a change made by **GASB 101**: a government may disclose only the **net** change in that liability, as long as it labels it as a net change, instead of gross increases and decreases. GASB 101 also dropped the requirement to disclose which governmental funds have typically liquidated the liability.
 
-<Picture name="storage-units" />
+<Picture name="contract" />
 
 Beyond the rollforward, the note discloses:
 
@@ -380,33 +340,11 @@ A schedule of debt service requirements for the bonds above looks like this. Not
 The \$82,000,000 total principal ties to the \$55,000,000 of general obligation bonds plus the \$27,000,000 of revenue bonds in the rollforward.
 
 ```drawing
-# Long-term liabilities rollforward ($136.7M to $144.1M) and current split
-text: Two-part visual of the long-term liabilities note rollforward and current-versus-noncurrent split (in millions of dollars). On the left, a waterfall bridge rolls beginning long-term liabilities of $136.70M plus $20.90M of increases (including GASB 101 net increase of $0.20M in compensated absences) minus $13.50M of decreases to $144.10M ending balance. On the right, a stacked bar splits the $144.10M ending balance into $11.53M due within one year (8.0%, including $8.60M bond principal tying to Year 2027 debt service) and $132.57M due in more than one year (92.0%, including all $27.50M net pension and $19.70M net OPEB liabilities).
-[left 52]
-bridge h=400 $
-- (start) Beg. // balance | 136.7
-- dark Adds // (+net CA) | +20.9
-- green Retire. | -13.5
-- (total) dark Ending // balance | 144.1
-small Amounts in millions ($M); compensated absences may show net change under GASB 101
-[right]
-stack max=144.1 Ending $144.10M: current vs. long-term split
-- green 11.53
-- dark 132.57 $132.57M ;; Due in > 1 year (92.0%)
-stack max=82.0 Bonds maturity tie-out: $82.0M total principal
-- green 8.6
-- gray 37.4 $37.4M ;; 2028-2031
-- dark 36.0 $36.0M ;; 2032-2036
-small Due within 1 year = $11.53M (8.0%), incl. $8.6M of 2027 bond principal ($5.5M GO + $3.1M Rev.)
-[phone]
-table Long-Term Liabilities Rollforward ($M) | Amount
-- Beginning total long-term liabilities | $136.70
-- Add: Increases (incl. $0.2M net CA) | +20.90
-- Less: Decreases / repayments | (13.50)
-- (total) Ending long-term liabilities | $144.10
-- Due within one year (8.0%) | $11.53
-- Due in more than one year (92.0%) | $132.57
-small 2027 bond principal ($8.6M) ties to $5.5M GO + $3.1M Rev. due within one year
+# Only 8% of the debt is due within a year
+text: Long-term liabilities of $144,100,000 at year-end, in two parts. $11,530,000 is due within one year, which is 8% of the total, and $132,570,000 is due later.
+stack max=144100000 Long-term liabilities: $144,100,000
+- gray 132570000 $132,570,000 ;; Later
+- green 11530000 $11,530,000 ;; Within a year
 ```
 
 <MultipleChoice id="MCQ-BAR-00947">
@@ -454,7 +392,7 @@ The long-term liabilities note rolls each liability forward and shows the amount
 
 ### Variable-Rate and Short-Term Debt {/* #variable-rate-and-short-term-debt */}
 
-<Picture name="government" />
+<Picture name="hourglass" />
 
 Two kinds of debt need more than the standard rollforward and debt service schedule.
 
@@ -545,7 +483,7 @@ The blueprint focuses on the three areas above, but you should recognize the oth
 | Component units | How each component unit relates to the primary government and where its separate statements can be obtained |
 | Property taxes | The levy date, lien date, due dates, and collection period |
 
-<Picture name="statehouse" />
+<Picture name="newspaper" />
 
 Four recent GASB statements added disclosures that a 2027 candidate should know:
 
@@ -557,19 +495,11 @@ Four recent GASB statements added disclosures that a 2027 candidate should know:
 Finally, under GASB 103 the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.
 
 ```drawing
-# Deposit and investment risk tiers plus four recent GASB note rules
-text: Two-column reference covering other major required disclosures in the notes to financial statements. The left column summarizes deposit and investment risk disclosures: custodial credit risk, credit quality ratings, concentration of credit risk, interest rate risk (such as segmented time distribution or duration), foreign currency risk, and the fair value hierarchy level of each investment type. The right column summarizes four recent GASB disclosure rules tested on the 2027 CPA Exam: GASB 100 (retroactive restatement table by reporting unit for accounting principle changes and error corrections), GASB 102 (concentrations and constraints with a 12-month substantial-impact event trigger), GASB 103 (program or function and management control for unusual or infrequent items; no major CU notes option), and GASB 105 (subsequent events evaluation date, adjusting recognized events, and disclosing nonrecognized events).
-buckets
-- **Deposits & Investments Risk Tiers** ;; Disclosed in the cash and investments note
-  - Custodial credit risk ;; Uninsured/uncollateralized deposits or securities
-  - Credit quality & concentration ;; Credit ratings and concentrated issuer exposures
-  - Interest rate & FX risk ;; Duration or segmented maturity; foreign currency risk
-  - Fair value hierarchy ;; Level 1, 2, or 3 classification by investment type
-- **Four Recent GASB Note Rules (2027)** ;; High-priority recent standards
-  - GASB 100 (Changes & errors) ;; Tabular beginning-balance restatement by reporting unit
-  - GASB 102 (Certain risks) ;; Concentrations & constraints + 12-month event trigger
-  - GASB 103 (Model improvements) ;; Unusual/infrequent item function & control; no CU notes option
-  - GASB 105 (Subsequent events) ;; Disclose evaluation date; adjust vs. disclose events
+# Only one of these changes the recorded figures
+text: Two events after year-end but before the statements are available to be issued. A major customer goes bankrupt, which shows that a receivable was already doubtful, so the year-end estimates are adjusted. The government issues new bonds, which is described in the notes and not recorded.
+cards h=260
+- ![closed-store] A major customer goes bankrupt ;; Adjust the estimates
+- ![bond-sale] The city issues new bonds ;; Describe it in the notes
 ```
 
 <MultipleChoice id="MCQ-BAR-00952">
@@ -608,7 +538,7 @@ GASB 102 requires disclosure of a concentration (a lack of diversity in a signif
 
 ### Tax Abatements {/* #tax-abatements */}
 
-<Picture name="courthouse" />
+<Picture name="handshake" />
 
 Governments often give up tax revenue to attract jobs or investment. Under GASB 77, a **tax abatement** is a reduction in tax revenues that results from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action afterward that contributes to economic development or otherwise benefits the government or its citizens. A tax rate cut that applies to every taxpayer is not a tax abatement, because there is no agreement and no promise from the taxpayer.
 

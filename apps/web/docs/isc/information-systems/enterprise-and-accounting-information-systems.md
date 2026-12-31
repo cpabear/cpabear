@@ -5,7 +5,7 @@ description: "ERP and accounting information systems, transaction cycles, and pr
 
 # Enterprise and Accounting Information Systems
 
-<Picture name="conveyor" />
+<Picture name="dominoes" />
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
 
@@ -15,7 +15,7 @@ This chapter describes ERP systems and the business processes an AIS supports, t
 
 ## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
 
-<Picture name="ledger" />
+<Picture name="team" />
 
 An **ERP system** is an integrated software platform that runs an organization's core business processes from one shared database. Instead of separate programs for finance, purchasing, sales, and human resources, each with its own copy of the data, the ERP system's modules all read from and write to the same records.
 
@@ -44,27 +44,36 @@ graph LR
 Integration cuts both ways, though. If the sales module lets a clerk override prices without approval, the wrong price flows automatically into revenue, receivables, and margin reports. When you evaluate an ERP system, follow a control weakness downstream to every module it feeds.
 
 ```drawing
-# One shared database links every ERP module and carries errors downstream
-text: Five ERP modules (Sales, Procurement, Inventory, Receivables and payables, and General ledger and reporting) connected to one shared database. Because every module reads and writes the same records, one entry updates all related accounts without rekeying, and an unapproved price override in Sales flows automatically into Receivables, Revenue, and margin reports.
+# One wrong price reaches every module it feeds
+text: A clerk overrides a price in the sales module, and nobody approves it. Because the modules of an ERP system share their data, the wrong price flows by itself into revenue, receivables, and margin reports.
 slide: isc/1.4/hub
-svg h=560
-<g><path d="M140 220V384" stroke="var(--marker)" stroke-width="40" /></g><g><path d="M488 220V384" stroke="var(--building)" stroke-width="40" /></g><g><path d="M836 220V384" stroke="var(--building)" stroke-width="40" /></g><g><path d="M1184 220V384" stroke="var(--marker)" stroke-width="40" /></g><g><path d="M1532 220V384" stroke="var(--marker)" stroke-width="40" /></g>
-<g><icon name="shopping-cart" x="140" y="0" size="88" class="green" /><text x="140" y="144" text-anchor="middle" font-weight="500">Sales</text><text x="140" y="190" text-anchor="middle" class="ax sm">Order-to-cash</text></g>
-<g><icon name="truck" x="488" y="0" size="88" /><text x="488" y="144" text-anchor="middle" font-weight="500">Procurement</text><text x="488" y="190" text-anchor="middle" class="ax sm">Procure-to-pay</text></g>
-<g><icon name="package" x="836" y="0" size="88" /><text x="836" y="144" text-anchor="middle" font-weight="500">Inventory</text><text x="836" y="190" text-anchor="middle" class="ax sm">Stock &amp; COGS</text></g>
-<g><icon name="receipt" x="1184" y="0" size="88" class="green" /><text x="1184" y="144" text-anchor="middle" font-weight="500">AR and AP</text><text x="1184" y="190" text-anchor="middle" class="ax sm">Subledgers</text></g>
-<g><icon name="notebook-pen" x="1532" y="0" size="88" class="green" /><text x="1532" y="144" text-anchor="middle" font-weight="500">General ledger</text><text x="1532" y="190" text-anchor="middle" class="ax sm">Revenue &amp; margin</text></g>
-<g><rect x="0" y="380" width="1680" height="164" rx="8" fill="var(--tint)" /><icon name="database" x="590" y="420" size="84" class="green" /><text x="664" y="476" font-weight="500">One shared ERP database</text></g>
-note Entered once, updated everywhere ;; An unapproved price override in Sales flows automatically into AR, Revenue, and margin reports
+svg h=326
+<icon name="tag" x="44" y="122" size="88" class="green" />
+<text x="120" y="154" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="120" y="202">A clerk overrides it in the sales module</text>
+<path d="M830 166C1000 166 1010 36 1180 36" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="trending-up" x="1240" y="4" size="64" />
+<text x="1310" y="49" font-weight="500">Revenue</text>
+<path d="M830 166C1000 166 1010 160 1180 160" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="receipt-text" x="1240" y="128" size="64" />
+<text x="1310" y="173" font-weight="500">Receivables</text>
+<path d="M830 166C1000 166 1010 284 1180 284" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="chart-column" x="1240" y="252" size="64" />
+<text x="1310" y="297" font-weight="500">Margin reports</text>
 [phone]
-svg w=760 h=450
-<g><rect x="0" y="0" width="236" height="128" rx="8" fill="var(--tint)" /><icon name="shopping-cart" x="118" y="20" size="48" class="green" /><text x="118" y="108" text-anchor="middle" class="sm" font-weight="500">Sales</text></g>
-<g><rect x="262" y="0" width="236" height="128" rx="8" fill="var(--building)" /><icon name="truck" x="380" y="20" size="48" /><text x="380" y="108" text-anchor="middle" class="sm" font-weight="500">Procurement</text></g>
-<g><rect x="524" y="0" width="236" height="128" rx="8" fill="var(--building)" /><icon name="package" x="642" y="20" size="48" /><text x="642" y="108" text-anchor="middle" class="sm" font-weight="500">Inventory</text></g>
-<g><rect x="110" y="152" width="250" height="128" rx="8" fill="var(--tint)" /><icon name="receipt" x="235" y="172" size="48" class="green" /><text x="235" y="260" text-anchor="middle" class="sm" font-weight="500">AR and AP</text></g>
-<g><rect x="400" y="152" width="250" height="128" rx="8" fill="var(--tint)" /><icon name="notebook-pen" x="525" y="172" size="48" class="green" /><text x="525" y="260" text-anchor="middle" class="sm" font-weight="500">General ledger</text></g>
-<g><rect x="0" y="316" width="760" height="126" rx="8" fill="var(--tint)" /><icon name="database" x="150" y="352" size="56" class="green" /><text x="206" y="392" font-weight="500">One shared ERP database</text></g>
-note Entered once, updated everywhere ;; Follow any weak input control downstream to every module it feeds
+svg h=388 w=760
+<icon name="tag" x="44" y="0" size="80" class="green" />
+<text x="112" y="34" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="112" y="80">A clerk overrides it in Sales</text>
+<path d="M44 104C44 200 100 130 100 236" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="trending-up" x="100" y="256" size="62" />
+<text x="100" y="374" text-anchor="middle" font-weight="500">Revenue</text>
+<path d="M44 104C44 200 370 130 370 236" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="receipt-text" x="370" y="256" size="62" />
+<text x="370" y="374" text-anchor="middle" font-weight="500">Receivables</text>
+<path d="M44 104C44 200 620 130 620 236" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="chart-column" x="620" y="256" size="62" />
+<text x="620" y="374" text-anchor="middle" font-weight="500">Margin reports</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00027">
@@ -86,7 +95,7 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 ### Master Data Controls {/* #master-data-controls */}
 
-<Picture name="two-books" />
+<Picture name="customer-cards" />
 
 Every module of an ERP system draws on the same **master data**: the relatively permanent records about customers, vendors, employees, products, prices, and the chart of accounts. Transactions come and go, but each one picks up its details from the master records. A vendor's bank account is entered once and used for every payment to that vendor, and a customer's credit limit is set once and checked against every order. That makes a single change to master data as powerful as thousands of transactions: change one vendor's bank account, and every later payment to that vendor goes to the new account.
 
@@ -132,7 +141,7 @@ A change to a vendor's bank account redirects every later payment to that vendor
 
 ## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
 
-<Picture name="calculator-tape" />
+<Picture name="ledger" />
 
 An **accounting information system (AIS)** is the part of an organization's information system that collects, records, stores, and processes financial data to produce information for decision makers. An AIS may be a set of modules within an ERP system or a standalone application. The blueprint lists the key business processes an AIS supports:
 
@@ -184,7 +193,7 @@ Each AIS business process has its own activities and documents. A material requi
 
 ### Batch and Real-Time Processing {/* #batch-and-real-time-processing */}
 
-<Picture name="system-setup" />
+<Picture name="filing-pile" />
 
 An AIS records transactions in one of two ways. In **batch processing**, transactions are collected over a period and processed together in a single run: a week of time cards becomes a payroll run, and a day's customer checks become a cash receipts run. Batch processing is efficient for large volumes of similar transactions that do not need an immediate response, and it suits batch totals, because each batch has a clear beginning and end. Its drawback is timing. Between runs the master files are out of date, so a customer's balance does not reflect payments received since the last run.
 
@@ -195,34 +204,61 @@ Many systems mix the two: orders are entered and edited online, while posting to
 **Example:** Polar Inc.'s web store checks inventory in real time, so a customer cannot order an item that is out of stock. Its payroll, by contrast, runs every two weeks as a batch of approved time records.
 
 ```drawing
-# Batch processing vs. online real-time processing
-text: Visual comparison of batch and online real-time processing. In batch processing, transactions such as biweekly time records are grouped over a period and processed together in one run, leaving master files stale between runs and relying on batch control totals. In online real-time processing, each transaction such as a web store order passes edit checks and updates master files immediately, keeping balances current and relying on edit checks, access controls, and transaction logs.
-svg h=500
-<text x="0" y="38" font-weight="500">Batch processing</text><text x="340" y="38" class="ax sm">(Polar Inc. biweekly payroll)</text>
-<g><rect x="0" y="64" width="290" height="128" rx="8" fill="var(--building)" /><icon name="file-text" x="80" y="88" size="48" /><icon name="file-text" x="145" y="88" size="48" /><icon name="file-text" x="210" y="88" size="48" /><text x="145" y="172" text-anchor="middle" class="sm">Collect over period</text></g>
-<road y="128" from="310" to="440" />
-<g><rect x="460" y="64" width="260" height="128" rx="8" fill="var(--building)" /><icon name="layers" x="590" y="84" size="52" /><text x="590" y="172" text-anchor="middle" class="sm">One scheduled run</text></g>
-<road y="128" from="740" to="870" />
-<g><rect x="890" y="64" width="240" height="128" rx="8" fill="var(--building)" /><icon name="database" x="1010" y="84" size="52" /><text x="1010" y="172" text-anchor="middle" class="sm">Master files</text></g>
-<g><text x="1170" y="114" font-weight="500" class="sm">Stale between runs</text><text x="1170" y="160" class="ax sm">Batch totals check each run</text></g>
-<wave y="244" />
-<text x="0" y="314" font-weight="500">Online real-time processing</text><text x="510" y="314" class="ax sm">(Polar Inc. web store)</text>
-<g><rect x="0" y="340" width="290" height="128" rx="8" fill="var(--tint)" /><icon name="shopping-cart" x="145" y="360" size="52" class="green" /><text x="145" y="448" text-anchor="middle" class="sm">Single order</text></g>
-<road y="404" from="310" to="440" class="green" />
-<g><rect x="460" y="340" width="260" height="128" rx="8" fill="var(--tint)" /><icon name="shield-check" x="590" y="360" size="52" class="green" /><text x="590" y="448" text-anchor="middle" class="sm">Edit checks at entry</text></g>
-<road y="404" from="740" to="870" class="green" />
-<g><rect x="890" y="340" width="240" height="128" rx="8" fill="var(--tint)" /><icon name="database" x="1010" y="360" size="52" class="green" /><text x="1010" y="448" text-anchor="middle" class="sm">Updated at once</text></g>
-<g><text x="1170" y="390" font-weight="500" class="sm">Always current</text><text x="1170" y="436" class="ax sm">Edit checks, access, and logs</text></g>
+# A batch waits for its run
+text: The same transactions processed in two ways. In a batch, the master files stay as they were while transactions come in, then change all at once at the run, so they are out of date in between. In online real-time processing, the files change with every entry, so they are always current.
+svg h=410
+<text x="0" y="34" font-weight="500">Batch</text>
+<text class="ax" x="0" y="80">The files change once, at the run</text>
+<path d="M0 320H657V110H740" fill="none" stroke="var(--text)" stroke-width="5" />
+<path d="M0 344H740" fill="none" stroke="var(--line)" stroke-width="3" />
+<circle cx="56" cy="344" r="9" fill="var(--road)" />
+<circle cx="148" cy="344" r="9" fill="var(--road)" />
+<circle cx="240" cy="344" r="9" fill="var(--road)" />
+<circle cx="333" cy="344" r="9" fill="var(--road)" />
+<circle cx="425" cy="344" r="9" fill="var(--road)" />
+<circle cx="518" cy="344" r="9" fill="var(--road)" />
+<circle cx="610" cy="344" r="9" fill="var(--road)" />
+<text x="637" y="146" text-anchor="end">The run</text>
+<text class="ax" x="0" y="402">Transactions as they come in</text>
+<text x="940" y="34" font-weight="500">Online real-time</text>
+<text class="ax" x="940" y="80">The files change with every entry</text>
+<path d="M940 320H996V290H1088V260H1180V230H1273V200H1366V170H1458V140H1550V110H1680" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M940 344H1680" fill="none" stroke="var(--line)" stroke-width="3" />
+<circle cx="996" cy="344" r="9" fill="var(--road)" />
+<circle cx="1088" cy="344" r="9" fill="var(--road)" />
+<circle cx="1180" cy="344" r="9" fill="var(--road)" />
+<circle cx="1273" cy="344" r="9" fill="var(--road)" />
+<circle cx="1366" cy="344" r="9" fill="var(--road)" />
+<circle cx="1458" cy="344" r="9" fill="var(--road)" />
+<circle cx="1550" cy="344" r="9" fill="var(--road)" />
+<text class="ax" x="940" y="402">Transactions as they come in</text>
 [phone]
-buckets
-- Batch processing ;; Biweekly payroll
-  - Collects transactions over a period
-  - Master files are stale between runs
-  - Relies on batch totals (counts, dollars, hash)
-- Online real-time ;; Web store orders
-  - Updates master files at once on entry
-  - Inventory and credit stay current
-  - Relies on edit checks, access controls, and logs
+svg h=790 w=760
+<text x="0" y="34" font-weight="500">Batch</text>
+<text class="ax" x="0" y="80">The files change once, at the run</text>
+<path d="M0 260H674V110H760" fill="none" stroke="var(--text)" stroke-width="5" />
+<path d="M0 284H760" fill="none" stroke="var(--line)" stroke-width="3" />
+<circle cx="57" cy="284" r="9" fill="var(--road)" />
+<circle cx="152" cy="284" r="9" fill="var(--road)" />
+<circle cx="247" cy="284" r="9" fill="var(--road)" />
+<circle cx="342" cy="284" r="9" fill="var(--road)" />
+<circle cx="437" cy="284" r="9" fill="var(--road)" />
+<circle cx="532" cy="284" r="9" fill="var(--road)" />
+<circle cx="627" cy="284" r="9" fill="var(--road)" />
+<text x="654" y="146" text-anchor="end">The run</text>
+<text class="ax" x="0" y="342">Transactions as they come in</text>
+<text x="0" y="464" font-weight="500">Online real-time</text>
+<text class="ax" x="0" y="510">The files change with every entry</text>
+<path d="M0 690H57V669H152V647H247V626H342V604H437V583H532V561H627V540H760" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M0 714H760" fill="none" stroke="var(--line)" stroke-width="3" />
+<circle cx="57" cy="714" r="9" fill="var(--road)" />
+<circle cx="152" cy="714" r="9" fill="var(--road)" />
+<circle cx="247" cy="714" r="9" fill="var(--road)" />
+<circle cx="342" cy="714" r="9" fill="var(--road)" />
+<circle cx="437" cy="714" r="9" fill="var(--road)" />
+<circle cx="532" cy="714" r="9" fill="var(--road)" />
+<circle cx="627" cy="714" r="9" fill="var(--road)" />
+<text class="ax" x="0" y="772">Transactions as they come in</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00032">
@@ -244,7 +280,7 @@ Grizzly collects payments during the day and posts them together each night, whi
 
 ### The Audit Trail {/* #the-audit-trail */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="receipts" />
 
 An **audit trail** links every amount in the financial statements back to the transactions that make it up, and every transaction forward to where it was recorded and reported. In a paper system the trail was physical: source documents, journals, and ledgers. In an AIS it is electronic, and it exists only if the system is built to keep it. Its elements are a unique identifier for each transaction (a document number assigned by the system), a record of who entered and approved it and when (user IDs and timestamps), links between related records (the sales order, shipping document, invoice, and journal entry for one sale), and logs of any changes to data after entry.
 
@@ -273,7 +309,7 @@ The audit trail links each reported amount to its transactions and each transact
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
 
-<Picture name="packages" />
+<Picture name="bike-website" />
 
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
@@ -300,11 +336,47 @@ An interface must deliver data complete, accurate, and authorized, without losin
 
 **Electronic data interchange (EDI)** is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format. Because the format is standard, the receiving system can process the document without anyone re-entering it. Partners connect directly over the internet or through a third-party network provider called a **value-added network (VAN)**, which receives, stores, and forwards each partner's documents.
 
-<Picture name="zero-trust-keycard" />
+<Picture name="no-review" />
 
 EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (buying and paying) cycles and removes keying errors. It also removes the paper trail and lets transactions flow with little human review, so the risks are unauthorized or fictitious transactions, transmission errors, and duplicate processing. Common controls are a **trading partner agreement** that sets out each party's responsibilities, authentication of each partner, encryption in transit, acknowledgments confirming each transmission was received, edit checks on incoming documents, and logs of all transactions sent and received.
 
 **Example:** **Polar Inc.** sends purchase orders to **Bear Co.** by EDI, and each order automatically becomes a sales order in Bear Co.'s ERP system. Bear Co.'s system checks every incoming order against its customer master file and approved price list, sends Polar Inc. an acknowledgment, and compares the day's count of orders received with the count Polar Inc. reports sending.
+
+```drawing
+# Checks stand in for the person who typed it
+text: What happens to a purchase order that Polar Inc. sends to Bear Co. by EDI. Bear Co.'s system checks it against its customer master file and approved price list, turns it into a sales order in the ERP system with no retyping, and sends Polar Inc. an acknowledgment.
+svg h=286
+<trail y="110" stops="210, 630, 1050, 1470" />
+<icon name="file-text" x="210" y="0" size="68" />
+<text x="210" y="178" text-anchor="middle" font-weight="500">Purchase order</text>
+<text class="ax" x="210" y="226" text-anchor="middle">Polar Inc. sends it</text>
+<icon name="list-checks" x="630" y="0" size="68" class="green" />
+<text x="630" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="630" y="226" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
+<icon name="file-check" x="1050" y="0" size="68" />
+<text x="1050" y="178" text-anchor="middle" font-weight="500">Sales order</text>
+<text class="ax" x="1050" y="226" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
+<icon name="mail-check" x="1470" y="0" size="68" />
+<text x="1470" y="178" text-anchor="middle" font-weight="500">Acknowledgment</text>
+<text class="ax" x="1470" y="226" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
+[phone]
+svg h=520 w=760
+<path d="M34 322V412" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
+<icon name="file-text" x="34" y="0" size="58" />
+<text x="104" y="36" font-weight="500">Purchase order</text>
+<text class="ax" x="104" y="82">Polar Inc. sends it</text>
+<icon name="list-checks" x="34" y="126" size="58" class="green" />
+<text x="104" y="162" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="104" y="208">Customer file and price list</text>
+<icon name="file-check" x="34" y="252" size="58" />
+<text x="104" y="288" font-weight="500">Sales order</text>
+<text class="ax" x="104" y="334"><tspan x="104">In Bear Co.&apos;s ERP,</tspan><tspan x="104" dy="46">with no retyping</tspan></text>
+<icon name="mail-check" x="34" y="424" size="58" />
+<text x="104" y="460" font-weight="500">Acknowledgment</text>
+<text class="ax" x="104" y="506">Goes back to Polar Inc.</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00035">
 
@@ -344,43 +416,48 @@ EDI lets orders flow into the ERP system with little human review, so the risk o
 
 A **blockchain** is a ledger that is shared across a network of participants (called nodes) instead of being held by one party. New transactions are grouped into blocks. Each block carries a cryptographic hash (a digital fingerprint) of the block before it, so changing an old record would break the chain and be obvious to everyone. The participants follow a **consensus mechanism**, a set of rules for agreeing which new blocks are valid. Public blockchains let anyone participate; private or permissioned blockchains limit participation to approved members. Many blockchains also run **smart contracts**, programs that execute automatically when specified conditions are met, such as releasing a payment when a shipment is recorded.
 
-<Picture name="old-computer" />
+<Picture name="digital-coin" />
 
 For the exam, see blockchain as one more system that exchanges data with the ERP and accounting systems. A company might track inventory across its supply chain on a shared blockchain, settle payments on one, or hold digital assets recorded on one. The ERP system receives data from the blockchain, or sends data to it, through an interface. The blockchain does not replace the company's own books. The entity still records its transactions in its general ledger, and the same interface questions apply: is the data coming from the blockchain complete and accurate, does it reconcile to the ledger, and who controls the private keys that authorize transactions?
 
 ```drawing
-# EDI and blockchain both connect to the ERP through controlled interfaces
-text: Side-by-side architecture comparing EDI and blockchain. EDI exchanges standard business documents between trading partners directly or over a value-added network, relying on partner authentication, encryption, acknowledgments, and daily count comparisons. Blockchain shares hash-linked blocks across network nodes under consensus rules and smart contracts, making later tampering obvious. Both feed the company's ERP and general ledger through an interface that still requires completeness, accuracy, and reconciliation controls.
-svg h=540
-<text x="0" y="38" font-weight="500">EDI (partner exchange)</text>
-<g><rect x="0" y="64" width="240" height="128" rx="8" fill="var(--building)" /><icon name="file-text" x="120" y="86" size="52" /><text x="120" y="172" text-anchor="middle" class="sm">Standard doc</text></g>
-<road y="128" from="260" to="420" />
-<g><rect x="440" y="64" width="280" height="128" rx="8" fill="var(--building)" /><text x="580" y="120" text-anchor="middle" font-weight="500" class="sm">Internet or VAN</text><text x="580" y="164" text-anchor="middle" class="ax sm">Auth &amp; encrypted</text></g>
-<road y="128" from="740" to="950" class="green" />
-<text x="0" y="232" class="ax sm">Partner agreement, auth, acknowledgments, counts</text>
-<wave y="274" />
-<text x="0" y="340" font-weight="500">Blockchain (shared ledger)</text>
-<g><rect x="0" y="366" width="180" height="114" rx="8" fill="var(--building)" /><text x="90" y="416" text-anchor="middle" class="sm" font-weight="500">Block 1</text><text x="90" y="458" text-anchor="middle" class="ax sm">Hash A</text></g>
-<icon name="link" x="218" y="400" size="46" />
-<g><rect x="256" y="366" width="180" height="114" rx="8" fill="var(--building)" /><text x="346" y="416" text-anchor="middle" class="sm" font-weight="500">Block 2</text><text x="346" y="458" text-anchor="middle" class="ax sm">Prev: A</text></g>
-<icon name="link" x="474" y="400" size="46" />
-<g><rect x="512" y="366" width="208" height="114" rx="8" fill="var(--building)" /><text x="616" y="416" text-anchor="middle" class="sm" font-weight="500">Block 3</text><text x="616" y="458" text-anchor="middle" class="ax sm">Consensus</text></g>
-<road y="423" from="740" to="950" class="green" />
-<text x="0" y="522" class="ax sm">Hash integrity, private keys, GL reconciliation</text>
-<g><rect x="970" y="64" width="320" height="416" rx="8" fill="var(--tint)" /><icon name="shield-check" x="1130" y="136" size="76" class="green" /><text x="1130" y="266" text-anchor="middle" font-weight="500">Interface</text><text x="1130" y="316" text-anchor="middle" class="ax sm">Counts &amp; totals</text><text x="1130" y="356" text-anchor="middle" class="ax sm">Edit checks</text><text x="1130" y="396" text-anchor="middle" class="ax sm">Error queue</text></g>
-<road y="272" from="1310" to="1410" class="green" />
-<g><rect x="1430" y="140" width="250" height="264" rx="8" fill="var(--building)" /><icon name="database" x="1555" y="186" size="72" /><text x="1555" y="314" text-anchor="middle" font-weight="500">ERP / GL</text><text x="1555" y="360" text-anchor="middle" class="ax sm">Company books</text></g>
+# Alter one old block, and the next one shows it
+text: Four blocks of a blockchain in a row. Each block carries the hash, a digital fingerprint, of the block before it. A record in block 2 is altered, so the hash that block 3 carries no longer matches block 2, and everyone can see the break.
+svg h=222
+<rect x="0" y="0" width="354" height="136" fill="var(--track)" />
+<text x="24" y="54" font-weight="500">Block 1</text>
+<text class="ax" x="24" y="102">Old records</text>
+<rect x="442" y="0" width="354" height="136" fill="var(--tint)" />
+<text x="466" y="54" font-weight="500">Block 2</text>
+<text class="ax" x="466" y="102">A record is altered</text>
+<icon name="link-2" x="398" y="36" size="64" />
+<rect x="884" y="0" width="354" height="136" fill="var(--track)" />
+<text x="908" y="54" font-weight="500">Block 3</text>
+<text class="ax" x="908" y="102">Hash of block 2</text>
+<icon name="unlink-2" x="840" y="36" size="64" class="green" />
+<rect x="1326" y="0" width="354" height="136" fill="var(--track)" />
+<text x="1350" y="54" font-weight="500">Block 4</text>
+<text class="ax" x="1350" y="102">Hash of block 3</text>
+<icon name="link-2" x="1282" y="36" size="64" />
+<text x="840" y="206" text-anchor="middle" font-weight="500" fill="var(--green-text)">No longer matches</text>
 [phone]
-buckets
-- EDI ;; Partner-to-partner
-  - Standard POs, invoices, notices
-  - Sent direct or via a VAN
-  - Needs partner auth, encryption, acknowledgments, counts
-- Blockchain ;; Shared across nodes
-  - Hash-linked blocks resist tampering
-  - Consensus and smart contracts
-  - Needs private key controls and GL reconciliation
-note Same interface rule for both ;; Neither replaces the general ledger; reconcile imported data and check counts on both sides
+svg h=770 w=760
+<rect x="0" y="0" width="560" height="130" fill="var(--track)" />
+<text x="24" y="54" font-weight="500">Block 1</text>
+<text class="ax" x="24" y="102">Old records</text>
+<rect x="0" y="212" width="560" height="130" fill="var(--tint)" />
+<text x="24" y="266" font-weight="500">Block 2</text>
+<text class="ax" x="24" y="314">One record is altered</text>
+<icon name="link-2" x="60" y="140" size="60" />
+<rect x="0" y="424" width="560" height="130" fill="var(--track)" />
+<text x="24" y="478" font-weight="500">Block 3</text>
+<text class="ax" x="24" y="526">Carries the hash of block 2</text>
+<icon name="unlink-2" x="60" y="352" size="60" class="green" />
+<text x="116" y="394" font-weight="500" fill="var(--green-text)">No longer matches</text>
+<rect x="0" y="636" width="560" height="130" fill="var(--track)" />
+<text x="24" y="690" font-weight="500">Block 4</text>
+<text class="ax" x="24" y="738">Carries the hash of block 3</text>
+<icon name="link-2" x="60" y="564" size="60" />
 ```
 
 :::note[Removed for 2027]
@@ -408,7 +485,7 @@ A blockchain is good at showing that its records have not been altered since the
 
 ### Integrated Suites and Best-of-Breed Systems {/* #integrated-suites-and-best-of-breed-systems */}
 
-<Picture name="weigh-dates" />
+<Picture name="tool-cabinet" />
 
 Not every company runs one ERP suite for everything. Some choose the best application for each function: a specialized e-commerce platform, a separate payroll system, a planning tool for production, and an ERP or accounting system at the center. This **best-of-breed** approach buys stronger features in each area at the cost of more connections. Each separately bought application keeps its own database, so the same data (a customer, a product, an employee) may be held in several places, and every connection between applications is another interface that must deliver data complete and accurate.
 
@@ -460,30 +537,80 @@ Input validation deserves special attention because errors are cheapest to stop 
 | **Batch totals** | Compares control totals (record counts, dollar totals, hash totals) before and after processing | The total of invoices entered must equal the batch control total |
 | **Duplicate check** | Rejects a transaction already entered | The system refuses a second payment of the same invoice number |
 
-<Picture name="two-key-encryption" />
+<Picture name="calculator-tape" />
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
 ```drawing
-# Six input edit-check validation gates catch errors at entry
-text: Six input controls stopping specific invalid entries before processing: a check digit catches a transposed customer ID (42136), a validity check catches an unknown customer or product code (ZX), a range or limit check catches an hourly wage above the $7.25 to $500.00 limit ($650.00), a completeness check stops an invoice missing a required purchase order number, a duplicate check stops a repeated vendor invoice number (3318), and a batch or hash total catches a record dropped or altered across the batch.
+# One invoice, stopped by three different checks
+text: An entry screen for a vendor invoice with three fields, each stopped by its own check. The purchase order number is empty, so the completeness check stops it. The last digit of the bank routing number does not fit the formula, so the check digit stops it. The invoice number was entered before, so the duplicate check stops it.
 slide: isc/1.6/screen
-svg h=740
-<rect x="0" y="0" width="980" height="736" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" /><text x="52" y="78" font-weight="500">Transaction entry</text><text x="928" y="78" text-anchor="end" class="ax">Before posting</text>
-<rect x="494" y="167" width="130" height="16" fill="var(--marker)" /><text x="52" y="176" class="ax">Customer ID</text><text x="500" y="176">42136</text><path class="gr" d="M500 198H928" /><text x="1060" y="158" font-weight="500">Check digit</text><text x="1060" y="196" class="ax sm">Formula catches transposed digits</text>
-<rect x="494" y="267" width="60" height="16" fill="var(--marker)" /><text x="52" y="276" class="ax">Product code</text><text x="500" y="276">ZX</text><path class="gr" d="M500 298H928" /><text x="1060" y="258" font-weight="500">Validity check</text><text x="1060" y="296" class="ax sm">Compares with master file list</text>
-<rect x="494" y="367" width="150" height="16" fill="var(--marker)" /><text x="52" y="376" class="ax">Hourly wage</text><text x="500" y="376">$650.00</text><path class="gr" d="M500 398H928" /><text x="1060" y="358" font-weight="500">Range (limit) check</text><text x="1060" y="396" class="ax sm">Outside $7.25 to $500.00 bounds</text>
-<rect x="494" y="467" width="170" height="16" fill="var(--marker)" /><text x="52" y="476" class="ax">Purchase order</text><text x="500" y="476" class="ax">(blank)</text><path class="gr" d="M500 498H928" /><text x="1060" y="458" font-weight="500">Completeness check</text><text x="1060" y="496" class="ax sm">Required field cannot be empty</text>
-<rect x="494" y="567" width="104" height="16" fill="var(--marker)" /><text x="52" y="576" class="ax">Invoice number</text><text x="500" y="576">3318</text><path class="gr" d="M500 598H928" /><text x="1060" y="558" font-weight="500">Duplicate check</text><text x="1060" y="596" class="ax sm">Invoice 3318 was already paid</text>
-<rect x="494" y="667" width="196" height="16" fill="var(--marker)" /><text x="52" y="676" class="ax">ID sum (batch)</text><text x="500" y="676">Off by 180</text><path class="gr" d="M500 698H928" /><text x="1060" y="658" font-weight="500">Batch / hash total</text><text x="1060" y="696" class="ax sm">Catches dropped or altered record</text>
+svg h=392
+<text x="0" y="62">Purchase order number</text>
+<rect x="480" y="0" width="460" height="100" fill="var(--track)" />
+<icon name="octagon-x" x="1040" y="16" size="64" class="green" />
+<text x="1106" y="36" font-weight="500" fill="var(--green-text)">Completeness check</text>
+<text class="ax" x="1106" y="84">A required field is empty</text>
+<text x="0" y="204">Bank routing number</text>
+<rect x="480" y="142" width="460" height="100" fill="var(--track)" />
+<rect x="510" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="544" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="578" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="612" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="646" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="680" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="714" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="748" y="182" width="20" height="20" fill="var(--road)" />
+<rect x="782" y="182" width="20" height="20" fill="var(--road)" />
+<icon name="octagon-x" x="1040" y="158" size="64" class="green" />
+<text x="1106" y="178" font-weight="500" fill="var(--green-text)">Check digit</text>
+<text class="ax" x="1106" y="226">The last digit does not fit</text>
+<text x="0" y="346">Invoice number</text>
+<rect x="480" y="284" width="460" height="100" fill="var(--track)" />
+<rect x="510" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="544" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="578" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="612" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="646" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="680" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="714" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="748" y="324" width="20" height="20" fill="var(--road)" />
+<rect x="782" y="324" width="20" height="20" fill="var(--road)" />
+<icon name="octagon-x" x="1040" y="300" size="64" class="green" />
+<text x="1106" y="320" font-weight="500" fill="var(--green-text)">Duplicate check</text>
+<text class="ax" x="1106" y="368">It was entered before</text>
 [phone]
-table tight Invalid entry | <Control that catches it
-- Customer ID 42136 (transposed) | <Check digit
-- Product code ZX (not on list) | <Validity check
-- Hourly wage $650 (over $500) | <Range (limit) check
-- Purchase order left blank | <Completeness check
-- Invoice 3318 entered twice | <Duplicate check
-- Batch ID sum off from slip | <Hash / batch total
+svg h=712 w=760
+<text x="0" y="34">Purchase order number</text>
+<rect x="0" y="56" width="760" height="72" fill="var(--track)" />
+<icon name="octagon-x" x="30" y="146" size="56" class="green" />
+<text x="78" y="186" font-weight="500" fill="var(--green-text)">Completeness check</text>
+<text x="0" y="282">Bank routing number</text>
+<rect x="0" y="304" width="760" height="72" fill="var(--track)" />
+<rect x="26" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="60" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="94" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="128" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="162" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="196" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="230" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="264" y="330" width="20" height="20" fill="var(--road)" />
+<rect x="298" y="330" width="20" height="20" fill="var(--road)" />
+<icon name="octagon-x" x="30" y="394" size="56" class="green" />
+<text x="78" y="434" font-weight="500" fill="var(--green-text)">Check digit</text>
+<text x="0" y="530">Invoice number</text>
+<rect x="0" y="552" width="760" height="72" fill="var(--track)" />
+<rect x="26" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="60" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="94" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="128" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="162" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="196" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="230" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="264" y="578" width="20" height="20" fill="var(--road)" />
+<rect x="298" y="578" width="20" height="20" fill="var(--road)" />
+<icon name="octagon-x" x="30" y="642" size="56" class="green" />
+<text x="78" y="682" font-weight="500" fill="var(--green-text)">Duplicate check</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00039">
@@ -581,30 +708,12 @@ A **sequence check** confirms that records are in order and that a series of pre
 **Example:** Bear Co.'s time entry run for one week closes with 310 time cards and 12,480 hours. The pay calculation run opens with 309 cards and 12,440 hours. The run-to-run comparison shows that one card with 40 hours was lost between the runs, and payroll stops until the card is found and processed.
 
 ```drawing
-# Run-to-run totals bridge each step and catch Bear Co.'s missing card
-text: A bridge of Bear Co.'s weekly payroll hours across processing runs. The time entry run closes with 310 cards and 12,480 hours. One time card of 40 hours is lost between runs, so the pay calculation run opens with 309 cards and 12,440 hours. The mismatch halts payroll before the posting run starts.
-[left 54]
-bridge h=420 min=12380
-- (start) Time entry // closes | 12480
-- green Lost card // (1 of 310) | -40
-- (total) Pay calc // opens | 12440
-small Hours carried between runs (310 cards down to 309)
-[right]
-list numbers
-- Time entry closes ;; 310 cards, 12,480 hours
-- Pay calculation opens ;; 309 cards, 12,440 hours: __mismatch halts run__
-- Posting run ;; Blocked until the missing 40-hour card is found
-note Batch total vs. run-to-run ;; Batch totals check entry; run-to-run totals guard every handoff afterward
-[phone]
-bridge h=380 min=12380
-- (start) Entry closes | 12480
-- green Lost card | -40
-- (total) Calc opens | 12440
-list numbers
-- Time entry closes ;; 310 cards, 12,480 hours
-- Pay calc opens ;; 309 cards, 12,440 hours: __halted__
-- Posting run ;; Held until missing card is found
-note Batch total vs. run-to-run ;; Batch totals check entry; run-to-run totals guard every handoff afterward
+# One time card was lost between two runs
+text: The run-to-run comparison for one week of Bear Co.'s payroll. Time entry closed with 310 cards and 12,480 hours, and the pay calculation opened with 309 cards and 12,440 hours. One card with 40 hours was lost between the runs, so payroll stops until it is found.
+doc Run-to-run comparison ;; Hours in one week of Bear Co.'s payroll
+- Time entry closes, 310 cards | 12,480
+- Pay calculation opens, 309 cards | 12,440
+- (hl) Lost between the runs, 1 card | 40
 ```
 
 <MultipleChoice id="MCQ-ISC-00043">
@@ -643,7 +752,7 @@ Prenumbered documents are a control only if someone accounts for the numbers. A 
 
 ### Output Controls {/* #output-controls */}
 
-<Picture name="robot-test" />
+<Picture name="pay-stubs" />
 
 Output is where processing reaches people: reports, payroll registers, checks, invoices, and files sent to banks and customers. Output controls make sure it is complete and accurate and that it reaches only the people entitled to it.
 
@@ -674,7 +783,7 @@ Output controls cover two things: whether output is complete and accurate, and w
 
 ## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
 
-<Picture name="test-center" />
+<Picture name="watched-count" />
 
 Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Reconciling and Improving Processes](../data-management/reconciling-and-improving-processes.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
@@ -723,14 +832,12 @@ The blueprint also asks you to determine changes that would improve how an AIS p
 **Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 
 ```drawing
-# RPA cuts Grizzly Inc.'s manual invoice matching from 200 hours to 20
-text: Two bars on a 200-hour monthly scale for Grizzly Inc.'s 2,000 monthly vendor invoices. Before RPA, accounts payable clerks manually match all 2,000 invoices at 6 minutes each, taking 200 hours a month. After RPA, a bot matches 90% (1,800 invoices, saving 180 hours) and routes the remaining 200 exceptions to clerks for 20 hours of manual review. The bot still requires change management, daily exception review, and least-privilege credentials.
-stack max=200 Before RPA: all 2,000 invoices matched by hand
-- gray 200 200 hours ;; Clerks match 2,000 invoices (6 min each)
-stack max=200 After RPA: 90% matched by bot, 10% reviewed by clerks
-- green 180 180 hours saved ;; Bot matches 1,800 invoices
-- dark 20 20 hours ;; 200 exceptions
-note Bot controls required ;; Change management for rules, daily exception queue review, and least-privilege bot access
+# The bot leaves only the exceptions to the clerks
+text: Hours that Grizzly Inc.'s clerks spend each month matching 2,000 vendor invoices. By hand, they need 200 hours. When a bot matches the 90% that agree, the clerks work only the 200 exceptions, which takes about 20 hours.
+stack max=200 Matched by hand
+- gray 200 200 hours ;; 2,000 invoices
+stack max=200 Matched by a bot
+- green 20 20 hours ;; 200 exceptions
 ```
 
 **Outsourcing** moves a process, such as payroll or IT hosting, to a service organization. It can lower costs and bring in specialized skills, but the entity keeps responsibility for the process. It will need the provider's SOC report to understand the provider's controls, and it must perform the complementary user entity controls the report assumes.

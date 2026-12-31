@@ -5,7 +5,7 @@ description: "Firewalls, access controls, zero trust, least privilege, and vulne
 
 # Security Mitigation
 
-<Picture name="siem-log-radar" />
+<Picture name="shield" />
 
 The previous chapter described who attacks and how. This one describes the defenses. No single control stops every attack, so organizations combine people, processes, and technology in layers, each designed to **prevent, detect, or correct** a security event. A CPA evaluating a security program needs to know what each control does, which threat it answers, and whether it fits the situation.
 
@@ -29,71 +29,37 @@ The chapter starts with protecting networks and remote access, then vulnerabilit
 **Example:** **Kingfisher Industries** separates its finance systems from the network on its manufacturing floor. When malware infects a machine on the factory network, segmentation keeps it from spreading to the systems that hold financial data.
 
 ```drawing
-# Network segmentation: flat network blast radius vs. DMZ, VLANs, and zero trust
-text: Side-by-side comparison of a flat network and a segmented network. On the left, a flat network lets one compromised host (such as a factory workstation or public web server) move laterally directly to the Finance ERP, Customer Database, and Payroll servers. On the right, a segmented network isolates public-facing web servers in a DMZ behind a firewall, separates Finance and Factory systems on distinct VLANs, and applies microsegmentation and zero trust verification so a compromised machine in one zone cannot reach sensitive data in another.
-svg h=556
-<rect x="4" y="4" width="796" height="544" rx="14" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="54" font-weight="500">Flat network: wide blast radius</text>
-<text class="ax sm" x="32" y="94">One compromised device reaches every system</text>
-<rect x="212" y="128" width="380" height="86" rx="10" fill="var(--page)" stroke="var(--red)" stroke-width="4" />
-<text class="sm" x="402" y="166" text-anchor="middle" font-weight="500" fill="var(--red)">Compromised host</text>
-<text class="ax sm" x="402" y="200" text-anchor="middle">Factory PC or web server</text>
-<path d="M310 218L150 302M152 284L150 302L168 300" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M402 218V302M390 288L402 302L414 288" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M494 218L654 302M636 300L654 302L652 284" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="32" y="312" width="230" height="114" rx="10" fill="var(--page)" stroke="var(--red)" stroke-width="3" />
-<text class="sm" x="147" y="362" text-anchor="middle" font-weight="500">Finance ERP</text>
-<text class="sm" x="147" y="402" text-anchor="middle" fill="var(--red)">Exposed</text>
-<rect x="287" y="312" width="230" height="114" rx="10" fill="var(--page)" stroke="var(--red)" stroke-width="3" />
-<text class="sm" x="402" y="362" text-anchor="middle" font-weight="500">Customer DB</text>
-<text class="sm" x="402" y="402" text-anchor="middle" fill="var(--red)">Exposed</text>
-<rect x="542" y="312" width="230" height="114" rx="10" fill="var(--page)" stroke="var(--red)" stroke-width="3" />
-<text class="sm" x="657" y="362" text-anchor="middle" font-weight="500">Payroll</text>
-<text class="sm" x="657" y="402" text-anchor="middle" fill="var(--red)">Exposed</text>
-<text class="ax sm" x="32" y="502">No internal boundaries to stop lateral movement</text>
-<rect x="832" y="4" width="844" height="544" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="860" y="54" font-weight="500">Segmented: DMZ, VLANs, zero trust</text>
-<text class="sm" x="860" y="94" fill="var(--on-tint)">Breach stays trapped in one isolated zone</text>
-<rect x="860" y="132" width="224" height="294" rx="10" fill="var(--page)" stroke="var(--red)" stroke-width="4" />
-<text class="sm" x="972" y="182" text-anchor="middle" font-weight="500">DMZ</text>
-<text class="ax sm" x="972" y="226" text-anchor="middle">Public web</text>
-<text class="ax sm" x="972" y="264" text-anchor="middle">server</text>
-<text class="sm" x="972" y="352" text-anchor="middle" fill="var(--red)" font-weight="500">Contained</text>
-<text class="ax sm" x="972" y="390" text-anchor="middle">here only</text>
-<path d="M1114 132V426" stroke="var(--green)" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round" />
-<rect x="1144" y="132" width="244" height="136" rx="10" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="1266" y="188" text-anchor="middle" font-weight="500">Finance VLAN</text>
-<text class="sm" x="1266" y="232" text-anchor="middle" fill="var(--green-text)">ERP + Database</text>
-<rect x="1144" y="290" width="244" height="136" rx="10" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="1266" y="346" text-anchor="middle" font-weight="500">Factory VLAN</text>
-<text class="ax sm" x="1266" y="390" text-anchor="middle">Isolated devices</text>
-<rect x="1410" y="132" width="238" height="294" rx="10" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="1529" y="188" text-anchor="middle" font-weight="500">Zero trust</text>
-<text class="ax sm" x="1529" y="238" text-anchor="middle">Micro-</text>
-<text class="ax sm" x="1529" y="276" text-anchor="middle">segmentation</text>
-<text class="sm" x="1529" y="348" text-anchor="middle" fill="var(--green-text)">Verify every</text>
-<text class="sm" x="1529" y="388" text-anchor="middle" fill="var(--green-text)">request</text>
-<text class="sm" x="860" y="502" font-weight="500">Firewalls and VLAN rules block lateral movement</text>
+# The malware stays on the factory floor
+text: Kingfisher Industries' two networks with a wall between them. On the factory floor, malware has infected a machine and can spread to others there. It cannot cross to the finance systems on the other side.
+svg h=294
+<text x="0" y="34" font-weight="500">Factory floor</text>
+<text x="890" y="34" font-weight="500" fill="var(--green-text)">Finance systems</text>
+<rect x="0" y="60" width="790" height="160" fill="var(--track)" />
+<rect x="890" y="60" width="790" height="160" fill="var(--tint)" />
+<path d="M840 46V234" fill="none" stroke="var(--text)" stroke-width="7" />
+<icon name="bug" x="132" y="100" size="80" />
+<icon name="factory" x="395" y="100" size="80" />
+<icon name="factory" x="658" y="100" size="80" />
+<icon name="book-open-text" x="1022" y="100" size="80" class="green" />
+<icon name="landmark" x="1285" y="100" size="80" class="green" />
+<icon name="database" x="1548" y="100" size="80" class="green" />
+<text class="ax" x="0" y="276">Malware can spread here</text>
+<text x="890" y="276">It cannot cross into this network</text>
 [phone]
-svg h=900 w=760
-<rect x="4" y="4" width="752" height="360" rx="14" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="54" font-weight="500">Flat network: wide blast radius</text>
-<rect x="28" y="84" width="704" height="72" rx="8" fill="var(--page)" stroke="var(--red)" stroke-width="4" />
-<text class="sm" x="380" y="130" text-anchor="middle" font-weight="500" fill="var(--red)">Compromised host (factory or web)</text>
-<path d="M380 162V208M368 194L380 208L392 194" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="28" y="218" width="704" height="76" rx="8" fill="var(--page)" stroke="var(--red)" stroke-width="3" />
-<text class="sm" x="380" y="266" text-anchor="middle">Reaches Finance, Database, Payroll directly</text>
-<text class="ax sm" x="28" y="338">No boundaries stop lateral movement</text>
-<rect x="4" y="390" width="752" height="502" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="440" font-weight="500">Segmented: DMZ, VLANs, zero trust</text>
-<rect x="28" y="472" width="704" height="86" rx="8" fill="var(--page)" stroke="var(--red)" stroke-width="3" />
-<text class="sm" x="50" y="526"><tspan font-weight="500">DMZ:</tspan> public web server (breach trapped)</text>
-<path d="M28 584H732" stroke="var(--green)" stroke-width="5" stroke-dasharray="12 10" />
-<rect x="28" y="610" width="704" height="86" rx="8" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="50" y="664"><tspan font-weight="500">VLANs:</tspan> Finance isolated from Factory</text>
-<rect x="28" y="716" width="704" height="86" rx="8" fill="var(--page)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="50" y="770"><tspan font-weight="500">Zero trust:</tspan> verify every workload request</text>
-<text class="sm" x="28" y="862" fill="var(--on-tint)" font-weight="500">Limits damage to a single zone</text>
+svg h=270 w=760
+<text x="0" y="34" font-weight="500">Factory floor</text>
+<text x="403" y="34" font-weight="500" fill="var(--green-text)">Finance systems</text>
+<rect x="0" y="60" width="357" height="136" fill="var(--track)" />
+<rect x="403" y="60" width="357" height="136" fill="var(--tint)" />
+<path d="M380 46V210" fill="none" stroke="var(--text)" stroke-width="7" />
+<icon name="bug" x="60" y="97" size="62" />
+<icon name="factory" x="178" y="97" size="62" />
+<icon name="factory" x="298" y="97" size="62" />
+<icon name="book-open-text" x="462" y="97" size="62" class="green" />
+<icon name="landmark" x="582" y="97" size="62" class="green" />
+<icon name="database" x="700" y="97" size="62" class="green" />
+<text class="ax" x="0" y="252">Malware spreads</text>
+<text x="403" y="252">It cannot cross</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00466">
@@ -115,7 +81,7 @@ A DMZ (demilitarized zone) is a separate network segment for services the public
 
 ### Virtual Private Networks (VPNs) {/* #virtual-private-networks-vpns */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="laptop" />
 
 A **virtual private network (VPN)** creates an encrypted tunnel across a public network, usually the internet. A **remote access VPN** connects an individual user, such as an employee working from home, to the organization's network. A **site-to-site VPN** connects two whole networks, such as headquarters and a branch office. VPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to **split tunneling**, a setting that lets a connected device reach the internet directly instead of through the corporate network, bypassing corporate defenses.
 
@@ -223,9 +189,49 @@ System hardening removes everything a system does not need: unused services and 
 | **Response** | Alerts people to investigate | Drops or blocks the traffic automatically |
 | **Main risk** | Alerts that no one acts on in time | Blocking legitimate traffic (false positives) |
 
-<Picture name="three-gates" />
+<Picture name="alarm-watch" />
 
 Both can use **signature-based detection**, which compares traffic with known attack patterns and works well against known threats, and **anomaly-based detection**, which learns normal behavior and flags departures from it, catching some new (zero-day) attacks at the cost of more false positives.
+
+```drawing
+# One watches a copy, the other stands in the way
+text: Traffic from the internet to a server, twice. An intrusion detection system watches a copy of the traffic from the side and raises an alert. An intrusion prevention system sits in the path itself and blocks the attack before it reaches the server.
+svg h=300
+<text x="0" y="34" font-weight="500">Detection system</text>
+<text x="910" y="34" font-weight="500" fill="var(--green-text)">Prevention system</text>
+<icon name="globe" x="38" y="76" size="76" />
+<icon name="server" x="732" y="76" size="76" />
+<path d="M100 114H670" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M650 94L670 114L650 134" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M385 114V196" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
+<icon name="eye" x="385" y="210" size="76" />
+<text class="ax" x="447" y="261">Raises an alert</text>
+<icon name="globe" x="948" y="76" size="76" />
+<icon name="server" x="1642" y="76" size="76" />
+<path d="M1010 114H1237" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="shield-x" x="1295" y="76" size="76" class="green" />
+<path d="M1353 114H1580" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1560 94L1580 114L1560 134" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1295" y="210" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
+[phone]
+svg h=546 w=760
+<text x="0" y="34" font-weight="500">Detection system</text>
+<icon name="globe" x="35" y="66" size="70" />
+<icon name="server" x="725" y="66" size="70" />
+<path d="M94 101H666" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M646 81L666 101L646 121" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M380 101V180" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
+<icon name="eye" x="380" y="194" size="70" />
+<text class="ax" x="439" y="242">Raises an alert</text>
+<text x="0" y="372" font-weight="500" fill="var(--green-text)">Prevention system</text>
+<icon name="globe" x="35" y="404" size="70" />
+<icon name="server" x="725" y="404" size="70" />
+<path d="M94 439H325" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="shield-x" x="380" y="404" size="70" class="green" />
+<path d="M435 439H666" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M646 419L666 439L646 459" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="532" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
+```
 
 :::tip[Exam Tip]
 
@@ -279,78 +285,49 @@ A **firewall** allows or blocks traffic between networks according to rules, and
 | **Next-generation (NGFW)** | Stateful inspection plus awareness of applications and users, usually with intrusion prevention built in | Combines several layers in one device |
 | **Web application firewall (WAF)** | The web requests sent to a particular application | Blocks attacks such as SQL injection and cross-site scripting that a network firewall lets through |
 
-<Picture name="shield" />
+<Picture name="firewall-shield-wall" />
 
 Whatever the type, a sound rule set ends by denying anything not explicitly allowed, the same default-deny idea as allowlisting, described later in this chapter.
 
 **Example:** **Bear Co.**'s ordering website must accept web traffic from anyone, so its network firewall leaves the web server's port open. An attacker who types database commands into the order form sends ordinary-looking web traffic through that open port, and the network firewall passes it. A WAF, which reads the content of each request, can recognize the attack and block it.
 
 ```drawing
-# IDS vs. IPS traffic placement and top-down firewall rule evaluation
-text: Two-panel network defense diagram. On the left, an IDS sits passively off to the side watching a copy of network traffic and alerting staff (a detective control), whereas an IPS sits inline in the traffic path and drops malicious packets automatically before they reach the server (a preventive control). On the right, a firewall evaluates its rule table from top to bottom and applies the first rule that matches (allowing HTTPS 443 to the DMZ web server, allowing database traffic only from the web server, denying Guest Wi-Fi to Finance), ending with an implicit deny-all rule that drops anything not explicitly allowed. A note adds that a WAF inspects web request content to block SQL injection inside allowed port 443 traffic.
-svg h=592
-<rect x="4" y="4" width="812" height="278" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="54" font-weight="500">IDS: passive (detective)</text>
-<rect x="32" y="88" width="190" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="127" y="133" text-anchor="middle">Traffic</text>
-<path d="M226 122H570M556 110L570 122L556 134" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="578" y="88" width="206" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="681" y="133" text-anchor="middle">Server</text>
-<path d="M398 122V188M386 174L398 188L410 174" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 6" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="276" y="196" width="244" height="64" rx="8" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="398" y="239" text-anchor="middle" font-weight="500">IDS alerts SOC</text>
-<text class="ax sm" x="540" y="239">Copies only</text>
-<rect x="4" y="308" width="812" height="278" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="32" y="358" font-weight="500">IPS: inline (preventive)</text>
-<rect x="32" y="394" width="176" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="120" y="439" text-anchor="middle">Traffic</text>
-<path d="M212 428H264M250 416L264 428L250 440" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="272" y="394" width="248" height="68" rx="8" fill="var(--page)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="396" y="439" text-anchor="middle" font-weight="500" fill="var(--green-text)">IPS inline</text>
-<path d="M524 428H576M562 416L576 428L562 440" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="584" y="394" width="200" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="684" y="439" text-anchor="middle">Server</text>
-<text class="sm" x="32" y="540" fill="var(--on-tint)">Drops attack traffic before it reaches the server</text>
-<rect x="856" y="4" width="820" height="582" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="888" y="54" font-weight="500">Firewall rules: first-match top down</text>
-<text class="ax sm" x="888" y="96">Evaluated in order; first matching rule wins</text>
-<rect x="884" y="124" width="764" height="72" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="908" y="170" font-weight="500">1. Allow</text>
-<text class="ax sm" x="1064" y="170">HTTPS (443) to DMZ web server</text>
-<rect x="884" y="212" width="764" height="72" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="908" y="258" font-weight="500">2. Allow</text>
-<text class="ax sm" x="1064" y="258">DB port from DMZ web to internal DB</text>
-<rect x="884" y="300" width="764" height="72" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="908" y="346" font-weight="500">3. Deny</text>
-<text class="ax sm" x="1064" y="346">Guest Wi-Fi to Finance VLAN</text>
-<rect x="884" y="388" width="764" height="84" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="908" y="440" font-weight="500">Final: Implicit Deny All</text>
-<text class="sm" x="1296" y="440" fill="var(--on-tint)">Block everything else</text>
-<text class="ax sm" x="888" y="538">Add a WAF to inspect web content inside port 443</text>
+# Only the web firewall reads the attack
+text: An attacker types database commands into the order form on Bear Co.'s website. The network firewall sees ordinary web traffic for an open port and lets it pass. The web application firewall reads the content of the request and blocks it, so the attack never reaches the website.
+svg h=256
+<path d="M274 40H566" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M694 40H986" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M966 20L986 40L966 60" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1114 40H1406" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="4 16" />
+<icon name="bug" x="210" y="0" size="80" />
+<text x="210" y="148" text-anchor="middle" font-weight="500">Typed attack</text>
+<text class="ax" x="210" y="196" text-anchor="middle"><tspan x="210">Hidden in the</tspan><tspan x="210" dy="46">order form</tspan></text>
+<icon name="door-open" x="630" y="0" size="80" />
+<text x="630" y="148" text-anchor="middle" font-weight="500">Network firewall</text>
+<text class="ax" x="630" y="196" text-anchor="middle"><tspan x="630">Sees an open port,</tspan><tspan x="630" dy="46">lets it pass</tspan></text>
+<icon name="shield-x" x="1050" y="0" size="80" class="green" />
+<text x="1050" y="148" text-anchor="middle" font-weight="500" fill="var(--green-text)">Web firewall</text>
+<text class="ax" x="1050" y="196" text-anchor="middle"><tspan x="1050">Reads the request,</tspan><tspan x="1050" dy="46">blocks it</tspan></text>
+<icon name="store" x="1470" y="0" size="80" class="gray" />
+<text x="1470" y="148" text-anchor="middle" font-weight="500">Bear&apos;s website</text>
+<text class="ax" x="1470" y="196" text-anchor="middle"><tspan x="1470">Never sees</tspan><tspan x="1470" dy="46">the attack</tspan></text>
 [phone]
-svg h=1060 w=760
-<rect x="4" y="4" width="752" height="226" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="54" font-weight="500">IDS: passive (detective)</text>
-<text class="ax sm" x="28" y="106">Watches a copy of traffic off to the side;</text>
-<text class="ax sm" x="28" y="146">alerts people to investigate (cannot block)</text>
-<text class="sm" x="28" y="198" font-weight="500">Risk: alerts nobody acts on in time</text>
-<rect x="4" y="252" width="752" height="226" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="302" font-weight="500">IPS: inline (preventive)</text>
-<text class="sm" x="28" y="354" fill="var(--on-tint)">Sits directly in the traffic path and drops</text>
-<text class="sm" x="28" y="394" fill="var(--on-tint)">malicious traffic before it hits servers</text>
-<text class="sm" x="28" y="446" font-weight="500">Risk: false positives blocking good traffic</text>
-<rect x="4" y="504" width="752" height="546" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="556" font-weight="500">Firewall rules: first-match top down</text>
-<rect x="24" y="586" width="712" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="44" y="630"><tspan font-weight="500">1. Allow</tspan> HTTPS (443) to DMZ web</text>
-<rect x="24" y="670" width="712" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="44" y="714"><tspan font-weight="500">2. Allow</tspan> DMZ web to internal DB</text>
-<rect x="24" y="754" width="712" height="68" rx="8" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="44" y="798"><tspan font-weight="500">3. Deny</tspan> Guest Wi-Fi to Finance</text>
-<rect x="24" y="838" width="712" height="84" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="44" y="890" font-weight="500">Final: Implicit Deny All (default deny)</text>
-<text class="ax sm" x="28" y="982">WAF inspects web payloads inside port 443</text>
-<text class="ax sm" x="28" y="1020">to catch SQL injection and XSS</text>
+svg h=486 w=760
+<path d="M34 330V378" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 200V248" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 70V118" fill="none" stroke="var(--line)" stroke-width="4" />
+<icon name="bug" x="34" y="0" size="58" />
+<text x="104" y="36" font-weight="500">Typed attack</text>
+<text class="ax" x="104" y="82">Hidden in the order form</text>
+<icon name="door-open" x="34" y="130" size="58" />
+<text x="104" y="166" font-weight="500">Network firewall</text>
+<text class="ax" x="104" y="212">Sees an open port, lets it pass</text>
+<icon name="shield-x" x="34" y="260" size="58" class="green" />
+<text x="104" y="296" font-weight="500" fill="var(--green-text)">Web firewall</text>
+<text class="ax" x="104" y="342">Reads the request, blocks it</text>
+<icon name="store" x="34" y="390" size="58" class="gray" />
+<text x="104" y="426" font-weight="500">Bear&apos;s website</text>
+<text class="ax" x="104" y="472">Never sees the attack</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00473">
@@ -437,7 +414,7 @@ Vulnerability management runs as a cycle: discover assets, scan them, assess and
 
 ### Credentialed and Uncredentialed Scans {/* #credentialed-and-uncredentialed-scans */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="magnifier" />
 
 A vulnerability scanner can look at a system from outside or from inside. An **uncredentialed** (unauthenticated) scan probes the system over the network without signing in, so it sees roughly what an outside attacker would see: open ports, the services listening on them, and whatever those services reveal about their versions. A **credentialed** (authenticated) scan signs in with an account set up for the scanner, so it can read the installed software, patch levels, and configuration settings directly. Credentialed scans find far more vulnerabilities, such as an outdated browser or PDF reader that never listens on the network, and they report fewer false positives, because the scanner reads versions instead of guessing them from outside.
 
@@ -477,59 +454,53 @@ An uncredentialed scan probes each system over the network, so it sees only the 
 The layers are often pictured from the outside in, with policies wrapped around everything and the data at the center:
 
 ```drawing
-# Defense in depth: seven concentric layers wrapped around the data
-text: Seven nested layers wrapping inward around the data at the center: 1. Policies and procedures (administrative), 2. Physical security (locks, badges, cameras), 3. Perimeter security (firewalls and IPS), 4. Network security (segmentation and VLANs), 5. Host security (hardening, EDR, antivirus), 6. Application security (input validation and WAF), and 7. Data security at the green core (encryption, DLP, access controls). Side panels group the layers into administrative, physical, and technical controls and note that diverse layers that fail in different ways protect far better than repeating the same control twice.
-svg h=610
-<rect x="4" y="4" width="1150" height="598" rx="18" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="30" y="50"><tspan font-weight="500">1. Policies and procedures</tspan> <tspan class="ax">(Administrative: rules, training, reviews)</tspan></text>
-<rect x="30" y="72" width="1098" height="516" rx="16" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="56" y="118"><tspan font-weight="500">2. Physical security</tspan> <tspan class="ax">(Locks, guards, badge readers, cameras)</tspan></text>
-<rect x="56" y="140" width="1046" height="434" rx="14" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="82" y="186"><tspan font-weight="500">3. Perimeter security</tspan> <tspan class="ax">(Firewalls, IPS, DDoS filtering)</tspan></text>
-<rect x="82" y="208" width="994" height="352" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="108" y="254"><tspan font-weight="500">4. Network security</tspan> <tspan class="ax">(Segmentation, VLANs, DMZ)</tspan></text>
-<rect x="108" y="276" width="942" height="270" rx="12" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="134" y="322"><tspan font-weight="500">5. Host security</tspan> <tspan class="ax">(Hardening, EDR, antivirus)</tspan></text>
-<rect x="134" y="344" width="890" height="188" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="160" y="390"><tspan font-weight="500">6. Application security</tspan> <tspan class="ax">(Input validation, WAF)</tspan></text>
-<rect x="160" y="412" width="838" height="106" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="579" y="458" text-anchor="middle" font-weight="500">7. Data security (the core)</text>
-<text class="sm" x="579" y="498" text-anchor="middle" fill="var(--on-tint)">Encryption, DLP, and access controls</text>
-<rect x="1190" y="4" width="486" height="316" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="1220" y="54" font-weight="500">Three control types</text>
-<text class="sm" x="1220" y="102" font-weight="500">Administrative</text>
-<text class="ax sm" x="1220" y="138">Policies, training, SoD</text>
-<text class="sm" x="1220" y="188" font-weight="500">Physical</text>
-<text class="ax sm" x="1220" y="224">Doors, badges, cameras</text>
-<text class="sm" x="1220" y="274" font-weight="500">Technical</text>
-<text class="ax sm" x="1220" y="308">Firewalls, EDR, encryption</text>
-<rect x="1190" y="340" width="486" height="262" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="1220" y="390" font-weight="500">Diversity beats copies</text>
-<text class="sm" x="1220" y="440" fill="var(--on-tint)">Two identical firewalls fail</text>
-<text class="sm" x="1220" y="478" fill="var(--on-tint)">the same way.</text>
-<text class="sm" x="1220" y="532" font-weight="500">Firewall + encryption +</text>
-<text class="sm" x="1220" y="570" font-weight="500">monitoring fail differently.</text>
+# The data sits behind six other layers
+text: Seven layers, one inside the other, each with an example. From the outside in: policies such as training, physical security such as locks, the perimeter with its firewalls, the network with its separate zones, each host with its hardening, the application with its web application firewall, and at the center the data itself, protected by encryption.
+svg h=400
+<rect x="0" y="0" width="1680" height="400" fill="var(--track)" />
+<text x="22" y="194" font-weight="500">Policies</text>
+<text class="sm" x="22" y="240">Training</text>
+<rect x="234" y="22" width="1446" height="356" fill="var(--text)" fill-opacity="0.022" />
+<text x="256" y="194" font-weight="500">Physical</text>
+<text class="sm" x="256" y="240">Locks</text>
+<rect x="468" y="44" width="1212" height="312" fill="var(--text)" fill-opacity="0.022" />
+<text x="490" y="194" font-weight="500">Perimeter</text>
+<text class="sm" x="490" y="240">Firewalls</text>
+<rect x="702" y="66" width="978" height="268" fill="var(--text)" fill-opacity="0.022" />
+<text x="724" y="194" font-weight="500">Network</text>
+<text class="sm" x="724" y="240">Zones</text>
+<rect x="936" y="88" width="744" height="224" fill="var(--text)" fill-opacity="0.022" />
+<text x="958" y="194" font-weight="500">Host</text>
+<text class="sm" x="958" y="240">Hardening</text>
+<rect x="1170" y="110" width="510" height="180" fill="var(--text)" fill-opacity="0.022" />
+<text x="1192" y="194" font-weight="500">Application</text>
+<text class="sm" x="1192" y="240">Web firewall</text>
+<rect x="1404" y="132" width="276" height="136" fill="var(--tint)" />
+<text x="1426" y="194" font-weight="500">Data</text>
+<text class="sm" x="1426" y="240">Encryption</text>
 [phone]
-svg h=790 w=760
-<rect x="4" y="4" width="752" height="584" rx="16" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="24" y="48" font-weight="500">1. Policies and procedures</text>
-<rect x="20" y="68" width="720" height="504" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="40" y="112" font-weight="500">2. Physical (locks, badges)</text>
-<rect x="36" y="132" width="688" height="424" rx="14" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="56" y="176" font-weight="500">3. Perimeter (firewalls, IPS)</text>
-<rect x="52" y="196" width="656" height="344" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="72" y="240" font-weight="500">4. Network (VLANs, DMZ)</text>
-<rect x="68" y="260" width="624" height="264" rx="12" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="88" y="304" font-weight="500">5. Host (hardening, EDR)</text>
-<rect x="84" y="324" width="592" height="184" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="104" y="368" font-weight="500">6. Application (WAF, input)</text>
-<rect x="100" y="388" width="560" height="104" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="380" y="434" text-anchor="middle" font-weight="500">7. Data (the core)</text>
-<text class="sm" x="380" y="474" text-anchor="middle" fill="var(--on-tint)">Encryption, DLP, access</text>
-<rect x="4" y="616" width="752" height="164" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="28" y="666" font-weight="500">Combine controls that fail differently</text>
-<text class="sm" x="28" y="714" fill="var(--on-tint)">Firewall + encryption + monitoring beats</text>
-<text class="sm" x="28" y="754" fill="var(--on-tint)">two identical firewalls at the same layer</text>
+svg h=596 w=760
+<rect x="0" y="0" width="760" height="596" fill="var(--track)" />
+<text x="26" y="55" font-weight="500">Policies</text>
+<text x="734" y="55" text-anchor="end">Training</text>
+<rect x="20" y="84" width="720" height="512" fill="var(--text)" fill-opacity="0.022" />
+<text x="46" y="139" font-weight="500">Physical</text>
+<text x="714" y="139" text-anchor="end">Locks</text>
+<rect x="40" y="168" width="680" height="428" fill="var(--text)" fill-opacity="0.022" />
+<text x="66" y="223" font-weight="500">Perimeter</text>
+<text x="694" y="223" text-anchor="end">Firewalls</text>
+<rect x="60" y="252" width="640" height="344" fill="var(--text)" fill-opacity="0.022" />
+<text x="86" y="307" font-weight="500">Network</text>
+<text x="674" y="307" text-anchor="end">Zones</text>
+<rect x="80" y="336" width="600" height="260" fill="var(--text)" fill-opacity="0.022" />
+<text x="106" y="391" font-weight="500">Host</text>
+<text x="654" y="391" text-anchor="end">Hardening</text>
+<rect x="100" y="420" width="560" height="176" fill="var(--text)" fill-opacity="0.022" />
+<text x="126" y="475" font-weight="500">Application</text>
+<text x="634" y="475" text-anchor="end">Web firewall</text>
+<rect x="120" y="504" width="520" height="92" fill="var(--tint)" />
+<text x="146" y="559" font-weight="500">Data</text>
+<text x="614" y="559" text-anchor="end">Encryption</text>
 ```
 
 **Example:** **Illini Security** protects its financial data with a locked server room (physical), a firewall and database encryption (technical), role-based access (technical), annual security training (administrative), and a policy of quarterly access reviews (administrative). An attacker who gets past the firewall still faces encryption, access controls, and monitoring.
@@ -702,7 +673,7 @@ BYOD policies must protect the organization's data on devices it does not own wh
 
 ## COSO Frameworks for Cyber Risk {/* #coso-frameworks-for-cyber-risk */}
 
-<Picture name="law-scale" />
+<Picture name="board" />
 
 The blueprint asks how the COSO frameworks can be used to assess cyber risks and controls. The References limit any COSO task to the two COSO guides they list. The one written for this task is *Managing Cyber Risk in a Digital Age* (2019), which applies the five components of COSO's 2017 enterprise risk management (ERM) framework to cyber risk; the other, *Enterprise Risk Management for Cloud Computing*, is covered in the [IT Infrastructure](../information-systems/it-infrastructure.md) chapter. The point is that cyber risk is a business risk, managed with the same discipline as any other, and not just an IT problem.
 
@@ -747,7 +718,7 @@ Once a cyber risk has been assessed, the performance component of COSO's ERM fra
 | **Reduce** | Acts to lower the risk's likelihood or impact | Adding multi-factor authentication, encryption, or backups |
 | **Share** | Transfers or shares part of the risk with another party | Buying cyber insurance, or outsourcing a function to a specialist provider |
 
-<Picture name="board" />
+<Picture name="insurance" />
 
 Most of the controls in this chapter are ways to reduce risk. Many IT risk policies use only four responses and call reduce and share "mitigate" and "transfer"; COSO adds pursue for a deliberate decision to take on more risk for a better result.
 
@@ -821,16 +792,34 @@ A single control can play more than one role. Anti-malware software **prevents**
 **Example:** **Bear Co.** suffers a ransomware attack. Its preventive controls (email filtering and the firewall) fail to stop the phishing email. Its detective controls (EDR and a security information and event management, or SIEM, system) spot the mass encryption within minutes, and its corrective controls (isolating the affected machines and restoring from backups) limit the data loss to less than an hour of transactions.
 
 ```drawing
-# Preventive, detective, and corrective controls across Bear Co.'s ransomware event
-text: A timeline showing when each control type acts relative to an attack. Before the event, preventive controls such as email filtering, firewalls, MFA, IPS, and hardening try to stop the attack. Once phishing slips through and encryption begins, detective controls such as EDR, IDS, and SIEM log correlation spot the intrusion within minutes. After detection, corrective controls quarantine infected files, isolate affected hosts, apply patches, and restore data from backups.
-timeline 0..12 pad=150
-- span gray 0..4 Preventive (before)
-- span green 4..8 Detective (during / after)
-- span dark 8..12 Corrective (after)
-- 0 w=290 Before event ;; Firewalls, MFA, IPS, training
-- 4 w=310 Attack arrives ;; Phishing bypasses filter
-- 8 w=310 Minutes later ;; EDR and SIEM spot encryption
-- 12 w=300 Recovery ;; Isolate hosts, restore backups
+# Spotted in minutes, so little data was lost
+text: Bear Co.'s ransomware attack in three steps. The preventive controls, email filtering and the firewall, miss the phishing email. The detective controls, EDR and SIEM, spot the mass encryption within minutes. The corrective controls isolate the machines and restore the backups, so less than an hour of transactions is lost.
+svg h=294
+<trail y="118" stops="280, 840, 1400" />
+<icon name="mail-warning" x="280" y="0" size="80" />
+<text x="280" y="186" text-anchor="middle" font-weight="500">Preventive controls</text>
+<text class="ax" x="280" y="234" text-anchor="middle"><tspan x="280">The email filter and</tspan><tspan x="280" dy="46">the firewall miss it</tspan></text>
+<icon name="scan-search" x="840" y="0" size="80" class="green" />
+<text x="840" y="186" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
+<text class="ax" x="840" y="234" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
+<icon name="database-backup" x="1400" y="0" size="80" />
+<text x="1400" y="186" text-anchor="middle" font-weight="500">Corrective controls</text>
+<text class="ax" x="1400" y="234" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
+small Less than an hour of transactions was lost.
+[phone]
+svg h=402 w=760
+<path d="M34 246V294" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M34 70V164" fill="none" stroke="var(--line)" stroke-width="4" />
+<icon name="mail-warning" x="34" y="0" size="58" />
+<text x="104" y="36" font-weight="500">Preventive controls</text>
+<text class="ax" x="104" y="82"><tspan x="104">The email filter and</tspan><tspan x="104" dy="46">the firewall miss it</tspan></text>
+<icon name="scan-search" x="34" y="176" size="58" class="green" />
+<text x="104" y="212" font-weight="500" fill="var(--green-text)">Detective controls</text>
+<text class="ax" x="104" y="258">Monitoring spots it within minutes</text>
+<icon name="database-backup" x="34" y="306" size="58" />
+<text x="104" y="342" font-weight="500">Corrective controls</text>
+<text class="ax" x="104" y="388">Machines isolated, backups restored</text>
+small Less than an hour of transactions was lost.
 ```
 
 <MultipleChoice id="MCQ-ISC-00486">
@@ -852,7 +841,7 @@ Preventive controls act before an event (hardening, firewalls, IPS), detective c
 
 ### Log Analysis and SIEM {/* #log-analysis-and-siem */}
 
-<Picture name="search" />
+<Picture name="siem-log-radar" />
 
 Logs record what happens on a system: sign-ins and failed sign-in attempts, changes to accounts and permissions, administrators' actions, and traffic allowed or blocked. **Log analysis** is a detective control only if someone, or something, reviews the logs and acts on what they show. A log no one reads detects nothing.
 
@@ -973,7 +962,7 @@ Adjusting a biometric reader's sensitivity trades one error for the other: a str
 
 ### Unique User IDs and Accountability {/* #unique-user-ids-and-accountability */}
 
-<Picture name="phone-tower" />
+<Picture name="search" />
 
 Identification does its job only if each user ID belongs to one person. Access control is often described as a chain: identification (who are you?), authentication (prove it), authorization (what may you do?), and **accountability**, which ties each action recorded in the logs to the person who took it. Accountability is what lets an organization investigate an incident, discipline misuse, and show an auditor who entered or approved a transaction.
 
@@ -1011,62 +1000,47 @@ Multi-factor authentication defeats a stolen password, but not every second fact
 **Example:** **Panda Industries** gives its finance staff FIDO2 security keys. When an employee follows a link to a fake sign-in page and enters her password, her key will not respond to the fake site, so the attacker holds a password and nothing more.
 
 ```drawing
-# Authentication factors, true MFA, and phishing-resistant defense
-text: Top row displays the three categories of authentication factors: Something you know (knowledge: passwords, PINs, security questions), Something you have (possession: smart cards, tokens, authenticator apps, FIDO2 keys), and Something you are (inherence: fingerprints, face, iris, compared by lowest crossover error rate). Bottom rows compare three strength levels: two items from the same category such as password plus PIN are not MFA; password plus SMS or app code is standard MFA that defeats stolen passwords but remains vulnerable to SIM swapping or real-time phishing relay; and FIDO2 keys, passkeys, or PKI smart cards are phishing-resistant MFA bound cryptographically to the genuine site.
-svg h=600
-<rect x="4" y="4" width="536" height="240" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="key-round" x="62" y="28" size="50" />
-<text x="108" y="66" font-weight="500">Something you know</text>
-<text class="ax sm" x="32" y="120">Knowledge factor</text>
-<text class="sm" x="32" y="170">Passwords, PINs, security</text>
-<text class="sm" x="32" y="210">questions</text>
-<rect x="572" y="4" width="536" height="240" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="smartphone" x="630" y="28" size="50" />
-<text x="676" y="66" font-weight="500">Something you have</text>
-<text class="ax sm" x="600" y="120">Possession factor</text>
-<text class="sm" x="600" y="170">Smart cards, tokens, apps,</text>
-<text class="sm" x="600" y="210">FIDO2 security keys</text>
-<rect x="1140" y="4" width="536" height="240" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="fingerprint-pattern" x="1198" y="28" size="50" />
-<text x="1244" y="66" font-weight="500">Something you are</text>
-<text class="ax sm" x="1168" y="120">Inherence (biometrics)</text>
-<text class="sm" x="1168" y="170">Fingerprint, face, iris</text>
-<text class="ax sm" x="1168" y="210">(lowest CER = most accurate)</text>
-<rect x="4" y="276" width="1672" height="90" rx="10" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="332" font-weight="500">Not MFA:</text>
-<text class="ax sm" x="214" y="332">Password + PIN (same category = still 1 factor; stolen or guessed together)</text>
-<rect x="4" y="384" width="1672" height="90" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="440" font-weight="500">Standard MFA:</text>
-<text class="ax sm" x="304" y="440">Password + SMS or app code (stops stolen logins; vulnerable to SIM swap or relay)</text>
-<rect x="4" y="492" width="1672" height="98" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="32" y="550" font-weight="500">Phishing-resistant MFA:</text>
-<text class="sm" x="460" y="550" fill="var(--on-tint)">FIDO2 security key, passkey, or PKI smart card (bound to genuine site)</text>
+# The security key ignores a fake page
+text: What a fake sign-in page gets from three sign-in methods. A password is typed in and stolen. A code from an authenticator app is typed in too, and relayed to the real site within seconds. A FIDO2 security key answers only the genuine site, so it gives the fake page no answer.
+svg h=352
+<icon name="lock-keyhole" x="40" y="8" size="72" />
+<text x="110" y="34" font-weight="500">Password</text>
+<text class="ax" x="110" y="82">Typed in and stolen</text>
+<path d="M560 44H1220" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1200 24L1220 44L1200 64" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="smartphone" x="40" y="140" size="72" />
+<text x="110" y="166" font-weight="500">Code from an app</text>
+<text class="ax" x="110" y="214">Relayed in seconds</text>
+<path d="M560 176H1220" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1200 156L1220 176L1200 196" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="key-round" x="40" y="272" size="72" class="green" />
+<text x="110" y="298" font-weight="500" fill="var(--green-text)">Security key</text>
+<text class="ax" x="110" y="346">Gives no answer</text>
+<path d="M560 308H900" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M900 280V336" fill="none" stroke="var(--green)" stroke-width="5" />
+<rect x="1250" y="0" width="430" height="352" fill="var(--track)" />
+<icon name="fish" x="1465" y="90" size="96" />
+<text x="1465" y="250" text-anchor="middle" font-weight="500">Fake sign-in page</text>
 [phone]
-svg h=1040 w=760
-<rect x="4" y="8" width="752" height="142" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="key-round" x="56" y="28" size="46" />
-<text x="98" y="62" font-weight="500">Knowledge (you know)</text>
-<text class="ax sm" x="28" y="116">Passwords, PINs, security questions</text>
-<rect x="4" y="170" width="752" height="142" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="smartphone" x="56" y="190" size="46" />
-<text x="98" y="224" font-weight="500">Possession (you have)</text>
-<text class="ax sm" x="28" y="278">Smart cards, tokens, apps, FIDO2 keys</text>
-<rect x="4" y="332" width="752" height="142" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="fingerprint-pattern" x="56" y="352" size="46" />
-<text x="98" y="386" font-weight="500">Inherence (you are)</text>
-<text class="ax sm" x="28" y="440">Fingerprint, face, iris (lowest CER wins)</text>
-<rect x="4" y="508" width="752" height="156" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="558" font-weight="500">Not MFA (1 category)</text>
-<text class="ax sm" x="28" y="608">Password + PIN are both knowledge,</text>
-<text class="ax sm" x="28" y="644">so they count as only one factor</text>
-<rect x="4" y="684" width="752" height="156" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="734" font-weight="500">Standard MFA (2+ categories)</text>
-<text class="ax sm" x="28" y="784">Password + SMS or app code stops stolen</text>
-<text class="ax sm" x="28" y="820">passwords, but fails on phishing relay</text>
-<rect x="4" y="860" width="752" height="172" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="910" font-weight="500">Phishing-resistant MFA</text>
-<text class="sm" x="28" y="960" fill="var(--on-tint)">FIDO2 keys, passkeys, PKI smart cards:</text>
-<text class="sm" x="28" y="1000" fill="var(--on-tint)">cryptographically bound to the real site</text>
+svg h=338 w=760
+<icon name="lock-keyhole" x="34" y="4" size="64" />
+<text x="96" y="30" font-weight="500">Password</text>
+<text class="ax" x="96" y="76">Typed in and stolen</text>
+<path d="M470 40H574" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M554 20L574 40L554 60" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="smartphone" x="34" y="132" size="64" />
+<text x="96" y="158" font-weight="500">Code from an app</text>
+<text class="ax" x="96" y="204">Relayed in seconds</text>
+<path d="M470 168H574" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M554 148L574 168L554 188" fill="none" stroke="var(--text)" stroke-width="4" />
+<icon name="key-round" x="34" y="260" size="64" class="green" />
+<text x="96" y="286" font-weight="500" fill="var(--green-text)">Security key</text>
+<text class="ax" x="96" y="332">Gives no answer</text>
+<path d="M470 296H530" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M530 272V320" fill="none" stroke="var(--green)" stroke-width="5" />
+<rect x="596" y="0" width="164" height="338" fill="var(--track)" />
+<icon name="fish" x="678" y="64" size="84" />
+<text x="678" y="212" text-anchor="middle" font-weight="500"><tspan x="678">Fake</tspan><tspan x="678" dy="44">page</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00492">
@@ -1150,7 +1124,7 @@ The role-based model decides what a clerk may do; the controls that implement it
 
 ### Rule-Based and Attribute-Based Access Control {/* #rule-based-and-attribute-based-access-control */}
 
-<Picture name="servers" />
+<Picture name="calendar" />
 
 The blueprint's three models are not the only ones; two more often appear in scenarios. **Rule-based access control** applies rules an administrator sets to every request, whoever makes it, such as a firewall's rule list or a rule that no one may sign in to the payroll system on weekends. Rule-based and role-based access control are both sometimes abbreviated RBAC, so read the scenario, not the acronym.
 
@@ -1159,78 +1133,33 @@ The blueprint's three models are not the only ones; two more often appear in sce
 **Example:** **Panda Industries** lets regional sales managers see customer records only for their own region, and only from company-managed laptops. When a manager moves from the East region to the West, she sees the West's records as soon as HR updates her region attribute, with no new role to create.
 
 ```drawing
-# Four authorization models, from owner choice to context-aware policy
-text: Four models compared along a spectrum from most flexible to strictest and most context-aware. Discretionary access control (DAC) lets each resource owner grant access, fitting small flexible teams with minimal oversight. Role-based access control (RBAC) attaches permissions to job roles managed by administrators, fitting most business systems and enforcing segregation of duties. Mandatory access control (MAC) compares user clearances with data classification labels under a central policy no owner can override, fitting classified government environments. Attribute-based access control (ABAC) evaluates user, resource, action, and environment attributes in one policy, fitting zero trust designs at the cost of higher policy complexity.
-svg h=570
-<text class="ax sm" x="4" y="34">Most flexible</text>
-<text class="ax sm" x="1676" y="34" text-anchor="end">Strictest / most granular</text>
-<path d="M240 24H1250M1236 14L1250 24L1236 34" fill="none" stroke="var(--road)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="4" y="70" width="398" height="492" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="122" font-weight="500">DAC</text>
-<text class="ax sm" x="32" y="164">Discretionary</text>
-<path d="M32 190H374" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="32" y="236">Who decides</text>
-<text class="sm" x="32" y="276" font-weight="500">Resource owner</text>
-<text class="ax sm" x="32" y="340">How access works</text>
-<text class="sm" x="32" y="380">Owner shares via ACL</text>
-<text class="ax sm" x="32" y="444">Best fit and limit</text>
-<text class="sm" x="32" y="484">Small teams; least</text>
-<text class="sm" x="32" y="524">central oversight</text>
-<rect x="430" y="70" width="398" height="492" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="458" y="122" font-weight="500">RBAC</text>
-<text class="sm" x="458" y="164" fill="var(--on-tint)">Role-based (common)</text>
-<path d="M458 190H800" stroke="var(--green)" stroke-width="2" />
-<text class="sm" x="458" y="236" fill="var(--on-tint)">Who decides</text>
-<text class="sm" x="458" y="276" font-weight="500">Administrators</text>
-<text class="sm" x="458" y="340" fill="var(--on-tint)">How access works</text>
-<text class="sm" x="458" y="380">Rights tied to job roles</text>
-<text class="sm" x="458" y="444" fill="var(--on-tint)">Best fit and limit</text>
-<text class="sm" x="458" y="484">Most business ERPs;</text>
-<text class="sm" x="458" y="524">can multiply roles</text>
-<rect x="856" y="70" width="398" height="492" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="884" y="122" font-weight="500">MAC</text>
-<text class="ax sm" x="884" y="164">Mandatory</text>
-<path d="M884 190H1226" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="884" y="236">Who decides</text>
-<text class="sm" x="884" y="276" font-weight="500">Central policy only</text>
-<text class="ax sm" x="884" y="340">How access works</text>
-<text class="sm" x="884" y="380">Clearance vs. label</text>
-<text class="ax sm" x="884" y="444">Best fit and limit</text>
-<text class="sm" x="884" y="484">Classified data; too</text>
-<text class="sm" x="884" y="524">rigid for most firms</text>
-<rect x="1282" y="70" width="394" height="492" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="1310" y="122" font-weight="500">ABAC</text>
-<text class="ax sm" x="1310" y="164">Attribute-based</text>
-<path d="M1310 190H1648" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="1310" y="236">Who decides</text>
-<text class="sm" x="1310" y="276" font-weight="500">Central policy engine</text>
-<text class="ax sm" x="1310" y="340">How access works</text>
-<text class="sm" x="1310" y="380">User, resource, device</text>
-<text class="ax sm" x="1310" y="444">Best fit and limit</text>
-<text class="sm" x="1310" y="484">Zero trust; complex</text>
-<text class="sm" x="1310" y="524">to write and audit</text>
+# One changed attribute moves her access
+text: A regional sales manager at Panda Industries moves from East to West. As soon as HR changes her region attribute, she sees the West's customer records instead of the East's, with no new role to create.
+svg h=290
+<icon name="user" x="122" y="96" size="96" />
+<text x="122" y="250" text-anchor="middle" font-weight="500">Sales manager</text>
+<path d="M212 130C350 130 350 60 490 60H1190" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" />
+<path d="M212 158C350 158 350 232 490 232H1190" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1170 212L1190 232L1170 252" fill="none" stroke="var(--green)" stroke-width="5" />
+<text class="ax" x="840" y="34" text-anchor="middle">Region was East</text>
+<text x="840" y="206" text-anchor="middle" font-weight="500" fill="var(--green-text)">HR changes it to West</text>
+<icon name="contact-round" x="1260" y="20" size="80" class="gray" />
+<text class="ax" x="1330" y="74">East customers</text>
+<icon name="contact-round" x="1260" y="192" size="80" class="green" />
+<text x="1330" y="246" font-weight="500" fill="var(--green-text)">West customers</text>
 [phone]
-svg h=964 w=760
-<rect x="4" y="8" width="752" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="56" font-weight="500">DAC (Discretionary)</text>
-<text class="ax sm" x="28" y="106">Owner sets permissions via ACLs</text>
-<text class="sm" x="28" y="154">Most flexible for small teams, but least</text>
-<text class="sm" x="28" y="194">central oversight over who gets access</text>
-<rect x="4" y="250" width="752" height="220" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="298" font-weight="500">RBAC (Role-based, most common)</text>
-<text class="sm" x="28" y="348" fill="var(--on-tint)">Administrators tie permissions to job roles</text>
-<text class="sm" x="28" y="396">Fits most business systems and enforces</text>
-<text class="sm" x="28" y="436">segregation of duties cleanly</text>
-<rect x="4" y="492" width="752" height="220" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="540" font-weight="500">MAC (Mandatory)</text>
-<text class="ax sm" x="28" y="590">System compares clearance to data label</text>
-<text class="sm" x="28" y="638">Strictest central policy; owners cannot</text>
-<text class="sm" x="28" y="678">override it (military and government)</text>
-<rect x="4" y="734" width="752" height="222" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="782" font-weight="500">ABAC (Attribute-based)</text>
-<text class="ax sm" x="28" y="832">One policy weighs user, data, device, time</text>
-<text class="sm" x="28" y="880">Suits zero trust and avoids role sprawl,</text>
-<text class="sm" x="28" y="920">but harder to design, test, and review</text>
+svg h=524 w=760
+<icon name="user" x="380" y="0" size="76" />
+<text x="436" y="50" font-weight="500">Sales manager</text>
+<path d="M360 96C360 200 160 130 160 316" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" />
+<path d="M400 96C400 200 600 130 600 316" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M580 296L600 316L620 296" fill="none" stroke="var(--green)" stroke-width="5" />
+<icon name="contact-round" x="160" y="336" size="76" class="gray" />
+<text class="ax" x="160" y="460" text-anchor="middle">East customers</text>
+<text class="ax" x="160" y="506" text-anchor="middle">Region was East</text>
+<icon name="contact-round" x="600" y="336" size="76" class="green" />
+<text x="600" y="460" text-anchor="middle" font-weight="500" fill="var(--green-text)">West customers</text>
+<text x="600" y="506" text-anchor="middle" fill="var(--green-text)">Region is West</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00495">

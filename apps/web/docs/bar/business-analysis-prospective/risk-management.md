@@ -116,7 +116,7 @@ The framework's five components are supported by 20 principles. Governance and C
 
 ### Identifying and Assessing Risks {/* #identifying-and-assessing-risks */}
 
-<Picture name="insurance" />
+<Picture name="clear" />
 
 Within the Performance component, management first identifies the events that could affect its objectives, using techniques such as brainstorming, scenario analysis, process flow analysis, and industry benchmarking. It then assesses each risk's severity on two dimensions: **likelihood** (how probable the event is) and **impact** (how much it would matter). A **heat map** plots the two to show where attention is needed most:
 
@@ -157,7 +157,7 @@ Severity shows how large a risk is, but it does not settle which risk to deal wi
 | **Persistence** | How long the risk affects the entity |
 | **Recovery** | The entity's capacity to return to tolerance |
 
-<Picture name="bank-umbrella" />
+<Picture name="hourglass" />
 
 Velocity and persistence are both about time: how fast the effect arrives and how long it lasts. Recovery is different. It asks whether the entity can get back within tolerance at all, and COSO counts the time that takes as part of persistence, not recovery.
 
@@ -213,7 +213,7 @@ COSO's ERM framework names five risk responses: accept, avoid, pursue, reduce, a
 
 #### Weighing the Costs and Benefits of a Response {/* #weighing-the-costs-and-benefits-of-a-response */}
 
-<Picture name="umbrella-bench" />
+<Picture name="insurance" />
 
 Every response has a cost. COSO lists the factors management weighs when it selects a response, among them the risk's severity, the entity's risk appetite, and the response's costs and benefits, which should be in proportion to the severity of the risk. The aim is a residual risk within the entity's appetite, at a sensible cost. A first way to compare responses in numbers is the **expected loss**: likelihood × impact. Add each response's annual cost to the expected loss that remains after it, and compare the total with the expected loss of accepting the risk.
 
@@ -228,34 +228,14 @@ Every response has a cost. COSO lists the factors management weighs when it sele
 The upgrades have the lowest expected cost. The insurance costs more than accepting the risk, which is normal: the premium must cover the insurer's expected payouts, \$190,000 here (10% × \$1,900,000), plus its own costs and profit. But expected cost is not the whole test. After the upgrades, Bear still faces a 4% chance of a \$2,000,000 loss. If its tolerance for any single loss is \$500,000, only a response that caps the loss, such as the insurance, brings the residual risk within it. In practice Bear might combine the two, since an insurer charges less to cover a company with stronger security.
 
 ```drawing
-# Lowest expected cost still leaves Bear outside its tolerance
-text: Bear Co.'s three risk responses compared on annual expected cost and worst-case loss. Accept costs $200,000 expected ($0 outlay plus $200,000 expected loss) with a $2,000,000 max loss. Reduce (security upgrades) has the lowest expected cost at $150,000 ($70,000 outlay plus $80,000 expected loss) but still leaves a $2,000,000 max loss. Share (cyber insurance) costs $240,000 expected ($230,000 premium plus $10,000 expected deductible) and is the only choice that caps the worst-case loss at $100,000, inside Bear's $500,000 tolerance.
-[left 52]
-stack max=260000 Accept: $200,000 expected
-- dark 200000 $200k ;; Expected loss
-stack max=260000 Reduce (upgrades): $150,000 expected
-- gray 70000 $70k ;; Annual cost
-- dark 80000 $80k ;; Retained loss
-stack max=260000 Share (insurance): $240,000 expected
-- gray 230000 $230k ;; Premium
-- green 10000
-small Insurance retained expected loss is $10,000 (10% of the $100,000 deductible)
-[right]
-columns h=370 $
-- dark Accept // max loss | 2000000
-- dark Reduce // max loss | 2000000
-- green Share // max loss | 100000
-small Tolerance cap: $500,000 per event (only Share stays inside)
-[phone]
-stack max=260000 Accept: $200k expected (max loss $2.0M)
-- dark 200000 $200k ;; Retained loss
-stack max=260000 Reduce: $150k expected (max loss $2.0M)
-- gray 70000 $70k ;; Upgrades
-- dark 80000 $80k ;; Retained
-stack max=260000 Share: $240k expected (max loss $100k)
-- gray 230000 $230k ;; Premium
-- green 10000
-small Only Share caps a single loss inside Bear's $500,000 tolerance
+# Only the insurance keeps a loss within the tolerance
+text: Three bars on one scale. Bear Co. tolerates a single loss of up to $500,000. After the upgrades, which cost the least in all at $150,000 a year, a breach could still cost $2,000,000. With insurance, at $240,000 a year, the most that Bear could lose is $100,000.
+stack max=2000000 Bear's tolerance for a single loss
+- gray 500000 $500,000
+stack max=2000000 With the upgrades: $150,000 a year
+- dark 2000000 $2,000,000 ;; Largest possible loss
+stack max=2000000 With the insurance: $240,000 a year
+- green 100000 $100,000 ;; Largest possible loss
 ```
 
 <MultipleChoice id="MCQ-BAR-00335">
@@ -312,7 +292,7 @@ COSO weighs a response's costs and benefits, but the response must also bring th
 
 ## ESG Risk Management {/* #esg-risk-management */}
 
-<Picture name="shield" />
+<Picture name="windmills" />
 
 In 2018, COSO and the World Business Council for Sustainable Development (WBCSD) issued *Enterprise Risk Management: Applying Enterprise Risk Management to Environmental, Social and Governance-related Risks*. Its message is that ESG risks belong in the same ERM process as every other risk, not in a separate silo.
 
@@ -353,7 +333,7 @@ The COSO and WBCSD guidance on ESG-related risks applies the same five component
 
 ## Mitigating Financial Risks {/* #mitigating-financial-risks */}
 
-<Picture name="delivery-truck" />
+<Picture name="share-drop" />
 
 Financial risks come from movements in market prices, interest rates, and exchange rates, and from the possibility of running short of cash. As with other risks, the aim is to bring exposure within the entity's appetite, not to remove it entirely.
 
@@ -402,31 +382,22 @@ Interest rate risk is the risk that rate changes will raise borrowing costs (on 
 The swap converts variable-rate debt into synthetic fixed-rate debt. The reverse swap, receiving fixed and paying variable, converts fixed-rate debt into synthetic variable-rate debt, which suits a borrower that expects rates to fall. Either way, add up every rate the borrower pays and subtract what it receives. Accounting for swaps as hedges is covered in [Derivatives and Hedge Accounting](../technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting.md).
 
 ```drawing
-# The floating legs cancel, leaving a 7% fixed rate
-text: Cash-flow diagram of Bear Co.'s synthetic fixed-rate debt. Bear pays SOFR plus 2% to the lender, receives SOFR from the swap counterparty, and pays 5% fixed to the swap counterparty. The SOFR payment and receipt cancel out, leaving a net fixed interest rate of 2% plus 5%, or 7%, regardless of whether SOFR is 3% or 4%.
-svg h=320
-<rect x="40" y="96" width="320" height="124" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="200" y="150" text-anchor="middle" font-weight="600">Lender</text>
-<text x="200" y="192" text-anchor="middle" class="ax">Variable loan</text>
-<rect x="660" y="96" width="360" height="124" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="840" y="150" text-anchor="middle" font-weight="600">Bear Co.</text>
-<text x="840" y="192" text-anchor="middle" class="g">Net cost: 7.0% fixed</text>
-<rect x="1320" y="96" width="320" height="124" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="1480" y="150" text-anchor="middle" font-weight="600">Swap bank</text>
-<text x="1480" y="192" text-anchor="middle" class="ax">Pay-fixed swap</text>
-<path d="M645 158H375" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M393 145L373 158L393 171" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="510" y="138" text-anchor="middle" font-weight="500">SOFR + 2%</text>
-<path d="M1305 130H1035" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M1053 117L1033 130L1053 143" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1170" y="110" text-anchor="middle" class="g">Receive SOFR</text>
-<path d="M1035 186H1305" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M1287 173L1307 186L1287 199" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1170" y="230" text-anchor="middle" font-weight="500">Pay 5% fixed</text>
-<text x="840" y="294" text-anchor="middle" class="ax">(SOFR + 2%) - SOFR + 5% = 7% at every SOFR level</text>
+# The SOFR that comes in pays the SOFR that goes out
+text: Bear Co. between its lender and a swap bank. Bear pays the lender SOFR plus 2%. The swap bank pays Bear SOFR, and Bear pays the swap bank 5%. The two SOFR payments cancel, so Bear's cost is 2% plus 5%, or 7%, wherever SOFR goes.
+svg h=400
+<picture name="bank" x="180" y="290" width="300" height="260" /><picture name="office" x="840" y="290" width="260" height="280" /><picture name="banker" x="1500" y="290" width="280" height="260" />
+<arrow x="338" y="110" width="360" height="84" class="gray" way="back" size="38" text="SOFR plus 2%" />
+<arrow x="1010" y="50" width="300" height="84" class="green" way="back" size="38" text="SOFR" />
+<arrow x="1010" y="170" width="300" height="84" class="gray" size="38" text="5%" />
+<text x="180" y="350" text-anchor="middle" font-weight="500">Lender</text>
+<text x="840" y="350" text-anchor="middle" font-weight="500">Bear Co.</text><text x="840" y="396" text-anchor="middle" class="ax">Pays 7% in all</text>
+<text x="1500" y="350" text-anchor="middle" font-weight="500">Swap bank</text>
 [phone]
-eq (~~SOFR~~ + 2%) | - ~~SOFR~~ | + 5% fixed | = **7.0% net fixed**
-small SOFR paid on the loan cancels SOFR received on the swap, leaving 2% spread + 5% fixed
+svg h=880 w=760
+<picture name="bank" x="120" y="200" width="230" height="200" /><picture name="office" x="120" y="520" width="190" height="230" /><picture name="banker" x="120" y="820" width="220" height="200" />
+<text x="280" y="86" font-weight="500">Lender</text><text x="280" y="136" class="ax">Gets SOFR plus 2%</text>
+<text x="280" y="376" font-weight="500">Bear Co.</text><text x="280" y="426" class="ax">Pays 7% in all</text>
+<text x="280" y="686" font-weight="500">Swap bank</text><text x="280" y="736" class="ax">Gets 5% from Bear,</text><text x="280" y="782" class="ax">and pays Bear SOFR</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00339">
@@ -455,7 +426,7 @@ The net cost is 5.50% × \$6,000,000 = \$330,000. Whatever SOFR does, Polar now 
 
 #### Interest Rate Caps and Collars {/* #interest-rate-caps-and-collars */}
 
-<Picture name="forecast-hedge-shield" />
+<Picture name="height-bar" />
 
 A swap fixes the borrower's rate, so the borrower gives up the benefit if rates fall. An **interest rate cap** is an option on a rate. The borrower pays a premium, and for each period in which the reference rate (here SOFR) is above the cap rate, the seller pays the borrower the difference times the notional amount. The borrower keeps the benefit of falling rates and has a ceiling on its cost. An **interest rate floor** is the mirror image: its holder is paid whenever the reference rate is below the floor rate. A borrower that buys a cap and sells a floor has a **collar**. The premium it receives for the floor pays for part or all of the cap (a zero-cost collar when the two premiums are equal), but the borrower gives up the benefit of rates below the floor, because it must pay the floor's buyer the shortfall.
 
@@ -472,59 +443,19 @@ A swap fixes the borrower's rate, so the borrower gives up the benefit if rates 
 With SOFR at 6%, the cap pays Bear 1% (\$100,000), so Bear pays 8% on the loan, less 1%, plus the 0.6% premium: 7.6%. With SOFR at 2%, the cap pays nothing, but under the collar Bear must pay the floor's buyer 1% (3% - 2%), which brings its cost to 5%. The cap costs a premium and keeps all of the benefit of falling rates; the collar costs nothing up front and keeps the benefit only down to the floor. As with swaps, add every rate the borrower pays, including the premium, and subtract every rate it receives.
 
 ```drawing
-# How a swap, cap, and collar shape Bear Co.'s borrowing rate
-text: Line chart plotting Bear Co.'s all-in interest rate on its SOFR plus 2% loan as SOFR moves from 2% to 6%. Unhedged rises straight from 4.0% to 8.0%. The Swap stays flat at 7.0%. The 5% Cap (plus 0.6% premium) rises from 4.6% at 2% SOFR to 7.6% at 5% SOFR, then flattens at a 7.6% ceiling. The zero-cost Collar (3% floor, 5% cap) stays flat at 5.0% up to 3% SOFR, slopes up to 7.0% at 5% SOFR, and flattens at a 7.0% ceiling.
-svg h=500
-<path class="gr" d="M180 60H1260M180 140H1260M180 220H1260M180 300H1260M180 380H1260" />
-<path d="M180 40V380H1260" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="155" y="72" text-anchor="end" class="ax">8%</text>
-<text x="155" y="152" text-anchor="end" class="ax">7%</text>
-<text x="155" y="232" text-anchor="end" class="ax">6%</text>
-<text x="155" y="312" text-anchor="end" class="ax">5%</text>
-<text x="155" y="392" text-anchor="end" class="ax">4%</text>
-<text x="180" y="432" text-anchor="middle" class="ax">2%</text>
-<text x="450" y="432" text-anchor="middle" class="ax">3%</text>
-<text x="720" y="432" text-anchor="middle" class="ax">4%</text>
-<text x="990" y="432" text-anchor="middle" class="ax">5%</text>
-<text x="1260" y="432" text-anchor="middle" class="ax">6%</text>
-<text x="720" y="480" text-anchor="middle" class="ax">SOFR reference rate</text>
-<path d="M180 380L1260 60" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
-<path d="M180 140H1260" stroke="var(--text)" stroke-width="4" stroke-dasharray="6 8" fill="none" />
-<path d="M180 332L990 92H1260" stroke="var(--text)" stroke-width="5.5" fill="none" stroke-linejoin="round" />
-<path d="M180 300H450L990 140H1260" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linejoin="round" />
-<circle cx="990" cy="92" r="9" fill="var(--text)" />
-<circle cx="450" cy="300" r="9" fill="var(--green)" />
-<circle cx="990" cy="140" r="9" fill="var(--green)" />
-<text x="1284" y="64" class="ax">Unhedged (8.0%)</text>
-<text x="1284" y="106" font-weight="500">5% Cap (7.6% max)</text>
-<text x="1284" y="152" class="g">Collar (5% to 7%)</text>
-<text x="1284" y="198" class="ax">Swap (7.0% flat)</text>
-<text x="510" y="354" text-anchor="middle" class="g sm">Floor 5.0% (up to 3% SOFR)</text>
+# The collar keeps Bear's rate between 5% and 7%
+text: Bear Co.'s all-in interest rate as SOFR goes from 2% to 6%. Without a hedge, it rises from 4% to 8%. With the cap, it rises from 4.6% and stops at 7.6%. With the collar, it stays between 5% and 7%.
+chart h=480 left=110 x=2..6 y=4..8:1 % xt="2 2%, 3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 2,4 6,8 dash=1 ;; No hedge
+- line dark 2,4.6 5,7.6 6,7.6 ;; Cap
+- line green 2,5 3,5 5,7 6,7 ;; Collar
+small Bear's all-in rate, by the level of SOFR
 [phone]
-svg h=480 w=820
-<path class="gr" d="M96 60H776M96 140H776M96 220H776M96 300H776M96 380H776" />
-<path d="M96 40V380H776" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="80" y="70" text-anchor="end" class="ax sm">8%</text>
-<text x="80" y="150" text-anchor="end" class="ax sm">7%</text>
-<text x="80" y="230" text-anchor="end" class="ax sm">6%</text>
-<text x="80" y="310" text-anchor="end" class="ax sm">5%</text>
-<text x="80" y="390" text-anchor="end" class="ax sm">4%</text>
-<text x="96" y="424" text-anchor="middle" class="ax sm">2%</text>
-<text x="266" y="424" text-anchor="middle" class="ax sm">3%</text>
-<text x="436" y="424" text-anchor="middle" class="ax sm">4%</text>
-<text x="606" y="424" text-anchor="middle" class="ax sm">5%</text>
-<text x="776" y="424" text-anchor="middle" class="ax sm">6%</text>
-<text x="436" y="468" text-anchor="middle" class="ax sm">SOFR rate</text>
-<path d="M96 380L776 60" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<path d="M96 140H776" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="6 8" fill="none" />
-<path d="M96 332L606 92H776" stroke="var(--text)" stroke-width="5" fill="none" stroke-linejoin="round" />
-<path d="M96 300H266L606 140H776" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
-<circle cx="606" cy="92" r="8" fill="var(--text)" />
-<circle cx="266" cy="300" r="8" fill="var(--green)" />
-<circle cx="606" cy="140" r="8" fill="var(--green)" />
-<text x="580" y="76" text-anchor="end" class="sm" font-weight="500">Cap: 7.6% max</text>
-<text x="770" y="294" text-anchor="end" class="g sm">Collar: 5% to 7%</text>
-<text x="112" y="128" class="ax sm">Swap: 7% flat</text>
+chart h=520 left=100 x=2..6 y=4..8:1 % xt="2 2%, 3 3%, 4 4%, 5 5%, 6 6%"
+- line gray 2,4 6,8 dash=1 ;; No hedge
+- line dark 2,4.6 5,7.6 6,7.6 ;; Cap
+- line green 2,5 3,5 5,7 6,7 ;; Collar
+small Bear's all-in rate, by the level of SOFR
 ```
 
 <MultipleChoice id="MCQ-BAR-00340">
@@ -583,62 +514,20 @@ Currency risk arises when an entity has assets, liabilities, or expected cash fl
 Suppose Polar instead buys an option to sell €2,000,000 at \$1.09 in 90 days, paying a premium of \$0.01 per euro, or \$20,000. If the euro falls to \$1.05, Polar exercises the option and receives \$2,180,000, or \$2,160,000 net of the premium. If the euro rises to \$1.15, Polar lets the option lapse and sells its euros at the market rate for \$2,300,000, or \$2,280,000 net. The option sets a floor under the proceeds while keeping the upside, and the premium is the price of that flexibility.
 
 ```drawing
-# Forward locks $2.18M; the option sets a $2.16M floor and keeps the upside
-text: Payoff chart for Polar Inc.'s 2,000,000 euro receivable across 90-day spot rates from $1.05 to $1.15 per euro. Unhedged proceeds rise straight from $2,100,000 at $1.05 to $2,300,000 at $1.15. The $1.09 forward contract stays flat at $2,180,000 at every rate. The $1.09 put option (net of the $20,000 premium) holds a flat floor at $2,160,000 from $1.05 to $1.09 (exercised), equals the forward at $1.10 ($2,180,000), and rises to $2,280,000 at $1.15 (lapsed, keeping $100,000 of upside over the forward).
-svg h=540
-<polygon points="700,272 1200,112 1200,272" fill="var(--tint)" opacity="0.65" />
-<path class="gr" d="M200 80H1200M200 160H1200M200 240H1200M200 320H1200M200 400H1200" />
-<path d="M600 80V400" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<path d="M200 60V400H1200" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="176" y="92" text-anchor="end" class="ax">$2.30M</text>
-<text x="176" y="172" text-anchor="end" class="ax">$2.25M</text>
-<text x="176" y="252" text-anchor="end" class="ax">$2.20M</text>
-<text x="176" y="332" text-anchor="end" class="ax">$2.15M</text>
-<text x="176" y="412" text-anchor="end" class="ax">$2.10M</text>
-<text x="200" y="446" text-anchor="middle" class="ax">$1.05</text>
-<text x="600" y="446" text-anchor="middle" font-weight="500">$1.09</text>
-<text x="900" y="446" text-anchor="middle" class="ax">$1.12</text>
-<text x="1200" y="446" text-anchor="middle" class="ax">$1.15</text>
-<text x="700" y="498" text-anchor="middle" class="ax">90-day spot rate per euro (strike $1.09; crossover $1.10)</text>
-<path d="M200 400L1200 80" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
-<path d="M200 272H1200" stroke="var(--text)" stroke-width="5" fill="none" />
-<path d="M200 304H600L1200 112" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linejoin="round" />
-<circle cx="200" cy="304" r="9" fill="var(--green)" />
-<circle cx="600" cy="304" r="9" fill="var(--green)" />
-<circle cx="700" cy="272" r="8" fill="var(--text)" />
-<circle cx="1200" cy="112" r="9" fill="var(--green)" />
-<text x="1224" y="88" class="ax">Unhedged ($2.30M)</text>
-<text x="1224" y="132" class="g">Option net ($2.28M)</text>
-<text x="1224" y="284" font-weight="500">Forward ($2.18M locked)</text>
-<text x="400" y="248" text-anchor="middle" class="sm" font-weight="500">Forward: $2.18M</text>
-<text x="408" y="352" text-anchor="middle" class="g sm">Floor: $2.16M (exercise)</text>
-<text x="1176" y="248" text-anchor="end" class="g sm">Option upside (lapse)</text>
-<text x="600" y="64" text-anchor="middle" class="ax sm">Strike $1.09 ($20k premium gap)</text>
+# The option sets a floor and keeps the upside
+text: What Polar gets for its 2,000,000 euros at different rates in 90 days. The forward contract gives $2,180,000 at any rate. The option, after its $20,000 premium, gives $2,160,000 at any rate up to $1.09, and more above that: $2,280,000 at $1.15.
+chart h=480 x=1.05..1.15 y=2100000..2300000:100000 $ xt="1.05 $1.05, 1.09 $1.09, 1.15 $1.15"
+- line dark 1.05,2180000 1.15,2180000 at=1.128,2130000 ;; Forward: $2,180,000
+- line green 1.05,2160000 1.09,2160000 1.15,2280000 at=1.108,2272000 ;; Option
+- dot green 1.05,2160000 at=1.052,2128000 ;; $2,160,000
+- dot green 1.15,2280000 at=1.128,2283000 ;; $2,280,000
+small Polar's proceeds, by the price of a euro in 90 days
 [phone]
-svg h=500 w=820
-<polygon points="460,272 770,112 770,272" fill="var(--tint)" opacity="0.65" />
-<path class="gr" d="M150 80H770M150 160H770M150 240H770M150 320H770M150 400H770" />
-<path d="M398 80V400" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 60V400H770" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="90" text-anchor="end" class="ax sm">$2.30M</text>
-<text x="136" y="170" text-anchor="end" class="ax sm">$2.25M</text>
-<text x="136" y="250" text-anchor="end" class="ax sm">$2.20M</text>
-<text x="136" y="330" text-anchor="end" class="ax sm">$2.15M</text>
-<text x="136" y="410" text-anchor="end" class="ax sm">$2.10M</text>
-<text x="150" y="440" text-anchor="middle" class="ax sm">$1.05</text>
-<text x="398" y="440" text-anchor="middle" class="sm" font-weight="500">$1.09</text>
-<text x="770" y="440" text-anchor="middle" class="ax sm">$1.15</text>
-<text x="460" y="484" text-anchor="middle" class="ax sm">90-day spot rate per euro</text>
-<path d="M150 400L770 80" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<path d="M150 272H770" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M150 304H398L770 112" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
-<circle cx="150" cy="304" r="8" fill="var(--green)" />
-<circle cx="398" cy="304" r="8" fill="var(--green)" />
-<circle cx="770" cy="112" r="8" fill="var(--green)" />
-<text x="274" y="252" text-anchor="middle" class="sm" font-weight="500">Forward $2.18M</text>
-<text x="274" y="352" text-anchor="middle" class="g sm">Floor $2.16M</text>
-<text x="762" y="94" text-anchor="end" class="g sm">Option $2.28M</text>
-<text x="762" y="330" text-anchor="end" class="ax sm">Dashed: unhedged</text>
+chart h=520 x=1.05..1.15 y=2100000..2300000:100000 $ xt="1.05 $1.05, 1.09 $1.09, 1.15 $1.15"
+- line dark 1.05,2180000 1.15,2180000 at=1.117,2130000 ;; Forward
+- line green 1.05,2160000 1.09,2160000 1.15,2280000 at=1.07,2270000 ;; Option
+- dot green 1.05,2160000 at=1.052,2122000 ;; $2,160,000
+small Polar's proceeds, by the price of a euro in 90 days
 ```
 
 <MultipleChoice id="MCQ-BAR-00342">
@@ -677,7 +566,7 @@ A natural hedge matches revenues and expenses, or assets and liabilities, in the
 
 ### Liquidity Risk {/* #liquidity-risk */}
 
-<Picture name="working-capital-pipes" />
+<Picture name="piggybank" />
 
 Liquidity risk is the risk that an entity cannot meet its obligations as they come due. The common defenses are a cash reserve, a **revolving credit facility** (pre-arranged borrowing capacity), careful cash flow forecasting, and holding assets that can be sold quickly without significant loss. When a question describes a company under liquidity pressure, look for whether it can draw on a credit line, speed up collections, or renegotiate payables.
 
@@ -703,32 +592,29 @@ A **SWOT analysis** looks at an entity's **Strengths, Weaknesses, Opportunities,
 | **Threats** | External | Unfavorable | New competitors, economic downturn, changing customer preferences |
 
 ```drawing
-# Two questions place every SWOT fact
-text: A two-by-two SWOT grid dividing factors by Internal (inside the firm) versus External (in the market) along the rows and Favorable versus Unfavorable along the columns: Strengths (internal, favorable), Weaknesses (internal, unfavorable), Opportunities (external, favorable), and Threats (external, unfavorable).
+# Two questions place every fact
+text: A grid of four kinds of facts, sorted by two questions: is it inside the company or outside, and is it favorable or not? A strong brand is a strength, inside and favorable. Aging equipment is a weakness, inside and unfavorable. A growing market is an opportunity, outside and favorable. A new competitor is a threat, outside and unfavorable.
 slide: bar/6.9/sort
-svg h=560
-<path class="gr" d="M320 280H1560M940 10V520" />
-<text x="0" y="130" font-weight="500">Internal</text><text x="0" y="174" class="ax">Inside the firm</text>
-<text x="0" y="400" font-weight="500">External</text><text x="0" y="444" class="ax">In the market</text>
-<text x="630" y="556" text-anchor="middle" font-weight="500">Favorable</text>
-<text x="1250" y="556" text-anchor="middle" font-weight="500">Unfavorable</text>
-<g><circle cx="380" cy="110" r="14" fill="var(--green)" /><text x="412" y="122" font-weight="500">Strengths</text><text x="412" y="168" class="ax">Brand, patents, low costs</text></g>
-<g><circle cx="1000" cy="110" r="14" fill="var(--quiet)" /><text x="1032" y="122" font-weight="500">Weaknesses</text><text x="1032" y="168" class="ax">High turnover, aging gear</text></g>
-<g><circle cx="380" cy="380" r="14" fill="var(--green)" /><text x="412" y="392" font-weight="500">Opportunities</text><text x="412" y="438" class="ax">Growing market, new tech</text></g>
-<g><circle cx="1000" cy="380" r="14" fill="var(--quiet)" /><text x="1032" y="392" font-weight="500">Threats</text><text x="1032" y="438" class="ax">New rivals, downturns</text></g>
+svg h=470
+<text x="620" y="36" text-anchor="middle" class="ax">Favorable</text><text x="1310" y="36" text-anchor="middle" class="ax">Unfavorable</text>
+<text x="0" y="172" class="ax">Internal</text><text x="0" y="382" class="ax">External</text>
+<rect x="280" y="66" width="680" height="190" fill="var(--tint)" /><rect x="970" y="66" width="710" height="190" fill="var(--track)" />
+<rect x="280" y="268" width="680" height="190" fill="var(--tint)" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
+<icon name="gem" x="370" y="127" size="68" /><text x="460" y="150" font-weight="500">Strength</text><text x="460" y="198" class="ax">A strong brand</text>
+<icon name="wrench" x="1060" y="127" size="68" /><text x="1150" y="150" font-weight="500">Weakness</text><text x="1150" y="198" class="ax">Aging equipment</text>
+<icon name="trending-up" x="370" y="329" size="68" /><text x="460" y="352" font-weight="500">Opportunity</text><text x="460" y="400" class="ax">A growing market</text>
+<icon name="swords" x="1060" y="329" size="68" /><text x="1150" y="352" font-weight="500">Threat</text><text x="1150" y="400" class="ax">A new competitor</text>
 [phone]
-svg h=540
-<text x="0" y="36" font-weight="500">Internal (inside the firm)</text>
-<circle cx="16" cy="84" r="12" fill="var(--green)" /><text x="42" y="94" font-weight="500">Strengths (favorable)</text>
-<text x="42" y="134" class="ax">Brand, patents, low costs</text>
-<circle cx="16" cy="188" r="12" fill="var(--quiet)" /><text x="42" y="198" font-weight="500">Weaknesses (unfavorable)</text>
-<text x="42" y="238" class="ax">High turnover, aging gear</text>
-<path class="gr" d="M0 274H816" />
-<text x="0" y="320" font-weight="500">External (in the market)</text>
-<circle cx="16" cy="368" r="12" fill="var(--green)" /><text x="42" y="378" font-weight="500">Opportunities (favorable)</text>
-<text x="42" y="418" class="ax">Growing market, new tech</text>
-<circle cx="16" cy="472" r="12" fill="var(--quiet)" /><text x="42" y="482" font-weight="500">Threats (unfavorable)</text>
-<text x="42" y="522" class="ax">New rivals, downturns</text>
+svg h=580 w=760
+<text x="0" y="36" class="ax">Internal</text>
+<rect x="0" y="60" width="374" height="200" fill="var(--tint)" /><rect x="386" y="60" width="374" height="200" fill="var(--track)" />
+<text x="24" y="146" font-weight="500">Strength</text><text x="24" y="196" class="ax">A strong brand</text>
+<text x="410" y="146" font-weight="500">Weakness</text><text x="410" y="196" class="ax">Aging equipment</text>
+<text x="0" y="326" class="ax">External</text>
+<rect x="0" y="350" width="374" height="200" fill="var(--tint)" /><rect x="386" y="350" width="374" height="200" fill="var(--track)" />
+<text x="24" y="436" font-weight="500">Opportunity</text><text x="24" y="486" class="ax">A growing market</text>
+<text x="410" y="436" font-weight="500">Threat</text><text x="410" y="486" class="ax">A new competitor</text>
+small Green is favorable, and gray is not.
 ```
 
 ### Worked Example: Sloth Security {/* #worked-example-sloth-security */}
@@ -862,7 +748,7 @@ Apply the transaction to every affected account. The notes add \$1,000,000 of ca
 
 ### Earnings per Share After a Debt-Financed Buyback {/* #earnings-per-share-after-a-debt-financed-buyback */}
 
-<Picture name="factory" />
+<Picture name="buy-back" />
 
 The worked example said Bear's EPS would likely rise. Whether it does turns on a comparison like the one for ROE. Borrowing to buy back stock lowers net income by the after-tax interest and lowers the shares outstanding by the shares bought. EPS rises when the after-tax interest rate is below the **earnings yield** on the shares bought, EPS divided by the price paid (the inverse of the price-earnings ratio), and falls when it is above.
 
@@ -877,32 +763,14 @@ The worked example said Bear's EPS would likely rise. Whether it does turns on a
 The bonds cost 4.5% after tax, below the 7.5% earnings yield, so EPS rises by 8%. If Bear's shares traded at \$80 instead, an earnings yield of 3.75%, the same \$1,000,000 would buy only 12,500 shares, and EPS would fall to \$2.95 (\$405,000 ÷ 137,500). Higher EPS does not by itself make shareholders better off: the added leverage makes each share riskier, as the jump in debt-to-equity shows. These figures assume the buyback happens at the start of the year. Reported EPS uses the weighted-average shares outstanding, so a buyback during the year counts the retired shares for the part of the year they were outstanding.
 
 ```drawing
-# EPS rises only when earnings yield beats the after-tax debt cost
-text: Comparison of Bear Co.'s $1,000,000 debt-financed share buyback at 6% interest (4.5% after tax). Assets stay $5,000,000 while debt rises from $2,000,000 to $3,000,000 and equity drops from $3,000,000 to $2,000,000, pushing ROE from 15.0% to 20.3%. At a $40 share price (7.5% earnings yield, above the 4.5% after-tax debt cost), EPS rises from $3.00 to $3.24. At an $80 share price (3.75% earnings yield, below 4.5%), EPS falls to $2.95.
-[left 48]
-stack max=5000000 Before ($5M assets, ROE 15.0%)
-- gray 2000000 $2M Debt
-- green 3000000 $3M Equity
-stack max=5000000 After ($5M assets, ROE 20.3%)
-- dark 3000000 $3M Debt
-- green 2000000 $2M Equity
-small Debt-to-equity jumps from 0.67 to 1.50
-[right]
-columns h=370 $
-- gray Before // ($3.00) | 3.00
-- green At $40/sh // 7.5% yield | 3.24
-- dark At $80/sh // 3.75% yield | 2.95
-small After-tax debt cost: 6% x (1 - 25%) = 4.5%
-[phone]
-stack max=5000000 Before: $2M debt, $3M equity (ROE 15.0%)
-- gray 2000000 $2M
-- green 3000000 $3M
-stack max=5000000 After: $3M debt, $2M equity (ROE 20.3%)
-- dark 3000000 $3M
-- green 2000000 $2M
-table Buyback price | Earnings yield | vs. 4.5% debt | New EPS
-- $40 / share | 7.50% | Above 4.5% | $3.24 (+8%)
-- $80 / share | 3.75% | Below 4.5% | $2.95 (-2%)
+# The buyback lifts EPS only when the shares are cheap enough
+text: What the same $1,000,000 buys at two prices, out of 150,000 shares. At $40 a share, it buys 25,000 shares, and EPS rises from $3.00 to $3.24. At $80 a share, it buys 12,500 shares, and EPS falls to $2.95.
+stack max=150000 At $40 a share: EPS rises from $3.00 to $3.24
+- gray 125000 125,000 shares ;; Still outstanding
+- green 25000 25,000 ;; Bought back
+stack max=150000 At $80 a share: EPS falls to $2.95
+- gray 137500 137,500 shares ;; Still outstanding
+- green 12500 12,500 ;; Bought back
 ```
 
 <MultipleChoice id="MCQ-BAR-00348">

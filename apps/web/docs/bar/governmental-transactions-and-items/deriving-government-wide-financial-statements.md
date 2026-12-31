@@ -15,6 +15,8 @@ The BAR blueprint asks you to prepare the conversion worksheet and the two requi
 
 ## Why Conversion Is Needed {/* #why-conversion-is-needed */}
 
+<Picture name="two-books" />
+
 The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis. (FAR covers these measurement focuses and bases; see [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) for a refresher.)
 
 | Item | Governmental fund statements | Government-wide statements |
@@ -47,8 +49,6 @@ Governmental funds report flows of current financial resources, while the govern
 
 ## The Conversion Adjustments {/* #the-conversion-adjustments */}
 
-<Picture name="courthouse" />
-
 Every adjustment falls into one of four groups.
 
 **Capital assets.** Add the capital assets used in governmental activities, net of accumulated depreciation. For the year's activity, remove capital outlay expenditures and record depreciation expense instead. When an asset is sold, the funds record the cash proceeds as an other financing source; government-wide, the proceeds are replaced by a gain or loss on the asset's book value.
@@ -62,21 +62,13 @@ Every adjustment falls into one of four groups.
 The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
 
 ```drawing
-# Four conversion groups bridge governmental funds to government-wide statements
-text: Four cards summarizing the conversion groups from governmental funds to governmental activities. Capital assets add net capital assets to net position, add back capital outlay, and subtract depreciation and retired book value. Long-term debt subtracts bonds, leases, and premiums from net position, subtracts debt proceeds, and adds back principal paid. Other accruals and deferrals add unavailable revenues and deferred outflows and subtract accrued interest, compensated absences, pensions, OPEB, and claims. Internal service funds add ISF net position, eliminate internal billings, and allocate ISF profit or loss back to functions.
-cards
-- :building-2: **Capital assets** ;; BS: +Net capital assets // Ops: +Outlay, -Depreciation, -Retired BV
-- :landmark: **Long-term debt** ;; BS: -Bonds, leases, premiums // Ops: -Proceeds, +Principal, +/-Amort.
-- :clock: **Accruals & deferrals** ;; BS: +Unavail. rev., -Accrued liab. // Ops: +/-Change in accruals & pensions
-- :repeat: **Internal service funds** ;; BS: +ISF net position // Ops: Eliminate billings, allocate net income
-small Interfund receivables, payables, and transfers within governmental activities eliminate with $0 effect on net position.
-[phone]
-list plain
-- **1. Capital assets** ;; BS: +Net capital assets. Ops: +Outlay, -Depreciation, -Retired book value.
-- **2. Long-term debt** ;; BS: -Bonds, leases, premiums. Ops: -Proceeds, +Principal, +/-Amortization.
-- **3. Accruals & deferrals** ;; BS: +Unavailable rev. and deferred outflows, -Accrued interest, leave, pensions, OPEB.
-- **4. Internal service funds** ;; BS: +ISF net position. Ops: Eliminate internal billings and allocate ISF profit or loss.
-small Interfund balances and transfers within governmental activities eliminate with $0 net effect.
+# Every adjustment is one of four kinds
+text: The four groups of conversion adjustments. Capital assets are added, net of depreciation. Long-term debt is taken off. For other accruals, revenue earned is added and costs owed are taken off. The net position of internal service funds is added.
+cards h=210
+- ![new-bridge] Capital assets ;; Add them, net // of depreciation
+- ![bond] Long-term debt ;; Take it off
+- ![bills] Other accruals ;; Add revenue, // take off costs owed
+- ![big-copier] Internal service // funds ;; Add their net position
 ```
 
 <MultipleChoice id="MCQ-BAR-01044">
@@ -98,7 +90,7 @@ The funds report the \$120,000 of proceeds as an other financing source. Governm
 
 ### Donated Capital Assets {/* #donated-capital-assets */}
 
-<Picture name="city-safety-hub" />
+<Picture name="sunny-park" />
 
 Governments often receive capital assets without paying for them. A developer builds the streets and storm drains in a new subdivision and deeds them to the city, or a family gives the county land for a park. No current financial resources change hands, so the governmental funds record nothing. The government-wide statements record the asset, because the government now controls an economic resource it will use to provide services.
 
@@ -142,7 +134,7 @@ A governmental fund reports the face amount as an other financing source, a **pr
 
 **Issuance costs** behave differently. The fund reports underwriting, legal, and similar costs as debt service expenditures, and GASB 65 requires the government-wide statements to expense them when incurred as well. Both statements charge them in the same year, so they are not a reconciling item. The exception is **prepaid bond insurance**, which is reported government-wide as an asset and expensed over the life of the bonds: the fund's expenditure for it is added back, and its amortization is subtracted in later years.
 
-<Picture name="erm-climate-umbrella" />
+<Picture name="insurance" />
 
 For example, Bear City issues \$5,000,000 of bonds at 102, paying \$60,000 of underwriting fees and \$20,000 for bond insurance. Fund balance rises by \$5,100,000 - \$80,000 = \$5,020,000. Government-wide, cash rises by \$5,020,000 and the insurance becomes a \$20,000 asset, while the bonds add \$5,100,000 of debt, so net position falls by the \$60,000 of fees. The reconciling items are -\$5,000,000 of proceeds, -\$100,000 of premium, and +\$20,000 of insurance.
 
@@ -210,26 +202,24 @@ The logic is simple: items that make fund balance **smaller** than net position 
 Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, less \$43,590,000 of subtractions, equals \$26,000,000.
 
 ```drawing
-# Grizzly County bridge: $12.4M fund balance to $26.0M net position
-text: Waterfall bridge reconciling Grizzly County's June 30, 20X5 total governmental fund balances ($12,400,000) to governmental activities net position ($26,000,000), in thousands. Additions total $57,190,000: net capital assets (+$53,000,000) plus pension deferred outflows ($2,100,000), unavailable property taxes ($860,000), and internal service fund net position ($1,230,000), subtotaling +$4,190,000. Subtractions total $43,590,000: bonds payable and unamortized premium (-$29,200,000), net pension liability and pension deferred inflows (-$12,000,000), and accrued interest plus compensated absences (-$2,390,000). Ending net position is $26,000,000.
-bridge h=470 $
-- (start) Fund // balances | 12400
-- green Capital // assets, net | +53000
-- green Deferrals, // tax & ISF | +4190
-- dark Bonds & // premium | -29200
-- dark Pension // liab. & DI | -12000
-- dark Interest & // comp. abs. | -2390
-- (total) Net // position | 26000
-small Amounts in thousands ($000): $12,400k + $57,190k additions - $43,590k subtractions = $26,000k
+# Net position is about twice the fund balances
+text: Grizzly County's reconciliation at June 30, 20X5, in thousands of dollars. Fund balances of 12,400 become net position of 26,000. Capital assets add 53,000. Bonds take off 29,200. Pensions take off 9,900, which is a net pension liability of 8,400 and deferred inflows of 3,600 less deferred outflows of 2,100. The other items take off a net 300.
+bridge h=400 max=70000
+- (start) Fund balances | 12400
+- Capital assets | +53000
+- Bonds | -29200
+- Pensions | -9900
+- Other, net | -300
+- (total) Net position | 26000
+small In thousands of dollars
 [phone]
-table Grizzly County BS reconciliation | $000
-- (label) Total governmental fund balances | $12,400
-- + Capital assets, net ($85,000k - $32,000k) | +53,000
-- + Pension DO ($2,100k), unavail. tax ($860k), ISF ($1,230k) | +4,190
-- - Bonds ($28,000k) & unamortized premium ($1,200k) | -29,200
-- - Net pension liability ($8,400k) & pension DI ($3,600k) | -12,000
-- - Accrued interest ($540k) & comp. absences ($1,850k) | -2,390
-- (total) Net position of governmental activities | $26,000
+table Grizzly County | In thousands
+- Fund balances | $12,400
+- Capital assets | 53,000
+- Bonds | (29,200)
+- Pensions | (9,900)
+- Other, net | (300)
+- (total) Net position | $26,000
 ```
 
 <MultipleChoice id="MCQ-BAR-01048">
@@ -293,11 +283,11 @@ Add the items the funds leave out that raise net position: capital assets (\$40,
 
 ### Deferred Inflows That Are Not Reconciling Items {/* #deferred-inflows-that-are-not-reconciling-items */}
 
-<Picture name="government" />
-
 Not every deferred inflow in a governmental fund's balance sheet belongs in the reconciliation. The test is whether the government-wide statements report the item differently.
 
 **Unavailable revenue** does differ. A governmental fund recognizes revenue only when it is measurable and available, so taxes or grants receivable that will not be collected soon enough after year-end are offset by a deferred inflow. The accrual basis has no availability test, so the statement of activities has already reported the same amount as revenue, and the reconciliation adds it, as Grizzly County's does.
+
+<Picture name="calendar" />
 
 Deferred inflows that arise because a **time requirement** has not been met are deferred on both bases. Property taxes are the usual case. GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for next year and collected in advance are a deferred inflow in the fund and in the statement of net position alike. An item reported the same way on both sides needs no reconciling line.
 
@@ -349,27 +339,23 @@ A parallel reconciliation converts the **net change in fund balances** for the y
 Each line follows from the table at the top of the chapter. Capital outlay is added back because it is an expenditure but not an expense; depreciation is subtracted because it is an expense the funds never recorded. Bond proceeds are subtracted because they increase fund balance but are a liability, not revenue; principal payments are added back because they reduce a liability rather than being an expense. Premium amortization **increases** the change in net position because it reduces interest expense.
 
 ```drawing
-# Grizzly County bridge: $1.80M change in fund balance to $2.89M change in net position
-text: Waterfall bridge reconciling Grizzly County's Year Ended June 30, 20X5 net change in governmental fund balances ($1,800,000) to change in net position of governmental activities ($2,890,000), in thousands. Adjustments: add back capital outlay (+$6,200,000); subtract depreciation ($3,400,000) and retired asset book value ($250,000) totaling -$3,650,000; subtract bond proceeds (-$4,000,000); add back principal repayments ($2,800,000) and bond premium amortization ($120,000) totaling +$2,920,000; subtract increases in accrued interest ($45,000), compensated absences ($180,000), and net pension liability and deferrals ($620,000) totaling -$845,000; and add increases in unavailable revenues ($315,000) and internal service fund net revenue ($150,000) totaling +$465,000. Ending change in net position is $2,890,000.
-bridge h=470 $
-- (start) Change in // fund bal. | 1800
-- green Capital // outlay | +6200
-- dark Depr. & // retired BV | -3650
-- dark Bond // proceeds | -4000
-- green Principal & // prem. am. | +2920
-- dark Accruals & // pension | -845
-- green Unavail. rev. // & ISF | +465
-- (total) Change in // net pos. | 2890
-small Amounts in thousands ($000): outlays and principal add back; depreciation, debt proceeds, and accruals subtract
+# Capital outlay drives the change for the year
+text: Grizzly County's year ended June 30, 20X5, in thousands of dollars. Fund balances rose by 1,800, and net position by 2,890. Capital outlay adds 6,200, and depreciation takes off 3,400. Bonds take off a net 1,200, since 4,000 was borrowed and 2,800 of principal paid. The other items take off a net 510.
+bridge h=400 max=9200
+- (start) Change in the funds | 1800
+- Capital outlay | +6200
+- Depreciation | -3400
+- Bonds, net | -1200
+- Other, net | -510
+- (total) Change in net position | 2890
+small In thousands of dollars
 [phone]
-table Grizzly County operating reconciliation | $000
-- (label) Net change in fund balances | $1,800
-- + Capital outlay expenditures | +6,200
-- - Depreciation ($3,400k) & retired BV ($250k) | -3,650
-- - Bond proceeds (OFS) | -4,000
-- + Principal repaid ($2,800k) & prem. amort. ($120k) | +2,920
-- - Accrued int. ($45k), leave ($180k), pension ($620k) | -845
-- + Unavailable rev. ($315k) & ISF net rev. ($150k) | +465
+table Grizzly County's year | In thousands
+- Change in the funds | $1,800
+- Capital outlay | 6,200
+- Depreciation | (3,400)
+- Bonds, net of principal paid | (1,200)
+- Other, net | (510)
 - (total) Change in net position | $2,890
 ```
 
@@ -460,7 +446,7 @@ The funds report the \$900,000 contribution as the pension expenditure, while th
 
 ## The Conversion Worksheet {/* #the-conversion-worksheet */}
 
-<Picture name="paving" />
+<Picture name="logbook" />
 
 Many governments, and many exam simulations, use a worksheet. It starts with the governmental fund amounts, posts adjustments in journal-entry form, and ends with government-wide amounts. A typical layout has columns for the fund amounts, the capital asset adjustments, the long-term debt adjustments, other accrual adjustments, internal service fund adjustments, and the government-wide totals.
 
@@ -553,7 +539,7 @@ The funds' interest expenditures of \$900,000 are converted to accrual-basis int
 
 ## Internal Service Fund Adjustments {/* #internal-service-fund-adjustments */}
 
-<Picture name="fire-station" />
+<Picture name="truck-repair" />
 
 Internal service funds are proprietary funds, but because they mainly serve governmental departments, they are reported with **governmental activities** in the government-wide statements. Three adjustments are needed:
 
@@ -564,50 +550,19 @@ Internal service funds are proprietary funds, but because they mainly serve gove
 After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.
 
 ```drawing
-# Three steps convert an internal service fund into governmental activities
-text: Three-step diagram of internal service fund (ISF) adjustments in government-wide statements, illustrated with Grizzly County's ISF net position ($1,230,000) and net revenue ($150,000). Step 1 adds the ISF's assets and liabilities (net position) to governmental activities. Step 2 eliminates internal billings and matching department expenditures so costs are not double-counted. Step 3 applies the look-back adjustment, allocating ISF profit back to reduce function expenses (departments were overcharged) or ISF loss back to increase function expenses (departments were undercharged), leaving each function with its share of the ISF's actual operating costs.
-svg h=420
-<rect x="20" y="34" width="490" height="296" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
-<text x="48" y="88" font-weight="600">1. Add ISF net position</text>
-<text x="48" y="144" class="sm">Fold ISF assets &amp; liabilities</text>
-<text x="48" y="186" class="sm">into Governmental Activities</text>
-<text x="48" y="246" class="ax sm">Grizzly County BS:</text>
-<text x="48" y="290" class="g sm">+$1,230,000 net position</text>
-<path d="M524 182H580" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M564 169L582 182L564 195" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="595" y="34" width="490" height="296" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
-<text x="623" y="88" font-weight="600">2. Eliminate billings</text>
-<text x="623" y="144" class="sm">Remove ISF revenue and</text>
-<text x="623" y="186" class="sm">matching fund expenditures</text>
-<text x="623" y="246" class="ax sm">Prevents counting costs</text>
-<text x="623" y="290" class="ax sm">twice in the same column</text>
-<path d="M1099 182H1155" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M1139 169L1157 182L1139 195" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1170" y="34" width="490" height="296" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1198" y="88" font-weight="600">3. Look-back allocation</text>
-<text x="1198" y="144" class="sm">Profit: lower dept. expense</text>
-<text x="1198" y="186" class="sm">Loss: raise dept. expense</text>
-<text x="1198" y="246" class="ax sm">Grizzly County ops:</text>
-<text x="1198" y="290" class="g sm">+$150,000 ISF net revenue</text>
-<text x="840" y="392" text-anchor="middle" class="ax sm">Outcome: each governmental function reflects its share of the ISF's actual costs.</text>
+# An internal service fund's profit goes back
+text: The departments pay an internal service fund for its services. Those bills are eliminated government-wide. If the fund made a profit, the departments were overcharged, so the profit goes back to them as lower expenses, in proportion to what each was billed. A loss raises their expenses in the same way.
+svg h=250
+<icon name="building-2" x="180" y="26" size="110" /><text x="180" y="186" text-anchor="middle" font-weight="500">Departments</text>
+<icon name="wrench" x="1500" y="26" size="110" /><text x="1500" y="186" text-anchor="middle" font-weight="500"><tspan x="1500">Internal service</tspan><tspan x="1500" dy="42">fund</tspan></text>
+<arrow x="380" y="10" width="920" height="84" class="gray" text="Payments for services" />
+<arrow x="380" y="124" width="920" height="84" class="green" way="back" text="Any profit, by share of the bills" />
 [phone]
-svg h=660 w=820
-<rect x="20" y="20" width="780" height="172" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
-<text x="50" y="68" font-weight="600">1. Add ISF net position</text>
-<text x="50" y="114" class="sm">Fold ISF assets &amp; liabilities into Gov. Activities</text>
-<text x="50" y="160" class="g sm">Grizzly County BS: +$1,230,000</text>
-<path d="M410 198V238" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M398 224L410 240L422 224" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="20" y="248" width="780" height="162" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="2.5" />
-<text x="50" y="296" font-weight="600">2. Eliminate internal billings</text>
-<text x="50" y="342" class="sm">Remove ISF revenue and dept. expenditures</text>
-<text x="50" y="384" class="ax sm">Avoids double-counting ISF operating costs</text>
-<path d="M410 416V456" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M398 442L410 458L422 442" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="20" y="466" width="780" height="174" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="50" y="514" font-weight="600">3. Look-back allocation</text>
-<text x="50" y="560" class="sm">Profit cuts function expense; loss raises it</text>
-<text x="50" y="608" class="g sm">Grizzly County Ops: +$150,000 ISF net rev.</text>
+svg h=440 w=760
+<icon name="building-2" x="130" y="0" size="100" /><text x="130" y="152" text-anchor="middle" font-weight="500">Departments</text>
+<icon name="wrench" x="610" y="0" size="100" /><text x="610" y="152" text-anchor="middle" font-weight="500"><tspan x="610">Internal service</tspan><tspan x="610" dy="44">fund</tspan></text>
+<arrow x="0" y="230" width="760" height="86" class="gray" text="Payments for services" />
+<arrow x="0" y="336" width="760" height="86" class="green" way="back" text="Any profit, by share of the bills" />
 ```
 
 <MultipleChoice id="MCQ-BAR-01055">

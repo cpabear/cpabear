@@ -36,7 +36,7 @@ ASC 350-40 applies to software developed or obtained solely to meet the entity's
 
 #### Software Used to Provide a Hosted Service {/* #software-used-to-provide-a-hosted-service */}
 
-<Picture name="software-code-sprint" />
+<Picture name="cloud-desk" />
 
 Many software companies never hand their customers a copy of the product. They sell subscriptions to software that runs on their own servers, and customers use it over the internet. The company markets a service, but the software itself never leaves its hands, so the development costs usually follow ASC 350-40 rather than ASC 985-20.
 
@@ -45,19 +45,12 @@ The dividing line comes from the scope of ASC 985-20. Software in a hosting arra
 The difference matters because the two models start capitalizing at different points. Suppose Polar Inc. builds an online payroll service that its customers cannot download. Once the preliminary project stage is complete and management commits to funding a project it judges probable of completion, Polar capitalizes its coding and testing costs, including those incurred before the software would have reached technological feasibility. Under ASC 985-20, those early costs would have been research and development expense.
 
 ```drawing
-# Both possession and hosting tests must pass before ASC 985-20 applies
-text: Two-step decision stairs determining whether software used in a cloud-computing hosting arrangement follows ASC 985-20 (software to be sold) or ASC 350-40 (internal-use software). Step 1: does the customer have a contractual right to take possession of the software at any time without significant penalty? If no, the arrangement is a service contract and the vendor follows ASC 350-40 (like Polar Inc.'s online payroll service, which capitalizes early coding after management commits funding). Step 2: is it feasible for the customer to run the software on its own hardware or through an unrelated third-party host? If no, it is still a service contract under ASC 350-40. Only when both conditions hold does ASC 985-20 apply.
+# A hosted service usually counts as internal use
+text: Whether software that a customer uses over the internet counts as software to be sold. The customer must have the right to take the software at any time without a significant penalty, and must be able to run it on its own hardware or have an unrelated party host it. If either answer is no, the internal-use rules apply, as for Polar Inc.'s online payroll service.
 stairs
-- Can customer take // possession without penalty? | No > Service contract // (ASC 350-40)
-- Can customer run it on // own or 3rd-party host? | No > Service contract // (ASC 350-40)
-- (end) Software license // for sale (ASC 985-20)
-small Polar Inc.'s online payroll cannot be downloaded, so it follows ASC 350-40 and capitalizes early coding.
-[phone]
-fork branch=180
-- Right to take possession without penalty? | No > Service contract (ASC 350-40)
-- Feasible to run on own or 3rd-party host? | No > Service contract (ASC 350-40)
-- (end) Software to be sold (ASC 985-20)
-small Polar Inc.'s hosted payroll fails Step 1, so it capitalizes costs under ASC 350-40.
+- Can the customer take it // without penalty? | No > Internal use
+- Could the customer // run it elsewhere? | No > Internal use
+- (end) Software to be sold
 ```
 
 <MultipleChoice id="MCQ-BAR-00477">
@@ -88,7 +81,7 @@ Software used to provide a service that the customer cannot take possession of i
 
 ### The Three Stages {/* #the-three-stages */}
 
-<Picture name="gov-sbitas-cloud-bridge" />
+<Picture name="three-gates" />
 
 An internal-use project moves through three stages, and the stage in which a cost is incurred decides whether it is expensed or capitalized. The logic is simple: until management has chosen a path and committed money to it, the project is still an idea, so its costs are expensed. Once the company is actually building the software, the costs create an asset. Once the software is running, the remaining costs keep it running and are expensed.
 
@@ -138,7 +131,7 @@ Capitalization begins when the preliminary project stage is complete and managem
 
 ### Which Costs Are Capitalized {/* #which-costs-are-capitalized */}
 
-<Picture name="servers" />
+<Picture name="software-code-sprint" />
 
 Only three kinds of cost incurred during the application development stage are capitalized:
 
@@ -237,33 +230,15 @@ Cr. Cash[a] 820,000
 ```
 
 ```drawing
-# Internal-use software is capitalized only in the application development stage
-text: Three-stage timeline and cost stack for Bear Co.'s $820,000 internal-use ERP system under ASC 350-40. Stage 1 (preliminary project): $50,000 feasibility study and vendor evaluation is expensed as incurred. Once the preliminary stage ends and management commits funding to a probable project, Stage 2 (application development) begins: $680,000 ($400,000 external consultant coding, $200,000 direct programmer salaries, and $80,000 pre-launch testing) is capitalized. Once substantially complete and ready for intended use, capitalization stops and straight-line amortization begins ($680,000 over 5 years = $136,000 per year). Stage 3 (post-implementation): $60,000 end-user training and $30,000 bug fixes and maintenance ($90,000) are expensed.
-timeline 0..12 pad=160
-- 0 Start ;; Preliminary stage
-- 4 Funding // committed ;; Capitalization starts
-- 8 Ready for // intended use ;; Amortize ($136k/yr)
-- 12 Operations ;; Ongoing use
-- span gray 0..4 Expense: $50k
-- span green 4..8 Capitalize: $680k
-- span dark 8..12 Expense: $90k
-stack max=820000 Bear Co.'s $820,000 ERP spend
-- gray 50000
-- green 680000 $680k ;; Capitalized ($400k + $200k + $80k)
-- dark 90000 $90k ;; Training & bugs
-small Left gray slice is $50k preliminary expense. Training, G&A overhead, and manual data conversion are always expensed.
-[phone]
-timeline upright 0..12
-- 0 Start ;; Feasibility and vendor selection
-- span gray 0..4 Stage 1 (Preliminary): expense $50k
-- 4 Funding commitment ;; Preliminary stage done; probable completion
-- span green 4..8 Stage 2 (Application dev): capitalize $680k
-- 8 Ready for intended use ;; Capitalization stops; amortize $136k/yr
-- span dark 8..12 Stage 3 (Post-implementation): expense $90k
-stack max=820000 Bear Co.'s $820,000 total ERP spend
-- gray 50000 $50k ;; Preliminary stage (expensed)
-- green 680000 $680k ;; Application development (capitalized)
-- dark 90000 $90k ;; Training $60k + bugs $30k (expensed)
+# Only the middle stage builds the asset
+text: The $820,000 that Bear Co. spends on its ERP system, by stage. The $50,000 of the preliminary project stage is expense. The $680,000 of the application development stage is capitalized. The $90,000 after the system is in use, for training and maintenance, is expense.
+timeline 0..12
+- span gray 0..3 Preliminary
+- span green 3..9 Application development
+- span gray 9..12 In use
+- 1.5 $50,000 ;; Expense
+- 6 $680,000 ;; Capitalized
+- 10.5 $90,000 ;; Expense
 ```
 
 <MultipleChoice id="MCQ-BAR-00481">
@@ -295,7 +270,7 @@ The stage in which a cost is incurred decides its treatment, not who is paid. Th
 
 ### Amortization {/* #amortization */}
 
-<Picture name="old-computer" />
+<Picture name="laptops" />
 
 Amortization begins when the software is ready for its intended use, whether or not it has actually been placed in service. Internal-use software is amortized on a **straight-line basis** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
 
@@ -395,7 +370,7 @@ A module that works on its own is amortized from the date it is ready for its in
 
 ### Impairment and Abandonment {/* #impairment-and-abandonment */}
 
-<Picture name="system-setup" />
+<Picture name="old-computer" />
 
 Internal-use software is a finite-lived asset, so it is tested for impairment under the **ASC 360** model for long-lived assets held and used. The test runs only when events suggest the carrying amount may not be recoverable, for example when the software is no longer expected to provide substantive service or when its use changes significantly. It has two steps:
 
@@ -451,7 +426,7 @@ Internal-use software in service is tested under ASC 360: first recoverability, 
 
 ### Marketing Software Built for Internal Use {/* #marketing-software-built-for-internal-use */}
 
-<Picture name="chip" />
+<Picture name="catalog" />
 
 Sometimes a company finishes a system for its own use and then finds that other companies would pay to use it too. If a substantive plan to market the software exists or is being developed while the software is being built, the project falls under ASC 985-20 instead, as the scope section explains. But when the decision to market comes only after development is complete, the software remains internal-use software, and ASC 350-40 limits the profit the company can report on licensing it.
 
@@ -489,7 +464,7 @@ When a company decides to market internal-use software only after development is
 
 ### Scope and Technological Feasibility {/* #scope-and-technological-feasibility */}
 
-<Picture name="funded-research-lab" />
+<Picture name="test-center" />
 
 ASC 985-20 applies to software a company develops (or buys and modifies) with the intent to **sell, lease, or otherwise market** it. The central milestone is **technological feasibility**: the point at which the company has shown that the product can be built to meet its design specifications. All costs incurred to establish technological feasibility are research and development under ASC 730 and are expensed.
 
@@ -540,7 +515,7 @@ Under ASC 985-20, technological feasibility is established by a completed detail
 
 #### Purchased Software to Be Sold {/* #purchased-software-to-be-sold */}
 
-<Picture name="lab" />
+<Picture name="puzzles" />
 
 A company that sells software does not always write every line itself. It may buy a finished component from another developer to build into its product, or buy an unfinished program to complete and sell. ASC 985-20 treats the cost of purchased software that has no alternative future use the same way it treats internal development costs: if technological feasibility has been established when the company buys the software, the cost is capitalized; if it has not, the cost is research and development expense. If the purchased software does have an alternative future use, in other projects or in the company's operations, its cost is capitalized when it is bought and accounted for according to that use.
 
@@ -573,7 +548,7 @@ Purchased software to be sold that has no alternative future use is accounted fo
 
 ### Which Costs Are Capitalized {/* #which-costs-are-capitalized-1 */}
 
-<Picture name="product-test" />
+<Picture name="workshop" />
 
 Between technological feasibility and general release, the costs of producing the **product masters** are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying. Coding and testing done after technological feasibility are part of this cost.
 
@@ -638,38 +613,17 @@ Cr. Cash[a] 715,000
 ```
 
 ```drawing
-# Software for sale is capitalized only between feasibility and release
-text: Timeline and cost breakdown for Bear Co.'s $715,000 tax software project under ASC 985-20. Before technological feasibility (completion of the working model), $400,000 ($100,000 planning and concept design plus $300,000 early prototype coding and testing) is expensed as R&D. Between technological feasibility and general release, $240,000 of product master costs ($200,000 coding and testing plus $40,000 final documentation and training materials) is capitalized. After general release, capitalization stops and amortization begins; $25,000 of duplicating and packaging goes to inventory and $50,000 of customer support is expensed.
-timeline 0..12 pad=160
-- 0 Start ;; Planning & prototype
-- 4 Technological // feasibility ;; Working model done
-- 8 General // release ;; Amortization begins
-- 12 Post-release ;; Copies & support
-- span gray 0..4 Expense as R&D: $400k
-- span green 4..8 Capitalize: $240k
-- span dark 8..12 Post-release: $75k
-stack max=715000 Bear Co.'s $715,000 tax software spend
-- gray 400000 $400k ;; R&D expense
-- green 240000 $240k ;; Capitalized
-- dark 75000 $75k ;; Inv. + support
-small Post-release ($75k): $25k duplicating and packaging (inventory) plus $50k customer support (expense).
-[phone]
-timeline upright 0..12
-- 0 Start ;; Planning & early prototype
-- span gray 0..4 Expense as R&D: $400k
-- 4 Technological feasibility ;; Working model completed
-- span green 4..8 Capitalize product masters: $240k
-- 8 General release ;; Capitalization stops; amortize
-- span dark 8..12 Inventory $25k; customer support $50k
-stack max=715000 Bear Co.'s $715,000 total spend
-- gray 400000 $400k ;; R&D expense (before feasibility)
-- green 240000 $240k ;; Capitalized software costs
-- dark 75000 $75k ;; Inventory ($25k) + support ($50k)
+# A third of the cost of Bear's tax software is an asset
+text: The $715,000 that Bear Co. spends on its tax software. The $400,000 before the working model is research and development expense. The $240,000 between the working model and general release is capitalized. After release, $25,000 of copies goes to inventory, and $50,000 of customer support is expense.
+stack max=715000 Bear Co.'s tax software: $715,000
+- gray 400000 $400,000 ;; Before the working model
+- green 240000 $240,000 ;; Capitalized
+- dark 75000 $75,000 ;; After release
 ```
 
 ### Amortization {/* #amortization-1 */}
 
-<Picture name="graded-vesting-stairs" />
+<Picture name="which-one" />
 
 Amortization begins when the product is available for general release. Each year, amortization is the **greater of** two amounts:
 
@@ -702,30 +656,20 @@ Cr. Accumulated Amortization (Software)[ca] 96,000
 ```
 
 ```drawing
-# Software for sale takes the greater of revenue-based or straight-line
-text: Annual amortization comparison for Bear Co.'s $240,000 capitalized tax software over its 4-year economic life and $1,200,000 expected total revenue. In Year 1, the revenue-based amount is $240,000 times ($480,000 divided by $1,200,000) = $96,000, beating the $60,000 straight-line floor ($240,000 divided by 4) and leaving $144,000 unamortized. In Year 2, the revenue-based amount is $144,000 times ($360,000 divided by $720,000 remaining expected revenue) = $72,000, beating the $48,000 straight-line floor ($144,000 divided by 3 remaining years) and leaving $72,000 unamortized.
-[left 50]
-columns h=370 $
-- (legend) green Revenue-based (recorded)
-- (legend) gray Straight-line floor
-- Year 1 // (40% vs. 1/4) | 96000 | 60000
-- Year 2 // (50% vs. 1/3) | 72000 | 48000
-[right]
-cap Year 1 (beg. unamortized $240,000)
-eq $240k × ($480k ÷ $1,200k) | = **$96,000** ;; vs. $240k ÷ 4 = $60,000
-cap Year 2 (beg. unamortized $144,000)
-eq $144k × ($360k ÷ $720k) | = **$72,000** ;; vs. $144k ÷ 3 = $48,000
-small Denominator uses current + remaining expected revenue ($720k in Year 2). Ending unamortized cost: $72,000.
+# The revenue-based amount wins in both years
+text: Two ways to amortize Bear Co.'s tax software. In Year 1 the revenue-based amount is $96,000 and the straight-line amount $60,000. In Year 2 they are $72,000 and $48,000. Bear records the greater one each year, so $96,000 and then $72,000.
+columns h=340 $
+- (legend) green Revenue-based
+- (legend) gray Straight-line
+- Year 1 | 96000 | 60000
+- Year 2 | 72000 | 48000
 [phone]
 columns h=340 $
 - (legend) green Revenue-based
-- (legend) gray Straight-line floor
-- Yr 1 // (40% vs 1/4) | 96000 | 60000
-- Yr 2 // (50% vs 1/3) | 72000 | 48000
-table tight Year | Rev-based | SL floor | Recorded
-- Year 1 | $96k | $60k | **$96k**
-- Year 2 | $72k | $48k | **$72k**
-small Beg. unamortized cost: $240k (Yr 1), $144k (Yr 2). Both methods use remaining life or revenue.
+- (legend) gray Straight-line
+- Year 1 | 96 | 60
+- Year 2 | 72 | 48
+small In thousands
 ```
 
 <MultipleChoice id="MCQ-BAR-00491">
@@ -747,7 +691,7 @@ In Year 1, the revenue-based amount, \$900,000 × (\$1,200,000 ÷ \$3,000,000) =
 
 #### When the Revenue Estimate Changes {/* #when-the-revenue-estimate-changes */}
 
-<Picture name="forecast-hedge-shield" />
+<Picture name="trend" />
 
 Estimates of future revenue rarely hold still. A competitor's launch can cut them, and a strong first year can raise them. ASC 985-20 absorbs a change through the revenue-based ratio, prospectively: each year's ratio is current gross revenue divided by current gross revenue plus the anticipated future gross revenue under the latest estimate, and it is applied to the unamortized cost at the start of the year. The straight-line floor still applies, using the remaining estimated economic life. Amortization already recorded in earlier years is not restated.
 
@@ -782,29 +726,14 @@ Cr. Capitalized Software Costs[a] 70,000
 ```
 
 ```drawing
-# Polar Inc. writes capitalized software down to net realizable value
-text: Net realizable value (NRV) impairment test for Polar Inc.'s software for sale. Expected remaining revenue of $200,000 minus $90,000 of estimated completion, disposal, and support costs yields an NRV of $110,000. Comparing Polar's $180,000 unamortized cost against the $110,000 NRV produces a $70,000 write-down loss, and $110,000 becomes the new cost basis with no later reversal.
-[left 48]
-bridge h=350 $
-- (start) Future // revenue | 200
-- Future // costs | -90
-- (total) Net realizable // value (NRV) | 110
-small In thousands ($k). Tested at every balance sheet date under ASC 985-20.
-[right]
-stack max=200000 Unamortized cost before test
-- dark 180000 $180k ;; Carrying amount
-stack max=200000 After NRV write-down (no reversal)
-- green 110000 $110k ;; New basis (NRV)
-- gray 70000 $70k ;; Loss
-eq $180k cost | - $110k NRV | = **$70k write-down**
-[phone]
-eq $200k future rev | - $90k costs | = **$110k NRV**
-stack max=200000 Unamortized cost before test
-- dark 180000 $180k ;; Carrying amount
-stack max=200000 After NRV write-down
-- green 110000 $110k ;; New cost basis (NRV)
-- gray 70000 $70k ;; Write-down loss
-small Tested at each balance sheet date; reduced basis is never written back up.
+# The software is carried at what it can still earn
+text: Polar Inc.'s software product. The revenue still expected is $200,000, which is $90,000 of remaining costs and $110,000 of net realizable value. The unamortized cost is $180,000, so $110,000 stays on the balance sheet and $70,000 is written off.
+stack max=200000 Revenue still expected: $200,000
+- green 110000 $110,000 ;; Net realizable value
+- gray 90000 $90,000 ;; Remaining costs
+stack max=200000 Unamortized cost: $180,000
+- green 110000 $110,000 ;; Stays
+- dark 70000 $70,000 ;; Written off
 ```
 
 <MultipleChoice id="MCQ-BAR-00493">

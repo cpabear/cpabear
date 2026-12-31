@@ -15,7 +15,7 @@ The BAR blueprint asks you to recall the impairment indicators for goodwill and 
 
 ## What Makes an Intangible Indefinite-Lived {/* #what-makes-an-intangible-indefinite-lived */}
 
-<Picture name="patent-seal-vault" />
+<Picture name="hourglass" />
 
 An intangible asset has an **indefinite** useful life when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to the entity's cash flows (ASC 350-30). "Indefinite" does not mean "infinite." It means management cannot see a limit.
 
@@ -62,13 +62,13 @@ An intangible asset is indefinite-lived when no legal, regulatory, contractual, 
 
 ### Defensive Intangible Assets {/* #defensive-intangible-assets */}
 
-<Picture name="pension-nest-egg" />
+<Picture name="shield" />
 
 An acquirer sometimes buys an intangible it has no plan to use. When Bear Co. buys a competitor, it may retire the competitor's trade name so that customers move to Bear's own brand, while keeping the rights so that no one else can revive the name. An intangible held this way, to keep others from using it rather than to use it actively, is a **defensive intangible asset**.
 
 Two rules apply. First, the asset is still recognized and measured at **fair value**, based on how market participants would use it, not at zero because the acquirer will not use it (ASC 805-20-30-6). It is a separate asset, not part of the cost of the acquirer's own trade name, and it is not treated as abandoned on the acquisition date. Second, its useful life is the period over which the entity expects the asset's **fair value to diminish** as it disappears from the market, because that is the period over which keeping it from competitors benefits the entity. A defensive intangible is therefore **rarely indefinite-lived**, even when the same asset would have an indefinite life in the hands of a market participant that kept using it.
 
-<Picture name="self-appraisal" />
+<Picture name="trend" />
 
 Suppose a trade name that Bear acquires and retires has a fair value of \$500,000, and Bear expects its value to fade over 5 years. Bear records the trade name at \$500,000 and amortizes it at \$100,000 a year, rather than carrying it unamortized as it would an active brand with no foreseeable end.
 
@@ -170,36 +170,18 @@ Cr. Cash[a] 5,000,000
 The trade name and the goodwill are both indefinite-lived and will be tested for impairment. The customer relationships are finite-lived and will be amortized.
 
 ```drawing
-# Goodwill is the $2.2M residual left after Cub Entertainment's net assets
-text: Purchase price allocation for Bear Co.'s $5,000,000 cash acquisition of 100% of Cub Entertainment. On the left, the $5,000,000 price is split into $2,800,000 of identifiable net assets at fair value ($4,600,000 identifiable assets minus $1,800,000 liabilities) and $2,200,000 of residual goodwill. On the right, a bridge starts from the $5,000,000 price paid, subtracts $4,600,000 of identifiable assets ($1,200,000 current assets, $2,400,000 PP&E, $600,000 finite-lived customer relationships, and $400,000 indefinite-lived trade name), adds back $1,800,000 of assumed liabilities ($800,000 current liabilities plus $1,000,000 long-term debt), and arrives at $2,200,000 of goodwill.
-[left 50]
-stack max=5000000 Consideration transferred: $5,000,000
-- dark 5000000 $5.0M ;; Cash paid for 100% of Cub
-stack max=5000000 Allocated to net assets and goodwill
-- gray 2800000 $2.8M ;; Identifiable net assets
-- green 2200000 $2.2M ;; Goodwill (residual)
-small Indefinite-lived: trade name ($400k) and goodwill ($2,200k). Amortized: customer relationships ($600k).
-[right]
-bridge h=360 $
-- (start) Price // paid | 5000
-- Assets // at FV | -4600
-- Liab. // assumed | +1800
-- (total) Goodwill // residual | 2200
-small In thousands ($k). Assuming liabilities increases goodwill; identifiable assets reduce it.
-[phone]
-stack max=5000000 Consideration paid ($5,000,000)
-- dark 5000000 $5.0M ;; Cash paid for Cub Entertainment
-stack max=5000000 Allocation ($2.8M net assets + $2.2M goodwill)
-- gray 2800000 $2.8M ;; Identifiable net assets ($4.6M - $1.8M)
-- green 2200000 $2.2M ;; Goodwill (residual)
-eq $5,000k price | - $2,800k net assets | = **$2,200k goodwill**
+# Goodwill is the rest of the price
+text: The $5,000,000 that Bear Co. pays for Cub Entertainment. Cub's identifiable net assets have a fair value of $2,800,000, which is $4,600,000 of assets less $1,800,000 of liabilities. The other $2,200,000 is goodwill.
+stack max=5000000 $5,000,000 for Cub Entertainment
+- dark 2800000 $2,800,000 ;; Identifiable net assets
+- green 2200000 $2,200,000 ;; Goodwill
 ```
 
 If the price paid is **less** than the fair value of the identifiable net assets, the acquirer first rechecks that every asset and liability was identified and measured correctly. Any remaining excess is a **bargain purchase gain** in earnings, not negative goodwill.
 
 ### Other Indefinite-Lived Intangibles {/* #other-indefinite-lived-intangibles */}
 
-<Picture name="stamp" />
+<Picture name="lawyer" />
 
 An indefinite-lived intangible acquired in a business combination, like Cub's trade name, is recorded at **fair value**. One purchased on its own is recorded at **cost**, including costs such as legal fees needed to acquire it.
 
@@ -298,37 +280,18 @@ The indefinite-lived test is **one step**: fair value against carrying amount. D
 :::
 
 ```drawing
-# One-step test (ASC 350) writes Polar's trademark straight down to fair value
-text: Polar Inc.'s indefinite-lived trademark impairment test compared with the two-step finite-lived test under ASC 360. Polar's trademark has a $760,000 carrying amount and a $580,000 fair value; because indefinite-lived intangibles have no undiscounted cash flow recoverability gate, Polar immediately recognizes a $180,000 impairment loss and carries the trademark at a new $580,000 basis with no reversal. By contrast, finite-lived assets under ASC 360 are tested only on triggering events and first pass a Step 1 undiscounted cash flow recoverability test before Step 2 writes them down to fair value.
-[left 48]
-stack max=760000 Carrying amount before test
-- dark 760000 $760k ;; Original cost
-stack max=760000 After 1-step impairment test
-- gray 580000 $580k ;; New basis (FV)
-- green 180000 $180k ;; Loss
-eq $760k | - $580k FV | = **$180k loss**
-[right]
-buckets
-- Indefinite-lived (ASC 350) ;; 1-step direct test
-  - Compare carrying amount straight to fair value
-  - No undiscounted cash flow shield
-  - Test at least annually; never amortized or reversed
-- Finite-lived (ASC 360) ;; 2-step test
-  - Step 1: check if undiscounted cash flows recover cost
-  - Step 2: only if Step 1 fails, write down to fair value
-  - Tested only on triggering events; amortized over life
+# One comparison sets Polar's loss
+text: Polar Inc.'s trademark. Its carrying amount is $760,000 and its fair value $580,000, so Polar records an impairment loss of $180,000, and the new carrying amount is $580,000.
+columns h=340 max=800000 $
+- gray Carrying amount | 760000
+- green Fair value | 580000
+- dark Loss | 180000
 [phone]
-stack max=760000 Carrying amount before test
-- dark 760000 $760k ;; Original cost
-stack max=760000 After 1-step impairment test
-- gray 580000 $580k ;; New carrying amount (FV)
-- green 180000 $180k ;; Impairment loss
-eq $760k | - $580k FV | = **$180k loss**
-buckets
-- Indefinite-lived (ASC 350) ;; 1-step test (no recoverability gate)
-  - Compare carrying amount directly to fair value; test at least annually; never reversed
-- Finite-lived (ASC 360) ;; 2-step test (recoverability gate first)
-  - Write down to fair value only if undiscounted cash flows fall below carrying amount
+columns h=320 max=800 $
+- gray Carrying // amount | 760
+- green Fair // value | 580
+- dark Loss | 180
+small In thousands
 ```
 
 <MultipleChoice id="MCQ-BAR-00456">
@@ -377,21 +340,15 @@ $$
 Under this single-step test (**ASC 350**), there is no second step to compute an "implied fair value" of goodwill, and a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
 
 ```drawing
-# Step 0 qualitative gate and single-step quantitative goodwill test
-text: Three-step decision stairs for ASC 350 goodwill impairment testing at the reporting unit level. Step 1 (optional qualitative Step 0): is it more likely than not (above 50%) that reporting unit fair value is below carrying amount? If no, stop with no impairment (entities may skip Step 0 in any period). Step 2 (quantitative test): does carrying amount including goodwill exceed fair value? If no, stop with no impairment. Step 3 (goodwill cap): is the shortfall less than assigned goodwill? If no, cap the impairment loss at goodwill (reducing goodwill to zero without writing down other assets). If yes, recognize the full shortfall as goodwill impairment loss.
-stairs
-- Qualitative (Step 0): // impairment > 50%? | No > Stop: no loss
-- Quantitative: carrying // amount > fair value? | No > No impairment
-- Is the shortfall // below goodwill? | No > Cap loss at goodwill
-- (end) Recognize full // shortfall as loss
-small Entities may skip Step 0 in any period. Other reporting unit assets tested on the same date are tested first.
+# The unit is tested with its goodwill inside
+text: What the goodwill test compares. The carrying amount of the reporting unit, which is its identifiable net assets and its goodwill, is compared with the fair value of the whole unit. The part of the carrying amount above fair value is the impairment loss, but the loss is no more than the goodwill.
+svg h=214
+<text x="0" y="60" font-weight="500">Carrying amount</text><rect x="360" y="0" width="880" height="96" fill="var(--track)" /><text x="390" y="60">Identifiable net assets</text><rect x="1250" y="0" width="430" height="96" fill="var(--track)" /><text x="1280" y="60">Goodwill</text>
+<text x="0" y="176" font-weight="500">Fair value</text><rect x="360" y="116" width="1080" height="96" fill="var(--track)" /><text x="390" y="176">The whole reporting unit</text><rect x="1450" y="116" width="230" height="96" fill="var(--tint)" /><text x="1565" y="176" text-anchor="middle">Loss</text>
 [phone]
-fork branch=180
-- Step 0: impairment > 50% likely? | No > Stop: no loss
-- Carrying amount > fair value? | No > No impairment
-- Is shortfall below goodwill? | No > Cap at goodwill
-- (end) Recognize full shortfall as loss
-small Step 0 is optional each period; test other unit assets before goodwill.
+svg h=300 w=760
+<text x="0" y="36" font-weight="500">Carrying amount</text><rect x="0" y="54" width="470" height="80" fill="var(--track)" /><text x="20" y="106">Identifiable net assets</text><rect x="480" y="54" width="280" height="80" fill="var(--track)" /><text x="500" y="106">Goodwill</text>
+<text x="0" y="196" font-weight="500">Fair value</text><rect x="0" y="214" width="610" height="80" fill="var(--track)" /><text x="20" y="266">The whole reporting unit</text><rect x="620" y="214" width="140" height="80" fill="var(--tint)" /><text x="690" y="266" text-anchor="middle">Loss</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00457">
@@ -431,7 +388,7 @@ Cr. Goodwill[a] 600,000
 
 ### Example 2: Shortfall Exceeds Goodwill {/* #example-2-shortfall-exceeds-goodwill */}
 
-<Picture name="shareholders" />
+<Picture name="consultant" />
 
 Polar Inc.'s consulting reporting unit has identifiable net assets of \$2,000,000, goodwill of \$300,000 (a total carrying amount of \$2,300,000), and a fair value of \$1,800,000. The shortfall is \$500,000, but the loss is capped at the \$300,000 of goodwill.
 
@@ -440,7 +397,7 @@ Dr. Goodwill Impairment Loss[lo] 300,000
 Cr. Goodwill[a] 300,000
 ```
 
-Goodwill is now zero. The remaining \$200,000 of shortfall is not recognized by the goodwill test, because that test never writes down the unit's other assets. Those assets are tested under their own rules (the indefinite-lived test above, or ASC 360 for long-lived assets), and when they are tested at the same time as goodwill, they are tested **first** (ASC 350-20-35-31). Any impairment of them lowers the reporting unit's carrying amount before the goodwill test is run.
+Goodwill is now zero. The remaining \$200,000 of shortfall is not recognized by the goodwill test, because that test never writes down the unit's other assets. Those assets are tested under their own rules (the indefinite-lived test above, or ASC 360 for long-lived assets), and when they are tested at the same time as goodwill, they are tested **first**. Any impairment of them lowers the reporting unit's carrying amount before the goodwill test is run.
 
 :::warning[Common Exam Trap]
 
@@ -503,46 +460,18 @@ Cr. Goodwill[a] 350,000
 Bear Co.'s tax advisory reporting unit has identifiable net assets of \$6,000,000 and goodwill of \$2,500,000, a carrying amount of \$8,500,000. Its fair value is \$9,200,000. Fair value exceeds carrying amount, so there is no impairment and no entry.
 
 ```drawing
-# Goodwill impairment equals the shortfall, capped at the unit's goodwill
-text: Comparison of three one-step goodwill impairment tests under ASC 350. Example 1 (Bear Co., partial loss): carrying amount is $4,700,000 ($3,500,000 net assets plus $1,200,000 goodwill) against $4,100,000 fair value; the $600,000 shortfall is below goodwill, so Bear records a $600,000 loss and keeps $600,000 of goodwill. Example 2 (Polar Inc., capped at goodwill): carrying amount is $2,300,000 ($2,000,000 net assets plus $300,000 goodwill) against $1,800,000 fair value; the $500,000 shortfall exceeds goodwill, so the loss is capped at $300,000, goodwill drops to $0, and the extra $200,000 does not write down other assets. Example 3 (Bear Co., no loss): carrying amount $8,500,000 is below $9,200,000 fair value, so loss is $0.
-[left 48]
-stack max=5200000 Bear Co. (partial)
-- gray 3500000 $3.5M ;; Net assets
-- green 1200000 $1.2M ;; Goodwill
-- (mark) 4100000 FV $4.1M
-stack max=2600000 Polar Inc. (capped)
-- gray 2000000 $2.0M ;; Net assets
-- green 300000 $0.3M ;; GW
-- (mark) 1800000 FV $1.8M
-stack max=10400000 Bear Co. (no loss)
-- gray 6000000 $6.0M ;; Net assets
-- green 2500000 $2.5M ;; Goodwill
-- (mark) 9200000 FV $9.2M
-[right]
-table tight Case | Gap | Loss | End GW
-- Bear (part.) | $600k | **$600k** | $600k
-- Polar (cap) | $500k | **$300k** | $0
-- Bear (none) | $0 | $0 | $2.5M
-small Polar's extra $200k shortfall never reduces other assets under the goodwill test.
-[phone]
-stack max=5200000 Bear Co. (partial)
-- gray 3500000 $3.5M ;; Net assets
-- green 1200000 $1.2M ;; GW ($600k loss, $600k left)
-- (mark) 4100000 FV $4.1M
-stack max=2600000 Polar Inc. (capped)
-- gray 2000000 $2.0M ;; Net assets (untouched)
-- green 300000 $0.3M ;; GW ($300k cap, $0 left)
-- (mark) 1800000 FV $1.8M
-stack max=10400000 Bear Co. (no loss)
-- gray 6000000 $6.0M ;; Net assets
-- green 2500000 $2.5M ;; GW ($0 loss, $2.5M left)
-- (mark) 9200000 FV $9.2M
-small Loss = min(Carrying amount - Fair value, Goodwill).
+# Polar's loss stops at its goodwill
+text: Two shortfalls. Bear Co.'s reporting unit is carried $600,000 above its fair value and has $1,200,000 of goodwill, so the whole $600,000 is an impairment loss. Polar Inc.'s unit is $500,000 above its fair value but has only $300,000 of goodwill, so the loss is $300,000, and the other $200,000 is not recognized by the goodwill test.
+stack max=600000 Bear Co., with $1,200,000 of goodwill
+- green 600000 $600,000 ;; Loss
+stack max=600000 Polar Inc., with $300,000 of goodwill
+- green 300000 $300,000 ;; Loss
+- (hatch) 200000 $200,000 ;; Not recognized
 ```
 
 ### Market Capitalization and the Control Premium {/* #market-capitalization-and-the-control-premium */}
 
-<Picture name="safe" />
+<Picture name="share-price" />
 
 When a reporting unit is a whole public company, its stock market value looks like the obvious measure of its fair value. Quoted prices in active markets are the best evidence of fair value, but a quoted share price is the price of a single share, a noncontrolling interest. A buyer of the whole unit would gain control, with the synergies and other benefits that come with it, and is often willing to pay more per share than an investor buying a few shares. That **control premium** can make a reporting unit's fair value higher than its **market capitalization** (the share price times the shares outstanding).
 
@@ -610,7 +539,7 @@ Under the private company alternative, goodwill is amortized and is tested for i
 
 ### Revising the Amortization Period {/* #revising-the-amortization-period */}
 
-<Picture name="handover" />
+<Picture name="pen-change" />
 
 A private company that elects the alternative chooses a life for goodwill when it recognizes it: 10 years, or less if it can show that a shorter life is more appropriate. That choice is not locked in. When events and changes in circumstances warrant, the company may revise the **remaining** life, shortening or lengthening it, but the **cumulative** amortization period for the goodwill from any one business combination can never exceed **10 years**. A revision is a change in estimate, so the remaining carrying amount is amortized prospectively, on a straight-line basis, over the revised remaining life; past amortization is not restated. The goodwill from each business combination is amortized as a separate unit, so a company with goodwill from two acquisitions tracks each one's remaining life on its own.
 
@@ -706,7 +635,7 @@ On January 1, Year 3, the license's carrying amount is \$1,000,000 - (2 × \$200
 
 ## Disposal of Part of a Reporting Unit {/* #disposal-of-part-of-a-reporting-unit */}
 
-<Picture name="old-computer" />
+<Picture name="handover" />
 
 When a business within a reporting unit is sold, part of the unit's goodwill goes with it. The amount is based on the **relative fair values** of the business sold and the part of the reporting unit that is kept.
 
@@ -726,32 +655,20 @@ Cr. Gain on Disposal[g] 160,000
 The \$360,000 of goodwill that remains with the reporting unit is then tested for impairment.
 
 ```drawing
-# Relative fair value assigns $240,000 of goodwill to the business sold
-text: Bear Co.'s partial disposal of a business representing 40% of its reporting unit's fair value. Of the unit's $600,000 goodwill, 40% ($240,000) goes with the business sold and 60% ($360,000) stays with the retained unit for impairment testing. The gain bridge starts with $1,500,000 sale proceeds, subtracts $1,100,000 of identifiable net assets sold and $240,000 of allocated goodwill ($1,340,000 carrying amount disposed), and leaves a $160,000 gain on disposal.
-[left 50]
-stack max=100 Reporting unit fair value (100%)
-- green 40 40% ;; Business sold
-- gray 60 60% ;; Retained unit
-stack max=600000 Goodwill allocated ($600,000 total)
-- green 240000 $240k ;; Sold (40%)
-- gray 360000 $360k ;; Retained (60%)
-small Retained $360k goodwill is then tested for impairment
-[right]
-bridge h=360 $
-- (start) Sale // price | 1500
-- Net // assets | -1100
-- Goodwill // sold | -240
-- (total) Disposal // gain | 160
-small In thousands ($k). Carrying amount disposed = $1,100k + $240k = $1,340k.
+# The business sold takes its share of goodwill
+text: Bear Co.'s gain on the sale of a business, in thousands of dollars. The price is 1,500. The net assets sold are 1,100, and the goodwill that goes with them is 240, which is 40% of the unit's 600. The gain is 160.
+bridge h=380 max=1600
+- (start) Price | 1500
+- Net assets sold | -1100
+- 40% of goodwill | -240
+- (total) Gain | 160
+small In thousands of dollars
 [phone]
-stack max=100 Reporting unit fair value (100%)
-- green 40 40% ;; Business sold
-- gray 60 60% ;; Retained unit
-stack max=600000 Goodwill allocated ($600,000 total)
-- green 240000 $240k ;; Allocated to sale (40%)
-- gray 360000 $360k ;; Retained in unit (60%)
-eq $1,500k | - $1,100k net assets | - $240k goodwill | = **$160k gain**
-small Retained $360k goodwill is then tested for impairment
+table Sale of the business | In thousands
+- Price | $1,500
+- Net assets sold | (1,100)
+- 40% of goodwill | (240)
+- (total) Gain | $160
 ```
 
 <MultipleChoice id="MCQ-BAR-00465">
@@ -779,7 +696,7 @@ The relative fair value allocation has two limits.
 
 **A business never integrated takes its own goodwill.** The relative fair value rule assumes that the goodwill benefits the whole reporting unit. If the business sold was never integrated into the unit after it was acquired, because it was run as a stand-alone operation or sold soon after the acquisition, the rest of the unit never realized the benefits of its goodwill. In that case, the current carrying amount of the goodwill acquired with that business goes with it in full.
 
-<Picture name="tilted-scale" />
+<Picture name="cafe" />
 
 For example, Bear Co. bought Cub Diner for \$2,000,000, recognized \$500,000 of goodwill, and assigned it to its restaurant reporting unit, but ran Cub Diner on its own. Eighteen months later, Bear sells it for \$2,100,000, when its identifiable net assets have a carrying amount of \$1,450,000 and it represents 20% of the unit's fair value. Bear includes the full \$500,000 of goodwill, not 20% of the unit's goodwill, and recognizes a gain of \$2,100,000 - \$1,450,000 - \$500,000 = \$150,000.
 

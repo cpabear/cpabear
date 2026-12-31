@@ -5,7 +5,7 @@ description: "The five governmental fund types, modified accrual, and their two 
 
 # Governmental Funds Financial Statements
 
-<Picture name="four-envelopes" />
+<Picture name="wallet" />
 
 The government-wide statements show the government's long-run financial health. The governmental fund statements answer a shorter-term question that taxpayers and legislators care about just as much: did the government raise enough this year to pay for what it spent this year? To answer it, these statements report only **current financial resources**, measured on the **modified accrual** basis. That focus on **fiscal accountability** makes them the main way a government shows it has complied with its budget and legal limits.
 
@@ -25,41 +25,26 @@ Governmental funds account for activities financed mainly by taxes, grants, and 
 | **Capital projects funds** | Resources restricted, committed, or assigned to acquire or build capital facilities and other capital assets | When legally required or chosen for major projects |
 | **Permanent funds** | Resources legally restricted so that only the **earnings**, not the principal, may be spent on the government's programs | When the government holds such resources |
 
-<Picture name="government" />
+<Picture name="locked-fund" />
 
 The general fund is always reported as a **major fund** and is the only fund every government must have. Permanent funds are easy to confuse with private-purpose trust funds. The difference is whose resources they are: a permanent fund holds the **government's own** resources, whose earnings support its programs or its residents (for example, an endowment for a city cemetery, or a donor's gift whose earnings pay scholarships for local students), while a private-purpose trust fund holds resources **in trust for others**, such as escheat property held for its owners. Under GASB 84, a gift the government receives is never a fiduciary activity, whoever its earnings benefit.
 
 ```drawing
-# The five governmental fund types (GRaSPP)
-text: Visual map of the five governmental fund types, all using the current financial resources measurement focus and modified accrual basis. General Fund (always major; every government has exactly one) accounts for all unassigned and general resources. Special Revenue Funds account for restricted or committed specific revenue sources for operating purposes. Debt Service Funds accumulate resources to pay principal and interest on general long-term debt. Capital Projects Funds account for resources restricted, committed, or assigned to acquire or build capital assets. Permanent Funds hold the government's own resources whose principal must stay intact (nonspendable) while earnings support the government's programs or residents (distinct from private-purpose trust funds).
-svg h=420
-<rect x="20" y="18" width="526" height="176" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="48" y="66" class="g" fill="var(--green)" font-weight="600">1. General Fund</text>
-<text x="48" y="114" class="sm">Resources not in other funds</text>
-<text x="48" y="158" class="g sm" fill="var(--green)">Always major; exactly ONE</text>
-<rect x="576" y="18" width="528" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="604" y="66" font-weight="600">2. Special Revenue</text>
-<text x="604" y="114" class="sm">Specific restricted/committed</text>
-<text x="604" y="158" class="ax sm">revenues for operations</text>
-<rect x="1134" y="18" width="526" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="1162" y="66" font-weight="600">3. Debt Service</text>
-<text x="1162" y="114" class="sm">Principal &amp; interest on</text>
-<text x="1162" y="158" class="ax sm">general long-term debt</text>
-<rect x="170" y="224" width="640" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="200" y="272" font-weight="600">4. Capital Projects</text>
-<text x="200" y="320" class="sm">Acquire or build capital assets</text>
-<text x="200" y="364" class="ax sm">Bond proceeds = OFS (not revenue)</text>
-<rect x="870" y="224" width="640" height="176" rx="14" fill="none" stroke="var(--green)" stroke-width="2.5" />
-<text x="900" y="272" class="g" fill="var(--green)" font-weight="600">5. Permanent Fund</text>
-<text x="900" y="320" class="sm">Principal intact (nonspendable)</text>
-<text x="900" y="364" class="ax sm">Earnings for own programs (not trust)</text>
+# Five kinds of funds, each with its own money
+text: The five governmental fund types and what each is for. The general fund holds everything that is not in another fund. Special revenue funds hold money that is tied to one purpose. Debt service funds pay principal and interest. Capital projects funds pay for buildings and other big assets. Permanent funds may spend only their earnings.
+svg h=410
+<picture name="government" x="150" y="220" width="210" height="200" /><text x="150" y="286" text-anchor="middle" font-weight="500">General</text><text x="150" y="336" text-anchor="middle" class="ax">All that is not<tspan x="150" dy="44">in another fund</tspan></text>
+<picture name="foundation-grant" x="495" y="220" width="240" height="200" /><text x="495" y="286" text-anchor="middle" font-weight="500">Special revenue</text><text x="495" y="336" text-anchor="middle" class="ax">Money tied to<tspan x="495" dy="44">one purpose</tspan></text>
+<picture name="bond" x="840" y="220" width="200" height="200" /><text x="840" y="286" text-anchor="middle" font-weight="500">Debt service</text><text x="840" y="336" text-anchor="middle" class="ax">Principal<tspan x="840" dy="44">and interest</tspan></text>
+<picture name="new-bridge" x="1185" y="220" width="240" height="200" /><text x="1185" y="286" text-anchor="middle" font-weight="500">Capital projects</text><text x="1185" y="336" text-anchor="middle" class="ax">Buildings and<tspan x="1185" dy="44">other big assets</tspan></text>
+<picture name="coin-sprout" x="1530" y="220" width="190" height="200" /><text x="1530" y="286" text-anchor="middle" font-weight="500">Permanent</text><text x="1530" y="336" text-anchor="middle" class="ax">Only the earnings<tspan x="1530" dy="44">are spent</tspan></text>
 [phone]
-list numbers
-- **General Fund** ;; Always major; exactly one per government
-- **Special Revenue** ;; Restricted or committed revenues for operations
-- **Debt Service** ;; Principal and interest on general long-term debt
-- **Capital Projects** ;; Acquiring or building major capital assets
-- **Permanent Fund** ;; Principal intact; earnings support own programs
+svg h=1130 w=760
+<picture name="government" x="150" y="195" width="220" height="180" /><text x="330" y="88" font-weight="500">General</text><text x="330" y="134" class="ax">All that is not<tspan x="330" dy="44">in another fund</tspan></text>
+<picture name="foundation-grant" x="150" y="425" width="270" height="180" /><text x="330" y="318" font-weight="500">Special revenue</text><text x="330" y="364" class="ax">Money tied to<tspan x="330" dy="44">one purpose</tspan></text>
+<picture name="bond" x="150" y="655" width="200" height="180" /><text x="330" y="560" font-weight="500">Debt service</text><text x="330" y="608" class="ax">Principal and interest</text>
+<picture name="new-bridge" x="150" y="885" width="220" height="180" /><text x="330" y="778" font-weight="500">Capital projects</text><text x="330" y="824" class="ax">Buildings and<tspan x="330" dy="44">other big assets</tspan></text>
+<picture name="coin-sprout" x="150" y="1115" width="220" height="180" /><text x="330" y="1008" font-weight="500">Permanent</text><text x="330" y="1054" class="ax">Only the earnings<tspan x="330" dy="44">are spent</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00855">
@@ -114,7 +99,7 @@ Under the current financial resources measurement focus, a governmental fund rep
 
 ### Revenue Recognition {/* #revenue-recognition */}
 
-<Picture name="statehouse" />
+<Picture name="hourglass" />
 
 Under modified accrual, revenues are recognized when they are both **measurable** (the amount can be reasonably estimated) and **available** (collectible within the period or soon enough after it to pay the period's liabilities). For property taxes, "soon enough" means within **60 days** after year-end, and many governments apply a similar period to other revenues.
 
@@ -165,7 +150,7 @@ For an expenditure-driven (reimbursement) grant, the county earns the grant as i
 
 #### Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
 
-<Picture name="courthouse" />
+<Picture name="mailbox" />
 
 Some taxpayers pay early. If Bear City mails its Year 3 property tax bills in November, Year 2, part of the Year 3 levy may be collected before Year 2 ends. That cash is not Year 2 revenue, because property taxes are revenue of the period **for which they are levied**, a time requirement that early payment does not change. It is not a liability either, because the city will not have to give the money back. The city holds resources that belong to a later period, so it reports a **deferred inflow of resources** until the levy year begins, in the general fund and in the government-wide statements alike.
 
@@ -178,7 +163,7 @@ Dr. Cash[a] 400,000
 Cr. Deferred Inflows: Property Taxes Levied for Year 3[di] 400,000
 ```
 
-<Picture name="city-bond" />
+<Picture name="weigh-dates" />
 
 In Year 3, the year for which the taxes were levied, the \$400,000 becomes property tax revenue. So at December 31, Year 2, the general fund balance sheet can show two kinds of property tax deferred inflows: Year 2 taxes that are not yet available, and Year 3 taxes received early.
 
@@ -278,13 +263,13 @@ Debt service on general long-term debt is normally an expenditure when it is due
 
 ### Short-Term Notes {/* #short-term-notes */}
 
-<Picture name="aging-piles" />
+<Picture name="note-for-cash" />
 
 The rule that borrowing is an other financing source applies to **long-term** debt, which the governmental funds leave to the government-wide statements. Short-term borrowing is different. It will be repaid from the fund's current financial resources, so it is a **fund liability**, and the cash received is not an other financing source. The common example is a **tax anticipation note** (or revenue anticipation note), which a government issues to pay its bills in the months before its taxes come in and repays when they do. Issuing it increases cash and notes payable in the fund, repaying it reduces both, and only the interest is an expenditure.
 
 **Bond anticipation notes** are short-term notes issued to start a capital project before the long-term bonds are sold. They are fund liabilities too, unless the government has taken all legal steps to refinance them and has shown that it can do so on a long-term basis: for example, by selling the long-term bonds after year-end but before the financial statements are issued, or by signing a financing agreement that clearly permits the refinancing. Notes that meet those criteria are general long-term liabilities, reported only in the government-wide statements, so the fund reports their proceeds as an other financing source, as it would bond proceeds.
 
-<Picture name="waiting-bill" />
+<Picture name="bond-sale" />
 
 For example, Bear City's capital projects fund issues \$3,000,000 of bond anticipation notes in October, Year 2. If the city sells long-term bonds in February, Year 3, before issuing its Year 2 statements, and uses the proceeds to repay the notes, the fund reports a \$3,000,000 other financing source for Year 2. If the city has not arranged the refinancing, the fund reports a \$3,000,000 note payable instead.
 
@@ -425,11 +410,11 @@ GASB 54 classifies fund balance by the source of its constraints. The \$500,000 
 
 #### Stabilization Arrangements {/* #stabilization-arrangements */}
 
-<Picture name="locked-fund" />
+<Picture name="bank-umbrella" />
 
 Many governments keep a rainy-day reserve, an amount set aside for emergencies or for revenue shortfalls. GASB 54 does not give these **stabilization arrangements** a classification of their own; it sorts them by the source of the constraint, like any other fund balance. A stabilization amount is restricted if an outside party or enabling legislation imposes the constraint. It is committed only if two conditions are met: the highest decision-making authority set the amount aside by formal action, such as an ordinance, and that action spells out the circumstances in which the amount may be spent, which must be specific and **not expected to occur routinely**. A stabilization amount that meets neither test is not assigned. In the general fund it is reported as **unassigned**. The notes describe each stabilization arrangement: the authority for it, the requirements for adding to it, and the conditions under which it may be spent.
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="house-storm" />
 
 For example, Bear City's council passes an ordinance that sets aside \$2,000,000 of general fund balance to be spent only after a natural disaster declared by the governor. That condition is specific and not routine, so the \$2,000,000 is committed. If the ordinance instead let the council draw on the money whenever the budget does not balance, the condition would be routine, and the \$2,000,000 would remain in unassigned fund balance even though an ordinance set it aside.
 
@@ -517,7 +502,7 @@ A governmental fund balance sheet reports only the liabilities that will be paid
 
 ## Statement of Revenues, Expenditures, and Changes in Fund Balances {/* #statement-of-revenues-expenditures-and-changes-in-fund-balances */}
 
-<Picture name="three-folders" />
+<Picture name="checklist" />
 
 The operating statement for governmental funds follows a fixed order:
 
@@ -624,25 +609,21 @@ The debt service fund's expenditures are the principal and interest it paid, \$1
 The ending fund balances tie to the balance sheet. Transfers in and out offset to zero in the total column, and the \$3,000,000 of bond proceeds is an other financing source, never revenue.
 
 ```drawing
-# Bear City governmental funds: separating Revenues/Expenditures from OFS/OFU
-text: Waterfall bridge of Bear City's Total Governmental Funds operating statement (in thousands of dollars). Starting from $7,760k beginning fund balances, adding $20,960k of total revenues and subtracting $21,230k of total expenditures produces a ($270k) deficiency of revenues over expenditures (subtotal $7,490k). Below that subtotal, Other Financing Sources and Uses add $3,000k of bond proceeds (while $1,200k transfers in and -$1,200k transfers out offset to $0 across governmental funds), raising ending fund balances by +$2,730k net to $10,490k.
-bridge h=440 $
-- (start) Beginning // fund bal. | 7,760
-- green Total // revenues | +20,960
-- dark Total // expend. | -21,230
-- (total) After // defic. | 7,490
-- green Bond proc. // (OFS) | +3,000
-- (total) green Ending // fund bal. | 10,490
-small Amounts in thousands ($k); transfers in (+$1,200k) and out (-$1,200k) are OFS/OFU that net to $0 in total
+# Borrowing, not revenue, raised the fund balances
+text: A running total of Bear City's governmental fund balances. They begin at $7,760,000. Revenues add $20,960,000, and expenditures take off a little more, $21,230,000. Bond proceeds, an other financing source, add $3,000,000. The balances end at $10,490,000.
+bridge h=420 lines=2 $
+- (start) Beginning // balances | 7760000
+- Revenues | +20960000
+- Expenditures | -21230000
+- Bond // proceeds | +3000000
+- (total) Ending // balances | 10490000
 [phone]
-table Bear City Total Gov. Funds ($k) | Amount
-- Beginning fund balances | $7,760
-- Total revenues | +20,960
-- Total expenditures | (21,230)
-- (total) After deficiency (-$270k) | $7,490
-- Bond proceeds (OFS, not revenue) | +3,000
-- Transfers in (+$1,200k) & out (-$1,200k) | 0
-- (double) Ending fund balances (+$2,730k) | $10,490
+svg h=570 w=760
+<text x="0" y="34">Beginning balances</text><text x="760" y="34" text-anchor="end" font-weight="500">$7,760,000</text><bar x="0" y="52" width="205" height="40" class="gray" />
+<text x="0" y="152">Revenues</text><text x="760" y="152" text-anchor="end" font-weight="500">+$20,960,000</text><bar x="205" y="170" width="555" height="40" class="green" />
+<text x="0" y="270">Expenditures</text><text x="760" y="270" text-anchor="end" font-weight="500">-$21,230,000</text><bar x="198" y="288" width="562" height="40" class="dark" />
+<text x="0" y="388">Bond proceeds</text><text x="760" y="388" text-anchor="end" font-weight="500">+$3,000,000</text><bar x="198" y="406" width="79" height="40" class="green" />
+<text x="0" y="506">Ending balances</text><text x="760" y="506" text-anchor="end" font-weight="500">$10,490,000</text><bar x="0" y="524" width="278" height="40" class="gray" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00869">
@@ -674,13 +655,13 @@ In a governmental fund, borrowing and transfers are other financing sources, not
 
 ### Leases Paid from Governmental Funds {/* #leases-paid-from-governmental-funds */}
 
-<Picture name="sale-leaseback-building" />
+<Picture name="rental" />
 
 When a government leases equipment or a building as lessee under GASB 87, it gets the right to use an asset in exchange for a stream of payments, much like buying the asset with borrowed money. The governmental funds treat it that way. At the **commencement** of the lease term, the fund reports a capital outlay expenditure and an other financing source, each equal to the initial lease liability, the present value of the payments expected during the lease term. Neither the lease asset nor the lease liability appears on the fund balance sheet. Each later payment is treated like a payment on general long-term debt: a debt service expenditure, split between principal and interest, recognized when it is due.
 
 **Short-term leases** are the exception. A lease whose maximum possible term under the contract, including any options to extend, is 12 months or less creates no lease liability or lease asset, so nothing is recorded at commencement. The payments are simply expenditures as they come due under the contract.
 
-<Picture name="sublease" />
+<Picture name="big-copier" />
 
 For example, on January 1, Year 2, Bear City's general fund leases copiers for three years, with payments of \$20,000 due each December 31. At a 5% discount rate, the initial lease liability is \$20,000 × 2.723248 = \$54,465. On January 1, the general fund reports a capital outlay expenditure and an other financing source of \$54,465. On December 31, it reports debt service expenditures of \$2,723 for interest (5% of \$54,465) and \$17,277 for principal. The government-wide statements instead report a lease asset, which is amortized, and a lease liability.
 
@@ -738,7 +719,7 @@ Transfers are only one of four kinds of interfund activity, and the other three 
 | **Reimbursement** of a cost one fund paid for another | The paying fund reduces its expenditure, and the fund responsible for the cost reports it |
 | **Transfer**, with no repayment and no exchange | An other financing use in the paying fund and an other financing source in the receiving fund |
 
-<Picture name="law-scale" />
+<Picture name="two-pockets" />
 
 If a loan will not be repaid within a reasonable time, the part not expected to be repaid is reported as a transfer.
 
@@ -800,7 +781,7 @@ The general fund's other financing uses are its transfers out. The payments to t
 
 ### Refundings Paid from Existing Resources {/* #refundings-paid-from-existing-resources */}
 
-<Picture name="retired" />
+<Picture name="bond-swap" />
 
 A payment to a refunding bond escrow agent is an other financing use when it comes from the proceeds of the refunding bonds: the new debt brings resources in as an other financing source, and the same resources go out to retire the old debt. A government can also defease bonds with money it already has, by placing existing resources, such as cash accumulated in the debt service fund, in an irrevocable trust with an escrow agent that will pay the old bonds' principal and interest. No new debt comes in to offset that payment, so it is reported as a **debt service expenditure**. The same is true of any part of an escrow deposit that comes from existing resources rather than from refunding bond proceeds.
 
@@ -836,7 +817,7 @@ Debt service expenditures include the principal and interest paid on general lon
 
 ## Major Fund Reporting {/* #major-fund-reporting */}
 
-<Picture name="tax-return" />
+<Picture name="hurdles" />
 
 Each **major** fund gets its own column; all other governmental funds are combined in one nonmajor column. A fund is major if:
 
@@ -859,34 +840,22 @@ flowchart TD
 Nonmajor funds appear in a **single aggregated column**, usually labeled "Other Governmental Funds" or "Nonmajor Governmental Funds." Detail for each nonmajor fund is presented in **combining statements**, which are supplementary information, not part of the basic financial statements.
 
 ```drawing
-# Major fund 10% and 5% dual quantitative test on Bear City's governmental assets
-text: Visual of GASB's major fund test using Bear City's $13,100k governmental fund balance sheet assets. On the left, stacked bars compare each fund's assets against the 10% governmental-funds hurdle ($1,310k): General Fund is $6,850k (52.3%, always major regardless of size), Capital Projects Fund is $3,500k (26.7%, passes 10%), Debt Service Fund is $1,600k (12.2%, passes 10%), and Nonmajor Funds combine to $1,150k (8.8%, below 10%). On the right, columns show the two thresholds that must BOTH be passed by the SAME element (assets plus deferred outflows, liabilities plus deferred inflows, revenues, or expenditures): at least 10% of all governmental funds AND at least 5% of all governmental and enterprise funds combined.
-[left 54]
-stack max=7000 General Fund: $6,850k (52.3% - always major)
-- green 6850 $6,850k
-- (mark) 1310
-stack max=7000 Capital Projects: $3,500k (26.7% - passes 10%)
-- green 3500 $3,500k
-- (mark) 1310
-stack max=7000 Debt Service: $1,600k (12.2% - passes 10%)
-- green 1600 $1,600k
-- (mark) 1310
-stack max=7000 Nonmajor Funds: $1,150k (8.8% - below 10%)
-- gray 1150 $1,150k
-- (mark) 1310
-small Dashed line = 10% governmental hurdle ($1,310k of Bear City's $13,100k total assets)
-[right]
-columns h=370
-- green Gate 1: // % of Gov. funds | 10%
-- dark Gate 2: // % of Gov. + Ent. | 5%
-small BOTH gates must be met by the SAME element (Assets+DO, Liab+DI, Revenues, or Expenditures)
+# Three of Bear City's funds clear the 10% line
+text: The assets of Bear City's governmental funds against 10% of their $13,100,000 total, or $1,310,000. The general fund has $6,850,000, the capital projects fund $3,500,000, and the debt service fund $1,600,000. The nonmajor funds together have $1,150,000.
+svg h=420
+<path d="M621 54V412" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" /><text x="621" y="34" text-anchor="middle" class="ax">10%: $1,310,000</text>
+<text x="0" y="108">General fund</text><bar x="430" y="70" width="1000" height="56" class="green" /><text x="1680" y="108" text-anchor="end" font-weight="500">$6,850,000</text>
+<text x="0" y="200">Capital projects fund</text><bar x="430" y="162" width="511" height="56" class="green" /><text x="1680" y="200" text-anchor="end" font-weight="500">$3,500,000</text>
+<text x="0" y="292">Debt service fund</text><bar x="430" y="254" width="234" height="56" class="green" /><text x="1680" y="292" text-anchor="end" font-weight="500">$1,600,000</text>
+<text x="0" y="384">Nonmajor funds</text><bar x="430" y="346" width="168" height="56" class="gray" /><text x="1680" y="384" text-anchor="end" font-weight="500">$1,150,000</text>
 [phone]
-table Bear City Gov. Assets ($13,100k) | Share vs. 10%
-- General Fund ($6,850k) | 52.3% (always major)
-- Capital Projects ($3,500k) | 26.7% (passes 10%)
-- Debt Service ($1,600k) | 12.2% (passes 10%)
-- Nonmajor Funds ($1,150k) | 8.8% (below 10%)
-small To be required major, the SAME element must pass BOTH >=10% of Gov. funds AND >=5% of Gov. + Enterprise funds
+svg h=540 w=760
+<text x="165" y="34" class="ax">10%: $1,310,000</text><path d="M145 8V62M145 114v56M145 232v56M145 350v56M145 468v56" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="104">General fund</text><text x="760" y="104" text-anchor="end" font-weight="500">$6,850,000</text><bar x="0" y="122" width="760" height="40" class="green" />
+<text x="0" y="222">Capital projects fund</text><text x="760" y="222" text-anchor="end" font-weight="500">$3,500,000</text><bar x="0" y="240" width="388" height="40" class="green" />
+<text x="0" y="340">Debt service fund</text><text x="760" y="340" text-anchor="end" font-weight="500">$1,600,000</text><bar x="0" y="358" width="178" height="40" class="green" />
+<text x="0" y="458">Nonmajor funds</text><text x="760" y="458" text-anchor="end" font-weight="500">$1,150,000</text><bar x="0" y="476" width="128" height="40" class="gray" />
+small Total assets of each fund
 ```
 
 <MultipleChoice id="MCQ-BAR-00875">
@@ -936,7 +905,7 @@ The governmental fund statements show each major fund in its own column and all 
 
 ## Reconciliation to the Government-Wide Statements {/* #reconciliation-to-the-government-wide-statements */}
 
-<Picture name="weigh-dates" />
+<Picture name="bridge" />
 
 Because the two sets of statements measure different things, the governmental fund statements must be reconciled to the governmental activities column of the government-wide statements. The reconciliation appears at the bottom of each fund statement or in an accompanying schedule.
 
@@ -969,26 +938,21 @@ Because the two sets of statements measure different things, the governmental fu
 | **Net position of governmental activities** | **\$23,550,000** |
 
 ```drawing
-# Modified accrual to full accrual: Bear City's $10.49M fund balance to $23.55M net position
-text: Waterfall bridge reconciling Bear City's modified accrual governmental fund balances ($10,490k) to full accrual governmental activities net position ($23,550k). Adding $46,000k of net capital assets ($68,000k cost minus $22,000k accumulated depreciation), subtracting $35,150k of long-term obligations not in the funds ($28,000k bonds, $1,200k compensated absences, $5,500k net pension liability, and $450k accrued interest payable), adding $400k of net pension deferred outflows over inflows ($2,200k minus $1,800k), adding $550k of unavailable revenue recognized under full accrual, and adding $1,260k of internal service fund net position reaches $23,550k.
-bridge h=440 $
-- (start) Gov. fund // balances | 10,490
-- green Net cap. // assets | +46,000
-- dark LT debt // & accr. int. | -35,150
-- green Net pen. // deferred | +400
-- green Unavail. // revenue | +550
-- green Internal // svc. fund | +1,260
-- (total) green Gov. act. // net pos. | 23,550
-small Amounts in thousands ($k); LT debt & accrued interest = -$28,000k bonds -$1,200k comp. abs. -$5,500k NPL -$450k accrued int.
+# The funds leave out both the buildings and the debt
+text: A running total from Bear City's fund balances to the net position of its governmental activities. Fund balances are $10,490,000. Capital assets, after depreciation, add $46,000,000. Bonds, pensions, compensated absences, and accrued interest take off $35,150,000. Everything else adds $2,210,000. Net position is $23,550,000.
+bridge h=420 lines=2 $
+- (start) Fund // balances | 10490000
+- Capital // assets, net | +46000000
+- Bonds, pensions, // and other debts | -35150000
+- Everything // else | +2210000
+- (total) Net // position | 23550000
 [phone]
-table Bear City Reconciliation ($k) | Amount
-- Total governmental fund balances | $10,490
-- Add: Net capital assets ($68M - $22M) | +46,000
-- Less: Bonds, comp. abs., NPL & int. | (35,150)
-- Add: Net pension deferred (DO - DI) | +400
-- Add: Unavailable revenue (full accrual) | +550
-- Add: Internal service fund net pos. | +1,260
-- (double) Governmental net position | $23,550
+svg h=570 w=760
+<text x="0" y="34">Fund balances</text><text x="760" y="34" text-anchor="end" font-weight="500">$10,490,000</text><bar x="0" y="52" width="141" height="40" class="gray" />
+<text x="0" y="152">Capital assets, net</text><text x="760" y="152" text-anchor="end" font-weight="500">+$46,000,000</text><bar x="141" y="170" width="619" height="40" class="green" />
+<text x="0" y="270">Bonds, pensions, other debts</text><text x="760" y="270" text-anchor="end" font-weight="500">-$35,150,000</text><bar x="287" y="288" width="473" height="40" class="dark" />
+<text x="0" y="388">Everything else</text><text x="760" y="388" text-anchor="end" font-weight="500">+$2,210,000</text><bar x="287" y="406" width="30" height="40" class="green" />
+<text x="0" y="506">Net position</text><text x="760" y="506" text-anchor="end" font-weight="500">$23,550,000</text><bar x="0" y="524" width="317" height="40" class="gray" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00877">
@@ -1157,7 +1121,7 @@ Dr. Charges for Services[r] 620,000
 | **Total fund balance** | **3,420,000** |
 | **Total liabilities, deferred inflows, and fund balance** | **\$4,210,000** |
 
-<Picture name="filing-cabinet" />
+<Picture name="warehouse" />
 
 The check: \$610,000 + \$180,000 + \$3,420,000 = \$4,210,000, and the \$3,420,000 fund balance matches the ending balance on the operating statement. Because inventories are not in spendable form, \$60,000 of fund balance is classified as nonspendable, and the rest of the general fund's balance is unassigned.
 

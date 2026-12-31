@@ -5,7 +5,7 @@ description: "Comparing the process people follow to the one on paper, and choos
 
 # Reconciling and Improving Processes
 
-<Picture name="test-center" />
+<Picture name="watched-count" />
 
 A process model shows how a process is supposed to work. This chapter is about the two jobs that come after reading one: finding out how the process really runs and where it departs from its documentation, and deciding what to change. Internal auditors, IT auditors, and external auditors do the first with a walkthrough, tracing real transactions through the process and sorting each difference they find by what it means for control. The second weighs the ways to improve a process, from dropping a step to configuring the ERP system, adding software bots, outsourcing, or replacing a system, by their costs and benefits and by the controls each one needs.
 
@@ -13,8 +13,6 @@ The ISC blueprint tests two tasks here, both under enterprise and accounting inf
 
 - **Analysis**: "Reconcile the actual sequence of steps and the information, documents, tools and technology used in a key business process of an accounting information system (e.g., sales, cash collections, purchasing, disbursements, human resources, payroll, production, treasury, fixed assets, general ledger, reporting) to the documented process (e.g., flowchart, business process diagram, narrative)."
 - **Application**: "Determine potential changes to business processes to improve the performance of an accounting information system (e.g., robotic process automation, outsourcing, system changes)."
-
-<Picture name="staff-class" />
 
 This chapter builds on [Business Process Models](./business-process-models.md), which draws the process in three notations and reads the drawings for improvements. It explains how a walkthrough reconciles the observed process to the documented one, how to classify each difference it finds, what a walkthrough cannot show, and how process mining extends it to every transaction. It then compares the ways to improve a process, with their costs, benefits, and controls, and closes with the full case, in which you reconcile a documented process to walkthrough notes and redesign it, followed by a summary and practice questions.
 
@@ -24,7 +22,7 @@ The running case continues from [Business Process Models](./business-process-mod
 
 ## Reconciling the Observed Process to the Documented Process {/* #reconciling-the-observed-process-to-the-documented-process */}
 
-<Picture name="plan" />
+<Picture name="dusty-files" />
 
 Documentation drifts: people leave, systems change, volume grows, and shortcuts become habits. The reconciliation task compares the process as it really runs (its steps, information, documents, tools, and technology) with the documented process, whether that is a flowchart, a business process diagram (often in BPMN), or a **narrative** that describes the steps, controls, and people in words.
 
@@ -77,7 +75,7 @@ A walkthrough selects a real transaction, or one for each significant variation,
 
 ### Deciding What Each Difference Means {/* #deciding-what-each-difference-means */}
 
-<Picture name="software-box" />
+<Picture name="sorting" />
 
 Not every difference is a problem, and problems differ in kind. Two questions sort them. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?
 
@@ -93,13 +91,13 @@ A control gap is a deficiency in **design** and a deviation a failure in **opera
 **Example:** Polar Inc.'s internal auditors walk through purchasing and find three differences. The flowchart requires a purchasing manager's approval for POs of \$15,000 or more, but a buyer issued a \$24,000 PO on her own authority while the manager was on leave: a **deviation**. Neither the flowchart nor the buyers look for a large purchase split into several POs under \$15,000: a **control gap**, which a monthly report of same-day POs to one vendor would close. And the flowchart shows paper requisitions, but since 2025 requisitions have been approved in ERP workflow, a stronger control: a **documentation update**.
 
 ```drawing
-# How to classify a difference found in a walkthrough
-text: A three-question decision path for sorting differences between a documented process and an observed walkthrough. First, if the difference does not affect a control, it is an inefficiency to eliminate, combine, or automate. Second, if it affects a control but an acceptable replacement still covers the risk, it is a documentation update requiring updated records and testing of the new control. Third, if the risk is left uncovered and the documented control was never designed, never put in place, or would fail even if performed, it is a control gap in design. If a well-designed control exists but people skipped or bypassed it, it is a deviation in operation.
-fork branch=860 | phone: fork branch=190
-- Does the difference affect a control? | No > Inefficiency (eliminate)
-- Is the risk left uncovered? ;; No acceptable replacement | No > Documentation update
-- Would the documented control work? ;; Designed and put in place | No > Control gap (design)
-- (end) Deviation (operation): enforce and test frequency
+# Three questions sort the differences
+text: Three questions about a difference between the documents and the walkthrough. Does it affect a control? If not, it is an inefficiency. Would the control work if people performed it? If not, it is a control gap. Is it performed as designed? If not, it is a deviation. If all three answers are yes, it is a documentation update.
+stairs
+- Does it affect // a control? | No > Inefficiency
+- Would the control // work if performed? | No > Control gap
+- Is it performed // as designed? | No > Deviation
+- (end) Documentation // update
 ```
 
 <MultipleChoice id="MCQ-ISC-00310">
@@ -138,7 +136,7 @@ Two questions sort a finding: does it affect a control, and would the control as
 
 #### Compensating Controls {/* #compensating-controls */}
 
-<Picture name="search" />
+<Picture name="alarm-watch" />
 
 Before deciding how much a control gap or deviation matters, look for a **compensating control**: another control that addresses the same risk, often a detective one later in the process. A compensating control does not erase the finding. The gap or deviation is still recorded and still fixed, but the risk it leaves is lower, because an error or fraud that gets past the weakness would probably be caught elsewhere.
 
@@ -224,7 +222,7 @@ A walkthrough shows how a process works and whether a control has been implement
 
 A walkthrough traces one transaction down each path; **process mining** looks at every transaction. Process mining software reads the **event log** that an ERP system writes as it works and rebuilds the process from it. Each event needs three fields: a **case ID** that ties the event to one transaction (an invoice number, say), the **activity** performed (invoice recorded, invoice matched, invoice approved, payment released), and a **timestamp**. Most logs also carry the user ID that performed the activity, which shows who did each step.
 
-<Picture name="review-talk" />
+<Picture name="dashboard-inspector" />
 
 From those fields the software **discovers** the process as it actually ran: a map of every path the cases took, how many cases took each one, and how long they waited between steps. **Conformance checking** then compares each case with the documented process and lists every case that departed from it, such as invoices paid without a match, payments released before approval, or invoices approved by the user who entered them. Where a walkthrough of Polar Inc.'s accounts payable found one large invoice released by a clerk, conformance checking of a year's events would list every such invoice, with the user who released it.
 
@@ -268,7 +266,7 @@ A walkthrough traces one transaction down each path and shows how people work an
 
 ## Choosing Improvements {/* #choosing-improvements */}
 
-<Picture name="bills" />
+<Picture name="signpost" />
 
 Once the problems are known, the Application task asks what to change. Consider the options roughly in this order:
 
@@ -287,14 +285,15 @@ Once the problems are known, the Application task asks what to change. Consider 
 | Change systems | Project governance, testing, controls over data conversion, review after go-live |
 
 ```drawing
-# When a task fits RPA instead of elimination, human judgment, or ERP setup
-text: A four-step suitability filter for robotic process automation. First, ask whether the step adds business or control value; if not, eliminate it before automating. Second, ask whether the task is repetitive, high-volume, rule-based, and uses structured data on stable screens; if it needs judgment or changing screens, keep it with people or redesign it. Third, ask whether the ERP system lacks a native setting or direct interface; if the ERP can do it directly, configure the ERP so the control stays in the system of record. Tasks passing all three tests are strong candidates for RPA, paired with a dedicated bot account, rule change control, and output monitoring.
-stairs | phone: fork branch=190
-- Does the step // add value? | No > Eliminate it first
-- High-volume, // rule-based, stable? | No > Keep human judgment
-- No native ERP // feature or link? | No > Configure the ERP
-- (end) Good fit // for RPA
-note Bot controls still required ;; Dedicated least-privilege bot ID, vaulted credentials, rule change control, and exception monitoring
+# A bot works through the screens, like a clerk
+text: Two ways to automate a task. With RPA, a bot reads one screen and types into the next, as a clerk would, so it breaks if a screen changes. With ERP configuration, the system captures the invoice, matches it, and records the approval, so the control stays in the system.
+svg h=440
+<text x="0" y="60" font-weight="500">RPA</text><text x="0" y="108" class="ax"><tspan x="0">Breaks if a</tspan><tspan x="0" dy="46">screen changes</tspan></text><icon name="monitor" x="600" y="14" size="64" /><text x="600" y="136" text-anchor="middle">Reads one screen</text><icon name="bot" x="1040" y="14" size="64" class="green" /><text x="1040" y="136" text-anchor="middle">Works like a clerk</text><icon name="monitor" x="1480" y="14" size="64" /><text x="1480" y="136" text-anchor="middle">Types into the next</text><road y="46" from="710" to="930" /><road y="46" from="1150" to="1370" />
+<text x="0" y="300" font-weight="500">ERP configuration</text><text x="0" y="348" class="ax"><tspan x="0">The control stays</tspan><tspan x="0" dy="46">in the system</tspan></text><icon name="file-text" x="600" y="254" size="64" /><text x="600" y="376" text-anchor="middle">Invoice</text><icon name="database" x="1040" y="254" size="64" class="green" /><text x="1040" y="376" text-anchor="middle">Captures and matches</text><icon name="circle-check" x="1480" y="254" size="64" /><text x="1480" y="376" text-anchor="middle">Approval recorded</text><road y="286" from="710" to="930" /><road y="286" from="1150" to="1370" />
+[phone]
+svg h=570 w=760
+<text x="0" y="36" font-weight="500">RPA</text><text x="0" y="82" class="ax">Breaks if a screen changes</text><icon name="monitor" x="90" y="112" size="60" /><text x="90" y="220" text-anchor="middle" class="sm"><tspan x="90">Reads one</tspan><tspan x="90" dy="42">screen</tspan></text><icon name="bot" x="370" y="112" size="60" class="green" /><text x="370" y="220" text-anchor="middle" class="sm"><tspan x="370">Works like</tspan><tspan x="370" dy="42">a clerk</tspan></text><icon name="monitor" x="650" y="112" size="60" /><text x="650" y="220" text-anchor="middle" class="sm"><tspan x="650">Types into</tspan><tspan x="650" dy="42">the next</tspan></text><road y="142" from="150" to="310" /><road y="142" from="430" to="590" />
+<text x="0" y="336" font-weight="500">ERP configuration</text><text x="0" y="382" class="ax">The control stays in the system</text><icon name="file-text" x="90" y="412" size="60" /><text x="90" y="520" text-anchor="middle" class="sm">Invoice</text><icon name="database" x="370" y="412" size="60" class="green" /><text x="370" y="520" text-anchor="middle" class="sm"><tspan x="370">Captures and</tspan><tspan x="370" dy="42">matches</tspan></text><icon name="circle-check" x="650" y="412" size="60" /><text x="650" y="520" text-anchor="middle" class="sm"><tspan x="650">Approval</tspan><tspan x="650" dy="42">recorded</tspan></text><road y="442" from="150" to="310" /><road y="442" from="430" to="590" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00318">
@@ -333,7 +332,7 @@ RPA bots perform repetitive, rule-based tasks through screens and files the way 
 
 ### Comparing Costs and Benefits {/* #comparing-costs-and-benefits */}
 
-<Picture name="explains-books" />
+<Picture name="calculator-tape" />
 
 Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 invoices a year. Done by hand as documented, entry takes 5 minutes an invoice and the match 6 more: 3,300 hours a year, or \$132,000 at \$40 an hour. Three options are on the table:
 
@@ -351,33 +350,17 @@ Suppose Polar Inc. wants to cut the cost of entering and matching its 18,000 inv
 Annual cost is clerk hours at \$40 plus the option's fees; the 3-year net benefit is three years of savings less the one-time cost. All three pay back within six months (A in 4.9, B in 5.3, C in 3.6), so payback does not decide. Option B saves the most, and it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP system. Option A leaves the keying and adds a bot to maintain that does what the ERP can do itself. Option C saves less and makes Polar depend on a provider whose controls it must still monitor. Exam questions rarely turn on arithmetic alone: the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.
 
 ```drawing
-# ERP configuration cuts annual cost the most and leads on 3-year net benefit
-text: Two column charts comparing Polar Inc.'s invoice-processing options against the $132,000 manual baseline. On annual operating cost, RPA lowers cost to $82,800, outsourcing to $81,600, and ERP configuration to $40,800. Over three years after subtracting one-time setup costs ($20,000 for RPA, $40,000 for ERP, $15,000 for outsourcing), ERP configuration delivers a $233,600 net benefit versus $136,200 for outsourcing and $127,600 for RPA.
-[left 55]
-cap Annual cost (C = outsourcing)
-columns h=400 $ max=140000
-- dark Manual | 132000
-- gray A. RPA | 82800
-- green B. ERP // config | 40800
-- gray C. Provider | 81600
-[right]
-cap 3-year net benefit (less setup)
-columns h=400 $ max=250000
-- gray A. RPA // (4.9 mo) | 127600
-- green B. ERP config // (5.3 mo) | 233600
-- gray C. Outsource // (3.6 mo) | 136200
+# The costliest setup is the furthest ahead after a year
+text: The net benefit of Polar Inc.'s three options over three years, after the one-time cost. ERP configuration starts lowest, at -$40,000, and ends highest, at $233,600. Outsourcing goes from -$15,000 to $136,200, and RPA from -$20,000 to $127,600.
+chart h=560 x=0..3 y=-50000..250000:50000 $ right=240 xt="0 Setup, 1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 0,-20000 1,29200 2,78400 3,127600 at=2.2,30000 ;; RPA
+- line dark 0,-15000 1,35400 2,85800 3,136200 ;; Outsourcing
+- line green 0,-40000 1,51200 2,142400 3,233600 at=1.35,190000 ;; ERP configuration
 [phone]
-cap Annual cost (C = outsourcing)
-columns h=360 $ max=140000
-- dark Manual | 132000
-- gray A. RPA | 82800
-- green B. ERP | 40800
-- gray C. Provider | 81600
-cap 3-year net benefit (payback in months)
-columns h=360 $ max=250000
-- gray A. RPA // (4.9 mo) | 127600
-- green B. ERP config // (5.3 mo) | 233600
-- gray C. Outsource // (3.6 mo) | 136200
+chart h=560 x=0..3 y=-100000..300000:100000 $ right=30 xt="0 Setup, 3 Year 3"
+- line gray 0,-20000 1,29200 2,78400 3,127600 at=1.9,-20000 ;; RPA
+- line dark 0,-15000 1,35400 2,85800 3,136200 at=0.05,130000 to=0.3 ;; Outsourcing
+- line green 0,-40000 1,51200 2,142400 3,233600 at=0.7,250000 ;; ERP configuration
 ```
 
 <MultipleChoice id="MCQ-ISC-00320">
@@ -436,7 +419,7 @@ Each annual saving is \$120,000 less the option's annual cost. Payback is the on
 
 #### Benefits Beyond Clerk Time {/* #benefits-beyond-clerk-time */}
 
-<Picture name="sorter" />
+<Picture name="calendar" />
 
 The comparison above counts only clerk hours and fees, but a faster, better-controlled process often brings other benefits that can be measured. The largest is often **early-payment discounts**. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so an invoice that takes two weeks to approve loses the discount. Others are duplicate and erroneous payments avoided, late-payment fees no longer charged, and staff time freed for other work, though saved hours become a cash saving only if the work, or the cost of the staff, actually goes away.
 
@@ -477,27 +460,15 @@ Configuring a control in the ERP system raises a design choice: should the syste
 Warnings have their place where legitimate exceptions are common and a block would stop good work: a vendor may really send two invoices for the same amount on the same day. But a warning is only as strong as the review of the overrides. Each warning control needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed the warnings. A block needs less follow-up, provided no one can get around it: a block that a user's role can override is in effect a warning without a review. That is what the Polar Inc. case below shows, where the system was meant to block release without approval but the clerks' role allowed an override.
 
 ```drawing
-# Every process improvement shifts control risk and requires matching safeguards
-text: A control impact matrix comparing four improvement designs. An ERP hard block stops unauthorized transactions automatically, but needs change management over tolerances and role restrictions so clerks cannot override it. An ERP soft warning allows valid exceptions to continue, so it depends on logging every override and having an independent reviewer check the log. An RPA bot performs repetitive steps consistently, but requires a dedicated least-privilege bot account, vault-stored credentials, rule change control, and exception monitoring. Outsourcing shifts execution to a service provider while responsibility stays with the company, requiring due diligence, a SOC 1 Type 2 report, and complementary user entity controls.
-table Improvement | What changes | Primary risk | Required safeguard
-- ERP hard block | Stops invalid postings automatically | Role override or altered tolerance | Change control over config; remove overrides
-- ERP soft warning | Alerts user but allows posting | Unchecked user overrides | Override log plus independent review
-- RPA bot | Software runs rules across screens | Shared login, screen drift, silent errors | Dedicated least-privilege bot ID; monitor output
-- Outsourcing | Service organization runs process | Reliance on third-party controls | SOC 1 Type 2 report plus user controls (CUECs)
+# A warning is only as strong as the review behind it
+text: Two designs for a control in the ERP system. A block, or hard stop, makes the release wait until the manager approves. A warning, or soft stop, lets the clerk go on anyway, so the override has to be logged, and someone else has to review the log.
+svg h=440
+<text x="0" y="60" font-weight="500">Block</text><text x="0" y="108" class="ax">A hard stop</text><icon name="user" x="600" y="14" size="64" /><text x="600" y="136" text-anchor="middle">Clerk</text><icon name="lock" x="1040" y="14" size="64"  /><text x="1040" y="136" text-anchor="middle">The release waits</text><icon name="user-check" x="1480" y="14" size="64" /><text x="1480" y="136" text-anchor="middle">The manager approves</text><road y="46" from="710" to="930" /><road y="46" from="1150" to="1370" />
+<text x="0" y="300" font-weight="500">Warning</text><text x="0" y="348" class="ax">A soft stop</text><icon name="user" x="600" y="254" size="64" /><text x="600" y="376" text-anchor="middle">Clerk goes on anyway</text><icon name="scroll-text" x="1040" y="254" size="64"  /><text x="1040" y="376" text-anchor="middle">The override is logged</text><icon name="eye" x="1480" y="254" size="64" class="green" /><text x="1480" y="376" text-anchor="middle"><tspan x="1480">Someone else</tspan><tspan x="1480" dy="46">reviews the log</tspan></text><road y="286" from="710" to="930" /><road y="286" from="1150" to="1370" />
 [phone]
-buckets
-- ERP hard block ;; Stops invalid postings automatically
-  - Risk ;; Role override or unauthorized tolerance change
-  - Safeguard ;; Change control over config; remove overrides
-- ERP soft warning ;; Alerts user but allows posting
-  - Risk ;; Users click past valid warnings unchecked
-  - Safeguard ;; Log every override; independent log review
-- RPA bot ;; Software executes rules through screens
-  - Risk ;; Shared credentials, screen changes, silent errors
-  - Safeguard ;; Least-privilege bot ID, rule change control, monitoring
-- Outsourcing ;; Provider executes while company stays accountable
-  - Risk ;; Unverified provider controls or skipped user controls
-  - Safeguard ;; Due diligence, SOC 1 Type 2 report, perform CUECs
+svg h=520 w=760
+<text x="0" y="36" font-weight="500">Block, a hard stop</text><icon name="user" x="90" y="76" size="60" /><text x="90" y="184" text-anchor="middle" class="sm">Clerk</text><icon name="lock" x="370" y="76" size="60"  /><text x="370" y="184" text-anchor="middle" class="sm"><tspan x="370">The release</tspan><tspan x="370" dy="42">waits</tspan></text><icon name="user-check" x="650" y="76" size="60" /><text x="650" y="184" text-anchor="middle" class="sm"><tspan x="650">The manager</tspan><tspan x="650" dy="42">approves</tspan></text><road y="106" from="150" to="310" /><road y="106" from="430" to="590" />
+<text x="0" y="316" font-weight="500">Warning, a soft stop</text><icon name="user" x="90" y="356" size="60" /><text x="90" y="464" text-anchor="middle" class="sm"><tspan x="90">Clerk goes</tspan><tspan x="90" dy="42">on anyway</tspan></text><icon name="scroll-text" x="370" y="356" size="60"  /><text x="370" y="464" text-anchor="middle" class="sm"><tspan x="370">The override</tspan><tspan x="370" dy="42">is logged</tspan></text><icon name="eye" x="650" y="356" size="60" class="green" /><text x="650" y="464" text-anchor="middle" class="sm"><tspan x="650">Someone else</tspan><tspan x="650" dy="42">reviews it</tspan></text><road y="386" from="150" to="310" /><road y="386" from="430" to="590" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00323">
@@ -601,7 +572,7 @@ A flowchart follows each transaction: its documents, inputs, processing, decisio
 
 ### The Walkthrough Notes {/* #the-walkthrough-notes */}
 
-<Picture name="report" />
+<Picture name="audit" />
 
 The team traced a \$14,600 invoice from Ursa Packaging LLC and a \$1,250 invoice from Kodiak Freight on November 17-19, 2026:
 
@@ -670,17 +641,14 @@ Two questions sort a difference: does it affect a control, and would the control
 Difference 6 is a reminder to record what agrees as well as what does not.
 
 ```drawing
-# Polar Inc.'s October walkthrough exposed wide gaps between paper and practice
-text: Three stacked bars showing how far Polar Inc.'s observed October practices departed from its documented controls. First, only 300 of 1,500 invoices (20%, over $5,000) received a three-way match, leaving 1,200 invoices (80%, $1.8 million a month) unmatched. Second, of 120 invoices over $10,000, the AP manager approved 78 (65%) in the ERP while clerks released 42 (35%) by override after emailed approval. Third, of 38 vendor master changes, Purchasing made 27 (71%) while AP clerks made 11 (29%), including 2 bank account changes.
-stack max=1500 Three-way match (documented: 100% of 1,500 invoices)
-- gray 300 300 matched ;; 20% (over $5,000)
-- green 1200 1,200 unmatched (80%) ;; $1.8M a month skipped ($21.6M/yr)
-stack max=120 Approvals over $10,000 (documented: 100% manager in ERP)
-- gray 78 78 manager in ERP (65%) ;; Documented control
-- green 42 42 clerk overrides (35%) ;; Approved by email
-stack max=38 Vendor master changes (documented: 100% Purchasing)
-- gray 27 27 Purchasing (71%) ;; View-only for AP
-- green 11 11 AP clerks (29%) ;; Includes 2 bank changes
+# Skipping 80% of the invoices skipped 23% of the value
+text: Polar Inc.'s three-way match in October, by count and by value. Of 1,500 invoices, 20% were matched and 80% were not. Those skipped were $5,000 or less, so they hold 23.1% of the value, and the matched ones hold 76.9%.
+stack max=100 By count: 1,500 invoices
+- green 20 20% ;; Matched
+- gray 80 80% ;; Not matched
+stack max=100 By value
+- green 76.9 76.9% ;; Matched
+- gray 23.1 23.1% ;; Not matched
 ```
 
 <MultipleChoice id="MCQ-ISC-00328">
@@ -762,29 +730,21 @@ Compare it with the documented flowchart. The manual input symbol is gone, becau
 The numbers support the change. The clerks now spend 230 hours a month on this work (75 on the log, 125 on ERP entry, 30 on matching), less than the documented 275 only because 120 hours of matching are skipped. The improved process takes 47.5 hours and matches every invoice. With the module's \$18,000 a year, it costs \$40,800 a year against \$110,400 today, a saving of \$69,600 that repays the \$40,000 setup in about 7 months. [Enterprise and Accounting Information Systems](../information-systems/enterprise-and-accounting-information-systems.md#improving-the-performance-of-an-ais) covers the same kinds of change from the AIS side.
 
 ```drawing
-# Polar Inc.'s ERP redesign cuts annual AP cost by $69,600 while matching every invoice
-text: A cost bridge from Polar Inc.'s observed annual accounts payable cost of $110,400 (230 clerk hours a month) to its improved ERP process cost of $40,800 (47.5 clerk hours a month plus the module fee). Eliminating the spreadsheet log saves $36,000 (75 hours a month), invoice auto-capture saves $48,000 (100 hours a month), and automated matching saves $3,600 (7.5 hours a month) while expanding coverage from 20% to 100% of PO invoices. Adding the $18,000 annual ERP module fee yields $40,800 a year, a net annual saving of $69,600 that repays the $40,000 setup in about 7 months.
-bridge h=440 $
-- (start) Observed // today | 110400
-- green Drop AP log // (-75 hrs/mo) | -36000
-- green Auto-capture // (-100 hrs/mo) | -48000
-- green Auto-match // (-7.5 hrs/mo) | -3600
-- gray ERP module // annual fee | +18000
-- (total) Improved // ERP process | 40800
+# Clerk hours fall from 230 a month to 47.5
+text: From the 230 clerk hours a month that Polar Inc.'s accounts payable takes today to the 47.5 of the improved process. Dropping the spreadsheet log saves 75 hours, capturing invoices instead of keying them saves 100, and the automatic match saves 7.5.
+bridge
+- (start) Today | 230
+- No spreadsheet log | -75
+- Invoices captured | -100
+- Automatic match | -7.5
+- (total) Improved | 47.5
 [phone]
-svg h=640 w=760
-<text x="0" y="34" font-weight="500">Observed today (230 hrs/mo)</text><text x="756" y="34" text-anchor="end" font-weight="500">$110,400</text>
-<bar x="0" y="50" width="756" height="34" class="dark" />
-<text x="0" y="138">Drop AP log (-75 hrs/mo)</text><text x="756" y="138" text-anchor="end" fill="var(--green-text)">-$36,000</text>
-<bar x="509" y="154" width="247" height="34" class="green" />
-<text x="0" y="242">Auto-capture (-100 hrs/mo)</text><text x="756" y="242" text-anchor="end" fill="var(--green-text)">-$48,000</text>
-<bar x="181" y="258" width="328" height="34" class="green" />
-<text x="0" y="346">Auto-match (-7.5 hrs/mo)</text><text x="756" y="346" text-anchor="end" fill="var(--green-text)">-$3,600</text>
-<bar x="156" y="362" width="25" height="34" class="green" />
-<text x="0" y="450">ERP module annual fee</text><text x="756" y="450" text-anchor="end">+$18,000</text>
-<bar x="156" y="466" width="123" height="34" class="gray" />
-<text x="0" y="556" font-weight="500">Improved ERP (47.5 hrs/mo)</text><text x="756" y="556" text-anchor="end" font-weight="500">$40,800</text>
-<bar x="0" y="572" width="279" height="34" class="dark" />
+table
+- Clerk hours a month today | 230
+- No spreadsheet log | -75
+- Invoices captured | -100
+- Automatic match | -7.5
+- (total) Improved process | 47.5
 ```
 
 <MultipleChoice id="MCQ-ISC-00330">

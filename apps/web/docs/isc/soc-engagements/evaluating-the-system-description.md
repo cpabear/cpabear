@@ -27,51 +27,18 @@ The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SO
 6. **Conclude** on each row, ask management to correct each misstatement, and accumulate those not corrected, other than clearly trivial ones, to evaluate together.
 
 ```drawing
-# Six-step workflow for comparing a draft description to criteria
-text: Six steps in order for evaluating a draft SOC system description. Step 1: Set expectations from your understanding (vendors for DC7, incidents for DC4, changes for DC9). Step 2: Map the draft, matching passages to each criterion. Step 3: Corroborate statements of fact (components, controls, vendor roles). Step 4: Look for omissions by comparing the draft against expectations. Step 5: Look for overstatements (unimplemented controls, nonexistent components, unverifiable claims, invalid "not relevant" claims). Step 6: Conclude on each row, request corrections, and accumulate uncorrected misstatements (other than clearly trivial) to evaluate together.
-svg h=420
-<rect x="10" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<circle cx="52" cy="64" r="24" fill="var(--text)" />
-<text x="52" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">1</text>
-<text x="92" y="75" font-weight="500" style="font-size:34px">Set expectations</text>
-<text x="36" y="132" class="ax" style="font-size:30px">Vendors, incidents, changes</text>
-<road y="98" from="498" to="588" />
-<rect x="605" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<circle cx="647" cy="64" r="24" fill="var(--text)" />
-<text x="647" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">2</text>
-<text x="687" y="75" font-weight="500" style="font-size:34px">Map the draft</text>
-<text x="631" y="132" class="ax" style="font-size:30px">Match passages to DC1-DC9</text>
-<road y="98" from="1093" to="1183" />
-<rect x="1200" y="14" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<circle cx="1242" cy="64" r="24" fill="var(--text)" />
-<text x="1242" y="75" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">3</text>
-<text x="1282" y="75" font-weight="500" style="font-size:34px">Corroborate facts</text>
-<text x="1226" y="132" class="ax" style="font-size:30px">Verify controls and vendors</text>
-<rect x="10" y="236" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<circle cx="52" cy="286" r="24" fill="var(--text)" />
-<text x="52" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">4</text>
-<text x="92" y="297" font-weight="500" style="font-size:34px">Find omissions</text>
-<text x="36" y="354" class="ax" style="font-size:30px">Draft vs. your expectations</text>
-<road y="320" from="498" to="588" />
-<rect x="605" y="236" width="470" height="168" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" />
-<circle cx="647" cy="286" r="24" fill="var(--text)" />
-<text x="647" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">5</text>
-<text x="687" y="297" font-weight="500" style="font-size:34px">Spot overclaims</text>
-<text x="631" y="354" class="ax" style="font-size:30px">Unbuilt controls and puffery</text>
-<road y="320" from="1093" to="1183" class="green" />
-<rect x="1200" y="236" width="470" height="168" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
-<circle cx="1242" cy="286" r="24" fill="var(--green)" />
-<text x="1242" y="297" text-anchor="middle" font-weight="500" style="fill:#ffffff;font-size:30px">6</text>
-<text x="1282" y="297" font-weight="500" style="font-size:34px">Conclude</text>
-<text x="1226" y="354" style="font-size:30px">Amend or evaluate together</text>
+# Compare both ways, for what is missing and what is not so
+text: What the service auditor found beside what the draft description says. Both show a vendor, so they agree. An outage that the auditor found is not in the draft: an omission. A firewall review that the draft describes was never performed: an overstatement.
+svg h=370
+<text class="ax" x="0" y="74">You found</text><text class="ax" x="0" y="224">The draft says</text>
+<rect x="300" y="0" width="430" height="120" fill="var(--building)" /><icon name="handshake" x="370" y="30" size="60" /><text x="424" y="74">A vendor</text><rect x="300" y="150" width="430" height="120" fill="var(--building)" /><icon name="handshake" x="370" y="180" size="60" /><text x="424" y="224">A vendor</text><text x="515" y="340" text-anchor="middle" font-weight="500">They agree</text>
+<rect x="775" y="0" width="430" height="120" fill="var(--building)" /><icon name="siren" x="845" y="30" size="60" /><text x="899" y="74">An outage</text><rect x="775" y="150" width="430" height="120" fill="var(--track)" /><text class="ax" x="990" y="224" text-anchor="middle">Nothing</text><text x="990" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An omission</text>
+<rect x="1250" y="0" width="430" height="120" fill="var(--track)" /><text class="ax" x="1465" y="74" text-anchor="middle">Nothing</text><rect x="1250" y="150" width="430" height="120" fill="var(--building)" /><icon name="brick-wall-shield" x="1320" y="180" size="60" /><text x="1374" y="224">A firewall review</text><text x="1465" y="340" text-anchor="middle" font-weight="500" fill="var(--green-text)">An overstatement</text>
 [phone]
-list numbers
-- Set expectations ;; Vendors (DC7), incidents (DC4), changes (DC9)
-- Map the draft ;; Match passages to each criterion; blanks are findings
-- Corroborate facts ;; Verify components, controls, and vendor roles
-- Look for omissions ;; Compare the draft against your expectations
-- Look for overstatements ;; Unbuilt controls, puffery, invalid exclusions
-- Conclude ;; Request corrections; accumulate uncorrected items
+svg h=930 w=760
+<text x="0" y="36" font-weight="500">They agree</text><rect x="0" y="62" width="370" height="120" fill="var(--building)" /><icon name="handshake" x="70" y="92" size="60" /><text x="124" y="136">A vendor</text><text class="ax" x="0" y="228">You found</text><rect x="390" y="62" width="370" height="120" fill="var(--building)" /><icon name="handshake" x="460" y="92" size="60" /><text x="514" y="136">A vendor</text><text class="ax" x="390" y="228">The draft says</text>
+<text x="0" y="356" font-weight="500" fill="var(--green-text)">An omission</text><rect x="0" y="382" width="370" height="120" fill="var(--building)" /><icon name="siren" x="70" y="412" size="60" /><text x="124" y="456">An outage</text><text class="ax" x="0" y="548">You found</text><rect x="390" y="382" width="370" height="120" fill="var(--track)" /><text class="ax" x="575" y="456" text-anchor="middle">Nothing</text><text class="ax" x="390" y="548">The draft says</text>
+<text x="0" y="676" font-weight="500" fill="var(--green-text)">An overstatement</text><rect x="0" y="702" width="370" height="120" fill="var(--track)" /><text class="ax" x="185" y="776" text-anchor="middle">Nothing</text><text class="ax" x="0" y="868">You found</text><rect x="390" y="702" width="370" height="120" fill="var(--building)" /><icon name="brick-wall-shield" x="460" y="732" size="60" /><text x="514" y="776">A review</text><text class="ax" x="390" y="868">The draft says</text>
 ```
 
 A **description misstatement** is a difference between the description and the criteria, including an omission. The SOC 2® guide gives four kinds:
@@ -82,16 +49,6 @@ A **description misstatement** is a difference between the description and the c
 | **Omission of necessary information** | A missing commitment, CUEC, CSOC, incident, change, or subsequent event |
 | **Change without reasonable justification** | Switching a subservice organization from the inclusive to the carve-out method partway through the engagement without good reason |
 | **Misstatement of fact** | A control described that has not been implemented |
-
-```drawing
-# Four kinds of description misstatements
-text: Four cards summarizing the four kinds of SOC 2 description misstatements. Inappropriate information includes unverifiable claims like "world-class security" or out-of-scope controls. Omission of necessary information leaves out a commitment, CUEC, CSOC, incident, change, or subsequent event. Unjustified change switches a vendor from inclusive to carve-out without good reason. Misstatement of fact describes a control that was never implemented.
-cards
-- :megaphone: Inappropriate info ;; Unverifiable puffery ("world-class") // or out-of-scope controls
-- :file-minus: Omitted info ;; Missing commitment, CUEC, // CSOC, incident, or change
-- :shuffle: Unjustified change ;; Switching inclusive to carve-out // partway without good reason
-- :file-x: Misstatement of fact ;; Control written in policy // but never implemented
-```
 
 <MultipleChoice id="MCQ-ISC-00710">
 
@@ -129,7 +86,7 @@ The service auditor asks management to correct each description misstatement it 
 
 ### Materiality and the Effect on the Report {/* #materiality-and-the-effect-on-the-report */}
 
-<Picture name="disaster-hot-site" />
+<Picture name="tilted-scale" />
 
 Because the description is mostly narrative, materiality is mostly qualitative: is there a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's specified parties? Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional. The SOC 2® guide's examples show the range: omitting the CSOCs for a carved-out vendor that runs the back office is material, while omitting physical controls over a site storing encrypted backup tapes is not, because the encryption protects the data. ([Materiality](./planning-and-performing-soc-engagements.md#materiality) covers the controls.)
 
@@ -142,24 +99,16 @@ Most misstatements end with an amended description. If management refuses to ame
 | A subservice organization omitted altogether | Often pervasive, because it distorts DC3, DC5, and DC7 at once |
 | An applicable Trust Services criterion omitted | Disclaimer of opinion, or withdrawal |
 
-The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
+The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria." The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
 
 ```drawing
-# How an uncorrected description issue shapes the opinion
-text: A four-step decision fork for evaluating a description misstatement or omitted criterion. First, did management amend the draft before issuance? If yes, issue an unmodified opinion with no mention of the draft error. Second, is an applicable Trust Services criterion omitted? If yes, disclaim an opinion or withdraw from the engagement. Third, is the uncorrected misstatement material (alone or aggregated with others)? If no, issue an unmodified opinion. Fourth, is the misstatement pervasive across the description (such as omitting a subservice organization, distorting DC3, DC5, and DC7 at once)? If yes, issue an adverse opinion on the description (and on design and operating effectiveness too). If no, issue a qualified opinion on the description ("except for").
-fork branch=760
-- Did management amend the draft // before report issuance? | Yes > Unmodified opinion ;; Corrected draft errors leave no trace
-- Is an applicable Trust Services // criterion omitted? | Yes > Disclaimer or withdrawal ;; Missing criterion is not merely qualified
-- Is the uncorrected misstatement // material (alone or in aggregate)? | No > Unmodified opinion ;; Immaterial issues do not modify
-- Is the effect pervasive across // the description (e.g., omitted vendor)? | Yes > Adverse opinion ;; All three opinions become adverse
-- (end) Qualified opinion on the description ("except for")
-[phone]
-fork branch=190
-- Amended before issuance? | Yes > Unmodified (no mention in report)
-- Applicable criterion omitted? | Yes > Disclaimer or withdrawal
-- Material alone or in aggregate? | No > Unmodified opinion
-- Pervasive across description? | Yes > Adverse (all opinions adverse)
-- (end) Qualified opinion ("except for")
+# What an error in the description does to the opinion
+text: Three questions about a misstatement in the description. If management corrects it, the report does not mention it. If it is not corrected but is not material, the opinion is not modified. If it is material and pervasive, the opinion on the description is adverse. If it is material but confined to a part of the description, the opinion is qualified, "except for" that part.
+fork
+- Did management correct it? | Yes > The report does not mention it
+- Is it material? | No > The opinion is not modified
+- Is it pervasive? | Yes > Adverse opinion
+- (end) Qualified opinion, "except for"
 ```
 
 <MultipleChoice id="MCQ-ISC-00712">
@@ -198,7 +147,7 @@ Materiality for the description is mostly qualitative: is there a substantial li
 
 #### Intentional Misstatements {/* #intentional-misstatements */}
 
-<Picture name="four-envelopes" />
+<Picture name="privacy-shredder-vault" />
 
 Whether a misstatement was intentional is one of the qualitative factors listed above, and it can outweigh size. A misstatement management made on purpose, such as deleting an incident from the draft to protect contract renewals, is more likely to be material than the same omission made by oversight, because the description was shaped to influence the users who rely on it.
 
@@ -242,7 +191,7 @@ A deliberate misstatement matters beyond the misstatement itself. Even after the
 
 #### Scope Limitations on the Description {/* #scope-limitations-on-the-description */}
 
-<Picture name="signs-report" />
+<Picture name="cabinet-guard" />
 
 Sometimes the problem is not a misstatement the service auditor has found but evidence it cannot get. If management will not let the service auditor see the help desk records, or a year's records were lost when a system was replaced, the service auditor cannot tell whether the description's disclosures are complete. That is a **scope limitation**. A misstatement is a known difference between the description and the criteria; a scope limitation leaves an unknown, and the opinion is worded to match.
 
@@ -269,7 +218,7 @@ The service auditor has not found a misstatement; it lacks evidence about whethe
 
 #### When Management Corrects the Description {/* #when-management-corrects-the-description */}
 
-<Picture name="torn-report" />
+<Picture name="pen-change" />
 
 Most description misstatements end with an amended description, and once management corrects one, it leaves no trace in the service auditor's report. The opinion addresses the description as finally presented, so a misstatement fixed before the report is issued is not mentioned in the opinion, in a paragraph before it, or anywhere else in the service auditor's report. Users read the corrected description and have no need to know what the draft said.
 
@@ -278,17 +227,24 @@ Deviations in a Type 2 report work differently. The service auditor's descriptio
 **Example:** Honeycomb & Hollow LLP's comparison of a client's draft found an advertising claim and an omitted CUEC, and management corrected both. Testing found two quarterly access reviews performed late, after which management added a reminder in its ticketing system. The report says nothing about the advertising claim or the CUEC, and it lists the two late reviews in the results of tests.
 
 ```drawing
-# Corrected draft errors vanish; fixed control deviations stay
-text: Two columns contrasting how the service auditor's report handles issues management corrects. Left column: a description misstatement corrected before issuance (removing an advertising claim and adding a missing CUEC) leaves no trace anywhere in the report because the opinion addresses the final description. Right column: a control deviation fixed later in the period (two late quarterly access reviews followed by a November ticketing reminder) remains in Section IV test results even when the criterion was met; management may explain its fix in Section V other information.
+# A corrected draft leaves no trace, and a late review does
+text: Two problems that management fixed, in the example of Honeycomb & Hollow's client. The advertising claim in the draft was deleted, and the report says nothing about it. After two quarterly access reviews were performed late, management added a reminder to its ticketing system, and the report still lists both late reviews in the results of tests.
+svg h=500
+<text class="ax" x="300" y="36" text-anchor="middle">The team finds</text><text class="ax" x="840" y="36" text-anchor="middle">Management fixes it</text><text class="ax" x="1380" y="36" text-anchor="middle">The report</text>
+<icon name="megaphone" x="300" y="74" size="64" /><icon name="eraser" x="840" y="74" size="64" /><icon name="file" x="1380" y="74" size="64" class="gray" />
+<trail y="180" stops="300, 840, 1380" />
+<text x="300" y="242" text-anchor="middle">An advertising claim</text><text x="840" y="242" text-anchor="middle">Deletes it from the draft</text><text class="ax" x="1380" y="242" text-anchor="middle">Says nothing about it</text>
+<icon name="calendar-clock" x="300" y="324" size="64" /><icon name="bell" x="840" y="324" size="64" /><icon name="file-text" x="1380" y="324" size="64" class="green" />
+<trail y="430" stops="300, 840, 1380" />
+<text x="300" y="492" text-anchor="middle">Two late access reviews</text><text x="840" y="492" text-anchor="middle">Adds a reminder</text><text x="1380" y="492" text-anchor="middle" fill="var(--green-text)">Lists both in the results</text>
+[phone]
 buckets
-- Amended description misstatement ;; Corrected before report issuance
-  - Advertising claim removed and missing CUEC added
-  - Opinion addresses the final, amended description
-  - __Leaves no trace__ in the service auditor's report
-- Remediated control deviation ;; Control fixed later in the period
-  - Two late quarterly access reviews; reminder added in November
-  - Section IV reports what actually happened during the period
-  - __=yellow Both late reviews stay__ in Section IV test results ;; Management may describe its fix in Section V
+- An advertising claim
+  - Management deletes it from the draft
+  - The report says nothing about it
+- Two late access reviews
+  - Management adds a reminder
+  - The report __lists both__
 ```
 
 <MultipleChoice id="MCQ-ISC-00717">
@@ -355,27 +311,22 @@ The opinion on the description addresses the description as finally presented, s
 | **Overall** | "Industry-leading, bank-grade" (3) | Cannot be evaluated | Misstatement |
 
 ```drawing
-# Polar Inc.'s draft description beside what the team found
-text: Polar Ledger's draft description excerpts marked against DC1 through DC9 alongside the team's findings. Services (DC1) and the 99.95% commitment (DC2) agree. Bank-grade security must come out. Support tools belong inside (DC3). Weekly monitoring is 50 hours by Polar and 118 hours (70.2%) by omitted vendor Sun Bear Security (DC7). Production changes were 146 through the CAB and 310 (68.0%) through the July 1 pipeline (DC5 and DC9). The firewall review was never performed (DC5), two CUECs are missing (DC6), CC6.4 remains relevant through Kingfisher (DC8), and the 9-hour (540-minute) March 10 outage exceeded the 22 minutes allowed at 99.95% (DC4).
-[left 52]
-doc Polar Ledger draft ;; Marked up
-- Cloud accounting; 99.95% uptime | OK
-- ~~Bank-grade security~~ | Out
-- Support tools outside boundaries | DC3
-- Polar monitors alerts 24/7 | DC7
-- Pipeline all year; no changes | DC5, DC9
-- Quarterly firewall review | DC5
-- Only 1 CUEC listed | DC6
-- No significant incidents | DC4
-- CC6.4 not relevant | DC8
-[right]
-stack max=168 Weekly monitoring: 168 hours
-- gray 50 50 hrs ;; Polar
-- green 118 118 hrs ;; Sun Bear (70.2%, DC7)
-stack max=456 Production changes: 456 total
-- gray 146 146 ;; CAB
-- green 310 310 ;; Pipeline (Jul-Dec, DC9)
-note March 10 outage (DC4) ;; 540 min down vs. 22 min allowed at 99.95% (98.79% uptime)
+# An unnamed vendor watches the system most of the week
+text: The 168 hours of a week of monitoring at Polar Inc. Polar's own team covers 50 of them, on weekdays from 8 a.m. to 6 p.m. Sun Bear Security, which the draft never mentions, covers the other 118, or 70.2%.
+svg h=250
+<text class="ax" x="0" y="36">Monday</text><text class="ax" x="240" y="36">Tuesday</text><text class="ax" x="480" y="36">Wednesday</text><text class="ax" x="720" y="36">Thursday</text><text class="ax" x="960" y="36">Friday</text><text class="ax" x="1200" y="36">Saturday</text><text class="ax" x="1440" y="36">Sunday</text>
+<bar x="0" y="66" width="74" class="green" /><bar x="86" y="66" width="88" class="gray" /><bar x="186" y="66" width="128" class="green" /><bar x="326" y="66" width="88" class="gray" /><bar x="426" y="66" width="128" class="green" /><bar x="566" y="66" width="88" class="gray" /><bar x="666" y="66" width="128" class="green" /><bar x="806" y="66" width="88" class="gray" /><bar x="906" y="66" width="128" class="green" /><bar x="1046" y="66" width="88" class="gray" /><bar x="1146" y="66" width="534" class="green" />
+<text x="0" y="198" font-weight="500">50 hours</text><text class="ax" x="0" y="244">Polar's own team, weekdays from 8 to 6</text><text x="840" y="198" font-weight="500" fill="var(--green-text)">118 hours</text><text class="ax" x="840" y="244">Sun Bear Security, not in the draft</text>
+[phone]
+svg h=700 w=760
+<text class="ax" x="0" y="38">Mon</text><rect x="110" y="0" width="640" height="52" fill="var(--tint)" /><rect x="323" y="0" width="267" height="52" fill="var(--ahead)" />
+<text class="ax" x="0" y="104">Tue</text><rect x="110" y="66" width="640" height="52" fill="var(--tint)" /><rect x="323" y="66" width="267" height="52" fill="var(--ahead)" />
+<text class="ax" x="0" y="170">Wed</text><rect x="110" y="132" width="640" height="52" fill="var(--tint)" /><rect x="323" y="132" width="267" height="52" fill="var(--ahead)" />
+<text class="ax" x="0" y="236">Thu</text><rect x="110" y="198" width="640" height="52" fill="var(--tint)" /><rect x="323" y="198" width="267" height="52" fill="var(--ahead)" />
+<text class="ax" x="0" y="302">Fri</text><rect x="110" y="264" width="640" height="52" fill="var(--tint)" /><rect x="323" y="264" width="267" height="52" fill="var(--ahead)" />
+<text class="ax" x="0" y="368">Sat</text><rect x="110" y="330" width="640" height="52" fill="var(--tint)" />
+<text class="ax" x="0" y="434">Sun</text><rect x="110" y="396" width="640" height="52" fill="var(--tint)" />
+<rect x="0" y="510" width="40" height="40" fill="var(--ahead)" /><text x="64" y="543"><tspan font-weight="500">50 hours:</tspan> Polar's own team</text><rect x="0" y="586" width="40" height="40" fill="var(--tint)" /><text x="64" y="619"><tspan font-weight="500">118 hours:</tspan> Sun Bear Security,</text><text x="64" y="665">not in the draft</text>
 ```
 
 ### Solution {/* #solution */}
@@ -385,6 +336,15 @@ note March 10 outage (DC4) ;; 540 min down vs. 22 min allowed at 99.95% (98.79% 
 **DC3: components left outside the boundaries.** The support console is software that reaches customer data, the 24 agents are people with that access, and the help desk portal is how customers report outages and security problems. All are needed to provide the service and to meet the commitment to restrict access to authorized users, so they belong inside, with the controls over support access described; that the portal is another company's software does not move it outside. The billing system and website can stay out.
 
 **DC4: an incident is missing.** The outage qualifies on both grounds: a control failed (the failover configuration was not updated when the database changed), and a principal commitment was significantly missed. A 99.95% commitment allows about 22 minutes of downtime in a 31-day month; 9 hours is more than 24 times that, and March availability was 98.79%. That it was not a security incident is irrelevant, because DC4 covers availability failures. A suitable disclosure: "On March 10, 2026, a failed database update made Polar Ledger unavailable for nine hours because automatic failover did not occur. Availability for March was 98.79%, below the 99.95% commitment, and affected customers received service credits. Since April, Polar tests failover after every database change."
+
+```drawing
+# The outage was too long to leave out
+text: Two bars on one scale of minutes. A commitment to be available 99.95% of the time allows about 22 minutes of downtime in a 31-day month. The outage on March 10 lasted 9 hours, more than 24 times that.
+stack max=540 What 99.95% allows in March
+- gray 22 About 22 minutes
+stack max=540 The outage on March 10
+- green 540 9 hours ;; More than 24 times as long
+```
 
 **DC5: three statements about controls are wrong.** The pipeline governed changes only from July 1, so the CAB approval that operated before then must be described too, and the team will test both. The firewall review does not exist, so it comes out, and the team then judges whether criterion CC6.6 (protection against threats from outside the system's boundaries) is met without it. And the monitoring controls under CC7.2 must say who performs them.
 
@@ -434,7 +394,7 @@ DC2 asks only that the principal service commitments and system requirements be 
 
 ### Conclusions and Report Effect {/* #conclusions-and-report-effect */}
 
-<Picture name="firewall-shield-wall" />
+<Picture name="signs-report" />
 
 Polar's management accepts every change but one. It adds Sun Bear with its CSOCs, corrects the monitoring description, adds the two CUECs, discloses the March incident, describes the CAB and the July 1 change, deletes the firewall review and the advertising claim, and replaces excerpt 10. It refuses to bring the support console and help desk portal inside the boundaries, saying support "is not part of the product."
 
@@ -499,24 +459,18 @@ Outsourcing an activity does not make its criterion irrelevant: Polar's descript
 | Item 7 and .25c: CUECs | Reconcile payroll registers | Agrees with the design | Met |
 | Changes (Type 2) | None | Agrees with the change log | Met |
 
-<Picture name="audit" />
+<Picture name="pay-stubs" />
 
 The tax service is the serious finding: it produces amounts in most clients' financial statements, so leaving it out omits information user auditors need and leaves the control objectives incomplete. Bear Co. adds the service and an objective such as "Controls provide reasonable assurance that payroll taxes are calculated, deposited, and filed accurately and on time," with the related controls for the service auditor to evaluate and test, and it describes its monitoring of Kingfisher. Had it refused, the service auditor would have modified the opinion on fair presentation. Notice what the SOC 1® comparison did not need (incidents, commitments, criteria declared not relevant) and what it needed instead: a judgment on whether management's own control objectives fit the services.
 
 The same judgment works in the other direction. A SOC 1® examination addresses controls likely to be relevant to user entities' internal control over financial reporting, so the description must cover the services that feed clients' financial statements and the records behind them, but it need not cover a service that produces nothing for them. The tax service had to come in because it creates liabilities and expense that clients record; an advisory service with no effect on clients' accounting could stay out without making the description unfair or the control objectives incomplete.
 
 ```drawing
-# SOC 1 vs. SOC 2 description comparisons: what changes
-text: Two columns comparing SOC 1 and SOC 2 description evaluations. SOC 1 (Bear Co.) focuses on services feeding user entities' internal control over financial reporting, requires management's control objectives to be reasonable (including IT general controls), and omits non-financial services without declaring them not relevant. SOC 2 (Polar Inc.) evaluates against DC1 through DC9, requires principal service commitments and system requirements (DC2), system incidents (DC4), significant changes (DC9), and accounting for all applicable Trust Services Criteria (DC8).
-buckets
-- SOC 1 (Bear Co.) ;; Controls relevant to clients' ICFR
-  - Cover every service feeding financial statements ;; Payroll plus the 85.0% tax service
-  - Judge management's control objectives ;; Must be reasonable, including IT general controls
-  - Omit non-financial services cleanly ;; No "not relevant" criterion needed
-- SOC 2 (Polar Inc.) ;; Nine description criteria (DC1-DC9)
-  - Disclose commitments and requirements ;; DC2: stated promises, such as 99.95% uptime
-  - Disclose incidents and changes ;; DC4 (outages and breaches) and DC9 (pipeline switch)
-  - Keep outsourced criteria relevant ;; DC8: point to Kingfisher's CSOCs for CC6.4
+# The draft leaves out a service that most clients use
+text: Of Bear Co.'s 640 payroll clients, 544, or 85.0%, also have Bear Co. calculate, deposit, and file their payroll taxes. The draft description says nothing of that service, though it feeds those clients' financial statements. The other 96 clients use payroll processing alone.
+stack max=640 Bear Co.'s 640 payroll clients
+- green 544 544 ;; Payroll taxes too, which the draft never mentions
+- gray 96 96 ;; Payroll alone
 ```
 
 <MultipleChoice id="MCQ-ISC-00722">

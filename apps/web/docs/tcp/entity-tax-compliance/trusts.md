@@ -5,11 +5,11 @@ description: "Simple, complex, and grantor trusts, distributable net income, and
 
 # Trusts
 
-<Picture name="banker" />
+<Picture name="giving" />
 
 A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income, and ends with the filing rules for Form 1041.
 
-<Picture name="estate" />
+<Picture name="tax-return" />
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made the current rate structure permanent and did not amend the rules for DNI or the income distribution deduction. It did rewrite §68, which starting in 2026 reduces the itemized deductions of a taxpayer whose income reaches the 37% bracket: by 2/37 of those deductions or, if it is less, 2/37 of the amount by which taxable income before them exceeds the start of that bracket. An earlier version of the limit exempted estates and trusts, and the new one does not. Which of a trust's deductions it reaches is still being debated, so the computations in this chapter leave it out.
 
@@ -83,7 +83,7 @@ A trust is simple for a year only if it must distribute all of its accounting in
 
 ### Grantor Trusts {/* #grantor-trusts */}
 
-<Picture name="family-papers" />
+<Picture name="cash-chest" />
 
 A **grantor trust** is one in which the grantor keeps enough control or benefit that the Code ignores the trust for income tax purposes. All of its income, deductions, and credits are taxed to the **grantor**, not to the trust or the beneficiaries. The trust reports the items to the grantor, either through a Form 1041 that serves as an information return or through an optional reporting method. Powers or interests that create grantor trust status include:
 
@@ -96,18 +96,12 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 | Income that is or may be paid to, or accumulated for, the **grantor or the grantor's spouse** | §677 |
 
 ```drawing
-# Trust roles and who pays tax on trust income
-text: The four roles in a trust (grantor, trustee, income beneficiary, and remainderman) and a decision fork showing who pays income tax. If the grantor keeps a §§673-677 power or benefit, such as the right to revoke, it is a grantor trust and the grantor pays tax on all items. Otherwise, if the instrument requires distributing all accounting income currently with no charity and no corpus paid that year, it is a simple trust ($300 exemption; beneficiaries pay tax on DNI). All other non-grantor trusts are complex trusts ($100 exemption, or $300 if required to distribute all income), paying tax on income kept while beneficiaries pay tax on distributed DNI.
-cards
-- :user-plus: Grantor ;; Creates and funds the trust
-- :landmark: Trustee ;; Manages corpus and pays out income
-- :wallet: Income beneficiary ;; Receives current accounting income
-- :clock: Remainderman ;; Receives corpus when trust ends
-fork
-- Does the grantor keep a §§673-677 power // or benefit (e.g., revocable trust)? | Yes > __Grantor trust__ (grantor pays tax)
-- Must it distribute all income, with no charity // and no corpus paid this year? | Yes > __Simple trust__ ($300 exemption)
-- (end) Complex trust ($100 or $300 exemption)
-small Complex trusts deduct $300 if required to distribute all income, else $100; non-grantor trusts deduct distributed DNI (taxed on K-1).
+# Who pays the tax depends on the kind of trust
+text: Three kinds of trusts and who pays the tax on their income. In a grantor trust, the grantor pays, because the grantor keeps control or a benefit. In a simple trust, the beneficiaries pay on the income, which the trust must pay out to them. In a complex trust, the beneficiaries pay on what they receive, and the trust pays on what it keeps.
+cards h=220
+- ![retired] Grantor trust ;; The grantor pays, // having kept control
+- ![family] Simple trust ;; The beneficiaries pay // on what they receive
+- ![locked-fund] Complex trust ;; The trust pays // on what it keeps
 ```
 
 <MultipleChoice id="MCQ-TCP-00443">
@@ -182,7 +176,7 @@ While Sam was alive, the trust was a grantor trust and he was treated as owning 
 
 #### The §645 Election {/* #the-645-election */}
 
-<Picture name="keys" />
+<Picture name="estate" />
 
 After the grantor's death, a revocable trust often does the work a probate estate would otherwise do, but the tax law treats estates more generously than trusts. An estate may choose a fiscal year and deducts a \$600 exemption; a trust must use the calendar year and deducts \$300 or \$100. Section 645 lets the trustee and the executor elect to treat a **qualified revocable trust**, one that was a grantor trust because the decedent could revoke it, as part of the decedent's estate for income tax purposes. The trust's income is then reported on the estate's Form 1041 under the estate's rules.
 
@@ -219,7 +213,7 @@ flowchart TD
     C --> E["Trust Claims Income Distribution Deduction"]
 ```
 
-<Picture name="check" />
+<Picture name="safe" />
 
 Keeping income in the trust is expensive. The trust brackets use four of the individual rates, 10%, 24%, 35%, and 37%, but they are compressed: for 2026 the 37% rate applies to taxable income over \$16,000 (\$16,500 for 2027; the bracket amounts are indexed). Undistributed net investment income above that same point is also subject to the 3.8% net investment income tax. Distributing income to beneficiaries in lower brackets therefore saves tax. A complex trust can even elect to treat distributions made within the first **65 days** of the next year as made on the last day of the current year, which lets the trustee fine-tune the deduction after year-end. The election can cover no more than the trust's accounting income or its DNI for the year, whichever is greater, less the amounts already paid or required to be paid for that year.
 
@@ -324,39 +318,21 @@ Deductible expenses reduce DNI whether the trustee charges them to income or to 
 > | **DNI** | **\$80,000** |
 
 ```drawing
-# Kodiak Family Trust: TAI vs. DNI vs. taxable income before IDD
-text: Side-by-side comparison of Trust Accounting Income ($82,000), Distributable Net Income ($80,000), and Taxable Income before the income distribution deduction ($95,900) for the Kodiak Family Trust, plus the statutory DNI bridge. Taxable interest ($50,000) and dividends ($30,000) enter all three columns. Tax-exempt interest ($10,000) enters TAI in full, enters DNI net of its $1,000 allocable fee ($9,000), and is excluded from taxable income. The $25,000 corpus capital gain enters only taxable income before IDD. Trustee fees ($10,000 total) reduce TAI by the $8,000 charged to income, and reduce DNI and taxable income by the $9,000 deductible portion. The $100 complex trust exemption reduces only taxable income. The DNI bridge reconciles $95,900 taxable income before IDD plus $100 exemption plus $9,000 net tax-exempt interest minus $25,000 corpus gain to $80,000 DNI.
-table Item | Accounting income (TAI) | DNI | Taxable (before IDD)
-- Taxable interest | $50,000 | $50,000 | $50,000
-- Dividends | 30,000 | 30,000 | 30,000
-- Tax-exempt interest (net in DNI) | 10,000 | 9,000 | 0
-- LTCG (allocated to corpus) | 0 | 0 | 25,000
-- Trustee fees ($8K inc. / $9K ded.) | (8,000) | (9,000) | (9,000)
-- Complex trust exemption | 0 | 0 | (100)
-- (total) Total | $82,000 | $80,000 | $95,900
-cap Statutory bridge from taxable income before IDD to DNI
-bridge h=340 $
-- (start) TI before // IDD | 95900
-- Add // exemption | +100
-- Add net // exempt int. | +9000
-- Less corpus // LTCG | -25000
+# DNI leaves out the gain that stays in corpus
+text: From the Kodiak Family Trust's taxable income before the distribution deduction to its DNI. It starts at $95,900. Adding back the $100 exemption and $9,000 of net tax-exempt interest, and taking out the $25,000 capital gain, leaves DNI of $80,000.
+bridge h=400 $
+- (start) Taxable // income | 95900
+- Exemption | +100
+- Tax-exempt // interest | +9000
+- Capital // gain | -25000
 - (total) green DNI | 80000
 [phone]
-table Item ($ in thousands) | TAI | DNI | Taxable
-- Taxable interest | $50 | $50 | $50
-- Dividends | 30 | 30 | 30
-- Tax-exempt (net) | 10 | 9 | 0
-- Corpus LTCG | 0 | 0 | 25
-- Trustee fees | (8) | (9) | (9)
-- Exemption | 0 | 0 | (0.1)
-- (total) Total | $82 | $80 | $95.9
-cap Bridge to DNI
-table Adjustment | Amount
-- Taxable income before IDD | $95,900
-- Add: exemption | 100
-- Add: net tax-exempt interest | 9,000
-- Less: corpus capital gain | (25,000)
-- (total) Distributable net income (DNI) | $80,000
+table From taxable income to DNI | Amount
+- Taxable income | $95,900
+- Exemption | 100
+- Tax-exempt interest | 9,000
+- Capital gain | (25,000)
+- (total) DNI | $80,000
 ```
 
 <MultipleChoice id="MCQ-TCP-00449">
@@ -388,7 +364,7 @@ Taxable income before the distribution deduction is \$30,000 + \$20,000 + \$15,0
 
 #### When Capital Gains Are Part of DNI {/* #when-capital-gains-are-part-of-dni */}
 
-<Picture name="family" />
+<Picture name="coin-sprout" />
 
 DNI leaves out capital gains allocated to corpus because the income beneficiaries never receive them, so the trust pays the tax on them. When the beneficiaries do receive the gains, the gains belong in DNI, carry out to the beneficiaries, and keep their character on the beneficiaries' returns. Under the regulations, that happens in three situations:
 
@@ -460,34 +436,15 @@ $$\text{Trust taxable income} = \text{Gross income} - \text{Deductions} - \text{
 > Dana reports \$60,000 of interest and \$20,000 of dividends. For a simple trust that distributes all of its income, the trust's taxable income is usually just its corpus capital gains less the exemption.
 
 ```drawing
-# Income distribution deduction: lesser-of cap and simple trust split
-text: The income distribution deduction (IDD) equals the lesser of distributions paid or required to be paid, or DNI, minus any tax-exempt income carried out. For the Bear Family Trust (a simple trust with no expenses or tax-exempt income), gross income is $115,000 ($60,000 interest, $20,000 dividends, and $35,000 long-term capital gain allocated to corpus). Required distribution and DNI are both $80,000, so the IDD is $80,000 (taxed to Dana on K-1). The trust deducts the $80,000 IDD and its $300 simple trust exemption, leaving $34,700 of trust taxable income (the $35,000 corpus gain minus $300).
-[left 48]
-cap The lesser-of rule for IDD
-eq Lesser of (distributions, DNI) | - tax-exempt share | = __IDD__
-stack max=115000 Bear Family Trust gross income: $115,000
-- green 80000 $80,000 ;; Passes to Dana (IDD = DNI)
-- dark 35000 $35,000 ;; Corpus gain
-small Dana reports $60,000 interest + $20,000 dividends on K-1
-[right]
-cap Bear Family Trust taxable income ($ in thousands)
-bridge h=300 $
-- (start) Gross // income | 115
-- IDD // to Dana | -80
-- $300 // exempt. | -0.3
-- (total) green Trust // TI | 34.7
-small Simple trust taxable income usually equals corpus gains minus $300
-[phone]
-cap The lesser-of rule for IDD
-eq Lesser of (distributions, DNI) | - tax-exempt share | = __IDD__
-stack max=115000 Bear Family Trust gross income: $115,000
-- green 80000 $80,000 ;; Passes to Dana (IDD = DNI)
-- dark 35000 $35,000 ;; Stays in corpus (LTCG)
-table Bear Family Trust taxable income | Amount
-- Gross income (interest, dividends, LTCG) | $115,000
-- Less: income distribution deduction | (80,000)
-- Less: simple trust exemption | (300)
-- (total) Trust taxable income | $34,700
+# Dana is taxed on what the trust pays out to her
+text: The Bear Family Trust's $115,000 of income in two bars. It earns $60,000 of interest, $20,000 of dividends, and a $35,000 capital gain. Dana is taxed on the $80,000 of interest and dividends, which the trust pays to her and deducts. The trust is taxed on the $35,000 gain that it keeps, less its $300 exemption.
+stack max=115000 What the trust earns: $115,000
+- gray 60000 $60,000 ;; Interest
+- gray 20000 $20,000 ;; Dividends
+- gray 35000 $35,000 ;; Capital gain
+stack max=115000 Who is taxed on it
+- green 80000 $80,000 ;; Dana
+- dark 35000 $35,000 ;; The trust, less $300
 ```
 
 <MultipleChoice id="MCQ-TCP-00452">
@@ -515,7 +472,7 @@ A trustee can make a distribution in property instead of cash, such as shares of
 
 The trustee can instead elect under §643(e)(3) to treat the property as sold to the beneficiary at fair market value. The trust then recognizes the gain, the distribution counts at fair market value, and the beneficiary's basis is fair market value. The election is made on the trust's return and covers every in-kind distribution the trust makes that year. Neither rule applies to a gift of specific property that the trust instrument directs, which carries out no DNI at all.
 
-<Picture name="refund-check" />
+<Picture name="scale" />
 
 Both rules assume that the trustee chose to make the distribution. When property satisfies a beneficiary's right to a fixed dollar amount, or to income that must be distributed currently, the trust is treated as having sold it at fair market value, with or without the election, and recognizes the gain.
 
@@ -571,38 +528,22 @@ Distributions carry out each class of income in DNI in proportion to its share o
 > Sam reports \$37,500 + \$15,750 = **\$53,250** and excludes the \$6,750. The trust's distribution deduction is the lesser of \$60,000 or \$80,000, minus the \$6,750 of tax-exempt interest, which is **\$53,250**, matching what Sam reports. The trust's taxable income is \$95,900 - \$53,250 = **\$42,650**: the \$25,000 capital gain plus the \$17,750 of interest and dividends it kept, less the \$100 exemption.
 
 ```drawing
-# Pro-rata character split and tax-exempt carve-out from IDD
-text: Kodiak Family Trust's $60,000 distribution to Sam is 75% of its $80,000 DNI, so it carries out 75% of each income class: $37,500 of the $50,000 taxable interest, $15,750 of the $21,000 dividends, and $6,750 of the $9,000 net tax-exempt interest. Because tax-exempt interest is never deductible, the trust's income distribution deduction is $60,000 minus $6,750, or $53,250 (matching what Sam reports as taxable income). Subtracting $53,250 from $95,900 of taxable income before IDD leaves $42,650 of trust taxable income.
-[left 48]
-cap DNI vs. 75% carried out to Sam ($ in thousands)
-columns h=340 $ stacked
-- (legend) dark Taxable interest
-- (legend) gray Dividends
-- (legend) green Tax-exempt
-- Total DNI // ($80,000) | 50 | 21 | 9
-- To Sam // ($60,000) | 37.5 | 15.75 | 6.75
-[right]
-cap Income distribution deduction (IDD)
-eq $60,000 paid | - $6,750 exempt | = __$53,250 IDD__
-cap Trust's 2026 taxable income ($ in thousands)
-bridge h=240 $
-- (start) TI before // IDD | 95.9
-- IDD // to Sam | -53.25
-- (total) green Trust // TI | 42.65
-small Trust pays tax on $25,000 corpus gain + $17,750 retained taxable income - $100 exemption
+# Sam gets three-quarters of each kind of income
+text: The kinds of income in the Kodiak Family Trust's $80,000 of DNI, and in the $60,000 that Sam receives, which is 75% of it. Interest is $50,000 of DNI and $37,500 of Sam's part. Dividends are $21,000 and $15,750. Tax-exempt interest is $9,000 and $6,750, and he does not pay tax on it.
+columns h=360 $
+- (legend) gray The trust's DNI
+- (legend) green Sam's 75%
+- Interest | 50000 | 37500
+- Dividends | 21000 | 15750
+- Tax-exempt // interest | 9000 | 6750
 [phone]
-cap DNI vs. 75% carried out to Sam
-table Class | DNI | To Sam (75%)
-- Taxable interest | $50,000 | $37,500
-- Dividends | 21,000 | 15,750
-- Tax-exempt interest | 9,000 | 6,750
-- (total) Total | $80,000 | $60,000
-cap IDD and trust taxable income
-eq $60,000 paid | - $6,750 exempt | = __$53,250 IDD__
-table Computation | Amount
-- Taxable income before IDD | $95,900
-- Less: income distribution deduction | (53,250)
-- (total) Trust taxable income | $42,650
+columns h=360 $
+- (legend) gray The trust's DNI
+- (legend) green Sam's 75%
+- Interest | 50 | 37.5
+- Dividends | 21 | 15.75
+- Tax-exempt // interest | 9 | 6.75
+small In thousands
 ```
 
 **Several beneficiaries.** When a complex trust's distributions exceed DNI, DNI is carried out first to income that must be distributed currently (the **first tier**), and any DNI left is shared pro rata among all other distributions (the **second tier**), such as discretionary payments and distributions of corpus. A beneficiary never reports more than the DNI assigned to him or her; the rest of the distribution carries out no income and is tax-free.
@@ -610,17 +551,14 @@ table Computation | Amount
 > **Example:** Suppose instead that the Kodiak Family Trust must pay Dana \$50,000 of income each year, and this year it also makes a \$60,000 discretionary distribution to Sam. Dana's first-tier \$50,000 carries out \$50,000 of the \$80,000 of DNI. Only \$30,000 of DNI is left for the second tier, so Sam's \$60,000 carries out \$30,000 of DNI, and the other \$30,000 reaches him tax-free.
 
 ```drawing
-# Tier 1 (mandatory) absorbs DNI before Tier 2 (discretionary)
-text: Three bars on one $110,000 scale for the Kodiak Family Trust, which has $80,000 of DNI and pays $110,000 in total distributions. First, Dana's required $50,000 Tier 1 distribution absorbs the first $50,000 of DNI (100% taxable), leaving $30,000 of DNI for Tier 2. Second, Sam's discretionary $60,000 Tier 2 distribution carries out the remaining $30,000 of DNI (taxable), and the other $30,000 reaches Sam tax-free. Multiple Tier 2 beneficiaries share remaining DNI pro rata.
-stack max=110000 Available DNI: $80,000
-- dark 50000 $50,000 ;; Used by Tier 1 (Dana)
-- green 30000 $30,000 ;; Left for Tier 2 (Sam)
-stack max=110000 Tier 1: Dana's required distribution ($50,000)
-- dark 50000 $50,000 ;; 100% taxable DNI
-stack max=110000 Tier 2: Sam's discretionary distribution ($60,000)
-- green 30000 $30,000 ;; Taxable DNI (remaining)
-- (hatch) 30000 $30,000 ;; Tax-free (above DNI)
-small Required (Tier 1) distributions absorb DNI first. Multiple Tier 2 beneficiaries share any remaining DNI pro rata.
+# Dana's required income uses the trust's DNI first
+text: The Kodiak Family Trust's $80,000 of DNI and Sam's payment, on one scale. Dana's required $50,000 uses DNI first, which leaves $30,000. Sam receives $60,000, so $30,000 of it is taxed and the other $30,000 is tax-free.
+stack max=80000 The trust's DNI: $80,000
+- gray 50000 $50,000 ;; Dana, first tier
+- green 30000 $30,000 ;; Left for Sam
+stack max=80000 Sam's payment: $60,000
+- green 30000 $30,000 ;; Taxed
+- (hatch) 30000 $30,000 ;; Tax-free
 ```
 
 <MultipleChoice id="MCQ-TCP-00455">
@@ -684,7 +622,7 @@ Under §167(d), when the instrument does not require a depreciation reserve, the
 
 #### Charitable Contributions From Gross Income {/* #charitable-contributions-from-gross-income */}
 
-<Picture name="charitable-floor-lanes" />
+<Picture name="university" />
 
 A complex trust deducts a charitable contribution only if its instrument authorizes the gift and the amount is paid out of the trust's gross income. Two more rules matter in computations. First, when the instrument does not say which income a gift comes from, the gift is treated as paid proportionately from each class of the trust's income, and the part treated as paid from tax-exempt income is not deductible. Second, the charitable deduction is taken in figuring taxable income before the distribution deduction, so it reduces DNI. A charity is not treated as a beneficiary: a contribution carries out no DNI and takes no part in the tier rules. The trustee may also elect to treat a contribution paid in the following year as paid in the current year.
 
@@ -739,7 +677,7 @@ A trust must file Form 1041 if it has any taxable income, gross income of \$600 
 
 ### Terminating a Trust {/* #terminating-a-trust */}
 
-<Picture name="tilted-scale" />
+<Picture name="case-closed" />
 
 A trust ends when its purpose is complete, typically when the income beneficiary dies or a beneficiary reaches a stated age, and the trustee distributes the corpus. In the final year, everything the trust holds is distributed, so capital gains realized that year are carried out to the beneficiaries through DNI (see [When Capital Gains Are Part of DNI](#when-capital-gains-are-part-of-dni) above), and the distribution deduction usually leaves the trust with no taxable income.
 
@@ -748,24 +686,12 @@ Tax benefits the trust can no longer use pass to the beneficiaries who receive i
 > **Example:** The Cub Family Trust terminates in 2026, when its income beneficiary dies, and distributes all of its property to Pat, the remainderman. It has a \$12,000 long-term capital loss carryover from earlier years that it never used. Pat reports the \$12,000 as a long-term capital loss carryover on her own 2026 return, where it offsets her capital gains and up to \$3,000 of ordinary income, with the rest carried forward.
 
 ```drawing
-# Final year of a trust: what passes out to beneficiaries (§642(h))
-text: Summary of tax items when a trust terminates and distributes all property to its remaindermen in proportion to their shares. Final-year capital gains enter DNI and carry out to beneficiaries. Unused capital loss and NOL carryovers pass out, keep their character, and carry forward on the beneficiaries' returns (for example, Pat receives Cub Family Trust's $12,000 long-term capital loss carryover). Final-year excess deductions over gross income pass out for the termination year only, keeping their character (such as §67(e) trustee fees deducted for AGI). The trust's exemption ($300 or $100) and charitable deduction do not pass out.
-buckets
-- Final-year gains ;; Carried out in DNI
-  - Capital gains realized in the final year enter DNI
-  - Taxed to beneficiaries on final K-1
-  - Trust usually has $0 taxable income
-- Loss carryovers ;; Carry forward on beneficiary return
-  - Unused capital loss and NOL carryovers pass out
-  - Keep character in beneficiary's hands
-  - __Cub Trust: $12,000 LTCL to Pat__ (offsets gains + up to $3,000 ordinary; excess carries forward)
-- Excess deductions ;; Termination year only
-  - Final-year deductions exceeding gross income
-  - Deductible only in the year the trust ends
-  - §67(e) trust fees remain deductible for AGI
-list tight
-- (v) Allocated by share ;; Items pass to remaindermen in proportion to property received
-- (x) Excluded from excess ;; Trust's exemption ($300/$100) and charitable deduction never pass out
+# A trust's last tax items go with its property
+text: What the beneficiaries take over when a trust ends. The gains of the final year are taxed to them through DNI. Unused loss carryovers, such as Pat's $12,000 capital loss from the Cub Family Trust, carry forward on their returns. Excess deductions count only in the year in which the trust ends.
+cards
+- :trending-up: Final gains ;; Taxed to them // through DNI
+- :trending-down: Unused losses ;; Carry forward on // their returns
+- :receipt: Excess deductions ;; Count only in // the final year
 ```
 
 <MultipleChoice id="MCQ-TCP-00460">

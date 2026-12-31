@@ -5,7 +5,7 @@ description: "Static and flexible budgets, and the standard cost variances for m
 
 # Variance Analysis
 
-<Picture name="tilted-scale" />
+<Picture name="plan" />
 
 A budget is a plan, and a variance is the gap between the plan and what happened. Variance analysis turns that gap into an explanation: how much came from selling fewer units, how much from paying more for materials, and how much from a crew that took longer than it should have. The explanation matters more than the number, because it tells managers where to look and who can fix the problem.
 
@@ -58,30 +58,24 @@ The flexible budget restates the budget for the 12,000 units actually made: vari
 Polar missed its static budget by \$16,000, and the flexible budget shows why. Selling 1,000 fewer units than planned cost \$20,000 of contribution margin (1,000 × \$20). Given the units it did sell, Polar did \$4,000 better than the flexible budget: the \$2 higher price added \$18,000, which more than covered \$9,000 of extra variable cost and \$5,000 of extra fixed cost. Compared with the static budget, variable costs look \$21,000 favorable, but only because Polar made fewer units. Against the flexible budget they ran \$9,000 over, and the materials, labor, and variable overhead variances described below would show where.
 
 ```drawing
-# Polar Inc.'s operating income walk from static budget to actual
-text: A waterfall bridge walking Polar Inc.'s operating income from the static budget of $40,000 down $20,000 for lower sales volume, up $18,000 for higher selling price, down $9,000 for variable costs, and down $5,000 for fixed costs to actual operating income of $24,000.
+# Lower volume cost Polar more than anything else
+text: Polar Inc.'s operating income, from the static budget of $40,000 to the actual $24,000. Lower volume takes off $20,000. The higher price adds $18,000. Variable costs take off $9,000 and fixed costs $5,000.
 slide: bar/3.1/walk
-bridge h=470 $
-- (start) Static budget | 40,000
-- green Volume | -20,000
-- gray Price | +18,000
-- gray Variable costs | -9,000
-- gray Fixed costs | -5,000
-- (total) Actual | 24,000
+bridge h=420 $
+- (start) Static budget | 40000
+- Volume | -20000
+- Price | +18000
+- Variable costs | -9000
+- Fixed costs | -5000
+- (total) Actual | 24000
 [phone]
-svg h=624
-<text x="0" y="32" font-weight="500">Static budget</text><text x="816" y="32" text-anchor="end" font-weight="500">$40,000</text>
-<bar x="0" y="48" width="800" class="dark" height="34" />
-<text x="0" y="136">Sales volume</text><text x="816" y="136" text-anchor="end">-$20,000</text>
-<bar x="400" y="152" width="400" class="green" height="34" />
-<text x="0" y="240">Selling price</text><text x="816" y="240" text-anchor="end">+$18,000</text>
-<bar x="400" y="256" width="360" class="gray" height="34" />
-<text x="0" y="344">Variable costs</text><text x="816" y="344" text-anchor="end">-$9,000</text>
-<bar x="580" y="360" width="180" class="gray" height="34" />
-<text x="0" y="448">Fixed costs</text><text x="816" y="448" text-anchor="end">-$5,000</text>
-<bar x="480" y="464" width="100" class="gray" height="34" />
-<text x="0" y="552" font-weight="500">Actual</text><text x="816" y="552" text-anchor="end" font-weight="500">$24,000</text>
-<bar x="0" y="568" width="480" class="dark" height="34" />
+table Operating income | Amount
+- Static budget | $40,000
+- Lower volume | -$20,000
+- Higher price | $18,000
+- Variable costs | -$9,000
+- Fixed costs | -$5,000
+- (total) Actual | $24,000
 ```
 
 <MultipleChoice id="MCQ-BAR-00128">
@@ -103,7 +97,7 @@ The flexible budget restates the plan for the 22,000 units actually sold: contri
 
 ### The Variance Map {/* #the-variance-map */}
 
-<Picture name="plan" />
+<Picture name="signpost" />
 
 Every variance in this chapter and in [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md) is a branch of the static budget variance. Read the map from left to right as a series of questions. Did operating income miss the plan because of volume, or because of performance at the volume achieved? If volume, was it the total number of units or the mix? If performance, was it the prices charged, the prices paid for inputs, or the quantity of inputs used?
 
@@ -163,64 +157,19 @@ A flexible budget is only as good as its cost formula, and a formula of a fixed 
 Suppose Sun Bear Co.'s packing department budgets variable costs of \$4 a carton and supervision of \$12,000 a month for up to 10,000 cartons, rising to \$18,000 for 10,001 to 15,000 cartons because a second supervisor is needed. The static budget was 9,000 cartons: 9,000 × \$4 + \$12,000 = \$48,000. The department packed 11,000 cartons at a cost of \$63,000. Flexing only the variable costs gives 11,000 × \$4 + \$12,000 = \$56,000 and an apparent overrun of \$7,000. The correct flexible budget includes the second supervisor, 11,000 × \$4 + \$18,000 = \$62,000, so the flexible budget variance is only \$1,000 unfavorable. The extra \$6,000 of supervision is a result of the higher volume, so it belongs in the difference between the flexible and static budgets, not in the flexible budget variance.
 
 ```drawing
-# Crossing 10,000 cartons triggers a $6,000 step, leaving only $1,000 of overspending
-text: Step-cost flexible budget chart for Sun Bear Co.'s packing department ($4 variable cost per carton plus $12,000 supervision up to 10,000 cartons, stepping to $18,000 above 10,000 cartons). At the static budget of 9,000 cartons, budgeted cost is $48,000. At actual volume of 11,000 cartons, flexing without the step (dashed line) gives $56,000 and a misleading $7,000 unfavorable variance against the $63,000 actual cost. The true flexible budget steps up $6,000 at 10,000 cartons to $62,000 at 11,000 cartons, leaving a true flexible budget variance of only $1,000 unfavorable.
-svg h=500
-<path class="gr" d="M200 60H1240M200 124H1240M200 188H1240M200 252H1240M200 316H1240M200 380H1240" />
-<path d="M720 60V380" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<path d="M200 40V380H1240" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="176" y="72" text-anchor="end" class="ax">$80k</text>
-<text x="176" y="136" text-anchor="end" class="ax">$70k</text>
-<text x="176" y="200" text-anchor="end" class="ax">$60k</text>
-<text x="176" y="264" text-anchor="end" class="ax">$50k</text>
-<text x="176" y="328" text-anchor="end" class="ax">$40k</text>
-<text x="176" y="392" text-anchor="end" class="ax">$30k</text>
-<text x="200" y="428" text-anchor="middle" class="ax">6,000</text>
-<text x="590" y="428" text-anchor="middle" class="ax">9,000</text>
-<text x="720" y="428" text-anchor="middle" font-weight="600">10,000</text>
-<text x="850" y="428" text-anchor="middle" font-weight="600">11,000</text>
-<text x="1240" y="428" text-anchor="middle" class="ax">14,000</text>
-<text x="720" y="478" text-anchor="middle" class="ax">Cartons packed (2nd supervisor required above 10,000)</text>
-<path d="M200 341.6L720 239.2" stroke="var(--green)" stroke-width="6" fill="none" />
-<path d="M720 239.2L1240 136.8" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<path d="M720 239.2V200.8" stroke="var(--text)" stroke-width="3.5" stroke-dasharray="6 6" fill="none" />
-<path d="M720 200.8L1240 98.4" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="590" cy="264.8" r="8" fill="var(--green)" />
-<circle cx="850" cy="213.6" r="8" fill="var(--quiet)" />
-<circle cx="850" cy="175.2" r="9" fill="var(--green)" />
-<circle cx="850" cy="156" r="9" fill="var(--text)" />
-<text x="572" y="240" text-anchor="end" class="ax sm">Static (9k): $48k</text>
-<text x="1264" y="106" class="g">True flex (2 sup.)</text>
-<text x="1264" y="156" class="ax">Naive flex (1 sup.)</text>
-<text x="850" y="114" text-anchor="middle" font-weight="600" class="sm">Actual $63k (+$1k U)</text>
-<text x="876" y="254" class="ax sm">Naive $56k (wrong $7k U)</text>
-<text x="702" y="186" text-anchor="end" font-weight="500" class="sm">+$6k step</text>
+# At 11,000 cartons, the budget has a second supervisor
+text: Sun Bear Co.'s flexible budget for its packing department. It rises $4 a carton, and jumps by $6,000 past 10,000 cartons, where a second supervisor is needed. At 11,000 cartons it allows $62,000. The actual cost of $63,000 is only $1,000 over.
+chart h=500 x=8000..12000 y=40000..70000:10000 $ xt="8000 8, 9000 9, 10000 10, 11000 11, 12000 12"
+- line gray 10000,52000 12000,60000 dash=1 at=10900,51500 ;; Without the step
+- line dark 8000,44000 10000,52000 10000,58000 12000,66000 at=8150,55500 ;; Flexible budget
+- dot green 11000,63000 at=10450,67000 ;; Actual: $63,000
+small Cost, by thousands of cartons. The scale starts at $40,000.
 [phone]
-svg h=480 w=820
-<path class="gr" d="M140 60H740M140 140H740M140 220H740M140 300H740M140 380H740" />
-<path d="M440 60V380" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M140 40V380H740" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="126" y="70" text-anchor="end" class="ax sm">$80k</text>
-<text x="126" y="150" text-anchor="end" class="ax sm">$67.5k</text>
-<text x="126" y="230" text-anchor="end" class="ax sm">$55k</text>
-<text x="126" y="310" text-anchor="end" class="ax sm">$42.5k</text>
-<text x="126" y="390" text-anchor="end" class="ax sm">$30k</text>
-<text x="140" y="424" text-anchor="middle" class="ax sm">6k</text>
-<text x="440" y="424" text-anchor="middle" class="sm" font-weight="600">10k</text>
-<text x="515" y="424" text-anchor="middle" class="sm" font-weight="600">11k</text>
-<text x="740" y="424" text-anchor="middle" class="ax sm">14k</text>
-<text x="440" y="468" text-anchor="middle" class="ax sm">Cartons packed</text>
-<path d="M140 341.6L440 239.2" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<path d="M440 239.2L740 136.8" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 6" fill="none" />
-<path d="M440 239.2V200.8" stroke="var(--text)" stroke-width="3" stroke-dasharray="5 5" fill="none" />
-<path d="M440 200.8L740 98.4" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<circle cx="515" cy="213.6" r="7" fill="var(--quiet)" />
-<circle cx="515" cy="175.2" r="8" fill="var(--green)" />
-<circle cx="515" cy="156" r="8" fill="var(--text)" />
-<text x="424" y="192" text-anchor="end" class="sm">+$6k step</text>
-<text x="536" y="138" font-weight="600" class="sm">Actual $63k</text>
-<text x="536" y="256" class="ax sm">Naive $56k</text>
-<text x="160" y="114" class="g sm">True flex $62k ($1k U)</text>
+chart h=560 x=8000..12000 y=40000..70000:10000 $ xt="8000 8, 10000 10, 12000 12"
+- line gray 10000,52000 12000,60000 dash=1
+- line dark 8000,44000 10000,52000 10000,58000 12000,66000 at=8150,56500 ;; Budget
+- dot green 11000,63000 at=8900,67000 ;; Actual: $63,000
+small Cost, by thousands of cartons. The dashed line leaves out the step.
 ```
 
 <MultipleChoice id="MCQ-BAR-00131">
@@ -244,7 +193,7 @@ A flexible budget restates the budget for the volume actually achieved, and for 
 
 ## Standard Costs {/* #standard-costs */}
 
-<Picture name="factory" />
+<Picture name="price-list" />
 
 A **standard cost** is a predetermined cost for one unit of output: how much of each input it should use, and what each input should cost. Comparing actual costs with the standard costs allowed for the actual output produces **variances**, which point management to the cost drivers that need attention. Standards are usually set at **attainable** (practical) levels that allow for normal waste, breaks, and machine downtime, rather than **ideal** levels that only perfect conditions could achieve. Ideal standards produce unfavorable variances every period, and managers soon learn to ignore them.
 
@@ -279,7 +228,7 @@ Attainable (practical) standards allow for normal waste, breaks, and machine dow
 | Fixed overhead | 0.5 labor hours | \$30.00 per hour | \$15.00 |
 | **Total** | | | **\$43.00** |
 
-<Picture name="calendar" />
+<Picture name="hourjar" />
 
 Overhead is applied on direct labor hours. The fixed overhead rate comes from the budget: \$33,000 of fixed overhead a month divided by a **denominator level** of 1,100 direct labor hours (the hours needed for 2,200 crates, the planned monthly production), or \$30 per hour.
 
@@ -327,7 +276,7 @@ The fixed overhead rate is \$48,000 ÷ 2,000 hours = \$24 per direct labor hour.
 
 #### Output Measured in Equivalent Units {/* #output-measured-in-equivalent-units */}
 
-<Picture name="warehouse" />
+<Picture name="bamboo-saw" />
 
 The standard quantity allowed depends on the output of the period, and when a department has work in process at the start or end of the month, that output is not simply the units completed. A department that uses process costing measures it in **equivalent units of work done this period**, the figure the FIFO method uses, and the count can differ by input: materials are often added at the start of the process, while conversion (labor and overhead) happens evenly throughout. Work done on the beginning inventory in an earlier month does not count, because that month's variances already covered it.
 
@@ -339,8 +288,6 @@ Suppose Panda Industries' assembly department adds all materials at the start an
 | Start and complete 1,600 crates | 1,600 | 1,600 |
 | Start the 300 crates in ending inventory | 300 | 150 |
 | **Equivalent units of work done in April** | **1,900** | **1,990** |
-
-<Picture name="factory-machine" />
 
 At 0.5 labor hours per crate, April's output allows 1,990 × 0.5 = 995 standard hours, not the 1,000 hours that 2,000 completed crates would suggest, and at 3 pounds per crate it allows 1,900 × 3 = 5,700 pounds of material. Using units completed would credit or charge the department for work done in another month.
 
@@ -393,49 +340,24 @@ Cr. Raw Materials[a] 31,500
 
 **At use**, the price variance uses the quantity used: 6,300 × (\$5.20 - \$5.00) = **\$1,260 U**.
 
-<Picture name="workshop" />
+<Picture name="bamboo-truck" />
 
 The choice matters for two reasons. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts, not weeks later when production happens to draw the materials, and it lets all raw materials be carried at standard. Measuring at use matches the variance to production, so the materials variances add up exactly to the difference between the actual cost of materials used and their standard cost. The \$40 difference between the two is the price variance on the 200 lbs still in the storeroom (200 × \$0.20). When purchases equal usage, the two methods give the same answer. Exam questions often give both quantities, so read whether the price variance is to be measured at purchase or at use.
 
 ```drawing
-# Materials price variance uses quantity purchased or used; quantity variance always uses usage
-text: Three-column direct materials variance diagram for Panda Industries (2,000 crates, standard 3 lbs per crate at $5.00 per lb = 6,000 lbs standard allowed; 6,500 lbs purchased at $5.20; 6,300 lbs used). Measuring price variance at purchase compares 6,500 lbs x $5.20 ($33,800) with 6,500 lbs x $5.00 ($32,500), giving $1,300 U. Measuring at use compares 6,300 lbs x $5.20 ($32,760) with 6,300 lbs x $5.00 ($31,500), giving $1,260 U; the $40 gap sits in the 200 lbs remaining in Raw Materials. The quantity variance compares 6,300 lbs used at $5.00 ($31,500) with 6,000 lbs allowed at $5.00 ($30,000), giving $1,500 U under either method.
-svg h=500
-<rect x="20" y="20" width="490" height="148" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="265" y="64" text-anchor="middle" font-weight="600" class="sm">At purchase: AQ(p) x AP</text>
-<text x="265" y="106" text-anchor="middle" class="ax sm">6,500 lbs x $5.20</text>
-<text x="265" y="146" text-anchor="middle" font-weight="600" class="g">$33,800</text>
-<rect x="595" y="20" width="490" height="148" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="840" y="64" text-anchor="middle" font-weight="600" class="sm">Purchased at SP: AQ(p) x SP</text>
-<text x="840" y="106" text-anchor="middle" class="ax sm">6,500 lbs x $5.00</text>
-<text x="840" y="146" text-anchor="middle" font-weight="600" class="g">$32,500</text>
-<path d="M510 94H595" stroke="var(--green)" stroke-width="4" fill="none" />
-<rect x="1150" y="20" width="510" height="148" rx="14" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 6" />
-<text x="1405" y="68" text-anchor="middle" font-weight="600" class="g sm">MPV at purchase: $1,300 U</text>
-<text x="1405" y="108" text-anchor="middle" class="ax sm">+$40 vs at use sits in 200 lbs</text>
-<text x="1405" y="144" text-anchor="middle" class="ax sm">still in Raw Materials (200 x $0.20)</text>
-<rect x="20" y="216" width="490" height="148" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="265" y="260" text-anchor="middle" font-weight="600" class="sm">At use: AQ(u) x AP</text>
-<text x="265" y="302" text-anchor="middle" class="ax sm">6,300 lbs x $5.20</text>
-<text x="265" y="342" text-anchor="middle" font-weight="600">$32,760</text>
-<rect x="595" y="216" width="490" height="148" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="840" y="260" text-anchor="middle" font-weight="600" class="sm">Used at SP: AQ(u) x SP</text>
-<text x="840" y="302" text-anchor="middle" class="ax sm">6,300 lbs x $5.00</text>
-<text x="840" y="342" text-anchor="middle" font-weight="600">$31,500</text>
-<rect x="1170" y="216" width="490" height="148" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="1415" y="260" text-anchor="middle" font-weight="600" class="sm">Standard allowed: SQ x SP</text>
-<text x="1415" y="302" text-anchor="middle" class="ax sm">6,000 lbs (2k x 3) x $5.00</text>
-<text x="1415" y="342" text-anchor="middle" font-weight="600">$30,000</text>
-<path d="M265 364V418H832V364" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M848 364V418H1415V364" stroke="var(--green)" stroke-width="4" fill="none" />
-<text x="548" y="468" text-anchor="middle" font-weight="600">MPV at use: $1,260 U</text>
-<text x="1132" y="468" text-anchor="middle" font-weight="600" class="g">MQV (always usage): $1,500 U</text>
+# The price variance depends on when it is measured
+text: Panda Industries' bamboo in pounds. It bought 6,500 pounds, on which the price variance is $1,300. It used 6,300, on which the price variance would be $1,260. The standard allowed 6,000, so the quantity variance is $1,500, for 300 pounds.
+svg h=350
+<icon name="truck" x="250" y="10" size="110" class="gray" /><icon name="factory" x="840" y="10" size="110" class="gray" /><icon name="clipboard-list" x="1430" y="10" size="110" class="gray" />
+<trail y="150" stops="250, 840, 1430" />
+<text x="250" y="226" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="280">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
+<text x="840" y="226" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="280">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
+<text x="1430" y="226" text-anchor="middle" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" text-anchor="middle"><tspan x="1430" y="280">$1,500 quantity variance,</tspan><tspan x="1430" dy="44">either way</tspan></text>
 [phone]
-table Direct materials variance | Computation | Result
-- MPV (at purchase) | 6,500 x ($5.20 - $5.00) | $1,300 U
-- MPV (at use) | 6,300 x ($5.20 - $5.00) | $1,260 U
-- MQV (usage) | (6,300 - 6,000) x $5.00 | $1,500 U
-small Difference ($40) = 200 lbs still in Raw Materials x $0.20 price gap
+svg h=580 w=760
+<icon name="truck" x="50" y="20" size="90" class="gray" /><text x="140" y="42" font-weight="500">Bought: 6,500 pounds</text><text class="ax" x="140" y="88">$1,300 price variance,</text><text class="ax" x="140" y="130">measured at purchase</text>
+<icon name="factory" x="50" y="230" size="90" class="gray" /><text x="140" y="252" font-weight="500">Used: 6,300 pounds</text><text class="ax" x="140" y="298">$1,260 price variance,</text><text class="ax" x="140" y="340">measured at use</text>
+<icon name="clipboard-list" x="50" y="440" size="90" class="gray" /><text x="140" y="462" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" x="140" y="508">$1,500 quantity variance,</text><text class="ax" x="140" y="550">either way</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00136">
@@ -534,7 +456,7 @@ Work backward through the formulas. The 4,000 units allow 6,000 hours. The effic
 
 #### Recording Labor Variances {/* #recording-labor-variances */}
 
-<Picture name="conveyor" />
+<Picture name="overtime" />
 
 Labor variances are recorded much like the materials variances, with one difference: labor cannot be stored, so the rate variance is always measured on the hours actually worked, and there is no choice between purchase and use. Work in Process is charged with the standard cost allowed for the output (standard hours allowed × standard rate), the liability is recorded at the actual payroll, and the two variances absorb the difference. An unfavorable variance is a debit and a favorable one a credit. For Panda's March labor:
 
@@ -586,8 +508,6 @@ $$
 $$
 \text{Variable OH Efficiency Variance} = (\text{AH} - \text{SH Allowed}) \times \text{Standard Variable OH Rate}
 $$
-
-<Picture name="mixers" />
 
 For Panda, the spending variance is \$8,820 - (1,050 × \$8) = \$8,820 - \$8,400 = **\$420 U**, and the efficiency variance is (1,050 - 1,000) × \$8 = **\$400 U**.
 
@@ -665,7 +585,7 @@ The spending variance is \$184,500 - \$180,000 = \$4,500 unfavorable: Panda spen
 
 #### The Denominator Level and Variable Costing {/* #the-denominator-level-and-variable-costing */}
 
-<Picture name="ledger" />
+<Picture name="factory-machine" />
 
 The production volume variance depends on a choice made before the period begins: the **denominator level** used to set the fixed overhead rate. **Theoretical capacity** assumes the plant runs at full speed with no downtime, an ideal it never reaches. **Practical capacity** allows for unavoidable downtime such as maintenance, setups, and holidays. **Normal capacity utilization** is the average demand expected over several years, and **master-budget capacity utilization** is the demand expected for the current period, the level Panda uses. The same budgeted fixed overhead spread over a larger denominator gives a lower rate, so when output falls short of the denominator, the production volume variance is larger. That is the argument for practical capacity: it shows the cost of capacity the business has but does not use, which managers can act on, while a denominator set to expected demand buries that cost in a higher rate.
 
@@ -717,55 +637,38 @@ Panda's actual overhead was \$42,820 (\$8,820 + \$34,000), and it applied 1,000 
 | Three-way | Spending (variable and fixed), efficiency, volume | \$1,420 U, \$400 U, \$3,000 U |
 | Two-way | Budget (controllable), volume | \$1,820 U, \$3,000 U |
 
-<Picture name="notes-check" />
+<Picture name="calculator-tape" />
 
 The three-way **spending variance** is actual overhead minus the flexible budget for actual hours: \$42,820 - (\$33,000 + 1,050 × \$8) = **\$1,420 U**. The two-way **budget (controllable) variance** is actual overhead minus the flexible budget for standard hours allowed: \$42,820 - (\$33,000 + 1,000 × \$8) = **\$1,820 U**. Every version ends with the same volume variance, and every version adds up to the \$4,820 underapplied.
 
 ```drawing
-# Four-way, three-way, and two-way overhead analyses all sum to $4,820 underapplied
-text: Three-row aligned diagram showing how Panda Industries' $4,820 underapplied overhead ($42,820 actual minus $38,000 applied) groups under four-way, three-way, and two-way analysis. Four-way splits it into Variable OH Spending ($420 U), Fixed OH Spending ($1,000 U), Variable OH Efficiency ($400 U), and Production Volume ($3,000 U). Three-way merges the two spending variances into Total Spending ($1,420 U), keeping Efficiency ($400 U) and Production Volume ($3,000 U). Two-way merges Spending and Efficiency into the Budget or Controllable variance ($1,820 U), leaving the same Production Volume variance ($3,000 U).
-svg h=500
-<text x="20" y="106" font-weight="600">Four-way</text>
-<text x="20" y="144" class="ax sm">(4 variances)</text>
-<text x="20" y="250" font-weight="600">Three-way</text>
-<text x="20" y="288" class="ax sm">(3 variances)</text>
-<text x="20" y="394" font-weight="600">Two-way</text>
-<text x="20" y="432" class="ax sm">(2 variances)</text>
-<line x1="954" y1="36" x2="954" y2="452" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" />
-<rect x="240" y="58" width="220" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="350" y="102" text-anchor="middle" font-weight="500" class="sm">VOH spend</text>
-<text x="350" y="142" text-anchor="middle" class="ax sm">$420 U</text>
-<rect x="468" y="58" width="264" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="600" y="102" text-anchor="middle" font-weight="500" class="sm">FOH spend</text>
-<text x="600" y="142" text-anchor="middle" class="ax sm">$1,000 U</text>
-<rect x="740" y="58" width="206" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="843" y="102" text-anchor="middle" font-weight="500" class="sm">VOH eff.</text>
-<text x="843" y="142" text-anchor="middle" class="ax sm">$400 U</text>
-<rect x="964" y="58" width="696" height="104" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1312" y="102" text-anchor="middle" font-weight="600" class="sm">Production volume variance</text>
-<text x="1312" y="142" text-anchor="middle" class="g sm">$3,000 U (same in all three)</text>
-<rect x="240" y="202" width="492" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="486" y="246" text-anchor="middle" font-weight="600" class="sm">Spending (VOH + FOH)</text>
-<text x="486" y="286" text-anchor="middle" class="ax sm">$1,420 U ($420 + $1,000)</text>
-<rect x="740" y="202" width="206" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="843" y="246" text-anchor="middle" font-weight="500" class="sm">Efficiency</text>
-<text x="843" y="286" text-anchor="middle" class="ax sm">$400 U</text>
-<rect x="964" y="202" width="696" height="104" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1312" y="246" text-anchor="middle" font-weight="600" class="sm">Production volume variance</text>
-<text x="1312" y="286" text-anchor="middle" class="g sm">$3,000 U</text>
-<rect x="240" y="346" width="706" height="104" rx="10" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="593" y="390" text-anchor="middle" font-weight="600" class="sm">Budget (controllable) variance</text>
-<text x="593" y="430" text-anchor="middle" class="ax sm">$1,820 U ($1,420 spend + $400 eff.)</text>
-<rect x="964" y="346" width="696" height="104" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1312" y="390" text-anchor="middle" font-weight="600" class="sm">Production volume variance</text>
-<text x="1312" y="430" text-anchor="middle" class="g sm">$3,000 U</text>
-<text x="954" y="486" text-anchor="middle" class="ax sm">Actual OH $42,820 minus Applied OH $38,000 = $4,820 U underapplied across every row</text>
+# Every analysis ends with the same volume variance
+text: Panda Industries' $4,820 of underapplied overhead, split three ways. Four-way: $420 of variable spending, $1,000 of fixed spending, $400 of efficiency, and $3,000 of volume. Three-way: $1,420 of spending, $400 of efficiency, and $3,000 of volume. Two-way: a budget variance of $1,820 and $3,000 of volume.
+stack max=4820 Four-way
+- gray 420 $420
+- gray 1000 $1,000
+- gray 400 $400
+- green 3000 $3,000 ;; Volume
+stack max=4820 Three-way
+- gray 1420 $1,420 ;; Spending
+- gray 400 $400
+- green 3000 $3,000 ;; Volume
+stack max=4820 Two-way
+- gray 1820 $1,820 ;; Budget variance
+- green 3000 $3,000 ;; Volume
 [phone]
-table Method | Controllable part | Volume
-- Four-way | $420 VSp + $1,000 FSp + $400 Eff | $3,000 U
-- Three-way | $1,420 Spend + $400 Eff | $3,000 U
-- Two-way | $1,820 Budget (controllable) | $3,000 U
-small Every method sums to $4,820 U ($42,820 actual - $38,000 applied)
+stack max=4820 Four-way: $420, $1,000, $400
+- gray 420
+- gray 1000
+- gray 400
+- green 3000
+stack max=4820 Three-way: $1,420, $400
+- gray 1420
+- gray 400
+- green 3000
+stack max=4820 Two-way: $1,820
+- gray 1820
+- green 3000 $3,000 ;; Volume, the same in all three
 ```
 
 <MultipleChoice id="MCQ-BAR-00146">
@@ -833,27 +736,24 @@ Measured at purchase, the materials price variance would be \$1,300 and the vari
 Read the list as a manager would. The largest item, the \$3,000 volume variance, is not a cost overrun: it reflects making 200 fewer crates than planned. Materials cost \$2,760 more than standard, \$1,260 for price and \$1,500 for 300 extra pounds. Labor and variable overhead together ran \$1,195 over standard: \$775 traces to the crew's lower rate and longer hours, which is taken up in [Mix, Yield, and Sales Variances](./mix-yield-and-sales-variances.md#interrelated-variances), and \$420 to overhead spending.
 
 ```drawing
-# Panda Industries' variances bridge $86,000 standard cost to $93,955 actual cost
-text: Waterfall bridge walking Panda Industries' March manufacturing costs for 2,000 crates from the $86,000 standard cost allowed ($43 per crate) to $93,955 actual cost (with materials price measured at use, a net $7,955 unfavorable total variance). Materials variances add $2,760 U ($1,260 price plus $1,500 quantity), the favorable labor rate variance subtracts $525 F, labor and variable overhead efficiency variances add $1,300 U ($900 labor plus $400 VOH), variable and fixed overhead spending variances add $1,420 U ($420 VOH plus $1,000 FOH), and the production volume variance adds $3,000 U (200 fewer crates than the 2,200 denominator).
-bridge h=440 $ min=84000
-- (start) Standard // allowed | 86,000
-- dark Materials // (P + Q) | +2,760
-- green Labor // rate (F) | -525
-- gray Labor & // VOH eff. | +1,300
-- gray Overhead // spending | +1,420
-- dark Prod. // volume | +3,000
-- (total) Actual // cost | 93,955
-small Materials at use ($1,260 P + $1,500 Q); efficiency ($900 DL + $400 VOH); OH spend ($420 VOH + $1,000 FOH)
+# The largest variance is not a cost overrun
+text: Panda Industries' month, from a standard cost of $86,000 to the actual $93,955. Materials add $2,760, labor and variable overhead $1,195, and fixed overhead spending $1,000. The largest step, $3,000, is the volume variance, from making 200 fewer crates than planned.
+bridge h=420 min=84000 $
+- (start) Standard | 86000
+- gray Materials | +2760
+- gray Labor, variable // overhead | +1195
+- gray Fixed // spending | +1000
+- Volume | +3000
+- (total) Actual | 93955
+small The columns start at $84,000.
 [phone]
-table Cost reconciliation (2,000 crates) | Variance
-- Standard cost allowed (2k x $43) | $86,000
-- Materials (price $1,260 U + qty $1,500 U) | +$2,760 U
-- Labor rate variance | -$525 F
-- Labor ($900 U) & VOH ($400 U) eff. | +$1,300 U
-- VOH ($420 U) & FOH ($1,000 U) spend | +$1,420 U
-- Production volume (200 crates) | +$3,000 U
-- (double) Actual cost (at use) | $93,955
-small Net total variance is $7,955 U ($7,995 U if MPV is taken at purchase)
+table Cost of the month | Amount
+- Standard | $86,000
+- Materials | $2,760
+- Labor and variable overhead | $1,195
+- Fixed overhead spending | $1,000
+- Volume | $3,000
+- (total) Actual | $93,955
 ```
 
 <MultipleChoice id="MCQ-BAR-00148">
@@ -875,7 +775,7 @@ The actual price is \$4.24 a pound, so the material used cost 12,000 × \$4.24 =
 
 ### Disposing of Variances at Period-End {/* #disposing-of-variances-at-period-end */}
 
-<Picture name="empty-warehouse" />
+<Picture name="books-close" />
 
 The variance accounts are closed at the end of the year, and how they are closed depends on their size. When the net variances are immaterial, the usual practice is to close them all to cost of goods sold: unfavorable variances, which are debit balances, increase it, and favorable variances decrease it. When they are material, that shortcut would leave inventory at a standard cost far from its actual cost, and GAAP accepts standard costs for inventory only when they reasonably approximate cost under a recognized method such as FIFO. A material variance is therefore **prorated**: allocated among work in process, finished goods, and cost of goods sold in proportion to the standard cost of the related input in each. A materials price variance recorded at purchase also relates to materials still in the storeroom, so its proration includes Raw Materials as well.
 
@@ -935,7 +835,7 @@ Cost of goods sold rises by \$5,000, so Polar's Year 2 operating income falls by
 
 ### Variances for Batch-Level Costs {/* #variances-for-batch-level-costs */}
 
-<Picture name="three-folders" />
+<Picture name="tool-cabinet" />
 
 Not every cost moves with units or labor hours. Setup costs are driven by the number of batches, so a company that uses activity-based costing builds their flexible budget on batches. Actual output divided by the budgeted batch size gives the number of batches the output should have needed, and the setup hours allowed follow from that. The variances then mirror the variable overhead variances: an **efficiency variance** for setup hours above or below those allowed, priced at the budgeted rate, and a **spending variance** for paying more or less than the budgeted rate per setup hour.
 

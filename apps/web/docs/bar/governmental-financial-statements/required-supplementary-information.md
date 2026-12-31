@@ -24,7 +24,7 @@ The financial section of the ACFR is arranged in a fixed order:
 | After the notes | Budgetary comparison schedules, pension and OPEB schedules, modified approach schedules | RSI |
 | Last | Combining and individual fund statements and other schedules | Other supplementary information (not RSI) |
 
-<Picture name="government" />
+<Picture name="report" />
 
 MD&A is the only RSI that comes before the basic financial statements. Everything else follows the notes. The ACFR also has an introductory section before the financial section and a statistical section after it, but neither is RSI.
 
@@ -57,51 +57,38 @@ RSI is not the only material in an annual report outside the basic financial sta
 | Other supplementary information | Combining statements for nonmajor funds, individual fund statements and schedules, the schedule of expenditures of federal awards | When engaged to do so, an opinion on whether it is fairly stated in all material respects in relation to the financial statements as a whole |
 | Other information | The introductory section and the statistical section | Reads it and considers whether it is materially inconsistent with the financial statements; no opinion |
 
-<Picture name="statehouse" />
+<Picture name="ledger" />
 
 GASB does not require other supplementary information to accompany the basic financial statements, so when a government leaves it out, the auditor's report has no omission to describe, as it does when RSI is missing. Because other supplementary information is drawn from the same accounting records as the basic financial statements, the auditor can test it against those records and report on it **in relation to** the statements as a whole. That is more than the limited procedures applied to RSI, which the auditor only compares with the statements and with management's answers to inquiries. Information in the introductory and statistical sections, such as the transmittal letter or ten years of property tax rates, gets the least attention: the auditor reads it and considers whether it is materially inconsistent with the statements.
 
 In Bear City's annual report, then, the combining statements for its nonmajor governmental funds can carry an in-relation-to opinion, the schedule of changes in its net pension liability cannot, and the statistical tables are only read.
 
 ```drawing
-# Basic statements, RSI, other SI, and other info: placement and audit scope
-text: Four-category audit and placement map of an Annual Comprehensive Financial Report (ACFR). Basic Financial Statements (government-wide, fund statements, and notes) sit in the center of the Financial Section and receive a full audit opinion. Required Supplementary Information (MD&A before the statements; budgetary comparisons under GASB 103, 10-year pension/OPEB, and modified approach schedules after the notes) receives limited procedures and no opinion, and omitting it is noted in the RSI section without modifying the opinion on the basic statements. Other Supplementary Information (combining nonmajor fund statements and SEFA, after RSI) may receive an in-relation-to opinion when engaged. Other Information (Introductory and Statistical sections) is only read for material inconsistencies, with no opinion.
-svg h=474
-<rect x="20" y="16" width="1640" height="94" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="50" y="58" class="g" fill="var(--green)" font-weight="600">Basic Financial Statements &amp; Notes</text>
-<text x="690" y="58" class="sm">GW, Funds &amp; Notes</text>
-<text x="1630" y="58" text-anchor="end" class="g sm" fill="var(--green)" font-weight="600">Full Audit Opinion</text>
-<text x="50" y="94" class="ax sm">Center of Financial Section; GAAP misstatement modifies the opinion</text>
-<rect x="20" y="128" width="1640" height="106" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
-<text x="50" y="170" class="g" fill="var(--green)" font-weight="600">Required Supplementary Info (RSI)</text>
-<text x="690" y="170" class="sm">MD&amp;A; Budget, Pen., OPEB</text>
-<text x="1630" y="170" text-anchor="end" class="sm" font-weight="600">Limited Proc. / No Opinion</text>
-<text x="50" y="212" class="ax sm">Omission noted in RSI section of report; basic statements opinion stays UNMODIFIED</text>
-<rect x="20" y="252" width="1640" height="94" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="50" y="294" font-weight="600">Other Supplementary Info (Other SI)</text>
-<text x="690" y="294" class="sm">Combining nonmajor, SEFA</text>
-<text x="1630" y="294" text-anchor="end" class="sm" font-weight="500">"In Relation To" Opinion</text>
-<text x="50" y="330" class="ax sm">Optional when engaged; derived from same accounting records as basic statements</text>
-<rect x="20" y="364" width="1640" height="94" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
-<text x="50" y="406" class="ax" font-weight="600">Other Information</text>
-<text x="690" y="406" class="ax sm">Introductory &amp; Statistical sections</text>
-<text x="1630" y="406" text-anchor="end" class="ax sm">Read Only / No Opinion</text>
-<text x="50" y="442" class="ax sm">Read for material inconsistencies with financial statements</text>
+# Only the statements get a full opinion
+text: The parts of a city's annual report in order, with what the auditor does about each. The introductory section is read. MD&A gets limited procedures. The basic financial statements and their notes get a full opinion. The other required supplementary information gets limited procedures. The combining statements can get an opinion in relation to the statements as a whole. The statistical section is read.
+svg h=240
+<rect x="0" y="0" width="264" height="120" fill="var(--track)" /><rect x="283" y="0" width="264" height="120" fill="var(--track)" /><rect x="566" y="0" width="264" height="120" fill="var(--tint)" /><rect x="849" y="0" width="264" height="120" fill="var(--track)" /><rect x="1132" y="0" width="264" height="120" fill="var(--track)" /><rect x="1415" y="0" width="264" height="120" fill="var(--track)" />
+<text x="132" y="72" text-anchor="middle">Introduction</text>
+<text x="415" y="72" text-anchor="middle">MD&amp;A</text>
+<text x="698" y="52" text-anchor="middle" font-weight="500"><tspan x="698">Statements</tspan><tspan x="698" dy="42">and notes</tspan></text>
+<text x="981" y="72" text-anchor="middle">Other RSI</text>
+<text x="1264" y="52" text-anchor="middle"><tspan x="1264">Combining</tspan><tspan x="1264" dy="42">statements</tspan></text>
+<text x="1547" y="52" text-anchor="middle"><tspan x="1547">Statistical</tspan><tspan x="1547" dy="42">section</tspan></text>
+<text class="ax" x="132" y="182" text-anchor="middle">Read</text>
+<text class="ax" x="415" y="182" text-anchor="middle"><tspan x="415">Limited</tspan><tspan x="415" dy="42">procedures</tspan></text>
+<text x="698" y="182" text-anchor="middle" fill="var(--green-text)"><tspan x="698">Full</tspan><tspan x="698" dy="42">opinion</tspan></text>
+<text class="ax" x="981" y="182" text-anchor="middle"><tspan x="981">Limited</tspan><tspan x="981" dy="42">procedures</tspan></text>
+<text class="ax" x="1264" y="182" text-anchor="middle"><tspan x="1264">In relation to</tspan><tspan x="1264" dy="42">the statements</tspan></text>
+<text class="ax" x="1547" y="182" text-anchor="middle">Read</text>
 [phone]
-svg h=560 w=820
-<rect x="16" y="14" width="788" height="118" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="38" y="54" class="g" fill="var(--green)" font-weight="600">Basic Statements &amp; Notes</text>
-<text x="38" y="92" class="sm">Full Audit Opinion (GW, Funds, Notes)</text>
-<rect x="16" y="148" width="788" height="140" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
-<text x="38" y="188" class="g" fill="var(--green)" font-weight="600">Required Supplementary Info (RSI)</text>
-<text x="38" y="226" class="sm">MD&amp;A (before); Budget, Pen/OPEB (after)</text>
-<text x="38" y="266" class="ax sm">Limited procedures; no opinion; omission</text>
-<rect x="16" y="304" width="788" height="118" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="38" y="344" font-weight="600">Other Supplementary Info (SI)</text>
-<text x="38" y="384" class="sm">Combining nonmajor funds ("in relation to")</text>
-<rect x="16" y="438" width="788" height="108" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
-<text x="38" y="478" class="ax" font-weight="600">Other Information (Intro &amp; Stat.)</text>
-<text x="38" y="518" class="ax sm">Read for material inconsistencies only</text>
+svg h=690 w=760
+<rect x="0" y="0" width="360" height="100" fill="var(--track)" /><rect x="0" y="114" width="360" height="100" fill="var(--track)" /><rect x="0" y="228" width="360" height="110" fill="var(--tint)" /><rect x="0" y="352" width="360" height="100" fill="var(--track)" /><rect x="0" y="466" width="360" height="100" fill="var(--track)" /><rect x="0" y="580" width="360" height="100" fill="var(--track)" />
+<text x="24" y="63">Introduction</text><text class="ax" x="390" y="63">Read</text>
+<text x="24" y="177">MD&amp;A</text><text class="ax" x="390" y="177">Limited procedures</text>
+<text x="24" y="273" font-weight="500"><tspan x="24">Statements</tspan><tspan x="24" dy="44">and notes</tspan></text><text x="390" y="296" fill="var(--green-text)">Full opinion</text>
+<text x="24" y="415">Other RSI</text><text class="ax" x="390" y="415">Limited procedures</text>
+<text x="24" y="507"><tspan x="24">Combining</tspan><tspan x="24" dy="44">statements</tspan></text><text class="ax" x="390" y="507"><tspan x="390">In relation to</tspan><tspan x="390" dy="44">the statements</tspan></text>
+<text x="24" y="643">Statistical section</text><text class="ax" x="390" y="643">Read</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-01002">
@@ -254,27 +241,24 @@ The pension schedules cover ten years, but a government builds them prospectivel
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
 
 ```drawing
-# Year 3 Net Pension Liability rollforward: $14.04M to $14.64M (benefit payments cancel)
-text: Waterfall bridge of the 10-year pension RSI schedule's Year 3 Net Pension Liability rollforward (in thousands of dollars). Starting from Year 2 ending Net Pension Liability of $14,035k ($48,100k Total Pension Liability minus $34,065k Plan Fiduciary Net Position), adding $6,000k of service cost ($2,400k) and interest ($3,600k), subtracting $150k of favorable experience gain, subtracting $2,800k of employer ($2,000k) and employee ($800k) contributions, subtracting $2,500k of net investment income, and adding $50k of administrative expense produces Year 3 ending Net Pension Liability of $14,635k ($51,150k TPL minus $36,515k Plan FNP; 71.4% funded ratio). The $2,800k of benefit payments reduce both TPL and Plan FNP equally, leaving NPL unchanged.
-bridge h=440 $
-- (start) Year 2 // NPL | 14,035
-- dark Service // + int. | +6,000
-- green Exper. // gain | -150
-- green Contrib. // (er+ee) | -2,800
-- green Net inv. // income | -2,500
-- dark Admin. // exp. | +50
-- (total) dark Year 3 // NPL | 14,635
-small Amounts in thousands ($k); $2,800k benefit payments reduce both TPL ($51,150k) and Plan FNP ($36,515k) equally. Funded ratio: 71.4% (vs. 70.8% in Year 2).
+# Why the liability grew by $600,000 in Year 3
+text: Bear City's net pension liability in Year 3, in thousands of dollars. It starts at 14,035. Service cost of 2,400 and interest of 3,600 add 6,000. Contributions of 2,000 from the city and 800 from employees take off 2,800, and investment income takes off 2,500. An experience gain of 150 less administrative expense of 50 takes off another 100. It ends at 14,635. Benefit payments of 2,800 lower the total liability and the plan's assets alike, so they do not change the net liability.
+bridge h=380 max=22000
+- (start) End of Year 2 | 14035
+- Service and interest | +6000
+- Contributions | -2800
+- Investment income | -2500
+- Other, net | -100
+- (total) End of Year 3 | 14635
+small In thousands of dollars
 [phone]
-table Year 3 Pension Rollforward ($k) | Amount
-- Year 2 Net Pension Liability | $14,035
-- Add: Service cost & interest | +6,000
-- Less: Experience gain | (150)
-- Less: Employer & employee contrib. | (2,800)
-- Less: Net investment income | (2,500)
-- Add: Administrative expense | +50
-- (double) Year 3 Net Pension Liability | $14,635
-small TPL $51,150k - Plan FNP $36,515k = $14,635k NPL (71.4% funded)
+table Net pension liability | In thousands
+- End of Year 2 | $14,035
+- Service cost and interest | 6,000
+- Contributions | (2,800)
+- Investment income | (2,500)
+- Other, net | (100)
+- (total) End of Year 3 | $14,635
 ```
 
 <MultipleChoice id="MCQ-BAR-01006">
@@ -392,7 +376,7 @@ The notes to RSI accompany the RSI schedules. For pensions they describe the sig
 
 ### Schedules for Cost-Sharing Employers {/* #schedules-for-cost-sharing-employers */}
 
-<Picture name="locked-fund" />
+<Picture name="pizza" />
 
 An employer in a cost-sharing plan has no pension liability of its own to roll forward. It reports a share of the plan's collective net pension liability, usually based on its share of contributions, so its RSI is built around that share. It presents two 10-year schedules:
 
@@ -441,7 +425,7 @@ A cost-sharing employer's schedule of its proportionate share of the net pension
 
 ## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
 
-<Picture name="safe" />
+<Picture name="locked-fund" />
 
 Other postemployment benefits (OPEB), mainly retiree health care, follow the same framework as pensions, with one important fork: **is the plan administered through a trust?** A qualifying trust is one in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. The 2027 BAR blueprint covers both cases.
 
@@ -457,19 +441,13 @@ Many governments pay retiree health benefits from the General Fund as the bills 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
 
 ```drawing
-# OPEB RSI fork: qualifying trust vs. pay-as-you-go (no trust)
-text: Side-by-side comparison of GASB 75 OPEB reporting and 10-year RSI schedules depending on whether the plan is administered through a qualifying trust (irrevocable contributions, assets dedicated to benefits, protected from creditors). With a qualifying trust, the government reports a Net OPEB Liability (Total OPEB minus Plan FNP), presents a 10-year schedule of changes in Net OPEB Liability and related ratios, and presents a 10-year Employer Contributions schedule if an ADC, statutory, or contractual contribution exists. Without a qualifying trust (pay-as-you-go), the government reports a Total OPEB Liability, presents a 10-year schedule of changes in Total OPEB Liability, presents no contribution schedule, and notes that no assets are accumulated in a qualifying trust. In both cases, +/-1% discount rate and health care trend sensitivity disclosures belong in the notes to the financial statements, not RSI.
-buckets
-- **Qualifying Trust (GASB 75)** ;; Irrevocable, dedicated, creditor-protected
-  - Liability reported ;; **Net OPEB liability** (Total OPEB - Plan FNP)
-  - First 10-year RSI schedule ;; Changes in **Net OPEB liability** & ratios
-  - Employer contributions schedule ;; Required if ADC, statutory, or contractual exists
-  - Notes to basic statements ;; +/-1% discount rate & health care trend sensitivity
-- **No Qualifying Trust (Pay-As-You-Go)** ;; Earmarked general fund cash is NOT a trust
-  - Liability reported ;; **Total OPEB liability** (no plan assets subtracted)
-  - First 10-year RSI schedule ;; Changes in **Total OPEB liability** & payroll ratio
-  - Employer contributions schedule ;; **Not presented** (no contributions to a trust)
-  - Required note to RSI ;; States **no assets** are held in a qualifying trust
+# Three tests before plan assets count
+text: Three questions about a retiree health plan's trust. Are contributions irrevocable? Are the assets only for benefits? Are they out of creditors' reach? If any answer is no, the government reports the total OPEB liability. If all three are yes, it takes off the plan's assets and reports the net OPEB liability.
+stairs
+- Are contributions // irrevocable? | No > Total liability
+- Are the assets // only for benefits? | No > Total liability
+- Are they out of // creditors' reach? | No > Total liability
+- (end) Net OPEB // liability
 ```
 
 <MultipleChoice id="MCQ-BAR-01012">
@@ -528,31 +506,23 @@ The numbers to remember are **three** and **five**: the three most recent condit
 :::
 
 ```drawing
-# Modified approach RSI: the 3-assessment condition and 5-year spending schedules
-text: Illustrative visual of the two required supplementary information schedules when a government elects the modified approach instead of depreciating an infrastructure network. On the left, Schedule 1 shows the three most recent complete condition assessments (conducted at least every three years, illustrated at Years 1, 3, and 5 with scores of 84, 83, and 85 on a 100-point scale, staying at or above an illustrative 80-point established target condition level). On the right, Schedule 2 compares estimated preservation costs needed against actual preservation costs expensed across the five most recent reporting periods (Years 1 through 5). If condition drops below the established level, the government must begin depreciating the network prospectively as a change in accounting estimate.
-[left 36]
-columns h=380
-- (legend) green Condition (0-100)
-- Yr 1 | 84
-- Yr 3 | 83
-- Yr 5 | 85
-small Schedule 1 (illustrative): 3 most recent assessments (at least every 3 yrs) >= 80 target
-[right]
-columns h=380
-- (legend) gray Estimated ($M)
-- (legend) green Actual expensed ($M)
-- Yr 1 | 2.0 | 2.1
-- Yr 2 | 2.1 | 2.2
-- Yr 3 | 2.3 | 2.3
-- Yr 4 | 2.4 | 2.5
-- Yr 5 | 2.5 | 2.6
-small Schedule 2 (illustrative): 5 reporting periods of estimated vs. actual preservation spending ($M)
+# Three assessments, but five years of spending
+text: The two schedules of the modified approach at the end of Year 7. The first shows the three most recent condition assessments, here from Years 1, 4, and 7, since they must be done at least every three years. The second compares estimated and actual preservation costs for the past five years, Years 3 to 7.
+svg h=250
+<text class="ax" x="0" y="36">Year</text>
+<rect x="560" y="60" width="150" height="80" fill="var(--tint)" /><rect x="721" y="60" width="150" height="80" fill="var(--track)" /><rect x="882" y="60" width="150" height="80" fill="var(--track)" /><rect x="1043" y="60" width="150" height="80" fill="var(--tint)" /><rect x="1204" y="60" width="150" height="80" fill="var(--track)" /><rect x="1365" y="60" width="150" height="80" fill="var(--track)" /><rect x="1526" y="60" width="150" height="80" fill="var(--tint)" />
+<rect x="560" y="160" width="150" height="80" fill="var(--track)" /><rect x="721" y="160" width="150" height="80" fill="var(--track)" /><rect x="882" y="160" width="150" height="80" fill="var(--tint)" /><rect x="1043" y="160" width="150" height="80" fill="var(--tint)" /><rect x="1204" y="160" width="150" height="80" fill="var(--tint)" /><rect x="1365" y="160" width="150" height="80" fill="var(--tint)" /><rect x="1526" y="160" width="150" height="80" fill="var(--tint)" />
+<text class="ax" x="635" y="36" text-anchor="middle">1</text><text class="ax" x="796" y="36" text-anchor="middle">2</text><text class="ax" x="957" y="36" text-anchor="middle">3</text><text class="ax" x="1118" y="36" text-anchor="middle">4</text><text class="ax" x="1279" y="36" text-anchor="middle">5</text><text class="ax" x="1440" y="36" text-anchor="middle">6</text><text class="ax" x="1601" y="36" text-anchor="middle">7</text>
+<text x="0" y="113">Condition assessments</text>
+<text x="0" y="213">Estimated and actual costs</text>
 [phone]
-table Modified Approach RSI Requirement | Scope & Trigger
-- Schedule 1: Condition assessments | 3 most recent (at least every 3 yrs)
-- Schedule 2: Est. vs. actual costs | Past 5 reporting periods
-- Accounting while qualifying | Expense preservation; no depreciation
-- If condition falls below target | Depreciate prospectively (change in est.)
+svg h=440 w=760
+<text x="0" y="44">Condition assessments</text>
+<text x="0" y="244">Estimated and actual costs</text>
+<rect x="0" y="70" width="96" height="70" fill="var(--tint)" /><rect x="108" y="70" width="96" height="70" fill="var(--track)" /><rect x="216" y="70" width="96" height="70" fill="var(--track)" /><rect x="324" y="70" width="96" height="70" fill="var(--tint)" /><rect x="432" y="70" width="96" height="70" fill="var(--track)" /><rect x="540" y="70" width="96" height="70" fill="var(--track)" /><rect x="648" y="70" width="96" height="70" fill="var(--tint)" />
+<rect x="0" y="270" width="96" height="70" fill="var(--track)" /><rect x="108" y="270" width="96" height="70" fill="var(--track)" /><rect x="216" y="270" width="96" height="70" fill="var(--tint)" /><rect x="324" y="270" width="96" height="70" fill="var(--tint)" /><rect x="432" y="270" width="96" height="70" fill="var(--tint)" /><rect x="540" y="270" width="96" height="70" fill="var(--tint)" /><rect x="648" y="270" width="96" height="70" fill="var(--tint)" />
+<text class="ax" x="48" y="384" text-anchor="middle">1</text><text class="ax" x="156" y="384" text-anchor="middle">2</text><text class="ax" x="264" y="384" text-anchor="middle">3</text><text class="ax" x="372" y="384" text-anchor="middle">4</text><text class="ax" x="480" y="384" text-anchor="middle">5</text><text class="ax" x="588" y="384" text-anchor="middle">6</text><text class="ax" x="696" y="384" text-anchor="middle">7</text>
+<text class="ax" x="373" y="430" text-anchor="middle">Year</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-01014">

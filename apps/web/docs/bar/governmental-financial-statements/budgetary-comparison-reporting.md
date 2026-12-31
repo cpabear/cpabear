@@ -5,7 +5,7 @@ description: "Budgetary comparisons: which funds need one, GASB 103, and budget 
 
 # Budgetary Comparison Reporting
 
-<Picture name="notes-check" />
+<Picture name="gavel" />
 
 For a government, the budget is more than a plan. Once the legislative body adopts it, the budget is law: appropriations set the legal limit on what the government may spend. Readers of a government's annual report therefore want to know whether the government raised and spent money as the budget allowed. **Budgetary comparison reporting** answers that question by setting the original budget, the final budget, and actual results side by side for the government's main operating funds.
 
@@ -96,7 +96,7 @@ Budgetary comparison schedules are required for the general fund and for each ma
 
 ## Presentation Under GASB 103 {/* #presentation-under-gasb-103 */}
 
-<Picture name="factory" />
+<Picture name="report" />
 
 GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for fiscal years beginning after June 15, 2025, changed how the comparison is presented. Under the older GASB 34 rules, a government could present it either as a basic financial statement or as required supplementary information (RSI), and the variance columns were optional. GASB 103 removed both choices.
 
@@ -115,51 +115,18 @@ GASB Statement No. 103, *Financial Reporting Model Improvements*, effective for 
 Because the schedule is RSI, it sits after the notes to the basic financial statements and is not covered by the auditor's opinion on those statements. The auditor applies limited procedures to it instead.
 
 ```drawing
-# GASB 103 removes both choices: RSI only and two required variance columns
-text: Comparison of superseded GASB 34 rules and current GASB 103 requirements for budgetary comparison schedules. Under GASB 34, governments could choose between presenting the schedule as a basic statement or as RSI, and variance columns were optional. Under GASB 103, the schedule is presented only as RSI after the notes (receiving limited audit procedures and no opinion), must include five columns (Original Budget, Final Budget, Original-to-Final Variance, Actual on the Budgetary Basis, and Final-to-Actual Variance), and explains significant variances from both columns in the notes to RSI.
-svg h=420
-<rect x="20" y="20" width="520" height="368" rx="14" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="52" y="72" class="ax" font-weight="600">GASB 34 (superseded)</text>
-<text x="52" y="130" class="ax">Basic statement OR RSI</text>
-<text x="52" y="186" class="ax">Variances: Optional</text>
-<text x="52" y="242" class="ax">Explanations: In MD&amp;A</text>
-<text x="52" y="308" class="ax sm">Superseded for the</text>
-<text x="52" y="346" class="ax sm">2027 CPA Exam</text>
-<path d="M560 204H636" stroke="var(--green)" stroke-width="4" fill="none" />
-<path d="M618 190L638 204L618 218" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="656" y="20" width="1004" height="368" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="692" y="72" class="g" fill="var(--green)" font-weight="600">GASB 103 (current): RSI only, after the notes</text>
-<text x="692" y="118" class="ax sm">Limited audit procedures; no audit opinion</text>
-<rect x="692" y="148" width="174" height="106" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="779" y="194" text-anchor="middle" class="sm" font-weight="500">Original</text>
-<text x="779" y="230" text-anchor="middle" class="ax sm">budget</text>
-<rect x="880" y="148" width="174" height="106" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="967" y="194" text-anchor="middle" class="sm" font-weight="500">Final</text>
-<text x="967" y="230" text-anchor="middle" class="ax sm">budget</text>
-<rect x="1068" y="148" width="182" height="106" rx="10" fill="none" stroke="var(--green)" stroke-width="3" />
-<text x="1159" y="194" text-anchor="middle" class="g sm" fill="var(--green)">Var. 1</text>
-<text x="1159" y="230" text-anchor="middle" class="ax sm">Orig.-Final</text>
-<rect x="1264" y="148" width="174" height="106" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
-<text x="1351" y="194" text-anchor="middle" class="sm" font-weight="500">Actual</text>
-<text x="1351" y="230" text-anchor="middle" class="ax sm">budget</text>
-<rect x="1452" y="148" width="176" height="106" rx="10" fill="none" stroke="var(--green)" stroke-width="3" />
-<text x="1540" y="194" text-anchor="middle" class="g sm" fill="var(--green)">Var. 2</text>
-<text x="1540" y="230" text-anchor="middle" class="ax sm">Final-Act.</text>
-<text x="692" y="308" font-weight="500">Notes to RSI:</text>
-<text x="692" y="350" class="ax sm">Explain both variance columns &amp; overspending</text>
+# The budget comparison now sits outside the opinion
+text: The order of the pages in a government's report. The financial statements and the notes come first, and the auditor's opinion covers both. The budgetary comparison schedule comes after them, as required supplementary information, and gets only limited procedures.
+svg h=430
+<rect x="180" y="10" width="210" height="240" fill="var(--track)" /><path d="M212 58h147M212 94h147M212 130h147M212 166h147M212 202h84" stroke="var(--quiet)" stroke-width="4" /><text x="285" y="306" text-anchor="middle" font-weight="500">Financial<tspan x="285" dy="44">statements</tspan></text>
+<rect x="735" y="10" width="210" height="240" fill="var(--track)" /><path d="M766 58h147M766 94h147M766 130h147M766 166h147M766 202h84" stroke="var(--quiet)" stroke-width="4" /><text x="840" y="306" text-anchor="middle" font-weight="500">Notes<tspan x="840" dy="44"></tspan></text>
+<rect x="1290" y="10" width="210" height="240" fill="var(--tint)" /><path d="M1322 58h147M1322 94h147M1322 130h147M1322 166h147M1322 202h84" stroke="var(--green)" stroke-width="4" /><text x="1395" y="306" text-anchor="middle" font-weight="500">Budgetary<tspan x="1395" dy="44">comparison</tspan></text>
+<text x="285" y="408" text-anchor="middle" class="ax">Audit opinion</text><text x="840" y="408" text-anchor="middle" class="ax">Audit opinion</text><text x="1395" y="408" text-anchor="middle" class="ax">Limited procedures</text>
 [phone]
-svg h=500 w=820
-<rect x="16" y="16" width="788" height="156" rx="12" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="40" y="58" class="ax" font-weight="600">GASB 34 (superseded)</text>
-<text x="40" y="102" class="ax sm">Basic FS or RSI; variances optional</text>
-<text x="40" y="142" class="ax sm">Explanations placed in MD&amp;A</text>
-<rect x="16" y="196" width="788" height="288" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="40" y="242" class="g" fill="var(--green)" font-weight="600">GASB 103 (current): RSI only</text>
-<text x="40" y="286" class="sm">1. After notes (limited procedures)</text>
-<text x="40" y="330" class="sm">2. Five columns (2 required variances)</text>
-<text x="40" y="374" class="sm">3. Actual stays on budgetary basis</text>
-<text x="40" y="418" class="sm">4. Variances explained in notes to RSI</text>
-<text x="40" y="460" class="ax sm">General Fund + major budgeted SRFs</text>
+svg h=640 w=760
+<rect x="20" y="0" width="150" height="180" fill="var(--track)" /><path d="M42 36h105M42 63h105M42 90h105M42 117h105M42 144h60" stroke="var(--quiet)" stroke-width="4" /><text x="220" y="82" font-weight="500">Financial statements</text><text x="220" y="130" class="ax">Audit opinion</text>
+<rect x="20" y="220" width="150" height="180" fill="var(--track)" /><path d="M42 256h105M42 283h105M42 310h105M42 337h105M42 364h60" stroke="var(--quiet)" stroke-width="4" /><text x="220" y="302" font-weight="500">Notes</text><text x="220" y="350" class="ax">Audit opinion</text>
+<rect x="20" y="440" width="150" height="180" fill="var(--tint)" /><path d="M42 476h105M42 503h105M42 530h105M42 557h105M42 584h60" stroke="var(--green)" stroke-width="4" /><text x="220" y="522" font-weight="500">Budgetary comparison</text><text x="220" y="570" class="ax">Limited procedures</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00986">
@@ -201,26 +168,15 @@ For example, Grizzly County adopts general fund appropriations of \$8,000,000 in
 The original-to-final variance column shows the \$350,000 of changes made during and after the year.
 
 ```drawing
-# Grizzly County's appropriations: $8.0M adopted to $8.3M original to $8.65M final
-text: Waterfall bridge of Grizzly County's general fund appropriations (in thousands of dollars). Starting from $8,000k adopted in June, adding the $200k pre-July 1 supplemental appropriation and $100k automatic carryover for prior-year encumbrances produces the $8,300k original budget. Adding $300k of mid-year amendments and $50k approved in August after year-end produces the $8,650k final budget, an original-to-final variance of +$350k.
-bridge h=440 $
-- (start) Adopted // in June | 8,000
-- green Pre-July 1 // add | +200
-- green Auto // carryover | +100
-- (total) green Original // budget | 8,300
-- dark Mid-year // adds | +300
-- dark August // add | +50
-- (total) dark Final // budget | 8,650
-small Amounts in thousands ($k); original-to-final variance is +$350k ($300k mid-year + $50k after year-end)
-[phone]
-table Grizzly County Appropriations | Amount
-- Adopted in June | $8,000,000
-- Pre-July 1 supplemental | +200,000
-- Auto carryover (encumbrances) | +100,000
-- (total) Original budget | $8,300,000
-- Mid-year amendments | +300,000
-- August amendment (post year-end) | +50,000
-- (double) Final budget (+$350k var.) | $8,650,000
+# A change approved in August still counts
+text: When Grizzly County's general fund appropriations were approved. The county adopts $8,000,000 in June and adds $300,000 before July 1, counting the carryover, so the original budget is $8,300,000. It adds $300,000 during the year and another $50,000 in August, after the year has ended, so the final budget is $8,650,000.
+timeline 0..15
+- 1 June ;; $8,000,000 adopted
+- 5 Before July 1 ;; $300,000 more
+- 9.5 During the year ;; $300,000 more
+- 14 August, after year-end ;; $50,000 more
+- span gray 0..7 Original: $8,300,000
+- span green 7..15 Final: $8,650,000
 ```
 
 <MultipleChoice id="MCQ-BAR-00987">
@@ -282,33 +238,28 @@ The final budget is the original budget adjusted for all legally authorized chan
 | Other financing sources (uses) | (400,000) | (400,000) | 0 | (400,000) | 0 |
 | **Net change in fund balance** | **\$1,500,000** | **\$1,500,000** | **\$0** | **\$1,670,000** | **\$170,000** |
 
-<Picture name="plan" />
+<Picture name="paving" />
 
 Reading the schedule tells a story. During the year the council raised the sales tax estimate by \$200,000 and added \$250,000 of appropriations, mostly for public safety and general government. Actual sales taxes still fell \$80,000 short of the revised estimate. Public works spent \$2,550,000 against a final appropriation of \$2,500,000. If appropriations are legally controlled at the function level, that \$50,000 overspending is a violation of the budget, and it is exactly the kind of significant variance the notes to RSI must explain. The notes to RSI must also disclose any excess of expenditures over appropriations in the funds presented, and if the overspending is a significant violation of finance-related legal provisions, the notes to the basic financial statements disclose it as well, with the actions taken to address it.
 
 For the final-to-actual column, a revenue variance is favorable when actual revenue **exceeds** the budget, and an expenditure variance is favorable when actual spending is **less** than the budget. GASB's own illustrations label the variance columns "over (under)" instead. Either labeling works if it is applied consistently.
 
 ```drawing
-# Bear City General Fund: original budget to final budget to actual net change
-text: Waterfall bridge of Bear City's General Fund net change in fund balance (in thousands of dollars). Original budgeted net change is $1,500k ($13,500k revenues minus $11,600k expenditures minus $400k transfers out). During the year, budgeted revenues increased by $250k and appropriations increased by $250k, leaving final budgeted net change at $1,500k ($0 original-to-final variance). On the budgetary basis, actual revenues beat the final budget by $140k and actual expenditures came in $30k under budget (even though public works overspent by $50k), raising actual net change in fund balance to $1,670k, a $170k favorable final-to-actual variance.
-bridge h=440 $
-- (start) Original // net change | 1,500
-- gray Rev. budget // amended | +250
-- dark Exp. budget // amended | -250
-- (total) Final budget // net change | 1,500
-- green Revenue // favorable | +140
-- green Spending // favorable | +30
-- (total) green Actual // net change | 1,670
-small Amounts in thousands ($k); note that Public Works still overspent its $2,500k final appropriation by $50k
+# Only public works overspent its final budget
+text: How far each function's actual spending was from its final budget. General government came in $30,000 under, public safety $20,000 under, and culture and recreation $30,000 under. Public works went $50,000 over.
+svg h=370
+<path d="M880 0V360" stroke="var(--text)" stroke-width="3" />
+<text x="0" y="48">General government</text><bar x="610" y="10" width="270" height="56" class="gray" /><text x="1680" y="48" text-anchor="end">$30,000 under</text>
+<text x="0" y="140">Public safety</text><bar x="700" y="102" width="180" height="56" class="gray" /><text x="1680" y="140" text-anchor="end">$20,000 under</text>
+<text x="0" y="232" font-weight="500">Public works</text><bar x="880" y="194" width="450" height="56" class="dark" /><text x="1680" y="232" text-anchor="end" font-weight="500">$50,000 over</text>
+<text x="0" y="324">Culture and recreation</text><bar x="610" y="286" width="270" height="56" class="gray" /><text x="1680" y="324" text-anchor="end">$30,000 under</text>
 [phone]
-table Bear City General Fund ($k) | Budget / Actual | Variance
-- Original net change | $1,500 | --
-- Revenue budget amended | +250 | Orig. to Final
-- Expenditure budget amended | -250 | Orig. to Final
-- (total) Final budgeted net change | $1,500 | $0
-- Actual revenues over final | +140 | Favorable
-- Actual spending under final | +30 | Favorable
-- (double) Actual budgetary net change | $1,670 | +$170 fav.
+svg h=470 w=760
+<text x="0" y="34">General government</text><text x="760" y="34" text-anchor="end">$30,000 under</text><bar x="48.0" y="52" width="252.0" height="40" class="gray" />
+<text x="0" y="154">Public safety</text><text x="760" y="154" text-anchor="end">$20,000 under</text><bar x="132.0" y="172" width="168.0" height="40" class="gray" />
+<text x="0" y="274" font-weight="500">Public works</text><text x="760" y="274" text-anchor="end" font-weight="500">$50,000 over</text><bar x="300" y="292" width="420.0" height="40" class="dark" />
+<text x="0" y="394">Culture and recreation</text><text x="760" y="394" text-anchor="end">$30,000 under</text><bar x="48.0" y="412" width="252.0" height="40" class="gray" />
+<path d="M300 46V98M300 166V218M300 286V338M300 406V458" stroke="var(--text)" stroke-width="3" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00989">
@@ -356,7 +307,7 @@ The final-to-actual variance is actual less final budget, line by line: property
 
 ### Legal Level of Budgetary Control {/* #legal-level-of-budgetary-control */}
 
-<Picture name="calendar" />
+<Picture name="height-bar" />
 
 A budget document is detailed, but not every line in it is legally binding. The **legal level of budgetary control** is the level at which spending may not legally exceed appropriations, and so the level at which only the governing body can change the budget. A council may control appropriations at the fund total, by department or function, or by object class (salaries, supplies, and so on) within each department. Below that level, management can move money between lines without council action; at that level or above, a change needs a budget amendment.
 
@@ -402,7 +353,7 @@ At the department level, roads spent \$2,380,000 against \$2,400,000 (\$20,000 u
 
 ## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
 
-<Picture name="three-folders" />
+<Picture name="delivery-truck" />
 
 Many governments budget on a basis that differs from GAAP. The most common difference involves **encumbrances**, the commitments a government records when it orders goods or services it has not yet received, such as an open purchase order ([Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) covers the entries). Common differences include:
 
@@ -446,22 +397,23 @@ Budgets may place transfers with revenues or expenditures, but GAAP reports them
 The reconciliation is a schedule, not a set of journal entries. Nothing is posted to the ledger to prepare it.
 
 ```drawing
-# Reconciling Bear City's $1.67M budgetary result to $1.708M GAAP
-text: Waterfall bridge reconciling Bear City's General Fund net change in fund balance from the budgetary basis ($1,670k) to the GAAP modified accrual basis ($1,708k). Adding $95k of year-end encumbrances (charged as budgetary expenditures but not GAAP expenditures), subtracting $72k of goods received this year against prior-year encumbrances (GAAP expenditures this year but charged to last year's budget), and adding the $15k inventory increase under the GAAP consumption method brings the net change in fund balance to $1,708k.
-bridge h=440 $
-- (start) Budgetary // net change | 1,670
-- green Year-end // encumbrances | +95
-- dark Beginning // encumbrances | -72
-- green Inventory // increase | +15
-- (total) green GAAP // net change | 1,708
-small Amounts in thousands ($k); schedule only, no ledger journal entries are posted
+# GAAP counts the goods, and the budget counts the order
+text: A running total from Bear City's budgetary result to its GAAP result. The net change in fund balance is $1,670,000 on the budgetary basis. Orders still open at year-end add $95,000, last year's orders that arrived this year take off $72,000, and the increase in inventory adds $15,000. On the GAAP basis it is $1,708,000.
+bridge h=420 lines=2 min=1500000 $
+- (start) Budgetary // basis | 1670000
+- Orders open // at year-end | +95000
+- Last year's // orders | -72000
+- More // inventory | +15000
+- (total) GAAP // basis | 1708000
+small The columns start at $1,500,000.
 [phone]
-table Bear City Budget-to-GAAP Reconciliation | Amount
-- Net change (budgetary basis) | $1,670,000
-- Add: Year-end encumbrances | +95,000
-- Less: Beginning encumbrances filled | (72,000)
-- Add: Inventory increase (consumption) | +15,000
-- (double) Net change (GAAP basis) | $1,708,000
+svg h=570 w=760
+<text x="0" y="34">Budgetary basis</text><text x="760" y="34" text-anchor="end" font-weight="500">$1,670,000</text><bar x="0" y="52" width="488" height="40" class="gray" />
+<text x="0" y="152">Orders open at year-end</text><text x="760" y="152" text-anchor="end" font-weight="500">+$95,000</text><bar x="488" y="170" width="272" height="40" class="green" />
+<text x="0" y="270">Last year's orders</text><text x="760" y="270" text-anchor="end" font-weight="500">-$72,000</text><bar x="554" y="288" width="206" height="40" class="dark" />
+<text x="0" y="388">More inventory</text><text x="760" y="388" text-anchor="end" font-weight="500">+$15,000</text><bar x="554" y="406" width="43" height="40" class="green" />
+<text x="0" y="506">GAAP basis</text><text x="760" y="506" text-anchor="end" font-weight="500">$1,708,000</text><bar x="0" y="524" width="597" height="40" class="gray" />
+small The bars start at $1,500,000.
 ```
 
 <MultipleChoice id="MCQ-BAR-00993">
@@ -500,7 +452,7 @@ The items in the table above fall into four broader kinds of difference between 
 | **Perspective differences** | The budget is organized differently from the GAAP fund structure | A budget adopted by program or organizational unit, with programs that cut across funds |
 | **Entity differences** | The budget covers different organizations or activities than the GAAP reporting entity | A budget that leaves out a blended component unit, or includes an organization outside the reporting entity |
 
-<Picture name="government" />
+<Picture name="two-books" />
 
 Perspective differences can be so large that a government cannot present comparisons for the general fund and each major special revenue fund at all, because its legally adopted budget does not follow those funds. GASB's rule for that case is that the government presents its budgetary comparison schedules as RSI based on the fund, organization, or program structure that it uses for its legally adopted budget. The schedules still compare the original and final budgets with actual amounts on the budgetary basis.
 

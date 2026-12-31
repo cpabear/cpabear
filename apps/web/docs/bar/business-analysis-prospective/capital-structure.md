@@ -23,7 +23,7 @@ A company raises capital from lenders and from owners. Each source has a differe
 | Preferred equity | Preferred stock | Preferred dividends (not tax-deductible) | No legal obligation, but expected |
 | Common equity | Common stock, retained earnings | Return required by shareholders | No fixed obligation; dilution risk |
 
-<Picture name="scale" />
+<Picture name="bank" />
 
 Debt is usually the cheapest source, for two reasons. Interest is tax-deductible, and lenders accept a lower return because they are paid before shareholders and have a claim on assets in liquidation. The catch is that each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity. The **optimal capital structure** is the mix that minimizes the weighted average cost of capital while keeping financial risk acceptable.
 
@@ -87,7 +87,7 @@ The cost of debt in WACC is the after-tax rate the company would pay on new borr
 
 ### Cost of Common Equity {/* #cost-of-common-equity */}
 
-<Picture name="tilted-scale" />
+<Picture name="shareholders" />
 
 Shareholders have no contract that states their return, so the cost of equity has to be estimated. The exam uses two models. If a question gives you a beta and market data, use CAPM. If it gives you dividends and a growth rate, use the dividend growth model.
 
@@ -113,7 +113,7 @@ $$
 k_e = \frac{D_1}{P_0} + g
 $$
 
-<Picture name="trend" />
+<Picture name="coins" />
 
 $D_1$ is next year's expected dividend, $P_0$ is the current stock price, and $g$ is the constant growth rate. If a question gives the dividend just paid ($D_0$) instead, grow it one year first: $D_1 = D_0 \times (1 + g)$.
 
@@ -167,7 +167,7 @@ $$
 k_p = \frac{D_p}{P_p}
 $$
 
-<Picture name="tax-return" />
+<Picture name="shares" />
 
 $D_p$ is the annual preferred dividend and $P_p$ is the net issuance price. Preferred dividends are **not** tax-deductible, so there is no tax adjustment. A preferred share that pays \$7 a year and nets the company \$100 costs \$7 ÷ \$100 = 7%.
 
@@ -214,21 +214,13 @@ $$
 Grizzly must earn at least **8.7%** on new investments of similar risk to create value for its shareholders. WACC is the discount rate used in the net present value analysis covered in [Investment Alternatives](investment-alternatives.md).
 
 ```drawing
-# Grizzly Industries' capital mix at market value
-text: A stacked bar of Grizzly Industries' $10,000,000 total capital at market value: $4,000,000 of debt at 5.0% after tax (40%), $1,000,000 of preferred stock at 7.0% (10%), and $5,000,000 of common equity at 12.0% (50%), blending to an 8.7% WACC.
+# Half of Grizzly's capital is its costliest kind
+text: Grizzly Industries' $10,000,000 of capital at market value. Debt is $4,000,000 and costs 5.0% after tax. Preferred stock is $1,000,000 and costs 7.0%. Common equity is $5,000,000 and costs 12.0%. Weighted together, they cost 8.7%.
 slide: bar/5.1/stack
-stack max=10 Grizzly Industries, at market value: $10,000,000
-- gray 4 $4,000,000 ;; Debt (40%, 5.0% after tax)
-- green 5 $5,000,000 ;; Common equity (50%, 12.0%)
-- dark 1 $1M ;; Pref. (10%, 7.0%)
-[phone]
-svg h=340
-<text x="0" y="32" font-weight="500">Debt (40%, 5.0% after tax)</text><text x="816" y="32" text-anchor="end" font-weight="500">$4,000,000</text>
-<bar x="0" y="48" width="320" class="gray" height="36" />
-<text x="0" y="146" font-weight="500">Preferred (10%, 7.0%)</text><text x="816" y="146" text-anchor="end" font-weight="500">$1,000,000</text>
-<bar x="0" y="162" width="80" class="dark" height="36" />
-<text x="0" y="260" font-weight="500">Common equity (50%, 12.0%)</text><text x="816" y="260" text-anchor="end" font-weight="500">$5,000,000</text>
-<bar x="0" y="276" width="400" class="green" height="36" />
+stack max=10000000 Capital at market value: $10,000,000
+- gray 4000000 $4,000,000 ;; Debt, at 5.0% // after tax
+- green 5000000 $5,000,000 ;; Common equity, // at 12.0%
+- dark 1000000 $1,000,000 ;; Preferred stock, // at 7.0%
 ```
 
 <MultipleChoice id="MCQ-BAR-00274">
@@ -250,7 +242,7 @@ Total capital at market value is \$6,000,000 + \$14,000,000 = \$20,000,000, so d
 
 ### The Marginal Cost of Capital {/* #the-marginal-cost-of-capital */}
 
-<Picture name="bond" />
+<Picture name="jar-pour" />
 
 WACC is the cost of the next dollar of capital only as long as the company's cheapest sources last. A company raises capital in its target proportions, so each new dollar is part debt and part equity. The equity part comes first from retained earnings, which cost the shareholders' required return but carry no flotation costs. Once this year's retained earnings are used up, the equity part must come from new shares, which cost more, so WACC steps up. The amount of total new capital at which that happens is the **break point**:
 
@@ -263,64 +255,19 @@ The schedule of WACC at each level of new financing is the **marginal cost of ca
 **Example (Polar Inc.):** Polar Inc. targets 40% debt and 60% common equity. Its after-tax cost of debt is 4.5%, and its cost of retained earnings is 9.0% and of new common stock 9.26%, as computed above. It expects \$1,800,000 of retained earnings this year. Up to the break point of \$1,800,000 ÷ 0.60 = \$3,000,000, WACC is 0.40 × 4.5% + 0.60 × 9.0% = 7.20%. Beyond it, WACC is 0.40 × 4.5% + 0.60 × 9.26% = 7.36%. If Polar plans to raise \$5,000,000, the last \$2,000,000 costs 7.36%.
 
 ```drawing
-# Marginal WACC steps up once retained earnings run out at $3.0M
-text: Step chart of Polar Inc.'s marginal cost of capital across $0 to $6.0 million of new capital raised at its 40% debt and 60% equity target mix. Up to the $3.0 million break point ($1.8 million retained earnings divided by 60% equity weight), WACC is 7.20% using retained earnings at 9.0%. Beyond $3.0 million, new shares at 9.26% (reflecting 5% flotation costs) raise WACC to 7.36%, so the last $2.0 million of Polar's $5.0 million capital plan carries a 7.36% hurdle rate.
-svg h=470
-<rect x="710" y="150" width="340" height="230" fill="var(--tint)" opacity="0.65" />
-<path class="gr" d="M200 60H1220M200 124H1220M200 188H1220M200 252H1220M200 316H1220M200 380H1220" />
-<path d="M710 60V380" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
-<path d="M1050 150V380" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<path d="M200 44V380H1220" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="176" y="72" text-anchor="end" class="ax">7.5%</text>
-<text x="176" y="136" text-anchor="end" class="ax">7.4%</text>
-<text x="176" y="200" text-anchor="end" class="ax">7.3%</text>
-<text x="176" y="264" text-anchor="end" class="ax">7.2%</text>
-<text x="176" y="328" text-anchor="end" class="ax">7.1%</text>
-<text x="176" y="392" text-anchor="end" class="ax">7.0%</text>
-<text x="200" y="424" text-anchor="middle" class="ax">$0</text>
-<text x="540" y="424" text-anchor="middle" class="ax">$2M</text>
-<text x="710" y="424" text-anchor="middle" font-weight="600">$3M</text>
-<text x="1050" y="424" text-anchor="middle" class="g">$5M</text>
-<text x="1220" y="424" text-anchor="middle" class="ax">$6M</text>
-<text x="710" y="462" text-anchor="middle" class="ax">New capital raised (40% debt / 60% equity)</text>
-<path d="M200 252H710" stroke="var(--text)" stroke-width="6" fill="none" />
-<path d="M710 252V150H1220" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
-<circle cx="710" cy="252" r="9" fill="var(--text)" />
-<circle cx="710" cy="150" r="9" fill="var(--green)" />
-<circle cx="1050" cy="150" r="9" fill="var(--green)" />
-<text x="710" y="40" text-anchor="middle" class="sm" font-weight="500">Break point: $1.8M RE / 0.60 = $3.0M</text>
-<text x="455" y="226" text-anchor="middle" class="sm" font-weight="500">7.20% (retained earnings)</text>
-<text x="880" y="274" text-anchor="middle" class="g sm">Last $2.0M raised</text>
-<text x="880" y="314" text-anchor="middle" class="g sm">costs 7.36%</text>
-<text x="1244" y="158" class="g">7.36% (new shares)</text>
-<text x="1244" y="260" class="ax">7.20% (RE only)</text>
+# Past $3,000,000, new capital costs more
+text: Polar Inc.'s cost of capital as it raises more. Up to $3,000,000, while retained earnings last, it is 7.20%. Beyond that, new shares take their place, and it is 7.36%.
+chart h=440 left=130 x=0..5 y=7..7.4:0.2 % xt="0 $0, 1 $1, 2 $2, 3 $3, 4 $4, 5 $5"
+- line green 0,7.2 3,7.2 3,7.36 5,7.36
+- note 0.7,7.23 ;; 7.20%, with retained earnings
+- note 3.25,7.31 ;; 7.36%, with new shares
+small Cost of capital, by millions raised. The scale starts at 7%.
 [phone]
-svg h=460 w=820
-<rect x="460" y="150" width="207" height="230" fill="var(--tint)" opacity="0.65" />
-<path class="gr" d="M150 60H770M150 124H770M150 188H770M150 252H770M150 316H770M150 380H770" />
-<path d="M460 60V380" stroke="var(--text)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M667 150V380" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 44V380H770" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="70" text-anchor="end" class="ax sm">7.5%</text>
-<text x="136" y="134" text-anchor="end" class="ax sm">7.4%</text>
-<text x="136" y="198" text-anchor="end" class="ax sm">7.3%</text>
-<text x="136" y="262" text-anchor="end" class="ax sm">7.2%</text>
-<text x="136" y="326" text-anchor="end" class="ax sm">7.1%</text>
-<text x="136" y="390" text-anchor="end" class="ax sm">7.0%</text>
-<text x="150" y="420" text-anchor="middle" class="ax sm">$0</text>
-<text x="460" y="420" text-anchor="middle" class="sm" font-weight="600">$3M</text>
-<text x="667" y="420" text-anchor="middle" class="g sm">$5M</text>
-<text x="770" y="420" text-anchor="middle" class="ax sm">$6M</text>
-<text x="460" y="454" text-anchor="middle" class="ax sm">New capital raised</text>
-<path d="M150 252H460" stroke="var(--text)" stroke-width="5.5" fill="none" />
-<path d="M460 252V150H770" stroke="var(--green)" stroke-width="5.5" fill="none" stroke-linejoin="round" />
-<circle cx="460" cy="252" r="8" fill="var(--text)" />
-<circle cx="460" cy="150" r="8" fill="var(--green)" />
-<circle cx="667" cy="150" r="8" fill="var(--green)" />
-<text x="460" y="40" text-anchor="middle" class="sm" font-weight="500">Break point: $3.0M</text>
-<text x="305" y="228" text-anchor="middle" class="sm" font-weight="500">7.20% WACC</text>
-<text x="625" y="128" text-anchor="middle" class="g sm">7.36% WACC</text>
-<text x="563" y="300" text-anchor="middle" class="g sm">Last $2M</text>
+chart h=560 left=120 x=0..5 y=7..7.4:0.2 % xt="0 $0, 1 $1, 2 $2, 3 $3, 4 $4, 5 $5"
+- line green 0,7.2 3,7.2 3,7.36 5,7.36
+- note 1.1,7.23 ;; 7.20%
+- note 3.6,7.31 ;; 7.36%
+small Cost of capital, by millions raised. The scale starts at 7%.
 ```
 
 <MultipleChoice id="MCQ-BAR-00275">
@@ -359,7 +306,7 @@ The break point is \$3,000,000 ÷ 0.60 = \$5,000,000. Up to it, WACC is 40% × 6
 
 ### Adjusting for Project Risk {/* #adjusting-for-project-risk */}
 
-<Picture name="shares" />
+<Picture name="hurdles" />
 
 A company's WACC reflects the risk of the business it already runs. It is the right hurdle rate for a new project only if the project carries about the same risk. A project in a riskier line of business needs a higher rate, and a safer one a lower rate. A company that uses one rate for everything will accept risky projects that do not earn enough for their risk, reject safe ones that do, and drift over time into riskier businesses.
 
@@ -368,62 +315,12 @@ A common way to set a project's rate is the **pure-play method**. Find companies
 **Example (Bear Co.):** Bear Co.'s beta of 1.2 gives it a cost of equity of 11.4%, as computed above. With an after-tax cost of debt of 4.5% and 30% debt, its WACC is 0.30 × 4.5% + 0.70 × 11.4% = 9.33%. Bear is considering a project in a new line of business whose pure-play companies have betas of 1.6 and capital structures like Bear's. With a 3% risk-free rate and a 7% market risk premium, the new line's cost of equity is 3% + 1.6 × 7% = 14.2%, and the project's rate is 0.30 × 4.5% + 0.70 × 14.2% = 11.29%. A project in the new line expected to return 10.5% clears Bear's 9.33% WACC but not its own 11.29% hurdle, so Bear should reject it.
 
 ```drawing
-# A riskier project can beat firm WACC and still fail its own hurdle rate
-text: CAPM and risk-adjusted WACC chart for Bear Co. (3% risk-free rate, 7% market risk premium, 30% debt at 4.5% after tax). The CAPM equity line rises from 3.0% at beta 0 to 11.4% at Bear's beta of 1.2 and 14.2% at the new line's pure-play beta of 1.6. Blending with 30% debt gives Bear's firm WACC of 9.33% at beta 1.2 and the project's risk-adjusted hurdle of 11.29% at beta 1.6. A proposed project returning 10.5% sits above 9.33% but below 11.29%, so Bear rejects it.
-svg h=500
-<path class="gr" d="M180 50H1080M180 100H1080M180 150H1080M180 200H1080M180 250H1080M180 300H1080M180 350H1080M180 400H1080" />
-<path d="M780 50V400" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M980 50V400" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M180 40V400H1080" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="62" text-anchor="end" class="ax">16%</text>
-<text x="156" y="162" text-anchor="end" class="ax">12%</text>
-<text x="156" y="262" text-anchor="end" class="ax">8%</text>
-<text x="156" y="362" text-anchor="end" class="ax">4%</text>
-<text x="180" y="440" text-anchor="middle" class="ax">0.0</text>
-<text x="480" y="440" text-anchor="middle" class="ax">0.6</text>
-<text x="680" y="440" text-anchor="middle" class="ax">1.0</text>
-<text x="780" y="440" text-anchor="middle" font-weight="500">1.2</text>
-<text x="980" y="440" text-anchor="middle" class="g">1.6</text>
-<text x="630" y="484" text-anchor="middle" class="ax">Equity beta (systematic risk)</text>
-<path d="M180 217H1080" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<path d="M180 375L1080 60" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M180 364L1080 143" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="780" cy="165" r="8" fill="var(--text)" />
-<circle cx="980" cy="95" r="8" fill="var(--text)" />
-<circle cx="780" cy="217" r="9" fill="var(--green)" />
-<circle cx="980" cy="168" r="9" fill="var(--green)" />
-<circle cx="980" cy="188" r="10" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
-<text x="1104" y="72" font-weight="500">CAPM equity: 3% + 7% x beta</text>
-<text x="1104" y="148" class="g">Risk-adjusted WACC (11.29%)</text>
-<text x="1104" y="204" font-weight="500">Project: 10.5% (Reject)</text>
-<text x="1104" y="256" class="ax">Bear firm WACC: 9.33% (flat)</text>
-<text x="762" y="146" text-anchor="end" class="ax sm">11.4%</text>
-<text x="962" y="80" text-anchor="end" class="ax sm">14.2%</text>
-<text x="200" y="346" class="ax sm">Rf = 3%</text>
-[phone]
-svg h=480 w=820
-<path class="gr" d="M150 60H770M150 155H770M150 250H770M150 345H770M150 400H770" />
-<path d="M563 60V400" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M701 60V400" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 44V400H770" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="70" text-anchor="end" class="ax sm">16%</text>
-<text x="136" y="165" text-anchor="end" class="ax sm">12%</text>
-<text x="136" y="260" text-anchor="end" class="ax sm">8%</text>
-<text x="136" y="355" text-anchor="end" class="ax sm">4%</text>
-<text x="150" y="434" text-anchor="middle" class="ax sm">0.0</text>
-<text x="563" y="434" text-anchor="middle" class="sm" font-weight="500">1.2</text>
-<text x="701" y="434" text-anchor="middle" class="g sm">1.6</text>
-<text x="460" y="472" text-anchor="middle" class="ax sm">Equity beta</text>
-<path d="M150 218H770" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
-<path d="M150 369L770 69" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M150 358L770 148" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<circle cx="563" cy="218" r="8" fill="var(--green)" />
-<circle cx="701" cy="172" r="8" fill="var(--green)" />
-<circle cx="701" cy="191" r="9" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<text x="170" y="110" class="sm" font-weight="500">Top line: CAPM equity (14.2% at 1.6)</text>
-<text x="170" y="156" class="g sm">Green: Pure-play WACC (11.29%)</text>
-<text x="170" y="202" class="ax sm">Dashed: Bear WACC (9.33%)</text>
-<text x="762" y="324" text-anchor="end" class="sm" font-weight="500">Project 10.5%: Reject</text>
+# The project beats Bear's rate, but not its own
+text: Bear Co.'s project in a riskier line of business. It is expected to return 10.5%. That is more than Bear's own cost of capital of 9.33%, but less than the 11.29% that the project's risk calls for, so Bear should reject it.
+columns h=380 %
+- gray Bear's // cost of capital | 9.33%
+- green The project's // return | 10.5%
+- gray The project's // own rate | 11.29%
 ```
 
 <MultipleChoice id="MCQ-BAR-00277">
@@ -447,7 +344,7 @@ A project in a different line of business should be discounted at a rate that re
 
 ## Operating and Financial Leverage {/* #operating-and-financial-leverage */}
 
-<Picture name="shareholders" />
+<Picture name="factory" />
 
 Leverage describes how strongly earnings react to a change in sales. Fixed costs create it. Fixed operating costs create operating leverage, and fixed interest costs create financial leverage.
 
@@ -484,34 +381,12 @@ $$
 A DTL of 4.0x means a 1% increase in sales produces roughly a 4% increase in EPS. Leverage works in both directions, so a 10% drop in sales would cut EPS by roughly 40%.
 
 ```drawing
-# Operating and financial leverage multiply a 10% sales swing into 40% on EPS
-text: Two-stage leverage flow for Cub Entertainment ($600,000 contribution margin, $200,000 EBIT, $50,000 interest, $150,000 EBT). A 10% change in sales multiplies by the degree of operating leverage (3.0x, from $600,000 divided by $200,000) to move EBIT by 30%. That 30% EBIT swing multiplies by the degree of financial leverage (1.33x, from $200,000 divided by $150,000) to move EPS by 40%. Total leverage is 3.0 times 1.33 equals 4.0x in either direction.
-svg h=380
-<rect x="20" y="64" width="340" height="140" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="190" y="122" text-anchor="middle" font-weight="600">Sales change</text>
-<text x="190" y="170" text-anchor="middle" class="ax">+10% (or -10%)</text>
-<rect x="660" y="64" width="360" height="140" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="840" y="122" text-anchor="middle" font-weight="600">EBIT change</text>
-<text x="840" y="170" text-anchor="middle" class="ax">+30% (or -30%)</text>
-<rect x="1320" y="64" width="340" height="140" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1490" y="122" text-anchor="middle" class="g">EPS change</text>
-<text x="1490" y="170" text-anchor="middle" class="g">+40% (or -40%)</text>
-<path d="M374 134H644" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M626 121L646 134L626 147" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="510" y="112" text-anchor="middle" class="g">DOL = 3.0x</text>
-<text x="510" y="180" text-anchor="middle" class="ax sm">$600k / $200k</text>
-<path d="M1034 134H1304" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M1286 121L1306 134L1286 147" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1170" y="112" text-anchor="middle" class="g">DFL = 1.33x</text>
-<text x="1170" y="180" text-anchor="middle" class="ax sm">$200k / $150k</text>
-<rect x="190" y="266" width="1300" height="82" rx="12" fill="none" stroke="var(--line)" stroke-width="3" />
-<text x="840" y="318" text-anchor="middle" font-weight="500">DTL = DOL (3.0x) x DFL (1.33x) = 4.0x ($600k CM / $150k EBT)</text>
-[phone]
-table Stage | Formula | Factor | 10% sales move
-- Operating (DOL) | $600k / $200k | 3.0x | +/-30% EBIT
-- Financial (DFL) | $200k / $150k | 1.33x | +/-40% EPS
-- Combined (DTL) | 3.0x times 1.33x | 4.0x | +/-40% EPS
-small Leverage multiplies both gains and losses: a 10% sales drop cuts Cub's EPS by 40%
+# A 10% change in sales moves EPS by 40%
+text: Leverage at Cub Entertainment. A 10% change in sales changes EBIT by 30%, which is operating leverage of 3.0 times. That changes EPS by 40%, which is financial leverage of 1.33 times. The two together are 4.0 times, and they work in both directions.
+columns h=380 %
+- gray Sales | 10%
+- gray EBIT | 30%
+- green EPS | 40%
 ```
 
 <MultipleChoice id="MCQ-BAR-00278">
@@ -533,7 +408,7 @@ Total leverage combines operating and financial leverage: DTL = DOL × DFL = 3.0
 
 ### Financial Leverage with Preferred Stock {/* #financial-leverage-with-preferred-stock */}
 
-<Picture name="loan" />
+<Picture name="unequal-shares" />
 
 Preferred dividends are a fixed charge, just like interest: they must be paid before the common shareholders earn anything, so preferred stock adds financial leverage too. The difference lies in where they fall in the income statement. Interest is deducted before income tax, but preferred dividends are paid out of after-tax income. To put them on the same pretax footing as interest, divide them by (1 - T):
 
@@ -605,7 +480,7 @@ Borrowing long-term raises cash, and with it the current ratio, only while the c
 
 ### Debt Service Coverage {/* #debt-service-coverage */}
 
-<Picture name="dashboard-inspector" />
+<Picture name="loan" />
 
 Times interest earned asks whether earnings cover interest. A term loan, though, also requires scheduled repayments of principal. Principal payments are not an expense, so they never appear in the income statement, but they take cash all the same. Lenders on amortizing loans therefore often use the **debt service coverage ratio (DSCR)**, which compares the cash a business generates with everything it owes the lender for the year:
 
@@ -758,58 +633,19 @@ Above \$720,000 of EBIT, debt gives higher EPS. Below it, equity does. Managemen
 If the company already has debt, subtract its interest on both sides of the equation, because it is paid under either plan. Only the new debt's interest belongs to the debt plan alone.
 
 ```drawing
-# Debt outperforms stock once EBIT clears the $720,000 indifference point
-text: EBIT-EPS crossover chart for Sloth Security's $2,000,000 expansion (25% tax rate). Issuing 100,000 new shares (600,000 total, $0 interest) starts at $0 EPS at $0 EBIT and rises smoothly to $0.90 at $720,000 EBIT, $1.00 at $800,000, and $1.25 at $1,000,000. Borrowing at 6% ($120,000 interest, 500,000 shares) starts at $0 EPS at $120,000 EBIT, rises more steeply to cross equity at $720,000 EBIT ($0.90 EPS), and reaches $1.02 at the expected $800,000 EBIT and $1.32 at $1,000,000.
-svg h=500
-<rect x="900" y="50" width="280" height="350" fill="var(--tint)" opacity="0.45" />
-<path class="gr" d="M180 50H1180M180 100H1180M180 150H1180M180 200H1180M180 250H1180M180 300H1180M180 350H1180M180 400H1180" />
-<path d="M900 50V400" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
-<path d="M180 40V400H1180" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="62" text-anchor="end" class="ax">$1.40</text>
-<text x="156" y="162" text-anchor="end" class="ax">$1.00</text>
-<text x="156" y="262" text-anchor="end" class="ax">$0.60</text>
-<text x="156" y="362" text-anchor="end" class="ax">$0.20</text>
-<text x="156" y="412" text-anchor="end" class="ax">$0.00</text>
-<text x="180" y="440" text-anchor="middle" class="ax">$0</text>
-<text x="580" y="440" text-anchor="middle" class="ax">$400k</text>
-<text x="900" y="440" text-anchor="middle" class="g">$720k</text>
-<text x="1180" y="440" text-anchor="middle" class="ax">$1,000k</text>
-<text x="680" y="484" text-anchor="middle" class="ax">Earnings before interest and taxes (EBIT)</text>
-<path d="M180 400L1180 88" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M300 400L1180 70" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="900" cy="175" r="10" fill="var(--green)" />
-<circle cx="980" cy="145" r="8" fill="var(--green)" />
-<circle cx="980" cy="150" r="7" fill="var(--text)" />
-<text x="900" y="36" text-anchor="middle" class="g sm">Indifference: $720k EBIT ($0.90 EPS)</text>
-<text x="510" y="138" text-anchor="middle" class="ax sm">Below $720k: stock gives higher EPS</text>
-<text x="1040" y="340" text-anchor="middle" class="g sm">Debt wins</text>
-<text x="1204" y="76" class="g">Borrow 6%: $1.32 (500k sh)</text>
-<text x="1204" y="124" font-weight="500">Issue stock: $1.25 (600k sh)</text>
-<text x="1204" y="210" class="ax sm">At expected $800k EBIT:</text>
-<text x="1204" y="254" class="g sm">Debt $1.02 vs. Stock $1.00</text>
-<text x="330" y="384" class="ax sm">$120k interest</text>
+# Above $720,000 of EBIT, borrowing gives higher EPS
+text: Sloth Security's earnings per share under two ways to raise $2,000,000. With 100,000 new shares, EPS rises slowly from zero. With debt, it starts only once EBIT covers the $120,000 of interest, but it rises faster. The two are equal at $720,000 of EBIT. At the expected $800,000, debt gives $1.02 and stock gives $1.00.
+chart h=520 left=120 x=0..1000 y=0..1.5:0.5 $ xt="0 $0, 120 $120, 720 $720"
+- line dark 0,0 1000,1.25 at=130,0.62 ;; Issue stock
+- line green 120,0 1000,1.32 at=380,0.13 ;; Borrow
+- dot dark 720,0.9 at=750,0.66 ;; Equal at $720,000
+small EPS, by thousands of dollars of EBIT
 [phone]
-svg h=460 w=820
-<rect x="582" y="65" width="168" height="315" fill="var(--tint)" opacity="0.45" />
-<path class="gr" d="M150 65H750M150 155H750M150 245H750M150 335H750M150 380H750" />
-<path d="M582 65V380" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 48V380H750" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="75" text-anchor="end" class="ax sm">$1.40</text>
-<text x="136" y="165" text-anchor="end" class="ax sm">$1.00</text>
-<text x="136" y="255" text-anchor="end" class="ax sm">$0.60</text>
-<text x="136" y="345" text-anchor="end" class="ax sm">$0.20</text>
-<text x="150" y="416" text-anchor="middle" class="ax sm">$0</text>
-<text x="390" y="416" text-anchor="middle" class="ax sm">$400k</text>
-<text x="582" y="416" text-anchor="middle" class="g sm">$720k</text>
-<text x="750" y="416" text-anchor="middle" class="ax sm">$1.0M</text>
-<text x="450" y="454" text-anchor="middle" class="ax sm">EBIT</text>
-<path d="M150 380L750 99" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M222 380L750 83" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<circle cx="582" cy="178" r="9" fill="var(--green)" />
-<text x="582" y="44" text-anchor="middle" class="g sm">Crosses at $720k ($0.90)</text>
-<text x="170" y="132" class="sm" font-weight="500">Black: Stock (600k sh)</text>
-<text x="170" y="176" class="g sm">Green: Debt (500k sh)</text>
-<text x="742" y="352" text-anchor="end" class="g sm">Debt wins</text>
+chart h=560 left=100 x=0..1000 y=0..1.5:0.5 $ xt="0 $0, 720 $720"
+- line dark 0,0 1000,1.25 at=60,0.72 ;; Issue stock
+- line green 120,0 1000,1.32 at=520,0.22 ;; Borrow
+- dot dark 720,0.9
+small EPS, by thousands of dollars of EBIT
 ```
 
 <MultipleChoice id="MCQ-BAR-00285">
@@ -831,7 +667,7 @@ Under the debt plan, interest is \$60,000 on the existing debt plus \$240,000 on
 
 ### Effects on the Financial Statements {/* #effects-on-the-financial-statements */}
 
-<Picture name="city-bond" />
+<Picture name="ledger" />
 
 Each choice flows through the statements differently. Debt adds a liability and creates interest expense, which lowers pretax income but also lowers taxes (the **interest tax shield**). New equity adds to common stock and additional paid-in capital, has no income statement cost, and spreads earnings over more shares. Retaining earnings instead of paying dividends keeps cash in the business and leaves retained earnings higher than it would otherwise be. In every case, more leverage makes net income and EPS more variable.
 
@@ -862,7 +698,7 @@ The new equipment earns \$240,000 before interest and taxes, and the debt costs 
 
 ### Converting Debt to Equity {/* #converting-debt-to-equity */}
 
-<Picture name="self-appraisal" />
+<Picture name="note-swap" />
 
 When the holders of convertible bonds convert, part of the capital structure changes from debt to equity at once, with no cash changing hands. Under U.S. GAAP, a conversion under the bonds' original terms is recorded at the bonds' carrying amount: the debt is removed, and the same amount is credited to common stock and additional paid-in capital, with no gain or loss. The market value of the shares issued does not enter the entry.
 
@@ -901,51 +737,25 @@ The Modigliani-Miller (M&M) propositions are the theoretical starting point for 
 Real companies do not borrow without limit, and the **trade-off theory** explains why. The tax benefit of debt must be weighed against the rising expected costs of **financial distress**: bankruptcy costs, conflicts between lenders and owners, and lost flexibility. The optimal structure is where the marginal benefit of the tax shield equals the marginal cost of distress. The exam tests this intuition, not M&M calculations.
 
 ```drawing
-# Trade-off theory: WACC bottoms where tax shields meet distress costs
-text: Cost-of-capital curves across debt share of capital from 0% to high leverage. Starting at 100% equity, adding cheaper tax-deductible debt pulls the U-shaped WACC curve downward while the cost of equity rises steadily. At the optimal capital structure, the marginal interest tax shield equals the marginal cost of financial distress, and WACC reaches its minimum. Beyond that point, rising bankruptcy and agency risk push both after-tax debt cost and equity cost sharply higher, lifting WACC back up.
-svg h=500
-<rect x="530" y="60" width="154" height="340" fill="var(--tint)" opacity="0.45" />
-<path class="gr" d="M180 80H1140M180 160H1140M180 240H1140M180 320H1140M180 400H1140" />
-<path d="M607 60V400" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
-<path d="M180 44V400H1140" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="92" text-anchor="end" class="ax">High</text>
-<text x="156" y="252" text-anchor="end" class="ax">Cost</text>
-<text x="156" y="392" text-anchor="end" class="ax">Low</text>
-<text x="180" y="444" text-anchor="start" class="ax">0% debt</text>
-<text x="607" y="444" text-anchor="middle" class="g">Optimal mix</text>
-<text x="1140" y="444" text-anchor="end" class="ax">High debt</text>
-<text x="660" y="486" text-anchor="middle" class="ax">Debt share of capital structure</text>
-<path d="M180 210 C420 198 760 156 1140 76" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M180 355 C440 354 680 342 860 302 C970 278 1060 250 1140 220" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
-<path d="M180 210 C320 258 465 278 607 278 C770 278 960 242 1140 176" stroke="var(--green)" stroke-width="6.5" fill="none" />
-<circle cx="607" cy="278" r="10" fill="var(--green)" />
-<text x="607" y="40" text-anchor="middle" class="g sm">Minimum WACC (max firm value)</text>
-<text x="360" y="318" text-anchor="middle" class="ax sm">Tax shield lowers WACC</text>
-<text x="896" y="362" text-anchor="middle" class="ax sm">Distress risk lifts WACC</text>
-<text x="1164" y="84" font-weight="500">Cost of equity (ke)</text>
-<text x="1164" y="182" class="g">WACC (U-shaped)</text>
-<text x="1164" y="232" class="ax">After-tax debt kd(1-T)</text>
+# Some debt lowers the cost of capital, too much raises it
+text: The cost of capital as a company borrows more. At first it falls, because interest saves tax. Past a certain point the costs of financial distress outweigh the savings, and it rises. The best capital structure is at the lowest point of the curve.
+svg h=440
+<path d="M2 0V372H1680" fill="none" stroke="var(--line)" stroke-width="3" />
+<path d="M60 90C330 190 520 270 760 270C1040 270 1260 170 1480 20" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" />
+<circle cx="760" cy="270" r="17" fill="var(--green)" />
+<text x="760" y="336" text-anchor="middle" font-weight="500">The lowest cost of capital</text>
+<text x="360" y="110" font-weight="500">Tax savings win</text>
+<text x="1200" y="60" text-anchor="end" font-weight="500">Distress costs win</text>
+<text class="ax" x="0" y="424">No debt</text><text class="ax" x="1680" y="424" text-anchor="end">Mostly debt</text>
 [phone]
-svg h=460 w=820
-<rect x="378" y="60" width="96" height="320" fill="var(--tint)" opacity="0.45" />
-<path class="gr" d="M150 80H770M150 180H770M150 280H770M150 380H770" />
-<path d="M426 60V380" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 48V380H770" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="90" text-anchor="end" class="ax sm">High</text>
-<text x="136" y="240" text-anchor="end" class="ax sm">Cost</text>
-<text x="136" y="376" text-anchor="end" class="ax sm">Low</text>
-<text x="150" y="418" text-anchor="start" class="ax sm">0% debt</text>
-<text x="426" y="418" text-anchor="middle" class="g sm">Optimal</text>
-<text x="770" y="418" text-anchor="end" class="ax sm">High debt</text>
-<text x="460" y="454" text-anchor="middle" class="ax sm">Debt share of capital</text>
-<path d="M150 198 C300 188 520 148 770 76" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M150 342 C320 340 480 328 590 294 C665 270 720 245 770 218" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
-<path d="M150 198 C240 244 335 266 426 266 C530 266 655 232 770 172" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="426" cy="266" r="9" fill="var(--green)" />
-<text x="426" y="44" text-anchor="middle" class="g sm">Min WACC: tax shield = distress</text>
-<text x="166" y="138" class="sm" font-weight="500">Top: Equity (ke)</text>
-<text x="762" y="152" text-anchor="end" class="g sm">WACC</text>
-<text x="166" y="324" class="ax sm">Dashed: Debt kd(1-T)</text>
+svg h=560 w=760
+<path d="M2 0V482H760" fill="none" stroke="var(--line)" stroke-width="3" />
+<path d="M30 150C140 270 240 350 370 350C510 350 610 230 700 60" fill="none" stroke="var(--text)" stroke-width="7" stroke-linecap="round" />
+<circle cx="370" cy="350" r="16" fill="var(--green)" />
+<text x="370" y="426" text-anchor="middle" font-weight="500">The lowest cost of capital</text>
+<text x="60" y="120" font-weight="500">Tax savings win</text>
+<text x="630" y="50" text-anchor="end" font-weight="500">Distress costs win</text>
+<text class="ax" x="0" y="540">No debt</text><text class="ax" x="760" y="540" text-anchor="end">Mostly debt</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00288">
@@ -967,7 +777,7 @@ Modigliani and Miller showed that without taxes, capital structure does not affe
 
 ### The Pecking Order Theory {/* #the-pecking-order-theory */}
 
-<Picture name="factory" />
+<Picture name="piggybank" />
 
 The trade-off theory predicts that each company aims at a target mix of debt and equity. The **pecking order theory** offers a different account of how companies actually raise money, starting from the fact that managers know more about the company's prospects than outside investors do. Investors know this too, so they read a new stock issue as a sign that managers think the shares are overpriced, and the stock price tends to fall when an issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none.
 

@@ -5,7 +5,7 @@ description: "HIPAA, GDPR, and PCI DSS: whom each one covers, what it requires, 
 
 # HIPAA, GDPR, and PCI DSS
 
-<Picture name="privacy-shredder-vault" />
+<Picture name="hospital" />
 
 A hospital system that takes credit card payments and offers telehealth visits to patients in Europe can be bound by HIPAA, the GDPR, and PCI DSS all at once. Two of these are laws and the third is an industry standard enforced by contract, and each one reaches a different kind of data: health information, the personal data of people in the EU, and payment card data. CPAs who advise on or test a security program need to know what each source requires and who it applies to. These sources also supply the vocabulary for the rest of Area II: when a later chapter talks about breach notification, a business associate, or data minimization, it is drawing on the material here.
 
@@ -14,8 +14,6 @@ Area II of the blueprint begins with eight regulations, standards, and framework
 - "Recall the covered entities and permitted uses and disclosures of the HIPAA Security and Privacy Rules."
 - "Recall the scope of the GDPR and the six principles and key concepts for personal data."
 - "Recall the requirements of the PCI DSS."
-
-<Picture name="filing-cabinet" />
 
 The other five sources are frameworks that an organization uses to organize its security and privacy program: the NIST Cybersecurity Framework, the NIST Privacy Framework, NIST SP 800-53, the CIS Controls, and COBIT 2019. They are in the next chapter, [NIST, CIS, and COBIT Frameworks](./nist-cis-and-cobit.md). The table below sets all eight side by side.
 
@@ -36,7 +34,7 @@ This chapter takes HIPAA, the GDPR, and PCI DSS in turn, then follows one organi
 
 ## HIPAA {/* #hipaa */}
 
-<Picture name="policy-office" />
+<Picture name="doctor" />
 
 The **Health Insurance Portability and Accountability Act of 1996 (HIPAA)** led to national rules, issued by the Department of Health and Human Services (HHS), that protect individually identifiable health information, called **protected health information (PHI)**. PHI held or sent in electronic form is **electronic PHI (ePHI)**.
 
@@ -88,7 +86,7 @@ HIPAA's obligations follow PHI down the chain of vendors. A covered entity needs
 
 #### Who Is Not a Business Associate {/* #who-is-not-a-business-associate */}
 
-<Picture name="law-books" />
+<Picture name="team" />
 
 A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Several parties that handle PHI still fall outside the definition:
 
@@ -101,54 +99,41 @@ The conduit idea is narrow, and storage does not fit it. A company that **mainta
 For example, Grizzly Health's billing clerks, the cardiologist it refers patients to, and the internet provider that carries its claims to insurers need no business associate agreements. The firm that stores its encrypted backup tapes offsite needs one.
 
 ```drawing
-# HIPAA follows PHI down the business associate chain, with three exclusions
-text: A diagram showing HIPAA's vendor chain and exclusions. A Covered Entity (health plan, clearinghouse, or provider billing electronically, such as Grizzly Health) must sign a Business Associate Agreement (BAA) with a Business Associate (such as cloud host Ursa Cloud, even if records are encrypted without the key). The Business Associate, not the Covered Entity, must sign a BAA with any Subcontractor handling PHI (such as Den Backup Services), which is also directly a business associate. Outside the business associate definition (no BAA needed) are workforce members, providers receiving PHI for treatment, and mere conduits such as couriers and ISPs.
-svg h=380
-<rect x="0" y="14" width="460" height="196" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="230" y="64" text-anchor="middle" font-weight="500">Covered entity</text>
-<text x="230" y="110" text-anchor="middle" class="sm">Plans, clearinghouses,</text>
-<text x="230" y="150" text-anchor="middle" class="sm">electronic-billing providers</text>
-<text x="230" y="192" text-anchor="middle" class="ax sm">e.g., Grizzly Health</text>
-<path d="M464 112H606M592 100L606 112L592 124" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="535" y="92" text-anchor="middle" font-weight="500" fill="var(--green-text)" class="sm">BAA</text>
-<rect x="612" y="14" width="460" height="196" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="842" y="64" text-anchor="middle" font-weight="500">Business associate</text>
-<text x="842" y="110" text-anchor="middle" class="sm">Services involving PHI or</text>
-<text x="842" y="150" text-anchor="middle" class="sm">storing encrypted ePHI</text>
-<text x="842" y="192" text-anchor="middle" class="ax sm">e.g., Ursa Cloud</text>
-<path d="M1076 112H1218M1204 100L1218 112L1204 124" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1147" y="92" text-anchor="middle" font-weight="500" fill="var(--green-text)" class="sm">BAA</text>
-<rect x="1224" y="14" width="456" height="196" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1452" y="64" text-anchor="middle" font-weight="500">Subcontractor (also BA)</text>
-<text x="1452" y="110" text-anchor="middle" class="sm">Handles PHI for the BA;</text>
-<text x="1452" y="150" text-anchor="middle" class="sm">BA signs this BAA (not CE)</text>
-<text x="1452" y="192" text-anchor="middle" class="ax sm">e.g., Den Backup Services</text>
-<rect x="0" y="242" width="1680" height="122" rx="10" fill="var(--building)" />
-<text x="28" y="288" font-weight="500">Not business associates (no BAA needed):</text>
-<text x="28" y="340" class="sm">1. Workforce (staff, volunteers)</text>
-<text x="616" y="340" class="sm">2. Treating providers</text>
-<text x="1084" y="340" class="sm">3. Mere conduits (USPS, ISP)</text>
-note Cloud storage is NOT a conduit ;; Storing encrypted ePHI without the key still controls integrity and availability, so a BAA is required
+# Only the storage firm needs an agreement
+text: Four parties that handle Grizzly Health's records. Three need no business associate agreement: its billing clerks, who are its own workforce, the cardiologist, who treats the patient, and the internet provider, which only carries the data. The firm that stores its encrypted backup tapes keeps the records, so it needs one.
+svg h=268
+<icon name="user" x="170" y="64" size="76" />
+<text x="170" y="204" text-anchor="middle" font-weight="500">Billing clerks</text>
+<text class="ax" x="170" y="252" text-anchor="middle">Its own workforce</text>
+<icon name="stethoscope" x="560" y="64" size="76" />
+<text x="560" y="204" text-anchor="middle" font-weight="500">Cardiologist</text>
+<text class="ax" x="560" y="252" text-anchor="middle">Treats the patient</text>
+<icon name="router" x="950" y="64" size="76" />
+<text x="950" y="204" text-anchor="middle" font-weight="500">Internet provider</text>
+<text class="ax" x="950" y="252" text-anchor="middle">Only carries data</text>
+<icon name="archive" x="1470" y="64" size="76" class="green" />
+<text x="1470" y="204" text-anchor="middle" font-weight="500" fill="var(--green-text)">Backup storage</text>
+<text class="ax" x="1470" y="252" text-anchor="middle">Keeps the records</text>
+<text class="ax" x="560" y="34" text-anchor="middle">No agreement needed</text>
+<text class="ax" x="1470" y="34" text-anchor="middle">Agreement needed</text>
+<path d="M1210 10V262" fill="none" stroke="var(--line)" stroke-width="4" />
 [phone]
-svg h=740 w=760
-<rect x="16" y="12" width="728" height="136" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="380" y="62" text-anchor="middle" font-weight="500">Covered entity (Grizzly Health)</text>
-<text x="380" y="108" text-anchor="middle" class="ax sm">Plans, clearinghouses, e-billing providers</text>
-<path d="M380 148V210M368 196L380 210L392 196" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="408" y="190" font-weight="500" fill="var(--green-text)" class="sm">BAA required</text>
-<rect x="16" y="218" width="728" height="136" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="380" y="268" text-anchor="middle" font-weight="500">Business associate (Ursa Cloud)</text>
-<text x="380" y="314" text-anchor="middle" class="ax sm">Handles PHI or stores encrypted ePHI</text>
-<path d="M380 354V416M368 402L380 416L392 402" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="408" y="396" font-weight="500" fill="var(--green-text)" class="sm">BAA by BA (not CE)</text>
-<rect x="16" y="424" width="728" height="118" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="380" y="472" text-anchor="middle" font-weight="500">Subcontractor (Den Backup)</text>
-<text x="380" y="514" text-anchor="middle" class="ax sm">Directly a business associate under HIPAA</text>
-<rect x="16" y="566" width="728" height="162" rx="10" fill="var(--building)" />
-<text x="38" y="610" font-weight="500" class="sm">Not business associates (no BAA):</text>
-<text x="38" y="656" class="ax sm">Workforce members; treating providers;</text>
-<text x="38" y="700" class="ax sm">mere conduits (USPS, ISP in transit only)</text>
-note Cloud storage is NOT a conduit ;; Storing encrypted ePHI without the key still controls integrity and availability, so a BAA is required
+svg h=590 w=760
+<icon name="user" x="34" y="70" size="64" />
+<text x="104" y="96" font-weight="500">Billing clerks</text>
+<text class="ax" x="104" y="142">Its own workforce</text>
+<icon name="stethoscope" x="34" y="186" size="64" />
+<text x="104" y="212" font-weight="500">Cardiologist</text>
+<text class="ax" x="104" y="258">Treats the patient</text>
+<icon name="router" x="34" y="302" size="64" />
+<text x="104" y="328" font-weight="500">Internet provider</text>
+<text class="ax" x="104" y="374">Only carries data</text>
+<icon name="archive" x="34" y="504" size="64" class="green" />
+<text x="104" y="530" font-weight="500" fill="var(--green-text)">Backup storage</text>
+<text class="ax" x="104" y="576">Keeps the records</text>
+<text class="ax" x="0" y="34">No agreement needed</text>
+<text class="ax" x="0" y="468">Agreement needed</text>
+<path d="M0 402H760" fill="none" stroke="var(--line)" stroke-width="4" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00342">
@@ -170,7 +155,7 @@ A business associate creates, receives, maintains, or transmits PHI on behalf of
 
 ### Permitted Uses and Disclosures {/* #permitted-uses-and-disclosures */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="locked-files" />
 
 The **Privacy Rule** starts from a simple position: a covered entity may not use or disclose PHI unless the rule permits or requires it, or the individual gives written **authorization**. Two disclosures are **required**: to the individual (when the individual asks for his or her own information) and to HHS (when it investigates compliance). The rule then **permits** use and disclosure without authorization in six situations:
 
@@ -190,19 +175,13 @@ Remember **TPO**: treatment, payment, and health care operations. These are the 
 :::
 
 ```drawing
-# HIPAA Privacy Rule divides uses and disclosures into three tiers
-text: Three buckets explaining when a covered entity may or must disclose protected health information under the HIPAA Privacy Rule. Required disclosures (two only) are to the individual on request and to HHS during a compliance investigation. Permitted disclosures without written authorization include treatment, payment, and health care operations (TPO), disclosures to the individual, opportunity to agree or object (directory or family), incidental uses, public interest and benefit disclosures, and limited data sets under a data use agreement. Other uses such as marketing require written authorization. The minimum necessary standard applies to payment, operations, and business associates, but not to treatment, disclosures to the individual, HHS, or authorized uses.
-buckets
-- Required (2 only) ;; Must disclose on request
-  - Individual ;; Patient requests own PHI
-  - HHS ;; Compliance investigation or review
-- Permitted without authorization ;; May disclose under Privacy Rule
-  - TPO ;; Treatment, payment, health care operations
-  - Five other cases ;; Individual, agree/object, incidental, public interest, limited data set (DUA)
-- Written authorization ;; Barred unless signed
-  - Non-permitted uses ;; Marketing and most other disclosures
-  - Scope ;; Written form defines what may be shared
-note Minimum necessary standard ;; Limits payment, operations, and business associate disclosures; does NOT apply to treatment, the individual, HHS, or authorized uses
+# Three noes, and the records stay private
+text: Three questions under the Privacy Rule. If the patient asks for his or her own information, or HHS asks for it in an investigation, the hospital must disclose it. If the use is one of the six permitted ones, such as treatment, payment, or operations, it may disclose. If the patient signed an authorization, it may disclose. If every answer is no, the information stays private.
+stairs
+- Did the patient // or HHS ask? | Yes > Must disclose
+- Is it one of the six // permitted uses? | Yes > May disclose
+- Did the patient sign // an authorization? | Yes > May disclose
+- (end) Keep it private
 ```
 
 <MultipleChoice id="MCQ-ISC-00343">
@@ -241,13 +220,13 @@ The Privacy Rule bars a covered entity from using or disclosing PHI unless the r
 
 #### De-identified Information {/* #de-identified-information */}
 
-<Picture name="three-folders" />
+<Picture name="scissors" />
 
 The Privacy Rule protects individually identifiable health information. Health information that does not identify an individual, and for which there is no reasonable basis to believe it could be used to identify one, is **de-identified**. It is not PHI, so the rule's limits on use and disclosure do not apply to it. The rule recognizes two ways to meet this standard: a qualified expert determines that the risk of identifying anyone is very small, or the covered entity removes a specified list of identifiers (the safe harbor method) and has no actual knowledge that what remains could identify someone. The list reaches well beyond names and Social Security numbers. It includes street addresses and other geographic units smaller than a state (for a populous area, the first three digits of a ZIP code may stay) and every element of a date except the year, such as dates of birth, admission, and service.
 
 A **limited data set** sits in between. It removes direct identifiers, such as names, street addresses, telephone numbers, and account numbers, but may keep dates, towns or cities, states, and ZIP codes. It is still PHI. A covered entity may use or disclose it without authorization only for research, public health, or health care operations, and only under a **data use agreement** in which the recipient promises, among other things, not to identify or contact the individuals.
 
-<Picture name="cicd-release-gate" />
+<Picture name="university" />
 
 For example, Bear Co., a health insurer, can give Polar University's researchers claims data with names, street addresses, and Social Security numbers removed but dates of service and full ZIP codes kept, as a limited data set under a data use agreement. To release the data free of the Privacy Rule's restrictions, Bear would have to de-identify it.
 
@@ -286,18 +265,36 @@ The Security Rule is flexible and risk-based: each covered entity chooses safegu
 | **Physical** | Facility access controls, workstation use and security, device and media controls |
 | **Technical** | Access controls, audit controls, integrity controls, authentication, transmission security |
 
-<Picture name="contract" />
+<Picture name="filing-cabinet" />
 
 The two rules reach different information. The Security Rule's safeguards apply only to ePHI. The Privacy Rule covers PHI in every form, on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information.
 
 ```drawing
-# HIPAA Security Rule safeguards protect electronic PHI across three categories
-text: Three cards illustrating the HIPAA Security Rule's flexible, risk-based safeguards for electronic protected health information (ePHI). Administrative safeguards cover risk analysis, security management, workforce training, contingency plans, and business associate agreements. Physical safeguards cover facility access controls, workstation security, and device and media controls. Technical safeguards cover access controls, audit controls, integrity controls, authentication, and transmission security. A note highlights that the Security Rule protects ePHI only, whereas the Privacy Rule protects PHI in every form, including paper and spoken records.
-cards
-- :clipboard-check: Administrative ;; Risk analysis, workforce training, // contingency planning, and BAAs
-- :lock: Physical ;; Facility access, workstation use, // and device and media controls
-- green :shield: Technical ;; Access and audit controls, integrity, // authentication, and encryption in transit
-note Scope boundary (ePHI vs. all PHI) ;; Security Rule safeguards apply only to ePHI (CIA); Privacy Rule safeguards protect electronic, paper, and spoken PHI
+# The Security Rule stops at electronic records
+text: Three forms of health information: electronic, on paper, and spoken. The bar of the Privacy Rule runs under all three. The bar of the Security Rule runs under the electronic form alone.
+svg h=330
+<icon name="monitor" x="690" y="0" size="70" />
+<text x="690" y="114" text-anchor="middle">Electronic</text>
+<icon name="file-text" x="1090" y="0" size="70" />
+<text x="1090" y="114" text-anchor="middle">On paper</text>
+<icon name="message-circle" x="1490" y="0" size="70" />
+<text x="1490" y="114" text-anchor="middle">Spoken</text>
+<text x="0" y="196" font-weight="500">Privacy Rule</text>
+<bar x="500" y="156" width="1180" height="60" class="gray" />
+<text x="0" y="296" font-weight="500" fill="var(--green-text)">Security Rule</text>
+<bar x="500" y="256" width="380" height="60" class="green" />
+[phone]
+svg h=410 w=760
+<icon name="monitor" x="125" y="0" size="64" />
+<text x="125" y="106" text-anchor="middle">Electronic</text>
+<icon name="file-text" x="380" y="0" size="64" />
+<text x="380" y="106" text-anchor="middle">On paper</text>
+<icon name="message-circle" x="635" y="0" size="64" />
+<text x="635" y="106" text-anchor="middle">Spoken</text>
+<text x="0" y="184" font-weight="500">Privacy Rule</text>
+<bar x="0" y="204" width="760" height="56" class="gray" />
+<text x="0" y="322" font-weight="500" fill="var(--green-text)">Security Rule</text>
+<bar x="0" y="342" width="250" height="56" class="green" />
 ```
 
 HHS proposed a major overhaul of the Security Rule in January 2025. It is still not final (HHS's regulatory agenda now projects final action in July 2027), and the exam tests the rule as currently in force. In November 2026 HHS did finalize narrower changes to the Privacy Rule, such as cutting the time a covered entity has to act on an individual's request for access to his or her PHI from 30 days to 15. Those changes take effect in January 2027. Under the AICPA's policy, a change in federal law becomes eligible for testing in the calendar quarter that begins six months after its effective date, so they are not tested before October 2027.
@@ -338,7 +335,7 @@ The Privacy Rule and the Security Rule reach different information. The Security
 
 #### The Right to an Accounting of Disclosures {/* #the-right-to-an-accounting-of-disclosures */}
 
-<Picture name="explains-books" />
+<Picture name="pass-file" />
 
 Among the individual rights in the Privacy Rule, the right to an **accounting of disclosures** is often misunderstood. It is not a record of everyone who looked at a patient's file. It is a list, given on the individual's request, of certain disclosures of his or her PHI that the covered entity made in the six years before the request.
 
@@ -374,7 +371,7 @@ An individual may request an accounting of certain disclosures of her protected 
 
 #### What Counts as a Breach {/* #what-counts-as-a-breach */}
 
-<Picture name="alarm-watch" />
+<Picture name="laptop-thief" />
 
 The Breach Notification Rule defines a **breach** as the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises the security or privacy of the PHI. Two parts of the definition settle most questions.
 
@@ -426,7 +423,7 @@ An impermissible disclosure is presumed to be a breach unless a risk assessment 
 
 ## GDPR {/* #gdpr */}
 
-<Picture name="siem-log-radar" />
+<Picture name="region" />
 
 The **General Data Protection Regulation (GDPR)** is the European Union's law governing the processing of personal data. The References limit the exam to Articles 4 through 34, which cover definitions, principles, the rights of data subjects, the duties of controllers and processors, and breach notification.
 
@@ -440,6 +437,40 @@ The GDPR applies to processing of personal data by:
 **Example:** **Cub Entertainment**, a U.S. streaming service with no European office, sells subscriptions priced in euros to people living in Spain. Because it offers services to people in the EU, the GDPR applies to its processing of those subscribers' data.
 
 Two points about this reach are often tested. First, for an organization outside the EU, what matters is where the people are when the organization offers them goods or services or monitors them, not their citizenship. A U.S. bank that serves French citizens living in Chicago is not brought under the GDPR by those customers, while a U.S. app that tracks users while they are in Italy is. Second, a website that people in the EU can visit does not by itself mean the organization offers goods or services to them. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses. **Monitoring** includes tracking people's behavior online, such as profiling them to target ads or predict their preferences.
+
+```drawing
+# Where people are counts, not their citizenship
+text: Customers of three U.S. organizations. Subscribers in Spain who pay Cub Entertainment in euros and people whom an app tracks while they are in Italy are in the EU, so the GDPR applies. French citizens living in Chicago, whom a U.S. bank serves, are outside the EU, so those customers do not bring the bank under it.
+svg h=330
+<rect x="0" y="0" width="1090" height="330" fill="var(--tint)" />
+<rect x="1120" y="0" width="560" height="330" fill="var(--track)" />
+<text x="36" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text>
+<text x="1156" y="56" font-weight="500">Outside the EU</text>
+<icon name="tv" x="72" y="104" size="72" />
+<text x="36" y="232" font-weight="500">Viewers in Spain</text>
+<text x="36" y="280">Pay in euros</text>
+<icon name="smartphone" x="602" y="104" size="72" />
+<text x="566" y="232" font-weight="500">App users in Italy</text>
+<text x="566" y="280">Tracked by the app</text>
+<icon name="landmark" x="1192" y="104" size="72" />
+<text x="1156" y="232" font-weight="500">French citizens in Chicago</text>
+<text class="ax" x="1156" y="280">Served by a U.S. bank</text>
+[phone]
+svg h=588 w=760
+<rect x="0" y="0" width="760" height="356" fill="var(--tint)" />
+<rect x="0" y="376" width="760" height="212" fill="var(--track)" />
+<text x="30" y="56" font-weight="500" fill="var(--green-text)">In the EU, so the GDPR applies</text>
+<text x="30" y="432" font-weight="500">Outside the EU</text>
+<icon name="tv" x="64" y="96" size="64" />
+<text x="130" y="122" font-weight="500">Viewers in Spain</text>
+<text x="130" y="168">Pay in euros</text>
+<icon name="smartphone" x="64" y="226" size="64" />
+<text x="130" y="252" font-weight="500">App users in Italy</text>
+<text x="130" y="298">Tracked by the app</text>
+<icon name="landmark" x="64" y="472" size="64" />
+<text x="130" y="498" font-weight="500">French citizens in Chicago</text>
+<text class="ax" x="130" y="544">Served by a U.S. bank</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00351">
 
@@ -477,13 +508,13 @@ The GDPR's reach has two branches. An organization established in the EU is cove
 
 #### Representatives of Organizations Outside the EU {/* #representatives-of-organizations-outside-the-eu */}
 
-<Picture name="shop" />
+<Picture name="letter" />
 
 When the GDPR reaches an organization with no establishment in the EU, because it offers goods or services to people in the EU or monitors their behavior there, Article 27 requires the controller or processor to **designate in writing a representative in the EU**. The representative must be established in one of the member states where the data subjects are. Supervisory authorities and data subjects can address it, in addition to or instead of the organization, on any issue related to the processing. Designating one does not shield the organization itself: legal action can still be brought against the controller or processor directly.
 
 Two kinds of organizations are exempt. The first is a public authority or body. The second is an organization whose processing is **occasional**, does not include large-scale processing of special categories of data or of data about criminal convictions and offenses, and is unlikely to result in a risk to people's rights and freedoms. All three conditions must hold. An organization established in the EU never needs a representative, because it can already be reached there.
 
-<Picture name="statehouse" />
+<Picture name="movie-night" />
 
 For example, Cub Entertainment, the U.S. streaming service that sells subscriptions priced in euros to people in Spain, processes its subscribers' data continuously, not occasionally. It must designate a representative in writing, established in Spain, the member state where its subscribers are. If it later began selling to people in Portugal as well, one representative established in either country would meet the rule.
 
@@ -581,25 +612,47 @@ Article 6 lists six lawful bases: consent, performance of a contract, legal obli
 In November 2025 the European Commission proposed amendments to the GDPR as part of its "Digital Omnibus" package, including a longer, 96-hour deadline for notifying the supervisory authority of a breach. As of late 2026 they are still working through the EU legislative process and are not law, so the exam tests the GDPR as currently in force, with the 72-hour deadline.
 
 ```drawing
-# GDPR territorial reach, six processing principles, and data subject rights
-text: A two-part overview of the GDPR. On the left, territorial scope covers any organization established in the EU (wherever data is processed) and any non-EU organization that offers goods or services to, or monitors the behavior of, people physically in the EU; an accessible website alone or EU citizenship outside the EU does not trigger coverage. Data subjects hold rights of access, rectification, erasure, restriction, portability, objection, and human review of solely automated decisions (one month to respond, extendable by two months if complex). On the right, the six processing principles are lawfulness, fairness, and transparency; purpose limitation; data minimization; accuracy; storage limitation; and integrity and confidentiality, backed by controller accountability.
-[left 46]
-cap Territorial scope (location, not citizenship)
-list
-- (v) Established in the EU ;; Covers processing wherever servers or people sit
-- (v) Non-EU offering goods or services ;; Targets people in the EU (euro prices, EU shipping)
-- (v) Non-EU monitoring EU behavior ;; Online tracking or profiling of users in the EU
-- (x) Not covered alone ;; Public website with no EU targeting, or EU citizens in U.S.
-note Data subject rights (1 month; +2 if complex) ;; Access, rectification, erasure, restriction, portability, objection, and human review of solely automated decisions
-[right]
-cap Six processing principles (plus accountability)
-list numbers tight
-- Lawfulness, fairness, transparency ;; Must rest on one of 6 Art. 6 bases
-- Purpose limitation ;; Specified, explicit, legitimate purposes only
-- Data minimization ;; Adequate, relevant, limited to the purpose
-- Accuracy ;; Keep up to date; fix or erase without delay
-- Storage limitation ;; Keep identifiable no longer than needed
-- Integrity and confidentiality ;; Appropriate security against loss or access
+# The controller has 72 hours to tell the authority
+text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
+svg h=312
+<g transform="translate(0 26)">
+<icon name="server" x="110" y="78" size="80" />
+<text x="110" y="212" text-anchor="middle" font-weight="500">Processor</text>
+<path d="M210 118H650" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M630 98L650 118L630 138" fill="none" stroke="var(--text)" stroke-width="4" />
+<text class="ax" x="430" y="92" text-anchor="middle">Without undue delay</text>
+<icon name="building-2" x="760" y="78" size="80" />
+<text x="760" y="212" text-anchor="middle" font-weight="500">Controller</text>
+<path d="M860 118C960 118 960 40 1060 40H1300" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1280 20L1300 40L1280 60" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M860 118C960 118 960 212 1060 212H1300" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M1280 192L1300 212L1280 232" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1160" y="16" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
+<text class="ax" x="1150" y="266" text-anchor="middle">If the risk is high</text>
+<icon name="landmark" x="1360" y="0" size="80" class="green" />
+<text x="1424" y="54" font-weight="500" fill="var(--green-text)">The authority</text>
+<icon name="users" x="1360" y="172" size="80" />
+<text x="1424" y="226" font-weight="500">The people</text>
+</g>
+[phone]
+svg h=626 w=760
+<icon name="server" x="380" y="0" size="70" />
+<text x="440" y="48" font-weight="500">Processor</text>
+<path d="M380 90V186" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M360 166L380 186L400 166" fill="none" stroke="var(--text)" stroke-width="4" />
+<text class="ax" x="410" y="150">Without undue delay</text>
+<icon name="building-2" x="380" y="206" size="70" />
+<text x="440" y="254" font-weight="500">Controller</text>
+<path d="M380 296C380 350 170 330 170 426" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M150 406L170 426L190 406" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M380 296C380 350 590 330 590 426" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M570 406L590 426L610 406" fill="none" stroke="var(--text)" stroke-width="3" />
+<icon name="landmark" x="170" y="448" size="70" class="green" />
+<text x="170" y="562" text-anchor="middle" font-weight="500" fill="var(--green-text)">The authority</text>
+<text x="170" y="610" text-anchor="middle" fill="var(--green-text)">Within 72 hours</text>
+<icon name="users" x="590" y="448" size="70" />
+<text x="590" y="562" text-anchor="middle" font-weight="500">The people</text>
+<text class="ax" x="590" y="610" text-anchor="middle">If the risk is high</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00356">
@@ -638,7 +691,7 @@ Among the GDPR's data subject rights is the right not to be subject to a decisio
 
 #### When a Processor Hires Another Processor {/* #when-a-processor-hires-another-processor */}
 
-<Picture name="data-center" />
+<Picture name="contract" />
 
 Article 28 governs the relationship between a controller and its processors. The contract it requires binds the processor to act only on the controller's documented instructions, keep the data confidential and secure, help the controller respond to data subjects, and delete or return the data when the service ends. Two further rules apply when processing passes down a chain or strays from the controller's instructions.
 
@@ -669,7 +722,7 @@ A processor processes personal data only on the controller's documented instruct
 
 #### Responding to Data Subject Requests {/* #responding-to-data-subject-requests */}
 
-<Picture name="cloud-desk" />
+<Picture name="calendar" />
 
 The data subject rights in the table above are exercised by request, and Article 12 sets the rules for answering. The controller must act on a request **without undue delay and in any event within one month** of receiving it. Where necessary, taking into account the complexity and number of requests, it may extend that period by **two further months**, but it must tell the data subject of the extension, with the reasons for the delay, within the first month. If it decides not to act, it must say so within one month, giving its reasons and noting that the person may complain to a supervisory authority or go to court. Responses are **free of charge**. Only when a request is manifestly unfounded or excessive, for example because it is repetitive, may the controller charge a reasonable fee or refuse to act, and the controller must be able to show that the request was.
 
@@ -803,67 +856,43 @@ PCI DSS applies to the cardholder data environment, the systems that store, proc
 How an entity proves compliance is set by the card brands and acquiring banks, not by PCI DSS. In general, the largest merchants and service providers need an annual Report on Compliance prepared by a Qualified Security Assessor (QSA), while smaller merchants complete a Self-Assessment Questionnaire (SAQ). The transaction thresholds for these "merchant levels" are card-brand programs outside the exam References.
 
 ```drawing
-# Network segmentation shrinks PCI DSS scope, while six control goals organize all 12 requirements
-text: Comparing a flat network against a segmented network for PCI DSS scope, followed by the six control goals grouping all 12 requirements. On a flat network with no firewall separation, payment systems and corporate workstations are all in scope. Adding a firewall isolates the cardholder data environment (CDE) so corporate devices drop out of scope. Below, the six goals organize Requirements 1-2 (secure network), 3-4 (protect account data at rest and in transit, never storing sensitive authentication data after authorization), 5-6 (vulnerability management), 7-9 (access controls), 10-11 (monitor and test), and 12 (security policy and third-party oversight).
-svg h=368
-<text x="0" y="34" font-weight="500">Flat network: every connected system is in scope</text>
-<rect x="0" y="54" width="790" height="258" rx="10" fill="#ecffef" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="24" y="98" fill="var(--green-text)" font-weight="500" class="sm">In PCI DSS scope (entire network)</text>
-<rect x="24" y="122" width="330" height="162" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="189" y="190" text-anchor="middle" font-weight="500">Payment systems</text>
-<text x="189" y="234" text-anchor="middle" class="ax sm">Terminals and POS</text>
-<path d="M362 203H428" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="436" y="122" width="330" height="162" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="601" y="190" text-anchor="middle" font-weight="500">Corporate PCs</text>
-<text x="601" y="234" text-anchor="middle" class="ax sm">Still in scope</text>
-<text x="860" y="34" font-weight="500">Segmented network: isolates the CDE</text>
-<rect x="860" y="54" width="400" height="258" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="884" y="98" fill="var(--green-text)" font-weight="500" class="sm">In scope: CDE only</text>
-<rect x="884" y="122" width="352" height="162" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
-<text x="1060" y="190" text-anchor="middle" font-weight="500">Payment systems</text>
-<text x="1060" y="234" text-anchor="middle" class="ax sm">Terminals and POS</text>
-<line x1="1296" y1="54" x2="1296" y2="312" stroke="var(--text)" stroke-width="6" />
-<text x="1296" y="352" text-anchor="middle" font-weight="500" class="sm">Firewall</text>
-<rect x="1334" y="122" width="346" height="162" rx="8" fill="var(--building)" stroke="var(--road)" stroke-width="3" />
-<text x="1507" y="190" text-anchor="middle" font-weight="500">Out of scope</text>
-<text x="1507" y="234" text-anchor="middle" class="ax sm">Isolated corporate PCs</text>
-table PCI DSS control goal | Reqs | Core focus
-- Build and maintain a secure network | 1-2 | Firewalls and secure configurations (no defaults)
-- (hl) Protect account data | 3-4 | Encrypt stored PAN; encrypt transit; never store CVC/PIN
-- Maintain vulnerability management | 5-6 | Anti-malware, patching, secure payment-page scripts
-- Implement strong access controls | 7-9 | Need to know (7), unique IDs and MFA (8), physical (9)
-- Regularly monitor and test networks | 10-11 | Access logs and monitoring (10), scans and pen tests (11)
-- Maintain information security policy | 12 | Policies, incident plan (12.10), service providers (12.8)
+# A firewall shrinks what PCI DSS covers
+text: Two networks, each with a card system and three other systems. On the flat network all four are in scope. On the other, a firewall isolates the card system from the rest, so only the card system is in scope.
+svg h=318
+<text x="0" y="34" font-weight="500">Flat network</text>
+<text x="910" y="34" font-weight="500">With a firewall</text>
+<rect x="0" y="76" width="770" height="170" fill="var(--tint)" />
+<icon name="credit-card" x="100" y="127" size="68" class="green" />
+<icon name="monitor" x="293" y="127" size="68" />
+<icon name="monitor" x="477" y="127" size="68" />
+<icon name="monitor" x="670" y="127" size="68" />
+<rect x="910" y="76" width="200" height="170" fill="var(--tint)" />
+<rect x="1172" y="76" width="508" height="170" fill="var(--track)" />
+<path d="M1141 64V258" fill="none" stroke="var(--text)" stroke-width="7" />
+<icon name="credit-card" x="1010" y="127" size="68" class="green" />
+<icon name="monitor" x="1272" y="127" size="68" class="gray" />
+<icon name="monitor" x="1426" y="127" size="68" class="gray" />
+<icon name="monitor" x="1580" y="127" size="68" class="gray" />
+<text class="ax" x="0" y="302">Every system is in scope</text>
+<text x="910" y="302" fill="var(--green-text)">Only the card systems are in scope</text>
 [phone]
-svg h=560 w=760
-<text x="0" y="34" font-weight="500">Flat network: all systems in scope</text>
-<rect x="0" y="52" width="760" height="196" rx="10" fill="#ecffef" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="20" y="92" fill="var(--green-text)" font-weight="500" class="sm">In PCI DSS scope (no firewall)</text>
-<rect x="20" y="112" width="336" height="114" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="188" y="162" text-anchor="middle" font-weight="500" class="sm">Payment systems</text>
-<text x="188" y="200" text-anchor="middle" class="ax sm">Terminals and POS</text>
-<path d="M356 169H404" fill="none" stroke="var(--text)" stroke-width="4" />
-<rect x="404" y="112" width="336" height="114" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="572" y="162" text-anchor="middle" font-weight="500" class="sm">Corporate PCs</text>
-<text x="572" y="200" text-anchor="middle" class="ax sm">Still in scope</text>
-<text x="0" y="314" font-weight="500">Segmented: firewall isolates CDE</text>
-<rect x="0" y="334" width="368" height="206" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" />
-<text x="20" y="376" fill="var(--green-text)" font-weight="500" class="sm">In scope: CDE only</text>
-<rect x="20" y="396" width="328" height="122" rx="8" fill="#ffffff" stroke="var(--green)" stroke-width="3" />
-<text x="184" y="448" text-anchor="middle" font-weight="500" class="sm">Payment systems</text>
-<text x="184" y="488" text-anchor="middle" class="ax sm">Terminals and POS</text>
-<line x1="402" y1="334" x2="402" y2="540" stroke="var(--text)" stroke-width="6" />
-<rect x="434" y="396" width="326" height="122" rx="8" fill="var(--building)" stroke="var(--road)" stroke-width="3" />
-<text x="597" y="448" text-anchor="middle" font-weight="500" class="sm">Out of scope</text>
-<text x="597" y="488" text-anchor="middle" class="ax sm">Corporate PCs</text>
-cap Six control goals (12 requirements)
-list numbers tight
-- Secure network (1-2) ;; Firewalls and secure configurations
-- Protect account data (3-4) ;; Encrypt PAN at rest/transit; no CVC/PIN stored
-- Vulnerability management (5-6) ;; Anti-malware, patches, payment scripts
-- Strong access controls (7-9) ;; Need to know, unique IDs/MFA, physical
-- Monitor and test (10-11) ;; Access logs, scans, penetration tests
-- Security policy (12) ;; Policies, incident plan, TPSP oversight
+svg h=632 w=760
+<text x="0" y="34" font-weight="500">Flat network</text>
+<rect x="0" y="58" width="760" height="150" fill="var(--tint)" />
+<icon name="credit-card" x="99" y="99" size="68" class="green" />
+<icon name="monitor" x="289" y="99" size="68" />
+<icon name="monitor" x="471" y="99" size="68" />
+<icon name="monitor" x="661" y="99" size="68" />
+<text class="ax" x="0" y="258">Every system is in scope</text>
+<text x="0" y="372" font-weight="500">With a firewall</text>
+<rect x="0" y="406" width="198" height="150" fill="var(--tint)" />
+<rect x="258" y="406" width="502" height="150" fill="var(--track)" />
+<path d="M228 394V568" fill="none" stroke="var(--text)" stroke-width="7" />
+<icon name="credit-card" x="99" y="447" size="68" class="green" />
+<icon name="monitor" x="357" y="447" size="68" class="gray" />
+<icon name="monitor" x="509" y="447" size="68" class="gray" />
+<icon name="monitor" x="661" y="447" size="68" class="gray" />
+<text x="0" y="616" fill="var(--green-text)">Only the card systems are in scope</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00364">
@@ -902,7 +931,7 @@ PCI DSS sets the security requirements; it does not say how a particular entity 
 
 #### Defined and Customized Approaches {/* #defined-and-customized-approaches */}
 
-<Picture name="customer-cards" />
+<Picture name="signpost" />
 
 PCI DSS v4.0.1 offers two ways to meet a requirement. Under the **defined approach**, the traditional one, the entity puts in place the controls the requirement states, and the assessor follows the testing procedures the standard gives for it. Under the **customized approach**, the entity meets the requirement's stated **customized approach objective** with controls it designs itself, which need not follow the requirement's wording. This approach is meant for entities with mature, robust risk management. For each requirement it meets this way, the entity documents its controls and performs a **targeted risk analysis**, and the assessor develops testing procedures to fit the controls. An entity may use the defined approach for some requirements and the customized approach for others.
 
@@ -946,7 +975,7 @@ A compensating control is an option under the defined approach for an entity tha
 
 #### Managing Third-Party Service Providers {/* #managing-third-party-service-providers */}
 
-<Picture name="register" />
+<Picture name="data-center" />
 
 Many merchants hand card processing, hosting, or their payment pages to **third-party service providers (TPSPs)**. Outsourcing the work does not outsource the responsibility: PCI DSS states that using a compliant service provider does not make an entity compliant and does not remove its responsibility for its own compliance. Requirement 12.8 sets out how the entity manages every TPSP with which it shares account data or that could affect the security of that data. The entity must:
 
@@ -981,7 +1010,7 @@ Outsourcing card processing does not outsource responsibility. Under Requirement
 
 ## One Organization Under All Three {/* #one-organization-under-all-three */}
 
-<Picture name="shield" />
+<Picture name="laptop" />
 
 The three sources come from different places (a U.S. statute, an EU regulation, and a contract with the card brands), but they often land on the same organization. **Grizzly Health** is a U.S. hospital system based in Illinois. It bills insurers electronically, so it is a covered health care provider under HIPAA. Its telehealth service offers second-opinion consultations to patients in Ireland, marketed there and priced in euros, so the GDPR applies to those patients' data even though Grizzly Health has no office in the EU. It accepts credit cards for copays and telehealth fees, so its acquiring bank requires PCI DSS compliance. Its patient portal and payment page are hosted by **Ursa Cloud**.
 
@@ -1007,40 +1036,38 @@ One vendor carries three labels, each with its own required contract. An exam qu
 Each source sets its own scope and its own clock, but one good control can count under more than one. Had the records been encrypted, with the key out of the attacker's reach, they would not have been "unsecured" PHI, so HIPAA's breach notices would not apply. Article 34 of the GDPR would not require notice to the patients either, though Grizzly Health would still document the breach and judge whether the authority must be told. PCI DSS takes the same view of stored card numbers, which Requirement 3 says must be rendered unreadable.
 
 ```drawing
-# One hospital, one cloud vendor, three labels, and three breach clocks
-text: Comparing HIPAA, GDPR, and PCI DSS for Grizzly Health and its cloud host Ursa Cloud, followed by the three notification clocks started by the March 1, 2027 breach of 2,600 patients (2,100 in Illinois, 380 in Indiana, 120 in Ireland) and payment page cards. Under HIPAA, Grizzly is a covered entity and Ursa a business associate (BAA), with a 60-day outer deadline (April 30) to notify patients, HHS (500 or more), and Illinois media (more than 500 in Illinois, not Indiana). Under GDPR, Grizzly is a controller and Ursa a processor (Article 28 contract), with a 72-hour deadline (March 4) to notify Ireland's Data Protection Commission plus high-risk patients without undue delay. Under PCI DSS, Grizzly is a merchant and Ursa a service provider (Requirement 12.8 agreement), activating its incident response plan to notify its acquiring bank and card brands with no cardholder deadline.
-cards
-- :shield-check: HIPAA (U.S. law) ;; Covered entity + Business associate // BAA; protects PHI (HHS)
-- green :globe: GDPR (EU law) ;; Controller + Processor // Art. 28 contract; EU telehealth
-- :credit-card: PCI DSS (contract) ;; Merchant + Service provider // Req. 12.8 agreement; card data
-svg h=320
-<text x="0" y="34" font-weight="500">March 1, 2027 breach: three separate notification clocks</text>
-<trail y="112" stops="245, 840, 1435" />
-<text x="245" y="84" text-anchor="middle" font-weight="500">Immediate (Plan)</text>
-<text x="840" y="84" text-anchor="middle" font-weight="500" fill="var(--green-text)">72 hours (March 4)</text>
-<text x="1435" y="84" text-anchor="middle" font-weight="500">60 days (April 30)</text>
-<rect x="0" y="142" width="490" height="162" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="245" y="190" text-anchor="middle" font-weight="500">PCI DSS (Req. 12.10.1)</text>
-<text x="245" y="234" text-anchor="middle" class="sm">Notify acquirer and card brands</text>
-<text x="245" y="276" text-anchor="middle" class="ax sm">No cardholder deadline</text>
-<rect x="595" y="142" width="490" height="162" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="840" y="190" text-anchor="middle" font-weight="500">GDPR (120 Irish patients)</text>
-<text x="840" y="234" text-anchor="middle" class="sm">Notify Irish DPC within 72 hrs</text>
-<text x="840" y="276" text-anchor="middle" class="ax sm">High-risk patients without delay</text>
-<rect x="1190" y="142" width="490" height="162" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="1435" y="190" text-anchor="middle" font-weight="500">HIPAA (2,600 patients)</text>
-<text x="1435" y="234" text-anchor="middle" class="sm">Notify patients, HHS, IL media</text>
-<text x="1435" y="276" text-anchor="middle" class="ax sm">IL 2,100 > 500; IN 380 below</text>
+# One breach on March 1 starts three clocks
+text: Three clocks that start when Grizzly Health learns of its breach on March 1, 2027, drawn to scale. Under the GDPR, it has 72 hours, until March 4, to notify Ireland's Data Protection Commission. Under HIPAA, it has 60 days at the latest, until April 30, to notify the patients and HHS. Under PCI DSS, its response plan starts, with notice to its bank and the card brands and no deadline for telling cardholders.
+svg h=450
+<text x="0" y="40" font-weight="500" fill="var(--green-text)">Ireland&apos;s authority</text>
+<text class="ax" x="0" y="88">GDPR</text>
+<bar x="440" y="18" width="59" height="64" class="green" />
+<text x="523" y="62" font-weight="500" fill="var(--green-text)">72 hours, by March 4</text>
+<text x="0" y="190" font-weight="500">Patients and HHS</text>
+<text class="ax" x="0" y="238">HIPAA</text>
+<bar x="440" y="168" width="1180" height="64" class="gray" />
+<text x="458" y="286">60 days at the latest, by April 30</text>
+<text x="0" y="372" font-weight="500">Bank and card brands</text>
+<text class="ax" x="0" y="420">PCI DSS</text>
+<path d="M440 376H1620" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="4 16" />
+<circle cx="440" cy="376" r="13" fill="var(--text)" />
+<text class="ax" x="440" y="434">The response plan starts, with no deadline for telling cardholders</text>
+<path d="M440 0V376" fill="none" stroke="var(--text)" stroke-width="3" />
 [phone]
-cards
-- :shield-check: HIPAA (U.S. law) ;; Covered entity + Business associate (BAA)
-- green :globe: GDPR (EU law) ;; Controller + Processor (Art. 28 contract)
-- :credit-card: PCI DSS (contract) ;; Merchant + Service provider (Req. 12.8)
-cap March 1, 2027 breach: three clocks
-buckets
-- Immediate: PCI DSS (Req. 12.10.1) ;; Activate incident response plan; notify acquirer and card brands (no cardholder deadline)
-- 72 hours (March 4): GDPR ;; Notify Irish DPC within 72 hrs; notify 120 high-risk Irish patients without undue delay
-- 60 days (April 30): HIPAA ;; Notify patients, HHS (500+), and IL media (2,100 > 500; IN 380 below threshold)
+svg h=520 w=760
+<text x="0" y="34" font-weight="500" fill="var(--green-text)">Ireland&apos;s authority</text>
+<text class="ax" x="760" y="34" text-anchor="end">GDPR</text>
+<bar x="0" y="54" width="38" height="58" class="green" />
+<text x="58" y="95" font-weight="500" fill="var(--green-text)">72 hours, by March 4</text>
+<text x="0" y="190" font-weight="500">Patients and HHS</text>
+<text class="ax" x="760" y="190" text-anchor="end">HIPAA</text>
+<bar x="0" y="210" width="760" height="58" class="gray" />
+<text x="0" y="312">60 days at the latest, by April 30</text>
+<text x="0" y="406" font-weight="500">Bank and card brands</text>
+<text class="ax" x="760" y="406" text-anchor="end">PCI DSS</text>
+<path d="M0 446H760" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="4 16" />
+<circle cx="13" cy="446" r="13" fill="var(--text)" />
+<text class="ax" x="0" y="502">No deadline for telling cardholders</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00369">
