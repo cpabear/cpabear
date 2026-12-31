@@ -9,7 +9,7 @@ description: "Loss harvesting, the NIIT, retirement contributions, and safe harb
 
 [Year-End Tax Planning](./year-end-tax-planning.md) started the year-end review: it built the client's projection, priced each move at the effective marginal rate, and worked through timing income and deductions and the choice between itemizing and the standard deduction. This chapter finishes the review with the moves that remain: harvesting investment losses and gains and managing the net investment income tax (NIIT), using retirement and health accounts before their deadlines, and paying enough during the year to avoid the underpayment penalty.
 
-<Picture name="schedule-1a-deductions" />
+<Picture name="calendar" />
 
 The blueprint task is the same **Analysis** task: "Review an individual's projected income and expenses prior to year end to determine the tax implications, and provide options to minimize tax liability given a specific planning scenario." This chapter adds two of the **Application** tasks it draws on, each in a specific planning scenario: "Calculate estimated tax payments required for an individual to avoid underpayment penalties" and "Identify projected tax savings through utilization of flexible spending accounts (FSAs) and qualified health savings accounts (HSAs)." The rules behind them are taught in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md).
 
@@ -23,21 +23,26 @@ A full case then follows one couple, Drew and Kelly Bruin, from a December proje
 
 **Harvesting gains** is the mirror image for a low-income year. Long-term gains that fit within the 0% band (taxable income up to \$98,900 on a 2026 joint return) are tax-free, so the client can sell appreciated shares and buy them right back to raise the basis. Ordinary income fills the brackets first, and qualified dividends and long-term gains stack on top of it, so the room left in the band is \$98,900 minus taxable income from everything else, qualified dividends included. The band ends a little below the top of the 12% bracket (\$100,800 on a 2026 joint return), so "fill the 12% bracket" slightly overshoots it. The gain still raises AGI, which can cost phase-out items such as the senior deduction.
 
-<Picture name="seller-note" />
+<Picture name="coin-sprout" />
 
 The **net investment income tax** is 3.8% of the lesser of net investment income or MAGI above \$250,000 for a joint return (\$200,000 single), thresholds that are not indexed. When investment income is the smaller amount, reduce it: harvest losses, hold municipal bonds, or spread a gain with an installment sale. When MAGI above the threshold is smaller, anything that lowers MAGI lowers the NIIT, including a deferred invoice or a pretax retirement contribution. And a client who buys a mutual fund in December, just before its annual capital gain distribution, is taxed on gains the fund earned before the purchase.
 
 ```drawing
-# The wash sale window spans 30 days before and 30 days after a loss sale
-text: A timeline centered on Day 0, when an investment is sold at a loss. The 61-day wash sale window runs from Day -30 (30 days before the sale) through Day +30 (30 days after the sale). Buying substantially identical securities during this window, whether by the taxpayer, a spouse, or in an IRA, disallows the loss. Starting on Day +31, repurchasing the same security is safe; alternatively, buying a similar but not substantially identical fund on Day 0 keeps the investor in the market without triggering a wash sale.
-timeline -35..48 pad=40
-- -30 w=300 Day -30 ;; Window opens // (30 days before)
-- 0 w=300 Day 0 ;; Sell at a loss
-- 30 w=300 Day +30 ;; Window closes // (30 days after)
-- 31 ^ w=360 Day +31 ;; Safe to rebuy // same security
-- span dark -30..30 Wash sale window (61 days): self, spouse, or IRA
-- span green 31..48 Safe to rebuy
-small Applies to losses only (never to 0% gain harvesting). Buying a different, non-identical fund on Day 0 avoids the rule.
+# Stay away for 30 days before and after
+text: The 61 days around a sale at a loss. From 30 days before the sale to 30 days after it, buying the same security takes the loss away. From day 31 on, the client can buy it back.
+timeline -36..40 pad=0
+- span gray -30..31 Buying the same security takes the loss away
+- span green 31..40 Safe
+- -30 w=300 30 days before
+- 0 w=420 The sale at a loss
+- 31 w=300 Day 31
+[phone]
+timeline -36..44
+- -30 30 days before
+- span gray -30..31 Buying the same security takes the loss away
+- 0 The sale at a loss
+- 31 Day 31
+- span green 31..44 Safe to buy it back
 ```
 
 <MultipleChoice id="MCQ-TCP-00082">
@@ -116,7 +121,7 @@ Losses net within their own group first, and only a net loss crosses over. Peyto
 
 ### Gifts of Appreciated Shares to Family {/* #gifts-of-appreciated-shares-to-family */}
 
-<Picture name="parent-child" />
+<Picture name="giving" />
 
 A client who pays 15% or 20% on long-term gains, plus the NIIT, can sometimes have a gain taxed at 0% instead by giving appreciated shares to an adult child or a parent in a lower bracket, who then sells them. A gift is not a sale, so the donor recognizes nothing. The recipient takes the donor's basis (carryover basis) and adds the donor's holding period, so shares the donor held more than a year produce a long-term gain even if the recipient sells them the next week. If the recipient's taxable income, including the gain, stays within the 0% band (\$49,450 for a single filer in 2026), the gain is tax-free.
 
@@ -143,7 +148,7 @@ The son takes his parents' \$6,000 basis and their four-year holding period, so 
 
 ### Material Participation and the NIIT {/* #material-participation-and-the-niit */}
 
-<Picture name="loss-four-hurdles" />
+<Picture name="hourjar" />
 
 Income from a trade or business in which the client does not materially participate is passive, and passive business income is net investment income for the NIIT. The same income from a business in which the client materially participates is not, unless the business trades financial instruments or commodities. For a client above the NIIT threshold who owns part of an S corporation or partnership, material participation can be worth 3.8% of the business income.
 
@@ -154,27 +159,14 @@ An S corporation shareholder's share of the corporation's income is not self-emp
 > **Example:** Oakley owns 30% of Panda Industries, an S corporation, and expects a \$100,000 share of its income. Oakley files jointly, with MAGI of \$400,000 and \$20,000 of other investment income. If Oakley does not materially participate, net investment income is \$120,000 and the NIIT is 3.8% × \$120,000 = \$4,560. If Oakley does, the NIIT falls to 3.8% × \$20,000 = \$760.
 
 ```drawing
-# Material participation removes $100,000 from Oakley's NIIT base
-text: Three horizontal bars on a $150,000 scale for Oakley's 2026 joint return (MAGI $400,000). The top bar shows the $150,000 NIIT ceiling (MAGI over the $250,000 threshold). Without material participation, net investment income is $120,000 ($100,000 passive S corporation income plus $20,000 other investment income), which is less than $150,000, producing 3.8% NIIT of $4,560. With material participation (more than 500 hours), the $100,000 S corporation income becomes nonpassive and escapes the NIIT, cutting the base to $20,000 and the NIIT to $760, a $3,800 saving.
-svg h=500
-<g><text x="0" y="34" font-weight="600">MAGI over $250,000 threshold (NIIT ceiling): $150,000</text><bar x="0" y="54" width="1100" class="gray" /><text x="1130" y="102" font-weight="500">$150,000 cap</text></g>
-<g><text x="0" y="196" font-weight="600">Passive S corp (under 500 hours): NII is the lesser amount</text><bar x="0" y="216" width="733" class="dark" /><bar x="740" y="216" width="147" class="gray" /><text x="1130" y="256" font-weight="600">NIIT: $4,560</text><text class="ax sm" x="1130" y="294">3.8% × $120,000</text></g>
-<g><text x="0" y="358" font-weight="600">Material participation (over 500 hours): S corp escapes NIIT</text><bar x="0" y="378" width="147" class="green" /><bar x="154" y="378" width="733" class="hatch" /><text x="1130" y="418" fill="var(--green-text)" font-weight="600">NIIT: $760 (-$3,800)</text><text class="ax sm" x="1130" y="456">3.8% × $20,000 only</text></g>
-<path d="M1100 44V470" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" />
-small NIIT = 3.8% of the lesser of net investment income or MAGI over $250,000 ($200,000 single). Active S corp income also avoids SE tax.
-[phone]
-cap MAGI over $250,000 threshold: $150,000
-stack max=150000
-- gray 150000 $150,000 ;; Ceiling on NIIT base
-cap Passive S corp (NII = $120,000): NIIT $4,560
-stack max=150000
-- dark 100000 $100K ;; Passive S corp
-- gray 20000 $20K ;; Other NII
-cap Material participation (NII = $20,000): NIIT $760
-stack max=150000
-- green 20000 $20K ;; Taxed at 3.8%
-- (hatch) 100000 $100K ;; Nonpassive, exempt
-small NIIT = 3.8% of the lesser of NII or MAGI over $250,000 ($200,000 single).
+# Working in the business saves Oakley $3,800
+text: Oakley's net investment income in two cases. If Oakley does not materially participate, Panda's $100,000 counts beside $20,000 of other investment income, and the 3.8% tax is $4,560. If Oakley does, only the $20,000 counts, and the tax is $760.
+stack max=120000 Oakley does not take part: $4,560 of tax
+- green 100000 $100,000 ;; Share of Panda's income
+- gray 20000 $20,000 ;; Other
+stack max=120000 Oakley takes part: $760 of tax
+- (hatch) 100000 $100,000 ;; No longer counts
+- gray 20000 $20,000 ;; Other
 ```
 
 <MultipleChoice id="MCQ-TCP-00087">
@@ -209,7 +201,7 @@ These are the most reliable year-end tools, but each has its own deadline:
 | SEP-IRA contribution | Due date of the return, including extensions | Deductible for AGI |
 | Roth conversion | December 31, 2026 | Taxable this year; cannot be undone |
 
-<Picture name="tilted-scale" />
+<Picture name="pay-stubs" />
 
 An employee below the **401(k)** limit can often raise the deferral for the last paychecks of the year. Starting in 2026, though, an employee whose prior-year FICA wages from the employer exceeded \$150,000 must make catch-up contributions as Roth contributions, which do not reduce taxable income. A pretax deferral also lowers AGI, which can restore benefits that phase out:
 
@@ -255,7 +247,7 @@ The FSA salary reduction is excluded from Parker's income and FICA wages. Income
 
 ### Required Minimum Distributions {/* #required-minimum-distributions */}
 
-<Picture name="roth-trad-buckets" />
+<Picture name="retired" />
 
 A traditional IRA owner must take required minimum distributions (RMDs) starting at the applicable age: 73 for people born from 1951 through 1959, and 75 for people born in 1960 or later (see [Traditional IRA](../personal-financial-planning/personal-financial-planning.md#traditional-ira)). Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, and it must be taken by December 31. The first RMD alone may wait until April 1 of the next year. Waiting has a cost, though: the second RMD is still due by December 31 of that year, so two distributions land in one year, where they can push the client into a higher bracket, trim the senior deduction, or make more Social Security benefits taxable. The second RMD is also a little larger, because it is figured on the account balance at the end of the first year, and a first RMD not yet taken is still in that balance. As with any income, the choice is made by projecting both years.
 
@@ -264,23 +256,13 @@ Missing an RMD is expensive. The excise tax is 25% of the amount that should hav
 > **Example:** Lou was born in 1953, reached 73 in 2026, and has a \$20,000 RMD for 2026. Taking it by December 31, 2026, puts \$20,000 in 2026 and leaves a 2027 RMD of \$21,000. If Lou waits until March 2027, the \$20,000 is still in the IRA on December 31, 2026, and adds about \$784 (\$20,000 ÷ 25.5, the life expectancy factor at age 74) to the 2027 RMD, so about \$41,784 lands in 2027.
 
 ```drawing
-# Year-end IRA moves must run in strict order before December 31
-text: A four-step year-end IRA timeline. Step 1 (early December): make any qualified charitable distribution (QCD, age 70 1/2 or older) directly from the trustee to the charity first, because the first dollars out satisfy the RMD. Step 2 (before any conversion): finish the rest of the required minimum distribution (RMD, age 73 or older) by December 31, since an RMD cannot be converted and delaying a first RMD to April 1 stacks two RMDs ($41,784 for Lou) into one year. Step 3 (by December 31): complete any Roth conversion (irrevocable) and roll pretax IRAs into an employer 401(k) if doing a backdoor Roth so the December 31 pro rata balance is zero. Step 4 (by April 15 next year): make prior-year traditional IRA and HSA contributions.
-svg h=420
-<g><text x="195" y="34" font-weight="600" fill="var(--green-text)">Before December 31 (hard deadline)</text><path d="M1240 10V344" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1270" y="34" font-weight="600">Next year</text></g>
-<trail y="110" stops="195, 565, 955, 1465" />
-<g><text x="195" y="176" text-anchor="middle" font-weight="600">1. Direct QCD</text><text class="ax sm" x="195" y="218" text-anchor="middle">Age 70 1/2+: trustee</text><text class="ax sm" x="195" y="256" text-anchor="middle">pays charity first so</text><text class="ax sm" x="195" y="294" text-anchor="middle">it counts toward RMD</text></g>
-<g><text x="565" y="176" text-anchor="middle" font-weight="600">2. Finish RMD</text><text class="ax sm" x="565" y="218" text-anchor="middle">Age 73+: must take</text><text class="ax sm" x="565" y="256" text-anchor="middle">before converting;</text><text class="ax sm" x="565" y="294" text-anchor="middle">25% tax if missed</text></g>
-<g><text x="955" y="176" text-anchor="middle" font-weight="600">3. Roth &amp; roll-in</text><text class="ax sm" x="955" y="218" text-anchor="middle">Convert to Roth by</text><text class="ax sm" x="955" y="256" text-anchor="middle">Dec 31; roll pretax</text><text class="ax sm" x="955" y="294" text-anchor="middle">IRA to 401(k) for pro rata</text></g>
-<g><text x="1465" y="176" text-anchor="middle" font-weight="600">4. Apr 15 funding</text><text class="ax sm" x="1465" y="218" text-anchor="middle">Prior-year IRA and</text><text class="ax sm" x="1465" y="256" text-anchor="middle">HSA contributions</text><text class="ax sm" x="1465" y="294" text-anchor="middle">(Apr 1 first-RMD option)</text></g>
-<g><text class="ax sm" x="1240" y="382" text-anchor="middle">Dec 31</text></g>
-small Delaying Lou's first RMD from December 2026 to March 2027 puts $41,784 of RMDs into 2027 instead of $20,000 in 2026 and $21,000 in 2027.
-[phone]
-list numbers
-- **Direct QCD first (age 70 1/2+)** ;; Trustee pays charity directly before cash withdrawals so it satisfies the RMD
-- **Finish RMD by Dec 31 (age 73+)** ;; First dollars out satisfy the RMD and cannot be converted; 25% excise tax if missed (10% if corrected)
-- **Roth conversion and 401(k) roll-in by Dec 31** ;; Irrevocable; roll pretax IRAs into a 401(k) by Dec 31 to clear the pro rata rule
-- **Prior-year IRA and HSA by Apr 15** ;; Delaying a first RMD to Apr 1 stacks two RMDs ($41,784 for Lou) into one year
+# Waiting puts both of Lou's distributions in 2027
+text: Lou's required distributions in two cases. If Lou takes the first one in 2026, it is $20,000 in 2026 and $21,000 in 2027. If Lou waits until March 2027, there is none in 2026 and about $41,784 in 2027.
+columns h=400 $
+- (legend) gray The first one taken in 2026
+- (legend) green The first one put off
+- 2026 | 20000 | 0
+- 2027 | 21000 | 41784
 ```
 
 <MultipleChoice id="MCQ-TCP-00819">
@@ -319,7 +301,7 @@ The excise tax for a missed RMD is 25% of the shortfall, here \$30,000 - \$18,00
 
 ### Converting Nondeductible IRA Contributions {/* #converting-nondeductible-ira-contributions */}
 
-<Picture name="ira-shares" />
+<Picture name="coin-move" />
 
 A client whose income is too high for a Roth IRA contribution, or for a deductible traditional IRA contribution, can still make a nondeductible traditional IRA contribution and convert it to a Roth IRA, a move often called a backdoor Roth. The contribution creates basis, which is not taxed again when converted. The conversion is taxed under the IRA pro rata (aggregation) rule, though: all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis. That share is the basis divided by the total of all those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. A client with a large pretax IRA balance pays tax on most of the conversion, and the unused basis carries forward on Form 8606.
 
@@ -328,21 +310,13 @@ Because the test is measured at year end and counts only the client's own IRAs, 
 > **Example:** In March 2026, Brett contributes \$7,000 to a traditional IRA, deducts none of it, and converts it to a Roth IRA a week later. On December 31, 2026, Brett's rollover IRA, which holds only pretax money from a former employer's plan, is worth \$63,000. The basis share is \$7,000 ÷ (\$63,000 + \$7,000) = 10%, so \$700 of the conversion is nontaxable, \$6,300 is taxable, and \$6,300 of basis carries forward. Had Brett rolled the \$63,000 into a current employer's 401(k) by December 31, the whole conversion would have been nontaxable.
 
 ```drawing
-# Rolling pretax IRAs into a 401(k) by December 31 clears the pro rata rule
-text: Two scenarios for Brett's $7,000 nondeductible IRA conversion. With a $63,000 pretax rollover IRA still open on December 31, the aggregated IRA total is $70,000, so the $7,000 basis is only 10%. That makes $700 of the conversion nontaxable and $6,300 taxable, with $6,300 of basis carrying forward. Rolling the $63,000 pretax balance into an employer 401(k) by December 31 removes it from the calculation, making the $7,000 basis 100% of the IRA pool and the entire $7,000 conversion nontaxable.
-svg h=520
-<g><text x="0" y="34" font-weight="600">With $63,000 rollover IRA on Dec 31: 10% basis ($7,000 of $70,000)</text><bar x="0" y="54" width="110" class="green" /><bar x="116" y="54" width="984" class="gray" /><text x="0" y="168" font-weight="500">$7,000 basis</text><text class="ax" x="280" y="168">$63,000 pretax IRA (aggregated)</text><bar x="1180" y="54" width="50" class="green" /><bar x="1236" y="54" width="444" class="dark" /><text x="1180" y="168" font-weight="500">$700 tax free</text><text class="ax" x="1680" y="168" text-anchor="end">$6,300 taxable</text></g>
-<g><text x="0" y="294" font-weight="600">Roll $63,000 into 401(k) by Dec 31: 100% basis ($7,000 of $7,000)</text><bar x="0" y="314" width="110" class="green" /><bar x="116" y="314" width="984" class="hatch" /><text x="0" y="428" font-weight="500">$7,000 basis</text><text class="ax" x="280" y="428">$63,000 in 401(k) (excluded from pro rata)</text><bar x="1180" y="314" width="500" class="green" /><text x="1180" y="428" fill="var(--green-text)" font-weight="600">All $7,000 tax free</text></g>
-<g><text class="ax sm" x="0" y="494">Left bars: Dec 31 IRA pool. Right bars: tax result on the $7,000 Roth conversion.</text></g>
-[phone]
-cap With $63,000 rollover IRA on Dec 31 (10% basis)
-stack max=7000
-- green 700 $700 ;; Tax free
-- dark 6300 $6,300 ;; Taxable (90%)
-cap After rolling $63,000 into 401(k) by Dec 31 (100% basis)
-stack max=7000
-- green 7000 $7,000 ;; Entire conversion tax free
-small Employer 401(k) plans are excluded from IRA aggregation; traditional, SEP, and SIMPLE IRAs are combined.
+# An old IRA makes 90% of Brett's conversion taxable
+text: Brett's $7,000 conversion in two cases. With $63,000 still in the old IRA on December 31, only 10% of the conversion, $700, is not taxed, and $6,300 is taxable. If the $63,000 has gone into the employer's 401(k) by then, none of the $7,000 is taxed.
+stack max=7000 The old $63,000 IRA is still open
+- dark 6300 $6,300 ;; Taxable
+- green 700 $700 ;; Not taxed
+stack max=7000 It has moved into a 401(k)
+- green 7000 $7,000 ;; Not taxed
 ```
 
 <MultipleChoice id="MCQ-TCP-00092">
@@ -383,7 +357,7 @@ The pro rata rule divides basis by the year-end balance of all of Sterling's tra
 
 ## Paying Enough During the Year {/* #paying-enough-during-the-year */}
 
-<Picture name="mailbox" />
+<Picture name="four-envelopes" />
 
 To avoid the underpayment penalty, a client must pay through withholding and estimates the **lesser of** 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded \$150,000), in four equal installments. The rules are in [Estimated Tax Payments](./health-accounts-deductions-and-estimated-tax.md#estimated-tax-payments) and [Estimated Tax and the Underpayment Penalty](../../reg/taxation-of-individuals/other-individual-taxes.md#estimated-tax-and-the-underpayment-penalty).
 
@@ -427,7 +401,7 @@ Reese's 2026 tax for the estimated tax rules is \$36,000 + \$14,000 + \$1,000 = 
 
 ## Case: Planning for the Bruins {/* #case-planning-for-the-bruins */}
 
-<Picture name="charitable-floor-lanes" />
+<Picture name="client-visit" />
 
 On December 3, 2026, Honeycomb & Hollow LLP, the Bruins' CPA firm, reviews Drew and Kelly Bruin's 2026 projection. The case uses published 2026 inflation-adjusted amounts as changed by OBBBA, and published 2027 amounts, because some options move income into 2027. A script computed every amount.
 
@@ -447,7 +421,7 @@ Drew, 64, retires from Polar Inc. on December 31, 2026, and turns 65 and enrolls
 | Mortgage interest | \$9,000 | \$8,500 |
 | Cash gifts to public charities | \$12,000 | \$12,000 |
 
-<Picture name="last-minute" />
+<Picture name="w2" />
 
 Drew's \$160,000 salary is reduced by \$24,500 of pretax 401(k) deferrals and \$6,000 of payroll HSA contributions. His Medicare wages (\$154,000) plus Kelly's self-employment earnings (\$92,350) total \$246,350, under the \$250,000 threshold for the Additional Medicare Tax. Den Cabinetry's profit is \$64,000 through November 30, plus \$40,000 Kelly expects to collect for kitchens finished in November and December (not yet invoiced), less \$4,000 of December expenses. The gains are \$30,000 from a June sale plus \$5,000 of distributions the Bruins' funds estimated in November, a judgment item.
 
@@ -586,7 +560,7 @@ In 2026, Rowan's net earnings exceed the \$184,500 wage base even after the move
 
 ### Comparing the Options {/* #comparing-the-options */}
 
-<Picture name="student" />
+<Picture name="three-folders" />
 
 The team tested three options:
 
@@ -611,25 +585,22 @@ Tax below is regular tax, self-employment tax, and NIIT; the last row is the pla
 **Option C** saves \$7,238, again a little less than A plus B.
 
 ```drawing
-# Combining the DAF, loss harvest, and a partial deferral saves $7,570
-text: Five stacked columns showing Drew and Kelly Bruin's combined 2026 and 2027 federal tax across each plan. Baseline totals $70,416 ($47,745 in 2026 plus $22,671 in 2027). Option A (donor-advised fund) drops to $68,016, saving $2,400. Option B (defer $40,000 and harvest $20,000 loss) drops to $65,378, saving $5,038. Option C (both A and B) drops to $63,178, saving $7,238. The recommended plan (Option A, loss harvest, and deferring only $20,000) drops lowest to $62,846 ($35,227 in 2026 plus $27,619 in 2027), saving $7,570.
-svg h=560
-<g><rect x="0" y="10" width="28" height="28" fill="#d5d9de" /><rect x="0" y="10" width="28" height="5" fill="#8a919b" /><text x="42" y="36">2026 tax</text><rect x="260" y="10" width="28" height="28" fill="#d3ffd9" /><rect x="260" y="10" width="28" height="5" fill="#4cc983" /><text x="302" y="36">2027 tax</text><path d="M540 24H610" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" /><text x="626" y="36">Baseline ($70,416)</text></g>
-<path d="M40 114H1640" fill="none" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="10 8" opacity="0.45" />
-<g><column x="70" y="218" width="200" height="218" class="gray" /><column x="70" y="114" width="200" height="104" class="green" /><text class="clear" x="170" y="98" text-anchor="middle" font-weight="600">$70,416</text><text class="sm" x="170" y="176" text-anchor="middle">$22,671</text><text class="sm" x="170" y="338" text-anchor="middle">$47,745</text><text x="170" y="482" text-anchor="middle" font-weight="500">Baseline</text><text class="ax" x="170" y="524" text-anchor="middle">$0 saved</text></g>
-<g><column x="405" y="230" width="200" height="206" class="gray" /><column x="405" y="125" width="200" height="105" class="green" /><text class="clear" x="505" y="109" text-anchor="middle" font-weight="600">$68,016</text><text class="sm" x="505" y="188" text-anchor="middle">$22,911</text><text class="sm" x="505" y="344" text-anchor="middle">$45,105</text><text x="505" y="482" text-anchor="middle" font-weight="500">Option A</text><text class="ax" x="505" y="524" text-anchor="middle">Save $2,400</text></g>
-<g><column x="740" y="291" width="200" height="145" class="gray" /><column x="740" y="137" width="200" height="154" class="green" /><text class="clear" x="840" y="121" text-anchor="middle" font-weight="600">$65,378</text><text class="sm" x="840" y="224" text-anchor="middle">$33,629</text><text class="sm" x="840" y="374" text-anchor="middle">$31,749</text><text x="840" y="482" text-anchor="middle" font-weight="500">Option B</text><text class="ax" x="840" y="524" text-anchor="middle">Save $5,038</text></g>
-<g><column x="1075" y="303" width="200" height="133" class="gray" /><column x="1075" y="147" width="200" height="156" class="green" /><text class="clear" x="1175" y="131" text-anchor="middle" font-weight="600">$63,178</text><text class="sm" x="1175" y="236" text-anchor="middle">$34,069</text><text class="sm" x="1175" y="380" text-anchor="middle">$29,109</text><text x="1175" y="482" text-anchor="middle" font-weight="500">Option C</text><text class="ax" x="1175" y="524" text-anchor="middle">Save $7,238</text></g>
-<g><column x="1410" y="275" width="200" height="161" class="gray" /><column x="1410" y="149" width="200" height="126" class="green" /><text class="clear" x="1510" y="133" text-anchor="middle" font-weight="600">$62,846</text><text class="sm" x="1510" y="222" text-anchor="middle">$27,619</text><text class="sm" x="1510" y="366" text-anchor="middle">$35,227</text><text x="1510" y="482" text-anchor="middle" font-weight="600">Recommended</text><text x="1510" y="524" text-anchor="middle" fill="var(--green-text)" font-weight="500">Save $7,570</text></g>
-<path d="M30 438H1650" stroke="var(--text)" stroke-width="3" />
+# Deferring half saves more than deferring all
+text: What each plan saves the Bruins over two years. The donor-advised fund alone saves $2,400. Deferring $40,000 and harvesting the loss saves $5,038. Doing both saves $7,238. Doing both but deferring only $20,000 saves the most, $7,570.
+columns h=400 $
+- gray The fund // alone | 2400
+- gray Defer $40,000 // and harvest | 5038
+- gray Both | 7238
+- green Both, but defer // only $20,000 | 7570
 [phone]
-svg h=590
-<g><text x="0" y="32" font-weight="600">Two-year tax saved vs. $70,416 baseline</text></g>
-<g><bar x="0" y="60" width="206" class="gray" /><text x="230" y="110" font-weight="600">$2,400</text><text x="0" y="172" font-weight="500">Option A: Donor-advised fund ($68,016)</text></g>
-<g><bar x="0" y="206" width="432" class="gray" /><text x="456" y="256" font-weight="600">$5,038</text><text x="0" y="318" font-weight="500">Option B: Defer $40K + harvest ($65,378)</text></g>
-<g><bar x="0" y="352" width="621" class="dark" /><text x="645" y="402" font-weight="600">$7,238</text><text x="0" y="464" font-weight="500">Option C: Both A and B ($63,178)</text></g>
-<g><bar x="0" y="498" width="650" class="green" /><text x="674" y="548" fill="var(--green-text)" font-weight="600">$7,570</text></g>
-small Recommended (green): Option A, harvest, and defer $20,000 ($62,846 total: $35,227 in 2026 + $27,619 in 2027).
+stack max=7570 The fund alone
+- gray 2400 $2,400
+stack max=7570 Defer $40,000 and harvest
+- gray 5038 $5,038
+stack max=7570 Both
+- gray 7238 $7,238
+stack max=7570 Both, but defer only $20,000
+- green 7570 $7,570
 ```
 
 <MultipleChoice id="MCQ-TCP-00102">
@@ -668,25 +639,18 @@ The wash sale rule disallows a loss when the seller buys substantially identical
 
 ### Refining the Plan {/* #refining-the-plan */}
 
-<Picture name="postbox" />
+<Picture name="invoice" />
 
 The deferral in B overshoots. Measured from the baseline, the first \$20,000 deferred saves \$3,998 of 2026 income tax and NIIT and adds \$1,882 in 2027, a net \$2,116. The second \$20,000 saves \$3,324 but adds \$3,425, a loss of \$101: it pushes 2027 taxable income past the 12% bracket and the 0% band, which moves the Bruins' \$8,000 of dividends to 15%, and it cuts further into Drew's senior deduction. So the team recommended A, the harvest, and a \$20,000 deferral: Kelly invoices half the work now and half on January 2. The plan's 2027 taxable income is \$101,129, just under both breakpoints, and the two-year saving is \$7,570.
 
 ```drawing
-# Deferring the first $20,000 saves $2,116, while the second loses $101
-text: Two waterfall bridges comparing each $20,000 slice of deferred revenue for the Bruins. The first $20,000 saves $3,998 in 2026 and adds $1,882 in 2027, leaving a net $2,116 saving and keeping 2027 taxable income at $101,129, below both the 0% dividend band and 12% bracket limits. The second $20,000 saves $3,324 in 2026 but adds $3,425 in 2027, losing $101 by pushing dividends to 15% and cutting Drew's senior deduction.
-[left 50]
-cap First $20,000 deferred (recommended)
-bridge h=380 min=-400 max=4400 $
-- (start) green 2026 saved | 3998
-- gray 2027 added | -1882
-- (total) green Net saving | 2116
-[right]
-cap Second $20,000 deferred (overshoots)
-bridge h=380 min=-400 max=4400 $
-- (start) gray 2026 saved | 3324
-- dark 2027 added | -3425
-- (total) dark Net loss | -101
+# The second $20,000 costs more than it saves
+text: What each half of the $40,000 deferral does for the Bruins. The first $20,000 saves $3,998 in 2026 and adds $1,882 in 2027, a net saving of $2,116. The second $20,000 saves $3,324 in 2026 and adds $3,425 in 2027, a net cost of $101.
+columns h=400 $
+- (legend) green Saved in 2026
+- (legend) gray Added in 2027
+- First $20,000 | 3998 | 1882
+- Second $20,000 | 3324 | 3425
 ```
 
 Two smaller items complete the plan. Drew's HDHP covers him for all of 2026, his last year of HSA eligibility, and he has \$3,750 of room left (the \$8,750 family limit plus the \$1,000 catch-up, less \$6,000 through payroll). A contribution by April 15, 2027 saves \$829 under the plan. The Bruins also asked about converting \$20,000 of Drew's traditional IRA to a Roth IRA:
@@ -735,7 +699,7 @@ The conversion is ordinary income, taxed at 22%: \$4,400. It is not net investme
 
 ### The Fourth-Quarter Estimate {/* #the-fourth-quarter-estimate */}
 
-<Picture name="charity-dinner" />
+<Picture name="check" />
 
 Under the baseline, the required annual payment is the lesser of 90% of the 2026 tax (\$42,971) or 110% of the 2025 tax (\$41,800), because 2025 AGI exceeded \$150,000. Each installment must be \$10,450. Drew's withholding counts as \$5,000 per quarter, so with Kelly's \$5,000 estimates the April, June, and September installments were each \$10,000, or \$450 short.
 
@@ -764,7 +728,7 @@ The required annual payment is the lesser of 90% × \$30,000 = \$27,000 or 110% 
 
 ## Planning Checklist {/* #planning-checklist */}
 
-<Picture name="coin-sprout" />
+<Picture name="checklist" />
 
 This checklist picks up from the one in [Year-End Tax Planning](./year-end-tax-planning.md#planning-checklist), which builds the projection and finds each year's effective marginal rate.
 

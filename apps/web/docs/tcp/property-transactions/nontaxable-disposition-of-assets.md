@@ -19,7 +19,7 @@ Four terms run through the whole chapter. **Realized gain** is the economic gain
 
 ### Qualifying Property {/* #qualifying-property */}
 
-<Picture name="exchange" />
+<Picture name="office" />
 
 A **like-kind exchange** lets a taxpayer exchange real property held for productive use in a trade or business or for investment for other such real property and defer the gain (or loss). Since the Tax Cuts and Jobs Act of 2017, §1031 applies **only to real property**. Exchanges of equipment, vehicles, artwork, and other personal property are taxable.
 
@@ -67,9 +67,9 @@ A like-kind exchange is rarely an even swap. When values differ, one party adds 
 | **Cash given** | Boot given; adds to the basis of the new property |
 | **Other party's liability assumed by the taxpayer** | Boot given |
 
-<Picture name="bridge" />
-
 Giving boot never triggers gain on the like-kind property. (If the taxpayer gives appreciated non-like-kind property as boot, though, the transfer of that property is a taxable sale of it, and the new property's basis includes both that property's basis and the gain recognized on it.)
+
+<Picture name="loan" />
 
 When liabilities move in both directions, they are **netted**. Liabilities the taxpayer is relieved of are offset by liabilities the taxpayer assumes and by cash the taxpayer pays, and only net liability relief counts as boot received. Cash the taxpayer *receives* is never offset by liabilities the taxpayer assumes.
 
@@ -110,9 +110,9 @@ $$
 \text{Basis of New Property} = \text{Adjusted Basis of Old Property} - \text{Boot Received} + \text{Boot Given} + \text{Gain Recognized}
 $$
 
-<Picture name="deed" />
-
 A quick check: the basis of the new like-kind property should equal its FMV minus the deferred gain (or plus a deferred loss). Non-like-kind property received takes a basis equal to its FMV.
+
+<Picture name="calendar" />
 
 The holding period of the relinquished property **tacks onto** the replacement property. If the taxpayer held the old property for 3 years, the new property is treated as already held for 3 years. Boot property received starts a new holding period.
 
@@ -228,29 +228,14 @@ Polar's amount realized is the \$590,000 distribution center plus the \$150,000 
 Check: \$500,000 FMV - \$250,000 deferred gain = \$250,000. Priya, who has net liabilities assumed, gave boot and recognizes no gain.
 
 ```drawing
-# Sam's §1031 debt netting, gain split, and new basis bridge
-text: Two figures for Example 4 (Sam and Priya). First, a bar splits Sam's $350,000 realized gain into $100,000 recognized (equal to $200,000 mortgage relieved minus $100,000 mortgage assumed) and $250,000 deferred. Second, a running total bridges Sam's old basis of $250,000, minus $200,000 mortgage relieved, plus $100,000 mortgage assumed, plus $100,000 gain recognized, to the new office building's $250,000 basis (which checks against $500,000 FMV minus $250,000 deferred gain). Netting rule: debt assumed or cash paid offsets debt relieved, but debt assumed never offsets cash received.
-stack max=350000 Sam's realized gain: $350,000 (net debt relief = $200,000 - $100,000)
-- green 100000 $100,000 ;; Recognized (net boot)
-- gray 250000 $250,000 ;; Deferred into new basis
-bridge h=360 $
-- (start) Old basis | 250000
-- Debt // relieved | -200000
-- Debt // assumed | +100000
-- Gain // recognized | +100000
-- (total) green New basis | 250000
-small Netting rule: cash paid or debt assumed offsets debt relieved, but debt assumed never offsets cash received. Check: $500,000 FMV - $250,000 deferred = $250,000.
-[phone]
-stack max=350000 Sam's realized gain: $350,000
-- green 100000 $100,000 ;; Recognized
-- gray 250000 $250,000 ;; Deferred
-table Basis of Sam's office building | Amount
-- Old rental property basis | $250,000
-- Less: mortgage relieved (boot received) | (200,000)
-- Plus: mortgage assumed (boot given) | 100,000
-- Plus: gain recognized | 100,000
-- (total) New basis (FMV $500,000 - $250,000 deferred) | $250,000
-small Cash paid or debt assumed offsets debt relieved; debt assumed never offsets cash received.
+# Only Sam's net debt relief is taxed
+text: Two bars. Sam is relieved of a $200,000 mortgage and takes on a $100,000 mortgage, which offsets half of it, so net relief is $100,000. Of Sam's realized gain of $350,000, that $100,000 is taxed now and $250,000 is deferred.
+stack max=350000 Mortgage relief: $200,000
+- green 100000 $100,000 ;; Net relief
+- gray 100000 $100,000 ;; Offset by the // new mortgage
+stack max=350000 Sam's gain: $350,000
+- green 100000 $100,000 ;; Taxed now
+- (hatch) 250000 $250,000 ;; Deferred
 ```
 
 <MultipleChoice id="MCQ-TCP-00641">
@@ -299,7 +284,7 @@ A brother and a sister are related parties, so each must hold the property recei
 
 ### Deferred (Starker) Exchanges {/* #deferred-starker-exchanges */}
 
-<Picture name="truck-key" />
+<Picture name="safe" />
 
 Most exchanges are not simultaneous. In a **deferred exchange** (also called a Starker exchange), the taxpayer transfers the relinquished property first and receives the replacement property later. A **qualified intermediary (QI)** holds the sale proceeds in between, so the taxpayer never touches the cash.
 
@@ -339,17 +324,14 @@ If the taxpayer has **actual or constructive receipt** of the proceeds, for exam
 Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Security reinvested all of the proceeds and more, it received no boot and defers the entire gain.
 
 ```drawing
-# Both deferred exchange clocks start on Day 0 (Ursa Security)
-text: A timeline from Day 0 to Day 180 for Ursa Security's deferred like-kind exchange. On Day 0 (March 1), Ursa transfers its building and a qualified intermediary holds $900,000. Ursa identifies the replacement office complex in writing on Day 40 (April 10), inside the 45-day identification window ending April 15. Ursa closes on the $950,000 replacement on Day 136 (July 15), paying $50,000 extra cash, inside the 180-day exchange window ending August 28 (or the return due date with extensions, if earlier).
-timeline pad=130 0..185
-- 0 w=270 Day 0 (Mar 1) ;; QI holds $900,000
-- 40 w=290 Day 40 (Apr 10) ;; Identified in writing
-- 45 ^ w=280 Day 45 (Apr 15) ;; ID deadline
-- 136 w=320 Day 136 (Jul 15) ;; Closes ($950,000 + $50,000 cash)
-- 180 w=280 Day 180 (Aug 28) ;; Receipt deadline
-- span green row=1 0..45 45-day ID window
-- span gray row=2 0..180 180-day receipt window (or return due date with extensions, if earlier)
-small Identification rules: up to 3 properties of any value, or any number of properties up to 200% of old FMV.
+# Both clocks start on the day of the transfer
+text: Ursa Security's deferred exchange by day. It transfers its building on March 1, day 0. It identifies the office complex on April 10, day 40, within the 45 days allowed. It receives the complex on July 15, day 136, within the 180 days allowed.
+timeline pad=0 0..180
+- span gray row=1 0..180 180 days to receive the new property
+- span green row=2 0..45 45 days to identify
+- 0 w=300 March 1 ;; Transfer
+- 40 w=400 April 10 ;; Identified on day 40
+- 136 w=400 July 15 ;; Received on day 136
 ```
 
 <MultipleChoice id="MCQ-TCP-00643">
@@ -420,7 +402,7 @@ Polar cannot hold title to both properties at once: if it buys the building itse
 
 ### Related Parties and Qualified Intermediaries {/* #related-parties-and-qualified-intermediaries */}
 
-<Picture name="family" />
+<Picture name="sale-day" />
 
 The 2-year rule for related party exchanges has a backstop. The related-party anti-abuse rule denies nonrecognition to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to a common pattern built around a qualified intermediary. The taxpayer transfers low-basis property through a QI to an unrelated buyer, and the QI uses the cash to buy the replacement property from a related party.
 
@@ -447,7 +429,7 @@ Riley owns more than 50% of Polar, so they are related parties. Polar dealt with
 
 ### Exchange Expenses {/* #exchange-expenses */}
 
-<Picture name="section-351-control" />
+<Picture name="receipts" />
 
 Exchanges cost money: brokers' commissions, title and escrow fees, legal fees, and a qualified intermediary's fee. These **exchange expenses** are not deducted. Like selling expenses on a sale, they reduce the amount realized, and so the realized gain. Form 8824 then puts them to work in a set order. First they reduce the cash and other boot received, though not below zero, so cash that goes to pay the costs of the exchange does not trigger gain. Any expenses left over are added to the basis of the new property, like boot given.
 
@@ -501,7 +483,7 @@ Kodiak's amount realized is the \$400,000 building less \$14,000 of exchange exp
 
 ### Allocating Basis Among Properties Received {/* #allocating-basis-among-properties-received */}
 
-<Picture name="seller-note" />
+<Picture name="apartments" />
 
 An exchange often brings in more than one like-kind property: a building and the land under it, or two rental houses for one apartment building. The basis formula above gives the total basis of the like-kind property received. When there is more than one such property, that total is divided among them in proportion to their fair market values. Non-like-kind property received stays out of the split, because it takes a basis equal to its FMV.
 
@@ -670,7 +652,7 @@ Polar's realized gain is \$200,000 - \$80,000 = \$120,000. It recognizes gain on
 
 #### Mortgages and Borrowed Money {/* #mortgages-and-borrowed-money */}
 
-<Picture name="depreciation-recapture-bars" />
+<Picture name="check" />
 
 Converted property is often subject to a mortgage, and the insurer or condemning authority usually pays the lender first. That payment is still part of the proceeds: it satisfies the owner's debt just as if the owner had received the cash and paid off the loan. The amount realized is everything paid for the property, including the part that went to the lender.
 
@@ -757,24 +739,15 @@ The deferred gain lives on in the lower basis of the new warehouse.
 Recognized gain can **never exceed** realized gain. Here the unreinvested proceeds are larger than the gain, so all of the gain is recognized, and the replacement property's basis is simply its cost.
 
 ```drawing
-# Under §1033, only proceeds you keep trigger gain (up to realized gain)
-text: Three bars comparing Examples 5, 6, and 7 on the same $500,000 scale. Bear Co. reinvests all $500,000 of insurance proceeds and recognizes $0 ($200,000 deferred, new basis $300,000). Kodiak Partners reinvests $350,000 of its $400,000 award and keeps $50,000, recognizing $50,000 ($200,000 deferred, new basis $150,000). Morgan reinvests $170,000 of $280,000 insurance and keeps $110,000, but recognized gain is capped at Morgan's $100,000 realized gain ($10,000 is tax-free basis recovery, $0 deferred, new basis $170,000).
-stack max=500000 Bear Co. (Example 5, $200,000 realized gain): $500,000 proceeds
-- gray 500000 $500,000 reinvested ;; $0 recognized, basis $300,000
-stack max=500000 Kodiak Partners (Example 6, $250,000 realized gain): $400,000 award
-- gray 350000 $350,000 reinvested ;; $200,000 deferred, basis $150,000
-- green 50000 $50,000 kept ;; Taxed now
-stack max=500000 Morgan (Example 7, $100,000 realized gain): $280,000 insurance
-- gray 170000 $170,000 reinvested ;; Basis $170,000
-- green 100000 $100,000 taxed ;; Capped at gain
-- (hatch) 10000 $10,000 ;; Basis recovery
-small Green: gain recognized now. Dotted: unreinvested proceeds above realized gain are tax-free return of basis.
-[phone]
-table Example | Kept | Taxed
-- Bear Co. ;; $500k spent, $200k gain | $0 | $0
-- Kodiak Partners ;; $350k spent, $250k gain | $50,000 | **$50,000**
-- (hl) Morgan ;; $170k spent, $100k gain | $110,000 | **$100,000**
-small Recognized gain is min(realized gain, proceeds kept). Morgan's last $10,000 kept is tax-free basis recovery.
+# The tax stops at the gain itself
+text: Two payments for lost property. Kodiak Partners receives a $400,000 award and reinvests $350,000, so the other $50,000 is taxed. Morgan receives $280,000 of insurance and reinvests $170,000. Of the $110,000 kept, only $100,000 is taxed, because that is Morgan's whole gain, and $10,000 is not taxed.
+stack max=400000 Kodiak Partners receives $400,000
+- gray 350000 $350,000 ;; Reinvested
+- green 50000 $50,000 ;; Taxed
+stack max=400000 Morgan receives $280,000
+- gray 170000 $170,000 ;; Reinvested
+- green 100000 $100,000 ;; Taxed, the whole gain
+- (hatch) 10000 $10,000 ;; Not taxed
 ```
 
 <MultipleChoice id="MCQ-TCP-00657">
@@ -809,17 +782,17 @@ The election to defer is made on the return for the year the gain is realized, o
 > **Example:** Kodiak Partners realizes a \$90,000 gain in 2026 when its building is condemned for \$400,000, and it elects §1033 on its 2026 return. In 2027, it buys replacement property for \$370,000. It amends its 2026 return to report \$30,000 of gain.
 
 ```drawing
-# The §1033 clock runs from the close of the year gain is first realized
-text: A timeline from December 2026 to December 31, 2030 for Polar Inc.'s factory fire in December 2026, where the insurer pays in March 2027. The replacement period opens at the fire, but the 2-year clock starts at the close of 2027 (the first tax year gain is realized) and runs through December 31, 2029 (similar-use standard). For condemned business or investment real property with gain first realized in 2027, the 3-year window runs through December 31, 2030 (broader like-kind standard).
-timeline pad=130 2026.9..2031.1
-- 2026.95 w=240 Dec 2026 ;; Fire occurs
-- 2027.25 ^ w=310 Mar 2027 ;; Proceeds exceed basis
-- 2028 w=260 Dec 31, 2027 ;; Year-end clock starts
-- 2030 w=290 Dec 31, 2029 ;; 2-year casualty deadline
-- 2031 w=300 Dec 31, 2030 ;; 3-year condemnation deadline
-- span gray row=1 2028..2030 2 years: casualty or theft (similar use)
-- span green row=2 2028..2031 3 years: condemned business or investment realty (like-kind)
-small A principal residence in a federally declared disaster area gets 4 years after the close of the year gain is realized.
+# The two years follow the payment, not the fire
+text: Polar Inc.'s replacement period. A fire destroys the factory in December 2026. The insurer pays in March 2027, and the gain is realized then. The two years run from the end of 2027, so the period ends on December 31, 2029.
+timeline pad=0 0..4
+- year gray 0..1 2026
+- year gray 1..2 2027
+- year gray 2..3 2028
+- year gray 3..4 2029
+- span green row=1 2..4 Two more years
+- 0.95 w=300 The fire ;; December 2026
+- 1.4 ^ w=360 The insurer pays ;; March 2027
+- 4 w=420 The last day ;; December 31, 2029
 ```
 
 <MultipleChoice id="MCQ-TCP-00658">
@@ -858,7 +831,7 @@ Grizzly's realized gain is \$500,000 - \$200,000 = \$300,000, all realized in 20
 
 ### Replacement Property from a Related Party {/* #replacement-property-from-a-related-party */}
 
-<Picture name="insurance" />
+<Picture name="family" />
 
 An owner with a large deferred gain might be tempted to buy its replacement from a related company or relative. The family as a whole would then have converted the related party's property into cash while the owner kept its gain deferred. Section 1033(i) shuts this off for the taxpayers most able to arrange it. Deferral is denied when the replacement property is bought from a related person (as defined in §267(b) or §707(b)(1)) by:
 
@@ -891,7 +864,7 @@ Section 1033(i) denies deferral when replacement property is bought from a relat
 
 ## Qualified Opportunity Fund Deferral {/* #qualified-opportunity-fund-deferral */}
 
-<Picture name="truck-sale" />
+<Picture name="region" />
 
 One more deferral provision works differently from the two above. A taxpayer who sells **any** property at a capital gain can defer that gain by investing an amount equal to the gain (not the whole proceeds) in a **qualified opportunity fund (QOF)**, which invests in designated low-income communities, generally within 180 days of the sale. The replacement does not need to be like-kind. OBBBA made the program permanent, with new zone designations every 10 years, and changed the deferral rules:
 
@@ -904,15 +877,12 @@ One more deferral provision works differently from the two above. A taxpayer who
 For example, if Morgan invests a \$100,000 gain in a QOF in 2027 and holds the investment for five years, Morgan reports the deferred gain in 2032, reduced by the 10% basis increase, so \$90,000 is taxed. Under the AICPA's six-month rule, the new deferral rules for gains invested after December 31, 2026 should not be eligible for testing before July 1, 2027.
 
 ```drawing
-# Qualified Opportunity Fund deferral and 10-year exclusion (post-2026 rules)
-text: A timeline for Morgan's $100,000 capital gain invested in a qualified opportunity fund in 2027 within 180 days of sale. Holding the investment for 5 years to 2032 earns a 10% basis increase ($10,000, or 30% for a rural QOF), so $90,000 of the original gain is taxed in 2032 (or earlier if sold). Holding the QOF investment for at least 10 years to 2037 makes all appreciation on the QOF investment 100% tax-free.
-timeline pad=150 2027..2038
-- 2027 w=320 2027 (within 180 days) ;; Invest $100,000 gain only
-- 2032 w=380 2032 (Year 5) ;; 10% step-up: $90,000 taxed
-- 2037 w=360 2037+ (Year 10+) ;; QOF appreciation tax-free
-- span gray 2027..2032 5-year deferral (or earlier sale)
-- span green 2032..2038 Hold 10+ years: new gain excluded
-small Pre-2027 QOF investments ended deferral on December 31, 2026. Rural QOFs receive a 30% basis step-up at Year 5.
+# Morgan's gain is taxed five years later
+text: Morgan's $100,000 gain in a qualified opportunity fund. In 2027, Morgan invests the gain. In 2032, five years later, $90,000 of it is taxed, after a 10% increase in basis. After 10 years, the growth of the investment is tax-free.
+cards h=230
+- ![coin-sprout] 2027 ;; Invests the $100,000 gain
+- ![hourglass] 2032 ;; Pays tax on __$90,000__
+- ![tree] After 10 years ;; The growth is tax-free
 ```
 
 <MultipleChoice id="MCQ-TCP-00661">
@@ -938,7 +908,7 @@ Riley's gain is \$500,000 - \$300,000 = \$200,000. A taxpayer defers a capital g
 
 ### A Framework for Reviewing Transactions {/* #a-framework-for-reviewing-transactions */}
 
-<Picture name="empty-lot" />
+<Picture name="three-gates" />
 
 When you review a disposition, ask three questions in order:
 
@@ -947,19 +917,12 @@ When you review a disposition, ask three questions in order:
 3. **If neither applies**, the disposition is a taxable sale, unless the client reinvested a capital gain in a qualified opportunity fund.
 
 ```drawing
-# Is the disposition taxable or deferred?
-text: Three checks in order for reviewing a disposition. First, if the property was involuntarily converted and proceeds were reinvested on time with a Section 1033 election, defer gain under Section 1033. Second, if business or investment U.S. real property was exchanged for like-kind real property directly or through a qualified intermediary within 45 and 180 days, defer gain or loss under Section 1031. Third, if a capital gain was reinvested in a qualified opportunity fund within 180 days, defer under the QOF rules. Otherwise, it is a taxable sale unless the Section 121 principal residence exclusion applies.
-fork branch=760
-- Involuntary conversion with timely // reinvestment and §1033 election? ;; Casualty, theft, or condemnation | Yes > Defer under §1033 ;; Taxed only on proceeds kept
-- U.S. business or investment realty // exchanged for like-kind realty? ;; Direct or via QI (45-day ID, 180-day close) | Yes > Defer under §1031 ;; Taxed on net boot; losses deferred
-- Capital gain reinvested in a QOF // within 180 days of sale? ;; Only the gain must be invested | Yes > Defer under QOF rules ;; Taxed at Year 5 or earlier sale
-- (end) Taxable sale: report gain or loss now (unless §121 applies)
-[phone]
-fork branch=175
-- Involuntary conversion with timely reinvestment and §1033 election? ;; Casualty, theft, or condemnation | Yes > Defer under §1033 ;; Taxed on proceeds kept
-- U.S. business or investment realty exchanged for like-kind realty? ;; Direct or via QI (45 and 180 days) | Yes > Defer under §1031 ;; Net boot taxed; loss deferred
-- Capital gain reinvested in a QOF within 180 days? ;; Gain amount only | Yes > Defer under QOF rules ;; Taxed at Year 5 or sale
-- (end) Taxable sale (unless §121 applies)
+# When both answers are no, the gain is taxed
+text: Two questions in order. Was the property involuntarily converted? If yes, Section 1033 can defer the gain on what is reinvested. If no, was it real property exchanged for like-kind real property? If yes, Section 1031 defers all of the gain but the net boot. If no, it is a taxable sale.
+fork
+- Was it involuntarily converted? | Yes > Section 1033 defers what is reinvested
+- Was real property exchanged for like-kind real property? | Yes > Section 1031 defers all but the net boot
+- (end) A taxable sale
 ```
 
 A sale of the client's **principal residence** is the other common case of untaxed gain: the §121 exclusion, covered in REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter, shelters up to \$250,000 of gain (\$500,000 on a joint return). It interacts with this chapter's rules in two ways. A home that is destroyed or condemned is treated as sold, so §121 applies first, and for §1033 the proceeds are reduced by the excluded gain; only the rest must be reinvested to defer the remaining gain. And a home acquired in a §1031 exchange, such as a rental the client later moves into, qualifies for the exclusion only if it is sold more than 5 years after the exchange. Even then, as for any rental converted to a home, gain allocated to periods of nonqualified use is not excluded. Nonqualified use is time after 2008 when the home was not the principal residence of the client or the client's spouse, such as the years it was rented out before the client moved in. That share of the gain is the nonqualified time divided by the whole time the client owned the home. Time after the client moves out, within the 5 years before the sale, does not count as nonqualified use.

@@ -667,7 +667,7 @@ Give each display formula its own `$$` block, with a blank line between blocks, 
 
 ### Drawings
 
-A `drawing` fence draws a chart, a diagram, or rows of pictures in the look of the videos' slides, with the same code (`packages/core/src/drawing`), so a chapter and its video show the same figure. REG's, FAR's, and AUD's chapters have them. The other sections get them as their videos are written again, when the project's owner asks.
+A `drawing` fence draws a chart, a diagram, or rows of pictures in the look of the videos' slides, with the same code (`packages/core/src/drawing`), so a chapter and its video show the same figure. The chapters of all six sections have them.
 
 ````
 ```drawing
@@ -685,6 +685,12 @@ stairs
 - **Blocks.** They are written as `videos/README.md` describes for a slide, without cues. There is no voice to follow, so everything shows at once. Marks need no cue: `__words__` for a highlight, `__=yellow words__` for a trap, `((words))` for a circle. One or two in a drawing is enough. Logos and arrows between rows (`=pointer`, `=link`) are for the videos alone.
 - **Two layouts.** Each drawing is made twice, once for a wide column and once for a phone, and the page shows the one that fits. On a phone, columns stand one under another, a timeline runs down the page, and questions stand on a line. Where that is not enough, `| phone: ...` after a block names another block for the phone, and a line `[phone]` opens a drawing of its own for it. An `svg` is drawn 1680 wide for a wide column, or as wide as its `w=` says, and at most 820 for a phone, and shrinks to the room there is. `[left 46]` and `[right]` put two parts side by side.
 - **Look at it.** `npm run check-drawings -- docs/reg/index.md` draws a chapter's fences in a few seconds, says what would fail the build, which words lie over others or break in the middle, and which shapes run out of their `svg`, and takes pictures of them at both widths (`--dark` for the dark page too). Look at every picture. `/dev/drawings` shows each kind of drawing.
+- **One idea, and little else.** A drawing shows one thing that is easier to see than to read, in one block, or in two or three bars that compare, with about 40 words and at most 65. The rest of the point is the text's job. Two ideas are two drawings, each beside its own paragraph. A drawing never sets out again the table or the list beside it.
+  - **The title is the point,** in plain English, in sentence case, and at most 60 characters: "One building, taxed twice", not "Liquidation: corporate-level vs. shareholder-level tax".
+  - **Pick the block by the idea.** Parts of a whole, or two cases side by side, are `stack`s with one `max`. Amounts over years are `columns`, a running total is a `bridge`, dates are a `timeline`, a decision is `stairs` or a `fork`, people and things are `cards` with the 3D pictures, a path is an `svg` with a `<trail>`, and a count is `<many>`. So a chapter's drawings do not all look alike.
+  - **Leave out** boxes with outlines or round corners, except in a flow diagram that needs them, `note` blocks, several blocks in one drawing, and fine print, except a short line for the unit ("In thousands"). Write amounts and words out: "$150,000" and "fair market value", not "$150k" and "FMV", and no "§", "+", "&", or capitals in place of words.
+  - **Green marks the one part to notice,** and grays and black are the rest. One or two highlights are enough.
+  - **On a phone,** a `bridge` with more than about four columns, or an `svg`, needs a `[phone]` drawing of its own, often a `table` or `cards` with the same facts.
 - **Pictures** are the videos' own: those in `videos/pictures`, and those of the video that `slide:` names. There is no copy to make: the build takes along the ones that a chapter shows.
 - **The chapter's facts.** A drawing shows what the text beside it says, with the same names and figures, and never replaces the text.
 
@@ -692,7 +698,7 @@ Use a drawing for amounts over time, a set of steps, or a comparison that is eas
 
 ### Pictures beside the text
 
-The chapters of FAR, AUD, and REG also use the videos' 3D pictures for decoration, about one for every 250 words. Each stands at the right of the text, which flows around it. The tag goes on a line of its own over the paragraph that the picture stands beside:
+The chapters also use the videos' 3D pictures for decoration, about one for every 250 words. Each stands at the right of the text, which flows around it. The tag goes on a line of its own over the paragraph that the picture stands beside:
 
 ```md
 <Picture name="failing-register" />

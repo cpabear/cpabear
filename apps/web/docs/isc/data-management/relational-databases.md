@@ -71,7 +71,7 @@ The lines agree with the invoices: invoice 5001, for example, is 20 tents at \$4
 
 ## Tables, Records, and Fields {/* #tables-records-and-fields */}
 
-<Picture name="tracker" />
+<Picture name="ledger" />
 
 A relational database stores data in **tables**, each about one kind of thing. Each row is a **record** (one customer, one invoice), and each column is a **field**, also called an **attribute** (the customer's name, the invoice date). The exam may use any of these terms:
 
@@ -140,7 +140,7 @@ Money needs an exact decimal type. `DECIMAL(p, s)` stores up to p digits, s of t
 
 #### Codes That Look Like Numbers {/* #codes-that-look-like-numbers */}
 
-<Picture name="old-computer" />
+<Picture name="envelope" />
 
 Some fields are made of digits without being numbers: ZIP codes, telephone numbers, bank routing and account numbers, taxpayer identification numbers, and account codes such as 0450. The test is whether anyone will ever add, average, or compare the values as quantities. Nobody adds two ZIP codes, so a ZIP code is a code, and codes belong in a text type such as `CHAR(5)` or `VARCHAR(20)`.
 
@@ -167,7 +167,7 @@ A numeric type stores a number's value, and a leading zero adds nothing to the v
 
 ### Views {/* #views */}
 
-<Picture name="tilted-scale" />
+<Picture name="dashboard-inspector" />
 
 A **view** is a saved query that users and programs can read as though it were a table. It stores no data of its own. Each time someone reads it, the database runs the query against the tables underneath, the **base tables**, so a view always shows their current contents. Bear Co. could define a view of its open receivables:
 
@@ -240,7 +240,7 @@ A view holds no data of its own: each time it is read, the database runs its que
 
 ### Primary and Candidate Keys {/* #primary-and-candidate-keys */}
 
-<Picture name="two-forms" />
+<Picture name="keys" />
 
 A **primary key** is the field, or set of fields, whose value identifies exactly one record: CustomerID in Customers, InvoiceID in Invoices, ProductID in Products. It must be unique, and it must never be NULL, because a record with no identifier cannot be referred to.
 
@@ -294,45 +294,13 @@ A primary key is the field, or set of fields, whose value identifies exactly one
 A **foreign key** is a field that holds the primary key of a record in another table, and it is how tables are linked. Invoices.CustomerID is a foreign key to Customers; InvoiceLines has two, InvoiceID and ProductID. The table that holds the primary key is the **parent**, and the table that holds the foreign key is the **child**. A foreign key need not be unique: Polar Inc.'s ID, 101, appears on two invoices.
 
 ```drawing
-# Foreign keys point to a parent primary key; invoice 5007 points nowhere
-text: Two linked tables from Bear Co.'s sample database. Customers (parent) on the left holds primary key CustomerID 101 through 105. Invoices (child) on the right holds foreign key CustomerID. Invoices 5001 and 5003 both point to 101 (Polar Inc.), showing a foreign key repeats by design. Invoices 5002 and 5006 point to 102 and 104. Invoice 5007 carries CustomerID 199, which matches no row in Customers, making it an orphan record.
-svg w=1680 h=500
-<text x="0" y="38" font-weight="500">Customers (parent)</text><text x="355" y="38" class="ax sm">PK: CustomerID</text>
-<rect x="0" y="58" width="600" height="54" fill="var(--track)" /><text x="20" y="96" font-weight="500">CustomerID</text><text x="255" y="96" font-weight="500">CustomerName</text>
-<rect x="0" y="112" width="600" height="62" fill="var(--tint)" /><text x="20" y="154" font-weight="500" style="fill:var(--on-tint)">101</text><text x="255" y="154">Polar Inc.</text>
-<path d="M0 174H600" stroke="var(--line)" stroke-width="2" /><text x="20" y="216">102</text><text x="255" y="216">Grizzly Inc.</text>
-<path d="M0 236H600" stroke="var(--line)" stroke-width="2" /><text x="20" y="278">103</text><text x="255" y="278">Panda Industries</text>
-<path d="M0 298H600" stroke="var(--line)" stroke-width="2" /><text x="20" y="340">104</text><text x="255" y="340">Kodiak Partners</text>
-<path d="M0 360H600" stroke="var(--line)" stroke-width="2" /><text x="20" y="402">105</text><text x="255" y="402">Sun Bear Sporting</text>
-<text x="900" y="38" font-weight="500">Invoices (child)</text><text x="1195" y="38" class="ax sm">FK: CustomerID</text>
-<rect x="900" y="58" width="770" height="54" fill="var(--track)" /><text x="920" y="96" font-weight="500">InvoiceID</text><text x="1135" y="96" font-weight="500">CustomerID</text><text x="1650" y="96" text-anchor="end" font-weight="500">Amount</text>
-<rect x="900" y="112" width="770" height="62" fill="var(--tint)" /><text x="920" y="154">5001</text><text x="1135" y="154" font-weight="500" style="fill:var(--on-tint)">101</text><text x="1650" y="154" text-anchor="end">$12,000</text>
-<path d="M900 174H1670" stroke="var(--line)" stroke-width="2" /><text x="920" y="216">5002</text><text x="1135" y="216">102</text><text x="1650" y="216" text-anchor="end">$45,000</text>
-<rect x="900" y="236" width="770" height="62" fill="var(--tint)" /><text x="920" y="278">5003</text><text x="1135" y="278" font-weight="500" style="fill:var(--on-tint)">101</text><text x="1650" y="278" text-anchor="end">$18,000</text>
-<path d="M900 298H1670" stroke="var(--line)" stroke-width="2" /><text x="920" y="340">5006</text><text x="1135" y="340">104</text><text x="1650" y="340" text-anchor="end">$7,000</text>
-<path d="M900 360H1670" stroke="var(--line)" stroke-width="2" /><rect x="1122" y="368" width="96" height="46" rx="6" fill="#fffb7c" /><text x="920" y="402">5007</text><text x="1135" y="402" font-weight="500" style="fill:var(--cpab-highlight-text)">199</text><text x="1650" y="402" text-anchor="end">$4,000</text>
-<path d="M892 143H616m14-10l-14 10l14 10" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M892 267C760 267 740 143 616 143" fill="none" stroke="var(--green)" stroke-width="3.5" />
-<path d="M892 205H616" fill="none" stroke="var(--road)" stroke-width="3" />
-<path d="M892 329H616" fill="none" stroke="var(--road)" stroke-width="3" />
-<path d="M892 391H720" fill="none" stroke="var(--red)" stroke-width="3.5" stroke-dasharray="10 8" /><path d="M698 379l22 24m0-24l-22 24" fill="none" stroke="var(--red)" stroke-width="3.5" stroke-linecap="round" />
-<text x="750" y="468" text-anchor="middle" class="sm" style="fill:var(--red)">Customer 199 does not exist: orphan record</text>
+# Invoice 5007 points to a customer who is not there
+text: The CustomerID on each of Bear Co.'s 8 invoices, drawn as a line to the customer it names. Invoices 5001 and 5003 go to 101 Polar, 5002 and 5005 to 102 Grizzly, 5004 and 5008 to 103 Panda, and 5006 to 104 Kodiak. No invoice goes to 105 Sun Bear. Invoice 5007 names customer 199, who does not exist.
+svg h=500
+<text x="0" y="34" font-weight="500">Invoices</text><path d="M100 146C100 230 132 240 132 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="64" width="200" height="78" fill="var(--track)" /><text x="100" y="116" text-anchor="middle">5001</text><path d="M311 146C311 230 415 240 415 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="211.429" y="64" width="200" height="78" fill="var(--track)" /><text x="311.429" y="116" text-anchor="middle">5002</text><path d="M523 146C523 230 132 240 132 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="422.857" y="64" width="200" height="78" fill="var(--track)" /><text x="522.857" y="116" text-anchor="middle">5003</text><path d="M734 146C734 230 698 240 698 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="634.286" y="64" width="200" height="78" fill="var(--track)" /><text x="734.286" y="116" text-anchor="middle">5004</text><path d="M946 146C946 230 415 240 415 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="845.714" y="64" width="200" height="78" fill="var(--track)" /><text x="945.714" y="116" text-anchor="middle">5005</text><path d="M1157 146C1157 230 982 240 982 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="1057.14" y="64" width="200" height="78" fill="var(--track)" /><text x="1157.14" y="116" text-anchor="middle">5006</text><path d="M1369 146C1369 230 1548 240 1548 322" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="1268.57" y="64" width="200" height="78" fill="var(--tint)" /><text x="1368.57" y="116" text-anchor="middle">5007</text><path d="M1580 146C1580 230 698 240 698 322" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="1480" y="64" width="200" height="78" fill="var(--track)" /><text x="1580" y="116" text-anchor="middle">5008</text><rect x="0" y="326" width="264" height="78" fill="var(--track)" /><text x="132" y="378" text-anchor="middle">101 Polar</text><rect x="283.2" y="326" width="264" height="78" fill="var(--track)" /><text x="415.2" y="378" text-anchor="middle">102 Grizzly</text><rect x="566.4" y="326" width="264" height="78" fill="var(--track)" /><text x="698.4" y="378" text-anchor="middle">103 Panda</text><rect x="849.6" y="326" width="264" height="78" fill="var(--track)" /><text x="981.6" y="378" text-anchor="middle">104 Kodiak</text><rect x="1132.8" y="326" width="264" height="78" fill="var(--track)" /><text x="1264.8" y="378" text-anchor="middle">105 Sun Bear</text><text x="1548" y="378" text-anchor="middle" fill="var(--green-text)">199: nobody</text><text x="0" y="470" font-weight="500">Customers</text>
 [phone]
-cap Customers (parent, PK: CustomerID)
-table tight <CustomerID | <CustomerName
-- <__101__ | <Polar Inc.
-- <102 | <Grizzly Inc.
-- <103 | <Panda Industries
-- <104 | <Kodiak Partners
-- <105 | <Sun Bear Sporting
-cap Invoices (child, FK: CustomerID)
-table tight <Invoice | <CustomerID | Amount
-- <5001 | <__101__ | $12,000
-- <5002 | <102 | $45,000
-- <5003 | <__101__ | $18,000
-- <5006 | <104 | $7,000
-- <5007 | <__=yellow 199__ | $4,000
-small Customer 101 repeats by design; customer 199 has no match (orphan).
+svg h=680 w=760
+<text x="0" y="34" font-weight="500">Invoices</text><text x="470" y="34" font-weight="500">Customers</text><path d="M174 92C320 92 320 94 466 94" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="60" width="170" height="64" fill="var(--track)" /><text x="85" y="105" text-anchor="middle">5001</text><path d="M174 168C320 168 320 194 466 194" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="136" width="170" height="64" fill="var(--track)" /><text x="85" y="181" text-anchor="middle">5002</text><path d="M174 244C320 244 320 94 466 94" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="212" width="170" height="64" fill="var(--track)" /><text x="85" y="257" text-anchor="middle">5003</text><path d="M174 320C320 320 320 294 466 294" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="288" width="170" height="64" fill="var(--track)" /><text x="85" y="333" text-anchor="middle">5004</text><path d="M174 396C320 396 320 194 466 194" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="364" width="170" height="64" fill="var(--track)" /><text x="85" y="409" text-anchor="middle">5005</text><path d="M174 472C320 472 320 394 466 394" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="440" width="170" height="64" fill="var(--track)" /><text x="85" y="485" text-anchor="middle">5006</text><path d="M174 548C320 548 320 594 466 594" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="516" width="170" height="64" fill="var(--tint)" /><text x="85" y="561" text-anchor="middle">5007</text><path d="M174 624C320 624 320 294 466 294" fill="none" stroke="var(--road)" stroke-width="4" /><rect x="0" y="592" width="170" height="64" fill="var(--track)" /><text x="85" y="637" text-anchor="middle">5008</text><rect x="470" y="60" width="290" height="68" fill="var(--track)" /><text x="494" y="107">101 Polar</text><rect x="470" y="160" width="290" height="68" fill="var(--track)" /><text x="494" y="207">102 Grizzly</text><rect x="470" y="260" width="290" height="68" fill="var(--track)" /><text x="494" y="307">103 Panda</text><rect x="470" y="360" width="290" height="68" fill="var(--track)" /><text x="494" y="407">104 Kodiak</text><rect x="470" y="460" width="290" height="68" fill="var(--track)" /><text x="494" y="507">105 Sun Bear</text><text x="480" y="607" fill="var(--green-text)">199: nobody</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00152">
@@ -371,7 +339,7 @@ A foreign key holds the primary key of a record in another table. The table that
 
 ### Composite Keys {/* #composite-keys */}
 
-<Picture name="sorting" />
+<Picture name="two-key-encryption" />
 
 A **composite key** is a primary key made of two or more fields that identify a record only together. No single field in InvoiceLines is unique (invoice 5001 has two lines, and product 201 appears on three invoices), but the pair (InvoiceID, ProductID) is, so it is the table's primary key.
 
@@ -426,20 +394,13 @@ Surrogate keys have one weakness an auditor should know: they do not stop duplic
 | Surrogate key | A system-assigned number with no other meaning | CustomerID 101 |
 
 ```drawing
-# A surrogate key alone does not stop duplicate master records
-text: Two versions of a customer table side by side. On the left, CustomerID is a system-assigned surrogate primary key with no UNIQUE constraint on TaxID; entering Polar Inc. twice produces two valid IDs (101 and 106) with the same TIN 36-1234567, slipping past entity integrity. On the right, adding UNIQUE on the natural key TaxID makes the database refuse the duplicate row while keeping surrogate CustomerID as the stable primary key.
-[left 49]
-cap Surrogate PK only (no UNIQUE on TIN)
-table tight <ID | <Customer | <TaxID
-- <101 | <Polar Inc. | <36-1234567
-- <106 | <Polar Inc | <__=yellow 36-1234567__
-small Both IDs are unique, so the duplicate slips in
-[right]
-cap Surrogate PK plus UNIQUE natural key
-table tight <ID | <Customer | <TaxID
-- <101 | <Polar Inc. | <36-1234567
-- <~~106~~ | <~~Polar Inc~~ | <__Refused__
-small UNIQUE on TaxID blocks the second record
+# Two valid IDs can be one customer
+text: Polar Inc. set up twice in a customer table. The records have two CustomerIDs, 101 and the next number the system assigns, and both are valid. The TIN is the same on both, so a UNIQUE constraint on the TIN would refuse the second record.
+svg h=350
+<text x="0" y="34" class="ax">CustomerID</text><rect x="0" y="58" width="470" height="84" fill="var(--track)" /><text x="28" y="113">101</text><rect x="0" y="148" width="470" height="84" fill="var(--track)" /><text x="28" y="203">The next number</text><text x="480" y="34" class="ax">CustomerName</text><rect x="480" y="58" width="560" height="84" fill="var(--track)" /><text x="508" y="113">Polar Inc.</text><rect x="480" y="148" width="560" height="84" fill="var(--track)" /><text x="508" y="203">Polar Inc.</text><text x="1050" y="34" class="ax">TIN</text><rect x="1050" y="58" width="630" height="84" fill="var(--tint)" /><text x="1078" y="113">Its number</text><rect x="1050" y="148" width="630" height="84" fill="var(--tint)" /><text x="1078" y="203">The same number</text><text x="0" y="286">Both IDs are valid</text><text x="1050" y="286" fill="var(--green-text)"><tspan x="1050">UNIQUE here would</tspan><tspan x="1050" dy="46">refuse the second record</tspan></text>
+[phone]
+svg h=400 w=760
+<text x="0" y="34" class="ax sm">CustomerID</text><rect x="0" y="58" width="226" height="78" fill="var(--track)" /><text x="18" y="110" class="sm">101</text><rect x="0" y="142" width="226" height="78" fill="var(--track)" /><text x="18" y="194" class="sm">Next one</text><text x="234" y="34" class="ax sm">Name</text><rect x="234" y="58" width="226" height="78" fill="var(--track)" /><text x="252" y="110" class="sm">Polar Inc.</text><rect x="234" y="142" width="226" height="78" fill="var(--track)" /><text x="252" y="194" class="sm">Polar Inc.</text><text x="468" y="34" class="ax sm">TIN</text><rect x="468" y="58" width="292" height="78" fill="var(--tint)" /><text x="486" y="110" class="sm">Its number</text><rect x="468" y="142" width="292" height="78" fill="var(--tint)" /><text x="486" y="194" class="sm">The same one</text><text x="0" y="274" class="sm"><tspan x="0">Both IDs</tspan><tspan x="0" dy="46">are valid</tspan></text><text x="468" y="274" class="sm" fill="var(--green-text)"><tspan x="468">UNIQUE here</tspan><tspan x="468" dy="42">would refuse it</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00156">
@@ -478,7 +439,7 @@ Natural keys make poor primary keys because they can change, and changing a prim
 
 ### Gaps in System-Assigned Numbers {/* #gaps-in-system-assigned-numbers */}
 
-<Picture name="notes-check" />
+<Picture name="audit" />
 
 Auditors test a sequence of document numbers for completeness: list the gaps, then account for each missing number. When the numbers are surrogate keys that the database assigns, the test needs care. Databases usually hand out such keys from an identity column or a sequence, which gives each new row the next number, and in most of them a number once handed out is never used again, even if the insert then fails or is rolled back. An invoice refused by a `CHECK` constraint leaves a gap with nothing deleted behind it. Some databases also set aside a block of numbers in memory for speed and skip the unused ones after the server restarts.
 
@@ -507,8 +468,6 @@ IDs 7001 to 7400 are 400 numbers. The table holds 391 of them, so 9 are missing.
 
 ## Relationships and Cardinality {/* #relationships-and-cardinality */}
 
-<Picture name="data-center" />
-
 A **relationship** links two tables through a foreign key, and its **cardinality** says how many records on each side can be linked to one record on the other. The sample database has all three kinds.
 
 **One-to-many.** One customer has many invoices, and each invoice has one customer. This is the most common relationship, and the foreign key always goes in the table on the "many" side: Invoices carries CustomerID.
@@ -528,48 +487,13 @@ flowchart TB
 Entity-relationship (ER) diagrams draw the same links with symbols at the ends of each line. In the common crow's foot notation, the "many" end splits into three prongs, and a bar or a circle beside each end shows whether the link is required or optional. That minimum is a business rule too: every invoice must have a customer, so Invoices.CustomerID is `NOT NULL`, but a customer need not have invoices, as Sun Bear Sporting shows.
 
 ```drawing
-# Where the foreign key lives in 1:1, 1:M, and M:N relationships
-text: Three rows showing cardinality in Bear Co.'s database with crow's foot symbols. First, one-to-one (1:1): Customers links to CustomerTax, where CustomerID is both primary key and foreign key so each customer has at most one certificate row. Second, one-to-many (1:M): Customers links to Invoices, with the foreign key CustomerID on the many side (Invoices), where it repeats by design. Third, many-to-many (M:N): Invoices and Products cannot hold each other's keys directly, so the junction table InvoiceLines turns M:N into two 1:M links using composite key (InvoiceID, ProductID).
-svg w=1680 h=530
-<text x="0" y="76" font-weight="500">1:1</text><text x="0" y="114" class="ax sm">One-to-one</text>
-<rect x="230" y="20" width="280" height="114" rx="8" fill="var(--track)" /><text x="370" y="68" text-anchor="middle" font-weight="500">Customers</text><text x="370" y="108" text-anchor="middle" class="ax sm">PK: CustomerID</text>
-<path d="M510 77H690M530 59V95M546 59V95M670 59V95" stroke="var(--text)" stroke-width="3.5" fill="none" /><circle cx="644" cy="77" r="11" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<rect x="690" y="20" width="350" height="114" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="865" y="68" text-anchor="middle" font-weight="500">CustomerTax</text><text x="865" y="108" text-anchor="middle" class="sm" style="fill:var(--on-tint)">PK and FK: CustomerID</text>
-<text x="1080" y="68" class="sm">Shared key: at most 1 row</text><text x="1080" y="108" class="ax sm">Isolates restricted tax data</text>
-<path d="M0 162H1670" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="246" font-weight="500">1:M</text><text x="0" y="284" class="ax sm">One-to-many</text>
-<rect x="230" y="190" width="280" height="114" rx="8" fill="var(--track)" /><text x="370" y="238" text-anchor="middle" font-weight="500">Customers</text><text x="370" y="278" text-anchor="middle" class="ax sm">PK: CustomerID</text>
-<path d="M510 247H690M530 229V265M546 229V265M664 247L690 231M664 247L690 263" stroke="var(--text)" stroke-width="3.5" fill="none" /><circle cx="646" cy="247" r="11" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<rect x="690" y="190" width="350" height="114" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="865" y="238" text-anchor="middle" font-weight="500">Invoices</text><text x="865" y="278" text-anchor="middle" class="sm" style="fill:var(--on-tint)">FK: CustomerID</text>
-<text x="1080" y="238" class="sm">FK goes on the "many" side</text><text x="1080" y="278" class="ax sm">CustomerID repeats by design</text>
-<path d="M0 332H1670" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="416" font-weight="500">M:N</text><text x="0" y="454" class="ax sm">Many-to-many</text>
-<rect x="230" y="360" width="260" height="114" rx="8" fill="var(--track)" /><text x="360" y="408" text-anchor="middle" font-weight="500">Invoices</text><text x="360" y="448" text-anchor="middle" class="ax sm">PK: InvoiceID</text>
-<path d="M490 417H660M510 399V435M526 399V435M634 417L660 401M634 417L660 433" stroke="var(--text)" stroke-width="3.5" fill="none" /><path d="M622 399V435" stroke="var(--text)" stroke-width="3.5" />
-<rect x="660" y="360" width="490" height="114" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="905" y="408" text-anchor="middle" font-weight="500">InvoiceLines (junction)</text><text x="905" y="448" text-anchor="middle" class="sm" style="fill:var(--on-tint)">PK: (InvoiceID, ProductID)</text>
-<path d="M1150 417H1320M1176 417L1150 401M1176 417L1150 433M1284 399V435M1300 399V435" stroke="var(--text)" stroke-width="3.5" fill="none" /><circle cx="1194" cy="417" r="11" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<rect x="1320" y="360" width="280" height="114" rx="8" fill="var(--track)" /><text x="1460" y="408" text-anchor="middle" font-weight="500">Products</text><text x="1460" y="448" text-anchor="middle" class="ax sm">PK: ProductID</text>
-<text x="230" y="516" class="ax sm">Junction table splits M:N into two 1:M links and holds Quantity and UnitPrice</text>
+# The symbols at each end say how many
+text: The line between Customers and Invoices in crow's foot notation. At the Customers end stand two bars, for exactly one, because every invoice needs a customer. At the Invoices end stand a circle and three prongs, for none, one, or many, because a customer may have no invoices yet.
+svg h=300
+<rect x="0" y="20" width="360" height="130" fill="var(--track)" /><text x="180" y="98" text-anchor="middle" font-weight="500">Customers</text><rect x="1320" y="20" width="360" height="130" fill="var(--track)" /><text x="1500" y="98" text-anchor="middle" font-weight="500">Invoices</text><path d="M360 85H1204" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M394 53V117M420 53V117" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="1226" cy="85" r="22" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1248 85H1320M1256 85L1320 49M1256 85L1320 121" fill="none" stroke="var(--green)" stroke-width="5" /><text x="0" y="216" font-weight="500">Exactly one</text><text x="0" y="264" class="ax">Every invoice needs a customer</text><text x="1680" y="216" text-anchor="end" fill="var(--green-text)" font-weight="500">None, one, or many</text><text x="1680" y="264" text-anchor="end" class="ax">A customer may have no invoices yet</text>
 [phone]
-svg w=760 h=740
-<text x="10" y="36" font-weight="500">1:1 One-to-one</text><text x="750" y="36" text-anchor="end" class="ax sm">Shared PK and FK</text>
-<rect x="10" y="56" width="270" height="104" rx="8" fill="var(--track)" /><text x="145" y="98" text-anchor="middle" font-weight="500">Customers</text><text x="145" y="136" text-anchor="middle" class="ax sm">PK: CustomerID</text>
-<path d="M280 108H410M298 92V124M392 92V124" stroke="var(--text)" stroke-width="3.5" fill="none" /><circle cx="370" cy="108" r="9" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<rect x="410" y="56" width="340" height="104" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="580" y="98" text-anchor="middle" font-weight="500">CustomerTax</text><text x="580" y="136" text-anchor="middle" class="sm" style="fill:var(--on-tint)">PK &amp; FK: CustomerID</text>
-<path d="M10 192H750" stroke="var(--line)" stroke-width="2" />
-<text x="10" y="242" font-weight="500">1:M One-to-many</text><text x="750" y="242" text-anchor="end" class="ax sm">FK on many side</text>
-<rect x="10" y="262" width="270" height="104" rx="8" fill="var(--track)" /><text x="145" y="304" text-anchor="middle" font-weight="500">Customers</text><text x="145" y="342" text-anchor="middle" class="ax sm">PK: CustomerID</text>
-<path d="M280 314H410M298 298V330M388 314L410 298M388 314L410 330" stroke="var(--text)" stroke-width="3.5" fill="none" /><circle cx="372" cy="314" r="9" fill="var(--page)" stroke="var(--text)" stroke-width="3.5" />
-<rect x="410" y="262" width="340" height="104" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="580" y="304" text-anchor="middle" font-weight="500">Invoices</text><text x="580" y="342" text-anchor="middle" class="sm" style="fill:var(--on-tint)">FK: CustomerID</text>
-<path d="M10 398H750" stroke="var(--line)" stroke-width="2" />
-<text x="10" y="448" font-weight="500">M:N Many-to-many</text><text x="750" y="448" text-anchor="end" class="ax sm">Via junction table</text>
-<rect x="10" y="468" width="184" height="108" rx="8" fill="var(--track)" /><text x="102" y="512" text-anchor="middle" font-weight="500">Invoices</text><text x="102" y="550" text-anchor="middle" class="ax sm">InvoiceID</text>
-<path d="M194 522H250M234 522L250 508M234 522L250 536" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<rect x="250" y="468" width="260" height="108" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="380" y="512" text-anchor="middle" font-weight="500">InvoiceLines</text><text x="380" y="550" text-anchor="middle" class="sm" style="fill:var(--on-tint)">Junction table</text>
-<path d="M510 522H566M526 522L510 508M526 522L510 536" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<rect x="566" y="468" width="184" height="108" rx="8" fill="var(--track)" /><text x="658" y="512" text-anchor="middle" font-weight="500">Products</text><text x="658" y="550" text-anchor="middle" class="ax sm">ProductID</text>
-<text x="10" y="636" class="ax sm">InvoiceLines holds composite PK (InvoiceID,</text>
-<text x="10" y="678" class="ax sm">ProductID) plus Quantity and UnitPrice.</text>
+svg h=330 w=760
+<rect x="0" y="20" width="216" height="110" fill="var(--track)" /><text x="108" y="88" text-anchor="middle" font-weight="500" class="sm">Customers</text><rect x="544" y="20" width="216" height="110" fill="var(--track)" /><text x="652" y="88" text-anchor="middle" font-weight="500" class="sm">Invoices</text><path d="M216 75H428" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M250 43V107M276 43V107" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="450" cy="75" r="22" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M472 75H544M480 75L544 39M480 75L544 111" fill="none" stroke="var(--green)" stroke-width="5" /><text x="0" y="190" font-weight="500" class="sm">Exactly one</text><text x="0" y="234" class="ax sm"><tspan x="0">Every invoice</tspan><tspan x="0" dy="42">needs a customer</tspan></text><text x="760" y="190" text-anchor="end" fill="var(--green-text)" font-weight="500" class="sm">None, one, or many</text><text x="760" y="234" text-anchor="end" class="ax sm"><tspan x="760">A customer may have</tspan><tspan x="760" dy="42">no invoices yet</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00159">
@@ -608,7 +532,7 @@ In a one-to-many relationship, the foreign key goes in the table on the many sid
 
 ### Self-Referencing Relationships {/* #self-referencing-relationships */}
 
-<Picture name="explains-books" />
+<Picture name="staff-class" />
 
 A foreign key can refer to its own table. Bear Co.'s payroll database records each employee's manager in a ManagerID field of its Employees table, and a manager is an employee too, so ManagerID refers to Employees.EmployeeID. This is a **self-referencing** (or **recursive**) relationship. It is one-to-many inside a single table, one manager with many direct reports, and it is how databases store hierarchies: the reporting lines along which approvals are routed, or a chart of accounts in which each account rolls up to a parent account.
 
@@ -665,7 +589,7 @@ A `CHECK` tests each row on its own, and it can compare two fields of that row. 
 
 ### Entity Integrity {/* #entity-integrity */}
 
-<Picture name="software-box" />
+<Picture name="bills" />
 
 Every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified without ambiguity. Without it, two invoices could both be numbered 5003: a payment applied to "invoice 5003" could clear the wrong one, a sales total could count one of them twice, and an auditor selecting 5003 for testing would not know which document to ask for. With the key declared, the database rejects the second one. (This is SQLite's message; other products word it differently.)
 
@@ -719,8 +643,6 @@ Referential integrity requires every foreign key value either to match a record 
 
 #### Links Between Databases {/* #links-between-databases */}
 
-<Picture name="robot-test" />
-
 A foreign key works only inside one database: it can refer to a table that the same database holds, not to a table in another system. Many companies keep master data in one system and transactions in another. Panda Industries, say, keeps its customers in a customer relationship management (CRM) system and its invoices in a separate billing system. Invoices.CustomerID cannot be declared a foreign key to the CRM's customer table, so nothing in either database refuses an invoice for a customer the CRM has never heard of.
 
 Referential integrity still matters across the gap; it has to be applied another way. The usual design copies the master data into the transaction system through an interface, often nightly, and declares the foreign key to the copy. The copy then becomes the weak point, so the control has two parts: the foreign key keeps every invoice pointing to a customer in the copy, and a regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current. Where no copy is kept, the orphan check is run across the two systems instead, on extracts of both tables.
@@ -746,7 +668,7 @@ Referential integrity across two systems cannot come from a foreign key between 
 
 ### What Happens When a Parent Record Changes {/* #what-happens-when-a-parent-record-changes */}
 
-<Picture name="team" />
+<Picture name="privacy-shredder-vault" />
 
 Referential integrity can also be broken from the parent's side. The foreign key's **referential action** decides what happens when someone deletes a parent record that children still point to. Suppose the record being deleted is Polar Inc., which has two invoices totaling \$30,000:
 
@@ -760,19 +682,17 @@ Referential integrity can also be broken from the parent's side. The foreign key
 For financial records, `RESTRICT` is the safe rule: customers, vendors, and accounts that have transactions should be deactivated, never deleted. `CASCADE` from Customers to Invoices would let one delete erase \$30,000 of sales, including the \$18,000 still owed on invoice 5003, and the audit trail with them. `SET NULL` leaves receivables with no customer, and it fails anyway when CustomerID is `NOT NULL`. Cascading has its proper place between a document and its own parts: deleting a draft invoice should delete its lines. Updates offer the same choices, and `ON UPDATE CASCADE` is the usual one: if customer 104 were renumbered 404, invoice 5006 would follow it automatically.
 
 ```drawing
-# What happens to Polar Inc.'s $30,000 of invoices if customer 101 is deleted
-text: On the left, a summary of Polar Inc. (customer 101) showing two linked invoices: invoice 5001 (Paid, $12,000) and invoice 5003 (Open, $18,000), totaling $30,000 at risk. On the right, the effect of four delete rules: RESTRICT or NO ACTION refuses the delete so Polar is deactivated instead (safe for financial records); CASCADE erases $30,000 of invoices and their audit trail; SET NULL blanks CustomerID and fails when NOT NULL is set; SET DEFAULT moves both invoices to a default customer.
-[left 42]
-doc Polar Inc. (Customer 101) ;; Linked invoices in Bear Co.
-- Invoice 5001 (Paid) | $12,000
-- Invoice 5003 (Open) | $18,000
-- (total) At risk if deleted | $30,000
-[right]
-list
-- (v) RESTRICT or NO ACTION ;; __Safe rule__: delete refused; deactivate Polar instead
-- (x) CASCADE ;; __=yellow Erases $30,000__ of invoices and their audit trail
-- (x) SET NULL ;; Blanks CustomerID (and fails if NOT NULL)
-- (!) SET DEFAULT ;; Reassigns both invoices to a default customer
+# One delete could erase $30,000 of sales
+text: What happens to Polar Inc.'s two invoices, for $12,000 and $18,000, when someone deletes Polar Inc. Under RESTRICT, the delete is refused, so all three records stay. Under CASCADE, the invoices are deleted too. Under SET NULL, the invoices stay, with no customer to bill.
+svg h=280
+<text x="0" y="34" font-weight="500">RESTRICT</text><rect x="0" y="60" width="500" height="72" fill="var(--tint)" /><text x="250" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="247" height="72" fill="var(--tint)" /><text x="123.5" y="186" text-anchor="middle">$12,000</text><rect x="253" y="138" width="247" height="72" fill="var(--tint)" /><text x="376.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
+<text x="590" y="34" font-weight="500">CASCADE</text><rect x="590" y="60" width="500" height="72" fill="var(--track)" /><text x="840" y="108" text-anchor="middle">Polar Inc.</text><rect x="590" y="138" width="247" height="72" fill="var(--track)" /><text x="713.5" y="186" text-anchor="middle">$12,000</text><rect x="843" y="138" width="247" height="72" fill="var(--track)" /><text x="966.5" y="186" text-anchor="middle">$18,000</text><path d="M590 96H1090" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M590 174H1090" fill="none" stroke="var(--text)" stroke-width="4" /><text x="590" y="262" class="ax">The invoices go too</text>
+<text x="1180" y="34" font-weight="500">SET NULL</text><rect x="1180" y="60" width="500" height="72" fill="var(--track)" /><text x="1430" y="108" text-anchor="middle">Polar Inc.</text><rect x="1180" y="138" width="247" height="72" fill="var(--track)" /><text x="1303.5" y="186" text-anchor="middle">$12,000</text><rect x="1433" y="138" width="247" height="72" fill="var(--track)" /><text x="1556.5" y="186" text-anchor="middle">$18,000</text><path d="M1180 96H1680" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1180" y="262" class="ax">No customer to bill</text>
+[phone]
+svg h=900 w=760
+<text x="0" y="34" font-weight="500">RESTRICT</text><rect x="0" y="60" width="600" height="72" fill="var(--tint)" /><text x="300" y="108" text-anchor="middle">Polar Inc.</text><rect x="0" y="138" width="297" height="72" fill="var(--tint)" /><text x="148.5" y="186" text-anchor="middle">$12,000</text><rect x="303" y="138" width="297" height="72" fill="var(--tint)" /><text x="451.5" y="186" text-anchor="middle">$18,000</text><text x="0" y="262" class="ax">The delete is refused</text>
+<text x="0" y="344" font-weight="500">CASCADE</text><rect x="0" y="370" width="600" height="72" fill="var(--track)" /><text x="300" y="418" text-anchor="middle">Polar Inc.</text><rect x="0" y="448" width="297" height="72" fill="var(--track)" /><text x="148.5" y="496" text-anchor="middle">$12,000</text><rect x="303" y="448" width="297" height="72" fill="var(--track)" /><text x="451.5" y="496" text-anchor="middle">$18,000</text><path d="M0 406H600" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M0 484H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="572" class="ax">The invoices go too</text>
+<text x="0" y="654" font-weight="500">SET NULL</text><rect x="0" y="680" width="600" height="72" fill="var(--track)" /><text x="300" y="728" text-anchor="middle">Polar Inc.</text><rect x="0" y="758" width="297" height="72" fill="var(--track)" /><text x="148.5" y="806" text-anchor="middle">$12,000</text><rect x="303" y="758" width="297" height="72" fill="var(--track)" /><text x="451.5" y="806" text-anchor="middle">$18,000</text><path d="M0 716H600" fill="none" stroke="var(--text)" stroke-width="4" /><text x="0" y="882" class="ax">No customer to bill</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00166">
@@ -811,7 +731,7 @@ The referential action and the field's own constraint work together. `SET NULL` 
 
 #### Deactivating Instead of Deleting {/* #deactivating-instead-of-deleting */}
 
-<Picture name="cloud-desk" />
+<Picture name="case-closed" />
 
 `RESTRICT` keeps a customer or vendor with history from being deleted, so the master file needs another way to retire a record. The usual design adds a field that marks the record inactive, such as an InactiveDate that is NULL while the record is in use. The record stays, its history still joins to it, and screens and reports simply select the active records.
 
@@ -872,7 +792,7 @@ The query joins each payment to its vendor and keeps the rows in which PaymentDa
 
 ### Domain Integrity {/* #domain-integrity */}
 
-<Picture name="system-setup" />
+<Picture name="form" />
 
 Every value must belong to its field's **domain**: the values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty. Beyond the data type, two constraints apply the rule. `NOT NULL` requires a value; an invoice with no date cannot be assigned to a period and escapes every cutoff test. `CHECK` tests each value against a condition, such as `CHECK (Amount > 0)` or `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`. Without the status check, a clerk can type "Pd," and the invoice drops out of every report that filters on the recognized statuses.
 
@@ -939,7 +859,7 @@ A default supplies a value when an insert leaves a field out, and `NOT NULL` is 
 
 #### Blank Is Not NULL {/* #blank-is-not-null */}
 
-<Picture name="ledger" />
+<Picture name="empty-page" />
 
 `NOT NULL` requires a value, and in most databases an empty piece of text, written `''`, is a value. So is a string of spaces. A vendor saved with a TaxID of `''` passes `NOT NULL` and looks complete to any test that searches only for NULLs, though no taxpayer identification number was entered. (Oracle is the main exception: it stores an empty string as NULL.)
 
@@ -1076,13 +996,13 @@ CREATE TABLE CustomerTax (
 With foreign key enforcement on, this design refuses invoice 5007, a duplicate invoice number, a missing date, a negative amount, a status of "Pd," a second product named Trail Tent, and a line with a quantity of zero. It accepts Sun Bear Sporting's NULL credit limit, for the reason just given.
 
 ```drawing
-# Three integrity gates every new invoice row must pass
-text: Three sequential integrity checks before a row is saved to Bear Co.'s Invoices table. Gate 1 is entity integrity: is InvoiceID unique and not NULL? If no, the database refuses duplicate or missing keys such as a second invoice 5003. Gate 2 is referential integrity: does CustomerID match an existing row in Customers? If no, the database refuses orphan records such as invoice 5007 for customer 199. Gate 3 is domain integrity: do all fields satisfy data type, NOT NULL, and CHECK rules? If no, the database refuses invalid entries such as status Pd or negative amounts. Only a row passing all three gates is saved.
-stairs | phone: fork branch=190
-- Entity integrity: // unique, non-null PK? | No > Refused: duplicate // or NULL key
-- Referential integrity: // parent customer exists? | No > Refused: orphan // (invoice 5007)
-- Domain integrity: // type, NOT NULL, CHECK? | No > Refused: status "Pd" // or Amount <= 0
-- (end) Row saved // in Invoices
+# Each rule stops a different bad invoice
+text: Three questions the database asks before it saves an invoice. Is the number new? If not, it refuses a second invoice 5003. Does the customer exist? If not, it refuses invoice 5007 for customer 199. Do the values fit? If not, it refuses a status of Pd. If all three answers are yes, the invoice is saved.
+stairs
+- Is the number // new? | No > A second 5003
+- Does the // customer exist? | No > 5007, for customer 199
+- Do the // values fit? | No > A status of Pd
+- (end) Saved
 ```
 
 <MultipleChoice id="MCQ-ISC-00176">
@@ -1114,8 +1034,6 @@ Read a schema field by field and ask which rule each constraint applies. Here th
 </MultipleChoice>
 
 #### Unique Keys, NULLs, and Indexes {/* #unique-keys-nulls-and-indexes */}
-
-<Picture name="review-talk" />
 
 A primary key and a `UNIQUE` constraint both refuse duplicates, but they differ in two ways. A table has one primary key and can have any number of `UNIQUE` constraints. And a primary key can never be NULL, while a `UNIQUE` field can. In most databases, including SQLite, a `UNIQUE` field can even hold many NULLs, because NULL means unknown and two unknowns are not treated as equal. (A few products, such as SQL Server, allow only one.) So `TaxID CHAR(10) UNIQUE` stops two vendors from sharing a TIN but accepts any number of vendors with no TIN at all, which is why the corrected design in the purchasing database example in [Normalization and Database Review](./normalization-and-database-review.md#solution) declares `TaxID CHAR(10) NOT NULL UNIQUE`.
 
@@ -1175,8 +1093,6 @@ An index is a lookup structure that lets the database find rows quickly, and on 
 </MultipleChoice>
 
 ### Declared Is Not the Same as Enforced {/* #declared-is-not-the-same-as-enforced */}
-
-<Picture name="sorter" />
 
 Reading the table definitions is not enough, because a declared rule may not be applied. Administrators can disable foreign key and check constraints, usually to speed up a bulk load or a migration, and some databases let a constraint be added or re-enabled without checking the rows already in the table. SQLite, the database built into many applications, does not enforce foreign keys at all unless each connection turns enforcement on (`PRAGMA foreign_keys = ON`); with it off, Bear Co.'s Invoices table accepts invoice 5007 despite its `REFERENCES` clause. Other systems enforce rules only in the application: the order entry screen checks that the customer exists, but an import, an interface, or a direct `INSERT` by an administrator never passes through that screen.
 
@@ -1238,7 +1154,7 @@ A rule enforced only in an application protects only the data that passes throug
 
 ## The Data Dictionary {/* #the-data-dictionary */}
 
-<Picture name="warehouse" />
+<Picture name="law-books" />
 
 A **data dictionary** is a catalog of **metadata**, or data about the data: for every table and field, what it means, how it is stored, what values it may hold, and who is responsible for it. It lets someone who did not design the database read it correctly. For an examiner it is also the standard: it states what the database is *supposed* to enforce, so both the schema and the data are tested against it.
 
@@ -1334,7 +1250,7 @@ A cutoff test compares the period in which each sale was recorded with the perio
 
 ### How an Examiner Uses the Dictionary {/* #how-an-examiner-uses-the-dictionary */}
 
-<Picture name="servers" />
+<Picture name="notes-check" />
 
 The examiner reads the dictionary against the schema and against the data, and each comparison finds a different kind of problem.
 
@@ -1347,23 +1263,17 @@ The examiner reads the dictionary against the schema and against the data, and e
 The dictionary is also the auditor's guide before any query: which date drives cutoff, whether amounts are signed, what each code means, and whom to ask. Reading it is the second step of the checklist in [SQL Joins and Query Review](./sql-joins-and-query-review.md#examining-a-query-for-relevance-and-completeness).
 
 ```drawing
-# Testing three sources against each other catches every kind of gap
-text: A three-way comparison linking the data dictionary at the top to the database schema on the bottom left and the live table rows on the bottom right. Comparing dictionary against schema reveals rules with no constraint behind them or undocumented fields. Comparing dictionary against live rows reveals business rule violations such as invalid statuses or amounts of zero or less. Comparing schema against live rows reveals declared constraints that were disabled or bypassed, such as orphan invoice 5007 existing despite a foreign key declaration.
-svg w=1680 h=530
-<rect x="540" y="10" width="600" height="122" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><icon name="book-open" x="604" y="45" size="50" class="green" /><text x="664" y="64" font-weight="500">Data dictionary</text><text x="664" y="106" class="sm" style="fill:var(--on-tint)">Intended business rules</text>
-<rect x="0" y="346" width="510" height="122" rx="8" fill="var(--track)" /><icon name="code-2" x="60" y="381" size="50" /><text x="118" y="400" font-weight="500">Database schema</text><text x="118" y="442" class="ax sm">Declared constraints</text>
-<rect x="1160" y="346" width="510" height="122" rx="8" fill="var(--track)" /><icon name="table-2" x="1220" y="381" size="50" /><text x="1278" y="400" font-weight="500">Live table rows</text><text x="1278" y="442" class="ax sm">Stored table rows</text>
-<path d="M640 142L450 338M454 314L450 338L474 334M616 146L640 142L636 166" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M1040 142L1230 338M1226 314L1230 338L1206 334M1064 146L1040 142L1044 166" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M524 407H1146M540 395L524 407L540 419M1130 395L1146 407L1130 419" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-<text x="0" y="200" font-weight="500">1. Dictionary vs. schema</text><text x="0" y="242" class="ax sm">Rule with no constraint;</text><text x="0" y="282" class="ax sm">undocumented field</text>
-<text x="1670" y="200" text-anchor="end" font-weight="500">2. Dictionary vs. data</text><text x="1670" y="242" text-anchor="end" class="ax sm">Query forbidden values:</text><text x="1670" y="282" text-anchor="end" class="ax sm">bad status, Amount &lt;= 0</text>
-<text x="835" y="384" text-anchor="middle" font-weight="500" style="fill:var(--on-tint)">3. Schema vs. data</text><text x="835" y="456" text-anchor="middle" class="ax sm">Constraint disabled or bypassed</text><text x="835" y="498" text-anchor="middle" class="ax sm">(orphan 5007 despite REFERENCES)</text>
+# Compare three sources two at a time
+text: The three comparisons an examiner makes, and the kind of problem each finds. The dictionary against the schema finds a rule nobody enforces. The dictionary against the data finds a value the rules forbid. The schema against the data finds a constraint that was switched off.
+svg h=230
+<icon name="book-open" x="36" y="0" size="72" /><icon name="file-code" x="206" y="0" size="72" /><path d="M92 36H150" fill="none" stroke="var(--road)" stroke-width="4" /><text x="0" y="152" font-weight="500">Dictionary and schema</text><text x="0" y="200" class="ax">A rule nobody enforces</text>
+<icon name="book-open" x="626" y="0" size="72" /><icon name="table-2" x="796" y="0" size="72" /><path d="M682 36H740" fill="none" stroke="var(--road)" stroke-width="4" /><text x="590" y="152" font-weight="500">Dictionary and data</text><text x="590" y="200" class="ax">A value the rules forbid</text>
+<icon name="file-code" x="1216" y="0" size="72" /><icon name="table-2" x="1386" y="0" size="72" /><path d="M1272 36H1330" fill="none" stroke="var(--road)" stroke-width="4" /><text x="1180" y="152" font-weight="500">Schema and data</text><text x="1180" y="200" class="ax">A constraint switched off</text>
 [phone]
-svg w=760 h=600
-<rect x="10" y="10" width="740" height="174" rx="8" fill="var(--track)" /><rect x="10" y="10" width="10" height="174" rx="4" fill="var(--text)" /><text x="40" y="54" font-weight="500">1. Dictionary vs. schema</text><text x="40" y="100" class="sm">Compare rules to schema or catalog</text><text x="40" y="144" class="ax sm">Finds: missing rules, undocumented fields</text>
-<rect x="10" y="206" width="740" height="174" rx="8" fill="var(--track)" /><rect x="10" y="206" width="10" height="174" rx="4" fill="var(--text)" /><text x="40" y="250" font-weight="500">2. Dictionary vs. live rows</text><text x="40" y="296" class="sm">Query bad codes, NULLs, and totals</text><text x="40" y="340" class="ax sm">Finds: rows breaking business rules</text>
-<rect x="10" y="402" width="740" height="184" rx="8" fill="var(--tint)" /><rect x="10" y="402" width="10" height="184" rx="4" fill="var(--green)" /><text x="40" y="446" font-weight="500">3. Schema vs. live rows</text><text x="40" y="492" class="sm" style="fill:var(--on-tint)">Test whether declared rules ran</text><text x="40" y="536" class="sm" style="fill:var(--on-tint)">Finds: disabled or bypassed rules</text><text x="40" y="574" class="ax sm">(orphan 5007 despite REFERENCES)</text>
+svg h=460 w=760
+<icon name="book-open" x="36" y="10" size="64" /><icon name="file-code" x="176" y="10" size="64" /><path d="M84 42H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="34" font-weight="500">Dictionary and schema</text><text x="260" y="82" class="ax">A rule nobody enforces</text>
+<icon name="book-open" x="36" y="190" size="64" /><icon name="table-2" x="176" y="190" size="64" /><path d="M84 222H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="214" font-weight="500">Dictionary and data</text><text x="260" y="262" class="ax">A value the rules forbid</text>
+<icon name="file-code" x="36" y="370" size="64" /><icon name="table-2" x="176" y="370" size="64" /><path d="M84 402H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="394" font-weight="500">Schema and data</text><text x="260" y="442" class="ax">A constraint switched off</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00184">
@@ -1401,8 +1311,6 @@ An examiner reads the dictionary against the schema, and each rule in the dictio
 </MultipleChoice>
 
 #### Querying the System Catalog {/* #querying-the-system-catalog */}
-
-<Picture name="handover" />
 
 Comparing a dictionary with the schema by eye works for one table. For a whole database, the examiner queries the system catalog, which lists every field the database actually holds. In databases that offer the standard `INFORMATION_SCHEMA` views, this query lists each field of Bear Co.'s Invoices table with its type and whether it may be NULL:
 

@@ -7,7 +7,7 @@ description: "Stock options and restricted stock, the AMT, the kiddie tax, imput
 
 ## Introduction {/* #introduction */}
 
-<Picture name="family" />
+<Picture name="tax-return" />
 
 REG teaches the everyday parts of an individual return: filing status, dependents, gross income, and deductions. This part of TCP picks up the items that make a return nonroutine, the ones TCP expects you to handle when you prepare or review a return and when a client asks what to do before year end. This chapter covers the income items: equity compensation, the alternative minimum tax, the kiddie tax, imputed interest, and income earned abroad. The planning tools (benefit accounts, deductions, estimated taxes, and gifts of property) follow in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md). The year-end review that puts these tools to work, including the effect of changing tax law on timing, has two chapters of its own, starting with [Year-End Tax Planning](./year-end-tax-planning.md).
 
@@ -25,7 +25,7 @@ Employers often pay key people in stock or in rights to buy stock. For each kind
 
 An **incentive stock option** under IRC §422 gives an employee the right to buy company stock at a fixed exercise price. ISOs get the most favorable treatment in the Code: there is no regular tax when the option is granted or exercised. If the employee then holds the shares more than 2 years after the grant date and more than 1 year after the exercise date, the entire gain over the exercise price is long-term capital gain when the shares are sold.
 
-<Picture name="ira-shares" />
+<Picture name="share-price" />
 
 The catch is the AMT. The **bargain element** at exercise (FMV minus exercise price) is an AMT adjustment in the year of exercise. If the employee sells too early (a **disqualifying disposition**), the favorable treatment is lost and the bargain element becomes ordinary compensation income.
 
@@ -78,7 +78,7 @@ Kim sells within 2 years of the grant and within 1 year of the exercise, so the 
 
 #### ISO Qualification Requirements {/* #iso-qualification-requirements */}
 
-<Picture name="giving" />
+<Picture name="contract" />
 
 An option gets the treatment above only if it meets every requirement of §422; an option that fails one is taxed as a nonqualified option, described next. Most of the requirements concern the plan and are settled at grant: shareholders must approve the plan, the exercise price must be at least the stock's value on the grant date, the option must expire within 10 years, and it can pass to someone else only at death. Two requirements depend on the employee's own facts, so they are the ones to check when you prepare a return.
 
@@ -124,32 +124,20 @@ An ISO holder must be an employee from the grant until 3 months before the exerc
 
 ### Nonqualified Stock Options (NQSOs) {/* #nonqualified-stock-options-nqsos */}
 
-<Picture name="share-price" />
+<Picture name="w2" />
 
 Any option that does not meet the ISO rules is a **nonqualified stock option**. NQSOs are simpler and less generous. When the option has no readily ascertainable value at grant (the usual case), nothing happens at grant. At exercise, the bargain element is ordinary compensation income, reported as wages and subject to withholding and FICA, and the employer deducts the same amount. The employee's basis in the shares is their FMV at exercise, and the holding period starts then, so any later gain or loss is capital.
 
 If Riley's options above had been NQSOs, Riley would report \$30,000 of wages at exercise. A later sale at \$70 per share would produce \$20,000 of capital gain, long-term if Riley held the shares more than 1 year after exercise.
 
 ```drawing
-# Same $50,000 gain, different timing and character: ISO vs. NQSO
-text: A dual timeline comparing Riley's Polar Inc. options on 1,000 shares granted at $20, exercised 2 years later at $50, and sold 18 months after exercise at $70. On the top qualifying ISO track: $0 regular tax at grant; at exercise, $0 regular income and a +$30,000 AMT adjustment; at the qualifying sale (more than 2 years from grant and 1 year from exercise), all $50,000 is long-term capital gain with a -$30,000 AMT adjustment. On the bottom NQSO track: $0 at grant; at exercise, $30,000 of ordinary wages (subject to FICA, $50,000 basis, $0 AMT); at sale, $20,000 of long-term capital gain.
-svg h=540
-<g><text x="360" y="34" text-anchor="middle" font-weight="600">Grant ($20/sh)</text><text x="900" y="34" text-anchor="middle" font-weight="600">Exercise, Yr 2 ($50/sh)</text><text x="1450" y="34" text-anchor="middle" font-weight="600">Sale, +18 mo ($70/sh)</text></g>
-<g><text x="0" y="106" font-weight="600" fill="var(--green-text)">ISO</text><text class="ax sm" x="0" y="144">(qualifying)</text><trail y="104" stops="360, 900, 1450" /><text class="sm" x="360" y="164" text-anchor="middle">$0 regular tax</text><text class="ax sm" x="360" y="202" text-anchor="middle">$0 AMT</text><text class="sm" x="900" y="164" text-anchor="middle" font-weight="500">$0 regular income</text><text class="sm" x="900" y="202" text-anchor="middle" fill="var(--green-text)" font-weight="500">+$30,000 AMT adj.</text><text class="sm" x="1450" y="164" text-anchor="middle" fill="var(--green-text)" font-weight="600">$50,000 LTCG</text><text class="ax sm" x="1450" y="202" text-anchor="middle">-$30,000 AMT adj.</text></g>
-<path d="M0 256H1680" stroke="var(--line)" stroke-width="2" />
-<g><text x="0" y="330" font-weight="600">NQSO</text><text class="ax sm" x="0" y="368">(nonqualified)</text><trail y="328" stops="360, 900, 1450" /><text class="sm" x="360" y="388" text-anchor="middle">$0 regular tax</text><text class="ax sm" x="360" y="426" text-anchor="middle">$0 AMT</text><text class="sm" x="900" y="388" text-anchor="middle" font-weight="500">$30,000 wages (+FICA)</text><text class="ax sm" x="900" y="426" text-anchor="middle">Basis becomes $50,000</text><text class="sm" x="1450" y="388" text-anchor="middle" font-weight="500">$20,000 LTCG</text><text class="ax sm" x="1450" y="426" text-anchor="middle">$0 AMT adjustment</text></g>
-<g><text class="ax sm" x="0" y="506">Qualifying ISO sale requires holding more than 2 years from grant and more than 1 year from exercise.</text></g>
-[phone]
-buckets
-- [g:ISO (qualifying)]
-  - **Grant ($20):** $0 regular, $0 AMT
-  - **Exercise ($50):** $0 regular; [g:+$30,000 AMT adj.]
-  - **Sale ($70):** [g:$50,000 LTCG]; -$30,000 AMT adj.
-- NQSO (nonqualified)
-  - **Grant ($20):** $0 regular, $0 AMT
-  - **Exercise ($50):** $30,000 wages (+FICA); $50,000 basis
-  - **Sale ($70):** $20,000 LTCG; $0 AMT
-small Qualifying ISO sale requires holding >2 years from grant and >1 year from exercise.
+# Riley's $50,000 gain, taxed in two ways
+text: Riley's $50,000 gain on 1,000 Polar Inc. shares under two kinds of options, with an exercise price of $20, a value of $50 at exercise, and a sale at $70. With an incentive stock option held long enough, the whole $50,000 is long-term capital gain. With a nonqualified option, $30,000 is wages at exercise, and $20,000 is capital gain at the sale.
+stack max=50000 Incentive stock option, held long enough
+- green 50000 $50,000 ;; Capital gain at the sale
+stack max=50000 Nonqualified stock option
+- dark 30000 $30,000 ;; Wages at exercise
+- green 20000 $20,000 ;; Capital gain at the sale
 ```
 
 <MultipleChoice id="MCQ-TCP-00005">
@@ -190,7 +178,7 @@ At exercise in 2026, Emery reports the \$15,000 bargain element, (\$25 - \$10) �
 
 **Restricted stock** is stock the employee receives now but can forfeit until a vesting condition is met, such as staying with the company for three years. Under §83, the employee has ordinary income when the stock vests, equal to its FMV at vesting minus anything the employee paid. A **restricted stock unit (RSU)** is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered.
 
-<Picture name="w2" />
+<Picture name="shares" />
 
 The **§83(b) election** lets a holder of restricted stock (not RSUs) recognize the income at grant instead. It must be filed within **30 days** after the stock is transferred. The election is a bet that the stock will rise: the ordinary income is locked in at the low grant-date value, later appreciation is capital gain, and the capital gain holding period starts at grant. The risk is forfeiture. If the employee leaves before vesting and forfeits the shares, no deduction is allowed for the income already reported. The only loss allowed is a capital loss for whatever the employee paid for the shares and did not get back.
 
@@ -209,23 +197,20 @@ With or without the election, the employee's basis in the shares is the amount p
 > Total income is the same either way. The election converts \$35,000 of ordinary income into long-term capital gain. The price is paying tax on \$5,000 at grant, with no deduction if Casey later forfeits the shares.
 
 ```drawing
-# A Section 83(b) election shifts $35,000 from ordinary income to capital gain
-text: Two side-by-side panels for Casey's 1,000 restricted shares in Bear Co., worth $5,000 at grant, $40,000 at vesting in Year 3, and sold for $60,000 in Year 5. On the left, the share value path rises from $5,000 to $40,000 to $60,000, highlighting the $35,000 appreciation between grant and vesting that flips from ordinary income to long-term capital gain under a Section 83(b) election. On the right, two stacked columns show total income is $60,000 either way: without the election, $40,000 is ordinary income and $20,000 is long-term capital gain; with the election, only $5,000 is ordinary income and $55,000 is long-term capital gain.
-svg h=520
-<g><text x="380" y="34" text-anchor="middle" font-weight="600">Share value from grant to sale</text><text x="1290" y="34" text-anchor="middle" font-weight="600">Total income: $60,000 either way</text></g>
-<g><path d="M110 410H760" stroke="var(--text)" stroke-width="3" /><path d="M110 110H760" stroke="var(--line)" stroke-width="2" /><path d="M110 210H760" stroke="var(--line)" stroke-width="2" /><path d="M110 310H760" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="94" y="122" text-anchor="end">$60K</text><text class="ax sm" x="94" y="222" text-anchor="end">$40K</text><text class="ax sm" x="94" y="322" text-anchor="end">$20K</text><text class="ax sm" x="94" y="422" text-anchor="end">$0</text><text class="ax sm" x="140" y="454" text-anchor="middle">Grant</text><text class="ax sm" x="480" y="454" text-anchor="middle">Vest (Yr 3)</text><text class="ax sm" x="720" y="454" text-anchor="middle">Sale (Yr 5)</text></g>
-<g><rect x="140" y="210" width="340" height="175" fill="var(--tint)" opacity="0.65" /><path d="M140 385L480 210L720 110" fill="none" stroke="var(--green)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" /><circle cx="140" cy="385" r="10" fill="var(--text)" /><circle cx="480" cy="210" r="10" fill="var(--text)" /><circle cx="720" cy="110" r="10" fill="var(--green)" /><text class="sm" x="148" y="356" font-weight="500">$5K</text><text class="sm" x="470" y="190" text-anchor="end" font-weight="500">$40K</text><text class="sm" x="720" y="90" text-anchor="middle" font-weight="600">$60K</text><text class="sm" x="374" y="330" text-anchor="middle" fill="var(--on-tint)" font-weight="600">$35K shifts</text><text class="sm" x="374" y="366" text-anchor="middle" fill="var(--on-tint)">to LTCG</text></g>
-<g><column x="980" y="210" width="210" height="200" class="gray" /><column x="980" y="110" width="210" height="100" class="green" /><text class="sm" x="1085" y="170" text-anchor="middle">$20K LTCG</text><text class="sm" x="1085" y="322" text-anchor="middle">$40K ordinary</text><text x="1085" y="454" text-anchor="middle" font-weight="500">No election</text></g>
-<g><column x="1320" y="385" width="210" height="25" class="gray" /><column x="1320" y="110" width="210" height="275" class="green" /><text class="sm" x="1425" y="254" text-anchor="middle" font-weight="500">$55K LTCG</text><text class="ax sm" x="1544" y="406">$5K ord.</text><text x="1425" y="454" text-anchor="middle" font-weight="600">Section 83(b)</text></g>
-<path d="M920 412H1650" stroke="var(--text)" stroke-width="3" />
-small Must file within 30 days of grant. Risk: if forfeited before Year 3, the $5,000 income reported yields no deduction.
+# Casey's election turns ordinary income into capital gain
+text: Casey's $60,000 of income from 1,000 Bear Co. shares, without and with a Section 83(b) election. Without it, $40,000 is ordinary income and $20,000 is long-term capital gain. With it, only $5,000 is ordinary income and $55,000 is long-term capital gain.
+columns h=440 $ stacked
+- (legend) dark Ordinary income
+- (legend) green Long-term capital gain
+- No election | 40000 | 20000
+- With the election | 5000 | 55000
 [phone]
-svg h=500
-<g><text x="410" y="34" text-anchor="middle" font-weight="600">Total income: $60,000 either way</text></g>
-<g><column x="110" y="200" width="210" height="200" class="gray" /><column x="110" y="100" width="210" height="100" class="green" /><text class="sm" x="215" y="160" text-anchor="middle">$20K LTCG</text><text class="sm" x="215" y="312" text-anchor="middle">$40K ord.</text><text x="215" y="446" text-anchor="middle" font-weight="500">No election</text></g>
-<g><column x="450" y="375" width="210" height="25" class="gray" /><column x="450" y="100" width="210" height="275" class="green" /><text class="sm" x="555" y="246" text-anchor="middle" font-weight="500">$55K LTCG</text><text class="ax sm" x="674" y="396">$5K ord.</text><text x="555" y="446" text-anchor="middle" font-weight="600">Section 83(b)</text></g>
-<path d="M50 402H790" stroke="var(--text)" stroke-width="3" />
-small Grant $5K to vesting $40K to sale $60K. Section 83(b) shifts $35,000 to LTCG (forfeiture forfeits tax paid on $5K).
+stack max=60000 No election
+- dark 40000 $40,000 ;; Ordinary income
+- green 20000 $20,000 ;; Long-term capital gain
+stack max=60000 With the election
+- dark 5000 $5,000 ;; Ordinary income
+- green 55000 $55,000 ;; Long-term capital gain
 ```
 
 <MultipleChoice id="MCQ-TCP-00007">
@@ -314,7 +299,7 @@ Harper sold 3 months after the purchase, so the sale is a disqualifying disposit
 
 ## Alternative Minimum Tax (AMT) {/* #alternative-minimum-tax-amt */}
 
-<Picture name="parent-child" />
+<Picture name="calculator-tape" />
 
 The AMT is a second tax computation that runs alongside the regular one. It starts from regular taxable income, adds back certain deductions and exclusions, subtracts a large exemption, and applies a two-rate schedule. If the resulting **tentative minimum tax** is higher than the regular tax, the difference is owed as AMT. TCP expects you to recall which items enter **alternative minimum taxable income (AMTI)** and to follow the computation.
 
@@ -335,19 +320,17 @@ The AMT is a second tax computation that runs alongside the regular one. It star
 OBBBA made the larger TCJA exemption permanent but made it disappear faster at high incomes. Starting in 2026, the exemption is reduced by 50 cents (previously 25 cents) for each dollar of AMTI above the phase-out threshold, and the threshold was reset to \$500,000 (\$1,000,000 for joint filers) for 2026, indexed starting in 2027 (\$515,950 and \$1,031,900 for 2027). The exemption amounts are indexed (for 2026, \$90,100 single and \$140,200 joint; for 2027, \$93,000 and \$144,700). The faster phase-out means a large ISO exercise is more likely to trigger AMT than it was in 2025.
 
 ```drawing
-# OBBBA's 50% phase-out wipes out the AMT exemption twice as fast
-text: A line chart comparing the 2026 single AMT exemption ($90,100, phasing out above $500,000 of AMTI) under OBBBA's 50% phase-out rate against the prior 25% rate. Under the 50% rule, the exemption drops to $40,100 at $600,000 of AMTI and reaches $0 at $680,200. Under the old 25% rate, it would still be $45,050 at $680,200 and would not reach $0 until $860,400.
-chart h=480 x=400..900 y=0..100000:25000 $ xt="400 $400K, 500 $500K, 680.2 $680.2K, 860.4 $860.4K"
-- line gray dash=1 500,90100 860.4,0 at=715,62000 to=680 ;; Prior 25% rate
-- line green 400,90100 500,90100 680.2,0 900,0 at=415,46000 to=580 ;; 2026 rule (50%)
-- dot dark 500,90100 at=516,95000 ;; $90,100 starts phasing out
-small Up: 2026 single AMT exemption ($140,200 above $1,000,000 AMTI for joint filers). Across: AMTI.
+# The AMT exemption now fades twice as fast
+text: The 2026 exemption for a single filer, by AMTI. It is $90,100 up to $500,000 of AMTI. At the new rate of 50 cents for each dollar over that, it is gone at $680,200. At the old rate of 25 cents, it would last until $860,400.
+chart h=460 x=400..900 y=0..100:25 $ xt="500 $500, 680.2 $680.2, 860.4 $860.4"
+- line gray 400,90.1 500,90.1 860.4,0 at=690,58 ;; 25 cents for each dollar
+- line green 400,90.1 500,90.1 680.2,0 at=490,30 ;; 50 cents
+small The exemption by AMTI, in thousands of dollars
 [phone]
-chart h=480 x=400..900 y=0..100000:25000 $ xt="500 $500K, 680.2 $680K, 860.4 $860K"
-- line gray dash=1 500,90100 860.4,0 at=695,62000 ;; Old 25%
-- line green 400,90100 500,90100 680.2,0 900,0 at=425,36000 ;; 2026 (50%)
-- dot dark 500,90100 at=520,95000 ;; $90,100
-small Up: 2026 single AMT exemption. Across: AMTI (joint: $140,200 over $1M).
+chart h=520 x=400..900 y=0..100:25 $ xt="500 $500, 680.2 $680.2, 860.4 $860.4" right=40
+- line gray 400,90.1 500,90.1 860.4,0 at=660,70 ;; 25 cents
+- line green 400,90.1 500,90.1 680.2,0 at=430,40 ;; 50 cents
+small The exemption by AMTI, in thousands of dollars
 ```
 
 <MultipleChoice id="MCQ-TCP-00011">
@@ -439,7 +422,7 @@ Most adjustments add to regular taxable income, and preference items always do. 
 
 ### The Minimum Tax Credit {/* #the-minimum-tax-credit */}
 
-<Picture name="bond" />
+<Picture name="coin-jar" />
 
 AMT is not always a permanent cost. The items that create it come in two kinds. **Deferral items**, such as the ISO bargain element and the depreciation adjustment, change only when income is taxed, so they reverse in later years. **Exclusion items**, such as the add-backs for the standard deduction and for state and local taxes, and the preference for private activity bond interest, never reverse. AMT caused by deferral items becomes a **minimum tax credit**; AMT caused by exclusion items is never recovered. To measure the credit, recompute the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.
 
@@ -448,27 +431,14 @@ The credit carries forward indefinitely, with no carryback. In a later year it r
 > **Example:** Riley pays \$12,000 of AMT for 2026, all of it caused by an ISO exercise, so the whole \$12,000 becomes a credit. In 2027, Riley's regular tax is \$46,000 and tentative minimum tax is \$41,000. Riley uses \$5,000 of the credit, pays \$41,000, and carries the other \$7,000 to 2028.
 
 ```drawing
-# The minimum tax credit cuts regular tax only down to the TMT floor
-text: Two side-by-side panels for Riley's 2027 return. On the left, 2027 regular tax is $46,000 and tentative minimum tax (TMT) is $41,000, so the $5,000 gap above the $41,000 TMT floor is the most minimum tax credit Riley can use, reducing 2027 tax paid to $41,000. On the right, Riley's $12,000 minimum tax credit from the 2026 ISO exercise splits into $5,000 used in 2027 and $7,000 carried forward indefinitely to 2028.
-svg h=500
-<g><text x="390" y="34" text-anchor="middle" font-weight="600">2027 tax vs. TMT floor</text><text x="1280" y="34" text-anchor="middle" font-weight="600">2026 MTC ($12,000 from ISOs)</text></g>
-<g><column x="130" y="138" width="210" height="270" class="gray" /><column x="130" y="105" width="210" height="33" class="green" /><text x="235" y="88" text-anchor="middle" font-weight="600">$46,000</text><text class="sm" x="235" y="286" text-anchor="middle">$41,000 paid</text><text x="235" y="454" text-anchor="middle" font-weight="500">Regular tax</text></g>
-<g><column x="440" y="138" width="210" height="270" class="dark" /><text x="545" y="122" text-anchor="middle" font-weight="600">$41,000</text><text x="545" y="454" text-anchor="middle" font-weight="500">TMT floor</text></g>
-<g><path d="M90 138H740" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text class="sm" x="756" y="148" fill="var(--green-text)" font-weight="500">-$5,000 MTC cap</text></g>
-<path d="M80 410H700" stroke="var(--text)" stroke-width="3" />
-<g><column x="1050" y="278" width="200" height="130" class="green" /><text x="1150" y="260" text-anchor="middle" font-weight="600">$5,000</text><text x="1150" y="454" text-anchor="middle" font-weight="500">Used in 2027</text></g>
-<g><column x="1320" y="226" width="200" height="182" class="gray" /><text x="1420" y="208" text-anchor="middle" font-weight="600">$7,000</text><text x="1420" y="454" text-anchor="middle" font-weight="500">Carried to 2028</text></g>
-<path d="M1000 410H1570" stroke="var(--text)" stroke-width="3" />
-[phone]
-[left 100]
-cap 2027 regular tax ($46,000) vs. TMT floor ($41,000)
-stack max=46000
-- gray 41000 $41,000 ;; Paid (TMT floor)
-- green 5000 $5,000 ;; Cut by MTC
-cap 2026 minimum tax credit ($12,000 total)
-stack max=12000
-- green 5000 $5,000 ;; Used in 2027
-- gray 7000 $7,000 ;; Carried to 2028
+# The credit stops at the tentative minimum tax
+text: Riley's regular tax of $46,000 for 2027 and the $12,000 credit from 2026. The credit can bring the tax down only to the tentative minimum tax of $41,000, so Riley uses $5,000 of it. The other $7,000 is carried to 2028.
+stack max=46000 Riley's regular tax for 2027: $46,000
+- dark 41000 $41,000 ;; Still paid: the tentative minimum tax
+- green 5000 $5,000 ;; Credit used
+stack max=46000 Riley's credit from 2026: $12,000
+- green 5000 $5,000 ;; Used
+- (hatch) 7000 $7,000 ;; Carried to 2028
 ```
 
 <MultipleChoice id="MCQ-TCP-00015">
@@ -509,7 +479,7 @@ The minimum tax credit gives back AMT that only changes when income is taxed. De
 
 ## Tax on a Child's Unearned Income (Kiddie Tax) {/* #tax-on-a-childs-unearned-income-kiddie-tax */}
 
-<Picture name="tax-return" />
+<Picture name="parent-child" />
 
 Parents in high brackets have an obvious incentive to move investment assets to their children, whose income would otherwise be taxed at the lowest rates. The **kiddie tax** under §1(g) blocks most of that benefit by taxing a child's net unearned income at the parent's marginal rate.
 
@@ -532,21 +502,21 @@ The child's unearned income (interest, dividends, capital gains, and other inves
 > | Total | | **\$871** |
 
 ```drawing
-# A child's $5,000 of interest splits into three tax layers
-text: A vertical stack of Dana's 16-year-old child's $5,000 of interest income in 2026. The bottom $1,350 is offset by the child's standard deduction at 0% ($0 tax). The middle $1,350, up to the $2,700 threshold, is taxed at the child's 10% rate ($135 tax). The top $2,300 of net unearned income is taxed at Dana's 32% marginal rate ($736 tax), for $871 total tax.
-svg h=520
-<g><column x="540" y="378" width="280" height="114" class="gray" /><text x="500" y="424" text-anchor="end" font-weight="500">Standard deduction</text><text class="ax" x="500" y="468" text-anchor="end">$1,350</text><text x="856" y="424" font-weight="500">Tax free (0%)</text><text class="ax" x="856" y="468">$0 tax</text></g>
-<g><column x="540" y="250" width="280" height="116" class="dark" /><text x="500" y="296" text-anchor="end" font-weight="500">Child's layer</text><text class="ax" x="500" y="340" text-anchor="end">$1,350</text><text x="856" y="296" font-weight="500">Child's rate (10%)</text><text class="ax" x="856" y="340">$135 tax</text></g>
-<g><column x="540" y="26" width="280" height="212" class="green" /><text x="500" y="122" text-anchor="end" font-weight="500">Net unearned income</text><text class="ax" x="500" y="166" text-anchor="end">$2,300</text><text x="856" y="122" font-weight="500">Dana's rate (32%)</text><text class="ax" x="856" y="166">$736 tax (total: $871)</text></g>
-<g><path d="M516 244H1320" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1340" y="256">$2,700 threshold</text></g>
-<g><path d="M516 372H1320" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1340" y="384">$1,350</text></g>
+# Only the top layer is taxed at Dana's rate
+text: The child's $5,000 of interest, in three layers. The first $1,350 is not taxed. The next $1,350 is taxed at the child's 10%, for $135. The last $2,300 is taxed at Dana's 32%, for $736. The total tax is $871.
+svg h=440
+<column x="453" y="223" width="446" height="87" class="gray" /><column x="907" y="30" width="773" height="280" class="green" />
+<line x1="0" x2="1680" y1="310" y2="310" stroke="var(--text)" stroke-width="3" />
+<text x="226" y="290" text-anchor="middle">No tax</text><text x="676" y="198" text-anchor="middle">$135 at 10%</text><text x="1293" y="184" text-anchor="middle">$736 at 32%</text>
+<text x="226" y="368" text-anchor="middle" font-weight="500">First $1,350</text><text x="676" y="368" text-anchor="middle" font-weight="500">Next $1,350</text><text x="1293" y="368" text-anchor="middle" font-weight="500">Last $2,300</text>
+<text class="ax" x="226" y="414" text-anchor="middle">Standard deduction</text><text class="ax" x="676" y="414" text-anchor="middle">The child's rate</text><text class="ax" x="1293" y="414" text-anchor="middle">Dana's rate</text>
 [phone]
-svg h=520
-<g><column x="210" y="378" width="160" height="114" class="gray" /><text x="190" y="424" text-anchor="end" font-weight="500">Exempt</text><text class="ax" x="190" y="468" text-anchor="end">$1,350</text><text x="394" y="424" font-weight="500">0% rate</text><text class="ax" x="394" y="468">$0 tax</text></g>
-<g><column x="210" y="250" width="160" height="116" class="dark" /><text x="190" y="296" text-anchor="end" font-weight="500">Child</text><text class="ax" x="190" y="340" text-anchor="end">$1,350</text><text x="394" y="296" font-weight="500">10% rate</text><text class="ax" x="394" y="340">$135 tax</text></g>
-<g><column x="210" y="26" width="160" height="212" class="green" /><text x="190" y="122" text-anchor="end" font-weight="500">Kiddie tax</text><text class="ax" x="190" y="166" text-anchor="end">$2,300</text><text x="394" y="122" font-weight="500">Dana's 32%</text><text class="ax" x="394" y="166">$736 (total $871)</text></g>
-<g><path d="M196 244H670" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="810" y="256" text-anchor="end">$2,700</text></g>
-<g><path d="M196 372H670" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="810" y="384" text-anchor="end">$1,350</text></g>
+svg h=440 w=760
+<column x="209" y="223" width="196" height="87" class="gray" /><column x="413" y="30" width="347" height="280" class="green" />
+<line x1="0" x2="760" y1="310" y2="310" stroke="var(--text)" stroke-width="3" />
+<text x="100" y="290" text-anchor="middle">No tax</text><text x="307" y="198" text-anchor="middle">$135</text><text x="586" y="184" text-anchor="middle">$736</text>
+<text x="100" y="368" text-anchor="middle" font-weight="500">$1,350</text><text x="307" y="368" text-anchor="middle" font-weight="500">$1,350</text><text x="586" y="368" text-anchor="middle" font-weight="500">$2,300</text>
+<text class="ax" x="100" y="414" text-anchor="middle">Deducted</text><text class="ax" x="307" y="414" text-anchor="middle">10%</text><text class="ax" x="586" y="414" text-anchor="middle">Dana's 32%</text>
 ```
 
 The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
@@ -626,7 +596,7 @@ The child qualifies for the election: under 19, interest as the only income, gro
 
 ## Imputed Interest on Below-Market Loans {/* #imputed-interest-on-below-market-loans */}
 
-<Picture name="couple" />
+<Picture name="friend-loan" />
 
 When a lender charges less than market interest, the borrower receives something of value: the use of money at a discount. **Section 7872** makes that benefit visible. It treats the lender as charging interest at the **applicable federal rate (AFR)** and treats the forgone interest as transferred from the lender to the borrower and then paid back as interest. What the first transfer is called depends on the relationship:
 
@@ -694,21 +664,11 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 > **Example:** Kodiak Partners sends Avery, a U.S. citizen, to work in Germany for all of 2026 at a salary of \$150,000. Avery meets the physical presence test and elects the exclusion (\$132,900 for 2026). Only \$17,100 of salary is taxable, but it is taxed at the rates that apply to income between \$132,900 and \$150,000, not at the 10% and 12% rates. When the foreign country's tax rate is higher than the U.S. rate, the foreign tax credit alone often eliminates U.S. tax on the salary, so the exclusion adds little.
 
 ```drawing
-# The FEIE removes the bottom slice, pushing taxable pay to higher rates
-text: A vertical stack of Avery's $150,000 salary in 2026. The $132,900 foreign earned income exclusion sits at the bottom and uses up the 10% and 12% brackets. The remaining $17,100 sits on top, above the $132,900 line, and is taxed at the higher rates that apply between $132,900 and $150,000.
-svg h=520
-<g><column x="590" y="106" width="300" height="384" class="gray" /><text x="930" y="286" font-weight="500">Excluded under FEIE</text><text class="ax" x="930" y="334">Uses up the lower brackets (10%, 12%)</text></g>
-<g><column x="590" y="20" width="300" height="76" class="green" /><text x="930" y="68" font-weight="500">$17,100 taxed at top rates</text></g>
-<g><path d="M566 101H1310" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1330" y="114">$132,900</text></g>
-<g><text x="550" y="68" text-anchor="end" font-weight="500">Taxable salary</text></g>
-<g><text x="550" y="286" text-anchor="end" font-weight="500">Excluded salary</text><text class="ax" x="550" y="334" text-anchor="end">$132,900</text></g>
-[phone]
-svg h=520
-<g><column x="195" y="106" width="180" height="384" class="gray" /><text x="400" y="286" font-weight="500">Excluded FEIE</text><text class="ax" x="400" y="334">Fills 10%-12% brackets</text></g>
-<g><column x="195" y="20" width="180" height="76" class="green" /><text x="400" y="68" font-weight="500">$17,100 at top rates</text></g>
-<g><path d="M180 101H630" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="810" y="114" text-anchor="end">$132,900</text></g>
-<g><text x="172" y="68" text-anchor="end" font-weight="500">Taxable</text></g>
-<g><text x="172" y="286" text-anchor="end" font-weight="500">Excluded</text><text class="ax" x="172" y="334" text-anchor="end">$132,900</text></g>
+# The excluded pay still fills the low brackets
+text: Avery's $150,000 salary. The first $132,900 is excluded, but it still uses up the low brackets. The last $17,100 is taxed at the rates that apply above $132,900.
+stack max=150000 Avery's salary: $150,000
+- (hatch) 132900 $132,900 ;; Excluded, but it fills the low brackets
+- green 17100 $17,100 ;; Taxed at // higher rates
 ```
 
 <MultipleChoice id="MCQ-TCP-00022">
@@ -747,7 +707,7 @@ Parker qualifies under the physical presence test, but only 146 days of 2026 fal
 
 ### The Foreign Housing Exclusion {/* #the-foreign-housing-exclusion */}
 
-<Picture name="insurance" />
+<Picture name="apartments" />
 
 Housing abroad often costs more than at home, so §911 adds a second benefit to the earned income exclusion. A taxpayer who qualifies for the FEIE can also exclude a **housing amount**: reasonable housing expenses for the taxpayer and family above a base amount. Housing expenses include rent, utilities other than telephone, insurance, and furniture rental, but not the cost of buying a home, mortgage principal, or domestic help. Two percentages of the maximum exclusion set the amount, and both are prorated by days for a partial qualifying year:
 

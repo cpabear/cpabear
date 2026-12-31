@@ -42,7 +42,7 @@ Two rows are planted to show how queries go wrong. Invoice 5007 points to custom
 
 ## Combining Tables with Joins {/* #combining-tables-with-joins */}
 
-<Picture name="tracker" />
+<Picture name="puzzles" />
 
 Accounting data is spread across tables on purpose (that is what normalization does), so most useful queries join them. A **join** matches rows in two tables on a related column, usually a foreign key to a primary key. The join type decides what happens to rows that have no match, and that is a completeness question every time.
 
@@ -68,32 +68,16 @@ WHERE i.Status = 'Open'
 There are six open invoices, but only five come back. Invoice 5007 points to customer 199, who has no row in Customers, so the inner join drops it without any warning. The result totals \$106,000. The Invoices table alone shows \$110,000 open. A reviewer who **reconciles the record count and control total** of the result to the source table finds the \$4,000 gap at once; a reviewer who only reads the result never will. And the missing invoice is exactly the one most worth investigating: a receivable from a customer the system does not know.
 
 ```drawing
-# An inner join drops orphan invoice 5007 without warning
-text: A bridge of Bear Co.'s open invoices. The Invoices table holds 6 open invoices totaling $110,000. An inner join to Customers drops invoice 5007 for $4,000 because customer 199 does not exist, leaving 5 open invoices totaling $106,000. Reconciling the row count and control total exposes the $4,000 gap.
-[left 58]
-bridge h=420 $
-- (start) Invoices // (6 open) | 110000
-- green Dropped 5007 // (cust 199) | -4000
-- (total) INNER JOIN // (5 open) | 106000
-[right]
-cap Control total check
-table Source | Rows | Total
-- Invoices (open) | 6 | $110,000
-- INNER JOIN result | 5 | $106,000
-- (total) Unmatched gap | -1 | -$4,000
-note No error message ;; The missing $4,000 invoice is billed to an unknown customer
-[phone]
-bridge h=380 $
-- (start) Invoices // (6 open) | 110000
-- green Dropped // 5007 | -4000
-- (total) INNER JOIN // (5 open) | 106000
-table Source | Rows | Total
-- Invoices (open) | 6 | $110,000
-- INNER JOIN result | 5 | $106,000
-- (total) Unmatched gap | -1 | -$4,000
+# The inner join drops invoice 5007 without a word
+text: Bear Co.'s open invoices before and after an inner join to Customers. The Invoices table holds 6 open invoices for $110,000. The join returns 5 of them, for $106,000. Invoice 5007, for $4,000, is dropped because customer 199 does not exist.
+stack max=6 In the Invoices table: 6 open invoices
+- gray 5 5 invoices ;; $106,000
+- green 1 Invoice 5007 ;; $4,000
+stack max=6 Returned by the inner join: 5
+- gray 5 5 invoices ;; $106,000
 ```
 
-<Picture name="two-forms" />
+<Picture name="copy-shop" />
 
 A join can also **add** rows. An inner join pairs each row with every matching row in the other table, so when the column joined to is not unique on the other side, rows repeat. If Grizzly Inc. had two contacts in a CustomerContacts table, a join from Invoices to that table would return each Grizzly invoice twice, and a total of the result would count \$75,000 of invoices as \$150,000. Before trusting a total built on a join, check that the column joined to is unique in the second table, as a primary key is. When it is not, the result's record count and control total will not agree with the source table, which is one more reason to reconcile them.
 
@@ -178,17 +162,13 @@ This is an inner join written another way, and it returns the same seven rows; i
 A Cartesian product is easy to spot once you look for it: the row count is the product of the two tables' counts, and every total is a multiple of the true one. Reconciling the record count and control total to the source table catches it at once. The same thing happens when a query joins three tables and connects only two of them: every row of the result is repeated once for each row of the unconnected table.
 
 ```drawing
-# Leaving out the join condition multiplies every invoice by every customer
-text: A column chart comparing Bear Co.'s 8 invoices totaling $131,500 against a query joining Invoices and Customers with no matching condition. Without a join condition, every invoice pairs with all 5 customers, producing 8 times 5 equals 40 rows and inflating SUM(Amount) fivefold to $657,500.
-[left 52]
-columns h=420 $
-- gray Invoices table // (8 rows) | 131500
-- green Missing ON // (40 rows) | 657500
-[right]
-cap Cartesian product math
-eq 8 invoices | × 5 customers | **= 40 rows**
-eq $131,500 | × 5 | **= $657,500**
-note Spot it by reconciling ;; Row counts multiply and totals become an exact multiple of the source table
+# Without a condition, every invoice meets every customer
+text: A grid of Bear Co.'s 8 invoices, 5001 to 5008, against its 5 customers, Polar, Grizzly, Panda, Kodiak, and Sun Bear. With no matching condition, the database returns all 40 rows, for $657,500 in all, where the table holds $131,500. Only 7 of the 40 are real matches: Polar with 5001 and 5003, Grizzly with 5002 and 5005, Panda with 5004 and 5008, and Kodiak with 5006.
+svg h=520
+<text x="0" y="76">Polar</text><rect x="230" y="28" width="110" height="80" fill="var(--tint)" /><rect x="348" y="28" width="110" height="80" fill="var(--track)" /><rect x="466" y="28" width="110" height="80" fill="var(--tint)" /><rect x="584" y="28" width="110" height="80" fill="var(--track)" /><rect x="702" y="28" width="110" height="80" fill="var(--track)" /><rect x="820" y="28" width="110" height="80" fill="var(--track)" /><rect x="938" y="28" width="110" height="80" fill="var(--track)" /><rect x="1056" y="28" width="110" height="80" fill="var(--track)" /><text x="0" y="164">Grizzly</text><rect x="230" y="116" width="110" height="80" fill="var(--track)" /><rect x="348" y="116" width="110" height="80" fill="var(--tint)" /><rect x="466" y="116" width="110" height="80" fill="var(--track)" /><rect x="584" y="116" width="110" height="80" fill="var(--track)" /><rect x="702" y="116" width="110" height="80" fill="var(--tint)" /><rect x="820" y="116" width="110" height="80" fill="var(--track)" /><rect x="938" y="116" width="110" height="80" fill="var(--track)" /><rect x="1056" y="116" width="110" height="80" fill="var(--track)" /><text x="0" y="252">Panda</text><rect x="230" y="204" width="110" height="80" fill="var(--track)" /><rect x="348" y="204" width="110" height="80" fill="var(--track)" /><rect x="466" y="204" width="110" height="80" fill="var(--track)" /><rect x="584" y="204" width="110" height="80" fill="var(--tint)" /><rect x="702" y="204" width="110" height="80" fill="var(--track)" /><rect x="820" y="204" width="110" height="80" fill="var(--track)" /><rect x="938" y="204" width="110" height="80" fill="var(--track)" /><rect x="1056" y="204" width="110" height="80" fill="var(--tint)" /><text x="0" y="340">Kodiak</text><rect x="230" y="292" width="110" height="80" fill="var(--track)" /><rect x="348" y="292" width="110" height="80" fill="var(--track)" /><rect x="466" y="292" width="110" height="80" fill="var(--track)" /><rect x="584" y="292" width="110" height="80" fill="var(--track)" /><rect x="702" y="292" width="110" height="80" fill="var(--track)" /><rect x="820" y="292" width="110" height="80" fill="var(--tint)" /><rect x="938" y="292" width="110" height="80" fill="var(--track)" /><rect x="1056" y="292" width="110" height="80" fill="var(--track)" /><text x="0" y="428">Sun Bear</text><rect x="230" y="380" width="110" height="80" fill="var(--track)" /><rect x="348" y="380" width="110" height="80" fill="var(--track)" /><rect x="466" y="380" width="110" height="80" fill="var(--track)" /><rect x="584" y="380" width="110" height="80" fill="var(--track)" /><rect x="702" y="380" width="110" height="80" fill="var(--track)" /><rect x="820" y="380" width="110" height="80" fill="var(--track)" /><rect x="938" y="380" width="110" height="80" fill="var(--track)" /><rect x="1056" y="380" width="110" height="80" fill="var(--track)" /><text x="285" y="510" text-anchor="middle" class="ax">5001</text><text x="403" y="510" text-anchor="middle" class="ax">5002</text><text x="521" y="510" text-anchor="middle" class="ax">5003</text><text x="639" y="510" text-anchor="middle" class="ax">5004</text><text x="757" y="510" text-anchor="middle" class="ax">5005</text><text x="875" y="510" text-anchor="middle" class="ax">5006</text><text x="993" y="510" text-anchor="middle" class="ax">5007</text><text x="1111" y="510" text-anchor="middle" class="ax">5008</text><text x="1270" y="76" font-weight="500">40 rows</text><text x="1270" y="124" class="ax"><tspan x="1270">$657,500 in all,</tspan><tspan x="1270" dy="46">where the table</tspan><tspan x="1270" dy="46">holds $131,500</tspan></text><text x="1270" y="340" fill="var(--green-text)" font-weight="500">7 real matches</text>
+[phone]
+svg h=730 w=760
+<text x="163" y="34" text-anchor="middle" class="ax sm">Polar</text><text x="289" y="34" text-anchor="middle" class="ax sm">Grizzly</text><text x="415" y="34" text-anchor="middle" class="ax sm">Panda</text><text x="541" y="34" text-anchor="middle" class="ax sm">Kodiak</text><text x="684" y="34" text-anchor="middle" class="ax sm">Sun Bear</text><text x="0" y="97" class="ax sm">5001</text><rect x="104" y="56" width="118" height="54" fill="var(--tint)" /><rect x="230" y="56" width="118" height="54" fill="var(--track)" /><rect x="356" y="56" width="118" height="54" fill="var(--track)" /><rect x="482" y="56" width="118" height="54" fill="var(--track)" /><rect x="608" y="56" width="152" height="54" fill="var(--track)" /><text x="0" y="159" class="ax sm">5002</text><rect x="104" y="118" width="118" height="54" fill="var(--track)" /><rect x="230" y="118" width="118" height="54" fill="var(--tint)" /><rect x="356" y="118" width="118" height="54" fill="var(--track)" /><rect x="482" y="118" width="118" height="54" fill="var(--track)" /><rect x="608" y="118" width="152" height="54" fill="var(--track)" /><text x="0" y="221" class="ax sm">5003</text><rect x="104" y="180" width="118" height="54" fill="var(--tint)" /><rect x="230" y="180" width="118" height="54" fill="var(--track)" /><rect x="356" y="180" width="118" height="54" fill="var(--track)" /><rect x="482" y="180" width="118" height="54" fill="var(--track)" /><rect x="608" y="180" width="152" height="54" fill="var(--track)" /><text x="0" y="283" class="ax sm">5004</text><rect x="104" y="242" width="118" height="54" fill="var(--track)" /><rect x="230" y="242" width="118" height="54" fill="var(--track)" /><rect x="356" y="242" width="118" height="54" fill="var(--tint)" /><rect x="482" y="242" width="118" height="54" fill="var(--track)" /><rect x="608" y="242" width="152" height="54" fill="var(--track)" /><text x="0" y="345" class="ax sm">5005</text><rect x="104" y="304" width="118" height="54" fill="var(--track)" /><rect x="230" y="304" width="118" height="54" fill="var(--tint)" /><rect x="356" y="304" width="118" height="54" fill="var(--track)" /><rect x="482" y="304" width="118" height="54" fill="var(--track)" /><rect x="608" y="304" width="152" height="54" fill="var(--track)" /><text x="0" y="407" class="ax sm">5006</text><rect x="104" y="366" width="118" height="54" fill="var(--track)" /><rect x="230" y="366" width="118" height="54" fill="var(--track)" /><rect x="356" y="366" width="118" height="54" fill="var(--track)" /><rect x="482" y="366" width="118" height="54" fill="var(--tint)" /><rect x="608" y="366" width="152" height="54" fill="var(--track)" /><text x="0" y="469" class="ax sm">5007</text><rect x="104" y="428" width="118" height="54" fill="var(--track)" /><rect x="230" y="428" width="118" height="54" fill="var(--track)" /><rect x="356" y="428" width="118" height="54" fill="var(--track)" /><rect x="482" y="428" width="118" height="54" fill="var(--track)" /><rect x="608" y="428" width="152" height="54" fill="var(--track)" /><text x="0" y="531" class="ax sm">5008</text><rect x="104" y="490" width="118" height="54" fill="var(--track)" /><rect x="230" y="490" width="118" height="54" fill="var(--track)" /><rect x="356" y="490" width="118" height="54" fill="var(--tint)" /><rect x="482" y="490" width="118" height="54" fill="var(--track)" /><rect x="608" y="490" width="152" height="54" fill="var(--track)" /><text x="0" y="620" font-weight="500">40 rows</text><text x="0" y="666" class="ax"><tspan x="0">$657,500 in all, where the</tspan><tspan x="0" dy="46">table holds $131,500</tspan></text><text x="750" y="620" text-anchor="end" fill="var(--green-text)" font-weight="500">7 real matches</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00249">
@@ -243,7 +223,7 @@ The `FROM` clause lists both tables, but no condition links an invoice to its cu
 
 ### Left Joins and Finding Unmatched Records {/* #left-joins-and-finding-unmatched-records */}
 
-<Picture name="sorting" />
+<Picture name="search" />
 
 A **left join** (`LEFT JOIN`, also called a left outer join) returns **every** row from the first (left) table, matched where possible, with NULLs where the second table has no match. Changing the join type in the query above returns all six open invoices, with invoice 5007 showing a NULL customer name.
 
@@ -260,43 +240,13 @@ WHERE c.CustomerID IS NULL
 This returns invoice 5007 (customer 199, \$4,000). Reversing the tables finds customers with no invoices: `FROM Customers AS c LEFT JOIN Invoices AS i ON c.CustomerID = i.CustomerID WHERE i.InvoiceID IS NULL` returns Sun Bear Sporting. The same pattern finds payments to vendors not on the approved vendor list, payroll checks for people not in the employee master file, and shipments with no invoice.
 
 ```drawing
-# How LEFT JOIN with IS NULL isolates orphan invoice 5007
-text: A two-step diagram of Bear Co.'s unmatched-invoice query. First, LEFT JOIN from Invoices to Customers keeps all 8 invoices: 7 rows match customers 101 through 104 ($127,500), and orphan invoice 5007 ($4,000) keeps its row with NULL in every Customers column. Second, WHERE c.CustomerID IS NULL discards the 7 matched rows and returns only invoice 5007.
-svg h=360
-<rect x="0" y="12" width="540" height="332" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="24" y="60" font-weight="500">1. LEFT JOIN (all 8 invoices)</text>
-<rect x="24" y="88" width="492" height="106" rx="8" fill="var(--building)" />
-<text x="44" y="132" font-weight="500">7 matched ($127,500)</text>
-<text x="44" y="174" class="ax">Invoices 5001-5006, 5008</text>
-<rect x="24" y="212" width="492" height="108" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="44" y="256" font-weight="500">Orphan 5007 ($4,000)</text>
-<text x="44" y="298" class="ax">c.CustomerID is NULL</text>
-<path d="M558 178H644M630 166L644 178L630 190" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="660" y="90" width="460" height="176" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="890" y="148" text-anchor="middle" font-weight="500">2. WHERE filter</text>
-<text x="890" y="196" text-anchor="middle">c.CustomerID IS NULL</text>
-<text x="890" y="242" text-anchor="middle" class="ax">Drops the 7 matched rows</text>
-<path d="M1138 178H1224M1210 166L1224 178L1210 190" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1240" y="90" width="440" height="176" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1460" y="148" text-anchor="middle" font-weight="500">Result: 1 exception</text>
-<text x="1460" y="196" text-anchor="middle">Invoice 5007 ($4,000)</text>
-<text x="1460" y="242" text-anchor="middle" class="ax">Customer 199 missing</text>
+# The row with no customer is the one to find
+text: The 8 rows of a left join from Invoices to Customers, with the customer number that each invoice finds. Invoices 5001 and 5003 find 101, 5002 and 5005 find 102, 5004 and 5008 find 103, and 5006 finds 104. Invoice 5007 finds no customer, so its customer is NULL, and the test IS NULL returns this row alone.
+svg h=330
+<text x="0" y="80" font-weight="500">Invoice</text><text x="0" y="178" font-weight="500">Customer</text><rect x="250" y="24" width="170" height="90" fill="var(--track)" /><text x="335" y="82" text-anchor="middle">5001</text><rect x="250" y="122" width="170" height="90" fill="var(--track)" /><text x="335" y="180" text-anchor="middle">101</text><rect x="430" y="24" width="170" height="90" fill="var(--track)" /><text x="515" y="82" text-anchor="middle">5002</text><rect x="430" y="122" width="170" height="90" fill="var(--track)" /><text x="515" y="180" text-anchor="middle">102</text><rect x="610" y="24" width="170" height="90" fill="var(--track)" /><text x="695" y="82" text-anchor="middle">5003</text><rect x="610" y="122" width="170" height="90" fill="var(--track)" /><text x="695" y="180" text-anchor="middle">101</text><rect x="790" y="24" width="170" height="90" fill="var(--track)" /><text x="875" y="82" text-anchor="middle">5004</text><rect x="790" y="122" width="170" height="90" fill="var(--track)" /><text x="875" y="180" text-anchor="middle">103</text><rect x="970" y="24" width="170" height="90" fill="var(--track)" /><text x="1055" y="82" text-anchor="middle">5005</text><rect x="970" y="122" width="170" height="90" fill="var(--track)" /><text x="1055" y="180" text-anchor="middle">102</text><rect x="1150" y="24" width="170" height="90" fill="var(--track)" /><text x="1235" y="82" text-anchor="middle">5006</text><rect x="1150" y="122" width="170" height="90" fill="var(--track)" /><text x="1235" y="180" text-anchor="middle">104</text><rect x="1330" y="24" width="170" height="90" fill="var(--tint)" /><text x="1415" y="82" text-anchor="middle">5007</text><rect x="1330" y="122" width="170" height="90" fill="var(--tint)" /><text x="1415" y="180" text-anchor="middle">NULL</text><rect x="1510" y="24" width="170" height="90" fill="var(--track)" /><text x="1595" y="82" text-anchor="middle">5008</text><rect x="1510" y="122" width="170" height="90" fill="var(--track)" /><text x="1595" y="180" text-anchor="middle">103</text><path d="M1415 224V262" fill="none" stroke="var(--green)" stroke-width="4" /><text x="1415" y="308" text-anchor="middle" fill="var(--green-text)">IS NULL returns this row alone</text>
 [phone]
-svg h=680 w=760
-<rect x="16" y="12" width="728" height="236" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="44" y="58" font-weight="500">1. LEFT JOIN (all 8 invoices)</text>
-<rect x="44" y="80" width="672" height="68" rx="8" fill="var(--building)" />
-<text x="64" y="126">7 matched invoices ($127,500)</text>
-<rect x="44" y="162" width="672" height="68" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="64" y="208">Invoice 5007: c.CustomerID is NULL</text>
-<path d="M380 258V316M368 302L380 316L392 302" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="16" y="328" width="728" height="128" rx="10" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="380" y="382" text-anchor="middle" font-weight="500">2. WHERE c.CustomerID IS NULL</text>
-<text x="380" y="428" text-anchor="middle" class="ax">Discards the 7 matched rows</text>
-<path d="M380 466V524M368 510L380 524L392 510" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="16" y="536" width="728" height="128" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="380" y="588" text-anchor="middle" font-weight="500">Result: Invoice 5007 ($4,000)</text>
-<text x="380" y="634" text-anchor="middle" class="ax">Orphan billed to missing customer 199</text>
+svg h=640 w=760
+<text x="105" y="34" text-anchor="middle" class="ax">Invoice</text><text x="325" y="34" text-anchor="middle" class="ax">Customer</text><rect x="0" y="56" width="210" height="64" fill="var(--track)" /><text x="105" y="101" text-anchor="middle">5001</text><rect x="218" y="56" width="214" height="64" fill="var(--track)" /><text x="325" y="101" text-anchor="middle">101</text><rect x="0" y="128" width="210" height="64" fill="var(--track)" /><text x="105" y="173" text-anchor="middle">5002</text><rect x="218" y="128" width="214" height="64" fill="var(--track)" /><text x="325" y="173" text-anchor="middle">102</text><rect x="0" y="200" width="210" height="64" fill="var(--track)" /><text x="105" y="245" text-anchor="middle">5003</text><rect x="218" y="200" width="214" height="64" fill="var(--track)" /><text x="325" y="245" text-anchor="middle">101</text><rect x="0" y="272" width="210" height="64" fill="var(--track)" /><text x="105" y="317" text-anchor="middle">5004</text><rect x="218" y="272" width="214" height="64" fill="var(--track)" /><text x="325" y="317" text-anchor="middle">103</text><rect x="0" y="344" width="210" height="64" fill="var(--track)" /><text x="105" y="389" text-anchor="middle">5005</text><rect x="218" y="344" width="214" height="64" fill="var(--track)" /><text x="325" y="389" text-anchor="middle">102</text><rect x="0" y="416" width="210" height="64" fill="var(--track)" /><text x="105" y="461" text-anchor="middle">5006</text><rect x="218" y="416" width="214" height="64" fill="var(--track)" /><text x="325" y="461" text-anchor="middle">104</text><rect x="0" y="488" width="210" height="64" fill="var(--tint)" /><text x="105" y="533" text-anchor="middle">5007</text><rect x="218" y="488" width="214" height="64" fill="var(--tint)" /><text x="325" y="533" text-anchor="middle">NULL</text><path d="M444 520H478" fill="none" stroke="var(--green)" stroke-width="4" /><text x="494" y="512" fill="var(--green-text)"><tspan x="494">IS NULL returns</tspan><tspan x="494" dy="46">this row alone</tspan></text><rect x="0" y="560" width="210" height="64" fill="var(--track)" /><text x="105" y="605" text-anchor="middle">5008</text><rect x="218" y="560" width="214" height="64" fill="var(--track)" /><text x="325" y="605" text-anchor="middle">103</text>
 ```
 
 Left joins also matter for summaries. This query totals sales for every customer, including those with none:
@@ -316,8 +266,6 @@ ORDER BY Total DESC
 | Panda Industries | 2 | 15500 |
 | Kodiak Partners | 1 | 7000 |
 | Sun Bear Sporting | 0 | NULL |
-
-<Picture name="test-center" />
 
 Sun Bear Sporting appears with a count of 0 because the query counts `i.InvoiceID`, which is NULL for it. `COUNT(*)` would have counted the row itself and shown 1. Notice also what this query does **not** show: invoice 5007, because it starts from Customers. The left table decides which rows are guaranteed to appear.
 
@@ -409,7 +357,7 @@ The left join keeps Sun Bear Sporting as a row with NULL in every invoice column
 
 ### Right and Full Outer Joins {/* #right-and-full-outer-joins */}
 
-<Picture name="data-center" />
+<Picture name="notes-check" />
 
 A **right join** keeps every row of the second table instead of the first; any right join can be rewritten as a left join by swapping the tables. A **full outer join** keeps every row from both tables, matched where possible, which suits a two-way comparison such as reconciling a subledger to a bank file: unmatched items on either side appear with NULLs on the other.
 
@@ -421,40 +369,13 @@ A **right join** keeps every row of the second table instead of the first; any r
 | `FULL OUTER JOIN` | All rows from both tables | Two-way reconciliations |
 
 ```drawing
-# How each join retains rows from Bear Co.'s Invoices and Customers
-text: Comparing INNER, LEFT, RIGHT, and FULL OUTER joins from Invoices (8 rows, $131,500) to Customers (5 rows). INNER JOIN keeps 7 matched rows ($127,500). LEFT JOIN keeps 8 rows ($131,500) by keeping orphan invoice 5007 ($4,000). RIGHT JOIN also returns 8 rows, but only $127,500, because it drops invoice 5007 and keeps Sun Bear Sporting with a NULL invoice. FULL OUTER JOIN keeps all 9 rows ($131,500).
-svg h=500
-<rect x="0" y="14" width="28" height="28" rx="4" fill="#a7adb5" />
-<text x="42" y="40" class="sm">7 matched ($127,500)</text>
-<rect x="460" y="14" width="28" height="28" rx="4" fill="var(--green)" />
-<text x="502" y="40" class="sm">+1 orphan 5007 ($4,000)</text>
-<rect x="970" y="14" width="28" height="28" rx="4" fill="var(--text)" />
-<text x="1012" y="40" class="sm">+1 Sun Bear (NULL amount)</text>
-<text x="0" y="138" font-weight="500">INNER JOIN</text>
-<bar x="330" y="96" width="630" height="56" class="gray" />
-<bar x="970" y="96" width="180" height="56" class="hatch" />
-<text x="1190" y="138">7 rows, $127,500</text>
-<text x="0" y="246" font-weight="500">LEFT JOIN</text>
-<bar x="330" y="204" width="630" height="56" class="gray" />
-<bar x="970" y="204" width="90" height="56" class="green" />
-<bar x="1068" y="204" width="82" height="56" class="hatch" />
-<text x="1190" y="246" font-weight="500">8 rows, $131,500</text>
-<text x="0" y="354" font-weight="500">RIGHT JOIN</text>
-<bar x="330" y="312" width="630" height="56" class="gray" />
-<bar x="970" y="312" width="90" height="56" class="dark" />
-<bar x="1068" y="312" width="82" height="56" class="hatch" />
-<text x="1190" y="354">8 rows, $127,500</text>
-<text x="0" y="462" font-weight="500">FULL OUTER</text>
-<bar x="330" y="420" width="630" height="56" class="gray" />
-<bar x="970" y="420" width="90" height="56" class="green" />
-<bar x="1068" y="420" width="90" height="56" class="dark" />
-<text x="1190" y="462" font-weight="500">9 rows, $131,500</text>
+# LEFT and RIGHT each keep one stray row, FULL keeps both
+text: What four joins from Invoices to Customers return. The two tables have 7 matches, plus invoice 5007, which has no customer, and Sun Bear Sporting, which has no invoice. INNER returns the 7 matches. LEFT adds invoice 5007, for 8 rows. RIGHT adds Sun Bear instead, also for 8 rows. FULL OUTER adds both, for 9 rows.
+svg h=440
+<text x="410" y="34" text-anchor="middle" class="ax">Invoice 5007</text><text x="890" y="34" text-anchor="middle" class="ax">7 matches</text><text x="1370" y="34" text-anchor="middle" class="ax">Sun Bear</text><text x="0" y="116" font-weight="500">INNER</text><text x="1680" y="116" text-anchor="end">7 rows</text><rect x="530" y="62" width="96" height="82" fill="var(--track)" /><rect x="634" y="62" width="96" height="82" fill="var(--track)" /><rect x="738" y="62" width="96" height="82" fill="var(--track)" /><rect x="842" y="62" width="96" height="82" fill="var(--track)" /><rect x="946" y="62" width="96" height="82" fill="var(--track)" /><rect x="1050" y="62" width="96" height="82" fill="var(--track)" /><rect x="1154" y="62" width="96" height="82" fill="var(--track)" /><text x="0" y="212" font-weight="500">LEFT</text><text x="1680" y="212" text-anchor="end">8 rows</text><rect x="320" y="158" width="180" height="82" fill="var(--tint)" /><rect x="530" y="158" width="96" height="82" fill="var(--track)" /><rect x="634" y="158" width="96" height="82" fill="var(--track)" /><rect x="738" y="158" width="96" height="82" fill="var(--track)" /><rect x="842" y="158" width="96" height="82" fill="var(--track)" /><rect x="946" y="158" width="96" height="82" fill="var(--track)" /><rect x="1050" y="158" width="96" height="82" fill="var(--track)" /><rect x="1154" y="158" width="96" height="82" fill="var(--track)" /><text x="0" y="308" font-weight="500">RIGHT</text><text x="1680" y="308" text-anchor="end">8 rows</text><rect x="530" y="254" width="96" height="82" fill="var(--track)" /><rect x="634" y="254" width="96" height="82" fill="var(--track)" /><rect x="738" y="254" width="96" height="82" fill="var(--track)" /><rect x="842" y="254" width="96" height="82" fill="var(--track)" /><rect x="946" y="254" width="96" height="82" fill="var(--track)" /><rect x="1050" y="254" width="96" height="82" fill="var(--track)" /><rect x="1154" y="254" width="96" height="82" fill="var(--track)" /><rect x="1280" y="254" width="180" height="82" fill="var(--tint)" /><text x="0" y="404" font-weight="500">FULL OUTER</text><text x="1680" y="404" text-anchor="end">9 rows</text><rect x="320" y="350" width="180" height="82" fill="var(--tint)" /><rect x="530" y="350" width="96" height="82" fill="var(--track)" /><rect x="634" y="350" width="96" height="82" fill="var(--track)" /><rect x="738" y="350" width="96" height="82" fill="var(--track)" /><rect x="842" y="350" width="96" height="82" fill="var(--track)" /><rect x="946" y="350" width="96" height="82" fill="var(--track)" /><rect x="1050" y="350" width="96" height="82" fill="var(--track)" /><rect x="1154" y="350" width="96" height="82" fill="var(--track)" /><rect x="1280" y="350" width="180" height="82" fill="var(--tint)" />
 [phone]
-table Join (Invoices to Customers) | Rows | Total
-- INNER JOIN ;; 7 matched only | 7 | $127,500
-- (hl) LEFT JOIN ;; + orphan 5007 ($4,000) | 8 | $131,500
-- RIGHT JOIN ;; + Sun Bear (NULL amount) | 8 | $127,500
-- FULL OUTER ;; + both unmatched rows | 9 | $131,500
+svg h=700 w=760
+<text x="64" y="34" text-anchor="middle" class="ax">5007</text><text x="350" y="34" text-anchor="middle" class="ax">7 matches</text><text x="640" y="34" text-anchor="middle" class="ax">Sun Bear</text><text x="0" y="102" font-weight="500">INNER</text><text x="760" y="102" text-anchor="end">7 rows</text><rect x="146" y="124" width="52" height="64" fill="var(--track)" /><rect x="206" y="124" width="52" height="64" fill="var(--track)" /><rect x="266" y="124" width="52" height="64" fill="var(--track)" /><rect x="326" y="124" width="52" height="64" fill="var(--track)" /><rect x="386" y="124" width="52" height="64" fill="var(--track)" /><rect x="446" y="124" width="52" height="64" fill="var(--track)" /><rect x="506" y="124" width="52" height="64" fill="var(--track)" /><text x="0" y="262" font-weight="500">LEFT</text><text x="760" y="262" text-anchor="end">8 rows</text><rect x="0" y="284" width="128" height="64" fill="var(--tint)" /><rect x="146" y="284" width="52" height="64" fill="var(--track)" /><rect x="206" y="284" width="52" height="64" fill="var(--track)" /><rect x="266" y="284" width="52" height="64" fill="var(--track)" /><rect x="326" y="284" width="52" height="64" fill="var(--track)" /><rect x="386" y="284" width="52" height="64" fill="var(--track)" /><rect x="446" y="284" width="52" height="64" fill="var(--track)" /><rect x="506" y="284" width="52" height="64" fill="var(--track)" /><text x="0" y="422" font-weight="500">RIGHT</text><text x="760" y="422" text-anchor="end">8 rows</text><rect x="146" y="444" width="52" height="64" fill="var(--track)" /><rect x="206" y="444" width="52" height="64" fill="var(--track)" /><rect x="266" y="444" width="52" height="64" fill="var(--track)" /><rect x="326" y="444" width="52" height="64" fill="var(--track)" /><rect x="386" y="444" width="52" height="64" fill="var(--track)" /><rect x="446" y="444" width="52" height="64" fill="var(--track)" /><rect x="506" y="444" width="52" height="64" fill="var(--track)" /><rect x="576" y="444" width="184" height="64" fill="var(--tint)" /><text x="0" y="582" font-weight="500">FULL OUTER</text><text x="760" y="582" text-anchor="end">9 rows</text><rect x="0" y="604" width="128" height="64" fill="var(--tint)" /><rect x="146" y="604" width="52" height="64" fill="var(--track)" /><rect x="206" y="604" width="52" height="64" fill="var(--track)" /><rect x="266" y="604" width="52" height="64" fill="var(--track)" /><rect x="326" y="604" width="52" height="64" fill="var(--track)" /><rect x="386" y="604" width="52" height="64" fill="var(--track)" /><rect x="446" y="604" width="52" height="64" fill="var(--track)" /><rect x="506" y="604" width="52" height="64" fill="var(--track)" /><rect x="576" y="604" width="184" height="64" fill="var(--tint)" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00252">
@@ -633,7 +554,7 @@ What does the query return?
 
 #### Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
 
-<Picture name="tilted-scale" />
+<Picture name="calculator-tape" />
 
 A subquery can also return a single value, which the outer query uses as if it had been typed into the condition. This is how a query compares each row with a total or an average, which `WHERE` cannot do on its own:
 
@@ -683,8 +604,6 @@ SELECT c.CustomerName
 FROM Customers AS c
 WHERE NOT EXISTS (SELECT 1 FROM Invoices AS i WHERE i.CustomerID = c.CustomerID)
 ```
-
-<Picture name="sorter" />
 
 For Sun Bear Sporting the subquery finds no invoice, so `NOT EXISTS` is true and the customer is returned; for every other customer it finds at least one. What the subquery selects does not matter (`SELECT 1` and `SELECT *` behave the same); only whether it finds a row.
 
@@ -741,7 +660,7 @@ The outer query reads Customers, and `EXISTS` keeps a customer if the subquery f
 
 ### Stacking Results with UNION {/* #stacking-results-with-union */}
 
-<Picture name="conveyor" />
+<Picture name="two-kinds" />
 
 A join sets tables side by side; **`UNION`** stacks the results of two queries one above the other. It is how an analyst combines current and archived records, or the payments of two divisions that use separate systems, into one population:
 
@@ -754,6 +673,16 @@ SELECT InvoiceID, CustomerID, Amount FROM ArchivedInvoices
 The two queries must return the same number of columns, with compatible data types, and the columns are matched by **position**, not by name: the first column of the second query goes under the first column of the first, whatever either is called. A second query that listed `CustomerID, InvoiceID, Amount` would put customer numbers in the InvoiceID column without any error, because both are whole numbers.
 
 The completeness trap is the difference between the two forms. **`UNION ALL`** keeps every row from both queries. Plain **`UNION`** removes duplicate rows from the combined result, as `DISTINCT` does, comparing every selected column. That is harmless when each row carries a unique identifier, but it drops real transactions when the selected columns do not identify them. Suppose Bear Co.'s two divisions each paid Den Builders \$15,000 in the same month, and an analyst stacks the two payment files selecting only VendorID and Amount: `UNION` returns one row for the two payments, and a total built on it is \$15,000 short. For a population, use `UNION ALL`, and reconcile the combined record count to the sum of the two sources' counts.
+
+```drawing
+# UNION turns two payments into one
+text: Bear Co.'s two divisions each paid Den Builders $15,000 in the same month. UNION ALL returns both rows. UNION returns one row for $15,000, because it takes the second payment for a duplicate, so the second payment is gone.
+svg h=250
+<text x="0" y="34" font-weight="500">UNION ALL</text><text x="900" y="34" font-weight="500">UNION</text><rect x="0" y="64" width="780" height="82" fill="var(--track)" /><text x="30" y="118">Den Builders</text><text x="750" y="118" text-anchor="end">$15,000</text><rect x="0" y="152" width="780" height="82" fill="var(--track)" /><text x="30" y="206">Den Builders</text><text x="750" y="206" text-anchor="end">$15,000</text><rect x="900" y="64" width="780" height="82" fill="var(--tint)" /><text x="930" y="118">Den Builders</text><text x="1650" y="118" text-anchor="end">$15,000</text><text x="900" y="206" fill="var(--green-text)">The second payment is gone</text>
+[phone]
+svg h=450 w=760
+<text x="0" y="34" font-weight="500">UNION ALL</text><rect x="0" y="60" width="600" height="74" fill="var(--track)" /><text x="24" y="109">Den Builders</text><text x="576" y="109" text-anchor="end">$15,000</text><rect x="0" y="140" width="600" height="74" fill="var(--track)" /><text x="24" y="189">Den Builders</text><text x="576" y="189" text-anchor="end">$15,000</text><text x="0" y="290" font-weight="500">UNION</text><rect x="0" y="316" width="600" height="74" fill="var(--tint)" /><text x="24" y="365">Den Builders</text><text x="576" y="365" text-anchor="end">$15,000</text><text x="0" y="436" fill="var(--green-text)">The second payment is gone</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00258">
 
@@ -825,7 +754,7 @@ What does the query return?
 
 ## String Functions {/* #string-functions */}
 
-<Picture name="four-envelopes" />
+<Picture name="typing" />
 
 Text fields are where data from different people and systems disagrees: extra spaces, inconsistent capitals, dashes in some ID numbers and not others. **String functions** clean or take apart text so that values that mean the same thing compare as equal.
 
@@ -858,7 +787,7 @@ String functions most often appear in a join condition or a `WHERE` clause, wher
 | 12 | Avery Kim | 85 Elm St |
 | 13 | Riley Diaz | 9 pine ave |
 
-<Picture name="three-gates" />
+<Picture name="mailbox" />
 
 Joining on `v.Address = e.Address` finds **no matches**, and the test appears to pass. The addresses differ only in capitals and a trailing space (Den Builders' address was keyed with a space at the end), so cleaning both sides first changes the answer:
 
@@ -877,21 +806,13 @@ INNER JOIN Employees AS e
 Both matches need follow-up. Even the cleaned query would miss "12 Oak Street" written out in full, which is why real tests also standardize abbreviations or use fuzzy matching. The lesson for the exam: an exact text comparison on data entered by people is a completeness risk.
 
 ```drawing
-# Cleaning text with UPPER and TRIM uncovers both hidden address matches
-text: Comparing Bear Co.'s vendor and employee addresses before and after string cleaning. Raw text comparison finds zero matches because Den Builders has a trailing space and Cub Consulting uses different capitalization. Applying UPPER(TRIM(...)) standardizes both sides to 12 OAK ST and 9 PINE AVE, flagging Den Builders with Morgan Lee and Cub Consulting with Riley Diaz.
-table Vendor and employee | Raw text | Cleaned key | Raw vs. cleaned
-- Den Builders // Morgan Lee | "12 Oak St " // "12 OAK ST" | 12 OAK ST | 0 raw / [g:Match]
-- Cub Consulting // Riley Diaz | "9 Pine Ave" // "9 pine ave" | 9 PINE AVE | 0 raw / [g:Match]
-note Still not exhaustive ;; UPPER and TRIM miss abbreviations such as "St" vs. "Street", so also check REPLACE or fuzzy matches
+# Cleaned the same way, both addresses match
+text: Two vendor addresses against two employee addresses. As typed, 12 Oak St and a space is not equal to 12 OAK ST, and 9 Pine Ave is not equal to 9 pine ave, so there are no matches. After UPPER(TRIM()) on both sides, both are 12 OAK ST and both are 9 PINE AVE, so there are two matches.
+svg h=320
+<text x="0" y="34" class="ax">Vendor</text><text x="560" y="34" class="ax">Employee</text><text x="1160" y="34" class="ax">Both, after UPPER(TRIM())</text><rect x="0" y="60" width="470" height="84" fill="var(--track)" /><text x="26" y="117">12 Oak St</text><text x="515" y="118" text-anchor="middle" class="ax">≠</text><rect x="560" y="60" width="470" height="84" fill="var(--track)" /><text x="586" y="117">12 OAK ST</text><rect x="1160" y="60" width="520" height="84" fill="var(--tint)" /><text x="1186" y="117">12 OAK ST</text><rect x="0" y="152" width="470" height="84" fill="var(--track)" /><text x="26" y="209">9 Pine Ave</text><text x="515" y="210" text-anchor="middle" class="ax">≠</text><rect x="560" y="152" width="470" height="84" fill="var(--track)" /><text x="586" y="209">9 pine ave</text><rect x="1160" y="152" width="520" height="84" fill="var(--tint)" /><text x="1186" y="209">9 PINE AVE</text><text x="444" y="117" text-anchor="end" class="ax">and a space</text><text x="0" y="300">No matches</text><text x="1160" y="300" fill="var(--green-text)">Two matches</text>
 [phone]
-buckets
-- Den Builders and Morgan Lee
-  - Raw text ;; "12 Oak St " vs. "12 OAK ST" (0 matches)
-  - UPPER(TRIM()) ;; Both become "12 OAK ST" ([g:Match])
-- Cub Consulting and Riley Diaz
-  - Raw text ;; "9 Pine Ave" vs. "9 pine ave" (0 matches)
-  - UPPER(TRIM()) ;; Both become "9 PINE AVE" ([g:Match])
-note Still not exhaustive ;; Standardize abbreviations or use fuzzy matching to catch "St" vs. "Street"
+svg h=610 w=760
+<text x="0" y="34" class="ax">Vendor</text><text x="500" y="34" class="ax">Employee</text><rect x="0" y="56" width="446" height="74" fill="var(--track)" /><text x="26" y="108">12 Oak St</text><text x="473" y="108" text-anchor="middle" class="ax">≠</text><rect x="500" y="56" width="260" height="74" fill="var(--track)" /><text x="526" y="108">12 OAK ST</text><rect x="0" y="138" width="446" height="74" fill="var(--track)" /><text x="26" y="190">9 Pine Ave</text><text x="473" y="190" text-anchor="middle" class="ax">≠</text><rect x="500" y="138" width="260" height="74" fill="var(--track)" /><text x="526" y="190">9 pine ave</text><text x="424" y="108" text-anchor="end" class="ax">and a space</text><text x="0" y="268">No matches</text><text x="0" y="360" class="ax">Both, after UPPER(TRIM())</text><rect x="0" y="382" width="446" height="74" fill="var(--tint)" /><text x="26" y="434">12 OAK ST</text><rect x="0" y="464" width="446" height="74" fill="var(--tint)" /><text x="26" y="516">9 PINE AVE</text><text x="0" y="594" fill="var(--green-text)">Two matches</text>
 ```
 
 String functions also test data quality directly. A U.S. taxpayer identification number has nine digits, so this query finds vendors whose number is malformed or missing:
@@ -975,7 +896,7 @@ Which vendors does the query return?
 
 ### Searching Descriptions for Keywords {/* #searching-descriptions-for-keywords */}
 
-<Picture name="cloud-desk" />
+<Picture name="audit" />
 
 Journal entry testing often includes a keyword search: entries whose descriptions contain words such as "reverse", "adjust", "correct", or "plug", which can point to top-side adjustments or management override. In SQL that is a `LIKE` pattern with `%` on both sides, so the word can appear anywhere in the text, applied to the description after `UPPER` (or `LOWER`), so that capitals do not matter:
 
@@ -1035,7 +956,7 @@ UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102;  -- changes Gri
 UPDATE Customers SET CreditLimit = 75000;                         -- changes every customer
 ```
 
-<Picture name="robot-test" />
+<Picture name="zero-trust-keycard" />
 
 The second statement differs only by a missing clause, and it raises every customer's credit limit. That is one reason only database administrators, working under change control, should be able to run data changes directly in production, and why the database log should record who did.
 
@@ -1113,7 +1034,7 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 ### Transactions: COMMIT and ROLLBACK {/* #transactions-commit-and-rollback */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="coin-move" />
 
 Many business events change more than one row. Moving \$5,000 from one account to another takes two `UPDATE` statements, and if the system fails after the first, the books no longer balance. A **transaction** groups statements so that they succeed or fail as a unit: either every change is made or none is, a property called **atomicity**.
 
@@ -1171,7 +1092,7 @@ The first transaction commits Grizzly Inc.'s new \$75,000 limit, raising the tot
 
 ## Examining a Query for Relevance and Completeness {/* #examining-a-query-for-relevance-and-completeness */}
 
-<Picture name="explains-books" />
+<Picture name="checklist" />
 
 A data set is **relevant** if it is the population the procedure needs: the right table, the right columns, the right period, and the right kind of transaction. It is **complete** if nothing that belongs in that population was left out. Work through a query in processing order:
 
@@ -1183,17 +1104,6 @@ A data set is **relevant** if it is the population the procedure needs: the righ
 6. **Reconcile the output.** Compare the record count and control total (such as the sum of Amount) to an independent source: the general ledger, a system report, or a count from the source table. This is the step that catches what the reading missed.
 
 The three examples below apply the checklist.
-
-```drawing
-# Four review gates for a relevant and complete SQL data set
-text: A four-gate review sequence for SQL audit queries. First, verify the authoritative table and join type, or an inner join drops orphan rows such as invoice 5007. Second, check WHERE filters, date bounds, credit signs, and NULL handling, or credits and NULL credit limits drop out. Third, clean text with UPPER and TRIM before matching, or messy keys hide duplicates. Fourth, reconcile row counts and control totals to the general ledger or source table, or silent gaps go uncaught. Passing all four gives a relevant and complete data set.
-fork branch=860 | phone: fork branch=190
-- Right source and join type? ;; Authoritative table; LEFT JOIN keeps full population | No > Drops orphans (invoice 5007)
-- WHERE signs, dates, and NULLs right? ;; Check credit signs, date ends, and IS NULL | No > Drops credits or NULL rows
-- Text cleaned before matching? ;; Use UPPER, TRIM, and REPLACE on keyed text | No > Misses duplicates and matches
-- Reconciles to control total? ;; Agree row count and sum to GL or source | No > Silent gap goes uncaught
-- (end) Relevant and complete data set
-```
 
 <MultipleChoice id="MCQ-ISC-00266">
 
@@ -1248,6 +1158,16 @@ WHERE AccountCode LIKE '4%'
 <Picture name="ledger" />
 
 Bear Co.'s system stores debits as positive amounts and credits as negative amounts. Revenue is recorded with credits, so `Amount > 0` keeps only the **debits** to revenue (returns, reversals, and corrections) and drops the entries that record revenue itself. The data set is badly incomplete, and that condition should be removed. Two more checks are worth making. `LIKE '4%'` is relevant only if every revenue account, and nothing but revenue accounts, begins with 4, which the chart of accounts will confirm. And if PostDate stores a time, `BETWEEN ... '2026-12-31'` misses the postings made on December 31 after midnight, which are the ones a cutoff test most needs; `PostDate < '2027-01-01'` avoids the problem. Finally, the total of the corrected result should agree with the activity in the revenue accounts in the general ledger.
+
+```drawing
+# The condition keeps the wrong side of zero
+text: The amounts in Bear Co.'s revenue accounts, on both sides of 0. Credits, the revenue itself, are negative, so the query drops them. Debits, such as returns, are positive, and they are all that the condition Amount > 0 keeps.
+svg h=240
+<rect x="0" y="60" width="832" height="110" fill="var(--track)" /><rect x="848" y="60" width="832" height="110" fill="var(--tint)" /><text x="416" y="128" text-anchor="middle">Credits, the revenue itself</text><text x="1264" y="128" text-anchor="middle">Debits, such as returns</text><text x="0" y="34" class="ax">Negative</text><text x="840" y="34" text-anchor="middle" class="ax">0</text><text x="1680" y="34" text-anchor="end" class="ax">Positive</text><text x="0" y="226">Dropped</text><text x="1680" y="226" text-anchor="end" fill="var(--green-text)">Kept by Amount > 0</text>
+[phone]
+svg h=264 w=760
+<rect x="0" y="56" width="374" height="140" fill="var(--track)" /><rect x="386" y="56" width="374" height="140" fill="var(--tint)" /><text x="187" y="114" text-anchor="middle"><tspan x="187">Credits, the</tspan><tspan x="187" dy="46">revenue itself</tspan></text><text x="573" y="114" text-anchor="middle"><tspan x="573">Debits, such</tspan><tspan x="573" dy="46">as returns</tspan></text><text x="0" y="34" class="ax">Negative</text><text x="380" y="34" text-anchor="middle" class="ax">0</text><text x="760" y="34" text-anchor="end" class="ax">Positive</text><text x="0" y="248">Dropped</text><text x="760" y="248" text-anchor="end" fill="var(--green-text)">Kept by Amount > 0</text>
+```
 
 <MultipleChoice id="MCQ-ISC-00267">
 

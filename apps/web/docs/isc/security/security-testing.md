@@ -48,7 +48,7 @@ An effective program trains people at onboarding and then regularly, at least an
 
 ### Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
 
-<Picture name="zero-trust-keycard" />
+<Picture name="staff-class" />
 
 To understand how the entity communicates security knowledge, and whether the program works, the CPA can:
 
@@ -123,7 +123,7 @@ Ask of each finding whether the program would work if everyone did what it requi
 
 ### Testing Completion Against the HR Roster {/* #testing-completion-against-the-hr-roster */}
 
-<Picture name="torn-report" />
+<Picture name="empty-chairs" />
 
 A completion report from the training system can show 98% completion and still overstate how well the program reaches people, because it covers only the people enrolled in the system. A new hire whom HR never enrolled, or a contractor brought in by a department manager, is not late on the report; he or she is not on it at all.
 
@@ -132,49 +132,14 @@ So before relying on a completion rate, the CPA tests the population. The CPA ob
 **Example:** **Polar Inc.**'s training system reports that 285 of 300 enrolled people completed this year's course, or 95%. HR's roster shows 310 active employees, and the policy also covers 20 contractors on procurement's list. All 300 enrolled people are current employees. Measured against the 330 people required to be trained, completion is 285 ÷ 330, or about 86%, and 30 people, including every contractor, were never enrolled at all.
 
 ```drawing
-# Training system report (95%) vs. full required population (86%) at Polar Inc.
-text: Two aligned horizontal bars on the same 330-person scale comparing Polar Inc.'s training system report against the full population required by policy. The top bar shows the training system's 300 enrolled users: 285 completed (95% reported) and 15 enrolled late, while 30 required people never appear on the report. The bottom bar reconciles against HR's 310 active employees plus procurement's 20 contractors (330 required): 285 completed (86% actual), leaving 45 non-completers made up of 15 enrolled late, 10 unenrolled employees, and 20 unenrolled contractors.
-svg h=548
-<text x="0" y="34" font-weight="500">Training system report (enrolled users only)</text>
-<text class="ax sm" x="1200" y="34" text-anchor="middle">300 enrolled</text>
-<path d="M1200 50V366" stroke="var(--text)" stroke-width="4" stroke-dasharray="8 8" />
-<bar x="0" y="64" width="1140" height="58" class="gray" />
-<bar x="1146" y="64" width="52" height="58" class="dark" />
-<bar x="1208" y="64" width="112" height="58" class="hatch" />
-<text x="1352" y="104" font-weight="500">95% reported</text>
-<text class="ax sm" x="1352" y="142">(285 ÷ 300)</text>
-<text class="ax sm" x="0" y="162">285 completed</text>
-<text class="ax sm" x="1320" y="162" text-anchor="end">30 invisible (never enrolled)</text>
-<text x="0" y="242" font-weight="500">Independent reconciliation (HR roster + contractors)</text>
-<bar x="0" y="272" width="1140" height="58" class="green" />
-<bar x="1146" y="272" width="52" height="58" class="dark" />
-<bar x="1208" y="272" width="36" height="58" class="gray" />
-<bar x="1250" y="272" width="70" height="58" class="dark" />
-<text x="1352" y="312" font-weight="500" fill="var(--green-text)">86% actual</text>
-<text class="ax sm" x="1352" y="350">(285 ÷ 330)</text>
-<rect x="0" y="402" width="1676" height="138" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="454" font-weight="500">Reconciling the 45 non-completers (330 required - 285 completed):</text>
-<text class="ax sm" x="32" y="506">15 enrolled late  +  10 active HR employees never enrolled  +  20 procurement contractors never enrolled  =  45</text>
-[phone]
-svg h=740 w=760
-<text class="sm" x="4" y="34" font-weight="500">Training report: 285 ÷ 300 = 95%</text>
-<path d="M604 52V352" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" />
-<bar x="4" y="64" width="570" height="48" class="gray" />
-<bar x="578" y="64" width="24" height="48" class="dark" />
-<bar x="610" y="64" width="56" height="48" class="hatch" />
-<text class="ax sm" x="4" y="150">30 required people never appear here</text>
-<text class="sm" x="4" y="226" font-weight="500" fill="var(--green-text)">Full population: 285 ÷ 330 = 86%</text>
-<bar x="4" y="256" width="570" height="48" class="green" />
-<bar x="578" y="256" width="24" height="48" class="dark" />
-<bar x="610" y="256" width="18" height="48" class="gray" />
-<bar x="632" y="256" width="34" height="48" class="dark" />
-<text class="ax sm" x="380" y="390" text-anchor="middle">Dashed line: 300 enrolled vs. 330 required</text>
-<rect x="4" y="432" width="752" height="296" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="484" font-weight="500">45 people did not complete:</text>
-<text class="sm" x="28" y="544">15 enrolled users who did not finish</text>
-<text class="sm" x="28" y="596">10 active HR employees never enrolled</text>
-<text class="sm" x="28" y="648">20 contractors on procurement list</text>
-<text class="sm" x="28" y="704" fill="var(--green-text)" font-weight="500">Test population before trusting the rate</text>
+# The training report leaves out 30 people
+text: Two bars on one scale of 330 people. On Polar Inc.'s training report, 285 of the 300 people enrolled completed the course, or 95%, and 15 did not. The policy covers 330 people, and 30 of them were never enrolled, so 45 did not complete it, and the real completion rate is 285 of 330, or about 86%.
+stack max=330 The training report: 285 of 300, or 95%
+- gray 285 285 ;; Completed the course
+- dark 15 15 ;; Not yet
+stack max=330 Everyone the policy covers: 285 of 330, or 86%
+- gray 285 285 ;; Completed the course
+- green 45 45 ;; Did not, with 30 never enrolled
 ```
 
 <MultipleChoice id="MCQ-ISC-00510">
@@ -241,65 +206,31 @@ A finding in a security assessment report answers five questions: what was found
 
 ### Writing Recommendations {/* #writing-recommendations */}
 
-<Picture name="test-center" />
+<Picture name="broken-pipe" />
 
 A recommendation should fix the **cause** of a finding, not just its condition. Correcting the instances found, such as removing four former employees' access, clears the condition for now, but if the cause is left in place, the same finding turns up at the next test. A useful recommendation names a specific action, suggests who should own it, fits the risk rating, and, where possible, replaces a step that depends on someone remembering with one the system enforces or monitors. In the Polar Inc. example above, "update the signatures" fixes the condition; "assign the task to a role and automate updates with alerts on failure" fixes the cause.
 
 Management decides what to do. Its response to each finding (the action it will take, who owns it, and a target date) is usually recorded beside the finding, and open items are tracked until they are fixed or the risk is formally accepted.
 
 ```drawing
-# Five-part security finding: recommendations must fix the cause
-text: Five structured parts of Polar Inc.'s outdated IDS signatures finding. 1. Criteria (what should happen): policy requires monthly signature updates. 2. Condition (what was found): signatures are six months out of date. 3. Cause (why it happened): the responsible administrator left and the task was never reassigned. 4. Effect (what is the risk): the IDS may miss recent attacks (High rating). 5. Recommendation (what should be done): assign the task to a role and automate updates with failure alerts. A green feedback arrow connects Recommendation back to Cause, emphasizing that updating signatures once clears the condition, while fixing the cause prevents repeat findings.
-svg h=586
-<rect x="4" y="4" width="1140" height="98" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="48" font-weight="500">1. Criteria</text>
-<text class="ax sm" x="32" y="84">What should happen</text>
-<text class="sm" x="410" y="64">Policy requires monthly IDS signature updates</text>
-<rect x="4" y="122" width="1140" height="98" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="166" font-weight="500">2. Condition</text>
-<text class="ax sm" x="32" y="202">What was found</text>
-<text class="sm" x="410" y="182">IDS signatures are six months out of date</text>
-<rect x="4" y="240" width="1140" height="98" rx="10" fill="var(--building)" stroke="var(--text)" stroke-width="3" />
-<text x="32" y="284" font-weight="500">3. Cause</text>
-<text class="ax sm" x="32" y="320">Why it happened</text>
-<text class="sm" x="410" y="300" font-weight="500">Responsible admin left; task never reassigned</text>
-<rect x="4" y="358" width="1140" height="98" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="402" font-weight="500">4. Effect</text>
-<text class="ax sm" x="32" y="438">What is the risk</text>
-<text class="sm" x="410" y="418">IDS may miss recent attacks (High rating)</text>
-<rect x="4" y="476" width="1140" height="102" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="32" y="520" font-weight="500">5. Recommendation</text>
-<text class="sm" x="32" y="558" fill="var(--on-tint)">What should be done</text>
-<text class="sm" x="410" y="538" font-weight="500">Assign to a role; automate updates with alerts</text>
-<path d="M1152 526H1194V289H1154M1168 277L1154 289L1168 301" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1224" y="220" width="452" height="358" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="1252" y="276" font-weight="500">Fix the cause, not</text>
-<text x="1252" y="322" font-weight="500">only the condition</text>
-<text class="sm" x="1252" y="388" fill="var(--on-tint)">Updating signatures once</text>
-<text class="sm" x="1252" y="428" fill="var(--on-tint)">clears the condition.</text>
-<text class="sm" x="1252" y="492" font-weight="500">Role ownership + alerts</text>
-<text class="sm" x="1252" y="532" font-weight="500">stops it from repeating.</text>
+# Fix the cause, or the finding comes back
+text: Two ways to answer one finding, that Polar Inc.'s signatures are six months out of date. Updating the signatures fixes only the condition, and since the task still belongs to no one, the same finding turns up at the next test. Assigning the task to a role and automating the updates, with alerts on failure, fixes the cause, and the finding does not come back.
+svg h=500
+<text class="ax" x="300" y="36" text-anchor="middle">The finding</text><text class="ax" x="840" y="36" text-anchor="middle">The fix</text><text class="ax" x="1380" y="36" text-anchor="middle">The next test</text>
+<icon name="calendar-x" x="300" y="74" size="64" /><icon name="refresh-cw" x="840" y="74" size="64" /><icon name="calendar-x" x="1380" y="74" size="64" />
+<trail y="180" stops="300, 840, 1380" />
+<text x="300" y="242" text-anchor="middle">Signatures out of date</text><text x="840" y="242" text-anchor="middle">Update them once</text><text x="1380" y="242" text-anchor="middle">Out of date again</text>
+<icon name="calendar-x" x="300" y="324" size="64" /><icon name="user-round-check" x="840" y="324" size="64" class="green" /><icon name="calendar-check" x="1380" y="324" size="64" class="green" />
+<trail y="430" stops="300, 840, 1380" />
+<text x="300" y="492" text-anchor="middle">Signatures out of date</text><text x="840" y="492" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="492" text-anchor="middle">Up to date</text>
 [phone]
-svg h=980 w=760
-<rect x="4" y="4" width="752" height="146" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="52" font-weight="500">1. Criteria (what should happen)</text>
-<text class="ax sm" x="28" y="102">Policy requires monthly IDS updates</text>
-<rect x="4" y="168" width="752" height="146" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="216" font-weight="500">2. Condition (what was found)</text>
-<text class="ax sm" x="28" y="266">IDS signatures are 6 months out of date</text>
-<rect x="4" y="332" width="752" height="146" rx="10" fill="var(--building)" stroke="var(--text)" stroke-width="3" />
-<text x="28" y="380" font-weight="500">3. Cause (why it happened)</text>
-<text class="sm" x="28" y="430">Admin left; task was never reassigned</text>
-<rect x="4" y="496" width="752" height="146" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="544" font-weight="500">4. Effect (what is the risk)</text>
-<text class="ax sm" x="28" y="594">IDS may miss recent attacks (High rating)</text>
-<rect x="4" y="660" width="752" height="162" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="708" font-weight="500">5. Recommendation (fixes the cause)</text>
-<text class="sm" x="28" y="756" fill="var(--on-tint)">Assign to a role and automate updates</text>
-<text class="sm" x="28" y="796" fill="var(--on-tint)">with alerts when an update fails</text>
-<rect x="4" y="844" width="752" height="128" rx="10" fill="var(--track)" />
-<text class="sm" x="28" y="894" font-weight="500">Retest after the fix goes live</text>
-<text class="ax sm" x="28" y="938">Verify the cause is fixed before closing</text>
+buckets
+- Fix the condition
+  - Update the signatures once
+  - Out of date again at the next test
+- Fix the cause
+  - Give the task to a role, with alerts
+  - __Up to date__ at the next test
 ```
 
 <MultipleChoice id="MCQ-ISC-00512">
@@ -340,137 +271,36 @@ A recommendation is the CPA's advice, and management decides what to do with it.
 
 A risk rating combines two judgments: how likely the weakness is to be exploited or to cause harm, and how much harm would follow if it were. Many organizations score each on a scale of 1 to 5, multiply the two scores, and map the product to a rating band; others plot the two on a grid, often called a heat map. Either way, the rating follows the organization's own scale, which the report should state.
 
-<Picture name="data-center" />
+<Picture name="servers" />
 
 Likelihood depends on the facts around the weakness, including other controls. A weakness on a system that anyone on the internet can reach is more likely to be exploited than the same weakness on an isolated internal system, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood too. Impact depends on what is at stake: the data, systems, and processes the weakness exposes. Because a rating measures risk, the same condition can carry different ratings in different places.
 
 **Example:** **Bear Co.** scores likelihood and impact from 1 to 5 and rates a product of 1 to 4 as low, 5 to 9 as medium, 10 to 16 as high, and 20 to 25 as critical. Default passwords on a payroll server that can be reached from the internet score 4 for likelihood and 5 for impact, a product of 20: critical. The same default passwords on an isolated lab server holding test data score 2 and 2, a product of 4: low.
 
 ```drawing
-# Likelihood vs. impact risk matrix: same weakness, two very different ratings
-text: A 5-by-5 risk rating grid for Bear Co. multiplying likelihood (1 to 5 across the horizontal axis) by impact (1 to 5 up the vertical axis). Products of 1 to 4 are Low, 5 to 9 are Medium, 10 to 16 are High, and 20 to 25 are Critical (shaded green). Two findings with the same weakness (default passwords) plot in opposite corners: an isolated lab server with test data scores 2 times 2 equals 4 (Low), whereas an internet-facing payroll server scores 4 times 5 equals 20 (Critical).
-svg h=596
-<text x="16" y="256" font-weight="500">Impact</text>
-<text class="ax sm" x="194" y="84" text-anchor="end">5</text>
-<text class="ax sm" x="194" y="176" text-anchor="end">4</text>
-<text class="ax sm" x="194" y="268" text-anchor="end">3</text>
-<text class="ax sm" x="194" y="360" text-anchor="end">2</text>
-<text class="ax sm" x="194" y="452" text-anchor="end">1</text>
-<rect x="216" y="24" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="299" y="82" text-anchor="middle">5</text>
-<rect x="382" y="24" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="465" y="82" text-anchor="middle">10</text>
-<rect x="548" y="24" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="631" y="82" text-anchor="middle">15</text>
-<rect x="714" y="24" width="166" height="92" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="797" y="82" text-anchor="middle" font-weight="600" fill="var(--on-tint)">20</text>
-<rect x="880" y="24" width="166" height="92" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="963" y="82" text-anchor="middle" fill="var(--on-tint)">25</text>
-<rect x="216" y="116" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="299" y="174" text-anchor="middle">4</text>
-<rect x="382" y="116" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="465" y="174" text-anchor="middle">8</text>
-<rect x="548" y="116" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="631" y="174" text-anchor="middle">12</text>
-<rect x="714" y="116" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="797" y="174" text-anchor="middle">16</text>
-<rect x="880" y="116" width="166" height="92" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="963" y="174" text-anchor="middle" fill="var(--on-tint)">20</text>
-<rect x="216" y="208" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="299" y="266" text-anchor="middle">3</text>
-<rect x="382" y="208" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="465" y="266" text-anchor="middle">6</text>
-<rect x="548" y="208" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="631" y="266" text-anchor="middle">9</text>
-<rect x="714" y="208" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="797" y="266" text-anchor="middle">12</text>
-<rect x="880" y="208" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="963" y="266" text-anchor="middle">15</text>
-<rect x="216" y="300" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="299" y="358" text-anchor="middle">2</text>
-<rect x="382" y="300" width="166" height="92" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
-<text x="465" y="358" text-anchor="middle" font-weight="600">4</text>
-<rect x="548" y="300" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="631" y="358" text-anchor="middle">6</text>
-<rect x="714" y="300" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="797" y="358" text-anchor="middle">8</text>
-<rect x="880" y="300" width="166" height="92" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="963" y="358" text-anchor="middle">10</text>
-<rect x="216" y="392" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="299" y="450" text-anchor="middle">1</text>
-<rect x="382" y="392" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="465" y="450" text-anchor="middle">2</text>
-<rect x="548" y="392" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="631" y="450" text-anchor="middle">3</text>
-<rect x="714" y="392" width="166" height="92" fill="var(--page)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="797" y="450" text-anchor="middle">4</text>
-<rect x="880" y="392" width="166" height="92" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="963" y="450" text-anchor="middle">5</text>
-<text class="ax sm" x="299" y="532" text-anchor="middle">1</text>
-<text class="ax sm" x="465" y="532" text-anchor="middle">2</text>
-<text class="ax sm" x="631" y="532" text-anchor="middle">3</text>
-<text class="ax sm" x="797" y="532" text-anchor="middle">4</text>
-<text class="ax sm" x="963" y="532" text-anchor="middle">5</text>
-<text x="631" y="580" text-anchor="middle" font-weight="500">Likelihood</text>
-<rect x="1098" y="24" width="578" height="218" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="1126" y="70" font-weight="500">Bear Co.'s rating bands</text>
-<rect x="1126" y="96" width="32" height="24" rx="4" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="1174" y="120" font-weight="500">20-25: Critical</text>
-<rect x="1126" y="140" width="32" height="24" rx="4" fill="var(--building)" stroke="var(--line)" stroke-width="2" />
-<text class="sm" x="1174" y="164">10-16: High</text>
-<rect x="1126" y="184" width="32" height="24" rx="4" fill="var(--track)" stroke="var(--line)" stroke-width="2" />
-<text class="ax sm" x="1174" y="208">5-9: Medium  |  1-4: Low (white)</text>
-<rect x="1098" y="266" width="578" height="218" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="1126" y="314" font-weight="500">Default passwords compared</text>
-<text class="sm" x="1126" y="366" font-weight="500" fill="var(--on-tint)">Payroll (internet): 4 × 5 = 20</text>
-<text class="ax sm" x="1126" y="404">Critical: exposed + sensitive data</text>
-<text class="sm" x="1126" y="454" font-weight="500">Lab (isolated): 2 × 2 = 4 (Low)</text>
+# One weakness, critical here and low there
+text: Bear Co.'s grid of 25 ratings, with likelihood from 1 to 5 across and impact from 1 to 5 up. A product of 20 to 25 is critical, 10 to 16 high, 5 to 9 medium, and 1 to 4 low. Default passwords on the payroll server, which can be reached from the internet, score 4 times 5, or 20: critical. The same passwords on an isolated lab server with test data score 2 times 2, or 4: low.
+svg h=480
+<text class="ax" x="0" y="225">Impact</text>
+<rect x="150" y="0" width="132" height="76" fill="var(--building)" /><rect x="290" y="0" width="132" height="76" fill="var(--ahead)" /><rect x="430" y="0" width="132" height="76" fill="var(--ahead)" /><rect x="570" y="0" width="132" height="76" fill="var(--tint)" /><text x="636" y="51" text-anchor="middle" font-weight="500">20</text><rect x="710" y="0" width="132" height="76" fill="var(--tint)" />
+<rect x="150" y="84" width="132" height="76" fill="var(--track)" /><rect x="290" y="84" width="132" height="76" fill="var(--building)" /><rect x="430" y="84" width="132" height="76" fill="var(--ahead)" /><rect x="570" y="84" width="132" height="76" fill="var(--ahead)" /><rect x="710" y="84" width="132" height="76" fill="var(--tint)" />
+<rect x="150" y="168" width="132" height="76" fill="var(--track)" /><rect x="290" y="168" width="132" height="76" fill="var(--building)" /><rect x="430" y="168" width="132" height="76" fill="var(--building)" /><rect x="570" y="168" width="132" height="76" fill="var(--ahead)" /><rect x="710" y="168" width="132" height="76" fill="var(--ahead)" />
+<rect x="150" y="252" width="132" height="76" fill="var(--track)" /><rect x="290" y="252" width="132" height="76" fill="var(--track)" /><text x="356" y="303" text-anchor="middle" font-weight="500">4</text><rect x="430" y="252" width="132" height="76" fill="var(--building)" /><rect x="570" y="252" width="132" height="76" fill="var(--building)" /><rect x="710" y="252" width="132" height="76" fill="var(--ahead)" />
+<rect x="150" y="336" width="132" height="76" fill="var(--track)" /><rect x="290" y="336" width="132" height="76" fill="var(--track)" /><rect x="430" y="336" width="132" height="76" fill="var(--track)" /><rect x="570" y="336" width="132" height="76" fill="var(--track)" /><rect x="710" y="336" width="132" height="76" fill="var(--building)" />
+<text class="ax" x="496" y="468" text-anchor="middle">Likelihood</text>
+<text x="960" y="36" font-weight="500">Payroll server, open to the internet</text><text class="ax" x="960" y="82">Likelihood 4 × impact 5 = 20</text><text x="960" y="130" fill="var(--green-text)">Critical</text>
+<text x="960" y="288" font-weight="500">Isolated lab server, with test data</text><text class="ax" x="960" y="334">Likelihood 2 × impact 2 = 4</text><text x="960" y="382">Low</text>
 [phone]
-svg h=860 w=760
-<text class="ax sm" x="4" y="218" font-weight="500">Imp</text>
-<text class="ax sm" x="96" y="64" text-anchor="end">5</text>
-<text class="ax sm" x="96" y="144" text-anchor="end">4</text>
-<text class="ax sm" x="96" y="224" text-anchor="end">3</text>
-<text class="ax sm" x="96" y="304" text-anchor="end">2</text>
-<text class="ax sm" x="96" y="384" text-anchor="end">1</text>
-<rect x="116" y="12" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="179" y="64" text-anchor="middle">5</text>
-<rect x="242" y="12" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="305" y="64" text-anchor="middle">10</text>
-<rect x="368" y="12" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="431" y="64" text-anchor="middle">15</text>
-<rect x="494" y="12" width="126" height="80" fill="var(--tint)" stroke="var(--green)" stroke-width="4" /><text class="sm" x="557" y="64" text-anchor="middle" font-weight="600" fill="var(--on-tint)">20</text>
-<rect x="620" y="12" width="126" height="80" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text class="sm" x="683" y="64" text-anchor="middle" fill="var(--on-tint)">25</text>
-<rect x="116" y="92" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="179" y="144" text-anchor="middle">4</text>
-<rect x="242" y="92" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="305" y="144" text-anchor="middle">8</text>
-<rect x="368" y="92" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="431" y="144" text-anchor="middle">12</text>
-<rect x="494" y="92" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="557" y="144" text-anchor="middle">16</text>
-<rect x="620" y="92" width="126" height="80" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text class="sm" x="683" y="144" text-anchor="middle" fill="var(--on-tint)">20</text>
-<rect x="116" y="172" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="179" y="224" text-anchor="middle">3</text>
-<rect x="242" y="172" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="305" y="224" text-anchor="middle">6</text>
-<rect x="368" y="172" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="431" y="224" text-anchor="middle">9</text>
-<rect x="494" y="172" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="557" y="224" text-anchor="middle">12</text>
-<rect x="620" y="172" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="683" y="224" text-anchor="middle">15</text>
-<rect x="116" y="252" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="179" y="304" text-anchor="middle">2</text>
-<rect x="242" y="252" width="126" height="80" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><text class="sm" x="305" y="304" text-anchor="middle" font-weight="600">4</text>
-<rect x="368" y="252" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="431" y="304" text-anchor="middle">6</text>
-<rect x="494" y="252" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="557" y="304" text-anchor="middle">8</text>
-<rect x="620" y="252" width="126" height="80" fill="var(--building)" stroke="var(--line)" stroke-width="2" /><text class="sm" x="683" y="304" text-anchor="middle">10</text>
-<rect x="116" y="332" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="179" y="384" text-anchor="middle">1</text>
-<rect x="242" y="332" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="305" y="384" text-anchor="middle">2</text>
-<rect x="368" y="332" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="431" y="384" text-anchor="middle">3</text>
-<rect x="494" y="332" width="126" height="80" fill="var(--page)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="557" y="384" text-anchor="middle">4</text>
-<rect x="620" y="332" width="126" height="80" fill="var(--track)" stroke="var(--line)" stroke-width="2" /><text class="ax sm" x="683" y="384" text-anchor="middle">5</text>
-<text class="ax sm" x="179" y="456" text-anchor="middle">1</text>
-<text class="ax sm" x="305" y="456" text-anchor="middle">2</text>
-<text class="ax sm" x="431" y="456" text-anchor="middle">3</text>
-<text class="ax sm" x="557" y="456" text-anchor="middle">4</text>
-<text class="ax sm" x="683" y="456" text-anchor="middle">5</text>
-<text class="sm" x="431" y="500" text-anchor="middle" font-weight="500">Likelihood (1 to 5)</text>
-<rect x="4" y="530" width="752" height="122" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text class="sm" x="28" y="578" font-weight="500">Bands: 1-4 Low  |  5-9 Medium</text>
-<text class="sm" x="28" y="624" font-weight="500">10-16 High  |  20-25 Critical (green)</text>
-<rect x="4" y="672" width="752" height="178" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text class="sm" x="28" y="720" font-weight="500">Payroll server (internet): 4 × 5 = 20</text>
-<text class="sm" x="28" y="762" fill="var(--on-tint)">Critical rating</text>
-<text class="sm" x="28" y="818" font-weight="500">Lab server (isolated): 2 × 2 = 4 (Low)</text>
+svg h=810 w=760
+<text class="ax" x="0" y="36">Impact, 1 to 5</text>
+<rect x="0" y="60" width="145.6" height="76" fill="var(--building)" /><rect x="153.6" y="60" width="145.6" height="76" fill="var(--ahead)" /><rect x="307.2" y="60" width="145.6" height="76" fill="var(--ahead)" /><rect x="460.8" y="60" width="145.6" height="76" fill="var(--tint)" /><text x="533.6" y="111" text-anchor="middle" font-weight="500">20</text><rect x="614.4" y="60" width="145.6" height="76" fill="var(--tint)" />
+<rect x="0" y="144" width="145.6" height="76" fill="var(--track)" /><rect x="153.6" y="144" width="145.6" height="76" fill="var(--building)" /><rect x="307.2" y="144" width="145.6" height="76" fill="var(--ahead)" /><rect x="460.8" y="144" width="145.6" height="76" fill="var(--ahead)" /><rect x="614.4" y="144" width="145.6" height="76" fill="var(--tint)" />
+<rect x="0" y="228" width="145.6" height="76" fill="var(--track)" /><rect x="153.6" y="228" width="145.6" height="76" fill="var(--building)" /><rect x="307.2" y="228" width="145.6" height="76" fill="var(--building)" /><rect x="460.8" y="228" width="145.6" height="76" fill="var(--ahead)" /><rect x="614.4" y="228" width="145.6" height="76" fill="var(--ahead)" />
+<rect x="0" y="312" width="145.6" height="76" fill="var(--track)" /><rect x="153.6" y="312" width="145.6" height="76" fill="var(--track)" /><text x="226.4" y="363" text-anchor="middle" font-weight="500">4</text><rect x="307.2" y="312" width="145.6" height="76" fill="var(--building)" /><rect x="460.8" y="312" width="145.6" height="76" fill="var(--building)" /><rect x="614.4" y="312" width="145.6" height="76" fill="var(--ahead)" />
+<rect x="0" y="396" width="145.6" height="76" fill="var(--track)" /><rect x="153.6" y="396" width="145.6" height="76" fill="var(--track)" /><rect x="307.2" y="396" width="145.6" height="76" fill="var(--track)" /><rect x="460.8" y="396" width="145.6" height="76" fill="var(--track)" /><rect x="614.4" y="396" width="145.6" height="76" fill="var(--building)" />
+<text class="ax" x="760" y="526" text-anchor="end">Likelihood, 1 to 5</text>
+<text x="0" y="606" font-weight="500">Payroll server, open to the internet</text><text class="ax" x="0" y="654">4 × 5 = 20: critical</text>
+<text x="0" y="746" font-weight="500">Isolated lab server, with test data</text><text class="ax" x="0" y="794">2 × 2 = 4: low</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00514">
@@ -492,7 +322,7 @@ A risk rating combines likelihood and impact on the organization's own scale. Gr
 
 ### Following Up on Findings {/* #following-up-on-findings */}
 
-<Picture name="staff-class" />
+<Picture name="checklist" />
 
 A finding stays open until there is evidence that it has been fixed. Management's statement that the problem is solved, or a ticket marked closed, is where follow-up starts, not where it ends. Whoever tracks findings, often internal audit or the security team, obtains evidence that the fix works before closing the item, usually by retesting: rescanning a system, inspecting a changed configuration, or testing instances of a control.
 
@@ -590,7 +420,7 @@ A difference between practice and policy has three usual explanations: people ar
 
 ### Walking Through IT Risk Management {/* #walking-through-it-risk-management */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="policy-office" />
 
 An IT risk management policy usually requires four things: a risk assessment on a set schedule (often annually) and also whenever a significant change occurs, such as a new system, a major new vendor, or an acquisition; a rating of each risk for likelihood and impact; an owner and a response for each risk (mitigate, transfer, avoid, or accept), with acceptance of the most serious risks approved at a stated level of management; and a risk register kept current and reported to management or the board.
 
@@ -632,7 +462,7 @@ To walk through IT risk management, the CPA picks a recent significant change an
 
 ### Choosing Where to Start a Trace {/* #choosing-where-to-start-a-trace */}
 
-<Picture name="cloud-desk" />
+<Picture name="leaving" />
 
 Where a trace starts decides what it can find. A procedure has a beginning, the event that should set it off, and an end, the record it should produce, and the CPA can follow an instance in either direction.
 
@@ -643,43 +473,19 @@ To learn whether everything in the system is supported, start from the system an
 **Example:** A CPA walking through **Grizzly Inc.**'s access procedures selects a departure from HR's list and finds the account disabled the next day, as policy requires. She then selects five accounts from the general ledger system's list of active users and finds one belonging to a consultant whose engagement ended four months ago. The consultant was never in the HR system, so no departure notice was ever sent.
 
 ```drawing
-# Where a trace starts decides which access gap it can find
-text: Two opposite tracing paths between independent records (HR departure lists and approved access requests) on the left and the system's active user accounts on the right. Tracing forward from HR departures to the system catches departed employees whose accounts were not removed on time, including departures IT never received a ticket for. Tracing backward from active system accounts to HR and approved requests catches unauthorized, orphan, and unlisted consultant accounts that no HR record ever mentioned.
-svg h=480
-<rect x="4" y="12" width="424" height="456" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<icon name="clipboard-check" x="216" y="54" size="60" />
-<text x="216" y="164" text-anchor="middle" font-weight="500">Independent records</text>
-<text class="ax sm" x="216" y="230" text-anchor="middle">HR departure list</text>
-<text class="ax sm" x="216" y="286" text-anchor="middle">Approved access</text>
-<text class="ax sm" x="216" y="328" text-anchor="middle">requests</text>
-<text class="ax sm" x="216" y="394" text-anchor="middle">Procurement roster</text>
-<rect x="1252" y="12" width="424" height="456" rx="14" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<icon name="users" x="1464" y="54" size="60" />
-<text x="1464" y="164" text-anchor="middle" font-weight="500">System active users</text>
-<text class="ax sm" x="1464" y="230" text-anchor="middle">ERP and GL user list</text>
-<text class="ax sm" x="1464" y="286" text-anchor="middle">Active VPN and</text>
-<text class="ax sm" x="1464" y="328" text-anchor="middle">cloud accounts</text>
-<text class="ax sm" x="1464" y="394" text-anchor="middle">Service accounts</text>
-<arrow x="456" y="42" width="768" height="82" class="green" text="Trace forward: HR to system" />
-<text class="sm" x="840" y="168" text-anchor="middle" font-weight="500">Catches unremoved departures</text>
-<text class="ax sm" x="840" y="208" text-anchor="middle">Even when IT never got a ticket</text>
-<arrow x="456" y="264" width="768" height="82" class="gray" way="back" text="Trace backward: system to HR" />
-<text class="sm" x="840" y="390" text-anchor="middle" font-weight="500">Catches orphan and consultant accounts</text>
-<text class="ax sm" x="840" y="430" text-anchor="middle">Accounts created outside HR or unowned</text>
+# Where a trace starts decides what it can find
+text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
+svg h=470
+<arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
+<icon name="clipboard-list" x="290" y="140" size="84" /><text x="290" y="282" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="328" text-anchor="middle">Who left</text>
+<icon name="users" x="1390" y="140" size="84" /><text x="1390" y="282" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="328" text-anchor="middle">Active accounts</text>
+<arrow x="180" y="370" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
-svg h=680 w=760
-<rect x="4" y="8" width="752" height="316" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="60" font-weight="500">Trace forward: HR list to system</text>
-<arrow x="28" y="88" width="704" height="72" class="green" text="Start from HR departures" />
-<text class="sm" x="28" y="212" font-weight="500">Tests completeness of removal</text>
-<text class="sm" x="28" y="256" fill="var(--on-tint)">Catches departed employees whose access</text>
-<text class="sm" x="28" y="294" fill="var(--on-tint)">stayed open when IT never got a ticket</text>
-<rect x="4" y="352" width="752" height="316" rx="14" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="404" font-weight="500">Trace backward: system to HR</text>
-<arrow x="28" y="432" width="704" height="72" class="gray" way="back" text="Start from active system accounts" />
-<text class="sm" x="28" y="556" font-weight="500">Tests validity of active accounts</text>
-<text class="ax sm" x="28" y="600">Catches orphan accounts and former</text>
-<text class="ax sm" x="28" y="638">consultants never entered in HR</text>
+svg h=560
+<arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
+<icon name="clipboard-list" x="160" y="170" size="80" /><text x="160" y="306" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="354" text-anchor="middle">Who left</text>
+<icon name="users" x="600" y="170" size="80" /><text x="600" y="306" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="354" text-anchor="middle">Active accounts</text>
+<arrow x="0" y="420" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00520">
@@ -735,56 +541,17 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 **Example:** **Polar Inc.**'s policy requires monthly vulnerability scans and remediation of critical findings within 15 days. The service auditor inspects the scan reports and finds that two monthly scans were skipped during a tool migration and that one critical finding stayed open for 60 days with no documented risk acceptance. Both are operating deviations: the policy is suitably designed, but it did not operate as described.
 
 ```drawing
-# Vulnerability scan vs. penetration test, and what testers know at the start
-text: Top row compares vulnerability scanning (automated, non-intrusive, frequent such as weekly or monthly, lists known weaknesses under CC7.1) with penetration testing (skilled independent testers, intrusive exploitation, periodic such as annually, separate evaluation under CC4.1). Middle row shows the three penetration test knowledge levels: Black-box (public information only, simulating an outsider from scratch), Gray-box (partial information such as a user account or network diagram, simulating an insider or attacker with a foothold), and White-box (full system designs and source code, supporting a thorough review). Bottom bar lists the four questions a CPA asks when evaluating reports: scope, frequency, tester qualifications and independence, and timely remediation or formal risk acceptance.
-svg h=594
-<rect x="4" y="4" width="816" height="206" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="36" y="56" font-weight="500">Vulnerability scan (CC7.1)</text>
-<text class="ax sm" x="36" y="106">Automated, non-intrusive; runs weekly or monthly</text>
-<text class="sm" x="36" y="158">Lists known flaws without exploiting them</text>
-<rect x="860" y="4" width="816" height="206" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="892" y="56" font-weight="500">Penetration test (CC4.1 separate evaluation)</text>
-<text class="sm" x="892" y="106" fill="var(--on-tint)">Skilled independent testers; periodic (often annual)</text>
-<text class="sm" x="892" y="158">Exploits weaknesses to prove real attack impact</text>
-<text class="ax sm" x="4" y="256" font-weight="500">Penetration test knowledge levels</text>
-<rect x="4" y="278" width="540" height="196" rx="12" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="32" y="330" font-weight="500">Black-box</text>
-<text class="ax sm" x="32" y="378">Public information only</text>
-<text class="sm" x="32" y="432">Simulates an outside attacker</text>
-<rect x="570" y="278" width="540" height="196" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="598" y="330" font-weight="500">Gray-box</text>
-<text class="ax sm" x="598" y="378">User account or diagram</text>
-<text class="sm" x="598" y="432">Simulates insider or foothold</text>
-<rect x="1136" y="278" width="540" height="196" rx="12" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text x="1164" y="330" font-weight="500">White-box</text>
-<text class="ax sm" x="1164" y="378">Full designs and source code</text>
-<text class="sm" x="1164" y="432">Thorough design / code review</text>
-<rect x="4" y="502" width="1672" height="84" rx="10" fill="var(--track)" />
-<text class="sm" x="32" y="555"><tspan font-weight="500">CPA checks:</tspan> 1. Scope covered | 2. Frequency met | 3. Qualified, independent testers | 4. Timely fixes</text>
+# How much the testers can see when they start
+text: Three penetration tests, by what the testers know at the start. In a black-box test, they know nothing beyond what is public. In a gray-box test, they have some information, such as a user account or a network diagram. In a white-box test, they have everything, down to the source code.
+svg h=310
+<rect x="0" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="100" y="57" size="76" class="gray" /><icon name="network" x="250" y="57" size="76" class="gray" /><icon name="code-xml" x="400" y="57" size="76" class="gray" /><text x="0" y="248" font-weight="500">Black-box</text><text class="ax" x="0" y="294">Only what is public</text>
+<rect x="590" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="690" y="57" size="76" class="green" /><icon name="network" x="840" y="57" size="76" class="green" /><icon name="code-xml" x="990" y="57" size="76" class="gray" /><text x="590" y="248" font-weight="500">Gray-box</text><text class="ax" x="590" y="294">An account or a diagram</text>
+<rect x="1180" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="1280" y="57" size="76" class="green" /><icon name="network" x="1430" y="57" size="76" class="green" /><icon name="code-xml" x="1580" y="57" size="76" class="green" /><text x="1180" y="248" font-weight="500">White-box</text><text class="ax" x="1180" y="294">Everything, source code too</text>
 [phone]
-svg h=1090 w=760
-<rect x="4" y="4" width="752" height="176" rx="12" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="54" font-weight="500">Vulnerability scan (CC7.1)</text>
-<text class="ax sm" x="28" y="102">Automated, non-intrusive, frequent</text>
-<text class="sm" x="28" y="148">Lists known flaws without exploiting them</text>
-<rect x="4" y="200" width="752" height="176" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="4" />
-<text x="28" y="250" font-weight="500">Penetration test (CC4.1)</text>
-<text class="sm" x="28" y="298" fill="var(--on-tint)">Skilled independent testers, periodic</text>
-<text class="sm" x="28" y="344">Exploits weaknesses like a real attacker</text>
-<text class="ax sm" x="4" y="426" font-weight="500">Penetration test knowledge levels</text>
-<rect x="4" y="446" width="752" height="130" rx="10" fill="var(--building)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="494" font-weight="500">Black-box: public info only</text>
-<text class="ax sm" x="28" y="542">Simulates an outsider starting from scratch</text>
-<rect x="4" y="594" width="752" height="130" rx="10" fill="var(--track)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="642" font-weight="500">Gray-box: partial info (account, diagram)</text>
-<text class="ax sm" x="28" y="690">Simulates an insider or attacker foothold</text>
-<rect x="4" y="742" width="752" height="130" rx="10" fill="var(--page)" stroke="var(--line)" stroke-width="3" />
-<text x="28" y="790" font-weight="500">White-box: full designs and source code</text>
-<text class="ax sm" x="28" y="838">Thorough review of architecture and code</text>
-<rect x="4" y="896" width="752" height="186" rx="10" fill="var(--track)" />
-<text class="sm" x="28" y="944" font-weight="500">Four CPA report checks:</text>
-<text class="ax sm" x="28" y="990">1. In-scope systems  2. Policy frequency</text>
-<text class="ax sm" x="28" y="1036">3. Independent testers  4. Timely fixes</text>
+svg h=950 w=760
+<rect x="0" y="0" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="47" size="76" class="gray" /><icon name="network" x="380" y="47" size="76" class="gray" /><icon name="code-xml" x="608" y="47" size="76" class="gray" /><text x="0" y="228" font-weight="500">Black-box</text><text class="ax" x="0" y="274">Only what is public</text>
+<rect x="0" y="330" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="377" size="76" class="green" /><icon name="network" x="380" y="377" size="76" class="green" /><icon name="code-xml" x="608" y="377" size="76" class="gray" /><text x="0" y="558" font-weight="500">Gray-box</text><text class="ax" x="0" y="604">An account or a diagram</text>
+<rect x="0" y="660" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="707" size="76" class="green" /><icon name="network" x="380" y="707" size="76" class="green" /><icon name="code-xml" x="608" y="707" size="76" class="green" /><text x="0" y="888" font-weight="500">White-box</text><text class="ax" x="0" y="934">Everything, source code too</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00522">
@@ -823,7 +590,7 @@ Penetration tests are classified by what the testers know at the start. Black-bo
 
 ### Testing Remediation Deadlines {/* #testing-remediation-deadlines */}
 
-<Picture name="checklist" />
+<Picture name="missed-date" />
 
 When a policy sets deadlines for fixing scan findings, the CPA tests them from the entity's records. For each finding in the population or sample, the CPA measures the time from the scan that first reported it to the evidence that it was fixed, and compares that with the deadline for the finding's severity.
 
@@ -832,54 +599,35 @@ Three details decide most cases. First, the evidence of a fix is a rescan that n
 **Example:** **Kodiak Corp.**'s policy requires critical findings to be fixed within 15 days. Of its four critical findings for the year, one was confirmed fixed by a rescan after 9 days, one after 22 days, one was still open at year-end 30 days after it was first reported, with no risk acceptance, and one was formally accepted by the CIO on day 10. The CPA reports two deviations: the finding fixed in 22 days and the finding still open past its deadline.
 
 ```drawing
-# Testing Kodiak Corp.'s critical findings against its 15-day remediation SLA
-text: Horizontal timeline bars measuring four critical findings from first scan against Kodiak Corp.'s 15-day policy deadline. Finding 1 had a clean rescan in 9 days (compliant). Finding 2 received written CIO risk acceptance on day 10, before the deadline (compliant). Finding 3 had a clean rescan in 22 days (operating deviation). Finding 4 was still open at year-end after 30 days with no acceptance (operating deviation). A note below lists typical severity SLA bands (Critical 7 to 15 days, High 30 days, Medium 90 days, Low scheduled) and stresses that only a clean rescan or timely written acceptance stops the clock.
-svg h=606
-<text class="ax sm" x="470" y="34">0 days</text>
-<text x="890" y="34" text-anchor="middle" font-weight="500">15-day critical SLA</text>
-<text class="ax sm" x="1310" y="34" text-anchor="middle">30 days</text>
-<path d="M470 54V450" stroke="var(--line)" stroke-width="3" />
-<path d="M890 50V456" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round" />
-<text x="0" y="96" font-weight="500">Finding 1</text>
-<text class="ax sm" x="0" y="134">Clean rescan</text>
-<bar x="470" y="72" width="252" height="58" class="green" />
-<text class="sm" x="742" y="112" font-weight="500">9 d</text>
-<text class="sm" x="1390" y="112" fill="var(--green-text)" font-weight="500">Compliant</text>
-<text x="0" y="196" font-weight="500">Finding 2</text>
-<text class="ax sm" x="0" y="234">CIO risk acceptance</text>
-<bar x="470" y="172" width="280" height="58" class="green" />
-<text class="sm" x="770" y="212" font-weight="500">10 d</text>
-<text class="sm" x="1390" y="212" fill="var(--green-text)" font-weight="500">Compliant</text>
-<text x="0" y="296" font-weight="500">Finding 3</text>
-<text class="ax sm" x="0" y="334">Clean rescan (late)</text>
-<bar x="470" y="272" width="616" height="58" class="dark" />
-<text class="sm" x="1106" y="312" font-weight="500">22 d</text>
-<text class="sm" x="1390" y="312" fill="var(--red)" font-weight="500">Deviation</text>
-<text x="0" y="396" font-weight="500">Finding 4</text>
-<text class="ax sm" x="0" y="434">Open at year-end</text>
-<bar x="470" y="372" width="840" height="58" class="hatch" />
-<text class="sm" x="1330" y="412" font-weight="500">30 d</text>
-<text class="sm" x="1428" y="412" fill="var(--red)" font-weight="500">Deviation</text>
-<rect x="0" y="482" width="1676" height="116" rx="10" fill="var(--track)" />
-<text class="sm" x="28" y="528"><tspan font-weight="500">Typical policy SLAs:</tspan> Critical 7-15 days | High 30 days | Medium 90 days | Low scheduled</text>
-<text class="sm" x="28" y="572" font-weight="500">Clock stops only at a clean rescan or timely written risk acceptance (not a closed ticket).</text>
+# Two critical findings ran past the 15 days
+text: Four critical findings at Kodiak Corp., measured in days from the first scan against the 15-day deadline. One was fixed after 9 days, and the risk of one was accepted on day 10, both in time. One was fixed after 22 days, 7 days late, and one was still open after 30 days, 15 days late. The last two are deviations.
+svg h=500
+<text x="970" y="36" text-anchor="middle">Deadline: 15 days</text>
+<path d="M970 58V500" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+<text x="0" y="122">Fixed after 9 days</text>
+<bar x="520" y="72" width="270" class="gray" />
+<text x="0" y="234">Risk accepted on day 10</text>
+<bar x="520" y="184" width="300" class="gray" />
+<text x="0" y="346">Fixed after 22 days</text>
+<bar x="520" y="296" width="438" class="gray" /><bar x="982" y="296" width="198" class="green" />
+<text x="1204" y="346" fill="var(--green-text)">7 days late</text>
+<text x="0" y="458">Still open after 30 days</text>
+<bar x="520" y="408" width="438" class="gray" /><bar x="982" y="408" width="438" class="green" />
+<text x="1444" y="458" fill="var(--green-text)">15 days late</text>
 [phone]
-svg h=740 w=760
-<text x="290" y="32" text-anchor="middle" font-weight="500">15-day SLA</text>
-<path d="M20 48V566" stroke="var(--line)" stroke-width="3" />
-<path d="M290 44V570" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round" />
-<text class="sm clear" x="20" y="88" font-weight="500">1. Clean rescan (9 days: compliant)</text>
-<bar x="20" y="106" width="162" height="44" class="green" />
-<text class="sm clear" x="20" y="210" font-weight="500">2. CIO acceptance (10 days: compliant)</text>
-<bar x="20" y="228" width="180" height="44" class="green" />
-<text class="sm clear" x="20" y="332" font-weight="500">3. Late rescan (22 days: deviation)</text>
-<bar x="20" y="350" width="396" height="44" class="dark" />
-<text class="sm clear" x="20" y="454" font-weight="500">4. Open at year-end (30 days: deviation)</text>
-<bar x="20" y="472" width="540" height="44" class="hatch" />
-<rect x="4" y="596" width="752" height="136" rx="10" fill="var(--track)" />
-<text class="sm" x="24" y="644" font-weight="500">Typical SLAs: Crit 7-15d, High 30d, Med 90d</text>
-<text class="ax sm" x="24" y="694">Only a clean rescan or timely risk acceptance</text>
-<text class="ax sm" x="24" y="724">stops the clock (not a closed ticket alone)</text>
+svg h=690 w=760
+<text class="ax" x="395" y="36">Deadline: 15 days</text>
+<path d="M375 4V44M375 104V196M375 262V354M375 420V512M375 578V670" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 9" fill="none" />
+<text x="0" y="90">Fixed after 9 days</text>
+<bar x="0" y="112" width="225" class="gray" />
+<text x="0" y="248">Risk accepted on day 10</text>
+<bar x="0" y="270" width="250" class="gray" />
+<text x="0" y="406">Fixed after 22 days</text>
+<bar x="0" y="428" width="363" class="gray" /><bar x="387" y="428" width="163" class="green" />
+<text x="760" y="406" text-anchor="end" fill="var(--green-text)">7 days late</text>
+<text x="0" y="564">Still open after 30 days</text>
+<bar x="0" y="586" width="363" class="gray" /><bar x="387" y="586" width="363" class="green" />
+<text x="760" y="564" text-anchor="end" fill="var(--green-text)">15 days late</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00524">
@@ -1004,7 +752,7 @@ The service auditor evaluates each finding against the specific criterion it aff
 | **CC6.7** | Restricting the transmission, movement, and removal of information, and protecting it along the way | Customer files sent over the internet unencrypted, or copied to unencrypted USB drives |
 | **CC6.8** | Preventing or detecting unauthorized or malicious software | Laptops without anti-malware software, or users free to install any program |
 
-<Picture name="system-setup" />
+<Picture name="zero-trust-keycard" />
 
 Neighboring criteria are easy to confuse. CC6.2 asks whether each user should have credentials at all, while CC6.3 asks what each user's access allows. CC6.1 covers the access architecture inside the system, while CC6.6 covers the boundary with the outside world and CC6.7 covers information on its way out.
 

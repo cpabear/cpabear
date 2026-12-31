@@ -5,7 +5,7 @@ description: "SQL for the CPA exam: SELECT, WHERE, GROUP BY, HAVING, and aggrega
 
 # SQL Queries
 
-<Picture name="price-list" />
+<Picture name="typing" />
 
 Most audit data sets start life as a query. A list of journal entries to test, an aged receivables report, a file of vendor payments to scan for duplicates: someone wrote a few lines of **Structured Query Language (SQL)** to pull each one from a database. If the query asks for the wrong rows, the data set is wrong, and every procedure performed on it inherits the error without anyone noticing. A query that silently drops 3% of the population looks exactly like one that does not.
 
@@ -44,7 +44,7 @@ This chapter teaches you to read a query the way a reviewer does, starting with 
 | 5007 | 199 | 2026-12-20 | 4000 | Open |
 | 5008 | 103 | 2027-01-04 | 6000 | Open |
 
-<Picture name="tracker" />
+<Picture name="customer-cards" />
 
 CustomerID is the **primary key** of Customers: it identifies each customer. In Invoices, CustomerID is a **foreign key**: it points to the customer who was billed. Two rows are planted to show how queries go wrong, as real data often does:
 
@@ -183,44 +183,74 @@ A query is written in one order but processed in another. Knowing the processing
 When you examine a query for completeness, the rows are lost in steps 1 to 4. Read those clauses most carefully.
 
 ```drawing
-# A query is written top to bottom, but the database runs FROM first
-text: Two columns comparing how a SQL query is written on the left (SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, ORDER BY) against the order the database processes it on the right. Steps 1 through 4 (FROM and JOIN, WHERE, GROUP BY, HAVING) are highlighted as the completeness zone where rows are filtered out. Step 5 (SELECT) computes columns and totals, step 6 (DISTINCT) removes duplicate output rows, and step 7 (ORDER BY) sorts the final result.
-svg w=1680 h=610
-<text x="0" y="38" font-weight="500">Order you write</text><text x="720" y="38" font-weight="500">Order the database runs</text><text x="1670" y="38" text-anchor="end" class="sm" style="fill:var(--on-tint)">Rows lost in steps 1 to 4</text>
-<rect x="706" y="54" width="964" height="316" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<rect x="0" y="64" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="106" font-weight="500">SELECT</text><text x="356" y="106" text-anchor="end" class="ax sm">#1</text>
-<rect x="0" y="140" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="182" font-weight="500">DISTINCT</text><text x="356" y="182" text-anchor="end" class="ax sm">#2</text>
-<rect x="0" y="216" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="258" font-weight="500">FROM / JOIN</text><text x="356" y="258" text-anchor="end" class="ax sm">#3</text>
-<rect x="0" y="292" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="334" font-weight="500">WHERE</text><text x="356" y="334" text-anchor="end" class="ax sm">#4</text>
-<rect x="0" y="368" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="410" font-weight="500">GROUP BY</text><text x="356" y="410" text-anchor="end" class="ax sm">#5</text>
-<rect x="0" y="444" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="486" font-weight="500">HAVING</text><text x="356" y="486" text-anchor="end" class="ax sm">#6</text>
-<rect x="0" y="520" width="380" height="62" rx="8" fill="var(--track)" /><text x="24" y="562" font-weight="500">ORDER BY</text><text x="356" y="562" text-anchor="end" class="ax sm">#7</text>
-<path d="M386 247C550 247 540 105 718 105" fill="none" stroke="var(--green)" stroke-width="3.5" />
-<path d="M386 323C560 323 550 177 718 177" fill="none" stroke="var(--green)" stroke-width="3.5" />
-<path d="M386 399C570 399 560 249 718 249" fill="none" stroke="var(--green)" stroke-width="3.5" />
-<path d="M386 475C580 475 570 321 718 321" fill="none" stroke="var(--green)" stroke-width="3.5" />
-<path d="M386 95C530 95 510 417 718 417" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
-<path d="M386 171C520 171 500 489 718 489" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
-<path d="M386 551H718" fill="none" stroke="var(--road)" stroke-width="3" stroke-dasharray="9 7" />
-<text x="734" y="117" font-weight="500">1. FROM / JOIN</text><text x="1030" y="117" class="sm" style="fill:var(--on-tint)">Read and combine tables</text>
-<text x="734" y="189" font-weight="500">2. WHERE</text><text x="1030" y="189" class="sm" style="fill:var(--on-tint)">Keep or discard individual rows</text>
-<text x="734" y="261" font-weight="500">3. GROUP BY</text><text x="1030" y="261" class="sm" style="fill:var(--on-tint)">Collect rows into groups</text>
-<text x="734" y="333" font-weight="500">4. HAVING</text><text x="1030" y="333" class="sm" style="fill:var(--on-tint)">Keep or discard whole groups</text>
-<rect x="720" y="388" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="429" font-weight="500">5. SELECT</text><text x="1030" y="429" class="ax sm">Compute columns and totals</text>
-<rect x="720" y="460" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="501" font-weight="500">6. DISTINCT</text><text x="1030" y="501" class="ax sm">Remove duplicate output rows</text>
-<rect x="720" y="532" width="950" height="58" rx="8" fill="var(--track)" /><text x="742" y="573" font-weight="500">7. ORDER BY</text><text x="1030" y="573" class="ax sm">Sort the final result</text>
+# SELECT is written first but runs fifth
+text: The clauses of a query in the order they are written, SELECT, DISTINCT, FROM and JOIN, WHERE, GROUP BY, HAVING, and ORDER BY, joined by lines to the order they run in: FROM and JOIN first, then WHERE, GROUP BY, HAVING, SELECT, DISTINCT, and ORDER BY. The first four steps are green, because rows are lost only there, so read them first when you check for completeness.
+svg h=500
+<text class="ax" x="0" y="36">As written</text>
+<text class="ax" x="830" y="36">As it runs</text>
+<path d="M260 100C530 100 530 348 800 348" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M260 162C530 162 530 410 800 410" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M260 224C530 224 530 100 800 100" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M260 286C530 286 530 162 800 162" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M260 348C530 348 530 224 800 224" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M260 410C530 410 530 286 800 286" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M260 472C530 472 530 472 800 472" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="0" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="0" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="0" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="0" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="0" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="0" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text class="ax" x="830" y="112">1</text>
+<text x="874" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text class="ax" x="830" y="174">2</text>
+<text x="874" y="174" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text class="ax" x="830" y="236">3</text>
+<text x="874" y="236" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text class="ax" x="830" y="298">4</text>
+<text x="874" y="298" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text class="ax" x="830" y="360">5</text>
+<text x="874" y="360" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text class="ax" x="830" y="422">6</text>
+<text x="874" y="422" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text class="ax" x="830" y="484">7</text>
+<text x="874" y="484" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<path d="M1150 76V310" fill="none" stroke="var(--green)" stroke-width="4" />
+<text x="1186" y="184"><tspan x="1186">Rows are lost in these steps,</tspan><tspan x="1186" dy="50">so read them first when you</tspan><tspan x="1186" dy="50">check for completeness</tspan></text>
 [phone]
-svg w=760 h=780
-<text x="10" y="36" font-weight="500">Execution order (steps 1 to 7)</text>
-<rect x="10" y="56" width="740" height="436" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="34" y="96" class="sm" style="fill:var(--on-tint)">Completeness zone: rows are lost here</text>
-<text x="34" y="152" font-weight="500">1. FROM / JOIN</text><text x="726" y="152" text-anchor="end" class="ax sm">written 3rd</text><text x="34" y="190" class="sm" style="fill:var(--on-tint)">Read and combine tables</text>
-<text x="34" y="246" font-weight="500">2. WHERE</text><text x="726" y="246" text-anchor="end" class="ax sm">written 4th</text><text x="34" y="284" class="sm" style="fill:var(--on-tint)">Filter individual rows</text>
-<text x="34" y="340" font-weight="500">3. GROUP BY</text><text x="726" y="340" text-anchor="end" class="ax sm">written 5th</text><text x="34" y="378" class="sm" style="fill:var(--on-tint)">Collect rows into groups</text>
-<text x="34" y="434" font-weight="500">4. HAVING</text><text x="726" y="434" text-anchor="end" class="ax sm">written 6th</text><text x="34" y="472" class="sm" style="fill:var(--on-tint)">Filter whole groups by totals</text>
-<rect x="10" y="512" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="560" font-weight="500">5. SELECT</text><text x="726" y="560" text-anchor="end" class="ax sm">written 1st (totals)</text>
-<rect x="10" y="602" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="650" font-weight="500">6. DISTINCT</text><text x="726" y="650" text-anchor="end" class="ax sm">written 2nd (dedupe)</text>
-<rect x="10" y="692" width="740" height="76" rx="8" fill="var(--track)" /><text x="34" y="740" font-weight="500">7. ORDER BY</text><text x="726" y="740" text-anchor="end" class="ax sm">written 7th (sort)</text>
+svg h=570 w=760
+<text class="ax" x="0" y="36">As written</text>
+<text class="ax" x="466" y="36">As it runs</text>
+<path d="M240 100C340 100 340 364 440 364" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M240 166C340 166 340 430 440 430" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M240 232C340 232 340 100 440 100" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M240 298C340 298 340 166 440 166" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M240 364C340 364 340 232 440 232" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M240 430C340 430 340 298 440 298" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M240 496C340 496 340 496 440 496" fill="none" stroke="var(--line)" stroke-width="4" />
+<text x="0" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text x="0" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text x="0" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text x="0" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text x="0" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text x="0" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text x="0" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+<text class="ax" x="466" y="112">1</text>
+<text x="510" y="112" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM, JOIN</text>
+<text class="ax" x="466" y="178">2</text>
+<text x="510" y="178" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<text class="ax" x="466" y="244">3</text>
+<text x="510" y="244" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<text class="ax" x="466" y="310">4</text>
+<text x="510" y="310" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<text class="ax" x="466" y="376">5</text>
+<text x="510" y="376" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">SELECT</text>
+<text class="ax" x="466" y="442">6</text>
+<text x="510" y="442" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">DISTINCT</text>
+<text class="ax" x="466" y="508">7</text>
+<text x="510" y="508" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">ORDER BY</text>
+small Rows are lost only in the green steps.
 ```
 
 <MultipleChoice id="MCQ-ISC-00226">
@@ -300,24 +330,43 @@ SQL reads the condition as `Status = 'Open' OR (Status = 'Disputed' AND Amount >
 Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount > 10000` returns only invoices 5002, 5003, and 5005. Whenever a `WHERE` clause mixes `AND` and `OR` without parentheses, work out what it really says before you trust the result.
 
 ```drawing
-# Missing parentheses let AND bind before OR and double the rows
-text: Side-by-side comparison of Bear Co.'s WHERE clause without and with parentheses. Without parentheses, AND binds before OR, so SQL reads Status = 'Open' OR (Status = 'Disputed' AND Amount > 10000) and returns 6 invoices totaling $110,000, including small open invoices of $7,000, $4,000, and $6,000. With parentheses around the two status tests, SQL keeps only the 3 invoices over $10,000: 5002, 5003, and 5005, totaling $93,000.
-[left 50]
-code Without parentheses
-- WHERE Status = 'Open'
-- (hl) > OR Status = 'Disputed'
-- (hl) > AND Amount > 10000
-small SQL reads: Open OR (Disputed AND > 10000)
-text Returns __=yellow 6 rows ($110,000)__
-small Includes $7,000, $4,000, and $6,000 open invoices
-[right]
-code With parentheses
-- (hl) WHERE (Status = 'Open'
-- (hl) > OR Status = 'Disputed')
-- > AND Amount > 10000
-small Tests status first, then applies Amount > 10000
-text Returns __3 rows ($93,000)__
-small Invoices 5002, 5003, and 5005 only
+# Parentheses decide what the $10,000 test applies to
+text: Two ways to group the same three tests. Without parentheses, SQL joins the amount test to the disputed status alone: open invoices of any amount, or disputed invoices over $10,000. It returns 6 invoices that total $110,000. With parentheses around the two statuses, the amount test applies to both, and the query returns 3 invoices that total $93,000.
+svg h=384
+<text x="0" y="34" font-weight="500">Without parentheses</text>
+<rect x="0" y="62" width="392" height="96" fill="var(--track)" />
+<text x="32" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
+<text class="ax" x="447" y="123" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<rect x="502" y="62" width="888" height="96" fill="var(--track)" />
+<text x="534" y="123.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Disputed' AND Amount &gt; 10000</text>
+<text x="1680" y="102" text-anchor="end" font-weight="500">6 invoices</text>
+<text class="ax" x="1680" y="150" text-anchor="end">$110,000</text>
+<text x="0" y="254" font-weight="500">With parentheses</text>
+<rect x="0" y="282" width="888" height="96" fill="var(--tint)" />
+<text x="32" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open' OR Status = 'Disputed'</text>
+<text class="ax" x="956" y="343" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<rect x="1024" y="282" width="366" height="96" fill="var(--tint)" />
+<text x="1056" y="343.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="1680" y="322" text-anchor="end" font-weight="500">3 invoices</text>
+<text class="ax" x="1680" y="370" text-anchor="end">$93,000</text>
+[phone]
+svg h=790 w=760
+<text x="0" y="34" font-weight="500">Without parentheses</text>
+<rect x="0" y="60" width="540" height="86" fill="var(--track)" />
+<text x="32" y="116.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Status = 'Open'</text>
+<text class="ax" x="270" y="196" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">OR</text>
+<rect x="0" y="218" width="540" height="136" fill="var(--track)" />
+<text x="32" y="275.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Disputed'</tspan><tspan x="32" dy="48">AND Amount &gt; 10000</tspan></text>
+<text x="760" y="196" text-anchor="end" font-weight="500">6 invoices</text>
+<text class="ax" x="760" y="244" text-anchor="end">$110,000</text>
+<text x="0" y="464" font-weight="500">With parentheses</text>
+<rect x="0" y="490" width="540" height="136" fill="var(--tint)" />
+<text x="32" y="547.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none"><tspan x="32">Status = 'Open'</tspan><tspan x="32" dy="48">OR Status = 'Disputed'</tspan></text>
+<text class="ax" x="270" y="676" text-anchor="middle" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">AND</text>
+<rect x="0" y="698" width="540" height="86" fill="var(--tint)" />
+<text x="32" y="754.0" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">Amount &gt; 10000</text>
+<text x="760" y="626" text-anchor="end" font-weight="500">3 invoices</text>
+<text class="ax" x="760" y="674" text-anchor="end">$93,000</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00227">
@@ -360,8 +409,6 @@ SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = '
 
 #### Excluding Several Values {/* #excluding-several-values */}
 
-<Picture name="two-books" />
-
 `NOT` and `<>` set a trap of their own when a query must leave out more than one value. Suppose an analyst wants the invoices that are neither paid nor disputed and writes `WHERE Status <> 'Paid' OR Status <> 'Disputed'`. In plain English that sounds right, but SQL tests each row against each condition. A paid invoice is not Disputed, so the second condition is true for it; a disputed invoice is not Paid, so the first is true for it. Every invoice with a status passes one test or the other, and the query returns all eight rows.
 
 To exclude several values, every test must hold at once, so the conditions are joined with `AND`:
@@ -397,7 +444,7 @@ The auditor wants entries that are not AP and not AR. By De Morgan's law, `NOT (
 | `BETWEEN x AND y` | Matches a range, **including both endpoints** | `Amount BETWEEN 1000 AND 5000` |
 | `LIKE` | Matches a text pattern: `%` stands for any number of characters (including none) and `_` for exactly one | `CustomerName LIKE 'P%'` |
 
-<Picture name="robot-test" />
+<Picture name="magnifier" />
 
 `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, the names that begin with P. `CustomerName LIKE '%Inc.'` returns Polar Inc. and Grizzly Inc., the names that end in "Inc.". `AccountCode LIKE '4_0'` would match 400, 410, and 4X0, but not 4000. Whether `LIKE` treats capital and small letters as the same depends on the database's settings, so a pattern test on names should not assume it.
 
@@ -424,22 +471,34 @@ WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 ```
 
 ```drawing
-# Quick check: LIKE wildcards, operator precedence, and BETWEEN endpoints
-text: Decision reference table for SQL WHERE operators on Bear Co.'s data. Precedence runs NOT first, then AND, then OR, so wrap mixed tests in parentheses. LIKE with percent (%) matches zero or more characters (such as 'P%' matching Polar Inc. and Panda Industries, or '%Inc.' matching Polar Inc. and Grizzly Inc.). LIKE with underscore (_) matches exactly one character (such as '4_0' matching 400 and 410, not 4000). BETWEEN includes both endpoints, which suits numeric ranges but can drop December 31 afternoon timestamps unless replaced by a half-open range using less than January 1.
-table tight <Operator or pattern | <Bear Co. example | <Completeness watch-out
-- <NOT, then AND, then OR | <(Open OR Disputed) AND > 10k | <Add parentheses when mixing AND and OR
-- <LIKE 'P%' | <Polar Inc., Panda Industries | <% matches zero or more characters; case varies
-- <LIKE '%Inc.' | <Polar Inc., Grizzly Inc. | <Leading % matches any prefix before Inc.
-- <LIKE '4_0' | <400, 410, 4X0 (not 4000) | <_ matches exactly one character
-- <BETWEEN 7000 AND 18000 | <5001, 5003, 5004, 5006 | <Includes both endpoints (>= and <=)
-- <BETWEEN Dec 1 AND Dec 31 | <__=yellow Drops 12-31 14:30__ | <__Use < '2027-01-01'__ for timestamps
+# BETWEEN stops as December 31 begins
+text: The last days of December 2026, with invoice 5006 stamped December 31 at 2:30 p.m. BETWEEN '2026-12-01' AND '2026-12-31' stops at the first instant of December 31, so it leaves the invoice out. The test for dates on or after December 1 and before January 1 runs to the end of December 31, so it takes the invoice in.
+svg h=400
+<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN '2026-12-01' AND '2026-12-31'</text>
+<bar x="0" y="58" width="900" height="56" class="gray" />
+<text x="0" y="186" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&gt;= '2026-12-01' AND &lt; '2027-01-01'</text>
+<bar x="0" y="210" width="1400" height="56" class="green" />
+<path d="M1202 40V330" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="1226" y="46">Invoice 5006</text>
+<text class="ax" x="1226" y="92">2:30 p.m.</text>
+<path d="M0 330H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M400 318V342M900 318V342M1400 318V342" fill="none" stroke="var(--text)" stroke-width="3" />
+<text class="ax" x="650" y="388" text-anchor="middle">December 30</text>
+<text x="1150" y="388" text-anchor="middle" font-weight="500">December 31</text>
+<text class="ax" x="1540" y="388" text-anchor="middle">January 1</text>
 [phone]
-table tight <Rule or pattern | <Key behavior
-- <NOT, AND, OR ;; Precedence order | <Wrap mixed AND/OR in parentheses
-- <LIKE 'P%' ;; Polar, Panda | <% matches zero or more characters
-- <LIKE '4_0' ;; 400, 410 (not 4000) | <_ matches exactly one character
-- <BETWEEN x AND y ;; Numeric range | <Includes both endpoints (>= and <=)
-- <BETWEEN dates ;; With timestamp | <__=yellow Drops 12-31 14:30__; __use < next day__
+svg h=392 w=760
+<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">BETWEEN ... AND '2026-12-31'</text>
+<bar x="0" y="56" width="250" height="56" class="gray" />
+<text x="0" y="180" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">&lt; '2027-01-01'</text>
+<bar x="0" y="202" width="650" height="56" class="green" />
+<path d="M492 62V320" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="514" y="96">Invoice 5006</text>
+<text class="ax" x="514" y="142">2:30 p.m.</text>
+<path d="M0 320H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M250 308V332M650 308V332" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="450" y="378" text-anchor="middle" font-weight="500">December 31</text>
+<text class="ax" x="112" y="378" text-anchor="middle">December 30</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00229">
@@ -518,7 +577,7 @@ Which of the following `WHERE` clauses returns the same rows as `WHERE CustomerI
 - `WHERE CreditLimit = NULL` returns **nothing**. A control test written this way to find customers without a credit limit would report no exceptions and look clean.
 - `WHERE CreditLimit IS NULL` is the correct test; it returns Sun Bear Sporting. Its opposite is `IS NOT NULL`.
 
-<Picture name="data-center" />
+<Picture name="form" />
 
 The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Status <> 'Paid'` would skip them, because NULL is not known to be different from 'Paid'. When a column can be empty, ask what the query does with the empty rows.
 
@@ -688,32 +747,53 @@ FROM Customers
 `COUNT(*)` counts rows, so it finds all 5 customers. `COUNT(CreditLimit)` counts only rows where that column has a value, so it finds 4. The gap between the two is a quick way to measure missing data. `AVG` divides the \$160,000 total by the 4 customers that have a limit, giving \$40,000, not by all 5 (which would give \$32,000). `COUNT(DISTINCT CustomerID)` counts different values: run against Invoices it returns 5, because customer 199 counts too.
 
 ```drawing
-# Only COUNT(*) includes Sun Bear Sporting's NULL row
-text: On the left, Bear Co.'s five customers and their credit limits ($50,000, $60,000, $30,000, $20,000, and NULL for Sun Bear Sporting). On the right, five aggregate expressions run on CreditLimit: COUNT(*) returns 5 (every row), COUNT(CreditLimit) returns 4 (skips NULL, exposing 1 missing value), SUM returns $160,000, AVG(CreditLimit) divides $160,000 by 4 for $40,000, and AVG(COALESCE(CreditLimit, 0)) treats the NULL as 0 and divides by 5 for $32,000.
-[left 38]
-cap Bear Co. Customers
-table tight <Customer | Limit
-- <Polar Inc. | $50,000
-- <Grizzly Inc. | 60,000
-- <Panda Ind. | 30,000
-- <Kodiak | 20,000
-- <Sun Bear | __=yellow NULL__
-[right]
-cap How each aggregate handles NULL
-table tight <Expression | Result | <How NULL is treated
-- <COUNT(*) | 5 | <Counts every row (NULL included)
-- <COUNT(CreditLimit) | 4 | <Skips NULL; gap of 1 flags missing data
-- <SUM(CreditLimit) | $160,000 | <Adds the 4 values present
-- <AVG(CreditLimit) | __$40,000__ | <$160,000 ÷ 4 (skips NULL)
-- <AVG(COALESCE(..., 0)) | __=yellow $32,000__ | <$160,000 ÷ 5 (turns NULL into 0)
+# AVG divides by the four limits it can see
+text: The credit limits of Bear Co.'s five customers: Polar $50,000, Grizzly $60,000, Panda $30,000, Kodiak $20,000, and Sun Bear NULL. AVG skips the NULL and divides the $160,000 total by 4, which gives $40,000. When COALESCE turns the NULL into 0, the average divides by 5 and falls to $32,000.
+svg h=476
+<column x="10" y="70" width="170" height="300" class="gray" />
+<text x="95.0" y="420" text-anchor="middle">Polar</text>
+<text class="ax" x="95.0" y="466" text-anchor="middle">$50,000</text>
+<column x="215" y="10" width="170" height="360" class="gray" />
+<text x="300.0" y="420" text-anchor="middle">Grizzly</text>
+<text class="ax" x="300.0" y="466" text-anchor="middle">$60,000</text>
+<column x="420" y="190" width="170" height="180" class="gray" />
+<text x="505.0" y="420" text-anchor="middle">Panda</text>
+<text class="ax" x="505.0" y="466" text-anchor="middle">$30,000</text>
+<column x="625" y="250" width="170" height="120" class="gray" />
+<text x="710.0" y="420" text-anchor="middle">Kodiak</text>
+<text class="ax" x="710.0" y="466" text-anchor="middle">$20,000</text>
+<bar x="830" y="326" width="170" height="40" class="hatch" />
+<text x="915.0" y="420" text-anchor="middle">Sun Bear</text>
+<text x="915.0" y="466" text-anchor="middle" font-weight="500">NULL</text>
+<path d="M0 370H1030" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 130H1030" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M0 178H1030" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="1060" y="136" font-weight="500" fill="var(--green-text)">$40,000</text>
+<text x="1216" y="136">AVG, over the 4 limits</text>
+<text x="1060" y="196" font-weight="500">$32,000</text>
+<text x="1216" y="196">With NULL as 0, over 5</text>
 [phone]
-cap Bear Co. Customers (4 limits, 1 NULL)
-table tight <Expression | Result
-- <COUNT(*) ;; Counts every row | 5
-- <COUNT(CreditLimit) ;; Skips NULL (1 missing) | 4
-- <SUM(CreditLimit) ;; Adds 4 limits | $160,000
-- <AVG(CreditLimit) ;; $160,000 ÷ 4 | __$40,000__
-- <AVG(COALESCE(..., 0)) ;; $160,000 ÷ 5 | __=yellow $32,000__
+svg h=626 w=760
+<column x="0" y="120" width="144" height="400" class="gray" />
+<text x="72.0" y="570" text-anchor="middle">Polar</text>
+<text class="ax sm" x="72.0" y="616" text-anchor="middle">$50,000</text>
+<column x="154" y="40" width="144" height="480" class="gray" />
+<text x="226.0" y="570" text-anchor="middle">Grizzly</text>
+<text class="ax sm" x="226.0" y="616" text-anchor="middle">$60,000</text>
+<column x="308" y="280" width="144" height="240" class="gray" />
+<text x="380.0" y="570" text-anchor="middle">Panda</text>
+<text class="ax sm" x="380.0" y="616" text-anchor="middle">$30,000</text>
+<column x="462" y="360" width="144" height="160" class="gray" />
+<text x="534.0" y="570" text-anchor="middle">Kodiak</text>
+<text class="ax sm" x="534.0" y="616" text-anchor="middle">$20,000</text>
+<bar x="616" y="476" width="144" height="40" class="hatch" />
+<text x="688.0" y="570" text-anchor="middle">Sun Bear</text>
+<text x="688.0" y="616" text-anchor="middle" font-weight="500">NULL</text>
+<path d="M0 520H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<path d="M0 200H760" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M0 264H760" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 12" />
+<text x="760" y="182" text-anchor="end" font-weight="500" fill="var(--green-text)">AVG: $40,000</text>
+<text x="760" y="310" text-anchor="end">As 0: $32,000</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00235">
@@ -787,7 +867,7 @@ WHERE Amount < 10000
 
 #### Aggregates Over No Rows {/* #aggregates-over-no-rows */}
 
-<Picture name="two-forms" />
+<Picture name="lost-records" />
 
 When `WHERE` keeps no rows at all, a query with aggregate functions and no `GROUP BY` still returns one row, and the functions disagree about what to put in it. `COUNT` returns 0, because it counted and found nothing. `SUM`, `AVG`, `MIN`, and `MAX` return NULL, because there is nothing to add up, average, or compare. Bear Co. has no void invoices:
 
@@ -867,26 +947,87 @@ HAVING SUM(Amount) > 20000
 `WHERE` first removes the paid and disputed invoices, so customer 101's total drops to the \$18,000 still open, and `HAVING` then drops customer 101. The rule of thumb: **`WHERE` filters rows, `HAVING` filters totals.**
 
 ```drawing
-# How WHERE, GROUP BY, and HAVING narrow Bear Co.'s eight invoices
-text: A four-stage narrowing funnel showing Bear Co.'s query step by step. Stage 1 (FROM Invoices) starts with all 8 invoices totaling $131,500. Stage 2 (WHERE Status = 'Open') drops paid invoice 5001 ($12,000) and disputed invoice 5004 ($9,500), leaving 6 open rows totaling $110,000. Stage 3 (GROUP BY CustomerID) collects those 6 rows into 5 customer groups: 102 ($75,000), 101 ($18,000), 104 ($7,000), 103 ($6,000), and 199 ($4,000). Stage 4 (HAVING SUM(Amount) > 20000) drops the four groups at or below $20,000 and keeps only 1 row: customer 102 with 2 invoices totaling $75,000.
-svg w=1680 h=640
-<rect x="20" y="10" width="1630" height="106" rx="8" fill="var(--track)" /><text x="52" y="54" font-weight="500">1. FROM Invoices</text><text x="1618" y="54" text-anchor="end" font-weight="500">8 rows | $131,500</text><text x="52" y="96" class="ax sm">All invoices: 5001 through 5008</text>
-<path d="M835 122v42m-10-12l10 12l10-12" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="154" class="ax sm">Drops 5001 (Paid, $12k) and 5004 (Disputed, $9.5k)</text>
-<rect x="160" y="172" width="1350" height="106" rx="8" fill="var(--track)" /><text x="192" y="216" font-weight="500">2. WHERE Status = 'Open'</text><text x="1478" y="216" text-anchor="end" font-weight="500">6 rows | $110,000</text><text x="192" y="258" class="ax sm">Filters individual rows before grouping: 5002, 5003, 5005, 5006, 5007, 5008</text>
-<path d="M835 284v42m-10-12l10 12l10-12" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="316" class="ax sm">Collects the 6 open rows by customer</text>
-<rect x="300" y="334" width="1070" height="106" rx="8" fill="var(--track)" /><text x="332" y="378" font-weight="500">3. GROUP BY CustomerID</text><text x="1338" y="378" text-anchor="end" font-weight="500">5 groups | $110,000</text><text x="332" y="420" class="ax sm">102: $75k   |   101: $18k   |   104: $7k   |   103: $6k   |   199: $4k</text>
-<path d="M835 446v42m-10-12l10 12l10-12" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="868" y="478" class="sm" style="fill:var(--on-tint)">Drops 4 groups at or below $20,000 (101 fell to $18k)</text>
-<rect x="440" y="496" width="790" height="126" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="835" y="546" text-anchor="middle" font-weight="500">4. HAVING SUM(Amount) &gt; 20000</text><text x="835" y="594" text-anchor="middle" class="sm" style="fill:var(--on-tint)">1 group kept: Customer 102 (2 invoices, $75,000)</text>
+# WHERE drops invoices, then HAVING drops customers
+text: Bear Co.'s query one step at a time. FROM starts with 8 invoices that total $131,500. WHERE keeps the 6 that are open, $110,000. GROUP BY collects them into 5 customers, with one total for each. HAVING keeps the 1 customer whose total is over $20,000: customer 102, with $75,000.
+svg h=326
+<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<icon name="file-text" x="28.0" y="70" size="56" />
+<icon name="file-text" x="100.0" y="70" size="56" />
+<icon name="file-text" x="172.0" y="70" size="56" />
+<icon name="file-text" x="244.0" y="70" size="56" />
+<icon name="file-text" x="28.0" y="142" size="56" />
+<icon name="file-text" x="100.0" y="142" size="56" />
+<icon name="file-text" x="172.0" y="142" size="56" />
+<icon name="file-text" x="244.0" y="142" size="56" />
+<text x="0" y="268" font-weight="500">8 invoices</text>
+<text class="ax" x="0" y="316">$131,500</text>
+<text x="414" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<icon name="file-text" x="442.0" y="70" size="56" class="gray" />
+<icon name="file-text" x="514.0" y="70" size="56" />
+<icon name="file-text" x="586.0" y="70" size="56" />
+<icon name="file-text" x="658.0" y="70" size="56" class="gray" />
+<icon name="file-text" x="442.0" y="142" size="56" />
+<icon name="file-text" x="514.0" y="142" size="56" />
+<icon name="file-text" x="586.0" y="142" size="56" />
+<icon name="file-text" x="658.0" y="142" size="56" />
+<text x="414" y="268" font-weight="500">6 are open</text>
+<text class="ax" x="414" y="316">$110,000</text>
+<text x="828" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<icon name="user" x="856.0" y="70" size="56" />
+<icon name="user" x="928.0" y="70" size="56" />
+<icon name="user" x="1000.0" y="70" size="56" />
+<icon name="user" x="856.0" y="142" size="56" />
+<icon name="user" x="928.0" y="142" size="56" />
+<text x="828" y="268" font-weight="500">5 customers</text>
+<text class="ax" x="828" y="316">One total for each</text>
+<text x="1242" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<icon name="user" x="1270.0" y="70" size="56" class="gray" />
+<icon name="user" x="1342.0" y="70" size="56" class="green" />
+<icon name="user" x="1414.0" y="70" size="56" class="gray" />
+<icon name="user" x="1270.0" y="142" size="56" class="gray" />
+<icon name="user" x="1342.0" y="142" size="56" class="gray" />
+<text x="1242" y="268" font-weight="500">1 is over $20,000</text>
+<text class="ax" x="1242" y="316">Customer 102: $75,000</text>
 [phone]
-svg w=760 h=750
-<rect x="10" y="10" width="740" height="118" rx="8" fill="var(--track)" /><text x="34" y="52" font-weight="500">1. FROM Invoices</text><text x="726" y="52" text-anchor="end" font-weight="500">8 rows</text><text x="34" y="96" class="ax sm">All invoices 5001 to 5008 ($131,500)</text>
-<path d="M46 134v42m-9-11l9 11l9-11" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="76" y="167" class="ax sm">Drops 5001 (Paid) &amp; 5004 (Disputed)</text>
-<rect x="30" y="182" width="700" height="118" rx="8" fill="var(--track)" /><text x="54" y="224" font-weight="500">2. WHERE Status = 'Open'</text><text x="706" y="224" text-anchor="end" font-weight="500">6 rows</text><text x="54" y="268" class="ax sm">Filters rows first ($110,000 open)</text>
-<path d="M66 306v42m-9-11l9 11l9-11" fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="96" y="339" class="ax sm">Totals each customer's open rows</text>
-<rect x="40" y="354" width="680" height="132" rx="8" fill="var(--track)" /><text x="64" y="396" font-weight="500" class="sm">3. GROUP BY CustomerID</text><text x="696" y="396" text-anchor="end" font-weight="500" class="sm">5 groups</text><text x="64" y="438" class="ax sm">102: $75k | 101: $18k | 104: $7k</text><text x="64" y="472" class="ax sm">103: $6k | 199: $4k</text>
-<path d="M86 492v42m-9-11l9 11l9-11" fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" /><text x="116" y="525" class="sm" style="fill:var(--on-tint)">Drops 4 groups &lt;= $20,000</text>
-<rect x="70" y="540" width="620" height="136" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" /><text x="380" y="588" text-anchor="middle" font-weight="500">4. HAVING SUM(Amount) &gt; 20000</text><text x="380" y="636" text-anchor="middle" class="sm" style="fill:var(--on-tint)">1 row kept: Cust 102 ($75,000)</text>
-<text x="10" y="724" class="ax sm">WHERE filters rows; HAVING filters totals.</text>
+svg h=880 w=760
+<text x="0" y="34" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">FROM</text>
+<icon name="file-text" x="25.0" y="64" size="50" />
+<icon name="file-text" x="89.0" y="64" size="50" />
+<icon name="file-text" x="153.0" y="64" size="50" />
+<icon name="file-text" x="217.0" y="64" size="50" />
+<icon name="file-text" x="25.0" y="128" size="50" />
+<icon name="file-text" x="89.0" y="128" size="50" />
+<icon name="file-text" x="153.0" y="128" size="50" />
+<icon name="file-text" x="217.0" y="128" size="50" />
+<text x="330" y="100" font-weight="500">8 invoices</text>
+<text class="ax" x="330" y="148">$131,500</text>
+<text x="0" y="264" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">WHERE</text>
+<icon name="file-text" x="25.0" y="294" size="50" class="gray" />
+<icon name="file-text" x="89.0" y="294" size="50" />
+<icon name="file-text" x="153.0" y="294" size="50" />
+<icon name="file-text" x="217.0" y="294" size="50" class="gray" />
+<icon name="file-text" x="25.0" y="358" size="50" />
+<icon name="file-text" x="89.0" y="358" size="50" />
+<icon name="file-text" x="153.0" y="358" size="50" />
+<icon name="file-text" x="217.0" y="358" size="50" />
+<text x="330" y="330" font-weight="500">6 are open</text>
+<text class="ax" x="330" y="378">$110,000</text>
+<text x="0" y="494" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">GROUP BY</text>
+<icon name="user" x="25.0" y="524" size="50" />
+<icon name="user" x="89.0" y="524" size="50" />
+<icon name="user" x="153.0" y="524" size="50" />
+<icon name="user" x="25.0" y="588" size="50" />
+<icon name="user" x="89.0" y="588" size="50" />
+<text x="330" y="560" font-weight="500">5 customers</text>
+<text class="ax" x="330" y="608">One total for each</text>
+<text x="0" y="724" style="font-family:var(--ifm-font-family-monospace);letter-spacing:0;font-variant-ligatures:none">HAVING</text>
+<icon name="user" x="25.0" y="754" size="50" class="gray" />
+<icon name="user" x="89.0" y="754" size="50" class="green" />
+<icon name="user" x="153.0" y="754" size="50" class="gray" />
+<icon name="user" x="25.0" y="818" size="50" class="gray" />
+<icon name="user" x="89.0" y="818" size="50" class="gray" />
+<text x="330" y="790" font-weight="500">1 is over $20,000</text>
+<text class="ax" x="330" y="838">Customer 102: $75,000</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00238">
@@ -928,8 +1069,6 @@ The clauses run in order: `WHERE` filters rows, `GROUP BY` forms groups from the
 </MultipleChoice>
 
 #### NULLs in Groups {/* #nulls-in-groups */}
-
-<Picture name="cloud-desk" />
 
 `GROUP BY` treats NULL differently from `WHERE`. A comparison with NULL is unknown, but when rows are grouped, all the rows with NULL in the grouping column go into **one** group, labeled NULL. (`DISTINCT` works the same way and lists NULL once.) So a summary by status keeps the rows that have no status, which is what an auditor wants, as long as the reader notices the NULL group rather than taking it for a blank line.
 
@@ -986,7 +1125,7 @@ What does the result show for the claims with no approver?
 
 ### Grouping into Categories with CASE {/* #grouping-into-categories-with-case */}
 
-<Picture name="old-computer" />
+<Picture name="aging-piles" />
 
 Many audit summaries sort rows into categories that no column holds: invoices by size, receivables by age. The **`CASE`** expression builds the category row by row. It tests its `WHEN` conditions in the order written, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value, or NULL when there is no `ELSE`.
 
@@ -1011,33 +1150,20 @@ GROUP BY CASE WHEN Amount >= 20000 THEN 'Large'
 
 Invoice 5002 (\$45,000) also meets the Medium test, but `CASE` stops at the first true condition, so it is counted once, as Large. The order of the tests matters: with the Medium test written first, every invoice of \$10,000 or more would land in Medium, and the Large band would not appear at all. A comparison with NULL is unknown, not true, so a row with a NULL amount would skip every `WHEN` and fall to the `ELSE`.
 
-<Picture name="tilted-scale" />
+<Picture name="calculator-tape" />
 
 Two checks catch most `CASE` errors. Read the bands for overlaps and gaps the objective does not intend, and reconcile the band totals to the source table, here 8 invoices and \$131,500. A row that fits no band, in a `CASE` with no `ELSE`, lands in a NULL group, which the reconciliation shows. `CASE` can also total by condition in one pass: `SUM(CASE WHEN Status = 'Open' THEN Amount ELSE 0 END)` adds only the open amounts, so one query can show open and paid totals side by side.
 
 ```drawing
-# Annotated CASE query and its reconciled output on Bear Co.'s invoices
-text: On the left, Bear Co.'s SQL query using CASE to sort invoices into Large ($20,000 or more), Medium ($10,000 to $19,999), and Small (under $10,000), with the highest threshold tested first because CASE stops at the first true WHEN. On the right, the matching output table: Large has 2 invoices totaling $75,000, Medium has 2 invoices totaling $30,000, and Small has 4 invoices totaling $26,500, reconciling to all 8 invoices and $131,500.
-[left 56]
-code Bear Co. size-band query
-- SELECT CASE
-- (hl) > WHEN Amount >= 20000 THEN 'Large'
-- > WHEN Amount >= 10000 THEN 'Medium'
-- > ELSE 'Small'
-- > END AS SizeBand,
-- > COUNT(*) AS Invoices,
-- > SUM(Amount) AS Total
-- FROM Invoices
-- GROUP BY CASE ... END
-small Highest cutoff comes first: CASE stops at the first true WHEN
-[right]
-cap Matching output table
-table tight <SizeBand | Invoices | Total
-- <__Large__ | 2 | $75,000
-- <Medium | 2 | 30,000
-- <Small | 4 | 26,500
-- (total) All rows | 8 | $131,500
-small Reconciles to all 8 invoices and $131,500 in the table
+# Test for Medium first, and nothing is Large
+text: The same 8 invoices, $131,500 in all, sorted by two versions of the CASE. With the Large test first, 2 invoices of $75,000 are Large, 2 of $30,000 are Medium, and 4 of $26,500 are Small. With the Medium test first, CASE stops there for every invoice of $10,000 or more, so 4 invoices of $105,000 are Medium, 4 of $26,500 are Small, and none is Large.
+stack max=131500 The Large test first
+- green 75000 $75,000 ;; Large, 2 invoices
+- dark 30000 $30,000 ;; Medium, 2 invoices
+- gray 26500 $26,500 ;; Small, 4 invoices
+stack max=131500 The Medium test first
+- dark 105000 $105,000 ;; Medium, 4 invoices
+- gray 26500 $26,500 ;; Small, 4 invoices
 ```
 
 <MultipleChoice id="MCQ-ISC-00240">

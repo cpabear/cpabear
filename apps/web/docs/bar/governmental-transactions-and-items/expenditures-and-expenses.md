@@ -5,7 +5,7 @@ description: "Expenditures under modified accrual and expenses under accrual, an
 
 # Expenditures and Expenses
 
-<Picture name="cash-chest" />
+<Picture name="two-books" />
 
 Governments report two different measures of what they spend. Governmental funds report **expenditures**: decreases in current financial resources, recognized on the modified accrual basis. The government-wide statements and proprietary funds report **expenses**: the cost of economic resources used up, recognized on the accrual basis. Buying a \$500,000 fire truck with a 10-year life and no salvage value is a \$500,000 expenditure this year but only \$50,000 of expense per year over its life.
 
@@ -30,7 +30,7 @@ If a question says "General Fund" or "governmental fund," think expenditures. If
 
 ## Expenditures Under Modified Accrual {/* #expenditures-under-modified-accrual */}
 
-<Picture name="government" />
+<Picture name="packages" />
 
 The general rule is that an expenditure is recognized when the related **fund liability is incurred**: when the goods are received or the services are performed. Most expenditures (salaries, utilities, supplies under the purchase method) follow this rule, just as they would under accrual.
 
@@ -133,7 +133,7 @@ Under the purchase method, supplies are expenditures when bought, so Year 2 expe
 
 #### Prepaid Insurance and Similar Items {/* #prepaid-insurance-and-similar-items */}
 
-<Picture name="forecast-hedge-shield" />
+<Picture name="insurance" />
 
 Prepaid items, such as an insurance policy or a maintenance contract paid in advance, follow the same two methods with one difference. Under the purchase method, significant amounts of **inventory** must still be reported in the balance sheet, offset by nonspendable fund balance. **Prepaid items** need not be: payments for insurance and similar services that extend over more than one period may be reported as expenditures of the period in which they are made, with no asset carried forward. Under the consumption method, the unexpired portion is a prepaid asset, with an equal amount of nonspendable fund balance, and only the expired portion is an expenditure. Government-wide, the accrual basis always allocates the cost to the periods it covers.
 
@@ -157,27 +157,13 @@ Cr. Prepaid Insurance[a] 6,000
 ```
 
 ```drawing
-# Purchase vs. consumption method: Bear City's supplies and prepaid insurance
-text: Side-by-side column charts comparing Bear City's Year 1 expenditures and government-wide expenses under the purchase method versus the consumption method. For supplies ($60,000 purchased, $8,000 on hand at year-end, $52,000 used), the purchase method charges $60,000 to expenditures while the consumption method and government-wide statements charge $52,000; all three report $8,000 of inventory on the balance sheet (with nonspendable fund balance in the fund). For the October 1 one-year insurance policy ($24,000 paid, 3 months expired = $6,000, 9 months remaining = $18,000), the purchase method charges $24,000 with no prepaid asset required, whereas the consumption method and government-wide statements charge $6,000 and report an $18,000 prepaid asset.
-[left 48]
-columns h=360 $ max=60
-- dark Purchase // (Fund) | 60
-- green Consump. // (Fund) | 52
-- green Gov-wide // (Accrual) | 52
-small Supplies ($000): all three report $8k ending inventory
-[right]
-columns h=360 $ max=24
-- dark Purchase // (Fund) | 24
-- green Consump. // (Fund) | 6
-- green Gov-wide // (Accrual) | 6
-small Prepaid insurance ($000): Consumption & GW carry $18k asset
-[phone]
-table Bear City ($000) | Purch. | Cons.
-- Supplies exp. ($60k bought) | $60 | $52
-- Supplies asset (Dec 31) | $8 | $8
-- Insurance exp. ($24k Oct 1) | $24 | $6
-- Prepaid asset (Dec 31) | $0 req. | $18
-small Government-wide accrual always matches the consumption method.
+# Two methods for the same $24,000 of insurance
+text: Bear City pays $24,000 on October 1 for a one-year policy. Under the purchase method, all $24,000 is an expenditure of this year. Under the consumption method, as in the government-wide statements, three months or $6,000 is this year's cost, and nine months or $18,000 is prepaid at December 31.
+stack max=24000 Purchase method
+- dark 24000 $24,000 ;; This year's cost
+stack max=24000 Consumption method, and government-wide
+- dark 6000 $6,000 ;; This year's cost
+- green 18000 $18,000 ;; Prepaid, for next year
 ```
 
 <MultipleChoice id="MCQ-BAR-01204">
@@ -199,7 +185,7 @@ Under the purchase method, a governmental fund may report payments for insurance
 
 ### Debt Service {/* #debt-service */}
 
-<Picture name="statehouse" />
+<Picture name="bond" />
 
 Principal and interest on general long-term debt are expenditures, usually of the **debt service fund**, when they are **due**. Interest is not accrued between payment dates.
 
@@ -214,21 +200,12 @@ Cr. Cash[a] 575,000
 There is one optional exception. If the government has already provided resources to the debt service fund for principal and interest that fall due **early in the next year** (no more than one month after year-end), it may accrue the expenditure and the liability at year-end.
 
 ```drawing
-# Debt service timing: Bear City's $575,000 payment (when due vs. as accrued)
-text: Timeline contrasting modified accrual debt service recognition with government-wide accrual for Bear City's $500,000 principal installment and $75,000 interest payment ($575,000 total). Between payment dates, government-wide statements accrue interest expense continuously as time passes, while the debt service fund accrues $0 interest. An optional modified accrual exception permits accruing principal and interest due within one month after year-end only if resources have already been provided to the debt service fund. On the due date, the fund records $575,000 of debt service expenditures ($500,000 principal plus $75,000 interest), while government-wide reduces Bonds Payable by $500,000 (not an expense) and pays the accrued interest.
-timeline 0..12
-- span green row=2 0..10.5 Accrual (Gov-Wide): interest accrues continuously
-- span gray row=1 0..9.2 Modified Accrual (Fund): $0 interest accrued until due
-- 0 ^ Start of period ;; Interest begins accruing
-- 7.5 Year-end ;; GW accrues interest; Fund $0
-- 8.8 ^ Optional 1-mo. window ;; Only if resources already provided
-- 10.5 Due date ;; Fund: $575k exp.; GW: -$500k debt
-[phone]
-timeline upright 0..12
-- 0 Start of interest period ;; Government-wide accrues interest continuously
-- 7.5 Year-end cutoff ;; Fund accrues $0 unless optional exception applies
-- 8.8 Optional 1-month window ;; Allowed only if resources already in debt service fund
-- 10.5 Payment due date ;; Fund: $500k principal + $75k int. exp.; GW: -$500k debt
+# The debt service fund waits for the due date
+text: Debt service on Bear City's bonds. Government-wide, interest expense builds up from one payment date to the next. The debt service fund records nothing in between. On the due date it records expenditures of $575,000, which is $500,000 of principal and $75,000 of interest.
+timeline 0..6 pad=210
+- span green 0..6 Interest expense builds up, government-wide
+- 0 w=360 Last payment
+- 6 w=400 Due date ;; $575,000 in the fund
 ```
 
 <MultipleChoice id="MCQ-BAR-01205">
@@ -356,7 +333,7 @@ The capital outlay expenditure is recognized as the contractor performs and bill
 
 ### Pass-Through Grants {/* #pass-through-grants */}
 
-<Picture name="city-safety-hub" />
+<Picture name="moves-cash" />
 
 Governments often receive grant money that they must hand on to others. A state education grant may flow through a county to its school districts, or a federal housing grant through a city to local nonprofit organizations. The government in the middle is the recipient, and the entities it pays are subrecipients.
 
@@ -367,6 +344,14 @@ The exception is a government that serves only as a **cash conduit**: it merely 
 <Picture name="paving" />
 
 For example, Kodiak County receives \$500,000 of state road aid that it must distribute to its cities. If the county chooses which city projects qualify and monitors the cities' compliance, it reports \$500,000 of revenue and \$500,000 of intergovernmental expenditures. If state law fixes each city's share and the county only writes the checks, it reports the money in a custodial fund.
+
+```drawing
+# Writing the checks is not running the program
+text: Kodiak County passes $500,000 of state road aid on to its cities. If it chooses the projects and monitors the cities, it reports revenue and expenditures of $500,000. If it only writes the checks, it reports the money in a custodial fund.
+cards h=220
+- ![checklist] It chooses and monitors ;; Revenue and expenditures
+- ![check] It only writes the checks ;; A custodial fund
+```
 
 <MultipleChoice id="MCQ-BAR-01210">
 
@@ -438,29 +423,13 @@ Cr. Accrued Wages Payable[l] 150,000
 ```
 
 ```drawing
-# Modified accrual vs. accrual: matured leave split and major timing gaps
-text: Two-panel visual comparing modified accrual expenditures with accrual expenses from the chapter examples. Left: stacked bar splitting $120,000 of employee leave earned during the year into $90,000 matured and paid (recorded as both a governmental fund expenditure and a government-wide expense) and $30,000 unmatured (recorded only as a government-wide expense and long-term liability, just like unmatured claims, judgments, pensions, and OPEB). Right: side-by-side columns (in thousands) contrasting fund expenditures versus government-wide expenses for a $500,000 10-year asset ($500k outlay vs. $50k depreciation), $200,000 bond principal ($200k expenditure vs. $0 expense), and $120,000 leave ($90k matured vs. $120k earned).
-[left 48]
-stack max=120000 Employee leave earned: $120,000 total
-- green 90000 $90,000 ;; Matured (Fund + GW)
-- dark 30000 $30,000 ;; Unmatured (GW)
-small Claims, judgments, pensions, and OPEB follow the same matured-only rule in governmental funds.
-[right]
-columns h=370 $
-- (legend) dark Fund expend. ($000)
-- (legend) green GW expense ($000)
-- Asset // ($500k) | 500 | 50
-- Bond // principal | 200 | 0
-- Leave // earned | 90 | 120
-small Principal reduces Bonds Payable government-wide ($0 expense)
-[phone]
-stack max=120000 Leave earned ($120,000): matured vs. long-term
-- green 90000 $90,000 ;; Matured & paid (Fund + GW)
-- dark 30000 $30,000 ;; Unmatured (GW LT liability)
-table Transaction ($000) | Fund | GW
-- Buy 10-yr asset | $500 | $50
-- Pay bond principal | $200 | $0
-- Leave earned ($90k mat.) | $90 | $120
+# Leave costs $120,000, but the fund shows $90,000
+text: Employees earn $120,000 of leave in the year. The $90,000 that matures and is paid is both an expenditure of the fund and an expense. The other $30,000 is an expense in the government-wide statements alone.
+stack max=120000 Expenditure in the fund
+- dark 90000 $90,000 ;; Matured and paid
+stack max=120000 Expense, government-wide
+- dark 90000 $90,000 ;; Matured and paid
+- green 30000 $30,000 ;; Still owed
 ```
 
 <MultipleChoice id="MCQ-BAR-01212">
@@ -495,7 +464,7 @@ The general fund recognizes expenditures on the modified accrual basis: supplies
 
 ## Converting Fund Expenditures to Government-Wide Expenses {/* #converting-fund-expenditures-to-government-wide-expenses */}
 
-<Picture name="four-envelopes" />
+<Picture name="calculator-tape" />
 
 When the government-wide statements are prepared, governmental fund expenditures are converted to expenses. The full set of conversion adjustments is covered in [Deriving Government-Wide Financial Statements](deriving-government-wide-financial-statements.md); here is the expenditure side for one fund.
 
@@ -533,28 +502,24 @@ The supplies adjustment works because the purchase method expensed everything bo
 A lease paid from a governmental fund needs two more adjustments. At commencement the fund records a capital outlay expenditure and an equal other financing source for the initial lease liability, and each later payment is a debt service expenditure for principal and interest. Government-wide, the capital outlay becomes a lease asset that is amortized, and the principal payments reduce the lease liability, so only the amortization and the interest are expenses.
 
 ```drawing
-# Bear City conversion: $3,050k General Fund expenditures to $2,640k expenses
-text: Waterfall bridge converting Bear City's $3,050,000 General Fund expenditures to $2,640,000 government-wide expenses (in thousands). Starting from $3,050k total fund expenditures, subtract capital outlay (-$400k), add depreciation expense (+$180k), subtract debt service principal (-$250k), subtract the increase in supplies inventory from $30k to $45k (-$15k, since the purchase method charged all $300k bought while only $285k was used), add the increase in accrued interest (+$15k), and add the unmatured increase in compensated absences (+$60k), arriving at $2,640,000 of government-wide expenses.
-bridge h=460 $
-- (start) Fund // expend. | 3050
-- dark Capital // outlay | -400
-- green Depr. // expense | +180
-- dark Debt // principal | -250
-- dark Supplies // inv. rise | -15
-- green Accrued // interest | +15
-- green Comp. // absences | +60
-- (total) Gov-wide // expenses | 2640
-small Amounts in thousands ($000): outlays, principal, and inventory build come out; depreciation and accruals go in
+# From fund expenditures to $2,640,000 of expenses
+text: Bear City's General Fund, in thousands of dollars. Expenditures of 3,050 become expenses of 2,640. Capital outlay takes off 400 and depreciation adds 180. Debt principal takes off 250. The other items add a net 60: 60 more owed for leave and 15 more interest, less 15 of supplies still on hand.
+bridge h=380 min=2000 max=3200
+- (start) Expenditures | 3050
+- Capital outlay | -400
+- Depreciation | +180
+- Debt principal | -250
+- Other, net | +60
+- (total) Expenses | 2640
+small In thousands of dollars. The columns start at $2,000,000.
 [phone]
-table Bear City conversion | $000
-- (label) General Fund expenditures | $3,050
-- - Capital outlay (equipment) | -400
-- + Depreciation expense | +180
-- - Debt service principal | -250
-- - Supplies inventory increase ($45k - $30k) | -15
-- + Accrued interest increase | +15
-- + Compensated absences increase | +60
-- (total) Government-wide expenses | $2,640
+table Bear City's General Fund | In thousands
+- Expenditures | $3,050
+- Capital outlay | (400)
+- Depreciation | 180
+- Debt principal | (250)
+- Other, net | 60
+- (total) Expenses | $2,640
 ```
 
 <MultipleChoice id="MCQ-BAR-01213">
@@ -586,7 +551,7 @@ Start from the fund's expenditures of \$3,092,000. Remove the \$240,000 capital 
 
 ### Short-Term Leases {/* #short-term-leases */}
 
-<Picture name="sale-leaseback-building" />
+<Picture name="calendar" />
 
 Not every rental creates a lease liability. GASB 87 exempts **short-term leases**: leases whose maximum possible term under the contract, at commencement, is 12 months or less, **including any options to extend**, however likely or unlikely their exercise. A short-term lease creates no lease asset and no lease liability. The lessee reports its payments as outflows of resources based on the contract's payment provisions, as expenditures in a governmental fund and as expenses government-wide, so no conversion adjustment is needed.
 

@@ -23,7 +23,7 @@ This chapter works three exercises for tax year 2026: an S corporation sharehold
 
 {/* #EX-TCP-00001 */}
 
-<Picture name="basis-two-way-tanks" />
+<Picture name="camp-gear" />
 
 Sun Bear Outfitters Inc. is a calendar-year S corporation that sells and rents camping gear. It has been an S corporation since it was formed, so it has no accumulated E&P. Dana owns all of its stock and works in the business full time.
 
@@ -104,29 +104,16 @@ Message 4 points to an error without naming it, and one error raised no message 
 | **Line 15, ending stock basis** | **\$0** |
 
 ```drawing
-# Corrected Form 7203 eliminates the $24,000 phantom distribution gain
-text: A bridge of Dana's corrected 2026 stock basis in Sun Bear Outfitters Inc. Starting from $0, Dana's $40,000 cash contribution adds $40,000; the contributed land adds $0 because its $45,000 assumed mortgage exceeds its $30,000 basis, triggering $15,000 of Section 357(c) gain off the K-1. Income items of $23,000 (interest, Section 311(b) gain on distributed stock, and tax-exempt interest) raise basis to $63,000. Distributions of $55,000 ($25,000 cash plus stock at $30,000 FMV) come before losses and are entirely tax-free, leaving $8,000. Nondeductible expenses of $3,000 reduce basis to $5,000, and losses take stock basis to $0 (with the next $30,000 of losses using Dana's prior-year $30,000 debt basis).
-bridge h=380 $ min=0
-- (start) Cash contrib. // (land adds $0) | 40000
-- K-1 income // (incl. §311(b)) | +23000
-- Distributions // (stock at FMV) | -55000
-- Nondeduct. // expenses | -3000
-- Losses to // stock basis | -5000
-- (total) Ending // stock basis | 0
-note Five planted errors fixed ;; Land mortgage excess is $15,000 §357(c) gain; distributions ($55,000 at FMV) precede losses ($0 distribution gain, not $24,000); $3,000 nondeductible added; debt basis starts at $30,000, not $50,000.
-[phone]
-table Form 7203, Part I | Draft | Corrected
-- Contributions (cash + land) | $70,000 | $40,000
-- K-1 income items | +23,000 | +23,000
-- Losses (draft took early) | -80,000 | 0
-- Distributions (FMV = $55k) | -37,000 | -55,000
-- Nondeductible expenses | 0 | -3,000
-- Losses after distributions | 0 | -5,000
-- (total) Ending stock basis | $0 | $0
-note Five planted errors fixed ;; Eliminates the $24,000 distribution gain, adds $15,000 §357(c) gain, and cuts debt basis start from $50,000 to $30,000.
+# With distributions first, none of the $55,000 is taxed
+text: Dana's distributions in the draft and in the corrected schedule, on one scale. The draft takes losses first, which leaves only $13,000 of basis for the $37,000 that it enters, so $24,000 is taxed as gain. The corrected schedule takes distributions first, and basis of $63,000 covers all $55,000.
+stack max=55000 The draft, with losses first: $37,000
+- gray 13000 $13,000 ;; Tax-free
+- dark 24000 $24,000 ;; Taxed as gain
+stack max=55000 Corrected, with distributions first: $55,000
+- green 55000 $55,000 ;; Tax-free
 ```
 
-<Picture name="shareholders" />
+<Picture name="basis-two-way-tanks" />
 
 In Part II, debt basis starts at \$30,000 (line 21), no net increase restores it (line 23), and the losses left after stock basis take it to zero (lines 30 and 31). The \$80,000 of losses and deductions therefore meets \$35,000 of basis, so 43.75% of each item is allowed and the rest is suspended with its character:
 
@@ -149,24 +136,17 @@ In Part II, debt basis starts at \$30,000 (line 21), no net increase restores it
 The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,000 (\$42,000 against \$33,000). The \$31,500 ordinary loss still has to clear the at-risk and passive limits; Dana's stock and loan were funded with her own money and she works in the business full time, so it does. Two carryforwards go to 2027: \$45,000 of suspended losses and a note with zero basis. Until a net increase restores that basis, **every dollar Sun Bear repays on the note is capital gain**, which is worth a note in the file.
 
 ```drawing
-# Only 43.75% of Dana's $80,000 losses clear basis, and her note drops to $0
-text: Two sets of bars comparing the draft and corrected Form 7203 for Sun Bear Outfitters. On the $80,000 of losses and deductions ($72,000 ordinary loss plus $8,000 charitable contributions), the draft allowed all $80,000. On the corrected schedule, only $35,000 of basis is available ($5,000 stock basis plus $30,000 debt basis), so 43.75% of each item is allowed ($31,500 ordinary loss and $3,500 charitable) and $45,000 is suspended ($40,500 ordinary and $4,500 charitable). On Dana's $50,000 written note, $20,000 of basis was already used in 2025 and the remaining $30,000 is used in 2026, leaving $0 ending debt basis instead of the draft's $50,000.
-stack max=80000 Dana's $80,000 losses: corrected Form 7203, Part III (43.75% allowed)
-- green 35000 $35,000 allowed ;; $31,500 ordinary + $3,500 charitable
-- (hatch) 45000 $45,000 suspended ;; $40,500 ordinary + $4,500 charitable
-stack max=80000 Dana's $50,000 loan note: ending debt basis is $0 (draft showed $50,000)
-- gray 20000 $20,000 ;; Used in 2025
-- dark 30000 $30,000 ;; Used in 2026 (debt basis ends at $0)
-note Watch future repayments ;; With $0 debt basis on the $50,000 note, every dollar repaid before a net increase restores basis is capital gain.
+# Basis lets through $35,000 of Dana's $80,000
+text: Dana's $80,000 of losses and deductions as 16 coins of $5,000 each. Seven coins, or $35,000, are allowed, one by her stock basis and six by her debt basis. The other nine, or $45,000, wait for a later year.
+svg h=250
+<many name="circle-dollar-sign" count="16" across="16" x="0" y="0" size="84" step="106" green="7" />
+<text x="0" y="146" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="192">$5,000 of it by stock basis</text><text class="ax" x="0" y="238">and $30,000 by debt basis</text>
+<text x="742" y="146" font-weight="500">$45,000 waits</text><text class="ax" x="742" y="192">Carried forward to 2027</text>
 [phone]
-table Exercise 1: Draft vs. Corrected | Draft | Corrected
-- Ordinary loss allowed | $72,000 | $31,500
-- Charitable allowed | 8,000 | 3,500
-- Losses carried forward | 0 | 45,000
-- Gain on distributions | 24,000 | 0
-- §357(c) land gain | 0 | 15,000
-- (total) Ending debt basis | $50,000 | $0
-note Watch future repayments ;; With $0 debt basis on the $50,000 note, every dollar repaid before a net increase is capital gain.
+svg h=440 w=760
+<many name="circle-dollar-sign" count="16" across="8" x="0" y="0" size="76" step="97" green="7" />
+<text x="0" y="238" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="280">$5,000 of it by stock basis</text><text class="ax" x="0" y="322">and $30,000 by debt basis</text>
+<text x="0" y="386" font-weight="500">$45,000 waits</text><text class="ax" x="0" y="428">Carried forward to 2027</text>
 ```
 
 <MultipleChoice id="MCQ-TCP-00426">
@@ -213,7 +193,7 @@ Jordan's \$20,000 of basis (\$12,000 of stock and \$8,000 of debt) must absorb \
 
 #### Dana's Basis and Holding Period in the Distributed Stock {/* #danas-basis-and-holding-period-in-the-distributed-stock */}
 
-<Picture name="two-books" />
+<Picture name="shares" />
 
 The corrected schedule settles one more figure that Dana's file needs: her basis in what she received. A shareholder who receives property from a corporation, S or C, takes it at its FMV (§301(d)), so Dana's basis in the publicly traded stock is \$30,000, the same amount that reduced her stock basis in Sun Bear. Her holding period starts the day after the distribution. Sun Bear's holding period since 2021 does not carry over, because her basis is not determined by reference to Sun Bear's, so if she sells the stock within a year of receiving it, her gain or loss is short-term.
 
@@ -346,26 +326,22 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 Jamie reports a \$10,000 gain in the same year that he cannot deduct a \$24,000 loss. That is the order working as designed: distributions claim basis before losses do, so when basis runs short, the excess distribution is taxed and the loss waits. The \$12,000 of basis the stock did not take is not necessarily lost; if Grizzly has a §754 election in effect, it increases the basis of its remaining property under §734(b).
 
 ```drawing
-# Fixing Jamie's debt drop turns a $33,000 basis into a $10,000 gain
-text: A bridge of Jamie's corrected 2026 outside basis in Grizzly Partners LP. Starting from $44,000, the contributed parking lot ($30,000 basis) and tax-exempt interest ($1,000) add $31,000 to reach $75,000; the $36,000 guaranteed payment is excluded from basis. Cash distributions of $35,000 (code A) lower basis to $40,000. The net $50,000 liability decrease (code D: -$40,000 from refinancing recourse debt to 50% nonrecourse, $0 from Sarah's partner loan, and -$10,000 net on the land mortgage) pushes distributions $10,000 past basis, triggering $10,000 of Section 731 gain and bringing ending outside basis to $0. Distributed stock takes a $0 basis and the $24,000 loss is suspended under Section 704(d), compared with the draft's $33,000 ending basis.
+# Jamie's distributions go $10,000 past his basis
+text: Jamie's outside basis in Grizzly for 2026. It starts at $44,000, and the land and tax-exempt interest add $31,000. The $35,000 of cash and the $50,000 of deemed cash from the lower share of debt then take it $10,000 below zero. That $10,000 is taxed as gain, and his basis ends at zero.
 bridge h=400 $ min=-10000
-- (start) Start // basis | 44000
-- Land & // tax-exempt | +31000
-- Cash distrib. // (code A) | -35000
-- Debt drop // (code D) | -50000
-- §731 gain // (floor at $0) | +10000
-- (total) Ending // basis | 0
-note Draft ended at $33,000 ;; Removing the $36,000 guaranteed payment and fixing the -$50,000 debt shift (-$40,000 refinancing, -$15,000 Sarah's loan, +$10,000 land debt share) leaves $0 for the stock and suspends the $24,000 loss.
+- (start) Start // of 2026 | 44000
+- Land, // interest | +31000
+- Cash | -35000
+- Share // of debt | -50000
+- green Taxed // as gain | +10000
+- (total) End // of 2026 | 0
 [phone]
-table Jamie's basis schedule | Draft | Corrected
-- Start + land + tax-exempt | $75,000 | $75,000
-- Guaranteed payment (wrong) | +36,000 | 0
-- Cash distributions (code A) | -35,000 | -35,000
-- Net liability change (code D) | -5,000 | -50,000
-- §731 gain (floor at $0) | 0 | +10,000
-- Stock, nondeduct., & loss | -38,000 | 0
-- (total) Ending outside basis | $33,000 | $0
-note Cascading result ;; Jamie reports $10,000 §731 gain, takes $0 basis in the stock, and suspends the $24,000 loss under §704(d).
+stack max=85000 Basis before distributions: $75,000
+- gray 44000 $44,000 ;; Start of 2026
+- gray 31000 $31,000 ;; Land and interest
+stack max=85000 Cash and deemed cash: $85,000
+- gray 75000 $75,000 ;; Covered by basis
+- green 10000 $10,000 ;; Taxed as gain
 ```
 
 <MultipleChoice id="MCQ-TCP-00429">
@@ -414,7 +390,7 @@ Cash comes out of outside basis first: \$20,000 - \$14,000 = \$6,000. The stock 
 
 #### The §734(b) Adjustment {/* #the-734b-adjustment */}
 
-<Picture name="milk-dividend" />
+<Picture name="coin-grate" />
 
 Exercise 2 leaves one loose end: the \$12,000 of basis the distributed stock lost. Without an election, it simply drops out, and Grizzly's remaining assets carry more built-in gain than the partners' outside bases reflect. With a §754 election in effect, the partnership repairs the mismatch under §734(b). After a distribution, it increases the basis of its remaining property by the gain the distributee recognized under §731(a)(1), plus any excess of the partnership's basis in the distributed property over the distributee's basis in it. A liquidating distribution can call for a decrease instead, by any loss the distributee recognizes and any excess of the distributee's basis in the property over the partnership's. Without the election, no adjustment is made, except that a decrease of more than \$250,000 is required anyway. Under §755, an increase from the distributee's gain, or from basis lost on a capital asset, goes to the partnership's remaining capital assets and §1231 property.
 
@@ -465,7 +441,7 @@ Riley is single. For 2026 he received W-2 wages of \$180,000, \$15,000 of intere
 | Suspended, excess business loss | | | \$0 |
 | **Allowed** | **\$340,000** | **\$40,000** | **\$380,000** |
 
-<Picture name="buy-back" />
+<Picture name="calculator-tape" />
 
 The preparer's notes: Black Bear basis of \$400,000 (stock \$180,000, Riley's loan \$120,000, guaranteed line \$100,000); Panda at risk \$80,000; passive income \$40,000 (rental house \$25,000, interest and dividends \$15,000); §461(l) business deductions \$380,000 less business income \$205,000 (rental house and wages) leaves \$175,000, under the \$256,000 threshold. The carryforward schedule shows "suspended losses, \$50,000" and Panda's ending amount at risk as \$40,000 (\$80,000 less the \$40,000 deducted).
 
@@ -495,7 +471,7 @@ The preparer's notes: Black Bear basis of \$400,000 (stock \$180,000, Riley's lo
 | Threshold, single, 2026 | (\$256,000) |
 | **Excess business loss** | **\$44,000** |
 
-<Picture name="hurdles" />
+<Picture name="waiting-suitcase" />
 
 The \$44,000 is added back on Riley's return through Form 461 and becomes part of his net operating loss carryforward to 2027. The rental house income and Panda's allowed passive loss cancel here, so the result would be the same if neither rental counted as a trade or business. At the 2027 threshold of \$264,000, the same facts would produce an excess business loss of \$36,000.
 
@@ -512,25 +488,23 @@ The \$44,000 is added back on Riley's return through Form 461 and becomes part o
 The five amounts add back to the \$430,000 of K-1 losses. The draft overstated Riley's deductions by \$99,000: \$40,000 from the guarantee, \$15,000 from netting against portfolio income, and the \$44,000 excess business loss. Its adjusted gross income was a loss of \$40,000; the corrected figure is \$59,000 (\$180,000 + \$15,000 + \$120,000 + \$25,000 - \$281,000).
 
 ```drawing
-# Four hurdles trim Riley's $430,000 loss to $281,000
-text: A waterfall bridge of Riley's $430,000 combined K-1 losses ($340,000 Black Bear S corporation and $90,000 Panda Warehouses LP) through the four loss limits in order. Hurdle 1, basis, suspends $50,000 ($40,000 Black Bear and $10,000 Panda), leaving $380,000. Hurdle 2, at-risk, suspends $20,000 at Panda for the seller nonrecourse note, leaving $360,000. Hurdle 3, passive activity, suspends $35,000 at Panda after offsetting $25,000 of rental house passive income, leaving $325,000. Hurdle 4, the 2026 single excess business loss limit of $256,000 (excluding $180,000 wages), converts $44,000 into a 2027 NOL carryforward. Riley deducts $281,000 in 2026, which is $99,000 less than the draft's $380,000.
-bridge h=400 $ min=0
-- (start) K-1 losses // (2 entities) | 430000
-- 1. Basis // (§1366/§704) | -50000
-- 2. At-risk // (§465) | -20000
-- 3. Passive // (§469) | -35000
-- 4. EBL to NOL // (§461(l)) | -44000
-- (total) Allowed // in 2026 | 281000
-note Draft allowed $380,000 (+$99,000 overstated) ;; Removing the $100,000 guarantee (-$40,000), $15,000 portfolio income (-$15,000), and $180,000 wages (-$44,000 EBL) moves AGI from -$40,000 to $59,000.
+# Four limits hold back $149,000 of Riley's losses
+text: Riley's $430,000 of losses as they pass the four limits. Basis stops $50,000, the at-risk limit $20,000, the passive activity limit $35,000, and the excess business loss limit $44,000. He deducts the other $281,000 in 2026.
+bridge h=400 $
+- (start) Losses on // the K-1s | 430000
+- Basis | -50000
+- At-risk | -20000
+- Passive // activity | -35000
+- Excess // business | -44000
+- (total) green Deducted // in 2026 | 281000
 [phone]
-table Riley's 4-hurdle waterfall | Amount
-- Combined K-1 losses | $430,000
-- 1. Suspended, basis (§1366/§704) | -50,000
-- 2. Suspended, at-risk (§465) | -20,000
-- 3. Suspended, passive (§469) | -35,000
-- 4. Excess business loss to NOL | -44,000
-- (total) Allowed in 2026 | $281,000
-note Draft allowed $380,000 (+$99,000 overstated) ;; Five separate carryforwards totaling $149,000 move to 2027 under their own limits.
+table Riley's losses | Amount
+- On the K-1s | $430,000
+- Basis | (50,000)
+- At-risk | (20,000)
+- Passive activity | (35,000)
+- Excess business loss | (44,000)
+- (total) Deducted in 2026 | $281,000
 ```
 
 **Carryforwards (not flagged).** Each suspended amount comes back under its own rule, so it must be carried under its own limit:
@@ -543,7 +517,7 @@ note Draft allowed $380,000 (+$99,000 overstated) ;; Five separate carryforwards
 | Panda, passive (§469) | \$35,000 | He has passive income or sells the interest |
 | Net operating loss (§461(l)) | \$44,000 | Deducted in 2027, up to 80% of taxable income |
 
-<Picture name="loss-inside" />
+<Picture name="empty-bucket" />
 
 Panda's ending amount at risk is **zero**, not \$40,000. The amount at risk falls by the whole \$60,000 that cleared the at-risk limit, even though the passive rules suspended \$35,000 of it; otherwise the same dollars could clear the at-risk limit again next year. Riley's basis in Panda and in Black Bear's stock and debt also ends at zero.
 
@@ -594,24 +568,12 @@ An excess business loss is added back on Form 461 and becomes a net operating lo
 - **Carry each suspended amount under its own limit.**
 
 ```drawing
-# What software flags and what the reviewer must catch
-text: Two review lists from Exercises 1 through 3. Software flags K-1 and prior-year mismatches: property distributed at basis instead of FMV, blank nondeductible expenses, debt basis reset to note face, guaranteed payments added to basis, missed liability shifts against item K1 and box 19 code D, and misclassified nonrecourse debt, portfolio income, or wages. Unflagged errors the reviewer must catch by reading source documents and recomputing include Section 357(c) gain when a mortgage exceeds contributed land basis, an S corporation bank guarantee counted as debt basis, losses taken before distributions, a partner's loan shared 50/50 instead of 100% to the lender, ending at-risk amount not reduced by losses suspended as passive, and merged carryforward buckets.
-[left 50]
-doc Software flags these ;; K-1 or prior-year mismatches
-- Property out at basis, not FMV | Form 7203 vs K-1 16D
-- Nondeductible expenses blank | K-1 16C or 18C
-- Debt basis reset to note face | Prior Form 7203
-- Guaranteed payment in basis | K-1 box 4a
-- Liability shift missed | Item K1 and box 19D
-- Debt, portfolio, or wages wrong | Forms 6198, 8582, 461
-[right]
-doc Reviewer must catch these ;; Often unflagged by software
-- (hl) Mortgage over land basis | §357(c) off-K-1 gain
-- (hl) S corp bank loan guarantee | $0 basis until paid
-- (hl) Losses before distributions | Phantom capital gain
-- (hl) Partner loan shared 50/50 | 100% to lender only
-- (hl) At-risk not cut by PAL loss | Overstates next year
-- (hl) Merged carryforward line | Track each limit
+# Each file held an error that no message flagged
+text: One error in each exercise that the software did not flag. The mortgage on Dana's land was $15,000 above her basis, which is taxed as gain. Jamie received $10,000 more cash and deemed cash than his basis, which is also gain. And Riley's carryforwards were added together, although each comes back under its own rule.
+cards h=220
+- ![farmland] Dana's land ;; Its mortgage is $15,000 // above her basis
+- ![jar-over] Jamie's cash ;; It is $10,000 more // than his basis
+- ![sorter] Riley's carryforwards ;; Each has a rule // of its own
 ```
 
 :::tip[Exam Tips]

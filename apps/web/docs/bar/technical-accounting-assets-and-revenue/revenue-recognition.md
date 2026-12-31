@@ -25,80 +25,6 @@ ASC 606 applies one framework to every contract with a customer. The idea behind
 
 The five contract criteria in Step 1 are that the parties have approved the contract and are committed to it, each party's rights are identifiable, the payment terms are identifiable, the contract has commercial substance, and collection of substantially all of the consideration is probable. BAR questions rarely ask you to list the steps. They give you a contract and ask for the revenue figure, the recognition pattern, or the reason a company's treatment is wrong.
 
-```drawing
-# The five-step ASC 606 pipeline from contract inception to revenue
-text: Five-step ASC 606 revenue recognition pipeline showing how each step feeds the next. Step 1 (Contract): verify the five contract criteria including probable collectibility, side letters, and approved changes. Step 2 (Obligations): apply the two-part distinct test to split or combine bundled promises. Step 3 (Price): determine transaction price including variable consideration and the reversal constraint. Step 4 (Allocate): split the transaction price across obligations using relative standalone selling prices (SSP), discounts, and bonuses. Step 5 (Recognize): recognize revenue as control transfers either over time or at a point in time.
-svg h=350
-<circle cx="170" cy="46" r="26" fill="var(--text)" />
-<text x="170" y="58" text-anchor="middle" fill="var(--page)" font-weight="600">1</text>
-<rect x="30" y="92" width="280" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="170" y="150" text-anchor="middle" font-weight="600">Contract</text>
-<text x="170" y="198" text-anchor="middle" class="ax sm">5 criteria</text>
-<text x="170" y="238" text-anchor="middle" class="ax sm">collectibility</text>
-<path d="M318 180H354" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M342 169L356 180L342 191" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="505" cy="46" r="26" fill="var(--text)" />
-<text x="505" y="58" text-anchor="middle" fill="var(--page)" font-weight="600">2</text>
-<rect x="365" y="92" width="280" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="505" y="150" text-anchor="middle" font-weight="600">Obligations</text>
-<text x="505" y="198" text-anchor="middle" class="ax sm">Distinct test</text>
-<text x="505" y="238" text-anchor="middle" class="ax sm">split or combine</text>
-<path d="M653 180H689" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M677 169L691 180L677 191" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="840" cy="46" r="26" fill="var(--text)" />
-<text x="840" y="58" text-anchor="middle" fill="var(--page)" font-weight="600">3</text>
-<rect x="700" y="92" width="280" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="840" y="150" text-anchor="middle" font-weight="600">Price</text>
-<text x="840" y="198" text-anchor="middle" class="ax sm">Variable pay</text>
-<text x="840" y="238" text-anchor="middle" class="ax sm">and constraint</text>
-<path d="M988 180H1024" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M1012 169L1026 180L1012 191" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="1175" cy="46" r="26" fill="var(--text)" />
-<text x="1175" y="58" text-anchor="middle" fill="var(--page)" font-weight="600">4</text>
-<rect x="1035" y="92" width="280" height="176" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="1175" y="150" text-anchor="middle" font-weight="600">Allocate</text>
-<text x="1175" y="198" text-anchor="middle" class="ax sm">Relative SSP</text>
-<text x="1175" y="238" text-anchor="middle" class="ax sm">discounts</text>
-<path d="M1323 180H1359" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M1347 169L1361 180L1347 191" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<circle cx="1510" cy="46" r="26" fill="var(--green)" />
-<text x="1510" y="58" text-anchor="middle" fill="var(--page)" font-weight="600">5</text>
-<rect x="1370" y="92" width="280" height="176" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1510" y="150" text-anchor="middle" fill="var(--green)" font-weight="600">Recognize</text>
-<text x="1510" y="198" text-anchor="middle" class="sm">Over time or</text>
-<text x="1510" y="238" text-anchor="middle" class="sm">point in time</text>
-<text x="840" y="324" text-anchor="middle" class="ax sm">Every step feeds the next: errors in obligations or price cascade straight into reported revenue</text>
-[phone]
-svg h=620 w=820
-<path d="M56 66V530" stroke="var(--line)" stroke-width="4" fill="none" />
-<circle cx="56" cy="66" r="26" fill="var(--text)" />
-<text x="56" y="78" text-anchor="middle" fill="var(--page)" font-weight="600">1</text>
-<rect x="110" y="20" width="680" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="140" y="60" font-weight="600">Identify the contract</text>
-<text x="140" y="98" class="ax sm">5 criteria, side letters, collection</text>
-<circle cx="56" cy="182" r="26" fill="var(--text)" />
-<text x="56" y="194" text-anchor="middle" fill="var(--page)" font-weight="600">2</text>
-<rect x="110" y="136" width="680" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="140" y="176" font-weight="600">Identify obligations</text>
-<text x="140" y="214" class="ax sm">Distinct test: split or combine</text>
-<circle cx="56" cy="298" r="26" fill="var(--text)" />
-<text x="56" y="310" text-anchor="middle" fill="var(--page)" font-weight="600">3</text>
-<rect x="110" y="252" width="680" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="140" y="292" font-weight="600">Determine price</text>
-<text x="140" y="330" class="ax sm">Variable pay and constraint</text>
-<circle cx="56" cy="414" r="26" fill="var(--text)" />
-<text x="56" y="426" text-anchor="middle" fill="var(--page)" font-weight="600">4</text>
-<rect x="110" y="368" width="680" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
-<text x="140" y="408" font-weight="600">Allocate price</text>
-<text x="140" y="446" class="ax sm">Relative SSP, discounts, bonuses</text>
-<circle cx="56" cy="530" r="26" fill="var(--green)" />
-<text x="56" y="542" text-anchor="middle" fill="var(--page)" font-weight="600">5</text>
-<rect x="110" y="484" width="680" height="92" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="140" y="524" fill="var(--green)" font-weight="600">Recognize revenue</text>
-<text x="140" y="562" class="sm">Control: over time or point in time</text>
-<text x="410" y="608" text-anchor="middle" class="ax sm">ASC 606 five-step revenue recognition pipeline</text>
-```
-
 <MultipleChoice id="MCQ-BAR-00502">
 
 Polar Inc. and Grizzly Inc. approve and commit to a contract under which Polar will deliver equipment to Grizzly for \$500,000. The contract states each party's rights and the payment terms. Which of the following additional facts would keep it from qualifying as a contract with a customer under Step 1?
@@ -131,6 +57,14 @@ Until one of these occurs, any consideration received is a liability. The seller
 The test also works in the other direction. Once a contract meets the criteria, the seller does not reassess them unless there is a significant change in facts and circumstances, such as a sharp deterioration in the customer's ability to pay. If collection of the consideration for the remaining goods or services is then no longer probable, the seller stops recognizing revenue for future transfers. Revenue already recognized is not reversed; the related receivable is evaluated for credit losses instead.
 
 Suppose Bear Co. agrees to provide monthly maintenance to a struggling customer for \$10,000 a month, and collection is not probable from the start. Bear performs for three months and collects \$12,000, which is nonrefundable. Bear is still obligated to keep servicing the customer and has received only part of the consideration, so none of the three events has occurred, and Bear reports the \$12,000 as a liability.
+
+```drawing
+# Cash in hand is not revenue yet
+text: Bear Co. has performed three months of maintenance at $10,000 a month, $30,000 in all, for a customer that will probably not pay. It has collected $12,000, which is a liability and not revenue. The other $18,000 has not been collected.
+stack max=30000 Three months of service: $30,000
+- green 12000 $12,000 ;; Collected, but __still a liability__
+- (hatch) 18000 $18,000 ;; Not collected
+```
 
 <MultipleChoice id="MCQ-BAR-00503">
 
@@ -170,7 +104,7 @@ A contract that met the Step 1 criteria is reassessed only after a significant c
 
 ## Counting Performance Obligations {/* #counting-performance-obligations */}
 
-<Picture name="delivery-truck" />
+<Picture name="packages" />
 
 Reading a contract and deciding **how many performance obligations** it contains is the most heavily tested skill in this area, because every later step depends on it. A promised good or service is a separate performance obligation only if it is **distinct**, and it is distinct only if both of these are true:
 
@@ -276,7 +210,7 @@ When variable consideration has many possible outcomes and the entity has many s
 
 #### Implicit Price Concessions {/* #implicit-price-concessions */}
 
-<Picture name="government" />
+<Picture name="sale-coat" />
 
 The stated price is not always the price. If the seller's customary business practices, published policies, or specific statements lead the customer to expect that the seller will accept less than the contract price, or other facts show that the seller intends to offer a concession when it enters into the contract, the consideration is variable even though the contract states a fixed amount. The concession the seller expects to grant is an implicit price concession, and it reduces the transaction price.
 
@@ -303,7 +237,7 @@ Polar's practice of accepting less than the invoiced price makes the considerati
 
 ### The Constraint {/* #the-constraint */}
 
-<Picture name="packages" />
+<Picture name="locked-fund" />
 
 The estimate is then **constrained**: variable consideration is included in the transaction price only to the extent it is **probable that a significant reversal** of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when the amount depends on factors outside the entity's influence (such as market prices or weather), when the uncertainty will last a long time, when the entity has limited experience with similar contracts, or when the range of possible outcomes is broad.
 
@@ -356,39 +290,21 @@ Kodiak updates its estimate of the transaction price at the end of each period. 
 
 ### Example: Bear Co. Performance Bonus {/* #example-bear-co-performance-bonus */}
 
-<Picture name="patent-seal-vault" />
+<Picture name="race-winner" />
 
 Bear Co. agrees to a consulting engagement with Polar Inc. for a base fee of \$200,000, plus a \$50,000 bonus if the project is finished by March 31. Bear Co. estimates a 90% chance of finishing on time, based on a strong record on similar projects.
 
 The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot actually occur: Bear Co. will receive either \$50,000 or nothing. Because the outcome is binary, the **most likely amount** (\$50,000) is the better estimate. Given its track record, Bear Co. concludes that it is probable a significant reversal will **not** occur, so the constraint does not limit the estimate. Note which way the test runs: the entity must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable. The transaction price is \$200,000 + \$50,000 = \$250,000.
 
 ```drawing
-# Binary bonus: most likely amount beats an impossible expected value
-text: Variable consideration comparison and two-step rule for Bear Co.'s consulting contract with Polar Inc. ($200,000 base fee plus a $50,000 bonus with a 90% chance of finishing on time). Because Bear receives either $200,000 (late, 10%) or $250,000 (on time, 90%) and can never receive the $245,000 expected value, the most likely amount ($250,000) is the better estimate. Under the constraint, variable consideration enters the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur; Bear's strong track record clears that bar, setting the transaction price at $250,000.
-[left 50]
-columns h=370 $
-- gray If late // (10% chance) | 200000
-- dark Expected value // (cannot occur) | 245000
-- green Most likely // (90%, chosen) | 250000
-small Bear receives either $200k or $250k, never $245k.
-[right]
-buckets
-- Step A: Estimate ;; Match payoff shape
-  - Expected value: probability-weighted sum across many possible outcomes
-  - Most likely amount: single best outcome for binary yes/no bonuses
-- Step B: Constrain ;; Reversal check
-  - Include only if probable a significant reversal will not occur
-  - Bear's track record clears the bar ($50k included)
-[phone]
-columns h=340 $
-- gray Late // (10%) | 200000
-- dark Expected // (impossible) | 245000
-- green Most likely // (chosen) | 250000
-buckets
-- Step A: Estimate ;; Match the payoff shape
-  - Expected value for many outcomes; most likely amount for two binary outcomes
-- Step B: Constrain ;; Reversal check
-  - Include only if probable a significant reversal will not occur ($50k passes)
+# Bear gets the whole bonus or none of it
+text: Two possible outcomes of Bear Co.'s contract with Polar Inc. If Bear finishes on time, a 90% chance, it receives the $200,000 fee and the $50,000 bonus, $250,000 in all. If it finishes late, a 10% chance, it receives only the $200,000 fee. The expected value of $245,000 is an amount that Bear can never receive, so the most likely amount, $250,000, is the better estimate.
+stack max=250000 On time, a 90% chance: $250,000
+- gray 200000 $200,000 ;; Fee
+- green 50000 $50,000 ;; Bonus
+stack max=250000 Late, a 10% chance: $200,000
+- gray 200000 $200,000 ;; Fee
+small The expected value, $245,000, is neither of the two.
 ```
 
 <MultipleChoice id="MCQ-BAR-00511">
@@ -412,7 +328,7 @@ When variable consideration has only two possible outcomes, such as a bonus that
 
 **Noncash consideration**, such as goods, services, or shares received from the customer, is measured at fair value at contract inception. **Consideration payable to a customer**, such as a coupon, a slotting fee, or equity instruments the seller grants to the customer, reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase; any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.
 
-<Picture name="funded-research-lab" />
+<Picture name="shares" />
 
 Two ASUs refine how these rules apply to shares and options. Both are effective for annual periods beginning after December 15, 2026, and are eligible for testing starting January 1, 2027.
 
@@ -457,7 +373,7 @@ Noncash consideration, such as shares received from a customer, is measured at f
 
 ## Over Time or at a Point in Time {/* #over-time-or-at-a-point-in-time */}
 
-<Picture name="warranty-fix" />
+<Picture name="hourglass" />
 
 When revenue is recognized depends on when the customer obtains **control** of the good or service. A performance obligation is satisfied **over time** if **any one** of three criteria is met. If none is met, it is satisfied at the **point in time** when control passes. Indicators that control has passed are that the seller has a present right to payment and the customer has legal title, physical possession, the significant risks and rewards of ownership, and has accepted the asset. No single indicator decides the question.
 
@@ -498,7 +414,7 @@ A performance obligation is satisfied over time if the customer simultaneously r
 
 ### Measuring Progress {/* #measuring-progress */}
 
-<Picture name="store" />
+<Picture name="half-kitchen" />
 
 For an obligation satisfied over time, revenue follows a measure of progress toward complete satisfaction. **Input methods** measure the entity's efforts, most often costs incurred to date divided by total estimated costs (cost-to-cost). **Output methods** measure value transferred to the customer, such as units delivered, milestones reached, or surveys of work performed. Choose the method that best depicts the transfer of control; cost-to-cost works when costs track progress.
 
@@ -605,31 +521,20 @@ Cr. Cash, Materials, and Payables[Cash=a, Materials=a, Payables=l] 720,000
 If revised estimates show that a construction-type or production-type contract will lose money overall, the **entire expected loss** is recognized immediately (ASC 605-35), not spread over the remaining work. In the year the loss first appears, the gross loss recognized is the total expected loss plus any gross profit recognized on the contract in earlier years, which must be reversed.
 
 ```drawing
-# Cost-to-cost builds Polar Inc.'s $3.0M warehouse revenue cumulatively
-text: Revenue bridge and cost-to-cost progress breakdown for Polar Inc.'s $3,000,000 warehouse built on Bear Co.'s land with $2,400,000 total estimated costs. Year 1 costs of $720,000 equal 30% complete, giving $900,000 of Year 1 revenue. Year 2 cumulative costs of $1,800,000 ($1,080,000 incurred in Year 2) equal 75% complete, giving $2,250,000 cumulative revenue minus $900,000 prior revenue = $1,350,000 for Year 2. Year 3 costs of $600,000 reach 100% ($2,400,000) and recognize the final $750,000. Any revised total loss must be recognized in full immediately.
-[left 52]
-bridge h=370 $
-- (start) Year 1 // (30%) | 900
-- Year 2 // (+45%) | +1350
-- Year 3 // (+25%) | +750
-- (total) Contract // price | 3000
-small In thousands ($k). Each year's revenue = cumulative revenue minus prior years.
-[right]
-stack max=2400000 Cumulative costs incurred ($2,400k total)
-- gray 720000 $720k ;; Yr 1 (30%)
-- green 1080000 $1,080k ;; Yr 2 (+45%)
-- dark 600000 $600k ;; Yr 3 (+25%)
-cap Year 2 cumulative catch-up formula
-eq ($1,800k ÷ $2,400k) × $3,000k | - $900k Yr 1 | = **$1,350k**
-small If revised total costs exceed contract price, recognize the entire expected loss immediately.
+# Revenue climbs in step with the costs
+text: A line chart of Polar Inc.'s warehouse contract. Cumulative costs are $720,000 after Year 1, $1,800,000 after Year 2, and $2,400,000 after Year 3. Cumulative revenue follows them to $900,000, $2,250,000, and $3,000,000, because 30%, 75%, and then 100% of the costs have been incurred.
+chart h=480 x=0..3 y=0..3000000:1000000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 0,0 1,720000 2,1800000 3,2400000 at=2.25,1450000 ;; Costs to date
+- line green 0,0 1,900000 2,2250000 3,3000000 at=1.05,2000000 ;; Revenue to date
+- dot green 1,900000 at=0.78,1300000 ;; 30%
+- dot green 2,2250000 at=1.85,2700000 ;; 75%
 [phone]
-bridge h=340 $
-- (start) Yr 1 // 30% | 900
-- Yr 2 // +45% | +1350
-- Yr 3 // +25% | +750
-- (total) Total // price | 3000
-eq Yr 2: 75% × $3,000k | - $900k prior | = **$1,350k**
-small In thousands ($k). Entire expected loss is recognized immediately if a contract turns unprofitable.
+chart h=520 x=0..3 y=0..3000000:1000000 $ xt="1 Year 1, 3 Year 3" right=50
+- line gray 0,0 1,720000 2,1800000 3,2400000 at=1.9,850000 ;; Costs
+- line green 0,0 1,900000 2,2250000 3,3000000 at=0.55,2150000 ;; Revenue
+- dot green 1,900000 at=0.6,1300000 ;; 30%
+- dot green 2,2250000 at=1.65,2600000 ;; 75%
+small Both are totals to date.
 ```
 
 <MultipleChoice id="MCQ-BAR-00518">
@@ -676,7 +581,7 @@ Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,60
 
 ### Customer Acceptance Clauses {/* #customer-acceptance-clauses */}
 
-<Picture name="shop" />
+<Picture name="product-test" />
 
 Many contracts let the customer accept or reject what it receives. Customer acceptance is one of the indicators that control has passed, but whether an acceptance clause delays revenue depends on whether the seller can tell, without waiting for the customer, that the goods meet the agreed specifications.
 
@@ -715,7 +620,7 @@ An acceptance clause is a formality when the seller can objectively determine th
 
 ### Allocating a Bundle Discount {/* #allocating-a-bundle-discount */}
 
-<Picture name="supermarket" />
+<Picture name="price-basket" />
 
 Bear Co. sells three products together for \$180,000. Their standalone selling prices (SSPs), the prices at which Bear Co. sells each one separately, total \$200,000, so the bundle carries a \$20,000 discount. Absent evidence otherwise, the discount is spread across all three in proportion to SSP:
 
@@ -729,31 +634,14 @@ Bear Co. sells three products together for \$180,000. Their standalone selling p
 The discount may be allocated to only some of the obligations if observable evidence shows it belongs to them, for example because Bear Co. regularly sells those items as a discounted bundle on their own.
 
 ```drawing
-# Relative standalone selling prices spread Bear Co.'s $20,000 bundle discount
-text: Stacked bar allocation comparing standalone selling prices ($200,000 total: Product A $80,000 or 40%, Product B $60,000 or 30%, Product C $60,000 or 30%) against the $180,000 bundle transaction price. Absent observable evidence tying the $20,000 discount to specific items, each product absorbs its proportional share: Product A gets $180,000 times ($80,000 divided by $200,000) = $72,000, Product B gets $54,000, and Product C gets $54,000.
-stack max=200000 Standalone selling prices: $200,000 total
-- green 80000 $80,000 ;; Product A (40%)
-- gray 60000 $60,000 ;; Product B (30%)
-- dark 60000 $60,000 ;; Product C (30%)
-stack max=200000 Allocated transaction price: $180,000 (10% discount across all three)
-- green 72000 $72,000 ;; A (40%)
-- gray 54000 $54,000 ;; B (30%)
-- dark 54000 $54,000 ;; C (30%)
-- (hatch) 20000 $20k ;; Discount
-eq Product A: $180,000 × ($80,000 ÷ $200,000) | = **$72,000**
-small Products B and C each receive 30% × $180,000 = $54,000. Observable evidence is required to assign a discount to only a subset.
-[phone]
-stack max=200000 Standalone selling prices ($200,000)
-- green 80000 $80,000 ;; Product A (40%)
-- gray 60000 $60,000 ;; Product B (30%)
-- dark 60000 $60,000 ;; Product C (30%)
-stack max=200000 Allocated price ($180,000 + $20,000 discount)
-- green 72000 $72,000 ;; Product A (40%)
-- gray 54000 $54,000 ;; Product B (30%)
-- dark 54000 $54,000 ;; Product C (30%)
-- (hatch) 20000 $20,000 ;; Bundle discount
-eq Product A: $180k × 40% | = **$72k**
-small Products B and C: 30% × $180k = $54k each.
+# Every product takes its share of the discount
+text: Three columns for the products in Bear Co.'s bundle, each as tall as its standalone selling price. Product A's $80,000 is $72,000 of the bundle's price and $8,000 of discount. Products B and C are $60,000 each: $54,000 of the price and $6,000 of discount.
+columns h=400 $ stacked
+- (legend) green Allocated price
+- (legend) gray Discount
+- Product A | 72000 | 8000
+- Product B | 54000 | 6000
+- Product C | 54000 | 6000
 ```
 
 <MultipleChoice id="MCQ-BAR-00521">
@@ -798,7 +686,7 @@ At inception, the \$600,000 is allocated by standalone selling price: two-thirds
 
 ### Contract Modifications {/* #contract-modifications */}
 
-<Picture name="register" />
+<Picture name="pen-change" />
 
 Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units are delivered, the parties add 40 more units at \$42 each. A modification is a **separate contract** only if it adds distinct goods **and** the added price reflects their standalone selling price.
 
@@ -807,21 +695,12 @@ Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units 
 - **If the remaining goods or services are not distinct** from those already transferred (for example, part of one construction project), the modification is treated as part of the existing contract, with a **cumulative catch-up** adjustment to revenue on the modification date.
 
 ```drawing
-# Two questions sort every contract modification into three models
-text: Decision stairs for ASC 606 contract modifications illustrated with Bear Co.'s contract for 100 units at $50 (60 delivered, 40 remaining) modified to add 40 units at $42. First, are the remaining goods or services distinct from those already transferred? If no, apply a cumulative catch-up to the existing contract on the modification date. If yes, does the added price reflect standalone selling price (SSP)? If no (SSP is $50, so $42 is a discount), account prospectively as ending the old contract and starting a new one at a blended price of (40 times $50 plus 40 times $42) divided by 80 = $46 per unit. If yes (SSP is $42), account as a separate contract ($50 for the 40 original units, $42 for the 40 new units).
+# Two questions sort every contract change
+text: Bear Co. adds 40 units at $42 to a contract for units at $50. First, are the remaining goods distinct from those already delivered? If not, Bear catches up revenue on the existing contract. If they are, is the new price the standalone selling price? If not, the 80 units that are left are all sold at a blended $46. If it is, the 40 new units are a separate contract at $42, and the 40 old ones stay at $50.
 stairs
-- Are remaining goods // or services distinct? | No > Cumulative catch-up // (update existing contract)
-- Does added price reflect // standalone selling price? | No > Prospective blend // ($46/unit on 80 left)
-- (end) Separate contract // ($50 old, $42 new)
-eq Prospective blend: (40 × $50 + 40 × $42) ÷ 80 | = **$46 per unit**
-small Bear Co. delivered 60 of 100 units at $50, then added 40 more at $42.
-[phone]
-fork branch=180
-- Are remaining goods or services distinct? | No > Cumulative catch-up
-- Does added price reflect SSP? | No > Prospective ($46/unit)
-- (end) Separate contract ($50 old, $42 new)
-eq (40 × $50 + 40 × $42) ÷ 80 | = **$46/unit**
-small Prospective model blends unrecognized old and new prices over remaining units.
+- Are the remaining // goods distinct? | No > Catch up revenue // on the old contract
+- Is the new price // the standalone price? | No > All 80 units left // at a blended $46
+- (end) A separate contract: // old $50, new $42
 ```
 
 <MultipleChoice id="MCQ-BAR-00523">
@@ -860,7 +739,7 @@ Because the added work is not distinct from the rest of the factory, the modific
 
 ### Licenses of Intellectual Property {/* #licenses-of-intellectual-property */}
 
-<Picture name="receipts" />
+<Picture name="projector" />
 
 A license is either a **right to access** the entity's intellectual property (IP) as it exists throughout the license period, recognized **over time**, or a **right to use** the IP as it exists when the license is granted, recognized at the **point in time** the customer can first use it. Under U.S. GAAP, the answer depends on the nature of the IP:
 
@@ -929,7 +808,7 @@ Software is functional IP, so a license to it is a right to use the software as 
 
 ### Principal or Agent {/* #principal-or-agent */}
 
-<Picture name="empty-warehouse" />
+<Picture name="bike-website" />
 
 When another party is involved in providing goods to the customer, the seller must decide whether it is the **principal** (it controls the goods before they pass to the customer) or an **agent** (it arranges for another party to provide them). A principal reports revenue **gross**, at the full price the customer pays. An agent reports revenue **net**, at its fee or commission. Three indicators help decide control: primary responsibility for fulfilling the promise, inventory risk before and after transfer, and discretion in setting the price.
 
@@ -938,38 +817,27 @@ Polar Inc. runs an online store. In one product line, Polar Inc. buys goods from
 Brief physical possession, such as goods passing through a warehouse for a day, does not by itself establish control. Look for who bears the responsibility, the risk, and the pricing decision.
 
 ```drawing
-# Principal vs. agent: same $20 profit, very different revenue
-text: Side-by-side comparison of Polar Inc.'s $100 online sale under principal (gross) and agent (net) reporting. As principal controlling the goods before transfer (primary fulfillment responsibility, inventory and return risk, price discretion), Polar reports $100 revenue, $80 cost of sales, and $20 gross profit (20% margin). As agent arranging supplier fulfillment for a 20% fee, Polar reports $20 revenue, $0 cost of sales, and the same $20 gross profit (100% margin).
-[left 52]
-columns h=370 $
-- (legend) green Revenue
-- (legend) gray Cost of sales
-- (legend) dark Gross profit
-- Principal // (gross, controls goods) | 100 | 80 | 20
-- Agent // (net, 20% fee) | 20 | 0 | 20
-small Both lines earn $20 gross profit, but principal revenue is 5x larger.
-[right]
-buckets
-- Principal ($100 gross) ;; Controls goods first
-  - Primary responsibility to fulfill the order
-  - Bears inventory risk and absorbs returns
-  - Sets the retail price
-- Agent ($20 net) ;; Arranges for supplier
-  - Supplier fulfills and ships directly
-  - Supplier bears inventory and return risk
-  - Supplier sets price; Polar keeps 20% fee
+# Polar controls the goods, or only passes on the order
+text: Two $100 sales in Polar Inc.'s online store. In the first, the goods go from the supplier to Polar's warehouse and then to the customer, so Polar is the principal and reports $100 of revenue. In the second, the supplier ships straight to the customer, so Polar is an agent and reports its $20 fee.
+svg h=470
+<text x="0" y="40" font-weight="500">Principal</text><text class="ax" x="0" y="90">Reports the full $100</text>
+<icon name="factory" x="560" y="12" size="76" /><icon name="warehouse" x="1070" y="8" size="80" class="green" /><icon name="house" x="1580" y="12" size="76" />
+<road y="50" from="640" to="1500" around="1070" class="green" />
+<text class="ax" x="560" y="140" text-anchor="middle">Supplier</text><text x="1070" y="140" text-anchor="middle">Polar's warehouse</text><text class="ax" x="1580" y="140" text-anchor="middle">Customer</text>
+<text x="0" y="320" font-weight="500">Agent</text><text class="ax" x="0" y="370">Reports its $20 fee</text>
+<icon name="factory" x="560" y="292" size="76" /><icon name="house" x="1580" y="292" size="76" />
+<road y="330" from="640" to="1500" />
+<text class="ax" x="560" y="420" text-anchor="middle">Supplier</text><text class="ax" x="1580" y="420" text-anchor="middle">Customer</text>
 [phone]
-columns h=340 $
-- (legend) green Revenue
-- (legend) gray Cost of sales
-- (legend) dark Gross profit
-- Principal // (gross) | 100 | 80 | 20
-- Agent // (net) | 20 | 0 | 20
-buckets
-- Principal ($100 gross) ;; Controls goods before transfer
-  - Primary fulfillment responsibility, inventory risk, and pricing discretion
-- Agent ($20 net) ;; Arranges supplier transfer
-  - Supplier fulfills, sets price, and handles returns; Polar reports 20% fee
+svg h=600 w=760
+<text x="0" y="36" font-weight="500">Principal: reports the full $100</text>
+<icon name="factory" x="70" y="84" size="72" /><icon name="warehouse" x="380" y="80" size="78" class="green" /><icon name="house" x="690" y="84" size="72" />
+<road y="120" from="140" to="620" around="380" class="green" />
+<text class="ax" x="0" y="212">Supplier</text><text x="380" y="212" text-anchor="middle">Polar</text><text class="ax" x="760" y="212" text-anchor="end">Customer</text>
+<text x="0" y="356" font-weight="500">Agent: reports its $20 fee</text>
+<icon name="factory" x="70" y="404" size="72" /><icon name="house" x="690" y="404" size="72" />
+<road y="440" from="140" to="620" />
+<text class="ax" x="0" y="532">Supplier</text><text class="ax" x="760" y="532" text-anchor="end">Customer</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00527">
@@ -998,13 +866,13 @@ A principal controls the goods before they pass to the customer and reports reve
 
 ### Nonrefundable Upfront Fees {/* #nonrefundable-upfront-fees */}
 
-<Picture name="tilted-scale" />
+<Picture name="gym-weights" />
 
 Many contracts begin with a fee charged at or near inception: a joining fee at a health club, an activation fee for a phone plan, a setup fee for a data service. The question is whether the fee pays for a good or service the customer receives. Usually the activity it covers, such as setting up the customer's account, is an administrative task that transfers nothing to the customer. Then the fee is not revenue when it is charged, even though it is nonrefundable. It is an advance payment for the future goods or services in the contract and is recognized as those are provided.
 
 The recognition period can run past the contract term. If the customer can renew without paying the fee again and that option is a material right, the fee also pays in part for the renewals, so it is recognized over the period the customer is expected to keep buying. If the activity the fee covers does transfer a distinct good or service, that is a separate performance obligation, and the transaction price is allocated to it in the usual way.
 
-<Picture name="option-shares" />
+<Picture name="system-setup" />
 
 Suppose Bear Co. charges Polar Inc. a nonrefundable \$24,000 setup fee plus \$5,000 a month for a two-year data service starting January 1, Year 1, with no renewal option. Setting up Polar's account transfers nothing to Polar, so Bear defers the fee and recognizes it over the 24 months, \$1,000 a month. Year 1 revenue is 12 × (\$5,000 + \$1,000) = \$72,000.
 
@@ -1159,7 +1027,7 @@ The January credit memos are evidence about December. The \$120,000 of goods shi
 
 ## Putting It Together: A Multi-Element Contract {/* #putting-it-together-a-multi-element-contract */}
 
-<Picture name="self-appraisal" />
+<Picture name="warranty-fix" />
 
 Bear Co. signs a contract with Polar Inc. for a fixed price of \$620,000 that includes:
 

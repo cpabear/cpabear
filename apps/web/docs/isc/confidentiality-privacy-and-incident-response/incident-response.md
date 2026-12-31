@@ -28,7 +28,7 @@ Every incident begins as one or more events, but few events become incidents. A 
 
 The AICPA's Trust Services Criteria, which a SOC 2® examination uses, word the distinction a little differently. Their **security event** is narrower: an occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems. A **security incident** is "a security event that requires action on the part of an entity in order to protect information assets and resources." Four common criteria trace the path from anomaly to recovery: under **CC7.2** the entity monitors its systems for anomalies and analyzes them to find security events; under **CC7.3** it evaluates security events to find those that could cause, or have caused, it to miss its objectives (its security incidents); under **CC7.4** it responds to them through a defined incident response program that understands, contains, remediates, and communicates them; and under **CC7.5** it recovers from them. Under either vocabulary, the test is the same: an incident is an event that threatens the entity's information or objectives and calls for a response.
 
-<Picture name="disaster-hot-site" />
+<Picture name="siem-log-radar" />
 
 Organizations decide whether to escalate an event using defined criteria: its actual or likely **impact** on confidentiality, integrity, or availability; its **scope** (how many systems, users, or records); the **sensitivity** of the data involved; whether it could trigger **legal notification** duties; and its **business impact**. Incidents are then given a severity level that sets the speed of the response. A typical scheme:
 
@@ -77,11 +77,11 @@ The common criteria trace a path. Under CC7.2 the entity monitors for anomalies 
 
 ### Incidents and Breaches {/* #incidents-and-breaches */}
 
-<Picture name="siem-log-radar" />
-
 Every data breach is a security incident, but not every incident is a breach. Notification laws apply to breaches, and each law defines the term in its own words.
 
 The GDPR defines a **personal data breach** as "a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed." The definition reaches all three security properties: disclosure and access (confidentiality), alteration (integrity), and destruction and loss (availability). Ransomware that encrypts a customer database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. A denial-of-service attack that takes down a public website holding no personal data is an incident but not a personal data breach.
+
+<Picture name="hospital" />
 
 HIPAA defines a **breach** as the acquisition, access, use, or disclosure of protected health information in a manner its Privacy Rule does not permit, which compromises the information's security or privacy. It then excludes three narrow cases:
 
@@ -92,50 +92,20 @@ HIPAA defines a **breach** as the acquisition, access, use, or disclosure of pro
 **Example:** A nurse at **Polar Clinic** hands a patient the discharge papers of another patient, notices at once, and takes them back before the patient reads them. Polar documents why the patient could not reasonably have retained the information. Under the third exception, this is not a breach, and no notices are due.
 
 ```drawing
-# From routine security events to a legally notifiable data breach
-text: A four-stage narrowing funnel from top to bottom. Stage 1, Security events (for example, 10,000 daily SIEM logs such as logins and blocked port scans), are monitored under CC7.2. Stage 2, Correlated alerts, narrow to suspicious anomalies analyzed under CC7.2 and CC7.3. Stage 3, Security incidents, are events that actually or imminently threaten confidentiality, integrity, or availability and require action under CC7.3, CC7.4, and CC7.5. Stage 4, Data breaches, are the subset of incidents that compromise personal data under the GDPR or unsecured protected health information under HIPAA (without an exception), triggering legal notification duties.
-svg h=620 w=1640
-<polygon points="10,20 1050,20 980,148 80,148" fill="var(--track)" />
-<text x="530" y="76" text-anchor="middle" font-weight="600">1. Security events (10,000+ daily logs)</text>
-<text class="ax sm" x="530" y="120" text-anchor="middle">Logins, blocked port scans, quarantined files</text>
-<polygon points="94,168 966,168 896,296 164,296" fill="var(--building)" />
-<text x="530" y="224" text-anchor="middle" font-weight="600">2. Correlated SIEM alerts</text>
-<text class="ax sm" x="530" y="268" text-anchor="middle">Failed logins + foreign sign-in + download</text>
-<polygon points="178,316 882,316 812,444 248,444" fill="var(--tint)" />
-<text x="530" y="372" text-anchor="middle" font-weight="600" fill="var(--on-tint)">3. Security incident (action required)</text>
-<text class="sm" x="530" y="416" text-anchor="middle">Jeopardizes CIA or security policy</text>
-<polygon points="262,464 798,464 736,596 324,596" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="530" y="520" text-anchor="middle" font-weight="600" fill="var(--on-tint)">4. Data breach</text>
-<text class="sm" x="530" y="564" text-anchor="middle">Triggers legal notice duties</text>
-<pointer from="1062 84" to="1116 84" class="gray" bend="0" />
-<text x="1132" y="78" font-weight="600">CC7.2  Monitor</text><text class="ax sm" x="1132" y="118">Watch for anomalies &amp; events</text>
-<pointer from="978 232" to="1116 232" class="gray" bend="0" />
-<text x="1132" y="226" font-weight="600">CC7.3  Evaluate</text><text class="ax sm" x="1132" y="266">Classify events as incidents</text>
-<pointer from="894 380" to="1116 380" class="green" bend="0" />
-<text x="1132" y="374" font-weight="600" fill="var(--on-tint)">CC7.4 &amp; CC7.5  Respond</text><text class="ax sm" x="1132" y="414">Contain, remediate, recover</text>
-<pointer from="810 530" to="1116 530" class="green" bend="0" />
-<text x="1132" y="520" font-weight="600" fill="var(--on-tint)">GDPR &amp; HIPAA scope</text><text class="ax sm" x="1132" y="560">GDPR includes loss/outages;</text><text class="ax sm" x="1132" y="596">HIPAA has 3 narrow exclusions</text>
+# Few events are incidents, and fewer are breaches
+text: Three circles, one inside another. The largest is security events, such as a port scan that the firewall blocks. Inside it are security incidents, such as malware that runs on a laptop and contacts an outside server. Inside those are data breaches, such as ransomware that encrypts a customer database.
+svg h=560
+<circle cx="300" cy="280" r="270" fill="var(--track)" /><circle cx="300" cy="365" r="185" fill="var(--page)" /><circle cx="300" cy="450" r="100" fill="var(--tint)" />
+<path class="gr" d="M410 95H680M390 268H680M340 450H680" />
+<text x="710" y="107" font-weight="500">Event</text><text class="ax" x="710" y="155">The firewall blocks a port scan</text>
+<text x="710" y="280" font-weight="500">Incident</text><text class="ax" x="710" y="328">Malware on a laptop contacts an outside server</text>
+<text x="710" y="462" font-weight="500">Data breach</text><text class="ax" x="710" y="510">Ransomware encrypts a customer database</text>
 [phone]
-svg h=740
-<rect x="8" y="12" width="804" height="146" rx="10" fill="var(--track)" />
-<text x="410" y="60" text-anchor="middle" font-weight="600">1. Security events (CC7.2)</text>
-<text class="ax sm" x="410" y="102" text-anchor="middle">10,000+ daily logs: logins, blocked scans</text>
-<text class="ax sm" x="410" y="138" text-anchor="middle">Harmless occurrences recorded by SIEM</text>
-<pointer from="410 162" to="410 190" class="gray" bend="0" />
-<rect x="52" y="196" width="716" height="140" rx="10" fill="var(--building)" />
-<text x="410" y="244" text-anchor="middle" font-weight="600">2. Correlated alerts (CC7.2-CC7.3)</text>
-<text class="ax sm" x="410" y="286" text-anchor="middle">Suspicious patterns flagged for evaluation</text>
-<text class="ax sm" x="410" y="320" text-anchor="middle">Analysts check impact, scope, sensitivity</text>
-<pointer from="410 340" to="410 368" class="green" bend="0" />
-<rect x="96" y="374" width="628" height="146" rx="10" fill="var(--tint)" />
-<text x="410" y="422" text-anchor="middle" font-weight="600" fill="var(--on-tint)">3. Security incident (CC7.4-CC7.5)</text>
-<text class="sm" x="410" y="464" text-anchor="middle">Threatens CIA or violates policy</text>
-<text class="ax sm" x="410" y="500" text-anchor="middle">Triggers incident response plan</text>
-<pointer from="410 524" to="410 552" class="green" bend="0" />
-<rect x="140" y="558" width="540" height="162" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="410" y="606" text-anchor="middle" font-weight="600" fill="var(--on-tint)">4. Data breach</text>
-<text class="sm" x="410" y="648" text-anchor="middle">GDPR personal data / HIPAA PHI</text>
-<text class="ax sm" x="410" y="690" text-anchor="middle">Starts legal notification clocks</text>
+svg h=730 w=760
+<circle cx="380" cy="365" r="360" fill="var(--track)" /><circle cx="380" cy="455" r="270" fill="var(--page)" /><circle cx="380" cy="560" r="165" fill="var(--tint)" />
+<text x="380" y="82" text-anchor="middle" font-weight="500">Event</text><text class="ax" x="380" y="130" text-anchor="middle">A blocked port scan</text>
+<text x="380" y="272" text-anchor="middle" font-weight="500">Incident</text><text class="ax" x="380" y="320" text-anchor="middle">Malware on a laptop</text>
+<text x="380" y="520" text-anchor="middle" font-weight="500">Data breach</text><text class="ax" x="380" y="568" text-anchor="middle"><tspan x="380">Customer data</tspan><tspan x="380" dy="46">locked away</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00573">
@@ -232,7 +202,7 @@ First-party coverage pays the insured's own losses: forensic investigation, lega
 
 ### Retentions, Sub-limits, and Waiting Periods {/* #retentions-sub-limits-and-waiting-periods */}
 
-<Picture name="privacy-shredder-vault" />
+<Picture name="bank-umbrella" />
 
 A policy's limit is only the ceiling. Three other terms decide how much of a covered loss the insurer actually pays. The **retention**, the cyber policy's word for a deductible, is the part of a claim the insured pays before coverage begins. A **sub-limit** caps what the policy pays for one kind of loss, such as ransom payments or regulatory fines, and it sits inside the overall limit rather than adding to it. And business interruption coverage usually begins only after a **waiting period**, a number of hours the outage must last; income lost during those first hours is not covered, though the rest of the outage is.
 
@@ -241,20 +211,14 @@ The insurer pays the covered loss above the retention, or after the waiting peri
 **Example:** **Polar Inc.**'s policy has a \$1 million limit, a \$50,000 retention on costs, and a 12-hour waiting period, instead of a retention, for lost income. After a ransomware attack, Polar spends \$230,000 on forensic and legal work, and its online store is down for 40 hours, losing \$4,000 of income an hour. The insurer pays \$180,000 of the costs (\$230,000 less the \$50,000 retention) and \$112,000 of the lost income (28 hours × \$4,000), a total of \$292,000. Polar bears the \$50,000 retention and the \$48,000 of income lost in the first 12 hours.
 
 ```drawing
-# How retention and the waiting period split Polar Inc.'s ransomware loss
-text: A running total for Polar Inc.'s ransomware loss. Total covered losses are $390,000 ($230,000 of forensic and legal costs plus $160,000 of lost income over 40 hours at $4,000 an hour). Subtracting Polar's $50,000 retention on costs and $48,000 of income lost during the 12-hour waiting period leaves $292,000 paid by the insurer, while Polar bears $98,000 plus any losses above sub-limits or excluded for missing required controls.
-bridge h=420 $
-- (start) Total loss // ($230k + $160k) | 390000
-- Retention // (costs) | -50000
-- 12-hr waiting // period | -48000
-- (total) green Insurer // pays | 292000
-small Polar bears $98,000 ($50,000 retention + $48,000 waiting period), plus any excess over sub-limits or excluded claims.
-[phone]
-stack max=390 Total ransomware loss: $390,000
-- green 292 $292,000 ;; Insurer pays ($180k costs + $112k income)
-- dark 50 $50,000 ;; Retention borne by Polar
-- gray 48 $48,000 ;; 12-hour waiting period borne by Polar
-small Polar also bears any costs over sub-limits or denied under exclusions.
+# Polar pays the first $50,000 and the first 12 hours
+text: How Polar Inc. and its insurer share the loss from a ransomware attack. Of the $230,000 of forensic and legal costs, Polar pays the $50,000 retention and the insurer pays $180,000. Of the $160,000 of income lost over 40 hours, Polar bears $48,000 for the first 12 hours and the insurer pays $112,000 for the other 28.
+stack max=230000 Forensic and legal costs: $230,000
+- dark 50000 $50,000 ;; Polar's retention
+- green 180000 $180,000 ;; The insurer pays
+stack max=230000 Lost income: $160,000
+- dark 48000 $48,000 ;; First 12 hours
+- green 112000 $112,000 ;; The insurer pays for the other 28
 ```
 
 <MultipleChoice id="MCQ-ISC-00577">
@@ -278,7 +242,7 @@ Business interruption coverage begins after the waiting period, so the insurer p
 
 ## The Incident Response Plan {/* #the-incident-response-plan */}
 
-<Picture name="search" />
+<Picture name="plan" />
 
 An **incident response plan (IRP)** documents how the organization will detect, respond to, contain, and recover from incidents. Senior management should approve it, and it should be tested (for example, through tabletop exercises) and updated after every significant incident. The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents:
 
@@ -407,7 +371,7 @@ A communication protocol separates escalation from external notice. When an inci
 
 #### Out-of-Band Communication {/* #out-of-band-communication */}
 
-<Picture name="shield" />
+<Picture name="phonecall" />
 
 A communication protocol assumes that the organization's channels work and are private, and during a serious incident neither may be true. An attacker inside the network may be reading email and chat, and watching the response team plan its moves would tell the attacker when to hide or strike again. Ransomware may take email and the phone system down altogether. The plan should therefore provide **out-of-band communication**: channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line.
 
@@ -449,54 +413,12 @@ Many incidents trigger legal duties to notify regulators or affected people with
 Of these regimes, only the GDPR and the HIPAA Breach Notification Rule fall within the ISC References. Know their deadlines; treat the rest of the table as background for how a real plan is built.
 
 ```drawing
-# Breach notification clocks: when each deadline runs out
-text: Six breach notification deadlines ordered from shortest to longest, with the two regimes in the ISC References highlighted in green. First, cyber insurance policies typically require immediate or prompt notice at escalation. Second, the GDPR requires notifying the supervisory authority within 72 hours of becoming aware (in phases if needed) and affected individuals without undue delay when risk is high. Third, SEC Form 8-K Item 1.05 requires public companies to file within four business days of determining an incident is material. Fourth, SEC Regulation S-P and the FTC Safeguards Rule allow up to 30 days. Fifth, HIPAA requires notifying affected individuals, HHS (for 500 or more people), and the media (for more than 500 residents of one state) without unreasonable delay and within 60 days of discovery. Sixth, HIPAA breaches affecting fewer than 500 people are logged and reported to HHS within 60 days after the calendar year ends. State breach notification laws vary by state.
-svg h=680 w=1640
-<text x="10" y="34" font-weight="600">Regime</text><text x="460" y="34" font-weight="600">Relative window and deadline trigger</text>
-<line x1="10" y1="54" x2="1630" y2="54" stroke="var(--line)" stroke-width="2" />
-<text x="10" y="102" font-weight="600">Cyber insurance</text><text class="ax sm" x="10" y="138">Contractual policy</text>
-<bar x="460" y="76" width="60" height="58" class="dark" />
-<text x="546" y="102" font-weight="600">Prompt / immediate</text><text class="ax sm" x="546" y="138">At escalation; late notice can jeopardize coverage</text>
-<text x="10" y="198" font-weight="600" fill="var(--on-tint)">GDPR (Authority)</text><text class="ax sm" x="10" y="234">ISC Reference</text>
-<bar x="460" y="172" width="140" height="58" class="green" />
-<text x="626" y="198" font-weight="600" fill="var(--on-tint)">72 hours from awareness</text><text class="ax sm" x="626" y="234">Phased details allowed; individuals if high risk</text>
-<text x="10" y="294" font-weight="600">SEC Form 8-K</text><text class="ax sm" x="10" y="330">Public companies</text>
-<bar x="460" y="268" width="210" height="58" class="gray" />
-<text x="696" y="294" font-weight="600">4 business days</text><text class="ax sm" x="696" y="330">After materiality determination (Item 1.05)</text>
-<text x="10" y="390" font-weight="600">Reg S-P &amp; FTC</text><text class="ax sm" x="10" y="426">Financial firms</text>
-<bar x="460" y="364" width="350" height="58" class="gray" />
-<text x="836" y="390" font-weight="600">Within 30 days</text><text class="ax sm" x="836" y="426">From awareness (Reg S-P) or discovery (FTC)</text>
-<text x="10" y="486" font-weight="600" fill="var(--on-tint)">HIPAA (500+)</text><text class="ax sm" x="10" y="522">ISC Reference</text>
-<bar x="460" y="460" width="510" height="58" class="green" />
-<text x="996" y="486" font-weight="600" fill="var(--on-tint)">Within 60 days of discovery</text><text class="ax sm" x="996" y="522">Individuals, HHS, media (>500 in state)</text>
-<text x="10" y="582" font-weight="600" fill="var(--on-tint)">HIPAA (&lt;500 HHS)</text><text class="ax sm" x="10" y="618">ISC Reference</text>
-<bar x="460" y="556" width="540" height="58" class="green" />
-<text x="1026" y="582" font-weight="600" fill="var(--on-tint)">60 days after year-end</text><text class="ax sm" x="1026" y="618">Annual HHS log (people still 60 days)</text>
-<text class="ax sm" x="10" y="668">State breach laws vary by state. Green bars mark regimes in the ISC References.</text>
-[phone]
-svg h=960
-<rect x="8" y="8" width="804" height="122" rx="8" fill="var(--track)" />
-<text x="30" y="52" font-weight="600">Cyber insurance: immediate / prompt</text>
-<text class="ax sm" x="30" y="96">Notify at escalation; late notice risks coverage</text>
-<rect x="8" y="148" width="804" height="132" rx="8" fill="var(--tint)" />
-<text x="30" y="192" font-weight="600" fill="var(--on-tint)">GDPR (ISC Ref.): 72 hours</text>
-<text class="ax sm" x="30" y="234">Authority from awareness (phased allowed);</text>
-<text class="ax sm" x="30" y="268">individuals without undue delay if high risk</text>
-<rect x="8" y="298" width="804" height="122" rx="8" fill="var(--track)" />
-<text x="30" y="342" font-weight="600">SEC Form 8-K: 4 business days</text>
-<text class="ax sm" x="30" y="386">After determining incident is material</text>
-<rect x="8" y="438" width="804" height="122" rx="8" fill="var(--track)" />
-<text x="30" y="482" font-weight="600">SEC Reg S-P &amp; FTC Safeguards: 30 days</text>
-<text class="ax sm" x="30" y="526">Covered financial firms; FTC if 500+ consumers</text>
-<rect x="8" y="578" width="804" height="132" rx="8" fill="var(--tint)" />
-<text x="30" y="622" font-weight="600" fill="var(--on-tint)">HIPAA 500+ (ISC Ref.): 60 days</text>
-<text class="ax sm" x="30" y="664">From discovery (any workforce member);</text>
-<text class="ax sm" x="30" y="698">individuals, HHS, and media (&gt;500 in state)</text>
-<rect x="8" y="728" width="804" height="132" rx="8" fill="var(--tint)" />
-<text x="30" y="772" font-weight="600" fill="var(--on-tint)">HIPAA &lt;500 HHS (ISC Ref.): 60d post-year</text>
-<text class="ax sm" x="30" y="814">Logged and sent to HHS after calendar year;</text>
-<text class="ax sm" x="30" y="848">affected individuals still within 60 days</text>
-<text class="ax sm" x="14" y="904">State breach notification laws vary by state.</text>
+# HIPAA gives 60 days, and the GDPR only 72 hours
+text: Two deadlines on one scale. Under the GDPR, the entity notifies the supervisory authority within 72 hours, or 3 days, of becoming aware of the breach. Under HIPAA, it notifies the affected individuals without unreasonable delay and within 60 days of discovery.
+stack max=60 GDPR
+- green 3 72 hours ;; To tell the supervisory authority
+stack max=60 HIPAA
+- gray 60 60 days ;; To tell the affected individuals
 ```
 
 :::note[SEC Cybersecurity Disclosure Rules]
@@ -541,13 +463,24 @@ Under Article 33 of the GDPR, a controller notifies the supervisory authority wi
 
 #### When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
 
-<Picture name="filing-cabinet" />
+<Picture name="calendar" />
 
 HIPAA's 60 days run from the day a breach is **discovered**, and the rule defines that day broadly. A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it. And the entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach. So the clock can start when a help desk analyst notices the problem, not when the report reaches the privacy officer, and a breach that went unnoticed only because no one reviewed the access logs may be treated as discovered when a reasonable review would have found it.
 
 The 60 days are an outer limit, not a grace period. Notice must go out without unreasonable delay, so an entity that has what it needs by day 10 should not wait until day 60. The one permitted delay is at the request of law enforcement: when an official states that notice would impede a criminal investigation or damage national security, the entity delays for the period a written statement specifies, or for up to 30 days after an oral statement that is not confirmed in writing (164.412).
 
 **Example:** On June 2, a nurse at **Polar Clinic** faxes a patient's records to the wrong number, and Polar's risk assessment cannot show a low probability that the information was compromised. A coworker sees the error on June 4 and tells the nurse's supervisor, who reports it to the privacy officer on June 20. The breach was discovered on June 4, when a workforce member other than the nurse knew of it, so Polar must notify the patient by August 3 at the latest.
+
+```drawing
+# The 60 days start when a coworker sees the error
+text: Polar Clinic's misdirected fax on a time line. On June 2, a nurse faxes a patient's records to the wrong number. On June 4, a coworker sees the error, which counts as discovery. On June 20, the report reaches the privacy officer. The 60 days run from June 4, so the notice to the patient is due by August 3.
+timeline 2..64 pad=130
+- span green 4..64 60 days
+- 2 ^ June 2 ;; Wrong number
+- 4 June 4 ;; __A coworker sees it__
+- 20 June 20 ;; The privacy // officer hears of it
+- 64 August 3 ;; Notice due
+```
 
 <MultipleChoice id="MCQ-ISC-00586">
 
@@ -568,7 +501,7 @@ A breach is treated as discovered on the first day it is known, or by reasonable
 
 #### What the Notice to the Authority Contains {/* #what-the-notice-to-the-authority-contains */}
 
-<Picture name="three-folders" />
+<Picture name="letter" />
 
 A GDPR controller rarely knows everything about a breach within 72 hours, and the regulation does not ask it to wait until it does. The GDPR lists what the notice to the supervisory authority must contain, at a minimum:
 
@@ -600,7 +533,7 @@ Under Article 33, a controller notifies the supervisory authority without undue 
 
 ### Encrypted Data and the Duty to Notify {/* #encrypted-data-and-the-duty-to-notify */}
 
-<Picture name="bank-umbrella" />
+<Picture name="laptop-thief" />
 
 Notification duties generally attach to data that an outsider can read, so encryption can decide whether a loss must be reported at all:
 
@@ -611,14 +544,12 @@ Notification duties generally attach to data that an outsider can read, so encry
 So a lost laptop with full-disk encryption and its key kept elsewhere may need no notices, while the same laptop with its password taped to the lid is treated as unencrypted. The plan should have the team establish early whether the data was encrypted and whether the key was safe, because the answer can start, or stop, every clock in the table above.
 
 ```drawing
-# Does encryption stop the breach notification clock?
-text: Three questions in order. First, was the lost or exposed data encrypted using an accepted standard such as AES or HHS guidance? If no, the data is unsecured and legal notification clocks apply. Second, was the decryption key kept separate and safe (not taped to the drive or stolen)? If no, the data is treated as unencrypted and notification applies. Third, is a clean copy retained with no remaining high risk to individuals? If no, assess notification duties such as a GDPR availability loss. If all three are yes, breach notices are generally not required, though the entity must still investigate and document the incident.
+# A lost laptop may need no notice if its key is safe
+text: Two questions about a lost laptop. Was the drive encrypted? If not, notify. Was the key kept elsewhere? If not, the laptop is treated as unencrypted, so notify. If both answers are yes, there may be no notices to send, though the loss is still documented.
 stairs
-- Encrypted to // accepted standard? | No > Unsecured data: // notify under law
-- Encryption key // kept safe & apart? | No > Treated as // unencrypted
-- Clean copy safe // (no high risk)? | No > Assess notice // (e.g., GDPR loss)
-- (end) Notices generally // not required
-small Still investigate and document every incident (the GDPR requires documenting every breach even when no notice is owed).
+- Was the drive // encrypted? | No > Notify
+- Was the key // kept elsewhere? | No > Notify
+- (end) Often no // notices due
 ```
 
 <MultipleChoice id="MCQ-ISC-00588">
@@ -667,7 +598,7 @@ The GDPR sets three duties after a personal data breach. The controller notifies
 
 ## Phases of Incident Response {/* #phases-of-incident-response */}
 
-<Picture name="board" />
+<Picture name="notes" />
 
 The most widely taught model of the response itself comes from NIST's *Computer Security Incident Handling Guide* (SP 800-61, Revision 2), which describes four phases. In practice the phases loop: new findings during containment often send the team back to analysis.
 
@@ -677,8 +608,6 @@ The most widely taught model of the response itself comes from NIST's *Computer 
 | **2. Detection and analysis** | Recognize and confirm an incident | Monitor alerts, analyze logs, correlate events, determine scope and severity, document initial findings |
 | **3. Containment, eradication, and recovery** | Limit the damage, remove the threat, and restore operations | Isolate affected systems, preserve evidence, remove malware, close the vulnerability, restore from clean backups, verify systems before returning them to service |
 | **4. Post-incident activity** | Learn and improve | Hold a lessons-learned review, write the incident report, fix control gaps, update the plan and detection rules |
-
-<Picture name="tracker" />
 
 In April 2025 NIST replaced Revision 2 with Revision 3, *Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. Revision 3 treats incident response as part of everyday cybersecurity risk management rather than a separate cycle, and organizes it around the six functions of the NIST Cybersecurity Framework (CSF) 2.0. Govern, Identify, and Protect are the preparation layer, broader risk management activities that also support incident response. Detect, Respond, and Recover are the incident response itself. Lessons learned from every function feed the Improvement category of Identify, at any time rather than only after an incident closes. NIST maps the old phases to the functions this way:
 
@@ -694,59 +623,23 @@ The four-phase model remains the standard way textbooks describe the work, so ex
 **Example:** **Illini Entertainment** notices unusual queries against its customer data table (detection and analysis). The team isolates the database server from the network (containment), finds that an attacker exploited an unpatched SQL injection flaw and patches it (eradication), and restores verified clean data from backups (recovery). The lessons-learned review leads to automated patching for all database servers (post-incident activity).
 
 ```drawing
-# NIST incident response lifecycle (SP 800-61 Rev. 2) and CSF 2.0 mapping
-text: Four phases of NIST SP 800-61 Revision 2 run left to right: 1. Preparation (plan, roles, tools, tabletop exercises), 2. Detection and analysis (SIEM alerts, logs, scope, severity), 3. Containment, eradication, and recovery (isolate systems, preserve evidence, patch flaws, restore clean backups), and 4. Post-incident activity (lessons learned, report, fix gaps, update plan). A feedback loop runs from Phase 3 back to Phase 2 when containment reveals new findings, and another runs from Phase 4 back to Phase 1. Below each phase sits its NIST SP 800-61 Revision 3 mapping to CSF 2.0 functions: Govern, Identify, and Protect for Phase 1; Detect for Phase 2; Respond and Recover for Phase 3; and the Improvement category of Identify for Phase 4.
-svg h=696 w=1640
-<text x="10" y="34" font-weight="600">SP 800-61 Rev. 2 four-phase lifecycle</text>
-<rect x="10" y="136" width="368" height="252" rx="10" fill="var(--track)" />
-<icon name="clipboard-check" x="58" y="164" size="44" /><text x="96" y="196" font-weight="600">1. Preparation</text>
-<text class="ax sm" x="30" y="246">Write plan &amp; roles</text><text class="ax sm" x="30" y="284">Acquire SIEM tools</text><text class="ax sm" x="30" y="322">Tabletop exercises</text><text class="ax sm" x="30" y="360">Insurer &amp; counsel</text>
-<pointer from="384 262" to="422 262" class="gray" bend="0" />
-<rect x="428" y="136" width="368" height="252" rx="10" fill="var(--track)" />
-<icon name="search" x="476" y="164" size="44" /><text x="514" y="196" font-weight="600">2. Detection</text>
-<text class="ax sm" x="448" y="246">Monitor alerts</text><text class="ax sm" x="448" y="284">Correlate logs</text><text class="ax sm" x="448" y="322">Rate severity</text><text class="ax sm" x="448" y="360">Assess scope</text>
-<pointer from="802 262" to="840 262" class="green" bend="0" />
-<rect x="846" y="136" width="368" height="252" rx="10" fill="var(--tint)" />
-<icon name="shield-alert" x="894" y="164" size="44" class="green" /><text x="932" y="196" font-weight="600" fill="var(--on-tint)">3. Contain &amp; fix</text>
-<text class="ax sm" x="866" y="246">Isolate systems</text><text class="ax sm" x="866" y="284">Preserve evidence</text><text class="ax sm" x="866" y="322">Eradicate cause</text><text class="ax sm" x="866" y="360">Clean recovery</text>
-<pointer from="1220 262" to="1258 262" class="gray" bend="0" />
-<rect x="1264" y="136" width="368" height="252" rx="10" fill="var(--track)" />
-<icon name="refresh-cw" x="1312" y="164" size="44" /><text x="1350" y="196" font-weight="600">4. Post-incident</text>
-<text class="ax sm" x="1284" y="246">Lessons learned</text><text class="ax sm" x="1284" y="284">Incident report</text><text class="ax sm" x="1284" y="322">Fix control gaps</text><text class="ax sm" x="1284" y="360">Update plan/rules</text>
-<path d="M1030 132 C1030 92, 612 92, 612 130" fill="none" stroke="var(--green)" stroke-width="3" />
-<path d="M602 118 L612 132 L622 118" fill="none" stroke="var(--green)" stroke-width="3" />
-<text class="sm" x="821" y="90" text-anchor="middle" fill="var(--on-tint)">New findings loop back</text>
-<path d="M1448 394 C1448 448, 194 448, 194 396" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" />
-<path d="M184 410 L194 394 L204 410" fill="none" stroke="var(--quiet)" stroke-width="3" />
-<text class="ax sm" x="821" y="470" text-anchor="middle">Lessons strengthen preparation for next incident</text>
-<line x1="10" y1="502" x2="1632" y2="502" stroke="var(--line)" stroke-width="2" />
-<text x="10" y="546" font-weight="600">SP 800-61 Rev. 3 mapping to NIST CSF 2.0 functions</text>
-<rect x="10" y="568" width="368" height="114" rx="8" fill="var(--track)" /><text x="30" y="612" font-weight="600">Govern, Identify,</text><text x="30" y="654" font-weight="600">Protect</text>
-<rect x="428" y="568" width="368" height="114" rx="8" fill="var(--track)" /><text x="448" y="618" font-weight="600">Detect</text><text class="ax sm" x="448" y="658">Find &amp; analyze</text>
-<rect x="846" y="568" width="368" height="114" rx="8" fill="var(--tint)" /><text x="866" y="618" font-weight="600" fill="var(--on-tint)">Respond, Recover</text><text class="ax sm" x="866" y="658">Incident response</text>
-<rect x="1264" y="568" width="368" height="114" rx="8" fill="var(--track)" /><text x="1284" y="618" font-weight="600">Identify</text><text class="ax sm" x="1284" y="658">Improvement (ongoing)</text>
+# New findings send the team back to analysis
+text: The four phases of incident response, with Illini Entertainment's incident in them. Preparation comes before anything happens: the plan, the roles, and practice. In detection and analysis, the team sees unusual queries. In containment, eradication, and recovery, it isolates the server, patches the flaw, and restores clean data, and new findings can send it back to analysis. In post-incident activity, the lessons learned lead to automated patching.
+svg h=430
+<text x="842" y="36" text-anchor="middle" fill="var(--green-text)">New findings</text>
+<pointer from="1050 108" to="640 108" class="green" bend="0.2" />
+<icon name="clipboard-list" x="190" y="130" size="68" /><icon name="search" x="625" y="130" size="68" class="green" /><icon name="shield" x="1060" y="130" size="68" /><icon name="lightbulb" x="1495" y="130" size="68" />
+<trail y="240" stops="190, 625, 1060, 1495" />
+<text x="190" y="306" text-anchor="middle" font-weight="500">Preparation</text><text class="ax" x="190" y="354" text-anchor="middle">The plan and practice</text>
+<text x="625" y="306" text-anchor="middle" font-weight="500"><tspan x="625">Detection</tspan><tspan x="625" dy="46">and analysis</tspan></text><text class="ax" x="625" y="404" text-anchor="middle">Unusual queries</text>
+<text x="1060" y="306" text-anchor="middle" font-weight="500"><tspan x="1060">Containment, eradication,</tspan><tspan x="1060" dy="46">and recovery</tspan></text><text class="ax" x="1060" y="404" text-anchor="middle">Isolate, patch, restore</text>
+<text x="1495" y="306" text-anchor="middle" font-weight="500"><tspan x="1495">Post-incident</tspan><tspan x="1495" dy="46">activity</tspan></text><text class="ax" x="1495" y="404" text-anchor="middle">Automated patching</text>
 [phone]
-svg h=880
-<rect x="8" y="8" width="804" height="170" rx="10" fill="var(--track)" />
-<text x="30" y="52" font-weight="600">1. Preparation</text>
-<text class="ax sm" x="30" y="96">Plan, roles, tools, tabletop exercises, insurer</text>
-<text class="sm" x="30" y="148" fill="var(--on-tint)">CSF 2.0: Govern, Identify, Protect</text>
-<pointer from="410 184" to="410 218" class="gray" bend="0" />
-<rect x="8" y="224" width="804" height="170" rx="10" fill="var(--track)" />
-<text x="30" y="268" font-weight="600">2. Detection and analysis</text>
-<text class="ax sm" x="30" y="312">Monitor SIEM alerts, logs, scope, severity</text>
-<text class="sm" x="30" y="364" fill="var(--on-tint)">CSF 2.0: Detect</text>
-<pointer from="410 400" to="410 434" class="green" bend="0" />
-<rect x="8" y="440" width="804" height="184" rx="10" fill="var(--tint)" />
-<text x="30" y="484" font-weight="600" fill="var(--on-tint)">3. Containment, eradication, recovery</text>
-<text class="ax sm" x="30" y="528">Isolate, preserve evidence, patch, clean restore</text>
-<text class="ax sm" x="30" y="566">New findings loop back to Detection &amp; analysis</text>
-<text class="sm" x="30" y="606" fill="var(--on-tint)">CSF 2.0: Respond, Recover</text>
-<pointer from="410 630" to="410 664" class="gray" bend="0" />
-<rect x="8" y="670" width="804" height="184" rx="10" fill="var(--track)" />
-<text x="30" y="714" font-weight="600">4. Post-incident activity</text>
-<text class="ax sm" x="30" y="758">Lessons learned, report, fix gaps, update plan</text>
-<text class="sm" x="30" y="810" fill="var(--on-tint)">CSF 2.0: Identify (Improvement, continual)</text>
+timeline 0..3
+- 0 Preparation ;; The plan, the roles, and practice
+- 1 Detection and analysis ;; Unusual queries on the customer table
+- 2 Containment, eradication, recovery ;; Isolate, patch, and restore. __New findings__ lead back to analysis
+- 3 Post-incident activity ;; Automated patching from now on
 ```
 
 <MultipleChoice id="MCQ-ISC-00590">
@@ -785,7 +678,7 @@ Revision 3 replaced Revision 2's four-phase cycle with the six CSF 2.0 functions
 
 ### Preserving Evidence {/* #preserving-evidence */}
 
-<Picture name="dark-office" />
+<Picture name="search" />
 
 Containment and evidence pull in opposite directions. The quickest ways to stop an attack, shutting a server down or wiping it, can destroy what the team needs to learn how the attacker got in and what was taken, and what the entity may later need for a lawsuit, a regulator, an insurance claim, or a prosecution. The plan's documentation and evidence component sets out how to do both.
 
@@ -796,31 +689,23 @@ Each item of evidence also needs a **chain of custody**: a record of who collect
 **Example:** **Illini Security** finds malware on a file server. Rather than pulling the plug, the responder disconnects the server from the network, captures its memory to an external drive, and only then shuts it down. A forensic firm images the disk and records the image's SHA-256 hash, and each transfer of the drive and the image is logged on a chain-of-custody form.
 
 ```drawing
-# Preserving evidence in order of volatility without losing the trail
-text: Four sequential containment and forensic steps sit above two courtroom pillars. Step 1: Isolate the system from the network without powering off, stopping data transfer while keeping memory intact. Step 2: Capture volatile memory (RAM) first, including running processes, open connections, and encryption keys. Step 3: Power down and make a bit-for-bit forensic disk image so analysts work only on copies. Step 4: Record the image's SHA-256 hash and log every handoff. Below, the two courtroom pillars explain what each proves: the SHA-256 hash proves integrity (the image has not changed), while the chain-of-custody log proves possession (who collected and held the evidence at every transfer).
-svg h=560 w=1640
-<text x="10" y="34" font-weight="600">Forensic sequence (most volatile first)</text>
-<trail y="146" stops="180, 606, 1034, 1460" />
-<icon name="network" x="180" y="64" size="50" class="green" /><text x="180" y="198" text-anchor="middle" font-weight="600" fill="var(--on-tint)">1. Isolate network</text><text class="ax sm" x="180" y="236" text-anchor="middle">Do not pull the plug</text><text class="ax sm" x="180" y="272" text-anchor="middle">Keep power ON</text>
-<icon name="memory-stick" x="606" y="64" size="50" class="green" /><text x="606" y="198" text-anchor="middle" font-weight="600" fill="var(--on-tint)">2. Capture RAM</text><text class="ax sm" x="606" y="236" text-anchor="middle">Processes, open ports,</text><text class="ax sm" x="606" y="272" text-anchor="middle">active keys in memory</text>
-<icon name="hard-drive" x="1034" y="64" size="50" /><text x="1034" y="198" text-anchor="middle" font-weight="600">3. Image disk</text><text class="ax sm" x="1034" y="236" text-anchor="middle">Shut down; exact</text><text class="ax sm" x="1034" y="272" text-anchor="middle">bit-for-bit copy</text>
-<icon name="clipboard-check" x="1460" y="64" size="50" /><text x="1460" y="198" text-anchor="middle" font-weight="600">4. Hash &amp; log</text><text class="ax sm" x="1460" y="236" text-anchor="middle">Work only on copies;</text><text class="ax sm" x="1460" y="272" text-anchor="middle">track every transfer</text>
-<line x1="10" y1="316" x2="1630" y2="316" stroke="var(--line)" stroke-width="2" />
-<text x="10" y="362" font-weight="600">Two proofs required if evidence goes to court</text>
-<rect x="10" y="386" width="790" height="156" rx="10" fill="var(--track)" />
-<icon name="shield-check" x="64" y="438" size="50" /><text x="114" y="440" font-weight="600">SHA-256 hash: proves integrity</text><text class="ax sm" x="114" y="484">Matching hash confirms the forensic</text><text class="ax sm" x="114" y="520">image has not changed since capture</text>
-<rect x="840" y="386" width="790" height="156" rx="10" fill="var(--tint)" />
-<icon name="file-check" x="894" y="438" size="50" class="green" /><text x="944" y="440" font-weight="600" fill="var(--on-tint)">Chain of custody: proves possession</text><text class="ax sm" x="944" y="484">Records who collected and held each</text><text class="ax sm" x="944" y="520">item, with dates and transfer reasons</text>
+# Save the memory before you shut the server down
+text: The order in which Illini Security keeps evidence from a file server with malware on it. First it disconnects the server from the network, with the power still on. Next it captures the memory, which would vanish without power. Only then does it shut the server down. Last, a forensic firm images the disk and records the image's hash. Every transfer from the capture on is logged on a chain-of-custody form.
+svg h=400
+<icon name="unplug" x="190" y="0" size="68" /><icon name="memory-stick" x="625" y="0" size="68" class="green" /><icon name="power" x="1060" y="0" size="68" /><icon name="hard-drive" x="1495" y="0" size="68" />
+<trail y="114" stops="190, 625, 1060, 1495" />
+<text x="190" y="182" text-anchor="middle" font-weight="500">Disconnect it</text><text class="ax" x="190" y="230" text-anchor="middle">The power stays on</text>
+<text x="625" y="182" text-anchor="middle" font-weight="500">Capture the memory</text><text class="ax" x="625" y="230" text-anchor="middle">Gone without power</text>
+<text x="1060" y="182" text-anchor="middle" font-weight="500">Shut it down</text><text class="ax" x="1060" y="230" text-anchor="middle">Only now</text>
+<text x="1495" y="182" text-anchor="middle" font-weight="500">Image the disk</text><text class="ax" x="1495" y="230" text-anchor="middle">And record its hash</text>
+<rect x="490" y="300" width="1190" height="84" fill="var(--track)" /><text x="1085" y="355" text-anchor="middle">Chain of custody: every transfer is logged</text>
 [phone]
-svg h=860
-<text x="10" y="34" font-weight="600">Collect in order of volatility</text>
-<rect x="8" y="54" width="804" height="114" rx="10" fill="var(--tint)" /><text x="30" y="98" font-weight="600" fill="var(--on-tint)">1. Isolate network (keep power ON)</text><text class="ax sm" x="30" y="142">Stops exfiltration without erasing RAM</text>
-<rect x="8" y="186" width="804" height="114" rx="10" fill="var(--tint)" /><text x="30" y="230" font-weight="600" fill="var(--on-tint)">2. Capture volatile memory (RAM)</text><text class="ax sm" x="30" y="274">Running processes, connections, keys</text>
-<rect x="8" y="318" width="804" height="114" rx="10" fill="var(--track)" /><text x="30" y="362" font-weight="600">3. Shut down &amp; forensic disk image</text><text class="ax sm" x="30" y="406">Bit-for-bit copy; analyze copies only</text>
-<rect x="8" y="450" width="804" height="114" rx="10" fill="var(--track)" /><text x="30" y="494" font-weight="600">4. Record hash &amp; chain of custody</text><text class="ax sm" x="30" y="538">Preserve trail before eradication/restore</text>
-<text x="10" y="618" font-weight="600">Two proofs for court</text>
-<rect x="8" y="638" width="804" height="96" rx="10" fill="var(--track)" /><text x="30" y="680" font-weight="600">SHA-256 hash = Integrity</text><text class="ax sm" x="30" y="718">Proves the image has not changed</text>
-<rect x="8" y="750" width="804" height="96" rx="10" fill="var(--tint)" /><text x="30" y="792" font-weight="600" fill="var(--on-tint)">Chain of custody = Possession</text><text class="ax sm" x="30" y="830">Proves who held evidence at every step</text>
+timeline 0..3
+- 0 Disconnect it ;; The power stays on
+- span green 1..3 Every transfer is logged
+- 1 Capture the memory ;; Gone without power
+- 2 Shut it down ;; Only now
+- 3 Image the disk ;; And record its hash
 ```
 
 <MultipleChoice id="MCQ-ISC-00592">
@@ -861,7 +746,7 @@ Evidence that may go to court needs two kinds of support. Its integrity is shown
 
 ## Testing Whether the Entity Followed Its Plan {/* #testing-whether-the-entity-followed-its-plan */}
 
-<Picture name="burned" />
+<Picture name="audit" />
 
 The blueprint asks you to perform procedures to test whether an entity responded to cybersecurity incidents in accordance with its incident response plan. The approach is to select actual incidents from the period and compare the response with what the plan required.
 
@@ -923,7 +808,7 @@ The direction of a test decides what it can find. To show that every qualifying 
 
 ### When No Incident Occurred {/* #when-no-incident-occurred */}
 
-<Picture name="soc-trust-boundary" />
+<Picture name="empty-page" />
 
 Testing a response requires incidents to test. In a SOC 2® Type 2 examination, a period with no security incidents leaves the service auditor nothing to trace through the controls that operate only when an incident occurs, such as a control requiring containment within two hours after a critical incident is declared. The auditor cannot test the operating effectiveness of such a control. That is not a deviation, since the control did not fail; it simply had no occasion to operate. The description of tests and results says so, noting that no incidents occurred during the period and that the control was therefore not tested.
 

@@ -11,7 +11,7 @@ A budget is a single set of numbers, and every one of them is an estimate. Befor
 
 The BAR blueprint tests all five techniques in one task at the **Analysis** skill level: "Prepare and interpret the results of planning techniques including cost benefit analysis, sensitivity analysis, what-if scenarios, breakeven analysis and predictive analytics." Preparing the numbers is half the task. The other half is saying what they mean: whether a project earns more than it costs, how much room for error a plan has, and how a change in cost structure shifts the risk.
 
-<Picture name="forecast-hedge-shield" />
+<Picture name="factory-machine" />
 
 The two pages run one decision through every technique, so that each builds on the last: Bear Co. is deciding whether to automate its plant. This page costs the project and works out how automation changes breakeven and operating leverage, and it ends with a summary, common traps, and practice questions. [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md) carries the same decision forward: it ranks the assumptions, builds base, best, and worst cases, tests the sales forecast with a regression model, and pulls the results of both pages into a recommendation with a review checklist and an integrated case. Single-product cost-volume-profit analysis is in [Managerial and Cost Accounting](../business-analysis-historical/managerial-and-cost-accounting.md#cost-volume-profit-cvp-analysis), budgets and forecasting methods are in [Budgeting, Forecasting, and Projection](./budgeting-forecasting-and-projection.md), and net present value is taught in [Investment Alternatives](./investment-alternatives.md#net-present-value-npv).
 
@@ -63,7 +63,7 @@ Fixed costs become \$400,000 + \$60,000 + (\$500,000 ÷ 5) = \$560,000, and vari
 
 ## Cost-Benefit Analysis {/* #cost-benefit-analysis */}
 
-<Picture name="call-loan" />
+<Picture name="scale" />
 
 Cost-benefit analysis compares what a decision costs with what it returns. The work is in listing every cost and benefit that changes because of the decision, placing each in the year it happens, and allowing for the fact that costs usually come first and benefits later.
 
@@ -100,32 +100,14 @@ $$
 Here 3.79079 is the present value factor for a five-year ordinary annuity at 10%. The positive NPV means the savings repay the investment and the 10% return Bear Co. requires on it, with \$110,773 to spare. Related measures say the same thing in other units: the **benefit-cost ratio** (the profitability index) is \$710,773 ÷ \$600,000 = 1.18, the internal rate of return is about 17%, and the payback period is \$600,000 ÷ \$187,500 = 3.2 years.
 
 ```drawing
-# Annual after-tax savings of $187.5k yield $710.8k PV against the $600k cost
-text: Cost-benefit breakdown for Bear Co.'s $600,000 automated line. On the left, a bridge builds each year's incremental cash flow (in thousands): $300.0k labor savings (10,000 coolers times $30) minus $90.0k service contract and technician, minus $52.5k income tax (25% of $210k), plus $30.0k depreciation tax shield ($120k times 25%) equals $187.5k net cash flow per year. On the right, five years of $187.5k discounted at 10% (factor 3.79079) total $710,773 PV, exceeding the $600,000 outlay by $110,773 NPV (benefit-cost ratio 1.18, IRR about 17%, payback 3.2 years).
-[left 56]
-bridge h=370 $
-- (start) green Labor // savings | 300.0
-- gray Service // & tech | -90.0
-- gray Tax // (25%) | -52.5
-- green Depr. // shield | +30.0
-- (total) green Annual // cash flow | 187.5
-small Annual flows in $ thousands ($187,500/yr for Years 1-5)
-[right]
-stack max=750000 Year 0 outlay: $600,000
-- dark 600000 $600k ;; Installed line
-stack max=750000 5-yr PV at 10%: $710,773
-- gray 600000 $600k ;; Cost repaid
-- green 110773 $111k ;; NPV
-small Benefit-cost ratio = 1.18 | IRR ~ 17% | Payback = 3.2 yrs
-[phone]
-table tight Annual cash-flow line | Amount
-- Labor savings (10k x $30) | $300,000
-- Service contract & tech | ($90,000)
-- Income tax (25% x $210k) | ($52,500)
-- Depreciation tax shield | $30,000
-- (total) Annual net cash flow | $187,500
-eq $187.5k x 3.79079 | - $600k | = **+$110,773 NPV**
-small Benefit-cost ratio = 1.18; IRR ~ 17%; simple payback = 3.2 years
+# In today's dollars, the savings beat the cost by $110,773
+text: Two bars on one scale. Added up, five years of savings come to $937,500, which is $337,500 more than the $600,000 cost. Discounted at 10%, they are worth $710,773, which is still $110,773 more than the cost.
+stack max=937500 Five years of savings, added up: $937,500
+- gray 600000 $600,000 ;; Cost of the line
+- (hatch) 337500 $337,500 ;; Overstated gain
+stack max=937500 The same savings in today's dollars: $710,773
+- gray 600000 $600,000 ;; Cost of the line
+- green 110773 $110,773 ;; Net present value
 ```
 
 <MultipleChoice id="MCQ-BAR-00210">
@@ -213,7 +195,7 @@ A nominal rate calls for nominal cash flows. The labor savings rise with wages, 
 
 ### Intangible and Nonfinancial Factors {/* #intangible-and-nonfinancial-factors */}
 
-<Picture name="patent-seal-vault" />
+<Picture name="warranty-fix" />
 
 Some effects of automation are real but hard to price. On the benefit side, machines make more consistent coolers (perhaps fewer warranty returns) and reduce Bear Co.'s exposure to a tight labor market and to workplace injuries. On the cost side, the line is less flexible if designs change, Bear Co. will depend on one vendor for service, connected equipment brings cybersecurity risk, job cuts affect morale and the company's standing in its community, and installation will disrupt production for a while.
 
@@ -321,36 +303,28 @@ The contribution margins are \$12 for the Day pack and \$20 for the Expedition p
 
 ### When the Mix Shifts {/* #when-the-mix-shifts */}
 
-<Picture name="factory" />
+<Picture name="trend" />
 
 A breakeven point is only as good as the mix behind it. Suppose a recession pushes buyers toward the cheaper model and the mix becomes 70/30. Under the current plant, the weighted-average CM falls to 0.70 × \$40 + 0.30 × \$90 = \$55, so breakeven rises to \$360,000 ÷ \$55 = 6,545 coolers, and operating income at 10,000 coolers falls from \$240,000 to \$190,000. Under automation, the weighted-average CM falls from \$90 to \$85, breakeven rises to 6,706 coolers, and operating income at 10,000 coolers falls from \$330,000 to \$280,000.
 
 So when a company sells as many units as planned and still misses its profit target, look at the mix. Variance analysis measures the same effect after the fact as the [sales mix variance](../business-analysis-historical/mix-yield-and-sales-variances.md#sales-variances-price-volume-mix-and-quantity).
 
 ```drawing
-# A shift from 60/40 to 70/30 raises breakeven and cuts profit by $50,000
-text: Impact of a sales mix shift toward Bear Co.'s lower-margin Standard cooler (from 60/40 to 70/30) under both plants. On the left, breakeven volume rises from 6,000 to 6,545 coolers at the current plant (weighted CM falls from $60 to $55) and from 6,333 to 6,706 at the automated plant (weighted CM falls from $90 to $85). On the right, operating income at 10,000 total coolers drops $50,000 in both plants: from $240k to $190k (current) and from $330k to $280k (automated).
-[left 50]
-columns h=370
-- gray Current // 60/40 | 6000
-- dark Current // 70/30 | 6545
-- green Auto // 60/40 | 6333
-- dark Auto // 70/30 | 6706
-small Breakeven coolers rise when buyers trade down from Premium to Standard
-[right]
-columns h=370 $
-- gray Current // 60/40 | 240
-- dark Current // 70/30 | 190
-- green Auto // 60/40 | 330
-- dark Auto // 70/30 | 280
-small Operating income at 10,000 coolers ($ thousands): -$50k under both plants
+# The cheaper mix costs either plant $50,000
+text: Bear Co.'s operating income at 10,000 coolers with two mixes. When the mix moves from 60% Standard and 40% Premium to 70% and 30%, the current plant's operating income falls from $240,000 to $190,000, and the automated plant's from $330,000 to $280,000.
+columns h=360 $
+- (legend) gray 60% Standard, 40% Premium
+- (legend) green 70% Standard, 30% Premium
+- Current plant | 240000 | 190000
+- Automated plant | 330000 | 280000
+small Operating income at 10,000 coolers
 [phone]
-table tight Plant and mix | Wt. CM | Breakeven | Op. inc. (10k)
-- Current (60/40) | $60 | 6,000 | $240k
-- Current (70/30) | $55 | 6,545 | $190k
-- Auto (60/40) | $90 | 6,333 | $330k
-- Auto (70/30) | $85 | 6,706 | $280k
-small Selling 1,000 more Standard and 1,000 fewer Premium cuts contribution margin by $50 each (-$50,000)
+columns h=360 $
+- (legend) gray 60% Standard, 40% Premium
+- (legend) green 70% Standard, 30% Premium
+- Current plant | 240 | 190
+- Automated plant | 330 | 280
+small Operating income at 10,000 coolers, in thousands
 ```
 
 <MultipleChoice id="MCQ-BAR-00218">
@@ -416,7 +390,7 @@ The contribution margin is \$40 - \$24 = \$16 a lantern. Pretax income must be \
 
 #### Targets Stated as a Percentage of Sales {/* #targets-stated-as-a-percentage-of-sales */}
 
-<Picture name="trend" />
+<Picture name="stake" />
 
 Some goals are stated as a percentage of sales rather than a fixed amount, such as operating income equal to 10% of revenue. A target like that grows with every unit sold, so it behaves like a variable cost: each unit must earn its share of the profit before it can help cover fixed costs. Subtract the target from the contribution margin per unit instead of adding it to fixed costs:
 
@@ -447,7 +421,7 @@ The contribution margin is \$50 - \$30 = \$20 a lamp. Net income of 8% of sales 
 
 ### Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
 
-<Picture name="capital-mix-scale" />
+<Picture name="seesaw" />
 
 The **margin of safety** is how far budgeted sales can fall before the company reaches breakeven. **Operating leverage** describes how sharply operating income responds to a change in sales, and the **degree of operating leverage** (DOL) measures it at a given level of sales:
 
@@ -468,58 +442,22 @@ DOL is a multiplier. With a DOL of 2.73, a 10% drop in volume cuts the automated
 DOL is not a constant. It climbs steeply as sales approach breakeven: at 7,000 coolers, the current plant's DOL is 7.0 and the automated plant's is 10.5. [Capital Structure](./capital-structure.md#operating-and-financial-leverage) pairs operating leverage with financial leverage.
 
 ```drawing
-# Operating leverage is not constant: DOL spikes sharply near breakeven
-text: Degree of operating leverage (DOL) curves for Bear Co.'s current and automated plants from 7,000 to 12,000 coolers. At the 10,000-cooler budget, DOL is 2.50x for the current plant (40.0% margin of safety) and 2.73x for the automated plant (36.7% margin of safety). As volume falls toward breakeven (6,000 current, 6,333 automated), DOL climbs steeply: at 7,000 coolers it reaches 7.0x for the current plant and 10.5x for the automated plant, amplifying downside risk.
-svg h=490
-<path class="gr" d="M180 54H1080M180 138H1080M180 222H1080M180 306H1080M180 390H1080" />
-<path d="M720 54V390" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
-<path d="M180 40V390H1080" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="66" text-anchor="end" class="ax">12x</text>
-<text x="156" y="150" text-anchor="end" class="ax">9x</text>
-<text x="156" y="234" text-anchor="end" class="ax">6x</text>
-<text x="156" y="318" text-anchor="end" class="ax">3x</text>
-<text x="156" y="384" text-anchor="end" class="ax">0x</text>
-<text x="180" y="432" text-anchor="start" font-weight="500">7,000</text>
-<text x="360" y="432" text-anchor="middle" class="ax">8,000</text>
-<text x="540" y="432" text-anchor="middle" class="ax">9,000</text>
-<text x="720" y="432" text-anchor="middle" class="g">10,000</text>
-<text x="1080" y="432" text-anchor="end" class="ax">12,000</text>
-<text x="630" y="476" text-anchor="middle" class="ax">Annual sales volume (coolers)</text>
-<path d="M180 194 Q250 258 360 278 T720 320 L1080 334" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M180 96 Q240 226 360 256 T720 314 L1080 331" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="180" cy="96" r="9" fill="var(--green)" />
-<circle cx="180" cy="194" r="8" fill="var(--text)" />
-<circle cx="720" cy="314" r="8" fill="var(--green)" />
-<circle cx="720" cy="320" r="7" fill="var(--text)" />
-<text x="202" y="92" class="g sm">Auto: 10.5x at 7k</text>
-<text x="236" y="182" class="sm" font-weight="500">Current: 7.0x at 7k</text>
-<text x="720" y="40" text-anchor="middle" class="g sm">Budgeted 10,000 coolers</text>
-<rect x="1126" y="76" width="534" height="314" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1393" y="128" text-anchor="middle" class="g sm">At 10k budget (DOL = 1 / MOS%)</text>
-<text x="1393" y="184" text-anchor="middle" class="sm">Auto: 36.7% MOS, DOL 2.73x</text>
-<text x="1393" y="234" text-anchor="middle" class="ax sm">Current: 40.0% MOS, DOL 2.50x</text>
-<text x="1393" y="290" text-anchor="middle" class="sm" font-weight="600">-10% sales cuts auto EBIT 27.3%</text>
-<text x="1393" y="340" text-anchor="middle" class="ax sm">($330k down to $240k vs. $180k)</text>
+# Leverage climbs steeply as sales near breakeven
+text: A line chart of the degree of operating leverage from 7,000 to 12,000 coolers. At the budget of 10,000 coolers, it is 2.50 for the current plant and 2.73 for the automated plant. At 7,000 coolers, close to breakeven, it is 7.0 for the current plant and 10.5 for the automated plant.
+chart h=480 x=7..12 y=0..12:3 xt="7 7, 8 8, 9 9, 10 10, 11 11, 12 12"
+- line dark 7,7.00 7.25,5.80 7.5,5.00 7.75,4.43 8,4.00 8.5,3.40 9,3.00 10,2.50 11,2.20 12,2.00 at=7.35,0.9 ;; Current plant
+- line green 7,10.50 7.25,7.91 7.5,6.43 7.75,5.47 8,4.80 8.5,3.92 9,3.38 10,2.73 11,2.36 12,2.12 at=7.9,8.2 ;; Automated plant
+- dot green 7,10.5 at=7.12,10.6 ;; 10.5
+- dot dark 7,7 at=7.02,4.7 ;; 7.0
+- dot green 10,2.73 at=9.75,4.3 ;; 2.73 at the budget
+small Degree of operating leverage, by thousands of coolers sold
 [phone]
-svg h=430 w=820
-<path class="gr" d="M150 60H750M150 135H750M150 210H750M150 285H750M150 360H750" />
-<path d="M510 60V360" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 44V360H750" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="70" text-anchor="end" class="ax sm">12x</text>
-<text x="136" y="145" text-anchor="end" class="ax sm">9x</text>
-<text x="136" y="220" text-anchor="end" class="ax sm">6x</text>
-<text x="136" y="295" text-anchor="end" class="ax sm">3x</text>
-<text x="136" y="356" text-anchor="end" class="ax sm">0x</text>
-<text x="150" y="400" text-anchor="start" class="sm" font-weight="500">7k</text>
-<text x="510" y="400" text-anchor="middle" class="g sm">10k (budget)</text>
-<text x="750" y="400" text-anchor="end" class="ax sm">12k</text>
-<path d="M150 185 Q210 242 270 260 T510 298 L750 310" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M150 98 Q205 212 270 240 T510 292 L750 307" stroke="var(--green)" stroke-width="5.5" fill="none" />
-<circle cx="150" cy="98" r="8" fill="var(--green)" />
-<circle cx="150" cy="185" r="7" fill="var(--text)" />
-<text x="172" y="96" class="g sm">Auto: 10.5x at 7k</text>
-<text x="172" y="176" class="sm" font-weight="500">Current: 7.0x</text>
-small At 10,000 coolers, Automated DOL = 2.73x (MOS 36.7%) vs. Current DOL = 2.50x (MOS 40.0%)
+chart h=520 x=7..12 y=0..12:3 xt="7 7, 8 8, 9 9, 10 10, 11 11, 12 12"
+- line dark 7,7.00 7.25,5.80 7.5,5.00 7.75,4.43 8,4.00 8.5,3.40 9,3.00 10,2.50 11,2.20 12,2.00 at=7.4,0.7 ;; Current plant
+- line green 7,10.50 7.25,7.91 7.5,6.43 7.75,5.47 8,4.80 8.5,3.92 9,3.38 10,2.73 11,2.36 12,2.12 at=8.3,8.2 ;; Automated plant
+- dot green 7,10.5 at=7.25,10.7 ;; 10.5
+- dot dark 7,7 at=7.02,4.4 ;; 7.0
+small Degree of operating leverage, by thousands of coolers sold
 ```
 
 <MultipleChoice id="MCQ-BAR-00222">
@@ -558,7 +496,7 @@ The budgeted contribution margin is 30% × \$2,400,000 = \$720,000, and operatin
 
 ### Comparing Cost Structures: The Indifference Point {/* #comparing-cost-structures-the-indifference-point */}
 
-<Picture name="calculator-tape" />
+<Picture name="signpost" />
 
 When two alternatives have different cost structures, there is a volume, the **indifference point**, at which they earn the same operating income. Below it, the alternative with lower fixed costs earns more; above it, the one with the higher contribution margin does. Set the two profit equations equal and solve for volume, Q:
 
@@ -581,59 +519,21 @@ $$
 Each cooler above 7,000 adds \$30 more to the automated plant's income than to the current plant's, and each cooler below takes \$30 away. The indifference point compares operating income, which charges the investment as depreciation and ignores the time value of money, so it is not the volume at which automating stops paying. The sensitivity analysis in [Sensitivity, Scenarios, and Predictive Analytics](./sensitivity-scenarios-and-predictive-analytics.md#where-the-decision-flips) finds that volume, and it is higher.
 
 ```drawing
-# Above 7,000 coolers, automation pulls ahead by $30 per cooler
-text: Profit-volume crossover chart comparing Bear Co.'s current plant ($60Q minus $360,000) and automated plant ($90Q minus $570,000) from 5,000 to 12,000 coolers. The current plant breaks even earlier at 6,000 coolers versus 6,333 automated. The two profit lines intersect at the 7,000-cooler indifference point ($60,000 operating income). Above 7,000 coolers, automation's $30 higher contribution margin pulls it ahead by $90,000 at the 10,000-cooler budget ($330,000 vs. $240,000) and $150,000 at 12,000 coolers.
-svg h=510
-<polygon points="460,305 1160,80 1160,155" fill="var(--tint)" opacity="0.7" />
-<path class="gr" d="M180 60H1160M180 135H1160M180 235H1160M180 410H1160" />
-<path d="M180 335H1160" stroke="var(--text)" stroke-width="3" fill="none" />
-<path d="M460 60V410" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
-<path d="M880 60V410" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
-<path d="M180 44V410" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="156" y="72" text-anchor="end" class="ax">$550k</text>
-<text x="156" y="147" text-anchor="end" class="ax">$400k</text>
-<text x="156" y="247" text-anchor="end" class="ax">$200k</text>
-<text x="156" y="347" text-anchor="end" font-weight="600">$0</text>
-<text x="156" y="406" text-anchor="end" class="ax">-$150k</text>
-<text x="180" y="452" text-anchor="start" class="ax">5k</text>
-<text x="320" y="452" text-anchor="middle" class="ax">6k</text>
-<text x="460" y="452" text-anchor="middle" class="g">7k (tie)</text>
-<text x="880" y="452" text-anchor="middle" font-weight="500">10k (budget)</text>
-<text x="1160" y="452" text-anchor="end" class="ax">12k</text>
-<text x="670" y="496" text-anchor="middle" class="ax">Annual sales volume (coolers at 60/40 mix)</text>
-<path d="M180 365L1160 155" stroke="var(--text)" stroke-width="4.5" fill="none" />
-<path d="M180 395L1160 80" stroke="var(--green)" stroke-width="6.5" fill="none" />
-<circle cx="320" cy="335" r="7" fill="var(--text)" />
-<circle cx="367" cy="335" r="7" fill="var(--green)" />
-<circle cx="460" cy="305" r="10" fill="var(--green)" />
-<circle cx="880" cy="170" r="8" fill="var(--green)" />
-<circle cx="880" cy="215" r="7" fill="var(--text)" />
-<text x="460" y="40" text-anchor="middle" class="g sm">Indifference: 7,000 coolers ($60k EBIT)</text>
-<text x="1184" y="88" class="g">Automated: $510k (at 12k)</text>
-<text x="1184" y="162" font-weight="500">Current: $360k (at 12k)</text>
-<text x="1184" y="236" class="g sm">At 10k: $330k vs. $240k (+$90k)</text>
-<text x="1184" y="280" class="ax sm">Breakeven: 6,333 vs. 6,000</text>
+# Above 7,000 coolers, the automated plant earns more
+text: Two profit lines from 5,000 to 12,000 coolers. They cross at 7,000 coolers, where both plants earn $60,000. Below that the current plant earns more. Above it the automated plant does: at the budget of 10,000 coolers, it earns $330,000 against $240,000.
+chart h=520 x=5..12 y=-200000..600000:200000 $ xt="5 5, 6 6, 7 7, 8 8, 9 9, 10 10, 11 11, 12 12"
+- hline gray 0
+- line dark 5,-60000 12,360000 at=9.4,60000 ;; Current plant
+- line green 5,-120000 12,510000 at=7.6,430000 ;; Automated plant
+- (ring) dot dark 7,60000 at=5.4,230000 ;; $60,000 either way
+small Operating income, by thousands of coolers sold
 [phone]
-svg h=450 w=820
-<polygon points="321,281 750,79 750,146" fill="var(--tint)" opacity="0.7" />
-<path class="gr" d="M150 60H750M150 172H750M150 375H750" />
-<path d="M150 308H750" stroke="var(--text)" stroke-width="3" fill="none" />
-<path d="M321 60V375" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
-<path d="M150 44V375" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="136" y="70" text-anchor="end" class="ax sm">$550k</text>
-<text x="136" y="182" text-anchor="end" class="ax sm">$300k</text>
-<text x="136" y="318" text-anchor="end" class="sm" font-weight="600">$0</text>
-<text x="136" y="372" text-anchor="end" class="ax sm">-$150k</text>
-<text x="150" y="416" text-anchor="start" class="ax sm">5k</text>
-<text x="321" y="416" text-anchor="middle" class="g sm">7k tie</text>
-<text x="579" y="416" text-anchor="middle" class="sm" font-weight="500">10k</text>
-<text x="750" y="416" text-anchor="end" class="ax sm">12k</text>
-<path d="M150 335L750 146" stroke="var(--text)" stroke-width="4" fill="none" />
-<path d="M150 362L750 79" stroke="var(--green)" stroke-width="6" fill="none" />
-<circle cx="321" cy="281" r="9" fill="var(--green)" />
-<text x="338" y="96" class="g sm">Green: Auto ($90Q - $570k)</text>
-<text x="338" y="140" class="sm" font-weight="500">Black: Current ($60Q - $360k)</text>
-small Tie at 7,000 coolers ($60k EBIT); at 10,000 budget, automation leads by +$90,000
+chart h=520 x=5..12 y=-200000..600000:200000 $ xt="5 5, 7 7, 9 9, 11 11"
+- hline gray 0
+- line dark 5,-60000 12,360000 at=8.6,-90000 ;; Current plant
+- line green 5,-120000 12,510000 at=5.6,480000 ;; Automated plant
+- dot dark 7,60000 at=5.2,180000 ;; $60,000
+small Operating income, by thousands of coolers sold
 ```
 
 <MultipleChoice id="MCQ-BAR-00224">
@@ -743,7 +643,7 @@ The contribution margin falls from \$80 - \$56 = \$24 to \$72 - \$56 = \$16 a fi
 
 ### Cash Breakeven {/* #cash-breakeven */}
 
-<Picture name="scale" />
+<Picture name="cash" />
 
 Breakeven as computed so far covers all fixed costs, including depreciation. A company worried about running short of cash, rather than about reporting a loss, may ask a narrower question: what volume covers the fixed costs it must pay in cash? Depreciation and amortization use no cash, so they drop out:
 
@@ -756,37 +656,18 @@ $$
 Cash breakeven measures liquidity, not profitability. A plant that only breaks even in cash is not earning back the \$600,000 Bear spent on the line, so cash breakeven is a floor for surviving a bad year, not a target.
 
 ```drawing
-# Between 5,000 and 6,333 coolers, Bear's automated plant is cash-positive but shows a loss
-text: Volume milestone bar for Bear Co.'s automated plant ($90 weighted-average contribution margin per cooler) from 0 to 10,000 budgeted coolers. Below 5,000 coolers ($450,000 cash fixed costs), the plant loses cash. Between 5,000 and 6,333 coolers, cash flow is positive while accounting operating income is still negative because the $120,000 noncash depreciation is not fully covered. Accounting breakeven is 6,333 coolers ($570,000 total fixed costs), the $180,000 after-tax target profit ($240,000 pretax) is reached at 9,000 coolers, and budget is 10,000 coolers.
-svg h=380
-<rect x="80" y="130" width="760" height="96" fill="var(--line)" opacity="0.45" stroke="var(--quiet)" stroke-width="2.5" />
-<rect x="840" y="130" width="203" height="96" fill="var(--line)" stroke="var(--text)" stroke-width="3" />
-<rect x="1043" y="130" width="405" height="96" fill="var(--tint)" opacity="0.55" stroke="var(--green)" stroke-width="3" />
-<rect x="1448" y="130" width="152" height="96" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<path d="M840 94V256M1043 130V256M1448 94V256M1600 130V256" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="460" y="172" text-anchor="middle" font-weight="500" class="sm">Cash loss zone</text>
-<text x="460" y="210" text-anchor="middle" class="ax sm">(below $450k cash fixed)</text>
-<text x="941" y="172" text-anchor="middle" font-weight="600" class="sm">Cash +</text>
-<text x="941" y="210" text-anchor="middle" class="ax sm">GAAP -</text>
-<text x="1245" y="172" text-anchor="middle" class="g sm">Profitable</text>
-<text x="1245" y="210" text-anchor="middle" class="sm">(below NI goal)</text>
-<text x="1524" y="188" text-anchor="middle" class="g sm">Goal met</text>
-<text x="840" y="48" text-anchor="middle" font-weight="600" class="sm">Cash BE: 5,000</text>
-<text x="840" y="84" text-anchor="middle" class="ax sm">($450k / $90)</text>
-<text x="1448" y="48" text-anchor="middle" class="g sm">Target NI: 9,000</text>
-<text x="1448" y="84" text-anchor="middle" class="ax sm">($570k + $240k) / $90</text>
-<text x="80" y="294" text-anchor="start" class="ax sm">0</text>
-<text x="1043" y="294" text-anchor="middle" font-weight="600" class="sm">GAAP BE: 6,333</text>
-<text x="1043" y="334" text-anchor="middle" class="ax sm">(+$120k depreciation)</text>
-<text x="1600" y="294" text-anchor="end" class="g sm">Budget: 10,000</text>
-<text x="1600" y="334" text-anchor="end" class="ax sm">($330k EBIT)</text>
+# From 5,000 to 6,333 coolers, only the books show a loss
+text: Three stretches of the automated plant's volume. Below 5,000 coolers, it does not cover the $450,000 of fixed costs that it pays in cash. From 5,000 to 6,333, it brings in more cash than it pays out but reports an operating loss, because of $120,000 of depreciation. Above 6,333, it covers all $570,000 of fixed costs and reports a profit.
+svg h=236
+<rect x="0" y="0" width="860" height="86" fill="var(--track)" /><rect x="872" y="0" width="300" height="86" fill="var(--tint)" /><rect x="1184" y="0" width="496" height="86" fill="var(--track)" />
+<text x="866" y="136" text-anchor="middle" font-weight="500">5,000 coolers</text><text x="1178" y="136" text-anchor="middle" font-weight="500">6,333</text>
+<text x="0" y="200" class="ax">Runs short of cash</text>
+<text x="1022" y="200" text-anchor="middle" class="ax">Cash in, loss on paper</text><text x="1680" y="200" text-anchor="end" class="ax">Reports a profit</text>
 [phone]
-table tight Automated milestone | Numerator | Coolers
-- Cash breakeven | $450k cash fixed | 5,000
-- Accounting BE | $570k total fixed | 6,333
-- $180k NI target | $570k + $240k pretax | 9,000
-- Budgeted plan | $570k + $330k EBIT | 10,000
-small Divide each numerator by $90 weighted CM; between 5,000 and 6,333 coolers, Bear covers cash costs but shows a GAAP loss
+stack max=8000
+- gray 5000 Below 5,000 ;; Runs short of cash
+- green 1333 From 5,000 to 6,333 ;; Cash comes in, and the books show a loss
+- dark 1667 Above 6,333 ;; Reports a profit
 ```
 
 <MultipleChoice id="MCQ-BAR-00229">

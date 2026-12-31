@@ -57,7 +57,7 @@ The three-way match compares the purchase order (what Polar ordered, and at what
 
 ## Three Ways to Draw a Process {/* #three-ways-to-draw-a-process */}
 
-<Picture name="conveyor" />
+<Picture name="budget-blueprint-desk" />
 
 Each notation answers a different question, compared in a table at the end of this section. Mermaid, which draws this book's diagrams, has no BPMN and lacks a few flowchart symbols, so each key below says where a diagram approximates the standard.
 
@@ -93,7 +93,7 @@ flowchart TB
     class A,B,G plain
 ```
 
-<Picture name="ledger" />
+<Picture name="typing" />
 
 The clerk keys each invoice (manual input), and the ERP system compares it with the PO and receipt data in its database (a process). Matched invoices go to the open payables file; mismatches print on an exception report, which the buyer resolves by hand before the invoice is matched again. Connector A continues on the cash disbursements flowchart. Every manual step is a chance for error and delay, and every arrow pointing back up the page is rework.
 
@@ -142,7 +142,7 @@ A **data flow diagram (DFD)** shows how data moves, not the order in which thing
 | **Data store** | Data at rest: a file, table, or database | Two parallel lines |
 | **Data flow** | Data moving between the other elements | Arrow labeled with what moves |
 
-<Picture name="data-center" />
+<Picture name="soc-trust-boundary" />
 
 Drawing styles differ only in shapes (Gane and Sarson draw processes as rounded rectangles, Yourdon and DeMarco as circles). A **context diagram** shows the whole process as one process, numbered 0, with the external entities around it. It marks the system's boundary: what comes in and what goes out.
 
@@ -212,17 +212,23 @@ Each has its use. A physical DFD records the current implementation, workarounds
 **Example:** a physical DFD of Polar Inc.'s invoice recording would show the AP clerk receiving each invoice as an emailed PDF and keying it into the ERP system, and, if the clerk also logged each invoice in a spreadsheet, as the case in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-walkthrough-notes) finds, that spreadsheet too. The logical DFD shows only "1 Record invoice" writing invoice data to "D2 Open payables." The spreadsheet has no place in the logical design, because it performs no business function of its own, which is a clue that it can go.
 
 ```drawing
-# Physical DFD vs. logical DFD on Polar Inc.'s invoice recording
-text: Comparing Polar Inc.'s invoice recording in a physical DFD and a logical DFD. The physical DFD records how Polar works today for walkthroughs: AP clerk, emailed PDF invoices, ERP entry screen, and the side spreadsheet workaround. The logical DFD strips out people, media, and tools to show only the required business activity (1 Record invoice) writing invoice data to D2 Open payables, exposing that the side spreadsheet performs no business function.
-buckets
-- Physical DFD ;; How Polar runs today (use for walkthroughs)
-  - Performers ;; AP clerk, ERP match program
-  - Documents and media ;; Emailed PDF, ERP screen, side spreadsheet
-  - What it exposes ;; Workarounds, manual re-keying, duplicate copies
-- Logical DFD ;; What must happen (start here for redesign)
-  - Business activities ;; 1 Record invoice, 2 Match invoice
-  - Data only ;; Invoice data written to D2 Open payables
-  - What it exposes ;; Side spreadsheet adds no business function and can go
+# The logical diagram has no place for the spreadsheet
+text: Polar Inc.'s invoice recording, drawn twice. The physical diagram shows how it runs today: an invoice arrives as an emailed PDF, the AP clerk keys it, and it goes to the ERP system and to a side spreadsheet. The logical diagram shows only what must happen: invoice data goes to process 1, Record invoice, which writes to the data store D2, Open payables. The spreadsheet is not there, a clue that it can go.
+svg h=470
+<text x="0" y="60" font-weight="500">Physical</text><text class="ax" x="0" y="108">How it runs today</text>
+<icon name="mail" x="620" y="14" size="64" /><road y="46" from="730" to="930" /><icon name="user" x="1040" y="14" size="64" /><road y="46" from="1150" to="1330" /><icon name="database" x="1420" y="14" size="64" /><icon name="sheet" x="1530" y="14" size="64" class="green" />
+<text x="620" y="136" text-anchor="middle">Emailed PDF</text><text x="1040" y="136" text-anchor="middle">AP clerk keys it</text><text x="1475" y="136" text-anchor="middle"><tspan x="1475">ERP system and</tspan><tspan x="1475" dy="46" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="330" font-weight="500">Logical</text><text class="ax" x="0" y="378">What has to happen</text>
+<icon name="file-text" x="620" y="284" size="64" /><road y="316" from="730" to="930" /><icon name="pencil-line" x="1040" y="284" size="64" /><road y="316" from="1150" to="1330" /><icon name="database" x="1475" y="284" size="64" />
+<text x="620" y="406" text-anchor="middle">Invoice data</text><text x="1040" y="406" text-anchor="middle">1 Record invoice</text><text x="1475" y="406" text-anchor="middle">D2 Open payables</text>
+[phone]
+svg h=640 w=760
+<text x="0" y="36" font-weight="500">Physical: how it runs today</text>
+<icon name="mail" x="110" y="80" size="64" /><road y="112" from="180" to="290" /><icon name="user" x="370" y="80" size="64" /><road y="112" from="440" to="530" /><icon name="database" x="590" y="80" size="64" /><icon name="sheet" x="690" y="80" size="64" class="green" />
+<text class="sm" x="110" y="194" text-anchor="middle"><tspan x="110">Emailed</tspan><tspan x="110" dy="42">PDF</tspan></text><text class="sm" x="370" y="194" text-anchor="middle"><tspan x="370">AP clerk</tspan><tspan x="370" dy="42">keys it</tspan></text><text class="sm" x="640" y="194" text-anchor="middle"><tspan x="640">ERP system and</tspan><tspan x="640" dy="42" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="376" font-weight="500">Logical: what has to happen</text>
+<icon name="file-text" x="110" y="420" size="64" /><road y="452" from="180" to="290" /><icon name="pencil-line" x="370" y="420" size="64" /><road y="452" from="440" to="560" /><icon name="database" x="640" y="420" size="64" />
+<text class="sm" x="110" y="534" text-anchor="middle"><tspan x="110">Invoice</tspan><tspan x="110" dy="42">data</tspan></text><text class="sm" x="370" y="534" text-anchor="middle"><tspan x="370">1 Record</tspan><tspan x="370" dy="42">invoice</tspan></text><text class="sm" x="640" y="534" text-anchor="middle"><tspan x="640">D2 Open</tspan><tspan x="640" dy="42">payables</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00288">
@@ -300,7 +306,7 @@ flowchart LR
     style BUYER fill:transparent
 ```
 
-<Picture name="robot-test" />
+<Picture name="client-visit" />
 
 The vendor is its own pool, so its invoice arrives by a message flow that triggers the start event, and sequence flows carry the work between lanes to the end event. Lanes are what make BPMN useful to an auditor: each activity sits in the lane of the role that performs it, so who does what, and whether one role does too much, is visible at a glance. Because Mermaid has no BPMN, this diagram is an approximation: the pool and lanes are boxes Mermaid arranges as it likes rather than parallel bands, the message flow is dotted without its starting circle, and the gateway's question sits inside the diamond instead of beside an X.
 
@@ -353,45 +359,13 @@ The difference matters when reading a model. Activities after a parallel split r
 **Example:** after "Receive order," Bear Co.'s order process splits at a parallel gateway into "Check credit" (4 hours) and "Check inventory" (3 hours), and a second parallel gateway merges the two paths before "Release order." Every order gets both checks, it is released only after both are done, and the checks together take 4 hours rather than 7. Drawn with exclusive gateways, the same diagram would mean that each order gets one check or the other.
 
 ```drawing
-# Parallel gateways cut Bear Co.'s order checks from 7 hours to 4
-text: Comparing parallel versus sequential execution of Bear Co.'s order checks. Under a parallel (+) gateway, Check credit (4 hours) and Check inventory (3 hours) start at the same time and merge after the longest path finishes, releasing the order at 4 hours. Run sequentially, the same two checks take 4 plus 3 equals 7 hours. Below, a summary compares Exclusive (X), Parallel (+), and Inclusive (O) split and merge rules.
-svg h=350
-<text x="0" y="34" font-weight="500">Parallel (+) gateway: waits for longest path (4 hrs)</text>
-<text x="0" y="96">Check credit</text>
-<bar x="320" y="58" width="600" height="50" class="green" />
-<text x="944" y="96" font-weight="500">4 hrs</text>
-<text x="0" y="162">Check inventory</text>
-<bar x="320" y="124" width="450" height="50" class="gray" />
-<text x="794" y="162" class="ax">3 hrs</text>
-<line x1="920" y1="48" x2="920" y2="188" stroke="var(--green)" stroke-width="4" stroke-dasharray="6 8" />
-<text x="1100" y="128" fill="var(--green-text)" font-weight="500">Release order at 4 hrs</text>
-<line x1="0" y1="208" x2="1680" y2="208" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="256" font-weight="500">Sequential (no parallel split): sum of both steps (7 hrs)</text>
-<text x="0" y="318">In sequence</text>
-<bar x="320" y="280" width="600" height="50" class="gray" />
-<bar x="928" y="280" width="450" height="50" class="dark" />
-<text x="1400" y="318" font-weight="500">7 hrs (4 + 3)</text>
-table Gateway | Split rule | Merge rule
-- Exclusive (X) | Exactly one path by condition | Passes each arrival straight through
-- (hl) Parallel (+) | Every path at the same time | Waits for every incoming path
-- Inclusive (O) | Every path whose condition is true | Waits for every path that started
-[phone]
-svg h=390 w=760
-<text x="0" y="34" font-weight="500">Parallel (+) gateway: 4 hrs total</text>
-<text x="0" y="88" class="sm">Check credit (4 hrs)</text>
-<bar x="0" y="102" width="400" height="40" class="green" />
-<text x="0" y="182" class="sm">Check inventory (3 hrs)</text>
-<bar x="0" y="196" width="300" height="40" class="gray" />
-<line x1="400" y1="94" x2="400" y2="246" stroke="var(--green)" stroke-width="4" stroke-dasharray="6 8" />
-<text x="418" y="176" class="sm" fill="var(--green-text)" font-weight="500">Release at 4 hrs</text>
-<line x1="0" y1="270" x2="760" y2="270" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="316" font-weight="500">Sequential: 7 hrs (4 + 3)</text>
-<bar x="0" y="334" width="400" height="40" class="gray" />
-<bar x="408" y="334" width="300" height="40" class="dark" />
-buckets
-- Exclusive (X) ;; One path chosen by condition; merge passes first arrival
-- Parallel (+) ;; All paths run together; merge waits for all paths
-- Inclusive (O) ;; All true paths run; merge waits for all started paths
+# Two checks at once take 4 hours, not 7
+text: Bear Co.'s two order checks on a time line in hours. After a parallel gateway, the credit check, 4 hours, and the inventory check, 3 hours, start together, and the order is released at hour 4, when the longer one is done. One after the other, the two checks would take 7 hours.
+timeline 0..7 pad=0
+- span row=2 green 0..4 Check credit, 4 hours
+- span row=1 gray 0..3 Check inventory, 3 hours
+- 4 Hour 4 ;; Release the order
+- 7 Hour 7 ;; One after the other
 ```
 
 <MultipleChoice id="MCQ-ISC-00292">
@@ -430,13 +404,13 @@ A parallel gateway starts every outgoing path at once, and the matching parallel
 
 #### Intermediate and Boundary Events {/* #intermediate-and-boundary-events */}
 
-<Picture name="tracker" />
+<Picture name="hourglass" />
 
 Events can also happen in the middle of a process. An **intermediate event** is a circle with a double thin border, drawn on the sequence flow between two activities, and the symbol inside says what kind it is: a clock for a **timer** event, which waits for a period or until a date, and an envelope for a **message** event, which waits for, or sends, a message to or from another pool. A timer reading "30 days" between "Send payment reminder" and "Refer to collections" shows a wait built into the process.
 
 An event can also sit on the edge of an activity. A **boundary timer event** fires if the activity is still under way when the time runs out, and the flow leaving it shows what happens then, usually an escalation. A solid double border means the event **interrupts** the activity, which stops and gives way to the new path. A dashed double border means it is **non-interrupting**: the activity carries on, and the new path runs alongside it.
 
-<Picture name="test-center" />
+<Picture name="filing-pile" />
 
 For a reviewer, timer events are where waiting shows on a BPMN diagram, and boundary timers show how a process deals with work that stalls. **Example:** Polar Inc. could attach a non-interrupting timer reading "3 days" to the AP manager's "Approve invoice" activity, with a flow to "Notify controller." An approval still pending after three days would then be reported to the controller, while the manager could still approve it, an answer to the approvals that stall while the manager travels in the case in [Reconciling and Improving Processes](./reconciling-and-improving-processes.md#the-walkthrough-notes).
 
@@ -470,18 +444,23 @@ A boundary event sits on the edge of an activity and fires while the activity is
 A review often uses more than one model, each for the question it answers best. A DFD at level 0 or below shows every data store each process reads and writes, which makes it the starting point for planning tests of who can reach the data; the context diagram above it, with the whole process as one process, is too coarse to show any stores. A document flowchart traces each copy of a form from the department that prepares it to every department that receives it, down to the file where it ends. A flowchart or BPMN diagram then shows where the approvals and checks fall in the sequence, and a narrative fills in what no diagram shows, such as how an exception is resolved.
 
 ```drawing
-# What each process notation shows and what it leaves out
-text: A three-column comparison of Flowcharts, Data Flow Diagrams, and BPMN diagrams. Flowcharts show step sequence, decisions, manual vs. computer steps, document copies, and offline files, but do not map every data store at a high level. DFDs show external entities, data flows, data stores, and system boundaries, but omit sequence, decisions, approvals, and timing. BPMN diagrams show pools, lanes for roles and systems (exposing segregation of duties), gateways, message flows, and timer escalations, but omit paper copy routing and filing order.
-buckets
-- :git-branch: Flowchart ;; Sequence and documents
-  - Shows ;; Step order, decisions, manual vs. computer steps, document copies, offline files (A, N, D)
-  - Omits ;; High-level system boundary and process-to-store access map
-- :database: Data flow diagram ;; Data at rest and in motion
-  - Shows ;; External entities, numbered processes, data stores, data flows, balanced boundary
-  - Omits ;; Step order, decisions, approvals, and who performs work (in a logical DFD)
-- :workflow: BPMN diagram ;; Roles, timing, and handoffs
-  - Shows ;; Pools, lanes (segregation of duties), gateways (X, +, O), message flows, timers
-  - Omits ;; Physical paper copy tracking and offline filing order
+# Each notation answers a different question
+text: A small sketch of each notation, with the part it is best at in green. A flowchart shows the order of the steps and, with diamonds, where they branch. A data flow diagram shows the data each process reads and writes, with data stores drawn as two parallel lines. A BPMN diagram shows who does each step, with a lane for each role.
+svg h=340
+<g transform="translate(0 0)"><path d="M0 45H120V125H0ZM350 45H460V125H350Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M170 85L235 25L300 85L235 145Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><path d="M126 85H162M306 85H342M152 77L162 85L152 93M332 77L342 85L332 93" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="0" y="240" font-weight="500">Flowchart</text><text class="ax" x="0" y="288"><tspan x="0">The order of the steps,</tspan><tspan x="0" dy="46">and where they branch</tspan></text>
+<g transform="translate(600 0)"><path d="M0 45H110V125H0ZM184 45H276A14 14 0 0 1 290 59V111A14 14 0 0 1 276 125H184A14 14 0 0 1 170 111V59A14 14 0 0 1 184 45Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M350 47H470V123H350Z" fill="var(--tint)" /><path d="M350 47H470M350 123H470" stroke="var(--text)" stroke-width="4" /><path d="M116 85H162M296 85H342M152 77L162 85L152 93M332 77L342 85L332 93" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="600" y="240" font-weight="500">Data flow diagram</text><text class="ax" x="600" y="288"><tspan x="600">The data each process</tspan><tspan x="600" dy="46">reads and writes</tspan></text>
+<g transform="translate(1200 0)"><path d="M34 85H470V168H34Z" fill="var(--tint)" /><path d="M2 2H470V168H2ZM34 2V168M2 85H470" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="78" cy="43" r="15" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="425" cy="127" r="14" fill="none" stroke="var(--text)" stroke-width="8" /><path d="M142 18H238A12 12 0 0 1 250 30V56A12 12 0 0 1 238 68H142A12 12 0 0 1 130 56V30A12 12 0 0 1 142 18ZM262 102H358A12 12 0 0 1 370 114V140A12 12 0 0 1 358 152H262A12 12 0 0 1 250 140V114A12 12 0 0 1 262 102Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><path d="M97 43H122M254 43H310V94M374 127H402M114 36L122 43L114 50M303 86L310 94L317 86M394 120L402 127L394 134" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="1200" y="240" font-weight="500">BPMN diagram</text><text class="ax" x="1200" y="288"><tspan x="1200">Who does each step,</tspan><tspan x="1200" dy="46">lane by lane</tspan></text>
+[phone]
+svg h=640 w=760
+<g transform="translate(0 24) scale(0.62)"><path d="M0 45H120V125H0ZM350 45H460V125H350Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M170 85L235 25L300 85L235 145Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><path d="M126 85H162M306 85H342M152 77L162 85L152 93M332 77L342 85L332 93" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="340" y="38" font-weight="500">Flowchart</text><text class="ax" x="340" y="86"><tspan x="340">The order of the steps,</tspan><tspan x="340" dy="46">and where they branch</tspan></text>
+<g transform="translate(0 249) scale(0.62)"><path d="M0 45H110V125H0ZM184 45H276A14 14 0 0 1 290 59V111A14 14 0 0 1 276 125H184A14 14 0 0 1 170 111V59A14 14 0 0 1 184 45Z" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M350 47H470V123H350Z" fill="var(--tint)" /><path d="M350 47H470M350 123H470" stroke="var(--text)" stroke-width="4" /><path d="M116 85H162M296 85H342M152 77L162 85L152 93M332 77L342 85L332 93" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="340" y="263" font-weight="500">Data flow diagram</text><text class="ax" x="340" y="311"><tspan x="340">The data each process</tspan><tspan x="340" dy="46">reads and writes</tspan></text>
+<g transform="translate(0 474) scale(0.62)"><path d="M34 85H470V168H34Z" fill="var(--tint)" /><path d="M2 2H470V168H2ZM34 2V168M2 85H470" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="78" cy="43" r="15" fill="none" stroke="var(--text)" stroke-width="4" /><circle cx="425" cy="127" r="14" fill="none" stroke="var(--text)" stroke-width="8" /><path d="M142 18H238A12 12 0 0 1 250 30V56A12 12 0 0 1 238 68H142A12 12 0 0 1 130 56V30A12 12 0 0 1 142 18ZM262 102H358A12 12 0 0 1 370 114V140A12 12 0 0 1 358 152H262A12 12 0 0 1 250 140V114A12 12 0 0 1 262 102Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" /><path d="M97 43H122M254 43H310V94M374 127H402M114 36L122 43L114 50M303 86L310 94L317 86M394 120L402 127L394 134" fill="none" stroke="var(--text)" stroke-width="4" /></g>
+<text x="340" y="488" font-weight="500">BPMN diagram</text><text class="ax" x="340" y="536"><tspan x="340">Who does each step,</tspan><tspan x="340" dy="46">lane by lane</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00295">
@@ -522,7 +501,7 @@ A document flowchart is built for this job. It traces each document, and each co
 
 ## Reading a Model for Improvements {/* #reading-a-model-for-improvements */}
 
-<Picture name="notes-check" />
+<Picture name="audit" />
 
 To investigate a model, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The middle column of this checklist says how each problem shows on the page, because on the exam the diagram may be all you have.
 
@@ -542,61 +521,16 @@ To investigate a model, ask of each step whether it adds value, whether it is co
 The checklist already raises two questions about the diagrams above. The flowchart's loop from the buyer back to the match is rework: if 225 of the 1,500 invoices a month (15%) fail the first match, someone should ask why (out-of-date PO prices? partial shipments?) instead of simply staffing the exception queue. And the DFD shows that recording an invoice reads the vendor master file, so whoever can change that file can change whom Polar pays. No diagram shows who that is. The walkthrough must find out, judged against [segregation of duties](../../aud/internal-control/coso-framework.md#segregation-of-duties): authorization, recording, and custody kept apart.
 
 ```drawing
-# Lane crossings and rework loops create queues in Polar Inc.'s payables flow
-text: A three-lane swimlane diagram of Polar Inc.'s invoice matching across AP clerk, ERP system, and Buyer. The AP clerk manually keys 1,500 PDF invoices a month and hands them off to the ERP system for a three-way match. While 1,275 invoices (85%) pass on the first try and move to open payables, 225 invoices (15%) fail and cross into the Buyer lane for manual exception resolution before looping back to the ERP match.
-svg h=468
-<rect x="0" y="8" width="1680" height="136" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="3" />
-<line x1="230" y1="8" x2="230" y2="144" stroke="var(--line)" stroke-width="3" />
-<text x="24" y="88" font-weight="500">AP clerk</text>
-<rect x="268" y="30" width="350" height="92" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="443" y="68" text-anchor="middle" font-weight="500">Key PDF invoice</text>
-<text x="443" y="106" text-anchor="middle" class="ax sm">1,500/mo (manual)</text>
-<rect x="0" y="156" width="1680" height="136" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="3" />
-<line x1="230" y1="156" x2="230" y2="292" stroke="var(--line)" stroke-width="3" />
-<text x="24" y="236" font-weight="500">ERP system</text>
-<rect x="668" y="178" width="348" height="92" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="842" y="216" text-anchor="middle" font-weight="500">Three-way match</text>
-<text x="842" y="254" text-anchor="middle" class="ax sm">Invoice, PO, receipt</text>
-<rect x="1236" y="178" width="416" height="92" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1444" y="216" text-anchor="middle" font-weight="500">Open payables</text>
-<text x="1444" y="254" text-anchor="middle" class="ax sm">1,275 pass first try (85%)</text>
-<rect x="0" y="304" width="1680" height="150" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="3" />
-<line x1="230" y1="304" x2="230" y2="454" stroke="var(--line)" stroke-width="3" />
-<text x="24" y="390" font-weight="500">Buyer</text>
-<rect x="850" y="328" width="450" height="102" rx="8" fill="var(--building)" stroke="var(--text)" stroke-width="3" />
-<text x="1075" y="370" text-anchor="middle" font-weight="500">Resolve exception</text>
-<text x="1075" y="410" text-anchor="middle" class="ax sm">225/mo fail match (15%)</text>
-<path d="M618 76H842V172M830 158L842 172L854 158" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="646" y="60" class="ax sm">Handoff: keying wait</text>
-<path d="M1016 224H1228M1214 212L1228 224L1214 236" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="1122" y="206" text-anchor="middle" class="sm">Yes (85%)</text>
-<path d="M920 270V322M908 308L920 322L932 308" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="942" y="302" class="ax sm">No (15%)</text>
-<path d="M850 379H754V276M742 290L754 276L766 290" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="732" y="372" text-anchor="end" font-weight="500" class="sm" fill="var(--green-text)">Rework loop</text>
-<text x="732" y="412" text-anchor="end" class="ax sm">Fix PO and re-match</text>
+# 15 of every 100 invoices go around again
+text: One hundred invoice icons, 15 of them green. Of Polar Inc.'s 1,500 invoices a month, 225, or 15%, fail the first match and loop back through the buyer. The other 1,275 pass the first time.
+svg h=430
+<many name="file-text" count="100" across="25" x="0" y="0" size="46" step="68" green="15" />
+<rect x="0" y="316" width="34" height="34" fill="var(--green)" /><text x="54" y="346" font-weight="500">225 fail the first match</text><text class="ax" x="54" y="394">Back through the buyer</text>
+<rect x="840" y="316" width="34" height="34" fill="var(--road)" /><text x="894" y="346" font-weight="500">1,275 pass at once</text><text class="ax" x="894" y="394">On to open payables</text>
 [phone]
-svg h=740 w=760
-<rect x="12" y="12" width="476" height="122" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="34" y="54" class="ax sm">Lane: AP clerk</text>
-<text x="34" y="102" font-weight="500">Key 1,500 PDFs/mo</text>
-<path d="M250 134V198M238 184L250 198L262 184" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="272" y="176" class="ax sm">Handoff wait</text>
-<rect x="12" y="206" width="476" height="122" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="3" />
-<text x="34" y="248" class="ax sm">Lane: ERP (PO + receipt)</text>
-<text x="34" y="296" font-weight="500">Three-way match</text>
-<path d="M250 328V394M238 380L250 394L262 380" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="272" y="370" class="sm">Yes: 1,275 (85%)</text>
-<rect x="12" y="402" width="476" height="114" rx="8" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="34" y="444" class="ax sm">Lane: ERP system</text>
-<text x="34" y="490" font-weight="500">Post to open payables</text>
-<rect x="12" y="592" width="476" height="132" rx="8" fill="var(--building)" stroke="var(--text)" stroke-width="3" />
-<text x="34" y="634" class="ax sm">Lane: Buyer (15% fail)</text>
-<text x="34" y="680" font-weight="500">Resolve 225/mo</text>
-<path d="M488 248H736V678H496M510 666L496 678L510 690" fill="none" stroke="var(--text)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="612" y="232" text-anchor="middle" class="ax sm">No (15%)</text>
-<path d="M488 630H546V294H496M510 282L496 294L510 306" fill="none" stroke="var(--green)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-<text x="642" y="468" text-anchor="middle" class="sm" fill="var(--green-text)">Rework</text>
+svg h=660 w=760
+<many name="file-text" count="100" across="14" x="0" y="0" size="40" step="55" green="15" />
+<text x="0" y="520" font-weight="500" fill="var(--green-text)">225 fail the first match</text><text x="0" y="590" font-weight="500">1,275 pass at once</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00297">
@@ -635,7 +569,7 @@ Reading a model means asking of each step whether it adds value, whether it is c
 
 ### Value-Added Analysis {/* #value-added-analysis */}
 
-<Picture name="cloud-desk" />
+<Picture name="sorting" />
 
 A second way to read a model is to sort its steps by whom they serve. A **value-adding** step does work the customer of the process would pay for: in purchase to pay, buying what was needed and paying the right vendor the right amount on time. A **business value-adding** step adds nothing the customer would notice but is needed to run or control the business, such as an approval, a three-way match, a reconciliation, or a step a law requires. A **non-value-adding** step is neither: waiting, moving documents from desk to desk, keying data that already exists electronically, rework, and copies no one uses.
 
@@ -662,36 +596,33 @@ Value-added analysis sorts every step by whom it serves. Value-adding steps deli
 
 ### Cycle Time and Capacity {/* #cycle-time-and-capacity */}
 
-<Picture name="berry-robot" />
+<Picture name="waiting-bill" />
 
 Two measures put numbers on the waiting and the bottlenecks a diagram shows. **Cycle time** is the elapsed time from the start of a process to its end for one item, such as an invoice from receipt to approval for payment. **Touch time** is the time someone, or some system, actually works on the item. Touch time divided by cycle time, often called **cycle time efficiency**, shows how much of the cycle is spent working rather than waiting, and in administrative processes it is usually tiny. An invoice that takes 5 working days of 8 hours (2,400 minutes) to approve but only 12 minutes of work has an efficiency of 12 ÷ 2,400 = 0.5%. Working faster would hardly change the cycle time; removing the waits would.
 
 ```drawing
-# Nearly all of a five-day invoice cycle is waiting, not working
-text: A bar splitting a 5-working-day (2,400-minute) invoice approval cycle into non-value-adding wait time and active touch time. Waiting between steps accounts for 2,388 minutes (99.5% of the cycle), while active touch time is only 12 minutes (0.5%), giving a cycle time efficiency of 12 divided by 2,400 equals 0.5%.
-stack max=2400 Total cycle time: 5 working days (2,400 minutes)
-- gray 2388 2,388 min (99.5%) ;; Waiting between steps (non-value-adding)
-- green 12 12 min (0.5%) ;; Touch time (work)
-note Remove waits first ;; Cutting work time in half saves 6 minutes; removing handoff and batch waits saves days
+# 12 minutes of work in a five-day cycle
+text: One bar for the 2,400 minutes, or five working days of 8 hours, that an invoice takes to be approved. For 2,388 of them the invoice waits. For 12 minutes, or 0.5%, someone works on it.
+stack max=2440
+- gray 2388 2,388 minutes ;; Waiting
+- green 12 12 minutes ;; Work
 ```
 
 **Capacity** is how many items a step can handle in a period. The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck. If invoices are captured at 120 an hour, matched at 90 an hour, and approved at 60 an hour, the process can handle 60 an hour, however fast the other steps run. Adding staff anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck. And once the bottleneck is relieved, the next slowest step becomes the limit: an extra approver who raises approval to 90 an hour raises the process to 90, not beyond, because matching, also at 90, now limits it.
 
 ```drawing
-# Process output cannot exceed its narrowest step
-text: Two column charts comparing step capacities in invoices per hour. Before adding staff, Capture handles 120, Match 90, and Approve 60, so Approval is the bottleneck and total process output is capped at 60 invoices an hour. After adding an approver, Approval rises to 90, so output rises to 90 invoices an hour, now capped jointly by Match and Approve.
-[left 48]
-cap Before: capped at 60 invoices/hr
-columns h=380 max=120
-- gray Capture | 120
-- gray Match | 90
-- green Approve // (bottleneck) | 60
-[right]
-cap After +1 approver: capped at 90/hr
-columns h=380 max=120
-- gray Capture | 120
-- green Match // (new limit) | 90
-- green Approve // (new limit) | 90
+# The narrowest step sets the pace
+text: Two pipes with three sections each, as wide as the invoices each step can handle in an hour. With one approver, capture handles 120, matching 90, and approval 60, so the process handles 60. With one more approver, approval rises to 90, so the process handles 90, and matching now limits it too.
+svg h=390
+<text x="0" y="36" font-weight="500">One approver: 60 invoices an hour</text><text x="900" y="36" font-weight="500">One more: 90 an hour</text>
+<rect x="0" y="82" width="254" height="240" fill="var(--track)" /><text x="127" y="217" text-anchor="middle" font-weight="500">120</text><text class="ax" x="127" y="376" text-anchor="middle">Capture</text><rect x="260" y="112" width="254" height="180" fill="var(--track)" /><text x="387" y="217" text-anchor="middle" font-weight="500">90</text><text class="ax" x="387" y="376" text-anchor="middle">Match</text><rect x="520" y="142" width="254" height="120" fill="var(--tint)" /><text x="647" y="217" text-anchor="middle" font-weight="500">60</text><text class="ax" x="647" y="376" text-anchor="middle">Approve</text>
+<rect x="900" y="82" width="254" height="240" fill="var(--track)" /><text x="1027" y="217" text-anchor="middle" font-weight="500">120</text><text class="ax" x="1027" y="376" text-anchor="middle">Capture</text><rect x="1160" y="112" width="254" height="180" fill="var(--tint)" /><text x="1287" y="217" text-anchor="middle" font-weight="500">90</text><text class="ax" x="1287" y="376" text-anchor="middle">Match</text><rect x="1420" y="112" width="254" height="180" fill="var(--tint)" /><text x="1547" y="217" text-anchor="middle" font-weight="500">90</text><text class="ax" x="1547" y="376" text-anchor="middle">Approve</text>
+[phone]
+svg h=800 w=760
+<text x="0" y="36" font-weight="500">One approver: 60 invoices an hour</text>
+<rect x="0" y="74" width="248" height="240" fill="var(--track)" /><text x="124" y="209" text-anchor="middle" font-weight="500">120</text><text class="ax" x="124" y="368" text-anchor="middle">Capture</text><rect x="254" y="104" width="248" height="180" fill="var(--track)" /><text x="378" y="209" text-anchor="middle" font-weight="500">90</text><text class="ax" x="378" y="368" text-anchor="middle">Match</text><rect x="508" y="134" width="248" height="120" fill="var(--tint)" /><text x="632" y="209" text-anchor="middle" font-weight="500">60</text><text class="ax" x="632" y="368" text-anchor="middle">Approve</text>
+<text x="0" y="456" font-weight="500">One more: 90 an hour</text>
+<rect x="0" y="494" width="248" height="240" fill="var(--track)" /><text x="124" y="629" text-anchor="middle" font-weight="500">120</text><text class="ax" x="124" y="788" text-anchor="middle">Capture</text><rect x="254" y="524" width="248" height="180" fill="var(--tint)" /><text x="378" y="629" text-anchor="middle" font-weight="500">90</text><text class="ax" x="378" y="788" text-anchor="middle">Match</text><rect x="508" y="524" width="248" height="180" fill="var(--tint)" /><text x="632" y="629" text-anchor="middle" font-weight="500">90</text><text class="ax" x="632" y="788" text-anchor="middle">Approve</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00300">

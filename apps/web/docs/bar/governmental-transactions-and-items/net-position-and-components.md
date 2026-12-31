@@ -64,7 +64,7 @@ Net position equals assets plus deferred outflows of resources less liabilities 
 
 ### The Idea {/* #the-idea */}
 
-<Picture name="government" />
+<Picture name="new-bridge" />
 
 This component shows how much of net position is tied up in capital assets after taking away what the government still owes on them. A city with \$40 million of roads and buildings (net of depreciation) and \$25 million of debt that paid for them has \$15 million invested in capital assets, net of the related debt.
 
@@ -147,26 +147,22 @@ $$
 The \$3,500,000 of debt that was left out goes to restricted net position, where it offsets the \$3,500,000 of restricted cash. The net effect of the unspent proceeds on restricted net position is zero.
 
 ```drawing
-# Bear City's NICA waterfall: $50.0M capital assets to $13.7M net investment
-text: Waterfall bridge computing Bear City's Net Investment in Capital Assets (NICA) in thousands. Starting from $50,000k historical cost of capital assets, subtract $18,000k accumulated depreciation (net capital assets of $32,000k), subtract $22,000k capital bonds payable and $400k unamortized bond premium, add back $3,500k of debt attributable to unspent construction proceeds (which moves to restricted net position to offset the $3,500k restricted cash for $0 net effect), and add $600k deferred outflow for loss on refunding capital-related bonds, reaching $13,700k ($13,700,000) of NICA.
-bridge h=460 $
-- (start) Capital // assets | 50000
-- dark Accum. // depr. | -18000
-- dark Capital // bonds | -22000
-- dark Unamort. // prem. | -400
-- green Unspent // proceeds | +3500
-- green Refunding // loss (DO) | +600
-- (total) NICA // total | 13700
-small Amounts in thousands ($000). Excluded $3,500k debt offsets the $3,500k restricted cash ($0 effect on Restricted Net Position).
+# What the city still owes comes off its capital assets
+text: Bear City's net investment in capital assets, in thousands of dollars. Capital assets, net of depreciation, are 32,000. The bonds and their premium take off 22,400. The debt behind the unspent proceeds is left out, which adds back 3,500, and the deferred loss on refunding adds 600. The result is 13,700.
+bridge h=380 max=34000
+- (start) Capital assets, net | 32000
+- Bonds and premium | -22400
+- Unspent proceeds | +3500
+- Refunding loss | +600
+- (total) Net investment | 13700
+small In thousands of dollars
 [phone]
-table Bear City NICA calculation | $000
-- (label) Capital assets, at cost | $50,000
-- - Accumulated depreciation | -18,000
-- - Capital bonds payable | -22,000
-- - Unamortized bond premium | -400
-- + Debt for unspent proceeds (excluded) | +3,500
-- + Deferred outflow: refunding loss | +600
-- (total) Net investment in capital assets | $13,700
+table Bear City | In thousands
+- Capital assets, net | $32,000
+- Bonds and premium | (22,400)
+- Unspent proceeds | 3,500
+- Loss on refunding | 600
+- (total) Net investment | $13,700
 ```
 
 <MultipleChoice id="MCQ-BAR-01063">
@@ -265,7 +261,7 @@ Refunding bonds take the character of the debt they refund. The courthouse refun
 
 ## Restricted Net Position {/* #restricted-net-position */}
 
-<Picture name="statehouse" />
+<Picture name="locked-files" />
 
 Net position is **restricted** when its use is constrained by:
 
@@ -337,36 +333,20 @@ When a permanent fund is involved, restricted net position is split in two. The 
 
 ### Liabilities and Deferred Inflows Related to Restricted Assets {/* #liabilities-and-deferred-inflows-related-to-restricted-assets */}
 
-<Picture name="aging-piles" />
-
 The restricted component is not simply the total of the restricted assets. Under GASB 63, it is the restricted assets reduced by the **liabilities and deferred inflows of resources related to those assets**. Generally, a liability relates to restricted assets if the assets came from incurring it, as unspent bond proceeds do, or if it will be paid with them, as accounts payable on a grant program will. A deferred inflow relates to restricted assets when the same inflow of resources produced both.
+
+<Picture name="library-gift" />
 
 Deferred inflows matter most when restricted cash arrives early. Suppose Bear City receives a \$900,000 state grant in June, Year 2, restricted to library programs and usable only in Year 3. The grantor's purpose restriction makes the cash a restricted asset, but the time requirement is not yet met, so the city reports a \$900,000 deferred inflow of resources rather than revenue. The two offset, and the grant adds nothing to restricted net position, or to total net position, at the end of Year 2. In Year 3 the deferred inflow becomes revenue, and restricted net position rises by \$900,000 until the city spends the money on library programs.
 
 ```drawing
-# Restricted net position nets out related liabilities and deferred inflows
-text: GASB 63 formula for Restricted Net Position (Restricted Assets minus Related Liabilities minus Related Deferred Inflows) with three columns illustrating what counts as restricted, what nets to $0, and what belongs in Unrestricted Net Position. External constraints (creditors, grantors, other governments) and constitutional or legally enforceable enabling legislation qualify as restricted (with permanent endowments split into nonexpendable principal and expendable earnings). Bear City's $3,500,000 of unspent bond proceeds is offset by $3,500,000 of excluded debt ($0 net), and Bear City's $900,000 Year 2 early library grant cash is offset by a $900,000 deferred inflow until Year 3 ($0 net in Year 2, then +$900,000 in Year 3). Council commitments, finance director assignments, and board designations are never restricted; they stay in Unrestricted Net Position.
-eq Restricted Net Position = Restricted Assets | - Related Liabilities | - Related Deferred Inflows
-buckets
-- Counts as Restricted ;; External or enabling law
-  - External parties ;; Grantors, creditors, other govts
-  - Enabling legislation ;; Legally enforceable by outsiders
-  - Permanent endowments ;; Nonexpendable principal + expendable earnings
-- Offset to $0 Net Effect ;; Asset matched by liab. or DI
-  - Unspent bond cash ;; $3.5M cash - $3.5M debt = $0
-  - Early library grant (Yr 2) ;; $900k cash - $900k DI = $0
-  - Year 3 time req. met ;; Becomes +$900k Restricted Net Position
-- Stays in Unrestricted ;; Self-imposed constraints
-  - Committed fund balance ;; Council ordinance can be reversed
-  - Assigned fund balance ;; Management intent is not a restriction
-  - Board designations ;; Never reported as Restricted Net Position
-[phone]
-eq Restricted NP = Restricted Assets - Related Liab. - Related DI
-list plain
-- **Counts as Restricted** ;; Constraints from external parties, constitution, or legally enforceable enabling legislation.
-- **Unspent bond cash ($3.5M)** ;; Offset by $3.5M excluded debt ($0 Restricted NP).
-- **Early Year 2 grant ($900k)** ;; Offset by $900k Deferred Inflow ($0 in Year 2; +$900k in Year 3).
-- **Stays Unrestricted** ;; Committed FB, Assigned FB, and board designations.
+# An early grant adds nothing until its year
+text: Bear City's $900,000 library grant, received in June, Year 2, for use only in Year 3. Through the end of Year 2, a deferred inflow of $900,000 offsets the restricted cash, so restricted net position does not change. In Year 3 the grant becomes revenue, and restricted net position rises by $900,000.
+timeline 0..6 pad=20
+- span gray 0.6..2.95 Offset by a deferred inflow
+- span green 3..5.6 Restricted net position
+- 0.6 w=400 Cash arrives ;; $900,000, June, Year 2
+- 2.97 w=400 Year 3 begins ;; $900,000 of revenue
 ```
 
 <MultipleChoice id="MCQ-BAR-01068">
@@ -398,13 +378,13 @@ Restricted net position is restricted assets reduced by the liabilities and defe
 
 ### Restrictions From Enabling Legislation {/* #restrictions-from-enabling-legislation */}
 
-<Picture name="courthouse" />
+<Picture name="law-books" />
 
 Enabling legislation is the one way a government can restrict resources by its own action, so GASB 46 sets a firm test for it. The legislation must authorize the government to levy or charge for resources and include a requirement that they be used only for the purposes it names, and that requirement must be **legally enforceable**: an external party, such as citizens, a public interest group, or the courts, must be able to compel the government to use the resources only for those purposes. A council resolution that the council can simply reverse does not qualify.
 
 Enforceability is not settled once and for all. If the government spends any of the resources for a purpose the legislation does not allow, or has other cause to reconsider, it must reevaluate whether the restriction is still legally enforceable, often with the advice of legal counsel. If it concludes that the restriction is no longer enforceable, the resources raised under that legislation are reported as unrestricted net position. Deciding that one restriction is not enforceable may prompt a review of others, but it does not decide them.
 
-<Picture name="locked-fund" />
+<Picture name="notes" />
 
 Because these restrictions come from the government itself, the notes disclose the portion of total net position that is restricted by enabling legislation. Restrictions imposed by others, such as grantors, creditors, or the laws of another government like the state, are not part of that amount.
 
@@ -470,7 +450,7 @@ It can be positive or negative. Many governments report a **negative** unrestric
 | Debt for assets the government does not own | The debt is not capital-related, so it falls into unrestricted |
 | Compensated absences, claims, and landfill obligations | Liabilities funded from future revenues |
 
-<Picture name="four-envelopes" />
+<Picture name="retired" />
 
 A government can have a negative unrestricted net position and still have healthy fund balances in its governmental funds, because the funds do not report these long-term liabilities. Governments also have taxing power and ongoing revenues to meet obligations over time.
 
@@ -615,7 +595,7 @@ Paying capital-related debt and buying capital assets with unrestricted cash eac
 
 ### Selling a Capital Asset {/* #selling-a-capital-asset */}
 
-<Picture name="paving" />
+<Picture name="land-deal" />
 
 When a government sells a capital asset that has no related debt, two components move. The asset's carrying amount leaves net investment in capital assets, and the cash received joins the component where the proceeds belong, usually unrestricted net position. Total net position changes only by the difference between them, the gain or loss on the sale.
 
@@ -636,22 +616,13 @@ Cr. Gain on Sale of Land[g] 150,000
 Total net position rises by the \$150,000 gain. Had the land sold for \$250,000, unrestricted net position would have risen by \$250,000 and total net position would have fallen by the \$50,000 loss, while net investment in capital assets would still fall by the full \$300,000. For a depreciable asset, the amount that leaves net investment in capital assets is its cost less accumulated depreciation.
 
 ```drawing
-# How five common transactions shift Net Position components vs. Total Net Position
-text: Summary matrix showing the effect on Net Investment in Capital Assets (NICA), Restricted Net Position, Unrestricted Net Position, and Total Net Position for the five worked examples. Kodiak County issuing $5.0M bonds and spending $4.2M on construction ($800k unspent): $0 effect on NICA, Restricted, Unrestricted, and Total. Grizzly County spending a $1.2M restricted grant on bridges: +$1.2M NICA, -$1.2M Restricted, $0 Unrestricted, $0 Total. Bear City recording $2.5M depreciation: -$2.5M NICA and -$2.5M Total. Kodiak County paying $500k capital bond principal from unrestricted cash: +$500k NICA, -$500k Unrestricted, $0 Total. Grizzly County selling $300k unencumbered land for $450k cash: -$300k NICA, +$450k Unrestricted, +$150k Total gain.
-table Transaction (chapter examples) | NICA | Restricted | Unrestricted | Total NP
-- Kodiak: borrow $5M, build $4.2M | $0 | $0 | $0 | $0
-- Grizzly: spend $1.2M grant on bridges | +$1,200k | -$1,200k | $0 | $0
-- (hl) Bear: record $2.5M depreciation | -$2,500k | $0 | $0 | -$2,500k
-- Kodiak: pay $500k capital debt (cash) | +$500k | $0 | -$500k | $0
-- (hl) Grizzly: sell $300k land for $450k | -$300k | $0 | +$450k | +$150k
-small Only depreciation (-$2.5M) and the land gain (+$150k) change Total Net Position; the other three only shift or offset components.
-[phone]
-list plain
-- **Kodiak: borrow $5M, build $4.2M** ;; NICA $0, Restricted $0, Unrestricted $0 (Total $0).
-- **Grizzly: spend $1.2M grant on bridges** ;; NICA +$1.2M, Restricted -$1.2M (Total $0).
-- **Bear: record $2.5M depreciation** ;; NICA -$2.5M, Total Net Position -$2.5M.
-- **Kodiak: pay $500k capital debt** ;; NICA +$500k, Unrestricted -$500k (Total $0).
-- **Grizzly: sell $300k land for $450k** ;; NICA -$300k, Unrestricted +$450k (Total +$150k gain).
+# The land's amount moves, and the gain adds to it
+text: Grizzly County sells land carried at $300,000 for $450,000 in cash. Before the sale, $300,000 of its net position is in net investment in capital assets. After it, $450,000 is in unrestricted net position: the $300,000 that moved and the $150,000 gain.
+stack max=450000 Before, in net investment in capital assets
+- dark 300000 $300,000 ;; Land
+stack max=450000 After, in unrestricted net position
+- dark 300000 $300,000 ;; Moved
+- green 150000 $150,000 ;; Gain
 ```
 
 <MultipleChoice id="MCQ-BAR-01074">
@@ -675,7 +646,7 @@ The building's carrying amount was \$2,000,000 - \$1,400,000 = \$600,000, so net
 
 ## Restating Beginning Net Position (GASB 100) {/* #restating-beginning-net-position-gasb-100 */}
 
-<Picture name="three-folders" />
+<Picture name="refile" />
 
 Sometimes a government must restate the net position it reported last year. Under **GASB 100** (testable since July 1, 2023), **changes in accounting principle** and **error corrections** are reported **retroactively**: beginning net position (or fund balance) is restated for the cumulative effect. A **change to or within the financial reporting entity** (for example, adding a component unit) adjusts beginning balances of the current period. A **change in accounting estimate** is reported **prospectively**, in the current and future periods, with no restatement.
 
@@ -773,21 +744,14 @@ $$
 The deficit in unrestricted net position comes mainly from the \$21,000,000 net pension liability, a common result under GASB 68. Compute the components in this order (total, then NICA, then restricted, then unrestricted as the residual) and they will always sum to the total.
 
 ```drawing
-# Bear City's three Net Position components sum to $3,950k despite an $18.7M deficit
-text: Waterfall bridge and summary breakdown of Bear City's December 31, 20X4 governmental activities Net Position ($3,950,000 total, in thousands). Net Investment in Capital Assets (NICA) is +$19,650k ($53,000k net capital assets minus $34,100k net capital debt plus $750k deferred refunding loss), Restricted Net Position adds +$3,000k ($2,100k grants plus $900k enabling legislation, with $5,000k unspent bond cash offset by $5,000k excluded debt), and Unrestricted Net Position subtracts -$18,700k (driven negative mainly by the $21,000k Net Pension Liability), summing to $3,950k total net position ($67,500k assets + $3,950k deferred outflows - $64,700k liabilities - $2,800k deferred inflows).
-bridge h=440 $
-- (start) Net Investment // in Capital Assets | 19650
-- green Restricted // (Grants & law) | +3000
-- dark Unrestricted // (Pension deficit) | -18700
-- (total) Total // Net Position | 3950
-note Why Unrestricted is -$18,700k ($000) ;; Assets ($67,500k) + Deferred Outflows ($3,950k) - Liabilities ($64,700k) - Deferred Inflows ($2,800k) = $3,950k Total Net Position. The $21,000k Net Pension Liability has no related capital asset, pushing Unrestricted below zero.
-[phone]
-bridge h=360 $
-- (start) NICA | 19650
-- green Restr. | +3000
-- dark Unrestr. | -18700
-- (total) Total | 3950
-small Amounts in $000. The $21,000k Net Pension Liability drives the -$18,700k Unrestricted deficit.
+# The deficit cancels most of the other two
+text: The components of Bear City's net position at December 31, 20X4. Net investment in capital assets of $19,650,000 and restricted net position of $3,000,000 come to $22,650,000. The unrestricted deficit of $18,700,000, which comes mainly from the net pension liability, takes back all but $3,950,000, the total net position.
+stack max=22650000 The two positive components
+- dark 19650000 $19,650,000 ;; Net investment in capital assets
+- gray 3000000 $3,000,000 ;; Restricted
+stack max=22650000 After the unrestricted deficit
+- (hatch) 18700000 $18,700,000 ;; Unrestricted deficit
+- green 3950000 $3,950,000 ;; Total
 ```
 
 ---

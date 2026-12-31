@@ -5,7 +5,7 @@ description: "Recording a government's budget, amendments, encumbrances, and the
 
 # Budgetary Accounting and Encumbrances
 
-<Picture name="logbook" />
+<Picture name="gavel" />
 
 In a business, a budget is a management plan. In a government, the budget is law. When a city council adopts the General Fund budget, its **appropriations** become the legal limit on what each department may spend, and spending beyond that limit can be illegal. Governments therefore build the budget into the accounting records themselves, a practice called **budgetary integration**, and they track purchase orders as **encumbrances** so that no department commits more than it has been given.
 
@@ -213,32 +213,19 @@ If a question asks for the entry to "record the final budget," check whether it 
 :::
 
 ```drawing
-# Bear City's midyear amendment shrinks the planned surplus by $50,000
-text: Bridge and column comparison of Bear City's General Fund budget amendment in thousands. Original estimated revenues of $5,000,000 and appropriations of $4,800,000 produce a $200,000 planned surplus in Budgetary Fund Balance. Midyear, estimated revenues rise by $150,000 (to $5,150,000) while appropriations rise by $200,000 (to $5,000,000), reducing the planned surplus by $50,000 to a final Budgetary Fund Balance of $150,000.
-[left 52]
-bridge h=410 $
-- (start) Original // surplus | 200
-- green Est. rev. // raised | +150
-- dark Approp. // raised | -200
-- (total) Final // surplus | 150
-small Budgetary Fund Balance ($000)
-[right]
-columns h=410 $
-- (legend) gray Original
-- (legend) green Final
-- Est. Revenues | 5000 | 5150
-- Appropriations | 4800 | 5000
-small Original vs. final budget ($000)
+# The amendment takes $50,000 off the surplus
+text: Bear City's budget after its October 1, 20X5, amendment. The original budget planned a surplus of $200,000. Estimated revenues go up by $150,000 and appropriations by $200,000, so the final budget plans a surplus of $150,000.
+bridge h=380 max=400000 $
+- (start) Planned surplus | 200000
+- Estimated revenues | +150000
+- Appropriations | -200000
+- (total) Final surplus | 150000
 [phone]
-bridge h=360 $
-- (start) Orig. | 200
-- green Rev. | +150
-- dark Approp. | -200
-- (total) Final | 150
-table Budget ($000) | Orig. | Final
-- Est. revenues | $5,000 | $5,150
-- Appropriations | 4,800 | 5,000
-- (total) Surplus | $200 | $150
+table Bear City's budget | Surplus
+- Original budget | $200,000
+- Estimated revenues | 150,000
+- Appropriations | (200,000)
+- (total) Final budget | $150,000
 ```
 
 <MultipleChoice id="MCQ-BAR-01225">
@@ -266,7 +253,7 @@ Cr. Appropriations[bud] 250,000
 
 ### Transfers Between Appropriations {/* #transfers-between-appropriations */}
 
-<Picture name="calendar" />
+<Picture name="coin-move" />
 
 Not every budget change adds money. Often the governing body simply moves spending authority from one appropriation to another, say from the parks department, which has finished its projects, to the police department, which faces unexpected overtime. Whether that move needs legislative action depends on the **legal level of budgetary control**. If control is at the department level, moving amounts between line items within one department is a management decision. Moving amounts between departments crosses the legal level, so it needs the same legislative approval as any other amendment.
 
@@ -330,7 +317,7 @@ Cr. Appropriations (Fire)[bud] 60,000
 
 ## Encumbrances {/* #encumbrances */}
 
-<Picture name="ledger" />
+<Picture name="contract" />
 
 An **encumbrance** is a commitment, such as a purchase order or a signed contract, for goods or services not yet received. Recording it sets aside part of the appropriation so the same money cannot be committed twice. The available appropriation at any moment is:
 
@@ -388,23 +375,16 @@ Cr. Vouchers Payable[l] 42,500
 No other entry is needed for the \$2,500 difference. It simply uses \$2,500 more of the available appropriation than was set aside.
 
 ```drawing
-# Encumbrance reverses at estimate ($40,000); expenditure uses the $42,500 invoice
-text: Bridge and equation for Bear City's office furniture purchase order. The encumbrance was recorded at the $40,000 estimate, so receiving the furniture reverses exactly $40,000 of Reserve for Encumbrances and Encumbrances. The actual expenditure and Vouchers Payable are recorded at the $42,500 invoice, which uses $2,500 more of the available appropriation than originally set aside with no separate variance entry needed.
+# The order set aside $40,000, and the bill was $42,500
+text: Bear City's order for office furniture. The purchase order's estimate, $40,000, is what the city encumbers and what it reverses when the furniture arrives. The invoice, $42,500, is the expenditure.
 [left 48]
-bridge h=380 $
-- (start) PO estimate // reversed | 40000
-- dark Overrun vs. // estimate | +2500
-- (total) Actual // expenditure | 42500
-small Reversal = estimate; expenditure = actual invoice
+doc Purchase order ;; Office furniture
+- Estimated cost | $40,000
+- (hl) Encumbrance | $40,000
 [right]
-eq $40,000 ;; Reversed at estimate | + $2,500 ;; Extra budget used | = **$42,500** ;; Actual expenditure
-note No separate variance account ;; Reverse Encumbrances for the exact original estimate ($40,000) and debit Expenditures for the actual invoice ($42,500).
-[phone]
-eq $40,000 ;; Estimate reversed | + $2,500 ;; Extra budget used | = **$42,500** ;; Actual expenditure
-table Step | Account | Amount
-- Reverse PO | Dr. Reserve / Cr. Encumbrances | $40,000
-- Record bill | Dr. Expenditures / Cr. Vouchers Payable | $42,500
-- (total) Net extra budget used | Reduces available appropriation | $2,500
+doc Invoice ;; The same furniture
+- Amount due | $42,500
+- (hl) Expenditure | $42,500
 ```
 
 <MultipleChoice id="MCQ-BAR-01228">
@@ -434,7 +414,7 @@ Available appropriation = appropriations - expenditures - outstanding encumbranc
 
 ### Partial Deliveries and Canceled Orders {/* #partial-deliveries-and-canceled-orders */}
 
-<Picture name="notes-check" />
+<Picture name="packages" />
 
 Purchase orders do not always arrive in one piece. When only part of an order is received, the government reverses the encumbrance for the **estimated cost of the part received** and leaves the rest open. The expenditure, as always, is the actual invoice for what arrived. When an order is **canceled**, the government reverses the remaining encumbrance, and that part of the appropriation becomes available again. No expenditure is recorded for goods that never arrive.
 
@@ -460,27 +440,16 @@ Cr. Encumbrances[bud] 16,000
 In the end the order has used \$24,600 of the appropriation, the actual cost of what arrived, and the other \$15,400 of the \$40,000 first set aside is free to spend.
 
 ```drawing
-# How partial deliveries and cancellations free available appropriation
-text: Three stacked bars tracking Bear City's $40,000 radio purchase order (50 radios at $800 estimated) against the Available Appropriation formula (Appropriations minus Expenditures minus Outstanding Encumbrances). Step 1: Issuing the PO encumbers $40,000. Step 2: Receiving 30 radios with a $24,600 invoice reverses $24,000 of encumbrances, leaving $24,600 in actual expenditures and $16,000 still encumbered for the 20 remaining radios ($40,600 total budget used). Step 3: Canceling the remaining 20 radios reverses the $16,000 encumbrance, leaving $24,600 of final expenditures and freeing $15,400 of the original $40,000 back to available appropriation.
-eq Available Appropriation = Appropriations | - Expenditures | - Outstanding Encumbrances
-stack max=42000 1. PO issued (50 radios at $800 estimate): $40,000 tied up
-- gray 40000 $40,000 ;; Outstanding encumbrances
-stack max=42000 2. 30 radios arrive ($24,600 invoice; $24,000 PO reversed): $40,600 tied up
-- dark 24600 $24,600 ;; Expenditure (actual)
-- gray 16000 $16,000 ;; Still encumbered (20 x $800)
-stack max=42000 3. Remaining 20 radios canceled ($16,000 PO reversed): $15,400 freed
-- dark 24600 $24,600 ;; Final expenditure
-- green 15400 $15,400 ;; Freed from original $40k set-aside
-[phone]
-eq Available = Appropriations - Expenditures - Open Encumbrances
-stack max=42000 1. PO issued (50 radios): $40,000 encumbered
+# The canceled radios free $15,400
+text: A $40,000 order for 50 radios in three steps. When the order is placed, all $40,000 is encumbered. When 30 radios arrive with an invoice for $24,600, that amount is spent and $16,000 stays encumbered for the other 20. When the city cancels the 20, nothing is encumbered, and $15,400 of the $40,000 is free again.
+stack max=40600 50 radios are ordered
 - gray 40000 $40,000 ;; Encumbered
-stack max=42000 2. 30 arrive ($24,600 bill): $40,600 tied up
-- dark 24600 $24,600 ;; Expenditure
-- gray 16000 $16,000 ;; Open PO (20 x $800)
-stack max=42000 3. Remaining 20 canceled: $15,400 freed
-- dark 24600 $24,600 ;; Final expenditure
-- green 15400 $15,400 ;; Freed to available
+stack max=40600 30 radios arrive
+- dark 24600 $24,600 ;; Spent
+- gray 16000 $16,000 ;; Encumbered
+stack max=40600 The other 20 are canceled
+- dark 24600 $24,600 ;; Spent
+- green 15400 $15,400 ;; Free again
 ```
 
 <MultipleChoice id="MCQ-BAR-01229">
@@ -519,7 +488,7 @@ Available appropriation = appropriations - expenditures - outstanding encumbranc
 
 ### Encumbrances on Construction Contracts {/* #encumbrances-on-construction-contracts */}
 
-<Picture name="three-folders" />
+<Picture name="fire-station" />
 
 Large projects, such as a fire station built through a capital projects fund, are encumbered when the construction contract is signed, for the full contract price. As the contractor finishes work, it sends **progress billings**. Each billing is an expenditure, because the work has been done and the government owes for it, so the government reverses the encumbrance for the amount billed and records the expenditure.
 
@@ -657,7 +626,7 @@ An outstanding encumbrance is never an expenditure in the GAAP-basis statement o
 
 ### Closing the Actual Accounts {/* #closing-the-actual-accounts */}
 
-<Picture name="government" />
+<Picture name="books-close" />
 
 The budgetary closing entry removes the plan. A separate entry closes what actually happened. Revenues, expenditures, and other financing sources and uses are temporary accounts, closed to fund balance at year-end, so fund balance changes by the actual excess of inflows over outflows. In this chapter's entries, that excess is closed to unassigned fund balance, and the entry that reports open purchase orders within assigned fund balance then moves the encumbered amount out of unassigned. That second entry only moves amounts between classifications, so it leaves total fund balance unchanged.
 
@@ -763,28 +732,14 @@ Cr. Fund Balance (Unassigned)[e] 45,000
 ```
 
 ```drawing
-# Grizzly County's budgetary lifecycle from adoption through year-end close
-text: Timeline of Grizzly County's fiscal year 20X5 General Fund budgetary lifecycle and fiscal year 20X6 re-establishment. Step 1: Adopt original budget ($10,000,000 estimated revenues, $9,600,000 appropriations). Step 2: Midyear amendment raises appropriations by $250,000 to $9,850,000. Step 3: Issue purchase order encumbering $320,000 for a vehicle fleet. Step 4: Receive vehicles, reversing $320,000 encumbrance and recording $318,500 expenditure and voucher payable. Steps 5 and 6: At year-end (lapsing appropriations), close the open $45,000 computer PO and reclassify $45,000 from Unassigned to Assigned fund balance, and reverse the $9,850,000 appropriations and $10,000,000 estimated revenues. Step 7: In 20X6, re-establish the $45,000 encumbrance and restore Unassigned fund balance.
-timeline 0..14
-- span gray row=1 0..11.2 FY 20X5 budget ($9.60M to $9.85M)
-- span green row=1 11.5..14 FY 20X6
-- span green row=2 4.5..7.5 Fleet PO ($320k)
-- 0 ^ 1. Adopt budget ;; $9.60M approp.
-- 2.8 2. Amend ;; +$250k to $9.85M
-- 4.5 ^ 3. Encumber ;; Fleet PO $320k
-- 7.5 4. Voucher/Exp. ;; Rev. $320k, exp. $318.5k
-- 11.2 ^ 5-6. Close 20X5 ;; Reverse budget; $45k PO Assigned
-- 13.5 7. Start 20X6 ;; Re-encumber $45k
-[phone]
-timeline upright 0..14
-- year gray 0..11.5 FY 20X5
-- year green 11.5..14 FY 20X6
-- 0 1. Adopt budget ;; $10.0M est. rev., $9.60M approp.
-- 2.8 2. Midyear amendment ;; Appropriations raised to $9.85M
-- 4.5 3. Issue purchase order ;; Encumber $320,000 for vehicle fleet
-- 7.5 4. Receive fleet ;; Reverse $320k PO; record $318,500 expenditure
-- 11.2 5-6. Year-end close ;; Close budget; move $45k open PO to Assigned FB
-- 13.5 7. Start of FY 20X6 ;; Re-encumber $45k; restore Unassigned FB
+# An open order of $45,000 crosses the year-end
+text: Grizzly County's $45,000 order for computer equipment, still unfilled when fiscal year 20X5 ends. During 20X5 it is encumbered. At year-end the encumbrance is closed and $45,000 of fund balance is assigned instead. When the 20X6 budget includes the order, it is encumbered again and the assignment is reversed.
+timeline 0..6 pad=0
+- year gray 0..3 20X5
+- year gray 3..6 20X6
+- 1 w=380 Order placed ;; Encumbered
+- 2.95 w=380 Year-end ;; __Assigned__ fund balance
+- 5 w=380 New budget ;; Encumbered again
 ```
 
 <MultipleChoice id="MCQ-BAR-01236">

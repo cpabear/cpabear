@@ -24,57 +24,24 @@ GASB 34 sorts interfund activity into two groups. **Reciprocal** activity is the
 | **Interfund transfers** | Flows of assets without an equivalent flow in return and without a requirement for repayment | Transfers in and out: other financing sources and uses in governmental funds |
 | **Interfund reimbursements** | Repayments to the fund that paid for an expenditure or expense that belongs to another fund | Not reported as interfund activity: the paying fund reduces its expenditure, and the responsible fund records it |
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="friend-loan" />
 
 Two classifications trip candidates up. A loan that will not be repaid within a reasonable time is not really a loan: the part not expected to be repaid is reported as a **transfer**. And a **reimbursement** is about correcting which fund bears a cost that one fund paid on another's behalf, while a **transfer** is a deliberate shift of resources, usually authorized in the budget, such as the General Fund's annual subsidy to a transit system or its payment to the debt service fund.
 
 ```drawing
-# GASB 34 sorts interfund activity into reciprocal and nonreciprocal flows
-text: Two-by-two matrix sorting GASB 34's four types of interfund activity. Top row, Reciprocal (internal equivalent of an exchange): Interfund Loans (Due from/to or Advances if long-term; no revenue or expenditure; unrepayable portion becomes a Transfer) and Interfund Services Provided and Used (sales at external exchange prices; Revenue in seller, Expenditure or Expense in buyer). Bottom row, Nonreciprocal (internal equivalent of a nonexchange): Interfund Transfers (flows with no equivalent return or repayment; OFS/OFU in governmental funds, noncapital subsidies or other nonoperating items in proprietary funds) and Interfund Reimbursements (repaying a fund for costs belonging to another fund; reduces paying fund's expenditure and records it in the responsible fund).
-svg h=520
-<path class="gr" d="M310 250H1640M975 16V496" />
-<text x="0" y="114" font-weight="600">Reciprocal</text>
-<text x="0" y="158" class="ax sm">Internal exchange</text>
-<text x="0" y="366" font-weight="600">Nonreciprocal</text>
-<text x="0" y="410" class="ax sm">Internal nonexchange</text>
-<circle cx="364" cy="70" r="13" fill="var(--text)" />
-<text x="392" y="82" font-weight="600">1. Interfund Loans</text>
-<text x="392" y="132" class="sm">Due from / to (Advances if LT)</text>
-<text x="392" y="176" class="ax sm">Not revenue or expenditure</text>
-<text x="392" y="218" class="ax sm">Unrepayable part = Transfer</text>
-<circle cx="1028" cy="70" r="13" fill="var(--green)" />
-<text x="1056" y="82" font-weight="600">2. Interfund Services</text>
-<text x="1056" y="132" class="sm">Sales at external prices</text>
-<text x="1056" y="176" class="g sm">Seller: Revenue</text>
-<text x="1056" y="218" class="ax sm">Buyer: Expenditure / Expense</text>
-<circle cx="364" cy="316" r="13" fill="var(--green)" />
-<text x="392" y="328" font-weight="600">3. Interfund Transfers</text>
-<text x="392" y="378" class="sm">Deliberate shift; no repayment</text>
-<text x="392" y="422" class="ax sm">Gov. funds: OFS / OFU</text>
-<text x="392" y="464" class="ax sm">Prop. funds: Noncap. subsidy</text>
-<circle cx="1028" cy="316" r="13" fill="var(--quiet)" />
-<text x="1056" y="328" font-weight="600">4. Reimbursements</text>
-<text x="1056" y="378" class="sm">Fixes which fund bears a cost</text>
-<text x="1056" y="422" class="ax sm">Paying fund: Cr. Expenditures</text>
-<text x="1056" y="464" class="ax sm">Not shown as interfund activity</text>
+# Loans and services go both ways
+text: The four kinds of interfund activity. In a loan, cash goes out now and comes back later. In a sale of services, one fund provides the service and the other pays for it. In a transfer, cash goes out and nothing comes back. In a reimbursement, a fund pays back a cost of its own that another fund had paid.
+svg h=250
+<text x="0" y="36" font-weight="500">Loan</text><arrow x="0" y="62" width="380" height="80" class="gray" text="Cash now" /><arrow x="0" y="156" width="380" height="80" class="green" way="back" text="Cash later" />
+<text x="433" y="36" font-weight="500">Services</text><arrow x="433" y="62" width="380" height="80" class="gray" text="Water" /><arrow x="433" y="156" width="380" height="80" class="green" way="back" text="Payment" />
+<text x="866" y="36" font-weight="500">Transfer</text><arrow x="866" y="62" width="380" height="80" class="gray" text="Cash" /><text class="ax" x="866" y="208">Nothing comes back</text>
+<text x="1300" y="36" font-weight="500">Reimbursement</text><arrow x="1300" y="62" width="380" height="80" class="gray" text="Cash" /><text class="ax" x="1300" y="208">For its own cost</text>
 [phone]
-svg h=660 w=820
-<text x="0" y="34" font-weight="600">Reciprocal (internal exchange)</text>
-<circle cx="16" cy="84" r="11" fill="var(--text)" />
-<text x="42" y="94" font-weight="600">1. Interfund Loans</text>
-<text x="42" y="136" class="ax sm">Due from/to (Advances); unrepayable = Transfer</text>
-<circle cx="16" cy="196" r="11" fill="var(--green)" />
-<text x="42" y="206" font-weight="600">2. Interfund Services Provided &amp; Used</text>
-<text x="42" y="248" class="ax sm">External prices: Seller Revenue, Buyer Exp.</text>
-<path class="gr" d="M0 296H816" />
-<text x="0" y="346" font-weight="600">Nonreciprocal (internal nonexchange)</text>
-<circle cx="16" cy="396" r="11" fill="var(--green)" />
-<text x="42" y="406" font-weight="600">3. Interfund Transfers</text>
-<text x="42" y="448" class="ax sm">No repayment: OFS/OFU (gov.) or subsidy (prop.)</text>
-<circle cx="16" cy="508" r="11" fill="var(--quiet)" />
-<text x="42" y="518" font-weight="600">4. Interfund Reimbursements</text>
-<text x="42" y="560" class="ax sm">Cost correction: reduce paying fund's expenditure</text>
-<text x="42" y="608" class="ax sm">(Never reported as an interfund transfer)</text>
+svg h=525 w=760
+<text x="0" y="36" font-weight="500">Loan</text><arrow x="0" y="62" width="360" height="80" class="gray" text="Cash now" /><arrow x="0" y="156" width="360" height="80" class="green" way="back" text="Cash later" />
+<text x="400" y="36" font-weight="500">Services</text><arrow x="400" y="62" width="360" height="80" class="gray" text="Water" /><arrow x="400" y="156" width="360" height="80" class="green" way="back" text="Payment" />
+<text x="0" y="346" font-weight="500">Transfer</text><arrow x="0" y="372" width="360" height="80" class="gray" text="Cash" /><text class="ax" x="0" y="512">Nothing comes back</text>
+<text x="400" y="346" font-weight="500">Reimbursement</text><arrow x="400" y="372" width="360" height="80" class="gray" text="Cash" /><text class="ax" x="400" y="512">For its own cost</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-01159">
@@ -154,7 +121,7 @@ An interfund advance is a long-term receivable, so the lending governmental fund
 
 #### Borrowing From Another Fund vs. Issuing Bonds {/* #borrowing-from-another-fund-vs-issuing-bonds */}
 
-<Picture name="government" />
+<Picture name="city-bond" />
 
 A governmental fund reports money it borrows from another fund very differently from money it borrows from investors. When a capital projects fund issues bonds, the proceeds are an **other financing source**, and the bonds themselves are not a liability of the fund: they are general long-term debt, reported only in the government-wide statements. When the same fund borrows from the General Fund instead, nothing is reported among other financing sources. Interfund loans are reported only as interfund receivables and payables, so the borrowing fund records a liability, due to the General Fund or, for a long-term loan, an **advance from** the General Fund, and keeps it on its own balance sheet until the loan is repaid, however many years that takes. Its fund balance does not change, because the cash it received is matched by the liability.
 
@@ -169,27 +136,11 @@ Cr. Advance From General Fund[l] 600,000
 The bond proceeds raise the fund's fund balance by \$2,000,000. The advance raises it by nothing.
 
 ```drawing
-# Borrowing from investors vs. another fund: OFS (+$2.0M FB) vs. Liability ($0 FB)
-text: Comparison of a capital projects fund receiving $2,600,000 in cash from two sources: $2,000,000 of general obligation bonds issued at face value and a $600,000 four-year advance from the General Fund. The bond proceeds are recorded as an Other Financing Source, increasing fund balance by $2,000,000 with $0 liability on the fund balance sheet (the bonds are general long-term debt reported government-wide). The $600,000 interfund advance is recorded as a fund liability (Advance From General Fund) regardless of its four-year term, leaving fund balance unchanged ($0).
-[left 50]
-stack max=2600000 Capital Projects Fund cash inflow: $2,600,000
-- green 2000000 $2,000k ;; Bonds (OFS)
-- dark 600000 $600k ;; Advance (Liab.)
-small Long-term interfund advances still stay as liabilities on the fund balance sheet.
-[right]
-columns h=360 $
-- (legend) green Fund Bal. ($000)
-- (legend) dark Fund Liab. ($000)
-- Bonds // ($2,000k) | 2000 | 0
-- Advance // ($600k) | 0 | 600
-small Bonds increase Fund Balance; interfund loans do not
-[phone]
-stack max=2600000 Capital Projects Fund cash: $2,600,000
-- green 2000000 $2,000k ;; Bonds (OFS)
-- dark 600000 $600k ;; Interfund Advance (Liability)
-table Inflow ($000) | Fund Bal. | Fund Liab.
-- Bonds ($2,000k) | +$2,000 | $0
-- Advance ($600k) | $0 | +$600
+# Only the bonds raise fund balance
+text: The $2,600,000 of cash that a capital projects fund receives. The $2,000,000 from its bonds is an other financing source, so it raises fund balance. The $600,000 advance from the General Fund is a liability of the fund, so it raises fund balance by nothing.
+stack max=2600000 $2,600,000 of cash
+- green 2000000 $2,000,000 from bonds ;; Raises fund balance
+- (hatch) 600000 $600,000 advance ;; A liability
 ```
 
 <MultipleChoice id="MCQ-BAR-01161">
@@ -263,7 +214,7 @@ Interfund services provided and used, including an internal service fund's billi
 
 #### Payments in Lieu of Taxes {/* #payments-in-lieu-of-taxes */}
 
-<Picture name="paving" />
+<Picture name="water-company" />
 
 A city-owned utility pays no property tax, but it still receives police and fire protection, street maintenance, and the other services the city provides to every property owner. Many cities therefore have their utilities make an annual **payment in lieu of taxes** (PILOT) to the General Fund.
 
@@ -400,7 +351,7 @@ Transfers are flows of assets between funds with no equivalent flow in return an
 
 ## Where It Appears in the Fund Statements {/* #where-it-appears-in-the-fund-statements */}
 
-<Picture name="statehouse" />
+<Picture name="ledger" />
 
 On the **governmental funds balance sheet**, "due from other funds" and "due to other funds" are current assets and liabilities, and "advances to (from) other funds" are long-term.
 
@@ -449,7 +400,7 @@ The excess (deficiency) of revenues over expenditures compares revenues with exp
 
 Most transfers recur every year, such as the General Fund's payment to the debt service fund or its subsidy to the transit system. Some happen once. When a capital project is finished, for example, the capital projects fund often sends its leftover cash to the debt service fund that pays the project's bonds, and then closes. Older materials call a one-time transfer of a fund's remaining balance a **residual equity transfer** and report it as a direct adjustment to fund balance. GASB 34 eliminated that category. Every interfund transfer, routine or not, is reported the same way: as a transfer in or out among the other financing sources and uses of a governmental fund (and as a subsidy or other nonoperating item in a proprietary fund).
 
-<Picture name="courthouse" />
+<Picture name="notes" />
 
 The face of the statements shows only totals, so GASB 38 requires the notes to explain interfund activity:
 
@@ -524,38 +475,20 @@ Ask two questions. First: is it an interfund service at external prices between 
 :::
 
 ```drawing
-# Why internal service fund billings are eliminated while enterprise sales stay
-text: Side-by-side comparison of two interfund service billings in government-wide statements. Left panel: Motor Pool (an internal service fund folded into Governmental Activities) bills the Police Department (also Governmental Activities). Leaving the billing in would count Motor Pool costs twice (both its own salaries and depreciation and Police's vehicle charges), so the billing is eliminated and any ISF profit or loss is allocated back to functions. Right panel: Water Utility (an enterprise fund in Business-Type Activities) bills Police at standard external rates. Because the sale crosses columns at external prices, it is not eliminated: Business-Type Activities report Charges for Services revenue and Governmental Activities report Public Safety water expense.
-svg h=420
-<rect x="20" y="24" width="790" height="332" rx="14" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" />
-<text x="52" y="78" font-weight="600">Internal Service Fund Billing: ELIMINATED</text>
-<text x="52" y="130" class="ax sm">Motor Pool (ISF) bills Police (Gov. Activities)</text>
-<text x="52" y="186" class="sm">Without elimination, Gov. double-counts:</text>
-<text x="52" y="232" class="ax sm">1) Motor Pool's actual salaries &amp; depreciation</text>
-<text x="52" y="274" class="ax sm">2) Police Dept.'s billed vehicle charges</text>
-<text x="52" y="328" class="sm" font-weight="600">Fix: eliminate billings &amp; allocate ISF profit/loss</text>
-<rect x="870" y="24" width="790" height="332" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="902" y="78" font-weight="600">Enterprise Service: NOT Eliminated</text>
-<text x="902" y="130" class="ax sm">Water Utility (BTA) bills Police (Gov. Activities)</text>
-<text x="902" y="186" class="sm">Real external-rate sale between two functions:</text>
-<text x="902" y="232" class="g sm">Business-Type: keeps Charges for Services</text>
-<text x="902" y="274" class="g sm">Gov. Activities: keeps water expense</text>
-<text x="902" y="328" class="ax sm">Unpaid year-end balance = Internal Balance</text>
-<text x="840" y="400" text-anchor="middle" class="ax sm">An ISF serving mainly enterprise funds moves to Business-Type Activities and eliminates there.</text>
+# The motor pool's bill goes, and the water bill stays
+text: Two bills to the police department in the government-wide statements. The motor pool is an internal service fund inside governmental activities, as the police are, so its bill is eliminated. The water utility is in business-type activities and bills at its standard rates, so its bill stays, as revenue in one column and an expense in the other.
+svg h=310
+<rect x="0" y="0" width="1040" height="310" fill="var(--track)" /><rect x="1054" y="0" width="626" height="310" fill="var(--track)" />
+<text x="30" y="56" font-weight="500">Governmental activities</text><text x="1084" y="56" font-weight="500">Business-type activities</text>
+<icon name="wrench" x="150" y="118" size="80" /><text x="150" y="252" text-anchor="middle">Motor pool</text>
+<icon name="shield" x="790" y="118" size="80" /><text x="790" y="252" text-anchor="middle">Police</text>
+<icon name="droplet" x="1520" y="118" size="80" /><text x="1520" y="252" text-anchor="middle">Water utility</text>
+<arrow x="270" y="118" width="410" height="80" class="gray" text="Eliminated" />
+<arrow x="900" y="118" width="500" height="80" class="green" way="back" text="Stays" />
 [phone]
-svg h=600 w=820
-<rect x="20" y="20" width="780" height="260" rx="14" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" />
-<text x="48" y="68" font-weight="600">ISF Billing: ELIMINATED</text>
-<text x="48" y="114" class="ax sm">Motor Pool &amp; Police are both in Gov. Activities</text>
-<text x="48" y="162" class="sm">Prevents counting Motor Pool costs twice</text>
-<text x="48" y="210" class="sm">(actual ISF expenses + internal dept. charges)</text>
-<text x="48" y="256" font-weight="500">Allocate ISF profit or loss back to functions</text>
-<rect x="20" y="308" width="780" height="270" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="48" y="356" font-weight="600">Enterprise Service: NOT Eliminated</text>
-<text x="48" y="402" class="ax sm">Water Utility bills Police at external rates</text>
-<text x="48" y="450" class="g sm">Water keeps Charges for Services revenue</text>
-<text x="48" y="498" class="g sm">Police keeps Public Safety water expense</text>
-<text x="48" y="546" class="ax sm">Unpaid year-end balance = Internal Balance</text>
+cards
+- :wrench: The motor pool bills the police ;; Both governmental: eliminated
+- :droplet: The water utility bills the police ;; Across the columns: it stays
 ```
 
 <MultipleChoice id="MCQ-BAR-01169">
@@ -603,13 +536,11 @@ Interfund services provided and used between functions are not eliminated, becau
 
 ### Internal Service Funds That Mainly Serve Enterprise Funds {/* #internal-service-funds-that-mainly-serve-enterprise-funds */}
 
-<Picture name="city-safety-hub" />
-
 Most internal service funds are folded into governmental activities because most of their customers are governmental departments. The rule really turns on who the customers are. When enterprise funds are the predominant or only participants in an internal service fund, such as a garage that maintains the trucks of the water, sewer, and electric utilities, GASB 34 reports that fund's assets and liabilities in the **business-type activities** column instead. In the fund statements it is still an internal service fund, shown with the city's other internal service funds; only its government-wide column changes.
 
 Moving the fund to the other column changes how its interfund activity is treated, because the elimination rules depend on columns, not on fund types. Its billings to the utilities, and its balances and transfers with enterprise funds, are now inside business-type activities, so they are eliminated there. Its balances and transfers with the General Fund and other governmental funds now cross between the columns, so they become internal balances and appear on the transfers line.
 
-<Picture name="fire-station" />
+<Picture name="truck-repair" />
 
 For example, the General Fund lends \$200,000 to a utility garage fund that mainly serves enterprise funds. In the government-wide statement of net position, the loan is an internal balance: \$200,000 for governmental activities and (\$200,000) for business-type activities. Had the garage mainly served governmental departments, the same loan would be eliminated within governmental activities.
 
@@ -691,7 +622,7 @@ Dr. Cash[a] 300,000
 Cr. Transfer In from General Fund[tr] 300,000
 ```
 
-<Picture name="firehouse" />
+<Picture name="buses" />
 
 The transit fund's account is still a transfer, but because the subsidy is not restricted for capital assets, the transit fund's statement of revenues, expenses, and changes in fund net position reports it among the noncapital subsidies, below operating income, under GASB 103.
 
@@ -749,48 +680,23 @@ The due to and due from amounts from transactions 1 and 2 become internal balanc
 Both internal balances and transfers net to zero in the total column, so neither changes the net position of the primary government as a whole. They only move resources between the two columns.
 
 ```drawing
-# Bear City's five interfund transactions in the government-wide statements
-text: Government-wide elimination map for Bear City's five comprehensive example transactions across Governmental Activities (General Fund, Debt Service Fund, Special Revenue Fund) and Business-Type Activities (Water Utility Fund, Transit Fund). Same-column flows inside Governmental Activities are removed: Transaction 4 ($400,000 General Fund transfer to Debt Service Fund) is eliminated, and Transaction 5 ($20,000 Special Revenue Fund reimbursement) was already netted at the fund level. Cross-column flows survive and offset in the Primary Government Total column: Transaction 1 ($100,000 General Fund loan to Water Utility) netted with Transaction 2's unpaid $75,000 water bill produces Internal Balances of +$25,000 Governmental and ($25,000) Business-Type ($0 total); Transaction 2's $75,000 water sale at standard rates is not eliminated ($75,000 Governmental expense and $75,000 Business-Type Charges for Services revenue); Transaction 3 ($300,000 General Fund operating subsidy to Transit) appears on the Transfers line as ($300,000) Governmental and +$300,000 Business-Type ($0 total).
-svg h=510
-<rect x="20" y="20" width="480" height="426" rx="14" fill="var(--track)" stroke="var(--text)" stroke-width="2.5" />
-<text x="260" y="72" text-anchor="middle" font-weight="600">Governmental Activities</text>
-<text x="260" y="114" text-anchor="middle" class="ax sm">GF, Debt Serv., Special Rev.</text>
-<line x1="44" y1="142" x2="476" y2="142" stroke="var(--line)" stroke-width="2" />
-<text x="44" y="184" class="sm" font-weight="500">Same-column (removed):</text>
-<text x="44" y="226" class="ax sm">Tx 4: $400k to DSF (elim.)</text>
-<text x="44" y="266" class="ax sm">Tx 5: $20k reimb. (netted)</text>
-<line x1="44" y1="296" x2="476" y2="296" stroke="var(--line)" stroke-width="2" />
-<text x="44" y="338" class="sm">Internal Balances: +$25,000</text>
-<text x="44" y="380" class="sm">Transfers line: ($300,000)</text>
-<text x="44" y="422" class="g sm">Water expense kept: $75k</text>
-<rect x="1180" y="20" width="480" height="426" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
-<text x="1420" y="72" text-anchor="middle" font-weight="600">Business-Type Activities</text>
-<text x="1420" y="114" text-anchor="middle" class="ax sm">Water Utility &amp; Transit</text>
-<line x1="1204" y1="142" x2="1636" y2="142" stroke="var(--line)" stroke-width="2" />
-<text x="1204" y="198" class="sm" font-weight="500">Cross-column results:</text>
-<text x="1204" y="254" class="sm">Internal Balances: ($25,000)</text>
-<text x="1204" y="310" class="sm">Transfers line: +$300,000</text>
-<text x="1204" y="372" class="g sm">Water revenue kept: $75k</text>
-<path d="M518 134H1162" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M1144 122L1164 134L1144 146" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<path d="M536 122L516 134L536 146" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="840" y="108" text-anchor="middle" class="sm" font-weight="500">Tx 1 ($100k loan) - Tx 2 ($75k bill)</text>
-<text x="840" y="174" text-anchor="middle" class="ax sm">Internal Bal.: +$25k / -$25k</text>
-<path d="M1162 252H518" stroke="var(--green)" stroke-width="3.5" fill="none" />
-<path d="M536 240L516 252L536 264" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="840" y="230" text-anchor="middle" class="g sm">Tx 2: $75k water (external rate)</text>
-<text x="840" y="292" text-anchor="middle" class="g sm">NOT eliminated (Rev. &amp; Exp. stay)</text>
-<path d="M518 370H1162" stroke="var(--text)" stroke-width="3.5" fill="none" />
-<path d="M1144 358L1164 370L1144 382" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-<text x="840" y="348" text-anchor="middle" class="sm" font-weight="500">Tx 3: $300k operating subsidy</text>
-<text x="840" y="410" text-anchor="middle" class="ax sm">Transfers: -$300k / +$300k</text>
-<text x="840" y="488" text-anchor="middle" class="ax sm">Total Primary Government column: Internal Balances = $0 and Transfers = $0.</text>
+# Three amounts cross between the columns
+text: Bear City's transactions between governmental and business-type activities. The General Fund lends the water utility $100,000 and owes it $75,000 for water, so the internal balance is $25,000. The General Fund also gives the transit fund $300,000, which is reported on the transfers line. The $400,000 for the debt service fund never leaves governmental activities, so it is eliminated.
+svg h=300
+<rect x="0" y="0" width="420" height="300" fill="var(--track)" /><rect x="1260" y="0" width="420" height="300" fill="var(--track)" />
+<text x="210" y="138" text-anchor="middle" font-weight="500"><tspan x="210">Governmental</tspan><tspan x="210" dy="42">activities</tspan></text>
+<text x="1470" y="138" text-anchor="middle" font-weight="500"><tspan x="1470">Business-type</tspan><tspan x="1470" dy="42">activities</tspan></text>
+<arrow x="440" y="10" width="800" height="84" class="gray" text="Loan to the water utility: $100,000" />
+<arrow x="440" y="108" width="800" height="84" class="gray" way="back" text="Owed for water: $75,000" />
+<arrow x="440" y="206" width="800" height="84" class="green" text="Transfer to transit: $300,000" />
 [phone]
-list plain
-- **Tx 4 ($400k GF to DSF) & Tx 5 ($20k reimb.)** ;; Same column (Gov. Activities): eliminated or already netted.
-- **Tx 1 ($100k loan) & Tx 2 ($75k unpaid)** ;; Cross columns: Internal Balances +$25k Gov. / ($25k) Bus.-Type ($0 total).
-- **Tx 2 ($75k water at standard rates)** ;; Cross columns: NOT eliminated ($75k Gov. exp. & $75k Water rev.).
-- **Tx 3 ($300k GF subsidy to Transit)** ;; Cross columns: Transfers ($300k) Gov. / +$300k Bus.-Type ($0 total).
+svg h=420 w=760
+<rect x="0" y="0" width="372" height="120" fill="var(--track)" /><rect x="388" y="0" width="372" height="120" fill="var(--track)" />
+<text x="186" y="52" text-anchor="middle" font-weight="500"><tspan x="186">Governmental</tspan><tspan x="186" dy="42">activities</tspan></text>
+<text x="574" y="52" text-anchor="middle" font-weight="500"><tspan x="574">Business-type</tspan><tspan x="574" dy="42">activities</tspan></text>
+<arrow x="0" y="140" width="760" height="82" class="gray" text="Loan to the water utility: $100,000" />
+<arrow x="0" y="236" width="760" height="82" class="gray" way="back" text="Owed for water: $75,000" />
+<arrow x="0" y="332" width="760" height="82" class="green" text="Transfer to transit: $300,000" />
 ```
 
 <MultipleChoice id="MCQ-BAR-01172">
