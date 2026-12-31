@@ -592,6 +592,24 @@ Cr. Cost of Goods Sold[x] 60,000
 
 The copper in cost of goods sold, \$1,260,000 less the \$60,000 reclassified, comes to \$1,200,000, or \$4.00 a pound: the price Panda locked in. The other \$40,000 stays in AOCI until the rest of the products are sold.
 
+```drawing
+# Reclassifying AOCI brings Panda Industries' COGS back to the $4.00/lb hedged price
+text: A waterfall bridge showing Panda Industries' Q2 cost of goods sold on 300,000 pounds of copper starting at $1,260,000 ($4.20 spot price), reduced by the $60,000 cash flow hedge gain reclassified from AOCI (60% of $100,000), leaving $1,200,000 net cost of goods sold ($4.00 per pound).
+slide: bar/11.10/copper/3
+bridge h=440 $k
+- (start) COGS at $4.20 spot (300k lbs) | 1,260
+- green Release 60% of AOCI gain | -60
+- (total) Net COGS ($4.00/lb locked) | 1,200
+[phone]
+svg h=320
+<text x="0" y="34" font-weight="500">COGS at $4.20 spot (300k lbs)</text><text x="816" y="34" text-anchor="end" font-weight="500">$1,260k</text>
+<bar x="0" y="48" width="630" class="dark" height="34" />
+<text x="0" y="138">Release 60% of AOCI gain</text><text x="816" y="138" text-anchor="end">-$60k</text>
+<bar x="600" y="152" width="30" class="green" height="34" />
+<text x="0" y="242" font-weight="500">Net COGS ($4.00/lb locked)</text><text x="816" y="242" text-anchor="end" font-weight="500">$1,200k</text>
+<bar x="0" y="256" width="600" class="dark" height="34" />
+```
+
 <MultipleChoice id="MCQ-BAR-00718">
 
 Grizzly Inc. designates a forward contract to buy €1,000,000 at \$1.00 per euro as a cash flow hedge of a forecasted machine purchase. On January 2, Year 2, when the spot rate is \$1.04, it settles the forward for a \$40,000 gain, which is in AOCI, and pays \$1,040,000 for the machine. Depreciation is straight-line over 10 years with no salvage value, with a full year in Year 2. What amounts should Grizzly report for the machine and for AOCI from the hedge in its December 31, Year 2, balance sheet, respectively?

@@ -897,6 +897,21 @@
     ]
   },
   {
+    "number": "7.6",
+    "title": "Research someone else pays for, or that you buy",
+    "folder": "7-6-funded-research-and-acquired-iprd",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A funding fork splitting loan liability from contract revenue, followed by business combination versus asset acquisition for IPR&D",
+    "chapter": "Research and Development Costs",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd",
+      "/textbook/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets"
+    ]
+  },
+  {
     "number": "8.1",
     "title": "One contract, read line by line",
     "folder": "8-1-reading-a-revenue-contract",
@@ -1008,6 +1023,35 @@
     ]
   },
   {
+    "number": "8.8",
+    "title": "A contract with everything in it",
+    "folder": "8-8-a-multi-element-revenue-contract",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A multi-element allocation stack, a three-way contract modification fork, and a functional versus symbolic license split",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications",
+      "/textbook/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property"
+    ]
+  },
+  {
+    "number": "8.9",
+    "title": "Vesting in steps, and options priced again",
+    "folder": "8-9-graded-vesting-and-option-modifications",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Graded vesting tranches stacked by year next to straight-line expense, and an option repricing bridge",
+    "chapter": "Stock Compensation (Share-Based Payments)",
+    "sources": [
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#modifications",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects",
+      "/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "A business, or just a group of assets?",
     "folder": "9-1-business-or-asset-acquisition",
@@ -1075,6 +1119,20 @@
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-panda-industries-with-an-earn-out",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments",
       "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#example-grizzly-inc-patent-appraisal"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "An acquisition with everything in it",
+    "folder": "9-5-a-full-business-acquisition",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A complete goodwill bridge with NCI, deferred tax liabilities on fair value step-ups, and a measurement-period adjustment",
+    "chapter": "Business Combinations",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations"
     ]
   },
   {
@@ -1322,6 +1380,48 @@
     ]
   },
   {
+    "number": "11.10",
+    "title": "Hedging a purchase that has not happened",
+    "folder": "11-10-hedging-a-forecasted-purchase",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A timeline following a copper forward gain through AOCI into inventory sales, plus when discontinued hedge AOCI reclassifies",
+    "chapter": "Derivatives and Hedge Accounting",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting"
+    ]
+  },
+  {
+    "number": "11.11",
+    "title": "The lessor's operating lease, and a sublease",
+    "folder": "11-11-lessor-operating-leases-and-subleases",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "Straight-line lessor rent beside variable sales rent, and a sublease classification fork measured against the underlying asset",
+    "chapter": "Leases",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#operating-leases",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#variable-lease-payments-for-a-lessor",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#subleases"
+    ]
+  },
+  {
+    "number": "11.12",
+    "title": "A sale and leaseback that fails",
+    "folder": "11-12-failed-sale-and-leaseback",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A financing mirror between seller-lessee and buyer-lessor, plus off-market price adjustments above and below fair value",
+    "chapter": "Leases",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms"
+    ]
+  },
+  {
     "number": "12.1",
     "title": "One number's trip through a 10-K: S-X, S-K, and XBRL",
     "folder": "12-1-regulation-s-x-s-k-and-xbrl",
@@ -1387,6 +1487,36 @@
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example",
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable",
       "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Segment notes and MD&A",
+    "folder": "12-5-segment-notes-and-mda",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "A segment expense disclosure layout with CODM reconciliation, major-customer 10% bars, and the three pillars of SEC Item 303 MD&A",
+    "chapter": "Public Company Reporting Topics",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "A pension plan's own statements, worked",
+    "folder": "12-6-a-pension-plans-own-statements",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Side-by-side plan statements separating net assets available for benefits from accumulated plan benefits, with a funding bridge",
+    "chapter": "Financial Statements of Employee Benefit Plans",
+    "sources": [
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-bear-co-pension-plan-defined-benefit-1",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-accumulated-plan-benefits",
+      "/textbook/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits"
     ]
   },
   {

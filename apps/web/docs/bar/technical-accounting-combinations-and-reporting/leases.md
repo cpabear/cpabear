@@ -794,6 +794,21 @@ Cr. Financial Liability[l] 600,000
 
 Its "lease" payments are then split between interest expense and repayment of the liability, like payments on a loan.
 
+```drawing
+# Two red flags that turn a sale and leaseback into a financing
+text: A decision flow showing two tests for a sale and leaseback under ASC 842: first, if the leaseback is a finance lease for the seller-lessee (or sales-type for the buyer-lessor), it is a failed sale accounted for as a financing; second, if the seller retains a substantive repurchase option, it is also a failed sale; only if both answers are No does the transaction qualify as a sale measured from fair value.
+slide: bar/11.12/test
+flow
+- Would the leaseback be a finance lease for the seller-lessee? | Yes > Failed sale (financing)
+- Does the seller hold a substantive repurchase option? | Yes > Failed sale (financing)
+- (end) Qualifying sale (derecognize asset; measure gain from fair value)
+[phone]
+flow
+- Finance leaseback for seller? | Yes > Failed sale (loan)
+- Substantive repurchase option? | Yes > Failed sale (loan)
+- (end) Qualifying sale (gain from FV)
+```
+
 <MultipleChoice id="MCQ-BAR-00752">
 
 On January 1, Year 1, Grizzly Inc. sells its headquarters building, which has a carrying amount of \$2,000,000, to Kodiak Partners for \$3,000,000, its fair value, and leases it back for 25 years. The building's remaining economic life is 30 years, and the present value of the leaseback payments is 85% of its fair value. Kodiak obtains title, and Grizzly has no repurchase option. How should Grizzly account for the transaction?

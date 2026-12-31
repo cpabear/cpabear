@@ -290,6 +290,25 @@ Suppose instead the RSUs vested one-third each year (**graded vesting**), so eac
 
 Both methods recognize \$180,000 in total; graded attribution simply front-loads it. The election is only for awards with service conditions alone: graded-vesting awards with performance or market conditions must use graded attribution.
 
+```drawing
+# Straight-line vs. graded attribution on a $180,000 three-year RSU grant
+text: A grouped column chart comparing annual compensation expense on a $180,000 three-year RSU grant vesting one-third each year: straight-line recognizes $60,000 in Years 1, 2, and 3, while graded attribution front-loads $110,000 in Year 1, $50,000 in Year 2, and $20,000 in Year 3.
+slide: bar/8.9/graded
+columns h=440 $k
+- (legend) gray Straight-line (policy option)
+- (legend) green Graded (tranche-by-tranche)
+- Year 1 | 60 | 110
+- Year 2 | 60 | 50
+- Year 3 | 60 | 20
+[phone]
+columns h=440 $k
+- (legend) gray Straight-line
+- (legend) green Graded
+- Yr 1 | 60 | 110
+- Yr 2 | 60 | 50
+- Yr 3 | 60 | 20
+```
+
 <MultipleChoice id="MCQ-BAR-00550">
 
 On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. One-fourth of the RSUs vest on December 31 of each of Years 1 through 4 if the employee is still employed. The award has only a service condition, Grizzly expects no forfeitures, and it has elected graded (accelerated) attribution. What amount should Grizzly recognize as compensation cost for the RSUs for Year 2?
