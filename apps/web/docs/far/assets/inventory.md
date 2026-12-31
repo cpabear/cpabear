@@ -7,7 +7,7 @@ description: "Inventory: FIFO, LIFO, and average cost, lower of cost and NRV, go
 
 <Picture name="supermarket" />
 
-For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers purchase commitments, estimation methods, and the rollforward and count reconciliations that appear in simulations.
+For most companies that sell goods, inventory is the largest current asset, and cost of goods sold is the largest expense. The two are linked: every dollar of cost that is not left in ending inventory ends up in cost of goods sold, so an inventory error is also an income error. Under U.S. GAAP (**ASC 330**), FAR inventory questions usually combine three issues: who owns the goods, which cost flow assumption is used, and whether the carrying amount must be written down. This chapter takes them in that order, then covers purchase commitments, estimation methods, and the rollforward and count reconciliations that appear in simulations.
 
 ## What Counts as Inventory {/* #what-counts-as-inventory */}
 

@@ -46,7 +46,7 @@ A company earns revenue by [ti1] keeping its promises to its customers. [h1] The
 [left 38]
 image chair-shop 1:1 w=500
 [right]
-big @w The GAAP revenue standard
+big @w ASC 606, the revenue standard
 list plain
 - @ctl __@ctl2* When__ the customer gets __@ctl3 control__
 - @amt In __@amt2* the amount__ you expect // __@amt3 to be entitled to__
@@ -64,7 +64,7 @@ svg h=560
 <g data-at="whn"><text x="1430" y="520" text-anchor="middle" hl="whn+0.4">When</text></g>
 ```
 
-One idea sits behind all five. [w] Under GAAP's revenue standard, revenue [ti1] follows control. [ctl] Record it [ctl2] when the customer gets [ctl3] control of what you promised. [amt] Record [amt2] the amount that you expect [amt3] to be entitled to in return. [csh] It's [csh2] not about when the cash comes in. [road] The steps get you there, [ti2] in order. [t1] One, identify the contract. [t2] Two, identify the performance obligations. Those are the separate promises. [t3] Three, determine the transaction price. [t4] Four, allocate that price to the promises. [t5] And five, recognize revenue as you keep each promise. [how] The first four tell you how much. [whn] The last one tells you when.
+One idea sits behind all five. [w] The revenue standard is ASC 606, and it says that revenue [ti1] follows control. [ctl] Record it [ctl2] when the customer gets [ctl3] control of what you promised. [amt] Record [amt2] the amount that you expect [amt3] to be entitled to in return. [csh] It's [csh2] not about when the cash comes in. [road] The steps get you there, [ti2] in order. [t1] One, identify the contract. [t2] Two, identify the performance obligations. Those are the separate promises. [t3] Three, determine the transaction price. [t4] Four, allocate that price to the promises. [t5] And five, recognize revenue as you keep each promise. [how] The first four tell you how much. [whn] The last one tells you when.
 
 ## Step 1: is there a contract? (first)
 

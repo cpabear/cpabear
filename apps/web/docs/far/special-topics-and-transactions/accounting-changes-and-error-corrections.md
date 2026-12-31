@@ -7,7 +7,7 @@ description: "Changes in estimate, principle, and entity, and error corrections:
 
 <Picture name="fresh-pages" />
 
-Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. U.S. GAAP sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
+Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. U.S. GAAP (**ASC 250**) sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
 
 ## The Four Types at a Glance {/* #the-four-types-at-a-glance */}
 

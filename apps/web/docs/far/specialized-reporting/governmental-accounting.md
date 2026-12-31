@@ -572,7 +572,7 @@ A special assessment project has two phases. The construction is reported like o
 
 <Picture name="government" />
 
-A government's basic financial statements present two views of the same government.
+Under **GASB Statement No. 34 (GASB 34)**, a government's basic financial statements present two views of the same government.
 
 The **government-wide statements** (the statement of net position and the statement of activities) report the government as a whole using the **economic resources** focus and **accrual** basis. They separate **governmental activities** from **business-type activities** and exclude fiduciary funds. Internal service funds, although they are proprietary funds, are generally folded into governmental activities, because they mainly serve governmental departments.
 

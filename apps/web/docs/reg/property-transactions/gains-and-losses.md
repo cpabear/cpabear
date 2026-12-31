@@ -953,7 +953,7 @@ Several losses are disallowed, either permanently or for now. A helpful mnemonic
 
 <Picture name="calendar" />
 
-A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window. The loss is **disallowed**, but it is added to the basis of the replacement shares, so the taxpayer recovers it when those shares are sold. The rule applies only to losses, and only to stock and securities (including options to buy them).
+A **wash sale** (**Section 1091**) occurs when a taxpayer sells stock or securities at a loss and buys **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window. The loss is **disallowed**, but it is added to the basis of the replacement shares, so the taxpayer recovers it when those shares are sold. The rule applies only to losses, and only to stock and securities (including options to buy them).
 
 The rule looks across all of the taxpayer's accounts and also applies when the taxpayer's **spouse** or **traditional or Roth IRA** buys substantially identical stock or securities within the 61-day window. When an IRA makes the replacement purchase, the disallowed loss is not added to any basis and is lost permanently (see [Determination of Basis](./determination-of-basis.md#replacement-shares-bought-in-an-ira)).
 
@@ -1005,7 +1005,7 @@ The Polar loss is disallowed because Morgan bought identical shares 16 days befo
 
 ### Related Party Losses {/* #related-party-losses-267 */}
 
-A loss on a sale or exchange between **related parties** is disallowed. Related parties include:
+A loss on a sale or exchange between **related parties** (**Section 267**) is disallowed. Related parties include:
 
 - Family members: a spouse, brothers and sisters, ancestors, and lineal descendants (but **not** in-laws, aunts, uncles, nieces, nephews, or cousins)
 - An individual and a corporation in which the individual owns, directly or indirectly, more than 50% of the stock

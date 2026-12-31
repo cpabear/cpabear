@@ -473,7 +473,7 @@ Public entities report information about their **operating segments**: component
 
 <Picture name="family-landlord" />
 
-Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. GAAP requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
+Transactions with related parties, such as affiliates, principal owners, management, and their immediate families, may not be at arm's length. GAAP (**ASC 850**) requires disclosure of the nature of each relationship, a description of the transactions, their dollar amounts, and amounts due to or from related parties at the balance sheet date. A statement that a transaction was on terms equivalent to an arm's-length transaction may be made only if it can be supported.
 
 <RealExample logos="under-armour" title="A plane leased from the chief executive's company">
 
@@ -665,7 +665,7 @@ Grizzly discloses two percentages for this concentration: 60.0% of its labor for
 
 <Picture name="hourglass" />
 
-The most serious uncertainty is whether the entity can keep operating at all. Under GAAP, management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
+The most serious uncertainty is whether the entity can keep operating at all. Under GAAP (**ASC 205-40**), management evaluates, for every annual and interim period, whether conditions and events, considered together, raise **substantial doubt** about the entity's ability to continue as a going concern **within one year after the date the financial statements are issued** (or available to be issued). Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within that year. The window runs from the issuance date, not the balance sheet date, and the evaluation uses what is known or reasonably knowable at the issuance date, including events after year-end.
 
 Say that a company issues its Year 1 statements on March 15, Year 2. It looks ahead to March 15, Year 3, not only to December 31, Year 2:
 

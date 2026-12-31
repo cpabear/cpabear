@@ -363,7 +363,7 @@ Form 8-K reports material events between periodic filings, generally within four
 
 ## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
 
-Under U.S. GAAP, public entities report EPS on the **face of the income statement**, for both **income from continuing operations** and **net income**.
+Under U.S. GAAP (**ASC 260**), public entities report EPS on the **face of the income statement**, for both **income from continuing operations** and **net income**.
 
 | Structure   | Description                                                                              | EPS Reported                      |
 | ----------- | ---------------------------------------------------------------------------------------- | --------------------------------- |
