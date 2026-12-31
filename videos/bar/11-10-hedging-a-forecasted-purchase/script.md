@@ -55,11 +55,14 @@ journal Q2 (sell 60% of copper)
 - @j8 Cr Cost of goods sold | 60,000
 --- @net
 # Net Q2 COGS lands right on the __@ti3 $4.00/lb locked price__
+[left 66]
 bridge h=440 $k
 - @b1 (start) COGS at $4.20 spot (300k lbs) | 1,260
 - @b2 green Release 60% of AOCI gain | -60
 - @b3 (total) Net COGS ($4.00/lb locked) | 1,200
 text @b4 Remaining __@b4a* $40,000 stays in AOCI__ until the last 40% of inventory is sold
+[right]
+image forecast-hedge-shield 1:1 w=400
 ```
 
 Follow Panda Industries step by step. [t1] On October 1, Panda expects to buy [ti1] 500,000 pounds of copper in March and enters a forward contract to buy at $4.00 a pound, designated as a cash flow hedge. [t2] By March 1, the spot price climbs to $4.20. Panda's forward settles for a $100,000 cash gain, 500,000 pounds times 20 cents. [t3] On the same day, Panda buys the copper at the $4.20 market price for $2,100,000 cash. [t4] In Q2, Panda manufactures and sells 60% of the copper. [entries] Watch the journal entries, because US GAAP allows [ti2] no basis adjustment to inventory! [j1] [j2] Settling the forward debits Cash $100,000 and credits OCI $100,000. [j3] [j4] Buying the copper debits Inventory for the full actual $2,100,000 paid, not $2,000,000. [j5] [j6] When Panda sells 60% in Q2, regular COGS is 60% of $2,100,000, or $1,260,000. [j7] [j8] That same quarter, Panda reclassifies 60% of the AOCI gain, debiting OCI $60,000 and crediting COGS $60,000. [net] Look at the bridge: [b1] $1,260,000 spot COGS [b2] minus $60,000 released from AOCI [b3] gives $1,200,000 net COGS, [ti3] exactly $4.00 a pound on 300,000 pounds! [b4] And the other [b4a] $40,000 waits in AOCI until the remaining 40% sells.
@@ -120,10 +123,13 @@ buckets h=190
   - @c3 Forecasted deal __@c3a=yellow probable not to occur__: // dump AOCI to earnings __@c3b=yellow* immediately__
 --- @panda
 # Panda Industries tests __@ti2 three discontinued cash flow hedges__
+[left 66]
 table Discontinued cash flow hedge | AOCI balance | Reclassify NOW?
 - @p1 Delayed 1 month (within 2 mo) | $12,000 gain | __@a1* No (stays in AOCI)__
 - @p2 Dedesignated (copper still bought) | $18,000 gain | __@a2* No (stays in AOCI)__
 - @p3 Customer order canceled | $30,000 gain | __@a3=yellow* Yes: $30,000 to earnings__
+[right]
+image shield 1:1 w=400
 ```
 
 Finish with the exam's favorite ASC 815 question: what happens when a hedge ends early, fails effectiveness, or is dedesignated? [ti1] Discontinuing hedge accounting is always prospective, never restating prior periods, and any ongoing derivative now goes straight to earnings. What about amounts already recorded? [f1] [f1a] For a fair value hedge, the cumulative basis adjustment [f2] [f2a] stays inside the hedged debt or asset and [f3] amortizes to earnings over its remaining life, like Grizzly Industries amortizing a [f3a] $30,000 bond adjustment at $10,000 a year over three remaining years. [c1] [c1a] For a cash flow hedge, memorize the golden trigger: [c2] if management simply dedesignates the hedge or the purchase slips slightly, [c2a] existing AOCI stays in AOCI until the original transaction affects earnings! [c3] Reclassify AOCI into earnings [c3b] immediately only when the forecasted transaction becomes [c3a] probable NOT to occur, meaning unlikely even within an extra two-month grace period. [panda] Test [ti2] Panda Industries' three hedges at year-end: [p1] a one-month shipping delay stays inside the two-month window, so the $12,000 gain [a1] stays in AOCI. [p2] A dedesignated hedge where Panda will still buy the copper also [a2] stays in AOCI. [p3] Only the canceled customer order makes the transaction probable not to occur, forcing Panda to release [a3] $30,000 to earnings right now.

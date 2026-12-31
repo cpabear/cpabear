@@ -11,7 +11,7 @@ question: MCQ-BAR-00597
 ```screen
 # Same street, same price, same day
 [left 48]
-image bakeries 4:3 ;; Two bakeries side by side on one street, the left one dark and empty, the right one lit up with bakers at work and a line of customers at the door
+image bakery 1:1 w=440
 [right]
 table | Empty | Busy
 - @a1 Price | $2,100,000 | $2,100,000
@@ -25,6 +25,7 @@ Here are two bakeries on the same street. One's been closed for a year. The othe
 
 ```screen
 # Where is the value?
+[left 66]
 stack max=2300 The empty bakery: $2,000,000 of assets
 - @b1 green 1900 95% ;; Building
 - @b2 gray 100 5% ;; Ovens
@@ -33,6 +34,8 @@ stack @c max=2300 The busy bakery: $2,000,000 of assets
 - @c2 gray 400 20% ;; Ovens
 - @c3 gray 500 25% ;; Trade name
 text @d Is almost all of it in **one asset**?
+[right]
+image handover 1:1 w=380
 ```
 
 First, look at what Panda got, at fair value. The assets in each bakery are worth $2 million. [b1] In the empty one, the building is $1,900,000 of that. That's 95%. [b2] The rest is a few old ovens. [c] Now the busy one. [c1] The building is 55%. [c2] The ovens are 20%, [c3] and the name over the door is 25%. People know that name. [d] So here's the first question. Is almost all of the value in one asset? In the empty bakery, it is. Panda paid for a building, and some ovens came with it. In the busy one, no single thing has almost all of the value.
@@ -77,6 +80,7 @@ journal The busy bakery
 - @j6 Cr Cash | 2,160,000
 [right]
 note @g The extra ;; Paid $2,100,000 // for $2,000,000
+image working-capital-pipes 1:1 w=310
 ```
 
 Let's record that one. In a business combination, everything goes on the books at its fair value. [j1] The building, [j2] the ovens, [j3] and the trade name, even if the old owner never had it on the books. That's $2 million. [g] But Panda paid $2,100,000. [j4] The extra $100,000 is goodwill. It's for things like the bakers, and the line at the door. And the lawyers? They helped Panda to buy the bakery, but they aren't part of the bakery. [j5] So they're an expense. [j6] And the credit is $2,160,000 of cash.
@@ -93,8 +97,10 @@ table tight The empty bakery | Amount
 - @f4 Ovens, fair value | $100,000
 [right]
 countdown
+image shareholders 1:1 w=290
 --- @done
 # The assets take all of the cost, and nothing is left
+[left 66]
 stack max=2300 The cost: $2,160,000
 - @m1 green 2052 95% ;; Building, $2,052,000
 - @m2 gray 108 5% ;; Ovens, $108,000
@@ -102,6 +108,8 @@ journal The empty bakery
 - @k1 Dr Building | 2,052,000
 - @k2 Dr Ovens | 108,000
 - @k3 Cr Cash | 2,160,000
+[right]
+image cash 1:1 w=380
 ```
 
 Now the empty one. It's not a business, so there's no goodwill, and the lawyers aren't an expense. They're part of what the assets cost. So all of the cost has to land on the building and the ovens. You share it out by fair value. [f1] The price is $2,100,000, [f2] plus $60,000. [f3] The building is worth $1,900,000, [f4] and the ovens are worth $100,000. What goes on the books for the building? [stop] Stop the video here, and work it out. [pause 8] [done] Panda spent $2,160,000. [m1] The building is 95% of the value, so it takes 95% of the cost. That's $2,052,000. [m2] The ovens take the other 5%, $108,000. [k1] So the building goes on the books for more than it's worth. [k2] That feels strange, but here, cost is the rule. [k3] And all of the cash has found a home, with no goodwill.

@@ -11,7 +11,7 @@ question: MCQ-BAR-01013
 ```screen
 # Why is the smaller promise the bigger debt?
 [left 50]
-image retired-firefighter 4:3 ;; A retired firefighter at a kitchen table, reading a letter about a pension, with an old helmet on a shelf behind
+image firehouse 1:1 w=440
 [right]
 table In millions | Promised | Reported
 - @p1 Pensions | $60 | @p2 $15
@@ -57,11 +57,14 @@ Kodiak Cove's pension promise is $60 million. [a] That's the tall bar. But the c
 
 ```screen
 # Three things make it a trust
+[left 64]
 list numbers
 - @t1 The city can't take the money back
 - @t2 It can only pay for the benefits
 - @t3 Creditors can't reach it
 note @aside $4 million in a savings account ;; @aside2 It fails the first one, so it ==doesn't count==
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 Now, not every pile of money counts. To take it off, the money has to be in a trust that passes three tests. [t1] First, once the city pays in, it can't take the money back. [t2] Second, the money can only be used to pay those benefits. [t3] And third, nobody's creditors can get at it, even if the city goes broke. Kodiak Cove's pension trust passes all three. But what about the health care? The city does have $4 million in a savings account, and the account is even called retiree health. [aside] But the council could vote tomorrow to spend that money on a swimming pool. [aside2] So it doesn't reduce the liability at all. It's just the city's cash.
@@ -95,6 +98,7 @@ small $1,000,000 to pay in 20 years
 list plain
 - @r1 With a trust ;; What it expects to earn, while the money lasts
 - @r2 Without one ;; A 20-year ==municipal bond rate==
+image city-bond 1:1 w=290
 ```
 
 There's one more difference, and it's easy to miss. To bring a payment back to today's dollars, you need a discount rate. [r1] A trust has investments, so you use what it expects to earn on them, for as long as its money is expected to last. After that, you use the rate on high quality, 20-year municipal bonds. [r2] With no trust, there's nothing invested, so it's the municipal bond rate all the way through. That rate is usually lower. Does it matter? Say that a city has to pay $1 million in 20 years. [c1] At 6.5 percent, that's $284,000 today. [c2] At 4 percent, it's $456,000. It's the same payment, but the liability is a lot bigger. And because bond rates move every year, a plan with no trust can jump around even when nothing else has changed.

@@ -11,7 +11,7 @@ question: MCQ-BAR-00445
 ```screen
 # Inflation will be 4%, and not 3%
 [left 44]
-image news 4:3 ;; A company treasurer at a kitchen table with a coffee, frowning at the front page of the morning newspaper
+image newspaper 1:1 w=440
 [right]
 table Polar Inc. | One more point
 - @a Bonds it owns, $1,000,000 | <Worth about $50,000 less
@@ -41,6 +41,7 @@ Put $100 in a drawer. [now] Today, it buys $100 of groceries. [y1] A year from n
 
 ```screen
 # Inflation takes its share of the 6% first
+[left 66]
 stack max=6 With inflation at 3%
 - @p1 gray 3 3% ;; Inflation
 - @r1 green 3 3% ;; Real return
@@ -48,6 +49,8 @@ stack max=6 With inflation at 4%
 - @p2 gray 4 4% ;; Inflation
 - @r2 green 2 2% ;; Real return
 text @ex Exactly: (1.06 ÷ 1.04) - 1 = **1.92%**
+[right]
+image npv-cash-ladder 1:1 w=380
 ```
 
 Now do the same thing to a rate. Polar's bonds pay 6%. That's the nominal rate. [p1] If prices go up 3%, the first 3% that Polar earns just keeps it even. [r1] Only the other 3% makes it richer. That's its real return. [p2] At 4% inflation, [r2] there's only 2% left. So one more point of inflation takes one point from the person who owns the bond, because the payments don't change. Most of the time, you can just subtract. [ex] If a question wants the exact rate, divide 1.06 by 1.04, and you get 1.92%. This is called the Fisher equation, and we'll need it again when we get to the $50,000.
@@ -56,22 +59,25 @@ Now do the same thing to a rate. Polar's bonds pay 6%. That's the nominal rate. 
 
 ```screen
 # Which items are fixed in dollars?
-buckets
-- @mon Monetary ;; A fixed number of dollars
+buckets h=180
+- @mon ![erm-climate-umbrella] Monetary ;; A fixed number of dollars
   - @m1 Cash and receivables
   - @m2 Bonds that it owns
   - @m3 Payables, and most debt
-- @non Nonmonetary ;; Prices tend to go up with the rest
+- @non ![swot-compass-board] Nonmonetary ;; Prices tend to go up with the rest
   - @n1 Inventory
   - @n2 Equipment and land
 --- @net
 # Polar owes more fixed dollars than it owns
+[left 66]
 stack max=2500000 Its loan, at a fixed 5%
 - @lo gray 1000000 $1,000,000
 - @ne green 1500000 $1,500,000 ;; Net monetary liabilities
 stack max=2500000 Its bonds
 - @bo gray 1000000 $1,000,000
 note @ga $1,500,000 × 4% = $60,000 a year ;; A gain in purchasing power, and GAAP does not record it
+[right]
+image city-bond 1:1 w=380
 ```
 
 So who wins? Whoever is on the other side. If you owe money at a fixed rate, you're going to pay it back with dollars that buy less. So look at Polar's whole balance sheet, and ask which items are fixed in dollars. [mon] Those are monetary items. [m1] Cash and receivables, [m2] the bonds that it owns, [m3] and on the other side, its payables and most of its debt. [non] The rest is nonmonetary. [n1] If prices go up, the price of its inventory tends to go up with them, [n2] and so does its land. Inflation doesn't eat those in the same way. [net] Now compare the two. [lo] Polar owes $2,500,000 on a loan, [bo] and it owns $1,000,000 of bonds. Say that's all it has in fixed dollars. [ne] So it owes $1,500,000 more than it's owed. [ga] At 4% inflation, it gains about $60,000 a year in purchasing power. One more point is worth another $15,000. A company that's owed more than it owes would lose. And you won't find any of this in the financial statements. GAAP uses nominal dollars.
@@ -80,12 +86,15 @@ So who wins? Whoever is on the other side. If you owe money at a fixed rate, you
 
 ```screen
 # One point grows, because it compounds
+[left 70]
 table A $200,000 repair contract | At 3% a year | At 4% a year
 - @t0 Today | $200,000 | $200,000
 - @t1 Year 1 | 206,000 | 208,000
 - @t2 Year 2 | 212,180 | 216,320
 - (hl@d) @t3 Year 3 | 218,545 | 224,973
 note @tr Three years at 4% is not 12% ;; Multiply by 1.04 three times
+[right]
+image contract 1:1 w=360
 ```
 
 Inflation gets into the budget, too. Polar pays a company $200,000 a year for repairs, [t0] and the price goes up with inflation. [t1] What will it cost in three years? Multiply by 1.03, [t2] and do it again, [t3] and again. At 3%, it's about $218,500. At 4%, it's almost $225,000. [d] So if the budget has inflation too low, the cost runs over. [tr] And don't take a shortcut. Three years at 4% isn't 12%, because each year's increase goes on top of the last one.
@@ -94,12 +103,15 @@ Inflation gets into the budget, too. Polar pays a company $200,000 a year for re
 
 ```screen
 # Nobody pays full price for the old rate
+[left 66]
 stack max=7 Polar's bonds pay 6%
 - @old gray 6 6%
 stack max=7 Now buyers want 7%
 - @inf gray 4 4% ;; Expected inflation
 - @rl green 3 3% ;; The same real return
 note @so So the price has to come down ;; Until those payments earn a buyer 7%
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 Now, the $50,000. Why would a bond lose value overnight? [old] Polar's bonds pay 6%. When everybody expected 3% inflation, that was fair. It left a real return of 3%. But now they expect 4%, and they still want their 3%. [inf] So it's 4 for inflation, [rl] plus 3 on top of it. New bonds have to pay 7%. And Polar's bonds are still paying 6. [so] Nobody's going to give Polar full price for them. The payments can't change, so the price has to. When rates go up, bond prices go down.
@@ -153,11 +165,15 @@ table Another bond |
 - @f3 Interest rates | Up 0.5%
 [right]
 countdown How much value does it lose?
+image bond 1:1 w=290
 --- @done
 # Half a point is 0.005
+[left 70]
 table When rates rise by 0.5% | Duration 5 | Duration 2
 - @w1 Duration × change in rate | @w1a 2.5% | @w1b 1%
 - (total) @w2 Loss on $1,000,000 | @w2a $25,000 | @w2b $10,000
+[right]
+image eoq-order-cycle 1:1 w=360
 ```
 
 Your turn. [f1] Say that Polar has $1,000,000 in a different bond, [f2] with a duration of 2 years. [f3] And this time, rates go up by just half a point. How much does it lose? [stop] Stop the video here, and work it out. [pause 8] [done] [w1] It's 2, times half a percent, [w1b] so that's 1%, [w2] or [w2b] $10,000. [w1a] The old bonds would've dropped two and a half percent, [w2a] and lost $25,000. The slip here is the half point. If you typed in 0.05, you got $100,000. It's 0.005.

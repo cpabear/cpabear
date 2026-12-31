@@ -65,13 +65,16 @@ table SBITA implementation stage | Examples | Government-wide treatment
 note @tr Training trap ;; Employee __@tr2=yellow* training costs__ are ALWAYS expensed, no matter which stage they occur in!
 --- @city
 # Grizzly County SBITA: __@ti2 $440,000__ asset
-bridge h=440 $k
+[left 72]
+bridge h=370 $k
 - @b1 (start) PV of subscription pmts | 300
 - @b2 green Upfront vendor payment | +75
 - @b3 green Config., coding & testing | +80
 - @b4 gray Vendor incentive received | -15
 - @b5 (total) Subscription asset | 440
 text @exp Expensed immediately: $25k vendor selection + $12k training = __@exp2=yellow* $37,000__
+[right]
+image software-code-sprint 1:1 w=360
 ```
 
 Now jump to GASB 96 for Subscription-Based IT Arrangements, or {SBITA|S B I T A}s, such as a city subscribing to cloud permitting software. Everything mirrors GASB 87: short-term contracts of 12 months or less are expensed, while longer contracts record a Subscription Asset and Subscription Liability government-wide (and Capital Outlay plus OFS in a governmental fund). What makes GASB 96 a BAR favorite is [ti1] sorting implementation costs across three stages! [s1] Preliminary project costs, like evaluating alternatives and selecting a vendor, are [t1] expensed. [s2] Initial implementation costs, configuration, coding, testing, and installation, are [t2] capitalized into the Subscription Asset. [s3] Operation and routine maintenance costs are [t3] expensed. [tr] And memorize the universal trap: [tr2] employee training costs are always expensed, regardless of stage! [city] Build Grizzly County's four-year SBITA asset on a bridge: [b1] start with the $300,000 PV of subscription payments, [b2] add $75,000 paid upfront, [b3] add $80,000 for configuration, coding, and testing, [b4] subtract the $15,000 vendor incentive, [b5] landing right on [ti2] $440,000! [exp] Meanwhile, $25,000 of vendor selection and $12,000 of staff training, [exp2] $37,000 total, go straight to expense. Same math at Bear City: $400k PV plus $90k upfront plus $60k config equals $550,000 ($110,000/yr amortization), expensing $35,000 of vendor selection and training.
@@ -112,12 +115,15 @@ table Refunding result (GW) | Classification | NICA effect
 - @d3 Amortization period | __@a3* Shorter__ of old or new life | Into interest expense
 --- @bear
 # Bear City NICA: refunding bonds inherit __@ti2 old debt character__
+[left 66]
 bridge h=420 $M
 - @b1 (start) Capital assets, net | 50.0
 - @b2 gray Courthouse refunding bonds | -18.0
 - @b3 green Deferred outflow (loss) | +0.7
 - @b4 (total) Bear City NICA | 32.7
 text @pen Pension refunding bonds ($4.0M) stay __@pen2=yellow* out of NICA__ (reduce unrestricted net position!)
+[right]
+image city-bond 1:1 w=400
 ```
 
 Finish by tracking refunded bonds onto the government-wide Statement of Net Position. When old bonds are defeased, remove the old bond liability and record the new refunding bonds. [ti1] Unlike corporate GAAP, which books an immediate extinguishment gain or loss, GASB defers the difference between the reacquisition price paid to escrow and the net carrying amount of the old debt! [d1] Paying more than carrying amount creates a [a1] Deferred Outflow of Resources (deferred loss), which [n1] adds to Net Investment in Capital Assets, or {NICA|nick-uh}, when the refunded debt was capital-related. [d2] Paying less creates a [a2] Deferred Inflow (deferred gain), which [n2] subtracts from NICA. [d3] Amortize either deferral into interest expense over the [a3] shorter of the remaining life of the old debt or the life of the new debt. [bear] And watch [ti2] Bear City's NICA bridge: refunding bonds always inherit the character of the debt they retired! [b1] Start with $50.0 million net capital assets. [b2] Subtract $18.0 million of bonds that refunded courthouse bonds (capital-related), [b3] add the $0.7 million deferred outflow loss on that courthouse refunding, [b4] and NICA lands at $32.7 million. [pen] Leave the $4.0 million of bonds that refunded pension obligation bonds [pen2] completely out of NICA: they reduce unrestricted net position instead!

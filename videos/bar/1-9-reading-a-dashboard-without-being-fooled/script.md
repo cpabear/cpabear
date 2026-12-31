@@ -63,10 +63,13 @@ cards h=200
 - @s3 ![newspaper] __@s3+0.2 One-time event__ ;; A single large order // that will not repeat
 --- @check
 # How an analyst __@ti3 tells them apart__
+[left 64]
 list numbers
 - @k1 Compare prior years ;; Does December spike every year, or only this year?
 - @k2 Check __@k2a* January returns__ ;; Channel stuffing shows up as heavy returns next month
 - @k3 Read __@k3a* credit terms and notes__ ;; Extended payment terms or side letters signal early pushing
+[right]
+image notes-check 1:1 w=400
 ```
 
 Look at a trend line first. Suppose Bear Co.'s dashboard plots [l1] monthly sales for Year 2, [d1] and December jumps from about $98,000 to $148,000. [ti1] Why did sales spike in December? A rushed reader looks at one year and guesses. [l2] Put Year 1 on the same chart, and December jumped then too. [causes] Still, one spike can point to [ti2] three very different stories. [s1] First, normal seasonality: holiday shoppers buy more every December, so the jump is healthy and expected. [s2] Second, channel stuffing: management pushed extra shipments onto distributors in late December to hit a year-end target, borrowing sales from next year. [s3] Third, a one-time event, like a single bulk government contract that won't repeat. [check] The chart raises the question; your follow-up [ti3] tells them apart. [k1] Look back across multiple years to test seasonality. [k2] Check [k2a] January sales returns and credit memos, because stuffed goods come flooding back right after year-end. [k3] And inspect [k3a] shipping dates and credit terms for unusually generous discounts or delayed payment dates.

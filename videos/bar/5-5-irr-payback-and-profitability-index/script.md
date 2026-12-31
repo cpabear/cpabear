@@ -11,7 +11,7 @@ question: MCQ-BAR-00324
 ```screen
 # Two good ideas, and money for one
 [left 46]
-image truck-or-orchard 4:3 ;; One picture in two halves: on the left, a food truck with a line of customers on a sunny street; on the right, a hillside of small apple trees that have not grown fruit yet
+image coffeetruck 1:1 w=440
 [right]
 table | Truck | Orchard
 - @t1 Rate earned | 18% | @o1 16%
@@ -25,6 +25,7 @@ Panda Industries has two ideas, and $100,000 to spend on one of them. The first 
 
 ```screen
 # The truck pays early, and the orchard pays late
+[left 68]
 columns h=400 $
 - (legend) gray Food truck
 - (legend) green Orchard
@@ -32,6 +33,8 @@ columns h=400 $
 - @y2 Year 2 | 24200 | 24200
 - @y3 Year 3 | 13310 | 113135
 note @n Both cost $100,000 today ;; Both have to earn 10%
+[right]
+image factory 1:1 w=380
 ```
 
 Let's see where the money comes from. In 5.4, we took one project and asked yes or no. Now there are two, and only one can win. They both cost $100,000, and the money that pays for them costs Panda 10%. [y1] In the first year, everybody wants to try the new truck, so it brings in $88,000. The trees are still small, and they bring in 11. [y2] In Year 2, they're the same. [y3] And in Year 3, the crowd has moved on to another truck, but the orchard is full of apples. [n] So one pays early, and one pays late. Keep that picture in mind, because the whole argument comes from it.
@@ -123,12 +126,15 @@ The last one is the profitability index. Take the present value of what comes in
 
 ```screen
 # For one project, three of them always agree
+[left 68]
 table left | Say yes when
 - @r1 Net present value (NPV) | @r1b It is above $0
 - @r2 IRR | @r2b It is above the cost of the money
 - @r3 Profitability index | @r3b It is above 1.0
 - @r4 Payback | @r4b It is quick enough, but it says nothing about value
 note @two If you can take only one of two ;; @two2 Take the higher net present value
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 So here's how to use all of them. When there's just one project, and the question is yes or no, the first three always agree. [r1] If net present value [r1b] is above zero, [r2] then the IRR [r2b] is above the cost of the money, [r3] and the index [r3b] is above 1. They're three ways to say the same thing. [r4] Payback is the odd one out. [r4b] It tells you how soon, and not how much. [two] And when you can take only one of two, and the rankings don't agree, [two2] take the higher net present value.

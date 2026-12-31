@@ -12,7 +12,7 @@ links: MD&A, notes, and RSI: the three chapters and their practice questions
 ```screen
 # How many of these pages does the opinion cover?
 [left 48]
-image banker 4:3 ;; A banker at a desk with a thick county annual report, sticky notes along its edge, calling the county's auditor with one finger on a page
+image banker 1:1 w=440
 [right]
 table Annual report | Polar County
 - @a Pages | 180
@@ -47,13 +47,17 @@ svg h=210
 note @g In green ;; The basic financial statements
 [right]
 note @k In black ;; Required supplementary information
+image eoq-order-cycle 1:1 w=290
 --- @work
 # The auditor does something different with each part
+[left 68]
 table Part | What the auditor does
 - @w1 Statements and notes | Gives an opinion
 - @w2 MD&A and other RSI | Limited procedures, no opinion
 - @w3 Combining statements | An opinion in relation to the statements, if hired to
 - @w4 Letter and statistics | Reads them
+[right]
+image statehouse 1:1 w=360
 ```
 
 Picture the report from the side, so you can see the edges of its pages. [let] It opens with a letter from the county's managers. That's the introductory section. [aud] Next is the auditor's report. [mda] Then there's {MD&A|M D and A}, management's discussion and analysis. [sta] Then come the statements, government-wide first, and then the funds, [not] and the notes right after them. [g] Those are the basic financial statements. The notes are part of them. [rsi] After the notes, there's more required supplementary information, or {RSI|R S I}. [k] So {MD&A|M D and A} is {RSI|R S I} too. It's just the only piece that comes before the statements. [com] Then there are combining statements, with a column for each small fund, [stat] and at the very end, ten years of statistics. [work] The auditor treats each part differently. [w1] The opinion covers the statements and the notes. [w2] For {RSI|R S I}, the auditor asks some questions and makes some comparisons, but gives no opinion. [w3] Combining statements can get an opinion of their own kind, if the county hires the auditor to give one. [w4] And the auditor just reads the letter and the statistics, to see that nothing in there disagrees with the statements.
@@ -100,6 +104,7 @@ svg h=140
 note @n1 The first note ;; Which rules and choices the county used
 [right]
 note @n2 The longest ones ;; Capital assets and long-term debt
+image city-bond 1:1 w=290
 --- @roll
 # The debt note shows the year, and what comes next
 [left 58]
@@ -113,6 +118,7 @@ list plain
 - @one Due within one year ;; $3.2 million
 - @five The next five years ;; One line for each
 - @more After that ;; In five-year blocks
+image bond 1:1 w=290
 ```
 
 Next, the notes. [n1] The first one is almost always the accounting policies. Which organizations are in the report? How soon do taxes have to come in to count? What's the smallest purchase that goes on the books as a capital asset? [n2] Then there are the long ones, on capital assets and on long-term debt. [roll] Here's the county's debt note, in millions. [b] It starts with what the county owed, $40 million. [i] It adds what was borrowed, [d] takes off what was paid, [e] and ends at $42 million. [one] Then it says how much of that is due within one year, because that's what a lender wants to know. [five] After that, it lists the payments, principal and interest. Each of the next five years gets its own line, [more] and later years go in blocks of five.
@@ -137,9 +143,12 @@ list numbers
 - @r3 Roads that are not depreciated ;; What shape they are in
 --- @ten
 # Ten years, built one year at a time
+[left 64]
 blocks 10 ;; Year 1 | Year 10
 - @y1 green 3
 note @om If the county leaves RSI out ;; The auditor's report says so, and ==@om2 the opinion does not change==
+[right]
+image city-safety-hub 1:1 w=400
 ```
 
 After the notes, {RSI|R S I} picks up again, with three kinds of schedules. [r1] The first compares the budget with what really happened, for the general fund, and for major special revenue funds that have a legal budget. [old] You may have read that a county can put this with the basic statements instead. It used to have that choice, and it doesn't anymore. And if the county missed its budget by a lot, the reason goes back here, too, not in {MD&A|M D and A}. [r2] The second kind is for pensions and retiree health care. [r3] And the third is for roads that the county keeps in good shape instead of depreciating them. [ten] The pension schedules go back ten years. [y1] But a county that's just starting doesn't have to rebuild the old years. It shows the ones that it has, and adds one each year. So what if the county forgets {RSI|R S I}, and leaves it out? [om] The auditor's report says that it's missing. [om2] But the opinion on the statements stays the same.
@@ -156,13 +165,17 @@ list numbers
 - How the county counts its taxes
 [right]
 countdown
+image courthouse 1:1 w=290
 --- @done
 # Each one has one place
+[left 68]
 table What it is | Where it goes
 - @t1 Property tax rates for ten years | Statistical section
 - @t2 Why sales taxes fell this year | MD&A
 - @t3 A column for each small fund | Combining statements
 - (hl@t4) @t4 How the county counts its taxes | Notes
+[right]
+image government 1:1 w=380
 ```
 
 Your turn. Here are four pieces of the report. Say where each one goes. [stop] Stop the video here, and work it out. [pause 8] [done] [t1] Ten years of tax rates go in the statistical section, at the back. Don't mix that up with the ten years of pension numbers, which are {RSI|R S I}. [t2] Why sales taxes fell is {MD&A|M D and A}. If it says why, think of {MD&A|M D and A}. [t3] A column for each small fund is in the combining statements. [t4] And how the county counts its taxes is an accounting policy, so it's in the notes. That's the only one of the four that the opinion covers.

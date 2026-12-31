@@ -12,7 +12,7 @@ links: Budgeting, Forecasting, and Projection: the chapter and its practice ques
 ```screen
 # One typo, and a very different order
 [left 50]
-image umbrellas 4:3 ;; A stockroom piled with far too many closed umbrellas on a sunny day, and a clerk holding an order sheet
+image rainy-lot 1:1 w=440
 [right]
 table Umbrellas to order for July | Forecast
 - @bad With the typo | 407
@@ -25,12 +25,15 @@ Cub Co. sells umbrellas, and it wants to know how many to order for next July. S
 
 ```screen
 # Five jobs before you run anything
+[left 64]
 list numbers
 - @s1 Collect ;; A year of sales from Cub's system
 - @s2 Clean ;; Take out duplicates, fix errors
 - @s3 Scrub ;; Question values that break the rules
 - @s4 Structure ;; Put every date in one format
 - @s5 Enrich ;; Add rainy days from the weather service
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 In the last two videos, everything depended on the sales forecast. So where does that come from? It starts with data, and data has to be made ready. Each step has a name. [s1] You collect it. [s2] You clean it, so nothing's in there twice, and the mistakes are fixed. [s3] You scrub it. That means you test it against rules. Can a store sell a negative number of umbrellas? If the file says it did, somebody should look into it. [s4] You structure it, so that everything's in the same format. [s5] And you can enrich it, which means that you add something from outside. For Cub, that's the number of rainy days each month.
@@ -39,12 +42,12 @@ In the last two videos, everything depended on the sales forecast. So where does
 
 ```screen
 # Two different questions about the data
-buckets
-- @c Is it complete?
+buckets h=180
+- @c ![budget-blueprint-desk] Is it complete?
   - @c1 Compare the total with the ledger
   - @c2 Look for gaps in the numbers
   - @c3 Look for duplicates
-- @a Is it accurate?
+- @a ![plan] Is it accurate?
   - @a1 Compare a sample with the source
   - @a2 Do the math again
   - @a3 Test the dates and the ranges
@@ -126,10 +129,10 @@ On the exam, you'll get a table that looks like this, and you'll have to know wh
 
 ```screen
 # Three ways to ask too much of it
-cards
-- @a :ruler: Too far out ;; Stay in 4 to 17 days
-- @b :umbrella: What caused what ;; It only sees them move together
-- @c :layers-plus: Too many drivers ;; R square never goes down
+cards h=180
+- @a ![calendar] :ruler: Too far out ;; Stay in 4 to 17 days
+- @b ![trend] :umbrella: What caused what ;; It only sees them move together
+- @c ![dashboard-inspector] :layers-plus: Too many drivers ;; R square never goes down
 ```
 
 So what can't it tell you? [a] First, don't go outside of the data. Cub's months had between 4 and 17 days of rain. What happens in a month with 28? The formula will give you a number, but maybe by then, everybody already has an umbrella. [b] Second, it doesn't know what caused what. It just sees two things moving together. You know that umbrellas don't make it rain. The regression doesn't. [c] And third, be careful when somebody adds more drivers. R square never goes down when you add one, even if it's useless. So a higher R square isn't always a better model.
@@ -146,14 +149,18 @@ table tight Cub's two models | Rain | Rain and posts
 - @t4 P-value, posts | | 0.559
 [right]
 countdown Which one, and why?
+image report 1:1 w=290
 --- @go
 # No, the posts add nothing
+[left 70]
 table Cub's two models | Rain | Rain and posts
 - R square | 0.899 | 0.903
 - (hl@g2) Adjusted R square | 0.889 | 0.882
 - P-value, rain | 0.000 | 0.000
 - (hl@g1) P-value, posts | | 0.559
 note @g3 Use the simple one ;; It isn't proof that posts never work
+[right]
+image scale 1:1 w=360
 ```
 
 Now it's your turn. Somebody at Cub adds a second driver, the number of posts it made online each month. [t1] R square was 0.899, [t1b] and now it's 0.903, so it went up. [t2] There's also a line called adjusted R square. It was 0.889, [t2b] and now it's 0.882. [t3] The p-value for rain [t3b] is the same. [t4] For the posts, it's 0.559. Should Cub use the new model? [stop] Stop the video here, and think about it. [pause 8] [go] It shouldn't. [g1] The p-value for the posts is way over 0.05, so there's no sign that they predict anything. [g2] And adjusted R square went down. It charges you for every driver, so it only goes up if the new one is worth it. When you compare models, that's the one to look at. [g3] So Cub should stay with the simple one. That doesn't prove that posts never sell an umbrella. This data just doesn't show it.
@@ -162,10 +169,13 @@ Now it's your turn. Somebody at Cub adds a second driver, the number of posts it
 
 ```screen
 # You can also use only the past
+[left 68]
 table Cub's last three months | 450, 600, 570
 - @m Moving average | @m2 540
 - @x Exponential smoothing, at 0.3 | @x2 521
 eq @x3 0.3 × 570 sold + 0.7 × 500 forecast | @x4 **= 521**
+[right]
+image ledger 1:1 w=380
 ```
 
 What if you don't have something like rain to go by? Then you can use the past by itself. [m] A moving average takes the last few months, say three, and averages them. [m2] That's 540. It's easy, but if sales are climbing, it's always a little behind. [x] Exponential smoothing gives you a weight to choose. Say it's 0.3. And say that Cub had forecast 500 for last month, and it sold 570. [x3] So the new forecast is 30% of what really happened, and 70% of the last forecast. [x2] [x4] That's 521. With a bigger weight, it reacts faster.

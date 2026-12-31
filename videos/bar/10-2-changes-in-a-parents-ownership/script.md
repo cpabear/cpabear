@@ -123,6 +123,7 @@ journal Deal 3
 [right]
 note @eq From here on, $110,000 is the starting point ;; With 20%, that is probably the equity method
 note @oci One more thing can come out ;; Koala's accumulated OCI
+image working-capital-pipes 1:1 w=310
 ```
 
 And here's the entry. [c] Debit the cash. [i] Debit the investment, at $110,000. [n] Take out the noncontrolling interest. [k] Credit Koala's net assets, every line of them, [g] and the $90,000 is the gain. [eq] That $110,000 is where the investment starts. If Grizzly still has significant influence, and with 20% it probably does, it uses the equity method from here. [oci] One more thing. If Koala had left anything in Grizzly's accumulated OCI, like a currency adjustment, that comes out too, and it changes the gain. We'll do that one at the end of this unit.
@@ -132,7 +133,7 @@ And here's the entry. [c] Debit the cash. [i] Debit the investment, at $110,000.
 ```screen
 # First ask whether control is still there
 [left 37]
-image shares 4:3 ;; Two owners trading a gold share certificate inside a toy factory, while its machines keep running
+image shares 1:1 w=440
 [right]
 table | Keeps control | Loses control
 - @r1 The difference | APIC | Net income

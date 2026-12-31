@@ -79,11 +79,14 @@ Now turn to funded R&D, where outside investors hand a company cash to run a spe
 
 ```screen
 # Even without a written promise, __@ti1 repayment is presumed__ if...
+[left 64]
 list numbers
 - @t1 Intention to repay ;; Management plans to pay back regardless of outcome
 - @t2 Severe economic penalty ;; Failing to repay forfeits __@t2a=yellow essential IP or assets__
 - @t3 Related-party funding ;; Funder is a __@t3a=yellow related party__ (such as a CEO's partnership)
 - @t4 Essentially complete ;; Research is __@t4a=yellow already nearly done__ when funding arrives
+[right]
+image loan 1:1 w=420
 --- @cases
 # Two exam traps that look like risk transfer, __@ti2 yet fail__
 buckets h=190
@@ -101,12 +104,15 @@ Here's where BAR tests judgment. A clever contract might skip an explicit repaym
 
 ```screen
 # Polar Inc. buys Kodiak Biotech for __@ti1 $8,000,000__ (ASC 805)
+[left 70]
 bridge h=440 $M
 - @b1 (start) Purchase price | 8.0
 - @b2 gray Other net assets (FV) | -5.3
 - @b3 green Acquired IPR&D (FV) | -1.2
 - @b4 (total) Goodwill | 1.5
 text @b5 Acquired IPR&D is capitalized at __@b5a* fair value__ as an __@b5b* indefinite-lived intangible__
+[right]
+image patent-seal-vault 1:1 w=380
 --- @after
 # What happens to that __@ti2 $1,200,000 IPR&D__ next?
 cards h=190

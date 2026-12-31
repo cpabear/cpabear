@@ -35,13 +35,17 @@ Governments keep their day-to-day governmental fund ledgers on modified accrual,
 
 ```screen
 # Bear County: __@ti1 capital asset__ worksheet entries (1 & 2)
+[left 64]
 journal Entries 1 & 2 (capital outlay and depreciation)
 - @j1 Dr Capital assets | 8,000,000
 - @j2 Cr Expenditures: capital outlay | 8,000,000
 - @j3 Dr Depreciation expense | 3,200,000
 - @j4 Cr Accumulated depreciation | 3,200,000
+[right]
+image new-bridge 1:1 w=420
 --- @debt
 # Bear County: __@ti3 debt and interest__ entries (3 to 5)
+[left 64]
 journal Entries 3 to 5 (bonds and accrued interest)
 - @j5 Dr OFS: bond proceeds | 5,000,000
 - @j6 Cr Bonds payable | 5,000,000
@@ -49,6 +53,8 @@ journal Entries 3 to 5 (bonds and accrued interest)
 - @j8 Cr Expenditures: principal | 2,000,000
 - @j9 Dr Interest expense | 150,000
 - @j10 Cr Accrued interest payable | 150,000
+[right]
+image city-bond 1:1 w=420
 --- @check
 # What __@ti2 vanishes__ from expenses ($10M removed)
 bridge h=440 $k
@@ -77,6 +83,7 @@ statement Bear County Governmental Activities ;; Statement of Activities | Net (
 - (double) @a8 __@a8a=arrow Ending net position__ | ((@np $30,050,000))
 --- @snp
 # Statement of Net Position ties right to __@ti2 $30,050,000__
+[left 68]
 statement Bear County Governmental Activities ;; Statement of Net Position | Year-End
 - @s1 Cash ($6.0M) + taxes receivable ($2.4M) | $8,400,000
 - @s2 Capital assets, net ($40M + $8M - $3.2M dep.) | 44,800,000
@@ -85,6 +92,8 @@ statement Bear County Governmental Activities ;; Statement of Net Position | Yea
 - @s5 Net investment in capital assets ($44.8M - $23.0M) | $21,800,000
 - @s6 Unrestricted net position | 8,250,000
 - (double) @s7 __@s7a=arrow Total net position (ties to Activities!)__ | ((@endnp $30,050,000))
+[right]
+image government 1:1 w=400
 ```
 
 Now drop those converted figures straight into both government-wide statements. Start with the Statement of Activities, which puts [ti1] net expense by function on top and general taxes below. [a1] General government expenses ($3.5 million plus $1.2 million depreciation or $4.7 million) minus $1.8 million charges for services leave a $2,900,000 net expense. [a2] Public safety expenses ($5.0 million plus $2.0 million depreciation or $7.0 million) minus $1.2 million operating grants and $3.0 million capital grants leave a $2,800,000 net expense. [a3] Interest on long-term debt totals $1,050,000 ($900,000 paid plus $150,000 accrued). [a4] [a4a] Total net expense is [ne] minus $6,750,000. [a5] Below the line, general property taxes bring in $14,000,000, [a6] giving a [chg] plus $7,250,000 change in net position. [a7] Add beginning net position ($2.8 million fund balance plus $40 million beginning capital assets minus $20 million beginning bonds equals $22,800,000), [a8] [a8a] and ending net position hits [np] $30,050,000. [snp] Verify on the Statement of Net Position: [s1] $8,400,000 current assets [s2] plus $44,800,000 net capital assets [s3] equal $53,200,000 total assets, [s4] minus $23,150,000 liabilities (accrued interest plus $23 million ending bonds). [s5] Net investment in capital assets is $44.8 million minus $23 million, or $21,800,000, [s6] plus $8,250,000 unrestricted, [s7] [s7a] tying straight to [ti2] [endnp] $30,050,000!
@@ -115,10 +124,13 @@ On a full BAR simulation, four more accrual items routinely ride alongside capit
 
 ```screen
 # Internal service funds join __@ti1 gov. activities__
+[left 64]
 list numbers
 - @s1 Add ISF balance sheet ;; Fold ISF assets & liabilities into governmental activities
 - @s2 Eliminate internal billings ;; Cancel ISF revenue against fund expenditures (no double counting)
 - @s3 Allocate ISF profit or loss ;; Look-back adjusts each function's expense to __@s3a* actual cost__
+[right]
+image delivery-truck 1:1 w=420
 --- @fleet
 # Fleet fund: __@ti2 $100,000 profit__ cuts dept. costs
 [left 44]

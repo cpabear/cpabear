@@ -21,6 +21,7 @@ doc The reconciliation ;; For the year
 - @d1 Capital outlay | 7,800,000
 - @d2 Depreciation | (4,350,000)
 - @q Sale of road equipment | ==@q+0.5 ?==
+image npv-cash-ladder 1:1 w=200
 ```
 
 Maple Hollow County sold some used road equipment. [p] It got $85,000. [b] The equipment still had a book value of $120,000, [l] so the county lost $35,000. That part's easy. Now you're filling in the county's reconciliation. [d1] A few lines are done already, [d2] and yours is next. [q] It says "sale of road equipment." What goes there? A lot of people put in the loss, and a lot of people are wrong. [title] In this video, we'll work the whole simulation, and the same two questions will get us through every line.
@@ -70,6 +71,7 @@ list numbers
 - @no Finish every line before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image statehouse 1:1 w=290
 ```
 
 Try the simulation yourself first. That's how you'll find out which lines you really know. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and fill in every line before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -79,12 +81,15 @@ Try the simulation yourself first. That's how you'll find out which lines you re
 ```screen
 strip 1
 # Take out the cash, and then take the loss
+[left 68]
 bridge h=380 $
 - @s (start) In the funds | 85000
 - @c The cash | -85000
 - @l The loss | -35000
 - @e (total) Government-wide | -35000
 note @ln! The line is -$120,000 ;; @bv The same as the book value of what was sold
+[right]
+image working-capital-pipes 1:1 w=380
 --- @land
 strip done 1 @tot +$530,000
 # The land was free, and it still counts
@@ -99,6 +104,7 @@ list plain
 - @f1 In the funds ;; $0
 - @f2 Government-wide ;; $650,000 of revenue
 - @f3! The line ;; +$650,000
+image city-safety-hub 1:1 w=200
 ```
 
 Welcome back. Let's start with the equipment. What did the funds do? [s] They got $85,000 of cash, and the whole $85,000 went into the change in fund balances. What happened government-wide? The county lost $35,000. So how do you get from plus 85 to minus 35? [c] First, take out the cash, because the funds counted all of it. [l] Then take off the loss. [e] Now you're there. [ln] The line is negative $120,000. If you put in only the loss, the $85,000 is still in your total, and it shouldn't be. [bv] There's a quick way to check, too. The line is always the book value of what was sold. [land] Next, the land. A developer gave the county [d1] 12 acres for a park, [d2] and the county paid nothing. [f1] No cash moved, so the funds recorded nothing. [f2] But government-wide, the county has land that it didn't have before, and that's revenue. How much? [d3] The developer paid $480,000. [d3x] That was the developer's cost, not the county's, so forget it. [d4] You use acquisition value, what it'd cost the county to get that land on the day it took it. [f3] So the line is plus $650,000. [tot] The two of them together come to plus $530,000. Keep that, because we'll add these up at the end.
@@ -116,12 +122,15 @@ table | The funds | Government-wide | The line
 --- @am
 strip done 2 @tot -$6,228,000
 # A little of the premium comes back each year
+[left 68]
 blocks 20 ;; Year 1 | Year 20
 - @y1 green 1
 table Interest on these bonds | Cost
 - @i1 In the funds | What was paid
 - @i2 Government-wide | $12,000 less
 - (total) @i3 The line | @i4! +12,000
+[right]
+image city-bond 1:1 w=380
 ```
 
 Now the bonds. The county issued $6 million of them at 104. [f] So it got the $6 million, [p] and a premium of 4%, which is $240,000. [r] What did the funds do? [r1] They took in all of it, as other financing sources. [r2] And government-wide? Borrowing doesn't make anybody richer, so nothing. [r3] The line takes out the whole $6,240,000. The line in the simulation even says "including the premium," so don't stop at the $6 million. [am] The next line is the premium, a year later. Straight-line, it's $240,000 over 20 years, [y1] or $12,000 a year. [i1] In the funds, interest is just what was paid. [i2] Government-wide, the premium makes interest $12,000 less. [i3] If the cost is smaller, the year is better, [i4] so it's plus $12,000. Did you look for accrued interest on these bonds? There isn't any. They paid on June 30, the last day of the year. [tot] That's negative $6,228,000 for the bonds.
@@ -192,10 +201,13 @@ bridge h=430 $
 - @e (total) Change in net position | 4.347
 --- @fix
 # If your total is off, look here first
+[left 68]
 table If you got | What happened
 - @x1 $4,432,000 | Only the loss on the equipment
 - @x2 $4,587,000 | The premium was left in
 - @x3 $4,647,000 | Next year's taxes were added
+[right]
+image government 1:1 w=380
 ```
 
 Now add it up. [s] The funds went up by $4,555,000. [g] The lines that were done for us add about $6 million, mostly for the assets that the county bought. [a] Our two assets add $530,000. [b] The bonds take away more than $6 million. [w] Workers take off $635,000, [t] and taxes add $120,000. [e] That's $4,347,000, the change in net position. The two ends look close, but that's luck. There was more than $6 million going up, and more than $6 million coming down, in between. [fix] If your total's different, it can tell you which line to check. [x1] If you got $4,432,000, you put in only the loss on the equipment. [x2] If you got $4,587,000, you took out the bonds and left the premium in. [x3] And $4,647,000 means that you added next year's taxes.

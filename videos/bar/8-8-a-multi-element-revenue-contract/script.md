@@ -67,10 +67,13 @@ cards h=190
 - @t3 ![calendar] __@t3+0.2* Maintenance ($186k)__ ;; Over time // __@t3a* $23,250 / quarter__
 --- @entry
 # Half the equipment ships, yet Polar pays __@ti2 only after install__
+[left 64]
 journal Delivery of 50% of equipment
 - @dr Dr Contract asset | 206,000
 - @cr Cr Revenue | 206,000
 note @n1 Contract asset vs. receivable ;; Use __@n1a* Contract asset__ when billing still waits on another promise (not just time)
+[right]
+image delivery-truck 1:1 w=420
 ```
 
 Now recognize revenue as each obligation is satisfied, because [ti1] each promise follows its own clock. [t1] Equipment recognizes at a point in time as units deliver. [t2] Installation recognizes when installation is complete. [t3] Two years of maintenance, eight quarters, recognizes straight-line over time at [t3a] $23,250 per quarter. [entry] Suppose Bear delivers half the equipment on March 31, earning half of $412,000, or $206,000, [ti2] but Polar does not owe cash until Bear finishes installing the equipment. [dr] Bear debits Contract asset for $206,000, [cr] and credits Revenue for $206,000. [n1] Keep that distinction razor sharp: an unconditional right to cash waiting only for the passage of time is an accounts receivable, while a right to cash that still depends on completing another obligation is a [n1a] contract asset.
@@ -108,12 +111,15 @@ table Polar Inc. factory contract | Original | After change
 - (total) @r5 __@r5a=arrow Cumulative revenue__ | $1,200,000 | ((@c2 $1,248,000))
 --- @bridge
 # Catch-up on modification day: __@ti2 +$48,000__, then Year 2
+[left 72]
 bridge h=440 $k
 - @b1 (start) Recognized in Yr 1 (40%) | 1,200
 - @b2 green Mod-day catch-up (32% new) | +48
 - @b3 green Rest of Yr 2 (to 80% done) | +1,872
 - @b4 (total) Cumul. revenue at end Yr 2 | 3,120
 text @b5 Total Year 2 revenue = $48,000 catch-up + $1,872,000 = __@b5a* $1,920,000__
+[right]
+image calendar 1:1 w=360
 ```
 
 Now watch the third path: cumulative catch-up. Polar Inc. is building a single custom factory for $3,000,000 with estimated costs of $2,000,000. [r1] [r2] [r3] At the end of Year 1, Polar has incurred $800,000 of cost, [r4] [p1] 40% complete, [r5] [r5a] recognizing $1,200,000 of revenue. At the start of Year 2, the customer adds [ti1] a $900,000 wing costing $500,000, part of the same single performance obligation. Price jumps to $3,900,000 and total estimated cost rises to $2,500,000. Divide the same $800,000 spent so far by the new $2,500,000 total: progress drops from 40% to [p2] 32%. Multiply 32% by $3,900,000, and cumulative revenue to date should be [c2] $1,248,000. [bridge] Watch the bridge: [b1] Polar already recorded $1,200,000 in Year 1. [b2] On modification day, Polar books a [ti2] +$48,000 cumulative catch-up adjustment immediately. [b3] By the end of Year 2, Polar reaches $2,000,000 of $2,500,000 total cost, 80% complete, [b4] putting cumulative revenue at $3,120,000. [b5] Subtract Year 1's $1,200,000, and Year 2 recognizes [b5a] $1,920,000 in total.

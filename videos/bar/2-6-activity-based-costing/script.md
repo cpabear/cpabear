@@ -11,7 +11,7 @@ question: MCQ-BAR-00107
 ```screen
 # Which bike should Panda push?
 [left 42]
-image bikes 4:3 ;; In a bicycle factory, a mechanic resets a machine for one racing bike, beside a long line of finished city bikes
+image old-bike-factory 1:1 w=440
 [right]
 table For one bike | City | Racing
 - @p Price | $200 | $400
@@ -26,11 +26,14 @@ Panda Industries makes two bikes. [p] The City bike sells for $200, and the Raci
 
 ```screen
 # Each bike takes an hour, so each one gets $60
+[left 70]
 eq @e1 $600,000 of overhead | @e2 ÷ 10,000 labor hours | @e3 **= $60**
 table  | City | Racing
 - @b1 Bikes | 9,000 | 1,000
 - @b2 Labor hours, one each | 9,000 | 1,000
 - (hl) @b3 Share of the overhead | 90% | 10%
+[right]
+image npv-cash-ladder 1:1 w=360
 ```
 
 Where did the $60 come from? [e1] Panda has $600,000 of overhead in a year. [b1] It makes 9,000 City bikes and 1,000 Racing bikes, [b2] and each one takes an hour of labor. [e2] So it divides by 10,000 hours, [e3] and gets $60 an hour. That's the kind of rate we built in the job costing video. [b3] The City bikes get 90% of the overhead, because they have 90% of the hours. But that takes something for granted. It says that every dollar of overhead goes up when somebody works another hour. Does it?
@@ -98,6 +101,7 @@ table tight For 1,000 bikes | Used | Overhead
 - (total) @u5! Total | | $240,000
 [right]
 countdown Finish the last two, and divide
+image workshop 1:1 w=290
 ```
 
 Let's work out the Racing bike, and I'll leave the end of it to you. [t1] 1,000 machine hours, at $20, is $20,000. [t2] 60 setups, at $2,000, is $120,000. [t3] Then there are 300 moves, [t4] and 35 design changes. How much is that in total, and how much is it for each of the 1,000 bikes? [stop] Stop the video here, and work it out. [pause 8] [u3] The moves are $30,000. [u4] The design changes are $70,000. [u5] So the total is $240,000, and that's $240 for each bike. It had been getting $60. The other $360,000 belongs to the City bikes. Spread that over 9,000, and it's $40 each.
@@ -122,11 +126,14 @@ So let's do the profit again. [b0] With one rate, it was $10 on a City bike, and
 
 ```screen
 # What would make this cost go up?
+[left 70]
 table One more... | Level | Example
 - @l1 Unit | Unit-level | Power for the machines
 - @l2 Batch | Batch-level | Setups, moving materials
 - @l3 Product line | Product-sustaining | Engineering design
 - @l4 Factory | Facility-level | Rent, the plant manager
+[right]
+image factory 1:1 w=360
 ```
 
 The exam likes to ask what kind of cost something is, so here's a way to sort them. Ask what you'd need one more of to make the cost go up. [l1] One more bike needs more power for the machines. That's unit-level. [l2] One more batch needs a setup, and somebody to move the materials, whether it's 17 bikes or 450. That's batch-level. [l3] One more product line needs its own design. That's product-sustaining. [l4] And some costs are there for the whole factory, like the rent, and the plant manager. That's facility-level. There's no good driver for those, so many companies don't push them down to the products at all.
@@ -141,6 +148,7 @@ note @c2 Run bigger batches ;; Fewer setups for the same bikes
 [right]
 note @c3 Drop it only if the cost goes too ;; A setup crew on salary still gets paid
 note @c4 ABC has a cost of its own ;; Worth it when products differ and overhead is large
+image eoq-order-cycle 1:1 w=310
 ```
 
 So should Panda stop making the Racing bike? Not yet. [c1] It could raise the price. [c2] It could make the bikes in bigger batches, and need fewer setups. That's the best thing about this kind of costing. It shows you what to work on. [c3] And before it drops anything, Panda has to ask which costs would really go away. If the people who do the setups are on a salary, they'll still be there next month. [c4] Activity-based costing takes a lot of work to keep up, too. It pays off when overhead is large and the products are very different. If a company makes only one product, it doesn't tell you anything new.
@@ -167,11 +175,14 @@ Here's one from the book. Grizzly Industries wants a pool for costs that depend 
 
 ```screen
 # Which one happens once for each batch?
+[left 64]
 answers
 - @x1 Running the machines that shape each unit ;; Unit-level: one more unit, more machine time
 - @ok Setting up the machines before each run
 - @x2 Maintaining the design of each product line ;; Product-sustaining: one more line
 - @x3 Insuring and heating the factory building ;; Facility-level: there for the whole plant
+[right]
+image factory-machine 1:1 w=400
 ```
 
 [ok] It's setting up the machines. You do it once before each run, and it costs the same if 50 units come after it, or 5,000. [x1] Running the machines is different. Every unit needs its own time on them, so that's unit-level. [x2] The design belongs to the product line. You'd have to keep it up even if you ran only one batch all year. That's product-sustaining. [x3] And the insurance and the heat are for the whole building, no matter what's made in it. That's facility-level.

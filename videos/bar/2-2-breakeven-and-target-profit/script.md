@@ -11,7 +11,7 @@ question: MCQ-BAR-00067
 ```screen
 # Koala wants to double its profit
 [left 42]
-image hammocks 4:3 ;; The owner of a small workshop hangs a striped hammock in the window, with a stack of folded hammocks on the bench
+image workshop 1:1 w=440
 [right]
 table  | This year | Next year
 - @p Profit | $20,000 | $40,000
@@ -72,10 +72,13 @@ You won't get to draw it on the exam, but you don't need to. Each hammock brings
 
 ```screen
 # A target is one more thing to pay for
+[left 66]
 stack @s1 max=120 What the margins have to cover
 - @f gray 80 $80,000 ;; Fixed costs
 - @t green 40 $40,000 ;; Target profit
 eq @c1 $120,000 ÷ $40 | @c2 **= 3,000 hammocks**
+[right]
+image working-capital-pipes 1:1 w=380
 --- @back
 # After breakeven, each $40 is profit
 chart h=700 x=0..3500 y=0..400000:100000 $ xt="0 0, 2000 2 thousand, 3000 3 thousand" right=330
@@ -92,10 +95,13 @@ So what about the $40,000 that Koala wants? [s1] Treat it like one more bill. [f
 
 ```screen
 # The margin of safety is the room to fall
+[left 66]
 stack @s1 max=250 This year's sales, $250,000
 - @a gray 200 $200,000 ;; Breakeven
 - @b green 50 $50,000 ;; Margin of safety
 eq @p $50,000 ÷ $250,000 | @p2 **= 20% of sales**
+[right]
+image factory 1:1 w=380
 ```
 
 The chart works in the other direction, too. How far could sales fall before Koala starts to lose money? [s1] This year, it sold $250,000 of hammocks. [a] It needs $200,000 to break even. [b] So it has $50,000 to spare, and that's the margin of safety. [p] As a percentage, you divide by the sales you have, not by breakeven, [p2] and it's 20%. Don't mix up the margin of safety with profit. The profit is $20,000. The margin of safety is how much sales could drop.
@@ -136,6 +142,7 @@ table tight  | Now | Bigger shop
 - @d $40,000 profit | 3,000 | @d2! 3,500
 [right]
 countdown Find both numbers
+image factory-machine 1:1 w=290
 ```
 
 Now you try one. Koala is thinking about a bigger shop. [a] The price and the variable costs stay the same, so each hammock still brings in $40. [b] But the fixed costs go up by $20,000. [c] What's the new breakeven point? [d] And how many hammocks would it take now to make $40,000? [stop] Stop the video here, and work it out. [pause 8] The fixed costs are now $100,000. [c2] Divide by $40, and breakeven is 2,500 hammocks. That's exactly what Koala sold this year, so in the bigger shop, it would've made nothing. [d2] For the $40,000, it's $140,000 divided by $40. 3,500. The bigger rent costs $20,000, and every $20,000 takes 500 more hammocks.

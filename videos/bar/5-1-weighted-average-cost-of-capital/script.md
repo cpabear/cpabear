@@ -11,7 +11,7 @@ question: MCQ-BAR-00272
 ```screen
 # Borrow at 8%, earn 8.5%: good idea?
 [left 50]
-image greenhouse 4:3 ;; A company owner standing in an empty field with rolled-up plans under one arm, picturing a large new greenhouse where a few stakes and string mark the ground
+image capital-mix-scale 1:1 w=440
 [right]
 table Grizzly's new greenhouse | Rate
 - @earn What it should earn | 8.5%
@@ -33,6 +33,7 @@ stack max=10 Grizzly Inc., at market value: $10,000,000
 note @ask Each group wants a return ;; @safe The later it gets paid, the more it wants
 [right]
 note @wacc The average is the target ;; @beat A new project has to beat it
+image npv-cash-ladder 1:1 w=310
 ```
 
 In FAR, you found the interest on one bond. Here, the question is bigger. What does all of a company's money cost? Let's see where Grizzly got its money. [d] $4 million of it came from people who own its bonds. [p] $2 million came from preferred stockholders. [c] And $4 million belongs to the common stockholders. [ask] They all want something for it, and they don't all want the same thing. [safe] A bondholder gets paid first, so that's the safest seat. The common stockholders get whatever's left, so they want the most. [wacc] The average of the three, weighted by size, is called the weighted average cost of capital, or {WACC|whack}. [beat] If a project can't beat it, somebody doesn't get what they came for. So let's price them, one group at a time.
@@ -41,18 +42,24 @@ In FAR, you found the interest on one bond. Here, the question is bigger. What d
 
 ```screen
 # Bonds cost 6%, because interest is deductible
+[left 68]
 table Grizzly's bonds | Rate
 - (quiet) @old Printed on them years ago | 10%
 - (hl@yield) @now What lenders want today | 8%
 stack @cut max=8 What lenders want: 8%
 - @net green 6 6% ;; Cost to Grizzly
 - @tax (hatch) 2 2% ;; Saved in tax, at 25%
+[right]
+image city-bond 1:1 w=380
 --- @pref
 # Preferred stock gets no help from tax
+[left 70]
 table | Pays | Cost to Grizzly
 - @pb Bonds | 8% | @pb2 6%
 - (hl@same) @pp Preferred stock | 8% | @pp2 8%
 eq @pe $8 dividend ÷ $100 received | @pe2 **= 8%**
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 Bonds first. Grizzly's bonds say 10% on them. [old] They were sold years ago, when rates were higher. Don't use that. The question is what it would cost Grizzly to borrow now, [now] and lenders today want 8%. [yield] That's the yield. [cut] Then comes a discount. Interest is deductible. Grizzly's tax rate is 25%, so for every $8 of interest, it saves $2 of tax. [tax] The government picks up that part. [net] What's left is 6%, and that's the cost of debt. [pref] Now look at the preferred stock. [pb] The bonds pay 8%, [pb2] and they cost 6. [pp] Preferred stock pays 8%, too. Each share pays a dividend of $8 a year, [pe] and Grizzly got $100 for it. [pe2] So what does it cost? [pp2] The full 8. [same] A dividend isn't an expense, so it saves no tax. On the exam, only the debt gets the tax adjustment.
@@ -81,18 +88,24 @@ Common stock is harder, because nobody promised those owners a number. There's n
 
 ```screen
 # Dividends can get you to the same 12%
+[left 68]
 table Grizzly's common stock | Amount
 - @d0 Dividend just paid | $4.00
 - @g Growth, every year | 5%
 - @d1 Next year's dividend | @d1b ==@d1b+0.6 $4.20==
 - @p0 Price of a share today | $60
 eq @y $4.20 ÷ $60 = 7% | @y2 + 5% growth | @y3 **= 12%**
+[right]
+image cash 1:1 w=380
 --- @new
 # New shares cost a little more
+[left 66]
 stack max=60 What a buyer pays for a new share: $60
 - @kept gray 56 $56 ;; Grizzly keeps
 - @fee (hatch) 4 $4 ;; Costs of selling it
 eq @n1 $4.20 ÷ $56 = 7.5% | @n2 + 5% growth | @n3 **= 12.5%**
+[right]
+image shares 1:1 w=380
 ```
 
 The other way uses dividends. You'll know it's this one when the question gives you a dividend and a growth rate, and no beta. [d0] Grizzly just paid a dividend of $4 a share. [g] It grows 5% a year. But a buyer today doesn't get the $4. That one's gone. [d1] The first one that they'll get is next year's, [d1b] and that's $4.20. [p0] A share sells for $60. [y] So the dividend gives them 7%, [y2] and the growth gives them 5. [y3] That's 12% again. [new] One more thing. If Grizzly sells new shares, it has to pay somebody to sell them. [fee] Say that's $4 a share, [kept] so it keeps only $56. [n1] Divide by that instead, and the dividend part is 7.5%. [n2] Add the growth, [n3] and new stock costs 12.5%. But that's only for new shares. For profits that Grizzly keeps, divide by the price.
@@ -157,6 +170,7 @@ table tight Koala Inc. | Bonds | Common stock
 - @f5 Beta | | 1.2
 [right]
 countdown
+image share-price 1:1 w=290
 --- @done
 # Koala needs 8%
 table | Cost | Weight | Weight × cost

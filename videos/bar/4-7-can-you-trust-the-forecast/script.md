@@ -85,11 +85,14 @@ list plain
 - @a3 Drop it: R Square holds at 0.874, // __@a3a* Adjusted R Square rises to 0.865__
 --- @grizzly
 # Do not judge a driver by __@ti4=yellow* coefficient size or sign__
+[left 64]
 table Grizzly Inc. maintenance | Coeff. | Std. Error | t Stat
 - @g1 Machine hours | 4.20 | 0.70 | __@gt1* 6.0__
 - @g2 Batches run | 85.00 | 25.00 | __@gt2* 3.4__
 - @g3 Avg. batch size | -9.00 | 3.00 | __@gt3* -3.0__
 - @g4 Overtime hours | 6.50 | 4.10 | __@gt4=yellow* 1.6__
+[right]
+image scale 1:1 w=420
 ```
 
 Now read the bottom table to see which drivers [ti1] actually belong. [c1] The intercept is 57.13, the formula's starting point. [c2] Dealers has a coefficient of [d1] 19.64: holding other drivers constant, each extra dealer adds about 19.64 coolers a year. Its t-stat is [t1] 12.64 and its p-value is [p1] 0.000. [c3] Advertising is [d2] 5.06 coolers for each extra $1,000 of ads, with a t-stat of [t2] 6.22 and a p-value of [p2] 0.000. [c4] [drop] Now look at rep experience: coefficient minus 0.57, t-stat [t3] minus 0.60, p-value [p3] 0.551. [rule] Here's the rule of thumb for statistical significance: [e1] divide the coefficient by its standard error to get t. You want [ti2] absolute t above about 2, or [ti3] a p-value below 0.05. [a1] [a1a] Dealers and advertising pass easily. [a2] [a2a] Rep experience fails badly. A p-value of 0.551 means you'd see a result that big more than half the time by pure chance, so the negative sign doesn't mean experienced reps sell less. [a3] Drop rep experience, and R Square barely nudges to 0.874 while [a3a] Adjusted R Square rises to 0.865. Simpler is better. [grizzly] Watch Grizzly Inc.'s maintenance table for the classic trap: [ti4] never judge by coefficient size or sign alone. [g1] Machine hours has the smallest coefficient, 4.20, yet t is [gt1] 6.0. [g2] Batches run has the biggest standard error, 25, yet t is [gt2] 3.4. [g3] Batch size is negative, yet t is [gt3] minus 3.0, completely significant. [g4] Only overtime hours, with t of [gt4] 1.6, belongs on the chopping block.
@@ -98,12 +101,15 @@ Now read the bottom table to see which drivers [ti1] actually belong. [c1] The i
 
 ```screen
 # Bear Co.'s Year 2 plan: __@ti1 +10 dealers__ and __@ti2 +$24,000 ads__
+[left 70]
 bridge h=440 coolers
 - @b1 (start) Year 1 actual | 9,355
 - @b2 green +10 dealers (× 19.64) | +196
 - @b3 green +$24k ads (× 5.06) | +121
 - @b4 (total) Model forecast | 9,672
 text @b5 Model supports __@b5a* 9,673 coolers__, about 3% below the sales team's __@b5b=yellow 10,000__
+[right]
+image budget-blueprint-desk 1:1 w=380
 --- @range
 # Stay inside the __@ti3* relevant range__
 chart h=480 x=0..25 y=0..500:100 coolers xt="0 0, 6 6, 15 15, 25 25 dealers"

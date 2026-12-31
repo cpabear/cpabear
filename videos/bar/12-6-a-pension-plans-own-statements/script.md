@@ -34,6 +34,7 @@ Here is the single biggest trap in employee benefit plan questions on BAR: forge
 
 ```screen
 # Investments at __@ti1 fair value__; benefits stay __@ti2 off__
+[left 66]
 statement Bear Co. Defined Benefit Plan ;; Net Assets Available for Benefits | Dec 31
 - @a1 Investments, at fair value | $17,400,000
 - @a2 Contributions receivable (employer & employees) | 380,000
@@ -42,6 +43,8 @@ statement Bear Co. Defined Benefit Plan ;; Net Assets Available for Benefits | D
 - (total) @a5 Total assets | $18,040,000
 - @l1 Accounts payable & accrued admin. expenses | (190,000)
 - (double) @l2 __@l2a=arrow Net assets available for benefits__ | ((@nav $17,850,000))
+[right]
+image pension-nest-egg 1:1 w=400
 --- @trap
 # Two Kodiak Pension Plan traps to catch immediately
 buckets h=190
@@ -59,12 +62,15 @@ Walk through all four statements of Bear Co.'s Defined Benefit Pension Plan on D
 
 ```screen
 # Roll net assets from __@ti1 $16.80M__ to __@ti2 $17.85M__
+[left 70]
 bridge h=440 $k
 - @b1 (start) Beginning net assets | 16,800
 - @b2 green Investment income + apprec. | +2,380
 - @b3 green Employer + employee contrib. | +1,680
 - @b4 gray Benefits paid + admin fees | -3,010
 - @b5 (total) Ending net assets | 17,850
+[right]
+image piggybank 1:1 w=380
 --- @detail
 # Inside the __@ti3 $4,060,000 additions__ and __@ti4 $3,010,000 deductions__
 statement Bear Co. Pension Plan ;; Changes in Net Assets | Year 1
@@ -92,11 +98,14 @@ statement Bear Co. Pension Plan ;; Accumulated Plan Benefits | Dec 31
 - (double) @v5 __@v5a=arrow Total accumulated plan benefits__ | ((@apb $16,500,000))
 --- @fund
 # Bear Co. Pension Plan is __@ti3 overfunded by $1,350,000__
+[left 64]
 stack max=18000 Net assets available for benefits ($k)
 - @s1 green 17850 $17,850k ;; Net assets available
 stack max=18000 Actuarial present value of benefits ($k)
 - @s2 dark 16500 $16,500k ;; Accumulated plan benefits
 text @ov Net assets ($17.85M) minus accumulated benefits ($16.50M) = __@ov2* $1,350,000 surplus__
+[right]
+image retired 1:1 w=420
 --- @pbo
 # Never confuse __@ti2 plan benefits__ with PBO
 buckets h=190
@@ -114,12 +123,15 @@ Now look at Statement 3, required for [ti1] defined benefit plans only: the Stat
 
 ```screen
 # Roll the benefit obligation from __@ti1 $17.30M__ to __@ti2 $16.50M__
+[left 70]
 bridge h=440 $k
 - @b1 (start) Beginning accum. benefits | 17,300
 - @b2 dark Benefits earned + interest | +2,140
 - @b3 green Actuarial assumption change | -90
 - @b4 green Benefits paid to retirees | -2,850
 - @b5 (total) Ending accum. benefits | 16,500
+[right]
+image calendar 1:1 w=380
 --- @what
 # What moves __@ti3 accumulated plan benefits__, and what does NOT
 buckets h=190

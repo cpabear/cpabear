@@ -48,6 +48,7 @@ table Polar Inc. Year 1 income | Amount
 - (total) @r4 __@r4a=arrow Net Year 1 pre-tax income__ | ((@net +$23,000))
 --- @entry
 # Keep the building on the books; __@ti3 defer initial direct costs__
+[left 64]
 journal Polar Inc. Year 1 operating lease
 - @j1 Dr Lease receivable (accrued rent) | 40,000
 - @j2 Cr Lease income | 40,000
@@ -55,6 +56,8 @@ journal Polar Inc. Year 1 operating lease
 - @j4 Cr Cash (paid broker) | 5,000
 - @j5 Dr Amortization expense | 1,000
 - @j6 Cr Deferred initial direct costs | 1,000
+[right]
+image sublease 1:1 w=420
 ```
 
 Start with the lessor's operating lease under ASC 842. The lessor keeps the asset right on its balance sheet, continues depreciating it normally, and recognizes total fixed lease payments straight-line over the lease term, even when cash payments are uneven. [ti1] Polar Inc. leases office space for five years: [d2] [ti2] Year 1 is rent-free, [d1] and Years 2 through 5 pay $50,000 a year, totaling $200,000. [d3] Building depreciation runs $16,000 a year, [d4] and Polar pays a $5,000 broker commission to close the lease. Watch Year 1 income: [r1] divide total fixed rent of $200,000 by five years, giving [v1] $40,000 of straight-line lease income even though Polar collects zero cash in Year 1! [r2] Subtract $16,000 depreciation [r3] and $1,000 amortization of the $5,000 initial direct cost spread over five years. [r4] [r4a] Net Year 1 pre-tax impact is [net] $23,000. [entry] Look at the Year 1 entries: [j1] [j2] accrue $40,000 Lease receivable and Lease income, [j3] [j4] [ti3] defer the $5,000 broker commission as an asset instead of expensing it on day one, [j5] [j6] and amortize $1,000 a year over the lease term.
@@ -106,12 +109,15 @@ flow
 - (end) @q3 __@q3a* Sales-type / direct financing sublease__ (derecognize ROU; KEEP head liability!)
 --- @trap
 # Grizzly's machine: __@ti2 96% of ROU__, yet only __@ti3 40% of asset life__!
+[left 64]
 stack max=10 Underlying machine life: 10 years
 - @a1 gray 6 6 yrs ;; Remaining life outside sublease
 - @a2 green 4 4 yrs ;; __@a2a* Sublease term (40%)__
 stack max=10 Grizzly's head ROU term: 4.17 years
 - @b1 dark 4.17 4.17 yrs ;; Head lease ROU (96% covered)
 text @w1 Under ASC 842, test 4 ÷ 10 = __@w1a* 40%__ (NOT 96%!), giving an __@w1b* Operating sublease__
+[right]
+image factory-machine 1:1 w=420
 ```
 
 Now tackle the single trickiest topic in BAR leases: subleases. Suppose you lease a warehouse or machine from a landlord (the head lease), and then sublease it to another company. You are now an **intermediate lessor**, wearing two hats at once: lessee on the head lease and lessor on the sublease. [q1] You account for the two leases separately. [q2] Here is the #1 exam rule under ASC 842: when you classify the sublease, test the five criteria against [ti1] [q2a] the **underlying physical asset**, never against your own {ROU|R O U} asset! If it fails the criteria, it's an [n1] operating sublease; if it passes, it's a [q3] [q3a] sales-type or direct financing sublease. [trap] Look how dramatic that distinction is at Grizzly Industries. Grizzly leases a machine with a 10-year remaining economic life under a 4.17-year head lease, then subleases it for 4 years at 30% of the machine's fair value. [b1] Compare the 4-year sublease to Grizzly's [ti2] ROU asset and it covers 96% of the ROU! [a1] [a2] Compare it to the underlying machine and it's only [ti3] [a2a] 4 out of 10 years, or 40%, and 30% of fair value. [w1] ASC 842 forces you to use [w1a] 40% of the underlying machine, making it an [w1b] operating sublease!

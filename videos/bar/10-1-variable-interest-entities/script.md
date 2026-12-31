@@ -25,12 +25,15 @@ In 1997, a partnership called Chewco paid $383 million for a share of another pa
 
 ```screen
 # Polar owns only 10% of Den Trucks
+[left 70]
 stack max=10000000 Den's money: $10,000,000
 - @loan gray 9500000 $9,500,000 ;; A bank loan
 - @eq green 500000 $500,000 ;; Its owners
 table Den's owners | Put in | Votes
 - @inv Outside investors | $450,000 | 90%
 - @pol Polar Inc. | 50,000 | 10%
+[right]
+image bond 1:1 w=360
 --- @fine
 # Then you read the two contracts
 svg h=520
@@ -49,12 +52,15 @@ In FAR, control was about votes. Own more than half of them, and you consolidate
 
 ```screen
 # If the trucks lose $2,000,000, who pays?
+[left 66]
 stack max=2000000 By the votes, Polar pays 10%
 - @v1 gray 1800000 $1,800,000 ;; The other owners
 - @v2 green 200000 $200,000 ;; Polar
 stack max=2000000 By the contracts, Polar pays most of it
 - @r1 gray 450000 $450,000 ;; The other owners
 - @r2 green 1550000 $1,550,000 ;; Polar: its $50,000, and $1,500,000 for the guarantee
+[right]
+image globe 1:1 w=380
 ```
 
 Say that the trucks turn out to be worth $2 million less than Den paid. Who loses the money? [v1] If you go by the votes, the other owners lose most of it, [v2] and Polar loses 10%. But that isn't what happens. [r1] The other owners lose the $450,000 that they put in, and that's all. [r2] Polar loses its $50,000. Then the bank calls about the guarantee, and that's another $1.5 million. So the company with 10% of the votes pays for more than three quarters of the loss. When a company is set up like this, votes don't tell you who's in charge, or who takes the risk. So there's a second model, and it doesn't ask about votes.
@@ -76,11 +82,14 @@ It goes in three questions. [f1] First, does Polar have a variable interest in D
 
 ```screen
 # Something is missing in the ownership
+[left 68]
 table A VIE is missing one of these | What goes wrong
 - (hl@den) @t1 Enough equity at risk | It cannot run without more support
 - @t2 Owners who are in charge | They cannot direct what matters most
 - @t3 Owners who win and lose | Their losses or gains go to others
 - @t4 Votes that match the money | It works for someone with few votes
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 So what makes something a VIE? In a normal company, the owners put in real money, they're in charge, and they win or lose with the business. A VIE is missing part of that, and one missing part is enough. [t1] There might not be enough equity at risk, so it can't run without more support from somebody. [t2] Or the owners, as a group, can't direct the activities that matter most. [t3] Or they don't take the losses, or don't get the gains. If their return is capped, say, the gains go to someone else. [t4] Or the votes don't match the money, and nearly everything the company does is for an investor who has very few votes. [den] Den has trouble with more than one of these, but the first is the one that comes with a number, so let's measure it.
@@ -135,7 +144,7 @@ Here's Polar's balance sheet. [a] On the left, it goes by the votes, and all you
 ```screen
 # What if there are two of them?
 [left 42]
-image two-keys 4:3 ;; Two executives at the door of a truck garage, each turning a key in a separate lock
+image keys 1:1 w=440
 [right]
 table Polar and Kodiak | Primary beneficiary
 - @s1 Must agree on every decision | @s1b! Nobody

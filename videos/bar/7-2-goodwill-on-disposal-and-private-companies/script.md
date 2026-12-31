@@ -11,7 +11,7 @@ question: MCQ-BAR-01473
 ```screen
 # Bear made $140,000. Or was it $40,000?
 [left 46]
-image trucks 4:3 ;; Three colorful food trucks parked beside a lake at dusk, the old owner handing a ring of keys to the new one
+image three-trucks 1:1 w=440
 [right]
 table The food trucks | Amount
 - @p Sold for | $500,000
@@ -40,12 +40,15 @@ The food trucks were never a company by themselves. They're part of a reporting 
 
 ```screen
 # So the goodwill is part of the cost
+[left 66]
 journal Bear sells the food trucks
 - @j1 Dr Cash | 500,000
 - @j2 Cr Net assets of the business sold | 360,000
 - (hl@j3+0.8) @j3 Cr Goodwill | 100,000
 - @j4 Cr Gain on disposal | 40,000
 text @why Leave out the goodwill, and the gain is **$100,000 too high**
+[right]
+image working-capital-pipes 1:1 w=380
 ```
 
 That's where the missing $100,000 went. Here's the entry. [j1] Bear gets $500,000 in cash. [j2] The net assets come off the books at $360,000. [j3] And $100,000 of goodwill comes off with them. So what Bear gave up was really on the books at $460,000. [j4] And the gain is $40,000. It makes sense, if you think about it. When Bear bought these restaurants, part of the price was for the staff, and for everything working together. The trucks were earning some of their money from that. [why] On the exam, a wrong answer will usually leave the goodwill out, and the gain comes out too high.
@@ -74,14 +77,18 @@ table tight The rest of the unit | Amount
 - @f4 Goodwill in the unit | $300,000
 [right]
 countdown Gain or loss?
+image lab 1:1 w=290
 --- @done
 # It looks like a gain, but it is a loss
+[left 68]
 eq @s1 $450,000 ÷ $1,500,000 | @s2 **= 30%**
 table Catering | Amount
 - @a1 Sold for | $450,000
 - @a2 Net assets on the books | (400,000)
 - @a3 Goodwill, 30% × $300,000 | (90,000)
 - (total) @a4 Loss on disposal | ($40,000)
+[right]
+image patent-seal-vault 1:1 w=380
 ```
 
 Now you try one. A year later, Bear sells its catering business. [f1] The price is $450,000. [f2] Its net assets are on the books at $400,000. [f3] What Bear keeps is worth $1,050,000, [f4] and the unit still has $300,000 of goodwill. Does Bear have a gain or a loss? [stop] Stop the video here, and work it out. [pause 8] [done] You need the percentage first. [s1] Put the two parts together, and the unit was worth $1,500,000. Catering was $450,000 of that, [s2] so it's 30%. If you divided by the $1,050,000 that's left, you got about 43%, and that's the mistake to watch for. [a1] Now start from the price, [a2] take off the net assets, [a3] and take off 30% of the goodwill, $90,000. [a4] Bear lost $40,000 on a deal that looked like it made $50,000.
@@ -97,6 +104,7 @@ chart h=600 x=0..10 y=0..480000:120000 $ xt="0 Bought, 5 Year 5, 10 Year 10"
 [right]
 note @j1 Amortization expense ;; $48,000 a year
 note @j2 The credit ;; Straight to goodwill
+image scale 1:1 w=290
 --- @rules
 # One choice makes the work much lighter
 table | Public | Private, by choice

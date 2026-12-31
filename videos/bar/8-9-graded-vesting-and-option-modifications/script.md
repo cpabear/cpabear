@@ -35,6 +35,7 @@ Basic stock compensation feels straightforward: measure fair value on the grant 
 
 ```screen
 # A $180,000 three-year RSU grant vesting __@ti1 one-third each year__
+[left 70]
 columns h=440 $k
 - (legend) gray Straight-line (policy option)
 - (legend) green Graded (tranche-by-tranche)
@@ -42,14 +43,19 @@ columns h=440 $k
 - @y2 Year 2 | 60 | 50
 - @y3 Year 3 | 60 | 20
 text @tot Both total $180,000, yet graded puts __@tot2* $110,000 in Year 1__
+[right]
+image partners 1:1 w=380
 --- @math
 # How the __@ti2 $110,000 Year 1__ expense adds up ($60k per tranche)
+[left 64]
 table Tranche ($60,000 each) | Year 1 | Year 2 | Year 3
 - @t1 Tranche 1 (1-yr life) | $60,000 | |
 - @t2 Tranche 2 (2-yr life) | 30,000 | $30,000 |
 - @t3 Tranche 3 (3-yr life) | 20,000 | 20,000 | $20,000
 - (total) @t4 __@t4a=arrow Annual expense__ | ((@v1 $110,000)) | $50,000 | $20,000
 note @pol Policy choice rule ;; Service-only awards may elect straight-line; __@pol2=yellow* performance or market awards MUST use graded__
+[right]
+image graded-vesting-stairs 1:1 w=420
 ```
 
 Start with graded vesting, where an award vests in installments instead of all at once. Suppose a company grants $180,000 of restricted stock units, or {RSU|R S U}s, vesting [ti1] one-third at the end of Years 1, 2, and 3, so $60,000 per tranche. [y1] [y2] [y3] Look at the two methods side by side: straight-line expenses $60,000 every year, while the graded, tranche-by-tranche method front-loads [g1] $110,000 into Year 1, $50,000 into Year 2, and $20,000 into Year 3. [tot] Both sum to $180,000, [tot2] yet Year 1 is nearly double under graded vesting! [math] Here's why [ti2] Year 1 hits $110,000: treat each tranche as its own separate award. [t1] Tranche 1 vests in one year, so all $60,000 hits Year 1. [t2] Tranche 2 vests over two years, putting $30,000 in Year 1 and $30,000 in Year 2. [t3] Tranche 3 vests over three years, putting $20,000 into each year. [t4] [t4a] Add down Year 1: $60,000 plus $30,000 plus $20,000 equals [v1] $110,000. Same math at Grizzly Industries on a four-year $240,000 grant, $60,000 per tranche: Year 1 takes $60k plus $30k plus $20k plus $15k, or $125,000, and Year 2 drops to $65,000. [pol] Know the policy rule cold: for service-only awards, a company may elect either straight-line or graded, provided cumulative expense always covers vested awards. For [pol2] performance or market conditions, graded vesting is mandatory.
@@ -70,11 +76,14 @@ cap @c1 Incremental compensation cost
 text @c2 Compare fair value __@c2a* right after__ vs. // __@c2b* right before__ (never vs. original $8!)
 --- @spread
 # Total compensation rises from $80,000 to __@ti2 $110,000__
+[left 64]
 bridge h=440 $k
 - @b1 (start) Unrecognized original | 40
 - @b2 green Incremental mod cost | +30
 - @b3 (total) Remaining (2 yrs left) | 70
 text @b4 Years 3 and 4 each expense $70,000 ÷ 2 = __@b4a* $35,000__ (total over 4 yrs: __@b4b* $110,000__)
+[right]
+image option-shares 1:1 w=420
 ```
 
 Now watch what happens when a stock price drops and management reprices underwater options. [f1] Bear Co. granted 10,000 options with a $25 exercise price, $8 grant-date fair value, and a four-year cliff, totaling $80,000. [f2] After Years 1 and 2, Bear has expensed $40,000 and has $40,000 unrecognized. [ti1] At the start of Year 3, Bear cuts the exercise price to $15. [f3] Immediately before the repricing, each option's fair value is $2; [f4] [f4a] immediately after, it jumps to $5. [e1] Multiply the $3 increase by 10,000 options: [e2] [inc] $30,000 of [c1] incremental compensation cost. [c2] Notice the classic trap: compare fair value [c2a] right after against fair value [c2b] right before, never against the original $8 grant-date fair value! [spread] Now spread that across the remaining life. [b1] Take the $40,000 of unrecognized original cost, [b2] add the $30,000 incremental cost, [b3] giving $70,000 left over Years 3 and 4. [b4] Bear expenses [b4a] $35,000 in Year 3 and $35,000 in Year 4, [ti2] bringing total four-year compensation to [b4b] $110,000.

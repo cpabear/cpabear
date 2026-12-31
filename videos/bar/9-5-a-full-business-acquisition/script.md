@@ -35,12 +35,15 @@ Most candidates know the goodwill formula by heart: what you pay minus the fair 
 
 ```screen
 # Bear Co. acquires 75% of Polar Inc.: __@ti1 $810,000__ consideration
+[left 66]
 table Component | Valuation | In purchase price?
 - @c1 Cash paid | $450,000 | ((@a1 $450,000))
 - @c2 15,000 Bear shares (@ $20 FV) | 15,000 × $20 | ((@a2 $300,000))
 - @c3 Contingent earn-out (liability) | Acquisition-date FV | ((@a3 $60,000))
 - @c4 Legal & advisory fees | $30,000 paid | __@a4=yellow* No (expense)__
 - (total) @c5 __@c5a=arrow Consideration transferred__ | | ((@tot $810,000))
+[right]
+image handover 1:1 w=400
 --- @fees
 # Three costs that __@ti2 never enter goodwill__
 cards h=190
@@ -55,11 +58,14 @@ Walk through one complete acquisition: Bear Co. buys 75% of Polar Inc. on Januar
 
 ```screen
 # Full-goodwill bridge: __@ti1 $810k + $260k NCI - $780k = $290k__
+[left 66]
 bridge h=440 $k
 - @b1 (start) Consideration (75%) | 810
 - @b2 dark NCI at fair value (25%) | +260
 - @b3 gray Identifiable net assets | -780
 - @b4 (total) Goodwill (Jan 1) | 290
+[right]
+image shareholders 1:1 w=400
 --- @na
 # Inside Polar Inc.'s __@ti2 $780,000__ net assets
 [left 46]

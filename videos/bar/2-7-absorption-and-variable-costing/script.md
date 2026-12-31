@@ -11,7 +11,7 @@ question: MCQ-BAR-00117
 ```screen
 # Nothing changed but the profit
 [left 42]
-image sleds 4:3 ;; A plant manager smiles at a profit report in a warehouse stacked to the ceiling with unsold wooden sleds
+image ski-warehouse 1:1 w=440
 [right]
 table  | Year 1 | Year 2
 - @a Sleds sold | 10,000 | 10,000
@@ -39,12 +39,15 @@ There are two ways to say what a sled costs. [a] Both of them count the material
 
 ```screen
 # Make more sleds, and each one costs less
+[left 68]
 columns h=430 $ stacked max=34
 - (legend) gray Variable cost
 - (legend) green Fixed factory overhead
 - @y1 Year 1, 10,000 made | 20 | 12
 - @y2 Year 2, 15,000 made | 20 | 8
 text @v Under variable costing, a sled costs **$20** in both years
+[right]
+image factory 1:1 w=380
 ```
 
 So what does one sled cost? The variable costs are $20. The factory's fixed overhead is $120,000 a year. [y1] In Year 1, Bear made 10,000 sleds, so each one absorbed $12, and it cost $32. In Year 2, Bear still sold 10,000. [y2] But it made 15,000. The same $120,000 got spread over more sleds, so each one took only $8, and it cost $28. Did Bear get any better at making sleds? No. It just made more of them. [v] With variable costing, a sled is $20 in both years. There's nothing to spread.
@@ -89,11 +92,14 @@ Here's the whole year, both ways. [a1] With absorption costing, sales are $500,0
 
 ```screen
 # The gap is the overhead that moved in or out
+[left 70]
 eq @e1 5,000 more sleds in inventory | @e2 × $8 | @e3 **= $40,000**
 table Compare | Inventory | Higher income
 - @r1 Made more than it sold | Goes up | Absorption
 - @r2 Sold more than it made | Goes down | Variable
 - @r3 Made what it sold | No change | The same
+[right]
+image eoq-order-cycle 1:1 w=360
 ```
 
 You don't need to write two statements every time. Look at what happened to the inventory. [e1] It went up by 5,000 sleds, [e2] and each one is holding $8 of fixed overhead. [e3] So absorption income is $40,000 higher. That's the whole difference. [r1] If a company makes more than it sells, some of the overhead goes into inventory, and absorption income is higher. [r2] If it sells more than it makes, the old overhead comes back out, and absorption income is lower. [r3] And if it sells just what it makes, the two are the same. That was Year 1.
@@ -111,6 +117,7 @@ table tight Bear Co., Year 3 | Amount
 - (total) @t5! Income, absorption costing | $240,000
 [right]
 countdown Find the absorption income
+image warehouse 1:1 w=290
 ```
 
 Now it's your turn. In Year 3, Bear goes back to making 10,000 sleds, [t1] so each one gets $12 of overhead again. [t2] But it's a snowy winter, and it sells 15,000. That's everything it made, and everything in the warehouse. [t3] With variable costing, income is $280,000. What is it with absorption costing? [stop] Stop the video here, and work it out. [pause 8] Inventory went down, so absorption is lower. By how much? 5,000 sleds came out. [t4] But those are last year's sleds, and they were holding last year's $8. So it's $40,000, [t5] and income is $240,000. If you took off $60,000, you used $12. That's this year's rate, and it was never in those sleds.
@@ -144,6 +151,7 @@ stack @s0 max=120 Fixed factory overhead, $120,000
 note @n1 Normal capacity ;; 10,000 sleds, so $12 each
 [right]
 note @n2 Not $24 a sled ;; $120,000 ÷ 5,000
+image factory-machine 1:1 w=310
 ```
 
 What about a bad year? Say that in Year 4, a strike closes the factory for months, and Bear makes only 5,000 sleds. [s0] The overhead is still $120,000. [n2] Divide it by 5,000, and each sled would take on $24 of it, twice what it took on in Year 3. That would hide the strike in the inventory. So GAAP doesn't allow it. [n1] You use the plant's normal capacity, which is what it makes in an ordinary year. For Bear, that's 10,000 sleds, or $12 each. [s1] So the 5,000 sleds take $60,000, [s2] and the other $60,000 is an expense of the year, no matter how many of the sleds are sold.

@@ -60,11 +60,14 @@ statement Grizzly County General Fund ;; Operating Statement | Year Ended Sep 30
 - (double) @ef __@ef2=arrow Ending fund balance__ | ((@endfb $3,420,000))
 --- @close
 # Closing entry moves __@ti2 +$720,000__ into Fund Balance
+[left 64]
 journal Sep 30 closing entry (summarized)
 - @j1 Dr Revenues (property, sales, charges) | 10,920,000
 - @j2 Cr Expenditures (current + capital outlay) | 8,850,000
 - @j3 Cr Transfers out (debt service + capital projects) | 1,350,000
 - @j4 Cr Fund balance (net increase) | 720,000
+[right]
+image books-close 1:1 w=420
 ```
 
 Now build Step 1: the Statement of Revenues, Expenditures, and Changes in Fund Balance, following GASB's fixed section order. [r1] Start with revenues by source: $7,500,000 property taxes, $2,800,000 sales taxes, and $620,000 charges for services, totaling $10,920,000. [e1] Next come expenditures by function: $2,100,000 general government, $4,200,000 public safety, $1,500,000 public works, and $700,000 culture and recreation, totaling $8,500,000, [e2] plus $350,000 of capital outlay, giving $8,850,000 total expenditures. [ex] Revenues minus expenditures leave a $2,070,000 excess. [o1] Now drop to Other Financing Uses for the two transfers out: $800,000 to the debt service fund and $550,000 to the capital projects fund, totaling $1,350,000. Never mix transfers into expenditures! [nc] [nc2] Net change in fund balance is [net] plus $720,000. [bg] Add $2,700,000 beginning fund balance, [ef] [ef2] and ending fund balance is [endfb] $3,420,000. [close] The closing entry locks it in: [j1] debit all revenues for $10,920,000, [j2] credit all expenditures for $8,850,000, [j3] credit transfers out for $1,350,000, [j4] and credit Fund Balance for [ti2] $720,000, lifting it from $2,700,000 to $3,420,000.
@@ -84,10 +87,13 @@ statement Grizzly County General Fund ;; Balance Sheet | Sep 30
 - (double) @tot Total liabilities, deferred inflows, and fund balance | $4,210,000
 --- @check
 # Why __@ti1 $60,000__ becomes Nonspendable fund balance
+[left 64]
 stack max=3420 Grizzly County ending fund balance: $3,420,000 ($k)
 - @s1 green 3360 $3,360k ;; Unassigned (available for any purpose)
 - @s2 dark 60 $60k ;; Nonspendable
 note @inv Inventory rule ;; Inventories and prepaids are __@inv2* not in spendable form__, so carve out __@inv3* $60,000 Nonspendable__ first!
+[right]
+image warehouse 1:1 w=420
 ```
 
 Now build Step 2: the Balance Sheet. [a1] [a2] Total assets sit at $4,210,000. [l1] Liabilities total $610,000. [d1] Deferred inflows of resources sit on their own line right below liabilities at $180,000: those are property taxes expected to be collected more than 60 days after year-end, so they aren't available yet. [f3] [f3a] Total fund balance drops straight in from Step 1 at [fb] $3,420,000. Check the equation: $610,000 plus $180,000 plus $3,420,000 equals [tot] $4,210,000 on the nose! Now split that $3,420,000 into its GASB 54 categories. [check] [s1] [s2] Because Grizzly holds [ti1] $60,000 of physical inventories on the asset side, [inv] inventories and prepaid items are [inv2] not in spendable form. [f1] Carve out [inv3] $60,000 as Nonspendable fund balance, [f2] leaving $3,360,000 as Unassigned in the General Fund.
@@ -110,12 +116,15 @@ Keep all five GASB 54 layers straight when you classify ending fund balance, ran
 
 ```screen
 # Road fund: __@ti1 open encumbrances__ never cut total FB
+[left 68]
 bridge h=440 $k
 - @b1 (start) Beginning FB (Oct 1) | 500
 - @b2 green Revenues (fuel tax + grant) | +3,000
 - @b3 gray Expenditures (works + cap.) | -3,200
 - @b4 green OFS (transfer + grader sale) | +340
 - @b5 (total) Ending FB (Sep 30) | 640
+[right]
+image paving 1:1 w=420
 --- @traps
 # Two traps inside Grizzly's road fund trial balance
 buckets h=190

@@ -110,12 +110,15 @@ table Bear Co. vs. new line | Existing | Pure-play line
 - (total) @r4 __@r4a=arrow Hurdle rate__ | ((@w1=black 9.33%)) | ((@w2 11.29%))
 --- @dec
 # A 10.5% project clears WACC, yet __@ti2=yellow* destroys value__
+[left 64]
 stack max=14 Company WACC (existing business)
 - @s1 gray 9.33 9.33% ;; Bear Co. WACC
 - (mark) @s2 10.5 10.5% project
 stack max=14 Pure-play hurdle (riskier new line)
 - @s3 green 11.29 11.29% ;; __@s3a* Pure-play hurdle__
 text @s4 Using one rate everywhere accepts __@s4a=yellow risky losers__ and rejects __@s4b=yellow safe winners__
+[right]
+image npv-cash-ladder 1:1 w=420
 ```
 
 Even below the break point, WACC only fits projects with the same risk as the existing business. [ti1] When a company enters a riskier line, use the pure-play method. Look at Bear Co.: it carries 30% debt at 4.5% after tax, a beta of 1.2, a 3% risk-free rate, and a 7% market risk premium. [r1] [r2] Under {CAPM|cap M}, Bear's equity costs 11.40%, [r3] [r4] [r4a] giving a company WACC of [w1] 9.33%. Now Bear eyes a riskier new line where pure-play competitors, companies operating only in that line with similar leverage, have a beta of [b2] 1.6. Plug 1.6 into CAPM: 3% plus 1.6 times 7% equals [e2] 14.20% equity cost. Blend 30% debt at 4.5% with 70% equity at 14.20%, and the project's hurdle rate is [w2] 11.29%. [dec] Suppose the project expects a [s2] 10.5% return. [s1] It beats Bear's 9.33% WACC, [s3] yet it falls below its own [s3a] 11.29% risk-adjusted hurdle, so it [ti2] destroys value. Bear should reject it. [s4] A firm that discounts everything at one company WACC steadily accepts [s4a] risky losers and rejects [s4b] safe winners.
@@ -148,11 +151,14 @@ chart h=480 x=0..100 y=70..145:15 $M xt="0 0% debt, 40 Optimal, 100 100% debt"
 note @n1 Optimal structure ;; Where __@n1a* marginal tax benefit__ equals __@n1b* marginal cost of distress__
 --- @pecking
 # Pecking order: __@ti3* information asymmetry__ sets the order
+[left 64]
 svg h=320
 <trail y="160" stops="k1 200, k2 790, k3 1380" />
 <g data-at="k1"><icon name="piggy-bank" x="200" y="70" size="52" class="green" /><text x="200" y="230" text-anchor="middle" class="sm" font-weight="500">1. Retained earnings<tspan x="200" dy="42">(no signal)</tspan></text></g>
 <g data-at="k2"><icon name="landmark" x="790" y="70" size="52" /><text x="790" y="230" text-anchor="middle" class="sm">2. Debt<tspan x="790" dy="42">(weak signal)</tspan></text></g>
 <g data-at="k3"><icon name="alert-circle" x="1380" y="70" size="52" /><text x="1380" y="230" text-anchor="middle" class="sm">3. New stock<tspan x="1380" dy="42">(last resort)</tspan></text></g>
+[right]
+image shares 1:1 w=420
 --- @both
 # Contrast the __@ti4 two views__ on the exam
 table Feature | Trade-off theory | Pecking order theory

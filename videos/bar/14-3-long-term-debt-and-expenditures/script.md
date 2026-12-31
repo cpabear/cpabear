@@ -12,7 +12,7 @@ links: General and Proprietary Long-Term Liabilities: the chapter, practice ques
 ```screen
 # How much did Polar Point spend?
 [left 50]
-image new-library 4:3 ;; A small city's new library on opening day, with people walking up the steps and a city worker holding the door
+image new-library 1:1 w=440
 [right]
 table Polar Point, Year 1 | Amount
 - @n1 In the fund's statement | $2,045,000
@@ -25,11 +25,11 @@ A small city called Polar Point did three things this year. It sold some bonds, 
 
 ```screen
 # Two books, two questions
-buckets
-- @f The fund ;; Expenditures
+buckets h=180
+- @f ![city-safety-hub] The fund ;; Expenditures
   - @f1 What did we spend from this year's money?
   - @f2 Long-term debt waits until it's ==due==
-- @c The whole city ;; Expenses
+- @c ![government] The whole city ;; Expenses
   - @c1 What did we use up this year?
   - @c2 Long-term debt goes on right away
 ```
@@ -47,11 +47,14 @@ table July 1, Year 1 | The fund | The city
 - @disc A discount, if there is one | Other financing **use** | Taken off the debt
 --- @ent
 # The fund's entry adds up to the cash
+[left 66]
 journal The bond sale, in the fund
 - @e1 Dr Cash | 2,010,000
 - @e2 Dr Expenditures: issue costs | 30,000
 - @e3 Cr Other financing sources: bonds | 2,000,000
 - @e4 Cr Other financing sources: premium | 40,000
+[right]
+image city-bond 1:1 w=380
 ```
 
 On July 1, Polar Point sells $2 million of 10-year, 4% bonds. Investors like them, so they pay $40,000 extra, and the bank that sells them keeps $30,000 for its work. [b1] The city records a debt for the $2 million. The fund can't, because it doesn't report long-term debt. It got money to spend, though, so it calls that an other financing source. [b2] The $40,000 is another one. In the city's books, it's a premium, and it's added to the debt. [b3] The $30,000 is an expense for the city, and an expenditure for the fund. And that's true even though the bank kept it, and Polar Point never wrote a check. [disc] If the bonds had sold for less than face value, the discount would have a line of its own, too. The fund calls it an other financing use. [ent] So here's the fund's entry. [e1] The cash is only $2,010,000. [e2] The issue costs are on their own line, [e3] the bonds go in at face value, [e4] and the premium has a line, too. Nothing gets netted.
@@ -60,6 +63,7 @@ On July 1, Polar Point sells $2 million of 10-year, 4% bonds. Investors like the
 
 ```screen
 # One year in the fund, 40 years in the city
+[left 64]
 cap The fund: $2,000,000, all in Year 1
 blocks 40
 - @fund green 1
@@ -67,6 +71,8 @@ cap The city: $50,000 a year
 blocks 40 ;; Year 1 | Year 40
 - @gov green 40
 text @half Half of Year 1: **$25,000**
+[right]
+image currency-option-floor 1:1 w=400
 ```
 
 On the same day, Polar Point buys the library building for $2 million. It should last 40 years. [fund] The fund spent the money, so the whole $2 million is an expenditure this year. It's called capital outlay. After that, the fund forgets about it. There's no building on its balance sheet. [gov] The city's books keep the building as an asset, and use it up a little each year. $2 million over 40 years is $50,000 a year. [half] And it had the building for half of Year 1, so depreciation is $25,000.
@@ -141,6 +147,7 @@ svg h=570
 <g data-at="l6"><text x="910" y="476" font-weight="500">Total</text><text x="1610" y="476" text-anchor="end" font-weight="500">$183,000</text></g>
 --- @walk
 # From the fund's number to the city's
+[left 68]
 table What changes | Amount
 - @m1 Expenditures | $2,045,000
 - @m2 Take out the building | (2,000,000)
@@ -148,6 +155,8 @@ table What changes | Amount
 - @m4 Add the interest that built up | 38,000
 - @m5 Add the leave that isn't due | 75,000
 - (total) @m6 Expenses | $183,000
+[right]
+image bond 1:1 w=360
 ```
 
 Let's put the two books next to each other. [l1] The issue costs are the same in both. [l2] The building is $2 million in one, and $25,000 in the other. [l3] Interest is zero in the fund, and $38,000 for the city. [l4] Vacation is $15,000, and $90,000. [l5] So the fund has $2,045,000, [l6] and the city has $183,000. [walk] The exam may also give you the fund's number, and ask for the city's. [m1] Start with expenditures. [m2] Take out what you bought, [m3] and put in depreciation. [m4] Add the interest that's built up, [m5] and the leave that isn't due yet, [m6] and there's the expense. In a year when some of the bonds are paid back, you'd take the principal out, too.

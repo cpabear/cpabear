@@ -11,7 +11,7 @@ question: MCQ-BAR-00010
 ```screen
 # Which one is run better?
 [left 44]
-image yards 4:3 ;; Two lumber yards that look exactly alike, facing each other across a road, with the same stacks of boards and the same truck
+image two-shops 1:1 w=440
 [right]
 table | Grizzly | Kodiak
 - @gm Gross margin | @gm1 25% | @gm2 23%
@@ -52,6 +52,7 @@ doc Kodiak's LIFO reserve
 - @n1 End of Year 1 | $40,000
 - (hl@k2) @n2 End of Year 2 | $60,000
 text @def Inventory under FIFO, ==@def2 minus inventory under LIFO==
+image warehouse 1:1 w=200
 ```
 
 So how do you compare them? You can't make Grizzly use LIFO, because you don't have its old costs. But you can move Kodiak to FIFO, because Kodiak gives you the number. It's in the notes, and it's called the LIFO reserve. [def] It's what the inventory would be under FIFO, [def2] minus what it is under LIFO. [n1] It was $40,000 at the end of last year, [n2] and it's $60,000 now. [g1] So here's Grizzly's pile, at $160,000. [k1] Here's Kodiak's, at $100,000. [k2] Add the reserve, and they're the same height. That's the balance sheet done. Inventory under FIFO is inventory under LIFO, plus the reserve.
@@ -60,6 +61,7 @@ So how do you compare them? You can't make Grizzly use LIFO, because you don't h
 
 ```screen
 # Cost of goods sold moves by the increase alone
+[left 68]
 stack max=60000 The reserve at the end of Year 2: $60,000
 - @old gray 40000 $40,000 ;; Built up before this year
 - @new green 20000 $20,000 ;; Added this year
@@ -67,6 +69,8 @@ table tight Kodiak's cost of goods sold
 - @c1 Under LIFO | $770,000
 - @c2 The increase in the reserve | @c2+0.6 (20,000)
 - (total) @c3 On a FIFO basis | @c3b! $750,000
+[right]
+image eoq-order-cycle 1:1 w=380
 --- @both
 # Now they match
 table Kodiak | As reported | On a FIFO basis | Grizzly
@@ -92,11 +96,14 @@ stack @kod max=250 Kodiak rents its yard
 - @pk dark 50 $50,000 ;; Pretax income
 --- @fix
 # Add the rent back, and they line up
+[left 68]
 bridge h=440 $
 - @e1 (start) Kodiak's EBITDA | 50,000
 - @e2 Operating lease cost | +100,000
 - @e3 (total) Kodiak's EBITDAR | 150,000
 - @e4 (total) Grizzly's EBITDA | 150,000
+[right]
+image sale-leaseback-building 1:1 w=380
 ```
 
 There's one more place where these two look different. After you put them on the same footing, each has $250,000 of gross profit to spend. [w1] Grizzly pays $100,000 in wages. It borrowed money and bought its yard, so the yard shows up as [dep] $60,000 of depreciation [int] and $40,000 of interest. [pb] That leaves $50,000. [kod] Kodiak [w2] pays the same wages, and it rents. [rent] Its operating lease costs $100,000. [pk] And that leaves $50,000, too. But analysts often compare EBITDA, which is income before interest, taxes, depreciation, and amortization. We'll build it in 1.6. Look at what that does. For Grizzly, it skips the whole cost of the yard. For Kodiak, it doesn't, because rent isn't one of the letters. So Grizzly's EBITDA is $150,000, and Kodiak's is 50. [fix] The fix is to add the rent back. [e1] Start with 50, [e2] add the $100,000 of operating lease cost, [e3] and you're at $150,000. [e4] That's called EBITDAR, with an R at the end for rent. Watch the kind of lease, though. The cost of a finance lease is amortization and interest, so EBITDA already skips it. Don't add it back twice.

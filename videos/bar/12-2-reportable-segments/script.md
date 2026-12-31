@@ -10,7 +10,7 @@ bear: pie
 ```screen
 # One number can hide a bad business
 [left 46]
-image outdoor-store 4:3 ;; The inside of a large outdoor store, with tents on one side, bicycles on the other, and a canoe hanging from the ceiling
+image tent-count 1:1 w=440
 [right]
 table Grizzly Inc. | In millions
 - @a Revenue | $800
@@ -24,11 +24,14 @@ Grizzly sells tents, canvas, bikes, and boats, and it rents out gear. [a] Put it
 
 ```screen
 # A segment is what the boss looks at
+[left 64]
 list numbers
 - @w1 It does business ;; It may earn revenue, even internally
 - @w2 The top decision maker reviews it ;; Regularly, to decide where money goes
 - @w3 It has its own numbers ;; Discrete financial information
 note @hq Headquarters is not a segment ;; It earns nothing, or a little on the side
+[right]
+image working-capital-pipes 1:1 w=400
 ```
 
 In FAR, you prepared statements for the whole company. Public companies also have to break some of that up, by operating segment. And they don't get to invent the pieces for the report. You use the ones that management already uses. [w1] A segment does some kind of business. [w2] Its results are reviewed regularly by the chief operating decision maker, or {CODM|C O D M}. That's whoever decides where the money goes, often the CEO. [w3] And it has numbers of its own, or discrete financial information. [hq] Headquarters isn't a segment, even if it earns a little rent on a spare floor. So Grizzly has five. Now, which ones have to be reported? There are three tests, and passing any one of them is enough.
@@ -58,12 +61,15 @@ The first test is revenue. [a] Tents has $540 million. [b] Canvas sells only $20
 
 ```screen
 # Profit: 10% of the larger side
+[left 66]
 stack max=150 Profits: $150
 - @p gray 116 $116 ;; Tents
 - @p gray 34 $34 ;; Three others
 stack max=150 Losses: $60
 - @l green 60 $60 ;; Bikes
 text @t 10% of $150 = **$15**
+[right]
+image pension-nest-egg 1:1 w=380
 --- @go
 # A big loss passes, too
 table In millions | Profit or loss | At least $15?
@@ -90,6 +96,7 @@ table In millions | Assets
 - (total) @a6 All five | $1,500
 [right]
 countdown Who passes?
+image report 1:1 w=290
 --- @done
 # Boats gets in on its assets
 table | Revenue | Profit or loss | Assets | Report it?
@@ -106,11 +113,14 @@ The third one is assets, and it's yours. It works the same way: 10% of the total
 
 ```screen
 # Do they cover 75% of sales to customers?
+[left 66]
 stack max=800 Sales to customers: $800
 - @c green 715 $715 ;; Reported on their own
 - @o gray 85 $85 ;; All other
 - (mark) @m 600 75%
 text @pc $715 ÷ $800 = **89%**
+[right]
+image retired 1:1 w=380
 ```
 
 You aren't done yet. There's one more check. The segments that you report have to cover at least 75% of the company's revenue. This time, only sales to customers count, because you're comparing with the income statement. [m] 75% of $800 million is $600 million. [c] Tents, Canvas, Bikes, and Boats sold $715 million to customers. [o] Rentals has the other $85 million. [pc] That's 89%, so Grizzly's done. What if it had come up short? Then you'd have to add another segment, even one that failed all three tests, until you got to 75.
@@ -144,6 +154,7 @@ list plain
 - @n1 Who decides ;; The title, not the name
 - @n2 How often ;; Every quarter, too
 - @n3 One segment? ;; The same rules
+image cash 1:1 w=290
 ```
 
 So what does Grizzly have to show for each one? [s1] Here's the note for Tents. [s2] It shows the big expenses that the decision maker sees regularly. [s3] It shows whatever's left, in one line, and says what's in there. [s4] And it shows the profit. Those expense lines came in with a newer rule, so older study materials won't have them. [n1] Grizzly also gives the decision maker's title, and how that person uses these numbers. [n2] Most of this is in the quarterly reports, too. [n3] And a company with only one segment has to do all of it as well. One more: if a single customer brings in 10% or more of the revenue, Grizzly has to say so, but it doesn't have to say who.

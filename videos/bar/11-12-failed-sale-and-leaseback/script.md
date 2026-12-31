@@ -95,10 +95,13 @@ table Kodiak Year 1 (6% rate, $80,518 pmt) | Amount
 - (total) @r4 __@r4a=arrow Ending receivable__ | ((@ebal $449,482))
 --- @mirror
 # Failed sale-leaseback: __@ti2 exact mirror__ on both balance sheets
-table Account | Seller-lessee | Buyer-lessor
+[left 74]
+table tight Account | Seller-lessee | Buyer-lessor
 - @m1 Building on books? | __@s1* Yes (keeps & depreciates)__ | __@b1=yellow* No (never recognizes)__
 - @m2 Cash transfer recorded as | __@s2* Financial liability__ | __@b2* Financial receivable__
 - @m3 Annual payments split into | Interest expense + principal | Interest income + principal
+[right]
+image sale-leaseback-building 1:1 w=340
 ```
 
 Now flip to the buyer-lessor's chair, because BAR tests the symmetry. When a sale-leaseback fails, the buyer-lessor never records the building and never records depreciation or rental income! Instead, the buyer acted like a lender. [k1] [k2] Suppose Kodiak Partners pays $500,000 in a failed sale-leaseback at a 6% implicit rate, collecting $80,518 at the end of Year 1. Day one: Debit [ti1] Financial receivable $500,000, Credit Cash $500,000. [r1] [r2] At year-end, interest income is 6% of $500,000, or $30,000. [r3] The remaining $50,518 of cash reduces principal, [r4] [r4a] bringing the ending financial receivable to [ebal] $449,482. [mirror] Put [ti2] both sides together on one table and it's impossible to mix up: [m1] the seller [s1] keeps the building while the buyer [b1] never books it; [m2] the cash creates a [s2] financial liability for the seller and a [b2] financial receivable for the buyer; [m3] and every payment splits cleanly into interest and principal.
@@ -118,11 +121,14 @@ buckets h=190
   - @b4 $100,000 discount = // __@b4a* Prepaid rent__ (added to ROU asset)
 --- @rou
 # Grizzly's below-market price lifts the __@ti2 ROU asset by $100,000__
+[left 66]
 bridge h=440 $
 - @x1 (start) PV of lease payments | 252,742
 - @x2 green Off-market prepaid rent | +100,000
 - @x3 (total) Initial ROU asset | 352,742
 text @x4 Always compare __@x4a* fair value minus carrying amount__ to lock in the true sale gain
+[right]
+image loan 1:1 w=400
 ```
 
 Finally, what if the transfer does qualify as a real sale, yet the sale price does not match fair value? That happens all the time when a seller accepts a lower sale price in exchange for below-market rent, or takes extra cash upfront in exchange for higher rent later. [ti1] ASC 842 gives one golden rule: always compute the gain or loss on sale from **fair value minus carrying value**, then account for the off-market gap separately! [a1] [a1a] First, price above fair value at Panda Industries: [a2] Panda's building carries at $700,000 with a [a2a] $1,000,000 fair value, yet the buyer pays [a2b] $1,100,000. [a3] Panda's gain is $1,000,000 minus $700,000, or [a3a] $300,000, not $400,000! [a4] The extra $100,000 cash is additional financing, booked as a [a4a] financial liability separate from the lease liability. [b1] [b1a] Second, price below fair value at Grizzly Industries: [b2] Grizzly's building carries at $500,000 with an [b2a] $800,000 fair value, yet sells for only [b2b] $700,000 in exchange for lower lease payments. [b3] Gain is still fair value minus carrying value: $800,000 minus $500,000, or [b3a] $300,000, not $200,000! [b4] The $100,000 price cut is [b4a] prepaid rent. [rou] Watch what that does to Grizzly's initial [ti2] ROU asset: [x1] start from the $252,742 present value of lease payments, [x2] add the $100,000 prepaid rent, [x3] giving an initial ROU asset of $352,742, while the lease liability stays at $252,742. [x4] One formula anchors both sides: [x4a] fair value minus carrying value sets the gain!

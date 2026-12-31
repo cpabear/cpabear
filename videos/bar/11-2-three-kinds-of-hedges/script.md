@@ -10,7 +10,7 @@ bear: globe
 ```screen
 # A $40,000 gain, but where does it go?
 [left 46]
-image treasurer 4:3 ;; Two colleagues at a meeting table with one contract between them, one pointing at it and the other shrugging
+image forecast-hedge-shield 1:1 w=440
 [right]
 doc Forward contract ;; Grizzly Inc. and its bank
 - @b Signed | October 1, Year 1
@@ -25,9 +25,12 @@ doc Forward contract ;; Grizzly Inc. and its bank
 
 ```screen
 # Without a reason, it goes to earnings
+[left 66]
 journal December 31, Year 1
 - @dr Dr Forward contract | 40,000
 - @cr Cr Gain on forward contract | 40,000
+[right]
+image currency-option-floor 1:1 w=380
 --- @odd
 # The gain comes a year before the loss
 svg h=520
@@ -44,11 +47,14 @@ Let's start with the simplest answer. Nobody wrote down a reason. Then you get t
 
 ```screen
 # Hedge accounting is a choice, and you earn it
+[left 64]
 list numbers
 - @n1 Write it down on the first day ;; What, why, and how it is tested
 - @n2 Protect something that qualifies ;; An item, a firm commitment, or a probable sale
 - @n3 Use a derivative ;; With a few exceptions for currency
 - @n4 Expect it to work ;; Checked at least every three months
+[right]
+image option-shares 1:1 w=400
 --- @eff
 # It has to offset about 80% to 125%
 timeline 60..145 pad=60
@@ -88,6 +94,7 @@ table Net income, Year 1
 list plain
 - @com A signed order ;; At a fixed price in euros
 - @it The order is adjusted, too ;; That is how you spot this hedge
+image eoq-order-cycle 1:1 w=310
 ```
 
 So what does the memo say? [com] Say that Grizzly already has a signed order from a customer in France, at a fixed price in euros. That's a firm commitment. The euro fell, so that order is worth $40,000 less in dollars. What Grizzly is protecting is the value of something that it already has. That's a fair value hedge. [g] The gain on the forward goes to earnings, the same as before. [l] But now the loss on the order goes there with it, in the same year and on the same line. [z] And they cancel. [it] Notice what else changed. Grizzly normally wouldn't put a loss on a signed order on its books at all. In a fair value hedge, the thing that you're protecting gets adjusted, and that's how you spot one.
@@ -110,10 +117,13 @@ What if there isn't an order yet? Grizzly just expects those sales, and they're 
 
 ```screen
 # Net investment hedge: it joins the translation
+[left 64]
 tacct Cumulative translation adjustment, in AOCI
 - @tl left Subsidiary's net assets | 40,000
 - @tg right Gain on the forward | 40,000
 text @until Both wait until Grizzly ==@until+1 sells the subsidiary==
+[right]
+image coin-swap 1:1 w=400
 ```
 
 There's one more reason to sell euros. Say that Grizzly owns a whole company in France. You've seen what happens there: when the euro falls, its net assets are worth less in dollars, [tl] and that loss goes to the cumulative translation adjustment, in equity. If the forward is there to protect that investment, it's a net investment hedge. [tg] So the gain goes to the same place. It's still OCI, but it sits with the translation adjustment. [until] And it stays there until Grizzly sells the subsidiary, or liquidates it.
@@ -122,9 +132,12 @@ There's one more reason to sell euros. Say that Grizzly owns a whole company in 
 
 ```screen
 # An option has a part that goes its own way
+[left 66]
 stack max=14000 An option that hedges a purchase, worth $14,000
 - @iv gray 10000 $10,000 ;; Its value if used today // Changes go to OCI
 - @tv green 4000 $4,000 ;; Time value // Usually to earnings
+[right]
+image shield 1:1 w=380
 ```
 
 Those are the three. But there's a detail if the derivative is an option. An option's price has two parts. [iv] One is what you'd gain by using it today. That's the part that does the hedging, so in a cash flow hedge, it goes to OCI. [tv] The other is time value, the price of the chance that it might be worth more later. Nothing that you're protecting behaves like that, so companies often leave it out of the test. Then it goes to earnings, usually a little at a time over the option's life.
@@ -140,12 +153,16 @@ table tight | Protected | Derivative
 - @q3 3 | Rent in euros, with no memo | A forward
 [right]
 countdown Name the hedge and the place
+image globe 1:1 w=290
 --- @done
 # Ask what is protected, and if there is a memo
+[left 70]
 table Protected | Kind of hedge | The gain goes to
 - @a1 A fixed-rate note | Fair value | Earnings
 - @a2 Fuel for next year | Cash flow | OCI, then earnings
 - @a3 Rent in euros, but no memo | None | Earnings
+[right]
+image working-capital-pipes 1:1 w=360
 ```
 
 Now you name them. Each of these derivatives has a gain. [q1] The first one protects a fixed-rate note. [q2] The second protects the price of fuel that a company will buy next year. [q3] The third is on rent that somebody expects to collect in euros, but nobody wrote a memo. Which hedge is it, and where does the gain go? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] A fixed-rate note is on the books, and it's the value that moves. That's a fair value hedge, so the gain goes to earnings, with the change in the note beside it. [a2] The fuel hasn't been bought. That's a cash flow hedge, so the gain goes to OCI first. [a3] And the third isn't a hedge at all, as far as the books go. No memo, no hedge accounting. It all goes to earnings.

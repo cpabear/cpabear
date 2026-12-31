@@ -11,7 +11,7 @@ links: Leases: the chapter, its practice questions, and a simulation
 ```screen
 # The same machine, and two first days
 [left 44]
-image server-room 4:3 ;; Two workers rolling one of two identical server racks off a loading dock, the other rack still wrapped beside them
+image servers 1:1 w=440
 [right]
 table Leased to | Profit on day one
 - @p Panda | @p1 $12,500
@@ -43,6 +43,7 @@ Here's the deal. [f1] Each rack cost Grizzly $87,500 to make, [f2] and it's wort
 
 ```screen
 # At 10%, the two pieces add up to fair value
+[left 70]
 stack max=100000 Present value: $100,000
 - @r gray 86777 $86,777 ;; Two payments of $50,000
 - @g green 13223 $13,223 ;; The $16,000 guarantee
@@ -50,6 +51,8 @@ stack max=100000 Present value: $100,000
 table | The guarantee counts | So the lease is
 - @pa Panda | At gate 1 | @pa2 Sales-type
 - @ko Koala | At gate 2 | @ko2 Direct financing
+[right]
+image sale-leaseback-building 1:1 w=360
 ```
 
 First, what kind of lease is each one? The rate in this lease is 10%. [r] At that rate, the two payments are worth $86,777 today, a little under 87% of the rack. That isn't 90. [g] The guarantee is worth another $13,223, and together, they come to exactly $100,000. [pa] So with Panda, the customer's own guarantee counts right away. It's at 100%, [pa2] and it's a sales-type lease. [ko] With Koala, an outsider's guarantee doesn't count at the first gate. It does at the second, and Grizzly expects to be paid. [ko2] So that's direct financing.
@@ -58,10 +61,13 @@ First, what kind of lease is each one? The rate in this lease is 10%. [r] At tha
 
 ```screen
 # With Panda, Grizzly has made a sale
+[left 66]
 journal January 1, Year 1
 - @a Dr Net investment in lease | 100,000
 - @b Cr Inventory | 87,500
 - (hl@c+0.8) @c Cr Selling profit | 12,500
+[right]
+image eoq-order-cycle 1:1 w=380
 ```
 
 So start with Panda, on January 1. If this is a sale, treat it like one. [b] The rack leaves inventory, at what it cost. [a] In its place, Grizzly has a net investment in the lease. That's the present value of everything it's going to get, $100,000. [c] And the difference is its profit, $12,500, right there on the first day. That's just what you'd have if Panda had bought the rack, and borrowed the money from Grizzly.

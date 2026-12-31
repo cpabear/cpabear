@@ -10,7 +10,7 @@ bear: star
 ```screen
 # They both missed, but only one cost anything
 [left 42]
-image office 4:3 ;; Two managers in an empty office, looking at a chart that stops just below a red line
+image office 1:1 w=440
 [right]
 table | Ben | Cleo
 - @a Shares promised | 900 | 900
@@ -78,9 +78,12 @@ chart h=560 x=0..3 y=0..30000:10000 $ xt="0 Grant, 1 Year 1, 2 Year 2, 3 Year 3"
 small Total cost recorded so far
 --- @why
 # The discount already paid for the miss
+[left 70]
 table What happens | Ben | Cleo
 - @w1 Misses the target | @w1a Take it back | @w1b No change
 - @w2 Quits early | Take it back | @w2b Take it back
+[right]
+image contract 1:1 w=360
 ```
 
 Here are the two of them together. [ben] Ben's cost goes up when the target looks good, and it comes back down when it's missed. [cleo] Cleo's just climbs, $9,000 every year. Nobody asks if the share price will reach $50. At the end of Year 3, it's at $44. Cleo gets no shares, and the $27,000 stays. [why] Does that seem unfair to Polar? Remember the $10. [w1] Polar already took something off for the chance of a miss, [w1b] so it can't take it off again. [w1a] Ben never got that discount. [w2] But both of them still had to stay. If Cleo quits in Year 2, that's a service condition, just like Ana's. [w2b] Then the cost does come back. So check two things. Did they stay? And what kind of target was it?
@@ -98,12 +101,15 @@ timeline 0..3 pad=40
 - 3 Year 3
 --- @add
 # Both ways end at $36,000
+[left 70]
 table Year | Each piece on its own | Straight line
 - @v1 1 | @v1 $22,000 | @v2 $12,000
 - @v1 2 | @v1b 10,000 | @v2 12,000
 - @v1 3 | @v1c 4,000 | @v2 12,000
 - (total) @tot Total | $36,000 | $36,000
 note @only A straight line needs a service condition, and nothing else ;; With any other target, take each piece on its own
+[right]
+image graded-vesting-stairs 1:1 w=360
 ```
 
 One more thing can change. Say that Ana's shares vest a piece at a time, a third at the end of each year. That's called graded vesting. Each piece is worth $12,000. [s1] The first one takes one year to earn. [s2] The second takes two years, so it's $6,000 a year. [s3] And the third takes three, so it's $4,000 a year. [add] [v1] Add up what lands in each year. The first year gets all of the first piece, half of the second, and a third of the last one, and that's $22,000. [v1b] The second year gets 10, [v1c] and the third gets 4. That's called graded attribution. More of the cost comes early, because Ana is working on all three pieces in the first year. [v2] Or Polar can choose the straight line, and record $12,000 each year. [tot] The total is the same. [only] But it only gets that choice when staying is the only condition. With a performance or a market condition, it has to take each piece on its own.

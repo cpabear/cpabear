@@ -11,7 +11,7 @@ question: MCQ-BAR-01660
 ```screen
 # Which one should the council look at first?
 [left 52]
-image town-council 4:3 ;; A small town council at a long wooden table, one member holding up a budget page, with residents watching from folding chairs
+image city-safety-hub 1:1 w=440
 [right]
 table A year in Kodiak Falls | To run
 - @a Parks | $3 million
@@ -24,6 +24,7 @@ Kodiak Falls has to trim its budget, and the council is looking at two services.
 
 ```screen
 # Take off what the service brings in by itself
+[left 66]
 stack max=3 Parks, $3 million
 - @p1 gray 2.5 $2.5 million ;; Tickets and passes
 - @p2 gray 0.1
@@ -32,6 +33,8 @@ stack max=3 Library, $1.2 million
 - @l1 gray 0.1
 - @l2 green 1.1 $1.1 million ;; Taxpayers
 text @def Cost, less the service's own revenue, is its ==@def2 net cost==
+[right]
+image factory 1:1 w=380
 ```
 
 Here's why. Parks spent $3 million. [p1] But it sells rink tickets and camp passes, and those bring in $2.5 million. [p2] It got a small grant, too, for $100,000. [p3] So the taxpayers cover only $400,000. The library spent $1.2 million. [l1] It has no tickets to sell. All it got was a $100,000 grant, [l2] and the taxpayers cover the other $1.1 million. So the library is less than half the size, and it costs them almost three times as much. [def] Take what a service costs, subtract what it brings in by itself, [def2] and you have its net cost. The statement of activities shows that number for every service in town.
@@ -40,11 +43,14 @@ Here's why. Parks spent $3 million. [p1] But it sells rink tickets and camp pass
 
 ```screen
 # The first column is the full cost of the year
+[left 66]
 stack max=9 Public safety, $9 million
 - @pay gray 8.1 $8.1 million ;; Pay and supplies
 - @dep green 0.6
 - @pen green 0.3 $0.9 million ;; Not paid in cash
 note @trk New fire truck, $1.2 million ;; ==@trk2 Only this year's depreciation== is an expense
+[right]
+image working-capital-pipes 1:1 w=380
 --- @dir
 # Each service gets the costs that are clearly its own
 table Depreciation on | Used by | Goes to
@@ -114,6 +120,7 @@ table Public works | Millions
 - Gasoline tax for roads | 0.8
 [right]
 countdown
+image statehouse 1:1 w=290
 --- @done
 # Three of the four come off
 [left 60]
@@ -125,6 +132,7 @@ bridge h=440 $
 - @n (total) Net cost | 2.7
 [right]
 note @trap Did you get $1.9 million? ;; That takes off the gasoline tax, too
+image courthouse 1:1 w=290
 ```
 
 Now you try one. This is public works: what it cost, and four things that came in. What's its net cost? [stop] Stop the video here, and work it out. [pause 8] [done] All right. [e] Start with $6 million. [p] The permits come off, [r] and so does the road repair grant. [b] The bridge grant comes off, too, even though the bridge isn't an expense. It's for this service, so it's program revenue. [n] And you're at $2.7 million. [trap] If you got $1.9 million, you took off the gasoline tax.
