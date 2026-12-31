@@ -742,6 +742,18 @@ The measures in this chapter can be collected by type of risk:
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Supply, demand, and elasticity** | Price elasticity of demand = % change in quantity ÷ % change in price; inelastic ($|E| < 1$) raises revenue when price rises, elastic ($|E| > 1$) lowers it | Predicting revenue direction after a price change and separating shifts from movements along a curve |
+| **Inflation and real values** | Fisher relationship: Nominal rate approximates Real rate + Inflation; net monetary debtors gain during inflation while net monetary creditors lose | Adjusting nominal cash flows to real purchasing power and assessing net monetary position |
+| **Interest rate and currency risk** | Bond prices move inversely with market interest rates (longer duration = larger swing); net foreign-currency exposure = Foreign receivables - Foreign payables | Measuring net transaction exposure and selecting forwards or rate hedges |
+| **Opportunity cost and special orders** | Special orders with idle capacity only need to cover incremental variable and direct fixed costs; at full capacity, add lost contribution margin from displaced regular sales | Evaluating one-time orders, outsourcing, and supplier trade-offs |
+| **Strategy, M&A, and divestitures** | Porter's Five Forces; Enterprise value = EBITDA × multiple; Equity value = EV - Debt + Cash | Valuing an acquisition target or deciding whether to divest an underperforming division |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

@@ -915,7 +915,7 @@ Identifiable net assets at fair value are \$400,000 + \$240,000 + \$600,000 + \$
 
 ## Related Topic: Joint Venture Formations {/* #related-topic-joint-venture-formations */}
 
-A newly formed **joint venture** is not a business combination, because no party obtains control. Under ASC 805-60 (added by ASU 2023-05 for joint ventures formed on or after January 1, 2025), the joint venture applies a **new basis of accounting** in its own financial statements. It measures its identifiable net assets at fair value (with the same exceptions as a business combination) and measures its total net assets at the fair value of 100% of its equity. Any excess is goodwill. If the identifiable net assets exceed the fair value of the equity, the difference is an adjustment to additional paid-in capital, not a bargain purchase gain.
+A newly formed **joint venture** is not a business combination, because no party obtains control. Under **ASC 805**, the joint venture applies a **new basis of accounting** in its own financial statements at formation. It measures its identifiable net assets at fair value (with the same exceptions as a business combination) and measures its total net assets at the fair value of 100% of its equity. Any excess is goodwill. If the identifiable net assets exceed the fair value of the equity, the difference is an adjustment to additional paid-in capital, not a bargain purchase gain.
 
 <MultipleChoice id="MCQ-BAR-00623">
 

@@ -498,6 +498,18 @@ Government-wide, the fleet fund's internal billings are eliminated and its profi
 
 ---
 
+## Summary {/* #summary */}
+
+| Conversion item | Effect on Net Position (from Fund Balance) | Effect on Change in Net Position (from Change in Fund Balances) |
+|---|---|---|
+| **Capital assets and depreciation** | **Add** net capital assets (cost - accumulated depreciation) | **Add** capital outlay expenditures; **subtract** depreciation expense; replace sales proceeds with book gain/loss |
+| **General long-term debt** | **Subtract** bonds, notes, lease/SBITA liabilities, and unamortized premiums (**add** discounts) | **Subtract** debt issuance OFS; **add** principal retirement expenditures; adjust for premium/discount amortization |
+| **Accrued interest and long-term accruals** | **Subtract** accrued interest payable, compensated absences, claims, and net pension/OPEB liabilities (net of related deferrals) | Adjust by the net year-over-year change in those accrued liabilities and deferrals |
+| **Unavailable revenue** | **Add** deferred inflows for revenues earned but not available under modified accrual | Add or subtract the net change in unavailable revenue during the period |
+| **Internal service funds** | **Add** ISF net position (usually to governmental activities) and eliminate interfund balances | **Add** ISF net income/loss and eliminate internal profit on charges to governmental funds |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

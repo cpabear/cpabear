@@ -692,6 +692,18 @@ The pecking order theory rests on information asymmetry: managers know more than
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **After-tax cost of debt** | $k_d(1 - t)$, using yield to maturity (market rate), not the coupon rate | Remembering the interest tax shield and using current market yields |
+| **Cost of equity and preferred** | CAPM: $k_e = R_f + \beta(R_m - R_f)$; Dividend growth: $k_e = D_1 / P_0 + g$; Preferred: $k_p = D_p / P_p$ (no tax shield) | Computing component costs and adjusting for flotation costs on new equity |
+| **WACC and marginal cost** | Weight debt, preferred, and equity by **market values**; WACC jumps at capital breakpoints when retained earnings run out | Computing WACC and identifying when new equity raises the marginal cost of capital |
+| **Leverage and EPS indifference** | Operating leverage (fixed operating costs) × Financial leverage (fixed interest) = Combined leverage; debt boosts EPS above the EBIT indifference point | Comparing debt vs. equity financing across EBIT scenarios |
+| **Solvency and loan covenants** | Times interest earned = EBIT ÷ Interest; DSCR = Cash available for debt service ÷ Total debt service | Testing whether a proposed loan or earnings drop triggers a covenant breach |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

@@ -783,6 +783,17 @@ EBITDA leaves out depreciation and amortization, the cost of using up long-lived
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **EBITDA and free cash flow** | EBITDA = Operating income + D&A (or Net income + Interest + Taxes + D&A); FCF = Operating cash flow - Capital expenditures | Reconciling from GAAP net income or operating cash flow and spotting add-backs that distort recurring performance |
+| **SEC non-GAAP rules (Reg G and Reg S-K Item 10(e))** | Present the most directly comparable GAAP measure with **equal or greater prominence**; provide a quantitative reconciliation; never exclude normal recurring cash operating expenses | Identifying misleading adjustments or prominence violations in an earnings release or SEC filing |
+| **Balanced scorecard** | Four perspectives: Financial, Customer, Internal Business Processes, and Learning and Growth | Linking leading non-financial drivers (training, cycle time, defects) to lagging financial outcomes |
+| **Productivity and benchmarking** | Partial productivity = Output ÷ One input; Total factor productivity = Output ÷ Total cost of all inputs; normalize accounting methods before benchmarking | Comparing efficiency across periods and selecting fair peer benchmarks |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

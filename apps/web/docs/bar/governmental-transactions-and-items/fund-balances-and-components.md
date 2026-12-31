@@ -534,6 +534,18 @@ Of the \$1,780,000 of total fund balance, restricted net position is the grant (
 
 ---
 
+## Summary {/* #summary */}
+
+| Classification (GASB 54) | Constraint source | Where it can be positive |
+|---|---|---|
+| **Nonspendable** | Not in spendable form (inventory, prepaids) or legally/contractually required to stay intact (permanent fund principal) | Any governmental fund |
+| **Restricted** | External parties (creditors, grantors, contributors), constitutional provisions, or enabling legislation | Any governmental fund |
+| **Committed** | Formal action by the government's **highest level of decision-making authority** before year-end (requires the same formal action to remove) | Any governmental fund |
+| **Assigned** | Management's intended use (or residual positive balance in non-General governmental funds) | Any governmental fund |
+| **Unassigned** | Residual balance with no constraint | Positive **only in the General Fund**; negative unassigned can appear in any governmental fund with a deficit |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

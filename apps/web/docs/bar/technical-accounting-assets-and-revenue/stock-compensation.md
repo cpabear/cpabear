@@ -100,7 +100,7 @@ A revenue target is a performance condition. It is not built into the \$10 grant
 
 ### Awards to Nonemployees {/* #awards-to-nonemployees */}
 
-Companies also pay consultants, suppliers, and other nonemployees with shares and options. Since ASU 2018-07, ASC 718 measures these awards much as it measures employee awards: an equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward.
+Companies also pay consultants, suppliers, and other nonemployees with shares and options. Under **ASC 718**, these awards are measured much as employee awards are: an equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward.
 
 What differs is when the cost is recognized. A nonemployee provides goods or services rather than employment, so there is no requisite service period. Instead, the grantor recognizes the cost in the same period and in the same manner as if it had paid cash for the goods or services. If it would have capitalized a cash purchase, the cost is an asset; if it would have expensed one, the cost is an expense; and the cost is recognized when the goods are received or as the services are performed. The grantor may also elect, award by award, to use an option's contractual term as its expected term when it values a nonemployee award.
 
@@ -542,7 +542,7 @@ A private company has no quoted share price and often no history of its own vola
 | Expedient | What it allows |
 | --- | --- |
 | **Calculated value** | If the entity cannot reasonably estimate its own expected volatility, it uses the historical volatility of an appropriate industry sector index instead |
-| **Current share price** (ASU 2021-07) | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
+| **Current share price** | For equity-classified awards, the entity may use as the current share price a valuation performed under the methods that the tax rules for deferred compensation (IRC Section 409A) presume reasonable, such as an independent appraisal |
 | **Expected term** | For a simple option, the entity may use the midpoint between the vesting date and the end of the contractual term |
 | **Intrinsic value for liabilities** | The entity may measure all liability-classified awards at intrinsic value, remeasured at each reporting date |
 
@@ -717,7 +717,7 @@ The repricing is a modification. Its incremental cost is (\$7 - \$3) × 6,000 = 
 
 ## Profits Interests {/* #profits-interests */}
 
-Partnerships and LLCs often pay employees with a **profits interest**: a right to share in the entity's future profits and growth in value, but not in the value that existed when the award was granted. The question is whether such an award is a share-based payment under Topic 718 or a profit-sharing or bonus arrangement under ASC 710 (Compensation, General). ASU 2024-01 (eligible for testing since January 1, 2025) answers it with an example of four cases that apply the ordinary ASC 718 scope test from the start of this chapter: an award is in scope if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.
+Partnerships and LLCs often pay employees with a **profits interest**: a right to share in the entity's future profits and growth in value, but not in the value that existed when the award was granted. The question is whether such an award is a share-based payment under **ASC 718** or a profit-sharing or bonus arrangement under general compensation rules. Under ASC 718's ordinary scope test from the start of this chapter, an award is in scope if the holder receives an equity interest, or if a payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity.
 
 | Award | In Topic 718? | Why |
 | --- | --- | --- |

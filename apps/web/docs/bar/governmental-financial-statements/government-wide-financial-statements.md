@@ -765,6 +765,17 @@ Total assets are \$9,000,000 + \$2,000,000 + \$50,000,000 = \$61,000,000, and to
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule | What the exam tests |
+|---|---|---|
+| **Measurement focus and basis** | **Economic resources** focus and **full accrual** basis (GASB 34), reporting capital assets, long-term debt, deferred outflows/inflows, and depreciation | Distinguishing government-wide accounting from governmental fund modified accrual |
+| **Columns and scope** | Primary government split into **governmental activities** and **business-type activities**, plus a total column and **discretely presented component units**; **fiduciary funds are excluded** | Placing internal service funds (usually governmental activities) and excluding fiduciary funds |
+| **Statement of net position** | Assets + Deferred outflows - Liabilities - Deferred inflows = Net position in three components: net investment in capital assets, restricted, and unrestricted | Computing net position components and avoiding double-counting unspent bond proceeds |
+| **Statement of activities** | Net (expense) revenue format: Expenses minus Program revenues (charges for services, operating grants, capital grants) = Net cost to taxpayers, followed by general revenues and unusual or infrequent items (GASB 103) | Computing net program expense/revenue and classifying grants vs. general taxes |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

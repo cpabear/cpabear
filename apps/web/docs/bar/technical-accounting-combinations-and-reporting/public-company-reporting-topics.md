@@ -580,9 +580,9 @@ A change in internal structure that changes the composition of the reportable se
 
 ## Required Segment Disclosures {/* #required-segment-disclosures */}
 
-### Updated Requirements (ASU 2023-07) {/* #updated-requirements-asu-2023-07 */}
+### Significant Segment Expenses and Expanded Disclosures {/* #updated-requirements-asu-2023-07 */}
 
-ASU 2023-07, eligible for testing since July 1, 2024, expanded segment disclosures, mainly so that investors can see each segment's major expenses. The 10% tests, the 75% test, and the aggregation criteria did not change. The main additions:
+Expanded segment disclosure rules under **ASC 280** focus on giving investors visibility into each segment's major expenses. The 10% tests, the 75% test, and the aggregation criteria did not change. The main requirements:
 
 - **Significant segment expenses.** For each reportable segment, the company discloses the significant expense categories and amounts that are **regularly provided to the CODM** and included in segment profit or loss.
 - **Other segment items.** For each reportable segment, the company discloses the difference between segment revenue, less the significant expenses, and segment profit or loss, with a qualitative description of what it includes.
@@ -750,7 +750,7 @@ The reconciliation starts with the reportable segments' total profit, adds the a
 | Aggregation | Similar economics and similar in all five qualitative areas |
 | 10% tests | Revenue, absolute profit or loss (against the greater of total profits or total losses), and assets; meeting any one makes a segment reportable |
 | 75% test | Reportable segments' external revenue must be at least 75% of consolidated revenue |
-| ASU 2023-07 | Significant segment expenses, other segment items, interim disclosures, CODM title, and full disclosures for single-segment entities |
+| Segment expense disclosures (ASC 280) | Significant segment expenses, other segment items, interim disclosures, CODM title, and full disclosures for single-segment entities |
 | Major customer | 10% or more of revenue; disclose the amount and segment, not the name |
 
 ## Review Questions {/* #review-questions */}

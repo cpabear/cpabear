@@ -302,7 +302,7 @@ $$
 \text{Goodwill Impairment Loss} = \min\bigl(\text{Carrying Amount of RU} - \text{Fair Value of RU},\;\text{Goodwill of RU}\bigr)
 $$
 
-This single-step test came from ASU 2017-04, which eliminated the old Step 2 (computing an "implied fair value" of goodwill). Under the current rule, a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
+Under this single-step test (**ASC 350**), there is no second step to compute an "implied fair value" of goodwill, and a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero. The annual test can be performed at any time of year, as long as it is the same time each year.
 
 <MultipleChoice id="MCQ-BAR-00457">
 

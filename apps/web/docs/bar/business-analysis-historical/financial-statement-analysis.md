@@ -816,6 +816,20 @@ Completeness is tested against a source outside the extract: a control total, a 
 
 :::
 
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Horizontal and vertical analysis** | Dollar change = Current - Prior; % change divides by the **earlier year**; common-size divides income statement lines by net sales and balance sheet lines by total assets | Spotting lines that are material in both dollars and percent, and normalizing size differences across companies |
+| **Liquidity and activity** | Current ratio = CA ÷ CL; Quick ratio excludes inventory and prepaids; AR turnover = Net credit sales ÷ Avg. AR; Inventory turnover = COGS ÷ Avg. inventory | Tracing how a single transaction (buyback, borrowing, inventory write-down) moves a ratio up or down |
+| **DuPont ROE decomposition** | 3-step: Net profit margin × Asset turnover × Equity multiplier; 5-step splits margin into tax burden, interest burden, and EBIT margin | Explaining *why* ROE changed (operations vs. asset efficiency vs. financial leverage) |
+| **ROI and residual income** | ROI = Operating income ÷ Avg. operating assets; RI = Operating income - (Required return × Avg. operating assets) | Why a high-ROI division might reject a profitable project under ROI that it would accept under RI |
+| **Method comparability and data checks** | Convert LIFO to FIFO using the LIFO reserve; reconcile data extracts to general ledger control totals | Adjusting ratios before benchmarking rivals, and checking extract completeness and accuracy |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

@@ -467,6 +467,18 @@ GASB 39 applies the "misleading to exclude" test to legally separate, tax-exempt
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule | Presentation |
+|---|---|---|
+| **Primary government** | State, general-purpose local government, or special-purpose government with a separately elected governing body, legal separation, and fiscal independence | Forms the core columns of the government-wide and fund statements |
+| **Component unit** | Legally separate organization for which the primary government is financially accountable (voting majority + impose will or financial benefit/burden; or fiscally dependent + benefit/burden), or whose exclusion would make statements misleading | Included in the reporting entity |
+| **Blended component unit** | Substantively identical governing body (+ benefit/burden or operational responsibility), provides services almost entirely to the primary government, debt is repaid almost entirely by the primary government, or NFP with the primary government as sole corporate member | Merged directly into the primary government's own fund and government-wide columns |
+| **Discretely presented component unit** | Default method for all component units that do not meet a blending criterion | Separate column(s) to the right of the primary government total on the government-wide statements; major component units shown in separate columns or combining statements (GASB 103 removed the notes-only option) |
+| **Joint ventures and related organizations** | Joint venture with ongoing financial interest/responsibility is reported as an equity investment; related organization (appointed board only, no impose will or benefit/burden) is disclosed in the notes only | Equity interest on statement of net position (joint venture); note disclosure only (related organization) |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

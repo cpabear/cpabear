@@ -885,6 +885,18 @@ A cash flow received in year $t$ is divided by $(1 + r)^t$, so raising the rate 
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Net present value (NPV)** | Present value of incremental after-tax cash inflows minus initial investment; accept if $\text{NPV} > 0$; ignore sunk costs and include working capital recovery and depreciation tax shields | Building year-by-year incremental cash flows and ranking mutually exclusive projects |
+| **IRR, payback, and PI** | IRR sets NPV = 0 (reinvestment assumed at IRR); Payback ignores cash flows after recovery and time value; PI = PV of future cash flows ÷ Initial investment | Explaining why NPV and IRR rankings conflict and using PI under capital rationing |
+| **Economic Value Added (EVA)** | $\text{EVA} = \text{NOPAT} - (\text{WACC} \times \text{Invested capital})$ | Aligning manager incentives with shareholder value creation better than ROI |
+| **Make, buy, replace, or lease** | Compare only future costs that differ between alternatives; include opportunity cost of freed capacity and after-tax lease payments vs. purchase + tax shield | Computing net dollar advantage of outsourcing, replacing equipment, or leasing |
+| **Black-Scholes inputs** | Call value rises with stock price, volatility, time to expiration, and risk-free rate, and falls with strike price and dividends; puts reverse stock/strike/rate/dividend direction (volatility and time still help) | Predicting the direction an option's value moves when one input changes |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

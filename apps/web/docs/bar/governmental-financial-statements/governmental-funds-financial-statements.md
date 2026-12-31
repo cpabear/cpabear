@@ -1046,6 +1046,18 @@ Fund balance changes by revenues less expenditures, plus other financing sources
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule | What the exam tests |
+|---|---|---|
+| **Five fund types (GRaSPP)** | General Fund, Special Revenue, Capital Projects, Debt Service, and Permanent Funds | Selecting the right fund type for a restriction, capital project, bond repayment, or permanent endowment |
+| **Focus and basis** | **Current financial resources** focus and **modified accrual** basis: revenues recognized when measurable and available (60-day rule for property taxes); capital outlays and bond principal are **expenditures** | Recognizing why capital assets and general long-term debt stay off the governmental fund balance sheet |
+| **Two required statements** | Balance Sheet (Assets + Deferred outflows = Liabilities + Deferred inflows + Fund balances in 5 GASB 54 layers) and Statement of Revenues, Expenditures, and Changes in Fund Balances (GASB 103 separates short-term and long-term items) | Classifying nonspendable, restricted, committed, assigned, and unassigned fund balance, plus other financing sources and uses |
+| **Major fund thresholds** | General Fund is always major; another governmental fund is major if it meets **10%** of total governmental funds AND **5%** of governmental + enterprise funds on the same element (assets + deferred outflows, liabilities + deferred inflows, revenues, or expenditures) | Testing whether a fund qualifies as a major fund and must get its own column |
+| **Reconciliation** | Required summary reconciliation on the face of the statements (or accompanying schedule) tying total governmental fund balances and net change to government-wide governmental activities | Identifying which conversion items add vs. subtract in the reconciliation |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

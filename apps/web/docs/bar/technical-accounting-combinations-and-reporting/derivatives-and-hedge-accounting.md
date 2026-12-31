@@ -451,7 +451,7 @@ In a cash flow hedge:
 2. The change in its fair value goes to **other comprehensive income (OCI)** and accumulates in AOCI.
 3. Amounts in AOCI are **reclassified** into earnings when the hedged transaction (here, each interest payment) affects earnings, and they are presented in the same line as the hedged item.
 
-Before ASU 2017-12, the "ineffective portion" of a cash flow hedge was measured and recorded in earnings separately. That is no longer done: the entire change in the fair value of the hedging instrument (other than any components excluded from the effectiveness assessment) goes to OCI.
+Under **ASC 815**, there is no separate measurement or earnings entry for an "ineffective portion" of a cash flow hedge: the entire change in the fair value of the hedging instrument (other than any components excluded from the effectiveness assessment) goes to OCI.
 
 <MultipleChoice id="MCQ-BAR-00716">
 
@@ -739,6 +739,20 @@ At December 31, Year 2, Grizzly Inc. terminates the swap in a fair value hedge o
 Hedge accounting stops prospectively when the derivative is terminated. For a fair value hedge, no further adjustments are made to the hedged item, and the adjustments already made stay in its carrying amount, where they are amortized to earnings over the item's remaining life. Grizzly therefore amortizes the \$30,000 over the three years until the note matures, which reduces its interest expense, and the note's carrying amount returns to \$2,000,000 by maturity.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic (ASC 815) | Key rule | Where gains and losses go |
+|---|---|---|
+| **Derivative definition** | Underlying + notional amount (or payment provision), little or no initial net investment, and net settlement | Measured at **fair value** on the balance sheet; undesignated derivatives go straight to **net income** |
+| **Fair value hedge** | Hedges exposure to changes in the fair value of a recognized asset/liability or firm commitment (for example, fixed-rate debt swapped to floating) | Both the derivative gain/loss and the offsetting hedged-item basis adjustment go to **net income** in the same line |
+| **Cash flow hedge** | Hedges exposure to variable cash flows of a recognized asset/liability or probable forecasted transaction (for example, floating-rate debt swapped to fixed, or forecasted purchase) | Entire derivative gain/loss goes to **OCI (AOCI)** and reclassifies to **net income** when the hedged transaction affects earnings |
+| **Net investment hedge** | Hedges foreign currency exposure of a net investment in a foreign operation | Effective portion goes to **OCI (cumulative translation adjustment)** until the foreign entity is sold or liquidated |
+| **Discontinuing hedge accounting** | Stops prospectively on termination or loss of effectiveness | Fair value basis adjustment amortizes over remaining life; cash flow AOCI stays in AOCI unless the forecasted transaction is **probable not to occur** (reclassify immediately to earnings) |
+
+---
 
 ## Review Questions {/* #review-questions */}
 

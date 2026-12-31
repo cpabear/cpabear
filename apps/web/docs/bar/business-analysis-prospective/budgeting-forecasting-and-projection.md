@@ -646,6 +646,18 @@ The errors, actual minus forecast, are -\$20,000, -\$30,000, +\$10,000, and -\$2
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Data preparation** | Clean, normalize, and check completeness (reconciling extracts to ledger control totals) before modeling | Spotting bad inputs, outliers, and stale assumptions before trusting a budget |
+| **Master budget sequence** | Sales budget first, then production (Units to produce = Sales + Ending FG - Beginning FG), direct materials, direct labor, overhead, operating expenses, and the cash budget | Working backward from unit sales to purchases and finding the month that needs short-term borrowing |
+| **Budget approaches** | Static (one volume), flexible (adjusted to actual volume), rolling (continuous horizon), zero-based (justify from zero) | Choosing the right budget type and separating volume variances from spending variances |
+| **Forecasting and accuracy** | Moving averages, exponential smoothing, regression ($y = a + bx$); measure error with MAD, MSE, and MAPE | Picking the forecasting method, computing forecast error, and spotting extrapolation outside the relevant range |
+| **Pro forma statements and EFN** | Project spontaneous assets/liabilities with sales (or turnover ratios), retain earnings after dividends, and plug the gap with external financing needed | Computing external financing needed (EFN) and checking balance sheet consistency |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

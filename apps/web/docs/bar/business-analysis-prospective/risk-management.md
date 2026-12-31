@@ -662,6 +662,18 @@ At \$40 a share, \$2,000,000 buys 50,000 shares, leaving 350,000. Net income fal
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key rule or formula | What the exam tests |
+|---|---|---|
+| **Risk concepts** | Inherent risk (before controls) vs. residual risk (after responses); risk appetite (broad willingness) vs. risk tolerance (acceptable variance around targets) | Distinguishing risk appetite from tolerance and ranking risks by likelihood and impact |
+| **COSO ERM (2017)** | Five components: Governance and Culture, Strategy and Objective-Setting, Performance, Review and Revision, and Information, Communication, and Reporting (20 principles) | Matching an action or weakness to the right COSO ERM component and selecting a response (accept, avoid, pursue, reduce, share) |
+| **ESG risk management** | Integrate environmental, social, and governance risks (climate transition, physical disruption, governance gaps) into the same five COSO ERM components | Applying ERM governance, assessment, and response steps to climate and sustainability risks |
+| **Financial risk mitigation** | Interest rate swaps (fix floating rate), caps (ceiling), collars (cap + floor), and FX forwards/options | Selecting the right hedging tool and calculating net cash flows under a rate move |
+| **SWOT and TOWS** | Internal Strengths/Weaknesses + External Opportunities/Threats; TOWS pairs them into SO, WO, ST, and WT strategic actions | Classifying company facts cleanly and translating SWOT into concrete decisions |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
