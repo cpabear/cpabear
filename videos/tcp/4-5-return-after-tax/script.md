@@ -10,7 +10,7 @@ bear: trophy
 ```screen
 # Why would Milo pick the lower rate?
 [left 42]
-image two-bonds 4:3 ;; A man at a kitchen table, comparing two bond certificates, one with a factory on it and one with a city bridge
+image city-bond 1:1 w=430
 [right]
 table On $100,000 | Rate | A year
 - @c Corporate bond | 5.5% | $5,500
@@ -23,19 +23,25 @@ Milo sold his company, and he wants to put $100,000 of the money in bonds. [c] A
 
 ```screen
 # Two taxes on the same interest
+[left 68]
 table Milo's taxable interest | Rate
 - @b His tax bracket | 37.0%
 - @n Net investment income tax | 3.8%
 - (total) @t Together | 40.8%
 text @l He keeps ==@l2 59.2%== of it
+[right]
+image gift-estate-vault 1:1 w=360
 --- @cut
 # Tax comes off only one of them
+[left 68]
 columns h=410 $ stacked
 - (legend) green Milo keeps
 - (legend) dark Tax, at 40.8%
 - @c Corporate bond | 3256 | @x 2244
 - @mm City bond | @m 3600
 eq 5.5% × 59.2% | @e **= 3.26% after tax**
+[right]
+image roth-trad-buckets 1:1 w=370
 ```
 
 Start with the tax on the corporate bond. The interest is ordinary income, [b] and Milo's in the top bracket, so that's 37%. [n] His income is also high enough for the net investment income tax, and that's another 3.8%. [t] Together, it's 40.8%. [l] So out of every dollar of interest, [l2] he keeps a little over 59 cents. [cut] Now put that on the bonds. [c] The corporate bond pays $5,500, [x] and $2,244 of it goes to tax. He keeps $3,256. [e] So a bond that says 5.5% really pays him 3.26%. [mm] What about the city bond? Interest from a state or a city is generally free of federal income tax, and the 3.8% doesn't touch it, either. [m] He keeps the whole $3,600. That's $344 more, every year, from the bond with the lower rate.
@@ -44,6 +50,7 @@ Start with the tax on the corporate bond. The interest is ordinary income, [b] a
 
 ```screen
 # A taxable bond would have to pay 6.08%
+[left 66]
 stack @s1 max=6.08 The corporate bond pays 5.5%
 - @k1 green 3.26 3.26% ;; Milo keeps
 - @x1 dark 2.24 2.24% ;; Tax
@@ -51,6 +58,8 @@ stack @s2 max=6.08 To match the city bond, it would need 6.08%
 - @k2 green 3.6 3.6% ;; Milo keeps
 - @x2 dark 2.48 2.48% ;; Tax
 eq @dv 3.6% ÷ (1 - 40.8%) | @e **= 6.08%**
+[right]
+image gift 1:1 w=370
 ```
 
 You can also run it the other way. What would a taxable bond have to pay, to leave him with the same 3.6%? That's called the tax-equivalent yield, and the exam loves it. [s1] The corporate bond pays 5.5%, [x1] and after the tax, [k1] he keeps 3.26%. [s2] We need a bigger bar, [k2] one where the part that he keeps is 3.6%. He only keeps 59.2% of any interest that's taxed. [dv] So you divide 3.6% by 59.2%, and [e] that's 6.08%. The corporate bond pays 5.5%, so it isn't enough. The usual mistake is to multiply, when you should divide. So check it. [x2] Take 40.8% off your answer, and you should be back at 3.6%.
@@ -59,12 +68,15 @@ You can also run it the other way. What would a taxable bond have to pay, to lea
 
 ```screen
 # The same bonds, for Ada
+[left 70]
 table The same two bonds | Milo | Ada
 - @r Tax rate on interest | 40.8% | @r2 24%
 - @c Corporate bond, after tax | $3,256 | @c2! $4,180
 - @m City bond, after tax | $3,600 | @m2 $3,600
 - @t Tax-equivalent yield | 6.08% | @t2! 4.74%
 text @hi Tax-free interest is worth more ==@hi2 at a higher rate==
+[right]
+image four-envelopes 1:1 w=340
 ```
 
 Now give the same two bonds to his niece. Ada also has $100,000, but [r] [r2] she's in the 24% bracket, and she doesn't owe the 3.8%. Should she copy her uncle? [pause 1.5] [c] The corporate bond loses only $1,320 to tax, [c2] so she keeps $4,180. [m] [m2] The city bond pays her the same $3,600. She'd be giving up $580 a year. [t] For her, the city bond is only as good as [t2] a taxable bond at 4.74%, and she can get 5.5%. So there's no best bond. [hi] The higher your rate, [hi2] the more that tax-free interest is worth. That's why a question always gives you the person's bracket. And read it for the 3.8%, because it's easy to miss.
@@ -87,6 +99,7 @@ So far, that's only federal tax. States have their own rules. [a] [a1] [a2] Inte
 
 ```screen
 # Stock is taxed less, and later
+[left 68]
 columns h=400 $ stacked
 - (legend) green Milo keeps this year
 - (legend) dark Tax this year
@@ -94,6 +107,8 @@ columns h=400 $ stacked
 - @d Qualified dividends | 4191 | @dt 1309
 - @g Growth, not sold | 5500
 text @h Growth held until death: ==@h2 no income tax, ever==
+[right]
+image cabin 1:1 w=370
 ```
 
 What if he bought stock? Say that it earned him the same $5,500. [i] As interest, we know that $2,244 goes to tax. [d] If it came as qualified dividends, his rate is only 20%, and the 3.8% makes it 23.8%. [dt] So the tax is $1,309, and he keeps $4,191. [g] And what if it's all growth, and he doesn't sell? Then there's no tax this year at all. He'll pay when he sells, at the lower rate for long-term gains. [h] And if he never sells, the people who inherit the stock get a new basis, [h2] so nobody pays income tax on that growth. That's a big reason to own stock. But it isn't the only thing that matters.
@@ -110,6 +125,7 @@ chart h=500 x=3.5..7.5 y=80000..120000:10000 $ xt="3.5 3.5%, 4.5 4.5%, 5.5 5.5%,
 - @u dot green 6.5,92811 at=5.98,86000 ;; $92,800
 --- @names
 # Give each risk its name
+[left 68]
 table tight What goes wrong | The risk
 - @a Rates rise, and his bond is worth less | @a1 Interest rate
 - @b The company can't pay | @b1 Credit
@@ -117,6 +133,8 @@ table tight What goes wrong | The risk
 - @d He's paid back, and new bonds pay less | @d1 Reinvestment
 - @e He can't sell quickly at a fair price | @e1 Liquidity
 - @f The whole market falls | @f1 Market
+[right]
+image foreign-tax-baskets 1:1 w=360
 ```
 
 A higher return usually comes with more risk, and the exam wants you to know which one. [h] Say that Milo bought the corporate bond, and it has 10 years to go. It's worth $100,000. [l] Then rates go up, and new bonds pay 6.5%. Who'd want his old one? [u] He could only sell it for about $92,800. [l2] With just 2 years to go, it would hardly move. [names] [a] [a1] That's interest rate risk, and a longer bond has more of it. Even a Treasury bond does. [b] If the company might not pay him back, [b1] that's credit risk. [c] If prices go up faster than his interest, [c1] that's inflation risk. [d] Maybe he gets paid back when rates are low, and has to buy a new bond that pays less. [d1] That's reinvestment risk. [e] If nobody will buy it quickly at a fair price, [e1] it's liquidity risk. [f] And when everything drops together, [f1] that's market risk. Stock has the most of that.
@@ -125,11 +143,14 @@ A higher return usually comes with more risk, and the exam wants you to know whi
 
 ```screen
 # Compare what you keep
+[left 66]
 recap
 - @r1 The tax rate | @r1b Bracket, plus 3.8% if it applies
 - @r2 What a taxable bond keeps | @r2b Multiply by 1 minus the rate
 - @r3 What a tax-free bond is worth | @r3b Divide by 1 minus the rate
 - @r4 The state | @r4b Check who issued the bond
+[right]
+image bond 1:1 w=360
 ```
 
 So here's the routine. [r1] Get the rate, [r1b] and add the 3.8% if they owe it. [r2] To see what a taxable bond leaves, [r2b] multiply. [r3] To turn a tax-free yield into a taxable one, [r3b] divide. [r4] And if there's a state in the question, [r4b] look at who issued the bond.

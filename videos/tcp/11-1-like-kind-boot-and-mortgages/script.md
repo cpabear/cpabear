@@ -10,7 +10,7 @@ links: Nontaxable Disposition of Assets: the chapter, practice questions, and a 
 
 ```screen
 [left 38]
-image trading-keys 4:3 ;; Two building owners at a small table, sliding their keys across to each other
+image like-kind-bridge 1:1 w=430
 [right]
 # Ravi and Elsa trade buildings
 table | Ravi's apartments | Elsa's offices
@@ -35,12 +35,15 @@ list plain
 - @wait He hasn't cashed in, so ==@wait+1.2 this gain can wait==
 --- @list
 # Real estate for real estate, and not to live in
+[left 68]
 table If Ravi trades his apartments for | Can the gain wait?
 - @r1 Vacant land, to hold as an investment | @a1 Yes
 - @r3 A delivery truck | @a3 No, it isn't real estate
 - @r4 A house that he'll live in | @a4 No, it's personal
 - @r5 An office building in Canada | @a5 No, it's outside the U.S.
 note @give What he gives up has to pass, too ;; Not his home, and not lots that he sells to customers
+[right]
+image exchange 1:1 w=360
 ```
 
 [had] Ravi had a building to rent out, [has] and he still does. So is that a sale? [u] Usually, it would be. When you trade one thing for another, you're taxed as if you'd sold it. In REG, that's what happened with digital coins. But real estate has a rule of its own, Section 1031. It's called a like-kind exchange. [wait] The idea is that Ravi hasn't cashed in, so his gain can wait. What kind of trade does it take, though? [list] [r1] He could take vacant land. [a1] That's fine, and it doesn't have to look like what he had. [r3] A delivery truck isn't fine, [a3] because this only works for real estate. [r4] A house to live in is out, too. [a4] It has to be for a business, or for investment. [r5] [a5] And you can't trade a building here for one in another country. [give] The building that he gives up has to pass the same test.
@@ -77,6 +80,7 @@ Now there's a trap here, so let's try some other buildings. [d1] This is the dea
 
 ```screen
 # The rest of the gain moves into the new building
+[left 66]
 stack max=900 Ravi's apartments: worth $900,000
 - @g1 gray 380 $380,000 ;; His basis
 - @g2 green 200 $200,000 ;; Taxed now
@@ -84,6 +88,8 @@ stack max=900 Ravi's apartments: worth $900,000
 stack @h max=900 Elsa's offices: worth $700,000
 - @h1! gray 380 $380,000 ;; His new basis
 - @h2 gray 320 $320,000 ;; Waits
+[right]
+image bridge 1:1 w=370
 ```
 
 Let's go back to the first deal. [g1] After depreciation, Ravi's basis in the apartments is $380,000. They're worth $900,000. So his whole gain is $520,000. [g2] The boot is $200,000, and that part's taxed now. The limit is the one you know: he's taxed on the boot or the gain, whichever is smaller. [g3] The other $320,000 waits. But where? [h] It's in his new building. That one's worth $700,000. [h2] If he sold it tomorrow, the $320,000 should turn up. So what does his basis have to be? [pause 2] [h1] $380,000.
@@ -121,6 +127,7 @@ table tight Elsa | Gives | Gets
 - @f4 Her old basis | 310,000 |
 [right]
 countdown Her tax, and her basis?
+image forest-lot 1:1 w=280
 ```
 
 Now you do Elsa. [f1] She gives up the offices, and she gets the apartments. [f2] Ravi takes over her loan, and she takes over his. [f3] And she's the one who pays the cash. [f4] Her basis in the offices is $310,000. How much is she taxed on, and what's her basis in the apartments? [stop] Stop the video here, and work it out. [pause 8]
@@ -150,12 +157,15 @@ Did she get any boot? She took on more debt than she got rid of, and she paid ca
 
 ```screen
 # Find the boot first
+[left 66]
 recap
 - @r1 What qualifies | @r1b Real estate, for business or investment
 - @r2 The loans | @r2b Net them, less any cash you pay
 - @r3 Cash you get | @r3b Boot, however much you owe
 - @r4 Taxed now | @r4b The smaller of the boot and the gain
 - @r5 New basis | @r5b What it is worth, less the gain that waits
+[right]
+image section-351-control 1:1 w=360
 ```
 
 So here's the way to work these. [r1] [r1b] First, make sure it's real estate, for a business or an investment, on both sides. [r2] Net the loans. [r2b] If you paid cash, that comes off, too. [r3] If you got cash, that's boot, [r3b] no matter how much debt you took on. [r4] Then you're taxed on the boot or the gain, [r4b] whichever is smaller. [r5] And your basis [r5b] is what the new building's worth, less the gain that's still waiting.

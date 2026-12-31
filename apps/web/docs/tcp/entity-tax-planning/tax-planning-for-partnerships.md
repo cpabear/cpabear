@@ -5,6 +5,8 @@ description: "Partnership planning: built-in gain property, payments to partners
 
 # Tax Planning for Partnerships
 
+<Picture name="partners" />
+
 Partnerships are the most flexible entity in the Code. Partners can contribute property tax-free with no control test, divide income by agreement, and take most distributions without tax. That flexibility is also what makes planning necessary, because the same transaction can be taxed very differently depending on how it is structured. The TCP blueprint asks you to compute the tax result of contributing appreciated or depreciated property, of guaranteed payments and nonliquidating distributions, and of a proposed sale of a partnership interest. This chapter builds on the rules in [Partnerships](../entity-tax-compliance/partnerships.md) and takes those three areas in turn, then compares the alternatives side by side.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left the partnership contribution, allocation, and distribution rules unchanged. Its one partnership change makes the disguised payment rule of §707(a)(2) apply without waiting for regulations, for services performed and property transferred after July 4, 2025.
@@ -15,6 +17,8 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left th
 
 ### Appreciated Property and §704(c) {/* #appreciated-property-and-704c */}
 
+<Picture name="partnership-basis-stepup" />
+
 A contribution of appreciated property is tax-free under §721, and the partnership takes the partner's basis. The gain is deferred, not forgiven. **Section 704(c)** requires the partnership to allocate the **built-in gain**, the excess of FMV over basis at contribution, back to the contributing partner when the property is sold. Only appreciation after the contribution is shared under the partnership agreement.
 
 > **Example:** Jordan contributes land (FMV \$300,000, adjusted basis \$100,000) to Kodiak Partners for a 50% interest, and Dana contributes \$300,000 cash for the other 50%. Neither recognizes gain. Jordan's outside basis is \$100,000, and Kodiak's basis in the land is \$100,000. Later, Kodiak sells the land for \$350,000, a \$250,000 tax gain:
@@ -24,6 +28,26 @@ A contribution of appreciated property is tax-free under §721, and the partners
 > | Built-in gain at contribution (\$300,000 - \$100,000) | \$200,000 | \$0 |
 > | Appreciation after contribution (\$50,000, split 50/50) | \$25,000 | \$25,000 |
 > | **Total gain** | **\$225,000** | **\$25,000** |
+
+```drawing
+# Section 704(c): how Kodiak splits the $250,000 gain on Jordan's land
+text: Stacked bar breaking Kodiak Partners' $350,000 land sale into $100,000 carryover basis, $200,000 pre-contribution built-in gain allocated solely to Jordan under §704(c), and $50,000 post-contribution appreciation split 50/50 ($25,000 each). Below, a summary table shows total gain allocated: $225,000 to Jordan and $25,000 to Dana.
+stack max=350000 Kodiak Partners sells Jordan's contributed land for $350,000
+- gray 100000 $100,000 ;; Carryover basis
+- dark 200000 $200,000 built-in gain ;; All to Jordan (§704(c))
+- green 50000 $50,000 later gain ;; Split 50/50 // ($25K each)
+table Partner | Pre-contribution gain | Post-contribution gain | Total gain
+- (hl) Jordan (contributor) | $200,000 | $25,000 | **$225,000**
+- Dana (cash partner) | $0 | $25,000 | $25,000
+[phone]
+stack max=350000 Land sold for $350,000
+- gray 100000 $100,000 ;; Carryover basis
+- dark 200000 $200,000 ;; Built-in gain (Jordan)
+- green 50000 $50,000 ;; Later gain ($25K each)
+table Partner | Built-in | Later | Total
+- (hl) Jordan | $200K | $25K | **$225K**
+- Dana | $0 | $25K | $25K
+```
 
 <MultipleChoice id="MCQ-TCP-00605">
 
@@ -56,6 +80,26 @@ The built-in gain also affects depreciation. A partnership keeps two sets of num
 
 The ceiling rule also applies when the partnership sells contributed property that has lost value since the contribution. The tax gain is then smaller than the built-in gain, and there is a book loss to share. Under the traditional method, the contributor is allocated only the tax gain that actually exists, and the other partners get no tax loss to match their share of the book loss. The remedial method fixes this with notional items: a tax loss for the noncontributing partners and an equal amount of extra gain for the contributor.
 
+```drawing
+# Comparing the three §704(c) methods on Jordan's equipment
+text: Bar showing Dana's $10,000 annual book depreciation share on Jordan's contributed equipment (FMV $100,000, basis $40,000, 5 years left), compared with Kodiak's $8,000 of actual annual tax depreciation and the $2,000 ceiling-rule shortfall. Below, a comparison table contrasts the three §704(c) methods: Traditional gives Dana $8,000 and Jordan $0 (leaving the $2,000 gap unfixed); Curative shifts $2,000 of other matching partnership items (fixing the gap if items exist); Remedial creates $2,000 of notional depreciation for Dana and $2,000 of notional income for Jordan (always eliminating the distortion).
+stack max=10000 Dana's $10,000 annual book depreciation target
+- gray 8000 $8,000 actual tax depreciation ;; Allocated to Dana first
+- (hatch) 2000 $2,000 shortfall ;; __=yellow Ceiling rule__
+table Method | Dana (noncontributor) | Jordan (contributor) | Fixes distortion?
+- Traditional | ($8,000) depreciation | $0 | No (ceiling rule)
+- Curative | ($10,000) using other items | +$2,000 shifted | If matching items exist
+- (hl) Remedial | ($10,000) with notional item | +$2,000 notional income | Always
+[phone]
+stack max=10000 Dana's $10,000 annual book share
+- gray 8000 $8,000 ;; Actual tax depreciation
+- (hatch) 2000 $2,000 ;; __=yellow Ceiling-rule gap__
+table Method | Dana | Jordan | Fixes gap?
+- Traditional | ($8K) | $0 | No
+- Curative | ($10K) | +$2K | If items
+- (hl) Remedial | ($10K) | +$2K | Always
+```
+
 <MultipleChoice id="MCQ-TCP-00606">
 
 Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partners for a one-third interest, and Dana and Sam each contribute \$210,000 of cash for one-third interests. Two years later, Kodiak sells the land to an unrelated buyer for \$180,000. Kodiak uses the traditional method for contributed property and has no other gains or losses that year. What amount of gain on the sale is allocated to Jordan?
@@ -74,6 +118,8 @@ Kodiak's tax gain is \$180,000 - \$90,000 = \$90,000, and its book loss is \$210
 </MultipleChoice>
 
 ### Depreciated Property {/* #depreciated-property */}
+
+<Picture name="basis-two-way-tanks" />
 
 A contribution of property worth less than its basis is also tax-free, and the built-in loss is likewise reserved for the contributor. Under **§704(c)(1)(C)**, the built-in loss can be taken into account **only by the contributing partner**. For allocations to the other partners, the property's basis is treated as its FMV at contribution, so no one else can deduct a loss that arose before the contribution.
 
@@ -132,6 +178,8 @@ Jordan's outside basis starts at his \$60,000 basis in the building, increases b
 
 ### Character of Contributed Property (§724) {/* #character-of-contributed-property-724 */}
 
+<Picture name="handover" />
+
 Section 704(c) decides **who** is taxed on a built-in gain or loss; **§724** decides its **character**. Without it, a partner could turn ordinary income into capital gain, or a capital loss into an ordinary loss, by contributing property to a partnership that holds it for a different purpose. Section 724 ties the character to the property as it was in the contributor's hands:
 
 | Contributed property | Character of the partnership's gain or loss |
@@ -168,6 +216,8 @@ Kodiak's tax loss is \$190,000 - \$120,000 = \$70,000. The \$40,000 built-in los
 ## Payments to Partners {/* #payments-to-partners */}
 
 ### Guaranteed Payments (§707(c)) {/* #guaranteed-payments-707c */}
+
+<Picture name="two-partners" />
 
 A **guaranteed payment** is a payment to a partner for services or for the use of capital that is fixed without regard to the partnership's income. It works like a salary: ordinary income to the partner, a deduction for the partnership (unless it must be capitalized), and, when paid for services, subject to self-employment tax. The partner includes it in the tax year in which the partnership's year ends. It does not reduce the partner's outside basis directly; instead, the partnership's deduction reduces every partner's distributive share.
 
@@ -229,6 +279,8 @@ Self-employment income from a partnership depends on the kind of partner. A gene
 
 #### Minimum Guaranteed Amounts {/* #minimum-guaranteed-amounts */}
 
+<Picture name="ledger" />
+
 Partnership agreements often give a working partner a percentage of income but promise at least a minimum amount. Only the part of the minimum that the percentage share does not cover is a guaranteed payment (Reg. §1.707-1(c)). First compute the partner's share as if there were no guaranteed payment. If that share meets the minimum, all of it is distributive share and there is no guaranteed payment. If it falls short, the shortfall is a guaranteed payment, which the partnership deducts before dividing the rest of its income, and the partner's distributive share stays at the amount first computed.
 
 The split matters beyond labels. The guaranteed payment part is not qualified business income, and for a limited partner who earns it for services it is self-employment income, while the distributive share part is neither.
@@ -260,6 +312,8 @@ Riley's share computed before guaranteed payments is 25% × \$240,000 = \$60,000
 | **Cash above outside basis** | Gain, generally capital | Check basis before large distributions |
 | **Property** | No gain or loss; the partner takes the lesser of inside basis or remaining outside basis | A partner with low outside basis takes a reduced basis in the property |
 | **Contributed property to another partner within 7 years** | The contributing partner recognizes the remaining built-in gain or loss (§704(c)(1)(B)) | Wait 7 years, or distribute the property back to its contributor |
+
+<Picture name="tilted-scale" />
 
 When a partner receives cash and property in the same distribution, the cash comes first. It reduces outside basis, and the property then takes the lesser of its inside basis or the outside basis that is left. For example, if Sam's outside basis is \$30,000 and he receives \$10,000 of cash and equipment with an inside basis of \$25,000, the cash reduces his basis to \$20,000, and the equipment takes a \$20,000 basis. Sam recognizes no gain, and his outside basis falls to zero; the lower basis in the equipment means more gain when he sells it.
 
@@ -302,6 +356,8 @@ Under §704(c)(1)(B), when a partnership distributes contributed property to ano
 </MultipleChoice>
 
 #### Receiving Other Property Within 7 Years (§737) {/* #receiving-other-property-within-7-years-737 */}
+
+<Picture name="two-debts" />
 
 Section 737 is the other half of the 7-year rules. It applies when a partner who contributed appreciated property receives **other** property in a distribution within 7 years after the contribution, while the partnership still holds the property contributed. Without it, the partner would have swapped the appreciated property for the other property tax-free. The partner recognizes gain equal to the **lesser** of:
 
@@ -348,6 +404,8 @@ Section 737 applies when the contributor of appreciated property receives other 
 
 #### Character of Distributed Property (§735) {/* #character-of-distributed-property-735 */}
 
+<Picture name="loss-four-hurdles" />
+
 Section 735 is the distribution counterpart of §724. When a partner sells property that a partnership distributed, the character of the gain or loss depends on what the property was to the partnership. Gain or loss on **unrealized receivables** is ordinary whenever the partner disposes of them. Gain or loss on **inventory items** is ordinary if the partner disposes of them within 5 years after the distribution; after that, character depends on how the partner holds them. The partner's holding period includes the partnership's, except that the 5 years for inventory run only from the distribution.
 
 So a partner who receives land the partnership held for years can sell it at once for long-term capital gain, but a partner who takes inventory to hold as an investment cannot turn its gain into capital gain without waiting more than 5 years.
@@ -379,7 +437,35 @@ Sam takes Kodiak's basis in each item: \$0 in the receivables and \$12,000 in th
 | **Cash distribution** | Tax-free to the extent of basis; capital gain above it | No | Reduces it |
 | **Draw against the distributive share** | Treated as a distribution | No | Reduces it |
 
+<Picture name="camp-gear" />
+
 A working partner usually prefers a guaranteed payment for its certainty, and the other partners benefit from the partnership's deduction. A distribution costs the partnership nothing in deductions but is tax-free to the recipient only to the extent of basis.
+
+```drawing
+# Four ways a partnership pays a partner
+text: Comparison table of the four ways to pay a partner across income character, self-employment tax, QBI eligibility, and outside basis effect. Guaranteed payments (§707(c)) are ordinary income, subject to SE tax for services, not QBI, and affect basis indirectly through the partnership's deduction. Distributive shares keep item character, bear SE tax for general partners (not limited partners), generally qualify for QBI, and increase outside basis. Non-partner payments (§707(a)) are taxed as if paid to an outsider with no direct basis effect. Cash distributions and draws are tax-free up to outside basis (capital gain above), bear no SE tax, are not QBI, and reduce outside basis. Below, a stacked bar illustrates Pat's $300,000 Sun Bear Partners example: a $100,000 guaranteed payment leaves $200,000 split 40/60 ($80,000 Pat, $120,000 others), giving Pat $180,000 total ordinary income.
+table Payment type | Character to partner | SE tax | QBI? | Outside basis
+- Guaranteed (§707(c)) | Ordinary income | Yes (for services) | No | Indirect only
+- (hl) Distributive share | Keeps item character | General: yes; limited: no | Yes | Increases basis
+- Outsider (§707(a)) | Taxed as nonpartner | Per own business | Per business | No effect
+- Cash distribution / draw | Tax-free up to basis | No | No | Reduces basis
+stack max=300000 Sun Bear Partners' $300,000 profit before Pat's $100,000 guaranteed payment (Pat owns 40%)
+- dark 100000 $100,000 ;; Pat's guaranteed // payment (not QBI)
+- green 80000 $80,000 ;; Pat's 40% share // (QBI)
+- gray 120000 $120,000 ;; Other partners' 60% share
+[phone]
+buckets
+- Taxable as income
+  - Guaranteed (§707(c)) ;; Ordinary; SE tax (services); not QBI; indirect basis
+  - Distributive share ;; Keeps character; SE (general only); __QBI__; raises basis
+  - Outsider (§707(a)) ;; Taxed as nonpartner; no direct basis effect
+- Return of capital
+  - Cash distribution or draw ;; Tax-free up to basis; no SE tax; lowers basis
+stack max=300000 Sun Bear ($300K before Pat's $100K GP)
+- dark 100000 $100,000 ;; Pat's GP (not QBI)
+- green 80000 $80,000 ;; Pat's 40% share (QBI)
+- gray 120000 $120,000 ;; Other partners (60%)
+```
 
 <MultipleChoice id="MCQ-TCP-00618">
 
@@ -431,6 +517,22 @@ The part of the gain attributable to the partnership's **hot assets** is ordinar
 >
 > Morgan's \$80,000 gain is **\$50,000 ordinary income** (\$40,000 + \$10,000 from the hot assets) and **\$30,000 capital gain**.
 
+```drawing
+# Morgan's $80,000 partnership sale gain: §751 hot assets versus capital gain
+text: Stacked bar breaking Morgan's $80,000 gain on selling a 25% interest in Sun Bear Partners ($200,000 amount realized less $120,000 outside basis) into $40,000 of ordinary income from cash-method accounts receivable, $10,000 of ordinary income from §1245 depreciation recapture on equipment ($50,000 total §751 hot-asset ordinary income), and $30,000 of capital gain from land.
+stack max=80000 Morgan's $80,000 total gain ($200,000 sale price - $120,000 outside basis)
+- dark 40000 $40,000 ordinary (§751) ;; Cash-method accounts receivable
+- gray 10000 $10,000 ;; §1245 // recapture
+- green 30000 $30,000 capital gain ;; Land (non-hot asset)
+small All inventory items and unrealized receivables (including §1245/§1250 recapture) are §751 hot assets in a sale of an interest
+[phone]
+stack max=80000 Morgan's $80,000 gain ($200K - $120K)
+- dark 40000 $40,000 ;; Receivables (§751 ordinary)
+- gray 10000 $10,000 ;; §1245 recapture (§751 ordinary)
+- green 30000 $30,000 ;; Land (capital gain)
+small Hot assets total $50,000 ordinary income; remaining $30,000 is capital gain
+```
+
 :::warning
 
 A sale of a partnership interest is not automatically all capital gain. Service partnerships often hold large receivables, and equipment-heavy partnerships hold large recapture. Always look through to the hot assets before stating the character of the gain.
@@ -465,6 +567,8 @@ Morgan's gain is \$150,000 - \$120,000 = \$30,000. Section 751 looks through to 
 
 #### Ordinary Income on a Sale at a Loss {/* #ordinary-income-on-a-sale-at-a-loss */}
 
+<Picture name="land-deal" />
+
 Section 751 applies whether the sale produces a gain or a loss. The seller first measures the ordinary income or loss that the hot assets would produce if the partnership sold them at FMV. The capital gain or loss is whatever is left: the total gain or loss on the interest minus that ordinary amount (Reg. §1.751-1(a)(2)). A seller with an overall loss can therefore have ordinary income and an even larger capital loss in the same sale.
 
 For an individual, that is an unwelcome mix. The ordinary income is taxed at full rates, while the capital loss offsets only capital gains plus \$3,000 of ordinary income a year. A partner thinking of selling at a loss should check the hot assets first and plan for using the capital loss.
@@ -498,6 +602,22 @@ Jordan's overall loss is \$60,000 - \$90,000 = \$30,000. Section 751 looks throu
 | **Do not expect to convert hot asset income** | Collecting receivables or selling inventory before the sale does not help: the seller's share of that ordinary income arrives through the K-1 instead of through §751 |
 | **Compare a sale with a retirement** | A retiring partner whose interest is liquidated by the partnership is taxed under §736 (below), which can produce different character and deductions |
 
+```drawing
+# Selling a partnership interest: seller tax and buyer §754 election
+text: Two-column planning guide for buying or selling a partnership interest. For the seller, amount realized includes cash, property FMV, and relief from the seller's share of partnership liabilities; §751 hot-asset gain is ordinary income taxed in the year of sale (no installment deferral), while the remaining gain or loss is capital (long-term if held over 1 year, eligible for installment reporting); selling a majority interest no longer triggers a technical termination, and the tax year closes only for the exiting partner. For the buyer, without a §754 election the partnership's inside basis stays unchanged so the buyer can be taxed on pre-purchase appreciation when assets are sold; with a §754 election, a personal §743(b) adjustment steps up the buyer's share of inside basis to match the purchase price, making the interest more valuable.
+buckets
+- Seller's tax checklist
+  - Amount realized includes debt relief ;; Cash + property FMV + seller's share of liabilities relieved
+  - §751 hot assets taxed up front ;; Receivables, recapture, and inventory are ordinary income in year of sale (no installment deferral)
+  - Residual gain or loss is capital ;; Long-term if interest held over 1 year; eligible for installment reporting
+  - No technical termination ;; Partnership continues even on a >50% sale; tax year closes only for the seller
+- Buyer's inside basis (§754 election)
+  - Without §754 election ;; Inside basis unchanged; buyer pays tax on pre-purchase appreciation when the partnership sells assets
+  - With §754 election (§743(b)) ;; __Personal basis adjustment__ aligns buyer's share of inside basis with the purchase price
+  - Substantial built-in loss ;; Downward inside basis adjustment applies even without a §754 election
+  - Compare with §736 retirement ;; Partnership buyout can shift goodwill between capital gain and ordinary deduction
+```
+
 <MultipleChoice id="MCQ-TCP-00621">
 
 Riley sells a 30% interest in Grizzly Partners, a cash-method partnership, to an unrelated buyer, who pays \$170,000 of cash and takes over Riley's \$40,000 share of liabilities, which is included in Riley's \$110,000 outside basis. Riley's share of the assets is accounts receivable (basis \$0, FMV \$30,000), equipment with \$15,000 of potential Section 1245 recapture, cash, and investment land. What amount of capital gain does Riley report on the sale?
@@ -516,6 +636,8 @@ Relief from Riley's share of partnership liabilities is part of her amount reali
 </MultipleChoice>
 
 #### The Partnership After a Sale {/* #the-partnership-after-a-sale */}
+
+<Picture name="sorry-partners" />
 
 Older study materials describe a **technical termination**: a sale of 50% or more of the interests in partnership capital and profits within 12 months ended the partnership for tax purposes and started a new one, closing its tax year and restarting the depreciation of its assets. The Tax Cuts and Jobs Act repealed that rule for partnership tax years beginning after 2017. Today a partnership terminates only when no part of its business continues to be carried on by any of its partners in a partnership.
 
@@ -576,9 +698,37 @@ A partner recognizes a loss on a liquidating distribution only when the distribu
 
 ### Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
 
+<Picture name="weigh-dates" />
+
 If a partner contributes property and receives a related distribution of money or other property, the transaction may be treated as a **sale** of the property to the partnership. A contribution and distribution within **2 years** of each other are presumed to be a sale; after 2 years, they are presumed not to be. Either presumption can be rebutted by the facts.
 
 > **Example:** Sam contributes property (FMV \$400,000, basis \$150,000) to Grizzly Partners and receives a \$400,000 cash distribution 6 months later. The transfer is presumed to be a sale, and Sam recognizes **\$250,000** of gain (\$400,000 - \$150,000). If he had received only \$200,000, he would be treated as selling half the property: an amount realized of \$200,000, minus half the basis (\$75,000), for a **\$125,000** gain, and contributing the other half.
+
+```drawing
+# Two contribution clocks: 2-year disguised sale and 7-year mixing bowl
+text: Timeline from contribution through Year 8 showing two overlapping anti-abuse clocks. Years 0 to 2 carry the 2-year disguised sale presumption under §707(a)(2)(B): a related distribution within 2 years is presumed a sale (in Sam's example, $200,000 cash 6 months after contributing $400,000 property with $150,000 basis is a 50% part-sale with $125,000 gain; $400,000 cash is a full sale with $250,000 gain). Years 0 to 7 carry the 7-year anti-mixing-bowl window: the contributor recognizes remaining pre-contribution gain if contributed property goes to another partner under §704(c)(1)(B) (Jordan's $200,000 gain) or if the contributor receives other property under §737 (Riley's $60,000 gain). After Year 7, both clocks expire.
+timeline pad=0 0..8
+- year dark 0..2 Yr 1-2
+- year green 2..7 Yr 3-7
+- year gray 7..8 Yr 8+
+- span row=2 dark 0..2 2-yr disguised sale
+- span row=1 green 0..7 7-year anti-mixing-bowl window (§704(c)(1)(B) and §737)
+- 0 w=240 Contribution ;; Appreciated property
+- 2 w=320 Year 2 ;; Disguised sale presumption ends
+- 7 w=320 Year 7 ;; Mixing-bowl clocks expire
+small Sam (6 mo): $200K cash on $400K land ($150K basis) = 50% part-sale ($125K gain) | Years 3-7: Jordan ($200K, §704(c)(1)(B)) and Riley ($60K, §737)
+[phone]
+timeline upright 0..8
+- year dark 0..2 Yr 1-2
+- year green 2..7 Yr 3-7
+- year gray 7..8 Yr 8+
+- span row=2 dark 0..2 2-year disguised sale ;; §707(a)(2)(B)
+- span row=1 green 0..7 7-year mixing bowl ;; §704(c)(1)(B) and §737
+- 0 Contribution ;; Appreciated property
+- 2 Year 2 ;; Disguised sale presumption ends
+- 7 Year 7 ;; Mixing-bowl clocks expire
+small Sam (6 mo): $200K cash = 50% part-sale ($125K gain). Years 3-7: §704(c)(1)(B) and §737 still tax pre-contribution gain.
+```
 
 :::tip[Exam Tip]
 
@@ -628,6 +778,8 @@ When the partnership itself buys out a retiring partner or a deceased partner's 
 |---|---|
 | **§736(b) payments** | For the partner's share of partnership **property**, treated as a **distribution**: generally capital gain or loss to the retiring partner, although the hot asset rules (§751) can make part of it ordinary. No deduction for the partnership |
 | **§736(a) payments** | Everything else, treated as a **guaranteed payment** or distributive share: ordinary income to the retiring partner, which reduces the remaining partners' income |
+
+<Picture name="loan" />
 
 In a partnership where **capital is not a material income-producing factor** (typically a service partnership) and the retiring partner is a **general partner**, payments for unrealized receivables, and for goodwill unless the agreement provides for it, fall under §736(a). In all other partnerships, payments for those items are §736(b) payments.
 

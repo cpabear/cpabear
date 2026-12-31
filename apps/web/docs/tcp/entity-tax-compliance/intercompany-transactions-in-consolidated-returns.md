@@ -5,9 +5,13 @@ description: "Deferred intercompany gains, the matching and acceleration rules, 
 
 # Intercompany Transactions in Consolidated Returns
 
+<Picture name="bakery" />
+
 Members of a consolidated group deal with each other all the time. A manufacturer sells goods to its distribution subsidiary, one subsidiary sells land to another, the parent lends to its subsidiaries and charges them management fees, and profits move up the chain as dividends. Because none of these transactions involves anyone outside the group, the regulations treat the members as divisions of a single corporation: a gain or loss on a sale between members waits until the group deals with an outsider or uses up the asset, and a dividend from one member to another is simply excluded. Over the years, the group's income then comes out the same as a single corporation's.
 
 This is the "elimination of intercompany transactions" in the TCP blueprint's **Application** task: "Calculate taxable income for a consolidated federal Form 1120 ... including elimination of intercompany transactions." Expect a simulation that hands you each member's results and a list of intercompany transactions and asks for consolidated taxable income.
+
+<Picture name="oven" />
 
 The chapter builds on [Consolidated Returns](./consolidated-returns.md), which covers who may file, the [order of the computation](./consolidated-returns.md#the-order-of-the-computation), the items the group computes on its combined totals (§1231 and capital netting, the charitable floor and cap, the DRD, and the NOL deduction), and consolidated NOLs. It starts with the matching rule and applies it to inventory, land, depreciable property, services, and dividends and other distributions between members, then turns to the acceleration rule for when the matching rule can no longer work. A worked case then follows Bear Co. and its two subsidiaries through 2026 and 2027, from each member's separate results to consolidated taxable income and tax. The chapter ends with the parent's basis in its subsidiaries' stock, which moves with each subsidiary's income, losses, and distributions, and closes with a summary, common traps, and practice questions.
 
@@ -16,6 +20,8 @@ The chapter builds on [Consolidated Returns](./consolidated-returns.md), which c
 ## Intercompany Transactions {/* #intercompany-transactions */}
 
 ### The Matching Rule {/* #the-matching-rule */}
+
+<Picture name="two-books" />
 
 An **intercompany transaction** is any transaction between two members of the group. The regulations call the member that sells or performs **S** and the member that buys or pays **B**. S's income, gain, deduction, or loss from the transaction is its **intercompany item**; B's later income, deduction, gain, or loss from what it bought is its **corresponding item**.
 
@@ -61,9 +67,29 @@ The matching rule changes when S reports its gain; it does not change B's basis.
 
 ### Inventory {/* #inventory */}
 
+<Picture name="land-deal" />
+
 When one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so the group is taxed on the right total once both members' items are counted.
 
 > **Example:** In 2026, Panda Industries sells goods that cost \$150,000 to its subsidiary Panda Retail for \$200,000, a \$50,000 intercompany profit. By year-end, Panda Retail has resold 60% of the goods to customers. Panda Industries takes **\$30,000** (60% × \$50,000) of its profit into account in 2026 and defers the **\$20,000** on goods still in Panda Retail's inventory. When Panda Retail sells the rest in 2027, Panda Industries takes the remaining \$20,000 into account.
+
+```drawing
+# Inventory profit: recognized as sold, deferred on ending inventory
+text: Panda Industries sells goods costing $150,000 to Panda Retail for $200,000, creating $50,000 of intercompany profit. By the end of 2026, Panda Retail resells 60% to outside customers and holds 40% in ending inventory. Panda Industries recognizes $30,000 (60%) of its profit in 2026 and defers $20,000 (40%) until Panda Retail resells the remaining goods in 2027.
+[left 54]
+stack max=200000 Intercompany sale price: $200,000
+- gray 150000 $150,000 ;; Original cost (S)
+- green 50000 $50,000 ;; Profit
+stack max=50000 2026 split of S's $50,000 profit
+- green 30000 $30,000 (60%) ;; Sold outside
+- (hatch) 20000 $20,000 (40%) ;; Deferred to 2027
+[right]
+cap When Panda Industries reports the $50,000 profit
+columns h=300 $
+- green 2026 // (60% resold) | 30000
+- gray 2027 // (40% resold) | 20000
+small Only the profit on goods still inside the group at year-end is deferred
+```
 
 <MultipleChoice id="MCQ-TCP-00297">
 
@@ -112,6 +138,30 @@ For land and other property that is not depreciated, S's entire gain is deferred
 >
 > The group's \$40,000 gain equals \$110,000 - \$70,000, the gain a single corporation would have had. If Panda Industries had sold the land for only \$90,000, it would report a \$10,000 loss, and Panda Retail would still take its full \$30,000 gain into account in 2027, for a group gain of \$20,000 (\$90,000 - \$70,000).
 
+```drawing
+# Matching rule timeline: land sold inside, then outside the group
+text: Timeline of Panda Retail selling land (basis $70,000) to Panda Industries for $100,000 in 2026. Because the land stays inside the group, Panda Retail's $30,000 gain is deferred and the group reports $0 in 2026. When Panda Industries sells the land to an outsider in 2027, Panda Retail releases the $30,000 gain and Panda Industries reports its own gain or loss from its $100,000 cost basis. At a $110,000 sale price, S reports $30,000 and B reports $10,000, totaling $40,000 ($110,000 minus $70,000). At a $90,000 sale price, S reports $30,000 and B reports a $10,000 loss, totaling $20,000 ($90,000 minus $70,000).
+timeline 0..10 pad=120
+- span gray 0..6 2026: Land held in group ($30,000 deferred)
+- span green 6..10 2027: Sold outside
+- 0 w=360 2026 internal sale ;; Basis $70K to B for $100K ($0 taxed)
+- 6 w=420 2027 outside sale ;; S releases $30K; B reports own gain/loss
+table 2027 outside sale price | Panda Retail (S) | Panda Industries (B) | Group total
+- Sold for $110,000 | $30,000 | $10,000 | $40,000
+- Sold for $90,000 | $30,000 | (10,000) | $20,000
+small In both cases, group gain equals outside price minus S's original $70,000 basis. Intercompany losses are deferred on the same terms.
+[phone]
+timeline upright 0..10
+- span gray 0..6 2026: Land held in group ($30,000 deferred)
+- span green 6..10 2027: Sold outside
+- 0 2026 internal sale ;; Basis $70K to B for $100K ($0 taxed)
+- 6 2027 outside sale ;; S releases $30K; B reports own gain/loss
+table 2027 price ($K) | S | B | Group
+- $110 | $30 | $10 | $40
+- $90 | $30 | (10) | $20
+small In thousands. Group gain equals outside price minus S's original $70,000 basis.
+```
+
 An intercompany **loss** works the same way: it is deferred until B sells outside the group, then taken into account. It is not disallowed, as a loss on a sale to a related party outside a consolidated group can be (see [Related Party Transactions](../property-transactions/related-party-transactions.md#loss-disallowance-irc-267a1)).
 
 <MultipleChoice id="MCQ-TCP-00299">
@@ -133,6 +183,8 @@ Kodiak Realty's \$40,000 loss on the sale to Cub Supply is an intercompany item,
 
 ### Depreciable Property {/* #depreciable-property */}
 
+<Picture name="warehouse" />
+
 When B buys depreciable property from S, B depreciates its higher cost. S's gain is taken into account each year in an amount equal to B's extra depreciation, so the two offset and the group's net deduction is the depreciation a single corporation would have had. The gain taken in this way is ordinary income, because it offsets ordinary depreciation.
 
 > **Example:** Panda Industries bought equipment for \$100,000 on January 1, 2024, and depreciates it straight-line over 10 years. (To keep the numbers round, the example ignores bonus depreciation and conventions, as the regulation's own example does.) On January 1, 2026, with an adjusted basis of \$80,000, it sells the equipment to Panda Retail for \$130,000, a **\$50,000** intercompany gain.
@@ -140,6 +192,39 @@ When B buys depreciable property from S, B depreciates its higher cost. S's gain
 > Panda Retail continues Panda Industries' depreciation on the first \$80,000 of its basis, \$10,000 a year, and depreciates the \$50,000 of extra basis as new 10-year property, \$5,000 a year, for a total of \$15,000. Each year, Panda Industries takes **\$5,000** of its gain into account as ordinary income. The group's net deduction stays at \$10,000, as if the sale had not happened.
 >
 > If Panda Retail sells the equipment to an outsider on January 1, 2028 for \$110,000, its basis is \$100,000 (\$130,000 - 2 × \$15,000), so it reports a \$10,000 gain, and Panda Industries takes the remaining **\$40,000** (\$50,000 - 2 × \$5,000) into account. The group's total gain is \$50,000, which equals \$110,000 minus the \$60,000 basis a single corporation would have had after four years of \$10,000 depreciation.
+
+```drawing
+# Depreciable asset: annual gain matches buyer's extra depreciation
+text: Two charts for Panda Industries' sale of equipment (basis $80,000) to Panda Retail for $130,000 ($50,000 intercompany gain), in thousands of dollars. On the left, each year Panda Retail deducts $15,000 of depreciation ($10,000 carryover plus $5,000 on the $50,000 step-up), and Panda Industries recognizes $5,000 of ordinary income to offset it, keeping the group's net annual deduction at $10,000. On the right, Panda Industries recognizes $5,000 in 2026 and $5,000 in 2027, then releases the remaining $40,000 upon the January 1, 2028 outside sale for $110,000, joining Panda Retail's $10,000 gain for a $50,000 total group gain.
+[left 45]
+cap Annual deduction match (2026 and 2027, $K)
+bridge h=320 $
+- (start) B's depr. // deduction | 15
+- S's ord. // gain | -5
+- (total) green Group net // deduction | 10
+small Matches single-corp depreciation ($10,000/yr)
+[right]
+cap Gain recognized by year ($ in thousands)
+columns h=320 $
+- green 2026 // S match | 5
+- green 2027 // S match | 5
+- green 2028 // S release | 40
+- dark 2028 // B's own | 10
+small 2028 group gain ($50,000) = $110,000 price minus $60,000 single-corp basis
+[phone]
+cap Annual deduction match (2026 and 2027)
+table Item | Annual amount
+- Panda Retail (B) depreciation | $15,000
+- Less: Panda Industries (S) ordinary gain | (5,000)
+- (total) Net group depreciation deduction | $10,000
+cap Gain recognized by year ($ in thousands)
+columns h=280 $
+- green 2026 // S match | 5
+- green 2027 // S match | 5
+- green 2028 // S release | 40
+- dark 2028 // B's own | 10
+small 2028 group gain ($50,000) = $110,000 price minus $60,000 single-corp basis
+```
 
 <MultipleChoice id="MCQ-TCP-00300">
 
@@ -214,6 +299,8 @@ Bear Co.'s intercompany item is its \$50,000 fee less the \$30,000 it spent on t
 </MultipleChoice>
 
 ### Intercompany Dividends {/* #intercompany-dividends */}
+
+<Picture name="loss-inside" />
 
 A dividend from one member to another is **excluded** from the receiving member's gross income. No DRD is claimed on it, and it does not count in the DRD limit. Instead, the parent reduces its basis in the paying subsidiary's stock (see [Basis in Subsidiary Stock](#basis-in-subsidiary-stock)). Dividends from corporations **outside** the group, even ones the parent owns 79% of, are included in income and get the regular DRD.
 
@@ -295,7 +382,25 @@ Kodiak Realty's \$40,000 loss on the distribution (\$110,000 - \$150,000) is an 
 
 ### The Acceleration Rule {/* #the-acceleration-rule */}
 
+<Picture name="three-folders" />
+
 Sometimes the matching rule can no longer work, because S or B is leaving the group, or because the property leaves in a way that will never produce a matching item for B. In that case, the **acceleration rule** takes S's remaining deferred item into account immediately before the event. If Panda Industries sold all of Panda Retail's stock in the depreciation example above at the end of 2027, Panda Industries would take its remaining \$40,000 of deferred gain into account on the group's 2027 return.
+
+```drawing
+# Acceleration rule: remaining gain comes due when S or B leaves
+text: Timeline applying the acceleration rule to Panda Industries' $50,000 deferred gain on equipment sold to Panda Retail on January 1, 2026. Under the matching rule, Panda Industries recognizes $5,000 in 2026 and $5,000 in 2027 to offset Panda Retail's extra depreciation. When Panda Industries sells Panda Retail's stock at the end of 2027, the matching rule can no longer operate, so the remaining $40,000 deferred gain is accelerated immediately before departure on the group's 2027 consolidated return. Acceleration triggers whether the buying member (B) leaves, the selling member (S) leaves, or the property leaves without a matching item.
+timeline 0..24 pad=100
+- span gray 0..12 2026
+- span green 12..24 2027 (exit year)
+- 0 w=280 Jan 1, 2026 ;; $50,000 gain deferred
+- 6 w=260 2026 matching ;; $5,000 recognized
+- 16 w=260 2027 matching ;; $5,000 recognized
+- 24 w=340 Dec 31, 2027: B leaves ;; Remaining $40,000 accelerated
+list tight
+- Buying member (B) leaves ;; Remaining deferred gain or loss comes due immediately before exit
+- Selling member (S) leaves ;; Same acceleration on the group's return before S leaves
+- Non-matching exit ;; Triggered if property leaves the group without producing a matching item for B
+```
 
 <MultipleChoice id="MCQ-TCP-00308">
 
@@ -357,6 +462,8 @@ Each member's 2026 results, computed as if it filed alone, are:
 | §1231 gain (loss) | | (\$20,000) | \$50,000 |
 | Charitable contributions | \$30,000 | \$25,000 | \$0 |
 
+<Picture name="books-close" />
+
 The intercompany transactions behind these figures are:
 
 - **Inventory.** Bear Co. sold goods that cost \$200,000 to Cub Supply for \$300,000. Bear Co.'s ordinary income includes the \$100,000 profit. Cub Supply resold 70% of the goods to customers in 2026, so its cost of goods sold includes \$210,000 for them, and 30% are in its ending inventory.
@@ -386,12 +493,16 @@ The other items involve outsiders. Bear Co. sold stock of an unrelated company a
 | **Consolidated taxable income** | **\$545,200** |
 | **Tax at 21%** | **\$114,492** |
 
+<Picture name="hourglass" />
+
 Walking through the steps:
 
 - **Intercompany items.** Only the inventory profit on goods still inside the group and the land gain are deferred. The \$70,000 of inventory profit on goods Cub Supply resold stays in income, because the group sold those goods to outsiders. The interest and fees need no entry, and the intercompany dividend is simply left out.
 - **§1231 and capital items.** Netting the group's §1231 items gives a \$30,000 net gain, which becomes long-term capital gain and absorbs Bear Co.'s \$20,000 capital loss. On its own return, Bear Co. could not have deducted that loss at all this year.
 - **Charitable contributions.** The group's contributions total \$55,000. The floor is \$6,200 and the cap is \$62,000. Because the contributions do not exceed the cap, the group deducts \$48,800, and the \$6,200 below the floor is lost for good rather than carried forward.
 - **DRD.** The DRD limit, 65% × \$571,200 = \$371,280, is far above the \$26,000 DRD, so it does not apply.
+
+<Picture name="ledger" />
 
 Because the DRD limit is measured on CTI, one member's loss can make it bind even when the member that received the dividend has plenty of income of its own. The limit still does not apply if the full DRD would create or increase a consolidated NOL.
 
@@ -445,6 +556,30 @@ Bear Co.'s separate figure is \$700,000 of income before the charitable deductio
 
 Consolidation lowers 2026 taxable income by **\$255,100** and the tax by **\$53,571**. The pieces are Kodiak Realty's \$100,000 loss, used now instead of carried forward; \$130,000 of deferred intercompany gain (\$30,000 on inventory and \$100,000 on land); Bear Co.'s \$20,000 capital loss, absorbed by the group's §1231 gain; and a charitable deduction that is \$5,100 larger. Most of this is timing. The deferred gains come back in 2027, and on separate returns the NOL and capital loss would have carried forward to later years, usable only if those members had enough income of the right kind. The intercompany dividend changes nothing: separately, Bear Co. would have deducted all of it.
 
+```drawing
+# What consolidation changed for the Bear Co. group in 2026
+text: Bridge from the Bear Co. group's combined separate taxable income of $800,300 to its consolidated taxable income of $545,200, in thousands of dollars. Consolidation deducts Kodiak Realty's $100,000 net loss immediately, defers $30,000 of Bear Co.'s unsold inventory profit and $100,000 of Cub Supply's land gain, absorbs Bear Co.'s $20,000 capital loss against the group's net §1231 gain, and adds $5,100 of charitable deduction. Taxable income drops by $255,100, reducing 2026 tax at 21% by $53,571 (from $168,063 to $114,492).
+bridge h=440 $
+- (start) Separate // total | 800.3
+- Kodiak // loss | -100
+- Inv. // profit | -30
+- Land // gain | -100
+- Capital // loss | -20
+- Extra // charity | -5.1
+- (total) green 2026 // CTI | 545.2
+small In thousands of dollars. Tax at 21% falls by $53,571 (from $168,063 to $114,492)
+[phone]
+table Separate to consolidated (2026) | Amount
+- Combined separate TI | $800,300
+- Use Kodiak's current loss | (100,000)
+- Defer unsold inventory profit | (30,000)
+- Defer intercompany land gain | (100,000)
+- Absorb Bear's capital loss | (20,000)
+- Extra charitable deduction | (5,100)
+- (total) Consolidated taxable income | $545,200
+small Tax at 21% falls by $53,571 (from $168,063 to $114,492)
+```
+
 <MultipleChoice id="MCQ-TCP-00312">
 
 Bear Co. and its wholly owned subsidiary Cub Supply Inc. have always filed separate returns. Bear Co.'s separate 2026 taxable income is \$700,000, including a \$60,000 gain on land sold to Cub Supply, which still holds it. Cub Supply has a \$250,000 operating loss for 2026, its first loss. There are no other intercompany or consolidated items. By how much would filing a consolidated return for 2026 reduce the corporations' combined 2026 federal income tax?
@@ -463,6 +598,8 @@ Filed separately, Bear Co. pays 21% × \$700,000 = \$147,000, and Cub Supply pay
 </MultipleChoice>
 
 ### 2027: The Land Leaves the Group {/* #2027-the-land-leaves-the-group */}
+
+<Picture name="weigh-dates" />
 
 In 2027, Cub Supply sells the rest of the goods it bought from Bear Co. to customers, and on October 1, 2027, Kodiak Realty sells the land to an unrelated buyer for \$280,000. The members' ordinary results, computed as if each filed alone, are Bear Co. \$650,000, Cub Supply \$180,000, and Kodiak Realty (\$60,000), and there are no other capital, §1231, dividend, or charitable items.
 
@@ -507,6 +644,8 @@ Each year's inventory adjustment has two parts. Profit deferred at the end of 20
 
 ## Basis in Subsidiary Stock {/* #basis-in-subsidiary-stock */}
 
+<Picture name="packages" />
+
 Because a subsidiary's income is taxed on the group's return, the parent's basis in the subsidiary's stock has to move with it. Otherwise, selling the subsidiary would tax its earnings a second time, or let the group deduct the subsidiary's losses twice. The **investment adjustment** rules adjust the parent's basis in each subsidiary's stock at the end of every year:
 
 | Increases basis | Decreases basis |
@@ -518,6 +657,37 @@ Because a subsidiary's income is taxed on the group's return, the parent's basis
 A deferred intercompany gain changes basis only when it is taken into account. If the negative adjustments exceed the parent's basis, the result is negative basis, called an **excess loss account**, which is taken into income if the parent sells the stock or the subsidiary leaves the group.
 
 > **Example:** At the start of 2026, Bear Co.'s basis in its Kodiak Realty stock is \$800,000. In the worked case, the group uses Kodiak's \$150,000 ordinary loss and \$50,000 §1231 gain, a net taxable loss of \$100,000. Assume no tax is allocated to Kodiak and it pays no dividends. Bear Co.'s basis falls to **\$700,000**. In 2027, Kodiak's \$60,000 loss and its \$30,000 gain on the land together reduce the basis by another \$30,000, to **\$670,000**. Cub Supply's \$100,000 land gain increases Bear Co.'s basis in Cub Supply in 2027, the year it is taken into account, not 2026. Cub Supply's \$60,000 dividend in 2026 reduces that basis.
+
+```drawing
+# Subsidiary stock basis rollforward and excess loss account
+text: Investment adjustment rollforward for Bear Co.'s basis in Kodiak Realty stock, in thousands of dollars. Basis starts 2026 at $800,000, falls by $100,000 for Kodiak's 2026 net loss used by the group to $700,000, and falls by $30,000 for its 2027 net loss used to $670,000. Annual investment adjustments add taxable income and tax-exempt income, and subtract losses used by the group, nondeductible expenses (including allocated federal tax), and distributions to the parent. If reductions exceed basis, the negative balance is an excess loss account (ELA), taken into income when the parent sells the stock or the subsidiary leaves the group.
+[left 46]
+cap Bear Co.'s basis in Kodiak Realty ($ in thousands)
+bridge h=340 $
+- (start) Start // 2026 | 800
+- 2026 // net loss | -100
+- 2027 // net loss | -30
+- (total) green End // 2027 | 670
+small Deferred intercompany gains adjust basis only when recognized
+[right]
+cap Annual investment adjustments and ELA
+list tight
+- (v) Increases basis ;; Taxable income in CTI and tax-exempt income (including excluded group dividends)
+- (x) Decreases basis ;; Losses used by the group, allocated federal tax, and distributions paid to parent
+- (!) Excess loss account (ELA) ;; Basis can go below $0; negative basis is taken into income on stock sale or departure
+[phone]
+cap Bear Co.'s basis in Kodiak Realty
+table Step | Basis
+- Start of 2026 | $800,000
+- 2026 net loss used | (100,000)
+- 2027 net loss used | (30,000)
+- (total) End of 2027 | $670,000
+cap Annual investment adjustments and ELA
+list tight
+- (v) Increases basis ;; Taxable income in CTI and tax-exempt income (including excluded group dividends)
+- (x) Decreases basis ;; Losses used by the group, allocated federal tax, and distributions paid to parent
+- (!) Excess loss account (ELA) ;; Basis can go below $0; negative basis is taken into income on stock sale or departure
+```
 
 <MultipleChoice id="MCQ-TCP-00314">
 
@@ -554,6 +724,8 @@ The investment adjustments reduce Bear Co.'s basis in Kodiak Realty's stock by t
 </MultipleChoice>
 
 ### Tiered Subsidiaries {/* #tiered-subsidiaries */}
+
+<Picture name="delivery-truck" />
 
 Many groups are chains: the parent owns a subsidiary that owns a subsidiary of its own. The investment adjustments are then made from the **lowest tier up**. A lower-tier subsidiary's items adjust its owner's basis in its stock first, and that adjustment is carried up into the owner's own adjustment, so the parent's basis in a middle-tier subsidiary reflects the results of every member below it.
 

@@ -10,7 +10,7 @@ links: At-risk and passive losses: the chapter, practice questions, and simulati
 
 ```screen
 [left 42]
-image rent-to-himself 4:3 ;; A brown bear in a print shop, handing an envelope of rent to himself in a mirror
+image own-mirror 1:1 w=430
 [right]
 # Can Vince's rent soak up his losses?
 table Vince's plan for 2026 | Amount
@@ -85,10 +85,13 @@ Now, back to the plan. [g1] The shop pays rent, [g2] and Vince gets it. It's the
 
 ```screen
 # Only income from his own shop is different
+[left 70]
 table Who rents the building | The year | It is
 - @o1 His own shop | Makes $50,000 | @p1 Not passive
 - @o2 His own shop | Loses $10,000 | @p2 Passive
 - @o3 A dentist | Makes $50,000 | @p3 Passive
+[right]
+image loss-four-hurdles 1:1 w=340
 ```
 
 Let's change the facts, and see how far this goes. [o1] His own shop rents the building, and he makes money. [p1] That's not passive. [o2] What if it loses $10,000, after the repairs? You'd expect that to turn around, too. It doesn't. [p2] A loss is still an ordinary rental loss, so it's passive, and it goes into the pile. He loses both ways. [o3] Now a dentist rents the building, for the same money. Vince doesn't work for the dentist, so there's no self-rental. [p3] It's passive income, and it covers $50,000 of his losses. So before you call any rent passive, look at the tenant, and ask what the owner does there.
@@ -104,6 +107,7 @@ table Carmen, who is single, in 2026 | Amount
 - @f3 Modified adjusted gross income | $114,000
 [right]
 countdown
+image hurdles 1:1 w=280
 --- @work
 # The $12,000 comes off the loss, not the allowance
 [left 48]
@@ -126,10 +130,13 @@ I said that there's a rental that gets some help. It's the $25,000 allowance fro
 
 ```screen
 # Three kinds of owners get no allowance
+[left 64]
 list plain
 - @n1 (x) A limited partner ;; Even with a large share
 - @n2 (x) Anybody who owns less than 10%
 - @n3 (x) Anybody at $150,000 or more ;; Of modified adjusted gross income
+[right]
+image partnership-basis-stepup 1:1 w=380
 ```
 
 And some people get no allowance at all. [n1] A limited partner doesn't, even with a big share. So Vince can't use it for the storage units. [n2] Somebody who owns less than 10% doesn't, however much they help. [n3] And by $150,000 of income, it's gone for everybody.
@@ -138,11 +145,14 @@ And some people get no allowance at all. [n1] A limited partner doesn't, even wi
 
 ```screen
 # Net the pile, then split what is left
+[left 66]
 recap
 - @r1 Look at the tenant | @r1b Rent from your own business stays out
 - @r2 Net everything passive | @r2b Income covers losses
 - @r3 Use the allowance, if there is one | @r3b On what is left
 - @r4 Split the rest | @r4b By the size of each loss
+[right]
+image loss-inside 1:1 w=360
 ```
 
 So here's the order. [r1] First, look at who's renting. [r1b] Net rent from your own business stays out of the pile. [r2] Then net everything that's passive. [r2b] The income covers the losses. [r3] If there's a rental that the owner helps to manage, use the allowance, [r3b] on what's left. [r4] And split the rest among the losses, [r4b] by their size. Never give a share to an activity that made money.

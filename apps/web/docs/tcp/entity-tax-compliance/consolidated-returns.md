@@ -5,6 +5,8 @@ description: "Consolidated tax returns: affiliated groups, consolidated taxable 
 
 # Consolidated Returns
 
+<Picture name="bakery" />
+
 A parent corporation and its subsidiaries are separate taxpayers, and each could file its own Form 1120. If the parent owns at least 80% of each subsidiary, the group can choose instead to file one **consolidated return** and pay tax on the income of the group as a whole. One member's loss then offsets another member's income in the same year, and a profit earned by selling to another member is not taxed until the group deals with an outsider. In exchange, the group accepts a long set of regulations, a binding election, and joint responsibility for the tax.
 
 The TCP blueprint tests consolidated returns in two tasks. At the **Remembering and Understanding** level: "Recall the requirements for filing a consolidated federal Form 1120" (the U.S. Corporation Income Tax Return). At the **Application** level: "Calculate taxable income for a consolidated federal Form 1120 ... including elimination of intercompany transactions." Expect a multiple-choice question about which corporations can join a group, and a simulation that hands you each member's results and a list of intercompany transactions and asks for consolidated taxable income.
@@ -17,16 +19,63 @@ This chapter covers who may file and what the election commits the group to, the
 
 ### The Affiliated Group {/* #the-affiliated-group */}
 
+<Picture name="oven" />
+
 Only an **affiliated group** may file a consolidated return. Under §1504(a), an affiliated group is one or more chains of **includible corporations** connected through stock ownership with a **common parent** that is itself an includible corporation, where:
 
 1. The common parent **directly** owns stock with at least **80% of the total voting power and at least 80% of the total value** of at least one other includible corporation.
 2. Every other member is owned at the same 80% vote **and** value level by one or more of the other members, directly.
 
-Both tests must be met. Owning 80% of the votes but only 75% of the value is not enough. Plain nonvoting preferred stock is left out of the count, so issuing it to outsiders does not break affiliation. To be left out, the stock must meet all four tests in §1504(a)(4): it is not entitled to vote; it is limited and preferred as to dividends and does not share significantly in the corporation's growth; its redemption and liquidation rights do not exceed its issue price plus a reasonable premium; and it is not convertible into another class of stock. Preferred stock that fails any of them counts in the vote and value tests like common stock.
+Both tests must be met. Owning 80% of the votes but only 75% of the value is not enough. Plain nonvoting preferred stock is left out of the count, so issuing it to outsiders does not break affiliation. To be left out, the stock must meet all four statutory tests: it is not entitled to vote; it is limited and preferred as to dividends and does not share significantly in the corporation's growth; its redemption and liquidation rights do not exceed its issue price plus a reasonable premium; and it is not convertible into another class of stock. Preferred stock that fails any of them counts in the vote and value tests like common stock.
+
+<Picture name="two-books" />
 
 Ownership can be combined. If Bear Co. owns 60% of Den Builders Inc. and Cub Supply, a Bear Co. subsidiary, owns another 25%, the members together own 85% and Den Builders is a member. What cannot be combined is ownership by **individuals**. Two corporations owned by the same person are a brother-sister controlled group, but there is no parent corporation, so they cannot file a consolidated return.
 
 An **includible corporation** is any corporation except those listed in §1504(b): tax-exempt organizations, life insurance companies (unless the group elects to include them), **foreign corporations**, RICs and REITs, DISCs, and **S corporations**. A wholly owned foreign subsidiary therefore stays outside the group, although its earnings may still reach the parent through the CFC rules in [C Corporations](./c-corporations.md#controlled-foreign-corporations).
+
+```drawing
+# Affiliated group: 80% vote and value chain vs. excluded entities
+text: Ownership diagram for an affiliated group under §1504. Bear Co., the common parent C corporation, directly owns 100% of Cub Supply Inc. Bear Co. owns 60% of Den Builders Inc. and Cub Supply owns 25%, combining to 85% vote and value so Den Builders is also a member. On the right, entities excluded from the group: corporations where vote or value falls below 80% (such as 80% vote and 75% value), brother-sister corporations owned by an individual, and §1504(b) excluded entity types (foreign corporations, S corporations, REITs, RICs, tax-exempt organizations, DISCs, and life insurance companies). Plain nonvoting, nonconvertible, limited preferred stock is ignored in both 80% tests.
+svg h=480
+<rect x="210" y="16" width="440" height="100" rx="10" style="fill:var(--tint);stroke:var(--green);stroke-width:3" />
+<text x="430" y="58" text-anchor="middle" font-weight="500">Bear Co.</text>
+<text class="ax sm" x="430" y="96" text-anchor="middle">Common parent</text>
+<path d="M310 116V166H190V216" fill="none" style="stroke:var(--green);stroke-width:4" />
+<text class="sm" x="180" y="152" text-anchor="end" style="fill:var(--green-text)" font-weight="500">100%</text>
+<rect x="10" y="216" width="360" height="100" rx="10" style="fill:var(--tint);stroke:var(--green);stroke-width:3" />
+<text x="190" y="258" text-anchor="middle" font-weight="500">Cub Supply Inc.</text>
+<text class="ax sm" x="190" y="296" text-anchor="middle">100% direct member</text>
+<path d="M550 116V344" fill="none" style="stroke:var(--green);stroke-width:4" />
+<text class="sm" x="568" y="242" style="fill:var(--green-text)" font-weight="500">60% direct</text>
+<path d="M190 316V400H410" fill="none" style="stroke:var(--green);stroke-width:4" />
+<text class="sm" x="300" y="384" text-anchor="middle" style="fill:var(--green-text)" font-weight="500">25% via Cub</text>
+<rect x="410" y="344" width="510" height="114" rx="10" style="fill:var(--tint);stroke:var(--green);stroke-width:3" />
+<text x="665" y="388" text-anchor="middle" font-weight="500">Den Builders Inc.</text>
+<text class="sm" x="665" y="432" text-anchor="middle" style="fill:var(--green-text)">60% + 25% = 85% (member)</text>
+<path class="gr" d="M966 16V464" />
+<text x="1008" y="52" font-weight="500">Excluded from the group (§1504)</text>
+<text x="1008" y="122" font-weight="500">Split vote and value</text>
+<text class="ax sm" x="1008" y="162">80% vote with 75% value fails</text>
+<text x="1008" y="230" font-weight="500">Brother-sister corporations</text>
+<text class="ax sm" x="1008" y="270">Individual ownership never counts</text>
+<text x="1008" y="338" font-weight="500">Excluded entity types (§1504(b))</text>
+<text class="ax sm" x="1008" y="378">Foreign corps, S corps, REITs, RICs,</text>
+<text class="ax sm" x="1008" y="418">tax-exempt orgs, DISCs, life insurers</text>
+small Plain nonvoting, nonconvertible, limited preferred stock is ignored in both 80% tests.
+[phone]
+cap Included: ≥80% vote and value chain
+tree
+- Bear Co. ;; Common parent (C corp)
+  - Cub Supply Inc. ;; 100% direct
+  - Den Builders Inc. ;; 60% Bear + 25% Cub = 85% combined
+cap Excluded from the group (§1504)
+list x tight
+- Split vote and value ;; 80% vote with 75% value fails
+- Brother-sister corporations ;; Individual ownership never combines
+- Excluded entity types (§1504(b)) ;; Foreign corps, S corps, REITs, RICs, tax-exempt orgs, DISCs, life insurers
+small Plain nonvoting, nonconvertible, limited preferred stock is ignored in both 80% tests.
+```
 
 <MultipleChoice id="MCQ-TCP-00263">
 
@@ -121,6 +170,8 @@ Under the consolidated return regulations, every corporation that was a member o
 
 #### Every Member Is Included {/* #every-member-is-included */}
 
+<Picture name="loss-inside" />
+
 The election is made for the group, not corporation by corporation. Once the group files a consolidated return, every includible corporation that is a member at any time during a later year is part of that year's return for the time it is a member. The group cannot leave out a subsidiary because it would rather keep that subsidiary's losses for the subsidiary's own future income, or because a profitable member's income would use up the other members' losses. A corporation that the group buys during the year comes in on the terms in [Members Joining and Leaving](#members-joining-and-leaving) below, from the day after it is bought.
 
 Filing a separate return does not get a member out. If a member of a group that must file a consolidated return files its own return instead, or its income is simply left off the group's return, the member's tax is still computed on a consolidated basis, and whatever was assessed or paid on its separate return is treated as assessed or paid on the consolidated return. A member gets out only by ceasing to be a member, and the group as a whole can stop filing consolidated returns only with the IRS permission described in the table above.
@@ -143,6 +194,8 @@ Once the Bear Co. group files consolidated returns, every includible corporation
 </MultipleChoice>
 
 #### Extensions and Estimated Tax {/* #extensions-and-estimated-tax */}
+
+<Picture name="schedule-1a-deductions" />
 
 Two more administrative rules follow from treating the group as one taxpayer.
 
@@ -186,15 +239,36 @@ For its first two consolidated return years, 2026 and 2027, the Panda group may 
 
 ### Members Joining and Leaving {/* #members-joining-and-leaving */}
 
+<Picture name="three-folders" />
+
 A corporation becomes or stops being a member **at the end of the day** its ownership changes, and its tax year ends at that point. Its income for the part of the year before it joins goes on its own separate return (or another group's consolidated return), and its income from the next day on goes on the group's return. The same split happens in reverse when a member leaves. Unless the parties elect to allocate the year's items ratably by day, each part of the year uses the member's actual results. A new member whose tax year differs from the parent's files a separate return for the short year that ends on the day it joins, and from the next day it uses the common parent's tax year.
+
+<Picture name="filing-cabinet" />
 
 Leaving has three further consequences:
 
 - **Deferred intercompany items come due.** Any gain or loss deferred on transactions between the departing member and the rest of the group is taken into account immediately before the member leaves, on the group's return (the acceleration rule, in [Intercompany Transactions in Consolidated Returns](./intercompany-transactions-in-consolidated-returns.md#the-acceleration-rule)).
 - **The member takes its share of the losses.** Consolidated NOLs and capital losses that are attributable to the departing member and not used by the group in the year of departure go with it to its separate returns.
-- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule (§1504(a)(3)).
+- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule.
 
 A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
+
+```drawing
+# Mid-year departure cutoff and the 61-month reentry bar
+text: Timeline for a member leaving a consolidated group mid-year. From January 1 through the end of the departure day, the member's items go on the group's consolidated return; immediately before exit, deferred intercompany items accelerate and unused CNOL shares depart with the member. From the next day through year-end, the member files a separate short-period return. After that exit tax year ends, a 60-month (5-year) bar prevents the member from rejoining the same group's consolidated return until the 61st month, unless the IRS grants a waiver.
+timeline 0..12 pad=100
+- span green 0..3.5 Consolidated return
+- span gray 3.5..6.8 Separate return
+- span dark 6.8..12 5-year bar (60 months)
+- 0 w=220 Jan 1 ;; Tax year starts
+- 3.5 w=380 End of exit day ;; Deferred items accelerate
+- 6.8 w=320 Exit year ends ;; 60-month bar starts
+- 12 w=330 61st month ;; Earliest reentry (no waiver)
+list tight
+- End-of-day rule ;; Membership starts or ends at the close of the ownership-change day
+- Departing losses ;; Unused CNOL and capital loss shares attributed to the member leave with it
+- Separate due date ;; Parent's Form 7004 does not extend the departing member's short-period return
+```
 
 <MultipleChoice id="MCQ-TCP-00270">
 
@@ -232,11 +306,36 @@ A corporation becomes a member at the end of the day its ownership changes, and 
 
 #### Allocating the Year Ratably {/* #allocating-the-year-ratably */}
 
+<Picture name="equal-shares" />
+
 Splitting a member's year at the day it joins or leaves normally means closing its books on that day: its actual income through that day goes on one return and its actual income after it on the other. The regulations offer a simpler choice. The member and the common parent of each group involved may make an irrevocable election to allocate the member's items **ratably**. The items for the member's whole original tax year are spread evenly over its days, and each return gets the days that belong to it. The election is available only if the member is not required to change its tax year or its accounting method because it joined or left. Sloth Security in the question above, which had to give up its June 30 year, closes its books instead.
 
 **Extraordinary items** are never spread. Each goes to the day it occurs. They include gains and losses from selling capital assets and §1231 property, income from the discharge of debt, items from settling a tort claim, and compensation deductions connected with the change in membership.
 
 > **Example:** Cub Supply leaves the Bear Co. group at the end of the day on June 30, 2026, and keeps the calendar year, and the parties make the ratable election. Cub Supply's ordinary income for 2026 is \$365,000, or \$1,000 a day. The group's return includes its first 181 days, \$181,000, and Cub Supply's separate return the other 184 days, \$184,000, whatever its actual results were in each part of the year. Cub Supply also sold equipment at a \$50,000 §1231 gain on March 1. That gain is an extraordinary item, so all of it goes on the group's return.
+
+```drawing
+# Ratable daily allocation vs. extraordinary items (Cub Supply, 2026)
+text: Cub Supply leaves the Bear Co. group at the end of June 30, 2026, and elects ratable allocation. Its $365,000 of ordinary income spreads evenly at $1,000 per day: $181,000 (181 days) goes on the consolidated return and $184,000 (184 days) goes on Cub Supply's separate return. Its $50,000 §1231 gain on March 1 is an extraordinary item that is never spread, so all $50,000 goes on the consolidated return, bringing the group's total to $231,000 versus $184,000 on Cub Supply's separate return.
+[left 56]
+cap Ordinary income: $365,000 ($1,000/day, spread ratably)
+stack max=365000
+- (mark) 181000 June 30 exit
+- green 181000 $181,000 ;; 181 days (group)
+- gray 184000 $184,000 ;; 184 days (separate)
+cap March 1 §1231 gain: $50,000 (extraordinary, never spread)
+stack max=365000
+- dark 50000 $50,000 ;; 100% to group return
+small Election unavailable if the member must change its tax year or accounting method
+[right]
+cap Total 2026 income reported ($ in thousands)
+columns h=300 $ stacked
+- (legend) green Ordinary (ratable)
+- (legend) dark §1231 gain (extraordinary)
+- Group return // (Jan 1-Jun 30) | 181 | 50
+- Separate return // (Jul 1-Dec 31) | 184
+small Group total: $231,000; Separate return: $184,000
+```
 
 <MultipleChoice id="MCQ-TCP-00272">
 
@@ -273,6 +372,8 @@ Salmon Logistics joins at the end of the day on April 30, so the group's return 
 </MultipleChoice>
 
 ### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
+
+<Picture name="unequal-shares" />
 
 Most groups that qualify do elect, because the main benefits are large and current:
 
@@ -313,6 +414,8 @@ Consolidation lets Kodiak Realty's 2026 operating loss offset Bear Co.'s 2026 in
 
 ### The Order of the Computation {/* #the-order-of-the-computation */}
 
+<Picture name="warehouse" />
+
 The regulations build **consolidated taxable income (CTI)** in layers. Think of it as adding up the members, cleaning out what happened inside the group, and then computing the items that have group-wide limits once, on the totals.
 
 1. **Compute each member's separate taxable income** under the normal corporate rules, but leave out the items in step 3: capital gains and losses, §1231 gains and losses, charitable contributions, the DRD, and NOL deductions.
@@ -320,7 +423,50 @@ The regulations build **consolidated taxable income (CTI)** in layers. Think of 
 3. **Compute the consolidated items on group totals**: the consolidated net §1231 gain or loss, consolidated capital gain net income, the charitable deduction, the DRD for dividends from corporations outside the group, and the NOL deduction.
 4. **Apply the 21% rate** to CTI, and claim credits against the group's tax.
 
+<Picture name="shop" />
+
 If you studied consolidated financial statements for FAR, steps 1 and 2 will look familiar: the intercompany profit in ending inventory and on land is eliminated in much the same way (see [Consolidated Financial Statements](../../far/special-topics-and-transactions/consolidated-financial-statements.md#intercompany-land-and-depreciable-assets)). The tax rules differ in three ways. The threshold is 80% of vote and value rather than control. There is no noncontrolling interest: a subsidiary that is 85% owned is included in full. And the tax rules defer an intercompany gain by changing when the selling member reports it, not by restating the buyer's basis.
+
+```drawing
+# Four steps from separate returns to consolidated tax
+text: Four-step computation of consolidated taxable income. Step 1 computes each member's separate taxable income under normal corporate rules while leaving out group-level items. Step 2 adjusts for intercompany transactions: defer gains and losses on property inside the group, exclude intercompany dividends, and leave offsetting interest, rent, and fees unchanged. Step 3 computes consolidated items once on group totals: net §1231, net capital gains and losses, charitable deduction (1% floor, 10% cap), DRD on outside dividends, and 80% CNOL deduction. Step 4 applies the flat 21% tax rate and claims credits with no noncontrolling interest carve-out.
+svg h=420
+<text class="ax sm" x="200" y="34" text-anchor="middle">Step 1</text>
+<text class="ax sm" x="620" y="34" text-anchor="middle">Step 2</text>
+<text class="sm" x="1040" y="34" text-anchor="middle" fill="var(--green-text)" font-weight="500">Step 3</text>
+<text class="ax sm" x="1460" y="34" text-anchor="middle">Step 4</text>
+<trail y="74" stops="200, 620, 1040, 1460" />
+<text x="200" y="142" text-anchor="middle" font-weight="500">Separate TI</text>
+<text class="ax sm" x="200" y="194" text-anchor="middle">Each member's ordinary</text>
+<text class="ax sm" x="200" y="236" text-anchor="middle">income and deductions</text>
+<text class="ax sm" x="200" y="286" text-anchor="middle">Strip out Step 3 items</text>
+<text class="ax sm" x="200" y="328" text-anchor="middle">Include 100% of each</text>
+<text class="ax sm" x="200" y="370" text-anchor="middle">member (no NCI)</text>
+<text x="620" y="142" text-anchor="middle" font-weight="500">Intercompany</text>
+<text class="ax sm" x="620" y="194" text-anchor="middle">Defer property gains</text>
+<text class="ax sm" x="620" y="236" text-anchor="middle">and losses inside group</text>
+<text class="ax sm" x="620" y="286" text-anchor="middle">Exclude group dividends</text>
+<text class="ax sm" x="620" y="328" text-anchor="middle">Interest, rent, and fees</text>
+<text class="ax sm" x="620" y="370" text-anchor="middle">cancel out untouched</text>
+<text x="1040" y="142" text-anchor="middle" font-weight="500" fill="var(--green-text)">Group-level items</text>
+<text class="ax sm" x="1040" y="194" text-anchor="middle">Net §1231 and capital</text>
+<text class="ax sm" x="1040" y="236" text-anchor="middle">Charity: 1% floor, 10% cap</text>
+<text class="ax sm" x="1040" y="286" text-anchor="middle">Outside DRD (CTI limit)</text>
+<text class="ax sm" x="1040" y="328" text-anchor="middle">§163(j) interest limit</text>
+<text class="ax sm" x="1040" y="370" text-anchor="middle">CNOL (80% of CTI cap)</text>
+<text x="1460" y="142" text-anchor="middle" font-weight="500">Consolidated tax</text>
+<text class="ax sm" x="1460" y="194" text-anchor="middle">Apply flat 21% rate</text>
+<text class="ax sm" x="1460" y="236" text-anchor="middle">to final CTI</text>
+<text class="ax sm" x="1460" y="286" text-anchor="middle">Subtract group credits</text>
+<text class="ax sm" x="1460" y="328" text-anchor="middle">Every member is</text>
+<text class="ax sm" x="1460" y="370" text-anchor="middle">severally liable</text>
+[phone]
+list numbers
+- Separate TI ;; Each member's ordinary income and deductions (100% included, no NCI; strip out Step 3 items)
+- Intercompany adjustments ;; Defer property gains and losses inside the group; exclude intercompany dividends; interest, rent, and fees cancel out
+- Group-level items ;; Net §1231 and capital; charitable 1% floor and 10% cap; outside DRD; §163(j) interest limit; 80% CNOL cap
+- Consolidated tax ;; Apply flat 21% corporate rate to CTI and subtract group credits
+```
 
 <MultipleChoice id="MCQ-TCP-00275">
 
@@ -366,7 +512,7 @@ Separate taxable income is computed under the normal corporate rules, but withou
 | **DRD** | Dividends from corporations outside the group get the usual 50% or 65% DRD, with the taxable income limit measured on CTI |
 | **NOL deduction** | Consolidated NOL carryforwards are deducted up to **80%** of CTI computed before the NOL deduction |
 
-**Adjusted CTI**, the base for the charitable floor and cap, is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. A carryforward is not left out, so a consolidated NOL carryforward reduces the base. The 1% floor comes from the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) and applies to tax years beginning after December 31, 2025. The regulation for groups applies the percentage limits in §170(b)(2)(A), which now contain both the floor and the cap, to adjusted CTI, so a group meets its floor once, on its combined income. The single-corporation versions of these rules, with examples, are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md#charitable-contributions) chapter, including [the order in which the charitable deduction and the DRD are computed](../../reg/taxation-of-entities/c-corporation.md#putting-it-together).
+**Adjusted CTI**, the base for the charitable floor and cap, is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. A carryforward is not left out, so a consolidated NOL carryforward reduces the base. The 1% floor comes from the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) and applies to tax years beginning after December 31, 2025. The regulation for groups applies the corporate charitable percentage limits, which now contain both the floor and the cap, to adjusted CTI, so a group meets its floor once, on its combined income. The single-corporation versions of these rules, with examples, are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md#charitable-contributions) chapter, including [the order in which the charitable deduction and the DRD are computed](../../reg/taxation-of-entities/c-corporation.md#putting-it-together).
 
 Two other OBBBA changes reach a consolidated computation. The **§163(j)** limit on business interest is computed once for the group, on consolidated adjusted taxable income, which for tax years beginning after 2024 again adds back depreciation and amortization; interest on loans between members is ignored for this purpose. And while OBBBA made **100% bonus depreciation** permanent for property acquired after January 19, 2025, a member that buys used property from another member cannot claim it, because property acquired from a member of the same controlled group does not qualify.
 
@@ -406,6 +552,8 @@ Capital and §1231 items are consolidated items, netted across all members. The 
 
 #### The Business Interest Limit {/* #the-business-interest-limit */}
 
+<Picture name="tilted-scale" />
+
 The §163(j) limit works for a group the way the charitable limits do: it is computed once, on group totals, rather than member by member. First, the group decides whether the limit applies at all. The small business exemption turns on average annual gross receipts, and the receipts of all the members are combined for that test, so a group cannot escape the limit by spreading its business among small subsidiaries.
 
 If the limit applies, the group may deduct business interest expense up to its **business interest income plus 30% of its adjusted taxable income (ATI)**. Each figure is the total for all members, and interest on loans between members is left out of all three: it is neither business interest expense nor business interest income, and it does not change ATI. ATI is, broadly, CTI computed without business interest expense or income, the NOL deduction, depreciation, and amortization. Interest that the limit disallows carries forward indefinitely and is treated as business interest expense in the next year.
@@ -435,11 +583,52 @@ The group computes one §163(j) limit. The intercompany interest is ignored, so 
 
 ### The CNOL and the 80% Limit {/* #the-cnol-and-the-80-limit */}
 
+<Picture name="four-envelopes" />
+
 If the group's deductions exceed its income, the result is a **consolidated net operating loss (CNOL)**. It follows the single-corporation NOL rules in [C Corporations](./c-corporations.md#net-operating-losses): for a loss arising after 2017, no carryback (except for farming losses), an indefinite carryforward, and a deduction limited to **80% of CTI** computed before the NOL deduction (see [Carryforward and the 80% Limit](./c-corporations.md#carryforward-and-the-80-limit)).
 
 The CNOL belongs to the group, but it is also **attributed to the members** that produced it, in proportion to their separate losses. The attribution matters when a member leaves, because the departing member takes its share with it.
 
 > **Example:** In 2025, Panda Industries has \$100,000 of income and its subsidiary Panda Retail has a \$500,000 loss, so the Panda group has a **\$400,000** CNOL. Panda Retail is the only member with a loss, so the whole CNOL is attributed to it. In 2026, the group's CTI before the NOL deduction is \$300,000. The deduction is limited to 80% × \$300,000 = **\$240,000**, so CTI is \$60,000 and the tax is \$12,600. The remaining **\$160,000** carries forward to 2027. If Panda Industries sold Panda Retail's stock, Panda Retail would take whatever part of the \$160,000 the group had not used in the year of the sale.
+
+```drawing
+# Panda group's CNOL creation and 80% annual limit
+text: Two-year CNOL illustration for the Panda group. In 2025, Panda Industries' $100,000 income minus Panda Retail's $500,000 loss creates a $400,000 CNOL attributed entirely to Panda Retail. In 2026, on $300,000 of CTI before NOL, the 80% limit allows a $240,000 CNOL deduction, leaving $60,000 of CTI ($12,600 tax) and $160,000 of unused CNOL carried forward to 2027. If Panda Retail leaves the group, its unused share goes with it.
+[left 45]
+cap 2025: CNOL created ($ in thousands)
+bridge h=300 $
+- (start) Panda // Ind. | 100
+- Panda // Retail | -500
+- (total) green 2025 // CNOL | -400
+small 100% attributed to Panda Retail (only loss member)
+[right]
+cap 2026 CTI before NOL: $300,000
+stack max=300000
+- (mark) 240000 80% limit
+- green 240000 $240,000 ;; CNOL deducted
+- dark 60000 $60,000 ;; Taxed ($12,600)
+cap 2025 CNOL carryforward: $400,000
+stack max=400000
+- green 240000 $240,000 ;; Used in 2026
+- gray 160000 $160,000 ;; Carried to 2027
+small Unused $160,000 leaves with Panda Retail if sold
+[phone]
+cap 2025: CNOL created
+table Member | 2025 result
+- Panda Industries | $100,000
+- Panda Retail | (500,000)
+- (total) 2025 CNOL (to Panda Retail) | ($400,000)
+cap 2026 CTI before NOL: $300,000
+stack max=300000
+- (mark) 240000 80% limit
+- green 240000 $240,000 ;; CNOL deducted
+- dark 60000 $60,000 ;; CTI ($12,600 tax)
+cap 2025 CNOL carryforward: $400,000
+stack max=400000
+- green 240000 $240,000 ;; Used in 2026
+- gray 160000 $160,000 ;; Carried to 2027
+small Unused $160,000 leaves with Panda Retail if sold
+```
 
 When more than one member has a loss, the CNOL is split among them by their **separate NOLs**, each computed from that member's own items as if it were the only member. A member with income gets no share, and its income does not reduce any one member's portion; it reduces the CNOL as a whole.
 
@@ -479,6 +668,8 @@ The 2024 loss arose while Panda Retail was a member, so it is the group's CNOL. 
 
 ### Losses Brought Into the Group: SRLY and §382 {/* #losses-brought-into-the-group-srly-and-382 */}
 
+<Picture name="marked-return" />
+
 A group cannot buy a loss corporation and use its old NOLs freely against the group's income. Two rules limit losses that a member brings with it.
 
 The **separate return limitation year (SRLY)** rule applies to a loss that arose in a year when the member was not part of the group. The group may deduct that loss only to the extent of the loss member's own **cumulative contribution** to CTI since it joined, in effect only against income the loss member itself earns inside the group. For a loss arising after 2017, the 80% limit applies to that contribution too.
@@ -490,6 +681,24 @@ When a group buys 80% or more of a loss corporation at once, the purchase is bot
 > **Example:** Grizzly Inc. has owned 70% of Sun Bear Sporting Inc. since 2019. At the close of December 31, 2025, it buys another 15%, so Sun Bear Sporting joins the Grizzly group for 2026. Grizzly's ownership rose only 15 points within three years, so there is no ownership change and §382 does not apply. Sun Bear Sporting has a \$300,000 NOL from 2024, a SRLY.
 >
 > In 2026, the Grizzly group's CTI before the NOL deduction is \$900,000, of which Sun Bear Sporting's items contribute \$100,000. The SRLY limit is 80% × \$100,000 = **\$80,000**. The group's own 80% limit (\$720,000) is not the constraint. The group deducts \$80,000 of Sun Bear Sporting's NOL, so CTI is \$820,000 and the tax is \$172,200. The other **\$220,000** carries forward, still usable only against future income from Sun Bear Sporting.
+
+```drawing
+# SRLY vs. §382 overlap gate for acquired NOLs
+text: Decision gate for losses brought into a consolidated group. If the new member joined within 6 months of a more-than-50-point ownership change, the overlap rule applies and only §382 limits the NOL (stock value times the long-term tax-exempt rate). Without an ownership change, SRLY applies and caps the deduction at 80% of the loss member's cumulative contribution to CTI. In the Grizzly example, Grizzly bought only 15% more of Sun Bear Sporting (from 70% to 85%), so SRLY applies: of Sun Bear's $300,000 NOL, only 80% of its $100,000 contribution ($80,000) is deductible, leaving $220,000 carried forward and $820,000 of CTI.
+[left 52]
+cap Which rule limits a pre-group NOL?
+fork branch=240
+- Did a >50-pt ownership change happen // within 6 months of joining? | Yes > __§382 only (overlap)__
+- (end) SRLY rule (80% of member's CTI)
+small Under overlap, SRLY turns off and §382 caps NOL at stock value × LT tax-exempt rate
+[right]
+cap Sun Bear's $300,000 SRLY NOL (+15 pts: no §382)
+stack max=300000
+- (mark) 80000 $80K cap
+- green 80000 $80,000 ;; Allowed
+- (hatch) 220000 $220,000 ;; Carried forward
+small SRLY cap is 80% × $100,000 = $80,000 (group 80% limit of $720,000 does not bind); 2026 CTI = $820,000
+```
 
 <MultipleChoice id="MCQ-TCP-00282">
 
@@ -526,6 +735,8 @@ Buying all of Salmon Logistics' stock is both an ownership change under §382 an
 </MultipleChoice>
 
 #### Capital Loss Carryovers Brought Into the Group {/* #capital-loss-carryovers-brought-into-the-group */}
+
+<Picture name="ledger" />
 
 The SRLY rule also reaches a **net capital loss carryover** that a member brings into the group. The group may use it only against the loss member's own contribution to the group's capital gain net income, computed from that member's capital and §1231 gains and losses alone and added up over all the years it has been a member. Other members' gains cannot absorb it, even though the members' current capital gains and losses are netted together. The 80% limit plays no part, because it applies to NOLs, not capital losses, and the carryover keeps the 5-year carryforward period a corporation's capital loss always has. As with NOLs, if the member joins within six months of an ownership change, the overlap rule applies the §382 limit (through §383) instead of the SRLY rule.
 
@@ -699,9 +910,9 @@ On December 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a m
 - Kodiak Realty may choose each year whether to be in the group's return
   > Membership is not elective member by member. Once the bar ends, a corporation that meets the 80% test must be included.
 - [o] Kodiak Realty cannot rejoin the group for about five years
-  > Under §1504(a)(3), a corporation that leaves a group generally cannot rejoin it for about five years, until the 61st month, unless the IRS waives the rule.
+  > Under the consolidated return rules, a corporation that leaves a group generally cannot rejoin it for about five years, until the 61st month, unless the IRS waives the rule.
 
-A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again for about five years unless the IRS waives the rule (§1504(a)(3)). The bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. Kodiak Realty files separate returns after the repurchase until the bar ends, even though Bear Co. again owns all of its stock.
+A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again for about five years unless the IRS waives the rule. The bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. Kodiak Realty files separate returns after the repurchase until the bar ends, even though Bear Co. again owns all of its stock.
 
 </MultipleChoice>
 

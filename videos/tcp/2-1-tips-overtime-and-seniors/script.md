@@ -10,7 +10,7 @@ bear: coffee
 ```screen
 # What did each of them get wrong?
 [left 44]
-image diner-booth 4:3 ;; A server pouring coffee for three regulars in a diner booth: a lineman, a man of 75, and a young man with truck keys
+image schedule-1a-deductions 1:1 w=430
 [right]
 table | What they heard
 - @t Tess | No tax on her tips
@@ -25,17 +25,23 @@ There are four people at this booth, and each of them has heard some good news a
 
 ```screen
 # The deduction comes off after AGI
+[left 68]
 bridge h=470 $
 - @agi (start) AGI | 50,000
 - @sd gray Standard deduction | -16,100
 - @tip green Tips | -10,000
 - @ti (total) Taxable income | 23,900
+[right]
+image charitable-floor-lanes 1:1 w=370
 --- @fica
 # Her tips still have payroll tax
+[left 70]
 table Tess's $10,000 of tips | Before | Now
 - @i Income tax, at 12% | $1,200 | @i2 $0
 - @p Payroll tax, at 7.65% | 765 | @p2 765
 - (total) @tt Total | $1,965 | @t2 $765
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 REG barely mentions these, so we'll start from zero. Congress wrote four new deductions, and they only last from 2025 through 2028. Take Tess, for 2026. She's single. [agi] Her adjusted gross income is $50,000, and $10,000 of that is tips. [sd] She takes off the standard deduction. That's $16,100. [tip] And then she takes off the tips, too. She doesn't have to choose. All four of these work that way. You can have them with the standard deduction, or if you itemize. [ti] So her taxable income is $23,900. But look back at the first column. Her AGI never went down. The tips are still in there. [fica] And here's what Tess missed. [i] The tips would've cost her $1,200 of income tax, [i2] and now that's gone. [p] But Social Security and Medicare still come out, [p2] and that's $765. [tt] [t2] So it's no income tax on tips. It isn't no tax.
@@ -56,6 +62,7 @@ list ticks
 - (v@v2) @v2 It is reported, on a W-2 or a 1099
 - (v@v3) @v3 Her job is on Treasury's list
 - (v@v4) @v4 No more than $25,000 a return
+image ira-shares 1:1 w=280
 ```
 
 So what is a tip? Look at this check. [svc] The diner adds 18% for a big table. The customer can't say no to that, so it isn't a tip. It's just part of her pay. [tp] The $20 is a tip. [v1] Somebody chose to leave it. [v2] It also has to be reported, [v3] and her job has to be on Treasury's list of jobs that get tips. A server is. But tips don't count if they come from a business like law, health, or consulting. [v4] And the most that one return can deduct is $25,000. That's the same for a married couple. It doesn't double.
@@ -64,6 +71,7 @@ So what is a tip? Look at this check. [svc] The diner adds 18% for a big table. 
 
 ```screen
 # Only the extra half of overtime counts
+[left 68]
 stack max=75 One hour of Arlo's overtime: $75
 - @reg gray 50 $50 ;; His regular pay
 - @ext green 25 $25 ;; The extra half
@@ -71,6 +79,8 @@ table @y Arlo in 2026, for 400 hours | Amount
 - @y All of his overtime pay | $30,000
 - @d! What he can deduct | ==@d+0.6 $10,000==
 note @third! At time and a half, that is a third of the pay ;; @cap The most is $12,500, or $25,000 on a joint return
+[right]
+image piano-store 1:1 w=360
 ```
 
 Now Arlo. He makes $50 an hour. When he works more than 40 hours in a week, the law says he gets time and a half, so that's $75. [y] He did 400 hours of that this year, and made $30,000. How much of it can he deduct? [pause 1.5] It isn't $30,000. Split the hour. [reg] $50 is what he'd make for any hour. [ext] The other $25 is the extra half, and that's the only part that counts. [d] So it's 400 hours at $25, or $10,000. If a question gives you all of the overtime pay at time and a half, [third] take a third of it. [cap] The most he could deduct is $12,500, or $25,000 on a joint return. And just like tips, he still pays payroll tax on all of it.
@@ -108,12 +118,15 @@ Miles paid $2,800 of interest on his truck this year. [new] The loan has to be f
 
 ```screen
 # Each spouse can have a senior deduction
+[left 70]
 text @mg Modified AGI of $170,000 is $20,000 over ==@st+0.8 the joint $150,000==
 table Walt and his wife, both over 65 | Walt | His wife
 - @m The most each can take | $6,000 | $6,000
 - @c 6% of the $20,000 over $150,000 | (1,200) | (1,200)
 - (total) @t Senior deduction | $4,800 | $4,800
 note @req If they're married, they have to file jointly ;; @req2 For the tips, overtime, and senior deductions
+[right]
+image firehouse 1:1 w=340
 ```
 
 Now change one fact. Walt gets married. She's 70, [mg] and together they make $170,000. On a joint return, [st] every starting point doubles. So the senior deduction starts to shrink at $150,000, and they're $20,000 over. [m] Each of them gets a $6,000 deduction, [c] and each of them loses 6% of that $20,000. That's $1,200. [t] So it's $4,800 each, or $9,600 together. If she were 62, there'd only be one deduction, and only one to shrink. [req] And if you're married, you can't get around any of this with separate returns. [req2] For tips, overtime, and seniors, you have to file jointly to get anything. The only one without that rule is the car loan.

@@ -10,7 +10,7 @@ links: Gains and Losses on Asset Disposition: the chapter, its practice question
 
 ```screen
 [left 44]
-image stove-maker 4:3 ;; A small-company founder in a workshop, handing a paper stock certificate to a friend across a bench of camping stoves
+image qsbs-exclusion-shield 1:1 w=430
 [right]
 # What will the tax be?
 table His Grizzly Inc. stock | $90,000
@@ -83,12 +83,15 @@ Let's take the bad ending first. Grizzly shuts down, and the stock is worth noth
 
 ```screen
 # The longer he waits, the less is taxed
+[left 68]
 columns h=400 max=115
 - @y0 Under 3 years | 0%
 - @y3 3 years | 50%
 - @y4 4 years | 75%
 - (green) @y5 5 years or more | 100%
 small @cap Share of the gain left out of income, for stock acquired after July 4, 2025
+[right]
+image depreciation-recapture-bars 1:1 w=370
 --- @sell
 # One more year can save up to $168,000 in income tax
 table Pete sells for $2,490,000 | After 4 years | After 5 years
@@ -129,12 +132,15 @@ Now look at this. [n] Nell bought the same stock as Pete, but she got in first, 
 
 ```screen
 # He can sell early, and put off the gain
+[left 68]
 table Pete sells after 2 years | Amount
 - @a Sale price | $1,090,000
 - @b New small business stock, within 60 days | (1,000,000)
 - (total) @c Gain taxed now | $90,000
 - @d Gain put off | $910,000
 - @e Basis of the new stock | ==@e+1.8 $90,000==
+[right]
+image shares 1:1 w=360
 ```
 
 What if the offer comes too early? [a] Say that after only two years, Pete can sell for $1,090,000. That's a gain of a million, and he can't leave out any of it. But he can put it off. He has to have held the stock for more than six months, [b] and buy other stock of the same kind within 60 days. [c] He spends a million, so he's only taxed on the $90,000 that he kept. [d] The other $910,000 comes off the basis of the new stock, [e] so that's $90,000. And his two years come with him, toward the five.
@@ -143,11 +149,14 @@ What if the offer comes too early? [a] Say that after only two years, Pete can s
 
 ```screen
 # Four things to look for
+[left 64]
 list numbers
 - @r1 Did they get it from the company? ;; If not, neither rule applies
 - @r2 Is there a loss? ;; Up to $50,000 a year is ordinary
 - @r3 Is there a gain? ;; Count the years
 - @r4 When did they get it? ;; The rule changed on July 4, 2025
+[right]
+image obbba-cost-recovery-flow 1:1 w=380
 ```
 
 So when you see stock in a small company, [r1] ask if they got it from the company itself. [r2] If there's a loss, up to $50,000 a year is ordinary, or $100,000 on a joint return. [r3] If there's a gain, count the years. [r4] And check the date they got it, because that tells you which rule to use. And if the owner of the stock is a corporation, it can't use either rule.

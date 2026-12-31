@@ -49,11 +49,14 @@ bridge h=520 $
 - @base (total) AMT base | 100,000
 --- @calc
 # The difference is the AMT
+[left 68]
 table Dana in 2026 | Tax
 - @t1 Minimum tax: $100,000 × 26% | $26,000
 - @t2 Regular tax | (24,800)
 - (total) @t3 AMT | $1,200
 note @big The exemption shrinks at higher incomes ;; @shr 50 cents for each dollar of AMTI over $500,000
+[right]
+image option-shares 1:1 w=360
 ```
 
 So let's build Dana's. She's single. [ti] Start with her regular taxable income, $134,000. [sd] The AMT doesn't allow the standard deduction, so add it back. For 2026, that's $16,100. [iso] And here's the big one. When she bought the shares, she was $40 a share ahead. That's $40,000, and the AMT counts it in the year that she buys, as long as she still has the shares on December 31. [amti] Now we're at $190,100. That's called alternative minimum taxable income, or {AMTI|A M T I}. [ex] Then take off the exemption. For a single person in 2026, it's $90,100. [base] And that leaves an even $100,000. [calc] [t1] At 26%, her tentative minimum tax is $26,000. [t2] Her regular tax is $24,800, [t3] so she owes $1,200 more. Without those shares, she'd owe no AMT at all. [big] If the bargain element had been huge, it would've hurt her twice. Over $500,000 of {AMTI|A M T I}, [shr] a single person loses 50 cents of the exemption for each extra dollar.
@@ -62,12 +65,12 @@ So let's build Dana's. She's single. [ti] Start with her regular taxable income,
 
 ```screen
 # Does the difference turn around later?
-buckets
-- @def Deferral items ;; They only change the year
+buckets h=180
+- @def ![roth-trad-buckets] Deferral items ;; They only change the year
   - @d1 ISO stock: added now, off later
   - @d2 Depreciation: added now, off later
   - @d3 ==@d3 The AMT becomes a credit==
-- @exc Exclusion items ;; They never turn around
+- @exc ![w2] Exclusion items ;; They never turn around
   - @e1 Standard deduction
   - @e2 State and local taxes
   - @e3 Private activity bond interest
@@ -140,12 +143,15 @@ Here are both years. [y1] In 2026, the minimum tax was higher, [amt] and the ext
 
 ```screen
 # Two taxes, two years, and one credit
+[left 66]
 recap
 - @r1 AMTI | @r1b Taxable income plus add-backs
 - @r2 Minimum tax | @r2b 26% or 28%, after the exemption
 - @r3 AMT | @r3b The part above the regular tax
 - @r4 The credit | @r4b AMT less the exclusion items' share
 - @r5 Using the credit | @r5b Down to the minimum tax only
+[right]
+image foreign-tax-baskets 1:1 w=360
 ```
 
 So when a question brings up the AMT, go in this order. [r1] [r1b] Start with taxable income, and add things back. [r2] [r2b] Take off the exemption, and use the AMT's own rates. [r3] [r3b] Compare that with the regular tax, and the AMT is only the difference. [r4] [r4b] Take out whatever the exclusion items cause by themselves, and the rest is a credit. [r5] [r5b] And use it in any later year, down to the minimum tax. When you see an {ISO|I S O}, do that twice. Once for the year she buys, and once for the year she sells.

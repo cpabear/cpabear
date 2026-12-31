@@ -10,7 +10,7 @@ bear: idea
 ```screen
 # Walt and his wife, on December 14
 [left 42]
-image mailbox 4:3 ;; A 75-year-old man in a winter coat at a mailbox in light snow, holding an envelope and hesitating
+image mailbox 1:1 w=430
 [right]
 table Their 2026 tax | Amount
 - @a Tax for the year | $21,830
@@ -26,6 +26,7 @@ It's December 14, and Walt just added up his year. [a] With that Roth conversion
 
 ```screen
 # First, find out how much is enough
+[left 70]
 table | Without the Roth | With the Roth
 - @a This year's tax | @w $15,670 | @a $21,830
 - @b 90% of it | @w 14,103 | @b 19,647
@@ -33,6 +34,8 @@ table | Without the Roth | With the Roth
 - @d The lower one | @w $14,103 | ==@d+1.5 $16,000==
 small @l Last year's AGI was $146,000. Over $150,000, it would be 110%
 note @u The Roth adds $6,160 to the tax ;; @u2 It adds only $1,897 to the target
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 REG gave you the safe harbors: pay in 90% of this year's tax, or all of last year's, whichever is lower, in four equal parts, and there's no penalty. So let's find Walt's number. [c] Last year, their tax was $16,000, and their AGI was $146,000. [l] That's not over $150,000, so they use 100% of it, and not 110. [a] This year's tax is $21,830, [b] and 90% of that is $19,647. [d] The lower one is $16,000. [w] Now look at the other column. Without the Roth, [u] his tax would be $6,160 less. [u2] But the amount that keeps him safe only went up by about $1,900, because last year's tax put a lid on it. So he can pay most of the tax on that Roth in April, with no penalty. The Roth isn't his problem.
@@ -120,12 +123,15 @@ table Payment | Months | Multiply by | Share of the tax so far
 small @nm The annualized income installment method, on Form 2210
 --- @m
 # Miles, on April 15
+[left 68]
 table Taxed at a flat 20%, to keep it simple | Amount
 - @m1 Taxable income, January to March | $10,000
 - @m2 For the whole year, times 4 | $40,000
 - @m3 Tax on that, at 20% | $8,000
 - @m4 His April payment, 22.5% of that | **$1,800**
 text @m5 The regular payment would be ==@m5+0.8 $6,000==
+[right]
+image schedule-1a-deductions 1:1 w=360
 ```
 
 There's one more way out, and it's for people who make their money late in the year. Miles tunes pianos, and he's busy in the fall. So why should he pay in April, on money that he won't see until October? He doesn't have to. [nm] It's called the annualized income installment method. [a] For the April payment, you take three months of income, and you multiply it by 4. [b] For June, it's five months. [c] Then eight, [d] and then twelve. [m] Say that Miles would normally pay $6,000 each time. [m1] He's only made $10,000 by the end of March. [m2] For a whole year, that's $40,000. [m3] The tax on it is $8,000, [m4] and 22.5% of that is $1,800. [m5] So he pays $1,800 in April, and not $6,000. He isn't getting out of it, though. Whatever he skips gets added to the next one.
@@ -134,12 +140,15 @@ There's one more way out, and it's for people who make their money late in the y
 
 ```screen
 # Short on estimated tax? Do this
+[left 66]
 recap
 - @r1 Find the target | @r1b 90% now, or last year's tax
 - @r2 Divide it by four | @r2b Check each date
 - @r3 Fix the old dates | @r3b Withhold more by December 31
 - @r4 Then pay January's | @r4b That one can be a check
 - @r5 If the income came late | @r5b Annualize it
+[right]
+image charitable-floor-lanes 1:1 w=360
 ```
 
 So if somebody's short in December, here's what you do. [r1] Find the target, [r1b] 90% of this year's tax, or last year's, whichever is lower. [r2] Divide it by four, [r2b] and check each date. [r3] If the old ones are short, [r3b] get more withheld before the end of the year. [r4] Then January's payment [r4b] can just be a check. [r5] And if the income came in late, [r5b] see if it helps to annualize it.

@@ -5,6 +5,8 @@ description: "Keeping exempt status under Section 501(c)(3), excise taxes, and u
 
 # Tax-Exempt Organizations
 
+<Picture name="charitable-floor-lanes" />
+
 Charities, schools, churches, and other organizations described in **IRC §501(c)(3)** pay no federal income tax on income from their exempt activities, and donors can deduct gifts to them. In return, the Code demands that they be organized and run for exempt purposes and not for the benefit of insiders. The TCP blueprint asks you to recall what it takes to qualify, what can cost an organization its exemption, and which kinds of income are taxed anyway as **unrelated business income**. This chapter follows that sequence and adds the excise taxes that can apply to an exempt organization or its insiders without costing it its exemption.
 
 ---
@@ -39,6 +41,8 @@ The organizational test looks only at the governing documents. They must limit t
 
 ### Exempt Purposes {/* #exempt-purposes */}
 
+<Picture name="donation" />
+
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government. One purpose earns the exemption but not the deduction: gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
 
 <MultipleChoice id="MCQ-TCP-00469">
@@ -70,6 +74,17 @@ Section 501(c)(3) lists the qualifying purposes: religious, charitable, scientif
 
 Every §501(c)(3) organization is presumed to be a **private foundation** unless it shows that it is a public charity, typically by showing broad public support. The distinction matters because private foundations are subject to additional excise taxes and stricter rules.
 
+```drawing
+# From formation to §501(c)(3) public charity or private foundation
+text: Three checks in order. First, does the organization pass the organizational test (governing documents limit purposes to §501(c)(3) exempt purposes and dedicate assets to exempt purposes on dissolution)? If no, it does not qualify under §501(c)(3). Second, does it pass the operational test (operated primarily for exempt purposes with no private inurement or political campaign activity)? If no, it fails §501(c)(3). Third, is it a church, school, or hospital, or does it meet the one-third public support test (or 10% facts-and-circumstances test)? If no, it defaults to a private foundation subject to Form 990-PF and extra excise taxes; if yes, it is a public charity.
+fork branch=760 | phone: fork branch=190
+- Organizational test ;; Articles limit purposes and dedicate assets on dissolution? | No > Fails §501(c)(3)
+- Operational test ;; Primary activities exempt; no inurement or campaigning? | No > Fails §501(c)(3)
+- Public charity test ;; Church, school, hospital, or 1/3 public support? | No > Private foundation // (Form 990-PF, excise taxes)
+- (end) Public charity
+small File Form 1023 (or 1023-EZ) within 27 months of formation month-end for retroactive status. Churches and non-PF groups normally at $5,000 or less need not apply.
+```
+
 <MultipleChoice id="MCQ-TCP-00470">
 
 Four organizations were formed in 2026, and each meets the organizational and operational tests of Section 501(c)(3). Which of the following must apply to the IRS for recognition of its exemption?
@@ -89,9 +104,13 @@ A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ
 
 #### The Public Support Test {/* #the-public-support-test */}
 
-Some organizations are public charities because of what they are: churches, schools with a regular faculty and student body, and hospitals. Most other charities earn the label by showing broad public support under the mechanical test of §170(b)(1)(A)(vi). An organization passes if at least one-third of its total support over a five-year computation period, the current year and the four years before it, comes from the general public, from governmental units, and from other publicly supported charities.
+<Picture name="notes-check" />
+
+Some organizations are public charities because of what they are: churches, schools with a regular faculty and student body, and hospitals. Most other charities earn the label by showing broad public support under the mechanical public-support test. An organization passes if at least one-third of its total support over a five-year computation period, the current year and the four years before it, comes from the general public, from governmental units, and from other publicly supported charities.
 
 Two rules decide most questions. First, gifts from any one donor count as public support only up to 2% of total support for the period, so a founder's large gift counts in full in total support but only in part as public support. Grants from governmental units and from other publicly supported charities are not limited. Second, total support includes gifts, grants, membership fees, and gross investment income such as interest and dividends, but not gains from selling capital assets.
+
+<Picture name="donation-jar" />
 
 An organization below one-third can still be a public charity if its public support is at least 10% and the facts and circumstances, such as a continuing effort to attract new public support, show that it is publicly supported. One funded mainly by fees from its exempt activities, such as admissions to a theater, can qualify instead under a similar one-third test in §509(a)(2) that counts those fees as public support. An organization that passes no test is a private foundation.
 
@@ -106,6 +125,21 @@ An organization below one-third can still be a public charity if its public supp
 > | Total | \$800,000 | **\$416,000** |
 >
 > Public support is \$416,000 ÷ \$800,000 = 52% of total support, so Bruin is a public charity.
+
+```drawing
+# Bruin Literacy Fund's public support: 52% clears the one-third test
+text: Two bars on an $800,000 scale for Bruin Literacy Fund's five-year support. Total support of $800,000 comes from the founder ($300,000), small donors ($340,000), a city grant ($60,000), and interest and dividends ($100,000). Under the 2% single-donor cap, only $16,000 of the founder's $300,000 counts as public support, and investment income counts for $0, leaving $416,000 of public support (52%), well past the one-third threshold of $266,667.
+stack max=800000 Total 5-year support: $800,000
+- gray 300000 $300,000 ;; Founder
+- green 400000 $400,000 ;; Small donors ($340k) + city ($60k)
+- dark 100000 $100,000 ;; Interest & dividends
+cap Qualifying public support: $416,000 (52%)
+stack max=800000
+- green 416000 $416,000 (52%) ;; $16k founder + $340k donors // + $60k city grant
+- (hatch) 384000 $384,000 (48%) ;; $284k excess founder // + $100k interest & dividends
+- (mark) 266667 1/3 test ($267k)
+small Capital gains are left out of total support altogether. Organizations between 10% and 33.3% may still qualify under facts and circumstances.
+```
 
 <MultipleChoice id="MCQ-TCP-00471">
 
@@ -173,6 +207,8 @@ A §501(c)(3) organization may lobby on legislation, earn some unrelated busines
 </MultipleChoice>
 
 #### The §501(h) Lobbying Election {/* #the-501h-lobbying-election */}
+
+<Picture name="charity-dinner" />
 
 The "no substantial part" test for lobbying has no number in it. The IRS weighs all the facts, so a charity cannot know in advance how much lobbying is too much. Section 501(h) lets a public charity, other than a church, trade that uncertainty for a formula by filing Form 5768. Private foundations cannot make the election.
 
@@ -251,6 +287,18 @@ For 2026, Panda's lobbying exceeds its \$100,000 nontaxable amount by \$60,000, 
 
 Churches are not required to file the annual information return. An organization whose exemption is automatically revoked must apply again to be recognized.
 
+```drawing
+# Which annual Form 990 return must an exempt organization file?
+text: Four checks in order. First, is it a church? If yes, no annual Form 990 return is required. Second, is it a private foundation? If yes, it files Form 990-PF regardless of size. Third, are gross receipts $200,000 or more, or total assets $500,000 or more? If yes, it files the full Form 990. Fourth, are gross receipts normally $50,000 or less? If yes, it files Form 990-N (e-Postcard). Otherwise, it files Form 990-EZ. Any exempt organization with $1,000 or more of gross unrelated business income also files Form 990-T.
+fork branch=760 | phone: fork branch=190
+- Is it a church? | Yes > No annual return required | No
+- Is it a private foundation? | Yes > Form 990-PF (any size) | No
+- Receipts $200,000 or more, // or assets $500,000 or more? | Yes > Form 990 | No
+- Gross receipts normally // $50,000 or less? | Yes > Form 990-N (e-Postcard) | No
+- (end) Form 990-EZ
+small Separate rule: $1,000 or more of gross unrelated business income requires Form 990-T. Failing to file for 3 consecutive years triggers automatic revocation.
+```
+
 <MultipleChoice id="MCQ-TCP-00475">
 
 Bruin Literacy Fund is a Section 501(c)(3) public charity. For 2026 its gross receipts are \$180,000, including \$800 from advertising in its newsletter that is unrelated business income, and its total assets at year-end are \$620,000. Which annual information return must Bruin file for 2026, and must it also file Form 990-T, respectively?
@@ -285,6 +333,26 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 | **Tax on an organization manager** who knowingly approved it | **10%** of the excess benefit, up to \$20,000 per transaction |
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
+
+```drawing
+# Intermediate sanctions versus actions that revoke exempt status
+text: On the left, §4958 intermediate sanction excise taxes on a $200,000 excess benefit (executive paid $500,000 when comparable pay is $300,000): the insider owes 25% ($50,000), a knowingly approving manager owes 10% capped at $20,000, and failure to repay triggers an additional 200% tax ($400,000) while the charity keeps its exemption. On the right, the contrast between excise-tax sanctions (excess benefit transactions and §501(h) lobbying above the limit but under the 150% four-year ceiling) and revocation triggers (any political campaign intervention, substantial nonexempt activity, or failing to file for 3 consecutive years).
+[left 48]
+cap §4958 taxes on a $200,000 excess benefit
+columns h=420 $
+- gray Insider // (25% initial) | 50000
+- gray Manager // (10%, $20k cap) | 20000
+- dark If unpaid // (200% extra) | 400000
+[right]
+cap Excise tax (charity keeps exemption)
+list ticks tight
+- **Excess benefit (§4958)** ;; Taxes fall on insiders and managers, not the charity
+- **Lobbying under §501(h)** ;; 25% excise tax on excess; exemption lost only above 150% over 4 years
+cap Revocation triggers
+list x tight
+- **Political campaigns** ;; __=yellow Zero tolerance__: one candidate endorsement can revoke status
+- **Nonexempt primary activity** or **3 years without filing** ;; Automatic revocation on 3rd missed return
+```
 
 <MultipleChoice id="MCQ-TCP-00476">
 
@@ -334,6 +402,8 @@ For tax years beginning after 2025, §4968 applies only to private colleges and 
 </MultipleChoice>
 
 #### Private Foundation Excise Taxes {/* #private-foundation-excise-taxes */}
+
+<Picture name="foundation-grant" />
 
 A private foundation, usually funded by one family or company, owes a set of excise taxes that public charities do not. Two come up most often.
 
@@ -396,6 +466,8 @@ As a substantial contributor, Sam is a disqualified person, and a sale of proper
 
 ### What Makes Income Unrelated {/* #what-makes-income-unrelated */}
 
+<Picture name="museum-cafe" />
+
 An exempt organization pays tax on its **unrelated business taxable income (UBTI)** at the regular corporate rate of 21% (or trust rates, if it is organized as a trust). The purpose is fairness: an exempt organization should not have a tax advantage over a taxable business when it competes in a commercial activity. Income is unrelated business income only if all three elements are present:
 
 | Element | Requirement |
@@ -433,6 +505,8 @@ Income is unrelated business income only if it comes from a trade or business th
 
 ### Types of Unrelated Business Income {/* #types-of-unrelated-business-income */}
 
+<Picture name="review-talk" />
+
 The blueprint asks you to recall the kinds of income that are taxed. The most common are:
 
 - **Income from a regularly carried on business** unrelated to the exempt purpose, such as selling advertising in the organization's magazine or running a parking garage open to the public.
@@ -442,7 +516,7 @@ The blueprint asks you to recall the kinds of income that are taxed. The most co
 - **All income from S corporation stock** the organization owns, including gain on its sale.
 - An exempt partner's **share of a partnership's unrelated business income**.
 
-A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property (§512(b)(3)). If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
+A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property. If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
 
 <MultipleChoice id="MCQ-TCP-00481">
 
@@ -489,7 +563,9 @@ Passive investment income is generally excluded from UBTI, but some of it is tax
 
 #### Social Clubs and Investment Income {/* #social-clubs-and-investment-income */}
 
-The exclusions for passive income are written for charities. A social club exempt under §501(c)(7), such as a country club or a yacht club, is exempt only because its members pool their money to provide recreation for themselves, so the Code turns the rule around for it (§512(a)(3)). A social club's UBTI is all of its gross income except **exempt function income**: the dues, fees, and charges that members pay for the goods, services, and facilities the club provides them. Investment income, such as interest and dividends, and income from nonmembers are both taxed, less the expenses directly connected with earning them and the \$1,000 specific deduction. The costs of serving members are not deductible against that income, so a loss on member activities cannot shelter it.
+<Picture name="civic-league" />
+
+The exclusions for passive income are written for charities. A social club exempt under §501(c)(7), such as a country club or a yacht club, is exempt only because its members pool their money to provide recreation for themselves, so the Code turns the rule around for it. A social club's UBTI is all of its gross income except **exempt function income**: the dues, fees, and charges that members pay for the goods, services, and facilities the club provides them. Investment income, such as interest and dividends, and income from nonmembers are both taxed, less the expenses directly connected with earning them and the \$1,000 specific deduction. The costs of serving members are not deductible against that income, so a loss on member activities cannot shelter it.
 
 > **Example:** Kodiak Country Club, a social club exempt under §501(c)(7), receives \$900,000 of member dues and fees, \$60,000 of greens fees from nonmembers, and \$25,000 of interest on its reserves. Its direct costs of serving nonmembers are \$35,000. Its UBTI is \$60,000 - \$35,000 + \$25,000 - \$1,000 = **\$49,000**, taxed at 21%. A §501(c)(3) organization would exclude the same \$25,000 of interest.
 
@@ -534,6 +610,29 @@ Even when the three-part test is met, most passive investment income is excluded
 
 Certain activities are also excluded entirely: a business in which **substantially all the work is done by volunteers**; a business run primarily for the **convenience** of members, students, patients, or employees (such as a university cafeteria); the sale of **donated merchandise** (such as a thrift shop); **qualified sponsorship payments**, which acknowledge a sponsor without advertising its products; and **bingo** games that are legal where they are played.
 
+```drawing
+# When income is UBTI: three tests and key exclusions
+text: On the left, three tests in order for unrelated business taxable income: is it a trade or business, is it regularly carried on, and is it not substantially related to the exempt purpose? A no at any step means not UBTI; yes to all three means UBTI unless a statutory exclusion applies. On the right, statutory exclusions: activities run by volunteers, for the convenience of members, students, patients, or employees, selling donated goods, qualified sponsorships, or legal bingo; and passive income such as dividends, interest, royalties, real property rent, and non-inventory gains, except when debt-financed, from a controlled entity, or from S corporation stock.
+[left 50]
+cap Three-prong UBTI test
+fork branch=320 | phone: fork branch=200
+- Trade or business? | No > Not UBTI
+- Regularly carried on? | No > Not UBTI
+- Not substantially // related to purpose? | No > Exempt // (related)
+- (end) UBTI (unless excluded)
+[right]
+cap Excluded activities
+list ticks tight
+- Substantially all **volunteer** work
+- **Convenience** of members, students, patients, or staff
+- Selling **donated merchandise** (thrift shops)
+- Qualified **sponsorships** and legal bingo
+cap Excluded passive income
+list ticks tight
+- Dividends, interest, royalties, real property rent, capital gains
+- (x) __=yellow Not excluded__ if **debt-financed**, from a **>50% controlled entity**, or **S corp stock**
+```
+
 <MultipleChoice id="MCQ-TCP-00484">
 
 The Bear Museum, an educational Section 501(c)(3) organization with no debt, raises money in each of the following ways, and none of the activities is substantially related to its educational purpose. Which one produces unrelated business income?
@@ -552,6 +651,8 @@ Income is unrelated business income only if it comes from a trade or business th
 </MultipleChoice>
 
 #### Sponsorship or Advertising {/* #sponsorship-or-advertising */}
+
+<Picture name="marked-return" />
 
 A qualified sponsorship payment is excluded because the sponsor receives no substantial return benefit: the organization only acknowledges it (§513(i)). Once the organization advertises the sponsor's products, the payment is no longer excluded. The line depends on what the message says, not on how large or prominent it is.
 
@@ -613,6 +714,8 @@ UBTI is gross unrelated business income less the deductions directly connected w
 
 ### Debt-Financed Property {/* #debt-financed-property */}
 
+<Picture name="tilted-scale" />
+
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 
 > **Example:** Panda Charitable Foundation buys an office building for \$1,000,000, financing \$600,000 with a mortgage, and rents it out for \$100,000 a year.
@@ -651,9 +754,25 @@ The debt-financed percentage is average acquisition indebtedness divided by aver
 
 ### Each Business Computed Separately {/* #each-business-computed-separately */}
 
-Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
+Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (the siloing rule). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
 
 > **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
+
+```drawing
+# UBTI siloing: a loss in one business cannot offset another
+text: Two separate silos for Grizzly Foundation. Silo 1, the parking garage, earns $60,000; after the single $1,000 specific deduction, UBTI is $59,000 and corporate tax at 21% is $12,390. Silo 2, newsletter advertising, has a $15,000 loss; a silo wall keeps it from reducing UBTI to $44,000, so it counts as $0 this year and carries forward only against future advertising income.
+svg h=330
+<g><text x="20" y="42" font-weight="600">Silo 1: Parking garage</text><column x="20" y="72" width="210" height="224" class="green" /><path d="M20 296H230" stroke="var(--text)" stroke-width="3" /><text x="264" y="122">+$60,000 net income</text><text class="ax" x="264" y="174">- $1,000 specific deduction</text><text x="264" y="232" font-weight="600">= $59,000 UBTI</text><text class="ax" x="264" y="284">Tax at 21%: $12,390</text></g>
+<g><path d="M820 18V312" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="14 10" /></g>
+<g><text x="870" y="42" font-weight="600">Silo 2: Newsletter advertising</text><column x="870" y="216" width="210" height="80" class="gray" /><path d="M870 296H1080" stroke="var(--text)" stroke-width="3" /><text x="1114" y="122">-$15,000 net loss</text><text class="ax" x="1114" y="174">Counts as $0 against Silo 1</text><text x="1114" y="232" font-weight="500">Cannot lower UBTI to $44,000</text><text class="ax" x="1114" y="284">NOL carries forward to ads only</text></g>
+small The $1,000 specific deduction is taken once against the sum of positive silos.
+[phone]
+svg h=465
+<g><text x="0" y="38" font-weight="600">Silo 1: Parking garage</text><column x="0" y="62" width="136" height="140" class="green" /><path d="M0 202H136" stroke="var(--text)" stroke-width="3" /><text x="164" y="96">+$60,000 net income</text><text class="ax" x="164" y="144">- $1,000 specific deduction</text><text x="164" y="194" font-weight="600">= $59,000 UBTI ($12,390 tax)</text></g>
+<g><path d="M0 236H820" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="14 10" /></g>
+<g><text x="0" y="294" font-weight="600">Silo 2: Newsletter advertising</text><column x="0" y="334" width="136" height="86" class="gray" /><path d="M0 420H136" stroke="var(--text)" stroke-width="3" /><text x="164" y="344">-$15,000 net loss (siloed)</text><text class="ax" x="164" y="392">Cannot offset Silo 1 (not $44,000)</text><text class="ax" x="164" y="440">Carries forward to ads only</text></g>
+small The $1,000 specific deduction is taken once against the sum of positive silos.
+```
 
 <MultipleChoice id="MCQ-TCP-00488">
 

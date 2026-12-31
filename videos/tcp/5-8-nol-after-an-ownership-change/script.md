@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image losses-for-sale 4:3 ;; Two business owners at a table with a sales contract, one of them pointing proudly at a thick folder of old tax returns
+image loss-inside 1:1 w=430
 [right]
 # What are Panda's old losses worth to Wren?
 table What Otis says | Amount
@@ -73,12 +73,15 @@ So the losses are still there. They didn't disappear, but now there's a gate in 
 
 ```screen
 # Use the smaller of the two limits
+[left 68]
 text @reg From REG: an old loss can erase only ==@reg+1.2 80% of the income==
 table Panda in 2027 | Amount
 - @i 80% of $60,000 | @p1 $48,000
 - @g The gate | @g1 $80,000
 - (hl@u1) @u Old losses used | @u1 $48,000
 eq @x $80,000 | @x2 - $48,000 | @x3 **= $32,000 for next year**
+[right]
+image section-351-control 1:1 w=360
 ```
 
 And the gate isn't the only limit. In REG, you saw that a loss from after 2017 never runs out, [reg] but it can only erase 80% of a year's income. That rule still counts, and the two work together. Let's say that 2027 is a slow year. [i] Panda makes $60,000 before the old losses. 80% of that [p1] is $48,000. [g] The gate would let [g1] $80,000 through. Which one do you use? [u] The smaller one, [u1] $48,000. So some of the room at the gate wasn't used. [x] [x2] That's $80,000 less $48,000, [x3] or $32,000. Is it lost? No. It carries over, and it makes the gate bigger the next year.
@@ -94,6 +97,7 @@ table What we know | Amount
 - @c Room left over from 2027 | $32,000
 [right]
 countdown How much can Panda use?
+image equal-shares 1:1 w=280
 ```
 
 Now you do 2028. [i] It's a much better year, and Panda makes $500,000 before the old losses. [g] The gate is $80,000 every year, [c] and there's $32,000 of room left over from 2027. How much of the old losses can Panda use? And how much tax does that save, at 21%? [stop] Stop the video here, and work it out. [pause 8]
@@ -102,12 +106,15 @@ Now you do 2028. [i] It's a much better year, and Panda makes $500,000 before th
 
 ```screen
 # This time, the gate is the smaller one
+[left 68]
 table Panda in 2028 | Amount
 - @p 80% of $500,000 | $400,000
 - @g The gate, $80,000 + $32,000 | $112,000
 - (hl@u+0.5) @u Old losses used | $112,000
 eq @x $112,000 | @x2 × 21% | @x3 **= $23,520 of tax saved**
 small @l Still behind the gate: $1,200,000 - $48,000 - $112,000 = $1,040,000
+[right]
+image tax-return 1:1 w=360
 ```
 
 [p] 80% of $500,000 is $400,000. [g] The gate is $80,000 plus the $32,000 from last year, so that's $112,000. [u] It's the smaller one, so that's what Panda can use. [x] [x2] At 21%, [x3] it saves $23,520. And Panda pays tax on the other $388,000, with more than a million dollars of losses [l] still sitting there. That's the part that surprises people. A great year doesn't open the gate any wider.
@@ -131,11 +138,14 @@ So what are the losses worth? [c] $80,000 a year, [c2] at 21%, [c3] saves $16,80
 
 ```screen
 # A few things can move the gate
+[left 68]
 table What happens | The gate
 - @a She closes the old business within two years | @a1 Shuts: $0
 - @b Panda sells something that had gone up before the sale | @b1 Opens wider
 - @c She stops at 50 points | @c1 There is no gate
 - @d Panda has a new loss after the sale | @d1 Not behind it
+[right]
+image refund-check 1:1 w=360
 ```
 
 There are a few things that can move the gate. [a] If Wren buys Panda and closes the old business in the first two years, [a1] the limit goes to zero. She can't buy a company only for its losses. [b] If Panda had property that had already gone up in value, and it sells that in the first five years, [b1] the gain can make the limit bigger. It works the other way, too. If its property had already gone down, those losses may be limited just like the old ones. [c] If she stops at 50 points, [c1] there's no gate at all. [d] And if Panda has a new loss after she buys it, [d1] that one's hers, and only the 80% limit counts.
@@ -144,11 +154,14 @@ There are a few things that can move the gate. [a] If Wren buys Panda and closes
 
 ```screen
 # Four steps for an old loss after a sale
+[left 64]
 list numbers
 - @r1 Test ;; More than 50 points in three years?
 - @r2 Gate ;; Value of the stock × the rate
 - @r3 Compare ;; The gate, or 80% of income: take the smaller
 - @r4 Save ;; Times 21%, and carry the unused room forward
+[right]
+image empty-lot 1:1 w=380
 ```
 
 Here it is, start to finish. [r1] First, was there an ownership change? That's more than 50 points in three years. [r2] If there was, find the gate. It's the value of the stock just before, times the rate. [r3] Then compare it with 80% of this year's income, and take the smaller one. [r4] If they ask about tax, multiply by 21%. And if the gate had room left, carry it to the next year.

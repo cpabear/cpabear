@@ -252,6 +252,20 @@
     ]
   },
   {
+    "number": "2.10",
+    "title": "Gifts to charity: limits, foundations, and bargain sales",
+    "folder": "2-10-gifts-to-charity-limits",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A four-bar AGI ceiling chart, a 2/37 cap bridge, and paired sale-and-gift bars splitting basis in a bargain sale",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property",
+      "/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity",
+      "/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations"
+    ]
+  },
+  {
     "number": "3.1",
     "title": "At risk: how much you could actually lose",
     "folder": "3-1-at-risk-limit",
@@ -336,6 +350,20 @@
       "/textbook/tcp/passive-activity-and-at-risk-loss-limitations#when-an-activity-stops-being-passive",
       "/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years",
       "/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths"
+    ]
+  },
+  {
+    "number": "3.6",
+    "title": "A loss that meets every limit",
+    "folder": "3-6-loss-that-meets-every-limit",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "A four-step waterfall cutting a $400,000 pass-through loss through basis, at-risk, passive, and excess business loss limits into an NOL carryforward",
+    "chapter": "Passive Activity and At-Risk Loss Limitations",
+    "sources": [
+      "/textbook/tcp/passive-activity-and-at-risk-loss-limitations#the-order-of-the-limits",
+      "/textbook/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l",
+      "/textbook/tcp/passive-activity-and-at-risk-loss-limitations#the-carryforward-as-a-net-operating-loss"
     ]
   },
   {
@@ -462,6 +490,62 @@
       "/textbook/tcp/personal-financial-planning#forms-of-ownership",
       "/textbook/tcp/personal-financial-planning#beneficiary-designations",
       "/textbook/tcp/personal-financial-planning#inherited-iras"
+    ]
+  },
+  {
+    "number": "4.8",
+    "title": "Splitting gifts, and gifts for the future",
+    "folder": "4-8-splitting-gifts-and-future-gifts",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A present-interest timeline, a 25% minority-discount bar, and a bridge stacking valuation discounts with gift splitting",
+    "chapter": "Gift Taxation Compliance and Planning",
+    "sources": [
+      "/textbook/tcp/gift-taxation#gift-splitting",
+      "/textbook/tcp/gift-taxation#gifts-to-minors",
+      "/textbook/tcp/gift-taxation#gifts-of-minority-interests-in-a-family-business"
+    ]
+  },
+  {
+    "number": "4.9",
+    "title": "Compare the retirement plans",
+    "folder": "4-9-compare-retirement-plans",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A Solo 401(k) stacked bar, an age 60-63 catch-up timeline, and a five-plan comparison schedule with a side-by-side contribution chart",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/textbook/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule",
+      "/textbook/tcp/personal-financial-planning#employer-plans-defined-contribution-versus-defined-benefit"
+    ]
+  },
+  {
+    "number": "4.10",
+    "title": "Annuities, rollovers, and early withdrawals",
+    "folder": "4-10-annuities-rollovers-withdrawals",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Split payment bars for the annuity exclusion ratio and LIFO ordering, two transfer roads contrasting direct versus 60-day rollovers with 20% withholding, and a six-card exception grid around age 59 1/2",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/textbook/tcp/personal-financial-planning#annuities",
+      "/textbook/tcp/personal-financial-planning#traditional-ira"
+    ]
+  },
+  {
+    "number": "4.11",
+    "title": "Insurance as a plan",
+    "folder": "4-11-insurance-as-a-plan",
+    "type": "lesson",
+    "minutes": 12,
+    "visual": "A transfer-for-value bridge and MEC earnings-first bar, stacked disability bars exposing the pretax cafeteria plan trap, an age-capped long-term care table, and stacked lawsuit columns for personal umbrella layers",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/textbook/tcp/personal-financial-planning#insurance-for-risk-mitigation",
+      "/textbook/tcp/personal-financial-planning#life-insurance",
+      "/textbook/tcp/personal-financial-planning#disability-insurance",
+      "/textbook/tcp/personal-financial-planning#long-term-care-insurance",
+      "/textbook/tcp/personal-financial-planning#umbrella-liability-policies"
     ]
   },
   {
@@ -690,6 +774,19 @@
     ]
   },
   {
+    "number": "6.7",
+    "title": "Controlled foreign corporations",
+    "folder": "6-7-controlled-foreign-corporations",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Two-step CFC ownership stairs, an OBBBA rate chart comparing Subpart F, FDDEI, and NCTI, a foreign tax credit bridge, and stacked branch-profits and FIRPTA withholding bars",
+    "chapter": "C Corporations",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations",
+      "/textbook/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations"
+    ]
+  },
+  {
     "number": "7.1",
     "title": "Property into and out of an S corporation",
     "folder": "7-1-s-corporation-property",
@@ -833,6 +930,71 @@
     ]
   },
   {
+    "number": "7.9",
+    "title": "Property out of an S corporation",
+    "folder": "7-9-property-out-of-an-s-corp",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Stock basis bridges showing deemed-sale gain raising basis before fair market value lowers it, a hatched bar for the vanished nonliquidating loss, and liquidating schedules with 5-year guardrails and mortgages",
+    "chapter": "S Corporations",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property",
+      "/textbook/tcp/entity-tax-compliance/s-corporations#liquidating-distributions"
+    ]
+  },
+  {
+    "number": "7.10",
+    "title": "Build Form 7203 over three years",
+    "folder": "7-10-build-form-7203-three-years",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Stock and debt basis bars across three years, with Year 2 refilling the note first and Year 3 splitting a partial repayment into basis and gain",
+    "chapter": "S Corporations",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order",
+      "/textbook/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments"
+    ]
+  },
+  {
+    "number": "7.11",
+    "title": "Property and debt into a partnership",
+    "folder": "7-11-property-and-debt-into-partnership",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "A mortgaged warehouse bridge into outside and carryover inside basis, then columns comparing recourse and nonrecourse debt for basis and at-risk",
+    "chapter": "Partnerships",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/partnerships#contributions-of-property-721",
+      "/textbook/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans"
+    ]
+  },
+  {
+    "number": "7.12",
+    "title": "Services, and sales in disguise",
+    "folder": "7-12-services-and-disguised-sales",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Capital versus profits interests side by side, then a land contribution split by stacked bars and tested against the two-year disguised sale timeline",
+    "chapter": "Partnerships",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner",
+      "/textbook/tcp/entity-tax-compliance/partnerships#disguised-sales-707a2b"
+    ]
+  },
+  {
+    "number": "7.13",
+    "title": "Choosing a tax year, and when a partnership ends",
+    "folder": "7-13-partnership-tax-year-and-termination",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A three-step tax year flow and least aggregate deferral columns, followed by a 60% sale versus a 100% buyout after repeal of technical terminations",
+    "chapter": "Partnerships",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/partnerships#tax-year",
+      "/textbook/tcp/entity-tax-compliance/partnerships#when-a-partnership-terminates"
+    ]
+  },
+  {
     "number": "8.1",
     "title": "Who is who in a trust, and who pays the tax",
     "folder": "8-1-trust-types-and-parties",
@@ -923,6 +1085,20 @@
     ]
   },
   {
+    "number": "8.6",
+    "title": "Grantor trusts, revocable trusts, and the last year",
+    "folder": "8-6-grantor-revocable-and-final-trust",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Pine Family Trust traced from Form 1040 grantor strings through death's split year and FMV basis step-up to final-year DNI capital gains, carryovers, and excess closing fees",
+    "chapter": "Trusts",
+    "sources": [
+      "/textbook/tcp/entity-tax-compliance/trusts#grantor-trusts",
+      "/textbook/tcp/entity-tax-compliance/trusts#revocable-trusts",
+      "/textbook/tcp/entity-tax-compliance/trusts#terminating-a-trust"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "C corporation or pass-through: one year's tax",
     "folder": "9-1-annual-tax-by-entity",
@@ -984,6 +1160,19 @@
     "chapter": "Formation and Liquidation of Business Entities",
     "sources": [
       "/textbook/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets"
+    ]
+  },
+  {
+    "number": "9.5",
+    "title": "Which entity for this owner?",
+    "folder": "9-5-which-entity-for-this-owner",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Three owners matched to C corp, S corp, and multi-member LLC, followed by Section 351 incorporation versus double-tax C-to-partnership liquidation",
+    "chapter": "Formation and Liquidation of Business Entities",
+    "sources": [
+      "/textbook/tcp/entity-tax-planning/formation-and-liquidation#decision-factors",
+      "/textbook/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities"
     ]
   },
   {
@@ -1120,6 +1309,45 @@
       "/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#minimum-guaranteed-amounts",
       "/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#comparing-payment-types",
       "/textbook/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner"
+    ]
+  },
+  {
+    "number": "10.9",
+    "title": "Property in and out after formation, and timing",
+    "folder": "10-9-property-in-and-out-and-timing",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Moving assets across the corporate wall paired with March 15 bonuses, April 15 charitable 1% floor bunching, cash and accrual cost recovery, and capital loss timing",
+    "chapter": "Tax Planning for C Corporations",
+    "sources": [
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property",
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations#timing-tools"
+    ]
+  },
+  {
+    "number": "10.10",
+    "title": "Leaving S status",
+    "folder": "10-10-leaving-s-status",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Three ways to leave S status, splitting S and C short years, pulling AAA in cash and rescuing suspended losses in the 1-year PTTP, and counting the 5-year re-election lock",
+    "chapter": "Tax Planning for S Corporations",
+    "sources": [
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination",
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#the-post-termination-transition-period"
+    ]
+  },
+  {
+    "number": "10.11",
+    "title": "Contributed property, and selling an interest",
+    "folder": "10-11-contributed-property-and-sale",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "One contributed building compared across three Section 704(c) methods, then a partner's sale split into debt relief, Section 751 hot assets, installment limits, and a Section 754 step-up",
+    "chapter": "Tax Planning for Partnerships",
+    "sources": [
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#section-704c-methods",
+      "/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-a-sale"
     ]
   },
   {
@@ -1346,6 +1574,45 @@
       "/textbook/tcp/property-transactions/related-party-transactions#applicable-federal-rates",
       "/textbook/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274",
       "/textbook/tcp/individual-compliance-and-tax-planning#imputed-interest-on-below-market-loans"
+    ]
+  },
+  {
+    "number": "12.9",
+    "title": "One building, every layer of gain",
+    "folder": "12-9-one-building-every-layer-of-gain",
+    "type": "worked problem",
+    "minutes": 13,
+    "visual": "One commercial warehouse gain stacked side by side for an individual and a C corporation, from Section 1250 and Section 291 through the 25% layer, Section 1231 netting, and the five-year lookback",
+    "chapter": "Gains and Losses on Asset Disposition",
+    "sources": [
+      "/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations",
+      "/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on"
+    ]
+  },
+  {
+    "number": "12.10",
+    "title": "Clear the messages on a disposition schedule",
+    "folder": "12-10-clear-disposition-schedule-messages",
+    "type": "worked problem",
+    "minutes": 12,
+    "visual": "Panda Industries Inc.'s draft Form 4797 traced message by message through missing casualties, tax basis, mortgage assumptions, Section 291, a silent Section 1239 sale, and a bridge from draft to corrected taxable gain",
+    "chapter": "Review Exercise: Asset Disposition Schedules",
+    "sources": [
+      "/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-2-panda-industries-inc",
+      "/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics"
+    ]
+  },
+  {
+    "number": "12.11",
+    "title": "A loss sold to family, and what happens next",
+    "folder": "12-11-loss-sold-to-family-next",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Two basis boundaries dividing a related buyer's resale price into three Section 267 zones, followed by a side-by-side stack showing Section 1239 turning building gain ordinary",
+    "chapter": "Related Party Transactions",
+    "sources": [
+      "/textbook/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale",
+      "/textbook/tcp/property-transactions/related-party-transactions#gain-recharacterization-capital-to-ordinary-irc-1239"
     ]
   }
 ]

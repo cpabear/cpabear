@@ -10,7 +10,7 @@ bear: jumping-for-joy
 ```screen
 # What does he get for $8,000?
 [left 42]
-image pancake-breakfast 4:3 ;; A man handing a check to a firefighter at a pancake breakfast in a small-town firehouse
+image firehouse 1:1 w=430
 [right]
 table What he deducts | With it | Without
 - @i Itemized | $15,150 | $8,000
@@ -44,12 +44,15 @@ REG showed you both kinds of deduction, and you take whichever one is larger. So
 
 ```screen
 # There is a small deduction if you don't itemize
+[left 68]
 text @l On top of the standard deduction: up to $1,000, or $2,000 joint
 table What Arlo gives | Counts?
 - @a Cash, right to a charity | Yes
 - @b Clothes, or shares | No
 - @c Cash to a donor-advised fund | No
 eq @d 2 years × | @e ($16,100 + $1,000) | @f **= $34,200**
+[right]
+image charitable-floor-lanes 1:1 w=360
 ```
 
 Now, I left one thing out. There's a newer rule, and it also starts in 2026. If you don't itemize, you can still deduct a little for charity, on top of the standard deduction. [l] It's up to $1,000, or $2,000 on a joint return. But it's picky. [a] It has to be cash, and it has to go right to a public charity, like the fire company. [b] It can't be clothes, or shares of stock. [c] And it can't go to a donor-advised fund. We'll see what that is in a minute. So Arlo gets this one. [d] If he keeps giving the way he does now, [e] he deducts $17,100 each year. [f] Over two years, that's $34,200. That's the number to beat.
@@ -75,11 +78,14 @@ svg h=660
 <g data-at="o2"><text x="1240" y="370" font-weight="500">2027: standard</text></g>
 --- @tb
 # What the date is worth
+[left 70]
 table Arlo's deductions | Gives each year | Bunches
 - @tb 2026 | $17,100 | $23,150
 - @tc 2027 | 17,100 | 16,100
 - (total) @td Two years | $34,200 | $39,250
 eq @m $5,050 more | @n × 24% | @o **= $1,212 less tax**
+[right]
+image schedule-1a-deductions 1:1 w=340
 ```
 
 So let's move the date. [mv] Next December's $8,000, he gives this December, too. Now look at 2026. He's already lost the $850, so the second gift counts in full. [tp] That's $23,150, and he's way over the line. [o1] So this year, he itemizes. What about next year? He doesn't give anything, so he only has his taxes. [st] But he doesn't need any more than that. [o2] He just takes the standard deduction. [tb] Now add them up. He gets $23,150 this year. [tc] Next year, it's $16,100, and he can't have the extra $1,000, because he didn't give anything that year. [td] That's $39,250. [m] So that's $5,050 more than before. [n] He's in the 24% bracket both years, [o] and that takes $1,212 off his tax. He gave the same money.
@@ -105,6 +111,7 @@ But there's a problem with that. The fire company counts on his check every year
 
 ```screen
 # Medical bills have a line, too
+[left 70]
 stack max=17000 Walt and his wife, in 2026
 - @a gray 11000 $11,000 ;; Already paid
 - @h green 6000 $6,000 ;; Hearing aids
@@ -113,6 +120,8 @@ table Hearing aids bought in | December | January
 - @d 2026 deduction | $4,250 | @j $0
 - @d2 2027 deduction | 0 | @j2 0
 text @cc A charge on December 31 counts, but ==@cp not paying ahead for 2027's care==
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 You can do the same thing with medical bills. They only count if you itemize, and only the part that's over 7.5% of your AGI. Walt and his wife itemize, and their AGI is $170,000. [f] So their line is at $12,750. [a] They've paid $11,000 this year, and that's all under the line, so it gets them nothing. Now Walt needs hearing aids, for $6,000. [h] If he buys them in December, they're over the line, [d] and they can deduct $4,250. [d2] And what if he waits until January? [j] This year, they get nothing. [j2] And next year, they expect $4,000 of other bills, so with the hearing aids, that's only $10,000. They'd get nothing then, either. [cc] He can put it on a credit card on December 31, and that counts. [cp] But he can't pay now for something that they'll do next year.
@@ -121,11 +130,14 @@ You can do the same thing with medical bills. They only count if you itemize, an
 
 ```screen
 # When to put two years into one
+[left 64]
 list numbers
 - @a Find the line ;; The standard deduction, or 7.5% of AGI
 - @b See if they stop just short of it ;; If they're far over it, or far under, this does little
 - @c Move what they can choose ;; Gifts and elective care, not the mortgage
 - @d Count both years ;; One year will look worse
+[right]
+image ira-shares 1:1 w=380
 ```
 
 So when do you use this? [a] First, find the line. For gifts, it's the standard deduction. For medical bills, it's 7.5% of AGI. [b] It works for people who stop just short of it. If somebody's way over every year, their gifts already count. [c] Then move the things that they can choose, like gifts and elective care. [d] And always add up both years, because the second one will look worse.

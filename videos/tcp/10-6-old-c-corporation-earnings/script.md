@@ -10,7 +10,7 @@ links: Tax Planning for S Corporations: the chapter, its practice questions, and
 
 ```screen
 [left 44]
-image two-safes 4:3 ;; A woman standing between an old iron safe and a new one, both open, with stacks of cash inside each
+image safe 1:1 w=430
 [right]
 # Why would she pick $18,000?
 table Opal in 2030 | Order 1 | Order 2
@@ -24,12 +24,15 @@ It's 2030, and Opal is about to take [a] $200,000 out of Koala Inc. It's an S co
 
 ```screen
 # Koala has two piles of money
+[left 68]
 stack max=250000 Koala, before the cash goes out
 - @p1 gray 160000 $160,000 ;; AAA, already taxed to Opal
 - @p2 green 90000 $90,000 ;; Old earnings, not yet
 table @tb When it comes out | Is Opal taxed?
 - @q1 AAA | No, if she has the basis
 - @q2 Old earnings and profits | Yes, it's a dividend
+[right]
+image scorp-basis-waterfall 1:1 w=360
 --- @u
 # Two orders for the same $200,000
 svg h=430
@@ -54,19 +57,25 @@ In REG, you saw that a company like this has two piles of money. [p1] One is the
 
 ```screen
 # More than 25% is passive
+[left 70]
 table Koala's gross receipts in 2030 | Amount | Passive?
 - @a Tents | $260,000 | No
 - @b Rent on the old workshop | 100,000 | @b2 Yes
 - @c Interest and dividends | 40,000 | @c2 Yes
 - (total) @d Total | $400,000 | @d2 $140,000
 eq @e $140,000 | @f - $100,000 | @g **= $40,000 too much**
+[right]
+image loss-four-hurdles 1:1 w=340
 --- @w
 # Old earnings make that matter
+[left 68]
 table Old earnings left at the end of the year? | Tax on Koala
 - @w1 None | $0
 - @w2 Any at all | 21% of the extra
 eq @h $40,000 | @i × 21% | @j **= $8,400 for 2030**
 small @nx If no expenses go with that income
+[right]
+image three-folders 1:1 w=360
 ```
 
 So why pay more? Because of what happens if you leave the old earnings in there. Koala isn't as busy as it used to be. [a] In 2030, it sells $260,000 of tents. [b] It also rents its old workshop to somebody else, and it gets [c] some interest and dividends. [b2] [c2] Those are passive, [d] [d2] and they add up to $140,000, out of $400,000. In REG, you saw the line. It's 25% of gross receipts, [e] so that's [f] $100,000 here. [g] Koala is over by $40,000. [w] [w1] For a company with no old earnings, that doesn't matter at all. [w2] But if there are any left at the end of the year, the company pays a tax of its own. [nx] To keep it simple, say that there are no expenses against that income. [h] Then it's 21% of the $40,000, [i] [j] and that's $8,400. It pays that in every year that it's over the line.
@@ -93,11 +102,14 @@ And it gets worse. [t1] Say that 2030 is over the line, [t2] and 2031, [t3] and 
 
 ```screen
 # Is there another way under the line?
+[left 68]
 table What if Koala... | Does it help?
 - @a Runs the building, with real services | @a2 Yes, the rent stops being passive
 - @b Sells investment land for a big price | @b2 A little, only the gain counts
 - @c Counts the building's expenses | @c2 No, the test uses gross amounts
 - @d Clears out the old earnings | @d2 Yes, the test stops mattering
+[right]
+image hurdles 1:1 w=360
 ```
 
 Could Koala get under the line some other way? Maybe. [a] Not all rent is passive. If Koala's own people ran the building, and gave the tenants real services, [a2] that rent wouldn't count as passive. Here, the tenant takes care of everything, so it does. [b] Could it sell some land that it holds as an investment, just to make its receipts bigger? [b2] That only helps a little. For an investment like that, only the gain goes into gross receipts, and not the price. [c] What about the expenses on the building? [c2] They don't change the test. It looks at income before expenses. They only make the tax smaller, if there is one. [d] Clearing out the old earnings [d2] works every year after that, whatever the income looks like.
@@ -134,6 +146,7 @@ table Koala in 2030 | Amount
 - @e Her stock basis, after | ?
 [right]
 countdown
+image basis-two-way-tanks 1:1 w=280
 ```
 
 You try it. [a] Koala still has $90,000 of old earnings. [b] It can only spare $30,000 of cash, so that's all it pays Opal this year. It makes the election, and it clears out everything else on paper. [c] Her stock basis is $300,000 before any of this. [d] How much dividend does she report, [e] and what's her basis after? [stop] Stop the video here, and work it out. [pause 8]
@@ -142,12 +155,15 @@ You try it. [a] Koala still has $90,000 of old earnings. [b] It can only spare $
 
 ```screen
 # Only the paper part adds to her basis
+[left 70]
 table Opal in 2030 | Dividend | Stock basis
 - @a Before | $0 | $300,000
 - @b Real cash | 30,000 | @b2 0
 - @c On paper | 60,000 | @c2 60,000
 - (total) @d After | $90,000 | $360,000
 text @t Her tax is ==@t+0.6 $18,000==, but she only got $30,000 of cash
+[right]
+image shareholders 1:1 w=340
 ```
 
 [a] Start with the $300,000. [b] The real cash comes from the old earnings first, so all $30,000 is a dividend, [b2] and it doesn't touch her basis. [c] That leaves $60,000 of old earnings, and that goes out on paper. It's a dividend, too, [c2] but it comes back in, so it adds $60,000 to her basis. [d] She reports $90,000, and her basis is $360,000. [t] So she owes the same $18,000 of tax, and she got $30,000 to pay it with. Think about that before you suggest it. Somebody has to pay tax on money that never moved.
@@ -156,12 +172,15 @@ text @t Her tax is ==@t+0.6 $18,000==, but she only got $30,000 of cash
 
 ```screen
 # When there are old C corporation earnings
+[left 66]
 recap
 - @r1 The usual order | @r1b AAA, old earnings, basis, gain
 - @r2 With an election | @r2b Old earnings first
 - @r3 With no cash | @r3b A deemed dividend
 - @r4 Why pay early? | @r4b No passive tax, and no lost election
 - @r5 In a loss year | @r5b Measure AAA before the loss
+[right]
+image loss-inside 1:1 w=360
 ```
 
 So here's the list. [r1] The usual order [r1b] is {AAA|triple A}, then the old earnings, then the basis that's left, and then gain. {AAA|Triple A} uses up basis. The dividend doesn't. [r2] With an election, [r2b] the old earnings go first. [r3] If there's no cash, [r3b] do it on paper. [r4] And why would you pay early? [r4b] So that passive income can't cost the company a tax, or its election. [r5] If it's a loss year, [r5b] remember that you measure {AAA|triple A} before the loss.

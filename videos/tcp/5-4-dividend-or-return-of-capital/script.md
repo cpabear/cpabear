@@ -9,7 +9,7 @@ bear: coins
 
 ```screen
 [left 44]
-image letter-with-check 4:3 ;; A business owner at a kitchen table, reading the letter that came with a large check
+image refund-check 1:1 w=430
 [right]
 # How much of this is a dividend?
 doc Grizzly Inc. ;; June 30, 2026
@@ -44,12 +44,15 @@ Think of the money as filling three layers, and you can't start one until the on
 
 ```screen
 # Only two of the pieces are taxed now
+[left 70]
 table The piece | Amount | Tax at 15%
 - @t1 Dividend | $60,000 | @x1 $9,000
 - @t2 Return of capital | 30,000 | @x2 0
 - @t3 Capital gain | 10,000 | @x3 1,500
 - (total) @t Total | $100,000 | $10,500
 note @z Her stock basis is now $0 ;; So that $30,000 is taxed when she sells
+[right]
+image scorp-basis-waterfall 1:1 w=340
 ```
 
 What does that do to her tax? Say that her rate is 15% for dividends, and for long-term gains, too. [t1] [x1] The dividend costs her $9,000. [t2] [x2] The return of capital costs nothing. [t3] [x3] And the gain costs $1,500. She's had the stock for years, so it's long-term. [t] That's $10,500. If the whole check had been a dividend, she'd owe $15,000. [z] But don't think of that $30,000 as free. It came out of her basis, and her basis is now zero. So when she sells the stock someday, her gain will be $30,000 bigger.
@@ -58,12 +61,15 @@ What does that do to her tax? Say that her rate is 15% for dividends, and for lo
 
 ```screen
 # E&P is really two balances
+[left 68]
 stack max=60 Grizzly's E&P: $60,000
 - @cur green 40 $40,000 ;; Current: from 2026
 - @acc gray 20 $20,000 ;; Accumulated: from earlier years
 table @tb With two checks in a year | Who gets it?
 - @r1 Current E&P | Every check gets a share, ==@size by size==
 - @r2 Accumulated E&P | The earliest check goes first, ==@date by date==
+[right]
+image milk-dividend 1:1 w=360
 ```
 
 Now open up that first layer. There are really two balances in there. [cur] Current {E&P|E and P} is what Grizzly earned this year, and that's $40,000. [acc] Accumulated {E&P|E and P} is what's left from the years before, and that's $20,000. You use up current first, and then accumulated. With one check, that doesn't change a thing. You just add them up. But a lot of companies pay more than once a year, [tb] and then each balance goes by its own rule. [r1] Current {E&P|E and P} is shared. Every check in the year gets a piece of it, [size] in proportion to its size. [r2] Accumulated {E&P|E and P} isn't shared. [date] It goes by date, and the earliest check takes as much as it can.
@@ -90,11 +96,14 @@ svg h=508
 <g data-at="sep"><text x="900" y="458" font-weight="500">September 30: $60,000</text></g><text data-at="ps" class="ax" x="900" y="504">The other 60%</text>
 --- @who
 # It matters when the stock changes hands
+[left 70]
 table | March 31 | September 30
 - @own Owner that day | Morgan | @al Alex
 - @c Current E&P | $16,000 | $24,000
 - @a Accumulated E&P | 20,000 | 0
 - (total) @t Dividend | @tm $36,000 | @ta $24,000
+[right]
+image buy-back 1:1 w=340
 ```
 
 So let's split Morgan's check in two. Grizzly pays [mar] $40,000 on March 31, [sep] and $60,000 on September 30. Start with current {E&P|E and P}, and go by size. [pm] The March check is 40% of the total, so it gets 40% of the $40,000. [m1] That's $16,000. [ps] September is the other 60%, [s1] so it gets $24,000. Then accumulated, by date. March is first, and it still has $24,000 with no {E&P|E and P} behind it. [m2] So it takes the whole $20,000. September gets none. Whatever isn't a dividend goes to basis, in date order. [m3] $4,000 in March, [s2] and $26,000 in September. [s3] And the last $10,000 is gain. Add it all up, and it's the same as before. So why bother? [who] Because the owner can change. [own] Say that Morgan gets the March check, and then on July 1 she sells all of her stock [al] to Alex. The September check is his. [c] They each have their share of current {E&P|E and P}, [a] but Morgan's check came first, so she has all of the accumulated. [t] [tm] Her dividend is $36,000, [ta] and his is $24,000.

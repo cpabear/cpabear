@@ -51,11 +51,14 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 
 ```screen
 # Start with the documents, not with the draft
+[left 68]
 table Exhibit | What it gives you
 - @p1 Fixed asset ledger | Cost, depreciation, and tax basis
 - @p2 Closing statements | The price, and the buyer
 - @p3 Draft Form 4797 | A claim to test
 text @who There are two sellers: ==@who+1.4 a person, and a C corporation==
+[right]
+image depreciation-recapture-bars 1:1 w=360
 ```
 
 Here's what each one is for. [p1] The ledger gives you the cost, the depreciation, and the tax basis. [p2] The closing statements give you the price, and they tell you about the buyers. [p3] And the draft is a claim. The staff note explains why some of the lines look the way they do, but a reason can be wrong, too. [who] One more thing before you start. There are two sellers here. Desmond is a person, and Achebe Metalworks is a C corporation. The rules for a building are different for each of them, so keep track of who sold what.
@@ -71,6 +74,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image qsbs-exclusion-shield 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and fill in every cell before you look at the correct answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -88,11 +92,14 @@ table | Price | Tax basis | Gain
 - (total) @g6 Total gain | | | @g6b $868,000
 --- @clear
 # Three questions to clear first
+[left 68]
 table Question | Here
 - @c1 Was it held for more than a year? | @c1b Yes, all five
 - @c2 Is any buyer related to the seller? | @c2b No
 - @c3 Any Section 1231 losses from earlier years? | @c3b None
 text @c4 So what is left is ==@c4+0.8 recapture==
+[right]
+image obbba-cost-recovery-flow 1:1 w=360
 ```
 
 Welcome back. Start with the five sales, and get the gain on each one. [g1] The office building sold for $760,000, and the basis is $432,000. [g1b] So that's $328,000 of gain. [g2] The land under it [g2b] is $40,000. [g3] The scanner [g3b] is $70,000. [g4] The corporation's factory [g4b] is $320,000, [g5] and its machine [g5b] is $110,000. [g6] [g6b] All together, it's $868,000. Remember that one. Now check those against the draft, and they all agree. So the amounts are fine. What's wrong is the kind of gain. [clear] Before you sort that out, clear three questions. [c1] Was everything held for more than a year? [c1b] Yes. [c2] Is any buyer related to the seller? [c2b] The closing statements say no. [c3] And are there old {Section 1231|Section twelve thirty-one} losses to look back at? [c3b] The task says there aren't. [c4] So the only thing left to work on is recapture.
@@ -111,10 +118,13 @@ table tight | Draft | Corrected
 --- @low
 strip 1
 # The rest goes with the land
+[left 70]
 table Section 1231 gain at 0%, 15%, or 20% | Draft | Corrected
 - @l1 Land | 40,000 | 40,000
 - @l2 Office building, above the cost | 0 | @l2b! 136,000
 - (total) @l3 Total | 40,000 | @l3b! ==@l3b+0.5 176,000==
+[right]
+image marked-return 1:1 w=340
 ```
 
 Start with Desmond's office building. [r1] The first line is ordinary income, and the draft says zero. Check it anyway. The ledger says straight-line, so there's nothing extra to take back, [a1] and zero is right. [r2] The next line is the gain that's taxed at up to 25%, and by the way, 25% is the answer to one of the two short questions. The draft put the whole gain there. The staff note says it's because the building was depreciated. But that isn't enough. [dep] The 25% is only for the part that came from the depreciation, and Desmond took $192,000. [gro] The other $136,000 is above what he paid for the building, so it's growth. [a2] This line should be $192,000. [low] So where does the growth go? It goes to the next line, with the land. [l1] The land's $40,000 was already there, and nobody depreciates land, so none of that is taxed at 25%. [l2] Now add the growth on the building, [l2b] $136,000. [l3] And the total [l3b] is $176,000. The draft had most of that at the wrong rate.
@@ -124,12 +134,15 @@ Start with Desmond's office building. [r1] The first line is ordinary income, an
 ```screen
 strip 2
 # Bonus depreciation comes back, too
+[left 70]
 stack max=95 Depreciation on the scanner: $95,000
 - @back green 70 $70,000 ;; Comes back as ordinary income
 - @keep gray 25 $25,000 ;; Real loss in value
 table tight | Draft | Corrected
 - @r1 Section 1245 ordinary income | 0 | @a1! **70,000**
 - @r2 Section 1231 gain | 70,000 | @a2! **0**
+[right]
+image land-deal 1:1 w=340
 ```
 
 Next is the scanner. [r1] The draft has nothing as ordinary income, [r2] and all $70,000 as {Section 1231|Section twelve thirty-one} gain. So put your two numbers side by side. The depreciation is $95,000, and the gain is $70,000. The gain is smaller, [back] so all $70,000 comes back as ordinary income. [keep] The other $25,000 doesn't, because the scanner really did lose that much. So why did the draft say zero? The staff note says that bonus depreciation isn't regular depreciation. That's true, and it doesn't matter. For equipment, all of the depreciation counts. [a1] So ordinary income is $70,000, [a2] and the {Section 1231|Section twelve thirty-one} gain is zero. That second one isn't a cell you fill in, but you'd have to fix it on the return.
@@ -189,11 +202,14 @@ Now go back to the messages at the bottom of the draft. [m1] The first one says 
 ```screen
 strip done 4 @same Agrees at $868,000
 # The kind of gain changed, and the total did not
+[left 70]
 table Both returns together | Draft | Corrected
 - @p1 Ordinary income | $110,000 | @p1b $244,000
 - @p2 Taxed at 25% or less | 328,000 | @p2b 192,000
 - @p3 Other Section 1231 gain | 430,000 | @p3b 432,000
 - (total) @p4 Total gain | $868,000 | ==@same $868,000==
+[right]
+image phonecall 1:1 w=340
 ```
 
 Here's the way to prove it. You moved gains from one line to another, but you never changed a price or a basis. So the total can't change. [p1] Ordinary income was $110,000, and now, with the scanner and the factory, [p1b] it's $244,000. [p2] The 25% part went from $328,000 [p2b] down to $192,000. [p3] And the rest of the {Section 1231|Section twelve thirty-one} gain [p3b] is $432,000. [p4] Add up the draft, and you get $868,000. Now add up yours, [same] and it's $868,000 again. That doesn't prove that every line is right. But if the two totals were different, you'd know that you'd dropped something.
@@ -202,12 +218,15 @@ Here's the way to prove it. You moved gains from one line to another, but you ne
 
 ```screen
 # Five habits for a draft Form 4797
+[left 66]
 recap
 - @r1 Get the gains first | @r1b Price, less tax basis
 - @r2 Ask who the seller is | @r2b A person, or a C corporation
 - @r3 Count all of the depreciation | @r3b Bonus, too
 - @r4 Use the smaller number | @r4b The gain, or the depreciation
 - @r5 Look past the messages | @r5b The $136,000 had none
+[right]
+image farmtruck 1:1 w=360
 ```
 
 So here's what to take to the next one. [r1] Get the gains first, [r1b] from the price and the tax basis. [r2] Ask who the seller is, [r2b] because a corporation's building has its own rule. [r3] Count all of the depreciation, [r3b] however fast it was. [r4] Use the smaller number, [r4b] the gain or the depreciation. [r5] And work every message, [r5b] but don't stop there.

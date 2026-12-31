@@ -10,7 +10,7 @@ links: Tax Planning for C Corporations: the chapter, its practice questions, and
 
 ```screen
 [left 44]
-image family-shares 4:3 ;; A father, a mother, and two grown children around a dining table, with share certificates in the middle
+image shareholders 1:1 w=430
 [right]
 # Who was right about the $25,000?
 table Davis's stock | Amount
@@ -27,12 +27,15 @@ Here's a real case. A taxpayer named Davis had some preferred stock in a company
 
 ```screen
 # A sale lets him use his basis
+[left 70]
 table Leo sells 400 shares to Koala | A sale | A dividend
 - @a Cash | $400,000 | @a2 $400,000
 - @b Basis of those shares | (40,000) | @b2 0
 - (total) @c Taxed | $360,000 | @c2 $400,000
 - @d Tax at 20% | $72,000 | @d2 $80,000
 text @e The unused basis ==@e+1.4 usually moves to the shares he keeps==
+[right]
+image milk-dividend 1:1 w=340
 ```
 
 Leo runs Koala Inc., and he's ready to slow down. So he plans to sell 400 of his shares back to the company, [a] for $400,000. If that's a sale, [b] he takes off his basis, which is $40,000, [c] and he's taxed on $360,000. [d] Say that his rate is 20%, for gains and for dividends. That's $72,000. [a2] If it isn't a sale, it goes through the three layers from the video on dividends. Koala has plenty of earnings and profits, so the first layer takes it all. [b2] No basis, [c2] $400,000 of income, [d2] and $80,000 of tax. [e] The basis isn't lost. It usually moves to the shares that he still owns. And if Leo has a big capital loss from somewhere else, it can wipe out a gain. It can hardly touch a dividend.
@@ -89,12 +92,12 @@ list ticks
 - @t2 (x@v2) Less than 80% of what he had: 80% × 90% = 72%
 --- @who
 # Whose shares count as Leo's?
-buckets
-- @y Counted
+buckets h=180
+- @y ![three-folders] Counted
   - @y1 His wife
   - @y2 His children and grandchildren
   - @y3 His parents
-- @n Not counted
+- @n ![ski-factory] Not counted
   - @n1 His brothers and sisters
   - @n2 His grandparents
 small @ent Shares held by his partnerships, corporations, and trusts can count, too
@@ -115,6 +118,7 @@ table Leo and Koala | Shares
 - @s4 Passes both parts? | ?
 [right]
 countdown
+image empty-lot 1:1 w=280
 ```
 
 You try one. Let's change the family. [s1] Now those 300 shares belong to Leo's sister. [s2] And Koala buys back only 220 of his. [s3] What share of the company does he have left? [s4] And does he pass both parts of the test? [stop] Stop the video here, and work it out. [pause 8]
@@ -137,12 +141,15 @@ His sister's shares don't count. [a] So Leo has 380 left, [b] out of 780. [c] Th
 
 ```screen
 # Pass any one of these, and it's a sale
+[left 68]
 table The test | What it takes
 - @a A big enough drop | Under 50%, and under 80% of before
 - @b A meaningful drop | It depends on the facts
 - @c Selling everything | No shares left, his or his family's
 - @d The company shrinks | It gives up part of its business
 text @dav Davis tried the second one, but ==@dn his share never went down==
+[right]
+image safe 1:1 w=360
 ```
 
 And that test isn't the only one. [a] The big drop is the one with the numbers. [b] There's a looser one, for a drop that's meaningful. With his sister, Leo went from more than half to less than half, so he might win on that. But he can't be sure. [dav] It's the one that Davis lost on. He had a good business reason for the buyback, but the Court said that doesn't matter. The owner's share has to go down in a meaningful way, [dn] and his didn't go down at all. [c] The third way is to sell everything. [d] And the last one looks at the company, and not at Leo. Let's do those two.
@@ -151,16 +158,22 @@ And that test isn't the only one. [a] The big drop is the one with the numbers. 
 
 ```screen
 # Leo can leave, and Opal can stay
+[left 68]
 table Koala buys all 600 of his shares | Counts as Leo's
 - @a Opal still has 300 of 400 | 75%
 - @b If he gives up counting hers | @b2 0%, so it's a sale
+[right]
+image deed 1:1 w=360
 --- @mean
 # He has to really leave
+[left 64]
 list check
 - @c1 He's not an officer, a director, or an employee
 - @c2 He gets no shares for 10 years
 - @c3 He files an agreement with the IRS
 small @l Shares moved between them in the last 10 years, to save tax, can spoil this
+[right]
+image camp 1:1 w=380
 ```
 
 Opal is his daughter again, and this time, Leo sells all 600. But Opal still has 300 out of 400, [a] so by the family rule, he'd still own 75%. The law has a way out. [b] If he really leaves, he can ask not to count her shares. [b2] Then he's at zero, and it's a sale. [mean] But he has to mean it. [c1] He can't stay on as an officer, a director, or an employee. [c2] For ten years, he can't get any shares back, unless he inherits them. [c3] And he has to file an agreement that says so. Koala can still owe him money. [l] And look closely if shares moved between him and Opal in the last ten years. Doing that to save tax can spoil it.
@@ -169,6 +182,7 @@ Opal is his daughter again, and this time, Leo sells all 600. But Opal still has
 
 ```screen
 # Koala closes one of its two businesses
+[left 70]
 table @tb It buys 20% of everyone's shares | Before | After
 - @a Leo's shares | 600 | @a2 480
 - @b All of the shares | 1,000 | @b2 800
@@ -177,6 +191,8 @@ list ticks
 - @d1 (v@d1) It ran both businesses for at least 5 years
 - @d2 (v@d2) It still runs the other one
 - @d3 (v@d3) Leo is a person, not a corporation
+[right]
+image scorp-basis-waterfall 1:1 w=340
 ```
 
 Now the last one. Say that Koala makes tents, and it also rents them out. It's done both for more than five years. This year, it sells the rental business, [tb] and it uses that money to buy back 20% of everybody's shares. [a] [b] [c] Leo had 60% of the company, [a2] [b2] [c2] and he still has 60%. So as an owner, nothing changed. But the company did. It really got smaller. It's called a partial liquidation. [d1] It ran both businesses for five years, and it didn't buy the one that it sold in a taxable deal. [d2] It's still running the other one. [d3] And Leo is a person. So for him, it's a sale. If one of the owners were a corporation, it'd have to pass one of the other tests.
@@ -185,12 +201,15 @@ Now the last one. Say that Koala makes tents, and it also rents them out. It's d
 
 ```screen
 # Work it out before the buyback
+[left 66]
 recap
 - @r1 Count | @r1b His shares, plus his family's
 - @r2 Divide | @r2b By the shares that are left
 - @r3 Test | @r3b Under 50%, and under 80% of before
 - @r4 If it misses | @r4b Buy more, or buy it all
 - @r5 If nothing works | @r5b E&P, then basis, then gain
+[right]
+image buy-back 1:1 w=360
 ```
 
 So here's what you do. [r1] Count his shares, [r1b] and then add his family's. [r2] For the after number, [r2b] divide by what's left, and not by what there was. [r3] Then see if he's [r3b] under half, and under 80% of where he started. [r4] If he misses, [r4b] see if a bigger buyback would fix it, or if he's ready to leave. [r5] And if nothing works, the check goes through the layers. [r5b] It's a dividend as far as the company's earnings go, then basis, and then gain.

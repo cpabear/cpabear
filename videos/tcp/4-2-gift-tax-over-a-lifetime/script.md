@@ -10,7 +10,7 @@ bear: bicycle
 ```screen
 # The same gift, and only one of them pays
 [left 42]
-image two-envelopes 4:3 ;; A brother and a sister at opposite ends of a dinner table, each sliding an envelope to a younger relative
+image four-envelopes 1:1 w=430
 [right]
 table In 2027 | Rosa | Milo
 - @g Taxable gifts | $3,000,000 | $3,000,000
@@ -60,12 +60,15 @@ On a tax return, though, the line isn't an exclusion. It's a credit. Here's how 
 
 ```screen
 # The tax on all of it, less what came before
+[left 68]
 table Milo in 2027 | Tax
 - @w1 On all gifts so far, $17,000,000 | $6,745,800
 - @w2 On the earlier gifts, $14,000,000 | (5,545,800)
 - (total) @w3 On the 2027 gifts | $1,200,000
 - @w4a Credit: $6,137,800, less $5,545,800 used | @w4 (592,000)
 - (total) @w5 Gift tax due | $608,000
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 So here's the real computation, in order. [w1] Take the tax on every taxable gift of his life, all $17 million. That's $6,745,800. [w2] Then take off the tax on the earlier gifts. [w3] What's left is the tax on this year's gifts, and it's $1,200,000. That's 40% of $3 million, because he was already in the top bracket when the year began. [w4a] Now the credit. He gets the credit for 2027, but it covers his whole life, too. His earlier gifts have already used $5,545,800 of it. [w4] So only $592,000 is left. [w5] He owes $608,000.
@@ -88,17 +91,23 @@ There's a faster way, and it's fine for most questions. [s0] Take his lifetime t
 
 ```screen
 # Rosa's gifts come back at her death
+[left 66]
 stack max=17.5 If Rosa dies in 2027
 - @e gray 13 $13,000,000 ;; Taxable estate
 - @l green 3.051 $3,051,000 ;; Lifetime gifts
 - (mark) @m 15.48 $15,480,000
 eq @x $16,051,000 | - $15,480,000 | @x2 **= $571,000 over**
+[right]
+image gift 1:1 w=370
 --- @port
 # Gil can leave Rosa the part he didn't use
+[left 66]
 stack max=25.48 Rosa's exclusion, if Gil dies first
 - @own gray 15.48 $15,480,000 ;; Her own, for 2027
 - @du green 10 $10,000,000 ;; What Gil didn't use
 text @el His estate has to ==@el2 file a return on time==, and elect it
+[right]
+image roth-trad-buckets 1:1 w=370
 ```
 
 So did Rosa get away with it? Not completely. The estate tax uses the same line. Say that she dies later in 2027, [e] with a taxable estate of $13 million. That's under $15,480,000. [l] But the taxable gifts that she made in her lifetime get added back, all $3,051,000. [m] [x] Now she's at $16,051,000, [x2] and that's $571,000 over. At 40%, it's $228,400 of estate tax. So a gift doesn't get around the line. It uses it up early. [port] But a married couple has two of them. Suppose that Gil had died first, that year, and his gifts and his estate had used only $5,480,000. [own] Then Rosa would have her own exclusion, [du] and the $10 million that he left unused. [el] It isn't automatic, though. [el2] His estate has to file an estate tax return on time, and elect to pass it on.
@@ -107,6 +116,7 @@ So did Rosa get away with it? Not completely. The estate tax uses the same line.
 
 ```screen
 # Past the line, a gift can cost less than an estate
+[left 66]
 stack @kk max=2.8 Milo keeps $2,800,000 until he dies
 - @k1 gray 1.68 $1,680,000 ;; Ada gets
 - @k2 dark 1.12 $1,120,000 ;; Estate tax: 40% of $2,800,000
@@ -114,6 +124,8 @@ stack max=2.8 Milo gives Ada $2,000,000 now
 - @n1 green 2 $2,000,000 ;; Ada gets ==@ah $320,000 more==
 - @n2 dark 0.8 $800,000 ;; Gift tax: 40% of $2,000,000
 note @yr If he dies within 3 years ;; @yr2 The $800,000 goes back into his estate, and the saving is gone
+[right]
+image family-papers 1:1 w=370
 ```
 
 Now back to Milo. He's past the line, so anything more is taxed at 40%, now or when he dies. Does it matter which? [kk] Say that he has $2,800,000 left for his niece, Ada, beyond what his annual exclusions cover. If he keeps it, the estate tax is 40% of the whole thing. [k2] That's $1,120,000, [k1] and Ada gets the rest. The tax is even charged on the money that pays the tax. [n1] Or he gives her $2 million now, [n2] and pays $800,000 of gift tax out of his own pocket. That's 40% of only what she gets. He's used the same $2,800,000, and [ah] she's $320,000 ahead. But he has to live a while. [yr] If he dies within 3 years of the gift, [yr2] that $800,000 of gift tax is added back to his estate, and taxed. Then the saving is gone.
@@ -122,12 +134,15 @@ Now back to Milo. He's past the line, so anything more is taxed at 40%, now or w
 
 ```screen
 # Add up a lifetime, then find the line
+[left 66]
 recap
 - @r1 Taxable gifts | @r1b Every year so far, added together
 - @r2 The line | @r2b This year's exclusion amount
 - @r3 Above the line | @r3b Taxed at 40%
 - @r4 At death | @r4b Add the lifetime gifts to the estate
 - @r5 Tax on a gift | @r5b Charged only on what they receive
+[right]
+image cabin 1:1 w=360
 ```
 
 So here's what to do with one of these. [r1] [r1b] Add up every taxable gift, from all of the years. [r2] [r2b] Compare it with the exclusion amount for the year that you're in. [r3] [r3b] Only the part above it is taxed, at 40%. [r4] [r4b] When somebody dies, their lifetime gifts go on top of the estate. [r5] [r5b] And a gift tax is charged only on what the other person gets. An estate tax is charged on everything.

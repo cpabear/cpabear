@@ -5,6 +5,8 @@ description: "S corporation planning: the built-in gains tax, ending the electio
 
 # Tax Planning for S Corporations
 
+<Picture name="scorp-basis-waterfall" />
+
 S corporation planning is about keeping the benefits of pass-through treatment while working inside the rules that come with it. Most of the traps come from a corporation's C corporation past: the built-in gains tax on appreciation from before the election, and accumulated earnings and profits that can turn distributions into dividends or even end the election. The TCP blueprint asks you to project the built-in gains tax on a proposed sale, identify what happens when an election terminates, work out the tax result of contributions, distributions, and loans between the corporation and its shareholders, and evaluate the election to distribute accumulated earnings and profits before the accumulated adjustments account. This chapter builds on [S Corporations](../entity-tax-compliance/s-corporations.md) and takes those topics in turn, adding the one planning question every owner-employee faces: how much salary to take.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not change the S corporation rules. It did make the 20% qualified business income deduction permanent for tax years beginning after December 31, 2025, which keeps the S election attractive for profitable businesses whose owners would otherwise face two levels of tax in a C corporation.
@@ -14,6 +16,8 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 ## Built-In Gains Tax Planning {/* #built-in-gains-tax-planning */}
 
 ### How the Tax Works {/* #how-the-tax-works */}
+
+<Picture name="basis-two-way-tanks" />
 
 A C corporation that elects S status could otherwise sell its appreciated assets after the election and escape the corporate-level tax. The **built-in gains (BIG) tax** of §1374 prevents that. It taxes built-in gain that the corporation recognizes during the **recognition period**, the **5 years** beginning on the first day of its first S year. The total subject to tax is capped at the **net unrealized built-in gain (NUBIG)**: the excess of the FMV of all the corporation's assets over their total basis on that first day. Because NUBIG nets every asset, an asset worth less than its basis on that day reduces it.
 
@@ -36,6 +40,38 @@ A C corporation that elects S status could otherwise sell its appreciated assets
 > | **NUBIG** | | | **\$230,000** |
 >
 > On June 15, 2026, within the recognition period (2023 through 2027), Bear Co. sells the land for \$450,000, a \$200,000 gain with no change in basis since conversion. The recognized built-in gain is the lesser of the \$200,000 gain or the land's \$150,000 built-in gain: **\$150,000**. Assuming taxable income does not limit it, the BIG tax is 21% × \$150,000 = **\$31,500**. The other \$50,000 is post-conversion appreciation and is not subject to the tax. The shareholders report the full \$200,000 gain and a \$31,500 loss for the BIG tax.
+
+```drawing
+# Built-in gains tax: 5-year recognition window and Bear Co.'s land sale
+text: Timeline of Bear Co.'s 5-year built-in gains recognition period from January 1, 2023 through December 31, 2027, followed by tax-free BIG treatment starting in 2028. On June 15, 2026, Bear Co. sells land (basis $250,000, FMV at conversion $400,000) for $450,000. A stacked bar breaks the $450,000 sale price into $250,000 basis, $150,000 built-in gain from C years (taxed at 21% for $31,500 of BIG tax), and $50,000 post-conversion appreciation (no BIG tax; pass-through only). The annual BIG tax base is capped at the lesser of net recognized built-in gain, C-corporation taxable income, or remaining NUBIG ($230,000 at conversion), less C-year carryforwards.
+timeline pad=0 0..6
+- year dark 0..5 2023-2027
+- year gray 5..6 2028+
+- span green 0..5 5-year BIG recognition period (21% tax)
+- span gray 5..6 No BIG tax
+- 0 w=240 Jan 1, 2023 ;; NUBIG: $230,000
+- 3.45 w=320 Jun 15, 2026 ;; Land sold for $450,000
+- 5 w=240 Jan 1, 2028 ;; Window ends
+stack max=450000 Bear Co.'s land sold for $450,000 during the 5-year window
+- gray 250000 $250,000 ;; Adjusted basis
+- dark 150000 $150,000 built-in gain ;; __=yellow 21% BIG tax ($31,500)__
+- green 50000 $50,000 ;; Post-conversion // (no BIG tax)
+small Annual BIG base = lesser of net recognized BIG, C-corp taxable income, or remaining NUBIG ($230,000), minus C-year NOLs
+[phone]
+timeline upright 0..6
+- year dark 0..5 2023-2027
+- year gray 5..6 2028+
+- span green 0..5 5-year BIG window (21%)
+- span gray 5..6 No BIG tax
+- 0 Jan 1, 2023 ;; NUBIG: $230,000
+- 3.45 Jun 15, 2026 ;; Land sold ($450,000)
+- 5 Jan 1, 2028 ;; Window ends
+stack max=450000 Land sale ($450,000)
+- gray 250000 $250,000 ;; Adjusted basis
+- dark 150000 $150,000 ;; Built-in gain (21% = $31,500)
+- green 50000 $50,000 ;; Post-conversion ($0 BIG tax)
+small Base = lesser of net BIG, C-corp taxable income, or remaining NUBIG ($230K)
+```
 
 <MultipleChoice id="MCQ-TCP-00572">
 
@@ -118,7 +154,11 @@ The land's gain is \$400,000 - \$100,000 = \$300,000, all of it built-in gain at
 
 ### Built-In Losses and Cash-Method Items {/* #built-in-losses-and-cash-method-items */}
 
+<Picture name="shareholders" />
+
 The tax falls on **net** recognized built-in gain, so built-in losses work in the corporation's favor. A **recognized built-in loss** is a loss recognized during the recognition period on an asset the corporation held on the first day of its first S year, but only up to the amount by which the asset's basis exceeded its FMV on that day. The corporation must be able to prove both facts, one more reason to have an appraisal at conversion. Recognized built-in losses offset recognized built-in gains of the same year, so selling a built-in loss asset in the same year as a built-in gain asset lowers the tax. A loss on an asset bought after conversion, or the part of a loss that arose after conversion, offsets nothing.
+
+<Picture name="tilted-scale" />
 
 The same rule reaches income and deductions that belong to C years but are reported in S years (§1374(d)(5)). The common case is a corporation that used the cash method. Its receivables on the conversion date have a zero basis, so collecting them during the recognition period produces recognized built-in gain, and paying expenses it had already incurred produces recognized built-in loss. Both items also count in figuring NUBIG.
 
@@ -204,7 +244,11 @@ A voluntary revocation needs the consent of shareholders holding more than 50% o
 
 ### What Termination Means {/* #what-termination-means */}
 
+<Picture name="split-share" />
+
 When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless the corporation elects to close its books on the termination date. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. If 50% or more of the stock is sold or exchanged during the year, the books must be closed and the per-day allocation is not allowed. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
+
+<Picture name="equal-shares" />
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 
@@ -234,6 +278,8 @@ Without the shareholders' election, Grizzly allocates its 2027 income between th
 | **Eliminate accumulated E&P** | A corporation with no accumulated E&P can never lose its election, or pay §1375 tax, because of passive income (see the AE&P election below) |
 | **Time a voluntary revocation** | Choosing the first day of a tax year avoids a split year and a short-year return |
 
+<Picture name="empty-lot" />
+
 Until a corporation's accumulated E&P is gone, it helps to know what the §1375 tax costs. Passive investment income means gross receipts from royalties, most rents, dividends, interest, and annuities. Net passive income is that income less the expenses directly connected with producing it. The tax is 21% of **excess net passive income**, the share of net passive income that matches the share of passive investment income above 25% of gross receipts: net passive income × (passive investment income - 25% of gross receipts) ÷ passive investment income. Excess net passive income cannot exceed the corporation's taxable income computed as if it were a C corporation. The tax applies in every year the 25% test is failed, not only after three years, and it reduces the passive income that passes through to the shareholders.
 
 <MultipleChoice id="MCQ-TCP-00579">
@@ -255,13 +301,50 @@ Twenty-five percent of gross receipts is \$100,000, so passive investment income
 
 ### What Counts in the Passive Income Test {/* #what-counts-in-the-passive-income-test */}
 
+<Picture name="refund-check" />
+
 A corporation that still has AE&P can manage the 25% test from both sides, and two definitions decide how much room it has.
 
 First, not all rent is passive. Rents are left out of passive investment income if the corporation earns them in an active trade or business of renting property, which the regulations test by asking whether it provides **significant services** or incurs **substantial costs** in the rental business (Reg. §1.1362-2(c)(5)(ii)(B)). A corporation whose employees deliver, maintain, and repair the equipment it rents out earns active rents; a corporation that net-leases a building to a tenant who runs and maintains it earns passive rents. Active rents still count in gross receipts, so they help twice: they stay out of the numerator and in the denominator.
 
-Second, selling capital assets does little to raise gross receipts. Gross receipts from sales of capital assets other than stock and securities count only to the extent of capital gain net income, and receipts from sales of stock or securities count only to the extent of the gains (§1362(d)(3)(B)). A corporation cannot dilute its passive income by selling investment land for a large price; only the gain counts. The 25% test also uses gross amounts: the expenses of producing passive income matter only when the §1375 tax is figured on net passive income.
+<Picture name="shares" />
+
+Second, selling capital assets does little to raise gross receipts. Gross receipts from sales of capital assets other than stock and securities count only to the extent of capital gain net income, and receipts from sales of stock or securities count only to the extent of the gains. A corporation cannot dilute its passive income by selling investment land for a large price; only the gain counts. The 25% test also uses gross amounts: the expenses of producing passive income matter only when the §1375 tax is figured on net passive income.
 
 > **Example:** Kodiak Corp., an S corporation with AE&P, has \$300,000 of rents from an equipment rental business run by its own staff, \$90,000 of interest, and a \$40,000 gain on investment land it sold for \$500,000. Gross receipts are \$300,000 + \$90,000 + \$40,000 = \$430,000, and 25% of that is \$107,500. Passive investment income is the \$90,000 of interest, so Kodiak passes the test. If the rents were passive, passive investment income would be \$390,000, far above the limit.
+
+```drawing
+# Passive investment income: the 25% sting tax and 3-year termination trap
+text: Timeline showing that an S corporation with accumulated E&P at year-end whose passive investment income exceeds 25% of gross receipts owes the 21% §1375 sting tax in Year 1, Year 2, and Year 3, and loses its S election on Day 1 of Year 4. Below, a stacked bar shows Kodiak Corp.'s $430,000 of gross receipts ($300,000 active equipment rents, $90,000 passive interest, and $40,000 capital gain on investment land, not the $500,000 sale price): active rents stay out of passive income, keeping Kodiak's $90,000 passive income under the 25% limit ($107,500).
+timeline pad=0 0..4
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year dark 2..3 Year 3
+- year gray 3..4 Year 4+
+- span dark 0..3 Over 25% passive income with AE&P: 21% §1375 sting tax each year
+- span gray 3..4 C corporation
+- 3 w=320 Day 1 of Year 4 ;; __=yellow S election terminates__
+stack max=430000 Kodiak Corp.
+- green 90000 $90,000 ;; Passive interest
+- gray 300000 $300,000 ;; Active equipment rents (not passive)
+- dark 40000 $40,000 ;; Land gain // only
+- (mark) 107500 25% limit: $107,500
+small §1375 tax = 21% × net passive income × (PII - 25% of gross receipts) ÷ PII, capped at C-corp taxable income (applies only with AE&P)
+[phone]
+timeline upright 0..4
+- year gray 0..1 Year 1
+- year gray 1..2 Year 2
+- year dark 2..3 Year 3
+- year gray 3..4 Year 4+
+- span dark 0..3 Over 25% passive income + AE&P: 21% §1375 tax each year
+- span gray 3..4 C corporation
+- 3 Day 1 of Year 4 ;; __=yellow S election terminates__
+stack max=430000 Kodiak Corp. gross receipts ($430K)
+- green 90000 $90,000 ;; Passive interest (under $107.5K limit)
+- gray 300000 $300,000 ;; Active rents (not passive)
+- dark 40000 $40,000 ;; Land gain only (not $500K price)
+small §1375 sting tax and 3-year termination apply only if AE&P remains at year-end
+```
 
 <MultipleChoice id="MCQ-TCP-00580">
 
@@ -358,6 +441,8 @@ Dana and Sam together own all of Cub's stock after the transfers, so §351 appli
 
 #### Contributions After Formation {/* #contributions-after-formation */}
 
+<Picture name="section-351-control" />
+
 Section 351 is not limited to forming a corporation. It protects a later contribution too, but only if the shareholders who transfer property in the exchange, counted together, own at least 80% of the voting stock and 80% of each other class immediately afterward. A shareholder who already owns 80% or more meets the test alone, and so do shareholders who contribute property together and hold 80% between them. A minority shareholder who contributes property alone does not, even though the corporation already exists and the shareholder already owns stock. The exchange is then taxable: the shareholder recognizes gain or loss equal to the FMV of the stock received less the basis of the property, the new shares take an FMV basis, and the corporation takes an FMV basis in the property. A loss is disallowed under §267 if the shareholder owns more than 50% of the stock.
 
 The other shareholders can bring the exchange under §351 by contributing property at the same time, but stock issued for property of relatively small value, compared with the stock a shareholder already owns, does not count when the main purpose is to qualify the exchange. In an S corporation, where every item passes through by ownership, the choice also decides who is taxed on the built-in gain: a taxable contribution taxes it to the contributing shareholder now, while a tax-free one leaves it in the corporation, to be shared by all the shareholders when the property is sold.
@@ -382,6 +467,8 @@ Section 351 applies to a contribution after formation only if the transferors ow
 </MultipleChoice>
 
 ### Distributing Property {/* #distributing-property */}
+
+<Picture name="two-books" />
 
 A distribution of property is taxed as if the S corporation sold it. Gain on appreciated property is recognized and passes through to the shareholders. A loss on property worth less than its basis is never recognized, and the shareholder takes an FMV basis, so the loss disappears. [S Corporations](../entity-tax-compliance/s-corporations.md#distributions-of-noncash-property) shows how the gain and the distribution adjust stock basis. Two planning points follow. Sell loss property and distribute the cash, so the shareholders get the deduction. And within the recognition period, distributing an asset that had built-in gain at conversion triggers the BIG tax just as selling it would.
 
@@ -430,6 +517,8 @@ A distribution is taxed as if Panda sold the property for its FMV. Land A produc
 
 A corporation with accumulated E&P distributes first from the **accumulated adjustments account (AAA)**, tax-free to the extent of stock basis, then from **AE&P** as a taxable dividend, then from any remaining basis, and finally as capital gain.
 
+<Picture name="ledger" />
+
 Under **§1368(e)(3)**, the corporation can elect, with the consent of every shareholder who receives a distribution that year, to distribute **AE&P first**. That seems backward, since it makes distributions taxable sooner, but it is the way to eliminate AE&P and with it the passive income tax and the termination risk. The regulations also allow a **deemed dividend** election, which treats AE&P as distributed and immediately contributed back, so the corporation can purge AE&P without paying out cash.
 
 > **Example:** Cub Entertainment, an S corporation, has AAA of \$200,000 and AE&P of \$80,000. It distributes \$250,000 to its sole shareholder, Alex, who has ample stock basis.
@@ -440,6 +529,26 @@ Under **§1368(e)(3)**, the corporation can elect, with the consent of every sha
 > | **§1368(e)(3) election: AE&P first** | \$170,000 | \$80,000 | **\$0** |
 >
 > The election adds \$30,000 of dividend income this year (\$7,140 at a 23.8% rate). In exchange, Cub has no AE&P left, so its passive income can no longer trigger the §1375 tax or end its election.
+
+```drawing
+# Cub Entertainment's $250,000 distribution: default order versus §1368(e)(3) election
+text: Two bars splitting Cub Entertainment's $250,000 cash distribution when AAA is $200,000 and AE&P is $80,000. Under the default order (AAA first, then AE&P, then remaining basis), $200,000 comes from AAA tax-free and $50,000 comes from AE&P as a dividend, leaving $30,000 of AE&P and keeping passive income risk alive. Under the §1368(e)(3) bypass election (AE&P first), $80,000 comes from AE&P as a dividend and $170,000 comes from AAA tax-free, adding $30,000 of dividend income ($7,140 tax at 23.8%) now to reduce AE&P to $0 and eliminate §1375 sting tax and termination risk permanently.
+stack max=250000 Default order (AAA, then AE&P, then basis): $30,000 AE&P left
+- gray 200000 $200,000 from AAA ;; Tax-free (reduces basis)
+- dark 50000 $50,000 from AE&P ;; Dividend
+stack max=250000 §1368(e)(3) election (AE&P first, then AAA): $0 AE&P left
+- green 80000 $80,000 from AE&P ;; Dividend purges all AE&P
+- gray 170000 $170,000 from AAA ;; Tax-free ($30,000 AAA left)
+note Cost versus payoff ;; Extra $30,000 dividend costs $7,140 at 23.8% now, but __eliminates AE&P__, ending §1375 sting tax and termination risk (a deemed dividend election purges AE&P without paying cash)
+[phone]
+stack max=250000 Default (AAA first): $30K AE&P left
+- gray 200000 $200,000 AAA ;; Tax-free
+- dark 50000 $50,000 AE&P ;; Dividend
+stack max=250000 §1368(e)(3) election: $0 AE&P left
+- green 80000 $80,000 AE&P ;; Dividend purges AE&P
+- gray 170000 $170,000 AAA ;; Tax-free ($30K AAA left)
+small Extra $30,000 dividend costs $7,140 at 23.8%, removing §1375 tax and termination risk permanently
+```
 
 :::tip[Exam Tip]
 
@@ -466,7 +575,9 @@ The election, which needs the consent of every shareholder who receives a distri
 
 #### Distributions in a Loss Year {/* #distributions-in-a-loss-year */}
 
-A loss year looks like a bad year for distributions from a corporation with AE&P: if the loss reduced AAA first, more of the year's distributions would come out of AE&P as dividends. The Code prevents that. In applying the ordering rules to a year's distributions, AAA at year-end is figured **without** the year's **net negative adjustment**, the excess of the year's reductions to AAA (other than for distributions) over its increases (§1368(e)(1)(C)). The distributions are measured against AAA as if the year's items netted to zero; the net loss then reduces AAA after the distributions, and it can take AAA below zero.
+<Picture name="land-deal" />
+
+A loss year looks like a bad year for distributions from a corporation with AE&P: if the loss reduced AAA first, more of the year's distributions would come out of AE&P as dividends. The Code prevents that. In applying the ordering rules to a year's distributions, AAA at year-end is figured **without** the year's **net negative adjustment**, the excess of the year's reductions to AAA (other than for distributions) over its increases. The distributions are measured against AAA as if the year's items netted to zero; the net loss then reduces AAA after the distributions, and it can take AAA below zero.
 
 The rule matches the stock basis order, in which distributions reduce basis before losses, with one difference: it disregards the whole net adjustment, so when losses exceed income, the year's income does not raise AAA for the distributions either. A corporation with AE&P can therefore distribute up to its beginning AAA in a loss year without paying a dividend, as long as stock basis covers the distribution.
 
@@ -496,6 +607,8 @@ The year's reductions to AAA (\$80,000) exceed its increases (\$20,000), a \$60,
 </MultipleChoice>
 
 #### The Deemed Dividend Election {/* #the-deemed-dividend-election */}
+
+<Picture name="checklist" />
 
 The §1368(e)(3) election purges AE&P only as fast as the corporation pays out cash, and a corporation that needs its cash cannot always distribute enough. The **deemed dividend** election in the regulations (Reg. §1.1368-1(f)(3)) removes that limit. With the consent of every shareholder treated as receiving the dividend, the corporation treats some or all of its AE&P as distributed in cash to the shareholders, in proportion to their stock, on the last day of the tax year, and as contributed straight back to it. The deemed dividend can be as large as AE&P at year-end, less any AE&P actually distributed during the year, and making it also counts as making the AE&P-first election for the year's actual distributions.
 
@@ -534,6 +647,26 @@ A shareholder can deduct S corporation losses only up to stock basis plus **debt
 
 A back-to-back loan must have substance: the shareholder must be personally liable to the bank, and the corporation must owe the shareholder. Having the bank lend to the corporation with the shareholder's guarantee does not create debt basis, however the paperwork describes it.
 
+```drawing
+# Creating debt basis for Polar Inc.'s $120,000 loss
+text: Two bars for Jordan's $120,000 S corporation loss when stock basis is $50,000 and debt basis is $0. If Polar borrows $70,000 from a bank with Jordan's guarantee, Jordan gets no debt basis until he pays, so he deducts $50,000 and $70,000 is suspended. If Jordan lends $70,000 directly (or borrows personally and lends it to Polar in a back-to-back loan), he creates $70,000 of debt basis and deducts the full $120,000.
+stack max=120000 Bank loan with shareholder guarantee ($0 debt basis until paid)
+- gray 50000 $50,000 deducted ;; Uses stock basis
+- (hatch) 70000 $70,000 suspended ;; Guarantee gives no basis
+stack max=120000 Direct or back-to-back loan of $70,000 before year-end
+- gray 50000 $50,000 deducted ;; Uses stock basis
+- green 70000 $70,000 deducted ;; Uses direct debt basis
+small Losses reduce stock basis first, then debt basis; later net income restores debt basis before stock basis
+[phone]
+stack max=120000 Bank loan with guarantee
+- gray 50000 $50,000 ;; Deducted (stock basis)
+- (hatch) 70000 $70,000 ;; Suspended (no debt basis)
+stack max=120000 Direct or back-to-back loan ($70K)
+- gray 50000 $50,000 ;; Deducted (stock basis)
+- green 70000 $70,000 ;; Deducted (debt basis)
+small Losses reduce stock basis first, then debt basis
+```
+
 <MultipleChoice id="MCQ-TCP-00590">
 
 Jordan, the sole shareholder of Polar Inc., an S corporation, starts 2026 with stock basis of \$25,000 and no debt basis. During 2026, he borrows \$40,000 from his bank on his own note, lends it to Polar on Polar's note, and guarantees Polar's \$60,000 loan from another bank, on which he has paid nothing. Polar's 2026 ordinary loss is \$120,000. Before the at-risk and passive activity rules, what amount of the loss can Jordan deduct for 2026?
@@ -552,6 +685,8 @@ Loss deductions are limited to stock basis plus debt basis, and debt basis arise
 </MultipleChoice>
 
 ### Repaying a Shareholder Loan {/* #repaying-a-shareholder-loan */}
+
+<Picture name="safe" />
 
 If losses have reduced debt basis, repaying the loan produces gain. A full repayment produces gain equal to the repayment minus the reduced debt basis, and a partial repayment produces gain in the same proportion (see [S Corporation](../../reg/taxation-of-entities/s-corporation.md#repayment-of-a-shareholder-loan-with-reduced-basis) in REG). The gain is capital if the loan is evidenced by a note and ordinary if it is an open account. A year's net increase (income less losses and distributions) restores debt basis before stock basis, and in the year of a repayment it does so before the repayment is measured, so the timing of a repayment matters.
 
@@ -581,6 +716,32 @@ A shareholder who works in the business must be paid a **reasonable salary** bef
 The QBI deduction pulls the other way, but only partly. Wages paid to a shareholder are not qualified business income, so a higher salary shrinks the deduction. Above the income threshold, though, the deduction is limited by the W-2 wages the business pays, including the owner's own salary, so a salary set too low can also cut it.
 
 > **Example:** Jordan owns all of Polar Inc., an S corporation, and works in it full time. Polar earns \$200,000 before paying him, and comparable businesses would pay \$80,000 for his work. If Polar pays him an \$80,000 salary, the salary bears \$12,240 of FICA (15.3% × \$80,000, half paid by Polar, which deducts its share), and the rest of the income passes through free of payroll and self-employment tax. If Polar pays no salary and distributes everything, the IRS can treat \$80,000 of the distributions as wages and assess the payroll taxes, plus penalties and interest. As a sole proprietor, Jordan would owe self-employment tax on the business's net earnings, not just on a salary.
+
+```drawing
+# Reasonable compensation: balancing FICA tax, IRS risk, and QBI
+text: Bar splitting Polar Inc.'s $200,000 pre-salary profit into Jordan's $80,000 reasonable salary (subject to 15.3% combined FICA of $12,240, not QBI, but counts as W-2 wages) and the remaining $120,000 before employer FICA (passes through free of FICA and SE tax, eligible for QBI). Below, two columns show the optimization tension: setting salary too low invites IRS recharacterization with FICA plus penalties and can tighten the W-2 wage limit above the QBI threshold; setting salary too high adds unnecessary FICA and shrinks qualified business income.
+stack max=200000 Polar Inc.'s $200,000 pre-salary profit with an $80,000 reasonable salary
+- dark 80000 $80,000 salary ;; 15.3% FICA ($12,240); not QBI
+- green 120000 $120,000 remaining (before employer FICA) ;; Free of FICA and SE tax; QBI eligible
+buckets
+- If salary is set too low
+  - IRS recharacterizes distributions as wages ;; Assesses 15.3% FICA plus penalties and interest
+  - Above the QBI threshold ;; Lower W-2 wages can tighten the 50% wage limit
+- If salary is set too high
+  - Extra payroll tax ;; 15.3% FICA up to the wage base (2.9% Medicare above)
+  - Smaller QBI deduction ;; Shareholder wages reduce the QBI pool
+[phone]
+stack max=200000 Polar Inc.'s $200,000 profit
+- dark 80000 $80,000 salary ;; 15.3% FICA ($12,240); not QBI
+- green 120000 $120,000 left ;; No FICA/SE tax; QBI eligible
+buckets
+- Salary too low
+  - IRS recharacterization ;; Back FICA plus penalties
+  - QBI wage limit ;; Too little W-2 wages above threshold
+- Salary too high
+  - Extra FICA tax ;; 15.3% up to wage base (2.9% above)
+  - Smaller QBI ;; Wages are excluded from QBI
+```
 
 <MultipleChoice id="MCQ-TCP-00592">
 
@@ -618,6 +779,8 @@ QBI is Grizzly's income after the salary and the employer's FICA: \$250,000 - \$
 
 ### Loans From the Corporation to a Shareholder {/* #loans-from-the-corporation-to-a-shareholder */}
 
+<Picture name="one-van" />
+
 Loans also run the other way. A shareholder who borrows from the corporation has no income and receives no distribution if the loan is **bona fide**: a real debt that both sides intend to be repaid. The IRS and the courts look for the features of real debt: a written note, a fixed due date or repayment schedule, stated interest, security, actual repayments, and treatment as a loan in the corporation's records. Interest the shareholder pays is income to the corporation that passes through to all shareholders by ownership. If the note charges less than the applicable federal rate, §7872 treats the interest not charged as if the corporation had distributed it to the shareholder and the shareholder had paid it back as interest.
 
 An advance without those features is not a loan at all. It is a distribution when made (or, for a shareholder who works in the business, possibly wages), and it is taxed under the ordering rules: tax-free from AAA to the extent of stock basis, then a dividend out of AE&P, then a return of basis, then capital gain. For a corporation that has never had AE&P, recharacterization usually changes only basis and timing. For one with AE&P, it can turn a "loan" into a dividend.
@@ -645,6 +808,8 @@ The withdrawal has none of the features of real debt, so it is a distribution in
 
 ## The Post-Termination Transition Period {/* #the-post-termination-transition-period */}
 
+<Picture name="mailbox" />
+
 After an S election ends, the former shareholders get a limited window, the **post-termination transition period (PTTP)**, to finish S corporation business. It generally runs for 1 year after the last day of the last S year (or until the due date of the last S return, including extensions, if later).
 
 | Item | Rule |
@@ -654,6 +819,28 @@ After an S election ends, the former shareholders get a limited window, the **po
 | **After the PTTP** | Distributions follow C corporation rules: dividends to the extent of E&P |
 
 Because the window is short, plan the AAA distributions and any contributions needed to free suspended losses as soon as the election ends.
+
+```drawing
+# Post-termination transition period: one year to distribute AAA and free losses
+text: Timeline of the post-termination transition period (PTTP) after an S election ends. The PTTP generally runs 1 year from the last day of the last S year (or until the due date of the last S return, including extensions, if later). During the PTTP, cash distributions come from AAA first, tax-free up to stock basis. On the last day of the PTTP, suspended losses are deductible up to the shareholder's stock basis then (shareholder loans do not count). After the PTTP ends, C corporation rules apply: distributions are dividends out of E&P and unused suspended losses expire permanently.
+timeline pad=0 0..18
+- year green 0..12 1-year PTTP window
+- year gray 12..18 C corp rules
+- span green 0..12 Cash distributions from AAA are tax-free (up to stock basis)
+- span gray 12..18 Dividends out of E&P
+- 0 w=260 Last S day ;; Election ends
+- 12 w=360 Last day of PTTP ;; Suspended losses deductible up to stock basis only
+small Window extends past 1 year if the extended due date of the final Form 1120-S is later; property distributions and shareholder loans do not qualify
+[phone]
+timeline upright 0..18
+- year green 0..12 1-year PTTP window
+- year gray 12..18 C corp rules
+- span green 0..12 Cash from AAA is tax-free up to stock basis
+- span gray 12..18 Dividends out of E&P
+- 0 Last S day ;; Election ends
+- 12 Last day of PTTP ;; Suspended losses deductible up to stock basis only
+small Extends if the extended due date of the final Form 1120-S is later; loans and property distributions do not qualify
+```
 
 <MultipleChoice id="MCQ-TCP-00595">
 

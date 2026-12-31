@@ -10,7 +10,7 @@ links: At-risk and passive losses: the chapter, practice questions, and simulati
 
 ```screen
 [left 42]
-image two-shops 4:3 ;; A brown bear carrying seedlings across the street from a garden center to a flower shop
+image two-shops 1:1 w=430
 [right]
 # Is Carmen's loss passive?
 table Carmen in 2026 | Her hours | Result
@@ -42,11 +42,11 @@ In REG, you saw that a loss from a business you don't work in is passive, so it 
 
 ```screen
 # May she treat them as one business?
-cards
-- @c1 :user-round: One manager ;; He runs both
-- @c2 :truck: One supplier ;; For both shops
-- @c3 :wallet: One payroll ;; The same staff
-- @c4 :map-pin: One street ;; And one owner
+cards h=180
+- @c1 ![loss-four-hurdles] :user-round: One manager ;; He runs both
+- @c2 ![hurdles] :truck: One supplier ;; For both shops
+- @c3 ![basis-two-way-tanks] :wallet: One payroll ;; The same staff
+- @c4 ![boat] :map-pin: One street ;; And one owner
 note @c5 She has to say so on her return ;; @c6 And then keep it that way in later years
 --- @sum
 # Together, they are over the line
@@ -93,12 +93,15 @@ What if she hadn't grouped them, but she'd split her time in a different way? [a
 
 ```screen
 # He worked no hours in 2026, and he still passes
+[left 64]
 cap @fa Her father's store: 5 of the last 10 years is enough
 blocks @back 10 ;; 2016 | 2025
 - @y green 6
 cap @acc An accounting practice: any 3 earlier years are enough
 blocks @acc 20 ;; 2006 | 2025
 - @z green 3
+[right]
+image own-mirror 1:1 w=380
 ```
 
 Two of the tests don't look at this year's hours at all. [fa] Carmen's father owns a hardware store. He ran it full time through 2021, and then he retired. He didn't work a single hour in 2026. Is it passive for him? [back] Count back 10 years, from 2016 through 2025. [y] He materially participated in six of them, and any five will do. So it isn't passive. In 2027, the 10 years move up by one, and he still has five of them. In 2028, he has only four. [acc] Now say that it was an accounting practice, or some other business that sells personal services. [z] Then any three earlier years are enough, no matter how long ago they were.
@@ -107,12 +110,12 @@ Two of the tests don't look at this year's hours at all. [fa] Carmen's father ow
 
 ```screen
 # Not every hour counts, and not every owner gets every test
-buckets
-- @h Hours that do not count
+buckets h=180
+- @h ![cash-chest] Hours that do not count
   - @h1 Reading the reports
   - @h2 Going over the finances
   - @h3 If somebody else runs it
-- @lp A limited partner can use only
+- @lp ![partnership-basis-stepup] A limited partner can use only
   - @p1 More than 500 hours
   - @p2 5 of the last 10 years
   - @p3 3 years, in personal services
@@ -124,12 +127,15 @@ Two warnings. [h] The first is about what an hour is. [h1] Reading the monthly r
 
 ```screen
 # Real estate has to be over half of her work
+[left 66]
 stack max=2900 Bea teaches part time
 - @s1 green 900 900 hours ;; Real estate
 - @s2 gray 500 500 hours ;; Teaching
 stack max=2900 If she taught full time
 - @s3 gray 900 900 hours ;; Real estate
 - @s4 gray 2000 2,000 hours ;; Teaching
+[right]
+image keys 1:1 w=370
 --- @two
 # Then test each rental, too
 flow

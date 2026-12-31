@@ -89,7 +89,7 @@ Now inventory. In the last video, the shops joined the group. That fall, the bak
 ```screen
 # An oven that nobody will resell
 [left 48]
-image oven 4:3 ;; Two workers rolling a big steel bread oven through the back door of a bakery
+image oven 1:1 w=430
 [right]
 table Koala sells it to the bakery | 
 - @e1 Price | $78,000
@@ -126,9 +126,12 @@ Let's go back to the land, and change one fact. [s1] Koala sells it to the baker
 
 ```screen
 # Inside the group, a loss waits, too
+[left 68]
 table Koala sells at a loss to | Its loss
 - @l1 A member of its own group | @l1b Waits, and then counts
 - @l2 Ana, who owns all of Koala | @l2b Is ==@l2b+0.6 disallowed==
+[right]
+image bakery 1:1 w=360
 ```
 
 One more change. What if Koala had sold the land at a loss? It works the same way. [l1] [l1b] The loss waits, and it counts when the land goes outside. That's better than what you saw in REG, with a sale to a relative. [l2] If Koala sold the land to Ana, who owns all of Koala, [l2b] the loss would be disallowed. Inside the group, it's only late.
@@ -137,12 +140,15 @@ One more change. What if Koala had sold the land at a loss? It works the same wa
 
 ```screen
 # The gain waits, and the buyer's basis stays
+[left 66]
 recap
 - @r1 Land | @r1b When it's sold outside the group
 - @r2 Inventory | @r2b As the goods go to customers
 - @r3 An oven, or a machine | @r3b Year by year, with the depreciation
 - @r4 Somebody leaves | @r4b Right before they go
 - @r5 The buyer's basis | @r5b What it paid
+[right]
+image two-books 1:1 w=360
 ```
 
 So the question is always the same: when does the seller's gain count? [r1] [r1b] For land, it's when the land goes outside. [r2] [r2b] For inventory, it's as the goods get to customers. [r3] [r3b] For something you depreciate, it's a little each year. [r4] [r4b] If the buyer or the seller leaves the group, it's right before they go. [r5] [r5b] And the buyer's basis is always just what it paid.

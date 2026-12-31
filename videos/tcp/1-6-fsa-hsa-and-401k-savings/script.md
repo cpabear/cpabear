@@ -10,7 +10,7 @@ bear: piggy
 ```screen
 # Where should Lena put $2,000?
 [left 44]
-image benefits-form 4:3 ;; A parent at a kitchen table late at night, with a benefits form, a cold cup of coffee, and a small child's drawings on the fridge behind
+image two-forms 1:1 w=430
 [right]
 table Her choices | From her pay
 - @k 401(k) | $2,000?
@@ -61,10 +61,13 @@ timeline 0..16
 note @lim She picks the amount before the year starts ;; @lim2 Up to $3,400 for 2026
 --- @sp
 # Losing a little can still pay
+[left 68]
 table If she spends only $1,500 | 2026
 - @s1 Tax saved on $2,000 | $593
 - @s2 Money lost | (500)
 - (total) @s3 Still ahead by | $93
+[right]
+image option-shares 1:1 w=360
 ```
 
 So why not always take the $593? Look at what happens to the money. [y] With a health {FSA|F S A}, [lim] she picks an amount before the year starts. [lim2] For 2026, it can be up to $3,400. [a] And on January 1, all of it is ready. If her daughter breaks an arm that week, she can use the whole $2,000, before she's paid it in. [e] But whatever she hasn't spent by the end of the year, she loses. [g] Some plans give her a grace period, up to two and a half months. Others let her carry over a little, up to $680. The plan has to offer it, though. [sp] Now, losing some isn't always a disaster. [s1] Say that she saved $593 of tax, but she only spent $1,500. [s2] She loses $500, [s3] and she's still $93 ahead. If she'd spent less than about $1,400, she'd have been better off taking the pay.
@@ -73,12 +76,15 @@ So why not always take the $593? Look at what happens to the money. [y] With a h
 
 ```screen
 # The HSA is hers to keep
+[left 70]
 table | Health FSA | HSA
 - @p Needs a high-deductible plan? | @p1 No | @p2 Yes
 - @d Whole amount on day one? | @d1 Yes | @d2 No
 - @u Unspent money | @u1 Lost | ==@u2 Rolls over==
 - @i Can it be invested? | @i1 No | @i2 Yes
 text @both She can't have both, unless the FSA is ==@both+3 only for dental and vision==
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 The HSA is the other way around. REG covered who can have one, how much can go in, and the last-month rule, so let's just compare. [p] [p1] [p2] It needs a high-deductible health plan. [d] [d1] [d2] And she can only spend what's already in there, so January is a bad time to break an arm. [u] [u1] But nothing's ever lost. [u2] It rolls over every year, and it goes with her if she changes jobs. [i] [i1] [i2] She can even invest it. The growth isn't taxed, and it comes out tax-free for medical bills. A 401(k) can't match that, because she'll pay income tax when she takes the money out. So for medical costs, the HSA is the best of the three. Just don't spend it on a vacation. Before 65, that's income tax, plus another 20%. [both] And here's the trap. She can't put money in an HSA if she also has a regular health {FSA|F S A}. It has to be the limited kind, for teeth and eyes.
@@ -87,17 +93,23 @@ The HSA is the other way around. REG covered who can have one, how much can go i
 
 ```screen
 # For Lena, the account beats the credit
+[left 66]
 stack @f max=2224 Dependent care FSA: $7,500 saves $2,224
 - @f1 green 1650 $1,650 ;; Income tax
 - @f2 gray 574 $574 ;; Payroll tax
 stack @c max=2224 Dependent care credit: $3,000 at 20% saves $600
 - @c1 green 600 $600 ;; Income tax
+[right]
+image foreign-tax-baskets 1:1 w=370
 --- @cap
 # The account uses up the credit
+[left 68]
 table With one child | 2026
 - Costs that the credit can count | $3,000
 - @cap2 Taken by her $7,500 account | (3,000)
 - (total) @left Left for the credit | $0
+[right]
+image globe 1:1 w=360
 ```
 
 There's one more line on her form, and it's the biggest. It's called a dependent care {FSA|F S A}, and it pays for day care. For 2026, she can put in up to $7,500, and she spends more than that. [f] It skips both taxes, too. [f1] That's $1,650 of income tax, [f2] and $574 of payroll tax. [c] But there's also a tax credit for child care. With one child, it only counts the first $3,000 of costs. [c1] At Lena's income, she gets 20% of that, so it's $600. Could she take both? [pause 1] [cap] Not here. [cap2] Every dollar that goes through the account comes off that $3,000. She put in $7,500, [left] so there's nothing left for the credit. The account still wins by a lot. At lower incomes, it can go the other way, because the credit's rate is higher.
@@ -120,12 +132,15 @@ Now say that Lena can put in more than $2,000. Her health plan qualifies, so she
 
 ```screen
 # Which taxes does each one skip?
+[left 66]
 recap
 - @r1 401(k) from her pay | @r1b Income tax only
 - @r2 HSA by her own check | @r2b Income tax only
 - @r3 HSA from her pay | @r3b Both
 - @r4 Health FSA | @r4b Both, but use it or lose it
 - @r5 Dependent care FSA | @r5b Both, but it uses up the credit
+[right]
+image passport 1:1 w=360
 ```
 
 So here's how to keep them straight. [r1] The 401(k) [r1b] skips income tax, and that's all. [r2] An HSA that she pays into herself [r2b] is the same. [r3] But run it through her pay, [r3b] and it skips both. [r4] So does a health {FSA|F S A}, [r4b] as long as she spends it. [r5] And so does the one for day care, [r5b] but it uses up the credit. When a question says cafeteria plan, think both taxes.

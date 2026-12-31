@@ -708,5 +708,15 @@
   "siem-log-radar": {"shape": "square", "bears": ["brown"], "shows": "A brown bear sits at a desk watching a bright green radar monitor with a highlighted outlier dot beside two stacks of log sheets."},
   "two-key-encryption": {"shape": "wide", "bears": ["polar", "brown"], "shows": "A polar bear holding a bright green key and a brown bear holding a charcoal key stand beside a sealed parcel locked with a padlock."},
   "privacy-shredder-vault": {"shape": "square", "bears": ["panda"], "shows": "A giant panda feeds a white document into a charcoal and bright green office shredder beside a closed gray archive lockbox."},
-  "soc-trust-boundary": {"shape": "square", "bears": ["brown"], "shows": "A brown bear with a magnifying glass examines a bright green boundary ring enclosing a database cylinder and server tower, with a separate vendor box outside the ring."}
+  "soc-trust-boundary": {"shape": "square", "bears": ["brown"], "shows": "A brown bear with a magnifying glass examines a bright green boundary ring enclosing a database cylinder and server tower, with a separate vendor box outside the ring."},
+  "roth-trad-buckets": {"shape": "square", "bears": ["brown"], "shows": "A brown bear stands between a closed charcoal savings bucket with coins waiting outside and a bright green bucket filled with white coins."},
+  "loss-four-hurdles": {"shape": "square", "bears": ["panda"], "shows": "A giant panda carrying a white folder steps over a diagonal line of four progressively taller bright green and light gray hurdles."},
+  "gift-estate-vault": {"shape": "wide", "bears": ["polar"], "shows": "A polar bear places a white gift box tied with a bright green ribbon beside a sturdy charcoal steel vault with a bright green dial."},
+  "section-351-control": {"shape": "wide", "bears": ["brown", "panda"], "shows": "A brown bear hands over a small white building model while a giant panda holds a circular pie disc showing four-fifths bright green and one-fifth charcoal."},
+  "scorp-basis-waterfall": {"shape": "square", "bears": ["polar"], "shows": "A polar bear pours white coins from a gray pitcher into an upper bright green tray that overflows into a lower charcoal tray beneath it."},
+  "partnership-basis-stepup": {"shape": "square", "bears": ["brown"], "shows": "A brown bear cranks a bright green scissor lift raising a light gray workshop block level with a taller white value pillar beside it."},
+  "like-kind-bridge": {"shape": "square", "bears": ["panda", "polar"], "shows": "A giant panda and a polar bear swap two small commercial building models across a bright green arched bridge."},
+  "depreciation-recapture-bars": {"shape": "square", "bears": ["brown"], "shows": "A brown bear rolls bright green paint onto the middle tier of a three-part stacked pillar with a charcoal base and a white top."},
+  "qsbs-exclusion-shield": {"shape": "tall", "bears": ["panda"], "shows": "A giant panda holds a curved bright green shield protecting a small white workshop building and a rolled paper stock certificate."},
+  "foreign-tax-baskets": {"shape": "square", "bears": ["polar"], "shows": "A polar bear stands beside a light gray and bright green globe placing white coins into separate bright green and charcoal baskets."}
 }

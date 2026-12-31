@@ -9,7 +9,7 @@ bear: scale
 
 ```screen
 [left 44]
-image orchard-gate 4:3 ;; An owner closing the wooden gate of an orchard, with rows of trees behind it
+image open-gate 1:1 w=430
 [right]
 # Nina is closing Black Bear Orchards
 table What it owns | Worth today
@@ -19,10 +19,13 @@ table What it owns | Worth today
 text @q What does the tax cost?
 --- @dep
 # It depends on the entity
+[left 68]
 table The same closing | Tax now
 - @o1 C corporation | $86,000
 - @o2 S corporation | 52,400
 - @o3 Partnership | 0
+[right]
+image boat 1:1 w=360
 ```
 
 Nina is closing Black Bear Orchards. [land] It owns some land that cost $100,000, and it's worth $300,000 now. [cash] It also has $42,000 in the bank. [all] Nina will take all of it, and that's the end of the company. [q] So how much tax is there? [dep] That depends on what kind of entity it is. [o1] If it's a C corporation, the answer is $86,000. [o2] If it's an S corporation, it's $52,400. [o3] And if it's a partnership, it's nothing at all, at least for now. [title] In this video, we'll close the same company three times, and find out where each of those numbers comes from.
@@ -80,12 +83,15 @@ Now go to Nina's side. [r] What does she get? [r1] From the C corporation, just 
 
 ```screen
 # The same company, and three different bills
+[left 66]
 stack max=86 C corporation: $86,000
 - @c1 gray 42 $42,000 ;; The company, at 21%
 - @c2 green 44 $44,000 ;; Nina, at 20% of $220,000
 stack max=86 S corporation: $52,400
 - @s1 green 52.4 $52,400 ;; Nina, at 20% of $262,000
 text @p Partnership: **$0**, for now
+[right]
+image land-deal 1:1 w=370
 ```
 
 Say that Nina pays 20% on every gain that she reports. With the C corporation, [c1] the company paid $42,000, [c2] and she pays 20% of $220,000, which is $44,000. That's $86,000, on land that's worth $300,000. With the S corporation, she has two gains, the $200,000 and the $62,000. [s1] 20% of that is $52,400. It's the same growth in value, but it's only taxed once. [p] And with the partnership, she pays nothing this year.
@@ -126,6 +132,7 @@ table tight Cub Co. is closing | Amount
 - @f4 Owner's basis | 120,000
 [right]
 countdown
+image section-351-control 1:1 w=280
 ```
 
 Now you try one, before we go to the book. Cub is closing. [f1] It has land that's worth $250,000, [f2] with a basis of 150,000, [f3] and it has $21,000 of cash. [f4] The owner's basis is $120,000. How much gain does the owner report if it's a C corporation, an S corporation, and a partnership? [stop] Stop the video here, and work out all three. [pause 8]

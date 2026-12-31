@@ -9,7 +9,7 @@ bear: hourglass
 
 ```screen
 [left 44]
-image form-and-calendar 4:3 ;; An office worker at a desk at night, a pen over a form, looking up at a wall calendar with one day circled
+image weigh-dates 1:1 w=430
 [right]
 # Should Dana pay tax before she has to?
 table 1,000 shares | July 1, 2026
@@ -58,12 +58,15 @@ Here's the other way. It's called an 83(b) election. It tells the IRS, tax me to
 
 ```screen
 # The same $80,000, taxed two ways
+[left 70]
 table | No election | 83(b) election
 - @r1 Wages, taxed at 24% | @a1 $50,000 | @b1 $10,000
 - @r2 Long-term gain, taxed at 15% | @a2 30,000 | @b2 70,000
 - (total) @r3 What she makes | $80,000 | $80,000
 - (total) @t Tax | @t1 $16,500 | @t2 $12,900
 text @due She pays the first $2,400 ==@due+2 before the shares are hers==
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 So what's that worth? Dana's rates are the same as last time, 24% on wages and 15% on long-term gains. [r1] If she waits, she has [a1] $50,000 of wages [r2] [a2] and $30,000 of gain. [b1] With the election, it's $10,000 of wages [b2] and $70,000 of gain. [r3] Either way, she makes $80,000. The election doesn't make any of it disappear. It turns $40,000 of wages into capital gain. [t] [t1] So the tax goes from $16,500 [t2] to $12,900, and she saves $3,600. [due] But she pays the first $2,400 for 2026, on stock that isn't hers yet.
@@ -104,6 +107,7 @@ table Award | She has income | 83(b) election?
 - @plan Stock purchase plan | @ps At the sale | @pn No need for one
 --- @buy
 # She buys at $17, and sells at $30
+[left 66]
 text @first $20 on the first day, and $25 when she buys. ==@price 15% off the lower one==
 stack @wait max=13 If she waits: $13 a share
 - @o1 green 3 $3 ;; Ordinary
@@ -111,6 +115,8 @@ stack @wait max=13 If she waits: $13 a share
 stack @soon max=13 If she sells too soon: $13 a share
 - @o2 green 8 $8 ;; Ordinary
 - @g2 gray 5 $5 ;; Capital gain
+[right]
+image parent-child 1:1 w=370
 ```
 
 Two other awards look a lot like this one. [rsu] The first is a restricted stock unit, or {RSU|R S U}. It isn't stock yet. It's a promise to give her stock later. [rn] So there's nothing to make an election on, [rd] and she has wages on the day the shares are delivered. [plan] The second is an employee stock purchase plan. It lets nearly everyone buy the stock out of their pay, at up to 15% off. [ps] She has no income until she sells, [pn] and unlike an ISO, it doesn't touch the alternative minimum tax. [buy] Say that the stock is at $20 on the first day of the plan's offer, and [first] $25 on the day she buys. [price] Many plans take 15% off whichever is lower, so she pays $17. Then she sells at $30. The holding periods are the same two that you know from ISOs. [wait] If she passes both, [o1] her ordinary income is the discount on the first day, $3, or her whole gain, if that's less. [g1] The rest is long-term. [soon] If she sells too soon, [o2] it's the discount on the day she bought, $25 less $17. That's $8, [g2] and the other $5 is a capital gain. And here's one more difference from an ISO. That $8 is ordinary income, even if the price has dropped by the time she sells.
@@ -119,11 +125,14 @@ Two other awards look a lot like this one. [rsu] The first is a restricted stock
 
 ```screen
 # When is she taxed, and on what price?
+[left 66]
 recap
 - @r1 No election | @r1b Wages when it vests, at that price
 - @r2 83(b) election | @r2b Wages now, and gain on the rest
 - @r3 She leaves after electing | @r3b Loss only for what she paid
 - @r4 A restricted stock unit | @r4b Wages at delivery, no election
+[right]
+image two-forms 1:1 w=360
 ```
 
 So here's what to keep. [r1] With no election, [r1b] she has wages when the stock vests, at whatever it's worth that day. [r2] With an 83(b) election, filed within 30 days, [r2b] she has wages now, and all the growth is capital gain. [r3] If she elects and then leaves, [r3b] she can only take a loss for what she really paid. [r4] And a unit [r4b] never gets the election.

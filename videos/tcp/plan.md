@@ -1,9 +1,9 @@
 # The TCP series
 
-A series of 79 videos for the TCP section, about 12.4 hours in total. The average is 9.4 minutes, and the longest is 11. The order follows the book, with four small moves explained under Units.
+A series of 99 videos for the TCP section (79 original videos plus 20 expansion lessons in the modern Rob format), about 16.2 hours in total. The average is 9.8 minutes. The order follows the book, with four small moves explained under Units.
 
-- **Worked problem** (66 videos): a short rule, then one problem solved line by line, and one question at the end. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
-- **Lesson** (7): one idea, a diagram that builds as you talk, and one question at the end.
+- **Worked problem** (85 videos): a short rule, then one problem solved line by line, and one question at the end. TCP is mostly computation, so most of the series is this. A planning video sets two or three choices side by side, with the tax on each.
+- **Lesson** (8): one idea, a diagram that builds as you talk, and one question at the end.
 - **Simulation** (6): one of the site's own simulations worked in the exam view. Another 55 videos have a simulation listed to link to as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
@@ -16,18 +16,18 @@ The questions have short stems: a median of 53 words and at most 79, and none ha
 |---|---:|---:|
 | 0. Start here | 1 | 6 |
 | 1. Pay in stock, children, and work abroad | 6 | 53 |
-| 2. Year-end planning for individuals | 9 | 85 |
-| 3. Loss limits | 5 | 47 |
-| 4. Gifts and family finances | 7 | 63 |
+| 2. Year-end planning for individuals | 10 | 96 |
+| 3. Loss limits | 6 | 59 |
+| 4. Gifts and family finances | 11 | 109 |
 | 5. C corporations and their shareholders | 8 | 74 |
-| 6. Groups and borders | 6 | 58 |
-| 7. Owners of S corporations and partnerships | 8 | 78 |
-| 8. Trusts and exempt organizations | 5 | 47 |
-| 9. Choosing, forming, and closing an entity | 4 | 40 |
-| 10. Planning for companies and their owners | 8 | 75 |
+| 6. Groups and borders | 7 | 69 |
+| 7. Owners of S corporations and partnerships | 13 | 137 |
+| 8. Trusts and exempt organizations | 6 | 58 |
+| 9. Choosing, forming, and closing an entity | 5 | 51 |
+| 10. Planning for companies and their owners | 11 | 110 |
 | 11. Exchanges and conversions | 4 | 36 |
-| 12. Character of gain, and related parties | 8 | 80 |
-| **Total** | **79** | **742** |
+| 12. Character of gain, and related parties | 11 | 116 |
+| **Total** | **99** | **974** |
 
 Four topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -121,6 +121,7 @@ Question and simulation IDs are from the book. Each source link opens the first 
 | 2.7 | IRA money in December: required withdrawals, gifts, and conversions | Worked problem | 9 | A December calendar with three moves on one IRA, numbered in the order they must happen | [TCP-00869](https://cpabear.com/ref/MCQ-TCP-00869) | TBS-TCP-00036 | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions), [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions) |
 | 2.8 | Short on estimated tax in December | Worked problem | 9 | Four payment dates on a timeline, with the shortfall shaded and December withholding spread back over all four | [TCP-00094](https://cpabear.com/ref/MCQ-TCP-00094) | TBS-TCP-00005 | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments), [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year) |
 | 2.9 | A year-end plan for one couple: three options compared | Worked problem | 11 | A projection worksheet filled in for this year and next, then refilled under each option | [TCP-00847](https://cpabear.com/ref/MCQ-TCP-00847) |  | [Year-End Planning for Investments and Retirement](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts), [Year-End Tax Planning](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection) |
+| 2.10 | Gifts to charity: limits, foundations, and bargain sales | Worked problem | 11 | A four-bar AGI ceiling chart, a 2/37 cap bridge, and paired sale-and-gift bars splitting basis in a bargain sale |  |  | [Health Accounts, Deductions, and Estimated Tax](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property) |
 
 ### 3. Loss limits
 
@@ -131,6 +132,7 @@ Question and simulation IDs are from the book. Each source link opens the first 
 | 3.3 | Netting passive activities, and the rental that turns against you | Worked problem | 9 | Three activities as bars above and below zero, with the leftover loss split back between two of them | [TCP-00126](https://cpabear.com/ref/MCQ-TCP-00126) | TBS-TCP-00006 | [Passive Activity and At-Risk Loss Limitations](https://cpabear.com/textbook/tcp/passive-activity-and-at-risk-loss-limitations#netting-passive-gains-and-losses) |
 | 3.4 | Review a loss through four limits, and the NOL that is left | Worked problem | 11 | A draft allocation as a document, with each limit traced to its source and corrected | [TCP-00433](https://cpabear.com/ref/MCQ-TCP-00433) |  | [Review Exercise: Basis Schedules](https://cpabear.com/textbook/tcp/entity-tax-compliance/reviewing-basis-schedules#exercise-3-rileys-loss-limitations), [Passive Activity and At-Risk Loss Limitations](https://cpabear.com/textbook/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l), [How to Review Basis Schedules](https://cpabear.com/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits) |
 | 3.5 | What frees a suspended loss: a sale, a gift, or a death | Worked problem | 9 | A hand-drawn box of locked-up losses and three keys, with how much each one lets out | [TCP-00148](https://cpabear.com/ref/MCQ-TCP-00148) |  | [Passive Activity and At-Risk Loss Limitations](https://cpabear.com/textbook/tcp/passive-activity-and-at-risk-loss-limitations#disposition-of-a-passive-activity), [How to Review Basis Schedules](https://cpabear.com/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years) |
+| 3.6 | A loss that meets every limit | Worked problem | 12 | A four-step waterfall cutting a $400,000 pass-through loss through basis, at-risk, passive, and excess business loss limits into an NOL carryforward |  |  | [Passive Activity and At-Risk Loss Limitations](https://cpabear.com/textbook/tcp/passive-activity-and-at-risk-loss-limitations#the-order-of-the-limits) |
 
 ### 4. Gifts and family finances
 
@@ -147,6 +149,10 @@ Real case for 4.7: Connelly v. United States, 2024: a company used \$3 million o
 | 4.5 | What an investment pays after tax | Worked problem | 8 | A corporate and a municipal bond as two columns of interest, with the tax sliced off the first | [TCP-00190](https://cpabear.com/ref/MCQ-TCP-00190) |  | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#types-of-investment-risk) |
 | 4.6 | Paying for college: which dollar pays which bill | Worked problem | 9 | One year's college bill as blocks, each covered by a scholarship, a credit, or a 529 plan | [TCP-00196](https://cpabear.com/ref/MCQ-TCP-00196) | TBS-TCP-00034 | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#qualified-tuition-programs-529-plans) |
 | 4.7 | Insurance, titles, and beneficiary forms | Lesson | 9 | A will and a beneficiary form as two documents, both pointing at the same account | [TCP-00203](https://cpabear.com/ref/MCQ-TCP-00203) | TBS-TCP-00014 | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#life-insurance) |
+| 4.8 | Splitting gifts, and gifts for the future | Worked problem | 11 | A present-interest timeline, a 25% minority-discount bar, and a bridge stacking valuation discounts with gift splitting |  |  | [Gift Taxation Compliance and Planning](https://cpabear.com/textbook/tcp/gift-taxation#gift-splitting) |
+| 4.9 | Compare the retirement plans | Worked problem | 11 | A Solo 401(k) stacked bar, an age 60-63 catch-up timeline, and a five-plan comparison schedule with a side-by-side contribution chart |  |  | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule) |
+| 4.10 | Annuities, rollovers, and early withdrawals | Worked problem | 12 | Split payment bars for the annuity exclusion ratio and LIFO ordering, two transfer roads contrasting direct versus 60-day rollovers with 20% withholding, and a six-card exception grid around age 59 1/2 |  |  | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#annuities) |
+| 4.11 | Insurance as a plan | Lesson | 12 | A transfer-for-value bridge and MEC earnings-first bar, stacked disability bars exposing the pretax cafeteria plan trap, an age-capped long-term care table, and stacked lawsuit columns for personal umbrella layers |  |  | [Personal Financial Planning](https://cpabear.com/textbook/tcp/personal-financial-planning#insurance-for-risk-mitigation) |
 
 ### 5. C corporations and their shareholders
 
@@ -175,6 +181,7 @@ Real case for 6.5: Moore v. United States, 2024: a couple owned shares of KisanK
 | 6.4 | Where income comes from, and a foreign company at work here | Worked problem | 10 | Map of two countries, with each kind of income sent to one side of the border | [TCP-00239](https://cpabear.com/ref/MCQ-TCP-00239) |  | [C Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/c-corporations#sourcing-of-income) |
 | 6.5 | Branch or subsidiary abroad | Lesson | 9 | A branch and a subsidiary in two columns, with the year each one's profit reaches the U.S. return | [TCP-00246](https://cpabear.com/ref/MCQ-TCP-00246) |  | [C Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/c-corporations#a-us-corporation-with-foreign-operations-branch-or-subsidiary) |
 | 6.6 | The foreign tax credit limit | Worked problem | 9 | Two baskets of foreign tax, each with a lid set by the U.S. tax on the same income | [TCP-00248](https://cpabear.com/ref/MCQ-TCP-00248) | TBS-TCP-00030 | [C Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/c-corporations#the-foreign-tax-credit-limitation) |
+| 6.7 | Controlled foreign corporations | Worked problem | 11 | Two-step CFC ownership stairs, an OBBBA rate chart comparing Subpart F, FDDEI, and NCTI, a foreign tax credit bridge, and stacked branch-profits and FIRPTA withholding bars |  |  | [C Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations) |
 
 ### 7. Owners of S corporations and partnerships
 
@@ -190,6 +197,11 @@ Real case for 7.6: Commissioner v. Tufts, 1983: partners sold their interests in
 | 7.6 | Selling a partnership interest: the gain and the hot assets | Worked problem | 9 | The whole gain as one bar, with the hot assets' share cut out first | [TCP-00379](https://cpabear.com/ref/MCQ-TCP-00379) | TBS-TCP-00066 | [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss), [Tax Planning for Partnerships](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#the-sellers-tax) |
 | 7.7 | The buyer's side: the Section 754 election | Worked problem | 10 | Two columns for one buyer, price paid and share of inside basis, with the gap between them filled by the election | [TCP-00361](https://cpabear.com/ref/MCQ-TCP-00361) | TBS-TCP-00025 | [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754), [Tax Planning for Partnerships](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#the-partnership-after-a-sale) |
 | 7.8 | Review a partner's basis schedule | Worked problem | 11 | Schedule K-1 and the draft schedule side by side, with lines between the numbers that should agree | [TCP-00439](https://cpabear.com/ref/MCQ-TCP-00439) | TBS-TCP-00023 | [Review Exercise: Basis Schedules](https://cpabear.com/textbook/tcp/entity-tax-compliance/reviewing-basis-schedules#exercise-2-grizzly-partners-lp-partner-basis), [How to Review Basis Schedules](https://cpabear.com/textbook/tcp/entity-tax-compliance/how-to-review-basis-schedules#partner-outside-basis) |
+| 7.9 | Property out of an S corporation | Worked problem | 12 | Stock basis bridges showing deemed-sale gain raising basis before fair market value lowers it, a hatched bar for the vanished nonliquidating loss, and liquidating schedules with 5-year guardrails and mortgages |  |  | [S Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property) |
+| 7.10 | Build Form 7203 over three years | Worked problem | 12 | Stock and debt basis bars across three years, with Year 2 refilling the note first and Year 3 splitting a partial repayment into basis and gain |  |  | [S Corporations](https://cpabear.com/textbook/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order) |
+| 7.11 | Property and debt into a partnership | Worked problem | 12 | A mortgaged warehouse bridge into outside and carryover inside basis, then columns comparing recourse and nonrecourse debt for basis and at-risk |  |  | [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#contributions-of-property-721) |
+| 7.12 | Services, and sales in disguise | Worked problem | 12 | Capital versus profits interests side by side, then a land contribution split by stacked bars and tested against the two-year disguised sale timeline |  |  | [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner) |
+| 7.13 | Choosing a tax year, and when a partnership ends | Worked problem | 11 | A three-step tax year flow and least aggregate deferral columns, followed by a 60% sale versus a 100% buyout after repeal of technical terminations |  |  | [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#tax-year) |
 
 ### 8. Trusts and exempt organizations
 
@@ -202,6 +214,7 @@ Real case for 8.4: Bob Jones University v. United States, 1983: the IRS revoked 
 | 8.3 | Simulation: a complex trust's distribution deduction | Simulation | 11 | The exam view, exhibits first |  | TBS-TCP-00026 | [Trusts](https://cpabear.com/textbook/tcp/entity-tax-compliance/trusts#income-distribution-deduction) |
 | 8.4 | Winning an exemption and keeping it | Lesson | 9 | An IRS determination letter as a document, with the acts that void it and the acts that only cost a tax | [TCP-00472](https://cpabear.com/ref/MCQ-TCP-00472) | TBS-TCP-00056 | [Tax-Exempt Organizations](https://cpabear.com/textbook/tcp/entity-tax-compliance/tax-exempt-organizations#organizational-and-operational-tests) |
 | 8.5 | When a charity runs a business | Worked problem | 8 | A museum's receipts dropped into two buckets, its mission and its business, with the exceptions lifted back out | [TCP-00484](https://cpabear.com/ref/MCQ-TCP-00484) | TBS-TCP-00027 | [Tax-Exempt Organizations](https://cpabear.com/textbook/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated) |
+| 8.6 | Grantor trusts, revocable trusts, and the last year | Worked problem | 11 | Pine Family Trust traced from Form 1040 grantor strings through death's split year and FMV basis step-up to final-year DNI capital gains, carryovers, and excess closing fees |  |  | [Trusts](https://cpabear.com/textbook/tcp/entity-tax-compliance/trusts#revocable-trusts) |
 
 ### 9. Choosing, forming, and closing an entity
 
@@ -211,6 +224,7 @@ Real case for 8.4: Bob Jones University v. United States, 1983: the IRS revoked 
 | 9.2 | The same land, two entities | Worked problem | 9 | One deed between two entities, with the owner's gain and basis filled in under each | [TCP-00530](https://cpabear.com/ref/MCQ-TCP-00530) |  | [Formation and Liquidation of Business Entities](https://cpabear.com/textbook/tcp/entity-tax-planning/formation-and-liquidation#s-corporation) |
 | 9.3 | One liquidation, three entities | Worked problem | 10 | The same assets sent down three lanes, with the tax taken at each stop and what the owner keeps | [TCP-00517](https://cpabear.com/ref/MCQ-TCP-00517) | TBS-TCP-00040 | [Formation and Liquidation of Business Entities](https://cpabear.com/textbook/tcp/entity-tax-planning/formation-and-liquidation#c-corporation) |
 | 9.4 | Simulation: sell the stock or the assets | Simulation | 11 | The exam view, exhibits first |  | TBS-TCP-00042 | [Formation and Liquidation of Business Entities](https://cpabear.com/textbook/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets) |
+| 9.5 | Which entity for this owner? | Worked problem | 11 | Three owners matched to C corp, S corp, and multi-member LLC, followed by Section 351 incorporation versus double-tax C-to-partnership liquidation |  |  | [Formation and Liquidation of Business Entities](https://cpabear.com/textbook/tcp/entity-tax-planning/formation-and-liquidation#decision-factors) |
 
 ### 10. Planning for companies and their owners
 
@@ -226,6 +240,9 @@ Real case for 10.4: United States v. Davis, 1970: a company bought back \$25,000
 | 10.6 | Old earnings in an S corporation: two orders for one distribution | Worked problem | 9 | Two paths for the same cash, AAA first or old earnings first, with the tax on each | [TCP-01113](https://cpabear.com/ref/MCQ-TCP-01113) | TBS-TCP-00069 | [Tax Planning for S Corporations](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep) |
 | 10.7 | Contributed land: three ways its old gain comes back | Worked problem | 11 | One deed that starts two clocks, two years and seven years, on a timeline | [TCP-00616](https://cpabear.com/ref/MCQ-TCP-00616) | TBS-TCP-00041 | [Tax Planning for Partnerships](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c) |
 | 10.8 | Four ways to pay a partner | Worked problem | 9 | Table filled in: the same payment made four ways, with what the partner reports and the firm deducts | [TCP-00610](https://cpabear.com/ref/MCQ-TCP-00610) | TBS-TCP-00058 | [Tax Planning for Partnerships](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c), [Partnerships](https://cpabear.com/textbook/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner) |
+| 10.9 | Property in and out after formation, and timing | Worked problem | 12 | Moving assets across the corporate wall paired with March 15 bonuses, April 15 charitable 1% floor bunching, cash and accrual cost recovery, and capital loss timing |  |  | [Tax Planning for C Corporations](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property) |
+| 10.10 | Leaving S status | Worked problem | 11 | Three ways to leave S status, splitting S and C short years, pulling AAA in cash and rescuing suspended losses in the 1-year PTTP, and counting the 5-year re-election lock |  |  | [Tax Planning for S Corporations](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination) |
+| 10.11 | Contributed property, and selling an interest | Worked problem | 12 | One contributed building compared across three Section 704(c) methods, then a partner's sale split into debt relief, Section 751 hot assets, installment limits, and a Section 754 step-up |  |  | [Tax Planning for Partnerships](https://cpabear.com/textbook/tcp/entity-tax-planning/tax-planning-for-partnerships#section-704c-methods) |
 
 ### 11. Exchanges and conversions
 
@@ -254,6 +271,9 @@ Real case for 12.8: Dickman v. Commissioner, 1984: parents lent money to their s
 | 12.6 | Review a year of sales: the trade-in nobody entered | Worked problem | 11 | Invoices and closing statements checked one by one against a draft schedule, until one has no line | [TCP-01178](https://cpabear.com/ref/MCQ-TCP-01178) | TBS-TCP-00080 | [Review Exercise: Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-1-logan), [How to Review Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) |
 | 12.7 | Related or not: the shares you own without owning them | Worked problem | 10 | A family, a partnership, and a company joined by lines, with the percentages multiplied along each line | [TCP-00784](https://cpabear.com/ref/MCQ-TCP-00784) | TBS-TCP-00048 | [Related Party Transactions](https://cpabear.com/textbook/tcp/property-transactions/related-party-transactions#irc-267b) |
 | 12.8 | Loans inside a family, and the interest nobody paid | Worked problem | 9 | A loop drawn as a dashed line, from lender to borrower as a gift and back again as interest | [TCP-00818](https://cpabear.com/ref/MCQ-TCP-00818) | TBS-TCP-00060 | [Related Party Transactions](https://cpabear.com/textbook/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872), [Equity Compensation, AMT, and Special Income Rules](https://cpabear.com/textbook/tcp/individual-compliance-and-tax-planning#imputed-interest-on-below-market-loans) |
+| 12.9 | One building, every layer of gain | Worked problem | 13 | One commercial warehouse gain stacked side by side for an individual and a C corporation, from Section 1250 and Section 291 through the 25% layer, Section 1231 netting, and the five-year lookback |  |  | [Gains and Losses on Asset Disposition](https://cpabear.com/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations) |
+| 12.10 | Clear the messages on a disposition schedule | Worked problem | 12 | Panda Industries Inc.'s draft Form 4797 traced message by message through missing casualties, tax basis, mortgage assumptions, Section 291, a silent Section 1239 sale, and a bridge from draft to corrected taxable gain |  |  | [Review Exercise: Asset Disposition Schedules](https://cpabear.com/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-2-panda-industries-inc) |
+| 12.11 | A loss sold to family, and what happens next | Worked problem | 11 | Two basis boundaries dividing a related buyer's resale price into three Section 267 zones, followed by a side-by-side stack showing Section 1239 turning building gain ordinary |  |  | [Related Party Transactions](https://cpabear.com/textbook/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale) |
 
 ## Real cases
 

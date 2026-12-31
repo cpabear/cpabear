@@ -20,6 +20,7 @@ doc Separate taxable income ;; Bramblewood group, 2026
 [right]
 note @w1 Foods paid Holdings $150,000 ;; It never left the group
 note @w2 A fourth company is missing ;; Holdings owns 70% of it
+image bakery 1:1 w=280
 ```
 
 Here's a group that files one return. [m1] The parent made $902,000. [m2] Its food company made $420,000, [m3] and its logistics company made $160,000. [m4] Add them up, and you get $1,482,000. So is that the group's taxable income? It can't be. [w1] Foods paid Holdings a dividend of $150,000, and it's in Holdings' income. But for the group, that money just moved from one pocket to another. [w2] And there's a fourth company that isn't on the list at all. [title] In this simulation, you'll decide who belongs, take out what happened inside the group, and get down to one number.
@@ -49,12 +50,15 @@ This is the simulation, in our practice exam view. The link is below the video. 
 
 ```screen
 # Seven notes, but only two kinds of work
+[left 68]
 table Notes in the memo | What to do
 - @n1 1. Inventory and 2. Equipment | Take out what's still inside
 - @n3 3. Interest and 4. Dividends | See if both sides are there
 - @n5 5. Land and 6. Stock sale | Net them for the whole group
 - @n7 7. Contributions | One floor, and one cap
 text @lab Separate income already ==@lab+2 leaves out notes 5, 6, and 7==
+[right]
+image oven 1:1 w=360
 ```
 
 Before you enter anything, sort the memo. The notes come in two kinds. [n1] The first four are mostly about what the members did with each other. For inventory and equipment, you take out the profit that hasn't left the group. [n3] For interest and dividends, you check that both sides are in there. [n5] The last three are totals for the whole group. Gains and losses get netted together, [n7] and the gifts to charity have one floor and one cap. [lab] There's a line under the income exhibit that's easy to miss. It says that separate taxable income leaves out capital gains and losses, contributions, and the dividends-received deduction. So you'll add those in yourself.
@@ -70,6 +74,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image foreign-tax-baskets 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below, [time] and give yourself about 18 minutes. [no] Fill in every cell before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -98,11 +103,14 @@ Welcome back. Part 1 is ownership, and you need 80% of the votes and the value. 
 ```screen
 strip 2
 # Take out the profit on what's still inside
+[left 68]
 stack max=100 Foods' profit on its sales to Holdings: $100,000
 - @a gray 70 $70,000 ;; Holdings sold these outside
 - @b green 30 $30,000 ;; Still on the shelf
 table Part 2 | Enter
 - @c Foods' inventory sales | @d! -30,000
+[right]
+image globe 1:1 w=360
 ```
 
 Now part 2, and the matching rule. Foods sold goods to Holdings for $400,000, and they cost $300,000. So there's $100,000 of profit, and all of it is in Foods' separate income. [a] Holdings sold 70% of the goods to real customers, so that much of the profit counts. [b] The other 30% is still on the shelf. [c] So you take out $30,000, [d] with a minus sign. If you took out the whole $100,000, you forgot about the goods that were sold.
@@ -112,12 +120,15 @@ Now part 2, and the matching rule. Foods sold goods to Holdings for $400,000, an
 ```screen
 strip 2
 # One year of five has gone by
+[left 68]
 blocks 5 ;; 2026 | 2030
 - @y green 1
 table tight Holdings' gain on the equipment | Amount
 - @g1 In its separate income | $40,000
 - @g2 Riverbend's extra depreciation for 2026 | (8,000)
 - (total) @g3 Still waiting, so enter it as a minus | ==@g4 $32,000==
+[right]
+image passport 1:1 w=360
 ```
 
 Next, Holdings sold a machine to Riverbend, and it had a gain of $40,000. [g1] That's all in Holdings' income, too. Riverbend isn't going to resell the machine, it's going to use it. So the gain comes in as Riverbend takes the extra depreciation. [y] The memo gives it to you: five years, at $8,000 a year. [g2] So $8,000 of the gain counts in 2026, [g3] and the other $32,000 has to wait. [g4] That's what you take out. If you entered 40,000, you left out the first year.
@@ -183,11 +194,14 @@ The gifts to charity depend on the group's income, so work that out first. [b1] 
 ```screen
 strip 3
 # Tidewater's dividend is still in there
+[left 70]
 eq $80,000 | @d1 × 65% | @d2! **= $52,000**
 table Holdings owns | Its dividend | The deduction
 - @t1 70% of Tidewater | Stays in income | 65%
 - @t2 100% of Foods | Already taken out | None
 strip done 3 @d2+2 Three totals
+[right]
+image milk-dividend 1:1 w=340
 ```
 
 Now go back to Tidewater. It paid Holdings $80,000, and that's in Holdings' income. [t1] Holdings owns 70% of it. REG taught that when you own at least 20%, but less than 80%, the deduction is 65%. [d1] [d2] So that's $52,000. [t2] Foods' dividend gets nothing here, because you already took it out. There's also a limit, based on taxable income, but this group makes far too much for that to matter.
@@ -197,12 +211,15 @@ Now go back to Tidewater. It paid Holdings $80,000, and that's in Holdings' inco
 ```screen
 strip 4
 # Now bring it down to one number
+[left 68]
 table Consolidated taxable income | Amount
 - @z1 Adjusted income | $1,330,000
 - @z2 Charitable deduction | (41,700)
 - @z3 Dividends-received deduction | (52,000)
 - (total) @z4 Enter | @z4b! ==@z4b+0.6 $1,236,300==
 strip done 4 @z4b $1,236,300
+[right]
+image donation-jar 1:1 w=360
 --- @later
 strip 4
 # $62,000 of gain is only waiting
@@ -218,12 +235,15 @@ And now the last line. [z1] Start with $1,330,000. [z2] Take off the charitable 
 
 ```screen
 # For any consolidated income problem
+[left 66]
 recap
 - @r1 Decide who is in | @r1b 80%, and then all of the income
 - @r2 Take out what's still inside | @r2b Only the part that hasn't left
 - @r3 Look for the other side | @r3b Interest cancels, dividends don't
 - @r4 Look back a year | @r4b An old gain may count now
 - @r5 Do the limits last | @r5b Once, on group totals
+[right]
+image ship 1:1 w=360
 ```
 
 So here's what to take to the next one. [r1] Decide who's in, [r1b] and then bring in all of their income. [r2] Take out the profit that's still inside, [r2b] and only that part. [r3] For a payment, look for the other side. [r3b] Interest cancels, and a dividend doesn't. [r4] Look back a year, [r4b] because an old gain may finally count. [r5] And do the limits last, [r5b] once, for the whole group.

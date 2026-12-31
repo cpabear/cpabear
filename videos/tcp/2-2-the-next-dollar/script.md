@@ -39,12 +39,15 @@ Here's how you find it, and it works for anybody. You do the return twice. The f
 
 ```screen
 # Her income pulls her benefits in with it
+[left 68]
 eq $32,000 pension | @half + $15,000 half of her benefits | @prov **= $47,000**
 table Provisional income, single | The next dollar also taxes
 - @z0 Below $25,000 | None of her benefits
 - @z1 From $25,000 to $34,000 | 50¢ of her benefits
 - (hl@z3) @z2 Above $34,000 | 85¢ of her benefits
 note @z3 It stops when 85% of the benefits are taxed
+[right]
+image schedule-1a-deductions 1:1 w=360
 ```
 
 So why did that line move? It's because of something called provisional income. You take her other income, [half] and add half of her benefits. [prov] For Joan, that's $47,000. And if she had any tax-exempt interest, you'd add that, too. Then there are two lines, and for a single person, [z0] the first one is $25,000. Below that, nothing happens. [z1] Between the two lines, each new dollar makes 50 cents of her benefits taxable. [z2] And above $34,000, it's 85 cents. That's where Joan is. So she takes out one dollar, but she's taxed on $1.85. At 12%, that's 22 cents. [z3] And it doesn't go on forever. Once 85% of her benefits are taxed, there's nothing left to pull in.
@@ -67,11 +70,14 @@ Let's draw that. This is what the next dollar costs Joan, for any amount of othe
 
 ```screen
 # Which $1,000 should she spend?
+[left 70]
 table What $1,000 costs Joan | Adds to taxable income | Tax
 - @ira From her IRA | $1,850 | $222
 - @mu Interest from a tax-exempt bond | @mu2 $850 | @mu3 $102
 - @ro From her Roth IRA | $0 | @ro2 ==@ro2+0.3 $0==
 text @w She could take ==@w+1.2 Roth money while she's in this zone==
+[right]
+image roth-trad-buckets 1:1 w=340
 ```
 
 So what can Joan do about it? Say she needs some money for a new roof. [ira] If it comes out of the IRA, you already know that each $1,000 costs her $222. [mu] What if she has a bond that pays tax-exempt interest? You'd think that costs nothing. But it counts in provisional income, [mu2] so $1,000 of it pulls in $850 of her benefits. [mu3] She'd pay $102, on tax-free interest. [ro] And money from her Roth IRA doesn't count at all. It isn't income, and it isn't in provisional income. [ro2] So that one really is free. [w] If she has both kinds of account, this is a good year for the Roth.
@@ -133,10 +139,13 @@ There are more of these, and here are three to know. They start at different inc
 
 ```screen
 # Find the real cost of a dollar
+[left 64]
 list numbers
 - @a Do the return twice ;; Once as it is, and once with the extra income
 - @b Look for what moved ;; Benefits, a deduction, a credit, or a gain
 - @c Divide ;; Extra tax, over extra income
+[right]
+image foreign-tax-baskets 1:1 w=380
 ```
 
 So when a client asks what one more dollar will cost, don't just look up the bracket. [a] Do the return twice, once with the extra income, and once without it. [b] Look for the lines that moved. It might be their benefits, a deduction, a credit, or a gain that got pushed up. [c] Then divide the extra tax by the extra income. That's the rate you plan with.

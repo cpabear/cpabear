@@ -10,7 +10,7 @@ bear: balloons
 ```screen
 # A right that nobody ever used
 [left 44]
-image signing-a-trust 4:3 ;; Two parents at a lawyer's desk signing a thick document, while a child on the rug behind them plays with a toy train
+image gift-estate-vault 1:1 w=430
 [right]
 doc Crummey v. Commissioner ;; Ninth Circuit, 1968
 - @kids In the trust | Four children
@@ -107,6 +107,7 @@ The exclusion is only for a present interest. That means something that she can 
 
 ```screen
 # A deduction takes care of the rest
+[left 66]
 stack @g max=100 Gil: $100,000
 - @g1 gray 19 $19,000 ;; Exclusion
 - @g2 green 81 $81,000 ;; Marital deduction
@@ -114,6 +115,8 @@ stack @f max=100 Food bank: $40,000
 - @f1 gray 19 $19,000 ;; Exclusion
 - @f2 green 21 $21,000 ;; Charitable
 note @cit If Gil weren't a U.S. citizen ;; @cit2 No marital deduction, but his exclusion is $194,000 for 2026
+[right]
+image charitable-floor-lanes 1:1 w=370
 ```
 
 Next, Gil. [g] He's Rosa's husband, and he's a U.S. citizen. [g1] After the exclusion, [g2] the marital deduction covers everything else, with no limit. [f] The food bank works the same way. [f1] The exclusion comes first, [f2] and a charitable deduction covers the rest. For income tax, there's a cap on gifts to charity, based on your income. Here, there isn't one. [cit] The word to look for is "citizen." If Gil weren't one, there'd be no marital deduction. [cit2] He'd get a much bigger exclusion instead, $194,000 for 2026.
@@ -141,12 +144,15 @@ svg h=490
 <text data-at="fo" class="ax" x="1540" y="466" text-anchor="middle">Food bank</text>
 --- @sch
 # Total gifts, less three things
+[left 68]
 table Rosa's taxable gifts | 2026
 - @s1 Total gifts, without the tuition | $225,000
 - @s2 Annual exclusions | (72,000)
 - @s3 Marital deduction | (81,000)
 - @s4 Charitable deduction | (21,000)
 - (total) @s5 Taxable gifts | $51,000
+[right]
+image donation 1:1 w=360
 ```
 
 So let's look at the whole year again. [tu] The tuition was never a gift. [ck] Felix's check is covered. [ad] Ada has $41,000 left, [tr] and the trust has all of its $10,000. [gi] Gil's is gone, [fo] and so is the food bank's. That's $51,000. [sch] And here's how it goes on a schedule. [s1] The gifts add up to $225,000, since the tuition stays off the list. [s2] The exclusions are $19,000 each for Ada, Gil, and the food bank, $15,000 for Felix, and nothing for the trust. [s3] [s4] Then come the two deductions. [s5] The taxable gifts are $51,000. Unless she's already given away millions, she won't owe any tax on that. The next video explains why.
@@ -178,11 +184,14 @@ Can she get that number down? She's married, so yes. She and Gil can elect to sp
 
 ```screen
 # Any one of these means a return
+[left 66]
 doc Form 709 ;; Due April 15 of the next year
 - @d1 More than the exclusion to one person | Ada's $60,000
 - (hl@hl) @d2 A future interest, of any size | June's trust
 - @d3 Gifts split with a spouse | If they choose to
 text @not For the first one, skip a spouse who's a citizen
+[right]
+image gift 1:1 w=360
 ```
 
 Now, who has to file a return? It's Form 709, and three things can bring it on. [d1] Rosa gave more than the exclusion to one person. [d2] She gave a future interest, [hl] and that means any size at all, even $100. [d3] Or she and Gil split their gifts, even if there's nothing left to tax. [not] And for the first one, you skip a husband or a wife who's a citizen. So the $100,000 to Gil wouldn't have made her file.
@@ -191,12 +200,15 @@ Now, who has to file a return? It's Form 709, and three things can bring it on. 
 
 ```screen
 # Who got it, and when can they use it?
+[left 66]
 recap
 - @r1 Paid to the school or the hospital | @r1b Not a gift
 - @r2 A gift that somebody can use now | @r2b Up to $19,000 is excluded
 - @r3 A gift that has to wait | @r3b No exclusion, and always a return
 - @r4 To a citizen spouse, or a charity | @r4b Deducted, with no limit
 - @r5 Split with a spouse | @r5b Two exclusions, and always a return
+[right]
+image four-envelopes 1:1 w=360
 ```
 
 So here's how to sort a list of gifts. [r1] If it went straight to the school or the hospital, for tuition or for care, [r1b] take it off the list. [r2] If somebody can use it now, [r2b] the exclusion comes off. [r3] If they have to wait for it, [r3b] nothing comes off, and there's always a return. [r4] For a husband, a wife, or a charity, [r4b] there's a deduction for the rest. [r5] And a married couple can split, [r5b] and use two exclusions.

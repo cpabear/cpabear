@@ -5,6 +5,8 @@ description: "Choosing a business entity, and the tax on forming and liquidating
 
 # Formation and Liquidation of Business Entities
 
+<Picture name="land-deal" />
+
 Choosing a business entity is one of the most consequential decisions a CPA helps a client make, because the choice decides how income is taxed every year and what it costs to get out. REG teaches each entity on its own. TCP asks you to put them side by side: identify the entity a set of legal characteristics describes, compute the tax cost of forming each type with noncash property, and compare the tax cost of liquidating each type. This chapter starts with the comparison framework, then works through formation and liquidation for C corporations, S corporations, and partnerships, and ends with conversions between them.
 
 Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) shape the comparison. The 21% corporate rate is unchanged, and the 20% qualified business income (QBI) deduction for owners of pass-through businesses is now permanent for tax years beginning after December 31, 2025, a change eligible for TCP testing since July 1, 2026. OBBBA's changes to the SALT cap, Section 1202 stock, and bonus depreciation also move the comparison, as explained below.
@@ -14,6 +16,8 @@ Two results of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4
 ## Choosing an Entity {/* #choosing-an-entity */}
 
 ### Legal Characteristics {/* #legal-characteristics */}
+
+<Picture name="tilted-scale" />
 
 The exam may describe an entity and ask what it is, or describe a client and ask which entity fits. Start with these tax differences. For the state-law side (how each entity is formed, who manages it, and who is personally liable), including limited liability partnerships, see the comparison table in [Business Structures](../../reg/business-law/business-structures.md#comparison-of-business-structures).
 
@@ -47,6 +51,8 @@ Every clue points to an S corporation. Its 40 owners are within the 100-sharehol
 
 ### The Annual Tax Comparison {/* #the-annual-tax-comparison */}
 
+<Picture name="parent-child" />
+
 The heart of the decision is a schedule that compares the total tax on the same income under each structure. With a 21% corporate rate and a 23.8% maximum rate on dividends (20% plus the 3.8% net investment income tax), a C corporation that distributes everything costs more than a pass-through whose owner gets the full QBI deduction:
 
 > **Example:** Jordan expects his new business to earn \$100,000 a year. He is in the 37% bracket, and the business would qualify for the full 20% QBI deduction as a pass-through. Ignoring payroll and self-employment taxes:
@@ -58,6 +64,26 @@ The heart of the decision is a schedule that compares the total tax on the same 
 > | S corporation or partnership | None | 37% × (\$100,000 - \$20,000 QBI deduction) = \$29,600 | **\$29,600** |
 >
 > The pass-through wins if profits come out each year. The C corporation can come out ahead only if the business reinvests its profits for a long time, deferring the second tax. (Earnings kept beyond the reasonable needs of the business can draw the 20% accumulated earnings tax, so the retained profits need a business purpose.)
+
+```drawing
+# Annual federal income tax on Jordan's $100,000 profit
+text: Three bars comparing total federal income tax on $100,000 of profit for an owner in the 37% bracket with a 23.8% dividend rate and full 20% QBI deduction. A C corporation that pays out all profits as dividends bears $39,802 of tax ($21,000 corporate tax plus $18,802 dividend tax). An S corporation or partnership bears $29,600 (37% of $80,000 after the $20,000 QBI deduction). A C corporation that retains all profits bears $21,000 now, deferring the second tax.
+stack max=40000 C corporation, all profits paid as dividends: $39,802
+- dark 21000 $21,000 ;; Corporate tax (21%)
+- gray 18802 $18,802 ;; Dividend tax (23.8% of $79,000)
+stack max=40000 S corporation or partnership, with 20% QBI deduction: $29,600
+- green 29600 $29,600 ;; Owner tax (37% of $80,000)
+stack max=40000 C corporation, all profits retained: $21,000 now
+- dark 21000 $21,000 ;; Corporate tax now (second tax deferred)
+[phone]
+stack max=40000 C corp, paid as dividends: $39,802
+- dark 21000 $21,000 ;; Corp (21%)
+- gray 18802 $18,802 ;; Dividend (23.8%)
+stack max=40000 S corp or partnership (20% QBI): $29,600
+- green 29600 $29,600 ;; Owner (37% of $80,000)
+stack max=40000 C corp, profits retained: $21,000 now
+- dark 21000 $21,000 ;; Corp now (2nd tax deferred)
+```
 
 Above an indexed income threshold, the QBI deduction can be limited by the business's W-2 wages and property and can disappear for a specified service business, so the comparison depends on the client's facts.
 
@@ -99,12 +125,36 @@ An S corporation's income passes through to Kim and is taxed at her rates. The Q
 
 The comparisons above ignore payroll and self-employment taxes, but for owners who work in the business, those taxes often decide between an S corporation and a partnership or sole proprietorship. An owner who works in a partnership, or who runs the business alone through an LLC with no election, pays self-employment tax on net earnings from self-employment, which are 92.35% of the owner's share of the profit. The rate is 15.3% (12.4% for Social Security and 2.9% for Medicare) up to the Social Security wage base and 2.9% above it. An owner who works for an S corporation pays payroll tax only on salary: 7.65% withheld from the salary and another 7.65% paid by the corporation, also 15.3% up to the wage base. The profit left after the salary passes through to the owner free of both taxes.
 
+<Picture name="scorp-basis-waterfall" />
+
 The catch is that the salary must be reasonable for the work the owner does. If an S corporation pays its working owner little or nothing and distributes the profit instead, the IRS can treat the distributions as wages. In either form, part of these taxes is deductible for income tax purposes, and high earners also owe the 0.9% additional Medicare tax.
 
 > **Example:** Taylor's business earns \$150,000 a year before any pay to her, and \$60,000 is a reasonable salary for her work, both below the wage base.
 >
 > - **LLC with no election:** self-employment tax on the whole profit, 15.3% × 92.35% × \$150,000 = **\$21,194**
 > - **S corporation:** payroll tax on the salary alone, 15.3% × \$60,000 = **\$9,180**. The rest of the profit passes through free of it
+
+```drawing
+# Payroll tax on Taylor's $150,000 profit: LLC versus S corporation
+text: Side-by-side comparison for Taylor's $150,000 profit with a $60,000 reasonable salary, both under the Social Security wage base. As an LLC with no election, self-employment tax is $21,194 (15.3% of 92.35% of $150,000). As an S corporation, FICA applies only to the $60,000 salary ($9,180), while the remaining $90,000 of profit passes through free of payroll and self-employment tax, saving $12,014 a year.
+[left 46]
+columns h=360 $ max=24000
+- dark LLC (no election) // SE tax | 21194
+- green S corporation // FICA on salary | 9180
+[right]
+stack max=150000 How the S corporation splits $150,000
+- dark 60000 $60,000 salary ;; FICA: $9,180
+- green 90000 $90,000 profit ;; No FICA or SE tax
+note Annual savings ;; $21,194 - $9,180 = __$12,014__ saved each year
+[phone]
+columns h=320 $ max=24000
+- dark LLC // SE tax | 21194
+- green S corp // FICA | 9180
+stack max=150000 S corp split of $150,000
+- dark 60000 $60,000 ;; Salary (15.3% FICA)
+- green 90000 $90,000 ;; Free of FICA
+small S corporation saves $12,014 a year ($21,194 - $9,180)
+```
 
 <MultipleChoice id="MCQ-TCP-00499">
 
@@ -181,6 +231,8 @@ Work through the decision factors in order. The nonresident alien and the corpor
 
 ### Default Classification and the Check-the-Box Election {/* #default-classification-and-the-check-the-box-election */}
 
+<Picture name="notes-check" />
+
 State law decides what an entity is; the check-the-box regulations decide how it is taxed. A business organized as a corporation under state law, and a few others such as insurance companies and certain banks, is a **per se corporation** and is always taxed as a corporation. Any other business entity, including every domestic LLC, is an **eligible entity**: it has a default classification and can elect a different one on Form 8832.
 
 | Eligible entity | Default classification | Can elect to be |
@@ -231,6 +283,8 @@ When a disregarded entity elects to be taxed as a corporation, its owner is trea
 ## Formation {/* #formation */}
 
 ### C Corporation (§351) {/* #c-corporation-351 */}
+
+<Picture name="equal-shares" />
 
 A transfer of property for stock is tax-free under **§351** if the transferors are in **control** immediately afterward: at least 80% of the voting power and at least 80% of the shares of each other class of stock.
 
@@ -284,6 +338,8 @@ Riley owns all of Polar's stock after the transfer, so §351 applies. Normally a
 
 #### Transfers to an Existing Corporation {/* #transfers-to-an-existing-corporation */}
 
+<Picture name="section-351-control" />
+
 Section 351 is not limited to new corporations. It applies whenever property is transferred to a corporation for its stock and the transferors as a group control the corporation immediately afterward. The trap is a new investor joining an existing corporation: the shares the old shareholders already own count toward control only if those shareholders are transferors in the same exchange. A newcomer who ends up with less than 80% of the stock, with no one else transferring property, is taxed as if the property had been sold.
 
 An existing shareholder can join the control group by transferring property too, but a token transfer does not count. Stock issued for property of relatively small value, compared with the stock the shareholder already owns, is not treated as issued for property when the main purpose of the transfer is to qualify someone else's exchange. Under the IRS's ruling guidelines, property worth at least 10% of the value of the stock the shareholder already owns is not of relatively small value.
@@ -308,6 +364,8 @@ Section 351 requires the transferors to own at least 80% of the stock immediatel
 </MultipleChoice>
 
 ### S Corporation {/* #s-corporation */}
+
+<Picture name="seller-note" />
 
 Forming an S corporation is a §351 transaction exactly like forming a C corporation. The S election is a separate step, made on Form 2553 with the consent of every shareholder. To take effect for the current year, it must be filed no later than 2 months and 15 days after the start of that tax year (or at any time during the preceding year); a later election takes effect the following year. The two corporate forms differ only after formation, in how income, distributions, and liquidation are taxed.
 
@@ -398,6 +456,28 @@ Liabilities are the second big difference, and a schedule that runs the same con
 >
 > Pat's cash makes the two of them a control group, so the §351 result for Sam is the same as when he formed Bear Co. alone. Only the partnership lets Sam keep part of the debt in his basis, which is why mortgaged property is usually easier to contribute to a partnership.
 
+```drawing
+# Sam's mortgaged land: §351 corporation versus §721 partnership
+text: Two bars comparing liability relief against Sam's $100,000 basis in land subject to a $130,000 recourse mortgage, with Pat contributing $170,000 cash for a 50% share. In a C or S corporation under §351, all $130,000 counts as liability relief, exceeding Sam's $100,000 basis by $30,000, so Sam recognizes $30,000 of gain under §357(c) and takes a $0 stock basis; the corporation's basis in the land is $130,000. In a partnership under §721, Sam keeps his $65,000 half of the mortgage, leaving only $65,000 of net relief, well below his $100,000 basis, so he recognizes $0 gain and takes a $35,000 outside basis; the partnership's basis in the land is $100,000.
+stack max=130000 C or S corporation (§351): $30,000 gain, $0 stock basis
+- gray 100000 $100,000 ;; Covered by basis
+- dark 30000 $30,000 ;; __=yellow §357(c) gain__
+- (mark) 100000 Sam's basis: $100,000
+stack max=130000 Partnership (§721): $0 gain, $35,000 outside basis
+- green 65000 $65,000 net relief ;; Under $100,000 basis
+- (hatch) 65000 $65,000 kept ;; Sam's 50% debt share
+- (mark) 100000 Sam's basis: $100,000
+small Entity land basis: $130,000 (corp) vs. $100,000 (partnership) | Pat's basis: $170,000 vs. $235,000
+[phone]
+stack max=130000 C or S corp (§351): $30,000 gain
+- gray 100000 $100,000 ;; Covered by basis
+- dark 30000 $30,000 ;; __=yellow §357(c) gain__
+stack max=130000 Partnership (§721): $0 gain
+- green 65000 $65,000 ;; Net relief (under $100K basis)
+- (hatch) 65000 $65,000 ;; Sam's 50% share
+small Sam's basis: $0 (corp) vs. $35,000 (partnership). Land basis: $130,000 vs. $100,000.
+```
+
 <MultipleChoice id="MCQ-TCP-00509">
 
 Jordan, Sam, and Pat form a business with equal interests. Jordan contributes a building (FMV \$400,000, adjusted basis \$150,000) subject to a \$210,000 recourse mortgage, which financed improvements to it eight years ago and which the business assumes. Sam and Pat each contribute \$190,000 of cash. Partners would share the economic risk of loss on the mortgage equally. What amount of gain does Jordan recognize if the business is a partnership and if it is a corporation, respectively?
@@ -433,6 +513,8 @@ A partnership interest received for services is not a §721 contribution of prop
 </MultipleChoice>
 
 ### Organizational, Start-Up, and Syndication Costs {/* #organizational-start-up-and-syndication-costs */}
+
+<Picture name="buy-back" />
 
 Every new business spends money getting started, and the rules for deducting it are nearly the same whichever entity the owners choose. **Organizational costs** are the costs of creating the entity itself, such as legal fees for drafting the charter or partnership agreement, state filing fees, and the costs of organizational meetings (§248 for a corporation, §709 for a partnership). **Start-up costs** are the costs of investigating and preparing to run the business before it opens, such as market studies, training employees, and advertising before opening (§195). For each category separately, the entity deducts up to \$5,000 in the year the business begins, reduced dollar for dollar by the category's costs above \$50,000, and amortizes the rest ratably over 180 months, starting with the month the business begins.
 
@@ -480,6 +562,8 @@ Each category is figured separately, with amortization for April through Decembe
 
 ### C Corporation {/* #c-corporation */}
 
+<Picture name="basis-two-way-tanks" />
+
 A C corporation's liquidation is usually the most expensive exit, because it triggers **two levels of tax**. The corporation recognizes gain and loss on its assets as if it sold them at FMV (§336), and each shareholder recognizes capital gain or loss equal to the FMV received minus stock basis (§331). The shareholder's basis in the property is FMV.
 
 > **Example:** Panda Industries, a C corporation, owns land (FMV \$500,000, basis \$200,000) and \$63,000 of cash. It liquidates. Its \$300,000 gain on the land produces \$63,000 of corporate tax (21%), which the cash pays. It then distributes the land to its sole shareholder, Dana, whose stock basis is \$150,000. Dana recognizes a \$350,000 capital gain (\$500,000 - \$150,000), and at 23.8% she owes \$83,300. The total tax on the liquidation is **\$146,300**.
@@ -524,6 +608,8 @@ Kodiak owns at least 80% of Cub's vote and value, so the liquidation is tax-free
 
 ### S Corporation {/* #s-corporation-1 */}
 
+<Picture name="shareholders" />
+
 An S corporation also recognizes gain and loss on its assets as if it sold them, but the gain passes through to the shareholders and increases their stock basis before they compute their own gain or loss on the stock. The result is **one level of tax**. The character can still differ: the entity-level gain keeps its character (such as ordinary depreciation recapture), while the shareholder's gain or loss on the stock is capital. If the corporation converted from C status within the last 5 years, the built-in gains tax can also apply.
 
 > **Example:** Polar Inc., an S corporation, is owned entirely by Jordan, whose stock basis is \$100,000. Its only asset is equipment (FMV \$180,000, adjusted basis \$100,000). In liquidation, Polar recognizes an \$80,000 gain, which passes through to Jordan and raises his stock basis to \$180,000. Jordan receives the \$180,000 of equipment and has **no further gain**. He is taxed once, on the \$80,000.
@@ -549,6 +635,8 @@ Bruin recognizes \$200,000 - \$80,000 = \$120,000 of gain on distributing the eq
 
 #### Built-In Gains Tax in a Liquidation {/* #built-in-gains-tax-in-a-liquidation */}
 
+<Picture name="two-books" />
+
 A corporation that converts from C to S status brings its C corporation appreciation with it. If it sells or distributes an asset during the 5-year recognition period that begins on its first day as an S corporation, it pays the **built-in gains tax**, at the 21% corporate rate, on the part of the gain that existed at conversion. A liquidation is no exception: the gain the corporation recognizes on distributing its assets is recognized built-in gain to the extent of each asset's built-in gain at conversion. Appreciation after the conversion is not subject to the tax. The taxed amount for a year cannot exceed the corporation's taxable income figured as if it were a C corporation, and the total taxed over the period cannot exceed its net unrealized built-in gain at conversion.
 
 The corporation pays the tax, and the tax passes through to the shareholders as a loss with the same character as the gain that caused it. The shareholders are therefore taxed on the gain less the tax, which raises their stock basis before they figure their own gain or loss on the stock.
@@ -573,6 +661,8 @@ Sun Bear's recognition period began on January 1, 2024, its first day as an S co
 </MultipleChoice>
 
 ### Partnership {/* #partnership */}
+
+<Picture name="partnership-basis-stepup" />
 
 A partnership recognizes **no gain or loss** when it distributes property in liquidation. The partner recognizes gain only if cash received exceeds outside basis, and loss only if the partner receives nothing but cash, unrealized receivables, and inventory with a total basis below outside basis. Otherwise, the partner's remaining outside basis becomes the basis of the property received, so any gain is deferred until the partner sells it.
 
@@ -636,6 +726,28 @@ Bruin recognizes no gain or loss on the distribution. Riley recognizes no gain, 
 >
 > The S corporation taxes the same \$413,000 of total appreciation once instead of twice. The partnership taxes none of it now; the \$413,000 is deferred in the land's \$87,000 basis until the owner sells it.
 
+```drawing
+# Liquidating Panda Industries across all three entities
+text: Comparison of liquidating land worth $500,000 (basis $200,000) and $63,000 of cash for an owner with a $150,000 basis and a 23.8% tax rate. A C corporation pays $63,000 corporate tax and the shareholder pays $83,300, for $146,300 of total tax now and a $500,000 land basis. An S corporation pays $0 entity tax and the shareholder pays $98,294 once on all $413,000 of appreciation, with a $500,000 land basis. A partnership owes $0 tax now and defers all $413,000 of gain in the owner's $87,000 substituted basis in the land.
+columns h=380 $ max=160000
+- dark C corporation // Double tax | 146300
+- gray S corporation // Single tax | 98294
+- green Partnership // Tax deferred | 0
+table Entity | Entity tax | Owner tax | Land basis
+- C corporation | $63,000 | $83,300 | $500,000
+- S corporation | $0 | $98,294 | $500,000
+- (hl) Partnership | $0 | $0 | $87,000
+[phone]
+columns h=320 $ max=160000
+- dark C corp // Double tax | 146300
+- gray S corp // Single tax | 98294
+- green Partnership // Deferred | 0
+table Entity | Corp | Owner | Basis
+- C corp | $63K | $83.3K | $500K
+- S corp | $0 | $98.3K | $500K
+- (hl) Partnership | $0 | $0 | $87K
+```
+
 <MultipleChoice id="MCQ-TCP-00519">
 
 Kodiak Inc., an S corporation that has never been a C corporation, has no liabilities and holds land (FMV \$400,000, adjusted basis \$150,000) and \$60,000 of cash. Its sole shareholder, Sam, has a stock basis of \$120,000, and every gain Sam reports is taxed at 23.8%. Kodiak has owned the land for eight years. It liquidates and distributes the land and the cash to Sam. What is the total federal income tax on the liquidation?
@@ -654,6 +766,8 @@ Kodiak recognizes a \$250,000 gain on distributing the land (\$400,000 - \$150,0
 </MultipleChoice>
 
 ### Liabilities in a Liquidation {/* #liabilities-in-a-liquidation */}
+
+<Picture name="partners" />
 
 The liquidations above involve entities with no debts. Liabilities change the arithmetic in both kinds of entity, in different ways.
 
@@ -740,7 +854,27 @@ The owners are active, the business is profitable, and the profit will be paid o
 | **Partnership to corporation** | Tax-free under §351 if the 80% control test is met; gain if liabilities exceed basis |
 | **C corporation to partnership or LLC** | Treated as a **liquidation** of the corporation followed by a contribution to the partnership, so it triggers both corporate and shareholder tax on all appreciation |
 
+<Picture name="split-share" />
+
 Two of these rules have their own mechanics. The extra tax that LIFO recapture adds to a corporation's last C year is paid in four equal installments, without interest: the first by the original due date of the last C corporation return, and the other three by the due dates of the next three returns, filed as an S corporation (§1363(d)). And when an S election ends, the post-termination transition period generally runs until the later of one year after the last S day or the due date, with extensions, of the last S return. During that period, cash distributions come out of AAA first and are tax-free to the extent of stock basis (§1371(e)); any excess is a C corporation distribution, a dividend to the extent of E&P.
+
+```drawing
+# Entity conversions: three tax-deferred paths and one taxable liquidation
+text: Four entity conversion paths. Partnership to corporation is tax-free under §351 with 80% control, unless liabilities exceed basis. C corporation to S corporation triggers no immediate tax except LIFO recapture over 4 installments, but starts a 5-year built-in gains window. S corporation to C corporation triggers no immediate tax and gives a 1-year post-termination transition period for cash from AAA, with a 5-year wait to re-elect. C corporation to partnership or LLC is taxed as a full liquidation with both corporate and shareholder tax.
+svg h=420
+<arrow x="0" y="10" width="1680" class="green" text="Partnership to corporation ;; Tax-free under §351 (80% control; gain if debt exceeds basis)" />
+<arrow x="0" y="114" width="1680" class="green" text="C corp to S corp ;; No immediate tax (LIFO over 4 years; 5-year BIG window)" />
+<arrow x="0" y="218" width="1680" class="green" text="S corp to C corp ;; No immediate tax (1-year PTTP for AAA cash; 5-year wait)" />
+<arrow x="0" y="322" width="1680" class="gray" text="C corp to partnership or LLC ;; Taxed as a full liquidation (two levels of tax)" />
+[phone]
+buckets
+- Tax-deferred conversions
+  - Partnership to corporation ;; §351 (80% control; watch excess debt)
+  - C corp to S corp ;; LIFO recapture in 4 installments; 5-year BIG tax
+  - S corp to C corp ;; 1-year PTTP for cash from AAA; 5-year wait
+- Taxable liquidation
+  - __=yellow C corp to partnership or LLC__ ;; Corporate gain (§336) plus shareholder gain (§331)
+```
 
 :::caution
 
@@ -784,6 +918,8 @@ Grizzly's last day as an S corporation was December 31, 2025, so its post-termin
 
 ### Selling the Business: Stock or Assets {/* #selling-the-business-stock-or-assets */}
 
+<Picture name="obbba-cost-recovery-flow" />
+
 Owners who want out often sell the business rather than simply liquidate it, and the entity decides how expensive a sale of assets is. A buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation, that preference is costly to the sellers. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholders, the two levels of tax described under Liquidation. A sale of the stock is taxed only once, to the shareholders, but the buyer inherits the corporation's old basis in its assets, so buyers often pay less for stock.
 
 For an S corporation or a partnership, the choice matters much less. An S corporation's gain on an asset sale passes through and raises the shareholders' stock basis, so the assets can be sold with one level of tax, apart from any built-in gains tax. The character can differ, though: an asset sale passes through ordinary income from depreciation recapture, while a sale of the stock is generally all capital gain. A partnership's asset sale is likewise taxed once, to the partners.
@@ -797,6 +933,28 @@ For an S corporation or a partnership, the choice matters much less. An S corpor
 > | Total | **\$166,600** | **\$262,612** |
 >
 > After an asset sale, Black Bear distributes the \$874,000 left after its tax, so the shareholder's gain is \$874,000 - \$300,000 = \$574,000.
+
+```drawing
+# Black Bear Inc.: where the $1,000,000 sale price goes
+text: Two bars of the $1,000,000 sale price for Black Bear Inc., whose assets have a $400,000 basis and whose sole shareholder has a $300,000 stock basis and a 23.8% tax rate. In a stock sale, the shareholder pays $166,600 of tax and keeps $833,400, while the buyer inherits the $400,000 asset basis. In an asset sale followed by liquidation, Black Bear pays $126,000 corporate tax and the shareholder pays $136,612 on the $874,000 distributed, for $262,612 of total tax; the seller keeps $737,388 ($96,012 less), while the buyer gets a stepped-up $1,000,000 asset basis.
+stack max=1000000 Stock sale: $166,600 total tax (buyer inherits $400,000 basis)
+- green 833400 $833,400 ;; Seller keeps after tax
+- gray 166600 $166,600 ;; Tax (23.8%)
+stack max=1000000 Asset sale: $262,612 total tax (buyer gets $1,000,000 basis)
+- green 737388 $737,388 ;; Seller keeps after tax
+- dark 126000 $126,000 ;; Corp // 21%
+- gray 136612 $136,612 ;; Owner // 23.8%
+small Asset sale costs the seller $96,012 more tax, but gives the buyer $600,000 of extra depreciable basis
+[phone]
+stack max=1000000 Stock sale (buyer basis: $400K)
+- gray 166600 $166.6K ;; Tax
+- green 833400 $833.4K ;; Seller keeps
+stack max=1000000 Asset sale (buyer basis: $1M)
+- dark 126000 $126K ;; Corp
+- gray 136612 $136.6K ;; Owner
+- green 737388 $737.4K ;; Seller keeps
+small Asset sale costs $96,012 more tax but steps up buyer basis by $600,000
+```
 
 <MultipleChoice id="MCQ-TCP-00525">
 

@@ -10,7 +10,7 @@ years: as recorded
 
 ```screen
 [left 44]
-image two-envelopes 4:3 ;; An office worker at a desk with a sealed envelope in each hand, looking from one to the other
+image option-shares 1:1 w=430
 [right]
 # Which one should Dana want?
 table 1,000 shares of Kodiak Corp. | A share
@@ -89,12 +89,15 @@ svg h=600
 
 ```screen
 # Which path leaves Dana with more?
+[left 66]
 stack @n1 max=14100 NQSO: $14,100
 - @n1 gray 9600 $9,600 ;; 24% of her wages, for 2026
 - @n2 gray 4500 $4,500 ;; 15% of the gain, for 2027
 stack @i1 max=14100 ISO: $10,500
 - @i1 green 10500 $10,500 ;; 15% of the gain, for 2027
 text @save She saves $3,600, but ==@ded+1 Kodiak loses its deduction==
+[right]
+image w2 1:1 w=370
 ```
 
 Now put a tax on each path. Say that Dana's wages are taxed at 24%, and her long-term gains at 15%. [n1] With the {NQSO|N Q S O}, the $40,000 of wages costs her $9,600, and she owes it for 2026. [n2] A year later, the $30,000 gain costs her $4,500. That's $14,100 altogether. [i1] With the {ISO|I S O}, it's 15% of the whole $70,000, and that's $10,500. [save] So she saves $3,600. And unless the alternative minimum tax gets in the way, she doesn't pay anything until she has the money from the sale. And that's before payroll tax on the wages. So why doesn't every company do it this way? Look at it from Kodiak's side. [ded] It had a $40,000 deduction on the first path, and it has none on this one.
@@ -125,11 +128,14 @@ table | Sold in December | Sold in June
 - (total) @t Tax | @t1 $10,500 | @t2 $16,800
 --- @fall
 # And if the stock drops to $30 by June?
+[left 66]
 stack max=40 The bargain element, when she exercised
 - @fall gray 40 $40,000 ;; $50 - $10, on 1,000 shares
 stack max=40 What she makes, if she sells at $30
 - @real! green 20 $20,000 ;; $30 - $10, on 1,000 shares
 text @cap! Ordinary income can't be more than **her gain**
+[right]
+image roth-trad-buckets 1:1 w=370
 ```
 
 But say that she can't wait, and she sells on June 1, 2027, at the same $80. The grant was more than 2 years ago, so that clock is fine. [held] But look at the other one. [h1] In December, she'd had the shares for 14 months. [h2] In June, it's only eight. That's called a disqualifying disposition. It only means that she sold too soon. [r1] So what happens to the bargain element? [a1] It was long-term gain, [b1] and now it's ordinary income, for the year of the sale. [r2] The rest [a2] is still a capital gain, [b2] but a short-term one, since she held the shares for a year or less. [t] [t1] So all $70,000 is taxed at 24%, [t2] and that's $16,800. She'd have paid $10,500 if she'd waited a few more months. [fall] Now change one thing. She still sells in June, but the stock has dropped to $30. How much is ordinary income? Is it still $40,000? [pause 1.5] No. [real] She paid $10 and she got $30, so she really made only $20 a share. The rest was gone before she sold. [cap] Her ordinary income can't be more than her gain, so it's $20,000, and there's no capital gain at all.

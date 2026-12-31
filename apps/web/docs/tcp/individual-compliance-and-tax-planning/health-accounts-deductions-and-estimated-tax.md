@@ -9,6 +9,8 @@ description: "FSAs, HSAs, itemized deductions after OBBBA, noncash gifts, and es
 
 [Equity Compensation, AMT, and Special Income Rules](./individual-compliance-and-tax-planning.md) covered the income items that make an individual return nonroutine. This chapter turns to the planning tools a client can still use before year end, which the blueprint asks you to apply in planning scenarios. The tools interact with those income items: an incentive stock option exercise can create AMT that the estimated payments must cover, and foreign earned income excluded from AGI still counts toward the phase-outs of the temporary deductions.
 
+<Picture name="schedule-1a-deductions" />
+
 The chapter starts with flexible spending accounts (FSAs) and health savings accounts (HSAs), which pay medical and dependent care costs with pretax dollars. It then covers deductions under the **One Big Beautiful Bill Act** (OBBBA, P.L. 119-21), enacted July 4, 2025: the temporary deductions for 2025 through 2028, the itemized deductions, and the choice between itemizing and the standard deduction. Estimated tax payments, which keep a client clear of the underpayment penalty, and gifts of property to charity come next. A short closing section points to the two year-end planning chapters that put these tools to work.
 
 Throughout, the chapter teaches the law as amended by OBBBA. The provisions discussed here have been eligible for testing since July 1, 2026, unless the text says otherwise.
@@ -20,6 +22,8 @@ Throughout, the chapter teaches the law as amended by OBBBA. The provisions disc
 Both accounts let a client pay medical costs with pretax dollars. When contributions go through an employer's cafeteria plan, they escape both income tax and FICA. The differences lie in what happens to unspent money, who can open an account, and whether the balance can be invested. The blueprint asks you to project the tax savings from using them.
 
 ### Flexible Spending Accounts {/* #flexible-spending-accounts */}
+
+<Picture name="coin-jar" />
 
 A **health FSA** is funded by salary reduction up to an indexed limit (\$3,400 for 2026 and \$3,500 for 2027). The full annual election is available from the first day of the plan year. Unspent amounts are generally forfeited at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
 
@@ -70,6 +74,8 @@ A health FSA must make the employee's full annual election available for reimbur
 
 ### Health Savings Accounts {/* #health-savings-accounts */}
 
+<Picture name="roth-trad-buckets" />
+
 An **HSA** is a savings account the individual owns, paired with a **high-deductible health plan (HDHP)**. It is the only account with a triple tax advantage: contributions are deductible for AGI (or excluded from wages and FICA when made through payroll), earnings grow tax-free, and distributions for qualified medical expenses are tax-free. Nonqualified distributions are taxable and, before age 65, also subject to a 20% penalty.
 
 | Requirement | Rule |
@@ -84,6 +90,24 @@ An **HSA** is a savings account the individual owns, paired with a **high-deduct
 Both accounts save income tax and, when funded through payroll, FICA. The HSA's advantages are that unspent money carries over indefinitely, can be invested, and stays with the employee after a job change. The health FSA's advantages are that it requires no HDHP and the full annual amount can be spent on day one. A client who can pay current medical bills out of pocket can let the HSA grow as a supplemental retirement account.
 
 :::
+
+```drawing
+# Payroll FSAs and HSAs escape FICA, and only the HSA gives a triple tax break
+text: A comparison of a $2,000 payroll contribution for an employee in the 24% income tax bracket below the Social Security wage base (7.65% FICA). On the left, columns show upfront tax saved: $480 (24% income tax only) for a traditional 401(k), versus $633 (24% income tax plus 7.65% FICA = 31.65%) for a payroll health FSA or payroll HSA. On the right, a table compares ongoing rules: a traditional 401(k) pays FICA and is taxed on withdrawal; a health FSA escapes FICA and pays medical costs tax-free but is use-it-or-lose-it; an HSA escapes FICA, grows tax-free, pays medical costs tax-free, and rolls over forever.
+[left 46]
+cap Upfront tax saved on $2,000 via payroll
+columns h=360 $
+- gray Traditional // 401(k) | 480
+- dark Payroll // Health FSA | 633
+- green Payroll // HSA | 633
+[right]
+cap How the three accounts differ over time
+table Account | Payroll FICA | Growth and rollover
+- **Traditional 401(k)** | Taxed (7.65%) | Deferred; taxed on withdrawal
+- **Health FSA** | Exempt | No investing; use-it-or-lose-it
+- (hl) **HSA** | Exempt | Tax-free medical; rolls over
+small Assumes 24% income tax and 7.65% FICA below the Social Security wage base ($184,500 in 2026).
+```
 
 <MultipleChoice id="MCQ-TCP-00029">
 
@@ -121,6 +145,8 @@ A distribution not used for qualified medical expenses is included in gross inco
 
 #### Partial-Year Eligibility and the Last-Month Rule {/* #partial-year-eligibility-and-the-last-month-rule */}
 
+<Picture name="tilted-scale" />
+
 The limits in the table assume the account holder is eligible all year. Eligibility is tested on the first day of each month, and a person who is eligible for only part of the year can contribute 1/12 of the annual limit, including any catch-up amount, for each eligible month. This comes up when a client starts HDHP coverage partway through the year, switches to a plan that is not an HDHP, or enrolls in Medicare.
 
 The **last-month rule** is an exception for people who become eligible late in the year. Anyone eligible on December 1 is treated as eligible for the whole year and can contribute the full annual amount. The price is a **testing period**: the person must stay eligible through December 31 of the following year. If eligibility ends during the testing period for any reason other than death or disability, the contributions that only the last-month rule allowed are included in gross income for the year eligibility ends, and they bear a 10% additional tax. The money itself stays in the HSA.
@@ -128,6 +154,21 @@ The **last-month rule** is an exception for people who become eligible late in t
 Contributions for a year can be made until the return's original due date, April 15 of the next year, so a client can decide after year end how much to put in.
 
 > **Example:** Avery, age 40, starts self-only HDHP coverage on October 1, 2026. Counting only the months of coverage, Avery could contribute 3/12 × \$4,400 = \$1,100 for 2026. Under the last-month rule, Avery can contribute the full \$4,400 instead, as long as Avery keeps HDHP coverage, and no disqualifying coverage, through December 31, 2027. If Avery switches to a plan that is not an HDHP during 2027, Avery includes \$3,300 in 2027 income and owes a \$330 additional tax.
+
+```drawing
+# The HSA last-month rule unlocks the full limit but starts a 13-month testing period
+text: A 2026-2027 timeline for Avery, who starts self-only HDHP coverage on October 1, 2026. Under the monthly rule, 3 eligible months allow $1,100 (3/12 of $4,400). Because Avery is eligible on December 1, 2026, the last-month rule unlocks the full $4,400 contribution (due by April 15, 2027), provided Avery stays HDHP-eligible through December 31, 2027. Leaving HDHP coverage during 2027 adds the extra $3,300 to 2027 gross income plus a 10% ($330) additional tax.
+timeline 0..24 pad=10
+- year gray 0..12 2026
+- year gray 12..24 2027
+- 9 w=300 Oct 1, 2026 ;; HDHP starts // (3/12 = $1,100)
+- 11 ^ w=360 Dec 1, 2026 ;; Last-month rule // unlocks full $4,400
+- 15.5 w=300 Apr 15, 2027 ;; Contribution // deadline for 2026
+- 24 w=280 Dec 31, 2027 ;; Testing period // ends
+- span gray row=2 9..12 3 months ($1,100)
+- span green row=1 11..24 Testing period: keep HDHP coverage
+small Leaving HDHP coverage in 2027 triggers recapture: $3,300 added to 2027 gross income plus a 10% ($330) additional tax.
+```
 
 <MultipleChoice id="MCQ-TCP-00031">
 
@@ -167,6 +208,8 @@ Morgan was eligible on the first day of July through December, so the monthly ru
 
 ## Deductions After OBBBA {/* #deductions-after-obbba */}
 
+<Picture name="overtime" />
+
 Every individual deducts the larger of the standard deduction or itemized deductions. OBBBA made the larger standard deduction permanent (\$16,100 single and \$32,200 joint for 2026, and \$16,600 and \$33,200 for 2027, indexed) and reworked several itemized deductions. It also created four temporary deductions for 2025 through 2028 that are claimed whether or not the taxpayer itemizes. Because those four are available either way, they do not change the itemize-or-not decision, but their income phase-outs matter for planning.
 
 ### Temporary Deductions for 2025-2028 {/* #temporary-deductions-for-2025-2028 */}
@@ -180,7 +223,27 @@ These deductions are taken after AGI, so they reduce taxable income but not AGI.
 | **Car loan interest** | \$10,000 | \$200 for each \$1,000 (or part) of MAGI over \$100,000 (\$200,000 MFJ) | Loan taken out after 2024 to buy a new personal-use vehicle with final assembly in the U.S., secured by the vehicle; VIN on the return |
 | **Senior deduction** | \$6,000 per person age 65 or older | 6% of MAGI over \$75,000 (\$150,000 MFJ) | Each qualifying spouse on a joint return gets one |
 
+<Picture name="option-shares" />
+
 For the tips, overtime, and senior deductions, the taxpayer's Social Security number must be on the return, and married taxpayers must file jointly. Tips and overtime remain subject to FICA; only income tax is affected. Recall the blueprint assumption as well: a question's reference to wages does not include tips or overtime unless it says so.
+
+```drawing
+# How the four temporary 2025-2028 deductions phase out with MAGI
+text: A line chart of the four OBBBA temporary deductions for a single filer against MAGI. Qualified tips start at $25,000 and fall by $100 per $1,000 over $150,000, hitting $0 at $400,000. Qualified overtime starts at $12,500 and falls by $100 per $1,000 over $150,000, hitting $0 at $275,000. Car loan interest starts at $10,000 and falls by $200 per $1,000 over $100,000, hitting $0 at $150,000. The senior deduction (age 65+) starts at $6,000 and falls by 6% over $75,000, hitting $0 at $175,000.
+chart h=540 x=50..420 y=0..30000:10000 $ xt="50 $50K, 100 $100K, 150 $150K, 275 $275K, 400 $400K"
+- line green 50,25000 150,25000 400,0 at=245,23500 ;; Tips ($25K, ends $400K)
+- line dark 50,12500 150,12500 275,0 at=58,15800 ;; Overtime ($12.5K, ends $275K)
+- line gray 50,10000 100,10000 150,0 at=58,20800 ;; Car loan ($10K, ends $150K)
+- line dark dash=1 50,6000 75,6000 175,0 at=158,3600 ;; Senior ($6K, // ends $175K)
+small Single filer limits (2025-2028). Joint thresholds double ($150K senior, $200K car loan, $300K tips and overtime); overtime ($25,000) and two-spouse senior ($12,000) caps double.
+[phone]
+chart h=520 x=50..420 y=0..30000:10000 $ xt="150 $150K, 275 $275K, 400 $400K"
+- line green 50,25000 150,25000 400,0 at=225,24500 ;; Tips ($25K)
+- line dark 50,12500 150,12500 275,0 at=54,15800 ;; Overtime
+- line gray 50,10000 100,10000 150,0 at=68,20800 ;; Car ($10K)
+- line dark dash=1 50,6000 75,6000 175,0 at=158,3400 ;; Senior
+small Single caps: Tips $25K, Overtime $12.5K, Car $10K, Senior $6K. Joint thresholds double ($150K/$200K/$300K).
+```
 
 <MultipleChoice id="MCQ-TCP-00033">
 
@@ -232,6 +295,8 @@ The SALT phase-down works like this:
 
 > **Example:** In 2026, Jordan (single) has MAGI of \$555,000 and pays \$45,000 of state income and property taxes. The \$40,400 cap is reduced by 30% × (\$555,000 - \$505,000) = \$15,000, to \$25,400. Jordan deducts \$25,400.
 
+<Picture name="last-minute" />
+
 Owners of partnerships and S corporations can often do better through a **pass-through entity tax**. When the entity pays the state tax, the entity deducts it, and the individual SALT cap does not apply.
 
 **The 2/37 limit for top-bracket taxpayers.** OBBBA permanently repealed the old Pease limitation and replaced it, starting in 2026, with a rule that holds the value of itemized deductions to about 35 cents per dollar. Itemized deductions are reduced by 2/37 of the lesser of (a) total itemized deductions or (b) the amount by which taxable income plus itemized deductions exceeds the start of the 37% bracket. Because the test adds the deductions back, the limit can reach a taxpayer whose taxable income, after the deductions, falls below the 37% bracket. The limit applies after every other limit, including the SALT cap and the 0.5% charitable floor.
@@ -274,6 +339,8 @@ Taxable income before the limit plus itemized deductions is \$731,700 + \$74,000
 
 ### Standard Deduction or Itemize: Bunching {/* #standard-deduction-or-itemize-bunching */}
 
+<Picture name="charitable-floor-lanes" />
+
 Most taxpayers take the standard deduction, so the planning question is whether shifting deductible payments can push one year over the line. **Bunching** concentrates two or more years of discretionary deductions, usually charitable gifts, into one year so the taxpayer itemizes that year and takes the standard deduction in the others. Two OBBBA changes affect the math. The 0.5% floor trims the charitable deduction in each itemizing year, and starting in 2026 non-itemizers can deduct up to **\$1,000 (\$2,000 MFJ)** of cash gifts to public charities (not donor-advised funds) on top of the standard deduction.
 
 > **Example:** Alex is single with AGI of \$100,000 each year, pays \$6,000 of state and local taxes, and gives \$8,000 in cash to public charities every year. Assume a \$16,100 standard deduction in both years. Itemizing in a normal year would give only \$6,000 + (\$8,000 - \$500 floor) = \$13,500, less than the standard deduction.
@@ -311,6 +378,8 @@ Giving directly, they would itemize \$12,000 + \$10,000 + (\$9,000 - \$1,000 flo
 
 Wages come with withholding; investment income, self-employment income, and gains usually do not. An individual whose withholding falls short must make quarterly estimated payments or owe an **underpayment penalty** under §6654, which works like interest on each late installment.
 
+<Picture name="mailbox" />
+
 No penalty applies if the tax due after withholding is less than \$1,000. Otherwise, the taxpayer must pay, through withholding and estimates, the **required annual payment**, which is the **lesser of**:
 
 - **90%** of the current year's tax, or
@@ -327,6 +396,25 @@ Each installment is 25% of the required annual payment, due April 15, June 15, S
 > Morgan needs \$14,000 beyond withholding, or \$3,500 per quarter. Paying under the prior-year safe harbor avoids the penalty even though Morgan will still owe \$16,000 with the return.
 
 Two tools help clients with uneven income. Withholding is treated as paid evenly through the year no matter when it was withheld, so increasing withholding in December can cure underpaid earlier installments. And the **annualized income installment method** lets a taxpayer whose income arrives late in the year (for example, a large gain in November) base each installment on the income actually earned through that quarter.
+
+```drawing
+# The lesser safe harbor sets the target, and December withholding covers all four quarters
+text: Two panels for Morgan's 2027 estimated tax. On the left, two columns compare the safe harbors: 90% of projected 2027 tax is $54,000, and 110% of 2026 tax (required because 2026 AGI of $200,000 exceeded $150,000) is $44,000. The lesser amount, $44,000, is the required annual payment, or $11,000 per quarter. On the right, a timeline shows the four due dates (April 15, June 15, September 15, and January 15) and how extra December withholding is treated as paid evenly across all four installments, curing earlier shortfalls.
+[left 42]
+cap Safe harbor test (lesser wins)
+columns h=360 $
+- gray 90% of // 2027 tax | 54000
+- green 110% of // 2026 tax | 44000
+[right]
+cap Four equal installments ($11,000 each)
+timeline 0..12 pad=60
+- 1 Apr 15 ;; Q1: $11,000
+- 4.5 Jun 15 ;; Q2: $11,000
+- 8 Sep 15 ;; Q3: $11,000
+- 11.5 Jan 15 ;; Q4: $11,000
+- span green 1..11.5 Extra Dec. withholding covers Q1-Q4 evenly
+small A large January 15 estimated payment covers Q4 only, leaving Q1-Q3 underpaid.
+```
 
 For a year-end case that sizes the fourth-quarter payment and cures earlier shortfalls with December withholding, see [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md#the-fourth-quarter-estimate).
 
@@ -366,6 +454,8 @@ The required annual payment is the lesser of 90% × \$36,000 = \$32,400 or 100% 
 
 ### The Annualized Income Installment Method {/* #the-annualized-income-installment-method */}
 
+<Picture name="form" />
+
 The four equal installments assume that income arrives evenly. A client whose income comes late in the year, such as a large gain in November or a seasonal business, would otherwise pay early installments on income not yet earned. The **annualized income installment method** (Form 2210, Schedule AI) bases each installment on the income actually earned before its due date.
 
 For each installment, the taxpayer annualizes the income and deductions for the months that end before the due date: 3, 5, 8, and 12 months, using factors of 4, 2.4, 1.5, and 1. (A taxpayer who takes the standard deduction subtracts it in full rather than annualizing it.) The taxpayer figures the tax on the annualized income, including any AMT and self-employment tax, multiplies it by 22.5%, 45%, 67.5%, and 90% for the four installments, and subtracts the installments already required. Each required installment is the lesser of this annualized amount or the regular installment, 25% of the required annual payment. When the annualized amount is lower, the difference is added to the next regular installment, so the method helps only while income lags behind.
@@ -393,6 +483,8 @@ The required annual payment is the lesser of 90% × \$100,000 = \$90,000 or 110%
 
 ## Charitable Contributions of Noncash Property {/* #charitable-contributions-of-noncash-property */}
 
+<Picture name="charity-dinner" />
+
 When a client wants to give, the choice of what to give can matter as much as how much. The deduction depends on the type of property and the type of charity, and the AGI limit is lower when the deduction is measured at fair market value. For gifts to public charities:
 
 | Property | Deduction | AGI Limit |
@@ -404,6 +496,24 @@ When a client wants to give, the choice of what to give can matter as much as ho
 | **Tangible personal property** the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |
 
 Gifts to private nonoperating foundations face lower limits. Deductions over a limit carry forward 5 years. Starting in 2026, the 0.5% floor applies to the year's total itemized gifts, and the 2/37 limit applies to donors whose taxable income plus itemized deductions reaches the 37% bracket. Gifts of property worth more than \$5,000 generally need a qualified appraisal.
+
+```drawing
+# Charitable deduction AGI limits step down from 60% to 20%
+text: Four horizontal bars showing annual AGI deduction limits for charitable gifts. Cash to public charities has a 60% of AGI limit. Short-term or ordinary-income property, unrelated-use tangible property, or LTCG property elected at basis to public charities has a 50% limit. Appreciated long-term capital gain property deducted at FMV to public charities (and cash to private foundations) has a 30% limit. Long-term capital gain property to private foundations has a 20% limit (basis, except publicly traded stock at FMV). Excess gifts carry forward 5 years, after the 0.5% of AGI floor.
+svg h=500
+<g><text x="90" y="64" text-anchor="end" font-weight="600">60%</text><bar x="112" y="14" width="690" class="green" /><text x="836" y="44" font-weight="500">Cash to public charities</text><text class="ax" x="836" y="88">Deduct full amount given</text></g>
+<g><text x="90" y="186" text-anchor="end" font-weight="600">50%</text><bar x="112" y="136" width="575" class="dark" /><text x="836" y="166" font-weight="500">Short-term, ordinary, or basis-elected</text><text class="ax" x="836" y="210">Public charity: deduct basis (or lower FMV)</text></g>
+<g><text x="90" y="308" text-anchor="end" font-weight="600">30%</text><bar x="112" y="258" width="345" class="green" /><text x="836" y="288" font-weight="500">Appreciated LTCG property at FMV</text><text class="ax" x="836" y="332">Public charity (also cash to private foundations)</text></g>
+<g><text x="90" y="430" text-anchor="end" font-weight="600">20%</text><bar x="112" y="380" width="230" class="gray" /><text x="836" y="410" font-weight="500">LTCG property to private foundations</text><text class="ax" x="836" y="454">Basis only (publicly traded stock gets FMV)</text></g>
+small Starting in 2026, itemized gifts are deductible only above 0.5% of AGI; excess over an AGI limit carries forward 5 years.
+[phone]
+svg h=620
+<g><bar x="0" y="10" width="660" class="green" /><text x="684" y="60" font-weight="600">60%</text><text x="0" y="124" font-weight="500">Cash to public charities (full amount)</text></g>
+<g><bar x="0" y="166" width="550" class="dark" /><text x="574" y="216" font-weight="600">50%</text><text x="0" y="280" font-weight="500">Ordinary or basis-elected (public charity)</text></g>
+<g><bar x="0" y="322" width="330" class="green" /><text x="354" y="372" font-weight="600">30%</text><text x="0" y="436" font-weight="500">LTCG at FMV (public) or cash (private)</text></g>
+<g><bar x="0" y="478" width="220" class="gray" /><text x="244" y="528" font-weight="600">20%</text><text x="0" y="592" font-weight="500">LTCG to private foundation (stock: FMV)</text></g>
+small After 0.5% of AGI floor; excess carries forward 5 years.
+```
 
 The blueprint asks you to pick the property that minimizes the current year's tax. Two rules drive the answer:
 
@@ -467,11 +577,32 @@ Long-term capital gain stock is deductible at FMV (\$15,000). Tangible personal 
 
 ### Bargain Sales to Charity {/* #bargain-sales-to-charity */}
 
+<Picture name="city-bond" />
+
 Sometimes a client wants to give appreciated property to a charity but needs some cash back, and the charity pays part of the value. A sale to a charity for less than fair market value is a **bargain sale**: part sale and part gift. The gift part is the FMV minus the amount the charity pays, and it is deductible under the rules in the table above. The sale part produces gain, but the donor cannot set the whole basis against the price. Under §1011(b), basis is split in proportion to the two parts: the basis allocated to the sale is the adjusted basis times the amount realized divided by the FMV.
 
 The surprise is that a client who sells to a charity at cost, expecting no gain, still has a taxable gain. Debt the charity takes over counts as an amount realized, so a gift of mortgaged property is a bargain sale too.
 
 > **Example:** Taylor sells land held for 6 years, with a \$40,000 basis and a \$100,000 FMV, to a public charity for \$40,000. The gift part is \$60,000, deductible as long-term capital gain property. The basis allocated to the sale is \$40,000 × \$40,000 ÷ \$100,000 = \$16,000, so Taylor recognizes \$24,000 of long-term capital gain, even though the price equals the land's full basis.
+
+```drawing
+# Selling to charity at cost still triggers gain under the basis split
+text: Two proportional bars for Taylor's land, worth $100,000 with a $40,000 basis, sold to a public charity for $40,000. Fair market value splits 40% to the sale ($40,000) and 60% to the charitable gift ($60,000). The $40,000 basis splits in the exact same ratio: $16,000 (40%) offsets the sale, leaving $24,000 of long-term capital gain, and $24,000 (60%) goes with the gift.
+stack max=100000 Fair market value: $100,000
+- dark 40000 $40,000 (40%) ;; Sale price
+- green 60000 $60,000 (60%) ;; Charitable gift deduction
+stack max=40000 Adjusted basis split in the same 40% and 60% ratio: $40,000
+- dark 16000 $16,000 (40%) ;; Basis for sale ($24,000 LTCG)
+- gray 24000 $24,000 (60%) ;; Basis with gift (untaxed)
+[phone]
+stack max=100000 Fair market value: $100,000
+- dark 40000 $40,000 (40%) ;; Sale price
+- green 60000 $60,000 (60%) ;; Gift deduction
+stack max=40000 Adjusted basis: $40,000
+- dark 16000 $16,000 (40%) ;; Sale basis
+- gray 24000 $24,000 (60%) ;; Gift basis
+small Sale gain: $40,000 price minus $16,000 allocated basis = $24,000 long-term capital gain.
+```
 
 <MultipleChoice id="MCQ-TCP-00043">
 
@@ -491,6 +622,8 @@ The sale is a bargain sale: Jordan gives \$120,000 - \$40,000 = \$80,000 of valu
 </MultipleChoice>
 
 ### Gifts to Private Foundations {/* #gifts-to-private-foundations */}
+
+<Picture name="donation" />
 
 Many wealthy clients give through a family foundation, which is usually a **private nonoperating foundation**. Gifts to such a foundation are deductible on less favorable terms than gifts to a public charity, in two ways. First, the AGI limits are lower: 30% of AGI for cash and 20% for capital gain property. Second, appreciated long-term capital gain property is generally deductible only at its basis, so the appreciation is never deducted.
 
@@ -527,6 +660,8 @@ Long-term capital gain property given to a private nonoperating foundation is de
 ---
 
 ## Year-End Tax Planning {/* #year-end-tax-planning */}
+
+<Picture name="donation-jar" />
 
 Year-end planning is where the pieces of this chapter come together: before December 31, you review a client's projected income and deductions and recommend moves such as deferring income, bunching charitable gifts, harvesting losses, and topping up retirement and health accounts. The principle is to recognize income in the year it is taxed at the lower effective rate, after phase-outs, and to take deductions in the year they save the most, while making sure the estimated tax safe harbors are met. [Year-End Tax Planning](./year-end-tax-planning.md) works through the projection and the timing rules, including scheduled changes in the law, and [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md) covers investments, retirement and health accounts, estimated payments, and a full case.
 

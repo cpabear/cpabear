@@ -41,11 +41,14 @@ Koala is a U.S. corporation, and it wants to open some shops in Japan. There are
 
 ```screen
 # A branch's loss counts now
+[left 70]
 table Koala's 2027 return | With a branch | With a subsidiary
 - @u Made in the U.S. | $900,000 | $900,000
 - @l The shops in Japan | @l1! (300,000) | @l2! 0
 - (total) @t Taxable income | @l1! $600,000 | @l2! $900,000
 - @x Tax at 21% | @x! $126,000 | @x! $189,000
+[right]
+image bakery 1:1 w=340
 ```
 
 New shops usually lose money at first. [u] Say that Koala makes $900,000 in the U.S. in 2027, [l] and the shops lose $300,000. [t] What's Koala's taxable income? [pause 2] [l1] With a branch, the loss is Koala's own loss. So it goes right on the return, and the answer is $600,000. [l2] With a subsidiary, the loss belongs to somebody else. It stays in Japan, and Koala reports the whole $900,000. [x] That's $63,000 more tax this year. So if you expect to lose money for a while, a branch looks good.
@@ -74,6 +77,7 @@ In 2028, the shops make $500,000. To keep it simple, leave out the tax that Japa
 
 ```screen
 # Count the big U.S. owners, and then add them up
+[left 66]
 stack max=100 Who owns a company in Peru
 - @g green 28 28% ;; Grizzly Inc.
 - @k green 24 24% ;; Kenji
@@ -82,6 +86,8 @@ stack max=100 Who owns a company in Peru
 list numbers
 - @o1 Count each U.S. owner with at least 10% ;; Grizzly and Kenji
 - @o2 Is that more than 50%? ;; @o2b! 52%, so yes
+[right]
+image oven 1:1 w=370
 ```
 
 It's called a controlled foreign corporation, or a {CFC|C F C}. Koala Japan is an easy one, at 100%. So try one with a few owners. [g] Grizzly Inc., a U.S. company, has 28%. [k] [n] Kenji and Ana are U.S. citizens. Kenji has 24%, and Ana has 8%. [f] People in Peru have the rest. There are two steps, and the order matters. [o1] First, count only the U.S. owners who have at least 10%. So Ana's out. [o2] Then add up the ones who are left, and see if it's more than 50%. [o2b] It's 52%, so this is a CFC. You can use the votes or the value for both steps. And the Moores? They had 13%, so they were over the first line.
@@ -104,16 +110,22 @@ Koala owns a CFC, so two kinds of income go on its return every year, even with 
 
 ```screen
 # The cash itself usually isn't taxed
+[left 68]
 table When the cash comes home | What happens
 - @m1 From a branch | Nothing, it was always Koala's
 - @m2 From Koala Japan | Already taxed, so not again
 - @m3 From a company it doesn't control | A 100% deduction
+[right]
+image section-351-control 1:1 w=360
 --- @tests
 # The 100% deduction has three tests
+[left 64]
 list numbers
 - @w1 Own at least 10% of the foreign company
 - @w2 Hold the stock for more than 365 days
 - @w3 Count only the profits it made outside the U.S.
+[right]
+image foreign-tax-baskets 1:1 w=380
 ```
 
 In 2029, the cash comes home. [m1] With a branch, nothing happens. The money was always Koala's. [m2] With Koala Japan, it's a dividend. But Koala already paid tax on those profits, so it doesn't pay again. So who still has to wait for a dividend? [m3] Mostly, somebody who owns part of a foreign company that isn't a CFC. Say that Koala has 20% of a company in Chile. It reports nothing until the dividend comes, and then it may deduct all of it. [tests] There are three tests for that. [w1] Koala has to own at least 10%, [w2] and hold the stock for more than 365 days, around the time of the dividend. [w3] And it only covers profits that were made outside the U.S. If you miss one of the first two, there's no smaller deduction to fall back on, and the whole dividend is taxed.
@@ -136,12 +148,15 @@ Now put the years next to each other. [v1] In 2027, the branch saved $63,000. [v
 
 ```screen
 # When does it get to the U.S. return?
+[left 66]
 recap
 - @r1 A branch | @r1b Every year, profit or loss
 - @r2 A subsidiary's loss | @r2b It doesn't
 - @r3 A CFC | @r3b Every year: Subpart F, and tested income
 - @r4 Is it a CFC? | @r4b Count the 10% owners, then more than 50%
 - @r5 A dividend | @r5b Already taxed, or maybe 100% deducted
+[right]
+image globe 1:1 w=360
 ```
 
 So when does it get to the U.S. return? [r1] [r1b] For a branch, it's every year, profit or loss. [r2] [r2b] A subsidiary's loss never does. [r3] [r3b] If the subsidiary is a CFC, most of its profit comes over every year, as Subpart F income or tested income. [r4] [r4b] To see if it's a CFC, count the owners with 10%, and then look for more than half. [r5] [r5b] And a dividend has either been taxed already, or it may get a 100% deduction.

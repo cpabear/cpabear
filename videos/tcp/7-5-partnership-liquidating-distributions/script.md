@@ -11,7 +11,7 @@ links: Partnerships: the chapter, a simulation, and practice questions
 ```screen
 # Ivan is leaving Birch Partners
 [left 48]
-image farewell 4:3 ;; An older partner shaking hands with the others at a tree farm, with a truck of young trees behind him
+image handshake 1:1 w=430
 [right]
 table Ivan takes home | Value
 - @c Cash | $20,000
@@ -52,12 +52,15 @@ svg h=590
 <path d="M30 492H1350" stroke="var(--text)" stroke-width="3" />
 --- @add
 # Every dollar has a box
+[left 70]
 table Ivan's $96,000 of basis | Birch had | Ivan takes
 - @t1 Cash | $20,000 | $20,000
 - @t2 Young trees | 16,000 | 16,000
 - @t3 Land | 25,000 | ==@t3+1 60,000==
 - (total) @t4 All of it | $61,000 | $96,000
 text @wait The trees and the land are worth $43,000 more than his basis
+[right]
+image scorp-basis-waterfall 1:1 w=340
 ```
 
 So picture three boxes: cash, trees, and land. Birch doesn't owe anybody any money, so there's no debt to worry about. And Ivan takes only his own share of the trees, so nobody's trading inventory for land. [b1] The cash box takes $20,000. That leaves $76,000. [p2] The trees go next. Birch grows them to sell, so they're inventory, and Birch's basis in them is $16,000. Inventory can take that much, and not a dollar more. [b2] So the box is full at $16,000, and there's $60,000 left. [p3] The land's last. Birch's basis in it is only $25,000. How much does Ivan take? [pause 3] [b3] All $60,000. Land doesn't have a lid on it. [add] Look at the two columns. [t1] The cash is the same, [t2] the trees are the same, [t3] and the land soaks up the rest. [t4] He's used all $96,000, so there's no gain, and there's no loss. [wait] Not yet, anyway. The trees and the land are worth $43,000 more than his basis in them, and that waits until he sells.
@@ -80,18 +83,24 @@ What if the land is two separate fields? Then he has to split the $60,000. [f1] 
 
 ```screen
 # Take the land away, and there is no box left
+[left 66]
 stack max=96 Ivan's basis, $96,000
 - @s1 gray 50 $50,000 ;; Cash
 - @s2 gray 16 $16,000 ;; Trees
 - @s3! (hatch) 30 $30,000 ;; Nowhere to go
 text @s4 That is a ==@s4+0.8 $30,000 capital loss==
+[right]
+image partnership-basis-stepup 1:1 w=370
 --- @only
 # A partner has a loss only when all of this is true
+[left 64]
 list ticks
 - @k1 His whole interest ends
 - @k2 He gets nothing but cash, receivables, and inventory
 - @k3 Their basis is less than his own
 text @w With one old wheelbarrow, ==@w+2 there is no loss==
+[right]
+image partners 1:1 w=380
 ```
 
 Now take the land away. Say that Birch gives him $50,000 in cash, and the same trees. [s1] The cash takes $50,000 of his basis. [s2] The trees take $16,000, and they're full. [s3] That leaves $30,000, and there's no box for it. [s4] So it's a loss, and it's capital. [only] That's the one time it happens. [k1] His whole interest has to end. [k2] He can't get anything except cash, unrealized receivables, and inventory. [k3] And their basis has to be less than his. [w] So if Birch throws in one old wheelbarrow, there's no loss. The wheelbarrow takes the whole $30,000 of basis, and he'd have to sell it to get his loss.
@@ -100,11 +109,14 @@ Now take the land away. Say that Birch gives him $50,000 in cash, and the same t
 
 ```screen
 # Too much cash is still a gain
+[left 68]
 table Ivan's basis is $96,000 | Amount
 - @g1 Cash | $110,000
 - @g2 His basis | (96,000)
 - (total) @g3 Capital gain | $14,000
 text @g4 Nothing is left for the trees or the land, so their basis is ==@g4+3 zero==
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 The other way around is easier. [g1] Say that he gets $110,000 in cash, and the trees and the land, too. [g2] His basis covers $96,000 of the cash. [g3] So he has a gain of $14,000 today. [g4] And there's nothing left for the other two boxes, so he takes the trees and the land at zero. He'll pay for that when he sells them.
@@ -129,12 +141,15 @@ One more thing goes home with him, and it's the kind of income. [y0] Ivan isn't 
 
 ```screen
 # With a Section 754 election, Birch adjusts, too
+[left 68]
 table What happens to the partner | Birch's other property
 - @e1 Has a gain | Basis goes up
 - @e2 Takes less basis than Birch had | Basis goes up
 - @e3 Has a loss | @e3b Basis goes down
 - @e4 Takes more basis than Birch had | @e4b Basis goes down
 text @e5 Ivan took $35,000 more, so Birch's other land goes ==@e5+4 down $35,000==
+[right]
+image two-partners 1:1 w=360
 ```
 
 What does all of this do to Birch? If it doesn't have a Section 754 election, usually nothing. If it does have one, then it has to balance things out. [e1] When a partner has a gain, Birch's other property gets that much more basis. [e2] The same goes for a partner like Nadia, who took land at less than Birch's basis. [e3] And it runs backward. A loss [e3b] takes basis away from Birch, [e4] and so does a partner who takes more basis [e4b] than Birch had. [e5] That's Ivan. His land went from $25,000 to $60,000, so Birch takes $35,000 off the land that it keeps. If those cuts came to more than $250,000, Birch would have to make them even with no election.
@@ -143,11 +158,14 @@ What does all of this do to Birch? If it doesn't have a Section 754 election, us
 
 ```screen
 # Empty his basis into the boxes
+[left 66]
 recap
 - @r1 Cash | @r1b First, and a gain if it is too much
 - @r2 Receivables and inventory | @r2b Up to the partnership's basis
 - @r3 Other property | @r3b All that is left
 - @r4 No other property | @r4b What is left is a capital loss
+[right]
+image one-van 1:1 w=360
 ```
 
 So here's the order. [r1] Cash first, [r1b] and it's a gain if it's more than his basis. [r2] Receivables and inventory next, [r2b] but never above the partnership's basis. [r3] Then everything else [r3b] takes all of what's left. [r4] And if there isn't anything else, [r4b] what's left is a capital loss.

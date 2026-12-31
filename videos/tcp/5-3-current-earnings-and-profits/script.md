@@ -9,7 +9,7 @@ bear: journal
 
 ```screen
 [left 44]
-image last-page-of-return 4:3 ;; A business owner at a desk, comparing the last page of a tax return with a bank statement, looking puzzled
+image tax-return 1:1 w=430
 [right]
 # What could Grizzly really pay out?
 doc Grizzly's tax return ;; 2026
@@ -25,17 +25,23 @@ This is the bottom of Grizzly's tax return for 2026. [t] It says that the compan
 
 ```screen
 # Two numbers answer two different questions
+[left 68]
 table The number | What it tells you
 - @n1 Taxable income | @n1b What the company is taxed on
 - @n2 Earnings and profits (E&P) | @n2b What it could pay its owners
 note @n3 A payment to an owner is a dividend ;; @n3b Only when there is E&P behind it
+[right]
+image milk-dividend 1:1 w=360
 --- @w
 # The tax return doesn't follow the money
+[left 68]
 table What the return does | So you
 - @a Leaves out money that came in | @a1 Add it
 - @b Deducts what nobody paid | @b1 Add it back
 - @c Deducts a cost too fast | @c1 Add back the extra
 - @d Won't deduct what was paid | @d1 Subtract it
+[right]
+image section-351-control 1:1 w=360
 ```
 
 First, why does anybody need another number? [n1] Well, taxable income [n1b] tells you what the company is taxed on. [n2] Earnings and profits, or E&P, [n2b] is a rough measure of what it could afford to pay its owners. [n3] In REG, you saw that a corporation's profits are taxed twice, and the second time is as a dividend. But a payment to an owner is a dividend [n3b] only when there's E&P behind it. [w] And you can't use taxable income for that, because it doesn't follow the money. There are four differences. [a] It leaves out some money that really came in. [a1] So you add it. [b] It takes some deductions that nobody ever paid. [b1] Add those back. [c] It takes some costs much faster than they're used up. [c1] Add back the extra. [d] And it won't deduct some things that the company really did pay. [d1] Those, you subtract.
@@ -61,6 +67,7 @@ So let's do Grizzly's. [s] Start with $20,000. [d] Grizzly got $8,000 of dividen
 
 ```screen
 # Three payments bring it down to $40,000
+[left 68]
 bridge h=360 min=30000 max=50000 $
 - @s (start) So far | 47000
 - @x Income tax | -4200
@@ -69,6 +76,8 @@ bridge h=360 min=30000 max=50000 $
 - @t (total) green Current E&P | 40000
 small The bars start at $30,000
 eq @m1 $3,600 of meals | @m2 - $1,800 deducted | @m3 **= $1,800**
+[right]
+image buy-back 1:1 w=370
 ```
 
 Now look for money that went out, with no deduction for it. [s] We're at $47,000. [x] The big one is the tax itself. A corporation can't deduct its federal income tax. But it can't hand that $4,200 to Morgan, either, so take it off. [f] Grizzly also paid a $1,000 fine. That isn't deductible, and the money's gone. [m1] And it spent $3,600 on business meals. Be careful with this one. [m2] The return already deducted half, so that half is inside the $20,000. [m3] [m] You only take off the other half. If you subtract all $3,600, you've counted some of it twice. [t] That leaves $40,000. It's called current E&P, and it means this year's.
@@ -77,6 +86,7 @@ Now look for money that went out, with no deduction for it. [s] We're at $47,000
 
 ```screen
 # What is left after a $50,000 payment?
+[left 68]
 bridge h=400 $
 - @a (start) January 1, 2024 | 10000
 - @b E&P for 2024 | +30000
@@ -84,6 +94,8 @@ bridge h=400 $
 - @d! E&P for 2025 | +20000
 - @e! (total) green January 1, 2026 | 20000
 note @n! Grizzly paid $50,000, but only $40,000 comes out ;; @n2! The other $10,000 wasn't a dividend
+[right]
+image lastday 1:1 w=370
 ```
 
 What about the years before this one? They have a balance of their own, called accumulated E&P. So let's see how that one moves. [a] At the start of 2024, Grizzly has $10,000. [b] It earns another $30,000 of E&P that year. Then it pays Morgan $50,000. What's left? [pause 2] You might say that it's $10,000 in the hole. [c] It isn't. It's zero. [n] A payment uses up E&P only as far as there is any. [n2] The last $10,000 wasn't a dividend, so it didn't come out of here. Losses can take E&P below zero, but payments can't. [d] So the next year, when Grizzly earns $20,000 and pays out nothing, [e] all $20,000 is still there at the start of 2026. If you'd let it go below zero, you'd have only $10,000 now, and your next dividend would be wrong, too.
@@ -100,6 +112,7 @@ table tight Also in the year | Amount
 - @d The part of a gift above the limit | 2,000
 [right]
 countdown Add or subtract?
+image gift-estate-vault 1:1 w=280
 ```
 
 There are more of these on the exam, so here are four to try. They aren't Grizzly's, so take each one by itself. [a] A net operating loss from an earlier year, that the return deducts this year. [b] Life insurance that the company collected. [c] A capital loss that it can't deduct yet. [d] And the part of a charitable gift that went over the limit. For each one, ask what happened to the money this year. [stop] Stop the video here, and work it out. [pause 8]
@@ -122,12 +135,15 @@ note @e When the return deducts that gift in a later year ;; @e2 Add it back
 
 ```screen
 # From taxable income to E&P
+[left 64]
 list numbers
 - @r1 Start ;; Taxable income
 - @r2 Add ;; Money that the return leaves out
 - @r3 Add back ;; Deductions that nobody paid, or that came too fast
 - @r4 Subtract ;; Payments that the return won't deduct
 - @r5 The years before ;; Add this year, take off what was paid, stop at zero
+[right]
+image loss-inside 1:1 w=380
 ```
 
 Here's the whole thing. [r1] Start with taxable income. [r2] Add the money that the return left out. [r3] Add back deductions that nobody paid this year, like the one for dividends, and the extra depreciation. [r4] Then subtract what the company paid and couldn't deduct, and don't forget the income tax. [r5] And when you roll it from year to year, payments can bring it down to zero, but never below that.

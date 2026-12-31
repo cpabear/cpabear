@@ -9,7 +9,7 @@ bear: balloons
 
 ```screen
 [left 44]
-image mailbox 4:3 ;; A woman at her mailbox on a spring morning, surprised by a letter from the company she used to own part of
+image mailbox 1:1 w=430
 [right]
 # Is this a mistake?
 doc Schedule K-1 ;; Cub Corp., 2026
@@ -49,11 +49,14 @@ svg h=590
 <text class="ax" x="70" y="580" text-anchor="middle">Jan</text><text class="ax" x="210" y="580" text-anchor="middle">Feb</text><text class="ax" x="350" y="580" text-anchor="middle">Mar</text><text class="ax" x="490" y="580" text-anchor="middle">Apr</text><text class="ax" x="630" y="580" text-anchor="middle">May</text><text class="ax" x="770" y="580" text-anchor="middle">Jun</text><text class="ax" x="910" y="580" text-anchor="middle">Jul</text><text class="ax" x="1050" y="580" text-anchor="middle">Aug</text><text class="ax" x="1190" y="580" text-anchor="middle">Sep</text><text class="ax" x="1330" y="580" text-anchor="middle">Oct</text><text class="ax" x="1470" y="580" text-anchor="middle">Nov</text><text class="ax" x="1610" y="580" text-anchor="middle">Dec</text>
 --- @work
 # Per share, per day
+[left 70]
 eq $365,000 ÷ 365 | @q2 × 1/2 | @q3 **= $500 a day**
 table Half of Cub's shares | Days | Income
 - @f1 Faye, ==@day through May 26== | 146 | $73,000
 - @f2 Ivan, from May 27 | 219 | 109,500
 - (total) @f3 The year | 365 | $182,500
+[right]
+image scorp-basis-waterfall 1:1 w=340
 ```
 
 But an S corporation doesn't look at that, unless somebody asks it to. [fl] It takes the whole year's income, and it spreads it out evenly, as if every day were the same. [fl2] Then it counts days. [work] It's called per share, per day. Cub made $365,000, so that's $1,000 a day, [q2] and half of the shares [q3] get $500. [f1] Faye owned them for 146 days. That's $73,000, and there's the number on her form. [f2] Ivan has the other 219 days. Now look at how the days are counted, because that's a favorite trap. Who gets May 26? [day] Faye does. The seller is treated as the owner on the day of the sale, and the buyer starts the next morning. [f3] So the days add up to 365, and nobody's counted twice.
@@ -88,12 +91,15 @@ table Faye's shares | By the day | Books closed
 - (total) @d3 Basis on the day she sells | $133,000 | @d3b $85,000
 --- @both
 # The total is the same, and the kind of income changes
+[left 70]
 table Faye reports | By the day | Books closed
 - @c1 Business income | $73,000 | $25,000
 - @c2 Gain on her shares | 67,000 | @c2b 115,000
 - (total) @c3 Total | $140,000 | @c3b $140,000
 text @mv $48,000 moves from income to gain
 text @want Faye wants the books closed, and ==@iv Ivan may not==
+[right]
+image partnership-basis-stepup 1:1 w=340
 ```
 
 So how does Faye get the $25,000? Cub can close the books. That means you stop the year on May 26, count what was really earned by then, and start again. [d1] [d2] [d2b] Her income drops to $25,000. [d3] But watch her basis. Less income went in, [d3b] so it's only $85,000. [both] [c1] Now put the income and the sale together. [c2] With less basis, [c2b] her gain goes up to $115,000. [c3] And when you add up each column, [c3b] it's $140,000 both ways. So the choice doesn't change how much she reports. It changes the kind. [mv] $48,000 moves out of business income, and into capital gain. She's held these shares for years, so that's usually a lower rate. [want] So she wants the books closed. [iv] But that $48,000 of business income doesn't disappear. It goes to Ivan.
@@ -135,9 +141,12 @@ timeline 0..12
 text @n0 The partners agree: Nadia takes 25% of the whole year
 --- @n1
 # Her share starts on the day she joins
+[left 70]
 table Nadia's share of the loss | 25% of | Amount
 - @n1 What the partners agreed | $160,000 | $40,000
 - @n2 What the tax law allows | $40,000 | ==@n2b $10,000==
+[right]
+image basis-two-way-tanks 1:1 w=340
 ```
 
 There's one thing that partners can't agree to. [t1] Say that a partnership has a bad year. It loses $160,000. [t2] On October 1, Nadia puts in some cash, and she gets a 25% interest. [t3] By then, $120,000 of the loss has already happened, [t4] and there's $40,000 to come. [n0] But the other partners want her money, so they put it in writing: Nadia gets 25% of the loss for the whole year. [n1] That's $40,000 to deduct. And the tax law won't follow it. It's called a retroactive allocation. A new partner shares only in what happens after she joins. [n2] The books are closed on the day she comes in, so she gets 25% of the last $40,000, [n2b] and that's $10,000.
@@ -146,12 +155,15 @@ There's one thing that partners can't agree to. [t1] Say that a partnership has 
 
 ```screen
 # Which rule, and which days?
+[left 66]
 recap
 - @r1 S corporation | @r1b By the day, unless they elect
 - @r2 Partnership | @r2b Books closed, unless they agree
 - @r3 The day of the sale | @r3b Belongs to the seller
 - @r4 The seller's income | @r4b Goes into basis before the gain
 - @r5 The buyer's basis | @r5b Price, plus income after the sale
+[right]
+image one-van 1:1 w=360
 ```
 
 Here it is. [r1] An S corporation goes [r1b] by the day, unless they elect to close the books. [r2] A partnership closes the books, [r2b] unless the partners agree to go by the day. [r3] When you count days in an S corporation, [r3b] the day of the sale belongs to the seller. [r4] The seller's income goes into basis [r4b] before you work out the gain. [r5] And the buyer starts with the price, [r5b] and adds the income from after the sale.

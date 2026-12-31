@@ -5,6 +5,8 @@ description: "Gift tax: the annual exclusion, gift splitting, the marital deduct
 
 # Gift Taxation Compliance and Planning
 
+<Picture name="gift-estate-vault" />
+
 The federal gift tax applies when one person transfers property to another and receives nothing, or less than full value, in return. It exists mainly to protect the estate tax: without it, anyone could avoid estate tax by giving everything away shortly before death. The two taxes therefore form one **unified transfer tax system**, with one rate schedule and one lifetime exclusion, so a gift made today affects the tax due at death. The TCP blueprint asks you to recall the exclusions and deductions, explain how the annual exclusion, the marital deduction, and the unified credit work together, calculate taxable gifts, and identify which property to give to reduce a donor's future estate. This chapter takes those in order.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) set the lifetime **basic exclusion amount** at \$15,000,000 for 2026, indexed for inflation after 2026 (\$15,480,000 for 2027), with no expiration date. The cut to roughly half that amount that was scheduled for 2026 under prior law never took effect. This change has been eligible for TCP testing since July 1, 2026. The amounts for later years are indexed, and the exam does not test indexed amounts.
@@ -12,6 +14,8 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) set the
 ---
 
 ## What Is a Gift {/* #what-is-a-gift */}
+
+<Picture name="painting-gift" />
 
 A **gift** is any transfer of property, including money, for less than adequate and full consideration. Intent to make a gift is not required; a bargain sale to a family member is a gift of the difference between value and price.
 
@@ -60,6 +64,8 @@ A donor must file Form 709 for a year in which gifts to any one donee other than
 
 ### Valuing Gifts of Stock {/* #valuing-gifts-of-stock */}
 
+<Picture name="weigh-dates" />
+
 A gift is valued at its FMV on the date of the gift, and for stock traded on an exchange or over the counter the regulations say how: FMV is the **mean of the highest and lowest quoted selling prices** on the date of the gift (Reg. §25.2512-2(b)). The closing price, the donor's cost, and the price on the day the donor decided to make the gift do not matter. If the stock did not trade on the gift date, its value is a weighted average of the means on the nearest trading dates before and after, weighted inversely by the number of trading days between each of those dates and the gift date, so the closer date counts for more.
 
 The donor's basis plays no part in the value of the gift. It matters only to the donee, who generally takes it over, and for stock worth less than the donor's basis, this same date-of-gift value becomes the donee's basis for figuring a loss.
@@ -84,6 +90,8 @@ Listed stock is valued at the mean between the highest and lowest quoted selling
 </MultipleChoice>
 
 ### Disclaimers and Divorce Settlements {/* #disclaimers-and-divorce-settlements */}
+
+<Picture name="estate" />
 
 Two kinds of transfers that look like gifts are not.
 
@@ -133,6 +141,8 @@ The divorce on September 1, 2026, falls within the 3-year period that began Apri
 
 ### The Annual Exclusion {/* #the-annual-exclusion */}
 
+<Picture name="gift" />
+
 The **annual exclusion** lets a donor give a set amount to **each** donee every year without using any of the lifetime exclusion or filing a return. It is **\$19,000 for 2026** (the same as 2025) and **\$20,000 for 2027**, and it is indexed for inflation. There is no limit on the number of donees.
 
 The exclusion is available only for gifts of a **present interest**, meaning the donee has an immediate right to use, possess, or enjoy the property. A **future interest**, such as a remainder interest in a trust, gets no annual exclusion. A gift in trust can be made a present interest by giving the beneficiary a temporary right to withdraw each contribution (a "Crummey" power). Contributions to a 529 education savings plan qualify, and a donor can elect to spread a large 529 contribution over 5 years, using 5 years of annual exclusions at once.
@@ -155,6 +165,8 @@ The 5-year election spreads the \$95,000 contribution evenly over 2026 through 2
 </MultipleChoice>
 
 #### Gifts to Minors {/* #gifts-to-minors */}
+
+<Picture name="four-envelopes" />
 
 A gift to a young child raises a practical problem. The donor rarely wants the child to control the property yet, but the annual exclusion requires a present interest, and a trust that simply holds property until the child is older gives only a future interest. Three arrangements solve the problem.
 
@@ -190,6 +202,8 @@ A gift to a custodian under the Uniform Transfers to Minors Act is a present int
 </MultipleChoice>
 
 ### Gift Splitting {/* #gift-splitting */}
+
+<Picture name="family-papers" />
 
 A married couple can elect to **split gifts**, treating every gift either spouse makes to a third party during the year as made half by each. The election must be made on Form 709, both spouses must consent, and it applies to all of their gifts to third parties that year. Both spouses must be U.S. citizens or residents, and they must be married to each other when the gift is made. In effect, it doubles the annual exclusion per donee.
 
@@ -230,6 +244,8 @@ The \$40,000 of tuition and the \$30,000 hospital bill are not gifts, because Sa
 
 ### Marital Deduction {/* #marital-deduction */}
 
+<Picture name="will" />
+
 Gifts to a spouse who is a **U.S. citizen** qualify for an **unlimited marital deduction**. The deduction is generally not allowed for a **terminable interest**, one that ends when an event occurs, such as a life estate, unless the donor elects to treat it as qualified terminable interest property (QTIP), so that it will be taxed in the donee spouse's estate.
 
 | Recipient spouse | Treatment |
@@ -265,6 +281,8 @@ Gifts to qualified charities are deductible in full for gift tax purposes. Unlik
 ### One Rate Schedule, One Credit {/* #one-rate-schedule-one-credit */}
 
 Gift tax and estate tax use the same rate schedule, which rises from 18% to a top rate of **40%** (reached once cumulative transfers exceed \$1,000,000). Both taxes are reduced by the same **unified credit** (the applicable credit amount), which equals the tax on the **basic exclusion amount**: \$5,945,800, the tax on \$15,000,000 for 2026 (\$6,137,800, the tax on \$15,480,000, for 2027). The practical result is that a donor can make taxable gifts and bequests, combined, up to the basic exclusion amount before owing any transfer tax.
+
+<Picture name="clock-gift" />
 
 The gift tax is **cumulative**. Each year's tax is figured on all taxable gifts made during the donor's life, so credit used against earlier gifts is not available again. At death, the estate tax is computed on the taxable estate **plus** the donor's lifetime taxable gifts (**adjusted taxable gifts**), and credit is allowed for gift tax already paid.
 
@@ -334,6 +352,26 @@ Tuition and medical expenses paid directly are left out from the start, because 
 >
 > Morgan files Form 709 because the gifts to Alex and Pat exceed the annual exclusion. The \$37,000 of taxable gifts uses part of Morgan's unified credit; no gift tax is due.
 
+```drawing
+# From gross gifts to taxable gifts: Morgan's 2026 waterfall
+text: A running total of Morgan's 2026 gifts. Starting from $375,000 of total gifts at FMV ($50,000 to child Alex, $200,000 to citizen spouse, $25,000 to friend Pat, and $100,000 to charity), four $19,000 annual exclusions subtract $76,000, the marital deduction subtracts $181,000, and the charitable deduction subtracts $81,000, leaving $37,000 of taxable gifts ($31,000 to Alex plus $6,000 to Pat). Morgan's $40,000 direct university tuition payment is not a gift and never enters the waterfall.
+bridge h=460 $
+- (start) Total gifts // (FMV) | 375000
+- Annual // exclusions | -76000
+- Marital // deduction | -181000
+- Charitable // deduction | -81000
+- (total) Taxable // gifts | ((37000))
+small Direct tuition ($40,000) and medical payments are not gifts and stay out from the start. Gift splitting, if elected, halves third-party gifts first.
+[phone]
+table Step | Amount
+- Total gifts (FMV) | $375,000
+- Annual exclusions (4 × $19,000) | ($76,000)
+- Marital deduction | ($181,000)
+- Charitable deduction | ($81,000)
+- (double) Taxable gifts | $37,000
+small Direct tuition ($40,000) and medical payments stay out from the start. Gift splitting halves third-party gifts first.
+```
+
 <MultipleChoice id="MCQ-TCP-00159">
 
 In 2027, Sam gives \$70,000 in cash to Sam's daughter and \$30,000 in cash to a nephew. Sam also pays \$45,000 of tuition directly to the university Sam's granddaughter attends. Sam's spouse, Pat, a U.S. citizen, makes no gifts, and Sam and Pat elect to split gifts. The annual exclusion for 2027 is \$20,000. What amount of taxable gifts does Sam report for 2027?
@@ -353,6 +391,8 @@ Gift splitting treats each gift to a third party as made half by each spouse, an
 
 ### Gift Tax Owed {/* #gift-tax-owed */}
 
+<Picture name="gift-card" />
+
 When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due. The computation is:
 
 1. Tentative tax on **all** taxable gifts, this year's and earlier years'.
@@ -370,6 +410,20 @@ When cumulative taxable gifts exceed the basic exclusion amount, gift tax is due
 > | **Gift tax due** | **\$400,000** |
 >
 > The shortcut gives the same answer: the \$1,000,000 by which cumulative gifts exceed the \$15,000,000 exclusion, taxed at 40%.
+
+```drawing
+# Cumulative gifts use the $15,000,000 exclusion and unified credit once
+text: Two bars for Morgan's cumulative gifts through 2026. The first bar shows $16,000,000 of cumulative taxable gifts: $10,000,000 from earlier years, $5,000,000 of 2026 gifts sheltered by the rest of the $15,000,000 basic exclusion amount, and $1,000,000 above the exclusion taxed at 40%. The second bar shows the $6,345,800 tentative tax: $3,945,800 of unified credit used earlier, $2,000,000 of remaining credit (reaching the $5,945,800 total credit), and $400,000 of gift tax due.
+stack max=16000000 Cumulative taxable gifts: $16,000,000 (2026 exclusion: $15,000,000)
+- gray 10000000 $10,000,000 ;; Earlier years
+- dark 5000000 $5,000,000 ;; 2026 sheltered
+- green 1000000 $1,000,000 ;; Over $15M (40%)
+stack max=6345800 Tentative tax: $6,345,800 (2026 unified credit: $5,945,800)
+- gray 3945800 $3,945,800 ;; Credit used earlier
+- dark 2000000 $2,000,000 ;; Credit left
+- green 400000 $400,000 ;; Gift tax due
+small Shortcut above $1,000,000 cumulative: 40% × ($16,000,000 - $15,000,000) = $400,000.
+```
 
 <MultipleChoice id="MCQ-TCP-00160">
 
@@ -437,6 +491,8 @@ If Taylor gives the land in 2026, her son takes her \$100,000 carryover basis (n
 
 ### Giving Property With a Loss {/* #giving-property-with-a-loss */}
 
+<Picture name="library-gift" />
+
 If property is worth less than the donor's basis, the donee's basis depends on what happens later. For computing **gain**, the donee uses the donor's basis. For computing **loss**, the donee uses the **lower FMV at the date of the gift**. A sale at a price between the two produces neither gain nor loss.
 
 :::caution
@@ -444,6 +500,26 @@ If property is worth less than the donor's basis, the donee's basis depends on w
 Giving away loss property usually wastes the loss: neither the donor nor, in most cases, the donee can deduct the decline that occurred before the gift. The donor should sell the property, deduct the loss, and give the cash.
 
 :::
+
+```drawing
+# The dual-basis trap when gift-date FMV is below donor's basis
+text: Three sale-price zones for a donee who receives loss property where gift-date FMV is lower than the donor's basis. If the donee sells below gift-date FMV, the donee uses gift-date FMV to compute a loss. If the donee sells between gift-date FMV and the donor's basis, there is neither gain nor loss, and the pre-gift decline is permanently wasted. If the donee sells above the donor's basis, the donee uses the donor's basis to compute a gain.
+svg h=276
+<g><text x="530" y="38" text-anchor="middle" font-weight="600">Gift-date FMV</text><text x="1130" y="38" text-anchor="middle" font-weight="600">Donor's basis</text></g>
+<g><path d="M530 52V176 M1130 52V176" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" /></g>
+<g><bar x="20" y="96" width="494" height="64" class="gray" /><text x="267" y="216" text-anchor="middle" font-weight="500">Loss recognized</text><text class="ax" x="267" y="262" text-anchor="middle">Basis = gift-date FMV</text></g>
+<g><bar x="546" y="96" width="568" height="64" class="hatch" /><text x="830" y="216" text-anchor="middle" font-weight="600">No gain or loss</text><text class="ax" x="830" y="262" text-anchor="middle">Pre-gift decline is wasted</text></g>
+<g><bar x="1146" y="96" width="514" height="64" class="green" /><text x="1403" y="216" text-anchor="middle" font-weight="500">Gain recognized</text><text class="ax" x="1403" y="262" text-anchor="middle">Basis = donor's basis</text></g>
+small Planning move: sell loss property first to claim the loss on the donor's return, then gift the cash proceeds.
+[phone]
+svg h=380
+<g><bar x="0" y="22" width="150" height="58" class="green" /><text x="178" y="48" font-weight="500">Sale above donor's basis</text><text class="ax" x="178" y="92">Gain using donor's basis</text></g>
+<g><path d="M0 124H820" fill="none" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="10 8" /></g>
+<g><bar x="0" y="152" width="150" height="58" class="hatch" /><text x="178" y="178" font-weight="600">Sale between FMV and basis</text><text class="ax" x="178" y="222">No gain or loss (pre-gift loss wasted)</text></g>
+<g><path d="M0 254H820" fill="none" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="10 8" /></g>
+<g><bar x="0" y="282" width="150" height="58" class="gray" /><text x="178" y="308" font-weight="500">Sale below gift-date FMV</text><text class="ax" x="178" y="352">Loss using lower gift-date FMV</text></g>
+small Planning move: sell loss property first to claim the loss on the donor's return, then gift the cash proceeds.
+```
 
 <MultipleChoice id="MCQ-TCP-00163">
 
@@ -468,6 +544,17 @@ To reduce a donor's future estate, give the property with the **highest expected
 
 > **Example:** Lee, the founder of Polar Inc., expects an estate well above the exclusion. He owns two assets, each worth \$500,000 today: Property X, expected to grow to \$2,000,000 over 10 years, and Property Y, expected to stay level. Giving Property X uses the same \$500,000 of exclusion (less the annual exclusion) as giving Property Y, but it keeps \$1,500,000 of growth out of Lee's estate and can save up to 40% × \$1,500,000 = **\$600,000** of estate tax. Before recommending it, compare that saving with the income tax the donee will owe on the built-in gain that a step-up at death would have erased.
 
+```drawing
+# High-growth property keeps future appreciation out of the estate
+text: Two bars on a $2,000,000 scale comparing Lee's two $500,000 assets over 10 years. Giving Property X uses $500,000 of exclusion today and removes $1,500,000 of future growth from Lee's estate, saving up to $600,000 of estate tax at 40%. Giving flat Property Y uses the same $500,000 of exclusion and removes $0 of growth. Weigh the estate tax saved against the income tax the donee will owe on carryover basis instead of a stepped-up basis at death.
+stack max=2000000 Property X: grows from $500,000 to $2,000,000 in 10 years
+- gray 500000 $500,000 ;; Uses exclusion today
+- green 1500000 $1,500,000 ;; Growth out of estate (saves up to $600,000)
+stack max=2000000 Property Y: stays flat at $500,000
+- gray 500000 $500,000 ;; Uses exclusion today ($0 growth removed)
+small Trade-off: gifted property takes carryover basis, losing the basis step-up at death. If the estate will stay below the exclusion, holding low-basis assets until death usually wins.
+```
+
 <MultipleChoice id="MCQ-TCP-00164">
 
 Jordan, the founder of Panda Industries, expects an estate well above the basic exclusion amount and plans to give a child one asset worth \$600,000 this year. Which of the following assets should Jordan give to reduce the future estate the most?
@@ -487,15 +574,35 @@ Each asset uses the same \$600,000 of exclusion (less the annual exclusion), bec
 
 ### Shifting Income to Lower-Bracket Family Members {/* #shifting-income-to-lower-bracket-family-members */}
 
+<Picture name="parent-child" />
+
 Giving income-producing or appreciated property to a family member in a lower bracket shifts future income and gain to that person. The **kiddie tax** limits the benefit for children: a child under 18, or a child who is 18 or a full-time student under 24 whose earned income does not exceed half of the child's support, pays tax at the parent's rate on unearned income above an indexed threshold (see [the kiddie tax](../individual-compliance-and-tax-planning/individual-compliance-and-tax-planning.md#tax-on-a-childs-unearned-income-kiddie-tax)).
 
 ### Gifts of Minority Interests in a Family Business {/* #gifts-of-minority-interests-in-a-family-business */}
 
-A gift is valued at what a willing buyer would pay a willing seller for the interest actually given, not at the donor's share of the whole business. A minority interest in a closely held corporation, partnership, or LLC cannot set salaries or distributions or force a sale, and there is no ready market for it, so an appraiser will usually value it below its pro rata share of the entity's value, applying a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued on its own: a gift of a 10% interest to each of several children is valued as a 10% interest even though the family as a whole keeps control (Rev. Rul. 93-12).
+A gift is valued at what a willing buyer would pay a willing seller for the interest actually given, not at the donor's share of the whole business. A minority interest in a closely held corporation, partnership, or LLC cannot set salaries or distributions or force a sale, and there is no ready market for it, so an appraiser will usually value it below its pro rata share of the entity's value, applying a **discount for lack of control** and a **discount for lack of marketability**. Each gift is valued on its own: a gift of a 10% interest to each of several children is valued as a 10% interest even though the family as a whole keeps control.
 
 That makes gifts of business interests an efficient way to shrink an estate. The discount lets more of the business pass for each dollar of annual exclusion and basic exclusion amount used, and the interests' future growth leaves the estate with them. The discount must be supported by a qualified appraisal, and the IRS often challenges large ones.
 
 > **Example:** Lee owns all of Polar Holdings LLC, worth \$5,000,000. In 2026, he gives a 10% interest to each of his two children, and a qualified appraiser values each interest at its \$500,000 pro rata share less a combined 30% discount, or \$350,000. Each gift is \$350,000 - \$19,000 = \$331,000 taxable, \$662,000 in all, compared with \$962,000 without the discount, and Lee keeps control with 80%.
+
+```drawing
+# Minority and marketability discounts shrink Lee's taxable gifts
+text: A running total for Lee's two 10% gifts in Polar Holdings LLC, worth $5,000,000. Starting from the $1,000,000 pro rata share, a 30% combined discount for lack of control and lack of marketability cuts $300,000, and two $19,000 annual exclusions remove $38,000, leaving $662,000 of taxable gifts instead of $962,000 while Lee retains 80% control.
+bridge h=440 $
+- (start) Pro rata // 20% share | 1000000
+- 30% appraisal // discount | -300000
+- Two annual // exclusions | -38000
+- (total) Taxable // gifts | ((662000))
+small Without the 30% discount, Lee's taxable gifts would be $962,000. Each child's 10% block is valued separately even though the family keeps 100%.
+[phone]
+table Step | Amount
+- Pro rata 20% share | $1,000,000
+- 30% appraisal discount | ($300,000)
+- Two annual exclusions | ($38,000)
+- (double) Taxable gifts | $662,000
+small Without the 30% discount, Lee's taxable gifts would be $962,000. Each child's 10% block is valued separately even though the family keeps 100%.
+```
 
 <MultipleChoice id="MCQ-TCP-00165">
 
@@ -516,6 +623,8 @@ Each child receives 15% of a \$6,000,000 company, a pro rata share of \$900,000,
 
 ### Paying Gift Tax Instead of Estate Tax {/* #paying-gift-tax-instead-of-estate-tax */}
 
+<Picture name="tilted-scale" />
+
 The gift and estate taxes share one rate schedule, but they measure their bases differently. The estate tax is **tax-inclusive**: it is figured on the whole estate, including the dollars that will go to pay the tax. The gift tax is **tax-exclusive**: it is figured only on what the donee receives, and the dollars the donor uses to pay it are never taxed themselves. So for a donor who has used up the basic exclusion amount, a taxable gift costs less transfer tax than leaving the same property at death, even at the same 40% rate.
 
 There is a backstop. Gift tax paid on a gift made within **3 years** of the donor's death is added to the gross estate (§2035(b)), which takes the saving away. The gift itself is not added back to the gross estate; it enters the estate tax computation as an adjusted taxable gift, at its value on the date of the gift.
@@ -531,6 +640,18 @@ There is a backstop. Gift tax paid on a gift made within **3 years** of the dono
 >
 > - **At least 3 more years:** the gift saves **\$160,000** of transfer tax
 > - **Less than 3 years:** the \$400,000 of gift tax is added to her estate and taxed at 40%, and the saving is gone
+
+```drawing
+# The same $1,400,000 passes $160,000 more as a gift
+text: Two bars of Morgan's $1,400,000 at the 40% transfer tax rate. Held until death, the tax-inclusive estate tax takes 40% of the entire $1,400,000, or $560,000, leaving her son $840,000. Given now, the tax-exclusive gift tax is 40% of the $1,000,000 gift alone, or $400,000, so her son receives $1,000,000. If Morgan dies within 3 years, the $400,000 gift tax is added back to her gross estate and taxed at 40%, erasing the $160,000 saving.
+stack max=1400000 Keep until death: estate tax is tax-inclusive
+- gray 840000 $840,000 ;; Son receives (60%)
+- dark 560000 $560,000 ;; Estate tax (40% of $1,400,000)
+stack max=1400000 Give $1,000,000 now: gift tax is tax-exclusive
+- green 1000000 $1,000,000 ;; Son receives ($160,000 more)
+- gray 400000 $400,000 ;; Gift tax (40% of gift only)
+small Three-year backstop (§2035(b)): dying within 3 years pulls the $400,000 gift tax back into the gross estate, erasing the $160,000 saving.
+```
 
 <MultipleChoice id="MCQ-TCP-00166">
 

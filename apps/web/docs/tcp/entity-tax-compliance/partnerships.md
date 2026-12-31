@@ -5,6 +5,8 @@ description: "A partner's basis, partnership elections, partner transactions, an
 
 # Partnerships
 
+<Picture name="partnership-basis-stepup" />
+
 A partnership pays no income tax. It files Form 1065 as an information return and passes its income, deductions, and credits through to the partners on Schedule K-1, and the partners pay the tax. REG covers that framework. TCP tests the record keeping that makes it work: each partner's basis and how contributions, debt, and distributions change it; the elections a partnership makes; transactions between a partner and the partnership; and what happens when an interest is sold. These are the calculations a preparer or reviewer of a partnership return makes, and this chapter takes them in that order.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not change the partnership basis, contribution, distribution, or election rules. Its one partnership change, to disguised payments under §707(a)(2), is covered below.
@@ -12,6 +14,8 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not
 ---
 
 ## Basis of a Partner's Interest {/* #basis-of-a-partners-interest */}
+
+<Picture name="loss-four-hurdles" />
 
 Two kinds of basis run through every partnership question. **Outside basis** is a partner's basis in the partnership interest itself. **Inside basis** is the partnership's basis in its own assets. Outside basis decides how much loss a partner can deduct (before the at-risk and passive activity limits, covered in [Passive Activity and At-Risk Loss Limitations](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md)), whether a distribution is taxable, and the gain or loss when the interest is sold.
 
@@ -88,6 +92,8 @@ Alex is relieved of the \$150,000 mortgage but takes on a \$75,000 share of it a
 
 #### The Partner's Holding Period {/* #the-partners-holding-period */}
 
+<Picture name="two-debts" />
+
 A partner who later sells the interest needs its holding period, and that depends on what the partner contributed (§1223(1)). The part of the interest received for capital assets or §1231 property includes the time the partner held that property, because the interest takes its basis from the property. The part received for cash, or for inventory and other ordinary income property, starts a new holding period the day after the contribution.
 
 When a partner contributes both kinds at once, the interest has a **divided holding period**. Each part takes the holding period of what was given for it, and the parts are measured by value: the FMV of the part received for each item over the FMV of the whole interest right after the contribution. If the partner sells the whole interest, any capital gain or loss is split between long-term and short-term in the same proportions. The part of the gain that §751 makes ordinary is figured first and does not depend on the holding period.
@@ -113,6 +119,8 @@ Blake's outside basis is the \$20,000 of cash plus his \$30,000 basis in the lot
 
 ### Partnership Liabilities and Partner Loans {/* #partnership-liabilities-and-partner-loans */}
 
+<Picture name="farmland" />
+
 A partner's outside basis includes a share of the partnership's debts. This is the main reason partners can often deduct more loss than S corporation shareholders. How a debt is shared depends on who bears the risk of repaying it:
 
 | Debt type | Allocated to | Also increases at-risk amount? |
@@ -131,6 +139,25 @@ When a partner lends money to the partnership, the partnership has a liability t
 > | Nonrecourse mortgage (50% each) | \$100,000 | \$100,000 |
 > | Loan from Sarah | \$0 | \$40,000 |
 > | **Increase in outside basis** | **\$200,000** | **\$140,000** |
+
+```drawing
+# Recourse, nonrecourse, and partner loans raise outside basis differently
+text: Two bars on a $200,000 scale for Grizzly Partners LP's 50/50 partners, Jamie (general partner) and Sarah (limited partner). Jamie's outside basis increases by $200,000: all $100,000 of the recourse bank loan (because Jamie bears the economic risk of loss; also increases amount at risk) plus $100,000 (50%) of the $200,000 nonrecourse mortgage. Sarah's outside basis increases by $140,000: all $40,000 of Sarah's own loan to the partnership (a recourse liability to Sarah; also increases amount at risk) plus $100,000 (50%) of the nonrecourse mortgage. Increases in debt share act like cash contributions in the outside basis rollforward; decreases act like cash distributions.
+stack max=200000 Jamie (general partner): +$200,000 outside basis
+- gray 100000 $100,000 ;; 50% nonrecourse mortgage
+- dark 100000 $100,000 ;; Recourse bank loan (at risk)
+stack max=200000 Sarah (limited partner): +$140,000 outside basis
+- gray 100000 $100,000 ;; 50% nonrecourse mortgage
+- green 40000 $40,000 ;; Sarah's own loan (at risk)
+note Outside basis rollforward order ;; Add contributions, income, and debt increases first; subtract cash, property basis, and debt decreases next; apply losses last (never below $0).
+[phone]
+table Outside basis increase | Jamie (GP) | Sarah (LP)
+- Recourse bank loan (at risk) | $100,000 | $0
+- Nonrecourse mortgage (50/50) | 100,000 | 100,000
+- Loan from Sarah (at risk) | 0 | 40,000
+- (total) Total basis increase | $200,000 | $140,000
+note At-risk difference ;; Nonrecourse debt increases amount at risk only if it is qualified nonrecourse financing on real estate.
+```
 
 <MultipleChoice id="MCQ-TCP-00358">
 
@@ -168,6 +195,8 @@ When a partner lends money to the partnership and no other partner is liable on 
 
 ### Reviewing a Basis Schedule {/* #reviewing-a-basis-schedule */}
 
+<Picture name="review-talk" />
+
 The blueprint asks you to review a partner's basis schedule against the K-1 and other source documents. Check the share of liabilities against item K1 and the deemed distributions in box 19, code D; contributions against the partner's records of adjusted basis and liabilities assumed; and the order, with distributions before losses and basis never below zero. [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md) works through a general partner's schedule with errors planted in it.
 
 ---
@@ -187,6 +216,16 @@ A partnership cannot simply pick its tax year. It must use the first of these th
 | 3 | **Least aggregate deferral**: the year that produces the least total deferral of income to the partners |
 
 A partnership can use a different year only if it shows a business purpose (such as a natural business year, where at least 25% of gross receipts fall in the last 2 months) or makes a **§444 election**. A §444 election allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.
+
+```drawing
+# Partnerships test required tax years in strict three-step order
+text: A decision path for choosing a partnership's required tax year. Step 1: Do partners owning more than 50% of profits and capital share one tax year? If yes, use that majority interest year. Step 2: If not, do all principal partners (each owning 5% or more) share one tax year? If yes, use that principal partners' year. Step 3: If not, use the partner's tax year that produces the least aggregate deferral of income. A partnership may use a different year only with a valid business purpose (such as 25% of gross receipts in the last two months) or a Section 444 election (up to 3 months of deferral with a required payment).
+fork branch=760 | phone: fork branch=190
+- Do partners owning >50% of profits and capital share one year? | Yes > Use majority interest year
+- Do all 5%+ principal partners share one tax year? | Yes > Use principal partners' year
+- (end) Use least aggregate deferral year
+note Exceptions to the three-step rule ;; Valid business purpose (e.g., 25% of gross receipts in last 2 months) or a §444 election (up to 3 months deferral + required payment).
+```
 
 <MultipleChoice id="MCQ-TCP-00360">
 
@@ -216,6 +255,8 @@ The tests apply in order. Majority interest: no group of partners with the same 
 
 ### Optional Basis Adjustment (§754) {/* #optional-basis-adjustment-754 */}
 
+<Picture name="partners" />
+
 When a partnership interest changes hands, the buyer's outside basis reflects the price paid, but the partnership's inside basis does not change. Without an adjustment, the buyer can be taxed on gain that the buyer effectively paid for. A **§754 election** fixes this mismatch:
 
 | Event | Code section | Adjustment |
@@ -224,6 +265,8 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 | **Distribution of property** | **§734(b)** | Inside basis of the partnership's **remaining** property is adjusted |
 
 Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
+
+<Picture name="basis-two-way-tanks" />
 
 A built-in loss is substantial if it meets either of two tests:
 
@@ -273,6 +316,8 @@ A partnership may elect out of the centralized audit regime, one year at a time 
 
 #### Organization and Syndication Costs {/* #organization-and-syndication-costs */}
 
+<Picture name="land-deal" />
+
 A new partnership spends money to come into existence and, often, to raise its capital, and §709 treats the two kinds of cost differently. **Organization costs** are the costs of creating the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. The partnership may deduct up to \$5,000 of them in the year it begins business, reduced dollar for dollar by the amount by which the total exceeds \$50,000, and amortize the rest evenly over 180 months, starting with the month it begins business. It is treated as making this election unless it chooses on a timely return to capitalize the costs instead. **Syndication costs** are the costs of selling interests in the partnership, such as brokers' commissions, registration fees, and the cost of printing an offering memorandum. They are neither deducted nor amortized.
 
 > **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it.
@@ -316,6 +361,8 @@ A partner who works for the partnership can be paid in two ways, and the differe
 
 > **Example:** Dana, a partner in Kodiak Partners, is a lawyer. If the partnership agreement pays her \$80,000 a year for managing the partnership's legal affairs, that is a guaranteed payment: ordinary income to Dana, deductible by Kodiak, and subject to self-employment tax. If she instead handles a separate lawsuit for Kodiak under an engagement letter, on the same terms she offers her other clients, the fee is a §707(a) payment. Dana reports it with the rest of her law practice's income (where self-employment tax applies, as it would for any client), and Kodiak deducts it when its accounting method allows.
 
+<Picture name="two-partners" />
+
 Because the partnership deducts a guaranteed payment, the partners' distributive shares are figured after it, and the payment can turn a profit into a loss that every partner shares. Suppose Dana is a 30% partner, her guaranteed payment is \$80,000, and Kodiak earns \$60,000 before deducting it. Kodiak has a \$20,000 ordinary loss, of which Dana's share is \$6,000, so her net ordinary income from Kodiak is \$80,000 - \$6,000 = **\$74,000**. The other partners deduct the remaining \$14,000 of the loss.
 
 A partner can also be paid for services with the partnership interest itself. A **capital interest** (a share of existing partnership capital) received for services is ordinary income to the partner equal to its FMV. A **profits interest** (a share only of future profits and appreciation) is generally not taxed when it is received. [Formation and Liquidation](../entity-tax-planning/formation-and-liquidation.md) compares this with equity for services in a corporation.
@@ -357,6 +404,8 @@ A capital interest gives Pat a share of the capital Kodiak already has: if Kodia
 </MultipleChoice>
 
 #### Minimum Guaranteed Amounts {/* #minimum-guaranteed-amounts */}
+
+<Picture name="tilted-scale" />
 
 Some agreements promise a partner a share of income but not less than a fixed amount. Only the part of the minimum that the partner's share fails to cover is a guaranteed payment. If the partner's share of income, figured before any guaranteed payment, meets the minimum, the whole amount is a distributive share and there is no guaranteed payment. If it falls short, the shortfall is a guaranteed payment. The partnership deducts it, so the other partners bear it, and the partner still reports the share itself as a distributive share.
 
@@ -421,6 +470,25 @@ The partnership recognizes no gain or loss. If the partner's remaining outside b
 
 > **Example:** Sarah's outside basis in Grizzly Partners LP is \$50,000. The partnership distributes \$20,000 cash and equipment with an inside basis of \$40,000 (FMV \$55,000). The cash reduces her basis to \$30,000. Her basis in the equipment is the lesser of \$40,000 or \$30,000, so it is **\$30,000**, and her outside basis falls to **zero**. She recognizes no gain.
 
+```drawing
+# Cash comes out first, and property basis stops at remaining outside basis
+text: Two bars on a $50,000 scale for Sarah's nonliquidating distribution from Grizzly Partners LP. First, Sarah's $50,000 outside basis absorbs $20,000 of cash, leaving $30,000 for the distributed equipment. Second, Grizzly's $40,000 inside basis in the equipment is capped at Sarah's $30,000 remaining outside basis, so Sarah takes a $30,000 basis in the equipment and her outside basis falls to $0. Neither Sarah nor Grizzly recognizes gain, FMV ($55,000) does not set basis, and the $10,000 unabsorbed inside basis triggers a Section 734(b) step-up only if a Section 754 election is in effect.
+stack max=50000 Sarah's outside basis: $50,000 (ends at $0)
+- gray 20000 $20,000 ;; 1. Cash first
+- green 30000 $30,000 ;; 2. Remaining basis for equipment
+stack max=50000 Equipment inside basis: $40,000 (FMV $55,000 ignored)
+- green 30000 $30,000 ;; Sarah's carryover basis (capped)
+- (hatch) 10000 $10,000 ;; Unabsorbed (§734(b) if §754)
+[phone]
+table Sarah's nonliquidating distribution | Amount
+- Starting outside basis | $50,000
+- 1. Cash distributed first | -20,000
+- Remaining outside basis | 30,000
+- 2. Equipment (lesser of $40k inside or $30k left) | -30,000
+- (total) Ending outside basis (no gain) | $0
+note Equipment basis: $30,000 ;; FMV ($55,000) is ignored; the $10,000 lost basis adjusts remaining assets only with a §754 election.
+```
+
 <MultipleChoice id="MCQ-TCP-00368">
 
 Sarah's outside basis in Grizzly Partners LP is \$40,000. In a nonliquidating distribution, Grizzly distributes \$25,000 of cash and land (inside basis \$30,000, FMV \$50,000) to her. On the same day, it pays off a \$50,000 nonrecourse bank loan, which reduces Sarah's share of its liabilities by \$20,000. Grizzly has no income or loss for the year. What gain does Sarah recognize, and what is her basis in the land, respectively?
@@ -456,6 +524,8 @@ With no cash in the distribution, Sarah recognizes no gain. Her basis in the lan
 </MultipleChoice>
 
 #### The Partnership's Basis After a Distribution (§734(b)) {/* #the-partnerships-basis-after-a-distribution-734b */}
+
+<Picture name="safe" />
 
 A distribution can open a gap between inside and outside basis. When a partner recognizes gain because cash exceeds outside basis, or takes property at less than the partnership's basis in it, the partnership's remaining assets keep their old bases, and the same amount could be taxed again later. With a §754 election in effect, §734(b) closes the gap by **increasing** the basis of the partnership's remaining property by:
 
@@ -495,6 +565,24 @@ A liquidating distribution ends the partner's entire interest, so the partner's 
 
 > **Example:** Alex's outside basis in Kodiak Partners is \$100,000. In liquidation of his interest, he receives \$30,000 cash and land with an inside basis of \$60,000 (FMV \$90,000). The cash leaves \$70,000 of basis, all of which goes to the land, so Alex's basis in the land is **\$70,000** and he recognizes no gain or loss. If Alex had instead received \$30,000 cash and inventory with an inside basis of \$40,000, he could not step the inventory up. He would take a \$40,000 basis in the inventory and recognize a **\$30,000 capital loss** (\$100,000 - \$30,000 - \$40,000).
 
+```drawing
+# Liquidation absorbs all basis into other property, or yields a loss
+text: Two bars allocating Alex's $100,000 outside basis in a liquidating distribution from Kodiak Partners. In the first bar, Alex receives $30,000 cash and land (inside basis $60,000): cash takes $30,000, and the land absorbs all remaining $70,000 of outside basis, so Alex recognizes no gain or loss. In the second bar, Alex receives only $30,000 cash and inventory (inside basis $40,000): inventory is capped at the partnership's $40,000 inside basis, so the leftover $30,000 is recognized as a capital loss. Loss is recognized in a liquidation only when the partner receives nothing but cash, unrealized receivables, and inventory.
+stack max=100000 Cash ($30,000) + land (inside basis $60,000): no loss
+- gray 30000 $30,000 ;; 1. Cash
+- green 70000 $70,000 ;; 2. Land absorbs all remaining basis (+$10,000 step-up)
+stack max=100000 Cash ($30,000) + inventory only (inside basis $40,000)
+- gray 30000 $30,000 ;; 1. Cash
+- dark 40000 $40,000 ;; 2. Inventory (capped at inside basis)
+- (hatch) 30000 $30,000 ;; __=yellow Capital loss recognized__
+[phone]
+table Alex's $100,000 basis | Cash + Land | Cash + Inventory
+- 1. Cash received | $30,000 | $30,000
+- 2. Inventory (max inside basis) | 0 | 40,000
+- 3. Other property (absorbs rest) | 70,000 | 0
+- (total) Capital loss recognized | $0 | $30,000
+```
+
 <MultipleChoice id="MCQ-TCP-00371">
 
 Alex's outside basis in Grizzly Partners LP is \$90,000, and Grizzly has no liabilities. In complete liquidation of Alex's interest, Grizzly distributes to him \$20,000 of cash, inventory (Grizzly's basis \$30,000, FMV \$32,000), and land held for investment (Grizzly's basis \$25,000, FMV \$50,000). What is Alex's basis in the land?
@@ -530,6 +618,8 @@ The cash reduces Alex's \$80,000 outside basis to \$60,000. The inventory takes 
 </MultipleChoice>
 
 #### Allocating Basis Among Several Properties {/* #allocating-basis-among-several-properties */}
+
+<Picture name="weigh-dates" />
 
 When a partner receives several properties other than cash, unrealized receivables, and inventory, the basis left for them may differ from the partnership's total basis in them. Section 732(c) spreads the difference. Each property first takes the partnership's basis in it, and then:
 
@@ -577,6 +667,8 @@ The cash reduces Alex's outside basis to \$60,000, which must all go to the two 
 </MultipleChoice>
 
 #### Character of Distributed Property (§735) {/* #character-of-distributed-property-735 */}
+
+<Picture name="handover" />
 
 A distribution does not turn ordinary income into capital gain. Under §735, a partner who sells distributed **unrealized receivables** always has ordinary income or loss, and a partner who sells distributed **inventory** within **5 years** of the distribution has ordinary income or loss, even if the partner holds it as an investment. After 5 years, the inventory's character depends on how the partner holds it. For other distributed property, the partner's holding period includes the partnership's, so property the partnership held long-term is long-term in the partner's hands from the day it is received.
 
@@ -626,6 +718,8 @@ Under §707(a)(2)(B), a contribution of property and a related distribution to t
 
 ### Allocating the Year's Income When an Interest Is Sold {/* #allocating-the-years-income-when-an-interest-is-sold */}
 
+<Picture name="sorry-partners" />
+
 When a partner sells an interest during the year, the year's income must be split between the seller and the buyer. The default is the **interim closing of the books** method, which allocates actual results before and after the sale. The partners may agree to use the **proration** method instead, which spreads the full year's results evenly by day.
 
 > **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months.
@@ -658,6 +752,8 @@ With no agreement to prorate, the interim closing method applies. Sam is allocat
 
 #### A New Partner's Share of the Year {/* #a-new-partners-share-of-the-year */}
 
+<Picture name="two-books" />
+
 The same allocation rules apply when the partnership admits a new partner during the year, whether the newcomer buys in by contributing cash or property or receives an interest for services. Under §706(d), each partner's share of the year's items must take into account the partner's varying interest during the year, using an interim closing of the books or, if the partners agree, proration by day. A new partner therefore shares only in income and loss after joining. An agreement that gives a newcomer a full year's share of a loss incurred mostly before the partner joined is a **retroactive allocation**, and it is not respected for tax purposes, even though the partners agree to it.
 
 > **Example:** Pat joins Kodiak Partners on October 1, 2026, by contributing cash for a 20% interest. Kodiak uses an interim closing and loses \$200,000 for 2026, \$150,000 of it through September 30. Pat's share of the loss is 20% × \$50,000 = **\$10,000**, not 20% × \$200,000 = \$40,000, whatever the partnership agreement says.
@@ -685,6 +781,29 @@ $$\text{Gain or loss} = \text{Amount realized} - \text{Outside basis}$$
 
 The amount realized includes cash, the FMV of any property received, and the seller's share of partnership liabilities, because the seller is relieved of them. The gain is capital, except that **§751** treats the part attributable to the partnership's "hot assets" (unrealized receivables, including depreciation recapture, and inventory) as **ordinary income**.
 
+```drawing
+# Sale gain starts with debt relief, then carves out Section 751 hot assets
+text: Two-step gain calculation when a partner sells an interest. First, amount realized equals cash received plus the FMV of other property received plus the seller's share of partnership liabilities relieved; subtracting outside basis gives total gain or loss. Second, carve out the seller's share of Section 751 hot assets (unrealized receivables including depreciation recapture, plus inventory) as ordinary income; any remaining gain or loss is capital.
+cards join=+
+- :banknote: Cash received ;; Paid by buyer
+- :building-2: Property FMV ;; Other property
+- :landmark: Liabilities relieved ;; Seller's debt share
+eq Amount realized | - Outside basis | = Total gain or loss
+buckets
+- 1. Section 751 hot assets ;; __=yellow Ordinary income first__
+  - Unrealized receivables (incl. §1245 and §1250 recapture)
+  - Inventory built-in gain or loss
+- 2. Remaining gain or loss ;; Capital gain or loss
+  - Total gain minus §751 ordinary amount
+  - Long-term or short-term by holding period
+[phone]
+list numbers
+- Amount realized ;; Cash + property FMV + liabilities relieved
+- Total gain or loss ;; Amount realized minus outside basis
+- Section 751 carve-out ;; Ordinary income for share of unrealized receivables, recapture, and inventory
+- Residual amount ;; Capital gain or loss (total minus §751 ordinary income)
+```
+
 <MultipleChoice id="MCQ-TCP-00379">
 
 Sam sells his 25% interest in Kodiak Partners to Pat for \$90,000 of cash. Sam's outside basis is \$60,000, which includes his \$20,000 share of Kodiak's liabilities; the liabilities stay with Kodiak, and Sam's share passes to Pat. Kodiak's only hot asset is inventory with a basis of \$40,000 and an FMV of \$100,000, and Kodiak has a Section 754 election in effect. What amounts of ordinary income and capital gain should Sam report on the sale, respectively?
@@ -704,6 +823,8 @@ Sam's amount realized is the \$90,000 of cash plus the \$20,000 of liabilities h
 
 ### Basis Adjustment for the Buyer (§743(b)) {/* #basis-adjustment-for-the-buyer-743b */}
 
+<Picture name="deed" />
+
 With a §754 election in effect (or when the adjustment is mandatory), the buyer gets a special basis adjustment equal to the difference between the buyer's outside basis and the buyer's share of the partnership's inside basis. The adjustment is then allocated among the partnership's assets based on the buyer's share of the built-in gain or loss in each, first between ordinary income property and capital gain property (§755).
 
 > **Example:** Continuing the sale above, Kodiak Partners has no liabilities and two assets:
@@ -715,6 +836,24 @@ With a §754 election in effect (or when the adjustment is mandatory), the buyer
 > | **Total** | **\$280,000** | **\$360,000** | **\$20,000** |
 >
 > Pat pays Sam \$90,000 (25% × \$360,000). Sam's outside basis is \$70,000, so Sam has \$20,000 of gain: **\$5,000 ordinary** under §751 (his share of the inventory gain) and **\$15,000 capital**. Kodiak has a §754 election, so Pat's §743(b) adjustment is \$90,000 - \$70,000 (25% of inside basis) = **\$20,000**, allocated \$5,000 to the inventory and \$15,000 to the land. When Kodiak later sells the inventory for \$100,000, Pat's \$5,000 share of the gain is offset by the \$5,000 adjustment, so Pat is not taxed on appreciation he paid for. A negative adjustment works the same way in reverse.
+
+```drawing
+# Section 743(b) steps up Pat's inside basis to match what he paid
+text: A bridge from Pat's 25% share of Kodiak Partners' inside basis ($70,000) to Pat's $90,000 purchase price under a Section 754 election. Under Section 755, Pat's $20,000 Section 743(b) step-up is allocated $5,000 to inventory and $15,000 to land, bringing Pat's adjusted inside basis to $90,000 for Pat alone. The two step-up layers mirror Sam's $20,000 gain on the sale ($5,000 Section 751 ordinary income and $15,000 capital gain).
+bridge h=380 $ min=0
+- (start) Pat's 25% of // inside basis | 70000
+- Inventory // step-up (§755) | +5000
+- Land // step-up (§755) | +15000
+- (total) Pat's adjusted // inside basis | 90000
+note Mirrors Sam's $20,000 gain ;; Sam paid tax on $5,000 ordinary income (§751 inventory) plus $15,000 capital gain (land). Pat's personal §743(b) adjustment prevents taxing that same $20,000 twice.
+[phone]
+table Pat's §743(b) basis bridge | Amount
+- 25% share of inside basis ($280,000) | $70,000
+- Inventory step-up (25% of $20,000 gain) | +5,000
+- Land step-up (25% of $60,000 gain) | +15,000
+- (total) Pat's outside and inside basis | $90,000
+note For Pat alone ;; Mirrors Sam's $5,000 §751 ordinary income and $15,000 capital gain without changing other partners' basis.
+```
 
 <MultipleChoice id="MCQ-TCP-00380">
 
@@ -744,6 +883,8 @@ Pat's outside basis is the \$80,000 he paid, and his share of Grizzly's inside b
 ### When a Partnership Terminates {/* #when-a-partnership-terminates */}
 
 A sale of an interest closes the partnership's year only for the partner whose whole interest ends. The same is true when a partner dies: the year closes for that partner on the date of death, the partner's share of income through that date goes on the partner's final return, and the share after it goes to the estate or other successor. For everyone else, the partnership's year runs on.
+
+<Picture name="forest-lot" />
 
 The partnership itself terminates only when **no part of its business continues** to be carried on by any of its partners in a partnership (§708(b)(1)). That happens when it winds up its business, or when a single owner is left, because one person cannot be a partnership. Before 2018, a sale of 50% or more of the interests within 12 months also caused a "technical termination," which closed the year and restarted elections and depreciation. The Tax Cuts and Jobs Act repealed that rule for partnership tax years beginning after 2017, so a partnership that changes hands keeps its tax year, its §754 and other elections, and its depreciation schedules.
 

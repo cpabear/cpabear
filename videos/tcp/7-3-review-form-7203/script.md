@@ -34,7 +34,7 @@ This is on your desk this morning. Seth owns all of Bruin Corp., an S corporatio
 ```screen
 # Three checks for any basis schedule
 [left 40]
-image desk 4:3 ;; An accountant at a desk, with a draft form in one hand and a pile of papers to check it against
+image desk 1:1 w=430
 [right]
 list numbers
 - @p1 Does each line match its paper?
@@ -42,11 +42,14 @@ list numbers
 - @p3 Does it start where last year ended?
 --- @who
 # This form belongs to the shareholder
+[left 68]
 table Attach it in a year when the owner | Seth, 2026
 - @w1 Claims a loss from the company | @y1 Yes
 - @w2 Gets a distribution that is not a dividend | @y2 Yes
 - @w3 Sells any of the stock | No
 - @w4 Is paid back on a loan to the company | @y4 No
+[right]
+image milk-dividend 1:1 w=360
 ```
 
 In REG, we built a stock basis and a debt basis from nothing. Now somebody else built them, so you need a way to check. [p1] First, does each line match its paper? [p2] Second, are the lines in the right order? [p3] And third, does the year start where last year ended? That's the one that people forget. [who] This is Form 7203, and it belongs to the shareholder. Bruin doesn't file it, and Bruin doesn't track his basis for him. Seth attaches it to his own return in any year when he does one of these four things. [w1] He claims a loss from the company, [y1] and this year he does. [w2] He gets a distribution that isn't a dividend, [y2] and he did. [w3] He sells some of his stock. [w4] Or Bruin pays him back on a loan. [y4] In other years, he still has to keep track.
@@ -100,6 +103,7 @@ table Distributions | Draft | Corrected
 ```screen
 strip done 2 @fine $30,000
 # The fine still uses up basis
+[left 68]
 table Stock basis, in the right order | Amount
 - @u1 $0 from last year, plus cash he put in | $20,000
 - @u2 Gain on the lot | 15,000
@@ -107,6 +111,8 @@ table Stock basis, in the right order | Amount
 - (hl@u4b) @u4! Fine paid to the city | (2,000)
 - (total) @u5! Left for the loss | $3,000
 text @dn Start from the K-1, and look for what is missing
+[right]
+image scorp-basis-waterfall 1:1 w=360
 ```
 
 [fine] Now build it again, in the right order. [u1] Last year's form ended at zero, so the start is right. Then Seth put in $20,000 of cash, and the bank has a record of it. [u2] Add the $15,000 gain. [u3] Take out the $30,000. There's $5,000 left for the loss, right? Look at the K-1 once more. In box 16, there's a $2,000 fine from the city, and it isn't on the draft anywhere. [u4] Maybe somebody thought that it doesn't matter, because nobody can deduct a fine. [u4b] But the money's gone, so the basis goes, too. [u5] That leaves $3,000. An item that's missing is harder to see than one that's wrong. So don't just check the draft against the K-1. [dn] Go down the K-1, and check it against the draft.
@@ -116,14 +122,20 @@ text @dn Start from the K-1, and look for what is missing
 ```screen
 strip done 3 @loans ($2,000)
 # Does Seth have $30,000 of debt basis?
+[left 66]
 stack max=30 The note: Bruin owes Seth $30,000
 - @full gray 30 $30,000 ;; What the draft starts with
+[right]
+image basis-two-way-tanks 1:1 w=370
 --- @n0
 # Last year's loss already used most of the note
+[left 66]
 stack max=30 The note: Bruin owes Seth $30,000
 - @n1! (hatch) 20 $20,000 ;; Used by last year's loss
 - @n2! green 10 $10,000 ;; Debt basis on January 1
 note @n3 Two papers for one loan ;; The note says what Bruin owes. Last year's Form 7203 says what basis is left.
+[right]
+image shareholders 1:1 w=370
 ```
 
 [loans] Now go to the loans. Two years ago, Seth lent Bruin $30,000 of his own money, and there's a written note. [full] The draft starts with all $30,000, because that's what the note says. So why is that wrong? [pause 3] That's the third check. [n0] Look at how last year ended. [n1] Last year's loss was bigger than his stock basis, so it used $20,000 of his debt basis, too. [n2] He has $10,000 left. Bruin still owes him the full $30,000. That didn't change. [n3] So you need two papers for this one line. If you start again at $30,000, he deducts the same $20,000 twice.
@@ -153,22 +165,31 @@ One more line. The draft has another $40,000 of debt basis, from a bank loan. [k
 ```screen
 strip done 4 @fix $10,000
 # How much of the $50,000 loss is his this year?
+[left 66]
 eq @l1! $3,000 of stock | @l2! + $10,000 of debt | @l2b! **= $13,000**
 stack max=50 Bruin's loss, $50,000
 - @l2b! green 13 $13,000 ;; Allowed by basis
 - @l3! (hatch) 37 $37,000 ;; No basis left, so it waits
+[right]
+image partnership-basis-stepup 1:1 w=370
 --- @ret
 # What changes on Seth's return
+[left 70]
 table 2026 | Draft | Corrected
 - @r1 Loss allowed by basis | $50,000 | @r1b! $13,000
 - @r2 Gain on distributions | 15,000 | @r2b! 0
 - @r3 Loss carried to 2027 | 0 | @r3b! 37,000
 - @r4 Debt basis, December 31 | 55,000 | @r4b! ==@r4b+0.5 0==
+[right]
+image one-van 1:1 w=340
 --- @r5
 # Leave this in the file for next year
+[left 66]
 stack max=30 The note on December 31: Bruin owes Seth $30,000
 - @r5 (hatch) 30 $30,000 ;; No basis left in it
 text @r6 If Bruin pays him now, ==@r6+2 every dollar is a gain==
+[right]
+image mailbox 1:1 w=370
 ```
 
 [fix] So how much of the loss does Seth get? [l1] $3,000 against his stock, [l2] and $10,000 against the note. [l2b] That's $13,000. [l3] The other $37,000 waits until he has basis again. [ret] A review isn't done until you've followed it to the tax return. [r1] The loss goes from $50,000 [r1b] to $13,000, and it still has to get past the at-risk and passive rules. [r2] The gain on his distributions [r2b] goes away. [r3] There's a carryforward [r3b] that the draft never had. [r4] And his debt basis ends the year [r4b] at zero. Nothing's left of that $55,000. [r5] So leave a note in the file. Bruin still owes him $30,000, and he has no basis in it. [r6] If Bruin pays him back before new income restores that basis, every dollar's a gain.
@@ -177,12 +198,15 @@ text @r6 If Bruin pays him now, ==@r6+2 every dollar is a gain==
 
 ```screen
 # What a reviewer asks
+[left 66]
 recap
 - @q1 Are distributions before the loss? | @q1b The loss comes after them
 - @q2 Is property at its value? | @q2b Not at the company's basis
 - @q3 Is every K-1 item here? | @q3b Even the ones nobody can deduct
 - @q4 Is last year's ending the start? | @q4b For stock, and for each loan
 - @q5 Who does the company owe? | @q5b Only the owner's own loan counts
+[right]
+image farmland 1:1 w=360
 ```
 
 So here are your five questions. [q1] Are the distributions in front of the loss? [q1b] The loss comes after them. [q2] Is the property at its value, [q2b] and not at the company's basis? [q3] Is every item on the K-1 here, [q3b] even the ones that nobody can deduct? [q4] Does it start where last year ended? [q4b] Check the stock, and check each loan. [q5] And who does the company owe? [q5b] Only a loan from the owner counts.

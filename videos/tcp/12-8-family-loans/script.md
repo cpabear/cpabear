@@ -10,7 +10,7 @@ links: Related Party Transactions: the chapter, its practice questions, and a si
 
 ```screen
 [left 44]
-image farm-loan 4:3 ;; A Florida farm at sunrise, with a pickup truck by the gate and rows of crops behind it
+image farmtruck 1:1 w=430
 [right]
 # Is this loan a gift?
 table The loans, 1971 to 1976 | Amount
@@ -67,6 +67,7 @@ columns h=430 $ stacked
 eq @e1 4% - 1% | @e2 **= 3%**
 eq @e3 $240,000 × 3% | @e4 **= $7,200**
 note @t $9,600 of income ;; In both cases
+image depreciation-recapture-bars 1:1 w=280
 ```
 
 What if she does pay him something? [z] With no interest, he had $9,600 of income, and nobody paid it. [o] Now say that he charges her 1%, and she really does pay it. That's $2,400. [e1] The rate's 4%, so he's [e2] 3% short. [e3] And 3% of $240,000 [e4] is $7,200. That's the part that goes around in the circle. [t] So Jack's income is still $9,600. Some of it is real this time, and the rest isn't. People often forget one or the other. They report only what was paid, or only what wasn't.
@@ -118,6 +119,7 @@ table A loan to Nell all year | Amount
 - @y2 Her investment income, year 2 | $2,300
 [right]
 countdown Interest and gift, for each year
+image gift-estate-vault 1:1 w=280
 --- @done
 # The interest has a limit, and the gift doesn't
 [left 60]
@@ -128,6 +130,7 @@ table $80,000 × 4% = $3,200 | Year 1 | Year 2
 [right]
 note @w1 Year 1 ;; $1,000 or less is zero
 note @w2 Year 2 ;; $2,300 is under $3,200
+image gift 1:1 w=280
 ```
 
 Let's make the loan smaller. [l] This time, it's $80,000, with no interest, and he can ask for it at any time. It's the only loan between them, and nobody's trying to avoid tax. [r] The rate is still 4%. [y1] In the first year, Nell has $700 of net investment income, [y2] and in the second, $2,300. For each year, how much interest does Jack report, and how big is the gift? [stop] Stop the video here, and work it out. [pause 8] [done] 4% of $80,000 is $3,200. That's where both years start. [n] [i] [w1] In the first year, she has less than $1,000, [i1] so his interest is zero. [w2] In the second, she's over that, so now there's a limit, [i2] and it's $2,300. [g] And the gift? [g1] [g2] It's $3,200 in both years. The break was only for income tax.
@@ -153,11 +156,14 @@ So the second half of that circle is always interest. It's the first half that c
 
 ```screen
 # When a loan looks too kind
+[left 64]
 list numbers
 - @r1 Add up the loans ;; $10,000, and then $100,000
 - @r2 Find the missing interest ;; The federal rate, less what was charged
 - @r3 Send it around the circle ;; Out as a gift, and back as interest
 - @r4 Do two taxes ;; Income tax may have a limit, and the gift doesn't
+[right]
+image four-envelopes 1:1 w=380
 ```
 
 So when a client says, "It's only a loan to my son," [r1] add up everything they've lent him. [r2] Find the interest that's missing. [r3] Send it around the circle, out as a gift and back as interest. [r4] And remember that you're doing two taxes. The limit is for one of them, and not for the other.
@@ -170,17 +176,23 @@ Here's one from the chapter. This time, a company is lending to its owner, and t
 
 ```screen
 # What each choice changes
+[left 64]
 answers
 - @x1 Making it a demand loan... ;; Uses the short-term rate
 - @x2 Making the loan payable... ;; Uses the short-term rate, too
 - @x3 Keeping the loan at... ;; A line for sellers, not lenders
 - @ok Charging interest at least... ;; No interest is missing
+[right]
+image qsbs-exclusion-shield 1:1 w=380
 --- @more
 # Set it up like a real loan
+[left 64]
 list
 - @m1 A note, in writing
 - @m2 Dates for the payments
 - @m3 Payments that really happen
+[right]
+image obbba-cost-recovery-flow 1:1 w=380
 ```
 
 If it's a demand loan, you use the short-term rate, [x1] but you still use one. A shorter loan does the same thing. [x2] It changes which rate, and that's all. And $250,000 or less? That number's real, but it belongs somewhere else. It's for somebody who sells property, and lets the buyer pay later. [x3] It picks between two other sections. For a loan like this, the line that matters is $10,000. So what's left is to charge enough. [ok] If Bear charges at least the federal rate, there's no missing interest, and nothing goes around the circle. [more] And if you're helping them set it up, don't stop there. [m1] Put it in writing, [m2] with dates for the payments. [m3] And then make sure that he pays.

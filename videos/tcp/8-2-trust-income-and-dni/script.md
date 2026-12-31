@@ -10,7 +10,7 @@ links: Trusts: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 42]
-image check-and-form 4:3 ;; An older woman at a kitchen table with a check in one hand and a tax form in the other, looking from one to the other
+image check 1:1 w=430
 [right]
 # How much of Clara's $55,000 check is taxable?
 doc The trust's year ;; Black Bear Bank, trustee
@@ -64,14 +64,18 @@ The second column is DNI. Think of it as a limit. It's the most that Clara can b
 
 ```screen
 # The third column: taxable income
+[left 68]
 table Before any deduction for paying Clara | Amount
 - @t1 Taxable interest and dividends | $48,000
 - @t4 Gain on bonds sold | 20,000
 - @t5 Fee, without the tax-exempt part | ==@t5b (8,000)==
 - @t6 Exemption | (300)
 - (total) @tt Taxable income so far | $59,700
+[right]
+image banker 1:1 w=360
 --- @walk
 # Three steps from there to DNI
+[left 68]
 bridge h=440 $
 - @walk (start) Taxable income // so far | 59700
 - @w1 Exemption | +300
@@ -79,6 +83,8 @@ bridge h=440 $
 - @w3 Gain | -20000
 - @w4 (total) DNI | 50000
 small @net Tax-exempt interest of $12,000, less its $2,000 of the fee
+[right]
+image will 1:1 w=370
 ```
 
 On the exam, you'll often have to take a longer road. It starts with the trust's taxable income, before it deducts anything for Clara. So that's our third column. [t1] The interest and dividends come to $48,000. The tax-exempt interest is left out. [t4] The gain is in, since somebody has to be taxed on it. [t5] Now the fee. Of the $60,000 on Clara's side, a fifth was tax-exempt. So a fifth of the fee goes with it, and that part isn't deductible. [t5b] That leaves $8,000. The exam will give you that split, or the numbers to work it out. [t6] The exemption is $300, since all of the income has to go out. [tt] So taxable income is $59,700, so far. [walk] To turn that into DNI, take three steps. [w1] Put the exemption back. [w2] Add the tax-exempt interest, [net] less the $2,000 of the fee that goes with it. So that's $10,000. [w3] And take the gain out. [w4] It's $50,000 again, the same as before.
@@ -98,6 +104,7 @@ cap @tr What is left in the trust
 text $59,700 - $40,000
 text @tr2 ==$19,700== of taxable income
 small @why The $20,000 gain, less the $300 exemption
+image estate 1:1 w=280
 ```
 
 Now we can tax everybody. The trust gets a deduction for what it pays out. [p] It had to pay Clara $55,000. [q] But the deduction can't be more than DNI, so $5,000 of that doesn't count. [r] Then there's the step that people forget. Of the $50,000 that's left, $10,000 is tax-exempt interest. The trust was never taxed on it, so it doesn't get to deduct it. [s] The deduction is $40,000. [tr] Take that off of the $59,700, [tr2] and the trust is taxed on $19,700. [why] Now look at what that is. It's the $20,000 gain, less the $300 exemption. That's a good way to check your work. When all of the income goes out, the gain is what's left behind.
@@ -121,11 +128,14 @@ And here's the answer for Clara. [a] $40,000 of her check is taxable. It's the s
 
 ```screen
 # Leave the gain in DNI if it goes to a beneficiary
+[left 64]
 list numbers
 - @h1 The agreement says that gains are income
 - @h2 The trustee may pay out the gain, and does
 - @h3 The trust ends, and everything goes out
 text @g1 Then the beneficiary is taxed on it, and ==@g1+3 it is still a capital gain==
+[right]
+image paper-mill 1:1 w=380
 ```
 
 There's one thing left to watch for. We kept the gain out of DNI because Clara never got it. But what if she did? Then the gain belongs in DNI. That can happen in three ways. [h1] The agreement could say that gains are income. [h2] Or they're corpus, but the agreement lets the trustee pay them out, and the trustee really does. [h3] Or the trust ends, and everything in it goes out. [g1] Then the person who gets the gain is taxed on it, and it's still a capital gain on their return. So don't subtract the gain out of habit. Read what the agreement says first.

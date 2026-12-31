@@ -11,7 +11,7 @@ links: Partnerships: the chapter, a simulation, and practice questions
 ```screen
 # What does Nadia owe on this?
 [left 48]
-image acres 4:3 ;; A partner standing at the edge of ten green acres, holding a check in one hand and a deed in the other
+image farmland 1:1 w=430
 [right]
 table Nadia receives | Value
 - @c Cash | $30,000
@@ -26,12 +26,15 @@ Nadia is one of four equal partners in Birch Partners. They grow trees. This yea
 
 ```screen
 # Nobody reports the land's gain yet
+[left 68]
 stack max=120 The land, worth $120,000
 - @b gray 55 $55,000 ;; Birch's basis
 - @g (hatch) 65 $65,000 ;; Gain
 table Who reports the $65,000? | This year
 - @s An S corporation | @s1 The owners do
 - @p A partnership | @p1 ==@p1+0.5 Nobody==
+[right]
+image scorp-basis-waterfall 1:1 w=360
 ```
 
 Start with the land. [b] Birch bought it years ago, and its basis is $55,000. If a partner had put it in, another rule could apply, and that's in unit 10. [g] The other $65,000 is gain. [s] If Birch were an S corporation, handing over that land would be like selling it, [s1] and the owners would report the gain this year. We saw that with Cole's forklift. [p] A partnership's different. [p1] It reports nothing, and Nadia doesn't, either. But the tax law doesn't forget about a gain like that. It keeps track of it, and what it uses is basis.
@@ -60,6 +63,7 @@ In REG, we worked out a partner's outside basis. It's her own basis in her inter
 
 ```screen
 # The gain waits until she sells the land
+[left 68]
 table If she sells it for $120,000 | Amount
 - @a1 Price | $120,000
 - @a2 Her basis in the land | (40,000)
@@ -67,6 +71,8 @@ table If she sells it for $120,000 | Amount
 stack max=80 Where the $80,000 comes from
 - @b1! gray 65 $65,000 ;; Gain that was there already
 - @b2! green 15 $15,000 ;; Basis that did not fit
+[right]
+image partnership-basis-stepup 1:1 w=360
 ```
 
 So has she gotten away with something? Not really. Her outside basis is down to zero, and one day she'll sell the land. [a1] Say that she gets $120,000 for it. [a2] Take away her $40,000 of basis, [a3] and she has an $80,000 gain. But there was only $65,000 of gain in the land before. [b1] So she reports all of that, [b2] plus another $15,000, because that much of Birch's basis didn't fit. She didn't avoid the tax. She put it off, and it got a little bigger.
@@ -88,20 +94,23 @@ There's one thing that makes a gain right away, and that's too much cash. [r1] G
 
 ```screen
 # Two things count as cash
-buckets
-- @k1 Marketable securities
+buckets h=180
+- @k1 ![basis-two-way-tanks] Marketable securities
   - @k1a Stock that anyone can sell
   - @k1b Generally in at its value
-- @k2 A smaller share of the debt
+- @k2 ![one-van] A smaller share of the debt
   - @k2a Birch pays off a $40,000 loan
   - @k2b ==@k2b+1 Nadia's 25% is $10,000==
 --- @both
 # The loan uses up basis before the land does
+[left 68]
 table Nadia's outside basis | Amount
 - @m1 Before anything happens | $70,000
 - @m2 Cash | (30,000)
 - @m3 Her share of the loan that is gone | (10,000)
 - (total) @m4! Left for the land | $30,000
+[right]
+image partners 1:1 w=360
 ```
 
 Now, two things count as cash even when they don't look like it. [k1] One is marketable securities, like [k1a] stock in a public company. [k1b] Generally, that counts at its value. [k2] The other one's debt, and it's easy to miss. Her outside basis includes her share of what Birch owes. [k2a] Say that Birch pays off a $40,000 loan on the same day. [k2b] Nadia had 25% of that, so her share of the debt drops by $10,000. The tax law treats that as if somebody handed her $10,000. [both] So do it again. [m1] She starts with $70,000. [m2] Take off the cash, [m3] and take off the $10,000 of debt. [m4] Now there's only $30,000 left for the land. If a question mentions a loan, look at what happened to her share.
@@ -110,11 +119,14 @@ Now, two things count as cash even when they don't look like it. [k1] One is mar
 
 ```screen
 # Inventory fills up before the land
+[left 68]
 bridge h=430 $
 - @i0 (start) Outside basis | 70,000
 - @i1 Cash | -30,000
 - @i2 Young trees | -12,000
 - @i3 (total) Left for the land | 28,000
+[right]
+image two-partners 1:1 w=370
 --- @two
 # Two fields share the shortfall
 table The ten acres | Value | Birch's basis | Down to value | Nadia's basis
@@ -143,11 +155,14 @@ One last question, and it's about Birch. In the first example, [a] the land had 
 
 ```screen
 # Pour out her basis in this order
+[left 66]
 recap
 - @r1 Cash, securities, and debt relief | @r1b Gain only above her basis
 - @r2 Receivables and inventory | @r2b Before other property
 - @r3 Other property | @r3b The smaller of two numbers
 - @r4 A loss | @r4b Never, while she is still a partner
+[right]
+image mailbox 1:1 w=360
 ```
 
 So here's the order. [r1] Cash goes first, with public stock and any debt that she's rid of. [r1b] There's a gain only when that's more than her basis. [r2] Then receivables and inventory, [r2b] and [r3] then everything else. [r3b] Each time, she takes the partnership's basis, or what's left of her own, whichever is smaller. [r4] And there's never a loss [r4b] while she's still a partner.

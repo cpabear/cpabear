@@ -10,7 +10,7 @@ bear: sitting-cross-legged
 ```screen
 # Walt has three things to do by December 31
 [left 42]
-image bank 4:3 ;; A 75-year-old man at his kitchen table in December, on the phone, checking off a short handwritten list
+image bank 1:1 w=430
 [right]
 table His list | Amount
 - @a Move to a Roth | $25,000
@@ -24,11 +24,14 @@ Walt calls his IRA company on December 10, and he's got a list. [a] He wants to 
 
 ```screen
 # The IRS says how much has to come out
+[left 68]
 eq @a $492,000 in the IRA last December 31 | @b ÷ 24.6 | @c **= $20,000**
 table Born | Withdrawals start the year you turn
 - @d 1951 to 1959 | 73
 - @e 1960 or later | 75
 text @p Miss it, and the penalty is ==@p+2 25% of what you missed==
+[right]
+image roth-trad-buckets 1:1 w=360
 --- @f
 # The first one can wait, but then you get two
 timeline 0..14 h=420
@@ -44,6 +47,7 @@ Start with the $20,000. It's called a required minimum distribution, or an RMD. 
 
 ```screen
 # The first $20,000 out is the RMD
+[left 66]
 stack max=25000 He asks for $25,000 to go to the Roth
 - @a gray 20000 $20,000 ;; His RMD, and it can't go in a Roth
 - @b green 5000 $5,000 ;; Converts
@@ -51,6 +55,8 @@ stack max=25000 The $20,000 that he has to take out
 - @c green 5000 $5,000 ;; To the shelter
 - @d gray 15000 $15,000 ;; To Walt
 text @e If he takes all $20,000 himself first, the gift comes too late
+[right]
+image ira-shares 1:1 w=370
 ```
 
 So why can't he start with the Roth? Because the first dollars that come out of an IRA each year count as the RMD. And you can't put an RMD in a Roth. [a] So he asks for $25,000 to go over, but the first $20,000 is his RMD, and that has to come out to him. [b] He only converts $5,000. Now think about the gift. If his IRA sends the $5,000 [c] straight to the shelter, that counts as part of his $20,000. [d] So he only has to take $15,000 himself. [e] But if he takes the whole $20,000 first, then the RMD's all used up. He can still give, but it's another $5,000 on top.
@@ -124,11 +130,14 @@ small @as Joint return, both over 65, standard deduction, and $150,000 of AGI be
 text @s At 22%, that saves ==@s+1.5 $792==
 --- @q
 # What makes it a qualified charitable distribution
+[left 68]
 table It has to be | So this fails
 - @q1 Made at 70½ or later | A gift at 69
 - @q2 Sent by the IRA, to the charity | Cash first, and then a check
 - @q3 For a public charity | A donor-advised fund
 - @q4 Left off the deductions | Deducting it, too
+[right]
+image retired 1:1 w=360
 ```
 
 But why bother? Couldn't he just take the $20,000, and write the shelter a check? Let's see what that costs. [as] He and his wife file jointly, they're both over 65, and say this time they don't itemize. They'd have $150,000 of AGI without the IRA. [a] If he writes a check, they're taxed on the whole $20,000. [b] They can deduct $2,000 of the gift without itemizing. [c] But remember, their senior deductions start to shrink at $150,000, and that costs them $2,400 more. [t] So $20,400 gets added. Now let the IRA send it. [a2] They're only taxed on $15,000. [b2] There's no deduction, [c2] and they lose less of the other ones. [t2] It's $16,800. [s] At 22%, that's $792 less tax, on the same gift. [q] The name for this is a qualified charitable distribution, and it's strict. [q1] He has to be at least 70 and a half on that day. [q2] The money goes from the IRA to the charity, and never through his account. [q3] It has to be a public charity. So the donor-advised fund that Arlo used doesn't work here. [q4] And he can't deduct it, too.
@@ -137,12 +146,15 @@ But why bother? Couldn't he just take the $20,000, and write the shelter a check
 
 ```screen
 # You can't undo a conversion, so price it first
+[left 68]
 table Moving $25,000 to a Roth | Tax
 - @a $25,000 at 22% | $5,500
 - @b $3,000 of senior deduction lost, at 22% | 660
 - (total) @c Tax this year | $6,160
 eq @d $6,160 ÷ $25,000 | @e **= 24.6%**
 text @f The best years are ==@f+0.8 the low ones==, after work and before RMDs
+[right]
+image piggybank 1:1 w=360
 ```
 
 Now the third move. Once you convert, you can't change your mind, so price it first. It's ordinary income, [a] and at 22%, that's $5,500. [b] But it raises their AGI, too. So their two senior deductions shrink by another $3,000, and that's $660. [c] It's $6,160, [d] and that's [e] almost 25%, and not 22. Is it worth it? It is, if he'd pay more than that later. [f] But the best time for this is a low year, after you've retired. Remember Joan? Her best time was before her Social Security started. Now, a conversion would pull her benefits in, too.
@@ -169,11 +181,14 @@ And then there's Ines. She and her husband make $530,000, and that's too much to
 
 ```screen
 # Ask what has to come out first
+[left 66]
 recap
 - @r1 The gift | @r1b Straight from the IRA, and it counts
 - @r2 The rest of the RMD | @r2b Before any conversion
 - @r3 The Roth | @r3b Taxed this year, with no undo
 - @r4 Other traditional IRAs | @r4b They all count, on December 31
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 So here's the order. [r1] The gift goes first, [r1b] straight from the IRA, so it counts. [r2] Then he takes the rest of the RMD, [r2b] before he converts anything. [r3] Then the Roth, [r3b] and he can't undo that one. [r4] And if somebody puts money in just to convert it, look for other traditional IRAs, [r4b] because on December 31, they all count.

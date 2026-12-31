@@ -63,12 +63,15 @@ The draft gives Lyle [b0] $410,000 of basis in the boatyard. Where did that come
 
 ```screen
 # The seller's note is in his basis, but it is not at risk
+[left 66]
 stack max=60000 His $60,000 of basis in Cub Rentals
 - @r1 green 25000 $25,000 ;; His own cash
 - @r2 green 20000 $20,000 ;; A bank's mortgage
 - @r3 (hatch) 15000 $15,000 ;; A note to the seller
 eq @r4 $60,000 - $15,000 = $45,000 at risk
 small @r5 The boatyard: $320,000 of his own money, so all of it goes on
+[right]
+image loss-four-hurdles 1:1 w=370
 ```
 
 $60,000 of the Cub loss goes on to the second limit. The draft says that he's at risk for all of his basis. So look at what's in it. [r1] $25,000 is his own cash. [r2] $20,000 is his share of a mortgage from a bank. Nobody's liable for it, but it's a bank's loan on real estate, so it counts. [r3] And $15,000 is his share of a note to the person who sold them one of the buildings. A seller's note with nobody liable never counts. [r4] That leaves $45,000 at risk, so another $15,000 stops. [r5] The boatyard is easy, because that's all his own money. The $320,000 goes on.
@@ -77,12 +80,15 @@ $60,000 of the Cub loss goes on to the second limit. The draft says that he's at
 
 ```screen
 # Dividends are never passive income
+[left 70]
 table Cub Rentals | Draft | Correct
 - @p1 The loss that got this far | ($60,000) | ($45,000)
 - @p2 Income from his rental house | 20,000 | 20,000
 - @p3 Interest and dividends | 12,000 | 0
 - (total) @p4 Stopped | ($28,000) | ($25,000)
 note @p5 And no $25,000 allowance ;; @p6 He is a limited partner
+[right]
+image hurdles 1:1 w=340
 ```
 
 Third limit. Lyle runs the boatyard, so that loss isn't passive. Cub's loss is, and it can come off only passive income. [p1] The draft started with $60,000, and we know now that it should be $45,000. [p2] The house made $20,000, and that's passive, so it counts. [p3] But then the draft added his interest and dividends. That's portfolio income, and it's never passive. [p4] So $20,000 gets through, and $25,000 stops. That's less than in the draft, but only because the at-risk limit had already caught some of it. [p5] Could he use the $25,000 allowance? [p6] No. He's a limited partner.
@@ -100,6 +106,7 @@ table Lyle, at the last limit | 2026
 - @s5 The most a single person can use | $256,000
 [right]
 countdown
+image basis-two-way-tanks 1:1 w=280
 --- @work
 # Wages are not business income here
 table The limit on size | Draft | Correct
@@ -167,11 +174,14 @@ So what can he do with that $64,000? Say that in 2027, [n1] his taxable income i
 
 ```screen
 # At each limit, look for one thing
+[left 66]
 recap
 - @q1 Basis | @q1b A guarantee, in an S corporation
 - @q2 At risk | @q2b A note to the seller
 - @q3 Passive | @q3b Interest and dividends
 - @q4 Size | @q4b Wages
+[right]
+image loss-inside 1:1 w=360
 ```
 
 So when you review one of these, go limit by limit, and look for the number that doesn't belong. [q1] At basis, [q1b] it's a guarantee. [q2] At risk, [q2b] it's a note to the seller. [q3] At passive, [q3b] it's interest and dividends. [q4] And at size, [q4b] it's wages.

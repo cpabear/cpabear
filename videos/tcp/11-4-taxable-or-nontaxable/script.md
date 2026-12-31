@@ -10,7 +10,7 @@ links: Nontaxable Disposition of Assets, and C Corporations: the chapters, pract
 
 ```screen
 [left 34]
-image four-folders 4:3 ;; Four paper folders side by side on a wooden desk, with a rubber stamp
+image three-folders 1:1 w=430
 [right]
 # How many of these are right?
 table The client | The draft
@@ -106,6 +106,7 @@ table In Boyd's folder | Amount
 - @a5 Cash he got | 40,000
 [right]
 countdown How much is taxed?
+image like-kind-bridge 1:1 w=280
 ```
 
 The last folder is yours. Boyd started a corporation, and he put a building into it. [a1] It's worth $500,000, [a2] his basis is $320,000, [a3] and so the gain is $180,000. [a4] He got all of the stock, [a5] and the company paid him $40,000 in cash. The draft says that it's a sale to his own company, and taxes the whole gain. Ask the three questions. How much is taxed? [stop] Stop the video here, and work it out. [pause 8]
@@ -114,12 +115,15 @@ The last folder is yours. Boyd started a corporation, and he put a building into
 
 ```screen
 # Boyd still owns it, through his stock
+[left 68]
 table The questions | Boyd
 - @b1 Did he lose it? | No
 - @b2 Real estate for real estate? | @c2 No, for stock
 - @b3 Into a corporation he controls? | @c3 Yes, he has all of the stock
 - (total) @s Taxed now | ==@s+0.5 $40,000, the cash==
 - @w Waits | $140,000
+[right]
+image exchange 1:1 w=360
 ```
 
 [b1] He didn't lose it. [b2] Was it real estate for real estate? He gave a building, [c2] but he got stock, so no. [b3] Did it go into a corporation that he controls? [c3] Yes. He got stock for it, and he has all of the stock. So that's Section 351, [s] and he's taxed on the smaller of the boot and the gain. The boot is his $40,000 of cash. [w] The other $140,000 waits. So the draft had the right gain, but it stopped before the third question.
@@ -128,12 +132,15 @@ table The questions | Boyd
 
 ```screen
 # The papers answer the questions
+[left 68]
 table In the folder | What it tells you
 - @p1 The closing statement | Who got the cash
 - @p2 The exchange agreement | Who held the money, and from when
 - @p3 The 45-day notice | What was named, and when
 - @p4 The city's letter, or the claim | If they really lost it
 - @p5 Leases and tax returns | How they used the property
+[right]
+image bridge 1:1 w=360
 ```
 
 You might've noticed that the answer was usually in the papers, and not in what the client said. [p1] The closing statement tells you who got the cash. That's the one that gave Ravi away. [p2] If he'd had an exchange, there'd be an agreement with an intermediary, and it'd be signed before the sale. [p3] There'd be a 45-day notice, with a date on it. [p4] For a conversion, look for the city's letter, or the insurance claim. [p5] And leases and old tax returns tell you if it was really held for a business or an investment. If a paper's missing, ask for it before you sign off.
@@ -163,11 +170,14 @@ Now one from the chapter. This time, nobody's made the mistake yet. The company 
 
 ```screen
 # To take the loss, it has to be a real sale
+[left 64]
 answers
 - @ok Sell the land for cash to an unrelated buyer, then buy the other land
 - @x1 Exchange the land directly with the owner of the other parcel ;; Land for land, so the loss waits
 - @x2 Transfer the land to a qualified intermediary, which buys the other land ;; Still an exchange
 - @x3 Sell the land for cash to Bear's sole shareholder, then buy the other land ;; A loss on a sale to a related party
+[right]
+image family 1:1 w=380
 ```
 
 Bear's land is worth $380,000, and its basis is $500,000. So there's a $120,000 loss, and it wants to use it. [ok] It has to sell the land for cash, to somebody who isn't related, and then go and buy the other piece. That's what Ravi did, and it cost him. But with a loss, it's just what you want. [x1] If it trades with the other owner, that's land for land, and the loss waits. [x2] An intermediary doesn't change that. It's still an exchange. [x3] And the last one is a sale for cash, but the buyer owns all of Bear. You can't deduct a loss on a sale to somebody who owns more than half of the company.

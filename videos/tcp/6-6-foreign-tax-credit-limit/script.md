@@ -72,11 +72,14 @@ Now for the part that gets missed. You don't do this once. Foreign income goes i
 
 ```screen
 # Spare room in one basket can't help the other
+[left 70]
 table Koala's credit | One lid for both | Two baskets
 - @s1 Foreign tax | $105,000 | $105,000
 - @s2 The lid | $81,900 | $63,000, and $18,900
 - @s3 Credit | $81,900 | @s4! ==@s4+0.5 $78,000==
 text @s5 The low tax in Peru can't make room for Japan's
+[right]
+image globe 1:1 w=340
 ```
 
 Peru's basket has $3,900 of room. Can Koala pour some of Japan's tax in there? No, and that's the reason for the baskets. [s1] It paid $105,000 of foreign tax in all. [s2] If there were one lid for everything, it'd be $81,900, [s3] and Koala would get all of that. [s4] But with two baskets, it's $63,000 and $15,000, so the credit is $78,000. [s5] Without that rule, a company could buy some bonds in a country with low taxes, just to make room for the high ones.
@@ -85,17 +88,23 @@ Peru's basket has $3,900 of room. Can Koala pour some of Japan's tax in there? N
 
 ```screen
 # Both credits come off the U.S. tax
+[left 68]
 table Koala's U.S. return | Amount
 - @w1 Tax before credits | $210,000
 - @w2 Credit, general | (63,000)
 - @w3 Credit, passive | (15,000)
 - (total) @w4 U.S. tax | $132,000
+[right]
+image loss-four-hurdles 1:1 w=360
 --- @chk
 # The U.S. still taxes everything made at home
+[left 68]
 table Where the $132,000 comes from | Amount
 - @v1 21% of $610,000 made in the U.S. | $128,100
 - @v2 The room in Peru's basket | 3,900
 - (total) @v3 U.S. tax | $132,000
+[right]
+image passport 1:1 w=360
 ```
 
 So here's the return. [w1] Start with $210,000, [w2] take off $63,000 for Japan, [w3] and $15,000 for Peru. [w4] Koala pays $132,000. [chk] You can check that. [v1] Koala made $610,000 in the U.S., and 21% of that is $128,100. [v2] Peru charged less than the U.S. does, so Koala pays the difference here, $3,900. [v3] It's the same $132,000. The credit wiped out the U.S. tax on Japan, and it didn't touch the tax on anything Koala made at home.
@@ -120,16 +129,22 @@ list plain
 
 ```screen
 # Only an income tax can be a credit
+[left 70]
 table A foreign tax | Credit it? | Deduct it?
 - @x1 Income tax | Yes | ==@ch Instead, if you like==
 - @x2 Tax held back on interest | Yes | Instead, if you like
 - @x3 Sales tax or VAT | No | Yes
 - @x4 Tax on a dividend with the 100% deduction | No | No
+[right]
+image ship 1:1 w=340
 --- @cmp
 # The credit saves far more than a deduction
+[left 68]
 table Japan's $90,000 | What it saves this year
 - @y1 Deducted | @y1b! $18,900
 - @y2 Credited | @y2b! $63,000, and $27,000 to carry
+[right]
+image bakery 1:1 w=360
 ```
 
 Which foreign taxes can go in a basket? [x1] An income tax can, [x2] and so can a tax that's held back on interest, because it takes the place of one. [x3] A sales tax or a value-added tax can't. You deduct it, like any other cost. [x4] And with a dividend that gets the 100% deduction, you get nothing for the tax on it. The U.S. isn't taxing that dividend, so there's nothing to make up for. You may choose to deduct an income tax instead of taking the credit. [ch] But you choose once a year, and for all of them. [cmp] Is a deduction ever better? [y1] Take Japan's $90,000. If Koala deducts it, [y1b] it saves 21% of that, or $18,900. [y2] [y2b] With the credit, it saves $63,000, and it still has $27,000 to carry. So the credit is nearly always better.
@@ -138,12 +153,15 @@ Which foreign taxes can go in a basket? [x1] An income tax can, [x2] and so can 
 
 ```screen
 # Five steps to the credit
+[left 66]
 recap
 - @r1 Keep the income taxes | @r1b Other foreign taxes are deducted
 - @r2 Sort the income | @r2b General, passive, tested income
 - @r3 Take off the costs | @r3b With a share of the overhead
 - @r4 Find each lid | @r4b U.S. tax × basket ÷ everything
 - @r5 Take the smaller one | @r5b Then add up, and carry the rest
+[right]
+image hurdles 1:1 w=360
 ```
 
 So there are five steps. [r1] Keep the income taxes, [r1b] and deduct the others. [r2] Sort the income into baskets. [r2b] [r3] Take off the costs, [r3b] with a share of the overhead. [r4] Find the lid for each basket. [r4b] [r5] Then take the smaller number, the tax or the lid, [r5b] add them up, and carry the rest.

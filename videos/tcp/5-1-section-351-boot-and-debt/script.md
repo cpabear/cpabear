@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image deed-on-table 4:3 ;; A woman signing a deed at a table, with a new company's folder and an envelope of cash beside it
+image section-351-control 1:1 w=430
 [right]
 # Polar gives her three things for one deed
 table For Marisol's land | Amount
@@ -34,12 +34,15 @@ svg h=470
 text @rule Section 351 needs ==@rule+3.5 80% control== right afterward
 --- @b
 # The gain waits, and now it waits in two places
+[left 66]
 stack max=200 Marisol's stock in Polar
 - @b1 gray 60 $60,000 ;; The land's old basis
 - @b2 green 140 $140,000 ;; Gain, not taxed yet
 stack @c max=200 Polar's land
 - @c1 gray 60 $60,000 ;; The land's old basis
 - @c2 green 140 $140,000 ;; Gain, not taxed yet
+[right]
+image equal-shares 1:1 w=370
 ```
 
 Start with the stock. Say that it's all she gets, $200,000 of it, [own1] for land that cost her $60,000. That's a gain of $140,000. And when you trade one thing for another, you're usually taxed. But what really changed? She used to own the land, [own2] and now she owns a company that owns the land. In REG, the gain waited when somebody put land into a partnership, and it can wait here, too. [rule] The rule is Section 351, and it comes with a condition. The people who put in property have to control the company right afterward, with at least 80% of the stock. [own3] Marisol has all of it, so there's no tax today. [b] But look at her stock. [b1] It keeps the land's old basis, [b2] so the gain is still in there. [c] And Polar [c1] takes the same basis in the land, [c2] so it's in there, too.
@@ -61,6 +64,7 @@ Now the cash. With the stock, she hasn't cashed in anything. With this $30,000, 
 
 ```screen
 # A mortgage usually counts only above her basis
+[left 66]
 stack max=90 She owes $50,000
 - (mark) @n 60 Basis: $60,000
 - @m gray 50 $50,000 ;; Not taxed
@@ -69,6 +73,8 @@ stack @big max=90 If she owed $80,000
 - @u gray 60 $60,000 ;; Not taxed
 - @o green 20 $20,000 ;; Taxed now
 text @zero A basis can't go below zero
+[right]
+image tax-return 1:1 w=370
 ```
 
 Next, the mortgage. [m] Marisol owed $50,000, and now Polar does. Isn't that as good as cash? In a way, it is. But so much property comes with a loan on it that a lot of owners could never move into a company if this were taxed. So a mortgage usually isn't boot. [n] You only compare it with her basis. $50,000 is less than $60,000, so it doesn't add anything to her tax. [big] But what if she owed $80,000? [big2] Now it goes past her basis, [u] [o] by $20,000. And that part is taxed today. Here's why. The mortgage comes off the basis of her stock. If you take $80,000 off $60,000, you're below zero, and [zero] there's no such thing as a basis below zero. So whatever goes over is gain.
@@ -85,12 +91,15 @@ table With the $50,000 mortgage | Her stock | Polar's land
 - (total) @t Basis | $10,000 | @p $90,000
 --- @ck
 # The gain that is left should still be there
+[left 66]
 stack max=140 Her gain at the start: $140,000
 - @k2 green 110 $110,000 ;; Still waiting
 - @k1 gray 30 $30,000 ;; Taxed now
 stack @k3 max=140 Her stock: worth $120,000
 - @k5 green 110 $110,000 ;; Still waiting
 - @k4 gray 10 $10,000 ;; Basis
+[right]
+image refund-check 1:1 w=370
 ```
 
 Now go back to the $50,000 mortgage, and we'll find both bases. [b] They each start with her basis in the land. [c] From her stock, take off the cash, [d] and the mortgage. She's already had the benefit of both. [g] Then add the gain that she's taxed on, so it isn't taxed again. [t] That leaves $10,000. Polar's side is shorter. [g2] Her basis, plus the gain that she's taxed on. [p] $90,000. The cash and the mortgage don't come off there. And here's a way to check yourself. [ck] She started with a gain of $140,000. [k1] $30,000 of it is taxed, [k2] so $110,000 should still be waiting. Is it? [k3] Her stock is worth $120,000. [k4] Take off its basis, [k5] and there it is. If yours doesn't match, something got left out.
@@ -121,6 +130,7 @@ table tight Marisol gives | Worth | Basis
 - @c Cash | 30,000 |
 [right]
 countdown How much is taxed?
+image empty-lot 1:1 w=280
 ```
 
 Here's one for you. Start over, and forget about the mortgage. [l] She gives Polar the land, [k] and this time, a truck. It's worth less than her basis, so there's a loss in it. [x] [s] She gets $220,000 of stock, [c] and $30,000 of cash. How much is she taxed on? One hint. The cash isn't all for the land. [stop] Stop the video here, and work it out. [pause 8]
@@ -129,12 +139,15 @@ Here's one for you. Start over, and forget about the mortgage. [l] She gives Pol
 
 ```screen
 # Split the cash first, then test each asset
+[left 70]
 table | Land: 80% | Truck: 20%
 - @c Share of the cash | @c1 $24,000 | @c2 $6,000
 - @g Gain or loss | @g1 $140,000 | @g2 ($20,000)
 - (hl@t2) @t Taxed now | @t1 $24,000 | @t2 $0
 - @b Polar's basis | @b1 $84,000 | @b2 $70,000
 note @w If you got $30,000 ;; You treated the two as one
+[right]
+image gift-estate-vault 1:1 w=340
 ```
 
 You can't lump them together. Each one is its own trade, so split the cash by what they're worth. The land is 80% of the $250,000, and the truck is 20%. [c] [c1] So the land gets $24,000 of the cash, [c2] and the truck gets $6,000. [g] [g1] The land has plenty of gain, [t] [t1] so all of its $24,000 is taxed. [g2] The truck has a loss, [t2] so its $6,000 isn't taxed at all. She's taxed on $24,000. [w] If you got $30,000, you treated them as one thing. [b] And Polar takes them one at a time, too. [b1] The land's basis goes up by the $24,000, [b2] and the truck's stays where it was.
@@ -143,12 +156,15 @@ You can't lump them together. Each one is its own trade, so split the cash by wh
 
 ```screen
 # Find the gain first, and then the two bases
+[left 66]
 recap
 - @r1 Boot | @r1b Taxed, up to the gain
 - @r2 Debt | @r2b Taxed only above her basis
 - @r3 Debt with no business purpose | @r3b All of it is boot
 - @r4 Basis of her stock | @r4b Old basis - boot - debt + gain taxed
 - @r5 Polar's basis | @r5b Old basis + gain taxed
+[right]
+image deed 1:1 w=360
 ```
 
 Here it is on one screen. [r1] Boot is taxed, [r1b] up to the gain. [r2] A debt is taxed [r2b] only when it's more than her basis, [r3] unless there's no business purpose for it. [r3b] Then it's all boot. [r4] For her stock, take the old basis, [r4b] subtract what she's already gotten, and add the gain that's taxed. [r5] For the company, [r5b] take the old basis and add the gain. That's all.

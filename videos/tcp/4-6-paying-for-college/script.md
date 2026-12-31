@@ -10,7 +10,7 @@ bear: graduate
 ```screen
 # Which money should go first?
 [left 42]
-image college-bill 4:3 ;; A parent and a college student at a laptop on a couch, with a tuition bill and a half-packed suitcase between them
+image university 1:1 w=430
 [right]
 table Felix's year | 2027
 - @t Tuition, fees, and books | $15,000
@@ -18,10 +18,10 @@ table Felix's year | 2027
 - (total) @b The bill | $27,000
 --- @pots
 # Three places to find $27,000
-cards
-- @p1 :award: Scholarship ;; $8,000
-- @p2 :landmark: 529 plan ;; $40,000
-- @p3 :wallet: Ada's savings ;; Hers to spend
+cards h=180
+- @p1 ![gift-estate-vault] :award: Scholarship ;; $8,000
+- @p2 ![roth-trad-buckets] :landmark: 529 plan ;; $40,000
+- @p3 ![gift] :wallet: Ada's savings ;; Hers to spend
 ```
 
 It's August of 2027. Felix has moved to a cheaper college, and the bill is here. [t] It's $15,000 for tuition, fees, and books, [r] and $12,000 for his room and his meals. [b] That's $27,000. [pots] [p1] He has an $8,000 scholarship. [p2] His grandmother, Rosa, set up a 529 plan for him, and there's $40,000 in it. [p3] And his mother, Ada, has some savings. The easy way is to pay everything that's left from the 529 plan. It's tax-free, and it's done in five minutes. [title] It would also cost Ada $2,500. In this video, we'll match each dollar to the part of the bill that it should pay.
@@ -43,6 +43,7 @@ Each kind of help has its own list. [s] [s1] A scholarship is tax-free when it p
 
 ```screen
 # Let the 529 plan pay for the dorm
+[left 66]
 stack max=27 Felix's bill: $27,000
 - @b1 gray 15 $15,000 ;; Tuition, fees, and books
 - @b2 gray 12 $12,000 ;; Room and board
@@ -51,6 +52,8 @@ stack max=27 Who pays it
 - @c green 4 $4,000 ;; Savings
 - @p gray 15 $15,000 ;; 529 plan
 eq @sum From the 529 plan: $3,000 | + $12,000 | @free **= $15,000, tax-free**
+[right]
+image four-envelopes 1:1 w=370
 ```
 
 So let's line them up. [b1] [b2] Here's the bill, in two parts. [s] The scholarship goes first, and it pays for $8,000 of the tuition. That leaves $7,000 of tuition and books. [c] Now Ada pays for $4,000 of that from her own savings. It feels wrong, with all that money in the 529 plan. But those are the dollars that earn the credit, and $4,000 is all that it needs. [p] Then the 529 plan pays for everything else. [sum] That's the last $3,000 of tuition and books, and all $12,000 for his room and meals. [free] So she takes out $15,000, and none of it is taxed.
@@ -59,10 +62,13 @@ So let's line them up. [b1] [b2] Here's the bill, in two parts. [s] The scholars
 
 ```screen
 # $4,000 from savings brings back $2,500
+[left 68]
 table American opportunity credit | Ada's $4,000
 - @a 100% of the first $2,000 | $2,000
 - @b 25% of the next $2,000 | 500
 - (total) @c The credit | $2,500
+[right]
+image foreign-tax-baskets 1:1 w=360
 --- @inc
 # Ada's credit fades out from $80,000
 chart h=440 x=60..140 y=0..3000:1500 $ xt="60 $60K, 80 $80K, 90 $90K, 120 $120K, 140 $140K" right=200
@@ -78,6 +84,7 @@ REG covered how the credit works, so here it is in one line. [a] It's 100% of th
 
 ```screen
 # Only the growth can be taxed
+[left 70]
 stack max=40 Felix's 529 plan: $40,000
 - @g1 gray 24 $24,000 ;; What Rosa put in: 60%
 - @g2 green 16 $16,000 ;; Growth: 40%
@@ -85,6 +92,8 @@ table tight If Ada takes out $5,000 too much | Amount | Tax
 - @x What Rosa put in | @x1 $3,000 | @x2 None
 - @y Growth | @y1 $2,000 | @y2 Income
 - @w Extra 10% on the growth | @w1 $200 | ==@w2 Waived==
+[right]
+image cabin 1:1 w=340
 ```
 
 What if Ada takes out $20,000, not $15,000? Now $5,000 of it isn't covered by any part of the bill. Is all $5,000 taxed? [pause 1.5] No. [g1] Rosa put in $24,000, and she'd already paid tax on that. [g2] The other $16,000 is growth, and that's 40% of the account. Every withdrawal comes out in the same mix. [x] [x1] So $3,000 of the extra is just that money coming back, [x2] and it isn't taxed. [y] [y1] The other $2,000 is growth, [y2] and that's income. [w] Normally, there's also an extra 10% on the growth, [w1] and that would be $200. But Felix has a scholarship. [w2] The 10% doesn't apply up to the amount of a tax-free scholarship, and $5,000 is under his $8,000.
@@ -123,11 +132,14 @@ What if there wasn't a 529 plan? Families have two other places to go. [w] [w1] 
 
 ```screen
 # Match the bill, from the pickiest dollar down
+[left 66]
 recap
 - @r1 Scholarship | @r1b Tuition, fees, and books
 - @r2 Cash, up to $4,000 | @r2b More tuition, for the credit
 - @r3 529 plan | @r3b What's left, and room and board
 - @r4 Then check | @r4b No dollar of the bill used twice
+[right]
+image globe 1:1 w=360
 ```
 
 So here's the order. [r1] The scholarship [r1b] goes to tuition, fees, and books. [r2] The next $4,000 comes from cash, [r2b] if the family's income is low enough for the credit. [r3] The 529 plan [r3b] picks up the rest, with the room and the meals. [r4] And before you finish, [r4b] make sure that nothing on the bill got used twice.

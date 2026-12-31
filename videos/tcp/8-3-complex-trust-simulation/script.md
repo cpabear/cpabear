@@ -48,11 +48,14 @@ Here it is, in our practice exam view, and it's linked below the video. [exh] Th
 
 ```screen
 # Read the trust agreement first
+[left 68]
 table Exhibit | What it gives you
 - @p1 Trust instrument excerpts | Who must be paid, and where each fee goes
 - @p2 Fiduciary accounting summary | What came in, and what went out
 - @p3 Preparer's notes | Which income the fees come out of
 text @both The fees show up in ==@both+1.6 all three==
+[right]
+image banker 1:1 w=360
 ```
 
 Start with the trust instrument, which is just another name for the agreement. [p1] It tells you who has to be paid, where the capital gain goes, and which side pays each fee. [p2] The accounting summary has the amounts. Lena's isn't there, and that's on purpose, since you have to work it out. [p3] The preparer's notes tell you how to split the fees for tax. [both] So the fees are in all three exhibits, and most of the mistakes in this one come from the fees. Keep them straight, and you'll be fine.
@@ -68,6 +71,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image check 1:1 w=280
 ```
 
 Now you try it. [go] Open the link below the video. [time] Give yourself about 18 minutes, [no] and fill in every cell before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -171,12 +175,15 @@ The last three amounts are about what each person reports. Lena doesn't get to s
 ```screen
 strip 4
 # Everything the trust deducted shows up somewhere
+[left 68]
 table Taxable income | Amount
 - @v1 Lena: interest and dividends | $33,600
 - @v2 Theo: interest and dividends | 30,400
 - (total) @v3 What they report | $64,000
 text @v4 The trust's deduction: ==@v4+1 $64,000==
 strip done 4 @v4 Agrees at $64,000
+[right]
+image will 1:1 w=360
 ```
 
 Here's a good way to prove it. The trust deducted $64,000. Somebody has to report that. [v1] Lena's taxable interest and dividends come to $33,600. [v2] Theo's come to $30,400. [v3] Together, that's $64,000. [v4] It agrees with the deduction, to the dollar. If it doesn't, the usual reason is that somebody left the tax-exempt interest in on one side, and took it out on the other.
@@ -185,12 +192,15 @@ Here's a good way to prove it. The trust deducted $64,000. Somebody has to repor
 
 ```screen
 # Five habits for a complex trust
+[left 66]
 recap
 - @h1 Read who pays each fee | @h1b One was split, and one was not
 - @h2 Build DNI by kind | @h2b You need the pieces later
 - @h3 Pay the first tier first | @h3b Lena had to be paid
 - @h4 Take out tax-exempt income | @h4b $80,000 became $64,000
 - @h5 Match the deduction | @h5b To what they report
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 So take these with you. [h1] Read which side pays each fee, [h1b] because they're not always split the same way. [h2] Build DNI one kind of income at a time. [h2b] You'll need the pieces. [h3] The people who have to be paid go first, [h3b] and they use up DNI before anybody else does. [h4] Take the tax-exempt income out of the deduction. [h4b] That's the step that's easiest to miss. [h5] And match the deduction [h5b] to what the beneficiaries report.

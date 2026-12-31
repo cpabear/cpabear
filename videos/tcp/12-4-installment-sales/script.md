@@ -10,7 +10,7 @@ links: Gains and Losses on Asset Disposition: the chapter, its practice question
 
 ```screen
 [left 44]
-image cider-press 4:3 ;; An orchard owner watching a large wooden cider press being tied down on the back of a truck
+image delivery-truck 1:1 w=430
 [right]
 # Why is his gain more than his pay?
 table Jack sells his cider press | 2027
@@ -33,6 +33,7 @@ table Jack's field | Amount
 [right]
 cap Gross profit percentage
 eq @e1 $150,000 ÷ $250,000 | @e2 **= 60%**
+image seller-note 1:1 w=280
 --- @bars
 # So 60% of each payment is gain
 columns h=430 $ stacked
@@ -85,6 +86,7 @@ table Jack's cider press | Amount
 [right]
 cap Gain in each payment
 eq @e1 $30,000 ÷ $150,000 | @e2 **= 20%**
+image obbba-cost-recovery-flow 1:1 w=280
 --- @bars
 # In 2027, his gain is ahead of his cash
 svg h=560
@@ -110,11 +112,14 @@ Now you're ready for the press. [p] He's selling it for $150,000. [b] It cost $1
 
 ```screen
 # Some sales can't be spread out
+[left 68]
 table What is sold | When it's taxed
 - @a Inventory | All at once
 - @b Stock that trades on an exchange | All at once
 - @c Anything, at a loss | A loss isn't spread
 - @d Equipment, to a company he controls | Usually all at once
+[right]
+image qsbs-exclusion-shield 1:1 w=360
 ```
 
 This method isn't for everything. [a] Goods that he sells to customers are out. [b] So is stock that trades on an exchange, which he could turn into cash any day. [c] A loss is out, because this only spreads gains. [d] And be careful with anything that the buyer can depreciate. If Jack sells equipment to a company that he controls, it's usually treated as if he got all of the money in the first year.
@@ -131,14 +136,18 @@ table Jack's sale to Nell, 2027 |
 - @d Her cash price, 6 months on | $230,000
 [right]
 countdown How much more gain for Jack?
+image land-deal 1:1 w=280
 --- @done
 # Her cash counts as if Jack got it
+[left 68]
 table When Nell resells | Amount
 - @s1 The smaller of $230,000 and $250,000 | $230,000
 - @s2 Already paid to him | (50,000)
 - (total) @s3 Treated as paid to him now | $180,000
 - @s4 His gain on that, at 60% | ==@s4+0.8 $108,000==
 small @two A resale within 2 years of his sale to her
+[right]
+image oven 1:1 w=360
 ```
 
 What if the buyer is his daughter, Nell? Selling land to family on time is fine. But look at this. [a] She buys the field on the same terms, [b] so his percentage is 60%. [c] She pays the first $50,000, and he reports $30,000. [d] Then six months later, still in 2027, she sells it to a stranger for $230,000 in cash. So the family has all of the money, and Jack's gain is still waiting. How much more does he report this year? [stop] Stop the video here, and work it out. [pause 8] [done] [two] If a related buyer resells within two years, the law acts as if Jack got her money. [s1] Take the smaller of her price and his price. That's $230,000. [s2] He's already been paid $50,000, [s3] so that leaves $180,000. [s4] And 60% of that is $108,000. There are a few narrow exceptions, such as a resale after one of them dies.
@@ -147,11 +156,14 @@ What if the buyer is his daughter, Nell? Selling land to family on time is fine.
 
 ```screen
 # He can choose to be taxed now
+[left 68]
 table Report the whole gain now if | Because
 - @a His income is very low this year | The rate is, too
 - @b He has capital losses to use | They cover the gain
 - @c He expects higher rates later | Today's rate is better
 text @h He reports it all on a ==@h+1.4 return filed on time==
+[right]
+image moving 1:1 w=360
 ```
 
 One more choice. Jack can say no to all of this, and report the whole gain in the year of the sale. Why would anybody want to pay sooner? [a] Maybe this is a year with very little income, so the rate is low. [b] Maybe he has capital losses that would go to waste. [c] Or maybe he thinks that rates are going up. [h] He does it by reporting all of the gain on a return that's filed on time, and extensions count. But he can't change his mind later, unless the IRS agrees.
@@ -160,11 +172,14 @@ One more choice. Jack can say no to all of this, and report the whole gain in th
 
 ```screen
 # Four steps for a sale on time
+[left 64]
 list numbers
 - @r1 Take out the recapture ;; All of it in the year of the sale
 - @r2 Find the contract price ;; Price, less the mortgage, up to his basis
 - @r3 Divide the rest of the gain by it ;; That's the percentage
 - @r4 Multiply each payment ;; Plus any mortgage above basis, in year one
+[right]
+image marked-return 1:1 w=380
 ```
 
 So here's how to do any of these. [r1] Take out the recapture first, because it doesn't wait. [r2] Find the contract price. That's the price, less any mortgage that the buyer takes over, but only up to the basis. [r3] Divide what's left of the gain by that, [r4] and multiply each payment by the percentage. And if the mortgage is more than the basis, the extra is a payment in the first year.

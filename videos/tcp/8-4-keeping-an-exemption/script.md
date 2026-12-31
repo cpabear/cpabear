@@ -10,12 +10,15 @@ links: Tax-Exempt Organizations: the chapter, its practice questions, and a simu
 
 ```screen
 # Why did this school lose its exemption?
+[left 66]
 doc Bob Jones University v. United States ;; U.S. Supreme Court, 1983
 - @d1 What it was | A religious school
 - @d2 Its rule for students | No interracial dating
 - @d3 The IRS, in 1976 | Took away its exemption
 - @d4 The Court | The IRS was right
 - (hl@d5+1) @d5! The reason | Racial discrimination
+[right]
+image banker 1:1 w=360
 ```
 
 This is a real case. [d1] Bob Jones University was a religious school, and religion and education are both on the list of things that an exempt organization can be for. [d2] But it banned interracial dating and marriage. [d3] In 1976, the IRS took away its tax exemption. The university went to court, and in 1983, the case was decided by the Supreme Court. [d4] It said that the IRS was right. [d5] The ban was a form of racial discrimination. And to be exempt, an institution has to serve a public purpose, and it can't be contrary to established public policy. [title] So being on the list isn't enough. In this video, you'll learn how an organization wins its exemption, and what can take it away.
@@ -25,7 +28,7 @@ This is a real case. [d1] Bob Jones University was a religious school, and relig
 ```screen
 # What the papers say, and what it really does
 [left 44]
-image museum-in-a-mill 4:3 ;; An old wooden mill beside a creek, with a man on a ladder hanging a blank sign over the door
+image paper-mill 1:1 w=430
 [right]
 list plain
 - @o **The organizational test**
@@ -58,11 +61,14 @@ Next, he has to ask for it. [i] Say that the museum is formed on March 10, 2026.
 
 ```screen
 # A charity has to show that it is public
+[left 68]
 table What it can show | What it is
 - @k1 It is a church, a school, or a hospital | Public charity
 - @k2 At least one-third of its support is from the public | Public charity
 - @k3 At least 10% is, and other facts back it up | Public charity
 - @k4 None of these | Usually a private foundation
+[right]
+image charitable-floor-lanes 1:1 w=360
 --- @sup
 # Most of Ruth's gift is not public support
 stack max=600 Five years of support: $600,000
@@ -84,18 +90,24 @@ You saw in REG that a private foundation has stricter rules, so Sam wants a publ
 
 ```screen
 # This letter is worth protecting
+[left 66]
 doc IRS determination letter ;; Bear Creek Museum
 - @l1 Exempt under | Section 501(c)(3)
 - @l2 Effective | March 10, 2026
 - @l3 Status | Public charity
+[right]
+image donation 1:1 w=360
 --- @v0
 # What can void the letter?
+[left 68]
 table If the museum does this | How much is allowed
 - @v1 Takes part in a campaign | ==@v1b None==
 - @v2 Lets insiders have its earnings | ==@v2b None==
 - @v3 Lobbies for a law | Not a substantial part
 - @v4 Runs an unrelated business | Not its primary activity
 - @v5 Skips its annual return | Not 3 years in a row
+[right]
+image donation-jar 1:1 w=360
 ```
 
 When the IRS agrees, it sends a determination letter. [l1] The museum is exempt, [l2] back to the day that it was formed, [l3] and it's a public charity. Now, what can void that letter? [v0] For each one, ask how much is allowed. [v1] A friend of Sam's is running for mayor, and wants to use the museum's mailing list for free. Sam has to say no. A 501(c)(3) can't take any part in a campaign, for or against a candidate, [v1b] and there's no amount that's small enough. [v2] The same goes for letting its earnings go to insiders, like Sam or the board. That's called private inurement, [v2b] and there's no safe amount of that, either. [v3] Lobbying is different, because it's about a law, and not a candidate. The museum can do some, as long as it isn't a substantial part of what it does. Or it can elect a test with a dollar limit. [v4] It can run a business on the side, but if that turns into its primary activity, it fails that second test. [v5] And the last one is just paperwork, but it takes away a lot of letters.
@@ -158,11 +170,14 @@ Here's one from the chapter. A public charity might do four different things. Th
 
 ```screen
 # Which one has no safe amount?
+[left 64]
 answers
 - @ok Publishing a statement that endorses a candidate ;; Any part in a campaign is too much
 - @x1 Lobbying for a state literacy bill with 2% of its budget ;; A small part is allowed
 - @x2 Selling advertising in its monthly magazine ;; Taxed, but it keeps the exemption
 - @x3 Paying its director what similar charities pay ;; That is fair pay for the work
+[right]
+image museum-cafe 1:1 w=380
 ```
 
 It's the endorsement. [ok] That's taking part in a campaign, and one statement is enough. [x1] The bill is lobbying, and it's only 2% of the budget. That isn't a substantial part, so it's fine. [x2] Selling ads is a business, and the charity will probably pay tax on it. But it's a side business, so it keeps its exemption. [x3] And there's nothing wrong with paying a director. It's only a problem when it's more than the job is worth.

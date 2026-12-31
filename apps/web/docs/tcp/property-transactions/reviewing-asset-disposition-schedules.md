@@ -5,9 +5,13 @@ description: "Two review exercises: find and correct the errors in schedules of 
 
 # Review Exercise: Asset Disposition Schedules
 
+<Picture name="depreciation-recapture-bars" />
+
 A schedule of asset dispositions lists everything a business sold, traded, scrapped, or lost during the year, with the gain or loss on each. Tax software turns it into Form 4797, Form 6252, Form 4684, and Schedule D, and it computes recapture and netting without arithmetic errors, but only for the dispositions it is told about, at the amounts and asset types it is given. The errors that survive are input errors: a trade-in nobody entered, a sales price copied from the wrong line of a closing statement, book basis where tax basis belongs, a buyer who is the owner's own company.
 
 The TCP blueprint tests this review in two tasks at the **Analysis** skill level: "Review a schedule of asset dispositions for the current year and supporting documentation, including any source data used, to determine the completeness and accuracy of the amount and the character of the gain or loss recognized for tax purposes," and "Review and resolve discrepancies identified by automated diagnostic and validation checks to ensure the completeness and accuracy of the amount and character of a gain or loss reported on a tax return based on the source data used to prepare the return." Both rest on **Application** tasks: calculating §1231 gain and loss, §1245 and §1250 recapture, unrecaptured §1250 gain, the loss allowed on §1244 stock, and the gain on an installment sale, and identifying related parties.
+
+<Picture name="obbba-cost-recovery-flow" />
 
 This chapter works two exercises for tax year 2026, an individual with a sole proprietorship and a rental building and a C corporation, each with source data, a draft schedule, the software's messages, and a worked solution with the corrected forms. A checklist, exam tips, and a summary close the chapter. The exercises apply the method in [How to Review Asset Disposition Schedules](./how-to-review-asset-disposition-schedules.md), the page before this one: the three passes (completeness, accuracy, and character), the way to resolve the software's messages, the dispositions that need a closer look, and where each disposition goes on the forms. Form line numbers follow the IRS's draft 2026 Form 4797, as [Reference: Where Each Disposition Goes](./how-to-review-asset-disposition-schedules.md#reference-where-each-disposition-goes) explains. The rules are taught in [Gains and Losses on Asset Disposition](./gains-and-losses-on-asset-disposition.md), [Related Party Transactions](./related-party-transactions.md), and [Nontaxable Disposition of Assets](./nontaxable-disposition-of-assets.md); this chapter applies them.
 
@@ -16,6 +20,8 @@ This chapter works two exercises for tax year 2026, an individual with a sole pr
 ## Exercise 1: Logan {/* #exercise-1-logan */}
 
 {/* #EX-TCP-00004 */}
+
+<Picture name="bank-umbrella" />
 
 Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and owned a small office building that he leased to tenants. A staff accountant prepared his 2026 disposition schedule in tax software the firm adopted this year, converting its client files from another program. You are the reviewer.
 
@@ -36,6 +42,8 @@ Logan, who is single, runs Brown Bear Landscaping as a sole proprietorship and o
 | 2 | Skid steer (installment) | \$45,000 | \$80,000 | \$80,000 | \$45,000 |
 | 3 | Moon Bear Compost stock | \$0 | \$70,000 | | (\$70,000) |
 
+<Picture name="like-kind-bridge" />
+
 The building and land are on one line in Form 4797, Part I. For the skid steer, the draft Form 6252 uses a gross profit percentage of 100%, so \$15,000 of gain is reported in 2026 on Form 4797, line 4, and \$15,000 in each of 2027 and 2028. Form 4797, line 8 is a \$62,500 net §1231 gain, carried to Schedule D, line 11. The stock is a \$70,000 long-term capital loss on Form 8949, so Schedule D shows a \$7,500 net capital loss: \$3,000 deducted and \$4,500 carried to 2027. The software treated the truck trade as a like-kind exchange and put the new truck on the depreciation schedule at \$43,949, the old truck's basis plus the cash paid.
 
 ### Messages Raised by the Software {/* #messages-raised-by-the-software */}
@@ -54,6 +62,8 @@ Before reading the solution, work each message against the source data, then rea
 **Message 1: the sales price.** The draft used cash to seller, the price after commissions and after the mortgage payoff. Paying off Logan's own mortgage out of the proceeds does not reduce what he realized, and commissions belong in basis as an expense of sale. The gross sales price is the \$1,000,000 on Form 1099-S, split by the appraisal: \$800,000 for the building and \$200,000 for the land, with the \$50,000 of costs split the same way (\$40,000 and \$10,000). The building goes in Part III. The land goes in Part I, line 2, with a gain of \$200,000 - \$165,000 - \$10,000 = **\$25,000**.
 
 **No message: depreciation allowable.** A building listed for rent is in service even while vacant, so \$15,000 of depreciation was allowable in each of 2021 and 2022. Basis falls by that \$30,000 although it was never deducted, so the depreciation on line 24 is **\$187,500**, not \$157,500. Because it was missed on two consecutive returns, Logan can generally recover the \$30,000 by filing Form 3115 with his 2026 return, deducting it on Schedule E as a §481(a) adjustment. Without the method change, the deduction is lost but the basis reduction stands.
+
+<Picture name="share-price" />
 
 In Part III the building shows a gross sales price of \$800,000, cost plus expense of sale of \$625,000, depreciation of \$187,500, adjusted basis of \$437,500, and a gain of **\$362,500**. The depreciation was straight-line, so there is no §1250 recapture (line 28g is zero), and the whole gain passes through line 34 to line 6 as §1231 gain.
 
@@ -77,6 +87,25 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 | | Lookback | | \$25,000 | (\$25,000) | |
 | | **Total** | **\$393,551** | **\$51,051** | **\$362,500** | **(\$20,000)** |
 
+```drawing
+# Logan's corrected Form 4797 ordinary net and Schedule D rate layers
+text: Two figures showing Logan's corrected Form 4797 and Schedule D character split (Exercise 1). On Form 4797, Part II (line 20b), ordinary income totals $51,051: $31,051 truck recapture plus $45,000 skid steer recapture plus $25,000 5-year lookback minus $50,000 Section 1244 ordinary loss (single limit). On Schedule D (line 16), the $342,500 net long-term capital gain ($362,500 net Section 1231 gain minus $20,000 excess Moon Bear capital loss) splits into $162,500 unrecaptured Section 1250 gain taxed at up to 25% ($187,500 allowable depreciation minus the $25,000 lookback) and $180,000 taxed at 0%, 15%, or 20% (the $20,000 long-term stock loss reduces the lower-rate layer first).
+[left 52]
+cap Form 4797, Part II (Ordinary): $51,051
+table Component | Amount
+- Truck trade-in (§1245 recapture) | $31,051
+- Skid steer (§1245 recapture) | 45,000
+- 5-year §1231 lookback (line 13) | 25,000
+- Moon Bear stock (§1244 single cap) | (50,000)
+- (total) Net ordinary (line 20b; draft: $0) | $51,051
+[right]
+cap Schedule D (Net LTCG): $342,500
+stack max=342500 Draft was ($7,500) net capital loss
+- dark 162500 $162,500 ;; Max 25%
+- green 180000 $180,000 ;; 0/15/20% LTCG
+small $187,500 depr. - $25,000 lookback = $162,500 (max 25%); $200,000 - $20,000 LT loss = $180,000 (0/15/20%).
+```
+
 | Form line | Draft | Corrected |
 |---|---:|---:|
 | Form 4797, line 2 | \$47,500 | \$25,000 |
@@ -94,6 +123,28 @@ In Part III the building shows a gross sales price of \$800,000, cost plus expen
 | Schedule D, line 19, unrecaptured §1250 gain | \$0 | \$162,500 |
 
 The recapture on line 14 is the truck's \$31,051 plus the skid steer's \$45,000. Logan's \$342,500 net long-term capital gain is \$162,500 taxed at up to 25% and \$180,000 taxed at 0%, 15%, or 20%; the \$20,000 capital loss is long-term, so it offsets the lower-rate gain first, not the 25% gain. Recognized gain rose by \$401,051 in all: \$340,000 on the building and land (\$310,000 from the mortgage payoff and \$30,000 from allowable depreciation), \$31,051 from the trade-in, and \$30,000 of recapture pulled into 2026 from the installment years.
+
+```drawing
+# Logan's recognized gain bridge: draft to corrected (+$401,051)
+text: A running total reconciling Logan's net recognized gain across Form 4797 and Schedule D (Exercise 1). Starting from the draft's net loss of -$7,500 ($47,500 building and land, $15,000 skid steer installment, and -$70,000 Moon Bear stock), corrections add $310,000 for the omitted mortgage payoff on the building sale, $30,000 for two years of missed allowable depreciation while vacant, $31,051 for the omitted pickup truck trade-in (Section 1245 recapture, not Section 1031), and $30,000 of skid steer recapture pulled into 2026 from 2027 and 2028, reaching $393,551 total recognized gain (+$401,051).
+bridge h=360 $
+- (start) Draft // net | -7500
+- Mortgage // payoff | +310000
+- Allowable // depr. | +30000
+- Truck // trade-in | +31051
+- Skid steer // recapture | +30000
+- (total) green Corrected // net | 393551
+small Total recognized gain rose by $401,051: $51,051 net ordinary (Form 4797, line 20b) plus $342,500 net LTCG (Schedule D, line 16).
+[phone]
+table Logan recognized gain bridge | Amount
+- Draft net ($47.5k + $15k - $70k) | ($7,500)
+- Mortgage payoff omitted from price | 310,000
+- Missing allowable depr. (2021-2022) | 30,000
+- Omitted truck trade-in (§1245) | 31,051
+- Skid steer recapture pulled to 2026 | 30,000
+- (total) Corrected total (+$401,051) | $393,551
+small Split into $51,051 ordinary (Form 4797) and $342,500 net LTCG (Schedule D).
+```
 
 <MultipleChoice id="MCQ-TCP-00768">
 
@@ -135,6 +186,8 @@ Since 2018, a trade-in of a vehicle is a sale. Quinn sells the old truck for the
 
 {/* #EX-TCP-00005 */}
 
+<Picture name="marked-return" />
+
 Panda Industries Inc. is a calendar-year C corporation that makes outdoor furniture. Kai owns 80% of its stock, and unrelated investors own the rest. In 2026 Panda moved into a new plant and sold or lost several assets. A staff accountant built the disposition schedule from the book fixed-asset disposal report and entered every item on Form 4797, Part I.
 
 ### Source Data {/* #source-data-1 */}
@@ -154,6 +207,8 @@ Panda Industries Inc. is a calendar-year C corporation that makes outdoor furnit
 | 3 | Warehouse land | \$300,000 | \$215,000 | \$0 | \$85,000 |
 | 4 | Headquarters building and land | \$600,000 | \$750,000 | \$190,000 | \$40,000 |
 | | **Form 4797, Part I, line 2** | | | | **\$550,000** |
+
+<Picture name="calculator-tape" />
 
 Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net §1231 gain, carried to Schedule D (Form 1120), line 11, where it absorbs the whole \$500,000 capital loss carryover and leaves \$50,000 of capital gain net income. Part II is blank.
 
@@ -188,6 +243,26 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 | 5 | Forklift (casualty) | \$28,000 | \$28,000 | |
 | | **Total** | **\$988,000** | **\$540,000** | **\$448,000** |
 
+```drawing
+# Panda Industries: draft vs. corrected disposition schedule
+text: A comparison of Panda Industries' draft schedule against the corrected disposition schedule across all five items. The CNC router shifts from a $10,000 book loss to $330,000 Section 1245 ordinary income (100% bonus left zero tax basis). The warehouse building splits its $435,000 gain into $72,000 Section 291 ordinary income (20% of $360,000 depreciation) and $363,000 Section 1231 gain. The warehouse land stays $85,000 Section 1231 gain (the buyer's $500,000 assumed mortgage was properly included in the price). The headquarters sold to 80% owner Kai splits into $110,000 Section 1239 ordinary income on the building and a $70,000 disallowed Section 267 loss on the land (cannot net against the building). The omitted forklift fire adds $28,000 Section 1245 ordinary income. Total shifts from $550,000 Section 1231 ($0 ordinary) to $540,000 ordinary and $448,000 Section 1231.
+table Asset | Draft (all Part I) | Corrected treatment
+- CNC router | ($10,000) §1231 ;; Book basis used | **$330,000** ordinary ;; §1245 ($0 tax basis)
+- (hl) Warehouse building | $435,000 §1231 ;; Missing §291 | $72,000 ord. (§291) + $363,000 §1231 ;; 20% of $360k depr.
+- Warehouse land | $85,000 §1231 ;; Mortgage in price | $85,000 §1231 ;; Right as reported (note)
+- (hl) HQ (sold to 80% owner Kai) | $40,000 net §1231 ;; Land & bldg netted | **$110,000** ord. (§1239); $70k land loss disallowed (§267)
+- Forklift (fire, omitted) | $0 ;; Left off draft | $28,000 ordinary ;; §1245 (no §1033 election)
+- (total) Total reported | $550,000 §1231 ($0 ord.) | $540,000 ordinary + $448,000 §1231
+[phone]
+table Asset | Draft | Corrected
+- CNC router | ($10k) §1231 | $330k ord. (§1245)
+- (hl) Warehouse bldg | $435k §1231 | $72k §291 + $363k §1231
+- Warehouse land | $85k §1231 | $85k §1231 (correct)
+- (hl) HQ (to 80% Kai) | $40k §1231 | $110k §1239; $70k loss disallowed
+- Forklift (fire) | $0 omitted | $28k ord. (§1245)
+- (total) Total | $550k §1231 | $540k ord. / $448k §1231
+```
+
 | Form line | Draft | Corrected |
 |---|---:|---:|
 | Form 4797, line 2 | \$550,000 | \$85,000 |
@@ -200,7 +275,36 @@ Basis includes the expense of sale, as Form 4797 does. Line 8 is a \$550,000 net
 | **Form 1120, line 8, capital gain net income** | **\$50,000** | **\$0** |
 | Capital loss carryover to 2027 | \$0 | \$52,000 |
 
+<Picture name="note-swap" />
+
 The recapture on line 14 is the router's \$330,000, the §291 amount of \$72,000, and the forklift's \$28,000. Panda's gains in taxable income rise from \$50,000 to \$540,000, an increase of \$490,000, or \$102,900 of tax at 21%. Only \$438,000 of that is new gain: \$340,000 on the router, \$28,000 on the forklift, and \$70,000 from the land loss that can no longer offset the building's gain. The other \$52,000 comes from character. A corporation pays one rate on all its income, but only capital gains, including a net §1231 gain, can absorb a capital loss carryover. The net §1231 gain fell from \$550,000 to \$448,000, so \$52,000 of the carryover goes unused and carries to 2027 (it expires after 2029).
+
+```drawing
+# Panda Industries' taxable gain bridge (+$490,000) and stranded capital loss
+text: A running total and bar for Panda Industries Inc. (Exercise 2). Net gains in taxable income start at $50,000 on the draft ($550,000 Section 1231 gain minus $500,000 capital loss carryover), rise by $340,000 for the CNC router's zero tax basis, $28,000 for the omitted forklift fire gain, $70,000 for the disallowed Section 267 headquarters land loss, and $52,000 because the smaller $448,000 net Section 1231 gain strands $52,000 of the capital loss carryover, ending at $540,000 taxable gain (+$102,900 tax at 21%). A bar below shows Panda's $500,000 capital loss carryover: $448,000 offsets corrected net Section 1231 gain, while $52,000 cannot offset ordinary income and carries to 2027 (expiring after 2029).
+bridge h=340 $
+- (start) Draft // taxable | 50000
+- Router // tax basis | +340000
+- Forklift // casualty | +28000
+- HQ land // §267 loss | +70000
+- Stranded // carryover | +52000
+- (total) green Corrected // taxable | 540000
+stack max=500000 Panda's $500,000 capital loss carryover (offsets capital / §1231 gains only)
+- green 448000 $448,000 used ;; Against net §1231 gain
+- (hatch) 52000 $52,000 stranded ;; Carries to 2027
+small Character costs a C corp real tax when capital losses are present: $438,000 of new gain plus $52,000 of stranded carryover adds $102,900 of tax at 21%.
+[phone]
+table Panda taxable gain bridge | Amount
+- Draft net gain ($550k - $500k carryover) | $50,000
+- CNC router (tax basis $0 vs. book $340k) | 340,000
+- Omitted forklift casualty (§1245) | 28,000
+- HQ land loss disallowed (§267) | 70,000
+- Stranded capital loss carryover | 52,000
+- (total) Corrected taxable gain (+$102,900 tax) | $540,000
+stack max=500000 $500,000 capital loss carryover
+- green 448000 $448,000 used ;; Net §1231 gain
+- (hatch) 52000 $52,000 stranded ;; Carries to 2027
+```
 
 <MultipleChoice id="MCQ-TCP-00770">
 
@@ -254,6 +358,23 @@ The machine's \$100,000 gain is less than its depreciation, so all of it is §12
 Simulations plant a familiar set of errors: a sales price copied from cash to seller, book basis instead of tax basis, a trade-in or casualty left off, recapture spread over installment payments, a building in Part I with no unrecaptured §1250 gain (individuals) or §291 amount (corporations), a lookback ignored, a §1244 loss treated as capital, and a sale to an owner reported like any other sale. Read the buyer's name on every sale and the prior years' §1231 results before you accept any character. Expect at least one message that is right as reported, such as a mortgage assumed by the buyer included in the price, and expect corrections to cascade: the lookback shrinks the 25% gain, a trade-in changes the new asset's basis, and a change in character changes how much of a capital loss carryover is used.
 
 :::
+
+```drawing
+# Software diagnostic clearance workflow
+text: A three-stage workflow for clearing tax software messages and catching silent errors. First, trace every validation check or diagnostic message to its source document (Form 1099-S, closing statement, tax fixed-asset ledger, purchase invoice, or insurance letter). Second, branch based on what the document proves: if there is an input error (such as cash to seller instead of gross price, book basis instead of tax basis, or an omitted trade-in or casualty), fix the underlying input and recompute without ever overriding a computed line; if the entry is right as reported (such as Panda's gross price including an assumed mortgage), keep it and write a workpaper note citing the source document. Third, after all messages clear, run a silent-error sweep for issues software cannot detect: buyer relationships (Sections 267 and 1239), prior 5-year Section 1231 losses, missed depreciation allowable, and Section 1244 stock eligibility.
+svg h=425
+<g><rect x="0" y="130" width="380" height="170" rx="8" fill="#e4e7eb" /><text x="24" y="182" font-weight="500" style="font-size:32px">1. Trace message</text><text class="ax" x="24" y="226" style="font-size:27px">Pull source document</text><text class="ax" x="24" y="264" style="font-size:27px">(1099-S, ledger, contract)</text></g>
+<g><rect x="470" y="20" width="520" height="170" rx="8" fill="#d3ffd9" /><path d="M470 24V186" stroke="#00ab4f" stroke-width="6" /><text x="498" y="72" font-weight="500" style="font-size:32px">2a. Input error confirmed</text><text class="ax" x="498" y="116" style="font-size:27px">Correct the underlying input and</text><text class="ax" x="498" y="154" style="font-size:27px">recompute (never override a total)</text></g>
+<g><rect x="470" y="240" width="520" height="170" rx="8" fill="#d5d9de" /><path d="M470 244V406" stroke="#8a919b" stroke-width="6" /><text x="498" y="292" font-weight="500" style="font-size:32px">2b. Right as reported</text><text class="ax" x="498" y="336" style="font-size:27px">Leave entry intact and write a</text><text class="ax" x="498" y="374" style="font-size:27px">workpaper note citing the source</text></g>
+<g><rect x="1095" y="110" width="585" height="210" rx="8" fill="#d3ffd9" /><path d="M1095 114V316" stroke="#4cc983" stroke-width="6" /><text x="1123" y="164" font-weight="500" style="font-size:32px">3. Sweep for silent errors</text><text class="ax" x="1123" y="210" style="font-size:27px">Buyer relationship (§267 / §1239)</text><text class="ax" x="1123" y="248" style="font-size:27px">Prior 5-yr §1231 lookback returns</text><text class="ax" x="1123" y="286" style="font-size:27px">Allowable depr. &amp; §1244 eligibility</text></g>
+<g fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M380 215H425V105H462M451 95L462 105L451 115" /><path d="M425 215V325H462M451 315L462 325L451 335" /><path d="M990 105H1042V215H1087M1076 205L1087 215L1076 225" /><path d="M990 325H1042V215" /></g>
+small Examples: Panda's $1,200,000 gross price (with $500,000 assumed mortgage) takes path 2b; Logan's $640,000 cash-to-seller error takes path 2a.
+[phone]
+list numbers
+- Trace every software message to its source ;; Pull the Form 1099-S, closing statement, tax fixed-asset ledger, or contract
+- Fix input errors or document correct items ;; Input wrong: change the input and recompute (never override). Right as reported (e.g., Panda's assumed mortgage): add a workpaper note
+- Sweep for silent errors software misses ;; Check buyer names (§267 and §1239), prior 5-year §1231 losses, allowable depreciation, and §1244 stock
+```
 
 <MultipleChoice id="MCQ-TCP-00772">
 

@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image last-day-at-polar 4:3 ;; An owner taking the company's sign down from the front of a small office on the last day
+image lastday 1:1 w=430
 [right]
 # Marisol is closing Polar Inc.
 table What Polar has | Amount
@@ -26,12 +26,15 @@ A few videos ago, Marisol traded her land for stock in Polar, and most of her ga
 
 ```screen
 # The company is taxed as if it sold the land
+[left 68]
 bridge h=400 $
 - @v (start) What the land is worth | 390000
 - @b Polar's basis | -90000
 - @g (total) green Polar's gain | 300000
 eq @t1 $300,000 | @t2 × 21% | @t3 **= $63,000**
 text @c Cash left for Marisol: $83,000 - $63,000 = ==@c2 $20,000==
+[right]
+image section-351-control 1:1 w=370
 ```
 
 Start with the company, because its tax comes out of what she gets. When a corporation closes and gives away what it has, it's taxed as if it sold every piece. [v] The land is worth $390,000. [b] Polar's basis is $90,000, from that first trade with Marisol. [g] So it has a gain of $300,000. Nobody bought anything, and it doesn't matter. This is the last chance to tax the company, because tomorrow there won't be one. [t1] A corporation pays 21%, [t2] [t3] so that's $63,000. [c] And it has to pay that before it closes, out of the $83,000. [c2] That leaves $20,000 of cash for Marisol.
@@ -80,10 +83,13 @@ note @c She gets $20,000 of cash, and owes $95,200 ;; @c2 Her basis in the land 
 
 ```screen
 # When the company closes, a loss counts, too
+[left 68]
 eq @w $10,000 value | @w2 - $60,000 basis | @w3 **= $50,000 loss**
 table If Polar gives away an old machine | Loss it can use
 - @a As a dividend | @a1 $0
 - @b When it closes | @b1 ==@b1+0.6 $50,000==
+[right]
+image milk-dividend 1:1 w=360
 --- @m
 # But not if she put it in just before the end
 timeline 0..8 pad=170 w=440
@@ -110,6 +116,7 @@ table What we know | Amount
 - @s Wren's basis in her stock | $90,000
 [right]
 countdown Find three numbers
+image equal-shares 1:1 w=280
 ```
 
 Your turn, with a debt this time. Wren owns all of another C corporation, and she's closing it. [v] It has a building that's worth $500,000, [b] with a basis of $180,000. [m] There's a $150,000 mortgage, and Wren takes it over. [s] Her basis in the stock is $90,000. The company has just enough cash to pay its own tax, so there's nothing else for her. Find the company's gain, Wren's gain, and her basis in the building. [stop] Stop the video here, and work it out. [pause 8]

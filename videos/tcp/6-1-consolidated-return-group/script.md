@@ -9,7 +9,7 @@ bear: high-five
 
 ```screen
 [left 42]
-image bakery 4:3 ;; A company owner in a bakery that has just opened, with trays of bread behind the counter and hardly any customers
+image bakery 1:1 w=430
 [right]
 # One loss, and $63,000 of tax
 table tight 2026 | Two returns | One return
@@ -47,20 +47,26 @@ svg h=640
 
 ```screen
 # It takes 80% of the votes, and 80% of the value
+[left 66]
 stack max=100 Koala's votes in the shops
 - @v1 gray 85 85%
 - (mark) @v 80 80%
 stack max=100 Koala's share of their value
 - @w1 green 70 70%
 - (mark) @w 80 80%
+[right]
+image oven 1:1 w=370
 --- @add
 # Shares held inside the group add up
+[left 66]
 stack max=100 Who owns the trucking company?
 - @j1 gray 50 50% ;; Koala Inc.
 - @j2 green 40 40% ;; The bakery
 - @j3 (hatch) 10 10% ;; Outsiders
 - (mark) @j4 80 80%
 text @pre Plain preferred stock that can't vote ==@pre+1.2 doesn't count at all==
+[right]
+image two-books 1:1 w=370
 ```
 
 Here's the test. You need a parent at the top, and it has to be a corporation. For each company below it, the group needs [v] at least 80% of the votes, [w] and at least 80% of the value. Both. So try it on the shops. [v1] 85% of the votes is plenty. [w1] But 70% of the value isn't enough, so the shops don't pass. [add] The trucking company looks worse at first. Nobody owns 80% of it. [j1] Koala has half. [j2] But the bakery has 40%, and the bakery's already in the group. So its shares count, too. [j4] Together, that's 90%, [j3] and it doesn't matter that outsiders have the rest. [pre] One more thing. Some companies have plain preferred stock, with a fixed dividend and payoff, no vote, and no way to turn it into common. Leave that out when you count.
@@ -109,9 +115,12 @@ doc Form 1122 ;; A subsidiary's consent
 - @g2 The trucks | Signed
 --- @next
 # Only the list goes in again
+[left 70]
 table Attached to Form 1120 | 2026, the first year | 2027
 - @h1 Form 851 | Yes | Yes
 - @h2 Form 1122 | One for each subsidiary | @h3 None
+[right]
+image foreign-tax-baskets 1:1 w=340
 ```
 
 How do they elect it? They just do it. Koala files one Form 1120 for everybody, by its own due date, with extensions. After that date, they can't take it back. Two forms go with it. [f1] Form 851 is the list of who's in the group, [f2] and how much of each one [f3] the group owns. [g1] The other is Form 1122, and that's a consent. [g2] Each subsidiary signs one. Does Koala sign one, too? No. The parent consents by filing the return. [next] Now jump ahead a year. [h1] The list goes in again, because Form 851 goes with the return every year. [h2] But a consent is only for the first year. [h3] In 2027, nobody signs one, not even a company that joins that year.
@@ -120,17 +129,23 @@ How do they elect it? They just do it. Koala files one Form 1120 for everybody, 
 
 ```screen
 # It is easy to get in, and hard to get out
+[left 64]
 list numbers
 - @c1 Keep filing together ;; Until the IRS lets them stop
 - @c2 Nobody is left out ;; Every company that fits is in
 - @c3 One tax year ;; The parent's
 - @c4 One voice with the IRS ;; The parent's, too
+[right]
+image globe 1:1 w=380
 --- @irs
 # How much can the IRS take from the trucks?
+[left 66]
 stack max=90 The group owes $90,000 more for 2026
 - @o2 gray 81 $81,000 ;; Everybody else
 - @o1 green 9 $9,000 ;; The trucks
 text @all! ==@all+0.6 All $90,000==, because each member owes the whole tax
+[right]
+image passport 1:1 w=370
 ```
 
 So what have they agreed to? [c1] They have to keep filing together, until the IRS gives them permission to stop, and it needs a good reason. [c2] Nobody can be left out. If a company passes the test, it's on the return, even if it would rather save its loss for itself. [c3] Everyone uses the parent's tax year, [c4] and the parent does all of the talking with the IRS. Then there's the big one. [irs] Say that the IRS looks at 2026, and the group owes $90,000 more. [o2] The members have an agreement among themselves, [o1] and the trucking company only pays 10% of any tax. So how much can the IRS collect from the trucking company? [pause 1.5] [all] All of it. Every company that was a member at any time in the year owes the entire tax. Their agreement only matters between themselves.

@@ -7,6 +7,8 @@ description: "Retirement plans, investment risk, education funding, insurance, a
 
 ## Introduction {/* #introduction */}
 
+<Picture name="university" />
+
 Personal financial planning is where TCP looks past the current year's return. A CPA reviewing a client's Form 1040 sees the retirement contributions, the investment income, the tuition payments, and the insurance premiums, and is often the first adviser to notice that a different choice would leave the client better off. The blueprint tests that role. You need to know the advantages and disadvantages of retirement plans, investments, education funding tools, and insurance, and to understand how ownership and beneficiary designations decide who receives an asset at death. You also need to prepare comparison schedules and compute after-tax returns. This chapter takes those topics in that order.
 
 ---
@@ -25,6 +27,8 @@ Every retirement account answers the same three questions: are contributions mad
 | **Distributions** | Ordinary income, except the part that returns nondeductible basis |
 | **Required minimum distributions (RMDs)** | Must begin by April 1 of the year after the owner reaches the applicable age (73, rising to 75 for people born in 1960 or later) |
 | **Early withdrawal** | 10% additional tax before age 59½, with exceptions such as disability, qualified higher education expenses, and up to \$10,000 for a first home |
+
+<Picture name="roth-trad-buckets" />
 
 An exception to the additional tax covers only the amount that meets it. The education exception, for example, applies up to the qualified higher education expenses the owner pays that year for the owner, a spouse, a child, or a grandchild; the rest of an early withdrawal still bears the 10%. None of the exceptions changes the income tax: a distribution of deductible contributions and earnings is ordinary income whatever it pays for.
 
@@ -76,11 +80,15 @@ Kim is 45, so the withdrawal is not qualified even though her first Roth IRA was
 
 #### Roth Conversions {/* #roth-conversions */}
 
+<Picture name="ira-shares" />
+
 A **Roth conversion** moves money from a traditional IRA into a Roth IRA. The client pays income tax on it now so that it and its later earnings can come out tax-free. Anyone can convert: the income limits that keep high earners from contributing to a Roth IRA directly do not apply to conversions.
 
 The amount converted is ordinary income, except the part that returns nondeductible basis, and that part is figured pro rata, not by tracing. Basis is spread over the combined value of **all** of the owner's traditional, SEP, and SIMPLE IRAs at the end of the year, plus what was converted or distributed during the year. That is the catch in a "backdoor Roth," a nondeductible contribution to a traditional IRA that is converted at once: if the owner has other pretax IRA money, most of the conversion is taxable. The conversion itself never bears the 10% additional tax, and since 2018 a conversion cannot be undone.
 
 > **Example:** Sam, age 40, earns too much to contribute to a Roth IRA. In 2026 Sam makes a \$7,000 nondeductible contribution to a traditional IRA and converts it the same month. Sam also has a rollover IRA from a former employer's 401(k), all pretax, worth \$63,000 at year-end. Sam's \$7,000 of basis is 10% of the \$70,000 total (\$63,000 plus the \$7,000 converted), so only \$700 of the conversion is tax-free, and \$6,300 is ordinary income.
+
+<Picture name="retired" />
 
 Converted money then comes out of the Roth IRA after regular contributions and before earnings. Because it was taxed when converted, it is not taxed again. But each conversion starts its own five-year period, beginning January 1 of the year of the conversion, and an owner under 59½ who withdraws converted money within that period owes the 10% additional tax on the part that was taxable at conversion. Without that rule, an owner could convert and withdraw at once to avoid the additional tax on a traditional IRA withdrawal.
 
@@ -165,6 +173,8 @@ A 401(k) plan may lend a participant up to the lesser of \$50,000 or the greater
 
 #### Rollovers and Mandatory Withholding {/* #rollovers-and-mandatory-withholding */}
 
+<Picture name="coin-sprout" />
+
 When an employee leaves a job, the 401(k) balance can stay in the plan, move to a new employer's plan, or move to an IRA, and how it moves matters. In a **direct rollover**, the plan pays the money straight to the IRA or the new plan, and nothing is withheld or taxed. If the plan pays the money to the employee instead, it must withhold **20%** for federal income tax. The employee then has **60 days** to deposit the distribution in an IRA or another plan, and to roll over all of it, the employee must replace the 20% withheld from other money. Whatever is not deposited is a taxable distribution and, for an employee under 59½, also bears the 10% additional tax. The amount withheld is credited against the year's tax like any other withholding.
 
 One exception to the additional tax belongs to employer plans alone. An employee who leaves the job in or after the year he or she turns 55 owes no additional tax on distributions from that employer's plan. IRAs have no such exception, so a 56-year-old retiree who will need money soon may do better to leave it in the 401(k) than to roll it to an IRA first.
@@ -189,6 +199,8 @@ The plan withholds 20% of a distribution paid to the employee, but the whole \$1
 </MultipleChoice>
 
 ### Annuities {/* #annuities */}
+
+<Picture name="estate" />
 
 An **annuity** is a contract, usually with an insurance company, that exchanges a lump sum or a series of premiums for a stream of payments. A nonqualified annuity, bought with after-tax money outside a retirement plan, has no contribution limit and grows tax-deferred.
 
@@ -267,6 +279,8 @@ In a defined contribution plan such as a 401(k), the employer promises a contrib
 
 #### SEP and SIMPLE IRAs {/* #sep-and-simple-iras */}
 
+<Picture name="coin-box" />
+
 Many small employers skip the cost and paperwork of a 401(k) and offer a plan built on IRAs instead. Both kinds below are defined contribution plans, so employees bear the investment risk, and in both, every contribution is fully vested at once.
 
 A **simplified employee pension (SEP)** is funded by the employer alone. Each year the employer may contribute up to 25% of each eligible employee's compensation, within an indexed dollar limit, but it must contribute the same percentage for every eligible employee, the owner included. Contributions are discretionary, so the employer can skip a lean year. For a self-employed owner, the 25% works out to 20% of net self-employment earnings after the deduction for half of self-employment tax.
@@ -274,6 +288,31 @@ A **simplified employee pension (SEP)** is funded by the employer alone. Each ye
 A **SIMPLE IRA** is for employers with 100 or fewer employees. Employees defer salary into it, up to an indexed limit below the 401(k) limit, and each year the employer must make one of two contributions: a dollar-for-dollar match of each employee's deferrals up to 3% of that employee's compensation, or a 2% nonelective contribution for every eligible employee, whether or not the employee defers. Withdrawals follow the IRA rules, with one difference: during the first 2 years of an employee's participation, the additional tax on an early withdrawal is **25%** instead of 10%.
 
 > **Example:** Grizzly Inc.'s SIMPLE IRA plan uses the 3% match. Lee earns \$50,000 and defers \$4,000, so Grizzly matches \$1,500, 3% of Lee's pay. Had Lee deferred \$1,000, the match would be \$1,000. Under the 2% nonelective option, Grizzly would contribute \$1,000 for Lee however much Lee deferred.
+
+```drawing
+# Employer retirement plans: funding, limits, and best fit
+text: A four-row comparison schedule of employer retirement plans. A 401(k) allows employee deferrals up to an indexed limit (plus age 50 and 60 to 63 catch-ups) and optional employer matching, with employee investment risk, Roth and loan options, and vesting on employer contributions. A SEP IRA is funded solely by discretionary employer contributions up to 25% of pay (20% of net self-employment earnings), immediately vested, suited to self-employed and small firms. A SIMPLE IRA is for employers with 100 or fewer employees, combining employee deferrals with a mandatory 3% match or 2% nonelective contribution, immediate vesting, and a 25% early withdrawal penalty in the first 2 years. A defined benefit pension is employer-funded to pay a formula benefit based on service and pay, with the employer bearing investment risk.
+table Plan | Who funds it | Key limit or formula | Best fit
+- **401(k)** | Employee + optional match | Indexed deferral (+ age 50, 60-63 catch-ups) | Larger firms; Roth and loan options
+- **SEP IRA** | Employer only (discretionary) | Up to 25% of pay (20% net SE), equal % | Self-employed or flexible small firms
+- **SIMPLE IRA** | Employee + mandatory employer | Lower deferral + 3% match or 2% nonelective | 100 or fewer staff (25% 2-yr penalty)
+- **Defined benefit** | Employer (actuarial) | Formula: years of service × pay | Stable firms; employer bears risk
+small In SEP and SIMPLE IRAs, all contributions vest immediately. In defined contribution plans, employees bear investment risk.
+[phone]
+buckets
+- 401(k) ;; Larger employers
+  - Employee deferrals (+ age 50, 60-63 catch-ups) and optional match
+  - Roth option and loans; employee bears investment risk
+- SEP IRA ;; Self-employed or small firms
+  - Employer only, discretionary, up to 25% of pay (20% net SE)
+  - Same % for all eligible staff; 100% vested at once
+- SIMPLE IRA ;; 100 or fewer employees
+  - Employee deferrals + mandatory 3% match or 2% nonelective
+  - 100% vested; 25% early penalty in first 2 years
+- Defined benefit ;; Traditional pension
+  - Employer funded to pay formula (service × pay)
+  - Employer bears investment risk; generally not portable
+```
 
 <MultipleChoice id="MCQ-TCP-00185">
 
@@ -311,6 +350,8 @@ Lee first participated in September 2025 and withdrew in June 2026, within the 2
 
 ### Preparing a Retirement Plan Comparison Schedule {/* #preparing-a-retirement-plan-comparison-schedule */}
 
+<Picture name="tilted-scale" />
+
 The blueprint asks you to prepare a schedule that helps a client choose among plans. The core of most schedules is an after-tax comparison of pretax and Roth contributions. The rule is simple: if the tax rate at withdrawal will be lower than the rate today, the pretax account wins; if it will be higher, the Roth wins; if the rates are the same, the two come out equal.
 
 > **Example:** Drew, a Sloth Security employee, can put \$10,000 of salary into either a traditional 401(k) or a Roth 401(k). Drew's marginal rate is 32% today and is expected to be 22% in retirement. Assume the investments double before withdrawal.
@@ -327,6 +368,24 @@ The blueprint asks you to prepare a schedule that helps a client choose among pl
 > The traditional 401(k) wins because Drew deducts at 32% and pays tax at 22%. If Drew's rate in retirement were also 32%, both columns would end at \$13,600.
 
 A complete schedule adds the other rows a client cares about: each plan's contribution limit, the employer match and vesting schedule, RMD rules, access to money before retirement (loans and early withdrawal exceptions), and investment choices and fees. Non-tax factors often tip the decision. A Roth account has no lifetime RMDs, gives tax diversification when future rates are uncertain, and shelters more money when the client already contributes the maximum, because the limit applies to after-tax dollars.
+
+```drawing
+# Traditional versus Roth after-tax wealth across retirement tax rates
+text: A comparison based on Drew's $10,000 of salary at a 32% current marginal rate, assuming the investment doubles before withdrawal. The Roth 401(k) invests $6,800 after tax, doubles to $13,600, and comes out tax-free in every scenario. The traditional 401(k) invests $10,000 pretax and doubles to $20,000, leaving $15,600 after tax if the retirement rate falls to 22%, tying at $13,600 if the rate stays 32%, and falling to $12,600 if the rate rises to 37%.
+columns h=440 $
+- (legend) gray Traditional 401(k)
+- (legend) green Roth 401(k)
+- Lower rate // (22% later) | 15600 | 13600
+- Same rate // (32% later) | 13600 | 13600
+- Higher rate // (37% later) | 12600 | 13600
+small Drew's $10,000 salary at a 32% current rate, doubling before withdrawal. Lower future rate favors pretax; higher future rate favors Roth.
+[phone]
+table Retirement rate | Traditional | Roth
+- Lower (22%) | **$15,600** | $13,600
+- Same (32%) | $13,600 | $13,600
+- Higher (37%) | $12,600 | **$13,600**
+small Drew's $10,000 salary at a 32% current rate, doubling before withdrawal.
+```
 
 <MultipleChoice id="MCQ-TCP-00187">
 
@@ -388,6 +447,8 @@ When a bond matures or pays interest, the cash has to be invested again, and if 
 | **Municipal bonds** | Interest rate risk; generally low credit risk for general obligation bonds | Interest generally **exempt from federal income tax** (and often from state tax in the issuing state); interest on private activity bonds is an AMT preference |
 | **U.S. Treasury securities** | Minimal credit risk; interest rate risk rises with maturity | Interest taxed federally but exempt from state and local tax |
 
+<Picture name="coin-jar" />
+
 For equities, the timing of the tax matters as much as the rate. Appreciation is not taxed until the stock is sold, and appreciation still held at death escapes income tax entirely because the heirs' basis steps up to fair market value.
 
 State tax can change the ranking of bonds. Federal law bars states from taxing interest on U.S. Treasury securities, and most states tax interest on other states' municipal bonds while exempting their own. So a Treasury is taxed at the federal rate alone, an out-of-state municipal bond at the state rate alone, an in-state municipal bond at neither, and a corporate bond at both.
@@ -427,7 +488,27 @@ $$\text{Tax-Equivalent Yield} = \frac{\text{Tax-Exempt Yield}}{1 - \text{Margina
 >
 > The municipal bond gives the higher after-tax return despite its lower stated yield.
 
+<Picture name="parent-child" />
+
 High-income investors may also owe the 3.8% net investment income tax on taxable interest, dividends, and gains (MAGI above \$200,000, or \$250,000 for joint filers). It does not apply to tax-exempt interest, so it widens the municipal bond's advantage. If Jordan owes it, the corporate bond's after-tax return falls to 5% × (1 - 0.408) = 2.96%.
+
+```drawing
+# Municipal versus corporate bond yields in the 37% bracket
+text: Two column charts on the same percentage scale comparing Jordan's 5.00% corporate bond and 3.50% municipal bond in the 37% tax bracket. On the left, after-tax yield: the corporate bond nets 3.15% after 37% income tax (and 2.96% if the 3.8% NIIT also applies), while the tax-exempt municipal bond keeps its full 3.50%. On the right, pre-tax yield comparison: the 3.50% municipal bond has a tax-equivalent yield of 5.56% (3.50% divided by 0.63), beating the corporate bond's 5.00% stated yield.
+[left 55]
+cap After-tax yield
+columns h=420 max=6
+- gray Corporate // (37% tax) | 3.15%
+- dark Corporate // (+3.8% NIIT) | 2.96%
+- green Municipal // (tax-exempt) | 3.50%
+small Corporate: 5.00% × (1 - tax rate)
+[right]
+cap Pre-tax equivalent yield
+columns h=420 max=6
+- gray Corporate // stated | 5.00%
+- green Municipal // tax-equivalent | 5.56%
+small Municipal TEY: 3.50% ÷ (1 - 0.37)
+```
 
 <MultipleChoice id="MCQ-TCP-00190">
 
@@ -462,6 +543,8 @@ The blueprint covers four ways to pay for postsecondary education: qualified tui
 | **K-12 expenses** | Up to \$20,000 a year starting in 2026 (was \$10,000). Since July 2025, these cover more than tuition: books, curriculum, online materials, tutoring, test fees, dual enrollment, and educational therapies. |
 | **Nonqualified distributions** | The earnings portion is ordinary income plus a 10% additional tax. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability. |
 | **Flexibility** | Change the beneficiary to another family member; roll over to an ABLE account for a beneficiary with a disability (made permanent by OBBBA); or roll limited amounts into the beneficiary's Roth IRA once the account is 15 years old (up to \$35,000 over the beneficiary's lifetime, within the annual Roth limit) |
+
+<Picture name="student" />
 
 Every distribution is part contributions and part earnings, in the same proportion as the whole account. If an account worth \$30,000 holds \$10,000 of earnings, one-third of any distribution is earnings. When a distribution is not used for qualified expenses, only that earnings portion is taxable, and only it can bear the 10% additional tax; the contributions come back tax-free because they were made with after-tax dollars.
 
@@ -533,6 +616,8 @@ A Trump account can receive \$5,000 of contributions a year (indexed only after 
 
 ### Coordinating 529 Plans with Education Credits {/* #coordinating-529-plans-with-education-credits */}
 
+<Picture name="hospital" />
+
 The same expenses cannot support both a tax-free 529 distribution and an education credit. A common plan is to pay \$4,000 of tuition from other funds, which earns the full \$2,500 American opportunity tax credit, and pay the remaining costs from the 529.
 
 | Feature | American Opportunity Tax Credit (AOTC) | Lifetime Learning Credit (LLC) |
@@ -546,6 +631,16 @@ The same expenses cannot support both a tax-free 529 distribution and an educati
 A missing SSN or EIN is treated as a math error, so the IRS can deny the credit without an audit.
 
 Put precisely, the expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time) less tax-free scholarships and less the expenses used to figure an education credit. Room and board never counts for the AOTC, so it is usually the first thing to pay from the 529.
+
+```drawing
+# Coordinating scholarships, education credits, and a 529 plan
+text: A bar showing how $20,000 of annual college costs (tuition, fees, and room and board) are assigned without double-dipping. First, $6,000 is covered by a tax-free scholarship. Second, $4,000 of tuition is paid from other funds to earn the full $2,500 American opportunity tax credit. Third, the remaining $10,000 of tuition and room and board supports a tax-free 529 withdrawal. For the lifetime learning credit, set aside up to $10,000 of tuition for the $2,000 maximum credit instead.
+stack max=20000 Illustrative $20,000 annual college bill (no double-dipping)
+- gray 6000 $6,000 ;; 1. Tax-free scholarship
+- dark 4000 $4,000 ;; 2. Cash for // $2,500 AOTC
+- green 10000 $10,000 ;; 3. Remaining tuition and room & board // paid tax-free from 529
+small Room and board never qualifies for the AOTC or LLC, so pay it from the 529 first. For the LLC, set aside up to $10,000 of tuition to claim the $2,000 credit.
+```
 
 <MultipleChoice id="MCQ-TCP-00194">
 
@@ -565,6 +660,8 @@ The 529 plan can pay tuition, fees, and room and board for a student enrolled at
 </MultipleChoice>
 
 ### Student Loans {/* #student-loans */}
+
+<Picture name="city-bond" />
 
 Interest on qualified student loans is deductible above the line, up to \$2,500 a year, and phased out at higher MAGI (indexed). The deduction is not available to married taxpayers filing separately or to someone claimed as a dependent.
 
@@ -616,6 +713,8 @@ A qualified scholarship is excluded from a degree candidate's income only to the
 
 ### U.S. Savings Bonds for Education {/* #us-savings-bonds-for-education */}
 
+<Picture name="bond" />
+
 Families who saved in U.S. savings bonds have one more tax-free source for college. Interest on **Series EE and Series I bonds** is excluded from income when the bonds are redeemed in a year the owner pays qualified higher education expenses. The owner must have been at least 24 when the bonds were issued and must hold them in his or her own name, or jointly with a spouse, so bonds bought in a child's name do not qualify. The exclusion phases out at higher modified AGI (indexed) and is not available on a married filing separately return.
 
 The expenses that count are narrower than a 529 plan's: only **tuition and required fees** for the owner, a spouse, or a dependent, not room and board or books. They are reduced by tax-free scholarships and by the expenses used to figure an education credit. The owner can also put the proceeds into a 529 plan for the student, which counts as a qualified expense.
@@ -659,6 +758,8 @@ Insurance planning questions focus on what each type of policy is for and how it
 | **Death benefit** | Generally received **income tax-free** by the beneficiary under §101(a) |
 | **Cash value** | Withdrawals are tax-free up to the owner's basis (premiums paid); policy loans are not taxable unless the policy lapses with a loan outstanding |
 | **Estate tax** | Proceeds are included in the insured's gross estate if the insured held any incidents of ownership (such as the right to change the beneficiary or borrow against the policy) or the estate is the beneficiary |
+
+<Picture name="insurance" />
 
 Cash value withdrawals are the reverse of an annuity's: basis comes out first, and only the excess over the premiums paid is ordinary income. A policy paid up too quickly to meet the Code's seven-pay test is a **modified endowment contract (MEC)**, and its withdrawals and loans come out earnings first, like an annuity's, with a 10% additional tax before 59½. A MEC's death benefit is still tax-free.
 
@@ -708,6 +809,8 @@ Life insurance proceeds are included in the insured's gross estate if the insure
 </MultipleChoice>
 
 #### Selling a Policy: The Transfer-for-Value Rule {/* #selling-a-policy-the-transfer-for-value-rule */}
+
+<Picture name="option-shares" />
 
 The income tax exclusion for death benefits has an important exception. When a policy, or an interest in one, is transferred for value, the buyer later excludes only what it paid for the policy plus the premiums it paid afterward, and the rest of the death benefit is ordinary income. This **transfer-for-value rule** keeps investors from buying policies on other people's lives and collecting the profit tax-free.
 
@@ -767,6 +870,8 @@ Premiums on a qualified long-term care contract are medical expenses only up to 
 
 ### Disability Insurance {/* #disability-insurance */}
 
+<Picture name="bank-umbrella" />
+
 For most working clients, a bigger risk than dying early is being unable to work. **Disability income insurance** replaces part of the insured's earnings, often 50% to 70%, after a waiting period. Policies differ in how they define disability: an own-occupation policy pays if the insured cannot do his or her own job, while an any-occupation policy pays only if the insured cannot do any job suited to his or her education and experience, so own-occupation coverage costs more.
 
 The tax treatment of the benefits depends on who paid the premiums, and how. Benefits are tax-free to the extent they come from premiums the insured paid with after-tax dollars. They are taxable to the extent they come from premiums the employer paid and excluded from the employee's income. When both paid, the benefits are split in proportion to the premiums each paid. Premiums an employee pays through a cafeteria plan with pretax salary count as paid by the employer. Premiums on a personal disability policy are not deductible, because they pay for lost earnings, not medical care.
@@ -774,6 +879,26 @@ The tax treatment of the benefits depends on who paid the premiums, and how. Ben
 That gives employees a planning choice. Paying the premiums with after-tax dollars, or having the employer report its premiums as taxable wages, gives up a small exclusion now in exchange for tax-free benefits if a disability comes.
 
 > **Example:** Panda Industries pays 60% of the premiums on its group disability plan, and employees pay 40% with after-tax dollars. Sam becomes disabled and receives \$40,000 of benefits in 2026. Sam includes 60%, or \$24,000, in income, and the other \$16,000 is tax-free.
+
+```drawing
+# Insurance tax rules: premiums paid versus benefits received
+text: A five-row tax table comparing personal insurance policies. Life insurance premiums are not deductible and death benefits are generally tax-free (unless transfer for value). After-tax disability premiums are not deductible and benefits are tax-free. Employer-paid or pretax cafeteria-plan disability premiums are excluded from income and benefits are taxable. Qualified long-term care premiums count as medical expenses up to an age limit (above the 7.5% of AGI floor, or above the line if self-employed) and benefits are tax-free up to per diem or actual cost. Umbrella liability premiums are not deductible and payouts cover liability claims.
+table Policy | Premiums | Benefits
+- Life insurance | Not deductible | __Tax-free__ (unless transfer for value)
+- Disability (after-tax) | Not deductible | __Tax-free__
+- Disability (employer or pretax) | Excluded from wages | __=yellow Taxable__ as ordinary income
+- Qualified long-term care | Medical expense (age cap, 7.5% floor) | __Tax-free__ (up to per diem or cost)
+- Umbrella liability | Not deductible | Covers liability claims
+small Split disability plans tax benefits in proportion to employer or pretax premiums (Sam: 60% employer-paid = $24,000 taxable of $40,000).
+[phone]
+table tight Policy | Premiums | Benefits
+- Life | Not deductible | __Tax-free__
+- Disability (after-tax) | Not deductible | __Tax-free__
+- Disability (pretax) | Excluded | __=yellow Taxable__
+- Long-term care | Medical (age cap) | __Tax-free__ (capped)
+- Umbrella | Not deductible | Liability cover
+small Split disability plans tax benefits in proportion to employer or pretax premiums (Sam: 60% of $40,000 = $24,000 taxable).
+```
 
 <MultipleChoice id="MCQ-TCP-00202">
 
@@ -795,6 +920,8 @@ Disability benefits are tax-free only to the extent they come from premiums the 
 ---
 
 ## Legal Ownership of Assets and Beneficiary Designations {/* #legal-ownership-of-assets-and-beneficiary-designations */}
+
+<Picture name="gift-estate-vault" />
 
 How an asset is titled decides three things at death: who receives it, whether it goes through probate, and how much of it is included in the gross estate (and therefore gets a new basis). For 2026, the basic exclusion amount is \$15,000,000 per person, fixed by OBBBA for 2026 and indexed after that (\$15,480,000 for 2027), and portability lets a surviving spouse use the deceased spouse's unused exclusion. With exclusions that large, most clients owe no estate tax, so ownership planning usually turns on income tax basis, probate, and making sure assets reach the intended people. The estate and gift tax system itself is covered in [Gift Taxation](/textbook/tcp/gift-taxation).
 
@@ -850,6 +977,8 @@ For spouses who hold property as joint tenants with right of survivorship, half 
 
 ### Beneficiary Designations {/* #beneficiary-designations */}
 
+<Picture name="banker" />
+
 Beneficiary designations on retirement accounts, life insurance, and payable-on-death or transfer-on-death accounts **override** the will. If a client's will leaves everything to the children but the 401(k) beneficiary form still names a former spouse, the former spouse receives the account. (Federal law governs employer plans, so the form controls. For IRAs and life insurance, many states revoke a former spouse's designation automatically at divorce, but no client should rely on that instead of updating the form.)
 
 | Asset | Passes Under |
@@ -867,6 +996,16 @@ Assets that pass by beneficiary designation, survivorship, or POD and TOD design
 A common planning mistake is failing to update beneficiary designations after marriage, divorce, or the birth of a child. A question may describe beneficiary designations that conflict with the client's stated wishes and ask you to spot the problem.
 
 :::
+
+```drawing
+# Title and beneficiary forms override the will
+text: Three checks in order at death. First, is the asset held with a right of survivorship, such as JTWROS or tenancy by the entirety? If yes, it passes automatically to the surviving owner outside probate. Second, does it carry a beneficiary, POD, or TOD designation naming a person, such as a 401(k), IRA, life insurance policy, or bank or brokerage account? If yes, it passes directly to that named person outside probate, overriding the will. Only assets with neither pass under the will through probate.
+stairs | phone: fork branch=190
+- Joint title with // survivorship? | Yes > Surviving owner // (no probate) | No
+- Beneficiary, POD, // or TOD named? | Yes > Named person // (__=yellow overrides will__) | No
+- (end) Passes under will // (through probate)
+small Assets that bypass probate by title or beneficiary form are still included in the decedent's gross estate.
+```
 
 <MultipleChoice id="MCQ-TCP-00205">
 
@@ -897,9 +1036,13 @@ Property passes under the will only if nothing else directs it. The residence, i
 
 #### Inherited IRAs {/* #inherited-iras */}
 
+<Picture name="will" />
+
 The beneficiary named on an IRA also decides how long the money can keep growing tax-deferred. Most individual beneficiaries must empty an inherited IRA by the end of the **tenth year** after the year of the owner's death, and if the owner had already reached the required beginning date, they must also take annual distributions in the meantime.
 
 Five kinds of **eligible designated beneficiaries** can instead take distributions over their own life expectancies: the owner's surviving spouse; the owner's child under age 21, until the child turns 21 and the 10-year period starts; a beneficiary who is disabled; one who is chronically ill; and one who is not more than 10 years younger than the owner. A grandchild does not count as a minor child, however young.
+
+<Picture name="family-papers" />
 
 Distributions from an inherited IRA never bear the 10% additional tax, whatever the beneficiary's age, because they are made after the owner's death. That shapes a surviving spouse's choice. A spouse can roll the IRA into his or her own IRA, which postpones RMDs until the spouse reaches the applicable age, but it is then the spouse's own IRA, and withdrawals before 59½ bear the additional tax. A younger spouse who will need the money soon often keeps it as an inherited IRA instead.
 

@@ -7,15 +7,21 @@ description: "Project a client's tax, find the marginal rate, and time income an
 
 ## Introduction {/* #introduction */}
 
+<Picture name="overtime" />
+
 Every fall, tax advisers project their individual clients' income and deductions for the year and look for moves that still have time to work: a December invoice sent in January, a gift made in stock instead of cash, a losing investment sold to offset a gain, an estimated payment sized to avoid a penalty. After December 31, most of the numbers are fixed, so this review is where planning pays.
 
 The TCP blueprint tests this engagement at the **Analysis** skill level: "Review an individual's projected income and expenses prior to year end to determine the tax implications, and provide options to minimize tax liability given a specific planning scenario." It draws on five **Application** tasks from the same content group, each in a specific planning scenario. This chapter covers three of them: "Consider the effect of changing tax rates and legislation on the timing of income and expense items," "Consider the impact of using either itemized deductions or the standard deduction," and "Calculate the potential tax savings when donating noncash property to a charitable organization."
 
-This chapter applies rules taught mostly in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md). It covers building the projection and finding the marginal rate a move actually saves, then the first two kinds of moves: timing income and deductions (including changes in the law) and choosing between itemizing and the standard deduction. It closes with a checklist, common traps, a summary, and practice questions. The other moves (investment gains and losses, retirement and health accounts, and paying enough during the year) are in [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md), with the blueprint's other two tasks, on estimated payments and on FSAs and HSAs. That chapter ends with a full case that follows one couple from a December projection to a recommended plan. Examples use tax year 2026 amounts (Rev. Proc. 2025-32, as changed by the One Big Beautiful Bill Act, or OBBBA); where income moves into 2027, the 2027 amounts come from Rev. Proc. 2026-35.
+<Picture name="schedule-1a-deductions" />
+
+This chapter applies rules taught mostly in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md). It covers building the projection and finding the marginal rate a move actually saves, then the first two kinds of moves: timing income and deductions (including changes in the law) and choosing between itemizing and the standard deduction. It closes with a checklist, common traps, a summary, and practice questions. The other moves (investment gains and losses, retirement and health accounts, and paying enough during the year) are in [Year-End Planning for Investments and Retirement](./year-end-planning-for-investments-and-retirement.md), with the blueprint's other two tasks, on estimated payments and on FSAs and HSAs. That chapter ends with a full case that follows one couple from a December projection to a recommended plan. Examples use tax year 2026 amounts (as changed by the One Big Beautiful Bill Act, or OBBBA); where income moves into 2027, the 2027 amounts come from the published 2027 IRS inflation adjustments.
 
 ---
 
 ## Building the Projection {/* #building-the-projection */}
+
+<Picture name="roth-trad-buckets" />
 
 A year-end projection is a draft of the current year's return, prepared while there is still time to change it. It starts from **year-to-date data**: pay stubs, brokerage statements, and the business books through the latest month. Items that arrive evenly, such as a salary, can be annualized; lumpy items, such as a business that bills most of its work in December, need their actual pattern. Next come the **known events** through December 31: remaining paychecks, a scheduled bonus, a closing on a sale, a required minimum distribution. Last are the items that need **judgment**: bonuses not yet set, mutual fund capital gain distributions (funds publish estimates in November and December), and Schedules K-1 that will arrive after the year closes, which the projection estimates from last year's K-1 and what the client knows. Flag each one; a plan that works only if one estimate is right is fragile.
 
@@ -72,6 +78,8 @@ The projection builds each line from year-to-date data, known events, and judgme
 
 ## The Marginal Rate That Matters {/* #the-marginal-rate-that-matters */}
 
+<Picture name="ira-shares" />
+
 Every planning move is priced at the **marginal rate**: the tax added by the next dollar of income, or saved by the next dollar of deduction. The bracket rate is the starting point, but many benefits shrink as income rises and some taxes switch on above a threshold, so one more dollar of income can also cost part of a deduction or move another dollar into a higher-rate band. The **effective marginal rate** is the change in total tax divided by the change in income. The reliable way to find it is to run the projection twice, with and without the extra income.
 
 The interactions that come up most often (2026 amounts for a joint return):
@@ -102,6 +110,23 @@ The rules behind these lines are in [Deductions After OBBBA](./health-accounts-d
 > | Regular tax | \$123,774 | \$128,324 |
 >
 > The conversion also takes away \$3,000 of SALT deduction (30% of \$10,000), so taxable income rises by \$13,000 and tax by \$4,550: an effective rate of **45.5%** in the 35% bracket (35% × 1.3). The zone runs from \$505,000 of MAGI to about \$606,333, where the cap bottoms out at \$10,000. Lee should convert in a year when MAGI is outside it.
+
+```drawing
+# The SALT phase-down turns a 35% bracket into a 45.5% effective rate
+text: Two panels for Robin and Lee's $10,000 Roth conversion at $580,000 MAGI (inside the 2026 SALT phase-down zone of $505,000 to $606,333). On the left, a bridge shows tax added by the conversion: $3,500 at the 35% statutory bracket plus $1,050 from losing $3,000 of SALT deduction (30% of $10,000 taxed at 35%), totaling $4,550. On the right, two columns compare the 35% statutory bracket rate against the 45.5% effective marginal rate (35% times 1.3).
+[left 52]
+cap Tax added by a $10,000 Roth conversion
+bridge h=380 min=0 max=5200 $
+- (start) gray 35% bracket // ($10,000) | 3500
+- green Lost SALT // ($3,000 × 35%) | +1050
+- (total) dark Total tax // added | 4550
+[right]
+cap Statutory vs. effective marginal rate
+columns h=380
+- gray Statutory // bracket | 35%
+- green Effective rate // in SALT zone | 45.5%
+small Taxable income rises by $13,000 ($10,000 conversion + $3,000 lost SALT cap), lifting the marginal rate by 10.5 points.
+```
 
 <MultipleChoice id="MCQ-TCP-00057">
 
@@ -139,6 +164,8 @@ Before the bonus, Dana's MAGI is under \$100,000, so the full \$25,000 allowance
 
 ### Social Security Benefits and the Marginal Rate {/* #social-security-benefits-and-the-marginal-rate */}
 
+<Picture name="weigh-dates" />
+
 For a retiree who collects Social Security, the bracket rate can understate the cost of other income by almost half. Benefits become taxable as **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) rises past two base amounts that are fixed by statute and not indexed: \$32,000 and \$44,000 on a joint return, and \$25,000 and \$34,000 for a single filer. Between the two base amounts, each extra dollar of other income makes 50 cents of benefits taxable. Above the second, it makes 85 cents taxable, until 85% of the benefits is taxable; the full computation is in REG's [Retirement Income and Social Security](../../reg/taxation-of-individuals/gross-income.md#retirement-income-and-social-security). In that 85% zone, a dollar of IRA income adds \$1.85 of taxable income, so the 12% bracket costs 22.2% and the 22% bracket costs 40.7%.
 
 > **Example:** Jules, who is 63 and single, receives \$30,000 of Social Security benefits and \$30,000 of pension income.
@@ -153,6 +180,28 @@ For a retiree who collects Social Security, the bracket rate can understate the 
 > 2. **Taxable benefits:** 85% × (\$46,000 - \$34,000) + \$4,500 = \$14,700, which is \$850 more
 > 3. **Increase in taxable income:** \$1,000 + \$850 = \$1,850
 > 4. **Cost in the 12% bracket:** 12% × \$1,850 = **\$222**
+
+```drawing
+# The Social Security torpedo pushes a 12% bracket up to 22.2%
+text: A step chart of Jules's effective marginal tax rate in the 12% bracket across provisional income (single filer, $30,000 of Social Security benefits). Below $25,000, the rate is 12%. Between $25,000 and $34,000, each extra dollar makes 50 cents of benefits taxable, lifting the effective rate to 18%. Above $34,000, each dollar makes 85 cents taxable, lifting the effective rate to 22.2% until 85% of benefits ($25,500) is taxed at $58,706, where the rate drops back to 12%. At Jules's $45,000 provisional income, a $1,000 IRA distribution costs $222.
+chart h=480 left=120 right=40 x=15..75 y=0..25:5 % xt="15 $15K, 25 $25K, 34 $34K, 45 $45K, 58.7 $58.7K, 75 $75K"
+- hline gray 12
+- line green 15,12 25,12 25,18 34,18 34,22.2 58.7,22.2 58.7,12 75,12
+- dot dark 45,22.2 at=35,24.4 ;; Jules ($45K): 22.2% ($222 per $1,000)
+- note 15.5,14.2 ;; 12%
+- note 26,19.8 ;; 18%
+- note 60,14.2 ;; Back to 12%
+small Up: effective marginal rate in the 12% bracket. Across: provisional income (single, $30,000 Social Security benefit).
+[phone]
+chart h=480 left=120 right=36 x=15..75 y=0..25:5 % xt="25 $25K, 45 $45K, 59 $59K, 75 $75K"
+- hline gray 12
+- line green 15,12 25,12 25,18 34,18 34,22.2 58.7,22.2 58.7,12 75,12
+- dot dark 45,22.2 at=26,24.5 ;; Jules: 22.2% ($222/$1K)
+- note 15.5,14.2 ;; 12%
+- note 26,19.8 ;; 18%
+- note 60.5,14.2 ;; 12%
+small Up: effective marginal rate (12% bracket). Across: provisional income ($30,000 SS benefit).
+```
 
 Tax-exempt interest counts in provisional income, so moving savings into municipal bonds does not take a retiree out of the zone. Income that provisional income leaves out does, such as withdrawals from a Roth IRA, and a Roth conversion made in the years before benefits begin avoids the extra layer altogether. Once 85% of the benefits is taxable, the layer disappears and the next dollar costs only the bracket rate.
 
@@ -177,6 +226,8 @@ Before the distribution, provisional income is \$28,000 + \$2,000 + \$12,000 = \
 
 ## Timing Income and Deductions {/* #timing-income-and-deductions */}
 
+<Picture name="giving" />
+
 The basic principle is to recognize income in the year it will be taxed at the lower effective rate and to take deductions in the year they save the most. When the rates are the same, deferring income and accelerating deductions still wins, because tax paid a year later costs less in present-value terms.
 
 | Move | When It Helps |
@@ -186,11 +237,31 @@ The basic principle is to recognize income in the year it will be taxed at the l
 | **Accelerate deductions** (prepay deductible expenses, bunch charitable gifts) | This year's rate is higher, or a deduction is scheduled to shrink |
 | **Defer deductions** | Next year's rate will be higher, or next year is the year the client will itemize |
 
+<Picture name="buy-back" />
+
 The reverse moves are right more often than people expect. A client who expects a **higher rate next year** (a promotion, a spouse returning to work, the end of start-up losses) should pull income into this year and push deductions into the next. So should a surviving spouse: the survivor files jointly for the year of death, then as single (or as a qualifying surviving spouse for two years only with a dependent child), with brackets about half as wide. A **phase-out** can point either way, and some benefits fall in steps: the car loan interest deduction falls by \$200 for each \$1,000 or part of \$1,000 of MAGI over the threshold, so the first dollar over a step costs the whole step.
 
 The **AMT** reverses the usual logic too. State and local taxes and the standard deduction are not deductible for AMT, so prepaying state taxes in an AMT year saves nothing, while income accelerated into an AMT year may be taxed at only 26% or 28%. Since OBBBA doubled the speed of the exemption phase-out starting in 2026, the usual trigger is a large incentive stock option exercise; see [Alternative Minimum Tax (AMT)](./individual-compliance-and-tax-planning.md#alternative-minimum-tax-amt).
 
 Timing must also follow the cash method. Income is taxed when actually or [constructively received](../../reg/taxation-of-individuals/gross-income.md#constructive-receipt), so a sole proprietor may wait until January to send an invoice but cannot refuse a check offered in December. A deduction counts when paid, including a check mailed or a credit card charge made by December 31. Property tax is deductible only once assessed, and a December payment of the fourth-quarter state estimate is deductible this year if the client reasonably expects to owe the tax.
+
+```drawing
+# A rising tax rate or AMT reverses the December 31 timing playbook
+text: Two pairs of directional bands crossing the December 31 year-end line between December (this year) and January (next year). When next year's rate is the same or lower, defer income across December 31 into January (delay billing or use an installment sale) and accelerate deductions into December (bunch gifts or prepay assessed taxes). When next year's rate will be higher (such as a promotion or surviving spouse moving to single) or AMT applies this year, reverse both moves: pull income into December (exercise NQSOs or convert to Roth) and push deductions into January.
+svg h=540
+<g><text x="410" y="34" text-anchor="middle" font-weight="600">December (this year)</text><text x="1270" y="34" text-anchor="middle" font-weight="600">January (next year)</text></g>
+<g><path d="M840 48V300M840 356V536" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" opacity="0.55" /><text class="ax sm" x="840" y="34" text-anchor="middle">Dec 31</text></g>
+<g><text x="0" y="96" font-weight="600">Standard: same or lower rate next year</text><arrow x="60" y="114" width="1560" class="green" text="Defer income into January ;; Delay billing, installment sale" /><arrow x="60" y="212" width="1560" way="back" class="gray" text="Accelerate deductions into December ;; Bunch gifts, mail check" /></g>
+<g><text x="0" y="344" font-weight="600">Reversal: higher rate next year, or AMT this year</text><arrow x="60" y="362" width="1560" way="back" class="green" text="Accelerate income into December ;; NQSO exercise, Roth conversion" /><arrow x="60" y="460" width="1560" class="gray" text="Defer deductions into January ;; Wait on state taxes and gifts" /></g>
+[phone]
+buckets
+- Standard (same or lower rate next year)
+  - [g:Income:] defer past Dec 31 (delay billing, installment sale)
+  - **Deductions:** pull into Dec (bunch gifts, prepay assessed tax)
+- Reversal (higher rate next year, or AMT now)
+  - [g:Income:] pull into Dec (NQSO exercise, Roth conversion)
+  - **Deductions:** push into Jan (wait on state tax, discretionary gifts)
+```
 
 <MultipleChoice id="MCQ-TCP-00060">
 
@@ -228,6 +299,8 @@ With the December sale, Kai's MAGI is \$1,200 over the threshold. That is one fu
 
 ### Changing Tax Law {/* #changing-tax-law */}
 
+<Picture name="donation" />
+
 The biggest recent change removed a deadline. Before OBBBA, the individual provisions of the Tax Cuts and Jobs Act (TCJA) were set to expire after 2025, and planners pulled income into 2025 to beat expected rate increases. OBBBA made the brackets, the larger standard deduction, and the larger AMT exemption permanent, so that cliff is gone. The scheduled changes still in the law are narrower:
 
 - **Temporary deductions.** The tips, overtime, car loan interest, and senior deductions apply for 2025 through 2028 only (see [Temporary Deductions for 2025-2028](./health-accounts-deductions-and-estimated-tax.md#temporary-deductions-for-2025-2028)). Income deferred past 2028 no longer costs part of one of them, but tips and overtime earned after 2028 are fully taxable.
@@ -235,6 +308,25 @@ The biggest recent change removed a deadline. Before OBBBA, the individual provi
 - **Charitable gifts starting in 2026.** Itemized gifts are deductible only above 0.5% of the contribution base (generally AGI), and non-itemizers can deduct up to \$1,000 (\$2,000 joint) of cash gifts to public charities, but not gifts to donor-advised funds. Many planners accelerated gifts into 2025 to beat the floor. Because the floor now applies in every itemizing year, bunching gifts into fewer years has become more attractive.
 - **The 2/37 limit starting in 2026.** In the 37% bracket, itemized deductions are reduced so that each dollar saves about 35 cents (see [Itemized Deductions](./health-accounts-deductions-and-estimated-tax.md#itemized-deductions)). The limit is permanent, so it mostly changes a deduction's value rather than its timing.
 - **Clean energy credits.** The §25C and §25D credits ended after 2025, and the clean vehicle credits ended for vehicles acquired after September 30, 2025 (see [Energy Credits That Have Ended](../../reg/taxation-of-individuals/tax-computation-and-credits.md#energy-credits-that-have-ended)).
+
+```drawing
+# Key OBBBA effective dates and expirations from 2025 to 2030
+text: A timeline of scheduled tax law changes under OBBBA from 2025 through 2030. The four temporary deductions (tips, overtime, car loan interest, and senior) run from 2025 through December 31, 2028. The higher SALT cap ($40,000 in 2025, rising 1% a year) runs from 2025 through 2029 and drops back to $10,000 on January 1, 2030. Starting January 1, 2026, the 0.5% charitable floor, the 2/37 itemized deduction limit, and the non-itemizer cash gift deduction apply permanently.
+timeline 0..6 pad=10
+- year gray 0..1 2025
+- year gray 1..2 2026
+- year gray 2..3 2027
+- year gray 3..4 2028
+- year gray 4..5 2029
+- year gray 5..6 2030+
+- 1 w=340 Jan 1, 2026 ;; 0.5% charity floor, // 2/37 limit, non-itemizer gift
+- 4 w=260 Dec 31, 2028 ;; Temporary // deductions end
+- 5 w=270 Jan 1, 2030 ;; SALT cap falls // to $10,000
+- span green row=1 0..4 Temporary deductions: tips, overtime, car loan, senior
+- span dark row=2 0..5 Higher SALT cap ($40,000 in 2025, +1% per year through 2029)
+```
+
+<Picture name="burned" />
 
 A few provisions take effect after 2026 and, under the AICPA's six-month rule, are tested later. The new credit of up to \$1,700 for contributions to scholarship granting organizations applies to tax years ending after December 31, 2026, so it should not be eligible for testing before July 1, 2027 (in practice July 12, 2027, after the testing pause). Laws enacted after OBBBA follow the same rule. P.L. 119-108, signed September 11, 2026, lets a taxpayer deduct a **qualified disaster loss** (from a major disaster whose incident period began between December 28, 2019 and December 31, 2026) without itemizing, after a \$500 floor per event and with no 10%-of-AGI floor. It should become eligible for testing on April 1, 2027; see [Casualty and Theft Losses](../../reg/taxation-of-individuals/adjustments-and-deductions.md#casualty-and-theft-losses) in REG.
 
@@ -273,6 +365,8 @@ Kim's rate rises sharply in 2027, so the gift is worth more then, but less than 
 </MultipleChoice>
 
 ### Prepaid Interest and Points {/* #prepaid-interest-and-points */}
+
+<Picture name="insurance" />
 
 Mortgage interest looks like an easy deduction to accelerate, but only a little of it can be moved. A cash-method taxpayer who pays interest in advance deducts it over the periods it covers (§461(g)), so paying next year's interest in December earns no deduction this year. Mortgage interest is paid in arrears, though: the payment due January 1 covers the interest for December. Paying the January installment by December 31 therefore moves one month of interest into this year, once. Any payment that covers January or later interest is prepaid and stays in next year.
 
@@ -315,6 +409,8 @@ Points are prepaid interest, so the general rule spreads them over the life of t
 </MultipleChoice>
 
 ### Deferring a Gain with an Installment Sale {/* #deferring-a-gain-with-an-installment-sale */}
+
+<Picture name="seller-note" />
 
 A client who sells property in December does not always report the whole gain this year. When at least one payment arrives after the year of sale, the installment method under §453 applies automatically, unless the seller elects out, and spreads the gain over the years the cash comes in. Each payment of principal is part gain, at the **gross profit percentage**: the gross profit (selling price less adjusted basis) divided by the contract price. A December closing with most of the price due in January moves most of the gain into next year, which helps when next year's rate is lower or when this year's MAGI is near a phase-out or the NIIT threshold. The mechanics are in [Installment Sales (IRC §453)](../property-transactions/gains-and-losses-on-asset-disposition.md#installment-sales-irc-453).
 
@@ -360,15 +456,62 @@ The installment method does not apply to sales of stock or securities traded on 
 
 ## Deductions: Itemize or Take the Standard Deduction {/* #deductions-itemize-or-take-the-standard-deduction */}
 
+<Picture name="charitable-floor-lanes" />
+
 Each year a taxpayer deducts the larger of itemized deductions or the standard deduction (\$32,200 on a 2026 joint return, plus \$1,650 for each spouse 65 or older); deductions allowed either way, such as the senior and QBI deductions, do not affect the choice. For a client near the line, **bunching** two or more years of discretionary gifts into one year lets the client itemize that year and take the standard deduction in the others. The mechanics and a worked comparison are in [Standard Deduction or Itemize: Bunching](./health-accounts-deductions-and-estimated-tax.md#standard-deduction-or-itemize-bunching).
 
 A **donor-advised fund (DAF)** makes bunching practical. Its sponsor is a public charity, so the client deducts the whole contribution when it is made, and the fund makes grants to the client's chosen charities over later years. The grants are not deductible, cannot pay a personal pledge or buy event tickets, and a DAF contribution does not count toward the non-itemizer deduction. In the off years, then, the client gets the extra \$2,000 (joint) only for cash given directly to public charities.
+
+```drawing
+# Bunching two years of gifts into a DAF pushes Year 1 over the threshold
+text: Four columns comparing two-year deductions for a single filer with $100,000 AGI, $6,000 SALT, $8,000 a year of charitable gifts, and a $16,100 standard deduction (Alex's worked comparison). Giving $8,000 directly each year stays below the $16,100 standard deduction, so each year claims $16,100 plus the $1,000 non-itemizer deduction ($17,100 each year, $34,200 total). Bunching $16,000 into a donor-advised fund in Year 1 produces $21,500 of itemized deductions ($6,000 SALT plus $16,000 less the $500 0.5% floor) and $16,100 standard deduction in Year 2, totaling $37,600, an extra $3,400 of deductions.
+svg h=540
+<g><text x="360" y="34" text-anchor="middle" font-weight="600">Give $8,000 each year: $34,200 total</text><text x="1180" y="34" text-anchor="middle" font-weight="600">Bunch $16,000 in DAF: $37,600 (+$3,400)</text></g>
+<g><column x="140" y="182" width="180" height="232" class="gray" /><column x="140" y="166" width="180" height="16" class="dark" /><text x="230" y="150" text-anchor="middle" font-weight="500">$17,100</text><text x="230" y="458" text-anchor="middle" font-weight="500">Year 1</text><text class="ax" x="230" y="500" text-anchor="middle">Std + $1K gift</text></g>
+<g><column x="400" y="182" width="180" height="232" class="gray" /><column x="400" y="166" width="180" height="16" class="dark" /><text x="490" y="150" text-anchor="middle" font-weight="500">$17,100</text><text x="490" y="458" text-anchor="middle" font-weight="500">Year 2</text><text class="ax" x="490" y="500" text-anchor="middle">Std + $1K gift</text></g>
+<g><column x="960" y="104" width="180" height="310" class="green" /><text x="1050" y="88" text-anchor="middle" font-weight="600">$21,500</text><text x="1050" y="458" text-anchor="middle" font-weight="500">Year 1</text><text class="ax" x="1050" y="500" text-anchor="middle">Itemized (DAF)</text></g>
+<g><column x="1220" y="182" width="180" height="232" class="gray" /><text x="1310" y="166" text-anchor="middle" font-weight="500">$16,100</text><text x="1310" y="458" text-anchor="middle" font-weight="500">Year 2</text><text class="ax" x="1310" y="500" text-anchor="middle">Standard only</text></g>
+<g><path d="M90 182H1430" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="12 9" /><text x="1450" y="194">$16,100 std.</text></g>
+<path d="M80 416H1450" stroke="var(--text)" stroke-width="3" />
+[phone]
+svg h=560
+<g><text x="200" y="34" text-anchor="middle" font-weight="600">Annual: $34,200</text><text x="600" y="34" text-anchor="middle" font-weight="600">Bunched: $37,600</text></g>
+<g><column x="40" y="182" width="130" height="232" class="gray" /><column x="40" y="166" width="130" height="16" class="dark" /><text class="sm" x="105" y="150" text-anchor="middle" font-weight="500">$17,100</text><text class="sm" x="105" y="458" text-anchor="middle" font-weight="500">Yr 1</text><text class="ax sm" x="105" y="498" text-anchor="middle">Std+$1K</text></g>
+<g><column x="220" y="182" width="130" height="232" class="gray" /><column x="220" y="166" width="130" height="16" class="dark" /><text class="sm" x="285" y="150" text-anchor="middle" font-weight="500">$17,100</text><text class="sm" x="285" y="458" text-anchor="middle" font-weight="500">Yr 2</text><text class="ax sm" x="285" y="498" text-anchor="middle">Std+$1K</text></g>
+<g><column x="440" y="104" width="130" height="310" class="green" /><text class="sm" x="505" y="88" text-anchor="middle" font-weight="600">$21,500</text><text class="sm" x="505" y="458" text-anchor="middle" font-weight="500">Yr 1</text><text class="ax sm" x="505" y="498" text-anchor="middle">Itemized</text></g>
+<g><column x="620" y="182" width="130" height="232" class="gray" /><text class="sm" x="685" y="166" text-anchor="middle" font-weight="500">$16,100</text><text class="sm" x="685" y="458" text-anchor="middle" font-weight="500">Yr 2</text><text class="ax sm" x="685" y="498" text-anchor="middle">Standard</text></g>
+<g><path d="M16 182H790" fill="none" stroke="var(--text)" stroke-width="3" stroke-dasharray="10 8" /></g>
+<path d="M16 416H790" stroke="var(--text)" stroke-width="3" />
+small Dashed line: $16,100 standard deduction (2026 single, $100,000 AGI, $6,000 SALT, $500 floor).
+```
+
+<Picture name="family" />
 
 The best property to give, to a DAF or directly, is usually **appreciated long-term stock**. The donor deducts its fair market value (up to 30% of AGI for gifts to public charities, with a five-year carryforward) and never pays tax on the appreciation. A donor who wants to keep the position can buy the shares back with the cash that would have been given, at a new, higher basis; the wash sale rule applies only to losses.
 
 > **Example:** A couple who pays 15% on long-term gains plus the 3.8% NIIT plans to give \$24,000 to charity and owns Grizzly Inc. shares worth \$24,000 with a \$6,000 basis, held for nine years. Giving the shares produces the same \$24,000 deduction as giving cash. If the couple would otherwise sell the shares this year, the gift also avoids \$3,384 of tax on the \$18,000 gain (18.8% × \$18,000), and buying the shares back with the cash they kept gives them a \$24,000 basis.
 
 The reverse holds for **loss property**: sell it, deduct the loss, and give the cash, because a gift is deductible only at the property's lower value and the loss disappears. Property held one year or less is deductible only at basis (or value, if lower). The rules for choosing which property to give are in [Charitable Contributions of Noncash Property](./health-accounts-deductions-and-estimated-tax.md#charitable-contributions-of-noncash-property).
+
+```drawing
+# What you give changes the tax saved on the same $24,000 gift
+text: Four stacked columns comparing total tax saved on a $24,000 charitable gift by a couple in the 24% ordinary bracket who pay 18.8% on long-term gains (15% plus 3.8% NIIT), before the 0.5% floor. Every choice earns a $5,760 deduction saving. Giving appreciated Grizzly Inc. stock ($6,000 basis) avoids $3,384 of capital gain tax, for $9,144 total. Selling loss stock ($34,000 basis) and giving cash harvests $1,880 of capital loss benefit, for $7,640 total. Giving cash or giving loss stock directly saves only $5,760, and giving loss stock directly forfeits the $10,000 loss.
+svg h=540
+<g><rect x="0" y="10" width="28" height="28" fill="#d5d9de" /><rect x="0" y="10" width="28" height="5" fill="#8a919b" /><text x="42" y="36">Deduction saving (24%)</text><rect x="520" y="10" width="28" height="28" fill="#d3ffd9" /><rect x="520" y="10" width="28" height="5" fill="#4cc983" /><text x="562" y="36">Extra capital-gain tax saved (18.8%)</text></g>
+<g><column x="100" y="218" width="220" height="196" class="gray" /><column x="100" y="103" width="220" height="115" class="green" /><text x="210" y="90" text-anchor="middle" font-weight="600">$9,144</text><text x="210" y="172" text-anchor="middle">+$3,384</text><text x="210" y="328" text-anchor="middle">$5,760</text><text x="210" y="460" text-anchor="middle" font-weight="500">Give appreciated</text><text class="ax" x="210" y="502" text-anchor="middle">Grizzly stock ($6K basis)</text></g>
+<g><column x="520" y="218" width="220" height="196" class="gray" /><column x="520" y="154" width="220" height="64" class="green" /><text x="630" y="140" text-anchor="middle" font-weight="600">$7,640</text><text x="630" y="198" text-anchor="middle">+$1,880</text><text x="630" y="328" text-anchor="middle">$5,760</text><text x="630" y="460" text-anchor="middle" font-weight="500">Sell loss stock,</text><text class="ax" x="630" y="502" text-anchor="middle">give cash ($34K basis)</text></g>
+<g><column x="940" y="218" width="220" height="196" class="gray" /><text x="1050" y="204" text-anchor="middle" font-weight="600">$5,760</text><text x="1050" y="328" text-anchor="middle">$5,760</text><text x="1050" y="460" text-anchor="middle" font-weight="500">Give cash</text><text class="ax" x="1050" y="502" text-anchor="middle">No gain or loss effect</text></g>
+<g><column x="1360" y="218" width="220" height="196" class="gray" /><text x="1470" y="204" text-anchor="middle" font-weight="600">$5,760</text><text x="1470" y="328" text-anchor="middle">$5,760</text><text x="1470" y="460" text-anchor="middle" font-weight="500">Give loss stock</text><text class="ax" x="1470" y="502" text-anchor="middle">$10K loss forfeited</text></g>
+<path d="M0 416H1680" stroke="var(--text)" stroke-width="3" />
+[phone]
+svg h=590
+<g><rect x="0" y="10" width="24" height="24" fill="#d5d9de" /><rect x="0" y="10" width="24" height="4" fill="#8a919b" /><text class="sm" x="34" y="34">Deduction (24%)</text><rect x="330" y="10" width="24" height="24" fill="#d3ffd9" /><rect x="330" y="10" width="24" height="4" fill="#4cc983" /><text class="sm" x="364" y="34">Gain or loss saved (18.8%)</text></g>
+<g><column x="25" y="232" width="150" height="196" class="gray" /><column x="25" y="117" width="150" height="115" class="green" /><text x="100" y="102" text-anchor="middle" font-weight="600">$9,144</text><text class="sm" x="100" y="186" text-anchor="middle">+$3,384</text><text class="sm" x="100" y="342" text-anchor="middle">$5,760</text><text class="sm" x="100" y="472" text-anchor="middle" font-weight="500">Give gain</text><text class="ax sm" x="100" y="512" text-anchor="middle">stock</text></g>
+<g><column x="230" y="232" width="150" height="196" class="gray" /><column x="230" y="168" width="150" height="64" class="green" /><text x="305" y="152" text-anchor="middle" font-weight="600">$7,640</text><text class="sm" x="305" y="210" text-anchor="middle">+$1,880</text><text class="sm" x="305" y="342" text-anchor="middle">$5,760</text><text class="sm" x="305" y="472" text-anchor="middle" font-weight="500">Sell loss,</text><text class="ax sm" x="305" y="512" text-anchor="middle">give cash</text></g>
+<g><column x="435" y="232" width="150" height="196" class="gray" /><text x="510" y="216" text-anchor="middle" font-weight="600">$5,760</text><text class="sm" x="510" y="342" text-anchor="middle">$5,760</text><text class="sm" x="510" y="472" text-anchor="middle" font-weight="500">Give</text><text class="ax sm" x="510" y="512" text-anchor="middle">cash</text></g>
+<g><column x="640" y="232" width="150" height="196" class="gray" /><text x="715" y="216" text-anchor="middle" font-weight="600">$5,760</text><text class="sm" x="715" y="342" text-anchor="middle">$5,760</text><text class="sm" x="715" y="472" text-anchor="middle" font-weight="500">Give loss</text><text class="ax sm" x="715" y="512" text-anchor="middle">forfeited</text></g>
+<path d="M0 430H820" stroke="var(--text)" stroke-width="3" />
+```
 
 <MultipleChoice id="MCQ-TCP-00068">
 
@@ -413,6 +556,8 @@ Giving Lot A, long-term property, earns a deduction at its \$20,000 value (\$4,8
 
 ### Bunching Medical Expenses {/* #bunching-medical-expenses */}
 
+<Picture name="donation-jar" />
+
 Medical expenses are deductible only by a client who itemizes, and only to the extent they exceed 7.5% of AGI. The floor works like the standard deduction: a client whose costs sit near it every year deducts little or nothing, while a client who gathers elective care into one year deducts everything above the floor in that year. So year-end planning starts with what has already been paid. A client who has passed the floor should schedule elective care, such as dental work, eyeglasses, or hearing aids, and pay outstanding bills before December 31, because every further dollar is deductible. A client far below the floor may do better to push those costs into January and a bigger year.
 
 Timing follows the cash method. A medical expense charged to a credit card is paid when charged, even if the card bill is paid in January, and a check counts when mailed. Paying in advance for care to be received next year generally does not count this year: the deduction is for care already received. Costs reimbursed by insurance or paid from an HSA or FSA are never deductible.
@@ -437,6 +582,8 @@ The floor is 7.5% × \$80,000 = \$6,000. The \$4,000 paid through November count
 </MultipleChoice>
 
 ### When a Year-End Gift Is Made {/* #when-a-year-end-gift-is-made */}
+
+<Picture name="charity-dinner" />
 
 A charitable gift is deductible in the year it is made, and the regulations fix that moment by how the gift is given. A check counts when it is mailed or delivered, as long as it clears in due course, even if the charity deposits it in January. A gift charged to a credit card counts when charged, though the card bill is paid next year. A pledge, or a note the donor gives the charity, is not a gift until it is paid. Shares held by a broker are given when they reach the charity's account, not when the donor sends the instruction. The same rules apply to a gift to a donor-advised fund.
 
@@ -473,7 +620,9 @@ A check counts when mailed and a card gift when charged, so the \$3,000 and the 
 
 ### Qualified Charitable Distributions {/* #qualified-charitable-distributions */}
 
-For a client who is 70½ or older, the best way to give is often straight from a traditional IRA. A **qualified charitable distribution (QCD)** is a distribution that the IRA trustee pays directly to a public charity (§408(d)(8)). It is excluded from gross income rather than deducted, up to a limit per IRA owner that started at \$100,000 a year and has been indexed for inflation since 2024, and it counts toward the owner's required minimum distribution. No charitable deduction is allowed for the same dollars. An exclusion beats a deduction in several ways: it helps a client who takes the standard deduction, it escapes the 0.5% floor and the percentage-of-AGI limits, and it lowers AGI, which can protect the senior deduction, keep Social Security benefits from becoming taxable, and keep MAGI under the NIIT threshold.
+<Picture name="retired" />
+
+For a client who is 70½ or older, the best way to give is often straight from a traditional IRA. A **qualified charitable distribution (QCD)** is a distribution that the IRA trustee pays directly to a public charity. It is excluded from gross income rather than deducted, up to a limit per IRA owner that started at \$100,000 a year and has been indexed for inflation since 2024, and it counts toward the owner's required minimum distribution. No charitable deduction is allowed for the same dollars. An exclusion beats a deduction in several ways: it helps a client who takes the standard deduction, it escapes the 0.5% floor and the percentage-of-AGI limits, and it lowers AGI, which can protect the senior deduction, keep Social Security benefits from becoming taxable, and keep MAGI under the NIIT threshold.
 
 The rules are strict. The owner must be at least 70½ on the date of the distribution, and the money must go from the trustee to the charity; cash withdrawn and then given is a taxable distribution followed by an ordinary gift. Donor-advised funds, supporting organizations, and most private foundations cannot receive a QCD. And because the first dollars distributed in a year satisfy the RMD, a QCD meant to cover the RMD must be made before the RMD is taken in cash.
 

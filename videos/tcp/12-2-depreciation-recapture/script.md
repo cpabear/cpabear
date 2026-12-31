@@ -9,7 +9,7 @@ bear: calculator
 
 ```screen
 [left 44]
-image oven-for-sale 4:3 ;; A baker and a buyer shaking hands beside a large steel bakery oven
+image oven 1:1 w=430
 [right]
 # Malik is selling his oven
 table The oven | Amount
@@ -57,11 +57,14 @@ svg h=570
 <g data-at="h2+0.5"><text x="1360" y="137" font-weight="500">$20,000</text><text class="ax" x="1360" y="183">Section 1231 gain</text></g>
 --- @small
 # The ordinary part is the smaller of two numbers
+[left 70]
 table | Sold for $70,000 | Sold for $120,000
 - @g Gain | $30,000 | $80,000
 - @dp Depreciation | 60,000 | 60,000
 - (total) @o Ordinary income | @o1 $30,000 | @o2 $60,000
 text @loss Below $40,000, it is a loss, and ==@loss+1.6 there is nothing to recapture==
+[right]
+image depreciation-recapture-bars 1:1 w=340
 ```
 
 Now let's sell it. [lo] The first price is $70,000. That's $30,000 above his basis, so that's his gain. [lg] And where is it on the line? All of it is below the cost. It's just money that he'd already deducted. [lo2] So the whole $30,000 is ordinary income. [hi] Now try the second price, $120,000. The gain is $80,000 this time. [h1] The part that gets him back up to his cost is $60,000, and that's ordinary. [h2] The other $20,000 is above the cost, so that's {Section 1231|Section twelve thirty-one} gain. It goes into the netting from the last video, and it can end up with long-term rates. [small] You don't have to draw this every time. Just put two numbers side by side. [g] One is the gain, [dp] and the other is all the depreciation that he took. [o] The smaller one is the ordinary income. [o1] At $70,000, the gain is smaller. [o2] At $120,000, the depreciation is. [loss] And if he sold it for less than $40,000, he'd have a loss, and no recapture at all.
@@ -70,12 +73,15 @@ Now let's sell it. [lo] The first price is $70,000. That's $30,000 above his bas
 
 ```screen
 # Fast depreciation comes back, too
+[left 68]
 table If he had written off the oven in one year | Amount
 - @c Cost | $100,000
 - @d Bonus depreciation, at 100% | (100,000)
 - (total) @b Basis | $0
 text @s Sold for $70,000: ==@s+1.8 $70,000 of ordinary income==
 small @w The rule for equipment, vehicles, furniture, and purchased intangibles
+[right]
+image bakery 1:1 w=360
 ```
 
 This rule is called {Section 1245|Section twelve forty-five}. [w] It covers the things that a business uses up: machines, vehicles, furniture, computers, and even a customer list that it bought from somebody. And it doesn't matter how the depreciation was figured. All of it counts. That includes bonus depreciation, and {Section 179|Section one seventy-nine}. [c] So say that Malik bought the same oven for $100,000, [d] and deducted the whole thing in the first year. [b] His basis is zero. [s] When he sells it for $70,000, the entire $70,000 is ordinary income. A fast deduction is still worth having. But when you see one in a question, look for the sale.

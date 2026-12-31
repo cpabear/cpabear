@@ -5,6 +5,8 @@ description: "C corporation planning: loss carryovers, state tax, timing, estima
 
 # Tax Planning for C Corporations
 
+<Picture name="loss-inside" />
+
 Planning for a C corporation means thinking about two taxpayers at once: the corporation, which pays 21% on its income, and its shareholders, who pay again when earnings come out. Good planning lowers the combined bill and gets the timing right. The TCP blueprint asks you to put dollar amounts on that planning: the tax saved by using loss carryovers, the state tax effect of where a business locates, the effect of rate and law changes on when to report income and expenses, the estimated payments needed to avoid a penalty, and the tax result of contributions and distributions after formation. This chapter builds on the compliance rules in [C Corporations](../entity-tax-compliance/c-corporations.md) and takes those topics in that order.
 
 The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left the 21% rate and the NOL rules alone, but it changed several of the timing tools below: it made 100% bonus depreciation permanent, restored immediate expensing of domestic research costs, and added a 1% floor on corporate charitable deductions. Those provisions have been eligible for TCP testing since July 1, 2026.
@@ -14,6 +16,8 @@ The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) left th
 ## Getting the Most From Loss Carryovers {/* #getting-the-most-from-loss-carryovers */}
 
 ### Net Operating Losses {/* #net-operating-losses */}
+
+<Picture name="shareholders" />
 
 An NOL is worth the tax it saves: the NOL deduction times the 21% rate. Because post-2017 NOLs can offset only 80% of taxable income, at least 20% of each year's pre-NOL income stays taxable, so a large NOL takes several years to use.
 
@@ -86,6 +90,39 @@ A C corporation's capital losses offset only capital gains and expire after a 3-
 
 > **Example:** Bear Co. has a \$150,000 capital loss from 2022 that can be carried forward through 2027. In 2026 it holds stock with \$200,000 of unrealized gain. If it sells enough stock in 2026 or 2027 to recognize \$150,000 of gain, the carryforward offsets the whole gain and saves **\$31,500** (21% × \$150,000). If it waits until 2028, the carryforward expires unused.
 
+```drawing
+# C corporation loss rules: expiring capital loss versus indefinite NOL
+text: Timeline of Bear Co.'s $150,000 capital loss from 2022: mandatory 3-year carryback to 2019 through 2021, then 5-year carryforward through 2027, after which any unused loss expires. Below, a table contrasts capital losses (3 years back, 5 forward, capital gains only, worth $31,500 if Bear Co. harvests $150,000 of gain by 2027) with post-2017 NOLs (no carryback, indefinite carryforward, up to 80% of taxable income, worth $100,800 on Bear Co.'s $600,000 2026 income).
+timeline pad=0 0..10
+- year gray 0..3 2019-2021
+- year dark 3..4 2022
+- year green 4..9 2023-2027
+- year gray 9..10 2028
+- span gray 0..3 Carry back 3 years
+- span green 4..9 Carry forward 5 years (through 2027)
+- 3 w=300 2022 loss ;; $150,000 capital loss
+- 9 w=280 Dec 31, 2027 ;; Unused loss expires
+table Feature | Capital loss (2022) | Post-2017 NOL (2025)
+- Carryback | 3 years mandatory | None
+- Carryforward | 5 years, then expires | Indefinite
+- What it offsets | Capital gains only | Up to 80% of taxable income
+- (hl) Bear Co. example | $31,500 saved by 2027 | $100,800 saved on $600K (80% cap)
+[phone]
+timeline upright 0..10
+- year gray 0..3 2019-2021
+- year dark 3..4 2022
+- year green 4..9 2023-2027
+- year gray 9..10 2028
+- span gray 0..3 Carry back 3 years
+- span green 4..9 Carry forward 5 years
+- 3 2022 loss ;; $150,000 capital loss
+- 9 Dec 31, 2027 ;; Expires unused
+table Feature | Cap loss | NOL
+- Back | 3 yrs | None
+- Forward | 5 yrs | Indefinite
+- Limit | Cap gains | 80% of TI
+```
+
 :::tip[Exam Tip]
 
 Check the expiration year of every capital loss carryforward (5 years after the loss year) and remember that it is used as a short-term capital loss, whatever its original character.
@@ -127,6 +164,8 @@ The \$60,000 gain on the land is Panda's net §1231 gain for 2026. It is recaptu
 </MultipleChoice>
 
 #### Harvesting Gains Without Giving Up the Investment {/* #harvesting-gains-without-giving-up-the-investment */}
+
+<Picture name="family" />
 
 A corporation with an expiring capital loss carryforward often holds appreciated stock it does not want to part with. It can use the carryforward anyway: sell the stock, recognize the gain, and buy the same stock back right away. The wash sale rule (§1091) disallows only losses, so nothing defers the gain, and the repurchased shares take a cost basis equal to the price paid. The carryforward absorbs gain that would otherwise be taxed on a later sale, and the higher basis means less gain when that sale comes.
 
@@ -174,6 +213,8 @@ Panda's loss on the Polar shares is \$120,000 - \$75,000 = \$45,000, but it boug
 
 ### Apportionment {/* #apportionment */}
 
+<Picture name="section-351-control" />
+
 A corporation that does business in several states divides its income among them by an **apportionment formula**. The traditional formula weights sales, payroll, and property equally. Most states now use a **single sales factor**, which apportions income only by where customers are. REG covers nexus and the apportionment computation in [State and Local Taxation](../../reg/taxation-of-entities/state-and-local-taxation.md); this section is about using those rules in planning.
 
 | Factor | Traditional weight | Common today |
@@ -198,6 +239,23 @@ A corporation that does business in several states divides its income among them
 >
 > Under a single sales factor, where Cub's employees work does not matter, only where its customers are. Under a three-factor formula, moving payroll or property out of State A lowers its share.
 
+```drawing
+# Moving $300,000 of payroll out of State A: single sales versus three-factor
+text: Grouped column chart of Cub Entertainment's State A income tax on $2,000,000 of apportionable income (10% rate) before and after moving $300,000 of payroll to State B (0% tax). Under a single sales factor, State A's share stays at 30% and tax stays at $60,000 ($0 saved). Under an equally weighted three-factor formula, State A's share falls from 50% to 40% and tax drops from $100,000 to $80,000, saving $20,000 a year.
+columns h=400 $ max=115000
+- (legend) gray Before move
+- (legend) green After moving $300,000 payroll
+- Single sales factor // Stays at 30% | 60000 | 60000
+- Three-factor formula // Drops from 50% to 40% | 100000 | 80000
+small Three-factor saves $20,000 a year (10% drop × $2,000,000 × 10% rate); single sales factor saves $0
+[phone]
+stack max=100000 Single sales factor (stays at 30%)
+- gray 60000 $60,000 ;; State A tax before and after ($0 saved)
+stack max=100000 Three-factor formula (50% to 40%)
+- green 80000 $80,000 ;; State A tax after move
+- (hatch) 20000 $20,000 ;; Saved each year (down from $100,000)
+```
+
 <MultipleChoice id="MCQ-TCP-00542">
 
 Bear Co. has \$3,000,000 of apportionable business income. State X taxes corporate income at 8% and uses an equally weighted three-factor formula, and State Y has no corporate income tax. State X has 40% of Bear's sales, 70% of its property, and 50% of its payroll. Moving a warehouse to State Y would reduce State X's property factor to 40% without changing the other factors. How much State X income tax would the move save each year?
@@ -216,6 +274,8 @@ Under the three-factor formula, State X's share is (40% + 70% + 50%) ÷ 3 = 53.3
 </MultipleChoice>
 
 #### Sourcing Sales for the Sales Factor {/* #sourcing-sales-for-the-sales-factor */}
+
+<Picture name="ledger" />
 
 With most states relying on the sales factor alone, the rules that decide which state a sale belongs to matter as much as the formula itself. Sales of goods are sourced to the destination state, where the goods are delivered to the customer. When the seller is not taxable in the destination state, because it lacks nexus there or P.L. 86-272 protects it, the sale would otherwise be taxed nowhere. A **throwback** state adds such sales to its own numerator when the goods ship from that state. A **throwout** state removes them from the denominator, which raises its share less. A corporation can avoid both by becoming taxable in the destination states or by shipping from a state that has neither rule.
 
@@ -263,6 +323,8 @@ Under cost of performance, every service receipt is assigned to State M, where K
 
 ### Pass-Through Entity Taxes {/* #pass-through-entity-taxes */}
 
+<Picture name="obbba-cost-recovery-flow" />
+
 A C corporation deducts its state income taxes in full. Individual owners of pass-through entities are limited by the **SALT cap** on itemized deductions for state and local taxes. Under OBBBA, the cap is \$40,400 for 2026 and rises 1% a year through 2029, but it is reduced by 30% of modified AGI above \$505,000 for 2026 (a threshold that also rises 1% a year), to no less than \$10,000, and it returns to \$10,000 in 2030. Many states let partnerships and S corporations elect a **pass-through entity tax (PTET)**: the entity pays the state tax and deducts it federally, so the owners' share of the tax never runs into the cap. OBBBA did not restrict these elections, so they remain valuable, especially for owners whose income phases them down to the \$10,000 floor.
 
 <MultipleChoice id="MCQ-TCP-00545">
@@ -296,6 +358,8 @@ When rates are expected to change, shift income into the lower-rate year and ded
 | **Rates going down** | Defer to the later year | Accelerate into the current year |
 
 > **Example:** Suppose Congress enacts an increase in the corporate rate from 21% to 28%, effective next year. Bear Co. has \$400,000 of discretionary expenses it can pay this year or next. Deferring them to next year makes them worth 7 points more, saving \$400,000 × 7% = **\$28,000**. Accelerating \$500,000 of income into this year saves \$500,000 × 7% = **\$35,000**.
+
+<Picture name="equal-shares" />
 
 Timing must stay within the corporation's accounting method. An accrual-method corporation includes income when all events have occurred that fix the right to it and the amount can be determined with reasonable accuracy, whether or not it has been collected.
 
@@ -355,6 +419,8 @@ Bear deducts \$130,000 for 2026: the \$80,000 to unrelated employees and the sal
 
 #### Installment Sales {/* #installment-sales */}
 
+<Picture name="depreciation-recapture-bars" />
+
 A sale of property with at least one payment due after the year of sale is reported on the **installment method** (§453) unless the seller elects out. Each year the seller recognizes the payments received times the **gross profit percentage** (gross profit divided by the contract price), so the gain follows the cash. The method does not apply to inventory or to publicly traded stock and securities, and depreciation recapture is taxed in full in the year of sale, whatever the payments. The election out is made by reporting the whole gain on a timely filed return, including extensions, for the year of sale.
 
 Deferral is usually worth keeping, but not always. A corporation should elect out and recognize the whole gain now when rates are about to rise, or when it has a carryforward about to expire that the gain could absorb. When rates are about to fall, the installment method pushes gain into the lower-rate years.
@@ -386,6 +452,8 @@ The gross profit is \$800,000 - \$200,000 = \$600,000, and the gross profit perc
 </MultipleChoice>
 
 #### Prepaid Expenses and the 12-Month Rule {/* #prepaid-expenses-and-the-12-month-rule */}
+
+<Picture name="land-deal" />
 
 Prepaying next year's expenses in December can move a deduction into the current year, within limits. Under the **12-month rule** (Reg. §1.263(a)-4(f)), a corporation does not have to capitalize a payment for a right or benefit that does not extend beyond the earlier of 12 months after the benefit begins or the end of the tax year after the year of payment. A payment that fails either limit is capitalized and deducted over the period it covers. For an accrual-method corporation, the payment must also meet the economic performance test, which insurance and service contracts meet when they are paid.
 
@@ -448,6 +516,8 @@ The floor is 1% × \$1,500,000 = \$15,000 a year, and the cap is 10% × \$1,500,
 
 ### Required Installments {/* #required-installments */}
 
+<Picture name="schedule-1a-deductions" />
+
 A corporation that expects to owe \$500 or more must pay estimated tax in four installments. For a calendar-year corporation, they are due April 15, June 15, September 15, and December 15. Each installment is 25% of the **required annual payment**, which is the lesser of:
 
 - 100% of the **current year's** tax, or
@@ -466,6 +536,24 @@ A **large corporation** (taxable income of \$1 million or more in any of the 3 p
 > | 3rd | \$120,000 | 25% of \$480,000 |
 > | 4th | \$120,000 | 25% of \$480,000 |
 > | **Total** | **\$480,000** | |
+
+```drawing
+# Estimated tax: Grizzly Inc.'s large-corporation Q2 catch-up
+text: Quarterly estimated tax installments for Grizzly Inc., a large corporation that owed $300,000 last year and expects $480,000 this year. Q1 (April 15) can use 25% of prior-year tax ($75,000), leaving a $45,000 shortfall versus 25% of current-year tax ($120,000). Q2 (June 15) must pay $165,000 ($120,000 plus the $45,000 catch-up), and Q3 (September 15) and Q4 (December 15) are $120,000 each, totaling $480,000. By contrast, a small corporation like Bear Co. ($80,000 prior tax, $120,000 current) pays $20,000 every quarter using the prior-year safe harbor.
+columns h=380 $ max=185000
+- gray Q1 Apr 15 // 25% prior yr | 75000
+- green Q2 Jun 15 // +$45K catch-up | 165000
+- dark Q3 Sep 15 // 25% current yr | 120000
+- dark Q4 Dec 15 // 25% current yr | 120000
+note Small corporation safe harbor (Bear Co.) ;; Prior-year tax $80,000, current $120,000: pays __$20,000 each quarter__ ($80,000 total) and the remaining $40,000 with its return
+[phone]
+columns h=320 $ max=185000
+- gray Q1 // Apr | 75000
+- green Q2 // Jun | 165000
+- dark Q3 // Sep | 120000
+- dark Q4 // Dec | 120000
+small Q2 includes the $45,000 catch-up ($480,000 total). Small corp (Bear Co.): $20,000 per quarter.
+```
 
 <MultipleChoice id="MCQ-TCP-00551">
 
@@ -525,6 +613,24 @@ A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 
 >
 > The method keeps cash in the business early in the year, when the income has not yet been earned.
 
+```drawing
+# Panda Industries' seasonal annualized installments build over the year
+text: Waterfall chart of Panda Industries' four annualized income installments for a seasonal business earning $100,000 in 3 months, $300,000 in 6 months, and $600,000 in 9 months. Q1 is $21,000 (25% of $84,000 annualized tax), Q2 adds $21,000 (50% cumulative = $42,000), Q3 adds $52,500 (75% of $126,000 annualized tax = $94,500 cumulative), and Q4 adds $73,500 (100% of $168,000 annualized tax), preserving cash in the first half of the year.
+bridge h=420 $
+- (start) Q1 (3 mo) // 25% cum. | 21000
+- Q2 (3 mo) // 50% cum. | +21000
+- Q3 (6 mo) // 75% cum. | +52500
+- Q4 (9 mo) // 100% cum. | +73500
+- (total) dark Total paid // 21% of $800K | 168000
+[phone]
+svg h=724
+<g><text x="0" y="36" font-weight="500">Q1 (3 mo, 25% cum.)</text><text x="820" y="36" text-anchor="end" font-weight="500">$21,000</text><bar x="0" y="56" width="102" height="56" class="gray" /></g>
+<g><text x="0" y="182">Q2 (3 mo, 50% cum.)</text><text x="820" y="182" text-anchor="end">+$21,000</text><bar x="102" y="202" width="103" height="56" class="green" /></g>
+<g><text x="0" y="328">Q3 (6 mo, 75% cum.)</text><text x="820" y="328" text-anchor="end">+$52,500</text><bar x="205" y="348" width="256" height="56" class="green" /></g>
+<g><text x="0" y="474">Q4 (9 mo, 100% cum.)</text><text x="820" y="474" text-anchor="end">+$73,500</text><bar x="461" y="494" width="359" height="56" class="green" /></g>
+<g><text x="0" y="620" font-weight="500">Total paid</text><text x="820" y="620" text-anchor="end" font-weight="500">$168,000</text><bar x="0" y="640" width="820" height="56" class="dark" /></g>
+```
+
 <MultipleChoice id="MCQ-TCP-00553">
 
 For 2026, Panda Industries, a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods. Its taxable income was \$100,000 for the first 3 months and \$250,000 for the first 6 months, and its first two installments were \$21,000 each. Its 2025 tax, for a full 12-month year, was \$240,000, and it expects its 2026 tax to be higher. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
@@ -544,7 +650,9 @@ For the third installment, the first 6 months' income is annualized: \$250,000 �
 
 #### Returning to the Regular Installment {/* #returning-to-the-regular-installment */}
 
-The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments (§6655(e)(1)(B)). Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
+<Picture name="three-folders" />
+
+The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments. Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
 
 > **Example:** Kodiak Corp., which is not a large corporation, owed \$200,000 of tax last year, so its regular installments are \$50,000. It earns \$100,000 of taxable income in the first 3 months and \$500,000 in the first 6.
 >
@@ -613,7 +721,7 @@ A shareholder who wants a current deduction for a loss should sell the property 
 
 :::
 
-Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect under §362(e)(2)(C) to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
+Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
 
 <MultipleChoice id="MCQ-TCP-00556">
 
@@ -622,7 +730,7 @@ Dana owns all of the stock of Polar Inc. In 2026, she contributes equipment with
 - \$60,000; \$5,000
   > This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced; Dana's stock takes her \$90,000 basis in the equipment.
 - \$60,000; \$35,000
-  > This is the result of the §362(e)(2)(C) election, which reduces Dana's stock basis instead of Polar's basis in the equipment. Dana and Polar did not make it.
+  > This is the result of the built-in loss stock-basis election, which reduces Dana's stock basis instead of Polar's basis in the equipment. Dana and Polar did not make it.
 - [o] \$90,000; \$5,000
   > Dana's new shares take her \$90,000 basis in the equipment, and Polar's basis in it is reduced to its \$60,000 FMV, so the sale for \$55,000 produces a \$5,000 loss.
 - \$90,000; \$35,000
@@ -634,9 +742,11 @@ Dana owns 100% after the transfer, so §351 applies, and she recognizes no loss.
 
 #### Adding Capital Later {/* #adding-capital-later */}
 
+<Picture name="qsbs-exclusion-shield" />
+
 How a shareholder adds capital to a small corporation after formation decides how a later loss on the investment is treated. Under **§1244**, an individual who acquired stock directly from a small business corporation can deduct a loss on it as an ordinary loss, up to \$50,000 a year (\$100,000 on a joint return), instead of a capital loss. A corporation qualifies only if the money and property it has received for stock and as contributions to capital total no more than \$1,000,000 when the stock is issued.
 
-A contribution to capital without new shares raises the basis of the shareholder's existing stock, but §1244(d)(1)(B) treats that increase as stock that is not §1244 stock. If the stock is later sold or becomes worthless, the loss is divided between the two in proportion to their bases, and only the part on the original §1244 basis is ordinary. A loan is not stock at all. When the corporation is still under the \$1,000,000 limit, the better plan is to take newly issued shares for the new money, because those shares can qualify under §1244 on their own.
+A contribution to capital without new shares raises the basis of the shareholder's existing stock, but the Section 1244 rules treat that increase as stock that is not §1244 stock. If the stock is later sold or becomes worthless, the loss is divided between the two in proportion to their bases, and only the part on the original §1244 basis is ordinary. A loan is not stock at all. When the corporation is still under the \$1,000,000 limit, the better plan is to take newly issued shares for the new money, because those shares can qualify under §1244 on their own.
 
 > **Example:** Morgan, who is single, paid \$30,000 for Grizzly Inc. stock at formation, and the stock qualifies under §1244. Two years later, Morgan contributes another \$20,000 to Grizzly's capital without receiving shares. When the stock becomes worthless in 2026, Morgan's \$50,000 loss is a **\$30,000** ordinary loss (the part on the original \$30,000 of basis) and a \$20,000 capital loss. Had Morgan taken new shares for the \$20,000, all \$50,000 could have been ordinary.
 
@@ -665,6 +775,18 @@ A distribution of appreciated property is taxed twice: the corporation recognize
 
 A corporation recognizes **no loss** when it distributes property worth less than its basis, and the shareholder takes an FMV basis, so the loss disappears. The better plan is to sell the property to an unrelated buyer, deduct the loss, and distribute the cash.
 
+```drawing
+# Appreciated versus loss property: contribute, distribute, or sell first?
+text: Comparison of contributing and distributing appreciated property versus loss property in a C corporation. For appreciated property (FMV above basis), contributing under §351 defers gain now but carryover basis exposes the appreciation to double tax later, while distributing under §311(b) triggers double tax now (Polar Inc.'s land worth $300,000 with $180,000 basis costs $25,200 corporate tax plus $71,400 dividend tax, or $96,600 total). For loss property (basis above FMV), contributing under §351 defers the loss and §362(e)(2) caps corporate basis at FMV, while distributing under §311(a) destroys the corporate loss forever; in both loss cases, sell to an unrelated party first to deduct the loss and transfer cash instead.
+buckets
+- Appreciated property ;; FMV exceeds basis
+  - Contribute (§351) ;; Gain deferred now; carryover basis locks in double tax later
+  - Distribute (§311(b)) ;; Double tax now: Polar Inc. land costs __$96,600__ ($25,200 corp + $71,400 dividend)
+- Loss property ;; Basis exceeds FMV
+  - Contribute (§351, §362(e)(2)) ;; No loss recognized; corp basis cut to FMV. __Sell to an unrelated party first__ (watch §267 >50%)
+  - Distribute (§311(a)) ;; Corporate loss vanishes forever. __Sell first, deduct at 21%, distribute cash__
+```
+
 <MultipleChoice id="MCQ-TCP-00558">
 
 Polar Inc., a C corporation with ample E&P, plans to distribute equipment it has used for 4 years (adjusted basis \$100,000, FMV \$40,000) to its sole shareholder, Dana. Polar pays tax at 21% and has enough other income to use any loss, and Dana pays 23.8% on dividends. How much federal income tax would be saved if Polar instead sold the equipment to an unrelated buyer for \$40,000 and distributed the cash?
@@ -684,6 +806,8 @@ If Polar distributes the equipment, it recognizes no loss, Dana has a \$40,000 d
 
 ### Stock Redemptions {/* #stock-redemptions */}
 
+<Picture name="unequal-shares" />
+
 When a corporation buys back its own stock, the shareholder gets **exchange** treatment (capital gain or loss) only if the redemption meets one of the §302(b) tests. Otherwise the whole amount is a §301 distribution: a **dividend** to the extent of E&P, then a tax-free return of basis, then capital gain. The basis of the redeemed shares is not lost; whatever the distribution does not use generally moves to the shares the shareholder still owns.
 
 | Test | Requirement |
@@ -695,6 +819,17 @@ When a corporation buys back its own stock, the shareholder gets **exchange** tr
 Ownership is measured after the **constructive ownership** rules of §318, which attribute stock owned by a spouse, children, grandchildren, and parents (but not siblings or grandparents), and by related entities, to the shareholder.
 
 > **Example:** Alex owns 60 of Bear Co.'s 100 shares, and an unrelated investor owns the other 40. Bear Co. redeems 30 of Alex's shares. Afterward Alex owns 30 of 70 shares, or 42.9%. That is less than 50%, and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate and Alex has a capital gain or loss. If the other 40 shares belonged to Alex's daughter, Alex would be treated as owning all 70 remaining shares, and the redemption would be a dividend to the extent of Bear Co.'s E&P.
+
+```drawing
+# Stock redemption: exchange or dividend under §302(b)?
+text: Decision flow for a stock redemption after applying §318 constructive ownership (spouse, children, grandchildren, parents, and related entities, but not siblings or grandparents). First check §302(b)(2) substantially disproportionate (after attribution, under 50% vote and under 80% of prior share); if yes, exchange treatment. Next check §302(b)(3) complete termination (family attribution waivable with a 10-year no-interest agreement); if yes, exchange. Next check §302(b)(1) meaningful reduction or §302(b)(4) noncorporate partial liquidation; if yes, exchange. Otherwise it is a §301 distribution, taxed as a dividend up to E&P. In Alex's example, redeeming 30 of 60 shares drops him from 60% to 42.9% (exchange) with an unrelated investor, but keeps him at 100% (dividend) if his daughter owns the other 40 shares.
+flow
+- Substantially disproportionate (§302(b)(2))? ;; After §318: under 50% vote and under 80% of prior % | Yes > Exchange: capital gain or loss
+- Complete termination (§302(b)(3))? ;; Family attribution waivable with 10-year agreement | Yes > Exchange: capital gain or loss
+- Meaningful reduction (§302(b)(1)) or // noncorporate partial liquidation (§302(b)(4))? | Yes > Exchange: capital gain or loss
+- (end) §301 distribution: dividend up to E&P (no basis offset on the dividend)
+note §318 attribution trap (Alex) ;; Drops 60% to 42.9%, __an exchange__, with an unrelated investor, but stays 100%, __=yellow a dividend__, if his daughter holds the other 40 shares
+```
 
 Two more points matter for planning. A publicly traded corporation pays a **1% excise tax** on the value of stock it repurchases (§4501). And in a closely held corporation, a **buy-sell agreement** funded with corporate-owned life insurance has an estate tax cost: in *Connelly v. United States* (2024), the Supreme Court held that the insurance proceeds increase the value of the corporation's stock and are not offset by the corporation's obligation to redeem the deceased owner's shares. A cross-purchase agreement, in which the owners insure each other, avoids that result.
 
@@ -733,6 +868,8 @@ Siblings are not related under §318, so Alex owns only his own shares: 60 of 10
 </MultipleChoice>
 
 #### Partial Liquidations {/* #partial-liquidations */}
+
+<Picture name="mailbox" />
 
 A pro rata redemption normally fails every §302(b) test, because no shareholder's interest shrinks. One more test looks at the corporation instead of the shareholder. A redemption of stock held by a shareholder that is **not a corporation** is an exchange if the distribution is in **partial liquidation** of the corporation (§302(b)(4)): it is not essentially equivalent to a dividend, judged at the corporate level by whether the business genuinely contracts, and it is made under a plan within the year the plan is adopted or the next year. The clearest case is the safe harbor of §302(e)(2): the corporation stops conducting a business it has actively conducted for at least 5 years (and did not acquire in a taxable transaction during that time), distributes that business's assets or the proceeds of selling them, and still actively conducts another such business afterward. Whether the distribution is pro rata does not matter. A corporate shareholder cannot use this test, so its redemption is tested under the others, and a pro rata redemption is a dividend.
 

@@ -10,7 +10,7 @@ links: Tax Planning for C Corporations: the chapter, its practice questions, and
 
 ```screen
 [left 44]
-image december-folders 4:3 ;; A finance manager at a desk in December, with two old folders open and a wall calendar on its last page behind them
+image three-folders 1:1 w=430
 [right]
 # Which old loss can't wait?
 table The old loss | Left | At 21%
@@ -25,11 +25,14 @@ It's the middle of December, 2026, and Mira has some homework. She runs the fina
 
 ```screen
 # A loss is worth the tax that it saves
+[left 66]
 stack @inc max=500000 Koala's income in 2026: $500,000
 - @er green 400000 $400,000 ;; Erased by the old loss
 - @tx gray 100000 $100,000 ;; Still taxed
 eq @eq $400,000 | @r × 21% | @sv **= $84,000 saved this year**
 small @left $600,000 - $400,000 = $200,000 left for later years
+[right]
+image ski-factory 1:1 w=370
 ```
 
 Start with the loss from the business. In REG, you saw that a net operating loss from after 2017 never runs out, but it can erase only 80% of a year's income. So let's say that [inc] Koala makes $500,000 this year. [er] 80% of that is $400,000, and that's how much the old loss can erase. [tx] Koala still pays tax on the other $100,000. So what's the loss worth? It's worth the tax that it saves. [eq] $400,000, [r] times the 21% rate, [sv] is $84,000 this year. [left] And there's still $200,000 of it for later. If somebody had just bought Koala, there'd be a second limit, the gate from the video on ownership changes. Nobody has.
@@ -76,10 +79,13 @@ table Next year's rate | $48,000 saves | It cost | Koala is
 small The 28% is made up. It's not the law.
 --- @rule
 # Put income where the rate is low
+[left 70]
 table If the rate is | Income | Deductions
 - @up Going up | Now | Later
 - @dn Going down | Later | Now
 text @mv You can move ==@mv+1.2 what happens==, but not just the date on the paper
+[right]
+image shareholders 1:1 w=340
 ```
 
 Is that a good trade? It depends on the tax rate when later comes. [a] Say that it stays at 21%. [a1] Then $48,000 of deductions saves $10,080. That's exactly what it cost, so Koala is even. [a2] It just paid some of its tax early. [b] But now say that Congress has passed a new rate of 28%, starting next year. [b1] The same $48,000 saves $13,440, [b2] and Koala comes out $3,360 ahead. [rule] So that's the rule. [up] When the rate's going up, you want income now, while the tax on it is low, and deductions later, when they're worth more. [dn] When it's going down, do the opposite. And it's not only machines. Koala could move a repair, or ship a big order in December and not in January. [mv] But it has to really ship the order. Moving the invoice isn't enough.
@@ -103,10 +109,13 @@ Now for the other loss, the one from the stock. This one has a deadline. [ls] In
 
 ```screen
 # Leo wants to keep this stock
+[left 66]
 doc Koala's brokerage account ;; December 2026
 - @pc Polar stock, what it cost | $80,000
 - @pw What it's worth today | $200,000
 - (hl@pg) @pg Gain, if it's sold | $120,000
+[right]
+image empty-lot 1:1 w=360
 --- @idea
 # Sell it, and buy it back the next day
 table Koala's Polar stock | Just hold it | Sell and buy back
@@ -123,11 +132,14 @@ So Mira goes looking for a gain, and she finds one. [pc] Koala owns some stock i
 
 ```screen
 # What can use up the old stock loss?
+[left 68]
 table | Does it help?
 - @a A gain on stock | @a1 Yes
 - @b A gain on land that the business uses | @b1 Yes, after a look back
 - @c Profit from customers | @c1 No
 note @w Selling at a loss is different ;; To keep the loss, ==@wt wait more than 30 days== to buy the same stock back
+[right]
+image safe 1:1 w=360
 ```
 
 [a] [a1] So a gain on stock works. What else? [b] Koala could sell some land that it uses in the business. A net gain on that kind of property, the Section 1231 kind, is treated as a long-term capital gain. [b1] But look back five years first. If Koala deducted losses on property like that, then that much of the new gain is ordinary income, and the old loss can't touch it. [c] [c1] And regular profit doesn't help at all, no matter how much there is. [w] One warning. If Koala were selling stock at a loss, buying it back the next day would ruin it. The loss would only go into the basis of the new shares. To use it this year, [wt] wait more than 30 days, or buy something that's not nearly the same.
