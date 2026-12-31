@@ -1,10 +1,10 @@
 # Where the series stands
 
-As of December 31, 2026. All 677 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
+As of December 31, 2026. All 705 scripts are written and checked. What is left is the voice, and the new format for the older scripts in the three discipline sections.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP) are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 147 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 398 of them wait for Rob: the owner asked for no voice yet. The 53 new discipline expansion scripts (20 in BAR, 13 in ISC, and 20 in TCP) are also in the new `voice: Rob` format and wait for the owner's word; the older BAR, ISC, and TCP scripts wait for the owner's word before any rewrite or voicing. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 114 are written: 20 in AUD, 22 in FAR, 19 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 142 are written: 20 in AUD, 22 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
@@ -14,11 +14,11 @@ In the current design, 503 videos were rendered before the rewrite: 213 with the
 |---|---:|---:|---:|---:|---:|
 | FAR | 134 | 1 | 133 | None | None (Rob: $16) |
 | AUD | 120 | 1 | 119 | None | None (Rob: $13) |
-| REG | 119 | 1 | 118 | None | None (Rob: $14) |
+| REG | 147 | 1 | 146 | None | None (Rob: $17) |
 | BAR | 114 | 5 | 109 | None | 139,000 (+20 Rob: $2.50) |
 | ISC | 91 | 78 | 13 | None | None (Rob: $1.50) |
 | TCP | 99 | 5 | 94 | None | 116,000 (+20 Rob: $2.00) |
-| **All** | **677** | **91** | **586** | **None** | **255,000 (plus Rob: $49)** |
+| **All** | **705** | **91** | **614** | **None** | **255,000 (plus Rob: $52)** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 

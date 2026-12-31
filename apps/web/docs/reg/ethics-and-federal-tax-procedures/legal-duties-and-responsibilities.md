@@ -293,7 +293,7 @@ Under the majority Restatement approach, a CPA is liable for negligence to the c
 
 Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure or use brings a civil penalty and, if knowing or reckless, can be a federal crime (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
 
-<Picture name="locked-files" />
+<Picture name="confidential-envelope-lock" />
 
 Federal privacy law adds an obligation to **safeguard** client data. Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so they must protect the security and confidentiality of client information and maintain a written information security plan. Under the Federal Trade Commission's Safeguards Rule, a preparer must also notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers.
 

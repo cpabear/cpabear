@@ -193,7 +193,20 @@ A self-employed person pays both halves of Social Security and Medicare as self-
 
 ### The Trust Fund Recovery Penalty {/* #the-trust-fund-recovery-penalty */}
 
+<Picture name="payroll-trust-vault" />
+
 The income tax and employee FICA an employer withholds are held **in trust** for the government. If they are not paid over, the IRS can assess a penalty equal to **100%** of the unpaid trust fund taxes against any **responsible person** (such as an owner, officer, or bookkeeper with authority over payments) who **willfully** failed to pay them. The penalty is personal, so it can be collected from the individual even if the business has failed. The employer's own matching share of FICA and its FUTA tax are not trust fund taxes, so the penalty does not reach them.
+
+> **Example:** Kodiak Corp. leaves \$77,200 of quarterly payroll taxes unpaid: \$44,000 of federal income tax withheld from employees, \$16,000 of employee FICA, \$16,000 of matching employer FICA, and \$1,200 of FUTA. The trust fund recovery penalty reaches the **\$60,000** withheld from employees' paychecks (\$44,000 plus \$16,000), while the remaining **\$17,200** of employer payroll tax stays strictly a corporate debt.
+
+```drawing
+# Only the withheld payroll taxes reach a person
+text: A bar of Kodiak Corp.'s $77,200 unpaid payroll taxes split into two parts. The $60,000 withheld from employees' pay ($44,000 income tax plus $16,000 employee FICA) is a personal trust fund penalty. The $17,200 of employer FICA and FUTA stays a corporate debt.
+slide: reg/5.7/trust
+stack max=77200 Unpaid payroll taxes: $77,200
+- green 60000 $60,000 ;; Personal penalty (withheld tax)
+- gray 17200 $17,200 ;; Corporate debt only
+```
 
 <MultipleChoice id="MCQ-REG-00175">
 

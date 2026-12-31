@@ -253,7 +253,7 @@ An election to change classification is more than new paperwork. The regulations
 | Corporation to partnership | The corporation distributes all its assets and liabilities to its members in complete liquidation, and they contribute them to a new partnership | Taxable liquidation |
 | Corporation to disregarded entity | The corporation distributes all its assets and liabilities to its single member in complete liquidation | Taxable liquidation if the member is an individual |
 
-<Picture name="one-way-gate" />
+<Picture name="llc-tax-hat-swap" />
 
 Moving into corporate status is usually tax free, because the members control the corporation they are treated as forming. Moving out is expensive. In a complete liquidation, the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests, so the appreciation is taxed twice.
 

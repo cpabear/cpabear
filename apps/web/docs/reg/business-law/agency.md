@@ -728,7 +728,7 @@ An agency coupled with an interest exists when the agent holds a property intere
 
 ### Notice to Third Parties {/* #notice-to-third-parties */}
 
-<Picture name="newspaper" />
+<Picture name="agency-closed-sign" />
 
 When an agency is ended by act of the parties, the agent's **apparent authority** continues until third parties learn of the termination. To cut it off, the principal must give:
 
