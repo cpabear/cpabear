@@ -7,6 +7,8 @@ description: "Related party sales: constructive ownership, disallowed losses, an
 
 ## Introduction {/* #introduction */}
 
+<Picture name="like-kind-bridge" />
+
 Two people who share a household or a business can set prices between themselves at whatever level suits their tax returns. The Code responds with related party rules that look through the deal. A loss on a sale to a relative or a controlled company is disallowed. Gain on depreciable property sold to a controlled company becomes ordinary income. An interest-free loan is treated as if it carried interest. And an installment sale or like-kind exchange can be unwound if the related buyer resells too soon.
 
 REG's [Gains and Losses](../../reg/property-transactions/gains-and-losses.md) chapter introduces the related party loss rule. TCP asks you to identify related parties, compute direct and constructive ownership, work out the result when property bought from a related party is later sold to an outsider, and calculate imputed interest. This chapter takes those tasks in that order and closes with planning points.
@@ -68,6 +70,8 @@ Under the §267 matching rule, an accrual-method payer cannot deduct an amount o
 
 #### The Matching Rule for S Corporations {/* #the-matching-rule-for-s-corporations */}
 
+<Picture name="bakery" />
+
 The more-than-50% test does not limit the matching rule when the payer is an S corporation. For the matching rule alone, §267(e) treats an S corporation and **every** shareholder as related, whatever the size of the stake, counting shares owned directly or constructively. Anyone related to a shareholder under §267(b), such as a shareholder's child, is related to the corporation too. A personal service corporation is treated the same way with each employee who owns any of its stock.
 
 Employees who own no stock and are not related to a shareholder are unaffected. An accrual-method S corporation still deducts their bonuses in the year they accrue, as long as the bonuses are fixed by year-end and paid within 2½ months after it.
@@ -102,6 +106,8 @@ Under §267(e), an S corporation and every shareholder are related for the match
 
 ### IRC §707(b): Partnerships {/* #irc-707b-partnerships */}
 
+<Picture name="truck-key" />
+
 Section 707(b) applies the same idea to partnerships. A loss on a sale between a partnership and a partner who owns **more than 50%** of its capital or profits (directly or constructively) is disallowed, and so is a loss between two partnerships in which the same persons own more than 50%. Gain on a sale between those parties is ordinary income if the property is not a capital asset in the buyer's hands.
 
 <MultipleChoice id="MCQ-TCP-00781">
@@ -131,6 +137,8 @@ The more-than-50% tests count shares a taxpayer owns **directly** and shares the
 | **Family** | An individual is treated as owning the stock owned by his or her family: siblings, spouse, ancestors, and lineal descendants |
 | **Partner** | An individual who owns stock in a corporation (other than through family attribution) is also treated as owning the stock owned by his or her partners |
 | **No double family attribution** | Stock attributed to someone under the family or partner rule cannot be attributed again under those rules. Stock attributed from an entity is treated as actually owned, so it can be attributed again. |
+
+<Picture name="family" />
 
 The stock redemption rules use a different set of attribution rules, §318, covered in [Tax Planning for C Corporations](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations). Its family group (spouse, children, grandchildren, and parents) leaves out siblings and grandparents, and it adds attribution from owners to entities. Use §267(c) for related party sales and §318 for redemptions.
 
@@ -255,6 +263,45 @@ Kodiak's 400 shares are attributed proportionately to its partners, so Priya is 
 
 The same tests apply to partnerships, using the greater of the capital interest or the profits interest.
 
+```drawing
+# Section 267(c) family boundary and Sam's 66% constructive ownership
+text: Two figures showing Section 267(c) constructive ownership rules. First, a two-bucket map separates family members whose shares are added in full (spouse, whole or half siblings, ancestors such as parents and grandparents, and lineal descendants such as children and grandchildren) from excluded relatives whose shares count for 0% (in-laws such as a brother-in-law, aunts and uncles, nieces, nephews, cousins, and any second-step family attribution such as Taylor's spouse receiving Drew's 25%). Second, a stacked bar shows Sam's constructive ownership of Sloth Security crossing the more-than-50% related-party threshold: 56% attributed proportionately through Sam's 80%-owned Cub Entertainment (80% times 70% = 56%) plus 10% attributed in full from Sam's spouse Robin, totaling 66% (with 34% unrelated).
+buckets
+- Counted as §267 family ;; 100% of shares added
+  - Spouse
+  - Siblings (whole or half blood)
+  - Ancestors (parents, grandparents)
+  - Lineal descendants (children, grandchildren)
+- Excluded relatives ;; 0% attributed
+  - In-laws (brother-in-law, son-in-law, etc.)
+  - Aunts and uncles
+  - Nieces, nephews, and cousins
+  - Second-step family (Taylor's spouse gets 0% of Drew's 25%)
+cap Sam's constructive ownership of Sloth Security: 66% (related)
+stack max=100
+- (mark) 50 >50% line
+- green 56 56% ;; Through Cub (80% × 70%)
+- dark 10 10% ;; Robin
+- gray 34 34% ;; Unrelated
+small Entity attribution multiplies through the chain (80% × 70% = 56%) and counts as actually owned; family attribution adds 100% of spouse Robin's 10%.
+[phone]
+buckets
+- Counted as §267 family ;; 100% added
+  - Spouse and siblings (whole or half)
+  - Ancestors (parents, grandparents)
+  - Lineal descendants (children, grandchildren)
+- Excluded relatives ;; 0% attributed
+  - In-laws, aunts, uncles, nieces, nephews, cousins
+  - No double family attribution (Taylor's spouse gets 0% of Drew)
+cap Sam's ownership of Sloth Security: 66%
+stack max=100
+- (mark) 50 >50% line
+- green 56 56% ;; Cub (80% × 70%)
+- dark 10 10% ;; Robin (spouse)
+- gray 34 34% ;; Unrelated
+small Entity attribution multiplies (80% × 70% = 56%); family attribution adds 100% of spouse Robin's 10%.
+```
+
 :::tip[Exam Tip]
 
 When a question gives a chain of ownership percentages, **multiply through** the chain for entity attribution, but **add in full** for family attribution: all of a family member's shares are attributed, not a proportion of them.
@@ -294,6 +341,8 @@ Alex owns 20% directly. Family attribution adds all of his brother's 15%, and en
 
 ### The Basic Rule {/* #the-basic-rule */}
 
+<Picture name="couple" />
+
 When a taxpayer sells or exchanges property **at a loss** to a related party, the loss is **disallowed**. The seller cannot deduct it now, later, or as a carryforward. The rule applies even when the sale is at fair market value and has a good business reason. One exception: a loss on a sale between two corporations in the same controlled group is deferred rather than disallowed, and the seller deducts it when the property leaves the group (§267(f)).
 
 The **buyer** gets a limited benefit. The buyer's basis is what it paid, but if the buyer later sells the property to an **unrelated** party at a gain, the seller's disallowed loss can reduce that gain.
@@ -322,6 +371,8 @@ Section 267 generally disallows a loss on a sale to a related party, but under �
 | **1. Gain larger than the disallowed loss** | Recognize the gain **minus** the disallowed loss |
 | **2. Gain equal to or smaller than the disallowed loss** | Recognize **no gain and no loss**; the unused part of the disallowed loss is gone |
 | **3. Loss** | Recognize only the buyer's own loss; the disallowed loss provides no benefit |
+
+<Picture name="parent-child" />
 
 The rule applies to any property. The wash sale rule (§1091), by contrast, applies only to stock and securities, and under current law it does not reach digital assets, such as bitcoin, that are not securities. Selling cryptocurrency at a loss on an exchange and buying it back is not a wash sale, but selling it at a loss directly to a related party produces a disallowed §267 loss.
 
@@ -363,6 +414,32 @@ Section 267 disallows a loss on a sale to a related party, such as a brother, wh
 ### Scenario 3: Loss on the Later Sale {/* #scenario-3-loss-on-the-later-sale */}
 
 > **Example:** Same facts, but Bear Co. sells the land for \$60,000. Bear Co. recognizes its own \$10,000 loss (\$60,000 - \$70,000). Derek's \$30,000 disallowed loss provides no benefit, because it can only reduce a gain, never create or increase a loss.
+
+```drawing
+# Bear Co.'s later resale price decides how much of Derek's $30,000 loss is rescued
+text: A line of resale prices in three zones after Derek sold land (basis $100,000) to 100%-owned Bear Co. for $70,000, producing a $30,000 disallowed Section 267 loss and giving Bear Co. a $70,000 cost basis. Below $70,000 (Scenario 3, resale at $60,000), Bear Co. recognizes its own $10,000 loss ($60,000 minus $70,000), and all $30,000 of Derek's disallowed loss is permanently lost. Between $70,000 and $100,000 (Scenario 2, resale at $90,000), Bear Co. recognizes no gain and no loss ($20,000 realized gain offset by $20,000 of disallowed loss, with $10,000 lost). Above $100,000 (Scenario 1, resale at $120,000), Bear Co. recognizes $20,000 of gain ($50,000 realized gain minus all $30,000 of Derek's disallowed loss).
+svg h=525
+<g><text x="270" y="36" text-anchor="middle" font-weight="500">$60,000 (Scenario 3)</text></g><pointer from="270 62" to="270 128" class="dark" bend="0" />
+<g><text x="840" y="36" text-anchor="middle" font-weight="500">$90,000 (Scenario 2)</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
+<g><text x="1410" y="36" text-anchor="middle" font-weight="500">$120,000 (Scenario 1)</text></g><pointer from="1410 62" to="1410 128" class="green" bend="0" />
+<bar x="0" y="150" width="540" class="dark" /><bar x="594" y="150" width="492" class="hatch" /><bar x="1140" y="150" width="540" class="green" />
+<g><text x="567" y="282" text-anchor="middle" font-weight="500">$70,000</text><text class="ax" x="567" y="334" text-anchor="middle">Bear Co.'s basis</text></g>
+<g><text x="1113" y="282" text-anchor="middle" font-weight="500">$100,000</text><text class="ax" x="1113" y="334" text-anchor="middle">Derek's old basis</text></g>
+<g><text x="0" y="446" font-weight="500">$10,000 loss</text><text class="ax" x="0" y="496" style="font-size:30px">$60k - $70k ($30k lost)</text></g>
+<g><text x="594" y="446" font-weight="500">No gain, no loss</text><text class="ax" x="594" y="496" style="font-size:30px">$20k used; $10k lost</text></g>
+<g><text x="1140" y="446" font-weight="500">$20,000 gain</text><text class="ax" x="1140" y="496" style="font-size:30px">$50k gain - $30k loss</text></g>
+[phone]
+svg w=820 h=480
+<g><text x="120" y="36" text-anchor="middle" font-weight="500">$60,000</text></g><pointer from="120 62" to="120 128" class="dark" bend="0" />
+<g><text x="410" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="410 62" to="410 128" class="gray" bend="0" />
+<g><text x="700" y="36" text-anchor="middle" font-weight="500">$120,000</text></g><pointer from="700 62" to="700 128" class="green" bend="0" />
+<bar x="0" y="150" width="240" class="dark" /><bar x="290" y="150" width="240" class="hatch" /><bar x="580" y="150" width="240" class="green" />
+<g><text x="265" y="282" text-anchor="middle" font-weight="500">$70,000</text><text class="ax" x="265" y="330" text-anchor="middle" style="font-size:30px">Bear's basis</text></g>
+<g><text x="555" y="282" text-anchor="middle" font-weight="500">$100,000</text><text class="ax" x="555" y="330" text-anchor="middle" style="font-size:30px">Derek's basis</text></g>
+<g><text x="0" y="444" font-weight="500">$10k loss</text></g>
+<g><text x="410" y="444" text-anchor="middle" font-weight="500">$0 (dead zone)</text></g>
+<g><text x="820" y="444" text-anchor="end" font-weight="500">$20k gain</text></g>
+```
 
 :::tip[Exam Tip]
 
@@ -414,6 +491,8 @@ Riley owns 45% directly and 10% through family attribution from an ancestor, 55%
 
 ### The Buyer's Holding Period and Later Gifts {/* #the-buyers-holding-period-and-later-gifts */}
 
+<Picture name="friend-loan" />
+
 The buyer's benefit has two more limits. First, the buyer's holding period starts on the day it buys the property. Its basis is its own cost, not the seller's basis, so the seller's holding period does not carry over. A related buyer who resells within a year has a short-term gain, even if the seller owned the property for decades. A wash sale works differently: there the disallowed loss is added to the basis of the new shares, and the holding period of the old shares tacks on.
 
 Second, only the original buyer can use the seller's disallowed loss, and only to reduce its gain when it sells or otherwise disposes of the property in a taxable transaction. If the buyer gives the property away, the donee takes the buyer's basis under the gift rules but gets no benefit from the disallowed loss, which is gone for good.
@@ -455,6 +534,8 @@ Pat's \$30,000 loss was disallowed because Jamie is Pat's daughter. Jamie, the o
 </MultipleChoice>
 
 ### Sales Between Spouses {/* #sales-between-spouses */}
+
+<Picture name="own-mirror" />
 
 A spouse is a related party under §267, but a sale between spouses is not handled by the loss disallowance rule. Section 267(g) defers to §1041, which goes further: **no gain or loss** is recognized on any transfer of property to a spouse, or to a former spouse if the transfer is incident to divorce, whether it is a gift or a sale for full value. A transfer is incident to divorce if it occurs within 1 year after the marriage ends or is related to ending it. The rule does not apply when the spouse receiving the property is a nonresident alien.
 
@@ -502,6 +583,8 @@ Section 1041 gives the buyer a carryover basis only on a transfer to a spouse or
 
 ### The Rule {/* #the-rule */}
 
+<Picture name="bank-umbrella" />
+
 Without a special rule, an owner could sell an appreciated building to his own corporation, pay tax on a capital gain, and let the corporation depreciate the stepped-up basis against ordinary income. **Section 1239** stops that: when property is sold between related persons and is **depreciable in the buyer's hands**, all of the seller's gain is **ordinary income**.
 
 | Requirement | Detail |
@@ -548,6 +631,24 @@ Control is measured with the §267(c) attribution rules (other than the partner 
 
 > **Example:** Ellis sells a business computer (cost \$6,000, adjusted basis \$2,000) to Ellis's sibling, Lee, for \$5,000, and Lee uses it in a sole proprietorship. Siblings are related under §267 but **not** under §1239, because no entity is involved. The \$3,000 gain keeps its normal character, which here is ordinary income anyway under §1245, because it is less than the \$4,000 of depreciation taken.
 
+```drawing
+# Section 1239: when capital gain becomes ordinary income
+text: A three-step decision fork showing when Section 1239 recharacterizes gain as ordinary income, using Quinn's $150,000 building sale to 100%-owned Salmon Entertainment and Ellis's sale to sibling Lee. Step 1 asks whether the sale produces a gain (if not, Section 267 handles disallowed losses). Step 2 asks whether the property is depreciable in the buyer's hands (if not, such as land, it keeps its normal Section 1231 or capital character). Step 3 asks whether the buyer is a more-than-50% controlled entity, related trust, or estate under Section 267(c) attribution without the partner rule (if not, such as siblings Ellis and Lee selling directly to each other, the gain keeps its normal character). When all three conditions are met, the entire $150,000 gain is ordinary income and the installment method is barred under Section 453(g). Transfers between spouses are nontaxable under Section 1041 instead.
+fork
+- Sale at a gain? ;; Quinn's $150,000 gain on building ($500k - $350k) | No > §267 handles losses
+- Depreciable in the buyer's hands? ;; Salmon Entertainment depreciates the building | No > Normal character (land stays §1231)
+- Buyer is a >50% controlled entity, trust, or estate? ;; §267(c) family + entity attribution (no partner rule; siblings Ellis and Lee excluded) | No > Normal character (siblings excluded)
+- (end) Entire gain is ordinary income (and no installment sale under §453(g))
+small Transfers between spouses fall under §1041 (nontaxable) instead of §1239.
+[phone]
+fork branch=175
+- Sale at a gain? ;; Quinn's $150k gain | No > §267 handles losses
+- Depreciable by buyer? ;; Salmon depreciates it | No > Normal character
+- >50% entity, trust, or estate? ;; No partner rule | No > Normal (no siblings)
+- (end) All $150,000 gain is ordinary (no §453(g) installment sale)
+small Spouse transfers are nontaxable under §1041.
+```
+
 <MultipleChoice id="MCQ-TCP-00795">
 
 Harper owns 20% of the stock of Kodiak Corp., Harper's son owns 35%, and unrelated investors own the rest. Harper sells Kodiak a building and its land from her sole proprietorship, and Kodiak will use the building in its business. The price allocates \$330,000 to the building, whose adjusted basis is \$210,000 after \$90,000 of straight-line depreciation, and \$70,000 to the land, which equals its basis. What amount of ordinary income does Harper recognize on the sale?
@@ -587,6 +688,8 @@ For §267, an individual who owns stock directly is treated as owning the stock 
 ## Imputed Interest (IRC §7872 and §1274) {/* #imputed-interest-irc-7872-and-1274 */}
 
 ### Overview {/* #overview */}
+
+<Picture name="seller-loan" />
 
 When related parties make a loan or a seller-financed sale at a **below-market** interest rate, or with no interest at all, the Code **imputes** interest at the **applicable federal rate (AFR)**. Without this rule, a parent could make a large interest-free loan instead of a taxable gift, and a seller could raise the price and drop the interest, converting ordinary interest into capital gain.
 
@@ -634,6 +737,32 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 > - Jamie is treated as paying **\$8,000 of interest** to Pat, deductible only if it qualifies (for example, as investment interest or home mortgage interest).
 > - Pat reports **\$10,000 of interest income**: the \$2,000 actually received plus the \$8,000 imputed.
 
+```drawing
+# Section 7872 imputed interest round trip (Pat's $200,000 demand loan)
+text: A two-step flow diagram showing how Section 7872 recasts Pat's $200,000 demand loan to Pat's child Jamie at 1% stated interest when the short-term AFR is 5% ($8,000 of forgone interest). In Step 1, Pat is treated as transferring $8,000 to Jamie as a gift (eligible for the annual gift tax exclusion). In Step 2, Jamie is treated as paying $8,000 back to Pat as interest, deductible only if qualified. Pat reports $10,000 of total interest income ($2,000 cash paid plus $8,000 imputed). A companion table shows how Step 1 changes by relationship: a gift for family loans (lender adds forgone interest), deductible compensation for employer-to-employee loans (net $0 to employer), a nondeductible dividend for corporation-to-shareholder loans (corporation adds forgone interest), and a capital contribution adding stock basis for shareholder-to-corporation loans (shareholder adds interest while corporation deducts it).
+svg h=320
+<g><rect x="0" y="16" width="390" height="284" rx="8" fill="#e4e7eb" /><text x="28" y="74" font-weight="500" style="font-size:34px">Lender (Pat)</text><text class="ax" x="28" y="126" style="font-size:27px">$200,000 demand loan</text><text class="ax" x="28" y="164" style="font-size:27px">1% stated vs. 5% AFR</text><text x="28" y="224" font-weight="500" style="font-size:27px">Interest income: $10,000</text><text class="ax" x="28" y="262" style="font-size:25px">($2,000 cash + $8,000 AFR)</text></g>
+<arrow x="420" y="42" width="840" height="90" class="green" size="30" text="1. Deemed gift to borrower ;; $8,000" />
+<arrow x="420" y="176" width="840" height="90" class="gray" way="back" size="30" text="2. Deemed interest back ;; $8,000" />
+<g><rect x="1290" y="16" width="390" height="284" rx="8" fill="#d3ffd9" /><path d="M1290 20V296" stroke="#00ab4f" stroke-width="6" /><text x="1320" y="74" font-weight="500" style="font-size:34px">Borrower (Jamie)</text><text class="ax" x="1320" y="126" style="font-size:27px">Receives $8,000 gift</text><text class="ax" x="1320" y="164" style="font-size:27px">(annual exclusion applies)</text><text x="1320" y="224" font-weight="500" style="font-size:27px">Deemed interest: $8,000</text><text class="ax" x="1320" y="262" style="font-size:25px">Deductible if qualified</text></g>
+table Loan relationship | Step 1 (Lender to borrower) | Net effect on lender's taxable income
+- Gift loan (Pat to Jamie) | Gift (may use annual exclusion) | +Forgone interest ($8,000 for Pat)
+- Employer to employee | Deductible compensation | $0 (wage deduction offsets interest)
+- Corp. to shareholder | Nondeductible dividend (to E&P) | +Forgone interest (no deduction)
+- Shareholder to corp. | Capital contribution (+stock basis) | +Forgone interest (corp. deducts)
+[phone]
+cap Pat's $200,000 demand loan (1% vs. 5% AFR)
+list numbers
+- Step 1: Deemed gift to Jamie ;; $200,000 × (5% - 1%) = $8,000 forgone interest
+- Step 2: Deemed interest back to Pat ;; Pat reports $10,000 total interest ($2,000 cash + $8,000 imputed)
+- Step 3: Jamie's interest expense ;; Deductible only if qualified (e.g., investment or mortgage)
+table Loan type | Deemed Step 1 | Lender net income
+- Gift loan | Gift | +Forgone interest
+- Employee | Compensation | $0 (offsets)
+- Corp. to owner | Dividend | +Forgone interest
+- Owner to corp. | Capital contrib. | +Forgone interest
+```
+
 <MultipleChoice id="MCQ-TCP-00797">
 
 On January 1, 2027, Bear Co., a C corporation with ample earnings and profits, lends \$250,000 to Jordan, who owns 70% of its stock, as an interest-free demand loan. The loan is outstanding all year. The applicable federal rates for 2027 are 4% short-term, 5% mid-term, and 6% long-term; ignore compounding. By what amount does the loan increase Bear's 2027 taxable income?
@@ -670,6 +799,8 @@ A demand loan's forgone interest is computed each year at the short-term AFR: \$
 
 #### Loans to Employees {/* #loans-to-employees */}
 
+<Picture name="farmtruck" />
+
 For a compensation-related loan, the two deemed transfers usually cancel out for the employer. The forgone interest is treated as paid to the employee as compensation, which the employer deducts, and then paid back by the employee as interest, which the employer reports as income. The employer's taxable income does not change.
 
 The employee does not come out even. The deemed compensation is taxable, but the deemed interest is deductible only if it qualifies under the usual rules, for example as investment interest or home mortgage interest. When the employee uses the money for personal purposes, the interest is nondeductible personal interest, so the employee's taxable income rises by the full amount of the forgone interest. Loans to an employee that total \$10,000 or less generally escape the rule under the de minimis exception below.
@@ -694,6 +825,8 @@ The forgone interest on a demand loan is computed at the short-term AFR: \$150,0
 </MultipleChoice>
 
 #### Term Loans to Shareholders {/* #term-loans-to-shareholders */}
+
+<Picture name="tilted-scale" />
 
 A term loan that is not a gift loan is taxed differently from a demand loan: the whole benefit of the low rate is counted on the day the loan is made, and the interest is spread over the term. On the loan date, the lender is treated as transferring to the borrower the excess of the amount loaned over the present value of the required payments, discounted at the AFR for the loan's term. On a loan to a shareholder, that excess is a dividend (to the extent of E&P) in the year the loan is made. The same excess is original issue discount, which the lender reports as interest income as it accrues over the term at a constant yield: each year's interest is the AFR times the loan's balance at the start of the year, a balance that grows as interest accrues.
 
@@ -758,6 +891,28 @@ The payment's present value is \$400,000 × 0.863838 = \$345,535, so the loan ca
 
 > **Example:** Harper lends \$60,000 interest-free to her daughter Reese, whose net investment income for the year is \$750. The loan exceeds \$10,000 but not \$100,000, so imputed interest is capped at Reese's net investment income. Because that income is \$1,000 or less, it is treated as \$0, and no interest is imputed for income tax this year.
 
+```drawing
+# Section 7872 gift loan thresholds: $10,000 and $100,000 tiers
+text: A line of gift loan balances in three zones mapping the chapter's three examples. At $10,000 or less (Morgan's $8,000 loan to Casey for living expenses), the de minimis exception applies and $0 interest is imputed unless the loan buys or carries income-producing assets. Between $10,001 and $100,000 (Harper's $60,000 loan to Reese, who has $750 of net investment income), income-tax imputed interest is capped at the borrower's net investment income (treated as $0 if $1,000 or less), provided tax avoidance is not a principal purpose; gift tax still uses full forgone interest. Over $100,000 (Pat's $200,000 loan to Jamie), full forgone interest at the AFR ($8,000) is imputed for both income and gift tax. Compensation-related and corporation-shareholder loans receive only the $10,000 de minimis exception.
+svg h=505
+<g><text x="255" y="36" text-anchor="middle" font-weight="500">Morgan: $8,000</text></g><pointer from="255 62" to="255 128" class="green" bend="0" />
+<g><text x="840" y="36" text-anchor="middle" font-weight="500">Harper: $60,000 ($750 NII)</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
+<g><text x="1425" y="36" text-anchor="middle" font-weight="500">Pat: $200,000</text></g><pointer from="1425 62" to="1425 128" class="dark" bend="0" />
+<bar x="0" y="150" width="510" class="green" /><bar x="570" y="150" width="540" class="hatch" /><bar x="1170" y="150" width="510" class="dark" />
+<g><text x="540" y="280" text-anchor="middle" font-weight="500">$10,000</text><text class="ax" x="540" y="328" text-anchor="middle" style="font-size:30px">De minimis limit</text></g>
+<g><text x="1140" y="280" text-anchor="middle" font-weight="500">$100,000</text><text class="ax" x="1140" y="328" text-anchor="middle" style="font-size:30px">NII cap limit</text></g>
+<g><text x="0" y="434" font-weight="500">De minimis: $0 imputed</text><text class="ax" x="0" y="480" style="font-size:30px">Unless for investment assets</text></g>
+<g><text x="570" y="434" font-weight="500">Capped at borrower's NII</text><text class="ax" x="570" y="480" style="font-size:30px">$0 if NII is $1,000 or less</text></g>
+<g><text x="1170" y="434" font-weight="500">Full AFR imputed</text><text class="ax" x="1170" y="480" style="font-size:30px">Income tax and gift tax</text></g>
+small The $100,000 NII cap applies to gift loans for income tax only (not gift tax, and not if tax avoidance is a principal purpose). Compensation and shareholder loans get only the $10,000 exception.
+[phone]
+table Gift loan total | Income tax rule | Example
+- $10,000 or less | $0 imputed (unless for investment assets) | Morgan ($8,000)
+- $10,001 to $100,000 | Capped at borrower's NII ($0 if $1,000 or less) | Harper ($60,000; $750 NII)
+- Over $100,000 | Full forgone interest at AFR | Pat ($200,000; $8,000)
+small Gift tax still uses full forgone interest on $10,001-$100,000 loans. Employee and shareholder loans get only the $10,000 exception.
+```
+
 <MultipleChoice id="MCQ-TCP-00802">
 
 On January 1, 2027, Pat lends \$90,000 to Pat's daughter, Jamie, as a demand loan at 1% interest, and Jamie pays the \$900 of interest on December 31. Jamie uses the money toward a home. The short-term AFR is 5% for all of 2027; ignore compounding. Jamie's net investment income for 2027 is \$1,800, and the loan has no tax avoidance purpose. What amount of interest income does Pat report for 2027?
@@ -793,6 +948,8 @@ The \$10,000 de minimis exception for gift loans between individuals does not ap
 </MultipleChoice>
 
 ### Seller-Financed Sales and Original Issue Discount (IRC §1274) {/* #seller-financed-sales-and-original-issue-discount-irc-1274 */}
+
+<Picture name="sale" />
 
 When a seller finances a sale with a note that carries too little interest, §1274 recasts part of the stated price as interest, called **original issue discount (OID)**.
 
@@ -871,6 +1028,8 @@ A seller-financed sale with too little interest is recast whatever the price. Wh
 
 ### Other Related Party Rules on Dispositions {/* #other-related-party-rules-on-dispositions */}
 
+<Picture name="land-deal" />
+
 Two more related party rules appear in the property transactions chapters:
 
 - **Installment sales:** if a related buyer resells within 2 years, the seller's deferred gain is accelerated, and depreciable property sold to a controlled entity cannot use the installment method. See [Gains and Losses on Asset Disposition](/textbook/tcp/property-transactions/gains-and-losses-on-asset-disposition).
@@ -903,7 +1062,11 @@ Section 267 disallows a loss on a sale to a related party: family members (sibli
 
 ### Bargain Sales to Family Members {/* #bargain-sales-to-family-members */}
 
+<Picture name="gift-estate-vault" />
+
 When a client sells property to a family member for less than it is worth, the transaction is part sale and part gift: the gift is the excess of the property's value over the price. The seller does not split its basis between the two parts. It compares the price with its **entire** basis, so it has a gain only if the price exceeds that basis, and it never has a loss, even when the price is below basis. A bargain sale to a charity is different: there the basis is divided between the sale and the gift in proportion to the amount paid and the property's value. The excess value given to a family member is a gift for gift tax purposes, which the annual exclusion may cover in part.
+
+<Picture name="gift" />
 
 The buyer's basis is the greater of the price paid or the seller's adjusted basis, increased by any gift tax paid on the appreciation. For figuring a loss on a later sale, that basis cannot exceed the property's value at the time of the transfer.
 

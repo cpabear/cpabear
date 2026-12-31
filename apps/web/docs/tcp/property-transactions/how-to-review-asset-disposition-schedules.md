@@ -5,6 +5,8 @@ description: "How to review a schedule of asset sales step by step, and where ea
 
 # How to Review Asset Disposition Schedules
 
+<Picture name="depreciation-recapture-bars" />
+
 A schedule of asset dispositions lists everything a business sold, traded, scrapped, or lost during the year, with the gain or loss on each. Tax software turns it into Form 4797, Form 6252, Form 4684, and Schedule D, and it computes recapture and netting without arithmetic errors, but only for the dispositions it is told about, at the amounts and asset types it is given. The errors that survive are input errors, and finding them is a skill the TCP blueprint tests at the Analysis level, both in the schedule itself and in the messages the software raises about it.
 
 This page sets out how to work that review. It starts with three passes, in order (completeness, accuracy, and character), and with how to resolve the validation checks and diagnostics software raises. Then it turns to four kinds of disposition that need a closer look: installment sales in later years, like-kind exchanges, casualties and thefts, and gains passed through from partnerships and S corporations. A short reference then shows where each kind of disposition goes on Form 4797 and Schedule D. The rules are taught in [Gains and Losses on Asset Disposition](./gains-and-losses-on-asset-disposition.md), [Related Party Transactions](./related-party-transactions.md), and [Nontaxable Disposition of Assets](./nontaxable-disposition-of-assets.md); this page shows how a reviewer checks that a return applied them. The next page, [Review Exercise: Asset Disposition Schedules](./reviewing-asset-disposition-schedules.md), puts the method to work on two draft schedules for tax year 2026.
@@ -15,7 +17,25 @@ This page sets out how to work that review. It starts with three passes, in orde
 
 Work the schedule in three passes, in this order. There is no point characterizing a gain whose amount is wrong, or checking amounts on a list that is missing a sale.
 
+```drawing
+# Review an asset disposition schedule in four stages
+text: Four sequential stages for reviewing an asset disposition schedule. Stage 1, Completeness: reconcile the tax fixed-asset roll-forward, Forms 1099-S, 1099-B, 1099-DA, 1099-A, and 1099-C, trade-ins, insurance settlements, and abandonments. Stage 2, Amount realized and tax basis: confirm gross contract price including assumed or paid-off debt, subtract selling expenses, split building and land, and verify tax basis after depreciation allowed or allowable and year-of-sale convention. Stage 3, Holding period and character: test more than 1 year, flag related parties (Section 267 and 1239), apply recapture (Section 1245, 1250, and 291), net Section 1231 items, apply the 5-year lookback, and compute the 25% layer. Stage 4, Special rules and diagnostics: verify installment sales (Form 6252), like-kind exchanges (Form 8824), casualties (Form 4684), K-1 Section 1231 pass-throughs, and clear every software message from source documents.
+cards
+- :clipboard-check: 1. Completeness ;; Tax roll-forward, Forms 1099, trade-ins, casualties, scraps
+- :calculator: 2. Amount & basis ;; Gross price + debt, selling costs, tax basis, allowable depr.
+- :layers: 3. Holding & character ;; >1 yr, §267 and §1239, recapture, §1231 netting, 5-yr lookback
+- green :file-check: 4. Special rules & ties ;; Forms 6252, 8824, 4684, K-1s, and software diagnostics
+[phone]
+list numbers
+- Completeness ;; Tax fixed-asset roll-forward, Forms 1099, trade-ins, casualties, scraps
+- Amount realized and tax basis ;; Gross price including debt, selling costs, tax basis, allowable depreciation
+- Holding period and character ;; >1 yr, §267 and §1239, recapture (§1245, §1250, §291), §1231 netting, 5-yr lookback
+- Special rules and form ties ;; Forms 6252, 8824, 4684, K-1 §1231 items, and software diagnostics
+```
+
 ### Completeness: Find Every Disposition {/* #completeness-find-every-disposition */}
+
+<Picture name="land-deal" />
 
 A disposition schedule is usually built from the book fixed-asset system's disposal report, and assets leave a business in ways that never reach that report. So test completeness from the other side: start with every document that could show a disposition and find each one on the schedule.
 
@@ -62,11 +82,24 @@ Beginning cost plus additions less ending cost shows \$2,400,000 + \$350,000 - \
 
 #### Foreclosures and Repossessions {/* #foreclosures-and-repossessions */}
 
+<Picture name="sale" />
+
 A foreclosure is a sale. When a lender forecloses on business property, accepts a deed in lieu of foreclosure, or repossesses equipment, the client has disposed of the property to the lender, even though no buyer paid anything and the client may think of it as simply losing the asset. The fixed-asset system may never record it, and the lender's Form 1099-A (or Form 1099-C, if the lender also cancels debt) is often the only document that shows it.
 
 Most foreclosed property is worth less than the debt it secures, and then the kind of debt decides the result. If the debt is **nonrecourse**, so the lender can look only to the property, the amount realized is the whole debt the property secured, even though the property is worth less, and there is no cancellation of debt income. If the debt is **recourse**, so the client is personally liable, the transaction splits in two: a sale of the property for its FMV, and cancellation of debt income for any debt the lender forgives above that value. The gain or loss on the sale goes on Form 4797 with the character of the property. The cancellation of debt income is ordinary income reported apart from Form 4797, unless an exclusion such as insolvency applies, and debt the client still owes is not income until the lender forgives it.
 
 For example, Kodiak Corp.'s parking lot has an adjusted basis of \$300,000 and an FMV of \$350,000 and secures a \$420,000 mortgage. If the lender forecloses on a nonrecourse mortgage, Kodiak's amount realized is \$420,000, for a \$120,000 §1231 gain. If the mortgage is recourse and the lender forgives the \$70,000 left after the foreclosure, Kodiak has a \$50,000 §1231 gain and \$70,000 of ordinary cancellation of debt income. The total is the same, but the character is not.
+
+```drawing
+# Nonrecourse vs. recourse foreclosure: same $120,000 total, different character (Kodiak)
+text: Two bars of $120,000 total income for Kodiak Corp.'s foreclosed parking lot (adjusted basis $300,000, FMV $350,000, mortgage $420,000). On a nonrecourse loan, the entire $420,000 debt is the amount realized, producing $120,000 of Section 1231 gain and $0 cancellation of debt income. On a recourse loan where the lender forgives the deficiency, the sale at $350,000 FMV produces $50,000 of Section 1231 gain, and the remaining $70,000 ($420,000 minus $350,000) is ordinary cancellation of debt income.
+stack max=120000 Nonrecourse debt ($420,000 amount realized - $300,000 basis)
+- green 120000 $120,000 ;; §1231 gain ($0 COD income)
+stack max=120000 Recourse debt with deficiency forgiven ($350,000 FMV + $70,000 forgiven)
+- green 50000 $50,000 ;; §1231 gain (FMV - basis)
+- dark 70000 $70,000 ;; Ordinary COD income (debt - FMV)
+small COD income is reported outside Form 4797 unless an exclusion (such as insolvency) applies.
+```
 
 <MultipleChoice id="MCQ-TCP-00728">
 
@@ -103,6 +136,8 @@ A deed in lieu of foreclosure is a sale of the land to the lender. Because Grizz
 </MultipleChoice>
 
 ### Accuracy: Amount Realized and Adjusted Basis {/* #accuracy-amount-realized-and-adjusted-basis */}
+
+<Picture name="exchange" />
 
 Gain is [amount realized minus adjusted basis](../../reg/property-transactions/gains-and-losses.md#computing-gain-or-loss), and each side has a classic error.
 
@@ -148,6 +183,8 @@ Adjusted basis must come from the tax ledger: \$120,000 - \$96,000 = \$24,000. T
 
 #### Depreciation in the Year of Sale {/* #depreciation-in-the-year-of-sale */}
 
+<Picture name="truck-sale" />
+
 An asset sold during the year still gets depreciation for the part of the year the client held it, and that depreciation reduces its basis before the gain is computed. Software figures the amount from the disposal date, so the errors come from the inputs: an asset retired without a date keeps a full year's depreciation, and a sale entered in the wrong year skips or adds a partial year. Leaving the deduction out does not help the client, because basis falls by the depreciation allowable whether or not it is claimed.
 
 The convention that applied when the asset was placed in service also sets the amount for the year of sale. Under the half-year convention, an asset gets half of a full year's depreciation in the year of disposition, whatever the month. Under the mid-quarter convention, it gets depreciation to the middle of the quarter of disposition: 12.5%, 37.5%, 62.5%, or 87.5% of a full year for a sale in the first, second, third, or fourth quarter. Buildings use the mid-month convention: the months before the month of sale, plus half of that month. These rules apply to property placed in service in an earlier year; property placed in service and disposed of in the same year gets no depreciation at all.
@@ -172,6 +209,8 @@ A building uses the mid-month convention in the year it is sold as well as in th
 </MultipleChoice>
 
 #### Inherited and Gifted Property {/* #inherited-and-gifted-property */}
+
+<Picture name="deed" />
 
 Property that the client inherited or received as a gift arrives on the schedule with someone else's history, and the draft often keeps the wrong part of it.
 
@@ -215,6 +254,8 @@ A gift triggers no recapture, but the donee takes the donor's adjusted basis, \$
 
 #### Mixed-Use and Converted Property {/* #mixed-use-and-converted-property */}
 
+<Picture name="share-price" />
+
 An asset used partly for business and partly for personal purposes is treated as two assets. A pickup used 80% in the business is 80% business property, with its own basis, depreciation, and recapture, and 20% personal-use property, a capital asset whose loss is never deductible and whose gain is capital gain. Split both the price and the original cost by the business-use percentage, and take the depreciation only from the business part. A draft that reports the sale on one line either nets a nondeductible personal loss against a taxable business gain or deducts the personal part's loss outright.
 
 Property converted from personal use to business or rental use, such as a former home that the client now rents out, has two bases. For depreciation, and for figuring a loss on a sale, the starting basis is the lesser of the property's FMV or its adjusted basis on the date of conversion. For figuring a gain, the starting basis is the ordinary adjusted basis. Depreciation claimed since the conversion comes off both, and a price between the two results produces neither gain nor loss. The rule keeps a decline in value while the owner used the property personally, a nondeductible personal loss, from turning into a deductible business loss, so a draft that measures a loss from the original cost overstates it. The reviewer needs the value at conversion, usually from an appraisal in the client's file.
@@ -254,6 +295,8 @@ Property converted from personal use has two bases. For a loss, the starting bas
 </MultipleChoice>
 
 ### Character: Apply the Rules in Order {/* #character-apply-the-rules-in-order */}
+
+<Picture name="family" />
 
 Character follows the [order of operations](./gains-and-losses-on-asset-disposition.md#putting-it-together-the-order-of-operations) taught in the main chapter, with the related party rules added. Ask these questions asset by asset, then for the year:
 
@@ -302,6 +345,8 @@ Worthless stock is treated as sold on the last day of the year, and §1244 appli
 
 #### Selling a Whole Business {/* #selling-a-whole-business */}
 
+<Picture name="note-for-cash" />
+
 When a sole proprietor sells the business, or any seller transfers a group of assets that make up a trade or business, the tax law sees a sale of each asset, not of one capital asset called "the business." The price must be allocated among the assets, and each asset's gain takes its own character. Section 1060 requires the residual method: the price goes to seven classes in order, each up to the FMV of its assets, and whatever is left is goodwill. The classes are cash (Class I); actively traded securities (II); receivables (III); inventory (IV); equipment, buildings, and land (V); identifiable intangibles such as customer lists, licenses, and a covenant not to compete (VI); and goodwill and going-concern value (VII). Buyer and seller each attach Form 8594 to their returns, and an allocation they agree to in writing generally binds both.
 
 Character then follows the asset. Inventory produces ordinary income, and so do the receivables of a cash-method business, which have no basis. Equipment brings §1245 recapture, and buildings and land are §1231 property. A payment for the seller's covenant not to compete is ordinary income, because it pays the seller to stay out of the business. Goodwill the seller built is a capital asset, so its gain is capital gain, long-term if the business is more than a year old. Goodwill the seller bought and amortized under §197 is §1231 property instead, with the amortization recaptured as ordinary income under §1245. A draft that reports the whole price less the whole basis as one capital gain gets almost every line wrong.
@@ -342,9 +387,33 @@ Each asset's gain takes its own character. The inventory's \$20,000 - \$15,000 =
 
 ### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
+<Picture name="obbba-cost-recovery-flow" />
+
 Tax software raises two kinds of messages. **Validation checks** test whether the forms agree with each other and with information returns: Form 4797, line 1a against the Forms 1099-S and 1099-B on file, the depreciation in Part III against the tax fixed-asset ledger, Form 6252's recapture line against Part III, and the lookback line against last year's file. **Diagnostics** flag inputs that look wrong: a building in Part I with depreciation, a corporation's building with no §291 amount, an asset retired in the fixed-asset ledger with no disposition, or depreciation claimed on an asset placed in service and disposed of in the same year, which gets no MACRS or bonus depreciation at all.
 
 Work every message the same way. Trace it to the source document, apply the rule, correct the input (the sales price, asset type, depreciation, or buyer) and recompute. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed amount to clear a message. And expect errors that raise no message, because software cannot read a purchase agreement to see who the buyer is, or know about a §1231 loss on a return prepared in another program.
+
+```drawing
+# Validation checks, diagnostic red flags, and errors software misses
+text: Three review layers for tax software messages on asset dispositions. Validation checks tie forms to information returns and ledgers (Form 4797 line 1a to Forms 1099-S and 1099-B, Part III depreciation to the tax ledger, Form 6252 line 12 to Part III, and lookback to prior-year carryovers). Diagnostics flag suspect inputs (a building with depreciation in Part I, a C corporation building missing Section 291, a retired asset or trade-in with no disposition, or depreciation on property bought and sold in the same year). Silent errors raise no message and must be caught from source documents (related-party buyers under Section 267 or 1239, personal or mixed-use property, missing depreciation allowable, and prior 5-year Section 1231 losses from another program). Always trace to the source document and fix the input (never override a computed line), or document with a workpaper note if correct.
+buckets
+- Validation checks ;; Form-to-form and 1099 ties
+  - 4797 line 1a vs. Forms 1099-S / 1099-B
+  - Part III depr. vs. tax fixed-asset ledger
+  - Form 6252 line 12 vs. Part III recapture
+  - Line 9 lookback vs. prior-year file
+- Diagnostic red flags ;; Suspect inputs software flags
+  - Building in Part I with depreciation
+  - C corp building with $0 §291 amount
+  - Retired asset or trade-in with no sale
+  - Same-year buy and sell claiming depr.
+- Silent errors ;; Software cannot see these
+  - Related-party buyer (§267 / §1239)
+  - Personal or mixed-use asset not split
+  - Missing depreciation allowable
+  - Prior 5-yr §1231 loss from another system
+note Resolution rule ;; Trace to the source document, fix the input (never override a computed line), or leave it with a workpaper note if right as reported.
+```
 
 <MultipleChoice id="MCQ-TCP-00741">
 
@@ -388,6 +457,8 @@ Four kinds of disposition produce more than their share of review findings, beca
 
 ### Installment Sales After the Year of Sale {/* #installment-sales-after-the-year-of-sale */}
 
+<Picture name="seller-note" />
+
 An [installment sale](./gains-and-losses-on-asset-disposition.md#installment-sales-irc-453) stays on the return for every year a payment comes in, and the later years are where errors creep in, often after a software conversion. The gross profit percentage is fixed in the year of sale: the gross profit, after the recapture recognized up front, divided by the contract price. Each later year's Form 6252 applies that same percentage to the principal received that year. Check the principal against the note's amortization schedule, and the percentage against the year-of-sale Form 6252 rather than a fresh computation.
 
 Three errors are common. A percentage recomputed from the gain before recapture taxes the recapture a second time. Interest received on the note is counted as a payment of the price, when it is interest income reported in full on its own. And a later event goes unrecorded: a sale or other disposition of the note itself triggers the deferred gain (§453B), and so does a related buyer's resale of the property within two years (§453(e)).
@@ -430,6 +501,8 @@ Dana owns 100% of Honey Security, so it is her controlled entity, and the equipm
 
 #### Unrecaptured §1250 Gain Comes Out First {/* #unrecaptured-1250-gain-comes-out-first */}
 
+<Picture name="marked-return" />
+
 When an individual sells a building on the installment method, the gain on each payment is not split pro rata between the 25% layer and the lower rates. The regulations (Reg. §1.453-12) take the unrecaptured §1250 gain into account first: each year's installment gain is unrecaptured §1250 gain until the whole amount computed for the sale has been reported, and only then is the gain taxed at 0%, 15%, or 20%. Form 6252 shows the gain but not the layer, so the reviewer carries the remaining 25% gain from year to year in the workpapers, and a software conversion is where that history gets lost.
 
 For example, a building with \$90,000 of straight-line depreciation is sold at a \$150,000 gain, all of it §1231 gain, and the gain is reported \$50,000 a year for three years. The first year's \$50,000 and the first \$40,000 of the second year's are taxed at up to 25%. The other \$10,000 of the second year's gain and all of the third year's are taxed at the lower rates. Each year, the 25% gain is still limited to that year's net §1231 gain and reduced first by any lookback, as in the year of sale.
@@ -453,6 +526,8 @@ The gain on the sale is \$600,000 - \$300,000 = \$300,000, with no §1250 recapt
 
 #### Selling or Giving Away the Note {/* #selling-or-giving-away-the-note */}
 
+<Picture name="seller-loan" />
+
 The installment method defers gain only while the client holds the note. If the client sells the note, gives it away, or cancels it, §453B triggers the deferred gain that year, and the disposition belongs on the schedule even though the property was sold years earlier. The note's basis is its unpaid balance less the gain not yet reported on it: with a 70% gross profit percentage, 30% of the balance. On a sale of the note, the gain or loss is the amount realized less that basis; on a gift or other disposition, it is the note's FMV less that basis, and canceling a note owed by a related person counts its FMV as at least its face. The gain or loss has the character of the property originally sold, so a note from a §1231 sale produces §1231 gain. Transferring the note at death is not a disposition: the heir reports the gain as the payments arrive.
 
 For example, a note with a \$200,000 unpaid balance and a 70% gross profit percentage has a basis of \$200,000 × 30% = \$60,000. Sold to a bank for \$190,000, it produces a \$130,000 gain, \$10,000 less than the \$140,000 the remaining payments would have brought.
@@ -475,6 +550,8 @@ The gross profit percentage on the land sale is (\$500,000 - \$200,000) ÷ \$500
 </MultipleChoice>
 
 ### Like-Kind Exchanges on Form 8824 {/* #like-kind-exchanges-on-form-8824 */}
+
+<Picture name="like-kind-bridge" />
 
 Form 8824 is built from the exchange's closing statements, one for the property given up and one for the property received, and in a deferred exchange the qualified intermediary's statement. Tie three things to those documents.
 
@@ -520,9 +597,43 @@ In a deferred exchange, the replacement property must be received within 180 day
 
 #### Personal Property in a Real Estate Exchange {/* #personal-property-in-a-real-estate-exchange */}
 
+<Picture name="bridge" />
+
 Since 2018, only real property qualifies for §1031, and real estate is rarely exchanged bare. An apartment building comes with appliances and furniture, a hotel with its furnishings, a restaurant with its kitchen equipment. That personal property is not like-kind to anything in the exchange, so it is treated as if bought or sold for cash, whatever the contract calls it. Personal property the client receives is boot: it triggers gain up to its FMV, and it takes its FMV as its basis, as a new asset on the depreciation schedule. Personal property the client gives up is sold, with its own gain or loss and its own recapture. In a deferred exchange, incidental personal property worth no more than 15% of the real property can be disregarded when the replacement is identified, but it is still not like-kind property, and it is still boot.
 
 The personal property usually appears on a bill of sale signed at closing or in the purchase agreement, while a Form 8824 prepared from the deed alone treats the whole exchange as real property. For example, if a client gives up land worth \$500,000 and receives a building worth \$470,000 with \$30,000 of furniture, \$30,000 of its realized gain is recognized, and the furniture goes on the depreciation schedule at \$30,000.
+
+```drawing
+# Post-TCJA trade-ins: personal property (taxable) vs. real property (§1031)
+text: Comparison of personal property trade-ins and real property exchanges after the TCJA. Personal property trade-ins (vehicles, machinery, furniture) are never Section 1031 exchanges: the old asset is sold for the trade-in allowance (triggering Section 1245 recapture on Form 4797, Part III), and the new asset's basis is its full cost (cash plus allowance). Real property exchanges (business or investment U.S. land and buildings) are mandatory Section 1031 exchanges on Form 8824, with gain taxed only up to net boot. A bar illustrates a mixed exchange of $500,000 land for a $470,000 building (like-kind, deferred) plus $30,000 furniture (boot, gain recognized and furniture basis is $30,000).
+buckets
+- Personal property trade-in ;; Vehicles, machinery, furniture
+  - Taxable sale since 2018 (NOT §1031)
+  - Amount realized = trade-in allowance
+  - Gain triggers §1245 recapture (Form 4797)
+  - New basis = full price (cash + allowance)
+- Real property exchange ;; Business or investment U.S. realty
+  - Mandatory §1031 deferral (Form 8824)
+  - Gain taxed only to extent of net boot
+  - Losses are deferred into new basis
+  - Personal property received is taxable boot
+stack max=500000 Mixed real estate swap: $500,000 land given for building + furniture
+- gray 470000 $470,000 building ;; Like-kind (§1031 deferred)
+- green 30000 $30,000 furniture ;; Boot (gain taxed; $30k basis)
+[phone]
+buckets
+- Personal property trade-in ;; Vehicles, machinery, furniture
+  - Taxable sale since 2018 (NOT §1031)
+  - Sold for trade-in allowance (§1245 recapture)
+  - New asset basis = full price (cash + allowance)
+- Real property exchange ;; Business or investment U.S. realty
+  - Mandatory §1031 deferral (Form 8824)
+  - Gain taxed only up to net boot; losses deferred
+  - Incidental personal property received is boot
+stack max=500000 Mixed swap: $500,000 land given
+- gray 470000 $470,000 building ;; Like-kind deferred
+- green 30000 $30,000 furniture ;; Boot (taxed; $30k basis)
+```
 
 <MultipleChoice id="MCQ-TCP-00749">
 
@@ -542,6 +653,8 @@ Bear realizes \$900,000 - \$300,000 = \$600,000 of gain. Only real property is l
 </MultipleChoice>
 
 ### Casualties and Thefts on Form 4684 {/* #casualties-and-thefts-on-form-4684 */}
+
+<Picture name="burned" />
 
 A casualty or theft of business property is measured from the insurance file: the adjuster's report, the settlement letter, and any appraisal of the property's value before and after. Two rules set the [loss on business property](../../reg/taxation-of-entities/c-corporation.md#business-casualty-losses). Property that is only damaged has a loss equal to the lesser of its decline in FMV or its adjusted basis. Property that is stolen or completely destroyed has a loss equal to its adjusted basis, less any salvage value, even if its value had fallen below basis. Either way, insurance and other reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected; any difference when the claim settles goes on the return for the year it settles. A business casualty loss has no \$100 floor and no 10%-of-AGI limit.
 
@@ -583,6 +696,8 @@ The forklift's basis was zero, so the \$35,000 of insurance is a \$35,000 realiz
 
 #### Condemnations Are Not Casualties {/* #condemnations-are-not-casualties */}
 
+<Picture name="calculator-tape" />
+
 A condemnation, or a sale under threat of condemnation, is an involuntary conversion, but it is not a casualty, and a draft that sends it through Form 4684 puts it in the wrong netting. Form 4684 is only for casualties and thefts. A condemnation of business or investment property held more than one year goes directly on Form 4797: Part III if it is depreciable property with a gain, so the recapture is computed, and otherwise Part I. It never enters the casualty netting: a condemnation gain cannot absorb a casualty loss, and a condemnation loss nets with the year's other §1231 gains and losses.
 
 The condemnation rule also reaches further than §1231 usually does. The condemnation of a capital asset held more than one year in connection with a business or an investment is a §1231 transaction, so investment land taken by a county produces §1231 gain or loss, not capital gain or loss. A loss on condemned investment land therefore enters the main §1231 netting, and if the year's netting ends in a net loss, that loss is ordinary and fully deductible rather than a capital loss subject to the \$3,000 limit. A condemnation of personal-use property is not a §1231 transaction, and its loss is not deductible.
@@ -607,6 +722,8 @@ A condemnation of a capital asset held more than one year in connection with an 
 </MultipleChoice>
 
 ### Gains and Losses from Pass-Through Entities {/* #gains-and-losses-from-pass-through-entities */}
+
+<Picture name="loss-four-hurdles" />
 
 A partnership or S corporation generally computes the recapture on the assets it sells, and that recapture is ordinary income inside the ordinary business income on the owner's Schedule K-1. (Property on which the owners took the §179 deduction is the exception: the entity reports the sale's details, and each owner computes the gain.) Its net §1231 gain or loss is different: it passes through as a separately stated item, because the entity's result is not final. The owner reports it on the owner's own Form 4797, Part I, nets it with the owner's other §1231 gains and losses, and then applies the [lookback](./gains-and-losses-on-asset-disposition.md#the-1231-lookback-rule) to the owner's own five prior years, not the entity's. A §1231 gain from a K-1 entered directly on Schedule D as a long-term capital gain skips both steps. A §1231 loss from a K-1 enters the netting only to the extent the owner's basis, at-risk, and passive activity limits allow it.
 
@@ -645,6 +762,8 @@ A §1231 loss from a K-1 enters the owner's netting only to the extent the owner
 </MultipleChoice>
 
 #### Selling a Partnership Interest or S Corporation Stock {/* #selling-a-partnership-interest-or-s-corporation-stock */}
+
+<Picture name="partnership-basis-stepup" />
 
 An owner who sells the whole interest in a pass-through entity has a disposition of the owner's own, and the two kinds of entity are treated differently. A partnership interest is a capital asset, but §751 carves out the part of the price attributable to the partnership's unrealized receivables and inventory, its hot assets, and makes it ordinary income. Unrealized receivables are more than a cash-method partnership's uncollected bills: they include the §1245 recapture the partnership would have if it sold its depreciable property at FMV. The selling partner's ordinary income is the partner's share of the ordinary income the partnership would recognize on those assets in a sale of everything at FMV, and the rest of the gain is capital gain. The partnership supplies the figures, the ordinary part goes on Form 4797, Part II, and only the capital part goes on Form 8949. The amount realized also includes the seller's share of partnership liabilities.
 
@@ -707,6 +826,32 @@ Line numbers follow the IRS's draft 2026 Form 4797. It adds lines for livestock 
 Part II totals on line 19. A corporation carries it to Form 1120, line 9; an individual carries line 20b to Schedule 1 (Form 1040), line 4. A casualty gain on depreciable property passes through Part III first, and only the gain above recapture returns to Form 4684 for the casualty netting. Form 4797 has no line labeled for §1239; report that gain as ordinary gain in Part II, line 11, so none of it reaches the §1231 netting.
 
 An individual's unrecaptured §1250 gain is figured on a worksheet in the Schedule D instructions and entered on Schedule D, line 19. The worksheet starts from the lesser of the depreciation (line 24) or the gain (line 26) for each building in Part III, less any §1250 recapture (line 28g), limits the total to the net §1231 gain on line 8, and then subtracts the lookback on line 9.
+
+```drawing
+# Routing map: 2026 Form 4797 (Parts I, II, III) and Schedule D
+text: A routing diagram for the 2026 Form 4797 and Schedule D. Capital assets and excess Section 1244 losses go to Form 8949 and on to Schedule D. Land held more than one year and depreciable property sold at a loss go to Form 4797, Part I (Section 1231 netting); a net Section 1231 gain after the 5-year lookback flows from line 10 to Schedule D, line 11 (with unrecaptured Section 1250 gain on line 19), while a net loss or line 9 lookback flows to Part II (ordinary). Depreciable property held more than one year sold at a gain goes to Part III first: recapture (line 33) flows down to Part II (line 14), and remaining Section 1231 gain (line 34) flows up to Part I (line 6). Property held one year or less, Section 1244 ordinary losses, abandonments, net casualty losses, and Section 1239 gains go straight to Part II (line 11), which carries to Form 1120, line 9 (corporations) or Schedule 1, line 4 (individuals).
+svg h=680
+<g><rect x="0" y="20" width="475" height="112" rx="8" fill="#e4e7eb" /><text x="22" y="64" font-weight="500" style="font-size:32px">Capital &amp; excess §1244</text><text class="ax" x="22" y="102" style="font-size:27px">Stocks, crypto, investment land</text></g>
+<g><rect x="0" y="162" width="475" height="122" rx="8" fill="#e4e7eb" /><text x="22" y="210" font-weight="500" style="font-size:32px">Land (&gt;1 yr), depr. losses</text><text class="ax" x="22" y="248" style="font-size:27px">Also net casualty gain (Form 4684)</text></g>
+<g><rect x="0" y="354" width="475" height="122" rx="8" fill="#e4e7eb" /><text x="22" y="402" font-weight="500" style="font-size:32px">Depreciable (&gt;1 yr) gain</text><text class="ax" x="22" y="440" style="font-size:27px">Equipment, buildings (recapture)</text></g>
+<g><rect x="0" y="546" width="475" height="116" rx="8" fill="#e4e7eb" /><text x="22" y="592" font-weight="500" style="font-size:32px">Held 1 yr or less, §1244, §1239</text><text class="ax" x="22" y="630" style="font-size:27px">Abandonments, net casualty loss</text></g>
+<g><rect x="550" y="20" width="435" height="112" rx="8" fill="#d3ffd9" /><path d="M550 24V128" stroke="#4cc983" stroke-width="6" /><text x="574" y="64" font-weight="500" style="font-size:32px">Form 8949</text><text class="ax" x="574" y="102" style="font-size:27px">Short- and long-term capital</text></g>
+<g><rect x="550" y="162" width="435" height="122" rx="8" fill="#d3ffd9" /><path d="M550 166V280" stroke="#4cc983" stroke-width="6" /><text x="574" y="210" font-weight="500" style="font-size:32px">Form 4797, Part I</text><text class="ax" x="574" y="248" style="font-size:27px">§1231 netting (lines 2, 6, 8, 9)</text></g>
+<g><rect x="550" y="354" width="435" height="122" rx="8" fill="#d5d9de" /><path d="M550 358V472" stroke="#8a919b" stroke-width="6" /><text x="574" y="402" font-weight="500" style="font-size:32px">Form 4797, Part III</text><text class="ax" x="574" y="440" style="font-size:27px">Recapture calc (lines 21-34)</text></g>
+<g><rect x="550" y="546" width="435" height="116" rx="8" fill="#d5d9de" /><path d="M550 550V658" stroke="#8a919b" stroke-width="6" /><text x="574" y="592" font-weight="500" style="font-size:32px">Form 4797, Part II</text><text class="ax" x="574" y="630" style="font-size:27px">Ordinary items (lines 11-19)</text></g>
+<g><rect x="1205" y="20" width="475" height="264" rx="8" fill="#d3ffd9" /><path d="M1205 24V280" stroke="#00ab4f" stroke-width="6" /><text x="1232" y="88" font-weight="500" style="font-size:32px">Schedule D (Capital)</text><text class="ax" x="1232" y="138" style="font-size:27px">Line 11: net §1231 LTCG</text><text class="ax" x="1232" y="182" style="font-size:27px">Line 19: unrecaptured §1250</text><text class="ax" x="1232" y="226" style="font-size:27px">Plus Form 8949 capital items</text></g>
+<g><rect x="1205" y="546" width="475" height="116" rx="8" fill="#e4e7eb" /><path d="M1205 550V658" stroke="#5c636e" stroke-width="6" /><text x="1232" y="592" font-weight="500" style="font-size:32px">Ordinary Income / Loss</text><text class="ax" x="1232" y="630" style="font-size:27px">Form 1120 line 9 or Sch 1 line 4</text></g>
+<g fill="none" stroke="var(--text)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M475 76H542M531 66L542 76L531 86" /><path d="M475 223H542M531 213L542 223L531 233" /><path d="M475 415H542M531 405L542 415L531 425" /><path d="M475 604H542M531 594L542 604L531 614" /><path d="M630 476V538M620 527L630 538L640 527" /><path d="M985 262H1045V584H993M1004 574L993 584L1004 594" /><path d="M985 604H1197M1186 594L1197 604L1186 614" /></g>
+<g fill="none" stroke="var(--green)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M985 76H1197M1186 66L1197 76L1186 86" /><path d="M985 206H1197M1186 196L1197 206L1186 216" /><path d="M630 354V292M620 303L630 292L640 303" /></g>
+<g><text class="ax" x="648" y="330" style="font-size:27px">Line 34: §1231 (to line 6)</text><text class="ax" x="648" y="522" style="font-size:27px">Line 33: recapture (to line 14)</text><text class="ax" x="1092" y="192" text-anchor="middle" style="font-size:27px">Line 10 gain</text><text class="ax" x="1064" y="400" style="font-size:27px">Part I net loss or</text><text class="ax" x="1064" y="438" style="font-size:27px">line 9 lookback (to line 13)</text></g>
+[phone]
+table Disposition | Form 4797 / Return path
+- Depreciable (>1 yr) gain | Part III: recapture to Part II (line 14); excess to Part I (line 6)
+- Land (>1 yr) or depr. loss | Part I (line 2); net gain to Sch D (line 11); net loss or lookback to Part II
+- Held 1 yr or less, §1244, §1239 | Part II (line 11) directly to Form 1120 (line 9) or Sch 1 (line 4)
+- Capital assets, excess §1244 | Form 8949 directly to Schedule D
+small Form 6252 (installment) feeds Part III for Year-1 recapture and Part I (line 4) for §1231 gain; Form 8824 feeds line 5 or 17.
+```
 
 <MultipleChoice id="MCQ-TCP-00757">
 

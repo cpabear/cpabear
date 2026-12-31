@@ -7,6 +7,8 @@ description: "Basis, at-risk, passive activity, and excess business loss limits,
 
 ## Introduction {/* #introduction */}
 
+<Picture name="review-talk" />
+
 A loss on a tax return is not always a deduction. When an individual is allocated a loss from a partnership, an S corporation, or a rental property, the loss must clear a series of hurdles before it can offset wages or investment income. Each hurdle asks a different question: does the owner have enough basis, is the owner's money truly at risk, did the owner participate in the activity, and is the year's total business loss too large? This chapter takes the hurdles in the order the Code applies them, then covers the release of suspended losses when an activity is sold. [How to Review Basis Schedules](../entity-tax-compliance/how-to-review-basis-schedules.md) and [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) show how to review a client's schedules to confirm that each dollar of loss landed in the right place.
 
 TCP tests these rules more deeply than REG, mostly through calculations and schedule reviews; REG's [Loss Limitations](../../reg/taxation-of-individuals/loss-limitations.md) chapter covers the basics. The blueprint excludes tax credit implications from this topic, so the chapter covers losses only.
@@ -26,9 +28,23 @@ A loss that fails a hurdle stops there and is tracked separately. Only the amoun
 
 The basis rules for each entity type are covered in the [S Corporations](/textbook/tcp/entity-tax-compliance/s-corporations) and [Partnerships](/textbook/tcp/entity-tax-compliance/partnerships) chapters. This chapter starts with the second hurdle.
 
+```drawing
+# Four loss limits apply in strict order
+text: Four hurdles in strict order. First, basis (§704(d) for partners, §1366(d) for S corporation shareholders); any excess carries forward until basis is restored. Second, at-risk (§465); any excess carries forward until the amount at risk rises. Third, passive activity (§469); any excess is suspended until passive income or a qualifying disposition. Fourth, excess business loss (§461(l)), capped at $256,000 ($512,000 joint) for 2026; any excess carries forward as an NOL under §172 (subject to the 80% taxable income limit). Only losses clearing all four hurdles are deductible against other income.
+fork branch=760 | phone: fork branch=190
+- Basis (§704(d) or §1366(d)) ;; Enough entity basis? | No > Suspended until basis is restored
+- At-risk (§465) ;; Truly at risk for the loss? | No > Suspended until amount at risk rises
+- Passive activity (§469) ;; Material participation or passive income? | No > Suspended until passive income or sale
+- Excess business loss (§461(l)) ;; Within $256,000 ($512,000 MFJ) cap? | No > Carried forward as an NOL (§172)
+- (end) Deductible on Form 1040
+small Basis and amount at risk fall by the loss that clears them, even when a later hurdle suspends it.
+```
+
 ---
 
 ## At-Risk Rules (IRC §465) {/* #at-risk-rules-irc-465 */}
+
+<Picture name="loss-four-hurdles" />
 
 The at-risk rules limit a deductible loss to the amount the taxpayer could actually lose in the activity: the cash and property the taxpayer has put in, plus debt the taxpayer is personally responsible for repaying. The rules apply activity by activity to individuals (and to closely held C corporations), and the amount at risk is measured at the end of the tax year.
 
@@ -57,6 +73,27 @@ The loss allowed is the lesser of the loss that cleared the basis limit or the a
 For rental real estate, the source of the mortgage decides the amount at risk.
 
 > **Example:** Morgan buys a rental duplex for \$400,000, paying \$40,000 in cash and borrowing \$360,000 from a bank on a nonrecourse mortgage secured by the duplex. Morgan actively participates in managing it. The bank loan is qualified nonrecourse financing, so Morgan's amount at risk is the full \$400,000, and a \$20,000 rental loss easily clears the at-risk limit. The loss then moves to the passive activity rules, where the \$25,000 allowance for active participation (explained below) may let Morgan deduct it. Had the seller financed the \$360,000 with a nonrecourse note instead, the loan would not be qualified nonrecourse financing, because a loan from the person who sold the property never is. Morgan would have only \$40,000 at risk, and losses beyond that amount would be suspended under §465.
+
+```drawing
+# What builds the amount at risk versus basis
+text: On the left, items that increase the amount at risk: cash contributed, adjusted basis of property contributed, recourse debt with personal liability, debt secured by unrelated property, and qualified nonrecourse real estate financing from an unrelated commercial lender or government; ordinary nonrecourse debt, seller-financed nonrecourse notes, and stop-loss guarantees are not at risk. On the right, Jordan's example: $40,000 of cash plus $20,000 of ordinary nonrecourse debt gives $60,000 of basis, so Jordan's $55,000 loss clears basis, but only $40,000 is at risk, suspending $15,000 under §465. In Morgan's duplex example, a $360,000 bank loan is at risk ($400,000 total), while a seller note leaves only $40,000 at risk.
+[left 48]
+cap What counts in the amount at risk (§465)
+list ticks tight
+- Cash and **adjusted basis** of property contributed
+- **Recourse debt** (personal liability)
+- **Qualified nonrecourse** real estate debt (unrelated commercial lender or government)
+- (x) __=yellow Not at risk__: ordinary nonrecourse debt, seller nonrecourse notes, and stop-loss protection
+[right]
+cap Jordan's $60,000 basis versus $40,000 at risk
+stack max=60000 Jordan's basis: $60,000
+- dark 40000 $40,000 ;; Cash (at risk)
+- gray 20000 $20,000 ;; Nonrecourse (not at risk)
+stack max=60000 Jordan's $55,000 loss
+- green 40000 $40,000 ;; Clears §465
+- (hatch) 15000 $15,000 ;; Suspended
+small Real estate exception (Morgan's $400k duplex): $360k bank nonrecourse = $400k at risk; $360k seller note = only $40k at risk.
+```
 
 <MultipleChoice id="MCQ-TCP-00118">
 
@@ -94,6 +131,8 @@ Riley's amount at risk was \$40,000 of cash less the \$40,000 of loss that clear
 
 ### When the Amount at Risk Falls Below Zero {/* #when-the-amount-at-risk-falls-below-zero */}
 
+<Picture name="hurdles" />
+
 Losses allowed under §465 reduce the amount at risk, and so do distributions. A distribution can push the amount at risk below zero even when the owner still has basis, because basis includes the owner's share of nonrecourse debt and the amount at risk does not. Without a further rule, an investor could deduct losses funded by nonrecourse borrowing and then withdraw the borrowed cash tax-free.
 
 Section 465(e) closes that gap with **recapture**. If the amount at risk in an activity is below zero at the end of a year, the taxpayer includes the negative amount in gross income. The inclusion cannot exceed the losses allowed from the activity in earlier years, less any amounts already recaptured. The recaptured amount is not lost: it is treated as a deduction from the activity in the next year, subject to the at-risk limit like any other carryforward, so it becomes deductible again as the amount at risk rises. Recapture is separate from the basis rules, so it can apply to a distribution that is tax-free because it does not exceed basis.
@@ -128,6 +167,8 @@ Money truly at risk may still not be deductible if the taxpayer is only an inves
 | **Active (nonpassive) income** | Wages, and income from a trade or business in which the taxpayer materially participates |
 | **Portfolio income** | Interest, dividends, annuities, royalties, and gains on investment property |
 | **Passive income** | Income from a trade or business in which the taxpayer does **not** materially participate, and from rental activities (with the exceptions below) |
+
+<Picture name="loss-inside" />
 
 A **passive activity** is a trade or business in which the taxpayer does not materially participate, or a rental activity regardless of participation. **Portfolio income is never passive.** A passive loss cannot offset dividends or interest, even though the taxpayer does nothing to earn them.
 
@@ -221,6 +262,8 @@ A taxpayer materially participates by meeting any one of the seven tests, and tw
 
 #### Grouping Activities {/* #grouping-activities */}
 
+<Picture name="tax-shelter" />
+
 The material participation tests are applied activity by activity, so what counts as one activity matters. Under Reg. §1.469-4, a taxpayer may treat two or more trade or business activities, or two or more rental activities, as a single activity if together they form an **appropriate economic unit** for measuring gain or loss. The factors are similarities and differences in the types of business, common control, common ownership, geographic location, and interdependencies such as shared customers, employees, suppliers, or accounting. Once activities are grouped, the taxpayer's hours in all of them count together, so an owner who splits 600 hours between two related businesses meets the 500-hour test for the combined activity.
 
 Grouping has limits. A rental activity generally cannot be grouped with a trade or business unless one is insubstantial in relation to the other, or each owner of the business owns the same share of the rental, and rentals of real property generally cannot be grouped with rentals of personal property. A new grouping must be disclosed on the return, and once made it must be kept in later years unless it was clearly inappropriate or a material change in the facts makes it so.
@@ -246,6 +289,8 @@ Two businesses that form an appropriate economic unit, here bakeries with common
 
 ### Netting Passive Gains and Losses {/* #netting-passive-gains-and-losses */}
 
+<Picture name="cash-chest" />
+
 Passive income and losses from all of a taxpayer's passive activities are netted each year. A net passive gain is taxed normally. A net passive loss is **suspended** and carried forward indefinitely. The suspended loss is allocated among the activities that produced losses, so it can be released later when a specific activity is sold.
 
 > **Example:** Pat has three passive activities: Activity A produced a \$25,000 gain, Activity B a \$40,000 loss, and Activity C a \$10,000 gain. Net passive result: \$25,000 + \$10,000 - \$40,000 = (\$5,000). The \$5,000 net passive loss is suspended and assigned to Activity B, the only loss activity. Pat cannot deduct it against wages or portfolio income.
@@ -270,6 +315,8 @@ The net passive loss is \$20,000 - \$45,000 - \$15,000 = (\$40,000), and Kerry c
 </MultipleChoice>
 
 #### Property Rented to the Owner's Business {/* #property-rented-to-the-owners-business */}
+
+<Picture name="seven-rentals" />
 
 A taxpayer with suspended passive losses might try to create passive income to absorb them by renting a building to a business the taxpayer runs: the business deducts the rent against nonpassive income, and the rent, as rental income, would be passive. The **self-rental rule** of Reg. §1.469-2(f)(6) blocks this. Net rental income from property rented for use in a trade or business in which the taxpayer materially participates is treated as **nonpassive** income. A net loss from the same rental stays passive, so the rule cuts only one way.
 
@@ -300,6 +347,8 @@ Rental activities are passive by definition, but two exceptions let owners of re
 
 #### Exception 1: The \$25,000 Allowance for Active Participation {/* #exception-1-the-25000-allowance-for-active-participation */}
 
+<Picture name="rental" />
+
 An individual who **actively participates** in a rental real estate activity may deduct up to **\$25,000** a year of rental losses against nonpassive income. Active participation is a much lower standard than material participation. It requires bona fide involvement in management decisions, such as approving tenants, setting rents, and approving repairs, and it can be met even when a property manager handles daily operations.
 
 | Requirement | Detail |
@@ -311,6 +360,22 @@ An individual who **actively participates** in a rental real estate activity may
 These amounts are fixed in the statute and not indexed. A married taxpayer filing separately who lived apart from the spouse all year gets half the allowance and half the thresholds; one who lived with the spouse at any time during the year gets none.
 
 > **Example:** Alex owns a rental house and actively participates in its management. Alex's rental loss for the year is \$30,000, and MAGI is \$120,000. The \$25,000 allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Alex deducts \$15,000 of the rental loss against nonpassive income, and the remaining \$15,000 is suspended.
+
+```drawing
+# The $25,000 rental allowance phases out by 50 cents per dollar of MAGI
+text: A line chart of the active-participation rental loss allowance against modified AGI. For single and joint filers, the allowance is $25,000 up to $100,000 of MAGI, drops by 50% of MAGI above $100,000, and hits $0 at $150,000; at Alex's $120,000 of MAGI, the allowance is $15,000. For a married taxpayer filing separately who lived apart all year, the allowance starts at $12,500 up to $50,000 of MAGI and reaches $0 at $75,000.
+chart h=500 x=40..170 y=0..30000:10000 $ xt="50 $50, 75 $75, 100 $100, 120 $120, 150 $150"
+- line gray 40,12500 50,12500 75,0 170,0 at=44,15500 ;; MFS apart: $12,500
+- line green 40,25000 100,25000 150,0 170,0 at=44,27800 ;; Single or MFJ: $25,000
+- dot dark 120,15000 at=126,18500 ;; Alex: $15,000 at $120k
+small Across: modified AGI, in thousands. MFS filers who lived with their spouse at any time during the year get $0.
+[phone]
+chart h=480 x=40..170 y=0..30000:10000 $ xt="50 $50, 75 $75, 100 $100, 150 $150"
+- line gray 40,12500 50,12500 75,0 170,0 at=42,15800 ;; MFS: $12.5k
+- line green 40,25000 100,25000 150,0 170,0 at=44,28000 ;; Single / MFJ: $25k
+- dot dark 120,15000 at=126,19500 ;; Alex: $15k
+small Across: modified AGI, in thousands. MFS filers living together get $0.
+```
 
 <MultipleChoice id="MCQ-TCP-00128">
 
@@ -348,6 +413,8 @@ A married taxpayer filing separately who lived apart from the spouse for the who
 
 #### Exception 2: Real Estate Professionals {/* #exception-2-real-estate-professionals */}
 
+<Picture name="landlord" />
+
 A taxpayer who qualifies as a **real estate professional** under §469(c)(7) is not automatically passive in rental real estate. To qualify for the year, the taxpayer must:
 
 1. Spend more than **750 hours** in real property trades or businesses in which the taxpayer materially participates, **and**
@@ -358,6 +425,23 @@ On a joint return, one spouse must meet both tests alone. Hours worked as an emp
 Qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it. Because meeting a material participation test for each property separately is hard, most real estate professionals elect to treat all of their rental real estate as a single activity and test material participation for the combined activity. A spouse's hours count toward material participation, even though they do not count toward the two qualifying tests.
 
 > **Example:** Kai owns a real estate brokerage and works in it 1,600 hours a year. Kai also spends 550 hours managing three rental buildings and has elected to treat them as one activity. Kai qualifies as a real estate professional (more than 750 hours, and all of Kai's personal services are in real property businesses, which include brokerage) and materially participates in the combined rental activity (more than 500 hours). A \$60,000 rental loss is therefore nonpassive and can offset Kai's brokerage income, subject to the excess business loss limit. Kai's spouse, a full-time teacher who also works on the rentals, cannot qualify, because most of the spouse's working hours are spent teaching.
+
+```drawing
+# Participation hour thresholds: 100, 500, and 750 hours
+text: A column chart and rule summary comparing three annual hour thresholds under §469. Over 100 hours qualifies for material participation if no other individual works more, or for significant participation activities totaling over 500 hours, or under facts and circumstances. Over 500 hours automatically satisfies material participation, including for limited partners, and makes a real estate professional's grouped rentals nonpassive (Kai's 550 rental hours). Over 750 hours, combined with more than half of all personal services in real property businesses (Kai's 1,600 brokerage hours plus 550 rental hours), qualifies a taxpayer as a real estate professional.
+[left 48]
+cap Minimum hours per year (must exceed)
+columns h=400 max=850
+- gray Significant // (Tests 3, 4, 7) | 100
+- dark Material // (Test 1) | 500
+- green Real estate // pro (§469) | 750
+[right]
+cap What each threshold unlocks
+list tight
+- **Over 100 hours** ;; Material participation if no one works more (Test 3), or combine multiple >100-hr businesses over 500 hrs (Test 4)
+- **Over 500 hours** ;; Automatic material participation (Test 1), including for limited partners and grouped rentals (Kai: 550 hrs)
+- **Over 750 hours + >50% of work** ;; Real estate professional status for one spouse alone; still requires material participation in each rental (or elected group)
+```
 
 <MultipleChoice id="MCQ-TCP-00130">
 
@@ -378,11 +462,23 @@ A real estate professional must spend more than 750 hours during the year in rea
 
 #### Limits on the \$25,000 Allowance {/* #limits-on-the-25000-allowance */}
 
+<Picture name="basis-two-way-tanks" />
+
 Two limits on the allowance are easy to miss. First, the allowance applies to the net passive loss, after passive income has absorbed what it can, not to the rental loss before netting. The year's passive income and losses are netted first, and the allowance covers what is left of the losses from rentals in which the taxpayer actively participates, up to the phased-out amount. Passive income therefore uses up rental losses before the allowance does, but it does not reduce the allowance itself.
 
 Second, some owners can never actively participate. A limited partner is treated by statute as not actively participating in the partnership's rental real estate, however involved the partner is, and an owner of less than 10% of the property by value cannot actively participate either.
 
 > **Example:** Rory has MAGI of \$120,000, so the allowance is \$25,000 - \$10,000 = \$15,000. Rory's rental house, which Rory actively manages, produces a \$30,000 loss, and a limited partnership interest produces \$10,000 of passive income. The passive income absorbs \$10,000 of the rental loss, leaving a \$20,000 net passive loss. The allowance covers \$15,000 of it, and \$5,000 is suspended. In all, Rory uses \$25,000 of the rental loss: \$10,000 against passive income and \$15,000 against nonpassive income.
+
+```drawing
+# Passive income nets first, then the allowance covers what remains
+text: A bar of Rory's $30,000 rental loss at $120,000 of MAGI. First, $10,000 of limited partnership passive income absorbs $10,000 of the loss, leaving a $20,000 net passive loss. Next, Rory's phased-out allowance ($25,000 less $10,000, or $15,000) covers $15,000 against nonpassive income. The last $5,000 stays suspended. In total, Rory uses $25,000 of the $30,000 loss.
+stack max=30000 Rory's $30,000 rental loss (MAGI $120,000)
+- gray 10000 $10,000 ;; 1. Offset by LP passive income
+- green 15000 $15,000 ;; 2. Deducted under allowance
+- (hatch) 5000 $5,000 ;; 3. Suspended
+small Passive income absorbs rental losses first without shrinking the $15,000 allowance. Limited partners and under-10% owners never qualify.
+```
 
 <MultipleChoice id="MCQ-TCP-00131">
 
@@ -420,6 +516,8 @@ The allowance requires active participation, which in turn requires at least a 1
 
 ### When an Activity Stops Being Passive {/* #when-an-activity-stops-being-passive */}
 
+<Picture name="notes-check" />
+
 An owner who starts materially participating in a business, or a rental owner who becomes a real estate professional and materially participates, turns a passive activity into a nonpassive one. The losses suspended while it was passive do not become nonpassive. Under §469(f), a suspended loss from a **former passive activity** can offset the activity's own income for the current year, even though that income is now nonpassive. Any suspended loss left after that keeps its passive character: it offsets passive income from other activities, and the rest stays suspended until the activity produces more income or is sold in a fully taxable disposition. It cannot offset wages, portfolio income, or income from other nonpassive activities.
 
 So a client who begins working full time in a business with years of suspended losses uses them only as fast as the business earns income, plus any other passive income, not all at once.
@@ -446,6 +544,8 @@ Sun Bear Sporting LLC is a former passive activity in 2026. Its suspended losses
 ---
 
 ## Excess Business Loss Limitation (IRC §461(l)) {/* #excess-business-loss-limitation-irc-461l */}
+
+<Picture name="sublease" />
 
 The last hurdle applies to noncorporate taxpayers with large business losses. After the other limits, the taxpayer's total deductions from all trades or businesses may exceed total business income and gains by no more than an annual threshold, which is indexed: \$256,000 (\$512,000 for joint filers) for 2026, and \$264,000 (\$528,000 for joint filers) for 2027. The **excess business loss** is not lost. It is carried forward as part of the taxpayer's net operating loss (NOL) in the next year. Wages are not business income for this purpose, so a large business loss cannot offset a spouse's salary without limit.
 
@@ -491,6 +591,8 @@ The limit compares the couple's combined business deductions with their combined
 
 ### The Carryforward as a Net Operating Loss {/* #the-carryforward-as-a-net-operating-loss */}
 
+<Picture name="handover" />
+
 An excess business loss does not carry forward as a business loss. It becomes part of the taxpayer's net operating loss, and the NOL rules of §172 take over. An NOL arising after 2020 generally cannot be carried back (farming losses are the main exception), but it carries forward indefinitely. In each later year, the NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. Whatever the limit blocks carries forward again.
 
 Two consequences follow. The NOL deduction is not counted when the next year's excess business loss is figured, so the carryforward can offset wages and investment income, subject only to the 80% limit. And because of that limit, a taxpayer with a large carryforward still reports some taxable income each year until the NOL is used up.
@@ -518,6 +620,8 @@ An excess business loss becomes part of the NOL, which carries forward indefinit
 
 ## Disposition of a Passive Activity {/* #disposition-of-a-passive-activity */}
 
+<Picture name="call-loan" />
+
 Suspended passive losses are not lost. When a taxpayer makes a **fully taxable disposition** of the **entire interest** in a passive activity to an **unrelated** party, all suspended losses from that activity are released. They first offset any gain on the sale and other passive income; the rest is treated as a nonpassive loss, deductible against any type of income.
 
 | Type of Disposition | Treatment of Suspended Losses |
@@ -529,6 +633,25 @@ Suspended passive losses are not lost. When a taxpayer makes a **fully taxable d
 | **Installment sale** | Released each year in proportion to the gain recognized that year |
 
 > **Example:** Casey has \$80,000 of suspended passive losses from a limited partnership interest in Panda Industries LP. Casey sells the entire interest to an unrelated buyer at a \$30,000 gain. The \$80,000 of losses is released: \$30,000 offsets the gain, and the remaining \$50,000 is a nonpassive loss Casey can deduct against wages, interest, or any other income.
+
+```drawing
+# What happens to suspended passive losses on disposition
+text: Three outcomes. A fully taxable sale of the entire interest to an unrelated buyer releases all suspended losses; in Casey's example, $80,000 offsets the $30,000 gain first, and the remaining $50,000 deducts against any income. A gift releases nothing; the suspended losses are added to the donee's basis, capped at FMV for computing a loss. At death, suspended losses are deductible on the final return only to the extent they exceed the heir's basis step-up.
+buckets
+- Fully taxable sale ;; Entire interest, unrelated buyer
+  - __All losses released__
+  - Offset sale gain and passive income first
+  - Remainder deducts against any income (Casey: $80,000 less $30,000 gain leaves $50,000 nonpassive)
+- Gift ;; No one deducts the loss
+  - Added to donee's basis before transfer
+  - Reduces donee's future gain on sale
+  - __=yellow Loss basis capped at FMV__ if value dropped
+- Death ;; Final income tax return
+  - Step-up to FMV absorbs losses first
+  - Only excess over step-up is deductible
+  - Amount absorbed by step-up is lost forever
+small Related-party sales keep losses suspended until the buyer sells to an unrelated party. Installment sales release losses in proportion to gain recognized each year.
+```
 
 <MultipleChoice id="MCQ-TCP-00137">
 
@@ -566,6 +689,8 @@ When a passive activity passes at death, the heir's basis steps up to the \$180,
 
 ### The Donee's Basis After a Gift {/* #the-donees-basis-after-a-gift */}
 
+<Picture name="two-forms" />
+
 When an owner gives away an interest in a passive activity, no one deducts the suspended losses. Instead, §469(j)(6) adds them to the basis of the interest immediately before the gift, so the donee starts from the donor's adjusted basis plus the suspended losses. The losses come back as extra basis, which reduces the donee's gain on a later sale.
 
 The general gift rules of §1015 still apply, and they cap that benefit. If the interest is worth less than the increased basis at the time of the gift, the donee's basis for figuring a **loss** is the fair market value at that date, while the basis for figuring a gain stays at the increased amount. A donee who later sells at a price between the two has neither gain nor loss. So when an activity has lost value, a gift can waste suspended losses that a fully taxable sale to an unrelated buyer would have released.
@@ -592,6 +717,8 @@ Suspended passive losses on a gifted interest are not deducted by anyone. They a
 ---
 
 ## Reviewing Basis Schedules and Supporting Documentation {/* #reviewing-basis-schedules-and-supporting-documentation */}
+
+<Picture name="two-debts" />
 
 The blueprint asks you to review an owner's basis schedules and the source documents behind them, and to confirm how a loss was split among the amounts suspended under the at-risk rules, the amounts suspended under the passive rules, and the amount allowed. Work the hurdles in the order above, carry each suspended amount under the limit that suspended it, and remember that basis and the amount at risk fall by the loss that cleared them even when a later limit suspends it. [Review Exercise: Basis Schedules](../entity-tax-compliance/reviewing-basis-schedules.md) works through a full allocation for an S corporation owner who is also a limited partner, with errors planted in the draft.
 

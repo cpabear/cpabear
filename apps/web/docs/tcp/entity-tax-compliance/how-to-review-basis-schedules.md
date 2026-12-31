@@ -5,13 +5,19 @@ description: "How to review S corporation and partner basis schedules step by st
 
 # How to Review Basis Schedules
 
+<Picture name="loss-four-hurdles" />
+
 A basis schedule is the running record of an owner's investment in a pass-through entity, and it settles three things that end up on the owner's return: how much of the owner's share of a loss is deductible, whether a distribution is taxable, and what a loan repayment produces. Software builds most of the schedule from the Schedule K-1, but a contribution of mortgaged property, a loan, a guarantee, and last year's carryforwards come from other documents, and staff often key them by hand. That is where the errors are. The TCP blueprint asks you to find them, at the Analysis skill level, in an S corporation shareholder's stock and debt basis schedules, a partner's basis schedule, and an individual's split of a pass-through loss among the amounts suspended under the at-risk rules, the amounts suspended under the passive activity rules, and the amount allowed.
+
+<Picture name="hurdles" />
 
 This page gives you the method and the rules for that review. It starts with how to work a basis schedule: tie each line to its source, rebuild the order of the adjustments, check the carryforwards, and trace each correction to the return, then cross-check a partner's basis against the K-1. A reference of the rules a reviewer checks follows: S corporation stock and debt basis, a partner's outside basis and share of partnership liabilities, the four loss limits, and what becomes of suspended losses in later years. The rules are taught in [S Corporations](./s-corporations.md), [Partnerships](./partnerships.md), and [Passive Activity and At-Risk Loss Limitations](../passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md); this page gathers them in the form a reviewer uses. The next page, [Review Exercise: Basis Schedules](./reviewing-basis-schedules.md), puts the method to work on three draft schedules with planted errors.
 
 ---
 
 ## The Review, Step by Step {/* #how-to-review-a-basis-schedule */}
+
+<Picture name="scorp-basis-waterfall" />
 
 A basis schedule is a roll-forward: a beginning balance, increases, decreases, and an ending balance. Errors come from three places: a line that does not match its source document, lines applied in the wrong order, and beginning balances or carryforwards that do not match last year's schedule. Work every schedule the same way:
 
@@ -21,6 +27,24 @@ A basis schedule is a roll-forward: a beginning balance, increases, decreases, a
 4. **Trace each correction to the return.** A basis error almost always changes something reported: a gain on Form 8949, a loss on Schedule E, a carryforward. Note the form and the amount.
 
 Two shortcuts never substitute for this work. Item L of a partner's K-1 is a tax-basis capital account, which leaves out the partner's share of liabilities, so it is a cross-check, not a basis figure. And a schedule forced to agree with something by plugging a line is still wrong.
+
+```drawing
+# Five-step workflow to review any basis schedule
+text: Five sequential steps for auditing a pass-through basis schedule. Step 1: Prior rollforward, tying beginning stock, debt, outside basis, amount at risk, and suspended loss buckets to last year's ending forms. Step 2: Schedule K-1 and source trace, matching every K-1 box plus off-K-1 deeds, mortgages, property statements, and loan notes. Step 3: Debt verification, checking that S corporation debt basis uses only direct shareholder loans (no guarantees) and partner basis matches item K1 and box 19 code D. Step 4: Ordering check, recomputing increases, then distributions, then nondeductible expenses, then losses, with a $0 floor. Step 5: Four loss limits and return trace, applying basis, at-risk, passive activity, and excess business loss limits in order and tracing each gain, deduction, and carryforward to the return.
+recap
+- :history: Prior rollforward ;; Tie to last year's forms | Beginning basis, debt basis, at-risk, & carryforwards
+- :file-search: K-1 & source trace ;; Every box + off-K-1 docs | Deeds, mortgages, property FMV/basis, loan notes
+- :landmark: Debt verification ;; Entity-specific debt rules | S corp direct loans only; partner K1 & box 19D
+- :list-ordered: Ordering check ;; Recompute with $0 floor | Increases, distributions, nondeductible, then losses
+- :shield-check: Four limits & trace ;; Return forms & buckets | Basis, at-risk, PAL, §461(l); Form 8949 & Sch. E
+[phone]
+list numbers
+- Prior rollforward ;; Tie beginning basis, debt basis, at-risk, and carryforwards to last year
+- K-1 & source trace ;; Verify every K-1 box plus deeds, mortgages, property statements, and loan notes
+- Debt verification ;; S corp direct loans only (no guarantees); partner item K1 and box 19 code D
+- Ordering check ;; Recompute increases, distributions, nondeductible expenses, then losses ($0 floor)
+- Four loss limits & trace ;; Apply basis, at-risk, PAL, and §461(l), then trace each gain, loss, and bucket
+```
 
 <MultipleChoice id="MCQ-TCP-00391">
 
@@ -58,11 +82,33 @@ Rebuilt in the required order, Sam's stock basis is \$5,000 + \$3,000 = \$8,000 
 
 ### Cross-Checking a Partner's Basis With the K-1 {/* #cross-checking-a-partners-basis-with-the-k-1 */}
 
+<Picture name="partnership-basis-stepup" />
+
 Item L cannot replace a partner's basis schedule, but it is the fastest test of one. A tax-basis capital account starts with the money and the adjusted basis of property the partner contributed, net of any liabilities the partnership assumed. It adds the partner's share of income and subtracts losses, deductions, and distributions (money at its amount, property at the partnership's basis). Outside basis moves with the same items and also includes the partner's share of liabilities. So, as a rule, a partner's outside basis equals the ending capital in item L plus the share of liabilities in item K1, and a schedule that misses that sum needs an explanation.
 
 Three explanations are legitimate. First, a partner who bought or inherited the interest starts with a basis of cost or value plus the share of liabilities, while the capital account generally carries over from the former partner. Second, a loss suspended under §704(d) reduces capital in full, and capital can go below zero, while basis stops at zero. Third, a distribution of more money than the partner's basis, or of property whose basis to the partnership exceeds the basis the partner has left, reduces capital by the full amount while basis stops at zero. Any other difference usually points to an error on the schedule.
 
 > **Example:** Kim's item L shows ending capital of \$12,000, and item K1 shows \$18,000 of liabilities, but her draft basis schedule ends at \$36,000. She has been a partner since the partnership was formed, and none of her losses or distributions has ever exceeded her basis. Her basis should be \$30,000, so the reviewer traces the \$6,000 difference to a line on the schedule.
+
+```drawing
+# Item L plus Item K1 exposes Kim's $6,000 schedule error
+text: Two bars on a $36,000 scale comparing Kim's K-1 cross-check with her draft partner basis schedule. From Kim's Schedule K-1, Item L tax-basis capital ($12,000) plus Item K1 share of liabilities ($18,000) equals $30,000 expected outside basis. Kim's draft schedule shows $36,000, leaving an unexplained $6,000 gap to trace. Only three legitimate reasons explain a gap between outside basis and Item L plus Item K1: a purchased or inherited interest (cost or estate value instead of carryover capital), losses suspended under Section 704(d) (which push capital negative while basis stops at zero), or distributions exceeding basis.
+stack max=36000 K-1 cross-check: Item L + Item K1 = $30,000 expected
+- gray 12000 $12,000 ;; Item L ending capital
+- green 18000 $18,000 ;; Item K1 liability share
+stack max=36000 Kim's draft basis schedule: $36,000
+- dark 30000 $30,000 ;; Supported by K-1
+- (hatch) 6000 $6,000 ;; __=yellow Unexplained gap to trace__
+note Only 3 legitimate reasons for a gap ;; 1. Purchased or inherited interest (cost or FMV vs. carryover capital). 2. §704(d) suspended losses (capital can go negative; basis stops at $0). 3. Excess distributions (cash or property basis over outside basis).
+[phone]
+table Kim's K-1 cross-check | Amount
+- Item L ending tax capital | $12,000
+- Item K1 share of liabilities | +18,000
+- (total) Expected outside basis | $30,000
+- Draft basis schedule | 36,000
+- (total) Unexplained gap to trace | $6,000
+note Only 3 legitimate reasons for a gap ;; Purchased or inherited interest, §704(d) suspended losses (negative capital), or excess distributions.
+```
 
 <MultipleChoice id="MCQ-TCP-00393">
 
@@ -95,6 +141,8 @@ A shareholder's stock basis rises with everything the corporation earns and fall
 | 2 | Distributions that are not dividends | Line 6 |
 | 3 | Nondeductible expenses that are not capital expenditures | Line 8a |
 | 4 | Losses and deductions | Line 11 |
+
+<Picture name="basis-two-way-tanks" />
 
 A nondividend distribution in excess of stock basis is capital gain. Losses and deductions in excess of stock basis go to debt basis, and when the two together cannot absorb them all, the allowed amount is spread pro rata over the loss and deduction items and the rest carries forward with its character (Form 7203, Part III). A shareholder can elect to take losses before nondeductible expenses (Reg. §1.1367-1(g)); nondeductible expenses that then exceed stock and debt basis carry over, the election binds later years, and Form 7203 has a checkbox for it (item E).
 
@@ -146,6 +194,8 @@ Income comes first: \$30,000 + \$10,000 = \$40,000. The \$15,000 distribution re
 
 #### Basis by Share When Part of the Stock Is Sold {/* #basis-by-share-when-part-of-the-stock-is-sold */}
 
+<Picture name="shareholders" />
+
 Form 7203 shows one stock basis, but the regulations keep basis share by share, and the difference shows up when a shareholder who bought shares at different times and prices sells some of them. Each item of income, loss, deduction, and distribution is spread over the shares equally, so every share gets the same adjustment. If a decrease is larger than a share's basis, the excess neither disappears nor waits: it reduces the basis of the shareholder's other shares, in proportion to their remaining basis (Reg. §1.1367-1(c)(3)). When a shareholder sells shares during the year, the year's adjustments for those shares take effect immediately before the sale (Reg. §1.1367-1(d)(1)), so the gain reflects the income and losses allocated to the shares sold. A reviewer who sees a partial sale therefore asks for the basis of each block, not just the total.
 
 > **Example:** Sam owns 100 shares of Grizzly Inc. that he bought for \$2,000 and 100 shares he bought later for \$18,000. Grizzly allocates him a \$10,000 loss, \$5,000 to each block. The first block absorbs \$2,000, and its \$3,000 excess reduces the second block, which ends at \$18,000 - \$5,000 - \$3,000 = \$10,000. Sam deducts the whole loss, because his total basis was \$20,000. If he sells the second block for \$12,000 the next year, his gain is \$2,000, not the \$1,000 loss that a schedule leaving the second block at \$13,000 would show.
@@ -169,9 +219,28 @@ Each block of 100 shares takes half of the \$20,000 loss, or \$10,000. The 2019 
 
 ### S Corporation Debt Basis {/* #s-corporation-debt-basis */}
 
+<Picture name="two-books" />
+
 Only a loan the shareholder makes directly to the corporation creates debt basis. Nondeductible expenses, losses, and deductions reduce it once stock basis is zero; distributions never do. The reduction is reversed only by a **net increase**: the amount by which the year's income items exceed all of the year's decreases, including distributions, nondeductible expenses, losses, and losses carried in from earlier years (Reg. §1.1367-2(c)). A net increase restores debt basis first, up to the loan's face amount, before it increases stock basis. If the corporation repays a loan whose basis is still reduced, part of each dollar repaid is gain, capital gain if the loan is evidenced by a written note and ordinary income if it is an open account advance (see [S Corporations](./s-corporations.md#restoring-debt-basis-and-repayments)).
 
 > **Example:** Alex lent Polar Inc. \$40,000 on a written note. Losses in earlier years used up his stock basis and reduced his debt basis to \$10,000. In 2026 Polar earns \$50,000 of ordinary income and distributes \$20,000. The net increase is \$30,000 (\$50,000 - \$20,000), and it all goes to debt basis, restoring it to \$40,000; stock basis ends where it began, at zero (\$50,000 - \$20,000 - \$30,000). Now change the facts: Polar has no income in 2026 and repays \$20,000 of the note. Alex's \$10,000 of debt basis is one-quarter of the \$40,000 balance, so one-quarter of the repayment (\$5,000) is tax-free and **\$15,000 is capital gain**. His debt basis falls to \$5,000 on the remaining \$20,000 balance.
+
+```drawing
+# Net increases restore debt basis first; early repayment triggers proportional gain
+text: Two scenarios for Alex's $40,000 written note from Polar Inc., which starts 2026 with $10,000 of reduced debt basis (25% of face) and $0 stock basis. Scenario A (profitable year): $50,000 ordinary income minus $20,000 distribution yields a $30,000 net increase, which restores debt basis from $10,000 back to the full $40,000 face before adding anything to stock basis (stock basis stays $0). Scenario B ($0 income, $20,000 repayment): because basis is 25% of the note, only $5,000 of the $20,000 repayment is tax-free basis recovery and $15,000 is capital gain, leaving $5,000 basis on the $20,000 unpaid balance.
+stack max=40000 Scenario A: $50,000 income less $20,000 distribution restores debt basis first
+- gray 10000 $10,000 ;; Starting debt basis
+- green 30000 +$30,000 net increase ;; Restores note to $40,000 face (stock stays $0)
+stack max=40000 Scenario B: $0 income and $20,000 repaid on $40,000 note (25% basis ratio)
+- green 5000 $5,000 ;; Tax-free
+- (hatch) 15000 $15,000 ;; __=yellow Capital gain (75%)__
+- gray 20000 $20,000 unpaid ;; $5,000 basis left
+[phone]
+table Alex's $40,000 note (starts at $10k basis) | Outcome
+- A: $30,000 net increase ($50k inc. - $20k dist.) | Debt restored to $40,000; stock $0
+- B: $20,000 repaid with $0 income (25% ratio) | $5,000 tax-free + $15,000 cap. gain
+- B: Remaining $20,000 balance | $5,000 debt basis left
+```
 
 <MultipleChoice id="MCQ-TCP-00397">
 
@@ -234,11 +303,36 @@ Debt basis requires bona fide indebtedness that runs directly from the S corpora
 
 ### Partner Outside Basis {/* #partner-outside-basis */}
 
+<Picture name="partners" />
+
 A partner's [outside basis](./partnerships.md#what-changes-outside-basis) has the same structure, with one large addition: the partner's share of partnership liabilities, whose increases count as contributions of cash and whose decreases count as distributions of cash. Increases come first, then distributions, then nondeductible expenses and losses. The basis worksheet in the Partner's Instructions for Schedule K-1 (Form 1065) uses this order and applies the year's adjustments at year-end, though its instructions warn that some transactions require basis to be figured on the date they occur.
 
 Cash, including deemed cash, in excess of outside basis is gain (§731(a)). A distribution of other property never produces gain; the partner takes it at the partnership's basis or, if less, the outside basis left (§732). A **guaranteed payment** does not change basis: the partner reports it as income, the partnership deducts it in computing the income or loss the partners share, and the worksheet's list of increases leaves it out.
 
+<Picture name="two-partners" />
+
 Beginning with 2025 returns, box 19 of the partner's K-1 codes distributions separately: code A for cash and marketable securities, code C for other property at the partnership's adjusted basis (with FMV in an attached statement), and code D for **deemed distributions of money** from a net decrease in the partner's share of liabilities, including the partner's own liabilities that the partnership assumed. Code D lets a reviewer tie the liability lines directly to the K-1.
+
+```drawing
+# S corporation vs. partnership basis rules side by side
+text: Two schedules side by side comparing S corporation basis (Form 7203) and partner outside basis (Form 1065 worksheet). Both adjust in the same order: increases first, then distributions, then nondeductible expenses, then losses, with a $0 floor. Key differences: S corporation shareholders get $0 basis from entity debt or guarantees (only direct shareholder loans create separate debt basis, restored first by net increases), whereas partners add their share of partnership liabilities (recourse by risk of loss, nonrecourse by profit share, partner loan to lender; net decrease is a box 19 code D deemed cash distribution). Property distributions reduce S corporation stock basis by FMV after Section 311(b) gain passes through, whereas partnership property distributions reduce outside basis by the partnership's inside basis capped at remaining outside basis. Guaranteed payments do not change a partner's basis.
+[left 50]
+doc S corporation (Form 7203) ;; Stock basis + separate debt basis
+- 1. Increases | Contrib., all income, tax-exempt
+- 2. Distributions | Nondividend (property at FMV)
+- 3. Nondeductible | Reduces basis before losses
+- 4. Losses & ded. | Stock first, then debt basis
+- (hl) Entity debt | $0 (direct shareholder loans only)
+- (hl) Debt restoration | Net increase restores debt first
+[right]
+doc Partnership (1065 worksheet) ;; Single outside basis (includes debt)
+- 1. Increases | Contrib., income, + debt increase
+- 2. Distributions | Cash + code D + property (basis)
+- 3. Nondeductible | Reduces outside basis
+- 4. Losses & ded. | Limited to remaining outside basis
+- (hl) Entity debt | Recourse, nonrecourse, partner loans
+- (hl) Guaranteed pay | No effect on outside basis
+```
 
 Applying the adjustments at year-end matters for two kinds of cash. An advance or draw against a partner's share of the year's income is treated as a distribution on the last day of the partnership's year (Reg. §1.731-1(a)(1)(ii)), so it is tested against basis after the year's income, not on the day the cash went out. A contribution followed by a distribution needs a different look. When a partner contributes property and the partnership distributes money or other property to that partner within two years, the transfers are presumed to be a **disguised sale** of the property to the partnership unless the facts clearly show otherwise (§707(a)(2)(B); Reg. §1.707-3(c)). The partner is then treated as selling the fraction of the property that the cash bears to the property's FMV, recognizes gain on that part, and contributes only the rest.
 
@@ -277,6 +371,8 @@ Under §707(a)(2)(B), a contribution followed within two years by a distribution
 </MultipleChoice>
 
 #### Allocating Basis Among Distributed Properties {/* #allocating-basis-among-distributed-properties */}
+
+<Picture name="land-deal" />
 
 When a partner receives several properties at once and her outside basis cannot cover all of them, §732(c) decides which property absorbs the shortfall. Money comes out first, as always. Then unrealized receivables and inventory take the partnership's basis in them, so the ordinary income built into them is preserved; they take less only if the basis left is too small even for them. Whatever basis remains goes to the other properties, each first up to the partnership's basis in it, with any shortfall spread over them under the basis allocation rules. Problems with receivables or inventory usually state that §751(b), which governs distributions that shift the partners' shares of those assets, does not apply.
 
@@ -319,6 +415,8 @@ When Pat's interest is liquidated, she is relieved of her \$20,000 share of Kodi
 </MultipleChoice>
 
 #### An Inherited Partnership Interest {/* #an-inherited-partnership-interest */}
+
+<Picture name="note-for-cash" />
 
 A partnership interest acquired from a decedent gets a new basis, like other inherited property, but the starting figure needs two adjustments that a schedule built from the estate's valuation often misses. The value on the estate tax return is the value of the decedent's equity in the partnership, after its debts. Outside basis includes a share of those debts, so the successor adds the share of partnership liabilities that comes with the interest. And part of the value may be income in respect of a decedent, such as the decedent's share of a cash-method partnership's uncollected receivables. Income in respect of a decedent never gets a step-up, so that part of the value is subtracted (Reg. §1.742-1).
 
@@ -383,6 +481,8 @@ No member of an LLC is personally liable for its debts, so every LLC debt is non
 
 #### Recourse Debt When Loss and Profit Shares Differ {/* #recourse-debt-when-loss-and-profit-shares-differ */}
 
+<Picture name="tilted-scale" />
+
 When partners share profits and losses in the same ratio, it hardly matters which ratio a reviewer uses for debt. When the ratios differ, it does. A partner's share of a recourse liability is the part she would have to pay if the partnership could not, and the regulations find it with a **constructive liquidation** (Reg. §1.752-2(b)). Every partnership asset, cash included, is treated as worthless, except that property securing a nonrecourse loan goes to that lender in payment; every liability comes due; and the partnership is treated as selling its assets for nothing. The resulting loss is allocated under the agreement, and each partner bears the recourse debt to the extent she would have to contribute to make up a deficit in her capital account. When capital accounts are in proportion to loss shares, that is simply the loss ratio. Nonrecourse debt, which no partner has to pay, is still shared by profits.
 
 > **Example:** Sam and Pat form a general partnership with \$7,000 and \$3,000 of cash. They share losses 70/30 and profits 50/50, and each must restore a deficit capital account. The partnership borrows \$50,000 on a recourse note and buys equipment for \$60,000. If the equipment became worthless, the \$60,000 loss would leave Sam with a \$35,000 deficit (\$7,000 - \$42,000) and Pat with a \$15,000 deficit (\$3,000 - \$18,000), which they would have to contribute to pay the lender. Sam's share of the note is \$35,000 and Pat's is \$15,000, the 70/30 loss ratio, not half each.
@@ -405,6 +505,8 @@ In a constructive liquidation, every asset becomes worthless except the building
 </MultipleChoice>
 
 #### Repaying a Partner's Loan {/* #repaying-a-partners-loan */}
+
+<Picture name="buy-back" />
 
 A partner who lends money to her partnership wears two hats. As a lender, she gets her money back tax-free when the partnership repays the loan, and the interest is ordinary income to her (§707(a)). As a partner, she carried the whole loan in her outside basis, because it was allocated entirely to her. Repayment changes the second hat: the loan stops being a partnership liability, her share of liabilities falls by the amount repaid, and that decrease is a deemed distribution of money under §752(b). It reduces her outside basis, and any excess over basis is gain under §731(a). The repayment cash itself is not a distribution, so it is not counted a second time.
 
@@ -442,6 +544,24 @@ A loss passes through the limits in order, and each limit sees only what cleared
 
 Basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it. For §461(l), wages are not business income, the limit applies after §469, and the excess joins the next year's net operating loss carryforward. OBBBA made the limit permanent and reset the base year for its indexing; the 2027 threshold is \$264,000 (\$528,000 joint).
 
+```drawing
+# Pass-through losses clear four limits in strict order
+text: The four pass-through loss limitation hurdles in order. First, basis under Section 1366(d) or 704(d) on Form 7203 or the partner worksheet, using stock plus direct loans or partner outside basis. Second, at-risk under Section 465 on Form 6198, excluding non-qualified nonrecourse debt and S corporation guarantees. Third, passive activity under Section 469 on Form 8582, offsetting passive income only and never wages or portfolio income. Fourth, excess business loss under Section 461(l) on Form 461, capping net business loss at $256,000 single or $512,000 joint for 2026 ($264,000 or $528,000 for 2027), with the excess becoming an NOL carryforward. Basis and amount at risk fall by every dollar that clears them, even when a later limit suspends it.
+recap
+- :wallet: Basis (§1366(d), §704(d)) ;; Form 7203 or partner worksheet | Stock + direct loans, or outside basis
+- :shield-check: At-risk (§465) ;; Form 6198 | Drops non-qualified nonrecourse debt and S guarantees
+- :scale: Passive activity (§469) ;; Form 8582 | Passive income only (never wages or portfolio)
+- :calculator: Excess business loss (§461(l)) ;; Form 461 | $256,000 / $512,000 (2026); excess becomes NOL
+note Running balances still drop ;; Basis and at-risk fall by the full loss that clears them, even if §469 or §461(l) suspends it. 2027 EBL limit: $264,000 / $528,000.
+[phone]
+list numbers
+- Basis (Form 7203 / worksheet) ;; Stock + direct loans, or outside basis
+- At-risk (Form 6198) ;; Excludes seller nonrecourse debt and S guarantees
+- Passive activity (Form 8582) ;; Offsets passive income only (never wages or portfolio)
+- Excess business loss (Form 461) ;; $256,000 single / $512,000 joint (2026); excess becomes NOL
+note Running balances still drop ;; Basis and at-risk fall by every dollar that clears them, even when a later limit suspends it.
+```
+
 <MultipleChoice id="MCQ-TCP-00409">
 
 Marcus, who is single, owns all of Cub Entertainment, an S corporation. His 2027 Schedule K-1 shows a \$400,000 ordinary business loss that clears the basis, at-risk, and passive activity limits. He also has \$100,000 of wages from Cub and \$30,000 of net income from a consulting business. The excess business loss threshold for a single taxpayer is \$256,000 for 2026 and \$264,000 for 2027. What is Marcus's excess business loss for 2027?
@@ -477,6 +597,8 @@ Taylor's stock basis is his \$40,000 cost, which includes the note, so the whole
 </MultipleChoice>
 
 #### When the Amount at Risk Goes Negative {/* #when-the-amount-at-risk-goes-negative */}
+
+<Picture name="loss-inside" />
 
 Basis can never go below zero, but the amount at risk can. The two part ways when cash comes out of an activity financed with debt that counts for basis but not at risk, such as a seller's nonrecourse note. A distribution of that cash reduces both, and while basis may still cover it, the amount at risk can fall below zero. The owner has then deducted losses with money that is no longer at risk, and §465(e) takes the deductions back.
 
@@ -520,6 +642,8 @@ Pat starts 2027 with nothing at risk, because the 2026 recapture brought his amo
 
 ### Suspended Losses in Later Years {/* #suspended-losses-in-later-years */}
 
+<Picture name="tax-shelter" />
+
 A suspended loss does not expire, but it comes back only under the rule that stopped it, which is why a reviewer checks that each carryforward sits under the right limit. A loss suspended under the basis limit is treated as a loss of the next year (§1366(d)(2); for partners, Reg. §1.704-1(d)(1)), so it goes through that year's schedule in the usual order, after the year's income and distributions; for an S corporation shareholder, it also counts among the decreases when the net increase that restores debt basis is figured. A loss suspended under the at-risk rules comes back when the amount at risk rises. A passive loss comes back against passive income in a later year, or in full when the owner disposes of the entire interest to an unrelated party in a fully taxable transaction (§469(g)).
 
 A sale treats these carryforwards very differently. A loss suspended under §1366(d) is personal to the shareholder and can be used only while the shareholder holds stock in that corporation whose basis can be restored. It does not pass to a buyer, so it is lost when the shareholder sells all of the stock; the only exception is a transfer to a spouse, or to a former spouse incident to a divorce, who inherits it. Losses that cleared basis and stopped at the passive limit are freed by the same sale.
@@ -560,11 +684,32 @@ A loss suspended under §704(d) is treated as a loss of the next year, so it goe
 
 #### Gifts and Deaths {/* #gifts-and-deaths */}
 
+<Picture name="equal-shares" />
+
 A gift or a death also ends an owner's interest, and each carryforward again follows its own limit. A loss suspended under §1366(d) is personal to the shareholder (Reg. §1.1366-2(a)(6)). It cannot follow the stock to a donee or an heir, so it is lost when the shareholder gives the stock away or dies holding it. The one exception is a lifetime transfer: a spouse, or a former spouse who receives the stock incident to a divorce, takes the loss over with it.
 
 Passive losses that cleared the basis and at-risk limits are not simply lost, but neither a gift nor a death releases them the way a fully taxable sale to an unrelated party does. On a gift, the suspended passive losses are added to the basis of the interest immediately before the transfer, the donee takes that basis, and nobody ever deducts them (§469(j)(6)). At death, the losses are deductible on the decedent's final return only to the extent they exceed the step-up in basis the heir receives under §1014; the rest are never deductible (§469(g)(2)).
 
 > **Example:** Kim dies holding Cub Inc. stock with a basis of \$2,000 and an FMV of \$10,000, and \$20,000 of passive losses from Cub are suspended. The step-up is \$8,000, so \$12,000 of the losses is deductible on her final return. Had she given the stock to her son instead, his basis would have been \$22,000 (\$2,000 + \$20,000), though for figuring a loss it could not exceed the stock's \$10,000 FMV at the time of the gift.
+
+```drawing
+# What happens to Kim's $20,000 suspended passive loss
+text: Three bars comparing how Kim's $20,000 suspended passive loss from Cub Inc. stock (basis $2,000, FMV $10,000) is treated on a taxable sale, a gift, or death. On a fully taxable sale of the entire interest to an unrelated buyer, all $20,000 is deductible. On a gift to her son, $0 is deducted and all $20,000 is added to her son's basis (giving $22,000 for gain, capped at $10,000 FMV for loss). At death, the $8,000 Section 1014 basis step-up permanently absorbs $8,000, leaving $12,000 deductible on her final return. By contrast, S corporation losses suspended under the Section 1366(d) basis limit vanish permanently on a sale, gift, or death, except in a transfer to a spouse or former spouse incident to divorce.
+stack max=20000 Taxable sale (entire interest, unrelated buyer)
+- green 20000 $20,000 ;; Deductible in full (§469(g))
+stack max=20000 Death (FMV $10,000 minus $2,000 basis = $8,000 step-up)
+- green 12000 $12,000 ;; Deductible on final return
+- (hatch) 8000 $8,000 ;; __=yellow Lost to step-up__
+stack max=20000 Gift to son ($0 deducted by anyone)
+- gray 20000 $20,000 ;; Added to son's basis ($22,000 gain; $10,000 loss cap)
+note Basis-limited S corp losses (§1366(d)) ;; Permanently lost on sale, gift, or death; only a spouse or former spouse in a divorce inherits them.
+[phone]
+table Kim's $20,000 suspended PAL | Deducted | Remainder
+- Taxable sale (unrelated) | $20,000 | $0
+- Death ($8,000 step-up) | 12,000 | $8,000 lost
+- Gift to son | 0 | +$20,000 basis
+note Basis-limited S corp losses (§1366(d)) ;; Permanently lost on sale, gift, or death (spouse or divorce transfer is the sole exception).
+```
 
 <MultipleChoice id="MCQ-TCP-00415">
 
