@@ -1111,7 +1111,7 @@ A few deductions are subtracted from AGI in addition to the standard or itemized
 
 ### Qualified Business Income (QBI) Deduction {/* #qualified-business-income-qbi-deduction */}
 
-<Picture name="kayak-shop" />
+<Picture name="qbi-wage-guardrail" />
 
 Section 199A lets owners of sole proprietorships, partnerships, S corporations, and certain trusts deduct up to **20%** of their qualified business income. OBBBA made the deduction permanent at 20%.
 

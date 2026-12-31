@@ -820,7 +820,18 @@ Column (a) + Column (b) + Column (c) = Column (d).
 
 > **Example:** Kodiak Inc. records \$60,000 of depreciation expense on its income statement, and its tax depreciation is \$85,000. On the depreciation line of Schedule M-3, it reports \$60,000 in column (a), \$25,000 in column (b) as a temporary difference, \$0 in column (c), and \$85,000 in column (d).
 
-Expenses are entered in Part III as positive amounts, so a difference that makes the tax deduction **smaller** than the book expense is a negative amount in column (b) or (c). A nondeductible fine, for example, appears in column (a) and again, as a negative amount, in column (c), leaving \$0 in column (d).
+<Picture name="schedule-m3-three-columns" />
+
+Expenses are entered in Part III as positive amounts, so a difference that makes the tax deduction **smaller** than the book expense is a negative amount in column (b) or (c). A nondeductible fine, for example, appears in column (a) and again, as a negative amount, in column (c), leaving \$0 in column (d). One line can even use both adjustment columns at once: if Kodiak Inc. records \$90,000 of book stock-option expense (\$50,000 nonqualified options not yet exercised and \$40,000 incentive stock options), Part III reports \$90,000 in column (a), (\$50,000) in column (b) as temporary, (\$40,000) in column (c) as permanent, and \$0 in column (d).
+
+```drawing
+# One Part III line can split across both columns
+text: Kodiak Inc.'s $90,000 book stock-option expense splits into $50,000 temporary in column (b) for unexercised nonqualified options and $40,000 permanent in column (c) for incentive stock options, leaving $0 in column (d).
+slide: reg/11.11/both
+stack max=90000 Book stock-option expense: $90,000 in column (a)
+- green 50000 $50,000 ;; Temporary in column (b)
+- dark 40000 $40,000 ;; Permanent in column (c)
+```
 
 <MultipleChoice id="MCQ-REG-00662">
 

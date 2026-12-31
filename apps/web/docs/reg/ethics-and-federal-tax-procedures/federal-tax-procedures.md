@@ -80,7 +80,7 @@ The IRS conducts three types of audits. A correspondence audit is handled entire
 
 ### Math Error Notices {/* #math-error-notices */}
 
-<Picture name="one-digit" />
+<Picture name="notice-countdown-clocks" />
 
 Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. The Code lists which errors count, and leaving off a correct identification number that a credit requires, such as a child's on a child tax credit claim or a student's on an education credit claim, has long been one. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, and it carried the rule over to the Social Security numbers it now requires for the child tax credit (the taxpayer's own as well as the child's, from 2025) and the education credits (from 2026). A 2025 federal law also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
