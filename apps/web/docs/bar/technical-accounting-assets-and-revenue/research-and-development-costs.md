@@ -18,6 +18,8 @@ ASC 730 defines the two activities this way:
 - **Research** is planned search or critical investigation aimed at discovering new knowledge, in the hope that the knowledge will help develop a new product, service, process, or technique, or significantly improve an existing one.
 - **Development** is turning research findings or other knowledge into a plan or design for a new product or process, or for a significant improvement to an existing one, whether it is meant for sale or for the entity's own use.
 
+<Picture name="lab" />
+
 Typical R&D activities include laboratory research aimed at discovering new knowledge; designing and testing product or process alternatives; designing, building, and testing **preproduction prototypes and models**; designing tools, jigs, molds, and dies that involve **new technology**; and building and operating a **pilot plant** that is not of a scale economically feasible for commercial production.
 
 Research and development are accounted for the same way, so the exam rarely asks you to tell them apart. What matters is whether a cost falls **inside or outside** ASC 730. If it is inside, it is expensed when incurred, and the entity discloses the total R&D cost charged to expense for each period presented.
@@ -53,6 +55,8 @@ ASC 730 expenses R&D as incurred, and only a few related costs reach the balance
 
 ### Materials, Equipment, Facilities, and Purchased Intangibles {/* #materials-equipment-facilities-and-purchased-intangibles */}
 
+<Picture name="product-test" />
+
 The **alternative future use** test is the most heavily tested idea in ASC 730. An item bought for R&D has an alternative future use if the entity can use it in other R&D projects or in its regular operations. If it can, the item is capitalized, and only the depreciation or amortization for the period is R&D expense. If it cannot (for example, equipment built for one experiment), its **full cost** is R&D expense when acquired, even if the equipment will physically last for years.
 
 ```mermaid
@@ -67,6 +71,22 @@ graph TD
 ```
 
 The same test applies to materials and supplies (consumed materials are expensed) and to intangibles purchased from others, such as a patent or license bought for use in R&D.
+
+```drawing
+# Only an alternative future use keeps an R&D outlay on the balance sheet
+text: Two-step decision stairs for the ASC 730 alternative-future-use capitalization gate. Step 1: does the activity fall inside R&D under ASC 730? If no (for example, routine quality control, commercial production engineering follow-through, or patent legal fees), account for it under other GAAP. Step 2: does the acquired material, equipment, facility, or purchased intangible have an alternative future use in other R&D projects or regular operations? If no (such as equipment built for one experiment), expense its full cost immediately as R&D regardless of physical life. If yes, capitalize the asset and charge only each period's depreciation, amortization, or consumed materials to R&D expense.
+stairs
+- Is the activity // R&D under ASC 730? | No > Apply other GAAP // (not R&D)
+- Does the item have an // alternative future use? | No > Expense full cost // as R&D now
+- (end) Capitalize; charge // depreciation to R&D
+small Multi-project labs, equipment, purchased patents, and unused supplies stay assets until depreciated or consumed.
+[phone]
+fork branch=180
+- Is the activity R&D under ASC 730? | No > Apply other GAAP
+- Does item have alternative future use? | No > Expense full cost now
+- (end) Capitalize; charge depreciation to R&D
+small Consumed supplies and period depreciation or amortization enter R&D expense each year.
+```
 
 <MultipleChoice id="MCQ-BAR-00574">
 
@@ -131,6 +151,8 @@ R&D expense includes the salaries and benefits of the people doing the work, con
 </MultipleChoice>
 
 ### Nonrefundable Advance Payments {/* #nonrefundable-advance-payments */}
+
+<Picture name="robot-test" />
 
 Contract research often starts with a check. A laboratory or contract research organization may require a nonrefundable payment up front before it begins work that will take months. Because the money cannot be returned, it is tempting to expense it when paid, but ASC 730-20 does not allow that. A nonrefundable advance payment for goods or services that will be used or rendered in future R&D activities is deferred and capitalized as an asset, then recognized as R&D expense as the goods are delivered or the services are performed.
 
@@ -203,6 +225,8 @@ Many activities around a new product look like R&D but are part of commercial pr
 | **Seasonal or periodic design changes** and routine efforts to refine an existing product | Sustaining engineering |
 | **Legal work** on patent applications or litigation | Legal cost (patent application costs may be capitalized as part of the patent) |
 | **Market research and market testing** | Selling and marketing |
+
+<Picture name="contract" />
 
 Engineering follow-through and adaptation for a customer are common distractors. If the work applies a known process to production or tailors an existing product for one customer, it is not R&D. The opposite trap is a prototype or a pilot plant: both come before commercial production, so their costs are R&D.
 
@@ -290,6 +314,35 @@ Cr. Accumulated Depreciation (Equipment)[ca] 60,000
 
 The two pieces of equipment show why the alternative future use test matters: the single-use equipment adds \$250,000 to R&D expense this year, while the multi-use equipment adds only \$60,000.
 
+```drawing
+# Single-use equipment hits R&D in full; multi-use equipment hits only through depreciation
+text: Grouped column comparison of Bear Co.'s two pieces of R&D equipment and stacked allocation of Bear Co.'s $1,290,000 total Year 1 outlays. Single-use equipment ($250,000, no alternative future use) produces $250,000 of Year 1 R&D expense and $0 year-end PP&E. Multi-use equipment ($300,000, 5-year life, alternative future use) produces only $60,000 of Year 1 R&D expense (depreciation) and stays on the balance sheet at $240,000 net PP&E. Across all Year 1 costs, $975,000 is R&D expense, $240,000 remains net PP&E, and $75,000 (quality control $45,000 and patent legal fees $30,000) is excluded from R&D.
+[left 52]
+columns h=370 $
+- (legend) green Year 1 R&D expense
+- (legend) gray Year-end net PP&E
+- Single-use // ($250k, no alt. use) | 250000 | 0
+- Multi-use // ($300k, 5-yr life) | 60000 | 240000
+small Multi-use costs $50k more up front yet adds $190k less to Year 1 R&D expense.
+[right]
+stack max=1290000 Where Bear Co.'s $1,290,000 of Year 1 outlays land
+- green 975000 $975k ;; R&D expense
+- gray 240000 $240k ;; Net PP&E
+- dark 75000
+small Excluded from R&D ($75k): quality control ($45k) and patent legal fees ($30k).
+eq $400k + $120k + $250k + $60k + $85k + $60k | = **$975k R&D**
+[phone]
+columns h=340 $
+- (legend) green Yr 1 R&D exp.
+- (legend) gray Year-end PP&E
+- Single-use // ($250k) | 250000 | 0
+- Multi-use // ($300k) | 60000 | 240000
+stack max=1290000 Total Year 1 outlays ($1,290,000)
+- green 975000 $975k ;; R&D expense
+- gray 240000 $240k ;; Net PP&E (multi-use)
+- dark 75000 $75k ;; Non-R&D (QC $45k + patent legal $30k)
+```
+
 <MultipleChoice id="MCQ-BAR-00580">
 
 Panda Industries incurred the following costs in Year 2 while developing a new line of cookware:
@@ -321,6 +374,8 @@ R&D expense includes the salaries of the people doing the work, materials consum
 ---
 
 ## R&D Performed for Others and Funded R&D {/* #rd-performed-for-others-and-funded-rd */}
+
+<Picture name="signing" />
 
 When a company performs R&D **under contract for someone else**, and the other party owns the results, the work is not the company's own R&D. Its costs are contract costs (cost of services) matched with the contract revenue under the revenue guidance, and they are not reported as R&D expense.
 
@@ -409,6 +464,8 @@ Under ASC 730-20, the question is who bears the risk that the project fails. Pol
 
 ### When Repayment Is Presumed {/* #when-repayment-is-presumed */}
 
+<Picture name="delivery-truck" />
+
 The written agreement is not the last word in a funding arrangement. ASC 730-20 looks at substance: a company avoids recording a liability only if the financial risk of the research has really passed to the funders. So even when the contract says the funds are repaid only if the project succeeds, the company is presumed to have an obligation to repay when surrounding conditions make it probable that it will repay regardless of the outcome. Conditions that lead to this presumption include:
 
 1. The company has indicated that it intends to repay all or part of the funds regardless of the outcome.
@@ -423,6 +480,22 @@ Suppose Bear Co. receives \$500,000 from a limited partnership to develop a new 
 ```journal
 Dr. Cash[a] 500,000
 Cr. Obligation Under R&D Funding Arrangement[l] 500,000
+```
+
+```drawing
+# Substance over wording: who really bears the risk that R&D fails?
+text: Two-step decision stairs for funded R&D under ASC 730-20. Step 1: does repayment depend solely on commercial success of the project? If no (mandatory repayment regardless of outcome), record a liability for the borrowing and charge costs to R&D expense. Step 2: is the arrangement free of conditions that presume repayment (intent to repay, severe economic penalty, significant related party such as Bear Co.'s $500,000 limited partnership controlled by its CEO, or project essentially complete)? If no (and not rebutted by substantial evidence), still record a liability and charge costs to R&D expense ($420,000 for Bear Co.). Only when both checks pass has financial risk truly transferred to funders, making it a contract to perform R&D services for others.
+stairs
+- Does repayment depend // only on success? | No > Borrowing: liability // + R&D expense
+- Free of repayment // presumptions? | No > Borrowing: liability // + R&D expense
+- (end) Risk transferred: // contract service
+small Presumptions include related parties (Bear Co.'s $500k LP), severe penalty, intent to repay, or project nearly complete.
+[phone]
+fork branch=180
+- Repayment depends only on success? | No > Liability + R&D expense
+- Free of repayment presumptions? | No > Liability + R&D expense
+- (end) Risk transferred: contract service
+small Bear Co.'s CEO-controlled LP triggers the related-party presumption: $500k liability and $420k R&D expense.
 ```
 
 <MultipleChoice id="MCQ-BAR-00583">
@@ -521,6 +594,41 @@ Dr. Research and Development Expense[x] 1,200,000
 Cr. Cash[a] 1,200,000
 ```
 
+```drawing
+# Same $1.2M drug project: asset in a business combination, expense in an asset buy
+text: Side-by-side comparison of Polar Inc.'s two ways of acquiring Kodiak Biotech's $1,200,000 Phase II drug project (which has no alternative future use). In an $8,000,000 business combination, Polar allocates $5,300,000 to other identifiable net assets ($4,500,000 tangible plus $800,000 customer relationships), capitalizes $1,200,000 of IPR&D as an indefinite-lived intangible asset (tested annually; amortized at $120,000 per year over 10 years if approved, or written off if abandoned), and records $1,500,000 of goodwill. In a $1,200,000 asset acquisition of the drug rights alone, Polar expenses all $1,200,000 immediately as R&D and records no goodwill.
+[left 52]
+stack max=8000000 Business combination ($8.0M for Kodiak Biotech)
+- gray 5300000 $5.3M ;; Other net assets
+- green 1200000 $1.2M ;; IPR&D
+- dark 1500000 $1.5M ;; Goodwill
+stack max=8000000 Asset acquisition ($1.2M for drug rights only)
+- dark 1200000 $1.2M ;; Expensed immediately as R&D
+small Other net assets = $4.5M tangible + $0.8M finite-lived customer relationships.
+[right]
+buckets
+- Business combination ;; Capitalize as indefinite-lived
+  - Capitalize $1.2M even with no alt. future use
+  - Test annually; amortize $120k/yr if approved
+  - Write off $1.2M if abandoned
+- Asset acquisition ;; Expense if no alt. future use
+  - Expense $1.2M as R&D on purchase date
+  - No goodwill arises
+  - Capitalize only if an alt. future use exists
+[phone]
+stack max=8000000 Business combination ($8.0M total)
+- gray 5300000 $5.3M ;; Tangible ($4.5M) + cust. rel. ($0.8M)
+- green 1200000 $1.2M ;; IPR&D (indefinite-lived asset)
+- dark 1500000 $1.5M ;; Goodwill
+stack max=8000000 Asset acquisition ($1.2M drug only)
+- dark 1200000 $1.2M ;; Expensed immediately as R&D
+buckets
+- Business combination ;; Indefinite-lived intangible
+  - Capitalize $1.2M at fair value; amortize $120k/yr if approved or write off if abandoned
+- Asset acquisition ;; No alternative future use
+  - Expense $1.2M immediately as R&D; no goodwill
+```
+
 <MultipleChoice id="MCQ-BAR-00585">
 
 In Year 1, Bear Co. acquired Kodiak Biotech in a business combination, including an in-process research and development project with a fair value of \$900,000. In an asset acquisition, it paid \$400,000 for an unfinished drug compound. Neither has an alternative future use. On January 1, Year 1, Bear paid \$250,000 for laboratory equipment, with a 5-year life and no residual value, to use on this and future research projects. What amount should Bear report as research and development expense for Year 1?
@@ -539,6 +647,8 @@ Three rules apply. In-process R&D acquired in a business combination is recogniz
 </MultipleChoice>
 
 ### Impairment Testing and Costs to Complete {/* #impairment-testing-and-costs-to-complete */}
+
+<Picture name="patent-seal-vault" />
 
 In-process R&D recognized in a business combination stays on the balance sheet as an indefinite-lived intangible asset while the project is under way, and two more rules govern it in that period.
 
@@ -590,6 +700,8 @@ Panda recognized the project at its \$750,000 fair value as an indefinite-lived 
 
 ### In-Process R&D Bought with Other Assets {/* #in-process-rd-bought-with-other-assets */}
 
+<Picture name="self-appraisal" />
+
 An asset acquisition rarely brings a single asset. A buyer may pay one price for a research project together with laboratory equipment and a patent on a finished process, and the deal is still an asset acquisition if the group is not a business. An asset acquisition is measured at cost: the consideration paid plus the transaction costs, such as legal and appraisal fees. That total cost is allocated to the assets acquired in proportion to their relative fair values, and no goodwill arises, even when the price exceeds the total fair value. The in-process R&D then follows the rule in the table above: the cost allocated to it is R&D expense at once if the project has no alternative future use.
 
 Suppose Polar Inc. pays \$2,900,000 plus \$100,000 of legal fees for a group of assets that is not a business. The fair values are \$750,000 for equipment, \$500,000 for a patent, and \$1,250,000 for a research project with no alternative future use, \$2,500,000 in all. Each asset receives 120% of its fair value (\$3,000,000 ÷ \$2,500,000):
@@ -599,6 +711,31 @@ Dr. Equipment[a] 900,000
 Dr. Patent[a] 600,000
 Dr. Research and Development Expense[x] 1,500,000
 Cr. Cash[a] 3,000,000
+```
+
+```drawing
+# Basket asset acquisition spreads full $3.0M cost by relative fair value
+text: Polar Inc.'s $3,000,000 asset acquisition ($2,900,000 cash plus $100,000 legal fees) compared against $2,500,000 of total fair values: equipment $750,000 (30%), patent $500,000 (20%), and in-process R&D with no alternative future use $1,250,000 (50%). Because no goodwill arises in an asset acquisition, every asset receives 120% of its fair value: $900,000 for equipment (capitalized), $600,000 for the patent (capitalized), and $1,500,000 for the IPR&D (expensed immediately as R&D).
+stack max=3000000 Fair values of Polar Inc.'s asset group ($2,500,000 total)
+- gray 750000 $750k ;; Equipment (30%)
+- dark 500000 $500k ;; Patent (20%)
+- green 1250000 $1,250k ;; IPR&D (50%)
+stack max=3000000 Allocated total cost at 120% ($3,000,000, no goodwill)
+- gray 900000 $900k ;; Capitalize (equipment)
+- dark 600000 $600k ;; Capitalize (patent)
+- green 1500000 $1,500k ;; Expense as R&D now
+eq ($2,900k + $100k fees) ÷ $2,500k FV | = **120% allocation factor**
+small Transaction costs enter cost basis in an asset acquisition; IPR&D with no alternative future use is expensed at its allocated cost.
+[phone]
+stack max=3000000 Fair values ($2,500,000 total)
+- gray 750000 $750k ;; Equipment (30%)
+- dark 500000 $500k ;; Patent (20%)
+- green 1250000 $1,250k ;; IPR&D (50%)
+stack max=3000000 Allocated cost at 120% ($3,000,000 total)
+- gray 900000 $900k ;; Capitalize as equipment
+- dark 600000 $600k ;; Capitalize as patent
+- green 1500000 $1,500k ;; Expense immediately as R&D
+small Cost = $2,900k cash + $100k legal fees; no goodwill arises.
 ```
 
 <MultipleChoice id="MCQ-BAR-00588">
@@ -629,6 +766,8 @@ An asset acquisition is measured at cost, including transaction costs: \$2,880,0
 ---
 
 ## Presentation and Summary {/* #presentation-and-summary */}
+
+<Picture name="stamp" />
 
 Total R&D expense is shown on the face of the income statement or disclosed in the notes for each period. Equipment with an alternative future use is reported in property, plant, and equipment, and acquired IPR&D is a separate intangible asset until the project is completed or abandoned.
 

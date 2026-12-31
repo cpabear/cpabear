@@ -45,6 +45,8 @@ A profit-sharing plan is a defined contribution plan under ASC 962: the sponsor 
 
 ## Required Financial Statements {/* #required-financial-statements */}
 
+<Picture name="handover" />
+
 Both kinds of plan present two statements:
 
 1. A **statement of net assets available for benefits** as of the end of the plan year, which works like a balance sheet.
@@ -58,6 +60,27 @@ A **defined benefit plan** must also present information about its obligation:
 Items 3 and 4 may be presented as separate statements, combined with the net asset statements, or disclosed in the notes, as long as each is presented in its entirety in one place. If the benefit information is as of the beginning of the year, the plan must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year, so the assets and the obligation are compared at the same date and their changes cover the same period. An end-of-year benefit date is preferred.
 
 A defined contribution plan has no benefit obligation to report, because the benefit is simply whatever is in each participant's account.
+
+```drawing
+# Defined benefit plans add two obligation schedules; 401(k) plans do not
+text: Side-by-side comparison of required financial statements for defined benefit pension plans (ASC 960) and defined contribution plans (ASC 962). Both present the Statement of Net Assets Available for Benefits and the Statement of Changes in Net Assets Available for Benefits, and neither is required to present a statement of cash flows. Only defined benefit plans also present the actuarial present value of accumulated plan benefits and the significant factors that changed it during the year (as statements, combined, or in the notes). Health and welfare plans (ASC 965) follow a similar framework outside the BAR blueprint.
+[left 50]
+cap Defined benefit (ASC 960) ;; Sponsor bears risk
+list tight
+- (v) Statement of Net Assets Available for Benefits
+- (v) Statement of Changes in Net Assets
+- (v) [g:APV of Accumulated Plan Benefits] ;; Statement, combined, or notes
+- (v) [g:Changes in Accumulated Plan Benefits] ;; Statement, combined, or notes
+- (x) Statement of cash flows ;; Exempt under ASC 230
+[right]
+cap Defined contribution (ASC 962) ;; Participants bear risk
+list tight
+- (v) Statement of Net Assets Available for Benefits
+- (v) Statement of Changes in Net Assets
+- (x) No benefit obligation reported ;; Benefit equals account balance
+- (x) Statement of cash flows ;; Exempt under ASC 230
+small Plan statements are separate from the sponsor (ASC 715); Health & Welfare plans follow ASC 965
+```
 
 <MultipleChoice id="MCQ-BAR-00804">
 
@@ -95,6 +118,8 @@ A defined benefit plan presents its accumulated plan benefit information as of e
 
 ### The Statement of Cash Flows {/* #the-statement-of-cash-flows */}
 
+<Picture name="pension-nest-egg" />
+
 Neither kind of plan has to present a statement of cash flows. ASC 230, which otherwise requires one in a full set of financial statements, exempts a defined benefit pension plan that reports under ASC 960 and other employee benefit plans, including defined contribution plans, that present similar information. The reason is the reader's question. A participant wants to know whether the plan's resources cover the benefits, and the two net asset statements, with the benefit information in a defined benefit plan, answer it directly. Where the cash came from matters less.
 
 A plan may still add a statement of cash flows, and it is encouraged to when the statement would give relevant information about the plan's ability to pay benefits. The standard gives two examples: a plan that invests in assets that are not highly liquid, such as real estate, and a plan that borrows to finance its investments. In both cases, net assets can look ample while the cash needed to pay benefits is tied up or owed to lenders.
@@ -121,6 +146,8 @@ Defined benefit pension plans that report under ASC 960, and other employee bene
 ---
 
 ## Measuring Plan Assets {/* #measuring-plan-assets */}
+
+<Picture name="scale" />
 
 Plan investments are reported at **fair value**, and changes in fair value are part of the plan's activity for the year. Fair value measurement follows ASC 820: publicly traded stocks, Treasury securities, and mutual funds with published daily prices are Level 1; corporate bonds priced from observable market inputs are Level 2; real estate partnerships, private equity, and similar holdings valued with unobservable inputs are Level 3. Investments such as hedge funds or collective trusts may be measured at net asset value (NAV) as a practical expedient, and those are not categorized in the hierarchy.
 
@@ -179,6 +206,8 @@ Plan investments are reported at fair value under ASC 820, and the plan disclose
 
 ### Contributions Receivable {/* #contributions-receivable */}
 
+<Picture name="aging-piles" />
+
 Plan statements are prepared on the accrual basis, so contributions owed to the plan at year-end are assets even though the cash arrives later. Participant contributions withheld from pay but not yet sent to the plan are the simplest case. Employer contributions take more judgment. A contribution is receivable when it is due to the plan at the reporting date under a legal or contractual requirement or under a formal commitment by the employer. Evidence of a formal commitment includes any of these:
 
 - A resolution by the employer's board approving a specified contribution.
@@ -219,6 +248,8 @@ Contributions receivable are amounts due to the plan at the reporting date under
 ---
 
 ## Statement of Net Assets Available for Benefits {/* #statement-of-net-assets-available-for-benefits */}
+
+<Picture name="cash" />
 
 This statement lists the plan's assets (investments, receivables, and cash) and subtracts its liabilities (such as accrued expenses and amounts owed for investments purchased) to arrive at **net assets available for benefits**. Investments are shown by general type, such as government securities, corporate bonds, common stocks, and mutual funds. The benefit obligation itself is not a liability on this statement.
 
@@ -320,6 +351,8 @@ Plans record purchases and sales of securities on the trade date. Settlement-dat
 
 ## Statement of Changes in Net Assets Available for Benefits {/* #statement-of-changes-in-net-assets-available-for-benefits */}
 
+<Picture name="piggybank" />
+
 This statement explains why net assets changed during the year. It groups activity into **additions** and **deductions**:
 
 - **Additions**: investment income (interest, dividends, rents), the **net appreciation (depreciation) in fair value** of investments, employer contributions, participant contributions, and, in defined contribution plans, rollovers from other plans.
@@ -378,6 +411,27 @@ Net appreciation in fair value combines the realized gains and losses on investm
 
 The ending balance agrees with the statement of net assets: \$16,800,000 + \$4,060,000 - \$3,010,000 = \$17,850,000.
 
+```drawing
+# Rollforward of Bear Co. Pension Plan's net assets available for benefits
+text: Waterfall bridge of Bear Co. Pension Plan's Year 2 Statement of Changes in Net Assets Available for Benefits (in thousands). Beginning net assets of $16,800,000 rise by $2,380,000 of investment income ($620,000 interest, $310,000 dividends, and $1,450,000 net appreciation in fair value) and $1,680,000 of contributions ($1,200,000 employer plus $480,000 participant), then fall by $3,010,000 of deductions ($2,850,000 benefits paid plus $160,000 administrative expenses), reaching $17,850,000 at year-end.
+cap Bear Co. Pension Plan, Year 2 (in $ thousands)
+bridge h=420 $ min=14000
+- (start) Beginning // net assets | 16800
+- green Investment // income | +2380
+- green Contributions // (emp. + part.) | +1680
+- Deductions // (ben. + admin) | -3010
+- (total) dark Ending // net assets | 17850
+small Investment income includes $1,450k net appreciation (realized + unrealized); deductions = $2,850k benefits + $160k admin
+[phone]
+cap Bear Co. net assets rollforward
+table Item | Amount
+- Beginning net assets (Jan 1) | $16,800,000
+- Investment income (incl. $1,450k appr.) | +2,380,000
+- Contributions (emp. + participant) | +1,680,000
+- Deductions (benefits + admin) | -3,010,000
+- (total) Ending net assets (Dec 31) | $17,850,000
+```
+
 <MultipleChoice id="MCQ-BAR-00814">
 
 The Kodiak Corp. Pension Plan, a defined benefit plan, reports the following for Year 2:
@@ -428,6 +482,37 @@ Additions are \$1,200,000 + \$2,000,000 + \$2,500,000 = \$5,700,000, and deducti
 
 Comparing the two amounts at the same date shows the plan's funded status: net assets of \$17,850,000 exceed accumulated plan benefits of \$16,500,000, so the plan is **overfunded** by \$1,350,000. If the obligation were larger, the plan would be underfunded.
 
+```drawing
+# Net assets vs. accumulated plan benefits shows funded status
+text: Comparison of Bear Co. Pension Plan's December 31, Year 2 Statement of Net Assets Available for Benefits ($17,850,000) and Statement of Accumulated Plan Benefits ($16,500,000). Accumulated plan benefits comprise $8,400,000 vested benefits of participants currently receiving payments, $6,900,000 other vested benefits, and $1,200,000 nonvested benefits. Net assets exceed accumulated benefits by $1,350,000, so the plan is overfunded by $1,350,000. The benefit obligation is reported separately, never as a liability on the statement of net assets.
+[left 52]
+cap Accumulated plan benefits breakdown ($16.50M)
+stack max=18000000 Net assets available: $17,850,000
+- dark 17850000 $17.85M ;; Total assets $18.15M less $0.30M liabilities
+stack max=18000000 Accumulated plan benefits: $16,500,000
+- gray 8400000 $8.40M ;; Vested (in pay)
+- dark 6900000 $6.90M ;; Other vested
+- green 1200000
+small Nonvested benefits: $1.20M; obligation is never deducted on the net asset statement
+[right]
+cap Funded status at Dec 31, Year 2 ($ thousands)
+bridge h=360 $
+- (start) Net assets // available | 17850
+- Plan // benefits | -16500
+- (total) green Overfunded // surplus | 1350
+small Compare both amounts on the same valuation date
+[phone]
+cap Net assets vs. accumulated benefits ($ thousands)
+bridge h=320 $
+- (start) Net assets | 17850
+- Benefits | -16500
+- (total) green Overfunded | 1350
+stack max=16500000 Accumulated benefits ($16.50M)
+- gray 8400000 $8.40M ;; Vested (in pay)
+- dark 6900000 $6.90M ;; Other vested
+- green 1200000 $1.20M ;; Nonvested
+```
+
 <MultipleChoice id="MCQ-BAR-00815">
 
 The Panda Industries Pension Plan, a defined benefit plan, reports net assets available for benefits of \$21,000,000 at January 1, Year 3, and \$24,000,000 at December 31, Year 3. Its actuary reports the following as of December 31, Year 3:
@@ -456,6 +541,8 @@ The actuarial present value of accumulated plan benefits is the total of the thr
 
 ### Example: Statement of Changes in Accumulated Plan Benefits {/* #example-statement-of-changes-in-accumulated-plan-benefits */}
 
+<Picture name="locked-fund" />
+
 This statement reconciles the obligation from the beginning of the year to the end. At a minimum, the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions must be shown when significant. The benefits paid here are the same \$2,850,000 shown as a deduction from net assets.
 
 **Bear Co. Pension Plan: Statement of Changes in Accumulated Plan Benefits, Year Ended December 31, Year 2**
@@ -470,6 +557,29 @@ This statement reconciles the obligation from the beginning of the year to the e
 | Benefits paid | (2,850,000) |
 | **Net decrease** | **(800,000)** |
 | **Actuarial present value of accumulated plan benefits, end of year** | **\$16,500,000** |
+
+```drawing
+# Rollforward of Bear Co.'s accumulated plan benefits
+text: Waterfall bridge of Bear Co. Pension Plan's Year 2 Statement of Changes in Accumulated Plan Benefits (in thousands). Beginning actuarial present value of $17,300,000 increases by $1,100,000 for benefits accumulated and $1,040,000 for interest due to the shorter discount period, then decreases by $90,000 from actuarial assumption changes and $2,850,000 for benefits paid to participants, ending at $16,500,000. The $2,850,000 of benefits paid also appears as a deduction on the statement of changes in net assets.
+cap Bear Co. Pension Plan, Year 2 (in $ thousands)
+bridge h=420 $ min=14500
+- (start) Beginning // APV | 17300
+- Benefits // accumulated | +1100
+- Interest // (discount) | +1040
+- Assumption // changes | -90
+- green Benefits // paid | -2850
+- (total) dark Ending // APV | 16500
+small Benefits paid ($2,850k) reduce both net assets and accumulated benefits equally, leaving funded status unchanged
+[phone]
+cap Accumulated plan benefits rollforward
+table Item | Amount
+- Beginning APV (Jan 1) | $17,300,000
+- Benefits accumulated | +1,100,000
+- Interest (shorter discount) | +1,040,000
+- Actuarial assumption changes | -90,000
+- Benefits paid | -2,850,000
+- (total) Ending APV (Dec 31) | $16,500,000
+```
 
 <MultipleChoice id="MCQ-BAR-00816">
 
@@ -583,11 +693,42 @@ Contributions of \$4,400,000, rollovers of \$250,000, and investment results of 
 
 ### Participant Loans in Default {/* #participant-loans-in-default */}
 
+<Picture name="waiting-bill" />
+
 A participant loan is usually repaid through payroll deductions. If the participant stops paying, often after leaving the employer, the loan goes into default under the terms of the plan document, and the plan treats the unpaid balance as a distribution to the participant, often called a deemed distribution. It removes the balance from notes receivable from participants and reports it as a benefit paid.
 
 Unlike a new loan or a repayment, a default changes net assets. A loan in good standing is an amount the participant owes back to the plan, so making the loan only moves money from investments to notes receivable. Once the loan is treated as a distribution, nothing is owed back: the money has become part of the participant's benefit, so the plan reports a deduction.
 
 For example, the Polar Inc. 401(k) Plan begins Year 3 with notes receivable from participants of \$450,000. During the year, participants borrow \$200,000 and repay \$120,000 of principal, and loans of \$30,000 go into default and are treated as distributions. Notes receivable at December 31, Year 3, are \$450,000 + \$200,000 - \$120,000 - \$30,000 = \$500,000, and the plan's benefits paid include the \$30,000.
+
+```drawing
+# Participant loans shift assets inside the plan; defaults cut net assets
+text: Year 3 notes receivable rollforward for the Polar Inc. 401(k) Plan (in thousands) alongside net asset effects. Beginning participant loans of $450,000 increase by $200,000 of new loans and decrease by $120,000 of principal repayments (neither changes net assets) and by $30,000 of defaulted loans treated as deemed distributions (reducing net assets as benefits paid), ending at $500,000. Loan interest is reported as an addition on its own line.
+[left 56]
+cap Notes receivable rollforward ($ thousands)
+bridge h=360 $
+- (start) Jan 1 // notes | 450
+- New // loans | +200
+- Repaid // cash | -120
+- green Default // (dist.) | -30
+- (total) dark Dec 31 // notes | 500
+[right]
+cap Effect on net assets available for benefits
+table Activity | Net assets effect
+- New loan ($200k) | $0 (asset swap)
+- Principal repaid ($120k) | $0 (asset swap)
+- Loan interest | +Addition (own line)
+- Defaulted loan ($30k) | -$30k (benefit paid)
+small Loans are notes receivable at unpaid principal + interest, not investments
+[phone]
+cap Notes receivable & net asset effects
+table Item | Notes rec. | Net assets
+- Jan 1 balance | $450,000 | Included
+- New loans | +200,000 | $0 (swap)
+- Principal repaid | -120,000 | $0 (swap)
+- Defaulted loans | -30,000 | -$30k paid
+- (total) Dec 31 balance | $500,000 | Loan int. = +Add
+```
 
 <MultipleChoice id="MCQ-BAR-00818">
 
@@ -607,6 +748,8 @@ Notes receivable from participants increase with new loans and decrease with pri
 </MultipleChoice>
 
 ### Forfeitures {/* #forfeitures */}
+
+<Picture name="note-swap" />
 
 Participants are always fully vested in their own contributions, but employer contributions often vest over several years of service. A participant who leaves before becoming fully vested **forfeits** the nonvested part of his or her account. The forfeited money does not leave the plan, so a forfeiture is neither an addition nor a deduction. The departing participant's benefit paid is only the vested balance, and the forfeited amount stays in net assets available for benefits.
 
@@ -652,6 +795,8 @@ When forfeitures reduce the employer's contribution, the plan reports as employe
 
 ## Note Disclosures {/* #note-disclosures */}
 
+<Picture name="cash-chest" />
+
 The notes explain the plan to participants and regulators. Most disclosures apply to both kinds of plan:
 
 - **Description of the plan**: the type of plan, who participates, vesting provisions, contribution and benefit provisions, and significant plan amendments adopted during the year.
@@ -667,6 +812,8 @@ Defined benefit plans add disclosures about the obligation and its funding:
 - The **significant actuarial assumptions** (such as discount rate, mortality, and retirement age) and any changes in them and their effects.
 - The **funding policy** and any changes in it.
 - The **priority order** of participants' claims to plan assets if the plan terminates, and the benefits guaranteed by the Pension Benefit Guaranty Corporation (PBGC).
+
+<Picture name="truck-key" />
 
 Defined contribution plans add disclosures about how the accounts work, such as how employer contributions are allocated to participant accounts, how participants can direct their investments, and the amount and treatment of **forfeited** nonvested balances.
 

@@ -49,6 +49,8 @@ Works of art and historical treasures are generally capitalized. The exception i
 
 ### Donated Items for Noncapitalized Collections {/* #donated-items-for-noncapitalized-collections */}
 
+<Picture name="government" />
+
 A government that chooses not to capitalize a collection still has to account for what it adds to it. Leaving the collection off the statement of net position does not leave its additions out of the statement of activities.
 
 When the government buys an item for a noncapitalized collection, the cost is an expense in the government-wide statements, charged to the function that holds the collection, usually culture and recreation. (In the governmental fund that pays for it, the purchase is an expenditure, as usual.) When a donor gives an item, the government recognizes contribution revenue at the item's acquisition value, as for any donated asset. Because the item joins a collection that is not capitalized, the government also recognizes a program expense equal to that revenue. The two amounts offset, so the gift leaves net position unchanged, but both appear in the statement of activities. If the collection is capitalized, a donated item is instead recorded as a capital asset at acquisition value, with contribution revenue and no expense.
@@ -112,6 +114,8 @@ Governmental funds focus on current financial resources, so the General Fund rep
 ---
 
 ## Initial Measurement {/* #initial-measurement */}
+
+<Picture name="scale" />
 
 Capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Donated capital assets, and assets received in a service concession arrangement, are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date (an entry price, not fair value).
 
@@ -215,6 +219,33 @@ Cr. Accumulated Depreciation (Machinery and Equipment)[ca] 60,000
 
 In the statement of activities, depreciation is charged to the **function** that uses the asset, here public safety. Depreciation of an asset that serves essentially all functions, such as city hall, may be reported as a separate "unallocated depreciation" line. Depreciation of general infrastructure is usually charged to the function that builds and maintains it (often public works) or shown as a separate line.
 
+```drawing
+# Bear City's $650,000 fire truck: Year 1 outlay vs. 10-year depreciation
+text: Side-by-side column charts comparing how Bear City's $650,000 fire truck ($50,000 salvage value, 10-year life) hits spending over Years 1 to 5. In the General Fund, the full $650,000 is a capital outlay expenditure in Year 1 with $0 in Years 2 through 5. In the government-wide statements, the truck is capitalized and depreciated straight-line at $60,000 per year ($650,000 less $50,000 divided by 10 years) in Public Safety.
+[left 48]
+columns h=380 $ max=650
+- dark Yr 1 | 650
+- gray Yr 2 | 0
+- gray Yr 3 | 0
+- gray Yr 4 | 0
+- gray Yr 5 | 0
+small General Fund expenditure ($000): all $650k in Year 1
+[right]
+columns h=380 $ max=650
+- green Yr 1 | 60
+- green Yr 2 | 60
+- green Yr 3 | 60
+- green Yr 4 | 60
+- green Yr 5 | 60
+small Government-wide depreciation ($000): $60k/yr for 10 years
+[phone]
+eq ($650,000 - $50,000) ÷ 10 yrs | = **$60,000 / yr**
+table Statement | Yr 1 | Yrs 2-10
+- General Fund | $650,000 | $0 / yr
+- Government-wide | $60,000 | $60,000 / yr
+small Government-wide Year 10 ending NBV = $50,000 salvage value
+```
+
 <MultipleChoice id="MCQ-BAR-01107">
 
 Bear City owned the following capital assets throughout Year 2 and uses the straight-line method:
@@ -242,6 +273,8 @@ Depreciation is charged to the function that uses the asset. The fire station's 
 </MultipleChoice>
 
 ### Changes in Useful Life {/* #changes-in-useful-life */}
+
+<Picture name="statehouse" />
 
 Useful lives and salvage values are estimates, and estimates change. After years of use, a government may find that a building will wear out sooner than planned, or that a renovation will make equipment last longer. Under GASB 100, a change in an asset's useful life or salvage value is a change in accounting estimate, applied **prospectively**: the carrying amount at the date of the change, less the revised salvage value, is spread over the revised remaining life. Depreciation already recorded is not restated, and no catch-up adjustment is made.
 
@@ -271,6 +304,8 @@ Depreciation for Years 1 through 8 was (\$4,800,000 - \$300,000) ÷ 30 = \$150,0
 </MultipleChoice>
 
 ### Intangible Assets With Indefinite Useful Lives {/* #intangible-assets-with-indefinite-useful-lives */}
+
+<Picture name="patent-seal-vault" />
 
 Most intangible assets are used up on a schedule set by a contract or by technology, but a few are not. Under GASB 51, an intangible asset has an **indefinite useful life** when no legal, contractual, regulatory, technological, or other factor limits its useful life. A permanent right-of-way easement is the usual example. An intangible asset with an indefinite useful life is not amortized.
 
@@ -312,6 +347,8 @@ The permanent easement has no factor that limits its life, so it is not amortize
 ---
 
 ## Construction in Progress {/* #construction-in-progress */}
+
+<Picture name="water-company" />
 
 Costs of a project that is not finished accumulate in **construction in progress (CIP)**, which is not depreciated. When the project is placed in service, CIP is reclassified to the proper asset class and depreciation begins.
 
@@ -380,6 +417,27 @@ If the lease is paid from a governmental fund, the fund records the lease at com
 
 **Public-private and public-public partnerships** (GASB 94), such as a contract that lets a private company run a city's parking garage and keep the fees, work differently. The government that hands over the right to operate the facility generally keeps reporting it as a capital asset. A government on the operator side reports an intangible right-to-use asset, which is amortized and, like lease assets, disclosed separately in the capital asset note.
 
+```drawing
+# GASB 87 lease recognition: Bear City's $420,000 five-year office lease
+text: Formula for the initial GASB 87 lease asset (Lease Liability plus payments at or before commencement plus initial direct costs less lease incentives) and a two-column comparison for Bear City's $420,000 five-year office lease. In the governmental fund at commencement, Bear records a $420,000 Capital Outlay expenditure and a $420,000 Other Financing Source, with no lease asset or lease liability on the fund balance sheet. In the government-wide statements, Bear records a $420,000 intangible Lease Asset and $420,000 Lease Liability, amortizing the asset at $84,000 per year over five years.
+eq Lease Asset = Lease Liability | + Upfront Pmts | + Direct Costs | - Incentives
+buckets
+- Governmental Fund (at commencement) ;; Current financial resources
+  - Dr. Capital Outlay Expenditure $420,000 ;; Full present value expensed immediately
+  - Cr. Other Financing Sources $420,000 ;; Offsets outlay (net $0 fund balance change)
+  - Balance sheet: $0 lease asset, $0 lease liability ;; Short-term leases (12 months or less) exempt
+- Government-Wide (accrual) ;; Economic resources (single lessee model)
+  - Dr. Lease Asset (Buildings) $420,000 ;; Intangible capital asset
+  - Cr. Lease Liability $420,000 ;; Present value of expected lease payments
+  - Annual amortization: $84,000/yr ;; $420,000 divided by 5-year lease term
+[phone]
+eq Lease Asset = Liability + Upfront + Direct Costs - Incentives
+list plain
+- **Governmental Fund (at commencement)** ;; Dr. Capital Outlay $420,000, Cr. OFS $420,000 ($0 lease asset/liability on fund BS).
+- **Government-Wide (accrual)** ;; Dr. Lease Asset $420,000, Cr. Lease Liability $420,000; amortize $84,000/yr over 5 years.
+- **Short-term exemption (<= 12 months)** ;; Expenditure or expense as paid; no asset or liability.
+```
+
 <MultipleChoice id="MCQ-BAR-01111">
 
 On January 1, Year 2, Bear City began a four-year lease, with no purchase option, of equipment with a useful life of eight years. At commencement, it paid the first \$80,000 installment and \$6,000 of initial direct costs needed to place the equipment into service, and it received a \$10,000 lease incentive from the lessor. The present value of the remaining payments is \$300,000. What amount of amortization expense should Bear City report for the lease asset in its Year 2 government-wide statements?
@@ -398,6 +456,8 @@ Under GASB 87, the lease asset equals the initial lease liability (\$300,000), p
 </MultipleChoice>
 
 ### Subscription-Based IT Arrangements {/* #subscription-based-it-arrangements */}
+
+<Picture name="software-code-sprint" />
 
 A subscription-based IT arrangement (SBITA) is a contract that gives a government control of the right to use another party's software, such as a cloud-based permitting system, for a period of time. As with a lease, the government recognizes a **subscription liability**, the present value of the subscription payments expected during the term, and an intangible **subscription asset**. A SBITA whose maximum possible term is 12 months or less is exempt, and its payments are simply expensed.
 
@@ -480,6 +540,58 @@ When computing net capital assets, include every class: land and CIP (which have
 
 :::
 
+```drawing
+# Kodiak County's $105.70M capital assets drop to $72.92M net of depreciation
+text: Horizontal stacked bar chart of Kodiak County's June 30, 20X5 governmental activities capital assets across all seven classes, totaling $105,700,000 historical cost less $32,780,000 accumulated depreciation and amortization for $72,920,000 net. Infrastructure is $36.40M net ($15.60M depreciation), buildings $19.60M net ($8.40M depreciation), machinery and equipment $3.92M net ($5.88M depreciation), improvements other than buildings $3.72M net ($2.48M depreciation), land $4.50M ($0 depreciation), construction in progress $3.10M ($0 depreciation), and lease assets $1.68M net ($0.42M amortization).
+svg h=570
+<text x="0" y="34" font-weight="500">Kodiak County capital assets ($ millions)</text>
+<rect x="830" y="10" width="26" height="26" rx="4" fill="var(--green)" />
+<text x="868" y="34" class="sm">Net carrying amount</text>
+<rect x="1220" y="10" width="26" height="26" rx="4" fill="var(--line)" />
+<text x="1258" y="34" class="sm ax">Accum. depr. / amort.</text>
+<line x1="360" y1="60" x2="360" y2="500" stroke="var(--text)" stroke-width="3" />
+<text x="342" y="96" text-anchor="end" font-weight="500">Infrastructure</text>
+<rect x="362" y="68" width="531" height="36" fill="var(--green)" />
+<rect x="893" y="68" width="228" height="36" fill="var(--line)" />
+<text x="1140" y="96" class="sm">$36.40M net ($15.60M depr.)</text>
+<text x="342" y="158" text-anchor="end" font-weight="500">Buildings</text>
+<rect x="362" y="130" width="286" height="36" fill="var(--green)" />
+<rect x="648" y="130" width="123" height="36" fill="var(--line)" />
+<text x="790" y="158" class="sm">$19.60M net ($8.40M depr.)</text>
+<text x="342" y="220" text-anchor="end" font-weight="500">Equipment</text>
+<rect x="362" y="192" width="57" height="36" fill="var(--green)" />
+<rect x="419" y="192" width="86" height="36" fill="var(--line)" />
+<text x="524" y="220" class="sm">$3.92M net ($5.88M depr.)</text>
+<text x="342" y="282" text-anchor="end" font-weight="500">Improvements</text>
+<rect x="362" y="254" width="54" height="36" fill="var(--green)" />
+<rect x="416" y="254" width="36" height="36" fill="var(--line)" />
+<text x="471" y="282" class="sm">$3.72M net ($2.48M depr.)</text>
+<text x="342" y="344" text-anchor="end" font-weight="500">Land</text>
+<rect x="362" y="316" width="66" height="36" fill="var(--green)" />
+<text x="447" y="344" class="g sm">$4.50M net ($0 depr.)</text>
+<text x="342" y="406" text-anchor="end" font-weight="500">CIP</text>
+<rect x="362" y="378" width="45" height="36" fill="var(--green)" />
+<text x="426" y="406" class="g sm">$3.10M net ($0 depr.)</text>
+<text x="342" y="468" text-anchor="end" font-weight="500">Lease assets</text>
+<rect x="362" y="440" width="25" height="36" fill="var(--green)" />
+<rect x="387" y="440" width="6" height="36" fill="var(--line)" />
+<text x="412" y="468" class="sm">$1.68M net ($0.42M amort.)</text>
+<text x="360" y="546" font-weight="500">Total: $105.70M cost - $32.78M accum. depr. &amp; amort. = $72.92M net</text>
+[phone]
+stack max=105.7 Kodiak County total capital assets: $105.70M cost
+- green 72.92 $72.92M ;; Net capital assets
+- gray 32.78 $32.78M ;; Accum. depr. & amort.
+table Class ($M) | Cost | Net
+- Infrastructure | $52.00 | $36.40
+- Buildings | 28.00 | 19.60
+- Land (no depr.) | 4.50 | 4.50
+- Equipment | 9.80 | 3.92
+- Improvements | 6.20 | 3.72
+- CIP (no depr.) | 3.10 | 3.10
+- Lease assets | 2.10 | 1.68
+- (total) Total | $105.70 | $72.92
+```
+
 <MultipleChoice id="MCQ-BAR-01113">
 
 Polar County reports the following capital assets for its governmental activities at June 30, Year 2:
@@ -511,6 +623,8 @@ Net capital assets are historical cost less accumulated depreciation and amortiz
 
 ## Infrastructure and the Modified Approach {/* #infrastructure-and-the-modified-approach */}
 
+<Picture name="paving" />
+
 GASB 34 offers an alternative to depreciation for **eligible infrastructure assets** that are part of a network or subsystem. Under the **modified approach**, the government does not depreciate the network. It expenses the costs of preserving it instead, on the theory that a road kept in the same condition year after year has not been "used up."
 
 To use the modified approach, the government must:
@@ -525,6 +639,29 @@ To use the modified approach, the government must:
 | Depreciation | Not recorded |
 
 If the requirements stop being met, the government begins depreciating the network **prospectively**, as a change in accounting estimate. The condition assessments and the estimated versus actual preservation costs are presented as RSI (see [Required Supplementary Information](../governmental-financial-statements/required-supplementary-information.md)).
+
+```drawing
+# Two gates required to use the GASB 34 modified approach for infrastructure
+text: Decision stairs and comparison table for the GASB 34 modified approach versus standard depreciation. Gate 1 asks whether the government runs an asset management system with an up-to-date inventory, condition assessments at least every three years, and annual preservation cost estimates; if no, it uses standard depreciation. Gate 2 asks whether it documents that the network is preserved at or above its established condition level; if no, it must begin depreciating prospectively as a change in accounting estimate. If both are yes, it may use the modified approach: record no depreciation, expense preservation and maintenance costs as incurred, capitalize only additions or improvements that increase capacity or efficiency, and report condition and preservation schedules as RSI.
+stairs
+- Runs an asset management // system (assessments <= 3 yrs)? | No > Standard depreciation
+- Documents condition at // or above disclosed target? | No > Depreciate prospectively
+- (end) Modified approach // ($0 depreciation; RSI required)
+table Cost or disclosure | Standard depreciation | Modified approach
+- Routine maintenance & repairs | Expensed | Expensed
+- Preservation (resurfacing, etc.) | Capitalized if extends life | Expensed when incurred
+- Capacity or efficiency additions | Capitalized | Capitalized
+- Annual depreciation | Recorded over useful life | $0 (not recorded)
+[phone]
+fork branch=190
+- Asset management system with <= 3-yr assessments? | No > Standard depreciation
+- Documents network preserved at target level? | No > Depreciate prospectively
+- (end) Modified approach ($0 depr.)
+table Item | Standard | Modified
+- Preservation | Capitalize if extends life | Expense
+- Capacity additions | Capitalize | Capitalize
+- Depreciation | Recorded | $0
+```
 
 <MultipleChoice id="MCQ-BAR-01114">
 
@@ -554,6 +691,8 @@ Under the modified approach, an eligible infrastructure network is not depreciat
 ---
 
 ## Impairment {/* #impairment */}
+
+<Picture name="self-appraisal" />
 
 GASB 42 requires a government to evaluate capital assets for **impairment** when events or changes in circumstances suggest that an asset's **service utility** has declined significantly and unexpectedly. Indicators include physical damage, changes in laws or environmental factors, technological obsolescence, a change in the manner or expected duration of use, and construction stoppage. An impairment loss is recognized only if the decline is large and outside the normal life cycle of the asset.
 
@@ -595,6 +734,8 @@ Physical damage is measured with the restoration cost approach. Restoration cost
 </MultipleChoice>
 
 ### Other Measurement Approaches {/* #other-measurement-approaches */}
+
+<Picture name="tilted-scale" />
 
 The restoration cost approach fits physical damage, where a repaired asset goes back to doing the same job. When a new law, regulation, or technology instead reduces how much an asset can do, the **service units approach** measures the loss. The government compares the service units the asset can provide (its capacity in seats, beds, or gallons treated, say) before and after the change, and the impairment loss is the carrying amount times the share of service units lost.
 
@@ -641,6 +782,8 @@ Construction stoppage is measured at the lower of carrying amount or fair value.
 ---
 
 ## Note Disclosures {/* #note-disclosures */}
+
+<Picture name="stamp" />
 
 The capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately, with depreciation expense charged to each function. Under **GASB 104** (testable since July 1, 2025), the note must show lease assets (GASB 87), the intangible right-to-use assets an operator recognizes in a partnership (GASB 94), subscription assets (GASB 96), and other intangible assets separately from owned assets. It must also disclose **capital assets held for sale**: those the government has decided to pursue the sale of, when the sale is probable within one year of the statement date. For them, the note gives historical cost and accumulated depreciation by major class and the carrying amount of any debt they secure. The details are in [Notes to Financial Statements](../governmental-financial-statements/notes-to-financial-statements.md).
 

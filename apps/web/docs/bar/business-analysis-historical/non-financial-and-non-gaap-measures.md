@@ -37,6 +37,8 @@ A non-GAAP measure starts from a GAAP amount and adds or removes items to highli
 
 ### EBITDA {/* #ebitda */}
 
+<Picture name="exhibits" />
+
 EBITDA (earnings before interest, taxes, depreciation, and amortization) removes the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). The result is a rough measure of operating earning power that is easier to compare across companies with different capital structures.
 
 $$
@@ -153,6 +155,8 @@ EBITDA starts from net income and adds back interest, income taxes, depreciation
 
 #### Net Debt and Net Leverage {/* #net-debt-and-net-leverage */}
 
+<Picture name="sale-leaseback-building" />
+
 Lenders and analysts often measure leverage on **net debt** rather than total debt. Net debt is total debt less cash and cash equivalents, on the reasoning that a company could use its cash to pay down debt today. Like EBITDA, it has no GAAP definition, so each loan agreement or company spells out what counts. Definitions usually include both the current and the noncurrent portions of borrowings, some add finance lease liabilities, and many subtract only unrestricted cash, since cash set aside for a specific purpose cannot repay the loan.
 
 $$
@@ -160,6 +164,37 @@ $$
 $$
 
 If Bear Co. holds \$195,000 of cash against its \$1,170,000 of debt, its net debt is \$975,000 and its net leverage is \$975,000 ÷ \$390,000 = 2.5x, compared with 3.0x on total debt. The more cash a company holds, the further apart the two ratios are, so when comparing companies, check which one each reports. Net leverage also moves with cash: paying a dividend raises net debt even though nothing new was borrowed.
+
+```drawing
+# Subtracting cash or adding back expenses cuts Bear Co.'s leverage from 3.0x to 2.5x
+text: Comparison of how debt and EBITDA definitions change Bear Co.'s leverage multiple. Total debt of $1,170,000 less $195,000 of cash gives $975,000 of net debt. EBITDA of $390,000 plus $50,000 of restructuring charges and $25,000 of stock-based compensation gives $465,000 of Adjusted EBITDA. Gross debt divided by EBITDA is 3.0x ($1,170,000 / $390,000). Using net debt over EBITDA lowers leverage to 2.5x ($975,000 / $390,000), and using gross debt over Adjusted EBITDA also lowers it to 2.5x ($1,170,000 / $465,000).
+[left 52]
+stack max=1170000 Debt numerator: $1,170k total vs $975k net debt
+- dark 975000 $975k ;; Net debt
+- green 195000 $195k ;; Cash
+stack max=465000 Earnings denominator: $390k EBITDA vs $465k Adjusted
+- gray 390000 $390k ;; EBITDA
+- green 75000 $75k ;; Add-backs
+small Add-backs: $50,000 restructuring + $25,000 stock-based compensation
+[right]
+cap Leverage multiple (debt / earnings)
+columns h=370
+- dark Total debt / // EBITDA | 3.0
+- green Net debt / // EBITDA | 2.5
+- green Total debt / // Adj. EBITDA | 2.5
+small Always check the loan covenant's exact numerator and denominator
+[phone]
+stack max=1170000 Total debt ($1,170k) = $975k net + $195k cash
+- dark 975000 $975k ;; Net debt
+- green 195000 $195k ;; Cash
+stack max=465000 Adj. EBITDA ($465k) = $390k + $75k add-backs
+- gray 390000 $390k ;; EBITDA
+- green 75000 $75k
+table Leverage definition | Formula | Multiple
+- Gross / EBITDA | $1,170k / $390k | 3.0x
+- Net / EBITDA | $975k / $390k | 2.5x
+- Gross / Adj. EBITDA | $1,170k / $465k | 2.5x
+```
 
 <MultipleChoice id="MCQ-BAR-00031">
 
@@ -238,6 +273,8 @@ Under Kodiak's definition, free cash flow is \$560,000 - \$210,000 = \$350,000, 
 
 ### Core Earnings and Adjusted Net Income {/* #core-earnings-and-adjusted-net-income */}
 
+<Picture name="self-appraisal" />
+
 Both measures try to show sustainable earning power. **Core earnings** remove gains and losses that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. **Adjusted net income** removes similar items on an **after-tax** basis, so the result is still a bottom-line figure.
 
 **Example: Kodiak Partners**
@@ -280,6 +317,24 @@ Each company defines which stores are comparable, and the definition matters as 
 
 Strictly, same-store sales is not a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP. That definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot, so the SEC treats them as operating metrics or key performance indicators. Analysts use them alongside the non-GAAP measures above.
 
+```drawing
+# New stores drove 15% of Polar's 20% headline growth; same-store sales grew 5%
+text: Waterfall bridge decomposing Polar Inc.'s total sales growth from $10.0 million in the prior year to $12.0 million in the current year (+20% headline growth). Comparable stores open in both years added $0.5 million (from $10.0 million to $10.5 million, or +5.0% organic same-store sales growth), while stores newly opened this year added $1.5 million (+15.0% expansion growth).
+bridge h=400 $ min=8.0
+- (start) Prior year // sales | 10.0
+- green Same-store // (+5% organic) | +0.5
+- gray New stores // (+15% expansion) | +1.5
+- (total) Current year // total sales | 12.0
+small Amounts in millions of dollars. Only stores open in both periods enter same-store sales.
+[phone]
+bridge h=360 $ min=8.0
+- (start) Prior | 10.0
+- green Same (+5%) | +0.5
+- gray New (+15%) | +1.5
+- (total) Total | 12.0
+small Amounts in millions. Headline growth is +20%; organic same-store growth is +5%.
+```
+
 <MultipleChoice id="MCQ-BAR-00034">
 
 Polar Inc. counts a store in same-store sales only if it was open for all of both years being compared. Its sales, in millions of dollars, were:
@@ -307,6 +362,8 @@ Same-store sales compare the same set of stores in both periods. Under Polar's d
 </MultipleChoice>
 
 ### SEC Rules on Non-GAAP Measures {/* #sec-rules-on-non-gaap-measures */}
+
+<Picture name="report" />
 
 The SEC does not prohibit non-GAAP measures. It requires transparency, so that investors can see the adjustments and judge them. **Regulation G** applies whenever a public company discloses a non-GAAP measure publicly. **Item 10(e) of Regulation S-K** adds requirements for measures that appear in SEC filings.
 
@@ -358,6 +415,8 @@ Item 10(e) lets Panda present adjusted operating income in MD&A if GAAP operatin
 
 #### Adjustments That Can Make a Measure Misleading {/* #adjustments-that-can-make-a-measure-misleading */}
 
+<Picture name="filing-cabinet" />
+
 Meeting the reconciliation, prominence, and purpose requirements does not make a measure acceptable by itself. Regulation G bars a non-GAAP measure that is misleading, in a filing or anywhere else, and the SEC staff's C&DIs describe adjustments that can make a measure misleading even when every adjustment is disclosed and explained.
 
 The first kind is **one-sided or inconsistent**. A measure that removes nonrecurring charges but keeps nonrecurring gains from the same period tilts every adjustment in management's favor. So does a measure that excludes a kind of charge this year that it did not exclude in earlier periods, unless the company discloses the change and explains why; depending on how significant the change is, the earlier periods may need to be recast.
@@ -402,6 +461,8 @@ A non-GAAP measure may add or remove amounts, but it may not change the accounti
 
 ### Key Performance Indicators in MD&A {/* #key-performance-indicators-in-mda */}
 
+<Picture name="ticker" />
+
 Same-store sales, subscriber counts, and customer retention rates are not non-GAAP financial measures, so Regulation G and Item 10(e) do not apply to them. Their disclosure still has rules. In 2020 the SEC issued interpretive guidance on MD&A that covers key performance indicators (KPIs) and other metrics that management uses to run the business. When a company presents such a metric in MD&A, the SEC generally expects it to come with three things: a clear definition of the metric and how it is calculated, a statement of why the metric gives investors useful information, and a statement of how management uses it to manage or monitor the business. If the metric rests on estimates or assumptions, the company should consider describing them too.
 
 The guidance also covers changes. When a company changes how it calculates or presents a metric, it should consider disclosing, to the extent material, how the new method differs from the old, why it changed, and the effect of the change on the amounts reported now and in prior periods. If the change is significant, the company may need to recast the prior periods' figures so that the periods compare on the same basis. And because a metric in MD&A is part of the filing, the company's disclosure controls and procedures should cover how it is gathered and calculated.
@@ -428,6 +489,8 @@ The count of monitored homes is an operating metric, not a non-GAAP financial me
 ---
 
 ## Non-Financial Measures of Performance {/* #non-financial-measures-of-performance */}
+
+<Picture name="dashboard-inspector" />
 
 Non-financial measures track the customers, employees, and operations that produce financial results. Many are **leading indicators**: a falling retention rate or rising employee turnover usually shows up first in these measures and only later in lower revenue and higher hiring costs.
 
@@ -530,6 +593,8 @@ The employee turnover rate is separations ÷ average headcount. Average headcoun
 
 ### Partial and Total Factor Productivity {/* #partial-and-total-factor-productivity */}
 
+<Picture name="factory" />
+
 Labor productivity is a **partial productivity** measure: it divides output by a single input. Partial measures are easy to compute and to benchmark, but they can mislead when one input replaces another. A plant that buys a faster machine, or starts buying a part it used to make, needs fewer labor hours for the same output, so its labor productivity rises even if the total cost of its inputs does not fall.
 
 **Total factor productivity (TFP)** looks at all the inputs together. Because inputs come in different units (hours, pounds, kilowatt-hours), TFP adds them up at their prices: it is the quantity of output divided by the cost of all the inputs used. To compare two periods, measure both periods' inputs at the **same prices**, usually the current period's, so that the change shows how much input was used rather than what it cost.
@@ -539,6 +604,35 @@ $$
 $$
 
 Grizzly Industries made 50,000 units in Q1 with 25,000 labor hours and 100,000 pounds of material. In Q2 a new cutting machine let it make another 50,000 units with only 20,000 hours, but the machine wastes more material, so it used 110,000 pounds. At Q2 prices of \$20 an hour and \$4 a pound, Q1's inputs cost \$500,000 + \$400,000 = \$900,000 and Q2's cost \$400,000 + \$440,000 = \$840,000. Labor productivity rose 25%, from 2.0 to 2.5 units per hour, but TFP rose only about 7%, from 55.6 to 59.5 units per \$1,000 of input. For simplicity, the example counts only labor and material; a full measure would also count the cost of the machine itself.
+
+```drawing
+# Extra material waste ($40,000) trimmed a 25% labor gain to a 7% TFP gain
+text: Comparison of partial labor productivity and total factor productivity (TFP) for Grizzly Industries making 50,000 units in Q1 and Q2, valuing both quarters' inputs at Q2 prices ($20 per hour and $4 per pound). In Q1, 25,000 labor hours ($500,000) plus 100,000 pounds of material ($400,000) cost $900,000 (2.0 units per hour; 55.6 units per $1,000 of input). In Q2, labor dropped to 20,000 hours ($400,000, saving $100,000), but material rose to 110,000 pounds ($440,000, costing $40,000 more), leaving total input cost at $840,000 (-$60,000 net). Partial labor productivity jumped 25% (2.0 to 2.5 units per hour), while TFP rose only 7% (55.6 to 59.5 units per $1,000).
+[left 52]
+stack max=900000 Q1 inputs at Q2 prices: $900,000 (50,000 units)
+- dark 500000 $500k ;; Labor (25k hrs)
+- gray 400000 $400k ;; Material (100k lbs)
+stack max=900000 Q2 inputs at Q2 prices: $840,000 (50,000 units)
+- green 400000 $400k ;; Labor (-$100k)
+- dark 440000 $440k ;; Material (+$40k)
+small Net input saving is $60,000 ($100k less labor minus $40k extra waste)
+[right]
+cap Reported Q1-to-Q2 productivity gain
+columns h=370
+- dark Partial labor // (2.0 to 2.5 u/hr) | 25%
+- green Total factor // (55.6 to 59.5 u/$1k) | 7%
+small Partial measures miss input substitutions; TFP captures both
+[phone]
+stack max=900000 Q1 inputs at Q2 prices ($900k)
+- dark 500000 $500k ;; Labor
+- gray 400000 $400k ;; Material
+stack max=900000 Q2 inputs at Q2 prices ($840k)
+- green 400000 $400k ;; Labor
+- dark 440000 $440k ;; Material
+table Measure (50,000 units) | Q1 | Q2 | Gain
+- Labor (u / hr) | 2.0 | 2.5 | +25%
+- TFP (u / $1k) | 55.6 | 59.5 | +7%
+```
 
 <MultipleChoice id="MCQ-BAR-00043">
 
@@ -587,6 +681,8 @@ Pricing both years' inputs at Year 2 prices leaves only the quantities to differ
 ---
 
 ## The Balanced Scorecard {/* #the-balanced-scorecard */}
+
+<Picture name="swot-compass-board" />
 
 The **balanced scorecard**, developed by Robert Kaplan and David Norton, translates strategy into objectives and measures from **four perspectives**. Its purpose is balance: it keeps management from watching financial results while ignoring the customer, process, and people drivers that produce them.
 
@@ -646,6 +742,8 @@ Panda beat its financial target but missed every other one: retention fell short
 
 ### Linking the Perspectives {/* #linking-the-perspectives */}
 
+<Picture name="trend" />
+
 The scorecard is most useful when the measures are linked in a cause-and-effect chain, running from learning and growth, through internal processes and customers, to financial results. For a security monitoring company such as Sloth Security, the chain might look like this:
 
 ```mermaid
@@ -695,6 +793,8 @@ Benchmarking compares an entity's measures with a reference point: its own resul
 | **External (competitive)** | Compares the entity with direct competitors or industry averages | Bear Co. compares its EBITDA margin with the industry median of 22%. |
 | **Functional** | Compares one function or process with best-in-class performers, even in other industries | Polar Inc. studies a leading online retailer's warehouse operations to improve its own order fulfillment. |
 
+<Picture name="workshop" />
+
 A competitor analysis follows a simple sequence:
 
 1. Select the key performance indicators (KPIs) to compare.
@@ -736,6 +836,8 @@ The types of benchmarking differ in their reference point. Internal benchmarking
 
 ### Normalizing for Lease Accounting {/* #normalizing-for-lease-accounting */}
 
+<Picture name="sublease" />
+
 One accounting difference distorts EBITDA comparisons more than most: how a company pays for the assets it uses. Under ASC 842, a lessee reports an **operating lease** as a single lease cost, generally recognized straight-line, within operating expenses, so all of it reduces EBITDA. A **finance lease** is reported as amortization of the right-of-use asset and interest on the lease liability, and EBITDA adds both back. A company that buys its assets with borrowed money likewise reports depreciation and interest, which EBITDA also excludes. Two retailers with identical stores and identical cash costs can therefore report very different EBITDA if one rents its stores under operating leases and the other owns them.
 
 Analysts in industries that lease heavily, such as retail, restaurants, and airlines, deal with this by adding operating lease cost, often called rent, back to EBITDA. The result is **EBITDAR**:
@@ -745,6 +847,35 @@ $$
 $$
 
 Suppose Bear Co. owns its stores and reports EBITDA of \$500,000 on revenue of \$2,000,000, a 25% margin. Polar Inc. has the same revenue but rents its stores under operating leases costing \$120,000 a year, and reports EBITDA of \$380,000, a 19% margin. Bear seems to outperform by 6 percentage points. On an EBITDAR basis the two match: Polar's EBITDAR is \$500,000, a 25% margin, and Bear's equals its EBITDA because it pays no rent. The gap was lease accounting, not performance.
+
+```drawing
+# Adding back operating lease rent erases the 6-point EBITDA margin gap
+text: Lease normalization comparing Bear Co. (owns its stores) and Polar Inc. (rents its stores under ASC 842 operating leases), each with $2,000,000 in revenue. Bear reports $500,000 of EBITDA (25% margin) and $0 operating lease cost, so its EBITDAR is $500,000 (25%). Polar reports $380,000 of EBITDA (19% margin) after $120,000 of operating lease rent; adding that $120,000 back lifts Polar's EBITDAR to $500,000 (25%), proving the 6-percentage-point EBITDA gap came from lease accounting rather than operating performance.
+[left 48]
+stack max=500000 Bear Co. (owns): $500k EBITDA = $500k EBITDAR
+- gray 500000 $500,000 ;; EBITDA (25% margin, $0 rent)
+stack max=500000 Polar Inc. (leases): $380k EBITDA + $120k rent
+- gray 380000 $380,000 ;; EBITDA (19%)
+- green 120000 $120k ;; Rent
+small Both earn $500,000 of EBITDAR once Polar's $120k rent is added back
+[right]
+cap Margin comparison (% of $2.0M revenue)
+columns h=370
+- (legend) gray EBITDA margin
+- (legend) green EBITDAR margin
+- Bear Co. // (owns) | 25% | 25%
+- Polar Inc. // (leases) | 19% | 25%
+small The 6 pp gap in EBITDA disappears under EBITDAR
+[phone]
+stack max=500000 Bear Co. (owns): $500k EBITDA = $500k EBITDAR
+- gray 500000 $500k ;; 25% margin
+stack max=500000 Polar Inc. (leases): $380k EBITDA + $120k rent
+- gray 380000 $380k ;; 19% EBITDA
+- green 120000 $120k ;; Rent
+table Margin ($2M rev) | Bear Co. | Polar Inc.
+- EBITDA margin | 25% | 19%
+- (total) EBITDAR margin | 25% | 25%
+```
 
 <MultipleChoice id="MCQ-BAR-00048">
 

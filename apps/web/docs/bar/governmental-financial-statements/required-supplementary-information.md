@@ -24,6 +24,8 @@ The financial section of the ACFR is arranged in a fixed order:
 | After the notes | Budgetary comparison schedules, pension and OPEB schedules, modified approach schedules | RSI |
 | Last | Combining and individual fund statements and other schedules | Other supplementary information (not RSI) |
 
+<Picture name="government" />
+
 MD&A is the only RSI that comes before the basic financial statements. Everything else follows the notes. The ACFR also has an introductory section before the financial section and a statistical section after it, but neither is RSI.
 
 The auditor's role explains why the distinction matters. The basic financial statements receive an audit opinion. For RSI, the auditor only inquires of management about how it was prepared, compares it with the statements and with what was learned in the audit, and reports in a separate RSI section of the auditor's report. No opinion is expressed on RSI. If RSI is omitted or departs from GASB requirements, the auditor says so in that section, but the opinion on the basic financial statements is **not** modified.
@@ -55,9 +57,52 @@ RSI is not the only material in an annual report outside the basic financial sta
 | Other supplementary information | Combining statements for nonmajor funds, individual fund statements and schedules, the schedule of expenditures of federal awards | When engaged to do so, an opinion on whether it is fairly stated in all material respects in relation to the financial statements as a whole |
 | Other information | The introductory section and the statistical section | Reads it and considers whether it is materially inconsistent with the financial statements; no opinion |
 
+<Picture name="statehouse" />
+
 GASB does not require other supplementary information to accompany the basic financial statements, so when a government leaves it out, the auditor's report has no omission to describe, as it does when RSI is missing. Because other supplementary information is drawn from the same accounting records as the basic financial statements, the auditor can test it against those records and report on it **in relation to** the statements as a whole. That is more than the limited procedures applied to RSI, which the auditor only compares with the statements and with management's answers to inquiries. Information in the introductory and statistical sections, such as the transmittal letter or ten years of property tax rates, gets the least attention: the auditor reads it and considers whether it is materially inconsistent with the statements.
 
 In Bear City's annual report, then, the combining statements for its nonmajor governmental funds can carry an in-relation-to opinion, the schedule of changes in its net pension liability cannot, and the statistical tables are only read.
+
+```drawing
+# Basic statements, RSI, other SI, and other info: placement and audit scope
+text: Four-category audit and placement map of an Annual Comprehensive Financial Report (ACFR). Basic Financial Statements (government-wide, fund statements, and notes) sit in the center of the Financial Section and receive a full audit opinion. Required Supplementary Information (MD&A before the statements; budgetary comparisons under GASB 103, 10-year pension/OPEB, and modified approach schedules after the notes) receives limited procedures and no opinion, and omitting it is noted in the RSI section without modifying the opinion on the basic statements. Other Supplementary Information (combining nonmajor fund statements and SEFA, after RSI) may receive an in-relation-to opinion when engaged. Other Information (Introductory and Statistical sections) is only read for material inconsistencies, with no opinion.
+svg h=474
+<rect x="20" y="16" width="1640" height="94" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="50" y="58" class="g" fill="var(--green)" font-weight="600">Basic Financial Statements &amp; Notes</text>
+<text x="690" y="58" class="sm">GW, Funds &amp; Notes</text>
+<text x="1630" y="58" text-anchor="end" class="g sm" fill="var(--green)" font-weight="600">Full Audit Opinion</text>
+<text x="50" y="94" class="ax sm">Center of Financial Section; GAAP misstatement modifies the opinion</text>
+<rect x="20" y="128" width="1640" height="106" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
+<text x="50" y="170" class="g" fill="var(--green)" font-weight="600">Required Supplementary Info (RSI)</text>
+<text x="690" y="170" class="sm">MD&amp;A; Budget, Pen., OPEB</text>
+<text x="1630" y="170" text-anchor="end" class="sm" font-weight="600">Limited Proc. / No Opinion</text>
+<text x="50" y="212" class="ax sm">Omission noted in RSI section of report; basic statements opinion stays UNMODIFIED</text>
+<rect x="20" y="252" width="1640" height="94" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="50" y="294" font-weight="600">Other Supplementary Info (Other SI)</text>
+<text x="690" y="294" class="sm">Combining nonmajor, SEFA</text>
+<text x="1630" y="294" text-anchor="end" class="sm" font-weight="500">"In Relation To" Opinion</text>
+<text x="50" y="330" class="ax sm">Optional when engaged; derived from same accounting records as basic statements</text>
+<rect x="20" y="364" width="1640" height="94" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
+<text x="50" y="406" class="ax" font-weight="600">Other Information</text>
+<text x="690" y="406" class="ax sm">Introductory &amp; Statistical sections</text>
+<text x="1630" y="406" text-anchor="end" class="ax sm">Read Only / No Opinion</text>
+<text x="50" y="442" class="ax sm">Read for material inconsistencies with financial statements</text>
+[phone]
+svg h=560 w=820
+<rect x="16" y="14" width="788" height="118" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="38" y="54" class="g" fill="var(--green)" font-weight="600">Basic Statements &amp; Notes</text>
+<text x="38" y="92" class="sm">Full Audit Opinion (GW, Funds, Notes)</text>
+<rect x="16" y="148" width="788" height="140" rx="12" fill="none" stroke="var(--green)" stroke-width="2.5" />
+<text x="38" y="188" class="g" fill="var(--green)" font-weight="600">Required Supplementary Info (RSI)</text>
+<text x="38" y="226" class="sm">MD&amp;A (before); Budget, Pen/OPEB (after)</text>
+<text x="38" y="266" class="ax sm">Limited procedures; no opinion; omission</text>
+<rect x="16" y="304" width="788" height="118" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="38" y="344" font-weight="600">Other Supplementary Info (SI)</text>
+<text x="38" y="384" class="sm">Combining nonmajor funds ("in relation to")</text>
+<rect x="16" y="438" width="788" height="108" rx="12" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="10 8" />
+<text x="38" y="478" class="ax" font-weight="600">Other Information (Intro &amp; Stat.)</text>
+<text x="38" y="518" class="ax sm">Read for material inconsistencies only</text>
+```
 
 <MultipleChoice id="MCQ-BAR-01002">
 
@@ -79,6 +124,8 @@ An annual report holds three kinds of material outside the basic financial state
 ---
 
 ## Budgetary Comparison Schedules {/* #budgetary-comparison-schedules */}
+
+<Picture name="budget-blueprint-desk" />
 
 A government's budget is a legal document, so readers want to know whether the government lived within it. Budgetary comparison schedules answer that question. They are required for the **General Fund** and for each **major special revenue fund that has a legally adopted annual budget**.
 
@@ -146,12 +193,16 @@ Under GASB 103, the budgetary comparison schedule shows the original budget, the
 
 ## Pension Schedules (GASB 67 and 68) {/* #pension-schedules-gasb-67-and-68 */}
 
+<Picture name="pension-nest-egg" />
+
 The net pension liability in the statement of net position is a single number at a single date. The pension RSI shows how it got there and where it is heading, using **10-year schedules**. A single or agent employer presents:
 
 1. A **schedule of changes in the net pension liability and related ratios**, showing what changed the total pension liability and the plan fiduciary net position each year, the resulting net pension liability, the plan fiduciary net position as a percentage of the total pension liability, covered payroll, and the net pension liability as a percentage of covered payroll.
 2. A **schedule of employer contributions**, comparing the actuarially determined contribution (or the statutory or contractual requirement) with what the employer actually contributed, and showing contributions as a percentage of covered payroll.
 
 An employer in a **cost-sharing** plan reports its **proportionate share** of the collective net pension liability, so its first schedule shows its proportion and proportionate share instead of the full rollforward.
+
+<Picture name="retired" />
 
 Ten years of data are not required on day one. A government builds the schedules **prospectively**: it presents as many years as are available from when it first applied the standard until ten years have accumulated, and it does not restate earlier years for later changes in benefit terms or assumptions. Instead, the notes to RSI describe factors that significantly affect the trends, such as benefit changes or new assumptions.
 
@@ -201,6 +252,30 @@ The pension schedules cover ten years, but a government builds them prospectivel
 | Net pension liability as % of covered payroll | 91.5% | 92.3% | 83.0% |
 
 Benefit payments appear twice because they reduce both the liability and the plan's assets. The Year 2 assumption change added \$800,000 to the liability, which is largely why the funded ratio fell that year even though plan assets grew.
+
+```drawing
+# Year 3 Net Pension Liability rollforward: $14.04M to $14.64M (benefit payments cancel)
+text: Waterfall bridge of the 10-year pension RSI schedule's Year 3 Net Pension Liability rollforward (in thousands of dollars). Starting from Year 2 ending Net Pension Liability of $14,035k ($48,100k Total Pension Liability minus $34,065k Plan Fiduciary Net Position), adding $6,000k of service cost ($2,400k) and interest ($3,600k), subtracting $150k of favorable experience gain, subtracting $2,800k of employer ($2,000k) and employee ($800k) contributions, subtracting $2,500k of net investment income, and adding $50k of administrative expense produces Year 3 ending Net Pension Liability of $14,635k ($51,150k TPL minus $36,515k Plan FNP; 71.4% funded ratio). The $2,800k of benefit payments reduce both TPL and Plan FNP equally, leaving NPL unchanged.
+bridge h=440 $
+- (start) Year 2 // NPL | 14,035
+- dark Service // + int. | +6,000
+- green Exper. // gain | -150
+- green Contrib. // (er+ee) | -2,800
+- green Net inv. // income | -2,500
+- dark Admin. // exp. | +50
+- (total) dark Year 3 // NPL | 14,635
+small Amounts in thousands ($k); $2,800k benefit payments reduce both TPL ($51,150k) and Plan FNP ($36,515k) equally. Funded ratio: 71.4% (vs. 70.8% in Year 2).
+[phone]
+table Year 3 Pension Rollforward ($k) | Amount
+- Year 2 Net Pension Liability | $14,035
+- Add: Service cost & interest | +6,000
+- Less: Experience gain | (150)
+- Less: Employer & employee contrib. | (2,800)
+- Less: Net investment income | (2,500)
+- Add: Administrative expense | +50
+- (double) Year 3 Net Pension Liability | $14,635
+small TPL $51,150k - Plan FNP $36,515k = $14,635k NPL (71.4% funded)
+```
 
 <MultipleChoice id="MCQ-BAR-01006">
 
@@ -263,6 +338,8 @@ The second pension schedule shows whether the employer is paying what its fundin
 | Covered payroll | The payroll on which contributions to the plan are based |
 | Contributions as a percentage of covered payroll | Actual contributions divided by covered payroll |
 
+<Picture name="piggybank" />
+
 Only the **employer's** contributions count. Contributions withheld from employees' pay also go to the plan, but they belong to the employees and are not part of this schedule. When contributions are set by statute or contract instead, the schedule compares that required amount with the actual contributions in the same way. The contributions schedule is measured as of the employer's **fiscal year-end**, while the schedule of changes in the net pension liability is measured as of the plan's **measurement date**, which may be as much as a year earlier.
 
 The **notes to RSI** describe the significant methods and assumptions used to calculate the ADC, along with the factors that significantly affect the trends. Other pension information goes in the notes to the financial statements, including a description of the plan, the discount rate, and the net pension liability recalculated at a discount rate 1 percentage point higher and lower.
@@ -315,6 +392,8 @@ The notes to RSI accompany the RSI schedules. For pensions they describe the sig
 
 ### Schedules for Cost-Sharing Employers {/* #schedules-for-cost-sharing-employers */}
 
+<Picture name="locked-fund" />
+
 An employer in a cost-sharing plan has no pension liability of its own to roll forward. It reports a share of the plan's collective net pension liability, usually based on its share of contributions, so its RSI is built around that share. It presents two 10-year schedules:
 
 1. A **schedule of the employer's proportionate share of the net pension liability**, showing for each year the employer's proportion (a percentage) of the collective net pension liability, its proportionate share (the amount), its covered payroll, its proportionate share as a percentage of covered payroll, and the plan's fiduciary net position as a percentage of the total pension liability. This schedule is measured as of the plan's **measurement date**.
@@ -362,6 +441,8 @@ A cost-sharing employer's schedule of its proportionate share of the net pension
 
 ## OPEB Schedules (GASB 74 and 75) {/* #opeb-schedules-gasb-74-and-75 */}
 
+<Picture name="safe" />
+
 Other postemployment benefits (OPEB), mainly retiree health care, follow the same framework as pensions, with one important fork: **is the plan administered through a trust?** A qualifying trust is one in which contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. The 2027 BAR blueprint covers both cases.
 
 | | Plan administered through a qualifying trust | Plan not administered through a qualifying trust |
@@ -374,6 +455,22 @@ Other postemployment benefits (OPEB), mainly retiree health care, follow the sam
 Many governments pay retiree health benefits from the General Fund as the bills come due ("pay-as-you-go"), with no trust at all. That is the non-trust case, and it is common. The liability and expense rules behind these schedules are covered in [General and Proprietary Long-Term Liabilities](../governmental-transactions-and-items/general-and-proprietary-long-term-liabilities.md).
 
 Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability recalculated with a discount rate 1 percentage point higher and lower, and with a health care cost trend rate 1 percentage point higher and lower.
+
+```drawing
+# OPEB RSI fork: qualifying trust vs. pay-as-you-go (no trust)
+text: Side-by-side comparison of GASB 75 OPEB reporting and 10-year RSI schedules depending on whether the plan is administered through a qualifying trust (irrevocable contributions, assets dedicated to benefits, protected from creditors). With a qualifying trust, the government reports a Net OPEB Liability (Total OPEB minus Plan FNP), presents a 10-year schedule of changes in Net OPEB Liability and related ratios, and presents a 10-year Employer Contributions schedule if an ADC, statutory, or contractual contribution exists. Without a qualifying trust (pay-as-you-go), the government reports a Total OPEB Liability, presents a 10-year schedule of changes in Total OPEB Liability, presents no contribution schedule, and notes that no assets are accumulated in a qualifying trust. In both cases, +/-1% discount rate and health care trend sensitivity disclosures belong in the notes to the financial statements, not RSI.
+buckets
+- **Qualifying Trust (GASB 75)** ;; Irrevocable, dedicated, creditor-protected
+  - Liability reported ;; **Net OPEB liability** (Total OPEB - Plan FNP)
+  - First 10-year RSI schedule ;; Changes in **Net OPEB liability** & ratios
+  - Employer contributions schedule ;; Required if ADC, statutory, or contractual exists
+  - Notes to basic statements ;; +/-1% discount rate & health care trend sensitivity
+- **No Qualifying Trust (Pay-As-You-Go)** ;; Earmarked general fund cash is NOT a trust
+  - Liability reported ;; **Total OPEB liability** (no plan assets subtracted)
+  - First 10-year RSI schedule ;; Changes in **Total OPEB liability** & payroll ratio
+  - Employer contributions schedule ;; **Not presented** (no contributions to a trust)
+  - Required note to RSI ;; States **no assets** are held in a qualifying trust
+```
 
 <MultipleChoice id="MCQ-BAR-01012">
 
@@ -413,6 +510,8 @@ A trust qualifies when contributions are irrevocable, the assets are dedicated t
 
 ## Modified Approach Schedules for Infrastructure {/* #modified-approach-schedules-for-infrastructure */}
 
+<Picture name="paving" />
+
 A government that elects the **modified approach** for an infrastructure network (roads or bridges, for example) does not depreciate those assets. In exchange, it must show readers that it is actually keeping them in the condition it promised. That evidence is RSI, and it is required **only** when the modified approach is used.
 
 Two schedules are presented for each network or subsystem:
@@ -427,6 +526,34 @@ The schedules are accompanied by disclosures of the basis for the condition meas
 The numbers to remember are **three** and **five**: the three most recent condition assessments, and five years of estimated versus actual spending. If the government stops meeting the modified approach requirements, for example because the assets are no longer being preserved at the established level, it begins depreciating that network **prospectively**, as a change in accounting estimate.
 
 :::
+
+```drawing
+# Modified approach RSI: the 3-assessment condition and 5-year spending schedules
+text: Illustrative visual of the two required supplementary information schedules when a government elects the modified approach instead of depreciating an infrastructure network. On the left, Schedule 1 shows the three most recent complete condition assessments (conducted at least every three years, illustrated at Years 1, 3, and 5 with scores of 84, 83, and 85 on a 100-point scale, staying at or above an illustrative 80-point established target condition level). On the right, Schedule 2 compares estimated preservation costs needed against actual preservation costs expensed across the five most recent reporting periods (Years 1 through 5). If condition drops below the established level, the government must begin depreciating the network prospectively as a change in accounting estimate.
+[left 36]
+columns h=380
+- (legend) green Condition (0-100)
+- Yr 1 | 84
+- Yr 3 | 83
+- Yr 5 | 85
+small Schedule 1 (illustrative): 3 most recent assessments (at least every 3 yrs) >= 80 target
+[right]
+columns h=380
+- (legend) gray Estimated ($M)
+- (legend) green Actual expensed ($M)
+- Yr 1 | 2.0 | 2.1
+- Yr 2 | 2.1 | 2.2
+- Yr 3 | 2.3 | 2.3
+- Yr 4 | 2.4 | 2.5
+- Yr 5 | 2.5 | 2.6
+small Schedule 2 (illustrative): 5 reporting periods of estimated vs. actual preservation spending ($M)
+[phone]
+table Modified Approach RSI Requirement | Scope & Trigger
+- Schedule 1: Condition assessments | 3 most recent (at least every 3 yrs)
+- Schedule 2: Est. vs. actual costs | Past 5 reporting periods
+- Accounting while qualifying | Expense preservation; no depreciation
+- If condition falls below target | Depreciate prospectively (change in est.)
+```
 
 <MultipleChoice id="MCQ-BAR-01014">
 

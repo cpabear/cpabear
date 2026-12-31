@@ -21,6 +21,8 @@ A contract is a derivative under ASC 815 only if it has **all three** of these c
 | **No or little initial net investment** | It costs nothing, or much less than buying the underlying asset itself would cost |
 | **Net settlement** | It can be settled net in cash, through a market mechanism, or by delivering an asset that is readily convertible to cash |
 
+<Picture name="currency-option-floor" />
+
 If any one is missing, the contract is not a derivative. A plain purchase of 1,000 shares, for example, requires a full initial investment, so it is not a derivative even though its value moves with the share price.
 
 Some contracts meet the definition but are **excluded** from ASC 815. The most commonly tested exclusion is **normal purchases and normal sales**: a contract to buy or sell something the entity will take or make delivery of in the normal course of business, such as a manufacturer's fixed-price contract to buy raw materials it will use. Others include certain insurance contracts and contracts indexed to the entity's own stock and classified in equity.
@@ -95,6 +97,8 @@ An option is the right, but not the obligation, to buy (a call) or sell (a put) 
 
 ## Freestanding and Embedded Derivatives {/* #freestanding-and-embedded-derivatives */}
 
+<Picture name="scale" />
+
 A **freestanding derivative** is a separate contract, such as a purchased option, a commodity forward, or a swap. It is recognized at fair value.
 
 An **embedded derivative** is a feature inside a larger **host contract** that makes some of the hybrid instrument's cash flows behave like a derivative. Examples are a bond whose interest payments are tied to the S&P 500 or to the price of gold. The question is whether to **bifurcate** it, that is, separate it from the host and account for it as a freestanding derivative at fair value. Bifurcation is required only if **all three** of these are true:
@@ -138,6 +142,8 @@ An embedded derivative is bifurcated only if it is not clearly and closely relat
 </MultipleChoice>
 
 ### Measuring a Bifurcated Embedded Derivative {/* #measuring-a-bifurcated-embedded-derivative */}
+
+<Picture name="self-appraisal" />
 
 When an embedded derivative must be bifurcated, the amount paid or received for the hybrid instrument is split between its two parts. The embedded derivative is measured first, at fair value, and the host contract takes the rest: its initial carrying amount is the hybrid's basis (usually the proceeds or the price paid) minus the embedded derivative's fair value. An embedded option can have a fair value at inception. An embedded feature that is not an option is given terms that make its fair value zero at inception, so in that case the whole basis goes to the host.
 
@@ -192,6 +198,8 @@ After bifurcation, each part follows its own rules. The host is carried at amort
 
 ## Derivatives Without Hedge Accounting {/* #derivatives-without-hedge-accounting */}
 
+<Picture name="tilted-scale" />
+
 The default is simple. A derivative that is not designated as a hedge is carried at fair value, and **every change in fair value goes to earnings** in the period it occurs. An increase is recorded as a debit to the derivative asset and a credit to a gain; a decrease is a debit to a loss and a credit to the derivative (or a derivative liability).
 
 The problem with the default is mismatched timing. Suppose a company uses a swap to fix the interest on a variable-rate loan. The swap's fair value changes hit earnings now, while the higher or lower interest on the loan hits earnings in later years. Earnings swing even though the company has reduced its economic risk. Hedge accounting exists to fix that mismatch.
@@ -225,6 +233,8 @@ Hedge accounting is **elective**, and it must be earned. The entity must meet al
 | **Eligible hedged item** | A recognized asset or liability, a firm commitment, or (for cash flow hedges) a forecasted transaction that is **probable** and specifically identified, exposed to a risk that could affect earnings |
 | **Eligible hedging instrument** | Generally a derivative; a few foreign currency hedges may use nonderivative instruments |
 | **Highly effective** | Expected to be highly effective, at inception and on an ongoing basis, in offsetting changes in fair value or cash flows from the hedged risk (in practice, offsetting about 80% to 125%) |
+
+<Picture name="coin-swap" />
 
 If the documentation is missing at inception, hedge accounting is not available, and the derivative gets the default treatment. If a hedge later stops being highly effective, hedge accounting is discontinued prospectively.
 
@@ -268,6 +278,8 @@ Hedge accounting requires formal documentation at inception, an eligible hedged 
 
 ### Assessing Effectiveness and the Shortcut Method {/* #assessing-effectiveness-and-the-shortcut-method */}
 
+<Picture name="note-swap" />
+
 The highly effective requirement is not a one-time check. The entity assesses effectiveness when the hedge begins and again whenever it reports financial statements or earnings, at least every three months. The first assessment is usually quantitative, such as a regression analysis or a comparison of the dollar changes in the derivative and the hedged item. After that, if the facts support an expectation that the hedge will stay highly effective, the entity may elect to assess it qualitatively, by confirming that nothing important has changed.
 
 For an interest rate swap that hedges a recognized interest-bearing asset or liability, the **shortcut method** skips the testing altogether: if the swap's terms mirror the hedged item, the entity may assume the hedge is perfectly effective. The conditions include these:
@@ -277,6 +289,8 @@ For an interest rate swap that hedges a recognized interest-bearing asset or lia
 - Every net settlement is computed with the same formula: the same fixed rate, and a variable rate based on the same index.
 - The hedged asset or liability generally cannot be prepaid.
 - In a fair value hedge, the swap expires when the hedged item matures.
+
+<Picture name="calculator-tape" />
 
 The typical shortcut hedge is a swap entered into on the same day as the debt it hedges, with the same notional amount and term. A swap entered into months before it is designated usually fails, because by then its fair value is no longer zero. Like any hedge, a shortcut hedge still needs formal designation and documentation at inception.
 
@@ -330,6 +344,8 @@ A fair value hedge covers changes in the fair value of a recognized asset or lia
 
 ## Fair Value Hedges {/* #fair-value-hedges */}
 
+<Picture name="shield" />
+
 A fixed-rate borrower has a fair value exposure: if market rates fall, its fixed-rate debt becomes more expensive relative to the market, and the debt's fair value rises. A **receive-fixed, pay-variable** swap converts the debt to variable rate, so the borrower's interest cost floats with the market, and changes in the debt's fair value are offset by opposite changes in the swap's fair value.
 
 In a fair value hedge:
@@ -352,6 +368,8 @@ Dr. Interest Expense[x] 50,000
 Cr. Cash[a] 50,000
 ```
 
+<Picture name="contract" />
+
 On the same date, SOFR resets to **6%** for Year 2. Bear Co. now expects to pay 1% more on the swap than it receives for each of the two remaining years, so the swap has become a **liability**. Valuations show a swap fair value of \$18,000 (a liability, roughly the present value at 6% of the two \$10,000 net payments), and a decrease of \$18,000 in the note's fair value due to the rise in the benchmark rate. The swap loss and the note gain offset, and both are presented in interest expense, the line where the note's interest appears:
 
 ```journal
@@ -369,6 +387,34 @@ Cr. Gain on Hedged Note Payable[g] 18,000
 The note's carrying amount is now \$982,000. In Year 2, Bear Co. will pay \$50,000 of interest on the note plus a net swap settlement of (6% - 5%) × \$1,000,000 = \$10,000, for a total interest cost of \$60,000, or 6%. That is the point of the hedge: Bear Co.'s fixed-rate debt now behaves like variable-rate debt.
 
 The giveaway for a fair value hedge on the exam is that the **carrying amount of the hedged item is adjusted**, and both sides go to earnings in the same period.
+
+```drawing
+# Fair value hedge: swap loss and note gain offset in earnings
+text: Bear Co.'s fair value hedge of its $1,000,000, 5% fixed-rate note with a receive-5%-fixed, pay-SOFR swap. At Dec 31, Year 1, SOFR resets to 6%: the swap drops $18,000 to a liability (recorded as an $18,000 loss in interest expense), while the hedged note's carrying amount drops $18,000 to $982,000 (recorded as an $18,000 gain in interest expense), leaving $0 net earnings swing. In Year 2, Bear pays $50,000 fixed interest on the note plus $10,000 net swap settlement (6% minus 5% on $1,000,000), for $60,000 total interest (6% floating).
+[left 52]
+cap Dec 31, Year 1: Earnings offset (SOFR rises 5% to 6%)
+table Item | Balance sheet | Year 1 earnings
+- Swap fair value | $18,000 liability | -$18,000 loss
+- Hedged note basis ;; ($1,000k to $982k) | -$18,000 carrying | +$18,000 gain
+- (total) Net impact ;; (in interest expense) | | $0
+[right]
+cap Year 2 cash interest: fixed note acts like 6% SOFR
+stack max=60000 Total Year 2 interest cost: $60,000 (6%)
+- dark 50000 $50k ;; Fixed 5% on note
+- green 10000
+small Net swap settlement paid: (6% - 5%) x $1,000,000 = $10,000
+eq $50k note | + $10k swap | = **$60k (6% SOFR)**
+[phone]
+cap Dec 31, Yr 1: Offset in interest expense
+table Item | Yr 1 NI
+- Swap loss ($18k liability) | -$18,000
+- Note gain (basis $982k) | +$18,000
+- (total) Net earnings effect | $0
+cap Year 2 cash interest ($60,000 = 6% SOFR)
+stack max=60000
+- dark 50000 $50k ;; Fixed 5% on note
+- green 10000 $10k ;; Net swap paid (6% - 5%)
+```
 
 <MultipleChoice id="MCQ-BAR-00714">
 
@@ -402,6 +448,8 @@ The note's carrying amount is \$2,000,000 + \$26,000 = \$2,026,000.
 </MultipleChoice>
 
 ### Hedging an Available-for-Sale Debt Security {/* #hedging-an-available-for-sale-debt-security */}
+
+<Picture name="city-bond" />
 
 A fair value hedge can protect an asset as well as a liability. An investor holding fixed-rate bonds loses value when market rates rise, so it can enter a **pay-fixed, receive-variable** swap, which gains when rates rise. If the bonds are classified as available for sale, two rules meet. Under the usual rule, unrealized gains and losses on available-for-sale debt securities go to OCI. Under fair value hedge accounting, the hedged item's change in fair value caused by the hedged risk goes to earnings, where it offsets the swap.
 
@@ -444,6 +492,8 @@ When an available-for-sale debt security is the hedged item in a fair value hedg
 ---
 
 ## Cash Flow Hedges {/* #cash-flow-hedges */}
+
+<Picture name="bond" />
 
 A variable-rate borrower has the opposite exposure: its interest payments rise if rates rise. A **pay-fixed, receive-variable** swap locks in the interest cost.
 
@@ -534,6 +584,29 @@ Cr. Interest Expense[x] 20,000
 
 Polar Inc.'s interest cost is \$80,000, or 4%, in both years: it has locked in the fixed rate. Many textbooks shorten Year 2 by crediting the \$20,000 cash receipt directly to interest expense; the result is the same.
 
+```drawing
+# Cash flow hedge: swap gains wait in OCI until Year 2 interest hits
+text: Timeline for Polar Inc.'s $2,000,000 variable-rate loan hedged with a pay-4%-fixed, receive-SOFR swap. On Jan 1, Year 1 (SOFR 4%), the swap fair value is $0. On Dec 31, Year 1, Polar pays $80,000 loan interest, and SOFR resets to 5%, raising the swap to a $19,000 asset parked in AOCI with $0 effect on Year 1 earnings. On Dec 31, Year 2, the swap rises another $1,000 in OCI and settles for $20,000 cash; Polar pays $100,000 loan interest at 5% and reclassifies the $20,000 gain out of AOCI to interest expense, locking net interest expense at $80,000 (4%) in both years.
+timeline 0..24
+- span green 12..24 $19k gain waits in AOCI
+- 0 Jan 1, Year 1 ;; $2M loan at SOFR (4%) // Swap FV = $0
+- 12 Dec 31, Year 1 ;; Pay $80k interest (4%) // SOFR resets to 5%: +$19k to OCI
+- 24 Dec 31, Year 2 ;; +$1k OCI; settle $20k cash // Reclassify -$20k AOCI to interest
+eq $100,000 Year 2 loan interest (5%) | - $20,000 AOCI release | = **$80,000 net (4% locked)**
+small Entire change in swap fair value goes to OCI (no separate ineffectiveness entry); Year 1 net interest was also $80,000
+[phone]
+timeline upright 0..24
+- 0 Jan 1, Yr 1 ;; Loan $2M at SOFR (4%); swap FV = $0
+- 12 Dec 31, Yr 1 ;; Pay $80k interest; SOFR resets to 5% (+$19k parked in AOCI)
+- span green 12..24 Gain waits in AOCI
+- 24 Dec 31, Yr 2 ;; +$1k OCI, settle $20k cash; release $20k from AOCI against $100k loan interest
+cap Year 2 net interest expense
+bridge h=300 $
+- (start) 5% loan | 100000
+- green AOCI out | -20000
+- (total) dark Net (4%) | 80000
+```
+
 <MultipleChoice id="MCQ-BAR-00717">
 
 On January 1, Year 1, Kodiak Corp. takes out a two-year, \$3,000,000 loan at SOFR and enters a matching swap, designated as a cash flow hedge, under which it pays 6% fixed and receives SOFR. Both settle each December 31. SOFR is 6% for Year 1 and 5% for Year 2, and the swap's fair value at December 31, Year 1, is a liability of \$28,571. What amount should Kodiak report as interest expense for Year 2?
@@ -571,6 +644,8 @@ Interest expense is \$150,000 + \$30,000 = \$180,000, the 6% fixed rate Kodiak l
 | Result | Debt behaves like variable-rate debt | Interest cost is fixed |
 
 ### Hedging a Forecasted Purchase {/* #hedging-a-forecasted-purchase */}
+
+<Picture name="globe" />
 
 Many cash flow hedges protect the price of something the entity has not bought yet, such as fuel, copper, or a machine priced in a foreign currency. The derivative's gains and losses wait in AOCI, as in any cash flow hedge, but buying the asset does not itself affect earnings. The asset affects earnings later, so that is when the amount in AOCI is reclassified: into cost of goods sold as the inventory made with the materials is sold, or into depreciation expense as a machine is depreciated. Under U.S. GAAP, the amount in AOCI does not adjust the asset's cost. The asset is recorded at the price actually paid.
 
@@ -639,6 +714,56 @@ Under U.S. GAAP, the machine is recorded at the \$1,040,000 Grizzly paid, and th
 | Net investment hedge | OCI, as part of the cumulative translation adjustment, until the foreign operation is sold or liquidated |
 | Components excluded from the effectiveness assessment, such as an option's time value | Earnings, generally through a systematic and rational amortization |
 
+```drawing
+# Where derivative gains and losses flow under ASC 815
+text: Routing diagram of all four derivative treatments. Undesignated derivatives send every fair value change directly to earnings. Fair value hedges send both the derivative's gain or loss and the hedged item's basis adjustment directly to earnings on the same line to offset. Cash flow hedges park the derivative's fair value change in AOCI and reclassify it to earnings when the hedged transaction affects earnings. Net investment hedges park the derivative's fair value change in AOCI as part of the cumulative translation adjustment (CTA), offsetting translation gains or losses until the foreign operation is sold or liquidated.
+svg h=490
+<rect x="20" y="20" width="440" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="240" y="76" text-anchor="middle" font-weight="600">No hedge designation</text>
+<rect x="20" y="138" width="440" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="240" y="194" text-anchor="middle" font-weight="600">Fair value hedge</text>
+<rect x="20" y="256" width="440" height="92" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="240" y="312" text-anchor="middle" font-weight="600">Cash flow hedge</text>
+<rect x="20" y="374" width="440" height="92" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="240" y="430" text-anchor="middle" font-weight="600">Net investment hedge</text>
+<path d="M460 66H1125" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M1107 54L1127 66L1107 78" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M460 184H1125" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M1107 172L1127 184L1107 196" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M460 302H565" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M547 290L567 302L547 314" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M460 420H565" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M547 408L567 420L547 432" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="580" y="256" width="440" height="92" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="800" y="298" text-anchor="middle" class="g sm">Park in OCI (AOCI)</text>
+<text x="800" y="334" text-anchor="middle" class="ax sm">Hedged item unchanged</text>
+<rect x="580" y="374" width="440" height="92" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="800" y="416" text-anchor="middle" class="g sm">Park in OCI (CTA)</text>
+<text x="800" y="452" text-anchor="middle" class="ax sm">Offsets FX translation</text>
+<path d="M1020 302H1125" stroke="var(--green)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M1107 290L1127 302L1107 314" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1020 420H1125" stroke="var(--green)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M1107 408L1127 420L1107 432" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1140" y="20" width="520" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="1400" y="62" text-anchor="middle" font-weight="600" class="sm">Earnings immediately</text>
+<text x="1400" y="96" text-anchor="middle" class="ax sm">No offset on hedged item</text>
+<rect x="1140" y="138" width="520" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="1400" y="180" text-anchor="middle" font-weight="600" class="sm">Earnings (same line)</text>
+<text x="1400" y="214" text-anchor="middle" class="ax sm">Hedged item basis adjusted</text>
+<rect x="1140" y="256" width="520" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="1400" y="298" text-anchor="middle" font-weight="600" class="sm">Reclassify to earnings</text>
+<text x="1400" y="332" text-anchor="middle" class="ax sm">When hedged item hits NI</text>
+<rect x="1140" y="374" width="520" height="92" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="1400" y="416" text-anchor="middle" font-weight="600" class="sm">Release CTA to earnings</text>
+<text x="1400" y="450" text-anchor="middle" class="ax sm">Only on sale or liquidation</text>
+[phone]
+table Designation | Initial FV change | Later release
+- None | Earnings | Immediate
+- Fair value | Earnings (with basis adj.) | Offset same line
+- Cash flow | OCI (AOCI) | When hedged item hits NI
+- Net investment | OCI (CTA) | On sale or liquidation
+```
+
 <MultipleChoice id="MCQ-BAR-00719">
 
 At December 31, Year 1, Bear Co. holds four derivatives. None has components excluded from the assessment of effectiveness, and no amounts were reclassified during Year 1. Ignore income taxes.
@@ -667,11 +792,44 @@ Where a derivative's gains and losses go depends on its designation. Cash flow h
 
 ### Options: Intrinsic Value and Time Value {/* #options-intrinsic-value-and-time-value */}
 
+<Picture name="calendar" />
+
 A purchased option is recorded at the premium paid, its fair value on that date, and that fair value has two parts. **Intrinsic value** is what the option would be worth if exercised now: for a call, the amount by which the underlying's price exceeds the strike price, and for a put, the amount by which the strike price exceeds the underlying's price, but never less than zero. **Time value** is the rest. It reflects the chance that the option will gain intrinsic value before it expires, and it shrinks to zero by expiration. An option that is not designated as a hedge is carried at fair value with every change in earnings, including the change in time value.
 
 When an option is designated as a hedge, the entity often excludes its time value from the assessment of effectiveness, because the hedged item has nothing that behaves like time value. The change in intrinsic value is then treated like any other hedging gain or loss: in a cash flow hedge, it goes to OCI. The excluded time value reaches earnings in one of two ways. By default, the option's initial time value is amortized into earnings on a systematic and rational basis over the option's life, and any difference between that amortization and the actual change in time value goes to OCI. Alternatively, the entity may elect to recognize each change in time value in earnings as it occurs.
 
 For example, on October 1, Year 1, Grizzly Inc. pays \$9,000 for a call option to buy 100,000 bushels of wheat at \$6.00 a bushel in March, Year 2, when wheat sells for \$6.00. With no intrinsic value yet, the whole \$9,000 is time value. At December 31, wheat sells for \$6.10, and the option is worth \$14,000: \$10,000 of intrinsic value (\$0.10 × 100,000) and \$4,000 of time value. If the option is not a hedge, Grizzly reports the \$5,000 increase as a gain in earnings.
+
+```drawing
+# Option fair value splits into intrinsic value and time value
+text: Intrinsic value versus time value for Grizzly Inc.'s call option on 100,000 bushels of wheat at a $6.00 strike price. On Oct 1 (spot $6.00), the $9,000 fair value is 100% time value and $0 intrinsic value. On Dec 31 (spot $6.10), the $14,000 fair value comprises $10,000 intrinsic value ($0.10 times 100,000 bushels) and $4,000 remaining time value. The net +$5,000 fair value change equals +$10,000 intrinsic gain minus $5,000 time value decay.
+[left 52]
+stack max=14000 Oct 1 (wheat $6.00): $9,000 total FV
+- gray 9000 $9,000 ;; Time value (100%)
+stack max=14000 Dec 31 (wheat $6.10): $14,000 total FV
+- green 10000 $10,000 ;; Intrinsic ($0.10 x 100k)
+- gray 4000 $4,000 ;; Time value
+small Undesignated: +$5,000 net gain in NI; CF hedge (time excluded): +$10k to OCI
+[right]
+cap Fair value bridge: Oct 1 to Dec 31
+bridge h=360 $
+- (start) Oct 1 // premium | 9000
+- green Intrinsic // gain | +10000
+- Time value // decay | -5000
+- (total) dark Dec 31 // fair value | 14000
+small Time value decays to $0 by expiration
+[phone]
+stack max=14000 Oct 1 (spot $6.00): $9,000 FV
+- gray 9000 $9,000 ;; Time value ($0 intrinsic)
+stack max=14000 Dec 31 (spot $6.10): $14,000 FV
+- green 10000 $10,000 ;; Intrinsic ($0.10 x 100k)
+- gray 4000 $4,000 ;; Remaining time value
+bridge h=310 $
+- (start) Oct 1 | 9000
+- green Intrinsic | +10000
+- Time // decay | -5000
+- (total) dark Dec 31 | 14000
+```
 
 <MultipleChoice id="MCQ-BAR-00720">
 
@@ -710,6 +868,8 @@ Intrinsic value rose from \$0 to (\$1.13 - \$1.10) × €500,000 = \$15,000, whi
 ---
 
 ## Discontinuing Hedge Accounting {/* #discontinuing-hedge-accounting */}
+
+<Picture name="ledger" />
 
 Hedge accounting stops **prospectively** when the derivative expires or is sold or terminated, when the hedge is no longer highly effective, or when the entity removes the designation. What happens to amounts already recorded depends on the type of hedge:
 

@@ -52,6 +52,8 @@ The equilibrium price is \$50, where quantity demanded equals quantity supplied 
 
 ### Shifts in Supply and Demand {/* #shifts-in-supply-and-demand */}
 
+<Picture name="tax-return" />
+
 A change in a product's own price moves buyers along the demand curve: it changes the **quantity demanded**. A change in anything else shifts the whole curve: it changes **demand**. Demand shifts with buyers' incomes, the prices of substitutes and complements, tastes, expectations, and the number of buyers. Supply shifts with input costs, technology, the number of sellers, and taxes or subsidies.
 
 | Change | Equilibrium Price | Equilibrium Quantity |
@@ -82,6 +84,8 @@ The number of sellers is one of the things that shifts the supply curve, along w
 
 #### When Both Curves Shift {/* #when-both-curves-shift */}
 
+<Picture name="tilted-scale" />
+
 The table above shifts one curve at a time. In practice both often move together, as when a cold winter raises demand for jackets while the cost of insulation rises. Each shift on its own predicts a direction for price and for quantity. Where the two shifts push a variable the same way, its direction is certain. Where they push it in opposite directions, its direction depends on which shift is larger, so without the sizes of the shifts it is **indeterminate**.
 
 | Shifts | Equilibrium Price | Equilibrium Quantity |
@@ -92,6 +96,78 @@ The table above shifts one curve at a time. In practice both often move together
 | Demand decreases, supply increases | Falls | Indeterminate |
 
 **Example (Polar Inc.):** A forecast of a cold winter increases demand for Polar Inc.'s insulated jackets, and at the same time the price of insulation rises, which decreases supply. Both shifts push the price up, so the equilibrium price rises. The higher demand pushes quantity up while the lower supply pushes it down, so whether more or fewer jackets sell depends on which shift is larger. A question that gives no sizes is testing whether you recognize that quantity cannot be predicted.
+
+```drawing
+# One shift predicts both price and quantity; opposing shifts leave one indeterminate
+text: Two supply-and-demand graphs side by side. Left panel (Bear Co. notebooks): higher paper costs shift supply left from S1 to S2 along fixed demand D, moving equilibrium from E1 to E2 so price rises and quantity falls. Right panel (Polar Inc. insulated jackets): a cold winter shifts demand right from D1 to D2 while higher insulation costs shift supply left from S1 to S2; both push price higher from E1 to E2, while opposing quantity effects leave equilibrium quantity indeterminate.
+svg h=490
+<text x="450" y="38" text-anchor="middle" font-weight="600">Single shift: supply falls (Bear Co.)</text>
+<path d="M140 66V380H760" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="122" y="88" text-anchor="end" class="ax sm">Price</text>
+<text x="760" y="424" text-anchor="end" class="ax sm">Quantity</text>
+<path d="M220 90L680 350" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<path d="M220 350L680 90" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M180 299L570 78" stroke="var(--green)" stroke-width="6" fill="none" />
+<path d="M140 220H450V380" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M140 183H385V380" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<circle cx="450" cy="220" r="8" fill="var(--quiet)" />
+<circle cx="385" cy="183" r="9" fill="var(--green)" />
+<text x="122" y="232" text-anchor="end" class="ax sm">P1</text>
+<text x="122" y="190" text-anchor="end" class="g sm">P2</text>
+<text x="456" y="418" text-anchor="middle" class="ax sm">Q1</text>
+<text x="380" y="418" text-anchor="middle" class="g sm">Q2</text>
+<text x="696" y="360" font-weight="500" class="sm">D</text>
+<text x="694" y="102" class="ax sm">S1</text>
+<text x="586" y="86" class="g sm">S2</text>
+<text x="480" y="232" class="ax sm">E1</text>
+<text x="385" y="156" text-anchor="middle" class="g sm">E2</text>
+<text x="450" y="470" text-anchor="middle" class="g sm">Price rises; quantity falls</text>
+<text x="1270" y="38" text-anchor="middle" font-weight="600">Double shift: D rises, S falls (Polar Inc.)</text>
+<path d="M960 66V380H1580" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="942" y="88" text-anchor="end" class="ax sm">Price</text>
+<text x="1580" y="424" text-anchor="end" class="ax sm">Quantity</text>
+<path d="M1040 120L1480 350" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M1040 350L1480 120" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M1140 120L1580 350" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<path d="M980 329L1380 120" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<path d="M960 235H1260V380" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M960 183H1260" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<circle cx="1260" cy="235" r="8" fill="var(--quiet)" />
+<circle cx="1260" cy="183" r="9" fill="var(--green)" />
+<text x="942" y="247" text-anchor="end" class="ax sm">P1</text>
+<text x="942" y="190" text-anchor="end" class="g sm">P2</text>
+<text x="1260" y="418" text-anchor="middle" class="g sm">Q? (indeterminate)</text>
+<text x="1486" y="370" class="ax sm">D1</text>
+<text x="1592" y="358" class="g sm">D2</text>
+<text x="1492" y="128" class="ax sm">S1</text>
+<text x="1394" y="116" class="g sm">S2</text>
+<text x="1296" y="246" class="ax sm">E1</text>
+<text x="1260" y="154" text-anchor="middle" class="g sm">E2</text>
+<text x="1270" y="470" text-anchor="middle" class="g sm">Price rises; quantity depends on shift sizes</text>
+[phone]
+svg h=420 w=820
+<text x="450" y="34" text-anchor="middle" class="sm" font-weight="600">Polar Inc.: D rises + S falls</text>
+<path d="M150 56V340H750" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="76" text-anchor="end" class="ax sm">Price</text>
+<text x="750" y="382" text-anchor="end" class="ax sm">Quantity</text>
+<path d="M220 98L640 314" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
+<path d="M220 314L640 98" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="8 8" fill="none" />
+<path d="M316 98L736 314" stroke="var(--green)" stroke-width="5" fill="none" />
+<path d="M170 290L544 98" stroke="var(--green)" stroke-width="5" fill="none" />
+<path d="M150 206H430V340" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M150 157H430" stroke="var(--green)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<circle cx="430" cy="206" r="7" fill="var(--quiet)" />
+<circle cx="430" cy="157" r="8" fill="var(--green)" />
+<text x="136" y="216" text-anchor="end" class="ax sm">P1</text>
+<text x="136" y="164" text-anchor="end" class="g sm">P2</text>
+<text x="430" y="382" text-anchor="middle" class="g sm">Q?</text>
+<text x="742" y="322" class="g sm">D2</text>
+<text x="556" y="96" class="g sm">S2</text>
+<text x="450" y="412" text-anchor="middle" class="g sm">Price rises; quantity indeterminate</text>
+table tight Case | Price | Quantity
+- Bear Co. (S falls) | Rises | Falls
+- Polar Inc. (D up, S down) | Rises | Indeterminate
+```
 
 <MultipleChoice id="MCQ-BAR-00424">
 
@@ -132,9 +208,63 @@ $$
 \text{PED} = \frac{-30\%}{20\%} = -1.5
 $$
 
+<Picture name="contract" />
+
 The absolute value, 1.5, is greater than 1, so demand is **elastic**. Total revenue falls from \$200,000 (10,000 × \$20) to \$168,000 (7,000 × \$24). The price increase hurt revenue. Companies whose customers have few alternatives, such as utilities or makers of essential medicines, face inelastic demand and have more pricing power.
 
 Some questions use the **midpoint (arc) method**, which divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Bear Co., the quantity change is -3,000 ÷ 8,500 = -35.3% and the price change is \$4 ÷ \$22 = 18.2%, so PED is about -1.94. Demand is still elastic. Use whichever method the question specifies.
+
+```drawing
+# With elastic demand, volume lost (-$60k) outweighs price gained (+$28k)
+text: Demand curve and revenue-rectangle chart for Bear Co.'s notebooks when price rises 20% from $20 to $24 and quantity drops 30% from 10,000 to 7,000 units (PED = -1.5, elastic; midpoint -1.94). The $4 price increase adds $28,000 on the 7,000 units still sold (green band), while losing 3,000 units at $20 subtracts $60,000 (gray band). Total revenue drops by $32,000, from $200,000 to $168,000.
+svg h=490
+<rect x="180" y="140" width="525" height="240" fill="none" stroke="var(--line)" stroke-width="2" />
+<rect x="180" y="92" width="525" height="48" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<rect x="705" y="140" width="225" height="240" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<path d="M180 44V380H1080" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M510 50L1060 168" stroke="var(--text)" stroke-width="5" fill="none" />
+<circle cx="705" cy="92" r="9" fill="var(--green)" />
+<circle cx="930" cy="140" r="9" fill="var(--text)" />
+<text x="158" y="102" text-anchor="end" class="g">$24</text>
+<text x="158" y="152" text-anchor="end" font-weight="500">$20</text>
+<text x="158" y="272" text-anchor="end" class="ax">$10</text>
+<text x="158" y="392" text-anchor="end" class="ax">$0</text>
+<text x="180" y="424" text-anchor="middle" class="ax">0</text>
+<text x="705" y="424" text-anchor="middle" class="g">7,000</text>
+<text x="930" y="424" text-anchor="middle" font-weight="500">10,000</text>
+<text x="630" y="468" text-anchor="middle" class="ax">Quantity demanded (notebooks)</text>
+<text x="442" y="126" text-anchor="middle" class="g sm">Price gain: +$28k (7k x $4)</text>
+<text x="817" y="250" text-anchor="middle" font-weight="500" class="sm">-$60k</text>
+<text x="817" y="290" text-anchor="middle" class="ax sm">volume loss</text>
+<text x="442" y="268" text-anchor="middle" class="ax sm">Shared revenue: $140k (7k x $20)</text>
+<text x="1032" y="140" font-weight="500" class="sm">D</text>
+<rect x="1130" y="80" width="530" height="300" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1395" y="132" text-anchor="middle" font-weight="600">Elastic demand (|PED| &gt; 1)</text>
+<text x="1395" y="184" text-anchor="middle" class="sm">PED = -30% / +20% = -1.5</text>
+<text x="1395" y="234" text-anchor="middle" class="ax sm">Old revenue: $200,000</text>
+<text x="1395" y="286" text-anchor="middle" class="g sm">Net: +$28k - $60k = -$32k</text>
+<text x="1395" y="338" text-anchor="middle" font-weight="600">New revenue: $168,000</text>
+[phone]
+svg h=420 w=820
+<rect x="150" y="140" width="350" height="220" fill="none" stroke="var(--line)" stroke-width="2" />
+<rect x="150" y="96" width="350" height="44" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<rect x="500" y="140" width="150" height="220" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<path d="M150 48V360H760" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M360 55L745 168" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<circle cx="500" cy="96" r="8" fill="var(--green)" />
+<circle cx="650" cy="140" r="8" fill="var(--text)" />
+<text x="136" y="106" text-anchor="end" class="g sm">$24</text>
+<text x="136" y="150" text-anchor="end" class="sm" font-weight="500">$20</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">$0</text>
+<text x="500" y="400" text-anchor="middle" class="g sm">7k</text>
+<text x="650" y="400" text-anchor="middle" class="sm" font-weight="500">10k</text>
+<text x="325" y="128" text-anchor="middle" class="g sm">+$28k price</text>
+<text x="575" y="246" text-anchor="middle" class="sm" font-weight="500">-$60k</text>
+<text x="575" y="284" text-anchor="middle" class="ax sm">vol.</text>
+<text x="325" y="264" text-anchor="middle" class="ax sm">$140k kept</text>
+eq $200k | + $28k price | - $60k volume | = **$168k**
+small PED = -30% / +20% = -1.5 (elastic: higher price lowers revenue)
+```
 
 <MultipleChoice id="MCQ-BAR-00425">
 
@@ -160,6 +290,8 @@ Two related measures look at other influences on demand. **Cross-price elasticit
 $$
 \text{Cross-Price Elasticity} = \frac{\%\text{ Change in Quantity Demanded of Good A}}{\%\text{ Change in Price of Good B}}
 $$
+
+<Picture name="software-code-sprint" />
 
 A **positive** value means the goods are **substitutes** (for example, competing software products): when B gets more expensive, buyers switch to A. A **negative** value means they are **complements** (for example, printers and ink cartridges): when B gets more expensive, buyers want less of both.
 
@@ -233,6 +365,8 @@ Income rose \$4,000 ÷ \$80,000 = 5%, and quantity rose 600 ÷ 20,000 = 3%, so i
 
 ### Real and Nominal Values {/* #real-and-nominal-values */}
 
+<Picture name="share-price" />
+
 A **nominal** amount is stated in current dollars. A **real** amount removes the effect of inflation so it reflects purchasing power. To find a product's real price, divide the nominal price by the price index (with the base year at 1.00). A product that cost \$100 in the base year and \$110 today, when the price index stands at 1.10, has the same real price as before.
 
 For rates of return, the Fisher equation gives the relationship. The approximate version is easy to use:
@@ -301,6 +435,8 @@ To project a future expense, grow today's cost at the expected inflation rate fo
 
 ### Inflation and the Net Monetary Position {/* #inflation-and-the-net-monetary-position */}
 
+<Picture name="warehouse" />
+
 Inflation does not hit every asset and liability the same way. The difference lies in whether the item is fixed in dollars. **Monetary items** are cash and claims to receive or pay a fixed number of dollars: cash, receivables, payables, and most debt. **Nonmonetary items**, such as inventory, equipment, and land, tend to rise in price along with the general price level, so inflation does not erode their real value in the same way.
 
 Holding a monetary asset during inflation loses purchasing power: the dollars a customer owes buy less when they are collected than when the sale was made. Owing a monetary liability gains purchasing power, because the debt is repaid in cheaper dollars, which is why the table above says inflation benefits borrowers with fixed-rate debt. The overall effect depends on the **net monetary position**:
@@ -333,6 +469,8 @@ Monetary assets are cash and receivables, \$600,000 + \$900,000 = \$1,500,000. M
 ---
 
 ## Interest Rate Risk {/* #interest-rate-risk */}
+
+<Picture name="npv-cash-ladder" />
 
 Interest rates touch almost every financial decision. When rates rise, borrowing costs more, the present value of future cash flows falls, and bond prices fall. When rates fall, the reverse happens.
 
@@ -379,9 +517,62 @@ Duration is a weighted-average time to receive a bond's cash flows, so anything 
 | Lower coupon rate | Longer | Less cash arrives early, so the final principal payment carries more weight |
 | Lower yield | Longer | Distant cash flows are discounted less, so they carry more weight |
 
+<Picture name="city-bond" />
+
 A **zero-coupon bond** pays nothing until maturity, so its Macaulay duration equals its maturity. Any bond that pays coupons has a duration shorter than its maturity, because part of its cash arrives early.
 
 **Example (Kodiak Partners):** Kodiak Partners' treasurer compares two 10-year bonds that both yield 5%. A zero-coupon bond has a Macaulay duration of 10 years, and a bond paying an 8% annual coupon has a duration of about 7.5 years. If rates rise by 1 percentage point, the zero's price falls by about 10 ÷ 1.05 = 9.5%, and the coupon bond's by about 7%. To reduce interest rate risk, the treasurer would favor shorter maturities and higher coupons.
+
+```drawing
+# Longer duration means a steeper inverse price swing when yields move
+text: Bond price sensitivity chart comparing Kodiak Partners' two 10-year bonds yielding 5%. As market yields move from 4% to 6%, bond prices move inversely. The 10-year zero-coupon bond (Macaulay duration 10 years, modified duration 9.5) drops about 9.5% when yields rise 1 point, while the 8% annual coupon bond (duration 7.5 years) drops about 7.1%. A callout shows Kodiak's $2,000,000 portfolio (duration 6): a 0.5% rate rise cuts value by about $60,000 (-3.0%).
+svg h=490
+<path class="gr" d="M180 60H1100M180 140H1100M180 220H1100M180 300H1100M180 380H1100" />
+<path d="M180 220H1100" stroke="var(--text)" stroke-width="2.5" stroke-dasharray="6 6" fill="none" />
+<path d="M640 60V380" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M180 44V380H1100" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="158" y="72" text-anchor="end" class="ax">+10%</text>
+<text x="158" y="152" text-anchor="end" class="ax">+5%</text>
+<text x="158" y="232" text-anchor="end" font-weight="500">0%</text>
+<text x="158" y="312" text-anchor="end" class="ax">-5%</text>
+<text x="158" y="380" text-anchor="end" class="ax">-10%</text>
+<text x="260" y="432" text-anchor="middle" class="ax">4% (-1)</text>
+<text x="640" y="432" text-anchor="middle" font-weight="600">5% (base)</text>
+<text x="1040" y="432" text-anchor="middle" class="ax">6% (+1)</text>
+<text x="640" y="476" text-anchor="middle" class="ax">Market interest rate (yield to maturity)</text>
+<path d="M240 106L640 220L1040 334" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<path d="M240 68L640 220L1040 372" stroke="var(--green)" stroke-width="6.5" fill="none" />
+<circle cx="640" cy="220" r="9" fill="var(--text)" />
+<circle cx="1040" cy="334" r="8" fill="var(--text)" />
+<circle cx="1040" cy="372" r="9" fill="var(--green)" />
+<text x="260" y="64" class="g sm">Zero-coupon (+9.5%)</text>
+<text x="260" y="164" class="ax sm">8% coupon (+7.1%)</text>
+<text x="1126" y="128" font-weight="600" class="sm">$2M portfolio (dur. 6)</text>
+<text x="1126" y="172" class="ax sm">+0.5% rate: -$60,000 (-3%)</text>
+<text x="1126" y="330" font-weight="500">8% coupon (dur. 7.5): -7.1%</text>
+<text x="1126" y="382" class="g">10-yr zero (dur. 10): -9.5%</text>
+[phone]
+svg h=450 w=820
+<path class="gr" d="M150 60H760M150 135H760M150 210H760M150 285H760M150 360H760" />
+<path d="M150 210H760" stroke="var(--text)" stroke-width="2" stroke-dasharray="6 6" fill="none" />
+<path d="M455 60V360" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V360H760" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">+10%</text>
+<text x="136" y="220" text-anchor="end" class="sm" font-weight="500">0%</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">-10%</text>
+<text x="190" y="400" text-anchor="middle" class="ax sm">4%</text>
+<text x="455" y="400" text-anchor="middle" class="sm" font-weight="600">5% base</text>
+<text x="720" y="400" text-anchor="middle" class="ax sm">6%</text>
+<text x="455" y="440" text-anchor="middle" class="ax sm">Market yield</text>
+<path d="M190 104L455 210L720 316" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M190 68L455 210L720 352" stroke="var(--green)" stroke-width="5.5" fill="none" />
+<circle cx="455" cy="210" r="8" fill="var(--text)" />
+<circle cx="720" cy="316" r="7" fill="var(--text)" />
+<circle cx="720" cy="352" r="8" fill="var(--green)" />
+<text x="752" y="102" text-anchor="end" class="g sm">Green: 10-yr zero (-9.5%)</text>
+<text x="752" y="148" text-anchor="end" class="sm" font-weight="500">Black: 8% coupon (-7.1%)</text>
+small Kodiak's $2,000,000 bond portfolio (duration 6) loses about $60,000 (-3%) if rates rise 0.5%
+```
 
 <MultipleChoice id="MCQ-BAR-00432">
 
@@ -431,6 +622,8 @@ Exchange rates affect an entity in three ways. Transaction exposure comes from f
 
 ### Hedging with Forward Contracts {/* #hedging-with-forward-contracts */}
 
+<Picture name="forecast-hedge-shield" />
+
 A **forward contract** fixes an exchange rate today for an exchange on a future date, which removes transaction exposure.
 
 **Example (Grizzly Industries):** Grizzly Industries expects to receive €500,000 from a European customer in 90 days. The spot rate is \$1.10 per euro, and management fears the euro will weaken. Grizzly enters a 90-day forward contract to sell euros at \$1.08.
@@ -439,6 +632,60 @@ A **forward contract** fixes an exchange rate today for an exchange on a future 
 - **With the hedge,** Grizzly receives 500,000 × \$1.08 = **\$540,000** however the euro moves.
 
 The forward protects \$20,000 in this scenario. The trade-off is that if the euro had strengthened, Grizzly would have given up the gain. A hedge buys certainty, not profit.
+
+```drawing
+# A forward locks $540,000, protecting downside while giving up upside
+text: Payoff chart for Grizzly Industries' 500,000 euro receivable due in 90 days across settlement spot rates from $1.04 to $1.14 per euro. Without a hedge, dollar proceeds slope straight up from $520,000 at $1.04 to $570,000 at $1.14. Selling euros forward at $1.08 locks a flat $540,000 at every rate: it saves $20,000 if the euro falls to $1.04 (shaded green), and gives up $30,000 of upside if the euro rises to $1.14 (shaded gray).
+svg h=490
+<polygon points="200,260 584,260 200,380" fill="var(--tint)" opacity="0.75" />
+<polygon points="584,260 1160,80 1160,260" fill="var(--line)" opacity="0.45" />
+<path class="gr" d="M200 80H1160M200 140H1160M200 200H1160M200 260H1160M200 320H1160M200 380H1160" />
+<path d="M584 80V380" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M200 56V380H1160" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="176" y="92" text-anchor="end" class="ax">$570k</text>
+<text x="176" y="152" text-anchor="end" class="ax">$560k</text>
+<text x="176" y="212" text-anchor="end" class="ax">$550k</text>
+<text x="176" y="272" text-anchor="end" class="g">$540k</text>
+<text x="176" y="332" text-anchor="end" class="ax">$530k</text>
+<text x="176" y="382" text-anchor="end" class="ax">$520k</text>
+<text x="200" y="428" text-anchor="start" class="ax">$1.04</text>
+<text x="584" y="428" text-anchor="middle" class="g">$1.08</text>
+<text x="776" y="428" text-anchor="middle" class="ax">$1.10</text>
+<text x="1160" y="428" text-anchor="end" class="ax">$1.14</text>
+<text x="680" y="472" text-anchor="middle" class="ax">Settlement spot rate per euro (forward = $1.08, today = $1.10)</text>
+<path d="M200 380L1160 80" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
+<path d="M200 260H1160" stroke="var(--green)" stroke-width="6.5" fill="none" />
+<circle cx="200" cy="380" r="8" fill="var(--quiet)" />
+<circle cx="200" cy="260" r="9" fill="var(--green)" />
+<circle cx="584" cy="260" r="9" fill="var(--green)" />
+<text x="348" y="316" text-anchor="middle" class="g sm">+$20k protected</text>
+<text x="980" y="220" text-anchor="middle" class="ax sm">Upside forgone (-$30k)</text>
+<text x="1186" y="88" class="ax">Unhedged ($570k at $1.14)</text>
+<text x="1186" y="270" class="g">Forward locked: $540,000</text>
+<text x="1186" y="340" class="ax sm">At $1.04: $540k vs. $520k</text>
+[phone]
+svg h=450 w=820
+<polygon points="150,240 390,240 150,360" fill="var(--tint)" opacity="0.75" />
+<polygon points="390,240 750,60 750,240" fill="var(--line)" opacity="0.45" />
+<path class="gr" d="M150 60H750M150 150H750M150 240H750M150 360H750" />
+<path d="M390 60V360" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V360H750" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">$570k</text>
+<text x="136" y="160" text-anchor="end" class="ax sm">$555k</text>
+<text x="136" y="250" text-anchor="end" class="g sm">$540k</text>
+<text x="136" y="370" text-anchor="end" class="ax sm">$520k</text>
+<text x="150" y="400" text-anchor="middle" class="ax sm">$1.04</text>
+<text x="390" y="400" text-anchor="middle" class="g sm">$1.08</text>
+<text x="750" y="400" text-anchor="middle" class="ax sm">$1.14</text>
+<text x="450" y="440" text-anchor="middle" class="ax sm">90-day spot rate per euro</text>
+<path d="M150 360L750 60" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M150 240H750" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="390" cy="240" r="8" fill="var(--green)" />
+<text x="166" y="198" class="g sm">Forward: $540k flat</text>
+<text x="742" y="218" text-anchor="end" class="ax sm">Upside forgone</text>
+<text x="742" y="330" text-anchor="end" class="ax sm">Dashed: unhedged</text>
+small At $1.04 spot, the $1.08 forward pays $540,000 instead of $520,000 (+$20,000 protected)
+```
 
 For translation exposure, the accounting matters as well. When a foreign subsidiary's functional currency is its local currency, its statements are translated into dollars under ASC 830 using the **current rate method**: assets and liabilities at the current (balance sheet) rate, revenues and expenses at the rates when they occurred (a weighted-average rate in practice), and equity at historical rates. The resulting **translation adjustment** goes to other comprehensive income, not net income. [Foreign Currency Translation](../technical-accounting-combinations-and-reporting/foreign-currency-translation.md) and [Foreign Currency Remeasurement and Consolidation](../technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation.md) cover translation and remeasurement in full.
 
@@ -460,6 +707,8 @@ The forward contract fixes Grizzly's cost at 400,000 × \$1.12 = \$448,000, howe
 </MultipleChoice>
 
 ### Measuring Net Transaction Exposure {/* #measuring-net-transaction-exposure */}
+
+<Picture name="coin-swap" />
 
 A company that both sells and buys in the same foreign currency is not exposed on each side separately. A fall in the currency lowers the dollar value of its receivables but also of its payables, so the two partly offset. What matters is the **net exposure** in each currency:
 
@@ -536,6 +785,8 @@ Opportunity cost is the benefit of the best alternative not chosen. The product 
 
 ### Special Orders and Capacity {/* #special-orders-and-capacity */}
 
+<Picture name="signing" />
+
 A special order is a one-time request from a customer, usually at a price below the regular price. Whether to accept it turns on capacity, because capacity decides whether the order has an opportunity cost.
 
 With **idle capacity**, the order displaces nothing. The relevant costs are the variable costs the order adds and any costs specific to it, such as special packaging or a setup. Fixed overhead that the company incurs anyway is irrelevant, even though it is part of the full cost per unit. Any price above the incremental cost per unit adds to operating income.
@@ -585,6 +836,8 @@ At full capacity, the special order's units replace regular sales, so their lost
 ---
 
 ## Market Influences on Business Strategy {/* #market-influences-on-business-strategy */}
+
+<Picture name="swot-compass-board" />
 
 Market forces shape where a company buys its inputs, what it sells, where it sells, and how lean it must run. The blueprint names four kinds of response.
 
@@ -676,6 +929,29 @@ $$
 \text{Equity Value} = \$32{,}000{,}000 - \$5{,}000{,}000 + \$1{,}000{,}000 = \$28{,}000{,}000
 $$
 
+```drawing
+# Moving from enterprise value to equity value subtracts debt and adds cash
+text: Valuation bridge for Sloth Security's acquisition target. Multiplying $4,000,000 EBITDA by the 8x industry multiple gives $32,000,000 enterprise value (total value to all capital providers). Subtracting $5,000,000 of debt (lenders' prior claim) and adding $1,000,000 of cash leaves $28,000,000 equity value for the target's shareholders.
+[left 56]
+bridge h=370 $
+- (start) dark Enterprise // value (8x) | 32
+- gray Less: // debt | -5
+- green Plus: // cash | +1
+- (total) green Equity // value | 28
+small Amounts in $ millions ($32M EV - $5M debt + $1M cash = $28M equity)
+[right]
+eq $4.0M EBITDA | x 8 multiple | = **$32.0M EV**
+eq $32.0M EV | - $5.0M debt | + $1.0M cash | = **$28.0M equity**
+small Subtract debt because lenders are paid first; add cash because the buyer acquires it with the business
+[phone]
+bridge h=340 $
+- (start) dark EV // (8x) | 32
+- gray Less // debt | -5
+- green Plus // cash | +1
+- (total) green Equity // value | 28
+small Amounts in $ millions: $4.0M EBITDA x 8 = $32.0M EV, minus $5.0M debt plus $1.0M cash = $28.0M equity
+```
+
 <MultipleChoice id="MCQ-BAR-00441">
 
 Grizzly Industries is considering buying all of the shares of a competitor. The competitor has annual revenue of \$20,000,000, EBITDA of \$2,500,000, debt of \$4,000,000, and cash of \$500,000. Comparable companies trade at 7 times EBITDA. Using the comparable multiple, what is the value of the competitor's equity?
@@ -694,6 +970,8 @@ An EBITDA multiple values the business before any financing, so it gives enterpr
 </MultipleChoice>
 
 ### Divestitures {/* #divestitures */}
+
+<Picture name="signpost" />
 
 A **divestiture** (selling a business unit) makes sense when the unit no longer fits the strategy, is underperforming and absorbing resources, must be separated for regulatory reasons, or is worth more to the company as cash that can be redeployed at a higher return.
 

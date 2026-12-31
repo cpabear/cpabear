@@ -11,6 +11,8 @@ Receivables, inventory, and payables hold most of a company's working capital, a
 
 This chapter continues [Working Capital Management](./working-capital-management.md), which measures working capital, compares the conservative, matching, and aggressive strategies, and shows how the [cash conversion cycle](./working-capital-management.md#the-cash-conversion-cycle) turns days of receivables, inventory, and payables into dollars. The blueprint task is the same, at the **Analysis** skill level: "Compare various strategies for managing the working capital of an entity." Here the levers that shorten the cycle (collecting faster, holding less inventory, and paying later) get their prices. The chapter takes receivables, inventory, and payables in turn, including the short-term financing each one can provide and how to compare those sources by their effective rates. An integrated case then weighs six ways to fund a new product line and makes a recommendation, and the chapter closes with a summary, common traps, and practice questions.
 
+<Picture name="working-capital-pipes" />
+
 The examples continue with **Panda Industries**, a distributor of outdoor gear whose full figures are in [Working Capital and How It Is Measured](./working-capital-management.md#working-capital-and-how-it-is-measured). Its sales, all on credit, are \$36,500,000 a year, or \$100,000 a day, and its cost of goods sold is \$25,550,000, or \$70,000 a day. Its contribution margin is 20% of sales, so its variable cost ratio is 80%. On average it carries \$4,500,000 of receivables (45 days of sales), \$6,300,000 of inventory (90 days of cost of goods sold), and \$2,800,000 of accounts payable (40 days), and its current ratio is 2.00 (\$12,000,000 of current assets against \$6,000,000 of current liabilities). Panda follows the matching strategy: equity and long-term debt at 8% finance its fixed assets and permanent current assets, and a bank line finances a seasonal build-up of current assets that peaks at \$4,000,000 in the third quarter and is repaid to zero each first quarter.
 
 ---
@@ -38,6 +40,8 @@ Credit policy has four parts: credit standards (who gets credit), credit terms (
 
 ### Analyzing a Change in Credit Policy {/* #analyzing-a-change-in-credit-policy */}
 
+<Picture name="aging-piles" />
+
 A credit policy change is worth making only if the profit it adds exceeds the costs it adds. The analysis has up to five lines:
 
 1. **Incremental contribution margin**: the change in sales × the contribution margin ratio. Fixed costs do not change.
@@ -50,6 +54,8 @@ Panda's terms are now net 30. Its customers take 45 days on average, and bad deb
 
 - **Proposal A: net 60.** Lengthen terms and accept riskier customers. Sales rise 10% to \$40,150,000, DSO rises to 75 days, bad debts rise to 2% of all sales, and collection costs rise by \$100,000.
 - **Proposal B: 1/10, net 30.** Offer a 1% discount for payment within 10 days. Customers buying 40% of sales take it and pay on day 10; the rest pay in 50 days on average, so DSO falls to 34 days (0.4 × 10 + 0.6 × 50). Sales are unchanged, and bad debts fall to 0.8% of sales.
+
+<Picture name="waiting-bill" />
 
 The supporting figures:
 
@@ -121,6 +127,8 @@ The new terms would free \$800,000 of cash but lower pretax income. A discount p
 
 ### Financing with Receivables: Factoring Versus a Line of Credit {/* #financing-with-receivables-factoring-versus-a-line-of-credit */}
 
+<Picture name="receipts" />
+
 Receivables can raise cash before customers pay. **Pledging** uses them as collateral for a loan; the company keeps the receivables and the credit risk. **Factoring** sells them to a factor, which collects from the customers. **Without recourse**, the factor bears the credit losses; **with recourse**, the seller does. A factor typically charges a fee on the receivables it buys, holds back a reserve against returns and disputes, and charges interest on the cash it advances before customers pay.
 
 Panda needs about \$4,050,000 to carry its receivables and compares two sources.
@@ -134,6 +142,8 @@ Panda needs about \$4,050,000 to carry its receivables and compares two sources.
 | Credit department costs saved | (\$200,000) |
 | Bad debts saved | (\$365,000) |
 | **Net annual cost** | **\$387,500** |
+
+<Picture name="bills" />
 
 The effective annual cost is \$387,500 ÷ \$4,050,000 = **9.57%**. Leaving out the savings would make it look like 23.52%, a common error. The reserve is not a cost; Panda receives it as customers pay.
 
@@ -149,7 +159,37 @@ Banks add other terms that raise the effective rate. Each is handled the same wa
 | Discounted: interest deducted up front, 6% ÷ (1 - 0.06) | 6.38% |
 | Discounted with a 10% compensating balance, 6% ÷ (1 - 0.06 - 0.10) | 7.14% |
 
+<Picture name="cash" />
+
 The line costs 6.67% against 9.57% for factoring, a difference of about \$117,500 a year on \$4,050,000. Factoring could still be the better choice for a company that cannot get a bank line, or that values handing off credit risk and collections, but on cost alone Panda should use the line.
+
+```drawing
+# Factoring savings cut the cost from 23.5% to 9.57%, still above the 6.67% line
+text: Comparison of Panda Industries' two ways to raise $4,050,000 of usable cash. On the left, a bridge builds the net annual cost of factoring without recourse (in thousands): $547.5k factoring fee (1.5% of $36.5M) plus $405.0k interest (10% of $4.05M advance), less $200.0k credit department savings and $365.0k bad debts saved, leaving $387.5k net cost (9.57% effective rate). On the right, effective annual rates across bank loan structures (6.00% base, 6.67% with 10% compensating balance, 7.14% discounted with 10% compensating balance) remain well below factoring's 9.57%.
+[left 55]
+bridge h=370 $
+- (start) dark Fee // (1.5%) | 547.5
+- dark Interest // (10%) | +405.0
+- green Credit // dept | -200.0
+- green Bad // debts | -365.0
+- (total) green Net // cost | 387.5
+small Factoring in $ thousands ($387.5k / $4,050k advance = 9.57%)
+[right]
+columns h=370
+- gray Base // 6% loan | 6.00%
+- green +10% // CB | 6.67%
+- gray Disc. // +10% CB | 7.14%
+- dark Factor // (net) | 9.57%
+small Effective rate = net annual cost / usable funds ($4,050k)
+[phone]
+table tight Factoring component | Annual cost
+- Factoring fee (1.5% x $36.5M) | $547,500
+- Interest (10% x $4.05M) | $405,000
+- Credit department saved | ($200,000)
+- Bad debts saved | ($365,000)
+- (total) Net cost (9.57% eff.) | $387,500
+small Bank line with 10% compensating balance costs 6.67% ($270k / $4.05M), saving $117,500/yr
+```
 
 <MultipleChoice id="MCQ-BAR-00387">
 
@@ -228,6 +268,8 @@ The five Cs separate the questions a credit decision must answer. This customer 
 
 ### Monitoring Receivables: Aging Schedules and Seasonal Sales {/* #monitoring-receivables-aging-schedules-and-seasonal-sales */}
 
+<Picture name="bank" />
+
 Once credit is granted, the credit manager watches how customers pay. DSO sums that up in one number; an **aging schedule** shows the detail by sorting receivables by how long they have been outstanding. Panda's aging schedule at a recent month-end, under its terms of net 30, looks like this:
 
 | Age | Amount | Percent of total |
@@ -290,6 +332,8 @@ Because customers pay in 30 days, the receivables at year-end are the last 30 da
 
 ## Managing Inventory {/* #managing-inventory */}
 
+<Picture name="warehouse" />
+
 Inventory is often the largest and slowest current asset, as it is for Panda. Holding more avoids stockouts and lets the company order in efficient quantities; holding less frees cash and cuts storage, insurance, and obsolescence costs. Three tools manage that balance.
 
 ### Economic Order Quantity {/* #economic-order-quantity */}
@@ -314,9 +358,67 @@ $$
 | **2,000** | **20** | **\$5,000** | **1,000** | **\$5,000** | **\$10,000** |
 | 4,000 | 10 | \$2,500 | 2,000 | \$10,000 | \$12,500 |
 
+<Picture name="eoq-order-cycle" />
+
 At the EOQ, ordering cost equals holding cost. The total cost curve is flat near the minimum, so doubling or halving the order size raises cost by only 25% here. The model assumes steady demand, a constant cost per order, and no quantity discounts.
 
 When a supplier offers a discount for larger orders, the EOQ is no longer the whole answer, because the price now depends on the order size. Compare the price savings with the change in ordering and holding costs. Suppose Panda's tent supplier offers 1% off orders of 4,000 tents or more. The discount saves \$10,000 a year (1% × \$25 × 40,000). The table shows that ordering 4,000 at a time raises ordering and holding costs from \$10,000 to \$12,500, an increase of \$2,500, so the larger orders leave Panda \$7,500 a year ahead. (The lower price also trims the holding cost slightly, because part of it is a percentage of the tent's cost; ignoring that, as here, understates the gain a little.)
+
+```drawing
+# At the 2,000-unit EOQ, ordering cost equals holding cost and total cost bottoms
+text: EOQ total-cost curve for Panda Industries' tents (40,000 annual demand, $250 per order, $5 annual holding cost per unit). Ordering cost falls smoothly from $10,000 at 1,000 units to $2,500 at 4,000 units, while holding cost rises linearly from $2,500 to $10,000. They intersect at the 2,000-unit EOQ ($5,000 each), right below the flat bottom of the U-shaped total-cost curve at $10,000. Doubling the order to 4,000 units raises ordering plus holding cost by only $2,500 (to $12,500), which is why a 1% quantity discount worth $10,000 puts Panda $7,500 ahead.
+svg h=510
+<path class="gr" d="M180 60H1110M180 170H1110M180 280H1110M180 390H1110" />
+<path d="M600 60V390" stroke="var(--green)" stroke-width="2.5" stroke-dasharray="10 8" fill="none" />
+<path d="M180 44V390H1110" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="156" y="72" text-anchor="end" class="ax">$15k</text>
+<text x="156" y="182" text-anchor="end" font-weight="500">$10k</text>
+<text x="156" y="292" text-anchor="end" class="ax">$5k</text>
+<text x="156" y="384" text-anchor="end" class="ax">$0</text>
+<text x="180" y="434" text-anchor="start" class="ax">0</text>
+<text x="390" y="434" text-anchor="middle" class="ax">1,000</text>
+<text x="600" y="434" text-anchor="middle" class="g">2,000 (EOQ)</text>
+<text x="810" y="434" text-anchor="middle" class="ax">3,000</text>
+<text x="1020" y="434" text-anchor="middle" class="ax">4,000</text>
+<text x="645" y="482" text-anchor="middle" class="ax">Order size Q (tents per order)</text>
+<path d="M180 390L1020 170" stroke="var(--text)" stroke-width="4.5" fill="none" />
+<path d="M390 170 Q480 250 600 280 T1020 335" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
+<path d="M390 115 Q495 170 600 170 Q810 170 1020 115" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linecap="round" />
+<circle cx="390" cy="115" r="7" fill="var(--green)" />
+<circle cx="600" cy="170" r="10" fill="var(--green)" />
+<circle cx="1020" cy="115" r="7" fill="var(--green)" />
+<circle cx="600" cy="280" r="9" fill="var(--text)" />
+<text x="600" y="40" text-anchor="middle" class="g sm">EOQ = 2,000 units: $5k + $5k = $10k min</text>
+<text x="390" y="96" text-anchor="middle" class="ax sm">$12.5k</text>
+<text x="1020" y="96" text-anchor="middle" class="ax sm">$12.5k</text>
+<text x="1136" y="122" class="g">Total cost (U-curve)</text>
+<text x="1136" y="182" font-weight="500">Holding cost: (Q/2) x $5</text>
+<text x="1136" y="256" class="ax sm">1% discount at 4,000 tents:</text>
+<text x="1136" y="298" class="g sm">-$10k price + $2.5k cost = -$7.5k</text>
+<text x="1136" y="346" class="ax">Ordering cost: (D/Q) x $250</text>
+[phone]
+svg h=450 w=820
+<path class="gr" d="M150 60H750M150 160H750M150 260H750M150 360H750" />
+<path d="M417 60V360" stroke="var(--green)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M150 44V360H750" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="136" y="70" text-anchor="end" class="ax sm">$15k</text>
+<text x="136" y="170" text-anchor="end" class="sm" font-weight="500">$10k</text>
+<text x="136" y="270" text-anchor="end" class="ax sm">$5k</text>
+<text x="136" y="356" text-anchor="end" class="ax sm">$0</text>
+<text x="283" y="400" text-anchor="middle" class="ax sm">1,000</text>
+<text x="417" y="400" text-anchor="middle" class="g sm">2,000</text>
+<text x="683" y="400" text-anchor="middle" class="ax sm">4,000</text>
+<text x="450" y="440" text-anchor="middle" class="ax sm">Order size Q (tents)</text>
+<path d="M150 360L683 160" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M283 160 Q340 232 417 260 T683 310" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M283 110 Q350 160 417 160 Q550 160 683 110" stroke="var(--green)" stroke-width="6" fill="none" />
+<circle cx="417" cy="160" r="9" fill="var(--green)" />
+<circle cx="417" cy="260" r="8" fill="var(--text)" />
+<text x="417" y="40" text-anchor="middle" class="g sm">EOQ = 2,000 ($10k min)</text>
+<text x="742" y="102" text-anchor="end" class="g sm">Total cost</text>
+<text x="742" y="294" text-anchor="end" class="ax sm">Ordering</text>
+small Ordering ($5k) equals holding ($5k) at EOQ; 1% discount at 4,000 units saves $10k vs. +$2.5k extra cost
+```
 
 <MultipleChoice id="MCQ-BAR-00392">
 
@@ -361,6 +463,8 @@ The holding cost is 25% × \$40 = \$10 a unit, so EOQ = $\sqrt{2 \times 36{,}000
 
 #### How the EOQ Responds to Change {/* #how-the-eoq-responds-to-change */}
 
+<Picture name="packages" />
+
 Because the EOQ is a square root, it moves less than its inputs. Doubling annual demand or the cost per order raises the EOQ by only about 41%, since the square root of 2 is about 1.414, and doubling the holding cost cuts it by about 29%. To double the EOQ, demand or the cost per order must quadruple.
 
 If demand for Panda's tent quadrupled to 160,000 units a year, the EOQ would only double:
@@ -398,6 +502,8 @@ $$
 \text{Reorder point} = \text{Daily usage} \times \text{Lead time in days} + \text{Safety stock}
 $$
 
+<Picture name="open-dock" />
+
 Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days to deliver, so normal demand during the lead time is 800 tents. But demand during those 5 days varies: it is 800 tents 70% of the time, 1,000 tents 20% of the time, and 1,200 tents 10% of the time. **Safety stock** is extra inventory held against that uncertainty. When Panda runs short, it backorders the tents and pays \$2 a unit for rush shipping. With 20 orders a year, each level of safety stock has this annual cost:
 
 | Safety stock | Reorder point | Expected shortage per order | Stockout cost | Holding cost | Total |
@@ -407,6 +513,36 @@ Panda sells tents on 250 days a year, 160 a day, and the supplier takes 5 days t
 | 400 | 1,200 | 0 units | \$0 | \$2,000 | \$2,000 |
 
 With no safety stock, Panda runs 200 short 20% of the time and 400 short 10% of the time, an expected 80 units per order (0.2 × 200 + 0.1 × 400). The best choice is 200 units, for a reorder point of 1,000. Going to 400 would cost \$1,000 more a year to hold and save only \$800 of rush shipping. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. If a stockout meant a lost sale rather than a \$2 rush charge, the cost of running short would be several times higher and the full 400 units would pay.
+
+```drawing
+# Holding 200 units of safety stock minimizes total cost at $1,800 (ROP = 1,000)
+text: Safety stock trade-off for Panda Industries' tents (160 daily usage times 5-day lead time equals 800 normal demand; 20 orders per year, $5 annual holding cost, $2 rush shipping per unit short). Zero safety stock (ROP 800) costs $3,200 in expected stockouts and $0 holding. Adding 200 units (ROP 1,000) minimizes total cost at $1,800 ($1,000 holding plus $800 stockout). Adding another 200 units (ROP 1,200) costs $1,000 more to hold to save only $800 of stockouts, raising total cost to $2,000.
+[left 48]
+stack max=3400 0 safety stock (ROP 800): $3,200
+- dark 3200 $3,200 ;; Stockout cost
+stack max=3400 200 safety stock (ROP 1,000): $1,800 optimal
+- green 1000 $1,000 ;; Holding
+- dark 800 $800 ;; Stockout
+stack max=3400 400 safety stock (ROP 1,200): $2,000
+- gray 2000 $2,000 ;; Holding ($0 stockout)
+small Second 200-unit block costs +$1,000 to hold but saves only $800 in rush shipping
+[right]
+eq 160 / day | x 5 days | + 200 safety | = **1,000 ROP**
+table tight Safety | Holding | Stockout | Total
+- 0 units | $0 | $3,200 | $3,200
+- 200 units | $1,000 | $800 | **$1,800**
+- 400 units | $2,000 | $0 | $2,000
+[phone]
+stack max=3400 0 safety stock (ROP 800): $3,200
+- dark 3200 $3,200 ;; Stockout cost
+stack max=3400 200 safety stock (ROP 1,000): $1,800 best
+- green 1000 $1,000 ;; Holding
+- dark 800 $800 ;; Stockout
+stack max=3400 400 safety stock (ROP 1,200): $2,000
+- gray 2000 $2,000 ;; Holding ($0 stockout)
+eq 160/day x 5d | + 200 safety | = **1,000 ROP**
+small Stop adding safety stock once the next block costs more to hold ($1,000) than it saves ($800)
+```
 
 <MultipleChoice id="MCQ-BAR-00395">
 
@@ -453,6 +589,8 @@ Reorder point = daily usage × lead time in days + safety stock = 60 × 8 + 100 
 ### Just-in-Time {/* #just-in-time */}
 
 **Just-in-time (JIT)** inventory aims to receive goods only as they are needed, so very little is held. It needs reliable suppliers, predictable demand, short lead times, and close information sharing, and it trades lower holding costs for higher ordering costs and more exposure to supply disruptions.
+
+<Picture name="empty-warehouse" />
 
 Panda's main suppliers offer to move to frequent small deliveries. Average inventory would fall by \$2,100,000, cutting DIO from 90 days to 60. Suppliers would raise prices by 0.5%, deliveries and ordering would cost \$60,000 more a year, and Panda expects \$100,000 a year of added stockout costs.
 
@@ -514,6 +652,8 @@ Just-in-time inventory aims to receive goods only as they are needed. It require
 
 The tools above take effort to apply, and a distributor like Panda stocks thousands of items. **ABC analysis** decides where to spend that effort by ranking items by their annual dollar usage, units used a year times unit cost. A few items usually account for most of the money: the A items are often 10-20% of the items but 70-80% of the dollar usage, the C items half or more of the items but a small share of the usage, and the B items fall between.
 
+<Picture name="sorter" />
+
 A items get the tightest control: careful EOQ and safety stock calculations, frequent review, accurate perpetual records, and frequent counts. C items get simple control, such as a **two-bin system**, in which a new order goes out when the first bin is empty and the second bin covers usage until it arrives. C items are often ordered in large quantities with generous safety stock, because holding extra of a cheap item costs little and running out can stop a sale or a production line.
 
 Dollar usage, not unit price, decides the class. Panda's best-selling tent, at \$25 and 40,000 units a year, has a dollar usage of \$1,000,000, an A item. A premium kayak at \$400 that sells 500 units a year has a dollar usage of \$200,000. The kayak costs sixteen times as much as the tent, but it accounts for a fifth as much of Panda's spending, so the tent deserves the closer control.
@@ -563,6 +703,8 @@ ABC analysis matches the effort of control to an item's dollar usage. Tent stake
 
 ### Financing with Inventory {/* #financing-with-inventory */}
 
+<Picture name="city-bond" />
+
 Inventory, like receivables, can secure a loan. Lenders usually advance a smaller share of its value than they do against receivables, because inventory must still be sold before it becomes cash and may fetch much less in a forced sale. The arrangements differ in how much control the lender has over the goods:
 
 | Arrangement | How it works | Typical use |
@@ -611,6 +753,8 @@ The lender advances 75% × \$2,000,000 = \$1,500,000. The annual cost is \$120,0
 
 ## Managing Payables {/* #managing-payables */}
 
+<Picture name="bond" />
+
 Accounts payable is **spontaneous financing**: it grows with purchases without any negotiation. It is also free for a time. If a supplier's terms are 2/10, net 30, paying on day 10 costs nothing extra. After that, skipping the discount means paying 2% more in exchange for 20 more days of credit, which is an expensive loan.
 
 <MultipleChoice id="MCQ-BAR-00403">
@@ -654,6 +798,50 @@ $$
 
 Panda buys \$7,300,000 a year, \$20,000 a day, from its main tent supplier on these terms and now pays on day 30. Taking the discount would save \$146,000 a year (2% × \$7,300,000). To pay on day 10, Panda must pay each day's \$19,600 net amount 20 days sooner, which keeps about \$392,000 more drawn on its bank line (20 × \$19,600). At the line's 6.67% effective rate, that costs \$26,133, so taking the discount adds \$119,867 a year. The rule gives the same answer more quickly: \$146,000 ÷ \$392,000 is the 37.24% cost of skipping the discount, far above the 6.67% cost of borrowing. **Borrow to take the discount whenever the borrowing rate is below the cost of skipping it.**
 
+```drawing
+# Skipping 2/10, net 30 pays 2% for just 20 extra days: 37.24% simple (44.59% eff.)
+text: Timeline and cost comparison for Panda Industries' 2/10, net 30 supplier terms on $7,300,000 of annual purchases ($20,000 per day). Days 0 to 10 provide free trade credit if Panda pays $98 per $100 invoice on day 10. Waiting from day 10 to day 30 buys only 20 extra days of credit at a cost of $2 on $98 (2.041% per 20-day period), which annualizes to 37.24% simple (44.59% compounded). Borrowing $392,000 on Panda's 6.67% bank line costs $26,133 per year to capture $146,000 of discounts, a net annual gain of $119,867.
+svg h=460
+<rect x="80" y="34" width="500" height="104" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="330" y="80" text-anchor="middle" class="g">10 days free credit</text>
+<text x="330" y="120" text-anchor="middle" class="sm">Pay $98 per $100 on day 10</text>
+<rect x="594" y="34" width="1006" height="104" rx="12" fill="var(--line)" stroke="var(--text)" stroke-width="3" />
+<text x="1097" y="80" text-anchor="middle" font-weight="600">20 extra days cost $2 on $98 (2.041% per period)</text>
+<text x="1097" y="120" text-anchor="middle" class="sm">Simple: (2 / 98) x (365 / 20) = 37.24% | Compounded: 44.59%</text>
+<path d="M80 162H1600" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M80 148V176M587 148V176M1600 148V176" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<text x="80" y="216" text-anchor="start" font-weight="500">Day 0 (Invoice)</text>
+<text x="587" y="216" text-anchor="middle" class="g">Day 10 (Last discount day)</text>
+<text x="1600" y="216" text-anchor="end" font-weight="500">Day 30 (Net due: $100)</text>
+<rect x="80" y="272" width="480" height="154" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="320" y="328" text-anchor="middle" font-weight="600">Discounts captured</text>
+<text x="320" y="374" text-anchor="middle" class="g">$146,000 / yr</text>
+<text x="320" y="410" text-anchor="middle" class="ax sm">2% x $7,300,000 purchases</text>
+<rect x="600" y="272" width="480" height="154" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="840" y="328" text-anchor="middle" font-weight="600">Bank line cost (6.67%)</text>
+<text x="840" y="374" text-anchor="middle" class="ax">-$26,133 / yr</text>
+<text x="840" y="410" text-anchor="middle" class="ax sm">20d x $19,600 = $392k drawn</text>
+<rect x="1120" y="272" width="480" height="154" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1360" y="328" text-anchor="middle" class="g">Net annual gain</text>
+<text x="1360" y="374" text-anchor="middle" font-weight="600">+$119,867 / yr</text>
+<text x="1360" y="410" text-anchor="middle" class="sm">6.67% line beats 37.24% cost</text>
+[phone]
+svg h=240 w=820
+<rect x="30" y="24" width="246" height="96" rx="10" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="153" y="64" text-anchor="middle" class="g sm">10d free</text>
+<text x="153" y="102" text-anchor="middle" class="sm">Pay $98</text>
+<rect x="288" y="24" width="502" height="96" rx="10" fill="var(--line)" stroke="var(--text)" stroke-width="2.5" />
+<text x="539" y="64" text-anchor="middle" class="sm" font-weight="600">20 extra days = $2 on $98</text>
+<text x="539" y="102" text-anchor="middle" class="sm">37.24% simple | 44.59% eff.</text>
+<path d="M30 150H790" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M30 138V162M282 138V162M790 138V162" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="30" y="204" text-anchor="start" class="sm" font-weight="500">Day 0</text>
+<text x="282" y="204" text-anchor="middle" class="g sm">Day 10</text>
+<text x="790" y="204" text-anchor="end" class="sm" font-weight="500">Day 30</text>
+eq $146,000 saved | - $26,133 interest | = **+$119,867 net**
+small Borrow on the 6.67% line ($392k extra draw) rather than pay 37.24% to skip the discount
+```
+
 <MultipleChoice id="MCQ-BAR-00404">
 
 A new supplier offers Panda Industries terms of 3/10, net 60 on purchases of about \$2,000,000 a year. Panda's bank line has an effective annual cost of 6.67%. Using the simple (not compounded) formula and a 365-day year, what is the annual cost to Panda of skipping the discount and paying on day 60?
@@ -689,6 +877,8 @@ Sun Bear buys \$20,000 of goods a day. Taking the discount saves 2% × \$7,300,0
 </MultipleChoice>
 
 #### Paying on the Right Day {/* #paying-on-the-right-day */}
+
+<Picture name="calendar" />
 
 Taking a discount does not mean paying as soon as the invoice arrives. The discount is the same on day 2 as on day 10, so paying early within the discount period gains nothing and only puts money out sooner. The same holds without a discount: under terms of net 30, paying on day 20 gives up 10 days of free credit. The rule is to pay on the last day of the discount period when taking the discount, and on the due date when not, never earlier.
 
@@ -793,6 +983,8 @@ Commercial paper is unsecured short-term debt that usually matures in 270 days o
 
 #### Lines of Credit and Revolving Credit Agreements {/* #lines-of-credit-and-revolving-credit-agreements */}
 
+<Picture name="bond-sale" />
+
 Bank borrowing comes in two forms that differ in how firmly the bank is bound. A **line of credit** is an informal understanding: the bank states the most it expects to lend over the coming year, but it is not legally obliged to lend, and it can decline if the borrower's condition or its own changes. A **revolving credit agreement** is a formal commitment: the bank must lend up to the stated amount for the agreement's term, often two or three years, and the borrower may borrow, repay, and borrow again. Because the bank must stand ready to lend, it charges a **commitment fee** on the unused portion, which raises the effective rate, as the 0.5% fee in the table of bank loan terms above showed.
 
 Banks often add a **clean-up period** to a seasonal line: the borrower must pay the balance down to zero for 30 to 60 days each year. The requirement shows that the line is financing seasonal needs, which turn back into cash, rather than permanent ones. Under the matching strategy, Panda's seasonal borrowing falls to zero in the first quarter each year, so it can meet a clean-up requirement easily. Under the [aggressive plan](./working-capital-management.md#comparing-the-three-strategies-at-panda-industries), with \$3,000,000 owed even at the seasonal low, it could not.
@@ -844,6 +1036,8 @@ A clean-up requirement makes the line finance only seasonal needs. Grizzly's bor
 
 ## Integrated Case: Funding Panda's New Product Line {/* #integrated-case-funding-pandas-new-product-line */}
 
+<Picture name="teller" />
+
 Panda plans to add a line of portable stoves that will need \$2,000,000 of additional working capital, permanently, starting next year. The CFO lists six ways to fund it, drawing on the analyses above. Each cost is the annual cost of the source itself; for the internal sources, it excludes the cost of the money tied up, since that is what the comparison is measuring.
 
 | Source | Cash provided | Annual cost | Cost per dollar |
@@ -865,6 +1059,40 @@ The JIT cost is the higher prices (\$127,750), added ordering (\$60,000), and ad
 4. **Risk.** JIT's figures are estimates, and a supplier failure could stop sales. JIT costs \$77,750 a year against \$160,000 for the term loan, so its costs could run \$82,250 a year over the estimate before the loan would have been cheaper.
 
 **Recommendation.** Adopt JIT to fund the stove line, since it is the cheapest source and a permanent one. Arrange the term loan as a fallback in case JIT is delayed or suppliers prove unreliable, and keep the bank line for seasonal needs, as the matching strategy intends. Reject stretching and factoring. The cash discount can be judged on its own merits as a credit policy, where it adds a modest \$15,000 a year.
+
+```drawing
+# JIT is cheapest and matches the permanent need; the term loan is the fallback
+text: Ranked bar chart of Panda Industries' six options to fund $2,000,000 of permanent working capital for its new stove line. From cheapest to costliest per dollar: JIT inventory 3.70% ($2.1M freed, permanent, recommended), Cash discount Proposal B 6.64% ($1.1M, too small alone), Bank line with 10% compensating balance 6.67% ($2.0M, short-term mismatch), Five-year term loan 8.00% ($2.0M, permanent fallback), Factoring without recourse 9.57% ($4.05M, pricier), and Stretching payables to 60 days 18.25% ($1.4M, rejected).
+svg h=460
+<path d="M460 36V428" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="440" y="76" text-anchor="end" class="g sm">JIT inventory ($2.1M)</text>
+<rect x="460" y="46" width="148" height="44" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="626" y="76" class="g sm">3.70% (Permanent: Choose)</text>
+<text x="440" y="142" text-anchor="end" class="ax sm">Cash discount ($1.1M)</text>
+<rect x="460" y="112" width="266" height="44" rx="6" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="744" y="142" class="ax sm">6.64% (Covers only $1.1M)</text>
+<text x="440" y="208" text-anchor="end" class="ax sm">Bank line ($2.0M)</text>
+<rect x="460" y="178" width="267" height="44" rx="6" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="745" y="208" class="ax sm">6.67% (Short-term mismatch)</text>
+<text x="440" y="274" text-anchor="end" font-weight="500" class="sm">5-yr term loan ($2.0M)</text>
+<rect x="460" y="244" width="320" height="44" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="798" y="274" class="g sm">8.00% (Permanent: Fallback)</text>
+<text x="440" y="340" text-anchor="end" class="ax sm">Factoring ($4.05M)</text>
+<rect x="460" y="310" width="383" height="44" rx="6" fill="var(--line)" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="861" y="340" class="ax sm">9.57% (Pricier than loan)</text>
+<text x="440" y="406" text-anchor="end" class="ax sm">Stretch payables ($1.4M)</text>
+<rect x="460" y="376" width="730" height="44" rx="6" fill="var(--line)" stroke="var(--text)" stroke-width="2.5" />
+<text x="1208" y="406" font-weight="500" class="sm">18.25% (Reject: harms terms)</text>
+[phone]
+table tight Source | Cost/yr | Match
+- JIT ($2.1M) | **3.70%** | Permanent (Best)
+- Discount ($1.1M) | 6.64% | Too small alone
+- Bank line ($2.0M) | 6.67% | Short-term risk
+- Term loan ($2.0M) | 8.00% | Permanent fallback
+- Factoring ($4.05M) | 9.57% | Higher cost
+- Stretch ($1.4M) | 18.25% | Reject
+small Matching principle rules out the 6.67% bank line for a permanent $2.0M working capital need
+```
 
 <MultipleChoice id="MCQ-BAR-00412">
 

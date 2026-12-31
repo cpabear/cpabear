@@ -24,6 +24,22 @@ GASB Statement No. 84, *Fiduciary Activities*, sets the test for when an activit
 
 If the government uses the assets for its own programs, or is deeply involved in deciding how they are used, the activity is not fiduciary. It belongs in a governmental or proprietary fund instead.
 
+```drawing
+# GASB 84 fiduciary control-and-benefit test gate
+text: Three-step decision gate under GASB Statement No. 84 to identify a fiduciary activity. Step 1 asks whether the government controls the assets (if no, the activity is not reported by this government). Step 2 asks whether the assets are held for others rather than derived from own-source revenues or own grants, except pass-through conduits (if no, report in a governmental or proprietary fund). Step 3 asks whether the assets are in a qualifying trust or benefit outsiders with no administrative or direct financial involvement (if no, report in a governmental or proprietary fund). Passing all three steps places the activity in a fiduciary fund (trust or custodial).
+stairs
+- Does the government // control the assets? | No > Not reported by // this government
+- Held for others, not // own revenues or gifts? | No > Governmental or // proprietary fund
+- Qualifying trust, or // no admin/fin. role? | No > Governmental or // proprietary fund
+- (end) Fiduciary fund // (trust or custodial)
+[phone]
+fork branch=210
+- Does the government control the assets? | No > Not reported
+- Held for others (not own revenues or gifts)? | No > Gov. or prop. fund
+- Qualifying trust, or no admin/financial role? | No > Gov. or prop. fund
+- (end) Fiduciary fund (trust or custodial)
+```
+
 <MultipleChoice id="MCQ-BAR-00917">
 
 Bear City deposits \$5,000,000 in a separate bank account to pay future retiree health benefits for its own employees. The account is not held in a trust: the city council can redirect the money to other uses by resolution, and the money is not protected from the city's creditors. How should Bear City report the account?
@@ -57,6 +73,17 @@ Fiduciary activities are reported in four fund types, which FAR's [Governmental 
 Older materials often give a scholarship fund as the classic private-purpose trust. Under GASB 84, though, resources a government receives as donations come from voluntary nonexchange transactions, which the fiduciary activity test excludes. A scholarship fund built from gifts is therefore usually reported in a governmental fund instead: a special revenue fund, or a permanent fund when only the earnings may be spent.
 
 Custodial funds replaced the old **agency funds** when GASB 84 took effect (fiscal years beginning after December 15, 2019). The change in name came with a change in reporting. Agency funds reported only assets and offsetting liabilities, with no net position and no operating statement. Custodial funds report net position and a statement of changes in fiduciary net position, like the trust funds.
+
+```drawing
+# Four fiduciary fund types: three qualifying trusts and custodial
+text: Comparison of the four GASB 84 fiduciary fund types. Three require a qualifying trust: Pension and OPEB trust funds (employee retirement and retiree health plans), Investment trust funds (the external participants' portion of a government-operated trust investment pool), and Private-purpose trust funds (other trusts for outsiders such as escheat property, excluding donated scholarship funds). Custodial funds report all other fiduciary activities outside a trust, such as property taxes collected for school districts or conduit pass-through grants, and unlike old agency funds report net position and a statement of changes.
+cards
+- :shield: Pension and OPEB trust ;; Qualifying trust for employee pensions and retiree health plans
+- :landmark: Investment trust ;; External participants' share of a trust investment pool
+- :lock: Private-purpose trust ;; Other trusts for outsiders (such as escheat property; excludes donor gifts)
+- green :wallet: Custodial funds ;; Fiduciary assets outside a trust (tax collections, conduit grants); reports net position
+small All four use the economic resources focus, accrual basis, and fair value for investments
+```
 
 <MultipleChoice id="MCQ-BAR-00918">
 
@@ -96,6 +123,8 @@ GASB 84 excludes from fiduciary activities the assets a government derives from 
 
 ## Measurement Focus and Basis of Accounting {/* #measurement-focus-and-basis-of-accounting */}
 
+<Picture name="scale" />
+
 All fiduciary funds use the **economic resources measurement focus** and the **accrual basis of accounting**, the same as proprietary funds and the government-wide statements. Additions are recognized when earned and deductions when incurred, and investments are generally reported at fair value.
 
 :::warning[Critical Point]
@@ -103,6 +132,50 @@ All fiduciary funds use the **economic resources measurement focus** and the **a
 Fiduciary funds are **never** included in the government-wide financial statements. They appear only in the fiduciary fund statements, which are a separate part of the basic financial statements. If a question asks about the government-wide statement of net position or statement of activities, fiduciary balances are excluded.
 
 :::
+
+```drawing
+# Fiduciary funds stand completely outside the government-wide statements
+text: Architectural diagram showing the boundary between primary government funds and fiduciary funds. Governmental funds (5 types) and proprietary funds (enterprise and internal service funds) roll into the government-wide Statement of Net Position and Statement of Activities. Separated by a hard reporting boundary, fiduciary funds (pension and OPEB trust, investment trust, private-purpose trust, and custodial funds) plus fiduciary component units report only in the two fiduciary fund statements (Statement of Fiduciary Net Position and Statement of Changes in Fiduciary Net Position) using the economic resources focus and accrual basis, and are excluded from the government-wide statements because their resources belong to others.
+svg h=420
+<rect x="20" y="20" width="864" height="380" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="48" y="66" font-weight="600">Primary Government (Own Programs)</text>
+<rect x="48" y="96" width="388" height="106" rx="10" fill="none" stroke="var(--line)" stroke-width="2.5" />
+<text x="242" y="140" text-anchor="middle" class="sm" font-weight="500">Gov. Funds (5)</text>
+<text x="242" y="178" text-anchor="middle" class="ax sm">Modified accrual</text>
+<rect x="464" y="96" width="392" height="106" rx="10" fill="none" stroke="var(--line)" stroke-width="2.5" />
+<text x="660" y="140" text-anchor="middle" class="sm" font-weight="500">Proprietary Funds</text>
+<text x="660" y="178" text-anchor="middle" class="ax sm">Full accrual</text>
+<path d="M242 204V256M660 204V256" stroke="var(--text)" stroke-width="3" fill="none" />
+<path d="M230 242L242 258L254 242M648 242L660 258L672 242" stroke="var(--text)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="48" y="264" width="808" height="110" rx="10" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="452" y="310" text-anchor="middle" font-weight="600">Government-Wide Statements</text>
+<text x="452" y="350" text-anchor="middle" class="ax sm">Net Position &amp; Activities (full accrual)</text>
+<path d="M920 20V400" stroke="var(--green)" stroke-width="3.5" stroke-dasharray="12 10" fill="none" />
+<rect x="956" y="20" width="704" height="380" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="988" y="66" class="g" fill="var(--green)" font-weight="600">Fiduciary Activities (For Others)</text>
+<text x="988" y="114" class="sm">4 Fund Types + Fiduciary CUs</text>
+<text x="988" y="156" class="ax sm">Full accrual; fair value</text>
+<path d="M1308 176V228" stroke="var(--green)" stroke-width="3.5" fill="none" />
+<path d="M1296 214L1308 230L1320 214" stroke="var(--green)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="988" y="236" width="640" height="138" rx="10" fill="none" stroke="var(--green)" stroke-width="2.5" />
+<text x="1308" y="280" text-anchor="middle" class="sm" font-weight="600">Fiduciary Statements ONLY</text>
+<text x="1308" y="318" text-anchor="middle" class="ax sm">Net Position &amp; Changes (Add./Ded.)</text>
+<text x="1308" y="354" text-anchor="middle" class="g sm" fill="var(--green)">NEVER in Government-Wide</text>
+[phone]
+svg h=500 w=820
+<rect x="16" y="14" width="788" height="200" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="40" y="56" font-weight="600">Primary Government Funds</text>
+<text x="40" y="100" class="sm">Governmental (5) + Proprietary funds</text>
+<text x="40" y="142" class="sm">Roll into Government-Wide Statements</text>
+<text x="40" y="184" class="ax sm">Support the government's own programs</text>
+<path d="M16 236H804" stroke="var(--green)" stroke-width="3" stroke-dasharray="10 8" fill="none" />
+<rect x="16" y="260" width="788" height="224" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="40" y="302" class="g" fill="var(--green)" font-weight="600">Fiduciary Funds &amp; Fiduciary CUs</text>
+<text x="40" y="346" class="sm">Full accrual; fair value</text>
+<text x="40" y="388" class="sm">Net Position &amp; Changes (Add./Ded.)</text>
+<text x="40" y="434" class="g sm" fill="var(--green)">Excluded from Government-Wide</text>
+<text x="40" y="468" class="ax sm">Held for beneficiaries, not the govt.</text>
+```
 
 <MultipleChoice id="MCQ-BAR-00920">
 
@@ -141,6 +214,8 @@ The statements use their own vocabulary. Inflows are **additions**, not revenues
 | Fiduciary net position | **Net position** | Restricted for pensions, restricted for OPEB, or restricted for individuals, organizations, and other governments |
 | Changes in fiduciary net position | **Additions** | Employer and employee contributions, net investment income (including changes in fair value), other additions |
 | Changes in fiduciary net position | **Deductions** | Benefit payments, refunds of contributions, administrative expenses |
+
+<Picture name="four-envelopes" />
 
 The statement of changes ends with the net increase (decrease) in fiduciary net position, then adds it to beginning net position to reach ending net position. Ending net position must equal net position on the statement of fiduciary net position.
 
@@ -253,6 +328,29 @@ Net position is assets less liabilities. Assets are \$450,000 + \$18,600,000 + \
 
 The two statements tie: \$44,900,000 + \$6,200,000 = \$51,100,000, which equals total assets of \$51,650,000 less total liabilities of \$550,000. Checking that tie is the fastest way to catch an error on an exam simulation.
 
+```drawing
+# Bear City Pension Trust Fund: $44.9M beginning to $51.1M ending net position
+text: Waterfall bridge of Bear City Employees' Pension Trust Fund fiduciary net position for the year ended June 30, 20X7 (in thousands of dollars). Starting from $44,900k beginning net position, additions include $3,600k of employer contributions, $1,800k of employee contributions, and $4,200k of net investment income (total additions of $9,600k). Deductions remove $3,100k of benefit payments ($2,900k) and refunds ($200k) and $300k of administrative expenses (total deductions of $3,400k), leaving a $6,200k net increase and $51,100k ending net position restricted for pensions, tying to $51,650k assets minus $550k liabilities.
+bridge h=440 $
+- (start) Beginning // net position | 44,900
+- green Employer // contrib. | +3,600
+- green Employee // contrib. | +1,800
+- green Net invest. // income | +4,200
+- dark Benefits & // refunds | -3,100
+- dark Admin. // expenses | -300
+- (total) green Ending // net position | 51,100
+small Amounts in thousands ($k); ties to Statement of Fiduciary Net Position ($51,650k assets - $550k liabilities)
+[phone]
+table Bear City Pension Trust Fund ($k) | Amount
+- Beginning net position | $44,900
+- Add: Employer contributions | +3,600
+- Add: Employee contributions | +1,800
+- Add: Net investment income | +4,200
+- Less: Benefit payments & refunds | (3,100)
+- Less: Administrative expenses | (300)
+- (double) Ending net position restricted | $51,100
+```
+
 <MultipleChoice id="MCQ-BAR-00923">
 
 Grizzly County's employees' pension trust fund reports the following for its fiscal year ended June 30, Year 2:
@@ -284,6 +382,8 @@ Additions are \$5,000,000 + \$2,400,000 + \$1,800,000 + \$2,700,000 = \$11,900,0
 </MultipleChoice>
 
 #### Investment Expense and Administrative Expense {/* #investment-expense-and-administrative-expense */}
+
+<Picture name="pension-nest-egg" />
 
 A pension plan pays two kinds of costs, and the statement of changes reports them in different places. **Investment expense** is the cost of earning investment income: fees paid to investment managers and custodians, and other investment costs that can be separated from the plan's other costs. It is not a deduction. GASB Statement No. 67 reports it within additions, as a separately displayed reduction of investment income, so net investment income is the change in the fair value of investments plus interest, dividends, and other investment income, less investment expense. **Administrative expense** covers the cost of running the plan itself, such as staff salaries, actuarial and audit fees, and office costs. It is a deduction, reported with benefit payments and refunds.
 
@@ -384,9 +484,13 @@ When the fund pays in July, it debits benefits payable and credits cash, with no
 
 ### The Plan's Net Pension Liability {/* #the-plans-net-pension-liability */}
 
+<Picture name="retired" />
+
 The pension trust fund's statements show what the plan owns and what it owes now, such as benefits already due. They do not show a liability for the benefits members have earned that will be paid in the future. That obligation is measured actuarially as the **total pension liability**: the present value of projected benefit payments attributable to members' past service. The plan's **fiduciary net position**, from its statement of fiduciary net position, is what it has set aside to pay those benefits. The total pension liability less the fiduciary net position is the **net pension liability**.
 
 Under GASB Statement No. 67, a single-employer or cost-sharing plan reports the net pension liability in its notes, not on the face of its statements. The notes show the total pension liability, the fiduciary net position, the net pension liability, and the fiduciary net position as a percentage of the total pension liability. For example, if Bear City's plan, with fiduciary net position of \$51,100,000, has a total pension liability of \$70,000,000, the notes report a net pension liability of \$18,900,000, and fiduciary net position is 73% of the total pension liability (\$51,100,000 / \$70,000,000).
+
+<Picture name="piggybank" />
 
 A single-employer plan also presents 10-year schedules as RSI: changes in the net pension liability; its components and related ratios, including the net pension liability as a percentage of covered payroll; actual contributions compared with actuarially determined contributions, when those are calculated; and the annual money-weighted rate of return on plan investments, net of investment expense. The net pension liability itself is reported by Bear City as employer, in its government-wide statements.
 
@@ -463,11 +567,15 @@ Under GASB 84, a fiduciary fund recognizes a liability to its beneficiaries when
 
 ### Special Assessment Debt {/* #special-assessment-debt */}
 
+<Picture name="government" />
+
 Governments sometimes build improvements, such as sidewalks or sewer lines, that benefit a limited group of property owners, and finance them with **special assessment bonds** repaid from assessments levied on those owners. Under GASB Statement No. 6, how the debt is reported depends on whether the government is **obligated in some manner** for it.
 
 A government is obligated in some manner unless one of two things is true: it is prohibited (by constitution, statute, ordinance, or contract) from assuming the debt if property owners default, or it is not legally liable for the debt and has given no indication that it will or may honor the debt in a default. When it is obligated in some manner, the debt is treated as its own: it reports the liability with its other long-term debt in the government-wide statements and accounts for the debt service in a debt service fund.
 
 When the government is not obligated in any manner, it acts only as an agent for the property owners and the bondholders. It collects the assessments and pays the bondholders through a **custodial fund**, and it reports no liability for the debt. The notes disclose the amount of the debt and the fact that the government is not liable for it. The construction itself is reported like the government's other capital projects, usually in a capital projects fund, where the source of the money is described as a contribution from property owners rather than bond proceeds.
+
+<Picture name="statehouse" />
 
 For example, Bear City issues \$2,000,000 of special assessment bonds to pave streets in a new subdivision, and city law prohibits it from paying the bonds if owners default. The city reports no liability for the bonds, collects the assessments and pays the bondholders through a custodial fund, and reports the \$2,000,000 in a capital projects fund as a contribution from property owners.
 
@@ -529,6 +637,8 @@ Fiduciary funds report resources a government holds for others. The pension plan
 
 ### Pass-Through Grants {/* #pass-through-grants */}
 
+<Picture name="city-safety-hub" />
+
 A **pass-through grant** is one a government receives and then passes to, or spends on behalf of, a secondary recipient, such as a state grant that a city passes on to a library district. GASB Statement No. 24 decides how the city reports it by asking whether the city is involved in the program beyond handing over the cash.
 
 | Type of involvement | Examples |
@@ -537,6 +647,8 @@ A **pass-through grant** is one a government receives and then passes to, or spe
 | **Direct financial involvement** | Paying some program costs under a matching requirement; being liable for disallowed costs |
 
 If the city has either kind of involvement, the grant is its own: it recognizes the grant as revenue and the payments to the secondary recipient as expenditures (expenses in a proprietary fund), usually in a special revenue fund. If it has neither, it is only a **cash conduit**. The grant is then a fiduciary activity, reported as additions and deductions in a custodial fund.
+
+<Picture name="forecast-hedge-shield" />
 
 For example, Bear City receives a \$1,000,000 state grant for the Bear Valley Library District, an independent government that the state has already selected. The city must forward the money within 30 days, does not monitor how the district spends it, and is not liable if the state later disallows any costs. The city is a cash conduit, so it reports \$1,000,000 of additions and \$1,000,000 of deductions in a custodial fund. Had the city chosen the district from several applicants, or been liable to the state for disallowed costs, it would report \$1,000,000 of grant revenue and \$1,000,000 of expenditures in a special revenue fund.
 

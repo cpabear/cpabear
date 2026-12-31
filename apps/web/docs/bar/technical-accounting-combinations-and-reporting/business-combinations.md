@@ -26,6 +26,8 @@ Three principles run through all four steps. First, the acquisition method is th
 
 ## Business or Asset Acquisition? {/* #business-or-asset-acquisition */}
 
+<Picture name="handover" />
+
 ASC 805 applies only when the acquired set of assets and activities is a **business**. If it is not, the transaction is an **asset acquisition**, and the accounting changes in important ways.
 
 The analysis starts with a required **screen test**. If **substantially all** of the fair value of the gross assets acquired is concentrated in a **single identifiable asset or a group of similar identifiable assets** (one building, or a portfolio of similar leases), the set is not a business. If the screen is not met, the set is a business only if it includes, at a minimum, an **input and a substantive process** that together significantly contribute to the ability to create outputs.
@@ -96,6 +98,8 @@ The screen test is applied first. The building's \$19,400,000 is 97% of the \$20
 
 ## Identifying the Acquirer and the Acquisition Date {/* #identifying-the-acquirer-and-the-acquisition-date */}
 
+<Picture name="two-shops" />
+
 The **acquirer** is the entity that obtains control. When the deal is paid for in cash or other assets, or by taking on liabilities, the entity that pays is usually the acquirer. When the deal is done mainly by exchanging shares, the acquirer is usually the entity that issues them, but not always. The acquirer weighs factors such as which group of former owners holds the larger share of the combined entity's voting rights, which group controls the board and senior management, which entity is significantly larger, and which entity paid a premium. If the entity that issues shares turns out not to be the acquirer, the deal is a **reverse acquisition**: the legal acquiree is the acquirer for accounting purposes.
 
 **Change for 2027 (ASU 2025-03).** Before ASU 2025-03, when the legal acquiree was a variable interest entity (VIE), its primary beneficiary was always treated as the acquirer. Under ASU 2025-03, when the deal is done mainly by exchanging equity interests and the legal acquiree is a VIE that meets the definition of a business, the entity applies the same acquirer factors described above. More of these deals will therefore be accounted for as reverse acquisitions, just as with entities consolidated under the voting interest model. ASU 2025-03 is effective for annual periods beginning after December 15, 2026, applies prospectively to acquisitions after adoption, and is eligible for testing starting January 1, 2027.
@@ -139,6 +143,8 @@ The acquisition date is the date the acquirer obtains control, usually the closi
 ---
 
 ## Recognizing Identifiable Assets and Liabilities {/* #recognizing-identifiable-assets-and-liabilities */}
+
+<Picture name="scale" />
 
 On the acquisition date, the acquirer recognizes all identifiable assets acquired and liabilities assumed, generally at fair value, even items the acquiree never recorded. A few items, such as income taxes, employee benefits, and leases, follow their own standards instead of fair value. Contract assets and contract liabilities from the acquiree's revenue contracts are one such exception: the acquirer measures them under ASC 606 as if it had originated the contracts itself (ASU 2021-08).
 
@@ -196,6 +202,8 @@ The acquirer generally measures assets acquired and liabilities assumed at fair 
 
 ### Reacquired Rights {/* #reacquired-rights */}
 
+<Picture name="patent-seal-vault" />
+
 Sometimes the acquiree holds a right that the acquirer itself granted before the combination, such as a franchise, a license to use the acquirer's trade name, or a technology license. Once the deal closes, the acquirer has bought that right back. It recognizes the **reacquired right** as an intangible asset separately from goodwill, under two rules that differ from those for other intangibles. The right is measured on the basis of the **remaining contractual term** of the contract, without the renewals that market participants would expect, so it is an exception to fair value measurement. And it is amortized over that same remaining contractual term. If the contract's terms are favorable or unfavorable compared with current market terms, the acquirer also recognizes a gain or loss on settling that preexisting relationship, separately from the business combination.
 
 Suppose Bear Co. had granted Polar Inc. a franchise to run Bear-branded stores in Canada, with four years left on the agreement. Polar has renewed the franchise twice and expects to renew it again. When Bear Co. acquires Polar, the franchise right is worth \$400,000 based on the four remaining years, and the agreement's terms are at market. Bear Co. records a \$400,000 reacquired right and amortizes it at \$100,000 a year over the four years, however likely a renewal is.
@@ -218,6 +226,8 @@ Panda is buying back a right it granted to Sun Bear, so it recognizes a reacquir
 </MultipleChoice>
 
 ### Defensive Intangible Assets {/* #defensive-intangible-assets */}
+
+<Picture name="pension-nest-egg" />
 
 An acquirer may buy an intangible asset it has no plan to use, such as a competitor's brand that it will retire so that customers turn to its own. The acquisition method still recognizes the asset, at a fair value based on how market participants would use it, not on the acquirer's own plans. Recording the brand at zero, or writing it off on the acquisition date, would ignore what the acquirer paid for: keeping the brand out of competitors' hands has value.
 
@@ -243,6 +253,8 @@ The acquisition method measures each acquired asset at fair value based on its u
 </MultipleChoice>
 
 ### Contingencies and Indemnification Assets {/* #contingencies-and-indemnification-assets */}
+
+<Picture name="self-appraisal" />
 
 An acquiree's contingencies, such as a pending lawsuit or a warranty dispute, follow their own recognition rule. If the acquisition-date fair value of an asset or liability arising from a contingency can be determined during the measurement period, the acquirer recognizes it at that fair value. This can put on the balance sheet a liability that ASC 450 would not accrue, such as a lawsuit whose loss is only reasonably possible, because the fair value reflects the chance of losing. If the fair value cannot be determined, the acquirer recognizes the item only if it is probable that the asset existed or the liability had been incurred at the acquisition date and the amount can be reasonably estimated. Otherwise nothing is recognized at the acquisition date, and the contingency is accounted for afterward under ASC 450.
 
@@ -285,6 +297,8 @@ A contingency whose fair value cannot be determined is recognized at the acquisi
 </MultipleChoice>
 
 ### Deferred Income Taxes {/* #deferred-income-taxes */}
+
+<Picture name="stamp" />
 
 Income taxes are one of the items that follow their own standard rather than fair value. The acquirer records the acquiree's assets and liabilities at fair value, but their tax bases are set by the tax law. When the acquirer buys the acquiree's shares, the tax bases usually carry over unchanged, so marking an asset up to fair value creates a taxable temporary difference. ASC 805-740 requires the acquirer to recognize deferred tax liabilities and assets for these differences at the acquisition date, measured at the enacted tax rate, as part of the identifiable net assets. Because goodwill is the residual, a deferred tax liability raises goodwill by the same amount.
 
@@ -344,6 +358,8 @@ The consideration transferred is the acquisition-date fair value of what Panda g
 
 ### Example: Bear Co. Acquires Cub Entertainment {/* #example-bear-co-acquires-cub-entertainment */}
 
+<Picture name="tilted-scale" />
+
 On July 1, Bear Co. acquires 100% of Cub Entertainment. Bear Co. pays \$500,000 in cash, issues 20,000 shares of its \$1 par common stock with a fair value of \$30 per share, and agrees to an earn-out payable if Cub's revenue exceeds a target, with a fair value of \$80,000. Bear Co. also pays its investment bank \$45,000 in advisory fees.
 
 $$
@@ -356,6 +372,33 @@ The \$45,000 fee is excluded and expensed:
 Jul 1
 Dr. Acquisition Expense[x] 45,000
 Cr. Cash[a] 45,000
+```
+
+```drawing
+# What enters consideration transferred, and where deal costs go
+text: Bear Co.'s acquisition of Cub Entertainment. Consideration transferred totals $1,180,000, made up of $500,000 cash, $600,000 fair value of 20,000 shares issued, and an $80,000 earn-out liability. Transaction costs stay out of consideration: the $45,000 advisory fee is expensed as incurred, stock issuance costs reduce APIC, and debt issuance costs reduce the carrying amount of the debt.
+[left 52]
+stack max=1180000 Consideration transferred: $1,180,000
+- gray 500000 $500k ;; Cash
+- dark 600000 $600k ;; 20,000 shares
+- green 80000
+small Earn-out at acquisition-date fair value: $80,000
+eq $500k | + $600k | + $80k | = **$1,180k**
+[right]
+table Cost type | Accounting treatment
+- Advisory & legal fees ;; ($45,000 here) | Expensed as incurred
+- Stock issuance costs | Reduce APIC
+- Debt issuance costs | Reduce debt carrying value
+small None of these costs enter consideration transferred or goodwill
+[phone]
+stack max=1180000 Consideration transferred: $1,180,000
+- gray 500000 $500k ;; Cash
+- dark 600000 $600k ;; 20,000 shares ($30 FV)
+- green 80000 $80k ;; Earn-out (FV)
+table Cost type | Treatment
+- Advisory & legal ($45k) | Expense
+- Stock issue costs | Reduce APIC
+- Debt issue costs | Reduce debt
 ```
 
 <MultipleChoice id="MCQ-BAR-00608">
@@ -382,6 +425,8 @@ Not everything the acquirer pays at or after the closing is paid for the busines
 **Payments to sellers who stay on.** When the former owners become employees, the agreement may promise them more money later. If a contingent payment is automatically forfeited when the seller's employment ends, it is compensation for services after the combination, expensed in the postcombination period, and not contingent consideration. When the payments are not tied to continued employment, other factors decide, such as whether the sellers' pay is otherwise reasonable.
 
 **Replacement share-based awards.** When the acquirer is obligated to replace the acquiree's employee awards with its own, part of the replacement is consideration and part is compensation. The part included in the consideration transferred is the fair-value-based measure of the acquiree's award times the ratio of the precombination service completed to the greater of the total service period (before and after the combination) and the award's original service period. The rest of the replacement award's value, including any excess of its value over the acquiree award's value, is compensation cost after the combination.
+
+<Picture name="two-books" />
 
 Suppose Bear Co.'s acquisition of Sloth Security obligates it to replace Sloth's fully vested employee options, worth \$200,000, with fully vested Bear Co. options worth \$230,000. All of the service was rendered before the combination, so \$200,000 is part of the consideration transferred, and the \$30,000 excess is compensation expense recognized immediately after the combination.
 
@@ -465,6 +510,8 @@ Goodwill is the consideration transferred less the fair value of the identifiabl
 
 ### Pushdown Accounting {/* #pushdown-accounting */}
 
+<Picture name="shareholders" />
+
 The acquisition method gives the acquiree's assets and liabilities new values in the acquirer's consolidated statements. The acquiree often keeps issuing its own financial statements as well, for its lenders or other investors. When an acquirer obtains control, the acquiree may elect **pushdown accounting**, which carries the acquirer's new basis into the acquiree's separate statements. The election can be made for each change-in-control event, in the reporting period in which the event occurs. An acquiree that does not elect it then may elect it later for its most recent change-in-control event, as a change in accounting principle, and once pushdown accounting is applied to an event, the choice is irrevocable.
 
 Under pushdown accounting, the acquiree's separate statements show its identifiable assets and liabilities at the amounts the acquirer recognized, and they include the goodwill the acquirer recognized. Two items do not follow the acquirer's books. A bargain purchase gain is not recognized in the acquiree's income statement; the acquiree records it as an adjustment to additional paid-in capital instead. And debt the acquirer took on to buy the acquiree appears in the acquiree's statements only if the acquiree itself is obligated on it under other standards, for example as a joint borrower.
@@ -509,6 +556,8 @@ Pushdown accounting carries the acquirer's new basis into the acquiree's separat
 
 ## Bargain Purchase {/* #bargain-purchase */}
 
+<Picture name="calculator-tape" />
+
 A **bargain purchase** occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI (and of any previously held interest). It can happen in a forced or distressed sale, but it can also signal a mistake in the valuation. So before recognizing a gain, the acquirer must **reassess** whether it has identified every asset and liability and must review the procedures it used to measure them. If an excess remains after that review, it is recognized as a **gain in earnings** on the acquisition date and attributed to the acquirer.
 
 ### Example: Bear Co. Acquires Sloth Security {/* #example-bear-co-acquires-sloth-security */}
@@ -521,6 +570,36 @@ Dr. Identifiable Assets[a] 560,000
 Cr. Liabilities Assumed[l] 100,000
 Cr. Cash[a] 400,000
 Cr. Gain on Bargain Purchase[g] 60,000
+```
+
+```drawing
+# Goodwill vs. bargain purchase: price compared with net assets
+text: Side-by-side waterfall comparison of Bear Co.'s two 100% acquisitions. For Cub Entertainment, $1,180,000 consideration transferred less $1,050,000 fair value of identifiable net assets produces $130,000 of goodwill (an asset). For Sloth Security, $460,000 fair value of identifiable net assets less $400,000 cash paid produces a $60,000 bargain purchase gain in earnings after reassessment.
+[left 50]
+cap Cub Entertainment (Goodwill)
+bridge h=360 $
+- (start) Price paid | 1180000
+- Net assets // at FV | -1050000
+- (total) green Goodwill // (asset) | 130000
+small Price exceeds identifiable net assets: record goodwill
+[right]
+cap Sloth Security (Bargain purchase)
+bridge h=360 $
+- (start) Net assets // at FV | 460000
+- Cash paid | -400000
+- (total) green Bargain // gain | 60000
+small Reassess first; remaining excess is a gain in earnings
+[phone]
+cap Cub Entertainment (Goodwill)
+bridge h=320 $
+- (start) Price | 1180000
+- Net assets | -1050000
+- (total) green Goodwill | 130000
+cap Sloth Security (Bargain purchase)
+bridge h=320 $
+- (start) Net assets | 460000
+- Cash paid | -400000
+- (total) green Gain | 60000
 ```
 
 <MultipleChoice id="MCQ-BAR-00614">
@@ -567,6 +646,8 @@ U.S. GAAP requires the NCI to be measured at its **acquisition-date fair value**
 
 ### Example: Bear Co. Acquires 80% of Grizzly Inc. {/* #example-bear-co-acquires-80-of-grizzly-inc */}
 
+<Picture name="equal-shares" />
+
 On January 1, Bear Co. pays \$720,000 in cash for 80% of Grizzly Inc. Grizzly's identifiable assets have a fair value of \$1,100,000 and its liabilities \$250,000, so its identifiable net assets are \$850,000. The fair value of the 20% NCI is \$175,000.
 
 $$
@@ -609,6 +690,8 @@ Sometimes the acquirer already owns part of the acquiree, often as an equity met
 
 ### Example: Bear Co. Gains Control of Sun Bear Sporting {/* #example-bear-co-gains-control-of-sun-bear-sporting */}
 
+<Picture name="unequal-shares" />
+
 Bear Co. owns 30% of Sun Bear Sporting, accounted for by the equity method at a carrying amount of \$260,000. On July 1, it pays \$560,000 in cash for another 50%, bringing its stake to 80%. On that date, the 30% interest has a fair value of \$330,000, the 20% NCI has a fair value of \$220,000, and Sun Bear's identifiable assets and liabilities have fair values of \$1,250,000 and \$300,000, for identifiable net assets of \$950,000.
 
 First, Bear Co. remeasures the old interest, and the \$70,000 increase (\$330,000 - \$260,000) is a gain:
@@ -638,6 +721,43 @@ Cr. Noncontrolling Interest[e] 220,000
 ```
 
 The trap is to plug the old interest in at its \$260,000 carrying amount. That would understate goodwill by \$70,000 and leave out the gain.
+
+```drawing
+# Step acquisition: remeasure the old 30%, then measure goodwill
+text: Two-step diagram for Bear Co.'s step acquisition of Sun Bear Sporting. Step 1 remeasures Bear's existing 30% equity method stake from its $260,000 carrying amount to its $330,000 fair value, producing a $70,000 gain in earnings. Step 2 compares the $1,110,000 total fair value ($560,000 cash for 50%, $330,000 remeasured 30%, and $220,000 fair value of the 20% NCI) with $950,000 fair value of identifiable net assets, leaving $160,000 of goodwill.
+[left 40]
+cap Step 1: Remeasure old 30%
+bridge h=360 $
+- (start) Carrying // amount | 260000
+- green Gain in // earnings | +70000
+- (total) dark Fair value // (30%) | 330000
+small Never plug carrying amount into goodwill
+[right]
+cap Step 2: Total fair value ($1,110k) vs. net assets ($950k)
+stack max=1150000 Total business fair value: $1,110,000
+- dark 560000 $560k ;; Cash (50%)
+- gray 330000 $330k ;; Prior 30%
+- gray 220000 $220k ;; NCI
+stack max=1150000 Identifiable net assets + goodwill
+- dark 950000 $950k ;; Identifiable net assets at FV
+- green 160000
+small Goodwill residual: $160,000 ($1,110,000 - $950,000)
+eq $560k + $330k + $220k | - $950k | = **$160k goodwill**
+[phone]
+cap Step 1: Remeasure old 30% stake
+bridge h=310 $
+- (start) Carrying | 260000
+- green Gain (NI) | +70000
+- (total) dark Fair value | 330000
+cap Step 2: Measure goodwill
+stack max=1150000 Total fair value: $1,110,000
+- dark 560000 $560k ;; Cash (50%)
+- gray 330000 $330k ;; Prior 30% FV
+- gray 220000 $220k ;; NCI 20% FV
+stack max=1150000 Allocation: $950k net assets + $160k goodwill
+- dark 950000 $950k ;; Identifiable net assets
+- green 160000 $160k ;; Goodwill
+```
 
 <MultipleChoice id="MCQ-BAR-00617">
 
@@ -679,6 +799,8 @@ Changes in the fair value of contingent consideration after the acquisition date
 
 ### Example: Bear Co. Acquires Panda Industries with an Earn-Out {/* #example-bear-co-acquires-panda-industries-with-an-earn-out */}
 
+<Picture name="safe" />
+
 On January 1, Bear Co. acquires 100% of Panda Industries for \$300,000 in cash plus an earn-out of \$75,000 payable if Panda meets revenue targets within two years. The earn-out's acquisition-date fair value is \$50,000. Panda's identifiable assets have a fair value of \$410,000 and its liabilities \$100,000, for identifiable net assets of \$310,000. Total consideration is \$350,000, so goodwill is \$40,000.
 
 ```journal
@@ -705,6 +827,34 @@ Year 2
 Dr. Contingent Consideration Liability[l] 65,000
 Dr. Loss on Contingent Consideration[lo] 10,000
 Cr. Cash[a] 75,000
+```
+
+```drawing
+# Liability earn-out changes hit earnings, never goodwill
+text: Bear Co.'s acquisition of Panda Industries with a $75,000 cash earn-out (liability-classified). On Jan 1, the earn-out is recorded at its $50,000 fair value, locking goodwill at $40,000. On Dec 31, Year 1, the liability rises to $65,000, creating a $15,000 loss in earnings. In Year 2, Panda hits the target and Bear pays $75,000, creating a $10,000 loss in earnings. Goodwill remains $40,000 throughout; equity-classified earn-outs are not remeasured after acquisition.
+[left 54]
+cap Earn-out liability rollforward (changes hit earnings)
+bridge h=360 $
+- (start) Jan 1 // FV | 50000
+- Dec 31, Yr 1 // loss (NI) | +15000
+- Year 2 // loss (NI) | +10000
+- (total) green Year 2 // cash paid | 75000
+small Total post-acquisition earnings hit: $25,000 loss
+[right]
+cap Goodwill stays locked at $40,000
+columns h=360 $
+- dark Jan 1 // acquisition | 40000
+- dark Dec 31 // Year 1 | 40000
+- dark Year 2 // settlement | 40000
+small Equity-classified earn-outs are never remeasured after closing
+[phone]
+cap Earn-out liability rollforward (Bear / Panda)
+bridge h=320 $
+- (start) Jan 1 | 50000
+- Yr 1 loss | +15000
+- Yr 2 loss | +10000
+- (total) green Paid | 75000
+small Goodwill stays locked at $40,000 across all dates; post-acquisition earn-out changes hit earnings
 ```
 
 <MultipleChoice id="MCQ-BAR-00618">
@@ -783,6 +933,8 @@ The appraisal gives new information about the equipment's value on the acquisiti
 </MultipleChoice>
 
 ### Example: Grizzly Inc. Patent Appraisal {/* #example-grizzly-inc-patent-appraisal */}
+
+<Picture name="keys" />
 
 Return to Bear Co.'s January 1 acquisition of 80% of Grizzly Inc., which recorded provisional goodwill of \$45,000. On June 15, an appraisal shows that a patent was worth \$25,000 more on January 1 than the provisional amount. Revised identifiable net assets are \$875,000, and revised goodwill is (\$720,000 + \$175,000) - \$875,000 = \$20,000.
 
@@ -887,6 +1039,18 @@ Dr. Loss on Contingent Consideration[lo] 12,000
 Cr. Contingent Consideration Liability[l] 12,000
 ```
 
+```drawing
+# Measurement period adjusts goodwill; later events hit earnings
+text: Timeline of Bear Co.'s 75% acquisition of Polar Inc. On Apr 1, Year 1, Bear records $290,000 of provisional goodwill ($810,000 consideration plus $260,000 NCI minus $780,000 identifiable net assets). On Aug 15, within the one-year measurement period, an appraisal of Apr 1 facts raises PP&E by $40,000 and lowers goodwill to $250,000 without restating prior periods. On Dec 31, the earn-out rises by $12,000 from post-acquisition performance, creating a $12,000 loss in earnings while goodwill stays at $250,000. On Apr 1, Year 2, the one-year measurement period ends, so later changes are ASC 250 error corrections only.
+timeline 0..12
+- span green 0..12 Measurement period (max 1 year from acquisition)
+- 0 Apr 1, Yr 1 ;; Acquisition: $290k // provisional goodwill
+- 4.5 ^ Aug 15, Yr 1 ;; Apr 1 appraisal: PP&E +$40k // Goodwill drops to $250k
+- 9 Dec 31, Yr 1 ;; Post-deal earn-out +$12k // Loss in NI; goodwill $250k
+- 12 ^ Apr 1, Yr 2 ;; 1-year limit closes // ASC 250 errors only
+small Measurement period adjustments hit current-period earnings for catch-up depreciation with no prior restatement
+```
+
 <MultipleChoice id="MCQ-BAR-00622">
 
 On April 1, Year 1, Polar Inc. acquires 80% of the shares of Sun Bear Sporting. It pays \$1,000,000 in cash, agrees to an earn-out with an acquisition-date fair value of \$50,000, and pays \$30,000 of advisory fees. The fair value of the 20% noncontrolling interest is \$250,000. Sun Bear's balance sheet on that date shows:
@@ -916,6 +1080,8 @@ Identifiable net assets at fair value are \$400,000 + \$240,000 + \$600,000 + \$
 ---
 
 ## Related Topic: Joint Venture Formations {/* #related-topic-joint-venture-formations */}
+
+<Picture name="stake" />
 
 A newly formed **joint venture** is not a business combination, because no party obtains control. Under **ASC 805**, the joint venture applies a **new basis of accounting** in its own financial statements at formation. It measures its identifiable net assets at fair value (with the same exceptions as a business combination) and measures its total net assets at the fair value of 100% of its equity. Any excess is goodwill. If the identifiable net assets exceed the fair value of the equity, the difference is an adjustment to additional paid-in capital, not a bargain purchase gain.
 

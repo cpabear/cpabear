@@ -17,6 +17,8 @@ The chapter starts with the product costs that every method assigns and the acco
 
 ## Product Costs and the Flow of Costs {/* #product-costs-and-the-flow-of-costs */}
 
+<Picture name="factory" />
+
 A manufacturer's costs fall into two groups. **Product costs** are the costs of making the goods: direct materials, direct labor, and **manufacturing overhead**, which is every other factory cost (indirect materials such as glue and screws, supervisors' wages, factory rent, utilities, and depreciation of equipment). Product costs are inventoried, so they become an expense only when the goods are sold, as cost of goods sold. **Period costs**, such as selling and administrative expenses, are expensed in the period they are incurred. Two groupings recur in questions: **prime cost** is direct materials plus direct labor, and **conversion cost** is direct labor plus manufacturing overhead, the cost of converting materials into a product.
 
 Product costs move through three inventory accounts on their way to cost of goods sold:
@@ -96,9 +98,37 @@ Manufacturing overhead is every factory cost other than direct materials and dir
 
 ### Overtime Premium and Idle Time {/* #overtime-premium-and-idle-time */}
 
+<Picture name="workshop" />
+
 Not every dollar paid to the people who build the products is direct labor. When a furniture maker works overtime at time and a half, the extra half, the **overtime premium**, is usually charged to manufacturing overhead rather than to the job that happened to be on the bench after hours. Jobs are scheduled more or less at random, and the overtime was caused by the total volume of work, so every job should share its cost through the overhead rate. The exception is a rush order: when one customer's demand for early delivery causes the overtime, the premium is charged to that customer's job. **Idle time**, paid hours in which workers wait for materials, a repair, or the next order, is also overhead, because no job caused it. Pay at the regular rate for the hours actually spent on jobs stays direct labor.
 
 Suppose a Bear Co. furniture maker paid \$20 an hour works 50 hours in a week, 10 of them overtime at time and a half, and spends 2 of the 50 hours waiting for a late delivery of walnut. Her pay is (50 × \$20) + (10 × \$10) = \$1,100. Direct labor is the 48 hours spent on jobs at the regular rate, \$960. Manufacturing overhead gets the other \$140: the \$100 premium and \$40 for the 2 idle hours. Had the overtime been worked to finish one customer's rush order, the \$100 premium would have gone to that order's job instead.
+
+```drawing
+# Regular time on jobs is direct labor; overtime premium and idle time go to overhead
+text: Breakdown of a Bear Co. furniture maker's $1,100 weekly payroll (50 hours at $20 regular rate plus 10 overtime hours at a $10 premium). The 48 productive hours at $20 ($960) are charged to Work in Process as direct labor. The 10-hour overtime premium ($100) and 2 idle hours waiting for walnut ($40) total $140 charged to Manufacturing Overhead under normal scheduling. If a single customer's rush order caused the overtime, the $100 premium moves to that customer's job (making direct labor $1,060) while the $40 idle time stays in overhead.
+[left 52]
+stack max=1100 Weekly payroll: $1,100 (50 hrs x $20 + 10 hrs x $10)
+- green 960 $960 ;; Direct labor (48 hrs x $20)
+- dark 140
+small Remaining $140 = $100 overtime premium (10 x $10) + $40 idle time (2 x $20)
+[right]
+buckets
+- Normal scheduling
+  - **Direct labor (WIP):** $960 ;; 48 productive hours at $20
+  - **Overhead (MOH):** $140 ;; $100 OT premium + $40 idle
+- Customer rush order
+  - **Direct labor (WIP):** $1,060 ;; $960 + $100 rush OT premium
+  - **Overhead (MOH):** $40 ;; 2 idle hours stay in MOH
+[phone]
+stack max=1100 Weekly payroll: $1,100 total
+- green 960 $960 ;; Direct labor (48 hrs)
+- dark 140
+table Component | Normal schedule | Rush order
+- 48 hrs worked ($20) | Direct labor ($960) | Direct labor ($960)
+- 10 hrs OT prem. ($10) | Overhead ($100) | Rush job ($100)
+- 2 idle hrs ($20) | Overhead ($40) | Overhead ($40)
+```
 
 <MultipleChoice id="MCQ-BAR-00077">
 
@@ -120,6 +150,8 @@ The crew earned 500 × \$24 = \$12,000 at the regular rate plus an overtime prem
 ---
 
 ## Job Order Costing {/* #job-order-costing */}
+
+<Picture name="contract" />
 
 Job order costing tracks costs to **individual jobs, batches, or contracts**. It fits work where each job is distinct and the customer pays for that job, such as custom furniture, construction projects, and print runs. Service firms use it too: for an audit or consulting engagement, the job is the engagement and its main cost is professional time.
 
@@ -181,6 +213,8 @@ The predetermined rate is estimated annual overhead divided by the estimated ann
 
 ### The Job Cost Sheet {/* #the-job-cost-sheet */}
 
+<Picture name="handover" />
+
 Each job has a **job cost sheet**, the subsidiary record that collects its costs. The cost sheets of unfinished jobs support the Work in Process balance, and those of finished but unsold jobs support Finished Goods.
 
 In March, Bear Co. built 20 conference tables for a hotel chain as Job 301. Bear Co. pays its furniture makers \$20 an hour. The job's cost sheet shows:
@@ -240,6 +274,8 @@ Dr. Work in Process[a] 820,000
 Dr. Manufacturing Overhead[clr] 150,000
 Cr. Wages Payable[l] 970,000
 ```
+
+<Picture name="erm-climate-umbrella" />
 
 Other actual overhead included \$240,000 of depreciation on factory equipment and \$215,000 of factory rent, utilities, and insurance. Actual overhead is debited to Manufacturing Overhead as it is incurred. Overhead is applied to jobs at \$15 for each of the 41,000 hours actually worked, or \$615,000, and credited to the same account.
 
@@ -337,6 +373,8 @@ Because the rate was an estimate, the overhead applied rarely equals the overhea
 | Applied overhead, 41,000 DLH × \$15 (credits) | \$615,000 |
 | **Underapplied overhead (debit balance)** | **\$20,000** |
 
+<Picture name="conveyor" />
+
 A **debit** balance means overhead was **underapplied**: jobs were charged \$20,000 less than was spent, so they are undercosted. A **credit** balance means overhead was **overapplied**. Bear Co.'s 1,000 extra labor hours raised applied overhead \$15,000 above the \$600,000 estimate, but actual overhead ran \$35,000 above it, which leaves \$20,000 unabsorbed.
 
 The balance is closed at year-end in one of two ways. If it is **immaterial**, the usual case, it is closed to Cost of Goods Sold, because most of the undercosted jobs have been sold anyway:
@@ -358,6 +396,39 @@ Cr. Manufacturing Overhead[clr] 20,000
 ```
 
 Closing the whole balance to cost of goods sold raises it to \$1,335,000. Prorating raises it to \$1,330,000 and leaves \$5,000 in inventory, to be expensed when those jobs are sold. The \$20,000 is about 3% of applied overhead, which most companies would treat as immaterial and close to cost of goods sold.
+
+```drawing
+# Actual debits minus applied credits leave $20,000 underapplied
+text: Bear Co.'s Manufacturing Overhead T-account and year-end disposal choices. Actual overhead debits total $635,000 ($30,000 indirect materials, $150,000 indirect labor, $240,000 depreciation, and $215,000 rent, utilities, and insurance) against $615,000 of applied overhead credits (41,000 direct labor hours at $15), leaving a $20,000 underapplied debit balance. If immaterial, all $20,000 closes to Cost of Goods Sold ($1,335,000). If material, it is prorated by applied overhead: 10% to Work in Process ($2,000), 15% to Finished Goods ($3,000), and 75% to Cost of Goods Sold ($15,000, giving $1,330,000).
+[left 52]
+tacct Manufacturing Overhead
+- left Indirect materials | $30,000
+- left Indirect labor | 150,000
+- left Depreciation | 240,000
+- left Rent, utilities, ins. | 215,000
+- left (total) Actual debits | $635,000
+- right Applied (41k x $15) | $615,000
+- left (hl) Underapplied bal. | $20,000
+[right]
+cap Disposing of the $20,000 debit balance
+stack max=20000 Immaterial: close 100% to COGS
+- dark 20000 $20,000 ;; COGS becomes $1,335,000
+stack max=20000 Material: prorate on applied OH (10% / 15% / 75%)
+- gray 5000 $5k ;; WIP + FG
+- green 15000 $15,000 ;; COGS ($1,330,000)
+small Proration puts $2,000 in WIP (10%) and $3,000 in FG (15%)
+[phone]
+tacct Manufacturing Overhead
+- left Actual | $635,000
+- right Applied | $615,000
+- left (total) Underapp. | $20,000
+stack max=20000 Immaterial: 100% to COGS ($1,335k)
+- dark 20000 $20,000 ;; All to COGS
+stack max=20000 Material: prorated (COGS $1,330k)
+- gray 5000 $5k ;; WIP & FG
+- green 15000 $15k ;; COGS (75%)
+small Proration sends $2,000 to WIP (10%) and $3,000 to FG (15%)
+```
 
 :::tip[Exam Tip]
 
@@ -427,6 +498,8 @@ Cost of goods sold becomes \$1,600,000 - \$21,000 = \$1,579,000.
 
 ### Plantwide and Departmental Rates {/* #plantwide-and-departmental-rates */}
 
+<Picture name="mixers" />
+
 Bear Co. applies all of its overhead with one **plantwide rate**. That works when overhead throughout the plant is driven by the same base. Many plants are not like that: a machining department's overhead (equipment depreciation, power, maintenance) follows machine hours, while an assembly department's overhead (supervision, small tools) follows labor hours. Such a plant can compute a **departmental rate** for each production department, from that department's own estimated overhead and allocation base, and charge each job at each department's rate for the base the job used there.
 
 Kodiak Corp. builds custom trailers in two departments. For the year it estimates:
@@ -466,6 +539,8 @@ The departmental rates are \$600,000 ÷ 20,000 = \$30 per machine hour in Cuttin
 
 ### Allocating Service Department Costs {/* #allocating-service-department-costs */}
 
+<Picture name="trend" />
+
 Departmental rates are computed for **production departments**, the ones that work on jobs. **Service departments**, such as maintenance and personnel, support production but never touch a job. Their costs are still product costs, so before computing departmental rates, a plant allocates each service department's costs to the production departments on a base that reflects the service used: maintenance hours for maintenance, number of employees for personnel.
 
 Service departments also serve one another. The **direct method** ignores that and allocates each service department's costs only to the production departments, in proportion to their use. The **step-down (sequential) method** allocates the service departments one at a time, usually starting with the one that serves the other service departments most. Its costs go to the remaining service departments as well as to production, and once a department's costs are allocated, nothing comes back to it. A third method, the reciprocal method, recognizes all the services among service departments by solving simultaneous equations.
@@ -478,6 +553,68 @@ Kodiak Corp.'s plant has two service departments. Maintenance costs \$100,000 an
 | Step-down, Maintenance first | \$92,000 | \$68,000 |
 
 Under the step-down method, Maintenance sends \$20,000 (1,000 of its 5,000 hours) to Personnel, \$60,000 to Machining, and \$20,000 to Assembly. Personnel then allocates \$80,000, its own \$60,000 plus the \$20,000 it received, to Machining and Assembly alone, 20/50 and 30/50, or \$32,000 and \$48,000. Either way, all \$160,000 reaches the two production departments; the methods differ only in how it is split.
+
+```drawing
+# Step-down sends $20,000 from Maintenance to Personnel before reaching production
+text: Side-by-side flow diagram comparing the direct method and the step-down method for Kodiak Corp.'s $160,000 of service department costs (Maintenance $100,000 and Personnel $60,000). Under the direct method, Maintenance allocates directly to Machining ($75,000, 3/4) and Assembly ($25,000, 1/4), and Personnel allocates directly to Machining ($24,000, 20/50) and Assembly ($36,000, 30/50), totaling $99,000 for Machining and $61,000 for Assembly. Under the step-down method (Maintenance first), Maintenance sends $20,000 (1/5) to Personnel, $60,000 to Machining, and $20,000 to Assembly; Personnel then allocates its combined $80,000 to Machining ($32,000) and Assembly ($48,000), shifting $7,000 from Machining ($92,000) to Assembly ($68,000).
+svg h=490
+<text x="390" y="38" text-anchor="middle" font-weight="600">Direct method</text>
+<text x="1290" y="38" text-anchor="middle" font-weight="600" class="g">Step-down (Maintenance first)</text>
+<line x1="840" y1="16" x2="840" y2="474" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" />
+<rect x="40" y="68" width="310" height="104" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="195" y="114" text-anchor="middle" font-weight="600" class="sm">Maintenance</text>
+<text x="195" y="152" text-anchor="middle" class="ax sm">$100,000</text>
+<rect x="430" y="68" width="310" height="104" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="585" y="114" text-anchor="middle" font-weight="600" class="sm">Personnel</text>
+<text x="585" y="152" text-anchor="middle" class="ax sm">$60,000</text>
+<rect x="40" y="328" width="310" height="114" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="195" y="376" text-anchor="middle" font-weight="600" class="sm">Machining: $99k</text>
+<text x="195" y="418" text-anchor="middle" class="ax sm">$75k + $24k</text>
+<rect x="430" y="328" width="310" height="114" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="585" y="376" text-anchor="middle" font-weight="600" class="sm">Assembly: $61k</text>
+<text x="585" y="418" text-anchor="middle" class="ax sm">$25k + $36k</text>
+<path d="M165 172V318" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M153 302L165 320L177 302" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M235 172L525 318" stroke="var(--quiet)" stroke-width="3" fill="none" />
+<path d="M555 172L265 318" stroke="var(--quiet)" stroke-width="3" fill="none" />
+<path d="M615 172V318" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M603 302L615 320L627 302" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="150" y="254" text-anchor="end" class="ax sm">$75k</text>
+<text x="630" y="254" class="ax sm">$36k</text>
+<text x="390" y="476" text-anchor="middle" class="ax sm">No service-to-service flow</text>
+<rect x="920" y="68" width="310" height="104" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1075" y="114" text-anchor="middle" font-weight="600" class="sm">Maintenance</text>
+<text x="1075" y="152" text-anchor="middle" class="g sm">$100,000</text>
+<rect x="1330" y="68" width="310" height="104" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1485" y="114" text-anchor="middle" font-weight="600" class="sm">Personnel: $80k</text>
+<text x="1485" y="152" text-anchor="middle" class="g sm">$60k + $20k</text>
+<path d="M1230 120H1320" stroke="var(--green)" stroke-width="5" fill="none" />
+<path d="M1302 106L1322 120L1302 134" stroke="var(--green)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1275" y="96" text-anchor="middle" class="g sm">$20k</text>
+<rect x="920" y="328" width="310" height="114" rx="12" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1075" y="376" text-anchor="middle" font-weight="600" class="sm">Machining: $92k</text>
+<text x="1075" y="418" text-anchor="middle" class="ax sm">$60k + $32k</text>
+<rect x="1330" y="328" width="310" height="114" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1485" y="376" text-anchor="middle" font-weight="600" class="sm">Assembly: $68k</text>
+<text x="1485" y="418" text-anchor="middle" class="g sm">$20k + $48k</text>
+<path d="M1045 172V318" stroke="var(--text)" stroke-width="3.5" fill="none" />
+<path d="M1033 302L1045 320L1057 302" stroke="var(--text)" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1115 172L1415 318" stroke="var(--quiet)" stroke-width="3" fill="none" />
+<path d="M1455 172L1155 318" stroke="var(--quiet)" stroke-width="3" fill="none" />
+<path d="M1515 172V318" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M1503 302L1515 320L1527 302" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1030" y="254" text-anchor="end" class="ax sm">$60k</text>
+<text x="1530" y="254" class="g sm">$48k</text>
+<text x="1280" y="476" text-anchor="middle" class="g sm">Shifts $7,000 to Assembly ($160k total)</text>
+[phone]
+stack max=160000 Direct method ($160k total)
+- dark 99000 $99k ;; Machining
+- gray 61000 $61k ;; Assembly
+stack max=160000 Step-down, Maintenance first ($160k total)
+- dark 92000 $92k ;; Machining
+- green 68000 $68k ;; Assembly
+small Step-down moves $20k from Maintenance to Personnel (raising it to $80k), shifting $7k to Assembly
+```
 
 <MultipleChoice id="MCQ-BAR-00086">
 
@@ -517,6 +654,8 @@ In the first step, Personnel's \$40,000 is allocated on the 100 employees outsid
 
 ## Process Costing {/* #process-costing */}
 
+<Picture name="warehouse" />
+
 Process costing accumulates costs by **department or process** instead of by job. It fits continuous mass production of identical units, such as chemicals, beverages, paint, and food, where no one could say which gallon belongs to which customer. Each department has its own Work in Process account. Its costs for the period are spread over the units it worked on to get a cost per unit, and the cost of the units it finishes moves with them to the next department as **transferred-in cost**, or to Finished Goods from the last department.
 
 The difficulty is that at the end of a period some units are only partly finished. Process costing handles them with **equivalent units of production (EUP)**: the number of whole units that the work done would have completed. Four hundred units that are 25% converted represent 100 equivalent units of conversion. Because materials and conversion are often added at different points, equivalent units are counted separately for each. A common pattern, used below, is that materials are added at the start of the process, so every unit in process has all of its materials, while conversion costs are added evenly, so a unit that is 25% complete has a quarter of its conversion cost.
@@ -539,6 +678,8 @@ An equivalent unit is the work that would finish one whole unit, so 2,000 units 
 </MultipleChoice>
 
 ### The Production Cost Report {/* #the-production-cost-report */}
+
+<Picture name="calendar" />
 
 A department summarizes each period in a **production cost report**, built in five steps:
 
@@ -674,6 +815,8 @@ The department completed 4,000 + 20,000 - 8,000 = 16,000 gallons. Weighted avera
 
 #### FIFO {/* #fifo */}
 
+<Picture name="empty-warehouse" />
+
 FIFO counts only the work done in June. The beginning gallons already had their materials and needed the remaining 60% of their conversion. The 14,000 gallons started and completed got all of both, and ending WIP got all of its materials and a quarter of its conversion:
 
 | Equivalent units | Materials | Conversion |
@@ -753,11 +896,57 @@ In the Freezing Department, the cost transferred in from Mixing is treated like 
 
 ### Why the Two Methods Differ {/* #why-the-two-methods-differ */}
 
+<Picture name="packages" />
+
 The difference starts with equivalent units. Weighted average counts 3,000 more equivalent units of materials and 1,200 more of conversion than FIFO. That is exactly the work done on beginning WIP in May: 3,000 gallons with all their materials, and 40% of their conversion (3,000 × 40% = 1,200). Weighted average treats that work as if it had been done in June; FIFO leaves it in May.
 
 The cost per equivalent unit follows. Weighted average's \$14.80 blends May's lower costs (\$4.30 a gallon for materials and \$8.50 per equivalent unit of conversion in beginning WIP) with June's \$5.00 and \$10.00. FIFO's \$15.00 is June's cost alone, which makes FIFO the better measure of the current month's performance: a manager can compare it with June's budget without May's costs mixed in.
 
 Finally, the assignment. FIFO values ending WIP entirely at June's costs, \$30,000, and sends the cheaper May costs out with the beginning gallons, so transferred-out cost is \$251,100. Weighted average uses the blended rate for both, so ending WIP is \$500 lower (\$29,500) and transferred-out cost \$500 higher (\$251,600). Total cost is \$281,100 either way. When input prices are stable or beginning WIP is small, the two methods give nearly the same answer. They diverge when costs change from period to period and beginning inventory is large.
+
+```drawing
+# FIFO counts only June's work; weighted average blends in May's 1,200 EUP
+text: Visual comparison of conversion equivalent units and cost assignment in Polar Inc.'s Mixing Department for June. The 21,000 physical gallons consist of 3,000 beginning WIP (40% done in May = 1,200 EUP, 60% finished in June = 1,800 EUP), 14,000 gallons started and completed in June (14,000 EUP), and 4,000 ending WIP (25% done in June = 1,000 EUP). FIFO counts only June's 16,800 conversion EUP (18,000 materials) at $15.00 per EU, assigning $251,100 to transferred out and $30,000 to ending WIP. Weighted average adds May's 1,200 conversion EUP for 18,000 total (21,000 materials) at a blended $14.80 per EU, assigning $251,600 to transferred out and $29,500 to ending WIP ($281,100 total either way).
+svg h=520
+<text x="20" y="42" font-weight="600" class="sm">Physical cohort</text>
+<text x="410" y="42" font-weight="600" class="sm">May work</text>
+<text x="640" y="42" font-weight="600" class="g sm">June work (FIFO EUP)</text>
+<line x1="600" y1="60" x2="600" y2="338" stroke="var(--text)" stroke-width="3" stroke-dasharray="8 8" />
+<text x="20" y="114" font-weight="500" class="sm">Beg WIP (3,000 gal)</text>
+<text x="20" y="152" class="ax sm">40% done in May</text>
+<rect x="440" y="84" width="160" height="58" rx="6" fill="var(--gray-fill, #e4e7eb)" stroke="var(--quiet)" stroke-width="2.5" />
+<text x="520" y="123" text-anchor="middle" class="ax sm">1,200</text>
+<rect x="600" y="84" width="210" height="58" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="705" y="123" text-anchor="middle" class="g sm">1,800 (60%)</text>
+<text x="20" y="210" font-weight="500" class="sm">Started &amp; completed</text>
+<text x="20" y="248" class="ax sm">14,000 gal (100% June)</text>
+<rect x="600" y="180" width="900" height="58" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="1050" y="219" text-anchor="middle" class="g sm">14,000 EUP (100% in June)</text>
+<text x="20" y="306" font-weight="500" class="sm">End WIP (4,000 gal)</text>
+<text x="20" y="344" class="ax sm">25% done in June</text>
+<rect x="600" y="276" width="150" height="58" rx="6" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="675" y="315" text-anchor="middle" class="g sm">1,000</text>
+<rect x="758" y="276" width="320" height="58" rx="6" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 6" />
+<text x="918" y="315" text-anchor="middle" class="ax sm">75% left for July</text>
+<path class="gr" d="M20 380H1660" />
+<rect x="20" y="400" width="790" height="106" rx="12" fill="var(--tint)" stroke="var(--green)" stroke-width="2.5" />
+<text x="415" y="446" text-anchor="middle" font-weight="600" class="g sm">FIFO: 16,800 conv. EUP ($15.00/EU)</text>
+<text x="415" y="486" text-anchor="middle" class="sm">Transferred $251,100 | End WIP $30,000</text>
+<rect x="870" y="400" width="790" height="106" rx="12" fill="none" stroke="var(--text)" stroke-width="2.5" />
+<text x="1265" y="446" text-anchor="middle" font-weight="600" class="sm">Weighted Avg: 18,000 conv. EUP ($14.80/EU)</text>
+<text x="1265" y="486" text-anchor="middle" class="ax sm">Transferred $251,600 | End WIP $29,500</text>
+[phone]
+stack max=18000 Conversion EUP (18,000 WA vs 16,800 FIFO)
+- gray 1200 1,200 ;; May (WA only)
+- green 16800 16,800 ;; June work (FIFO)
+table Metric | Weighted Avg | FIFO
+- Materials EUP | 21,000 | 18,000
+- Conversion EUP | 18,000 | 16,800
+- Cost per EU | $14.80 | $15.00
+- Transferred out | $251,600 | $251,100
+- Ending WIP | $29,500 | $30,000
+- (total) Total cost | $281,100 | $281,100
+```
 
 :::tip[Exam Tip]
 
@@ -800,6 +989,8 @@ The two methods account for the same physical units and the same total cost; the
 </MultipleChoice>
 
 ### Spoiled Units in Process Costing {/* #spoiled-units-in-process-costing */}
+
+<Picture name="open-dock" />
 
 Some units fail inspection and are scrapped. Process costing splits this **spoilage** into two kinds. **Normal spoilage** is what an efficient process produces anyway, such as the few gallons lost each time a line starts up. It is part of the cost of making good units, so its cost is added to the cost of the good units that pass inspection. **Abnormal spoilage** is spoilage beyond that level, from a machine breakdown or careless work. It is not part of what a good unit should cost, so U.S. GAAP charges it to expense in the period as a loss rather than carrying it in inventory.
 
@@ -857,13 +1048,57 @@ Normal spoilage is 5% × 12,000 = 600 units, and the other 200 spoiled units are
 
 ### Joint Products and By-Products {/* #joint-products-and-by-products */}
 
+<Picture name="delivery-truck" />
+
 Some processes make several products from one input at once. A dairy separates raw milk into cream and skim milk; a refinery gets gasoline and diesel from the same crude. Products that come out of one process together, each with significant value, are **joint products**. They become separately identifiable at the **split-off point**. The costs incurred up to that point, the **joint costs**, benefit all the products and cannot be traced to any one of them, so for inventory costing they are allocated. Costs incurred after split-off to process one product further are **separable costs** and belong to that product alone.
 
 Joint costs are allocated in one of three ways: by **physical units** (pounds or gallons), by **relative sales value at split-off**, or, when a product has no market at split-off, by **net realizable value (NRV)**, its final sales value less its separable costs. Suppose Polar Inc. spends \$60,000 to separate milk into 2,000 gallons of cream and 8,000 gallons of skim milk. It spends \$10,000 to process the cream into a mix that sells for \$100,000, an NRV of \$90,000, and sells the skim milk at split-off for \$30,000. By NRV, cream receives \$60,000 × 90/120 = \$45,000 of joint cost and skim milk \$15,000. By physical units, cream would receive \$12,000 and skim milk \$48,000, more than it sells for, which is why value-based methods are preferred when the products' values differ.
 
+<Picture name="sorter" />
+
 A **by-product** has a small sales value compared with the main products. Under the **production method**, its NRV is recorded as inventory when it is produced and deducted from the joint cost, and only the rest is allocated to the main products. Under the **sales method**, nothing is recorded until it is sold, and its net proceeds are reported as other income or a reduction of cost of goods sold.
 
 Joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.
+
+```drawing
+# NRV allocates joint costs by value; physical units distort skim milk
+text: Joint cost flow and allocation comparison for Polar Inc.'s $60,000 milk separation process. At split-off, the process yields 2,000 gallons of cream (processed further for $10,000 separable cost to sell for $100,000, giving $90,000 net realizable value) and 8,000 gallons of skim milk (sold at split-off for $30,000, giving $30,000 NRV). Total NRV is $120,000. Allocating $60,000 by NRV assigns 75% ($45,000) to cream and 25% ($15,000) to skim milk. Allocating by physical gallons assigns 20% ($12,000) to cream and 80% ($48,000) to skim milk, which exceeds skim milk's $30,000 revenue.
+svg h=500
+<rect x="20" y="130" width="290" height="122" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="165" y="182" text-anchor="middle" font-weight="600" class="sm">Joint process</text>
+<text x="165" y="224" text-anchor="middle" class="ax sm">$60,000 joint cost</text>
+<line x1="410" y1="24" x2="410" y2="356" stroke="var(--line)" stroke-width="3" stroke-dasharray="10 8" />
+<text x="410" y="392" text-anchor="middle" class="ax sm">Split-off point</text>
+<path d="M310 191H410L478 96H510" stroke="var(--green)" stroke-width="4.5" fill="none" stroke-linejoin="round" />
+<path d="M494 84L512 96L494 108" stroke="var(--green)" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M410 191L478 286H510" stroke="var(--text)" stroke-width="4" fill="none" stroke-linejoin="round" />
+<path d="M494 274L512 286L494 298" stroke="var(--text)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="520" y="36" width="530" height="120" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="785" y="86" text-anchor="middle" font-weight="600" class="sm">Cream (2,000 gal, 20% vol)</text>
+<text x="785" y="128" text-anchor="middle" class="g sm">$100k - $10k sep = $90k NRV (75%)</text>
+<rect x="520" y="226" width="530" height="120" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="785" y="276" text-anchor="middle" font-weight="600" class="sm">Skim milk (8,000 gal, 80% vol)</text>
+<text x="785" y="318" text-anchor="middle" class="ax sm">Sold at split-off = $30k NRV (25%)</text>
+<text x="1120" y="62" font-weight="600" class="sm">NRV allocation ($60k)</text>
+<bar x="1120" y="80" width="405" height="58" class="green" />
+<bar x="1533" y="80" width="131" height="58" class="gray" />
+<text x="1120" y="172" class="g sm">Cream: $45k</text>
+<text x="1664" y="172" text-anchor="end" class="ax sm">Skim: $15k</text>
+<text x="1120" y="250" font-weight="600" class="sm">Physical units ($60k)</text>
+<bar x="1120" y="268" width="108" height="58" class="gray" />
+<bar x="1236" y="268" width="428" height="58" class="dark" />
+<text x="1120" y="360" class="ax sm">Cream: $12k</text>
+<text x="1664" y="360" text-anchor="end" font-weight="500" class="sm">Skim: $48k (loss)</text>
+<text x="840" y="468" text-anchor="middle" class="ax sm">Joint cost ($60k) is sunk at split-off; only separable cost ($10k) affects process-further decisions</text>
+[phone]
+stack max=60000 NRV method ($90k cream / $30k skim NRV)
+- green 45000 $45k ;; Cream (75%)
+- gray 15000 $15k ;; Skim (25%)
+stack max=60000 Physical units (2k gal cream / 8k gal skim)
+- gray 12000 $12k ;; Cream (20%)
+- dark 48000 $48k ;; Skim (80%, exceeds $30k sales)
+small Joint cost ($60k) is sunk at split-off; cream NRV is $100k - $10k separable = $90k
+```
 
 <MultipleChoice id="MCQ-BAR-00099">
 

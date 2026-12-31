@@ -17,6 +17,8 @@ The chapter works an activity-based allocation at Grizzly Industries and extends
 
 ## Activity-Based Costing (ABC) {/* #activity-based-costing-abc */}
 
+<Picture name="conveyor" />
+
 Traditional costing often spreads overhead using one broad base, such as labor hours. ABC refines this. It assigns overhead to **activities** (cost pools) and then to products using **cost drivers** that reflect how much of each activity a product actually consumes.
 
 | Step | Action |
@@ -88,6 +90,8 @@ $$
 \text{Inspection Rate} = \frac{\$90{,}000}{1{,}500} = \$60 \text{ per inspection hour}
 $$
 
+<Picture name="factory" />
+
 Product A requires 200 setups and 900 inspection hours, so its allocated overhead is (200 × \$300) + (900 × \$60) = \$60,000 + \$54,000 = **\$114,000**. Product B, a low-volume specialty product, uses the other 400 setups and 600 inspection hours, so it is allocated (400 × \$300) + (600 × \$60) = **\$156,000**.
 
 Compare a traditional system that spreads the same \$270,000 on direct labor hours. If high-volume Product A uses 80% of the labor hours, it receives \$216,000 and Product B only \$54,000:
@@ -108,6 +112,38 @@ Per unit, the difference is larger still. Suppose Grizzly sells 30,000 units of 
 
 A company that prices at cost plus a markup would, under the traditional system, overprice Product A and lose volume to competitors, while underpricing Product B and perhaps selling it at a loss without knowing. Expect questions that compare ABC with a traditional allocation and ask you to explain the difference.
 
+```drawing
+# ABC shifts $102,000 of overhead from high-volume A to specialty B
+text: Comparison of Grizzly Industries' $270,000 overhead allocation under traditional labor-hour costing versus activity-based costing (ABC). In total dollars, traditional costing charges $216,000 (80%) to high-volume Product A and $54,000 (20%) to low-volume Product B, whereas ABC assigns $114,000 to Product A (200 setups at $300 plus 900 inspection hours at $60) and $156,000 to Product B (400 setups plus 600 inspection hours), shifting $102,000 from A to B. Per unit, Product A overhead falls from $7.20 to $3.80 (30,000 units), while Product B nearly triples from $27.00 to $78.00 (2,000 units).
+[left 50]
+stack max=270000 Traditional allocation (80% / 20% DLH)
+- gray 216000 $216,000 ;; Product A
+- dark 54000 $54,000 ;; Product B
+stack max=270000 Activity-based allocation (setups & inspections)
+- gray 114000 $114,000 ;; Product A
+- green 156000 $156,000 ;; Product B
+small ABC shifts $102,000 off high-volume Product A onto specialty Product B
+[right]
+cap Overhead per unit
+columns h=360 $
+- gray A Trad. // (30k u) | 7.20
+- gray A ABC // (30k u) | 3.80
+- dark B Trad. // (2k u) | 27.00
+- green B ABC // (2k u) | 78.00
+small Product B's unit overhead nearly triples under ABC
+[phone]
+stack max=270000 Traditional ($270k total on DLH)
+- gray 216000 $216k ;; Product A
+- dark 54000 $54k ;; Product B
+stack max=270000 Activity-based ($270k total)
+- gray 114000 $114k ;; Product A
+- green 156000 $156k ;; Product B
+table Product | Trad. / unit | ABC / unit
+- Product A (30k) | $7.20 | $3.80
+- Product B (2k) | $27.00 | $78.00
+small Total overhead shifts $102,000 from Product A to Product B
+```
+
 <MultipleChoice id="MCQ-BAR-00109">
 
 Polar Inc.'s vanilla ice cream uses 85% of its direct labor hours. Its small-batch seasonal flavors use 15% but cause 60% of its setups and inspections. If Polar replaces a plantwide overhead rate per labor hour with activity-based costing, what will most likely happen to the reported overhead cost per gallon of vanilla and of the seasonal flavors, respectively?
@@ -126,6 +162,8 @@ A rate per labor hour charges each product with overhead in proportion to its la
 </MultipleChoice>
 
 ### When ABC Is Worth It {/* #when-abc-is-worth-it */}
+
+<Picture name="factory-machine" />
 
 ABC costs more to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It earns that cost when overhead is a large share of total cost, when products differ in batch sizes, complexity, or the support they need (so they consume activities in proportions that differ from their volumes), and when the company makes pricing, product mix, or outsourcing decisions based on product cost. A telling symptom is a company that keeps losing its high-volume products to competitors while winning the specialty work no one else wants: its traditional costs overstate the first and understate the second. When a company makes one product, or several products that use every activity in proportion to volume, ABC and traditional allocation give about the same answer and ABC is not worth the effort.
 
@@ -175,6 +213,8 @@ ABC earns its cost when overhead is a large share of total cost, when products c
 
 ### Activity-Based Costing for Customers {/* #activity-based-costing-for-customers */}
 
+<Picture name="empty-warehouse" />
+
 The activity rates that cost products can also cost customers. **Customer profitability analysis** starts with the gross margin on each customer's purchases and subtracts the cost of the activities that customer causes: processing its orders, making its deliveries, answering its service calls. Two customers that buy the same amount can earn very different profits, because one orders in large, planned lots and the other in small rush orders. These are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions about prices, minimum order sizes, and service levels.
 
 Polar Inc. sells ice cream to two grocery chains, Northway and Southway. Each buys \$500,000 a year, at a gross margin of \$150,000. Polar's customer activity rates are \$60 per order, \$150 per delivery, and \$50 per service call.
@@ -187,7 +227,43 @@ Polar Inc. sells ice cream to two grocery chains, Northway and Southway. Each bu
 | Service calls: 10 and 120 at \$50 | (500) | (6,000) |
 | **Customer profit** | **\$139,000** | **\$75,000** |
 
+<Picture name="workshop" />
+
 Spreading the \$86,000 of customer costs in proportion to sales would charge each chain \$43,000 and make them look equally profitable. Activity-based costing shows that Southway's frequent small orders cost Polar \$64,000 more a year than Northway's. Polar might respond with a minimum order size, a delivery fee, or a discount for larger orders. Dropping Southway is another matter: it still earns \$75,000 after its activity costs, and some of those costs would not go away without it.
+
+```drawing
+# Equal sales hide a $64,000 gap in customer serving costs
+text: Polar Inc.'s customer profitability analysis for Northway and Southway, each generating $500,000 in sales and $150,000 in gross margin. Northway incurs $11,000 in activity costs ($3,000 orders, $7,500 deliveries, $500 service calls) and earns $139,000 customer profit. Southway's waterfall bridge starts at $150,000 gross margin and subtracts $24,000 for 400 orders, $45,000 for 300 deliveries, and $6,000 for 120 service calls ($75,000 total activity costs), leaving $75,000 in customer profit, $64,000 less than Northway.
+[left 42]
+stack max=150000 Northway ($150k gross margin)
+- green 139000 $139k ;; Profit
+- gray 11000
+small Activity costs: $11k ($3k orders, $7.5k delivery, $0.5k calls)
+stack max=150000 Southway ($150k gross margin)
+- green 75000 $75k ;; Profit
+- dark 75000 $75k ;; Activity costs
+small Sales-based allocation would hide this by charging $43k each
+[right]
+cap Southway's gross margin to profit walk
+bridge h=370 $
+- (start) Gross // margin | 150,000
+- gray Orders // (400) | -24,000
+- dark Delivery // (300) | -45,000
+- gray Calls // (120) | -6,000
+- (total) Net // profit | 75,000
+[phone]
+stack max=150000 Northway: $139k profit ($11k cost)
+- green 139000 $139k ;; Profit
+- gray 11000
+stack max=150000 Southway: $75k profit ($75k cost)
+- green 75000 $75k ;; Profit
+- dark 75000 $75k ;; Activity costs
+table Activity | Northway | Southway
+- Orders ($60) | $3,000 | $24,000
+- Deliveries ($150) | $7,500 | $45,000
+- Service calls ($50) | $500 | $6,000
+- (total) Customer profit | $139,000 | $75,000
+```
 
 <MultipleChoice id="MCQ-BAR-00112">
 
@@ -230,6 +306,8 @@ Both methods treat direct materials, direct labor, and variable overhead as prod
 $$
 \text{Absorption Income} - \text{Variable Income} = \text{Change in Inventory (units)} \times \text{Fixed MOH per unit}
 $$
+
+<Picture name="packages" />
 
 When production exceeds sales, inventory grows, fixed costs are deferred, and absorption income is **higher**. When sales exceed production, previously deferred fixed costs flow into cost of goods sold and absorption income is **lower**. When production equals sales, the two incomes are **the same**.
 
@@ -300,6 +378,37 @@ In Year 1, absorption costing put \$40,000 of the year's fixed overhead into the
 
 If the fixed overhead per unit differs between years, because production volume or the fixed overhead budget changed, compute the amount deferred in ending inventory at the current year's rate and the amount released from beginning inventory at the prior year's rate. The shortcut formula above assumes the two rates are equal.
 
+```drawing
+# Inventory shifts $40,000 of fixed overhead from Year 1 into Year 2
+text: Side-by-side waterfall bridges reconciling Kodiak Partners' variable costing income to absorption costing income across two years at $20 of fixed manufacturing overhead per unit. In Year 1 (10,000 produced, 8,000 sold), building 2,000 units of inventory defers $40,000 of fixed overhead, lifting operating income from $90,000 under variable costing to $130,000 under absorption costing. In Year 2 (10,000 produced, 12,000 sold), selling those 2,000 units releases the $40,000 into cost of goods sold, reducing absorption income from $310,000 variable income to $270,000. Two-year total operating income is $400,000 under both methods.
+[left 48]
+cap Year 1: production > sales (+2,000 units)
+bridge h=380 $ max=330000
+- (start) Variable // income | 90,000
+- green Deferred // in inv. | +40,000
+- (total) Absorption // income | 130,000
+small Ending inventory carries +$40,000 FMOH (2,000 x $20)
+[right]
+cap Year 2: sales > production (-2,000 units)
+bridge h=380 $ max=330000
+- (start) Variable // income | 310,000
+- dark Released // from inv. | -40,000
+- (total) Absorption // income | 270,000
+small Two-year total is $400,000 under both methods
+[phone]
+cap Year 1 (+2,000 units to inventory)
+bridge h=360 $ max=330000
+- (start) Variable | 90,000
+- green Deferred | +40,000
+- (total) Absorption | 130,000
+cap Year 2 (-2,000 units from inventory)
+bridge h=360 $ max=330000
+- (start) Variable | 310,000
+- dark Released | -40,000
+- (total) Absorption | 270,000
+small Two-year total income equals $400,000 under both methods
+```
+
 <MultipleChoice id="MCQ-BAR-00114">
 
 Kodiak Partners uses actual costing, so its fixed manufacturing overhead per unit is the year's fixed overhead divided by the units produced that year. Fixed manufacturing overhead was \$200,000 in each year, and variable costs per unit did not change. Kodiak had no inventory at the start of Year 1 and uses the FIFO method.
@@ -349,6 +458,8 @@ In Year 1, absorption income exceeded variable income by \$25,000, the fixed ove
 </MultipleChoice>
 
 ### Why the Choice Matters to Managers {/* #why-the-choice-matters-to-managers */}
+
+<Picture name="open-dock" />
 
 Absorption income rises when production rises, even if sales do not. A manager rewarded on absorption income can raise reported profit by producing more than customers buy, leaving the fixed costs in a warehouse full of inventory. Variable costing income moves only with sales, which is why managers use it, with its contribution margin format, for internal reporting, [cost-volume-profit analysis](./managerial-and-cost-accounting.md#cost-volume-profit-cvp-analysis), and performance evaluation, while the external financial statements use absorption costing.
 
@@ -407,6 +518,62 @@ If fixed overhead were simply divided by the units made, a bad year would load e
 
 Kodiak Partners' normal capacity is 10,000 units a year, and its fixed overhead is \$200,000, so it inventories \$20 of fixed overhead per unit. Suppose a strike cuts Year 3 production to 6,000 units. The 6,000 units still carry \$20 each, \$120,000 in all, and the other \$80,000 is expensed in Year 3 as unallocated overhead, however many of the units are sold. Spreading the \$200,000 over 6,000 units, about \$33.33 each, would carry the cost of the strike forward in inventory. In an abnormally strong year of 12,500 units, the rate would instead fall to \$16 a unit, so that the units absorb no more than the \$200,000 actually incurred.
 
+```drawing
+# Under ASC 330, fixed overhead per unit stays capped at normal capacity
+text: Chart of Kodiak Partners' fixed manufacturing overhead rate per unit across production volumes from 6,000 to 12,500 units with $200,000 of fixed overhead and 10,000-unit normal capacity. A dashed line shows raw cost per unit ($200,000 divided by actual output), which jumps to $33.33 at 6,000 units. The solid green GAAP line stays flat at $20.00 per unit from 6,000 to 10,000 units (so at 6,000 units, $120,000 enters inventory and $80,000 is expensed immediately as idle-capacity unallocated overhead) and steps down to $16.00 at 12,500 units so inventory absorbs no more than $200,000.
+svg h=500
+<path class="gr" d="M200 60H1220M200 140H1220M200 220H1220M200 300H1220M200 380H1220" />
+<path d="M828 60V380" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="8 8" fill="none" />
+<path d="M200 40V380H1220" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="176" y="72" text-anchor="end" class="ax">$40</text>
+<text x="176" y="152" text-anchor="end" class="ax">$30</text>
+<text x="176" y="232" text-anchor="end" class="ax">$20</text>
+<text x="176" y="312" text-anchor="end" class="ax">$10</text>
+<text x="176" y="392" text-anchor="end" class="ax">$0</text>
+<text x="200" y="432" text-anchor="middle" class="ax">6,000</text>
+<text x="514" y="432" text-anchor="middle" class="ax">8,000</text>
+<text x="828" y="432" text-anchor="middle" font-weight="500">10,000</text>
+<text x="1220" y="432" text-anchor="middle" class="ax">12,500</text>
+<text x="710" y="482" text-anchor="middle" class="ax">Annual units produced (normal capacity = 10,000 units)</text>
+<path d="M200 113.3Q514 185 828 220" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="12 10" fill="none" />
+<path d="M200 220H828Q1024 238 1220 252" stroke="var(--green)" stroke-width="6.5" fill="none" stroke-linejoin="round" />
+<path d="M200 113.3V220" stroke="var(--text)" stroke-width="3" stroke-dasharray="5 6" fill="none" />
+<circle cx="200" cy="113.3" r="8" fill="var(--quiet)" />
+<circle cx="200" cy="220" r="9" fill="var(--green)" />
+<circle cx="828" cy="220" r="9" fill="var(--green)" />
+<circle cx="1220" cy="252" r="9" fill="var(--green)" />
+<text x="230" y="96" class="ax sm">Actual $200k / 6k = $33.33 (not allowed)</text>
+<text x="228" y="200" font-weight="500" class="sm">$80k idle expense</text>
+<text x="536" y="266" text-anchor="middle" class="g sm">GAAP cap: $20/u ($120k at 6k)</text>
+<text x="1244" y="238" class="g">GAAP rate: $16/u</text>
+<text x="1244" y="280" class="ax sm">($200k / 12,500)</text>
+<text x="828" y="48" text-anchor="middle" class="ax sm">Normal capacity (10k)</text>
+[phone]
+svg h=480 w=820
+<path class="gr" d="M140 60H770M140 140H770M140 220H770M140 300H770M140 380H770" />
+<path d="M528 60V380" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 8" fill="none" />
+<path d="M140 40V380H770" stroke="var(--text)" stroke-width="3" fill="none" />
+<text x="124" y="70" text-anchor="end" class="ax sm">$40</text>
+<text x="124" y="150" text-anchor="end" class="ax sm">$30</text>
+<text x="124" y="230" text-anchor="end" class="ax sm">$20</text>
+<text x="124" y="310" text-anchor="end" class="ax sm">$10</text>
+<text x="124" y="390" text-anchor="end" class="ax sm">$0</text>
+<text x="140" y="424" text-anchor="middle" class="ax sm">6k</text>
+<text x="528" y="424" text-anchor="middle" class="sm" font-weight="500">10k</text>
+<text x="770" y="424" text-anchor="middle" class="ax sm">12.5k</text>
+<text x="455" y="468" text-anchor="middle" class="ax sm">Units produced</text>
+<path d="M140 113.3Q334 185 528 220" stroke="var(--quiet)" stroke-width="3.5" stroke-dasharray="10 8" fill="none" />
+<path d="M140 220H528Q649 238 770 252" stroke="var(--green)" stroke-width="6" fill="none" stroke-linejoin="round" />
+<circle cx="140" cy="113.3" r="7" fill="var(--quiet)" />
+<circle cx="140" cy="220" r="8" fill="var(--green)" />
+<circle cx="528" cy="220" r="8" fill="var(--green)" />
+<circle cx="770" cy="252" r="8" fill="var(--green)" />
+<text x="162" y="102" class="ax sm">$33.33 actual (barred)</text>
+<text x="334" y="264" text-anchor="middle" class="g sm">Capped $20/u</text>
+<text x="334" y="302" text-anchor="middle" class="ax sm">$80k expensed at 6k</text>
+<text x="760" y="206" text-anchor="end" class="g sm">Drops to $16/u</text>
+```
+
 <MultipleChoice id="MCQ-BAR-00118">
 
 Panda Industries' plant has a normal capacity of 50,000 units a year, and its fixed manufacturing overhead is \$400,000 a year. In Year 2, an unusual equipment failure cut production to 40,000 units, an abnormally low level. Panda sold 36,000 units, and its variable manufacturing cost was \$12 a unit. It had no inventory at the start of Year 2. Under U.S. GAAP, how much fixed manufacturing overhead should Panda expense in Year 2?
@@ -445,6 +612,8 @@ Inventory includes the costs normally incurred to bring goods to their present c
 
 ## Comparing the Methods {/* #comparing-the-methods */}
 
+<Picture name="delivery-truck" />
+
 The methods answer different questions, so a company does not pick just one of them. It makes three separate choices. The first is **how to accumulate costs**: by job (job order costing) or by department (process costing), or a hybrid such as operation costing for batches of similar products. The second is **how to assign overhead**: one plantwide rate, departmental rates, or activity-based rates. The third is **what to inventory**: all manufacturing costs (absorption costing, required for external reporting) or only the variable ones (variable costing, for internal use). An ice cream maker such as Polar Inc. might use process costing with activity-based overhead rates, report under absorption costing, and evaluate its plant managers on variable costing.
 
 | Method | Question it answers | Best fit | Key calculation |
@@ -474,11 +643,63 @@ What to inventory is a separate choice from how costs are accumulated and how ov
 
 ### Operation Costing {/* #operation-costing */}
 
+<Picture name="mixers" />
+
 Some products are made in batches that differ in their materials but go through the same standard operations. A clothing maker cuts and sews every jacket the same way, but a wool jacket and a nylon one use very different cloth, and only some jackets are waterproofed. **Operation costing** is the hybrid built for this. Like job order costing, it traces direct materials to each batch, or work order, because materials differ from batch to batch. Like process costing, it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges that amount to every unit that passes through the operation. A batch's cost is its own materials plus the conversion cost of each operation it goes through.
 
 Panda Industries makes jackets in batches. Its conversion cost per jacket is \$6 in Cutting, \$14 in Sewing, and \$5 in Waterproofing. A batch of 500 rain jackets uses \$15,000 of materials and goes through all three operations, so it costs \$15,000 + 500 × (\$6 + \$14 + \$5) = \$27,500, or \$55 a jacket. A batch of 500 fleece jackets uses \$10,000 of materials and skips Waterproofing, so it costs \$10,000 + 500 × (\$6 + \$14) = \$20,000, or \$40 a jacket.
 
 Process costing would average the two batches at \$47.50 a jacket, hiding the differences in materials and operations. Job order costing would track the labor and overhead on each batch separately, more record keeping than identical operations need.
+
+```drawing
+# Operation costing traces materials by batch and averages conversion by station
+text: Flow diagram of Panda Industries' operation costing for two 500-jacket batches. Batch 1 (rain jackets) starts with $30 per jacket of direct materials ($15,000 total) and passes through Cutting ($6), Sewing ($14), and Waterproofing ($5) for $55 per jacket ($27,500 total). Batch 2 (fleece jackets) starts with $20 per jacket of materials ($10,000 total), passes through Cutting ($6) and Sewing ($14), and skips Waterproofing for $40 per jacket ($20,000 total). Process costing would average both batches at $47.50 per jacket.
+svg h=420
+<rect x="16" y="38" width="324" height="118" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="178" y="88" text-anchor="middle" font-weight="600" class="sm">Rain jackets (500)</text>
+<text x="178" y="132" text-anchor="middle" class="g sm">Materials: $30/u</text>
+<rect x="16" y="222" width="324" height="118" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="178" y="272" text-anchor="middle" font-weight="600" class="sm">Fleece jackets (500)</text>
+<text x="178" y="316" text-anchor="middle" class="ax sm">Materials: $20/u</text>
+<rect x="424" y="128" width="216" height="122" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="532" y="180" text-anchor="middle" font-weight="600" class="sm">Cutting</text>
+<text x="532" y="224" text-anchor="middle" class="ax sm">$6 / jacket</text>
+<rect x="714" y="128" width="216" height="122" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="822" y="180" text-anchor="middle" font-weight="600" class="sm">Sewing</text>
+<text x="822" y="224" text-anchor="middle" class="ax sm">$14 / jacket</text>
+<rect x="1004" y="38" width="276" height="118" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1142" y="88" text-anchor="middle" font-weight="600" class="sm">Waterproofing</text>
+<text x="1142" y="132" text-anchor="middle" class="g sm">$5 / jacket</text>
+<rect x="1356" y="38" width="308" height="118" rx="14" fill="var(--tint)" stroke="var(--green)" stroke-width="3" />
+<text x="1510" y="88" text-anchor="middle" font-weight="600" class="sm">$55 / jacket</text>
+<text x="1510" y="132" text-anchor="middle" class="g sm">$27,500 batch</text>
+<rect x="1356" y="222" width="308" height="118" rx="14" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="1510" y="272" text-anchor="middle" font-weight="600" class="sm">$40 / jacket</text>
+<text x="1510" y="316" text-anchor="middle" class="ax sm">$20,000 batch</text>
+<path d="M340 97H382V166H416" stroke="var(--green)" stroke-width="4" fill="none" stroke-linejoin="round" />
+<path d="M400 154L418 166L400 178" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 281H382V214H416" stroke="var(--text)" stroke-width="4" fill="none" stroke-linejoin="round" />
+<path d="M400 202L418 214L400 226" stroke="var(--text)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M640 190H706" stroke="var(--text)" stroke-width="4" fill="none" />
+<path d="M690 178L708 190L690 202" stroke="var(--text)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M930 166H968V97H996" stroke="var(--green)" stroke-width="4" fill="none" stroke-linejoin="round" />
+<path d="M980 85L998 97L980 109" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1280 97H1348" stroke="var(--green)" stroke-width="4" fill="none" />
+<path d="M1332 85L1350 97L1332 109" stroke="var(--green)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M930 214H968V281H1348" stroke="var(--text)" stroke-width="4" fill="none" stroke-linejoin="round" />
+<path d="M1332 269L1350 281L1332 293" stroke="var(--text)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1156" y="260" text-anchor="middle" class="ax sm">Skips Waterproofing</text>
+<text x="840" y="396" text-anchor="middle" class="ax">Process costing would blend both batches into a misleading $47.50 average</text>
+[phone]
+stack max=55 Rain jacket: $55/unit ($27,500 batch)
+- dark 30 $30 ;; Materials
+- gray 20 $20 ;; Cut + Sew
+- green 5 $5 ;; Waterproof
+stack max=55 Fleece jacket: $40/unit ($20,000 batch)
+- dark 20 $20 ;; Materials
+- gray 20 $20 ;; Cut + Sew (skips Waterproof)
+small Process costing average would misstate both at $47.50 per jacket
+```
 
 <MultipleChoice id="MCQ-BAR-00121">
 
