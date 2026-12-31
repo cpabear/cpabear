@@ -397,7 +397,7 @@ Dr. Goodwill Impairment Loss[lo] 300,000
 Cr. Goodwill[a] 300,000
 ```
 
-Goodwill is now zero. The remaining \$200,000 of shortfall is not recognized by the goodwill test, because that test never writes down the unit's other assets. Those assets are tested under their own rules (the indefinite-lived test above, or ASC 360 for long-lived assets), and when they are tested at the same time as goodwill, they are tested **first** (ASC 350-20-35-31). Any impairment of them lowers the reporting unit's carrying amount before the goodwill test is run.
+Goodwill is now zero. The remaining \$200,000 of shortfall is not recognized by the goodwill test, because that test never writes down the unit's other assets. Those assets are tested under their own rules (the indefinite-lived test above, or ASC 360 for long-lived assets), and when they are tested at the same time as goodwill, they are tested **first**. Any impairment of them lowers the reporting unit's carrying amount before the goodwill test is run.
 
 :::warning[Common Exam Trap]
 
