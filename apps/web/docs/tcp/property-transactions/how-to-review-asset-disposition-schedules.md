@@ -110,7 +110,7 @@ The **amount realized** is cash, the FMV of property received, and any liability
 
 The **adjusted basis** must come from the tax fixed-asset records, not the books. Book depreciation is usually straight-line over a useful life; tax depreciation includes [bonus depreciation](../../reg/property-transactions/cost-recovery-depreciation-and-amortization.md#bonus-depreciation), §179 expensing, and MACRS. With 100% bonus depreciation for property acquired after January 19, 2025, and for most property placed in service from late 2017 through 2022, tax basis is often zero while book value is most of the cost.
 
-Basis is reduced by depreciation **allowed or allowable** (§1016(a)(2)), which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
+Basis is reduced by depreciation **allowed or allowable**, which is why Form 4797 asks for "depreciation allowed or allowable." If the client failed to claim depreciation it was entitled to, basis still drops by the amount it could have claimed. Missed depreciation can often be recovered: when it was missed on two or more consecutive returns, the client can generally claim it with an automatic accounting method change on Form 3115 filed for the year of sale. Finally, real property sold with its land must be split between building and land, using the contract allocation or an appraisal, because they go in different parts of Form 4797.
 
 <MultipleChoice id="MCQ-TCP-00730">
 
@@ -750,6 +750,19 @@ What net amount should Cub report on Form 4797, Part I, line 2?
 Line 2 takes §1231 property held more than one year that does not go through Part III: land, and depreciable property sold at a loss. That is \$60,000 - \$18,000 = \$42,000. The machine's \$25,000 gain goes to Part III and, being less than its depreciation, comes back to Part II as recapture. The computer was held only seven months, so its \$4,000 loss is ordinary, entered directly in Part II.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Review Dimension | What to Verify |
+|---|---|
+| **Completeness** | Reconcile fixed asset retirements, trade-ins, casualties, and closing statements against the draft schedule so no omitted disposition slips past |
+| **Amount realized and adjusted basis** | Include assumed debt, subtract selling expenses, and reduce basis by depreciation allowed or allowable (including bonus and §179) |
+| **Holding period and character** | Confirm >1 year for §1231 and long-term capital status; apply §1245 (all depreciation) on personalty, unrecaptured §1250 gain (25% cap) for individuals, and §291 (20% ordinary add-on) for C corporations on realty |
+| **Five-year §1231 lookback** | Recapture current net §1231 gains as ordinary income up to unrecaptured net §1231 losses deducted in the prior five years |
+| **Special dispositions** | Flag related-party loss disallowances (§267) and ordinary recharacterizations (§1239), like-kind exchanges (§1031, real property only), installment sales (recapture all in Year 1), and §1244 / §1202 small business stock |
+| **Form 4797 & Schedule D routing** | Part III computes recapture, sending the ordinary portion to Part II and remaining §1231 gain to Part I; depreciable assets sold at a loss (held over 1 year) and §1231 land go straight to Part I; assets held 1 year or less go straight to Part II |
 
 ---
 

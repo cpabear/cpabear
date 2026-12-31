@@ -380,7 +380,7 @@ A real estate professional must spend more than 750 hours during the year in rea
 
 Two limits on the allowance are easy to miss. First, the allowance applies to the net passive loss, after passive income has absorbed what it can, not to the rental loss before netting. The year's passive income and losses are netted first, and the allowance covers what is left of the losses from rentals in which the taxpayer actively participates, up to the phased-out amount. Passive income therefore uses up rental losses before the allowance does, but it does not reduce the allowance itself.
 
-Second, some owners can never actively participate. A limited partner is treated by statute as not actively participating in the partnership's rental real estate (§469(i)(6)(C)), however involved the partner is, and an owner of less than 10% of the property by value cannot actively participate either.
+Second, some owners can never actively participate. A limited partner is treated by statute as not actively participating in the partnership's rental real estate, however involved the partner is, and an owner of less than 10% of the property by value cannot actively participate either.
 
 > **Example:** Rory has MAGI of \$120,000, so the allowance is \$25,000 - \$10,000 = \$15,000. Rory's rental house, which Rory actively manages, produces a \$30,000 loss, and a limited partnership interest produces \$10,000 of passive income. The passive income absorbs \$10,000 of the rental loss, leaving a \$20,000 net passive loss. The allowance covers \$15,000 of it, and \$5,000 is suspended. In all, Rory uses \$25,000 of the rental loss: \$10,000 against passive income and \$15,000 against nonpassive income.
 
@@ -493,7 +493,7 @@ The limit compares the couple's combined business deductions with their combined
 
 An excess business loss does not carry forward as a business loss. It becomes part of the taxpayer's net operating loss, and the NOL rules of §172 take over. An NOL arising after 2020 generally cannot be carried back (farming losses are the main exception), but it carries forward indefinitely. In each later year, the NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. Whatever the limit blocks carries forward again.
 
-Two consequences follow. The NOL deduction is not counted when the next year's excess business loss is figured (§461(l)(3)(A)), so the carryforward can offset wages and investment income, subject only to the 80% limit. And because of that limit, a taxpayer with a large carryforward still reports some taxable income each year until the NOL is used up.
+Two consequences follow. The NOL deduction is not counted when the next year's excess business loss is figured, so the carryforward can offset wages and investment income, subject only to the 80% limit. And because of that limit, a taxpayer with a large carryforward still reports some taxable income each year until the NOL is used up.
 
 > **Example:** Sam and Robin's \$188,000 excess business loss from 2026 becomes an NOL carryforward to 2027. If their 2027 taxable income before the NOL deduction is \$200,000, all from Robin's wages, the deduction is limited to 80% × \$200,000 = \$160,000. They report \$40,000 of taxable income, and the other \$28,000 of NOL carries forward to 2028.
 

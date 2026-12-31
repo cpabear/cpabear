@@ -234,7 +234,7 @@ Debt basis requires bona fide indebtedness that runs directly from the S corpora
 
 ### Partner Outside Basis {/* #partner-outside-basis */}
 
-A partner's [outside basis](./partnerships.md#what-changes-outside-basis) has the same structure, with one large addition: the partner's share of partnership liabilities, whose increases count as contributions of cash and whose decreases count as distributions of cash. Increases come first, then distributions, then nondeductible expenses and losses (Reg. §1.704-1(d)(2); Rev. Rul. 66-94). The basis worksheet in the Partner's Instructions for Schedule K-1 (Form 1065) uses this order and applies the year's adjustments at year-end, though its instructions warn that some transactions require basis to be figured on the date they occur.
+A partner's [outside basis](./partnerships.md#what-changes-outside-basis) has the same structure, with one large addition: the partner's share of partnership liabilities, whose increases count as contributions of cash and whose decreases count as distributions of cash. Increases come first, then distributions, then nondeductible expenses and losses. The basis worksheet in the Partner's Instructions for Schedule K-1 (Form 1065) uses this order and applies the year's adjustments at year-end, though its instructions warn that some transactions require basis to be figured on the date they occur.
 
 Cash, including deemed cash, in excess of outside basis is gain (§731(a)). A distribution of other property never produces gain; the partner takes it at the partnership's basis or, if less, the outside basis left (§732). A **guaranteed payment** does not change basis: the partner reports it as income, the partnership deducts it in computing the income or loss the partners share, and the worksheet's list of increases leaves it out.
 
@@ -278,7 +278,7 @@ Under §707(a)(2)(B), a contribution followed within two years by a distribution
 
 #### Allocating Basis Among Distributed Properties {/* #allocating-basis-among-distributed-properties */}
 
-When a partner receives several properties at once and her outside basis cannot cover all of them, §732(c) decides which property absorbs the shortfall. Money comes out first, as always. Then unrealized receivables and inventory take the partnership's basis in them, so the ordinary income built into them is preserved; they take less only if the basis left is too small even for them. Whatever basis remains goes to the other properties, each first up to the partnership's basis in it, with any shortfall spread over them under §732(c)(3). Problems with receivables or inventory usually state that §751(b), which governs distributions that shift the partners' shares of those assets, does not apply.
+When a partner receives several properties at once and her outside basis cannot cover all of them, §732(c) decides which property absorbs the shortfall. Money comes out first, as always. Then unrealized receivables and inventory take the partnership's basis in them, so the ordinary income built into them is preserved; they take less only if the basis left is too small even for them. Whatever basis remains goes to the other properties, each first up to the partnership's basis in it, with any shortfall spread over them under the basis allocation rules. Problems with receivables or inventory usually state that §751(b), which governs distributions that shift the partners' shares of those assets, does not apply.
 
 A liquidating distribution ends the interest, so it must use up the partner's basis exactly (§732(b)). After the money, including relief from the partner's share of liabilities, the remaining outside basis goes to the property received, even when that gives the property more basis than the partnership had. Receivables and inventory still take no more than the partnership's basis, so a partner who receives only money, receivables, and inventory recognizes a capital loss for any basis left over (§731(a)(2)).
 
@@ -602,6 +602,19 @@ At death, suspended passive losses are deductible on the final return only to th
 
 ---
 
+## Summary {/* #summary */}
+
+| Review Step / Rule | What to Verify |
+|---|---|
+| **Trace to source documents** | Reconcile starting basis to the prior-year schedule, verify Schedule K-1 lines (separately stated items, distributions, debt shares), and confirm direct loan notes |
+| **S corporation ordering** | Adjust stock basis in order: income/gains first, then distributions, then nondeductible expenses, then losses/deductions; debt basis is restored before stock basis in later profitable years |
+| **S corporation debt basis** | Only bona fide direct loans from the shareholder create debt basis; shareholder guarantees of corporate bank debt do not create basis until the shareholder actually pays |
+| **Partner outside basis** | Adjust for contributions, income, and debt increases first; then distributions and debt decreases; then nondeductible expenses and losses; basis can never drop below zero |
+| **Four loss limitations (in order)** | Apply (1) Basis, (2) At-risk (§465), (3) Passive activity (§469), and (4) Excess business loss (§461(l)), with excess business loss carrying forward as an NOL |
+| **Dispositions, gifts, and death** | Taxable sale to unrelated buyer releases suspended passive losses; gift adds passive losses to donee basis (basis-limited losses are lost); death allows passive losses only above the FMV step-up |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
@@ -738,7 +751,7 @@ On December 31, 2026, incident to their divorce, Jordan transfers all of his sha
 - \$12,000
   > This deducts the whole carried loss. Sarah takes Jordan's zero basis under §1041, so she can deduct the loss only to the extent of her own basis.
 
-A loss suspended under §1366(d) is personal to the shareholder, with one exception: when stock is transferred to a spouse, or to a former spouse incident to divorce, the loss is treated as incurred by the corporation in the next year with respect to the transferee (§1366(d)(2)(B)). Sarah takes the stock at Jordan's zero basis under §1041, so the \$12,000 loss is hers for 2027. Bear Co.'s \$10,000 of income raises her basis to \$10,000, and she deducts \$10,000 of the loss, carrying \$2,000 to 2028. Jordan has nothing left to deduct.
+A loss suspended under §1366(d) is personal to the shareholder, with one exception: when stock is transferred to a spouse, or to a former spouse incident to divorce, the loss is treated as incurred by the corporation in the next year with respect to the transferee. Sarah takes the stock at Jordan's zero basis under §1041, so the \$12,000 loss is hers for 2027. Bear Co.'s \$10,000 of income raises her basis to \$10,000, and she deducts \$10,000 of the loss, carrying \$2,000 to 2028. Jordan has nothing left to deduct.
 
 </MultipleChoice>
 

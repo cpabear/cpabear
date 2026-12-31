@@ -11,7 +11,7 @@ description: "Loss harvesting, the NIIT, retirement contributions, and safe harb
 
 The blueprint task is the same **Analysis** task: "Review an individual's projected income and expenses prior to year end to determine the tax implications, and provide options to minimize tax liability given a specific planning scenario." This chapter adds two of the **Application** tasks it draws on, each in a specific planning scenario: "Calculate estimated tax payments required for an individual to avoid underpayment penalties" and "Identify projected tax savings through utilization of flexible spending accounts (FSAs) and qualified health savings accounts (HSAs)." The rules behind them are taught in [Health Accounts, Deductions, and Estimated Tax](./health-accounts-deductions-and-estimated-tax.md).
 
-A full case then follows one couple, Drew and Kelly Bruin, from a December projection to a recommended plan. The case draws on both chapters: it builds the projection and finds the marginal rate as [Year-End Tax Planning](./year-end-tax-planning.md#the-marginal-rate-that-matters) does, weighs a deferral of income and a donor-advised fund from that chapter against a loss harvest from this one, and ends by sizing the fourth-quarter estimate, so it comes here, after every move it uses. The chapter closes with a checklist, common traps, a summary, and practice questions. Examples use tax year 2026 amounts (Rev. Proc. 2025-32, as changed by the One Big Beautiful Bill Act, or OBBBA); where income moves into 2027, the 2027 amounts come from Rev. Proc. 2026-35.
+A full case then follows one couple, Drew and Kelly Bruin, from a December projection to a recommended plan. The case draws on both chapters: it builds the projection and finds the marginal rate as [Year-End Tax Planning](./year-end-tax-planning.md#the-marginal-rate-that-matters) does, weighs a deferral of income and a donor-advised fund from that chapter against a loss harvest from this one, and ends by sizing the fourth-quarter estimate, so it comes here, after every move it uses. The chapter closes with a checklist, common traps, a summary, and practice questions. Examples use tax year 2026 amounts (as changed by the One Big Beautiful Bill Act, or OBBBA); where income moves into 2027, the 2027 amounts come from the published 2027 IRS inflation adjustments.
 
 ---
 
@@ -250,7 +250,7 @@ The excise tax for a missed RMD is 25% of the shortfall, here \$30,000 - \$18,00
 
 ### Converting Nondeductible IRA Contributions {/* #converting-nondeductible-ira-contributions */}
 
-A client whose income is too high for a Roth IRA contribution, or for a deductible traditional IRA contribution, can still make a nondeductible traditional IRA contribution and convert it to a Roth IRA, a move often called a backdoor Roth. The contribution creates basis, which is not taxed again when converted. The conversion is taxed under the pro rata rule of §408(d)(2), though: all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis. That share is the basis divided by the total of all those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. A client with a large pretax IRA balance pays tax on most of the conversion, and the unused basis carries forward on Form 8606.
+A client whose income is too high for a Roth IRA contribution, or for a deductible traditional IRA contribution, can still make a nondeductible traditional IRA contribution and convert it to a Roth IRA, a move often called a backdoor Roth. The contribution creates basis, which is not taxed again when converted. The conversion is taxed under the IRA pro rata (aggregation) rule, though: all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis. That share is the basis divided by the total of all those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. A client with a large pretax IRA balance pays tax on most of the conversion, and the unused basis carries forward on Form 8606.
 
 Because the test is measured at year end and counts only the client's own IRAs, it leaves out balances in a 401(k) or other employer plan, Roth IRAs, and a spouse's IRAs. A client whose employer's plan accepts roll-ins can therefore move pretax IRA money into the 401(k) by December 31. Only pretax dollars can go into the plan, so the basis stays behind, and the conversion becomes nontaxable.
 
@@ -336,7 +336,7 @@ Reese's 2026 tax for the estimated tax rules is \$36,000 + \$14,000 + \$1,000 = 
 
 ## Case: Planning for the Bruins {/* #case-planning-for-the-bruins */}
 
-On December 3, 2026, Honeycomb & Hollow LLP, the Bruins' CPA firm, reviews Drew and Kelly Bruin's 2026 projection. The case uses 2026 amounts from Rev. Proc. 2025-32 as changed by OBBBA, and 2027 amounts from Rev. Proc. 2026-35, because some options move income into 2027. A script computed every amount.
+On December 3, 2026, Honeycomb & Hollow LLP, the Bruins' CPA firm, reviews Drew and Kelly Bruin's 2026 projection. The case uses published 2026 inflation-adjusted amounts as changed by OBBBA, and published 2027 amounts, because some options move income into 2027. A script computed every amount.
 
 ### The Facts {/* #the-facts */}
 
@@ -541,7 +541,7 @@ On December 10, 2026, Morgan sells all of Morgan's shares of Kodiak Growth Fund,
 - Morgan buys Kodiak Growth Fund shares in a taxable account on January 12, 2027
   > This purchase is 33 days after the sale. The 30-day window after a December 10 sale ends on January 9, 2027.
 
-The wash sale rule disallows a loss when the seller buys substantially identical securities within 30 days before or after the sale. The window covers purchases by the seller's spouse and in the seller's own IRA, which is why buying back in the IRA is the costly mistake: a loss disallowed by an IRA purchase is never recovered (Rev. Rul. 2008-5). Morgan can stay invested by buying a similar but not substantially identical fund, or can wait until after January 9, 2027, to buy Kodiak Growth Fund again.
+The wash sale rule disallows a loss when the seller buys substantially identical securities within 30 days before or after the sale. The window covers purchases by the seller's spouse and in the seller's own IRA, which is why buying back in the IRA is the costly mistake: a loss disallowed by an IRA purchase is never recovered. Morgan can stay invested by buying a similar but not substantially identical fund, or can wait until after January 9, 2027, to buy Kodiak Growth Fund again.
 
 </MultipleChoice>
 

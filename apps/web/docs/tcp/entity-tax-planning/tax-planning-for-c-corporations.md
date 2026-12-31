@@ -544,7 +544,7 @@ For the third installment, the first 6 months' income is annualized: \$250,000 �
 
 #### Returning to the Regular Installment {/* #returning-to-the-regular-installment */}
 
-The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments (§6655(e)(1)(B)). Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
+The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments. Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
 
 > **Example:** Kodiak Corp., which is not a large corporation, owed \$200,000 of tax last year, so its regular installments are \$50,000. It earns \$100,000 of taxable income in the first 3 months and \$500,000 in the first 6.
 >
@@ -613,7 +613,7 @@ A shareholder who wants a current deduction for a loss should sell the property 
 
 :::
 
-Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect under §362(e)(2)(C) to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
+Section 362(e)(2) applies when the property a shareholder contributes has a total basis above its total FMV. The corporation's basis in the loss property is reduced by that net built-in loss, while the shareholder's new stock still takes the property's full basis, so the loss survives once, in the stock. The shareholder and the corporation can instead elect to reduce the shareholder's stock basis to the property's FMV, which leaves the corporation the full carryover basis. The election suits a shareholder who expects to keep the stock and a corporation that expects to sell or depreciate the property.
 
 <MultipleChoice id="MCQ-TCP-00556">
 
@@ -622,7 +622,7 @@ Dana owns all of the stock of Polar Inc. In 2026, she contributes equipment with
 - \$60,000; \$5,000
   > This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced; Dana's stock takes her \$90,000 basis in the equipment.
 - \$60,000; \$35,000
-  > This is the result of the §362(e)(2)(C) election, which reduces Dana's stock basis instead of Polar's basis in the equipment. Dana and Polar did not make it.
+  > This is the result of the built-in loss stock-basis election, which reduces Dana's stock basis instead of Polar's basis in the equipment. Dana and Polar did not make it.
 - [o] \$90,000; \$5,000
   > Dana's new shares take her \$90,000 basis in the equipment, and Polar's basis in it is reduced to its \$60,000 FMV, so the sale for \$55,000 produces a \$5,000 loss.
 - \$90,000; \$35,000
@@ -636,7 +636,7 @@ Dana owns 100% after the transfer, so §351 applies, and she recognizes no loss.
 
 How a shareholder adds capital to a small corporation after formation decides how a later loss on the investment is treated. Under **§1244**, an individual who acquired stock directly from a small business corporation can deduct a loss on it as an ordinary loss, up to \$50,000 a year (\$100,000 on a joint return), instead of a capital loss. A corporation qualifies only if the money and property it has received for stock and as contributions to capital total no more than \$1,000,000 when the stock is issued.
 
-A contribution to capital without new shares raises the basis of the shareholder's existing stock, but §1244(d)(1)(B) treats that increase as stock that is not §1244 stock. If the stock is later sold or becomes worthless, the loss is divided between the two in proportion to their bases, and only the part on the original §1244 basis is ordinary. A loan is not stock at all. When the corporation is still under the \$1,000,000 limit, the better plan is to take newly issued shares for the new money, because those shares can qualify under §1244 on their own.
+A contribution to capital without new shares raises the basis of the shareholder's existing stock, but the Section 1244 rules treat that increase as stock that is not §1244 stock. If the stock is later sold or becomes worthless, the loss is divided between the two in proportion to their bases, and only the part on the original §1244 basis is ordinary. A loan is not stock at all. When the corporation is still under the \$1,000,000 limit, the better plan is to take newly issued shares for the new money, because those shares can qualify under §1244 on their own.
 
 > **Example:** Morgan, who is single, paid \$30,000 for Grizzly Inc. stock at formation, and the stock qualifies under §1244. Two years later, Morgan contributes another \$20,000 to Grizzly's capital without receiving shares. When the stock becomes worthless in 2026, Morgan's \$50,000 loss is a **\$30,000** ordinary loss (the part on the original \$30,000 of basis) and a \$20,000 capital loss. Had Morgan taken new shares for the \$20,000, all \$50,000 could have been ordinary.
 

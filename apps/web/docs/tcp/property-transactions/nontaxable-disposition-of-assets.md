@@ -338,7 +338,7 @@ A replacement property must be identified in writing within 45 days after the re
 
 Sometimes the replacement property cannot wait: the building the taxpayer wants comes on the market before it has found a buyer for the property it plans to give up. If the taxpayer simply buys the new building and sells the old one later, it has made a purchase and a separate sale, not an exchange, and the gain on the sale is taxable. The deferred exchange rules do not help, because they assume the relinquished property goes first.
 
-A **reverse exchange** solves the problem by having someone else hold title to one of the properties for a while. Under an IRS safe harbor (Rev. Proc. 2000-37), an **exchange accommodation titleholder (EAT)** acquires the replacement property and "parks" it under a written agreement with the taxpayer, signed within 5 business days after the purchase. The taxpayer often lends the EAT the purchase price. The EAT must be independent: not the taxpayer, its agent, or a related party. The deadlines mirror those of a deferred exchange, but they run from the day the EAT acquires the property:
+A **reverse exchange** solves the problem by having someone else hold title to one of the properties for a while. Under an IRS safe harbor, an **exchange accommodation titleholder (EAT)** acquires the replacement property and "parks" it under a written agreement with the taxpayer, signed within 5 business days after the purchase. The taxpayer often lends the EAT the purchase price. The EAT must be independent: not the taxpayer, its agent, or a related party. The deadlines mirror those of a deferred exchange, but they run from the day the EAT acquires the property:
 
 | Rule | Requirement |
 |---|---|
@@ -366,7 +366,7 @@ Polar cannot hold title to both properties at once: if it buys the building itse
 
 ### Related Parties and Qualified Intermediaries {/* #related-parties-and-qualified-intermediaries */}
 
-The 2-year rule for related party exchanges has a backstop. Section 1031(f)(4) denies nonrecognition to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to a common pattern built around a qualified intermediary (Rev. Rul. 2002-83). The taxpayer transfers low-basis property through a QI to an unrelated buyer, and the QI uses the cash to buy the replacement property from a related party.
+The 2-year rule for related party exchanges has a backstop. The related-party anti-abuse rule denies nonrecognition to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to a common pattern built around a qualified intermediary. The taxpayer transfers low-basis property through a QI to an unrelated buyer, and the QI uses the cash to buy the replacement property from a related party.
 
 On paper, the taxpayer exchanged with the QI, not with its relative. In substance, the related party has sold its property for cash and the taxpayer's low-basis property has gone to an outsider. That is the same result as a related party swap followed by a quick sale, which the 2-year rule would tax. So if the related party ends up with cash or other non-like-kind property, the exchange fails. The taxpayer recognizes its whole realized gain in the year of the transfer, and its basis in the replacement property is its cost.
 
@@ -385,7 +385,7 @@ Riley owns 70% of the stock of Polar Inc. In 2026, Polar transfers a warehouse u
 - \$450,000; \$750,000
   > This gives the building a basis equal to the whole sale price, including the \$50,000 of cash Polar kept. The building's basis is what was paid for it, \$700,000.
 
-Riley owns more than 50% of Polar, so they are related parties. Polar dealt with a qualified intermediary, but the property it received came from a related party who ended up with cash. In substance, Riley sold her building and Polar's low-basis warehouse went to an outsider, so under §1031(f)(4) the exchange fails. Polar's realized gain is \$700,000 + \$50,000 - \$300,000 = \$450,000, all recognized in 2026. Its basis in the office building is its \$700,000 cost: the warehouse's \$300,000 basis, less the \$50,000 of cash, plus the \$450,000 gain.
+Riley owns more than 50% of Polar, so they are related parties. Polar dealt with a qualified intermediary, but the property it received came from a related party who ended up with cash. In substance, Riley sold her building and Polar's low-basis warehouse went to an outsider, so under the related-party anti-abuse rule the exchange fails. Polar's realized gain is \$700,000 + \$50,000 - \$300,000 = \$450,000, all recognized in 2026. Its basis in the office building is its \$700,000 cost: the warehouse's \$300,000 basis, less the \$50,000 of cash, plus the \$450,000 gain.
 
 </MultipleChoice>
 

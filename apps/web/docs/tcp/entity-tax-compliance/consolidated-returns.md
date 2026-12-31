@@ -22,7 +22,7 @@ Only an **affiliated group** may file a consolidated return. Under §1504(a), an
 1. The common parent **directly** owns stock with at least **80% of the total voting power and at least 80% of the total value** of at least one other includible corporation.
 2. Every other member is owned at the same 80% vote **and** value level by one or more of the other members, directly.
 
-Both tests must be met. Owning 80% of the votes but only 75% of the value is not enough. Plain nonvoting preferred stock is left out of the count, so issuing it to outsiders does not break affiliation. To be left out, the stock must meet all four tests in §1504(a)(4): it is not entitled to vote; it is limited and preferred as to dividends and does not share significantly in the corporation's growth; its redemption and liquidation rights do not exceed its issue price plus a reasonable premium; and it is not convertible into another class of stock. Preferred stock that fails any of them counts in the vote and value tests like common stock.
+Both tests must be met. Owning 80% of the votes but only 75% of the value is not enough. Plain nonvoting preferred stock is left out of the count, so issuing it to outsiders does not break affiliation. To be left out, the stock must meet all four statutory tests: it is not entitled to vote; it is limited and preferred as to dividends and does not share significantly in the corporation's growth; its redemption and liquidation rights do not exceed its issue price plus a reasonable premium; and it is not convertible into another class of stock. Preferred stock that fails any of them counts in the vote and value tests like common stock.
 
 Ownership can be combined. If Bear Co. owns 60% of Den Builders Inc. and Cub Supply, a Bear Co. subsidiary, owns another 25%, the members together own 85% and Den Builders is a member. What cannot be combined is ownership by **individuals**. Two corporations owned by the same person are a brother-sister controlled group, but there is no parent corporation, so they cannot file a consolidated return.
 
@@ -192,7 +192,7 @@ Leaving has three further consequences:
 
 - **Deferred intercompany items come due.** Any gain or loss deferred on transactions between the departing member and the rest of the group is taken into account immediately before the member leaves, on the group's return (the acceleration rule, in [Intercompany Transactions in Consolidated Returns](./intercompany-transactions-in-consolidated-returns.md#the-acceleration-rule)).
 - **The member takes its share of the losses.** Consolidated NOLs and capital losses that are attributable to the departing member and not used by the group in the year of departure go with it to its separate returns.
-- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule (§1504(a)(3)).
+- **It cannot come back quickly.** A corporation that leaves generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule.
 
 A corporation that joins brings its own NOLs with it, but the group's use of those losses is limited (see [Losses Brought Into the Group](#losses-brought-into-the-group-srly-and-382) below).
 
@@ -366,7 +366,7 @@ Separate taxable income is computed under the normal corporate rules, but withou
 | **DRD** | Dividends from corporations outside the group get the usual 50% or 65% DRD, with the taxable income limit measured on CTI |
 | **NOL deduction** | Consolidated NOL carryforwards are deducted up to **80%** of CTI computed before the NOL deduction |
 
-**Adjusted CTI**, the base for the charitable floor and cap, is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. A carryforward is not left out, so a consolidated NOL carryforward reduces the base. The 1% floor comes from the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) and applies to tax years beginning after December 31, 2025. The regulation for groups applies the percentage limits in §170(b)(2)(A), which now contain both the floor and the cap, to adjusted CTI, so a group meets its floor once, on its combined income. The single-corporation versions of these rules, with examples, are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md#charitable-contributions) chapter, including [the order in which the charitable deduction and the DRD are computed](../../reg/taxation-of-entities/c-corporation.md#putting-it-together).
+**Adjusted CTI**, the base for the charitable floor and cap, is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. A carryforward is not left out, so a consolidated NOL carryforward reduces the base. The 1% floor comes from the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) and applies to tax years beginning after December 31, 2025. The regulation for groups applies the corporate charitable percentage limits, which now contain both the floor and the cap, to adjusted CTI, so a group meets its floor once, on its combined income. The single-corporation versions of these rules, with examples, are in REG's [C Corporation](../../reg/taxation-of-entities/c-corporation.md#charitable-contributions) chapter, including [the order in which the charitable deduction and the DRD are computed](../../reg/taxation-of-entities/c-corporation.md#putting-it-together).
 
 Two other OBBBA changes reach a consolidated computation. The **§163(j)** limit on business interest is computed once for the group, on consolidated adjusted taxable income, which for tax years beginning after 2024 again adds back depreciation and amortization; interest on loans between members is ignored for this purpose. And while OBBBA made **100% bonus depreciation** permanent for property acquired after January 19, 2025, a member that buys used property from another member cannot claim it, because property acquired from a member of the same controlled group does not qualify.
 
@@ -699,9 +699,9 @@ On December 31, 2026, Bear Co. sells all of the stock of Kodiak Realty Inc., a m
 - Kodiak Realty may choose each year whether to be in the group's return
   > Membership is not elective member by member. Once the bar ends, a corporation that meets the 80% test must be included.
 - [o] Kodiak Realty cannot rejoin the group for about five years
-  > Under §1504(a)(3), a corporation that leaves a group generally cannot rejoin it for about five years, until the 61st month, unless the IRS waives the rule.
+  > Under the consolidated return rules, a corporation that leaves a group generally cannot rejoin it for about five years, until the 61st month, unless the IRS waives the rule.
 
-A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again for about five years unless the IRS waives the rule (§1504(a)(3)). The bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. Kodiak Realty files separate returns after the repurchase until the bar ends, even though Bear Co. again owns all of its stock.
+A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again for about five years unless the IRS waives the rule. The bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. Kodiak Realty files separate returns after the repurchase until the bar ends, even though Bear Co. again owns all of its stock.
 
 </MultipleChoice>
 

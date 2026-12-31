@@ -227,7 +227,7 @@ Control requires the transferors of property to own at least 80% afterward. Blak
 
 Section 351 also covers a shareholder who transfers property to a corporation that already exists in exchange for more of its stock. The control test is the same, but it counts only the stock owned immediately afterward by the persons who transfer property in the exchange, including the shares they owned before it. Shares held by shareholders who transfer nothing do not count. A shareholder who contributes property alone therefore qualifies only if she owns at least 80% afterward, counting her old shares and her new ones. Otherwise she recognizes her realized gain.
 
-Other shareholders can bring the exchange within §351 by transferring property in the same transaction, because all the transferors are tested as a group. A token transfer does not work, though. Stock issued for property of relatively small value compared with the stock the transferor already owns does not count if the primary purpose of the transfer is to qualify the other transferors' exchanges (Reg. §1.351-1(a)(1)(ii)). For advance rulings, the IRS treats property as not of relatively small value if it is worth at least 10% of the value of the transferor's existing stock (Rev. Proc. 77-37).
+Other shareholders can bring the exchange within §351 by transferring property in the same transaction, because all the transferors are tested as a group. A token transfer does not work, though. Stock issued for property of relatively small value compared with the stock the transferor already owns does not count if the primary purpose of the transfer is to qualify the other transferors' exchanges (Reg. §1.351-1(a)(1)(ii)). For advance rulings, the IRS treats property as not of relatively small value if it is worth at least 10% of the value of the transferor's existing stock under the IRS safe harbor.
 
 > **Example:** Dana owns 60 of Bear Co.'s 100 shares, and Jordan owns the other 40, worth \$400,000. Dana transfers land (FMV \$200,000, adjusted basis \$50,000) for 20 new shares. Alone, she owns 80 of 120 shares, or 66.7%, so §351 does not apply, and she recognizes her \$150,000 gain. If Jordan transfers equipment worth \$50,000 for 5 new shares in the same transaction, his property is worth more than 10% of his stock, he counts as a transferor, and together they own all 125 shares. Neither recognizes gain.
 
@@ -250,7 +250,7 @@ Section 351 counts only the stock owned by the persons who transfer property in 
 
 #### Several Assets and Boot {/* #several-assets-and-boot */}
 
-When a shareholder transfers more than one asset and receives boot, the gain is not figured on the transfer as a whole. Each asset is treated as exchanged separately (Rev. Rul. 68-55). The stock and the boot are allocated among the assets in proportion to their FMVs, and the gain recognized on each asset is the lesser of its realized gain and the boot allocated to it. A loss on one asset is not recognized and does not offset the gain on another, and boot allocated to a loss asset produces no gain at all.
+When a shareholder transfers more than one asset and receives boot, the gain is not figured on the transfer as a whole. Each asset is treated as exchanged separately. The stock and the boot are allocated among the assets in proportion to their FMVs, and the gain recognized on each asset is the lesser of its realized gain and the boot allocated to it. A loss on one asset is not recognized and does not offset the gain on another, and boot allocated to a loss asset produces no gain at all.
 
 The corporation's basis follows the same asset-by-asset path: each asset takes the shareholder's basis in it plus the gain the shareholder recognized on that asset (§362(a)). The shareholder's stock basis is still computed in total: the basis of all the property transferred, minus the boot, plus the total gain recognized.
 
@@ -614,7 +614,7 @@ The **source** of income decides which country has the first claim to tax it. A 
 | **Inventory the seller produces** | Where the **production** takes place |
 | **Other personal property** | Generally the **residence** of the seller |
 
-One exception applies only to the foreign tax credit limitation. For tax years beginning after 2025, a U.S. company that sells goods it produces in the United States through an **office in another country** may treat the income that belongs to that office as foreign-source, up to **50%** of the income from those sales (§904(b)(6)). The goods must be sold for use outside the United States. Without a foreign office, all of the income stays U.S.-source.
+One exception applies only to the foreign tax credit limitation. For tax years beginning after 2025, a U.S. company that sells goods it produces in the United States through an **office in another country** may treat the income that belongs to that office as foreign-source, up to **50%** of the income from those sales. The goods must be sold for use outside the United States. Without a foreign office, all of the income stays U.S.-source.
 
 <MultipleChoice id="MCQ-TCP-00239">
 
@@ -902,7 +902,7 @@ Worldwide taxable income is \$3,000,000 - \$1,600,000 - \$400,000 = \$1,000,000,
 
 Only foreign **income** taxes can be credited, along with taxes imposed in place of an income tax, such as a withholding tax on dividends or interest. A foreign value-added tax, sales tax, or property tax that a business bears is not creditable. The corporation deducts it as a business expense instead, the way it deducts a state property tax.
 
-The credit is elective each year, and the choice is all or nothing: for each year a corporation either credits all of its creditable foreign income taxes or deducts all of them, and §275(a)(4) denies a deduction for them in any year the credit is chosen. A credit reduces U.S. tax dollar for dollar, up to the limitation, while a deduction saves only 21 cents per dollar, so the credit is nearly always better, even when part of it must be carried over.
+The credit is elective each year, and the choice is all or nothing: for each year a corporation either credits all of its creditable foreign income taxes or deducts all of them, and the Code denies a deduction for them in any year the credit is chosen. A credit reduces U.S. tax dollar for dollar, up to the limitation, while a deduction saves only 21 cents per dollar, so the credit is nearly always better, even when part of it must be carried over.
 
 One more rule ties back to §245A. No credit and no deduction is allowed for foreign taxes, including withholding taxes, paid on a dividend that qualifies for the 100% §245A deduction (§245A(d)). The dividend bears no U.S. tax, so there is no U.S. tax for the foreign tax to relieve.
 
@@ -1025,7 +1025,7 @@ Jordan transfers land (adjusted basis \$100,000, FMV \$130,000) and equipment (a
 - \$170,000; \$170,000
   > This reduces both bases to FMV. The loss limit reduces only the corporation's basis; the shareholder's stock keeps the full basis unless the two elect to reduce it instead.
 - \$170,000; \$190,000
-  > This is the result of the §362(e)(2)(C) election, which reduces the shareholder's stock basis instead of the corporation's basis in the property. Jordan and Panda did not make it.
+  > This is the result of the built-in loss stock-basis election, which reduces the shareholder's stock basis instead of the corporation's basis in the property. Jordan and Panda did not make it.
 - [o] \$190,000; \$170,000
   > Jordan's stock takes his \$190,000 total basis. Because that exceeds the property's \$170,000 total FMV, Panda's total basis is limited to \$170,000.
 - \$190,000; \$190,000

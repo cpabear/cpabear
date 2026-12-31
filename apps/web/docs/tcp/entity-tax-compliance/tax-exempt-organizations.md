@@ -89,7 +89,7 @@ A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ
 
 #### The Public Support Test {/* #the-public-support-test */}
 
-Some organizations are public charities because of what they are: churches, schools with a regular faculty and student body, and hospitals. Most other charities earn the label by showing broad public support under the mechanical test of §170(b)(1)(A)(vi). An organization passes if at least one-third of its total support over a five-year computation period, the current year and the four years before it, comes from the general public, from governmental units, and from other publicly supported charities.
+Some organizations are public charities because of what they are: churches, schools with a regular faculty and student body, and hospitals. Most other charities earn the label by showing broad public support under the mechanical public-support test. An organization passes if at least one-third of its total support over a five-year computation period, the current year and the four years before it, comes from the general public, from governmental units, and from other publicly supported charities.
 
 Two rules decide most questions. First, gifts from any one donor count as public support only up to 2% of total support for the period, so a founder's large gift counts in full in total support but only in part as public support. Grants from governmental units and from other publicly supported charities are not limited. Second, total support includes gifts, grants, membership fees, and gross investment income such as interest and dividends, but not gains from selling capital assets.
 
@@ -442,7 +442,7 @@ The blueprint asks you to recall the kinds of income that are taxed. The most co
 - **All income from S corporation stock** the organization owns, including gain on its sale.
 - An exempt partner's **share of a partnership's unrelated business income**.
 
-A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property (§512(b)(3)). If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
+A lease that covers both real and personal property, such as a furnished building, is split by the share of the rent attributable to the personal property. If that share is 10% or less, it is incidental, and all of the rent is excluded as rent from real property. If it is more than 10% but not more than 50%, the rent attributable to the personal property is unrelated business income and the rest stays excluded. If it is more than 50%, or if the rent depends on the tenant's income or profits, all of the rent is unrelated business income.
 
 <MultipleChoice id="MCQ-TCP-00481">
 
@@ -489,7 +489,7 @@ Passive investment income is generally excluded from UBTI, but some of it is tax
 
 #### Social Clubs and Investment Income {/* #social-clubs-and-investment-income */}
 
-The exclusions for passive income are written for charities. A social club exempt under §501(c)(7), such as a country club or a yacht club, is exempt only because its members pool their money to provide recreation for themselves, so the Code turns the rule around for it (§512(a)(3)). A social club's UBTI is all of its gross income except **exempt function income**: the dues, fees, and charges that members pay for the goods, services, and facilities the club provides them. Investment income, such as interest and dividends, and income from nonmembers are both taxed, less the expenses directly connected with earning them and the \$1,000 specific deduction. The costs of serving members are not deductible against that income, so a loss on member activities cannot shelter it.
+The exclusions for passive income are written for charities. A social club exempt under §501(c)(7), such as a country club or a yacht club, is exempt only because its members pool their money to provide recreation for themselves, so the Code turns the rule around for it. A social club's UBTI is all of its gross income except **exempt function income**: the dues, fees, and charges that members pay for the goods, services, and facilities the club provides them. Investment income, such as interest and dividends, and income from nonmembers are both taxed, less the expenses directly connected with earning them and the \$1,000 specific deduction. The costs of serving members are not deductible against that income, so a loss on member activities cannot shelter it.
 
 > **Example:** Kodiak Country Club, a social club exempt under §501(c)(7), receives \$900,000 of member dues and fees, \$60,000 of greens fees from nonmembers, and \$25,000 of interest on its reserves. Its direct costs of serving nonmembers are \$35,000. Its UBTI is \$60,000 - \$35,000 + \$25,000 - \$1,000 = **\$49,000**, taxed at 21%. A §501(c)(3) organization would exclude the same \$25,000 of interest.
 
@@ -651,7 +651,7 @@ The debt-financed percentage is average acquisition indebtedness divided by aver
 
 ### Each Business Computed Separately {/* #each-business-computed-separately */}
 
-Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (§512(a)(6)). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
+Since 2018, an organization with more than one unrelated business must compute UBTI **separately for each one** (the siloing rule). A loss from one business cannot offset income from another, and a net operating loss from a business can be carried forward only against that same business. UBTI is the total of the separately computed amounts, with a business that has a loss counting as zero, and the \$1,000 specific deduction is taken once, against that total.
 
 > **Example:** Suppose Grizzly Foundation's parking garage from the example above has \$60,000 of income before the specific deduction, and the advertising in its newsletter has a \$15,000 loss. Grizzly's UBTI is \$60,000 - \$1,000 = **\$59,000**, not \$44,000. The \$15,000 loss carries forward and can offset only future advertising income.
 
