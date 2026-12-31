@@ -177,6 +177,8 @@ list
 - Signed by Rosa Vega, CEO ;; Nobody else approved it
 ```
 
+<Picture name="related-party-hidden-string" />
+
 Juniper is not on management's list of related parties, and Rosa Vega describes it as just a buyer. But Juniper's address in the state's records (14 Alder Lane) is also the address that Rosa gave for her brother, Leo Vega, on last year's conflict-of-interest questionnaire. Leo owns all of Juniper, while Rosa runs Cub and owns 60% of it, so Cub has sold to a related party that nobody told the auditor about:
 
 ```drawing

@@ -23,6 +23,8 @@ A **misstatement** is a difference between the amount, classification, presentat
 
 The distinction matters in the evaluation. A factual misstatement is certain. A judgmental misstatement depends on how far management's estimate sits from the auditor's range. A projected misstatement carries sampling risk, so the true amount could be larger.
 
+<Picture name="misstatement-three-buckets" />
+
 For a judgmental misstatement in an estimate, the auditor often develops a **range** of reasonable amounts rather than a single figure. If management's estimate falls inside the range, the auditor does not treat it as misstated, although it still watches for a pattern of possible bias across estimates. If the estimate falls outside the range, the misstatement is the difference between management's estimate and the **nearest end** of the range, since any amount within the range would be reasonable. In the warranty example, if the evidence supported a range of \$350,000 to \$420,000, the judgmental misstatement would be \$350,000 - \$200,000 = \$150,000.
 
 ```drawing

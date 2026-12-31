@@ -176,6 +176,8 @@ COSO requires each of the five components and each relevant principle to be pres
 
 ## Control Environment {/* #control-environment */}
 
+<Picture name="top-down-control-funnel" />
+
 The **control environment** is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization. It is often called the **tone at the top**, and it is the foundation for every other component. A strong set of control activities will not last long under leaders who ignore them.
 
 | # | Principle |

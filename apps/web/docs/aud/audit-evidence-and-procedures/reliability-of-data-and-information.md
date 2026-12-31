@@ -485,6 +485,8 @@ Information produced with technology is only as reliable as its inputs, its logi
 
 ### Applying the Four Attributes to an AI-Generated Schedule {/* #applying-the-four-attributes-to-an-ai-generated-schedule */}
 
+<Picture name="ai-schedule-magnifier" />
+
 **Example:** Polar Inc. uses a generative AI tool to read its 240 lease contracts and produce a lease schedule (commencement date, term, monthly payment, renewal options) that feeds its lease liability calculation. The auditor wants to use the schedule as evidence and asks the same four questions as for any other schedule, plus one about the tool itself.
 
 | Attribute | What Could Go Wrong With the AI Tool | What the Auditor Does |

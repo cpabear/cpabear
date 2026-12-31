@@ -69,6 +69,8 @@ AICPA auditing standards require the engagement partner and other key engagement
 
 ### Inquiries Beyond Management {/* #inquiries-beyond-management */}
 
+<Picture name="audit-team-brainstorm" />
+
 Management prepares the financial statements, so its answers to the auditor's questions are not independent of what the auditor is testing, and other people in the entity often know things that management does not mention. The auditor therefore directs inquiries to others within the entity when they may have information that helps identify risks of material misstatement. AICPA auditing standards describe what each group is placed to know:
 
 | Whom to ask | What they may tell the auditor |

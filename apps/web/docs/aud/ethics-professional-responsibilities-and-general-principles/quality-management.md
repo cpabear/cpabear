@@ -149,6 +149,8 @@ AICPA quality management standards assign responsibility to people. The firm's m
 
 ## Engagement Quality Reviews {/* #engagement-quality-reviews */}
 
+<Picture name="second-partner-review" />
+
 An **engagement quality review** is an objective evaluation of the significant judgments made by the engagement team and the conclusions reached, performed by an **engagement quality reviewer** who is not part of the team and completed before the report is released. Both AICPA quality management standards and PCAOB standards govern how these reviews are carried out.
 
 ### Which Engagements Need One {/* #which-engagements-need-one */}
