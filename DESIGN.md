@@ -332,7 +332,8 @@ The full-color bears are generated images: on the home page, the hero's two rows
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
+| [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | Monospace text (inline code, SQL queries, logs, and code blocks) in chapters, flashcards, Ask AI, drawings, and the book's look of practice |
 | [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the calculator, the spreadsheet and its cells, and the controls of the CPA exam's look |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: the calculator, the spreadsheet and its cells, and the controls of the CPA exam's look (which keeps Courier New for code and Consolas for spreadsheet formulas) |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view in the CPA exam's look follows that screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.
