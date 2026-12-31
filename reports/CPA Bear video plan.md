@@ -2,7 +2,7 @@
 
 Updated December 29, 2026. The notes behind this report, with all 246 proposed videos, are in [research_notes](../research_notes/CPA%20Bear%20video%20plan/).
 
-**Done so far:** the first 20 AUD lessons (December 29, 2026), and the first 22 FAR lessons and 19 REG lessons (December 30, 2026), are written. That is every lesson marked to make first. The tables below count the series as it was before them.
+**Done so far:** the first 20 AUD lessons (December 29, 2026), the first 22 FAR lessons and 19 REG lessons (December 30, 2026), and all 13 ISC expansion lessons (December 31, 2026) are written. The tables below count the series as it was before them.
 
 ## Recommendation
 
