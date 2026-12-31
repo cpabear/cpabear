@@ -48,11 +48,14 @@ Here it is in our practice exam view, and it's linked below the video. [exh] The
 
 ```screen
 # Read all three before you type anything
+[left 68]
 table Exhibit | What it gives you
 - @p1 Position report | Dates, basis, and value
 - @p2 Notes from the client call | Two purchases, and one is not on the report
 - @p3 Projection and rates | Gains so far, and the rate on each
 text @who The one that changes the others is ==@who+1.6 the notes==
+[right]
+image schedule-1a-deductions 1:1 w=360
 ```
 
 Read all three before you type anything. [p1] The position report has the dates, the basis, and the value. If you just subtract, you'll get two of the four wrong. [p2] That's because of two purchases in November. They're both in the notes from the client call, and one of them isn't on the report at all. [p3] The projection has the gains they've already got this year, and the rate on each kind. [who] In a planning simulation, look for the notes first. That's where they put the fact that changes everything else.
@@ -68,6 +71,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image charitable-floor-lanes 1:1 w=280
 ```
 
 Now you try it. [go] Open the link below the video. [time] Give yourself about 20 minutes, [no] and don't look at the correct answers until every cell has something in it. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -100,11 +104,14 @@ Welcome back. Start with wash sales. You know the rule from REG: sell at a loss,
 ```screen
 strip 1
 # Only the replaced shares lose their loss
+[left 66]
 stack max=25000 The loss on 1,000 Alderbrook shares: $25,000
 - @k green 22500 $22,500 ;; 900 shares, allowed
 - @x gray 2500 $2,500 ;; 100 shares
 eq @e1 $25,000 ÷ 1,000 shares | @e1b = $25 a share
 eq @e2 $25 × 100 shares | @e3 **= $2,500 not allowed**
+[right]
+image roth-trad-buckets 1:1 w=370
 --- @tab
 strip 1
 # Part 1, filled in
@@ -123,18 +130,24 @@ So do they lose the whole Alderbrook loss, because of one little dividend? No. [
 ```screen
 strip 2
 # First, find their bracket
+[left 68]
 table The projection, before any sales | Amount
 - @a Taxable income | $757,800
 - @b Qualified dividends | (22,000)
 - @b2 Net long-term gain | (64,000)
 - (total) @o Ordinary part | $671,800
+[right]
+image ira-shares 1:1 w=360
 --- @rt
 strip 2
 # Two kinds of gain, and two rates
+[left 70]
 table Rate on a dollar of gain | Short-term | Long-term
 - @r1 Regular tax | 35% | @r2 20%
 - @n Net investment income tax | 3.8% | @n2 3.8%
 - (total) @t Both | ==@t+1.5 38.8%== | @t2 ==@t2+0.8 23.8%==
+[right]
+image piano-store 1:1 w=340
 ```
 
 Part 2 wants the tax that they save, so you need to know what a dollar of loss is worth to them. [a] Start with their taxable income, [b] take out the dividends, [b2] and take out the long-term gain. [o] What's left is $671,800 of ordinary income. [rt] Now look that up in the rate table. [r1] It's in the 35% bracket, so that's the rate on a short-term gain. [r2] And it's already past $613,700, where the 15% rate runs out, so their long-term gains are at 20%. [n] [n2] Their AGI is $790,000, so the 3.8% tax goes on top of both. [t] So a loss is worth 38.8 cents on the dollar against a short-term gain, [t2] and 23.8 cents against a long-term one.
@@ -175,21 +188,27 @@ The next one's about Tresk. What if they sell it on December 28 instead? [d0] Th
 ```screen
 strip 2
 # Now a winner: the Pellmoor shares
+[left 68]
 table If the Brandvolds sell them | Amount
 - @g1 What they're worth | $33,000
 - @g2 What they paid, in 2016 | (9,000)
 - (total) @g3 Long-term gain | $24,000
 text @p1 At 23.8%, they pay **$5,712**
 note @p2 If they give the shares to Linnea ;; The basis and the holding period go along
+[right]
+image bank 1:1 w=360
 --- @lin
 strip 2
 # Linnea's income fills the bottom first
+[left 66]
 stack max=62450 Linnea's taxable income, with the gain
 - @w gray 38450 $38,450 ;; Wages
 - @z gray 11000 $11,000 ;; Gain, at 0%
 - @f green 13000 $13,000 ;; Gain, at 15%
 eq @q1 $13,000 at 15% | @q2 **= $1,950**
 note @gt No gift tax return for this ;; $16,500 from each parent, and the limit is $19,000
+[right]
+image gift-estate-vault 1:1 w=370
 ```
 
 The last one in Part 2 is about a winner. The Pellmoor shares are [g1] worth $33,000, [g2] and they paid $9,000. [g3] If the Brandvolds sold them, that's a $24,000 gain, [p1] and at 23.8%, they'd pay $5,712. [p2] So they'll give the shares to their daughter, Linnea, who's 27, and Linnea will sell them. Linnea takes over the $9,000 basis, and the ten years, too, so it's the same long-term gain. [lin] But the rate's different. [w] Linnea has $38,450 of taxable income from wages, and that goes on the bottom. The 0% rate runs up to $49,450, [z] so there's no tax on the first $11,000 of the gain. [f] The other $13,000 [q1] is at 15%, [q2] and that's $1,950. [gt] As for gift tax, it's $16,500 from each parent, and that's under the $19,000 limit.
@@ -207,11 +226,14 @@ text @yr Over a year is good for a gain, and bad for a loss
 --- @g
 strip 3
 # What if they give Linnea the Corriden shares?
+[left 68]
 table Corriden | Amount
 - @g1 What they paid | $46,000
 - @g2 Linnea's basis for a loss | $28,000
 text @g3 The $18,000 in between is ==@g3+1 never deducted==
 text @g4 Sell it, and give Linnea the cash
+[right]
+image mailbox 1:1 w=360
 ```
 
 Part 3 asks two questions. First, what if they sell Velmara on December 14, and not December 10? You'd think that waiting is good. By then, they've had it for over a year. [yr] But that's good for a gain, and this is a loss. [a] On December 10, it's short-term, so it saves $4,268. [b] Four days later, it's long-term, and it only saves $2,618. [c] So they'd lose $1,650, and that's the answer. The $2,618 is one of the choices, too, so read what it says. [g] And why not give Linnea the Corriden shares? [g1] They paid $46,000. [g2] But when you give away something that's down, the new basis for a loss is what it's worth that day, $28,000. [g3] So that $18,000 is gone for everybody. [g4] They should sell it, take the loss, and give Linnea the cash.
@@ -234,12 +256,15 @@ Here's that second way to check the tax. [a0] Every dollar of loss saves them at
 
 ```screen
 # Before you sell a loser
+[left 66]
 recap
 - @r1 Look for purchases | @r1b 30 days back, and 30 ahead
 - @r2 Look at every account | @r2b Both spouses, and the IRAs
 - @r3 Check the one-year date | @r3b Short-term can save more
 - @r4 See what gains are left | @r4b The rest crosses over
 - @r5 Give the winners | @r5b And sell the losers
+[right]
+image couple 1:1 w=360
 ```
 
 So here's what to do before anybody sells a loser. [r1] Look for purchases, [r1b] 30 days back and 30 days ahead. [r2] Look at every account, [r2b] and that means both of them, and their IRAs. [r3] Check the one-year date, [r3b] because a short-term loss can be worth more. [r4] See how much gain is left for it to use up, [r4b] because the rest crosses over at a lower rate. [r5] And give away the winners, [r5b] but sell the losers yourself.

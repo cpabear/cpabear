@@ -11,12 +11,15 @@ links: This simulation, more like it, and the chapter
 
 ```screen
 # Will Ardent's state income tax change?
+[left 66]
 doc Email from the CFO ;; November 30, 2026
 - @t Move from State M to State P | 8 technicians
 - @p Their payroll | $600,000
 - @s Total sales | No change
 - @s2 Total payroll | No change
 text @q Does it go up, go down, or stay the same?
+[right]
+image three-folders 1:1 w=360
 ```
 
 This email is from Corinne Abara. She's the CFO of Ardent Valve, a company that makes valves for industry. [t] She's thinking about moving eight of her technicians from State M to State P, where they'd install and repair valves for customers. [p] Together, they earn $600,000. [s] And that's all that changes. The company's sales stay the same, [s2] and so does its total payroll. [q] So what happens to its state income taxes? Do they go up, go down, or stay the same? [title] In this simulation, we'll find out which states can tax Ardent today. Then we'll move the team, and see what that one decision costs.
@@ -47,11 +50,14 @@ This is the simulation, in our practice exam view. The link is below the video. 
 
 ```screen
 # Read the email first
+[left 68]
 table Exhibit | What it gives you
 - @e1 Email from the CFO | What Ardent does in each state
 - @e2 State Tax Summary | Rates, formulas, and two notes
 - @e3 Apportionment Data | More lines than you need
 - @e4 Income Summary | What to share, and what not to share
+[right]
+image ski-factory 1:1 w=360
 ```
 
 There's a lot here, so start with what each one is for. [e1] Read the email first. It tells you what Ardent's people do in each state, and that's what part 1 turns on. [e2] The tax summary has a rate and a formula for each state. It also has two notes under the table, and you'll need them both. [e3] The apportionment data gives you the sales, the payroll, and the property, and some of those lines are there to tempt you. [e4] The income summary splits the income into what gets shared by a formula, and what doesn't.
@@ -67,6 +73,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image shareholders 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below, [time] and give yourself about 18 minutes. [no] Fill in every cell before you look at the answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -105,6 +112,7 @@ State P comes up two more times. [a] [g] It also has a gross receipts tax. That 
 ```screen
 strip 2
 # State M gets State P's sales back
+[left 68]
 stack max=20 Where the $20,000,000 of valves went
 - @a green 6 $6,000,000 ;; State M
 - @b green 6 $6,000,000 ;; State P, thrown back
@@ -113,6 +121,8 @@ table @tb State M today | Amount
 - @m1 60% of $5,000,000 | $3,000,000
 - @m2 Dividends | 200,000
 - (total) @m3 Enter | @m3b! $3,200,000
+[right]
+image empty-lot 1:1 w=360
 ```
 
 Part 2 is the way things are today. Start with State M. It only counts sales, so ask where the valves went. [a] $6,000,000 went to customers in State M. [c] $8,000,000 went to State N. [b] And $6,000,000 went to State P, but State P can't tax Ardent. So look at note 2. State M has a throwback rule. A sale into a state that can't tax you comes back to State M. That makes $12,000,000 out of $20,000,000, or 60%. [tb] [m1] And 60% of the business income is $3,000,000. Then there's the income that doesn't get shared. [m2] The dividends go to the state that the company is run from, and that's State M. The rent goes to the state where the building is, so leave it out here. [m3] [m3b] Enter $3,200,000. If you had $1,700,000, you missed the throwback.
@@ -122,11 +132,14 @@ Part 2 is the way things are today. Start with State M. It only counts sales, so
 ```screen
 strip 2
 # What it cost, and 8 times the rent
+[left 70]
 table Property | State N | Everywhere
 - @o Owned, at original cost | $1,000,000 | $10,000,000
 - @r Rent of $250,000, times 8 | 2,000,000 | 2,000,000
 - (total) @s Total | $3,000,000 | $12,000,000
 text @no Leave out ==@x1 net book value==, and ==@x2 the investment building==
+[right]
+image safe 1:1 w=340
 ```
 
 State N is more work, because it averages three things. Let's do property by itself first. [o] What Ardent owns counts at what it cost. That's $1,000,000, out of $10,000,000. [r] What it rents counts at eight times the yearly rent, so the warehouse is $2,000,000. [s] That's $3,000,000 out of $12,000,000, and it's 25%. [no] Two of the lines in that exhibit shouldn't be in here. [x1] One is net book value. [x2] The other is the office building in State N. It's an investment, and Ardent doesn't use it in the business. So its rent isn't shared by the formula, and the building isn't in the formula, either.
@@ -189,10 +202,13 @@ strip done 4 @e3 $30,000
 --- @wh
 strip 4
 # Change one fact: State P's rate is 4%
+[left 70]
 table The same $1,500,000 | Rate | Tax
 - @w1 In State M, by throwback | 7% | $105,000
 - @w2 In State P | 4% | @w3! 60,000
 - (total) @w4 The move would save | | @w5! $45,000
+[right]
+image deed 1:1 w=340
 ```
 
 So here's the answer for Corinne. [m] [n] Today, Ardent pays $332,000. [m2] [n2] With the team in State P, State M's part goes down by $105,000. [p2] But State P's new tax is $135,000. So the last cell is 30,000, and it's an increase, so there's no minus sign. And you can check it another way. [e1] It's the same $1,500,000 of income that moved. State M was taxing it at 7%, because of the throwback. [e2] Now State P taxes it at 9%. [e3] That's two points more, or $30,000. [wh] Now change one fact. What if State P's rate were 4%? [w1] State M was getting $105,000 on that income. [w2] What would State P get? [pause 1.5] [w3] Only $60,000. [w4] [w5] So the same move would save $45,000, and Corinne would be right to like it.
@@ -206,12 +222,15 @@ table | State M | State N | State P
 - @l The team works there | Until it moves | @l2 No | @l3 After it moves
 --- @list
 # For any plan that crosses a state line
+[left 66]
 recap
 - @r1 Look at what they do there | @r1b Asking is protected, fixing isn't
 - @r2 Look at the kind of tax | @r2b The law blocks only an income tax
 - @r3 Follow every sale | @r3b If nobody can tax it, think throwback
 - @r4 Pull out the investments | @r4b Each goes to one state
 - @r5 Compare the rates | @r5b Here, from 7% to 9%
+[right]
+image camp 1:1 w=360
 ```
 
 Did you notice what we never used? The $600,000 of payroll. [k] [k3] State M and State P only count sales. [k2] State N does count payroll, [l] [l2] [l3] but the team never worked there, and the total didn't change. So it isn't in any of these numbers. What mattered was the kind of work. [list] Here's what to take to the next one. [r1] Look at what the people do in the state. [r1b] Asking for orders is protected, and fixing valves isn't. [r2] Look at the kind of tax, [r2b] because the federal law only blocks an income tax. [r3] Follow every sale to where it lands. [r3b] If it lands where nobody can tax it, look for a throwback rule. [r4] Pull out the investments. [r4b] That income goes to one state, and it doesn't get shared. [r5] And at the end, compare the rates, [r5b] because that's what decides if the plan pays.

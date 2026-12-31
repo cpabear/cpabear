@@ -10,7 +10,7 @@ bear: painting
 ```screen
 # Which one goes to the music school?
 [left 42]
-image recital 4:3 ;; A man in the front row of a children's piano recital, clapping, in a small music school with an old upright piano
+image charitable-floor-lanes 1:1 w=430
 [right]
 table In his account | Polar | Koala
 - @v Worth today | $20,000 | $20,000
@@ -116,11 +116,14 @@ One last thing to check is who gets it. Some families have their own foundation,
 
 ```screen
 # Match the asset to what you do with it
+[left 68]
 table What he has | What to do
 - @a Up, and held over a year | Give it
 - @b Down | Sell it, and give the cash
 - @c Up, but he wants to keep it | Give it, and buy it back
 - @d Up, but held a year or less | Wait, or give something else
+[right]
+image roth-trad-buckets 1:1 w=360
 ```
 
 So here's the whole thing. [a] If it's gone up, and he's had it for over a year, give it. [b] If it's gone down, sell it, and give the cash. [c] If he can't stand to lose it, he gives it, and buys it back. [d] And if he hasn't had it for a year, he waits, or he gives something else.

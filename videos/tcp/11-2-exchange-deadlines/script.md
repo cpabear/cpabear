@@ -10,7 +10,7 @@ links: Nontaxable Disposition of Assets: the chapter, practice questions, and a 
 
 ```screen
 [left 40]
-image timberland 4:3 ;; Rows of tall fir trees on a hillside in Oregon, with a dirt road running up the middle
+image forest-lot 1:1 w=430
 [right]
 # Is this an exchange, or a sale?
 table T. J. Starker | What he has
@@ -117,12 +117,15 @@ And speaking of her brother. Boyd owns an office building, and it's worth $600,0
 
 ```screen
 # What to check in a deferred exchange
+[left 66]
 recap
 - @r1 Day 45 | @r1b Name it, in writing
 - @r2 Day 180 | @r2b Get it, or by the return's due date if sooner
 - @r3 The list | @r3b Three, or up to 200% of what was sold
 - @r4 The money | @r4b With an intermediary, never with you
 - @r5 A relative | @r5b Both keep it for two years
+[right]
+image like-kind-bridge 1:1 w=360
 ```
 
 Here it is on one screen. The clock starts on the day the old building goes. [r1] [r1b] By day 45, name the new one, in writing. [r2] By day 180, get it, [r2b] or by the day your return is due, if that's sooner. [r3] [r3b] You can name three, or more than three if they stay under 200%. [r4] [r4b] You don't touch the money. [r5] [r5b] And if it's a relative, both of you keep what you got for two years.
@@ -135,11 +138,14 @@ Now one from the chapter. A company sells its building through an intermediary, 
 
 ```screen
 # The limit is 200% × $900,000 = $1,800,000
+[left 64]
 answers
 - @ok Five properties worth $1,600,000 in total, identified in writing on day 40
 - @x1 Four properties worth $2,000,000 in total, identified in writing on day 30 ;; More than three, and over the limit
 - @x2 Three properties of any total value, identified in writing on day 50 ;; Five days late
 - @x3 Two properties worth $1,000,000 in total, identified by phone on day 20 ;; Not in writing
+[right]
+image exchange 1:1 w=380
 ```
 
 Ursa's building was worth $900,000, so twice that is $1.8 million. Now go down the list. [ok] Five properties is more than three, so check the total. It's $1.6 million, and that's under the limit. It's in writing, and it's day 40. So that's the one. [x1] Four properties on day 30 is also more than three, but they come to $2 million, and that's over. [x2] Three properties would be fine at any value, but not on day 50. [x3] And the last one has the right number, at the right time, but it was a phone call.

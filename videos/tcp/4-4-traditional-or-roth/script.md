@@ -10,7 +10,7 @@ bear: crystal-ball
 ```screen
 # Which box should Ada check?
 [left 42]
-image two-boxes 4:3 ;; A woman at an office desk, her pen over a form with two checkboxes, and a beach calendar on the wall
+image roth-trad-buckets 1:1 w=430
 [right]
 table | Traditional | Roth
 - @t Pay going in | @t1 No tax yet | @r1 Taxed now
@@ -110,12 +110,15 @@ text @no A Roth: ==@no2 nothing required== while she's alive
 
 ```screen
 # A conversion counts all of her IRAs
+[left 66]
 stack max=30 All of Ada's traditional IRAs: $30,000
 - @a green 6 $6,000 ;; Basis: ==@pc 20%==
 - @b gray 24 $24,000 ;; Never taxed
 stack @c max=6 The $6,000 that she converts
 - @d green 1.2 $1,200 ;; Free: 20%
 - @e gray 4.8 $4,800 ;; Income this year
+[right]
+image ira-shares 1:1 w=370
 ```
 
 Now say that Ada earns too much to put money in a Roth IRA. There's a way around that. Anybody can convert a traditional IRA into a Roth, at any income. [a] So she puts $6,000 in a traditional IRA, with no deduction, and converts it the same month. That money's been taxed already, so the conversion is free, right? [pause 1] It would be, if it were her only one. [b] But she has another $24,000 at the end of the year, in an IRA from an old job, and that's never been taxed. The rule treats them all as one IRA, and only [pc] 20% of the total has been taxed. [c] So only 20% of the conversion is free. [d] That's $1,200. [e] The other $4,800 is income this year. There's no extra 10% on a conversion, but once it's done, she can't undo it.
@@ -124,12 +127,15 @@ Now say that Ada earns too much to put money in a Roth IRA. There's a way around
 
 ```screen
 # Start with the rate, then look at the rest
+[left 66]
 recap
 - @r1 A lower rate later | @r1b Traditional
 - @r2 A higher rate later | @r2b Roth
 - @r3 The same rate | @r3b A tie
 - @r4 She may need it early | @r4b Roth IRA: her money first
 - @r5 She may never need it | @r5b Roth: no required withdrawals
+[right]
+image retired 1:1 w=360
 ```
 
 So start with the rate. [r1] If it's going down, [r1b] go traditional. [r2] If it's going up, [r2b] go Roth. [r3] If it stays the same, [r3b] it's a tie, and the other things decide. [r4] She can get to her own money early [r4b] with a Roth IRA. [r5] And if she might never need it, [r5b] a Roth won't push it out to her.

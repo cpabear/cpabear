@@ -11,7 +11,7 @@ links: Partnerships: the chapter, a simulation, and practice questions
 ```screen
 # Why is this on Cole's K-1?
 [left 44]
-image breakfast 4:3 ;; A man at his kitchen table with coffee and an open envelope, frowning at a tax form
+image partnership-basis-stepup 1:1 w=430
 [right]
 doc Schedule K-1 ;; Den Partners
 - Partner | Cole
@@ -65,10 +65,13 @@ table When the clients pay | No election | With the election
 - (total) @b3 Taxed this year | $40,000 | @b3b! ==@b3b+0.6 $0==
 --- @slow
 # Some of the adjustment works slowly
+[left 68]
 table Cole's adjustment | When it helps him
 - @v1 Unpaid bills, $40,000 | When the clients pay
 - @v2 Equipment, $10,000 | As extra depreciation
 - @v3 Land, $70,000 | When Den sells the land
+[right]
+image scorp-basis-waterfall 1:1 w=360
 --- @n
 # Without the election, he gets it back late
 table The $40,000 of bills | When | Kind of income
@@ -87,10 +90,10 @@ table | The adjustment is for
 - @w2 A partner takes property out | @w2b Every partner who stays
 --- @el
 # The partnership decides, and it is hard to undo
-cards
-- @e1 :file-pen-line: Den decides ;; Cole cannot make the election himself
-- @e2 :calendar-range: It keeps going ;; Every later sale, death, and distribution
-- @e3 :lock: It stays on ;; Until the IRS agrees to end it
+cards h=180
+- @e1 ![basis-two-way-tanks] :file-pen-line: Den decides ;; Cole cannot make the election himself
+- @e2 ![one-van] :calendar-range: It keeps going ;; Every later sale, death, and distribution
+- @e3 ![mailbox] :lock: It stays on ;; Until the IRS agrees to end it
 text @e4 So he should ask ==@e4+1.5 before he agrees on a price==
 ```
 
@@ -112,11 +115,14 @@ One quick thing before we go on. [s1] When Faye sold to Cole, nothing stopped fo
 
 ```screen
 # It works backward when the property has lost value
+[left 70]
 table Seth buys 10% of Birch Partners | Birch | Seth's 10%
 - @l1 Inside basis | $900,000 | @l1b $90,000
 - @l2 Value, and what he pays | (600,000) | @l2b (60,000)
 - (total) @l3 Built-in loss | $300,000 | $30,000
 text @l3b! Seth's adjustment is ==@l3b+0.6 ($30,000)==
+[right]
+image partners 1:1 w=340
 --- @must
 # Does the buyer get an adjustment?
 flow
@@ -132,12 +138,15 @@ So far, the election's been good news. Now turn it around. Birch Partners bought
 
 ```screen
 # What does the buyer get?
+[left 66]
 recap
 - @r1 Outside basis | @r1b Cash, plus his share of the debt
 - @r2 Share of inside basis | @r2b Did not change in the sale
 - @r3 The adjustment | @r3b The first one less the second
 - @r4 When | @r4b With an election, or a big loss
 - @r5 For whom | @r5b Only the buyer
+[right]
+image two-partners 1:1 w=360
 ```
 
 Here's the whole thing. [r1] Find what the buyer paid, [r1b] with his share of the debt. [r2] Find his share of the inside basis, [r2b] which the sale didn't change. [r3] The adjustment is [r3b] the first one minus the second, up or down. [r4] He gets it [r4b] when there's an election, or when there's a built-in loss of more than $250,000. [r5] And it's [r5b] only his.

@@ -10,7 +10,7 @@ links: Tax Planning for S Corporations: the chapter, its practice questions, and
 
 ```screen
 [left 44]
-image lot-for-sale 4:3 ;; An empty grassy lot beside a small tent factory, with a for-sale sign, and a woman checking a calendar
+image empty-lot 1:1 w=430
 [right]
 # Why does Koala owe tax?
 doc Koala Inc. ;; Owned by Opal
@@ -65,12 +65,15 @@ table January 1, 2027 | Worth | Basis | Gain
 - (total) @d All of it | $630,000 | $380,000 | $250,000
 --- @s
 # The land uses up most of the ceiling
+[left 66]
 stack max=250000 The most that can be taxed in five years
 - @s1 green 240000 $240,000 ;; The land
 - @s2 dark 10000 ;;
 small @s2b $250,000 - $240,000 = $10,000 left for anything else
 text @y Each year, it also ==@y2 stops at the company's taxable income==
 small @y3 The part that doesn't fit waits for the next year
+[right]
+image three-folders 1:1 w=370
 ```
 
 The land isn't the only thing that Koala had that day. So you make a list. [a] The land has $240,000 of gain. [b] The workshop has $30,000. [c] And the parking lot has gone down. It's worth $20,000 less than its basis. Everything else is worth just what it cost. [d] Add them up, and it's $250,000. That's called the net unrealized built-in gain, and it's a ceiling. [s] For all five years together, Koala can't be taxed on more than that. [s1] The land uses up $240,000, [s2] [s2b] so there's only $10,000 left for whatever it sells next. [y] And there's a second ceiling, one year at a time. The tax can't be on more than [y2] Koala's taxable income for that year, figured as if it were a C corporation. [y3] The part that doesn't fit carries over to the next year.
@@ -87,6 +90,7 @@ table In 2029 | Amount
 - @d Old business loss, from 2024 | $60,000
 [right]
 countdown
+image scorp-basis-waterfall 1:1 w=280
 ```
 
 Now let's shrink that bill, and you do the math. [a] It's 2029, and Koala sells the land. In the same year, it sells the parking lot, too, [b] and it loses $30,000. [c] Remember, $20,000 of that was already there on day one. [d] And Koala still has $60,000 of an old business loss, from when it was a C corporation. That loss can't go on Opal's return, but it can be used here. Its income for the year is high enough that it doesn't get in the way. What's the tax now? [stop] Stop the video here, and work it out. [pause 8]
@@ -95,6 +99,7 @@ Now let's shrink that bill, and you do the math. [a] It's 2029, and Koala sells 
 
 ```screen
 # Old losses go against old gain
+[left 68]
 table In 2029 | Amount
 - @a Built-in gain on the land | $240,000
 - @b Built-in loss on the parking lot | (20,000)
@@ -102,6 +107,8 @@ table In 2029 | Amount
 - (total) @d What gets taxed | $160,000
 - @e Tax at 21% | $33,600
 - @h Less than before | $16,800
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 Start with [a] the $240,000. A built-in loss counts against it, if it's in the same year. [b] But only the part from before the election, so that's $20,000, and not $30,000. [c] Then take off the old business loss, all $60,000. [d] That leaves $160,000. [e] At 21%, it's $33,600. [h] So the bill went down by $16,800, and Opal didn't have to wait. The parking lot had to be sold in the same year, though. If Koala had sold it a year earlier, with no built-in gain that year, that loss wouldn't have helped with the land.
@@ -110,12 +117,12 @@ Start with [a] the $240,000. A built-in loss counts against it, if it's in the s
 
 ```screen
 # What does the 21% tax reach?
-buckets
-- @y Taxed at 21%
+buckets h=180
+- @y ![ski-factory] Taxed at 21%
   - @y1 Old bills that customers pay later
   - @y2 A 2029 sale, paid for in 2033
   - @y3 Land given to Opal in 2029
-- @n Not taxed at 21%
+- @n ![shareholders] Not taxed at 21%
   - @n1 Growth since January 1, 2027
   - @n2 Things bought after that
   - @n3 A sale in 2032 or later
@@ -128,12 +135,15 @@ And it isn't only about land. [y] [y1] Say that Koala used the cash method, and 
 
 ```screen
 # Before a former C corporation sells
+[left 66]
 recap
 - @r1 When did it elect? | @r1b The first S day starts five years
 - @r2 What was built in? | @r2b That day's value, less its basis
 - @r3 Is there a ceiling? | @r3b All of the assets, netted
 - @r4 Any old losses? | @r4b They come off first
 - @r5 Can it wait? | @r5b Then only the owner pays
+[right]
+image safe 1:1 w=360
 ```
 
 So here's what to ask. [r1] When did it elect? [r1b] The five years start on the first day as an S corporation. [r2] How much gain was built in? [r2b] That's the value on that day, less the basis. [r3] Is there a ceiling? [r3b] Net all of the assets from that day. [r4] Are there any old losses? [r4b] Use them before the 21%. [r5] And can it wait? [r5b] After five years, only the owner pays.

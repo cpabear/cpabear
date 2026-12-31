@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image one-more-share 4:3 ;; Two people about to sign papers in a small office, one of them holding up a finger to ask for one more thing
+image equal-shares 1:1 w=430
 [right]
 # Otis asks for one more share
 table | Puts in | Shares
@@ -87,12 +87,15 @@ Otis isn't done. [a2] Now he wants 60 shares. [a] That would leave Marisol with 
 
 ```screen
 # A year later, the test starts over
+[left 70]
 table After Marisol adds a warehouse | Shares | Do they count?
 - @m Marisol, old and new | 340 | @m1! Yes
 - @r Reed | 100 | @r1! No, he puts in nothing
 - @o Otis | 60 | @o1! No, he puts in nothing
 - (total) @t All of the shares | 500 | @t1! 340 is only 68%
 text @tr! An old owner counts only by ==@tr+1.2 putting something in, too==
+[right]
+image section-351-control 1:1 w=340
 ```
 
 The test comes back every time that somebody trades property for stock. It's a year later. Marisol has a warehouse that's worth $140,000, and she gives it to Polar for 140 new shares. [m] So she has 340 now, counting the 200 from before. [r] Reed has his 100, [o] and Otis has his 60. [t] That's 500 in all. Does her gain on the warehouse wait? [pause 2] Only Marisol puts in property this time. [m1] So you count all of her shares, the old ones and the new ones. [r1] But Reed isn't in this deal. He was in the last one, and that doesn't help. [o1] Neither is Otis. [t1] She has 340 out of 500, and that's 68%. She fails, and she's taxed on whatever gain is in that warehouse. [tr] This is the trap with a company that's already running. The other owners' shares don't count unless they put something in, too.

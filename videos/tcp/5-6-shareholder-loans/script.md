@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image unfinished-project 4:3 ;; A public works project in the 1960s, half finished, with the machines parked and nobody there
+image loan 1:1 w=430
 [right]
 # Did he do it to protect his job?
 table Allen Generes, 1962 | Amount
@@ -59,6 +59,7 @@ So what's the difference? [i] Honey pays Reed 7% of $100,000, and that's $7,000 
 
 ```screen
 # The loan and the stock are two different losses
+[left 70]
 table Reed's two losses, 2029 | Amount | What kind?
 - @l The loan | $100,000 | @l1 Short-term capital loss
 - @s The stock | 40,000 | @s1 Long-term capital loss
@@ -66,6 +67,8 @@ table Reed's two losses, 2029 | Amount | What kind?
 list
 - @w A loan counts only when all of it is worthless
 - @y Stock counts as sold on the last day of the year
+[right]
+image section-351-control 1:1 w=340
 ```
 
 Say that all of the terms were good, and it's a real loan. Then in 2029, Honey fails, and there's nothing left for anybody. So Reed has two losses, and they don't work the same way. [l] For a person like Reed, a loan like this is a nonbusiness bad debt. [l1] It's a short-term capital loss, no matter how old the loan is. [w] And he can't take it bit by bit. He has to wait until all of it is worthless. [s] Then there's his stock. [y] The law treats it as if he sold it for nothing, on the last day of the year. [s1] He's had it for years, so it's long-term. [t] [t1] Together, that's $140,000 of capital loss. And you may remember from REG what that's worth to somebody with no gains. It's only $3,000 a year.
@@ -82,10 +85,13 @@ svg h=390
 text @m The courts go by ==@m+1 the main reason==
 --- @m1
 # The main reason decides what kind of loss it is
+[left 68]
 table If the main reason is | The loss is
 - An investment | @m2 A capital loss
 - @m3 A job | @m4 Ordinary, but he couldn't deduct it now
 note @s Section 1244 can make a loss ordinary ;; @s2 On some small company stock, but never on a loan
+[right]
+image qsbs-exclusion-shield 1:1 w=360
 ```
 
 That's why Generes wanted a business loss. It comes off all of his income. So the courts ask why somebody made the loan. [m] And they go by the main reason. It isn't enough that the job was one of them. [a] The Court figured that his salary was only about $7,000 after tax. [b] He had almost $39,000 in the stock, and it was his family's company, too. So it didn't believe that he'd done this mainly for the job. [m1] He was protecting an investment, [m2] and that's a capital loss. [m3] What if he'd won? [m4] Today, it wouldn't help. When an employee's loan goes bad, it's a kind of deduction that individuals can't take anymore. [s] There's a better way to plan for a loss. Section 1244 can make a loss ordinary, [s2] but only on some small company stock, and never on a loan. So think about that before you put most of the money in as a loan.
@@ -123,6 +129,7 @@ table What we know |
 - @d Her interest | Deductible
 [right]
 countdown Who is taxed on what?
+image equal-shares 1:1 w=280
 ```
 
 Your turn. Panda Industries lends $80,000 to Marisol, with no interest, and it can ask for the money at any time. [w] She owns 30% of the stock, [j] and she doesn't work there. [r] The rate is 5%. [u] She buys bonds with the money, and she's taxed on what they pay. [d] So say that she can deduct all of the interest. What does this loan add to Panda's taxable income for the year, and what does it add to hers? Panda has plenty of E&P. [stop] Stop the video here, and work it out. [pause 8]
@@ -144,10 +151,13 @@ note @j If she worked there ;; @j2 It could be pay, and Panda could deduct it
 
 ```screen
 # Three questions for a loan to or from an owner
+[left 64]
 list numbers
 - @r1 Is it a loan? ;; Would a bank do it on these terms?
 - @r2 Is there enough interest? ;; If not, act as if it was paid, both ways
 - @r3 Did it go bad? ;; Short-term capital loss, once all of it is worthless
+[right]
+image tax-return 1:1 w=380
 ```
 
 So there are three questions here. [r1] First, is it really a loan? Think about what a bank would ask for. If it fails that, treat it as stock. [r2] Second, is anybody paying enough interest? If they aren't, act as if it was paid, and follow it in both directions. [r3] And third, did it go bad? For a person, that's almost always a short-term capital loss, and only when all of it is gone.
@@ -160,11 +170,14 @@ Here's one from the chapter. Dana puts money into Bear Co., and calls it a loan.
 
 ```screen
 # Which fact would a bank like?
+[left 64]
 answers
 - @x1 Bear Co. repays the advance only when its earnings permit ;; An owner waits for profits, and a bank doesn't
 - @x2 Dana's advances are fourteen times Bear Co.'s total equity ;; Too much debt for the money behind it
 - @x3 Dana lets interest and principal go unpaid without protest ;; A bank would protest
 - @ok The advance is due on a fixed date and bears a market rate ;; The first things that a bank would ask for
+[right]
+image refund-check 1:1 w=380
 ```
 
 Ask what a bank would say to each one. [x1] If you only get paid when there are profits, you're an owner. A bank wants its money either way. [x2] Fourteen dollars of debt for every dollar of equity is far too thin. [x3] And if nobody complains when the payments stop, nobody was really lending. So all three of those point to stock. [ok] A fixed date and a market rate are what a real lender would ask for first, and that's the one that helps Dana. If she loses this, Bear's interest payments turn into dividends, and it can't deduct them.

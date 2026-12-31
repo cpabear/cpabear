@@ -10,7 +10,7 @@ links: C Corporations: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 44]
-image lot-by-the-river 4:3 ;; An empty grassy lot by a river, with a for-sale sign that somebody has turned around to face away
+image empty-lot 1:1 w=430
 [right]
 # What does it cost to change one name?
 doc Deed ;; Lot 12, by the river
@@ -50,11 +50,14 @@ The lot cost Grizzly $40,000 years ago, and now it's worth $90,000. [go] When it
 
 ```screen
 # A loan changes her side first
+[left 70]
 table The same lot | No loan | $30,000 loan
 - @g Grizzly's gain | $50,000 | @g2 $50,000
 - @d Morgan's dividend | $90,000 | @d2 ==$60,000==
 - @b Her basis in the lot | $90,000 | @b2 $90,000
 eq @x $110,000 loan | @x2 - $40,000 basis | @x3 **= $70,000 gain**
+[right]
+image milk-dividend 1:1 w=340
 ```
 
 What if there's a loan on the lot? Say that Grizzly owes $30,000 on it, and Morgan takes over the loan. [g] For Grizzly, [g2] nothing changes. The lot is still worth $90,000, so the gain is still $50,000. [d] But Morgan got a lot that comes with a debt. So she's only $60,000 better off, [d2] and that's her dividend. [b] What about her basis? A lot of people take off the loan here, too. [b2] Don't. She's going to pay that $30,000 to the bank, so it's part of what the lot costs her. It's $90,000. [x] And there's one loan that does change Grizzly's side. If it owed $110,000, that's more than the lot is worth. [x2] Then you use the loan in place of the value, [x3] and the gain is $70,000.
@@ -72,6 +75,7 @@ list
 - @p2 Plan 2: sell it, and give her the cash
 [right]
 countdown Which one saves tax?
+image section-351-control 1:1 w=280
 ```
 
 Now try the other direction. Grizzly has an old machine. [a] Its basis is $70,000, [b] and it's only worth $30,000. Morgan wants to get that $30,000 out of the company, and there are two ways to do it. [p1] Grizzly could give her the machine. [p2] Or it could sell the machine to somebody else, and give her the cash. Grizzly has other income this year, so it could use a loss. Which plan saves tax, and how much? [stop] Stop the video here, and work it out. [pause 8]
@@ -109,12 +113,15 @@ Now, what about the dividends that nobody declared? They're called constructive 
 
 ```screen
 # The company loses the deduction
+[left 70]
 table | Grizzly deducted | It's allowed
 - @a Salary | $140,000 | @a1 $100,000
 - @b Wedding, as travel | 9,000 | @b1 0
 - (total) @t Total | $149,000 | $100,000
 eq @q $49,000 | @q2 × 21% | @q3 **= $10,290 more tax**
 small @odd On that $40,000 of salary, Morgan's own tax may go down
+[right]
+image equal-shares 1:1 w=340
 ```
 
 So why would a company call it something else? Because pay is deductible, and a dividend isn't. [a] Grizzly deducted the whole salary, [a1] and it can only keep $100,000 of that. [b] It deducted the wedding, [b1] and it can't keep any of it. [t] [q] So it loses $49,000 of deductions, [q2] and at 21%, [q3] that's $10,290 more tax. And here's the odd part. [odd] On the salary, Morgan may owe less than before. Her pay is taxed at her regular rate, and a dividend is taxed at 15%. It's the company that loses.

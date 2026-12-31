@@ -10,7 +10,7 @@ links: Gains and Losses on Asset Disposition: the chapter, its practice question
 
 ```screen
 [left 44]
-image sold-lot 4:3 ;; A landscaper in work clothes handing a gate key to a buyer, beside an empty gravel lot with a Sold sign
+image land-deal 1:1 w=430
 [right]
 # Why isn't all of it long-term?
 table Iris sells her storage lot, 2027 | Gain
@@ -26,14 +26,14 @@ Iris runs a landscaping business. In 2027, she sells the lot where she used to p
 
 ```screen
 # What does she use it for?
-buckets
-- @cap Capital ;; Investments, and her own things
+buckets h=180
+- @cap ![depreciation-recapture-bars] Capital ;; Investments, and her own things
   - @c1 Her shares of stock
   - @c2 Her own car
-- @biz Section 1231 ;; Used in the business
+- @biz ![obbba-cost-recovery-flow] Section 1231 ;; Used in the business
   - @b1 The storage lot
   - @b2 A truck, held 3 years
-- @ord Ordinary ;; For sale, too new, or her own work
+- @ord ![qsbs-exclusion-shield] Ordinary ;; For sale, too new, or her own work
   - @o1 Plants for sale
   - @o2 A mower, held 8 months
   - @o3 A painting she made
@@ -121,6 +121,7 @@ table The same lot, sold a little later |
 - @o Results for 2022 to 2026 | As before
 [right]
 countdown How much is ordinary?
+image delivery-truck 1:1 w=280
 --- @done
 # By January, 2022 is too old to count
 timeline 2022..2028 pad=80
@@ -155,12 +156,15 @@ One more change. Say that she never sold the lot. [k] Instead, in 2027, she gets
 
 ```screen
 # Five steps, always in this order
+[left 66]
 recap
 - @r1 Is it Section 1231 property? | @r1b Used in a business, more than a year
 - @r2 Take out recapture | @r2b Ordinary income
 - @r3 Net the whole year | @r3b A net loss is ordinary, so stop here
 - @r4 Look back five years | @r4b Ordinary, up to the losses still owed
 - @r5 Whatever is left | @r5b Long-term capital gain
+[right]
+image moving 1:1 w=360
 ```
 
 So here's the order. [r1] First, is it Section 1231 property? [r1b] It's used in a business, and it's been held for more than a year. [r2] Take out any recapture, [r2b] because that's ordinary no matter what. [r3] Then net the whole year. [r3b] If it's a loss, it's ordinary, and you're done. [r4] If it's a gain, look back five years, [r4b] and pay back any old losses first. [r5] Whatever's left [r5b] is a long-term capital gain.

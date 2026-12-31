@@ -49,12 +49,15 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 
 ```screen
 # Know what to take from each one
+[left 68]
 table Exhibit | What it gives you
 - @p1 Letter of intent | Two prices, and who gets paid
 - @p2 Asset schedule | The company's basis: $1,800,000
 - @p3 Shareholder register | Each owner's shares and basis
 - @p4 Mara's email | The rates, and what to ignore
 text @two There are two kinds of basis here, ==@two+2.6 one inside and one outside==
+[right]
+image boat 1:1 w=360
 ```
 
 Here's what to take from each one. [p1] The letter gives you the two prices, and tells you who gets paid. [p2] The asset schedule has the company's basis in everything it owns. [p3] The register has the shares, and what each owner's basis is in the stock. [p4] And Mara's email isn't just a story. It gives you the rates, 21% for the company, and 23.8% for her and Rafael. It also says to leave out state taxes, and her consulting fees. [two] So there are two kinds of basis here. One is the company's, in its assets, and the other is the owners', in their stock. Most of the mistakes come from using the wrong one.
@@ -70,6 +73,7 @@ list numbers
 - @no Fill in every cell before you open **Show Correct Answer**
 [right]
 countdown Come back when you're done
+image land-deal 1:1 w=280
 ```
 
 Now try it yourself. [go] Open it from the link below. [time] Give yourself about 20 minutes, [no] and fill in every cell before you look at the correct answers. [stop] Stop the video here, and come back when you're done. [pause 8]
@@ -79,12 +83,15 @@ Now try it yourself. [go] Open it from the link below. [time] Give yourself abou
 ```screen
 strip 1
 # Two sellers, and the company is not one of them
+[left 70]
 table | Mara | Rafael
 - @a1 Shares, out of 1,000 | 700 | 300
 - @a2 Part of $4,000,000 | $2,800,000 | $1,200,000
 - @a3 Basis in the stock | (210,000) | (540,000)
 - (total) @a4 Gain | $2,590,000 | $660,000
 text @a5 Thistledown sold nothing, so ==@a5+1.8 it owes nothing==
+[right]
+image open-gate 1:1 w=340
 ```
 
 Welcome back. Start with Offer 1, because it's short. The two owners sell their own stock. [a1] Mara has 700 of the 1,000 shares, and Rafael has 300. [a2] So Mara gets 70% of the $4,000,000, and he gets the rest. [a3] Now take off the basis from the register. Hers is small, because she was there at the start. He bought his from another owner in 2023, so his is bigger. [a4] That's a gain of $2,590,000 for Mara, and $660,000 for Rafael. Those are your first two cells. [a5] And what about the company? It didn't sell anything. It has new owners, but it still has the same building and the same scales, so it doesn't owe any tax on this.
@@ -102,6 +109,7 @@ table Thistledown sells everything | Amount
 - @b4 Tax at 21% | ==@b4+1 $588,000==
 [right]
 note @b5 $440,000 of that gain is on equipment ;; @b6 For a C corporation, it is still 21%
+image section-351-control 1:1 w=280
 --- @cash
 strip 2
 # Then the owners are taxed on what is left
@@ -124,26 +132,35 @@ Now Offer 2. This time, the company is the seller. [b1] It gets $4,600,000, [b2]
 ```screen
 strip 3
 # Almost all of the extra money goes to tax
+[left 66]
 stack max=600 The extra $600,000 in Offer 2
 - @e1 dark 588 $588,000 ;; Thistledown's tax
 - @e2 green 12 $12,000 ;; Left for the owners
 text @e3 Then they are taxed on ==@e3+0.6 that, too==
+[right]
+image scorp-basis-waterfall 1:1 w=370
 --- @side
 strip 3
 # Offer 2 wins, and not by much
+[left 70]
 table Mara and Rafael together | Offer 1 | Offer 2
 - @f1 Cash that they get | $4,000,000 | $4,012,000
 - @f2 Tax at 23.8% of the gain | (773,500) | (776,356)
 - (total) @f3 What they keep | $3,226,500 | $3,235,644
 text @f4 Offer 2 is ahead by ==@f4+1 $9,144==
+[right]
+image partnership-basis-stepup 1:1 w=340
 --- @wr
 strip 3
 # Where each choice comes from
+[left 68]
 table If you picked | You probably
 - @w1 Offer 2, by $457,200 | Left out the company's tax
 - @w2 Offer 2, by $12,000 | Left out the owners' tax
 - @w3 Offer 1, by $130,800 | Taxed the owners on the $588,000, too
 - @w4 Offer 2, by $9,144 | ==@w4+0.6 Got it==
+[right]
+image shareholders 1:1 w=360
 ```
 
 Now you can answer Mara's question. Offer 2 pays $600,000 more. [e1] But $588,000 of that goes to the company's tax. [e2] That leaves $12,000, for the two of them to share. [e3] And they're taxed on that, too. [side] So put the two offers side by side. [f1] They'd get $4,000,000, or $4,012,000. [f2] Their basis adds up to $750,000 in both cases. Take that off, and tax the rest at 23.8%. [f3] With Offer 1, they keep $3,226,500. With Offer 2, it's $3,235,644. [f4] So Offer 2 does win, but only by $9,144. [wr] Now look at where some of the other choices come from. [w1] $457,200 forgets that the company pays tax. [w2] $12,000 forgets that the owners do. [w3] And if you got Offer 1, by $130,800, you taxed the owners on money that the company had already sent to the IRS. [w4] $9,144 has both taxes in it, in the right order.
@@ -160,6 +177,7 @@ table Price for the stock | Next to Offer 2
 - @t3 $4,600,000 | $588,000 more
 [right]
 note @t4 Do you need the tax for this? ;; @t5 No. Both have the same rate and the same basis
+image partners 1:1 w=280
 ```
 
 There's one cell left in the table. What's the lowest price for the stock that leaves them as well off as Offer 2? It sounds like a lot of algebra, but you don't need any. [t4] Their basis is the same in both offers, and so is their rate. [t5] So if they get the same cash before tax, they keep the same cash after tax. [t1] Offer 1 is $12,000 short. [t2] At $4,012,000, it's a tie, and that's your sixth cell. [t3] If you put $4,600,000, you matched the two prices, and forgot that in Offer 2, the company's tax comes out first.
@@ -214,11 +232,14 @@ Here's a quick way to check yourself. Every dollar that Corvane pays has to end 
 
 ```screen
 # A small win, and a better question to ask
+[left 66]
 doc To: Mara Ellison ;; Corvane's two offers
 - @k1 Offer 2 leaves the two of you with | $9,144 more
 - @k2 Stock price that makes it a tie | $4,012,000
 - (hl@k3+1) @k3 Before you choose | Ask for more
 text @k4 A small state tax on the company ==@k4+2 could flip this==
+[right]
+image three-gates 1:1 w=360
 ```
 
 So what do you tell her? [k1] Offer 2 is ahead, but by $9,144, on a sale of more than $4,000,000. That's nearly a tie. [k4] And remember that she told you to leave out state taxes. Even a small state tax on the company's gain could turn it around. [k2] So the more useful number is $4,012,000. [k3] If Corvane goes any higher than that for the stock, then on these assumptions, she and Rafael should take Offer 1. And now she knows what to ask for.
@@ -227,12 +248,15 @@ So what do you tell her? [k1] Offer 2 is ahead, but by $9,144, on a sale of more
 
 ```screen
 # When somebody wants to buy the company
+[left 66]
 recap
 - @r1 Ask who the seller is | @r1b The owners, or the company
 - @r2 Match the basis to the seller | @r2b Stock, or assets
 - @r3 Take the company's tax out first | @r3b Then tax the owners
 - @r4 Compare what they keep | @r4b Not the two prices
 - @r5 Ask what kind of company it is | @r5b C is two levels, S is one
+[right]
+image scale 1:1 w=360
 ```
 
 Here's what to take to the next one. [r1] Ask who's selling, [r1b] the owners, or the company. [r2] Use the basis that belongs to that seller. [r2b] [r3] In a C corporation, take out the company's tax first, [r3b] and then tax the owners on what's left. [r4] Compare what the owners keep, [r4b] and not the prices. [r5] And check what kind of company it is, [r5b] before you use somebody else's story.

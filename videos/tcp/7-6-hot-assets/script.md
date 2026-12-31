@@ -10,11 +10,14 @@ links: Partnerships: the chapter, a simulation, and practice questions
 
 ```screen
 # Commissioner v. Tufts, 1983
+[left 66]
 stack max=1851.5 What the apartments were worth in 1972
 - @v gray 1400 $1,400,000, at most
 stack max=1851.5 What the partnership owed on them
 - @m green 1851.5 $1,851,500
 text @p The partners got up to $250 each, for their expenses
+[right]
+image scorp-basis-waterfall 1:1 w=370
 ```
 
 In 1972, a group of partners sold their shares of a partnership that owned an apartment complex in Texas. [v] The building was worth no more than $1,400,000. [m] The partnership had borrowed $1,851,500 to build it, and it couldn't make the payments. So the buyer took over the mortgage, [p] and he agreed to cover up to $250 of each partner's expenses. They said that the sale was a loss. The IRS said that it was a gain, and a big one, of almost $400,000. [title] In this video, we'll see how you can get almost no cash and still have a gain, and why part of a gain like that can be ordinary income.
@@ -37,7 +40,7 @@ Here's the whole argument. [j1] The partners counted what the building was worth
 ```screen
 # Getting rid of a debt is part of the price
 [left 40]
-image studio 4:3 ;; A partner in a design studio handing her keys to the man who is buying her share
+image handover 1:1 w=430
 [right]
 table Faye sells her 20% | Amount
 - @c Cash from Cole | $140,000
@@ -51,11 +54,14 @@ Now let's use that on an ordinary sale. Faye owns 20% of Den Partners, a design 
 
 ```screen
 # The debt is in both numbers, so count it in both
+[left 68]
 table The sale | Amount
 - @a What she realizes | $200,000
 - @b Her outside basis | (80,000)
 - (total) @g Her gain | $120,000
 note @n The usual mistake ;; Cash of $140,000 less $80,000 is a gain of $60,000, and that is too low
+[right]
+image partnership-basis-stepup 1:1 w=360
 ```
 
 [a] Start with the $200,000. [b] Her outside basis on the day of the sale is $80,000, and that already has her year's income in it, up to that day. It has her $60,000 of debt in it, too. [g] So her gain is $120,000. [n] If you use only the cash, you get $60,000, and that's half of the real gain. The debt's already in her basis, so it has to be in the price, too.
@@ -89,6 +95,7 @@ table Den Partners | Basis | Value | Gain | Faye's 20%
 - (total) @r5 All of it | $400,000 | $1,000,000 | $600,000 | @r5b! $120,000
 --- @bar
 # The hot part comes out of the gain first
+[left 68]
 stack max=120 Faye's gain, $120,000
 - @s1 green 50 $50,000 ;; Unpaid bills and equipment
 - @s3 gray 70 $70,000 ;; Land
@@ -96,6 +103,8 @@ table Faye reports | Amount
 - @o1 Ordinary income | $50,000
 - @o2 Capital gain | 70,000
 - (total) @o3 Her gain | $120,000
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 So look inside. [r1] The cash has no gain in it. [r2] The bills have a basis of zero, so all $200,000 is gain. [r2b] Faye's 20% is $40,000. [r3] The equipment has $50,000 of gain. Den bought it for more than it's worth today, so all of that gain is recapture, [r3b] and her share's $10,000. [r4] The land has $350,000, [r4b] and her share's $70,000, but land isn't hot. [r5] And when you add up her share, [r5b] there's the same $120,000. [bar] Here's her whole gain in one bar. Cut the hot part out first. [s1] $40,000 for the bills and $10,000 for the equipment make $50,000. [s3] What's left is $70,000, and that's all from the land. [o1] So she has $50,000 of ordinary income, [o2] and $70,000 of capital gain. [o3] The sale didn't get any bigger. We only split it.
@@ -118,9 +127,12 @@ What if she loses money on the sale? Say that she bought in a few years ago, at 
 
 ```screen
 # The ordinary part is hard to get away from
+[left 68]
 table What Faye tries | What happens
 - @i1 Gets paid over five years | @i1b The hot part is still taxed this year
 - @i2 Waits for the clients to pay first | @i2b The same income is on her K-1
+[right]
+image one-van 1:1 w=360
 ```
 
 If you're Faye, you might try to plan around this. [i1] What if Cole pays her over five years? She can spread out the capital gain. [i1b] But the hot part's still taxed in the year of the sale. [i2] And what if she waits for the clients to pay their bills before she sells? [i2b] Then there's nothing hot about the bills, but her share of that income comes to her on a K-1. It's ordinary either way. What she can do is know about it before she agrees on a price.
@@ -129,11 +141,14 @@ If you're Faye, you might try to plan around this. [i1] What if Cole pays her ov
 
 ```screen
 # Total first, then the hot part, then the rest
+[left 66]
 recap
 - @z1 What she realizes | @z1b Cash, and her share of the debt
 - @z2 Her total gain or loss | @z2b Less her outside basis
 - @z3 Ordinary income | @z3b Her share of the gain in the hot assets
 - @z4 Capital gain or loss | @z4b Whatever makes the total work
+[right]
+image partners 1:1 w=360
 ```
 
 So do it in this order. [z1] Add up what she realizes, [z1b] and don't forget her share of the debt. [z2] Subtract her basis, [z2b] and that's the total. [z3] Take out her share of the gain in the hot assets, [z3b] and that's ordinary. [z4] The capital part is whatever's left, [z4b] and it can go below zero.

@@ -26,17 +26,23 @@ text @q Nobody paid anybody anything
 
 ```screen
 # The land goes in at Cole's basis
+[left 66]
 stack max=150 The land, worth $150,000
 - @b0 green 90 $90,000 ;; Cole's basis
 - @g (hatch) 60 $60,000 ;; Gain
 text @ctl Cole owns 100% of Cub, so there is ==@ctl+3 no gain yet==
+[right]
+image scorp-basis-waterfall 1:1 w=370
 --- @mort
 # The mortgage comes off his basis
+[left 68]
 table The land goes in | Amount
 - @b1 Cole's basis in the land | $90,000
 - @b2 Mortgage that Cub takes over | (50,000)
 - (total) @b3 Added to his stock basis | $40,000
 note @part No share of the debt comes back ;; A partner would add one, and a shareholder does not
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 In REG, we followed an owner's stock basis while cash went in and came out. This time, it's property. Start with the land. It's worth $150,000, [b0] and Cole's basis in it is $90,000. [g] So there's $60,000 of gain in there. Does he report it? For the way in, an S corporation follows the same rule as a C corporation, {Section 351|Section three fifty-one}. [ctl] Cole owns 100% of the company, so he's over the 80% test, and there's no gain yet. [mort] [b1] His basis in the land just moves over to his stock. But this land has a mortgage of $50,000, [b2] and Cub takes it over. That's like handing him $50,000 in cash, so you subtract it. [b3] His stock basis goes up by $40,000. [part] Now, if you're thinking about partnerships, be careful. A partner would get back a share of that mortgage. Cole doesn't. An S corporation's debt to a bank is never part of his stock basis.
@@ -60,19 +66,25 @@ So is the way in always free? Let's make the mortgage bigger. [r1] Cole's basis 
 
 ```screen
 # The company acts as if it sold the forklift
+[left 68]
 table Cub's forklift | Amount
 - @v Worth today | $50,000
 - @c Cub's basis, after depreciation | (15,000)
 - (total) @g Gain, passed through to Cole | ==@g+0.8 $35,000==
 text @once Taxed once, on Cole's own return
+[right]
+image partnership-basis-stepup 1:1 w=360
 --- @roll
 # The gain goes in before the forklift comes out
+[left 68]
 bridge h=450 $
 - @p0 (start) Before | 80000
 - @p1 Gain passed through | +35000
 - @p2 Forklift, at its value | -50000
 - @p3 (total) After | 65000
 text @fmv Cole's basis in the forklift: **$50,000**
+[right]
+image mailbox 1:1 w=370
 ```
 
 Now the forklift. Going out is different. When a corporation hands over something that's gone up in value, the tax law acts as if it sold it, at today's price. [v] So Cub sold a forklift for $50,000. [c] After years of depreciation, its basis was $15,000. [g] That's the $35,000 of gain. If Cub were a C corporation, it would pay the tax on that, and then Cole could have a dividend, too. [once] But it's an S corporation, so the gain passes through to him, and he's taxed on it once. It's ordinary income here, because it comes from depreciation. [roll] Then you go to his stock basis, and the order matters. [p0] He had $40,000 to start the year, and the land added $40,000. So he's at $80,000. [p1] First, the gain goes in. He's paying tax on it, so it counts, like any other income. [p2] Then the forklift comes out, and you use what it's worth. [p3] That leaves $65,000. [fmv] And his basis in the forklift is $50,000. The gain's been taxed, so he starts fresh.
@@ -82,7 +94,7 @@ Now the forklift. Going out is different. When a corporation hands over somethin
 ```screen
 # If a gain counts, does a loss?
 [left 44]
-image old-van 4:3 ;; A business owner and a manager looking at an old, dented delivery van in the yard of a furniture workshop
+image one-van 1:1 w=430
 [right]
 table Cub's van | Amount
 - @w1 Worth today | $10,000
@@ -104,6 +116,7 @@ Later that year, Cole asks for a delivery van, too. This one has gone down. [w1]
 
 ```screen
 # One schedule for the year
+[left 68]
 table Cole's stock basis | Amount
 - @y1 January 1 | $40,000
 - @y2 Land, less the mortgage | 40,000
@@ -111,6 +124,8 @@ table Cole's stock basis | Amount
 - @y4 Forklift, at its value | (50,000)
 - @y5 Van, at its value | (10,000)
 - (total) @y6 December 31 | $55,000
+[right]
+image shareholders 1:1 w=360
 ```
 
 Here's the year on one schedule, if Cole takes both the forklift and the van. [y1] He starts at $40,000. Everything that adds goes first. [y2] That's the land, at his basis less the mortgage, [y3] and the gain on the forklift. Then the property comes out. [y4] The forklift is at its value, [y5] and so is the van. [y6] He ends at $55,000. So keep two words apart. Things go in at basis, and they come out at value.
@@ -119,15 +134,21 @@ Here's the year on one schedule, if Cole takes both the forklift and the van. [y
 
 ```screen
 # What if Cole had not been alone?
+[left 70]
 table What each one put in | Worth | Basis
 - @a Cole: land, less the mortgage | $100,000 | $40,000
 - @f Faye: cash | $100,000 | $100,000
+[right]
+image desk 1:1 w=340
 --- @sold
 # An S corporation splits every gain by shares
+[left 66]
 stack max=60 Cub sells the land: a $60,000 gain
 - @c gray 30 $30,000 ;; Cole's share
 - @fs green 30 $30,000 ;; Faye's share
 note @fix The owners have to fix this themselves ;; Cole takes fewer shares, or sells the land to Cub instead
+[right]
+image farmland 1:1 w=370
 ```
 
 One more thing about that land. Say that Cole hadn't been alone. [a] He put in the land, worth $100,000 after the mortgage, [f] and on the same day, his friend Faye put in $100,000 of cash. They each got half of the stock. That looks fair. [sold] Later, Cub sells the land for $150,000, and it has a $60,000 gain. All of that growth happened while Cole owned it. But an S corporation splits everything by shares. [c] So half goes to Cole, [fs] and half goes to Faye, who's taxed on $30,000 that she never made. A partnership has a rule to stop that, and we'll get to it in unit 10. [fix] Here, the owners have to fix it themselves, when they set up the deal.
@@ -136,12 +157,15 @@ One more thing about that land. Say that Cole hadn't been alone. [a] He put in t
 
 ```screen
 # In at basis, and out at value
+[left 66]
 recap
 - @r1 Property goes in | @r1b No gain, with 80% control
 - @r2 It has a mortgage | @r2b Subtract it. Below zero is a gain
 - @r3 It comes out, worth more | @r3b The gain goes into basis first
 - @r4 Then basis drops | @r4b By the property's value
 - @r5 It comes out, worth less | @r5b No loss for anybody
+[right]
+image section-351-control 1:1 w=360
 ```
 
 So here's how it goes. [r1] Property goes in [r1b] with no gain, if the owners who put it in have 80% control. [r2] Subtract a mortgage, [r2b] and if that would take you below zero, the extra is a gain. [r3] When something comes out that's worth more than its basis, [r3b] the gain passes through, and it goes into stock basis first. [r4] Then take off [r4b] what the property is worth. [r5] And if it's worth less, [r5b] nobody gets the loss, so sell it instead.

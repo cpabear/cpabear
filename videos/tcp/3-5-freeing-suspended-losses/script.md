@@ -10,7 +10,7 @@ links: At-risk and passive losses: the chapter, practice questions, and simulati
 
 ```screen
 [left 44]
-image chest-and-keys 4:3 ;; A brown bear by lantern light, kneeling at a locked wooden chest and holding up three different keys
+image cash-chest 1:1 w=430
 [right]
 # Vince has $42,000 locked up. Who can open it?
 list plain
@@ -26,17 +26,20 @@ It's 2027, and Vince is tired of the storage units. They've cost him money, and 
 
 ```screen
 # The loss comes out when his part is really over
-cards 3
-- @c1 :pie-chart: All of it ;; Not half of his share
-- @c2 :receipt: Taxed in full ;; Not a gift
-- @c3 :users: To an outsider ;; Not to family
+cards 3 h=180
+- @c1 ![loss-four-hurdles] :pie-chart: All of it ;; Not half of his share
+- @c2 ![gift-estate-vault] :receipt: Taxed in full ;; Not a gift
+- @c3 ![hurdles] :users: To an outsider ;; Not to family
 note @w0 Until then, the units might still make it back ;; @w1 So the loss is not final
 --- @facts
 # If he sells it all, there is a gain, too
+[left 68]
 table His share of the storage units | 2027
 - @f1 Adjusted basis | $50,000
 - @f2 What it is worth | $62,000
 - @f3 Losses still waiting | $42,000
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 In the netting video, that $42,000 couldn't touch what Vince earns at his print shop, because it's passive. But the law never says that the loss isn't real. It says to wait, [w0] because the units might still make the money back. [w1] So when do you know for sure? When he's completely out. That takes three things. [c1] He has to give up his whole share. [c2] The sale has to be taxed in full. [c3] And it has to go to somebody who isn't related to him. [facts] Here's what we need. [f1] His basis is $50,000, [f2] and his share is worth $62,000. The partnership has no debt. [f3] And all three of his investments break even this year, so he has no other passive income.
@@ -45,6 +48,7 @@ In the netting video, that $42,000 couldn't touch what Vince earns at his print 
 
 ```screen
 # A real sale lets out all $42,000
+[left 68]
 table tight Sold to a stranger | Amount
 - @s1 Price | $62,000
 - @s2 His basis | (50,000)
@@ -52,6 +56,8 @@ table tight Sold to a stranger | Amount
 stack max=42000 His $42,000 of losses
 - @s4 gray 12000 $12,000 ;; Covers the gain
 - @s5 green 30000 $30,000 ;; Comes off anything, ==@s6 even wages==
+[right]
+image boat 1:1 w=360
 ```
 
 First, the stranger. [s1] He pays $62,000, [s2] Vince's basis is $50,000, [s3] and there's a gain of $12,000. This is a full sale of everything, to an outsider, so the whole $42,000 is free. But it goes in order. [s4] The first $12,000 covers the gain. If he had other passive income, that would be next. [s5] And the last $30,000 isn't passive anymore. It can come off [s6] what he earns at the shop, or his interest, or anything else. But the $28,000 on the brewery stays where it is, because he hasn't sold that.
@@ -60,12 +66,15 @@ First, the stranger. [s1] He pays $62,000, [s2] Vince's basis is $50,000, [s3] a
 
 ```screen
 # The same price, and $30,000 stays locked
+[left 66]
 stack max=42000 Sold to a stranger
 - gray 12000 $12,000 ;; Covers the gain
 - green 30000 $30,000 ;; Comes off anything
 stack max=42000 Sold to his sister
 - @t2 gray 12000 $12,000 ;; Covers the gain
 - @t3 (hatch) 30000 $30,000 ;; Waits until she sells to an outsider
+[right]
+image two-shops 1:1 w=370
 ```
 
 Now change one thing. His sister buys it, for the same $62,000. The gain is still $12,000. But the units are still in the family, so nobody's really out. The loss isn't released. [t2] It can still cover the gain, because a gain on a passive investment is passive income, and that's what these losses are always good for. [t3] The other $30,000 stays locked. It doesn't go to his sister. It's still his, and it waits until she sells to somebody outside the family.
@@ -74,10 +83,13 @@ Now change one thing. His sister buys it, for the same $62,000. The gain is stil
 
 ```screen
 # He has to be out, and the gain has to be taxed
+[left 68]
 table If he sells | What is released
 - @p1 Half of his share | @p1b Nothing
 - @p2 All of it, paid over three years | @p2b A part each year, with the gain
 note @p3 A third of the gain this year ;; @p4 A third of $42,000 = $14,000 released
+[right]
+image own-mirror 1:1 w=360
 ```
 
 What if he does only part of it? [p1] If he sells half of his share, he's still in the business, [p1b] so nothing's released. [p2] What if he sells all of it, and the stranger pays him over three years? Then he's really out, but the gain comes in a little at a time, [p2b] and so do the losses. They follow the gain. [p3] If he reports a third of the gain this year, [p4] then a third of the $42,000 comes out. That's $14,000.
@@ -111,12 +123,16 @@ table If he dies owning it | Amount
 - @d3 Losses still waiting | $42,000
 [right]
 countdown
+image keys 1:1 w=280
 --- @work
 # Death lets out only what the new basis does not cover
+[left 68]
 table On his final return | Amount
 - @w1 Losses still waiting | $42,000
 - @w2 The step-up, $62,000 - $50,000 | (12,000)
 - (total) @w3 Deducted, against anything | $30,000
+[right]
+image seven-rentals 1:1 w=360
 ```
 
 And the last one. Suppose that he keeps it, and he dies this year. [d1] His basis is $50,000, [d2] it's worth $62,000, [d3] and there's $42,000 waiting. Whoever gets it starts over, with a basis of what it's worth. So how much of the $42,000 can go on his final return? [stop] Stop the video here, and work it out. [pause 8] [work] [w1] Start with the $42,000. [w2] The new owner's basis goes up by $12,000, and nobody ever pays tax on that. So the law takes that much of the loss away. [w3] The other $30,000 goes on his last return, and it can come off anything. If you got $42,000, you treated it like a sale.
@@ -125,12 +141,12 @@ And the last one. Suppose that he keeps it, and he dies this year. [d1] His basi
 
 ```screen
 # An old loss keeps the lock that it came with
-buckets
-- @o1 He starts working at the brewery
+buckets h=180
+- @o1 ![rental] He starts working at the brewery
   - @o2 It makes him $18,000 in 2028
   - @o3 The old loss covers that
   - @o4 $10,000 is still passive
-- @o5 A loss stopped by basis
+- @o5 ![landlord] A loss stopped by basis
   - @o6 Lyle's $60,000 at the boatyard
   - @o7 He sells all of his stock
   - @o8 It is gone

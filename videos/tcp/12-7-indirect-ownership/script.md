@@ -10,7 +10,7 @@ links: Related Party Transactions: the chapter, its practice questions, and a si
 
 ```screen
 [left 44]
-image broker-1940 4:3 ;; A stockbroker in a 1940s office with a phone at each ear, writing two order slips
+image phonecall 1:1 w=430
 [right]
 # Did he sell to a stranger?
 list
@@ -34,6 +34,7 @@ table Jack's land | Amount
 [right]
 note @q More than 50% ;; @q2 Of the value of its stock
 note @j Jack says 20% ;; @j2 That's only what is in his name
+image family 1:1 w=280
 ```
 
 Jack has some land that's gone down in value, and he sells it to a company called Honey. [p] He gets $220,000, and that's a fair price. [b] His basis is $300,000, [l] so he's lost $80,000. You know from REG that he can't deduct it if the buyer is related to him. [q] A company is related to him if he owns more than half of it, [q2] by value. So you ask him, and he says, [j] "No, I only own 20%." He isn't lying. [j2] But that's only the stock in his own name, and the law counts more than that.
@@ -97,11 +98,14 @@ There's something odd in there. [s1] Nell's husband owns 10%. [s2] Nell counts i
 
 ```screen
 # For a loss, a partner's shares count, too
+[left 68]
 table Jack's share of Honey Corp. | For a loss
 - @a Counted so far | 55%
 - @b His partner's half: 50% × 40% | @b1 20%
 - (total) @t Total | @t1 75%
 text @w Without Nell's shares, it would go from 40% to ==@w+3 60%==
+[right]
+image partnership-basis-stepup 1:1 w=360
 ```
 
 When there's a loss, there's one more rule, and it's about partners. [a] So far, Jack has 55%. [b] Because he owns some of the stock himself, he also counts what his partner owns. The other half of the partnership's shares belongs to his partner, [b1] so that's another 20%. [t] [t1] It brings him to 75%. He was already over half, so nothing changed. [w] But if Nell had no shares, he'd be at 40%, and his partner's would take him to 60. And shares that come from a partner stop with you, just like family.
@@ -120,6 +124,7 @@ small @s Cost $300,000, less $60,000 of straight-line depreciation
 small @ctl He controls Honey at 55%. A partner's shares don't count here
 [right]
 note @dep Honey's deductions ;; $500,000, over the years
+image partners 1:1 w=280
 ```
 
 Now for a gain. Say that Jack sells the company a building instead. [p] He gets $500,000. [b] It cost him $300,000, and he's taken $60,000 of depreciation, all of it straight-line. [g] So his gain is $260,000. [o] [o1] If a stranger bought it, none of that would be recapture, so he'd get the lower rates. [s] But look at what happens next. [dep] Honey gets to depreciate its $500,000, and that comes off ordinary income. So the family would pay a low rate now, to get big deductions later. {Section 1239|Section twelve thirty-nine} stops that. [o2] When the buyer is a company that he controls, and it can depreciate the property, all of his gain is ordinary. [ctl] Control is more than half of the stock, and you count almost the same way. Just leave out his partner's shares, so here he's at 55%.
@@ -135,6 +140,7 @@ table Jack sells at a gain | To
 - @c The building | Nell, to rent out
 [right]
 countdown Ask two questions
+image depreciation-recapture-bars 1:1 w=280
 --- @done
 # It takes both
 table Jack sells at a gain | Buyer depreciates it | Buyer is his company
@@ -150,11 +156,14 @@ Here are three sales, and each one has a gain. [a] He sells the building to Hone
 
 ```screen
 # Before you say they're not related
+[left 64]
 list numbers
 - @r1 Start with their own shares ;; What's in their name
 - @r2 Add the family's ;; In full, one step. For a loss, a partner's, too
 - @r3 Add their share of an entity's ;; Multiply along the line
 - @r4 Look at the property ;; No loss, and a gain can turn ordinary
+[right]
+image two-partners 1:1 w=380
 ```
 
 So before you tell a client that they're not related, [r1] start with their own shares. [r2] Add the family's, in full, but only one step. If it's a loss, add a partner's, too. [r3] Add their share of what a company or a partnership owns, and multiply along the line. [r4] If it's more than half, they can't deduct a loss. And if the company can depreciate what it bought, a gain is ordinary.

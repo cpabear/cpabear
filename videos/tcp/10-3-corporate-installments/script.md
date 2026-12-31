@@ -9,7 +9,7 @@ bear: calculator
 
 ```screen
 [left 44]
-image ski-workshop-spring 4:3 ;; A ski maker's office in spring, with green hills in the window and new skis along the wall, and a man reading a letter
+image ski-factory 1:1 w=430
 [right]
 # Does Hank have to send $40,000?
 doc Grizzly's estimated tax ;; First payment of 2026
@@ -25,19 +25,25 @@ Hank keeps the books at Grizzly Inc., which makes skis. It's April of 2026, [d] 
 
 ```screen
 # The regular way: four equal payments
+[left 68]
 columns h=500 $
 - @p1 April 15 | 40,000
 - @p2 June 15 | 40,000
 - @p3 September 15 | 40,000
 - @p4 December 15 | 40,000
+[right]
+image three-folders 1:1 w=370
 --- @t
 # A quarter of the smaller tax
+[left 70]
 table Grizzly | Tax for the year | A quarter
 - @y This year, expected | $189,000 | @y2 $47,250
 - (hl@pick) @l Last year | $160,000 | @pick $40,000
 list ticks
 - @f1 (v@f1) Last year was a full year, with some tax
 - @f2 (v@f2) No year of $1,000,000, for now
+[right]
+image shareholders 1:1 w=340
 ```
 
 Here's the regular way, from REG. A corporation pays its tax in four installments, [p1] in April, [p2] June, [p3] September, [p4] and December. Each one is a quarter of this year's tax or last year's, whichever is less. [t] [y] [y2] This year, Grizzly expects to owe $189,000. [l] Last year, it owed $160,000. [pick] So it can use last year's, and that's how we get $40,000. [f1] That works, as long as last year was a full year and had some tax. [f2] And for now, let's say that Grizzly has never made $1 million in a year. We'll come back to that.
@@ -84,6 +90,7 @@ table What we know |
 - @s4 Paid so far | $21,000
 [right]
 countdown
+image empty-lot 1:1 w=280
 ```
 
 You do September. [s1] This time, you get to use six months, and that's $150,000 of income. [s2] By September, three quarters of the tax is due. [s3] The rate is 21%, [s4] and Hank has already paid $21,000. How much does he pay now? [stop] Stop the video here, and work it out. [pause 8]
@@ -107,11 +114,14 @@ table | September | December
 
 ```screen
 # Pay the smaller one, and it all evens out
+[left 68]
 table Catching up with the regular way | Amount
 - @b Four payments of $40,000 | $160,000
 - @b2 Already paid | (47,250)
 - (total) @b3 Left to pay | $112,750
 text @a Following the income would cost $120,750, so ==@c he pays $112,750==
+[right]
+image safe 1:1 w=360
 --- @see
 # The savings were only borrowed
 columns h=440 $
@@ -144,6 +154,7 @@ And what if Hank gets it wrong? [t1] Say that in September, he's $20,000 short. 
 
 ```screen
 # A large corporation starts lower only once
+[left 68]
 table @tl Now Grizzly made $1,200,000 in 2024 | Regular payment
 - @a April: a quarter of last year's tax | $40,000
 - @b June: a quarter of this year's tax | $47,250
@@ -151,6 +162,8 @@ table @tl Now Grizzly made $1,200,000 in 2024 | Regular payment
 - @c September: a quarter of this year's | $47,250
 - @d December: a quarter of this year's | $47,250
 - (total) @e All of this year's tax | $189,000
+[right]
+image deed 1:1 w=360
 ```
 
 Now let's change one fact. Say that [tl] Grizzly made $1.2 million back in 2024. That's $1 million or more in one of the last three years, so it's a large corporation. In REG, you saw what that does to the regular payments. [a] It can use last year's tax for April, and that's the only time. [b] In June, it pays a quarter of this year's tax, $47,250. [b2] And it has to add what it saved in April. That's another $7,250, so June is $54,500. [c] After that, it's $47,250 in September, [d] and in December. [e] So by December, it's paid all of this year's tax, and not just last year's. It can still follow its income when that's lower. But when it catches up, it has to catch up with these.
@@ -159,12 +172,15 @@ Now let's change one fact. Say that [tl] Grizzly made $1.2 million back in 2024.
 
 ```screen
 # Pay the smaller amount on each date
+[left 70]
 table Payment | Income to use | Share of the tax
 - @r1 April | First 3 months × 12/3 | 25%
 - @r2 June | First 3 months × 12/3 | 50%
 - @r3 September | First 6 months × 12/6 | 75%
 - @r4 December | First 9 months × 12/9 | 100%
 text @r5 Take off what's paid, and stop at ==@r5+1.6 the regular way's total==
+[right]
+image camp 1:1 w=340
 ```
 
 Here's the year on one screen. [r1] For April, three months, and a quarter of the tax. [r2] For June, the same three months, and half. [r3] September gets six months, and three quarters. [r4] December gets nine months, and all of it. There are other sets of months that a company can choose, but these are the standard ones. [r5] Each time, take off what's already been paid. And you never have to go past what the regular way would have you at by that date.

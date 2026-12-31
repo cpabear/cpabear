@@ -10,7 +10,7 @@ links: Formation and Liquidation of Business Entities: the chapter and its pract
 
 ```screen
 [left 44]
-image river-lot 4:3 ;; Two friends standing on an empty lot beside a river, one of them holding a rolled-up plan and pointing at the water
+image land-deal 1:1 w=430
 [right]
 # Tara and Quinn each put in $200,000
 table What goes into Bear Co. | Amount
@@ -20,11 +20,14 @@ table What goes into Bear Co. | Amount
 - @q Quinn's cash | $200,000
 --- @deed
 # One blank is left on the deed
+[left 66]
 doc Deed ;; One lot on the river
 - From | Tara
 - To | Bear Co.
 - Mortgage that Bear takes over | $120,000
 - (hl@b) @b Bear Co. is a | ____________
+[right]
+image boat 1:1 w=360
 ```
 
 Tara's boatyard hasn't opened yet, and it's getting a second owner. She's putting in some land on the river. [l] It's worth $320,000, [m] and she still owes $120,000 on it. [t] So that's $200,000 from her. [q] And her friend Quinn is putting in $200,000 of cash, so they'll each own half. [deed] The lawyer has the deed ready, except for one blank. [b] What is Bear Co.? Is it a corporation, or a partnership? [title] If they write one of those, Tara owes tax this year. If they write the other, she doesn't. In this video, we'll fill it in both ways, and we'll see what it does to her, to Quinn, and to the company.
@@ -78,10 +81,13 @@ Put both of them on one schedule. [a] They start at the same place, her $100,000
 
 ```screen
 # The same blank changes two more numbers
+[left 70]
 table | Corporation | Partnership
 - @q Quinn's basis in Bear | @q1 $200,000 | @q2 $260,000
 - @b Bear's basis in the land | @b1 $120,000 | @b2 $100,000
 note @n Why does Quinn care? ;; @n2 A bigger basis leaves more room for early losses
+[right]
+image open-gate 1:1 w=340
 ```
 
 Tara isn't the only one who should look at that blank. [q] Quinn put in $200,000 of cash. [q1] If Bear's a corporation, that's the basis of his stock. [q2] If it's a partnership, his half of the mortgage counts, too, so he has $260,000. [n] Why would he care? A new boatyard may lose money for a year or two. [n2] In a partnership or an S corporation, those losses go to the owners, but they can't deduct more than their basis. And in a partnership, the bank's money helps. [b] Now look at the company. [b1] The corporation takes Tara's basis, plus the gain that she was taxed on. That's $120,000. [b2] The partnership takes her $100,000 just as it is.
@@ -99,6 +105,7 @@ table tight Only these two facts change | Amount
 - @f5 Each owner's share | Half
 [right]
 countdown How much is she taxed on, both ways?
+image section-351-control 1:1 w=280
 ```
 
 Now you try one. [f1] Say that Tara owed $240,000 on the land. [f2] After the mortgage, she's only putting in $80,000, so Quinn puts in $80,000 to match. [f3] [f4] Her basis is still $100,000, [f5] and they still share everything equally. How much is she taxed on if Bear's a corporation, and if it's a partnership? [stop] Stop the video here, and work it out. [pause 8]

@@ -10,7 +10,7 @@ links: Tax-Exempt Organizations: the chapter, its practice questions, and a simu
 
 ```screen
 [left 44]
-image museum-shop 4:3 ;; A small museum shop with a shelf of books on one side and a shelf of mugs with bears on them on the other, and a man at the counter
+image museum-cafe 1:1 w=430
 [right]
 # Why does a charity owe income tax?
 table Bear Creek Museum | This year
@@ -25,11 +25,14 @@ table Bear Creek Museum | This year
 
 ```screen
 # It takes three yeses to be taxed
+[left 64]
 list numbers
 - @q1 Is it a trade or business? ;; Selling goods or services for income
 - @q2 Is it carried on regularly? ;; About as often as a competitor would
 - @q3 Is it unrelated to the mission? ;; Look at the activity itself
 text @no Where the profits go ==@no+1.4 is not on the list==
+[right]
+image banker 1:1 w=380
 ```
 
 Say that the museum runs a parking lot, and the lot across the street pays tax on what it makes. That isn't fair, so there's a tax on unrelated business income. It takes a yes to three questions. [q1] Is it a trade or business? That's selling something, to bring in money. [q2] Is it carried on regularly, the way that a competitor would do it? [q3] And is it unrelated to the mission? For that one, look at the activity itself, and ask if it does something important for the museum's purpose. [no] Paying for the kids' classes doesn't count, and that's the mistake that most people make.
@@ -72,11 +75,14 @@ svg h=560
 <g data-at="s"><text x="1320" y="500" text-anchor="middle" font-weight="500">Still taxed</text></g>
 --- @ban
 # A thank-you comes out, but an ad may not
+[left 70]
 table What the bank's banner says | It is | Taxed?
 - @n1 Thank you to Black Bear Bank | A thank-you | No
 - @n2 Its logo and web address | A thank-you | No
 - @n3 The best rates in town | An ad | ==@n3+1 It can be==
 - @n4 $50 off your first loan | An ad | ==@n4+1 It can be==
+[right]
+image check 1:1 w=340
 ```
 
 But some of these don't stay there. [x1] The harvest dinner is one night a year. That isn't regular, so it's a no on question two. [x2] The thrift shop is open every day, but everything in it was donated, and there's an exception for that. [x3] The sponsor comes out if all the museum does is say thank you. [x4] And the bake sale is every week, but volunteers do nearly all of the work, so that's out, too. There are a few more, like bingo, if it's legal there, or a cafeteria for the people who work there. [s] What's left is [s1] the mugs, [s2] the parking lot, [s3] and the ads. [ban] Be careful with the sponsor. It depends on the words on the banner. [n1] If it thanks the bank by name, [n2] or shows its logo and its web address, that's fine. [n3] But if it says that the bank has the best rates in town, [n4] or offers a deal, that's an ad. Then it isn't a sponsor's gift anymore, and it can be taxed.
@@ -85,6 +91,7 @@ But some of these don't stay there. [x1] The harvest dinner is one night a year.
 
 ```screen
 # Investment income is out, with a few exceptions
+[left 68]
 table What it gets | Is it taxed?
 - @p1 Dividends, interest, and royalties | No
 - @p3 Rent from a building | No
@@ -92,14 +99,19 @@ table What it gets | Is it taxed?
 - @u2 Interest, rent, or royalties from a company it controls | It can be
 - @u3 Income from S corporation stock | Yes
 - @u1 Income from something it borrowed to buy | ==@u1 The debt's share==
+[right]
+image paper-mill 1:1 w=360
 --- @debt
 # The debt is 40% of the building's basis
+[left 66]
 stack max=500 The building's average basis for the year: $500,000
 - @own gray 300 $300,000 ;; The rest
 - @owe green 200 $200,000 ;; Average debt
 eq @d1 $200,000 ÷ $500,000 | @d2 **= 40%**
 eq @d3 $30,000 of rent - $10,000 of costs = $20,000
 eq @d4 $20,000 × 40% | @d5 **= $8,000 taxed**
+[right]
+image estate 1:1 w=370
 ```
 
 Next is investment income. A museum with some savings isn't competing with anybody. [p1] So dividends, interest, and royalties are out. [p3] So is rent from a building, [p4] and a gain on an investment. But there are a few exceptions. [u2] If it owns more than half of a company, then interest, rent, or royalties from that company can be taxed. [u3] If it owns stock in an S corporation, all of that income is taxed. [u1] And the big one is debt. If it borrowed to buy something, the debt's share of the income is taxed. [debt] The museum owns a small office building, and rents it to a law firm. Normally, that rent isn't taxed. [own] But the museum borrowed to buy it, and it still owes some of that loan. The building's average basis this year is $500,000, [owe] and the average debt is $200,000. [d1] [d2] That's 40%. [d3] The rent is $30,000, and its costs are $10,000. That leaves $20,000, [d4] and 40% of it is taxed. [d5] That's $8,000.
@@ -129,12 +141,15 @@ Now we can work out the tax. For each business, take its receipts, and take off 
 
 ```screen
 # Sort it, lift it out, then tax it
+[left 66]
 recap
 - @r1 Business, regular, unrelated | @r1b All three, or no tax
 - @r2 Lift these out | @r2b Volunteers, donations, a thank-you
 - @r3 Investment income | @r3b Out, but look for debt
 - @r4 A loss | @r4b Only against that same business
 - @r5 One deduction | @r5b $1,000 for everything
+[right]
+image family-papers 1:1 w=360
 ```
 
 So here's the order. [r1] Ask the three questions. It has to be a business, it has to be regular, and it has to be unrelated. [r1b] If one's missing, there's no tax. [r2] Then lift out the exceptions, [r2b] like volunteers, donated goods, and a simple thank-you. [r3] Investment income is out, too, [r3b] but check how it was paid for. [r4] A loss can only be used [r4b] against that same business. [r5] And there's one $1,000 deduction [r5b] for everything.
@@ -147,11 +162,14 @@ Here's one from the chapter. It's about a different museum, and it raises money 
 
 ```screen
 # Regular, paid, and unrelated
+[left 64]
 answers
 - @ok A weekly car wash run by paid staff to fund scholarships ;; Yes to all three, and no exception
 - @x1 A weekly car wash staffed entirely by unpaid volunteers ;; Volunteers do the work
 - @x2 A car wash held by paid staff on one weekend each year ;; Not carried on regularly
 - @x3 Rent from leasing its parking lot to a car wash operator ;; Rent, and there is no debt
+[right]
+image family 1:1 w=380
 ```
 
 It's the weekly car wash with paid staff. [ok] It's a business, it's there every week, and it has nothing to do with education. The scholarships are nice, but that's just where the profits go. [x1] This one's every week, too, but it's all volunteers, so it comes out. [x2] One weekend a year isn't regular. [x3] And in the last one, somebody else runs the car wash. The museum just gets rent for its land, and the question says that it has no debt, so that's out, too.

@@ -11,7 +11,7 @@ links: The free TCP textbook, practice questions, simulations, and flashcards
 ```screen
 # What did you miss?
 [left 46]
-image phone-call 4:3 ;; A tax adviser at a desk with a phone at one ear and a pencil in hand, writing a number on a notepad, a wall calendar behind them
+image phonecall 1:1 w=430
 [right]
 table Robin's Polar stock | Amount
 - @paid Paid, 11 months ago | $10,000
@@ -110,11 +110,14 @@ You can't take TCP on any day you like. [win] A Discipline has windows, normally
 
 ```screen
 # Know what the question will give you
+[left 68]
 table In the question | What it means
 - @m1 An amount that moves with inflation | You are given the figure
 - @m2 $3,000 of capital loss a year | Fixed in the law, so know it
 - @m3 No dates | This year, under the newest law
 - @m4 Wages | No tips or overtime, unless it says so
+[right]
+image study-table 1:1 w=360
 ```
 
 What do you have to memorize? [m1] Not the amounts that move with inflation. When you need one, the question gives it to you. [m2] But some amounts are fixed in the law, like the $3,000 of capital loss that you can take against other income each year. Know those. [m3] If there aren't any dates, assume that it's this year, and use the newest law. That includes the One Big Beautiful Bill Act, from 2025. [m4] And wages don't include tips or overtime, unless the question says so.
@@ -146,6 +149,7 @@ The blueprint also says how hard the questions push. [rem] Only 5 to 15% is reme
 
 ```screen
 # The series starts where REG stopped
+[left 68]
 stack max=100
 - @u1 gray 35 Units 1 to 4 ;; Individuals
 - @u2 gray 35 Units 5 to 8 ;; Entities
@@ -155,6 +159,8 @@ table REG taught | TCP asks
 - @r1 The hurdles for a loss | @q1 What frees it once it is stuck?
 - @r2 A partner's basis | @q2 What if the partner sells?
 - @r3 The basis of a gift | @q3 Which property should you give?
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 This series follows the TCP textbook on cpabear.com, with a few topics moved. [u1] Units 1 to 4 are individuals. [u2] Units 5 to 8 are entities. [u3] Units 9 and 10 are planning for a business, [u4] and 11 and 12 are property. When REG taught a topic, we start where it stopped. [r1] REG gave you the hurdles that a loss has to clear. [q1] We'll ask what frees it once it's stuck. [r2] REG kept track of a partner's basis. [q2] We'll have the partner sell. [r3] REG told you the basis of a gift. [q3] We'll ask what to give. If REG isn't fresh, watch its videos on basis first.
@@ -178,12 +184,15 @@ Here's how to use each one. [w] Watch it, and when a question comes up, really s
 
 ```screen
 # The TCP exam, and your plan
+[left 66]
 recap
 - @r1 Time | @r1 Four hours, in one of four windows
 - @r2 Questions | @r2 68 multiple choice, 7 simulations
 - @r3 Most of the points | @r3 Individuals, and entities
 - @r4 An amount | @r4 Know it if the law fixes it
 - @r5 Every problem | @r5 Ask what else the client could do
+[right]
+image tax-return 1:1 w=360
 ```
 
 Here it is on one screen. [r1] You get four hours, and there are four windows a year. [r2] Half of your score is multiple choice, and half is simulations. [r3] Most of the points are in individuals and entities. [r4] Know an amount if the law fixes it. [r5] And when you've found the tax, ask what else the client could do.

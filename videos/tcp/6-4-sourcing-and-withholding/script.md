@@ -63,10 +63,13 @@ Goods need a little more care, because they have two tests. [m] If you make what
 
 ```screen
 # The same tests work for a U.S. company
+[left 68]
 table Koala Inc., in the U.S., gets paid for | Source
 - @k1 A week of training that Ana gives in Japan | @s1! Japan
 - @k2 A warehouse in Peru, rented to a U.S. tenant | @s2! Peru
 - @k3 Interest from a customer in Ohio, sent to a bank in Peru | @s3! The U.S.
+[right]
+image bakery 1:1 w=360
 ```
 
 The same tests work for a U.S. company. It's taxed on everything, but the source will matter for its foreign tax credit, and that comes at the end of this unit. So here are three for Koala. [k1] Ana flies to Japan, and trains a customer there for a week. [k2] Koala rents out a warehouse in Peru, and the tenant is a U.S. company. [k3] And a customer in Ohio pays interest on an old bill, into Koala's bank account in Peru. Take a second. [pause 4] [s1] The training is from Japan, because Ana was there. [s2] The rent is from Peru, because the building is. [s3] And the interest is from the U.S., because the customer is. The bank account doesn't matter.
@@ -75,12 +78,15 @@ The same tests work for a U.S. company. It's taxed on everything, but the source
 
 ```screen
 # With no business here, it's usually 30% off the top
+[left 70]
 table Panda's U.S. income | Amount | U.S. tax
 - @a1 Royalties | $50,000 | @a2 $15,000
 - @b1 Dividends | 30,000 | @b2 9,000
 - @c1 Interest on registered bonds | 20,000 | @c2! 0
 - (total) @z Total | $100,000 | @z2! $24,000
 text @w The payer holds back the tax, and sends it to the IRS
+[right]
+image oven 1:1 w=340
 ```
 
 Now, let's tax what landed on this side. Say that Panda has no business in the U.S., and its country has no tax treaty with us. Then the U.S. takes 30% of the whole amount. [a1] On $50,000 of royalties, [a2] that's $15,000. Panda can't subtract any costs. [w] And nobody waits for a tax return. The company that pays has to hold back the tax, and send it to the IRS. [b1] [b2] On the dividends, it's $9,000. [c1] The interest looks like $6,000. [c2] But it's zero. Interest on registered bonds is exempt, unless the owner is a bank making its usual loans, or has 10% or more of the votes in the company that pays it. [z] [z2] So the tax is $24,000. The exam may call this kind of income {FDAP|eff-dap}: fixed, determinable, annual, or periodic.
@@ -89,12 +95,16 @@ Now, let's tax what landed on this side. Say that Panda has no business in the U
 
 ```screen
 # Stock gains go free, and land doesn't
+[left 68]
 table Panda has no U.S. business, and gets | U.S. tax
 - @g1 Interest from a U.S. bank account | None
 - @g2 A gain on shares of a U.S. company | None
 - @g3 A gain on U.S. land | @g4 21% of the gain
+[right]
+image foreign-tax-baskets 1:1 w=360
 --- @sale
 # The buyer holds back 15% of the price
+[left 68]
 stack max=600 Koala pays $600,000 for Panda's land in Oregon
 - @h1 gray 510 $510,000 ;; Goes to Panda
 - @h2 green 90 $90,000 ;; Goes to the IRS
@@ -102,6 +112,8 @@ table tight On Panda's return | Amount
 - @j1 Tax: 21% of the $200,000 gain | $42,000
 - @j2 Already held back | (90,000)
 - (total) @j3 Refund | @j3! ($48,000)
+[right]
+image globe 1:1 w=360
 ```
 
 The 30% misses two more things. [g1] One is interest on a U.S. bank account. [g2] The other is a gain on stock. If Panda sells its shares of a U.S. company, the gain usually isn't taxed here at all. [g3] But land is different. [g4] A gain on U.S. land is taxed at the regular 21%, and so is stock in a company that's mostly U.S. land. [sale] Here's how the IRS makes sure that it gets paid. Panda sells some land in Oregon to Koala for $600,000, and it paid $400,000 for it. [h2] Koala has to hold back 15%, or $90,000, [h1] and Panda gets the rest. Is that 15% of the gain? No, it's 15% of the price. Koala doesn't know what Panda paid. [j1] Then Panda files a return. Its gain is $200,000, so the tax is $42,000. [j2] The IRS already has $90,000 from Koala. [j3] So it gets $48,000 back.
@@ -110,13 +122,17 @@ The 30% misses two more things. [g1] One is interest on a U.S. bank account. [g2
 
 ```screen
 # With a business here, costs come off first
+[left 68]
 table tight Panda's shop in Ohio, 2027 | Amount
 - @e1 Sales | $900,000
 - @e2 Costs | (500,000)
 - (total) @e3 Taxable income | $400,000
 - @e4 Tax at 21% | @e4 $84,000
+[right]
+image passport 1:1 w=360
 --- @left
 # Then there's a second tax, on what isn't put back
+[left 68]
 stack max=316 The shop's earnings after tax: $316,000
 - @u1 gray 116 $116,000 ;; New tools for the shop
 - @u2 green 200 $200,000 ;; Not put back
@@ -124,6 +140,8 @@ table tight U.S. tax on the shop | Amount
 - @v1 21% of $400,000 | $84,000
 - @v2 30% of $200,000 | @v2b! 60,000
 - (total) @v3 Total | @v3b! $144,000
+[right]
+image ship 1:1 w=360
 ```
 
 In 2027, Panda opens a repair shop in Ohio. Now it has a U.S. business, and what that business earns is called effectively connected income. It's taxed like a U.S. company's. [e1] The shop takes in $900,000, [e2] and this time, costs come off first. [e3] [e4] So it pays 21% of $400,000, which is $84,000. But that's not the end. [left] The shop has $316,000 left. [u1] Panda puts $116,000 of it into new tools for the shop. [u2] The other $200,000 isn't put back, and that gets a second tax, at 30%. It's called the branch profits tax. [v1] [v2] So how much is it? [pause 2] [v2b] $60,000. [v3] [v3b] That makes $144,000 in all. Why a second tax? If the shop were a U.S. company, it'd pay Panda a dividend, and hold back 30% of that for the IRS. This way, it comes out about the same.
@@ -132,11 +150,11 @@ In 2027, Panda opens a repair shop in Ohio. Now it has a U.S. business, and what
 
 ```screen
 # A treaty can lower the rate, or move the line
-buckets
-- @n1 Usually a permanent establishment ;; Its profits can be taxed here
+buckets h=180
+- @n1 ![two-books] Usually a permanent establishment ;; Its profits can be taxed here
   - @n2 An office, a branch, or a factory
   - @n3 Someone who regularly signs contracts for the company
-- @n4 Usually not ;; Its profits can't be
+- @n4 ![three-folders] Usually not ;; Its profits can't be
   - @n5 A place to store or show goods
   - @n6 Buying goods to send home
 ```
@@ -147,12 +165,15 @@ All of that is without a treaty. If there is one, the 30% may be lower. And unde
 
 ```screen
 # Find the source, and then the tax
+[left 66]
 recap
 - @r1 Work, rent, and royalties | @r1b Where it's done, or used
 - @r2 Interest and dividends | @r2b Who pays
 - @r3 Goods | @r3b Where they're made, or where title passes
 - @r4 No business here | @r4b 30% of the whole amount
 - @r5 A business here | @r5b 21% after costs, and 30% of what isn't put back
+[right]
+image ledger 1:1 w=360
 ```
 
 So find the source first. [r1] [r1b] For work, rent, and royalties, it's where the work is done, or where the thing is used. [r2] [r2b] For interest and dividends, look at who pays. [r3] [r3b] For goods, it's where you made them, or where title passes if you only bought them. Then the tax. [r4] [r4b] With no business here, it's 30% of the whole amount. [r5] [r5b] With one, it's 21% after costs, and then 30% of what isn't put back.

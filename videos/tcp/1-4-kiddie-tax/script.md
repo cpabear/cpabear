@@ -10,7 +10,7 @@ bear: birthday-cake
 ```screen
 # Can Nora use her son's low tax rate?
 [left 44]
-image bonds-at-breakfast 4:3 ;; A parent at a breakfast table slides a thick envelope across to a teenager, who looks up from a bowl of cereal
+image parent-child 1:1 w=430
 [right]
 table $7,700 of bond interest | Tax for 2026
 - @her Taxed to Nora, at 35% | $2,695
@@ -65,10 +65,13 @@ timeline 12..26
 note @sup From 18 to 23, look at the child's own wages ;; @half Covered unless they're more than half of the child's support
 --- @two
 # It matters what kind of income it is
+[left 68]
 table Theo has | Whose rate?
 - @gm Interest on bonds from his mother | His, and then Nora's
 - @gg Interest on bonds from his grandmother | @gn His, and then Nora's
 - (hl@wn) @w Pay from a summer job | @wn Always his
+[right]
+image option-shares 1:1 w=360
 ```
 
 Which children does this reach? Look at the age on the last day of the year. [u] Under 18, it always applies. It doesn't matter how much the child earns. [m] At 18, or from 19 through 23 for a full-time student, there's one more test. [sup] You look at the child's wages. [half] If they're more than half of the child's own support, the kiddie tax lets go. [t24] At 24, it's over for everyone. There are two smaller conditions, too. At least one parent has to be living, and the child can't file a joint return. [two] Next, what kind of income is it? [gm] The bonds that Nora gave him go through the three layers. [gg] What if they'd come from his grandmother? [gn] It's just the same. The rule doesn't ask who gave them, so it's still Nora's rate, not the grandmother's. [w] But say that Theo spends the summer scooping ice cream. [wn] That pay is always taxed at his own rates. Only unearned income gets hers, like interest, dividends, and capital gains.
@@ -77,10 +80,13 @@ Which children does this reach? Look at the age on the last day of the year. [u]
 
 ```screen
 # Nora can put it on her own return
+[left 70]
 table | Theo files | Nora elects
 - @f Form | @f1 8615, on his return | @f2 8814, on hers
 - @x Tax | @x1 $1,885 | @x2 $1,885
 - @g Nora's AGI | @g1 No change | ==@g2 Up by $5,000==
+[right]
+image roth-trad-buckets 1:1 w=340
 --- @when
 # The child's return has to be a simple one
 [left 50]
@@ -89,6 +95,7 @@ note @a2 Only interest and dividends ;; No wages, and no sales of stock
 [right]
 note @a3 Between $1,350 and $13,500 ;; For 2026
 note @a4 Nothing paid in ;; No withholding or estimated tax
+image w2 1:1 w=280
 ```
 
 Who files all this? [f] [f1] Normally, it's Theo. He files his own return, with Form 8615. [f2] But Nora can elect to put his interest on her return, with Form 8814, and then he doesn't have to file. [x] [x1] [x2] The tax comes out the same. She adds the top $5,000 to her income, and pays the $135 for the middle layer. So is it free? [g] [g1] Not quite. [g2] That $5,000 goes into her adjusted gross income. If she has deductions or credits that shrink as her income grows, she could lose some of them. And if Theo had qualified dividends, the middle layer might've been taxed at 0% on his return. On hers, it's always 10%. [when] She can't always choose this, either. [a1] The child has to be under 19, or under 24 as a full-time student. [a2] The only income can be interest and dividends, so one paycheck rules it out. [a3] The total has to be more than $1,350, and less than $13,500. [a4] And no tax can have been withheld or prepaid in the child's name.
@@ -97,10 +104,10 @@ Who files all this? [f] [f1] Normally, it's Theo. He files his own return, with 
 
 ```screen
 # Give something that pays nothing yet
-cards
-- @g :sprout: Growth stock ;; Sold when he's older
-- @m :landmark: Tax-exempt bonds ;; No taxable interest
-- @p :graduation-cap: A 529 plan ;; Nothing taxed inside
+cards h=180
+- @g ![pay-stubs] :sprout: Growth stock ;; Sold when he's older
+- @m ![weigh-dates] :landmark: Tax-exempt bonds ;; No taxable interest
+- @p ![two-forms] :graduation-cap: A 529 plan ;; Nothing taxed inside
 text @why The kiddie tax only reaches ==@why+1.5 this year's income==
 ```
 
@@ -110,12 +117,15 @@ So what should Nora give him? Think about what the rule can reach. [why] It only
 
 ```screen
 # Ask these before you pick a rate
+[left 66]
 recap
 - @r1 The child's age | @r1b Under 18, or up to 23 with a test
 - @r2 The kind of income | @r2b Wages always get the child's rates
 - @r3 First $1,350 | @r3b No tax
 - @r4 Next $1,350 | @r4b The child's rate
 - @r5 The rest | @r5b The parent's rate
+[right]
+image tax-return 1:1 w=360
 ```
 
 So when a child has investment income, take it in this order. [r1] [r1b] Check the age on December 31. [r2] [r2b] Set the wages aside, because they get the child's own rates. [r3] [r3b] Then the first $1,350 is free, [r4] [r4b] the next $1,350 is at the child's rate, [r5] [r5b] and the rest is at the parent's. Those are the 2026 amounts. For 2027, each layer is $1,400, so the cutoff is $2,800. A question will give you the amount, so what you need to remember is the order.

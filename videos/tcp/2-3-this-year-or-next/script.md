@@ -10,7 +10,7 @@ bear: balloons
 ```screen
 # What does one week change?
 [left 40]
-image piano-shop 4:3 ;; A man in his piano workshop, phone in hand, looking up at a December wall calendar
+image piano-store 1:1 w=430
 [right]
 table If he sells | Dec. 28 | Jan. 4
 - @g Gain | $20,000 | $20,000
@@ -114,10 +114,10 @@ Next year can also be different because the law is. [a] This is the most that yo
 
 ```screen
 # Three questions at New Year's Day
-cards
-- @a :percent: Next year's rate ;; Income goes to the low one, and deductions go to the high one
-- @b :landmark: The law ;; 2028 is the last year for overtime, and 2029 for the higher state tax cap
-- @c :calendar-check: The date it counts ;; When it's yours to take, or when it's really paid
+cards h=180
+- @a ![schedule-1a-deductions] :percent: Next year's rate ;; Income goes to the low one, and deductions go to the high one
+- @b ![charitable-floor-lanes] :landmark: The law ;; 2028 is the last year for overtime, and 2029 for the higher state tax cap
+- @c ![roth-trad-buckets] :calendar-check: The date it counts ;; When it's yours to take, or when it's really paid
 ```
 
 So before you move anything, ask what next year looks like. [a] If the rate's lower, or the same, income waits, and deductions go now. If it's higher, turn that around. [b] Then ask if the law's about to change. [c] And last, look at the date it really counts, because a promise isn't a payment, and money you can already take is already yours.

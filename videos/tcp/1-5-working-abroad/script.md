@@ -27,10 +27,10 @@ svg h=560
 
 ```screen
 # He has to really be there
-buckets
-- @a He lives there ;; Bona fide residence
+buckets h=180
+- @a ![option-shares] He lives there ;; Bona fide residence
   - @a1 ==@a1 For at least one full tax year==
-- @b He's there most days ;; Physical presence
+- @b ![roth-trad-buckets] He's there most days ;; Physical presence
   - @b1 ==@b1 330 full days in any 12 months==
 note @home Either way, his tax home has to be in a foreign country ;; Roughly, that's his main place of work
 ```
@@ -72,16 +72,22 @@ Now we have $40,000 of salary to tax. To keep it simple, leave his deductions ou
 
 ```screen
 # Some of his rent comes off, too
+[left 66]
 stack @r max=36000 Rent and utilities: $36,000
 - @base gray 21264 $21,264 ;; The base, which doesn't count
 - @h green 14736 $14,736 ;; Excluded
 note @cap Housing only counts up to $39,870 for 2026 ;; @cap2 The IRS sets higher limits for some expensive cities
+[right]
+image w2 1:1 w=370
 --- @both
 # Housing first, then the $132,900
+[left 68]
 table Owen's salary | $172,900
 - @t1 Housing exclusion | (14,736)
 - @t2 Earned income exclusion | (132,900)
 - (total) @t3 Still taxed, at 24% | $25,264
+[right]
+image pay-stubs 1:1 w=360
 ```
 
 There's a second exclusion, for housing. Rent abroad can be high, so the law lets him take off part of it. [r] Owen pays $36,000 for rent and utilities. [base] The first $21,264 doesn't count. That's 16% of the maximum exclusion, and it stands for what housing would've cost him anyway. [h] The $14,736 above it comes off. [cap] There's a ceiling, too. For 2026, his costs only count up to $39,870, which is 30% of the maximum exclusion. [cap2] In some expensive cities, the IRS allows more. It covers rent, utilities, and insurance, but not the phone bill, a housekeeper, or the cost of buying a home. [both] Now put the two exclusions together. [t1] Housing is always figured first, [t2] and then the $132,900. [t3] So only $25,264 of his salary is taxed. And yes, it's still stacked on top, at 24%. If he worked for himself, the housing part would be a deduction, not an exclusion.
@@ -124,12 +130,15 @@ Now for the part that surprises people. Say that Owen isn't an employee. He's a 
 
 ```screen
 # What does the exclusion really do?
+[left 66]
 recap
 - @r1 Who gets it | @r1b A foreign tax home, and one test
 - @r2 What comes off | @r2b Pay for work, up to the maximum
 - @r3 What's left | @r3b Taxed from the top, not the bottom
 - @r4 Self-employment tax | @r4b Still owed, without an agreement
 - @r5 Foreign tax on that income | @r5b No credit
+[right]
+image foreign-tax-baskets 1:1 w=360
 ```
 
 So let's put it together. [r1] [r1b] He needs a foreign tax home, and either a full year of living there, or 330 days. [r2] [r2b] Pay for work comes off, up to the maximum, and some of his housing. Interest doesn't. [r3] [r3b] What's left is taxed as if nothing had come off. [r4] [r4b] Self-employment tax is still there, unless there's an agreement. [r5] [r5b] And there's no credit for foreign tax on income that he excluded.
@@ -142,11 +151,14 @@ This one's from the chapter, and it has no arithmetic. Avery is a self-employed 
 
 ```screen
 # It's an income tax rule, and nothing more
+[left 64]
 answers
 - @ok The excluded earnings are still subject to self-employment tax.
 - @x1 The $4,000 of interest is also excluded from gross income. ;; Interest isn't pay for work
 - @x2 The $22,700 of taxable earnings is taxed starting at the 10% rate. ;; It's stacked on top of the excluded $137,300
 - @x3 Country X tax on the excluded earnings is eligible for the credit. ;; Not on income that was excluded
+[right]
+image globe 1:1 w=380
 ```
 
 [ok] The one about self-employment tax is true. The exclusion only touches income tax, and the question says that there's no agreement with Country X. So nothing takes the self-employment tax away. Now the other three. [x1] The interest isn't excluded, because it isn't earned. [x2] The $22,700 is what's left after the $137,300 comes off, so that number is right. But it isn't taxed from the bottom. It's stacked on top, at the rates for income over $137,300. [x3] And there's no credit for foreign tax on earnings that were already excluded. The same dollar can't be used twice.

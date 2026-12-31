@@ -10,7 +10,7 @@ links: Formation and Liquidation of Business Entities: the chapter, its practice
 
 ```screen
 [left 44]
-image boatyard-opening 4:3 ;; A woman unlocking the doors of a small boatyard on a river, with two wooden boats up on stands behind her
+image boat 1:1 w=430
 [right]
 # What will the tax be on Tara's boatyard?
 table One year's tax on $150,000 | Tax
@@ -25,6 +25,7 @@ Tara is opening a boatyard, and she'll call it Bear Co. She thinks that it'll ma
 
 ```screen
 # Four numbers to look for in the question
+[left 68]
 table tight What it is for | Rate
 - @r1 A corporation's profit | 21%
 - @r2 Business profit on Tara's own return | 35%
@@ -32,6 +33,8 @@ table tight What it is for | Rate
 - @r4 Her deduction for business income | 20%
 small @wg The crew's wages are high enough for the full 20%
 small @no Leaves out payroll and self-employment tax for now
+[right]
+image milk-dividend 1:1 w=360
 ```
 
 In REG, we taxed each kind of company by itself. Now we'll put them side by side, and you need four numbers. [r1] A corporation pays 21%. That one's fixed in the law, so know it. [r2] Tara's own rates are given to you. She's single, with a lot of interest and rent, so every dollar of business profit on her return is taxed at 35%. [r3] A dividend costs her 18.8%. That's 15%, plus the 3.8% tax on net investment income. She runs the boatyard herself, so the 3.8% doesn't touch her business profit. [r4] And the owner of a pass-through can deduct up to 20% of the business income. That deduction was going to end after 2025, but now it's permanent. [wg] At Tara's income, it's also limited by the wages that the business pays. Say that Bear pays its crew enough, so she gets the full 20%. [no] And for now, we're leaving out the taxes on her own work.
@@ -40,6 +43,7 @@ In REG, we taxed each kind of company by itself. Now we'll put them side by side
 
 ```screen
 # A C corporation's profit is taxed twice
+[left 68]
 stack max=150 Bear's profit: $150,000
 - @s1 dark 31.5 $31,500 ;; Bear's tax
 - @s2 green 22.278 $22,278 ;; Tara's tax
@@ -48,6 +52,8 @@ table tight | Tax
 - @t1 Bear: 21% of $150,000 | $31,500
 - @d Tara: 18.8% of $118,500 | @t2 22,278
 - (total) @t3 Total | $53,778
+[right]
+image land-deal 1:1 w=360
 ```
 
 Start with the C corporation. It's a taxpayer of its own. [s1] [t1] So Bear pays 21% of its $150,000, and that's $31,500. [d] That leaves $118,500, and Bear pays all of it to Tara as a dividend. That doesn't lower Bear's tax, because a dividend isn't deductible. [s2] [t2] And now Tara's taxed on it, too, at 18.8%. That's another $22,278. [s3] She keeps $96,222. Don't just add the two rates, because the second one is only on what's left after the first. [t3] Add the two taxes, and you get $53,778.
@@ -56,12 +62,15 @@ Start with the C corporation. It's a taxpayer of its own. [s1] [t1] So Bear pays
 
 ```screen
 # A pass-through's profit is taxed once
+[left 66]
 stack max=150 Bear's profit: $150,000
 - @s1 green 42 $42,000 ;; Tara's tax
 - @s2 gray 108 $108,000 ;; She keeps
 cap @t1 On Tara's own return
 eq @t1 $150,000 | @t2 - $30,000 | @t3 **= $120,000** | @t4 taxed at 35%
 text @w She owes it ==@w+1 even if she takes nothing out==
+[right]
+image open-gate 1:1 w=370
 ```
 
 Now make it a pass-through. For this tax, it doesn't matter if it's an LLC or an S corporation. Bear itself pays nothing. [t1] The $150,000 goes onto Tara's own return. [t2] She takes off 20%, and that's $30,000. [t3] So she's taxed on $120,000, [s1] [t4] and at 35%, that's $42,000. [s2] She keeps $108,000. Compare that with the C corporation, and she's $11,778 ahead, every year. But here's the surprise. [w] She owes that $42,000 even if she leaves every dollar in the boatyard. She's taxed on the profit, and not on the cash that she takes.
@@ -105,6 +114,7 @@ table | Boatyard | Consulting firm
 
 ```screen
 # An S corporation's payroll tax stops at the salary
+[left 66]
 stack max=150 LLC with no election: $21,194
 - @l1 green 138.525 $138,525 ;; 92.35% of the profit, taxed at 15.3%
 - @l1 gray 11.475
@@ -112,6 +122,8 @@ stack max=150 S corporation: $10,710
 - @s1 green 70 $70,000 ;; Her salary, taxed at 15.3%
 - @s2 gray 80 $80,000 ;; Not taxed at 15.3%
 text @why The salary has to be ==@why+1 reasonable for her work==
+[right]
+image section-351-control 1:1 w=370
 ```
 
 Back to the boatyard. So far, an LLC and an S corporation have been the same. What separates them is Tara's own work. If it's an LLC, and she never makes an election, she pays self-employment tax. [l1] She's under the Social Security wage base, so that's 15.3% of nearly the whole profit, or $21,194. In an S corporation, she's paid a salary. [s1] Say that it's $70,000. The 15.3% goes on that, half from her and half from Bear, so it's $10,710. [s2] The rest of the profit never gets that tax. So why not pay herself nothing? [why] Because the salary has to be reasonable. If it isn't, the IRS can treat her distributions as wages. And some of what she saves goes back as income tax, since a salary doesn't get the 20% deduction.
@@ -127,11 +139,14 @@ flow
 - @q4 Will profits stay in for years? | @y4 Yes > A C corporation
 --- @law
 # Four more things to ask the owner
+[left 68]
 table Is there going to be | Why it matters
 - @m0 A split that is not by ownership | Only a partnership is that flexible
 - @m1 A sale in 3 to 5 years | Only C corporation stock has an exclusion
 - @m2 A lot of equipment to buy | A pass-through's owner gets the deduction
 - @m3 A lot of state income tax | A pass-through can elect to pay it
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 And the lowest tax isn't the only question. Ask these in order. [q1] Is one of the owners a nonresident alien, or a corporation, or a partnership? [y1] Then it can't be an S corporation, which also stops at 100 owners and one class of stock. [q2] Will it lose money at first? In a C corporation, the losses are stuck inside. [y2] In a pass-through, they reach the owners. And if it's going to borrow, pick a partnership, because its loans add to the partners' basis. [q3] Do the owners work there? [y3] You just saw why that points to an S corporation. [q4] Will the profits stay in for years? [y4] That's the C corporation. [law] Then look ahead. [m0] If the owners want to split the profit some special way, that takes a partnership. [m1] If she'll sell in 3 to 5 years, only a C corporation's stock can qualify for the {Section 1202|Section twelve oh two} exclusion. [m2] If she's buying a lot of equipment, a pass-through sends that big deduction to her. [m3] And a C corporation deducts all of its state income tax. An owner has a limit, but most states let a pass-through pay the tax itself, and deduct it.
@@ -140,12 +155,15 @@ And the lowest tax isn't the only question. Ask these in order. [q1] Is one of t
 
 ```screen
 # Follow the profit, and count the taxes
+[left 66]
 recap
 - @r1 C corporation, paid out | @r1b 21%, then her dividend rate on the rest
 - @r2 C corporation, kept | @r2b 21% now, and the rest later
 - @r3 Pass-through | @r3b Her own rate, on 80% of the profit
 - @r4 High-income consultant | @r4b Her own rate, on all of it
 - @r5 Owner works in an S corporation | @r5b 15.3% on the salary alone
+[right]
+image buy-back 1:1 w=360
 ```
 
 Here it is on one screen. [r1] A C corporation that pays its profit out is taxed at 21%, [r1b] and then the owner's taxed on what's left. [r2] If it keeps the profit, [r2b] the second tax waits. [r3] A pass-through is taxed once, [r3b] on 80% of the profit, [r4] unless it's a service business and the owner's income is high. [r4b] Then it's all of it. [r5] And when the owner works there, [r5b] an S corporation can cut the payroll tax.

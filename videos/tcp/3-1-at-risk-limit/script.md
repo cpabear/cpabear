@@ -10,7 +10,7 @@ links: At-risk and passive losses: the chapter, practice questions, and simulati
 
 ```screen
 [left 44]
-image storm-at-the-dock 4:3 ;; A brown bear in a yellow raincoat on a dock at dusk, watching two small fishing boats rock in a storm
+image boat 1:1 w=430
 [right]
 # How much of the loss can Hugo use?
 table Hugo in 2026 | Amount
@@ -111,6 +111,7 @@ table Hugo in 2027 | Amount
 - @f4 Still waiting from 2026 | $25,000
 [right]
 countdown
+image loss-four-hurdles 1:1 w=280
 --- @work
 # The loss comes back as his risk goes up
 table Hugo in 2027 | At risk | Still waiting
@@ -141,11 +142,14 @@ svg h=628
 <g data-at="r1+0.3"><text x="1425" y="612" text-anchor="middle" font-weight="500">-$12,000</text><text class="ax" x="1425" y="408" text-anchor="middle">After</text></g>
 --- @give
 # He gives $12,000 back, and it waits with the rest
+[left 68]
 table | Waiting
 - @g1 Left from 2026 | $15,000
 - @g2 Added to his income in 2028 | 12,000
 - (total) @g3 Carried to 2029 | $27,000
 note @cap It cannot be more than the losses he deducted before ;; @cap2 $75,000 + $10,000 = $85,000, so all $12,000 counts
+[right]
+image hurdles 1:1 w=360
 ```
 
 In 2028, the company breaks even, and it pays him $12,000. Is that taxed? Start with basis. [b0] He has $30,000, since the loan on the boats is still in there. [b1] So the check just takes it down to $18,000, and nothing's taxed. But he had nothing at risk, [r0] and now he's taken out another $12,000. [r1] Basis can't go below zero, but this can. He's at negative $12,000. Think about what that means. He deducted losses because his money was on the line, and now he's taking that money out. [give] So he has to give some of the deduction back. [g2] $12,000 goes into his income for 2028. [cap] It can't be more than the losses that he's deducted so far, [cap2] and that's $85,000, so there's no problem. But it isn't gone. [g1] It joins the $15,000 that's still waiting, [g3] and he can use it again when he has more at risk.
@@ -154,12 +158,15 @@ In 2028, the company breaks even, and it pays him $12,000. Is that taxed? Start 
 
 ```screen
 # Count what could come out of his pocket
+[left 66]
 recap
 - @r1 Cash and property he put in | @r1b Yes, property at its basis
 - @r2 Debt that he has to repay | @r2b Yes
 - @r3 A bank's loan on real estate | @r3b Yes, even with nobody liable
 - @r4 Other debt, on business property | @r4b No, only in basis
 - @r5 Below zero on December 31 | @r5b Income now, a deduction later
+[right]
+image basis-two-way-tanks 1:1 w=360
 ```
 
 So when a question asks what's at risk, go down the list. [r1] Cash and property, [r1b] and use the property's basis. [r2] Debt that the owner has to repay [r2b] counts. [r3] So does a bank's loan on real estate, [r3b] even if nobody's liable. [r4] With any other loan, if all that the bank can take belongs to the business, [r4b] it's in basis, and it isn't here. [r5] And if the total is below zero at the end of the year, [r5b] that's income now, and a deduction later.

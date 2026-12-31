@@ -10,7 +10,7 @@ bear: rocket
 ```screen
 # Which one should Rosa give to Ada?
 [left 42]
-image lake-cabin 4:3 ;; An older woman on the porch of a lake cabin, with a stock certificate in one hand and keys in the other
+image cabin 1:1 w=430
 [right]
 table | Shares | Cabin
 - @w Today | $400,000 | $400,000
@@ -72,12 +72,15 @@ All of that depends on one thing. [q] Will there be any estate tax to save? For 
 
 ```screen
 # Sell the loser first, then give the cash
+[left 68]
 stack @st max=90 Rosa's old airline stock cost her $90,000
 - @w gray 60 $60,000 ;; Worth today
 - @l (hatch) 30 $30,000 ;; The loss
 table If Rosa | The $30,000 loss
 - @a Gives Ada the stock | @a2 Nobody can deduct it
 - @b Sells it, and gives the cash | @b2 ==@b3 Rosa deducts it==
+[right]
+image gift-estate-vault 1:1 w=360
 ```
 
 What about something that's gone down? [st] Rosa has some old airline stock that cost her $90,000. [w] It's worth $60,000. [a] If she gives it to Ada, [l] that $30,000 loss is wasted. [a2] Rosa can't deduct it, because she never sold, and Ada can't use a loss that happened before she got it. [b] So Rosa should sell the stock herself, [b2] [b3] take the loss on her own return, and give Ada the $60,000 in cash. In an exam question, a property with a basis that's higher than its value is almost never the one to give.
@@ -99,6 +102,7 @@ Sometimes the point of a gift isn't the estate at all. It's whose tax return the
 
 ```screen
 # A small piece is worth less than its share
+[left 68]
 stack @c max=1000 10% of Bear Co., which is worth $10,000,000
 - @v green 750 $750,000 ;; What the gift counts as
 - @d (hatch) 250 $250,000 ;; Discount: 25%
@@ -106,6 +110,8 @@ table @why tight Ada can't | So the appraiser takes off
 - @w1 Set the pay, or force a sale | A discount for lack of control
 - @w2 Find a ready buyer | A discount for lack of marketability
 text @ap The discount needs ==@ap2 a qualified appraisal==
+[right]
+image gift 1:1 w=360
 ```
 
 One more thing that Rosa could give is a piece of her company. She owns all of Bear Co., and it's worth $10 million. [c] Say that she gives Ada 10%. Is that a $1 million gift? [pause 1] Usually, it's less. A gift is worth what a stranger would pay for that piece by itself. [why] [w1] With 10%, Ada can't set anybody's pay, or force a sale. [w2] And there's no market where she could sell it tomorrow. [d] So an appraiser might take off 25%, [v] and then the gift counts as $750,000. More of the company passes for each dollar of exclusion, and Rosa's still in charge. [ap] It has to be backed up by [ap2] a qualified appraisal, though. The IRS often challenges the big discounts.
@@ -114,11 +120,14 @@ One more thing that Rosa could give is a piece of her company. She owns all of B
 
 ```screen
 # Growth ahead, and not much gain behind
+[left 66]
 recap
 - @r1 No estate tax to save | @r1b Hold it until death
 - @r2 High growth, small gain so far | @r2b Give it now
 - @r3 Low growth, big gain so far | @r3b Hold it until death
 - @r4 Worth less than its basis | @r4b Sell it, and give the cash
+[right]
+image roth-trad-buckets 1:1 w=360
 ```
 
 So here's how to choose. [r1] If there's no estate tax to save, [r1b] keep what's gone up. [r2] If there is, look for something that'll grow a lot, and hasn't gained much yet. [r2b] That's the one to give. [r3] If most of the gain has already happened, [r3b] it's better to hold on to it. [r4] And if it's worth less than its basis, [r4b] sell it first.

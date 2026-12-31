@@ -10,7 +10,7 @@ links: Tax Planning for Partnerships: the chapter, its practice questions, and a
 
 ```screen
 [left 44]
-image campground-counter 4:3 ;; A woman behind a cabin counter hands a campsite map to a family with backpacks
+image camp 1:1 w=430
 [right]
 # How should Cedar pay Mira?
 table The same $60,000 | Mira reports
@@ -24,6 +24,7 @@ Cedar Partners has its campground open now, and Mira runs it. Her partners, Leo 
 
 ```screen
 # Way one: a guaranteed payment
+[left 66]
 text @g Fixed pay, for her work as a partner
 stack max=300000 Cedar's 2027 income: $300,000
 - @a green 60000 $60,000 ;; Mira's pay
@@ -31,6 +32,8 @@ stack max=300000 Cedar's 2027 income: $300,000
 - @b2 gray 160000 $160,000 ;; Leo and Hank
 eq @c $60,000 | @c1 + $80,000 | @c2 **= $140,000 that Mira reports**
 small @d Cedar deducts the $60,000
+[right]
+image partnership-basis-stepup 1:1 w=370
 ```
 
 Here's the year. Cedar makes $300,000 of ordinary income before it pays her anything, and each of them owns a third. The first way is a guaranteed payment, and you know that one from REG. [g] It's fixed. She gets it for her work as a partner, no matter what kind of year it is. [a] So $60,000 comes off the top, [d] and Cedar deducts it. That leaves $240,000. [b] She gets a third of that, too, [b2] and Leo and Hank get the rest. [c] [c1] [c2] So she reports $140,000. The two of them report $160,000.
@@ -39,17 +42,23 @@ Here's the year. Cedar makes $300,000 of ordinary income before it pays her anyt
 
 ```screen
 # Way two: a fee, like a stranger's
+[left 68]
 table What makes it a fee? | Mira
 - @a She has a business of her own | Runs campgrounds for other owners
 - @b She treats Cedar like the others | The same contract and price
 - @c She reports it there | With her other customers' fees
 text @s In 2027, it's still ==@s+0.6 $140,000== for her
+[right]
+image three-folders 1:1 w=360
 --- @t
 # December's $5,000, paid in January
+[left 68]
 table Cedar uses the accrual method | Mira reports it in
 - @t1 A guaranteed payment | 2027
 - @t2 A fee, if she uses the cash method | 2028
 small @t3 And Cedar can't deduct the fee until 2028
+[right]
+image partners 1:1 w=360
 ```
 
 The second way is to hire her like you'd hire a stranger. You can't just call it that. It has to be true. [a] So say that Mira has a business of her own, and it runs campgrounds for other owners. [b] Cedar signs the same contract that they do, at the same price. Now she isn't acting as a partner. [c] It's a fee, and she reports it with all of her other fees. [s] The total's the same, $140,000, and Cedar deducts it, too. So what's different? Mostly, it's when. [t] Say that Cedar owes her $5,000 for December, and it pays in January. [t1] With a guaranteed payment, she goes by Cedar's books, so she reports it in 2027. [t2] With a fee, she goes by her own. If she's on the cash method, that's 2028, [t3] and Cedar has to wait for its deduction, because she's a partner.
@@ -127,6 +136,7 @@ table Mira's new deal | Amount
 small @rule Guaranteed: only what her share doesn't cover
 [right]
 countdown
+image two-partners 1:1 w=280
 ```
 
 What if Mira wants a share, but she doesn't want to starve in a bad year? Then they can mix them. She gets [a] 20% of the profit, but at least $60,000. After that, they split the rest in thirds. [rule] Here's the rule. Only the part that her share doesn't cover is a guaranteed payment. So say that Cedar [p] makes $180,000. [c] How much of her $60,000 is a guaranteed payment, [d] and how much can Cedar deduct? [stop] Stop the video here, and work it out. [pause 8]
@@ -150,12 +160,15 @@ small @z In a $300,000 year, her 20% is $60,000, so there's no gap
 
 ```screen
 # Start with what the partner needs
+[left 66]
 recap
 - @r1 Money that she can count on | @r1b A guaranteed payment
 - @r2 Work that her own business sells | @r2b A fee
 - @r3 A stake in how it goes | @r3b A bigger share
 - @r4 Some of both | @r4b A share, with a minimum
 - @r5 Her own profit, sooner | @r5b A distribution
+[right]
+image empty-lot 1:1 w=360
 ```
 
 So when a client asks, start with what the partner needs. [r1] If it's money that she can count on, [r1b] it's a guaranteed payment. [r2] If her own business does the work, [r2b] it's a fee. [r3] If she'll take the bad years with the good ones, [r3b] it's a bigger share. [r4] If she wants some of both, [r4b] put a minimum under it. [r5] And if she just wants her profit sooner, [r5b] it's a distribution.

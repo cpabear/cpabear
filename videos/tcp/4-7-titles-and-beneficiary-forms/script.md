@@ -10,7 +10,7 @@ bear: lantern
 ```screen
 # Does the life insurance count?
 [left 42]
-image lumber-counter 4:3 ;; The front counter of a small building supply store after closing time, with stacked lumber behind it and one lamp on
+image hardware-shop 1:1 w=430
 [right]
 table In millions | The estate | The IRS
 - @c The company | $3.86 | $3.86
@@ -40,10 +40,13 @@ svg h=205
 <arrow x="1140" y="10" width="540" way="back" class="green" data-at="win!" text="The form wins" />
 --- @law
 # A divorce doesn't always cancel the form
+[left 68]
 table The form still names an ex-spouse | After the divorce
 - @p1 401(k) at work | The form still controls
 - @p2 IRA, or life insurance | Many states cancel it
 text @new What Milo should do: ==@new2 sign a new form==
+[right]
+image roth-trad-buckets 1:1 w=360
 ```
 
 Let's go back to Milo. [w] His new will leaves everything to his niece, Ada. But years ago, when he was married, [f] he filled in a form at work. It named his wife, and [gone] they've been divorced for ten years. He never changed the form. So when Milo dies, who gets the $900,000 in his 401(k)? [pause 1.5] [win] His ex-wife does. A beneficiary form beats the will. [law] Doesn't the divorce cancel it? [p1] For a plan at work, federal law says to follow the form. [p2] For an IRA or life insurance, many states do cancel an ex-spouse automatically, but nobody should count on that. [new] After a divorce, a wedding, or a new baby, [new2] sign a new form. On the exam, look for the one that somebody forgot.
@@ -52,6 +55,7 @@ Let's go back to Milo. [w] His new will leaves everything to his niece, Ada. But
 
 ```screen
 # The will only gets what's left
+[left 68]
 table tight What Milo owns | What decides who gets it
 - @a 401(k) and IRA | The form at the plan or the bank
 - @b Life insurance | The form on the policy
@@ -59,6 +63,8 @@ table tight What Milo owns | What decides who gets it
 - @e Beach house, with Rosa | Rosa is the survivor
 - @h His home, in his name alone | ==@h2 The will==
 text @pr Skipping probate ==@pr2 doesn't keep it out of his estate==
+[right]
+image ira-shares 1:1 w=360
 ```
 
 So what does the will control? Let's go down the list. [a] Retirement accounts go by the form, [b] and so does life insurance. [c] A bank account can have a payable-on-death name on it, [d] and a brokerage account can have a transfer-on-death name. [e] He owns a beach house with his sister, Rosa, and the title says that the survivor gets all of it. [h] That leaves his home. It's in his name alone, [h2] so it's the only thing here that the will decides, and the only one that goes through probate. [pr] Now here's a trap that the exam loves. Skipping probate only means skipping the court. [pr2] For the estate tax, everything on this list still counts.
@@ -67,12 +73,15 @@ So what does the will control? Let's go down the list. [a] Retirement accounts g
 
 ```screen
 # With a sister, it depends on who paid
+[left 66]
 stack max=400 What the beach house cost: $400,000
 - @p1 dark 300 $300,000 ;; Milo paid 75%
 - @p2 gray 100 $100,000 ;; Rosa paid 25%
 stack max=1200 What it's worth when Milo dies: $1,200,000
 - @v1 green 900 $900,000 ;; In his estate
 - @v2 gray 300 $300,000 ;; Not in his estate
+[right]
+image gift-estate-vault 1:1 w=370
 --- @alt
 # Change the owners, and the amount changes
 table Milo owned it with | Title | In his estate | Goes to
@@ -107,12 +116,15 @@ timeline 0..12
 text @no The extra 10% ==@no2 never applies==
 --- @long
 # Some people can take longer
+[left 68]
 table tight Who inherits it | How long
 - @k1 Most people | 10 years
 - @k2 A spouse | Life expectancy, or roll it over
 - @k3 His own child under 21 | Until 21, then 10 years
 - @k4 Somebody disabled or chronically ill | Life expectancy
 - @k5 No more than 10 years younger | Life expectancy
+[right]
+image gift 1:1 w=360
 ```
 
 Milo also has a traditional IRA, and this time, the form names Ada. [d] When he dies, she can't leave the money in there forever. [e] She has to empty it by the end of the tenth year after his death, [s] and she'll pay income tax on what she takes. If Milo had already started his required withdrawals, she has to take some every year. [no] But there's never an extra 10%, [no2] whatever her age is. [long] [k1] That's the rule for most people. [k2] A spouse can go by life expectancy, or roll it into an IRA of their own. [k3] His own child could wait until 21, and then the 10 years would start. It has to be a child, not a grandchild. [k4] Somebody who's disabled, or chronically ill, can use life expectancy. [k5] So can anybody who's no more than 10 years younger than he was. That would work for Rosa, but not for Ada.
@@ -121,12 +133,15 @@ Milo also has a traditional IRA, and this time, the form names Ada. [d] When he 
 
 ```screen
 # The owner of the policy decides the tax
+[left 66]
 stack max=1000 Milo owns the $1,000,000 policy
 - @o1 gray 600 $600,000 ;; Left for Ada
 - @o2 dark 400 $400,000 ;; Estate tax, at 40%
 stack max=1000 A trust owns it
 - @t1 green 1000 $1,000,000 ;; All for Ada
 text @y Milo has to ==@y2 live 3 years== after he gives it to the trust
+[right]
+image banker 1:1 w=370
 ```
 
 Then there's his life insurance, $1 million, for Ada. She won't pay income tax on it. But Milo's estate is far over the exclusion. [o2] If he owns the policy, or he can still change who gets it, it's in his estate, and that costs $400,000. [o1] [t1] If he gives the policy to an irrevocable trust, and keeps no control, it's out. [y] There's a catch, though. [y2] He has to live for 3 years after the transfer. And what about two owners of a business, like the Connellys? If each one buys the insurance on the other, the money never belongs to the company, so it doesn't add to the company's value.
@@ -150,11 +165,14 @@ A few other policies come up on the exam. [d] Disability insurance replaces part
 
 ```screen
 # Ask two separate questions
+[left 66]
 recap
 - @r1 Who gets it? | @r1b The form or the title first, then the will
 - @r2 Is it in the estate? | @r2b Yes, even without probate
 - @r3 Joint, not married | @r3b By who paid
 - @r4 Joint, married | @r4b Half
+[right]
+image will 1:1 w=360
 ```
 
 So keep two questions apart. [r1] Who gets it? [r1b] Look at the form and the title first, and the will last. [r2] Then, is it in the estate? [r2b] Skipping probate doesn't matter there. [r3] For joint owners who aren't married, [r3b] look at who paid. [r4] For a married couple, [r4b] it's half.
