@@ -1561,6 +1561,8 @@ Ownership of 20% to 50% creates a rebuttable presumption of significant influenc
 
 ### Equity Method Impairment and the Fair Value Option {/* #equity-method-impairment-and-the-fair-value-option */}
 
+<Picture name="four-investment-folders" />
+
 **Impairment (other-than-temporary decline).** An equity method investment, including any embedded goodwill inside the investment account, is tested as a single unit under the equity method impairment model, not under CECL or the long-lived asset undiscounted cash flow test, and its embedded goodwill is not tested separately. Temporary drops in the investee's share price are ignored. If a decline in fair value below the carrying amount is **other than temporary** (evidenced by factors such as a series of operating losses, an inability to sustain earnings capacity, or an inability to recover the carrying amount), the investor writes the investment down to **fair value**, recognizes the impairment loss in **net income**, and establishes a new cost basis that is **never reversed** even if fair value later recovers. For example, if Grizzly Inc.'s equity method investment in Kodiak Corp. has a carrying amount of \$500,000 and suffers an other-than-temporary decline to a fair value of \$380,000:
 
 ```journal

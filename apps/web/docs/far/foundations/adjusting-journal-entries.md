@@ -327,6 +327,8 @@ stack max=92000 Year 2, with the error
 - green 78000 $78,000
 ```
 
+<Picture name="error-correction-eraser" />
+
 A missed deferral works the same way. If Bear Co. never moves the expired \$12,000 out of prepaid insurance at the end of Year 1, that cost reaches expense when the policy runs out in Year 2, overstating Year 1 income and understating Year 2 income by the same amount. Not every error counterbalances, though. A missed depreciation entry leaves accumulated depreciation understated and retained earnings overstated until it is corrected or the asset is retired, because nothing in the next year's routine entries brings it back.
 
 <MultipleChoice id="MCQ-FAR-00896">

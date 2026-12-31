@@ -831,6 +831,8 @@ The pledge is measured at the present value of the cash Bruin expects to collect
 
 ## Liquidity and Availability Note {/* #liquidity-and-availability-note */}
 
+<Picture name="nfp-liquidity-jar" />
+
 The quantitative part of the note starts with **financial assets**, not total assets, so prepaid expenses and property never enter it. It then subtracts the financial assets that are not available for general expenditures within the next year: those that donors or the board have put out of reach, and those that will not turn into cash within the year, such as a pledge installment due in a later year, whatever class of net assets they belong to. A board designation is subtracted even though it leaves the net assets without donor restrictions, because it is an internal limit on spending.
 
 | Financial assets at December 31, 2026 | Amount |

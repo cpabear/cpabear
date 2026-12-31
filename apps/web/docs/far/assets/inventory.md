@@ -736,6 +736,8 @@ The further decline to \$4.80 happened after the balance sheet date, so it belon
 
 ### Commitments Protected by Sales Contracts {/* #commitments-protected-by-sales-contracts */}
 
+<Picture name="pledged-inventory-crate" />
+
 A fall in the market price of goods under a purchase commitment hurts the company only if it will not get its money back when it uses or sells the goods. Under U.S. GAAP, there is no loss when the amounts the company will realize from the goods are **adequately protected by firm sales contracts**: for example, when it has already agreed to sell the goods, or the products it will make from them, at a price that covers the contract price and the remaining costs. The commitment's price is still above market, but the goods are worth what they cost to the company, so it records no loss and no liability, and the goods go into inventory at the contract price when they arrive. The protection reaches only the goods the sales contract covers. A commitment for other materials is still tested on its own.
 
 Return to Polar Co.'s \$90,000 commitment, whose market value fell to \$74,000. Suppose that before the decline, Polar had signed a noncancelable contract to sell the finished products made from the materials for \$140,000, and it expects \$30,000 of further costs to make and deliver them. Polar will realize \$110,000 from materials that cost it \$90,000, so the commitment is protected. Polar records no loss, and it records the materials at \$90,000 when they are delivered.

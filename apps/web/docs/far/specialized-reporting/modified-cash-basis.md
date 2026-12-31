@@ -404,6 +404,8 @@ When a question asks only for accrual net income, there is no need to rebuild ea
 
 Inventory and payables to suppliers belong in the table only when the starting figure deducted purchases as they were paid. Starting from pure cash-basis income, also add back any equipment purchases deducted when paid and subtract depreciation.
 
+<Picture name="cash-to-accrual-bridge" />
+
 Kodiak Partners shows how it works. Its modified cash basis statement reported an excess of revenues over expenses of \$84,000, after depreciation. Receivables rose \$10,000 (add), unearned fees fell \$3,000 (add), salaries payable rose \$2,000 (subtract), prepaid rent fell \$1,000 (subtract), and, if the note carries 6%, \$1,500 of interest payable accrued (subtract): \$84,000 + \$10,000 + \$3,000 - \$2,000 - \$1,000 - \$1,500 = \$92,500. That matches the line-by-line route: \$253,000 of revenue less \$153,000 of salaries and rent, \$6,000 of depreciation, and \$1,500 of interest.
 
 ```drawing

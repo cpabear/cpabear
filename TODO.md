@@ -34,14 +34,14 @@ The code is in place (`worker/apple.ts`), but the Apple button shows only once p
 
 ## Make the video series longer
 
-The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and 142 of the 246 expansion lessons are done: 20 in AUD, 22 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP.
+The series is about 76 hours of lessons, and the project's owner wants more: 27 to 30 hours for each of FAR and AUD, and 22 to 25 for REG, with the new time given to what the exam weighs most. The plan is written, and 182 of the 246 expansion lessons are done: 20 in AUD, all 62 in FAR, all 47 in REG, all 20 in BAR, all 13 in ISC, and all 20 in TCP.
 
 - **[The plan](reports/CPA%20Bear%20video%20plan.md)** says how long each section would be, how the time is shared, what not to add, and the order to work in.
 - **[The video list](research_notes/CPA%20Bear%20video%20plan/video_list.md)** has all 246 lessons to add: a working title, the contents, the parts of the book each rests on, the video it goes on from, and a Yes beside the 61 to make first, which are written. The lessons that are written have their number after the title.
 
 For the next step:
 
-1. **Ask the owner before the next step.** All 47 REG expansion lessons and all 53 discipline expansion lessons (20 in BAR, 13 in ISC, and 20 in TCP) are now written in the modern Rob format; next are rewriting the original BAR, TCP, and ISC lessons in the longer format and writing the remaining 104 core expansion lessons (40 in FAR and 64 in AUD).
+1. **Ask the owner before the next step.** All 62 FAR expansion lessons, all 47 REG expansion lessons, and all 53 discipline expansion lessons (20 in BAR, 13 in ISC, and 20 in TCP) are now written in the modern Rob format; next are the remaining 64 AUD expansion lessons and rewriting the original BAR, TCP, and ISC lessons in the longer format.
 2. **Write the textbook's part first.** The owner wants the textbook to be the more complete of the two, so what a new lesson teaches or shows goes into its chapter too, with its questions and flashcards (see The textbook and the videos in `AGENTS.md`).
 3. **Write the scripts** as `videos/WRITING.md` says, in the format that FAR, AUD, and REG have, with a second reader for each. A new lesson needs a place in its section's `list.json`, a row in its `plan.md`, and a folder. Where it goes between two videos, the ones after it in the chapter take new numbers, as AUD 1.4 did when the two videos on assertions came in.
 4. **Mark each lesson that is done** by putting its number after its title in the video list, such as "Cash receipts (AUD 4.7)", so that the next person sees where to go on.
