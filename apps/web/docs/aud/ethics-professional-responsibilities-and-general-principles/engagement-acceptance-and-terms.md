@@ -161,6 +161,8 @@ timeline 0..12 pad=0
 - span gray 7.9..12 After: optional
 ```
 
+<Picture name="predecessor-auditor-handover" />
+
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is considering Honey Entertainment as a new audit client. With Honey Entertainment's permission, the engagement partner contacts the predecessor auditor, who reports that management refused to correct a material misstatement in the prior year and that the predecessor communicated a suspected fraud to the board. That information goes directly to management's integrity, and Honeycomb & Hollow decides not to accept the engagement.
 
 :::tip[Exam Tip]

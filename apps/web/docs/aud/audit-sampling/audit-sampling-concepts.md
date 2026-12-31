@@ -76,6 +76,8 @@ Attribute sampling measures how often a control fails; variables sampling measur
 
 A sample can only tell the auditor about the population it was drawn from, so the population has to fit the objective of the procedure. Two questions settle the choice.
 
+<Picture name="sample-selection-jar" />
+
 **Does the population point in the right direction?** To test whether recorded items are real (existence or occurrence), the auditor samples from the recorded items, such as Bear Co.'s aged list of receivables, and looks for support. To test whether anything was left out (completeness), sampling the recorded items is useless, because an omitted item is not on the list. The auditor instead samples from a population that would contain the omitted items, such as receiving reports or cash disbursements made after year-end, and traces them into the records.
 
 ```drawing

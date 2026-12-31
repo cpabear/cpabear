@@ -268,6 +268,8 @@ svg h=960
 <g><picture name="exhibits" x="100" y="938" width="180" height="165" /><text x="226" y="856" font-weight="500">Automation</text><text class="ax" x="226" y="904">"The software matched it"</text></g>
 ```
 
+<Picture name="cognitive-bias-anchor" />
+
 Because these biases are unconscious, telling auditors to "be less biased" does not work. Structure does: brainstorming sessions that invite alternative explanations, assigning someone to argue the opposite view, explicit criteria for decisions, consultation on difficult matters, and review by someone outside the team, such as an engagement quality reviewer.
 
 <MultipleChoice id="MCQ-AUD-00042">

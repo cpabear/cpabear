@@ -307,6 +307,8 @@ Payroll is a recurring, high-volume cash disbursement, so it depends on segregat
 | **Timekeeping and payroll** (recording) | Collects approved time records, computes gross pay, deductions, and net pay, and maintains the payroll register |
 | **Treasurer** (custody) | Funds the payroll account and releases direct deposits or distributes checks |
 
+<Picture name="ghost-employee-payroll" />
+
 The classic payroll fraud is the **ghost employee**: a fictitious name (or a former employee) left on the payroll so that someone can collect the pay. Keeping authorization in human resources, separate from the people who prepare and distribute payroll, is the main defense, because no ghost can be paid without an HR record.
 
 The auditor's procedures follow from that risk:

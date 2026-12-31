@@ -350,6 +350,8 @@ table What the lawyer writes | Remote?
 - "...can be settled for less than the damages claimed" | No
 ```
 
+<Picture name="lawyer-reply-scales" />
+
 When the evaluation is unclear, the auditor asks the lawyer to clarify it, in a follow-up letter or in a meeting that includes management, and documents the result. If the lawyer still cannot give a clear evaluation, the matter is an inherent uncertainty, as described above: the auditor evaluates whether it is adequately disclosed, rather than treating it as remote and leaving it out.
 
 <MultipleChoice id="MCQ-AUD-00783">

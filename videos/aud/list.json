@@ -106,6 +106,32 @@
     ]
   },
   {
+    "number": "1.7",
+    "title": "What bias looks like in an audit",
+    "folder": "1-7-what-bias-looks-like-in-an-audit",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Anchoring, confirmation, and deadlines, in decisions an audit team really makes",
+    "chapter": "Professional Skepticism and Professional Judgment",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#incentives-and-pressures"
+    ]
+  },
+  {
+    "number": "1.8",
+    "title": "Who sets the rules, and what they ask for",
+    "folder": "1-8-who-sets-the-rules-and-what-they-ask-for",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "AICPA, PCAOB, GAO, and what every audit under GAAS must do",
+    "chapter": "Nature and Scope of Engagements",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#who-sets-the-standards",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#the-general-requirements-of-gaas"
+    ]
+  },
+  {
     "number": "2.1",
     "title": "The seven threats and what to do about them",
     "folder": "2-1-seven-threats-to-independence",
@@ -245,6 +271,71 @@
     ]
   },
   {
+    "number": "2.10",
+    "title": "Threats and safeguards",
+    "folder": "2-10-threats-and-safeguards",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What to do when no rule fits: name the threat, weigh it, and look for a safeguard",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-six-principles"
+    ]
+  },
+  {
+    "number": "2.11",
+    "title": "When a relative works for the client",
+    "folder": "2-11-when-a-relative-works-for-the-client",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Immediate family, close relatives, key positions, and a staff member who takes a job there",
+    "chapter": "Code of Professional Conduct",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent"
+    ]
+  },
+  {
+    "number": "2.12",
+    "title": "Your client or your boss is breaking the law",
+    "folder": "2-12-your-client-or-your-boss-is-breaking-the-law",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The steps for a CPA in practice and one in business",
+    "chapter": "Compliance with Laws and Regulations",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#the-aicpa-codes-noclar-requirements",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#members-in-business-disagreeing-with-a-supervisor"
+    ]
+  },
+  {
+    "number": "2.13",
+    "title": "What the PCAOB adds",
+    "folder": "2-13-what-the-pcaob-adds",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Tax services, approval in advance, and integrity",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-ethics-ei-1000"
+    ]
+  },
+  {
+    "number": "2.14",
+    "title": "Independence in government and benefit plan audits",
+    "folder": "2-14-independence-in-government-and-benefit-plan-audits",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The Yellow Book's threats, and the Labor Department's rules",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#threats-under-gagas",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits"
+    ]
+  },
+  {
     "number": "3.1",
     "title": "Should we take this client?",
     "folder": "3-1-accepting-an-audit-client",
@@ -373,6 +464,71 @@
     ]
   },
   {
+    "number": "3.9",
+    "title": "The auditor before you",
+    "folder": "3-9-the-auditor-before-you",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What to ask, who has to agree, and how to test opening balances",
+    "chapter": "Engagement Acceptance and Terms",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor",
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances"
+    ]
+  },
+  {
+    "number": "3.10",
+    "title": "A client who wants less than an audit",
+    "folder": "3-10-a-client-who-wants-less-than-an-audit",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "When a change is reasonable, what the report says, and when to send a new letter",
+    "chapter": "Engagement Acceptance and Terms",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements"
+    ]
+  },
+  {
+    "number": "3.11",
+    "title": "Which workpaper would pass?",
+    "folder": "3-11-which-workpaper-would-pass",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Four workpapers, and what a reviewer sends back",
+    "chapter": "Engagement Documentation",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments"
+    ]
+  },
+  {
+    "number": "3.12",
+    "title": "Five letters: who signs, who reads, and what date",
+    "folder": "3-12-five-letters-who-signs-who-reads-and-what-date",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The engagement, confirmation, attorney, representation, and deficiency letters, side by side",
+    "chapter": "Sample Audit Letters",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-letters#explaining-potential-effects"
+    ]
+  },
+  {
+    "number": "3.13",
+    "title": "The second partner's review, and QC 1000",
+    "folder": "3-13-the-second-partners-review-and-qc-1000",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Who may review, what they look at, and what changed for firms",
+    "chapter": "Quality Management",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#engagement-quality-reviews",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000"
+    ]
+  },
+  {
     "number": "4.1",
     "title": "Audit strategy and audit plan: fix last year's file",
     "folder": "4-1-audit-strategy-and-audit-plan",
@@ -463,6 +619,45 @@
       "/textbook/aud/audit-planning-and-risk-assessment/materiality#performance-materiality",
       "/textbook/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement",
       "/textbook/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit"
+    ]
+  },
+  {
+    "number": "4.7",
+    "title": "Write the audit plan for one account",
+    "folder": "4-7-write-the-audit-plan-for-one-account",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "From last year's plan to this year's, with hours, staff, and supervision",
+    "chapter": "Planning the Audit",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan",
+      "/textbook/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year"
+    ]
+  },
+  {
+    "number": "4.8",
+    "title": "What a company watches tells you what it might fake",
+    "folder": "4-8-what-a-company-watches-tells-you-what-it-might-fake",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Performance measures and accounting choices as signs of risk",
+    "chapter": "Understanding the Entity and Its Environment",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#accounting-policies-and-the-financial-reporting-framework"
+    ]
+  },
+  {
+    "number": "4.9",
+    "title": "Materiality for one item, and for an odd year",
+    "folder": "4-9-materiality-for-one-item-and-for-an-odd-year",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A lower amount for related parties, a normalized benchmark, and small amounts that still matter",
+    "chapter": "Materiality",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#materiality-for-particular-items",
+      "/textbook/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks"
     ]
   },
   {
@@ -559,6 +754,97 @@
       "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations",
       "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected",
       "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity",
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits"
+    ]
+  },
+  {
+    "number": "5.7",
+    "title": "The financial close",
+    "folder": "5-7-the-financial-close",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Journal entries, consolidations, and one-time transactions, where fraud likes to sit",
+    "chapter": "Business Processes and Walkthroughs",
+    "sources": [
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#nonroutine-transactions"
+    ]
+  },
+  {
+    "number": "5.8",
+    "title": "How an auditor finds the risks",
+    "folder": "5-8-how-an-auditor-finds-the-risks",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Inquiry, analytics, observation, and the team's brainstorm",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-procedures",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-engagement-team-discussion"
+    ]
+  },
+  {
+    "number": "5.9",
+    "title": "Read a company, name its risks",
+    "folder": "5-9-read-a-company-name-its-risks",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "From memos, minutes, and numbers to an account and an assertion",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level",
+      "/textbook/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement"
+    ]
+  },
+  {
+    "number": "5.10",
+    "title": "Significant risks, and the step back",
+    "folder": "5-10-significant-risks-and-the-step-back",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What a significant risk requires, and the check on what was left out",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#significant-risks",
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement"
+    ]
+  },
+  {
+    "number": "5.11",
+    "title": "More work, better work, or later work",
+    "folder": "5-11-more-work-better-work-or-later-work",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Change the nature, timing, and extent of a test when the risk goes up",
+    "chapter": "Risk Assessment Procedures",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response",
+      "/textbook/aud/audit-evidence-and-procedures/substantive-procedures#nature-timing-and-extent"
+    ]
+  },
+  {
+    "number": "5.12",
+    "title": "How employees steal",
+    "folder": "5-12-how-employees-steal",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Skimming, ghost employees, and false vendors, and the test that finds each",
+    "chapter": "Fraud Risk",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#opportunities-for-misappropriation",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#fraud-risk-factors"
+    ]
+  },
+  {
+    "number": "5.13",
+    "title": "Who has to be told about an illegal act?",
+    "folder": "5-13-who-has-to-be-told-about-an-illegal-act",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Management, the board, and sometimes the SEC, and what it does to the report",
+    "chapter": "Compliance with Laws and Regulations",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#communicating-and-reporting-noncompliance",
       "/textbook/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#section-10a-for-issuer-audits"
     ]
   },
@@ -791,6 +1077,71 @@
     ]
   },
   {
+    "number": "6.16",
+    "title": "The COSO components people forget",
+    "folder": "6-16-the-coso-components-people-forget",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Risk assessment, information, and monitoring in one company",
+    "chapter": "COSO Framework",
+    "sources": [
+      "/textbook/aud/internal-control/coso-framework#risk-assessment",
+      "/textbook/aud/internal-control/coso-framework#information-and-communication"
+    ]
+  },
+  {
+    "number": "6.17",
+    "title": "From the top down",
+    "folder": "6-17-from-the-top-down",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Entity-level controls, significant accounts, and what to test",
+    "chapter": "COSO Framework",
+    "sources": [
+      "/textbook/aud/internal-control/coso-framework#control-environment",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach"
+    ]
+  },
+  {
+    "number": "6.18",
+    "title": "Controls over property and equipment",
+    "folder": "6-18-controls-over-property-and-equipment",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Approvals, tags, counts, and disposals",
+    "chapter": "Controls in Business Processes",
+    "sources": [
+      "/textbook/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment",
+      "/textbook/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow"
+    ]
+  },
+  {
+    "number": "6.19",
+    "title": "Spreadsheets, the cloud, AI, and cyberattacks",
+    "folder": "6-19-spreadsheets-the-cloud-ai-and-cyberattacks",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What each adds to the risk, and what an auditor asks",
+    "chapter": "Information Technology Controls",
+    "sources": [
+      "/textbook/aud/internal-control/information-technology-controls#spreadsheets-and-other-end-user-computing",
+      "/textbook/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies"
+    ]
+  },
+  {
+    "number": "6.20",
+    "title": "A SOC report with holes in it",
+    "folder": "6-20-a-soc-report-with-holes-in-it",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A gap period, an exception, controls left to the customer, and a provider's provider",
+    "chapter": "SOC Reports",
+    "sources": [
+      "/textbook/aud/internal-control/soc-reports#gap-periods-and-bridge-letters",
+      "/textbook/aud/internal-control/soc-reports#complementary-user-entity-controls"
+    ]
+  },
+  {
     "number": "7.1",
     "title": "Which evidence would you trust?",
     "folder": "7-1-which-audit-evidence-to-trust",
@@ -895,6 +1246,58 @@
     "chapter": "Audit Data Analytics",
     "sources": [
       "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics"
+    ]
+  },
+  {
+    "number": "7.8",
+    "title": "A revenue analytic from start to finish",
+    "folder": "7-8-a-revenue-analytic-from-start-to-finish",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Plan it, get the data, run it, and follow up what stands out",
+    "chapter": "Audit Data Analytics",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc",
+      "/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process"
+    ]
+  },
+  {
+    "number": "7.9",
+    "title": "Can an auditor rely on what AI wrote?",
+    "folder": "7-9-can-an-auditor-rely-on-what-ai-wrote",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Accuracy, completeness, authenticity, and bias in a schedule made by a machine",
+    "chapter": "Reliability of Data and Information",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#information-generated-using-technology-and-ai"
+    ]
+  },
+  {
+    "number": "7.10",
+    "title": "Is this enough evidence?",
+    "folder": "7-10-is-this-enough-evidence",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "One account, everything the team found, and the decision",
+    "chapter": "Audit Evidence",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-how-much-evidence",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism"
+    ]
+  },
+  {
+    "number": "7.11",
+    "title": "Test everything, some things, or a sample",
+    "folder": "7-11-test-everything-some-things-or-a-sample",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Three ways to choose items, and when each proves something",
+    "chapter": "Audit Evidence",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing",
+      "/textbook/aud/audit-evidence-and-procedures/audit-evidence#evidence-from-earlier-audits"
     ]
   },
   {
@@ -1083,6 +1486,58 @@
     ]
   },
   {
+    "number": "8.13",
+    "title": "From the control's results to the rest of the audit",
+    "folder": "8-13-from-the-controls-results-to-the-rest-of-the-audit",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What the results do to control risk and to substantive work, and one sample that tests both",
+    "chapter": "Tests of Controls",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#using-the-results-control-risk-and-substantive-testing",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests"
+    ]
+  },
+  {
+    "number": "8.14",
+    "title": "An exception: one mistake, or a pattern?",
+    "folder": "8-14-an-exception-one-mistake-or-a-pattern",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Ask why it happened, and decide what else it touches",
+    "chapter": "Substantive Procedures",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated"
+    ]
+  },
+  {
+    "number": "8.15",
+    "title": "The last look at the whole picture",
+    "folder": "8-15-the-last-look-at-the-whole-picture",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Analytics near the end of the audit, and an explanation that does not hold up",
+    "chapter": "Analytical Procedures",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences"
+    ]
+  },
+  {
+    "number": "8.16",
+    "title": "When management says no to a confirmation",
+    "folder": "8-16-when-management-says-no-to-a-confirmation",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Refusals, side agreements, and electronic confirmations",
+    "chapter": "External Confirmations",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#when-management-refuses-to-allow-a-confirmation",
+      "/textbook/aud/audit-evidence-and-procedures/external-confirmations#confirming-terms-and-side-agreements"
+    ]
+  },
+  {
     "number": "9.1",
     "title": "Sampling: four ways a sample can mislead you",
     "folder": "9-1-four-sampling-risks",
@@ -1190,6 +1645,32 @@
     "sources": [
       "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size",
       "/textbook/aud/audit-sampling/sampling-for-substantive-tests#tolerable-misstatement-and-sample-size"
+    ]
+  },
+  {
+    "number": "9.8",
+    "title": "Choosing the population and the sample",
+    "folder": "9-8-choosing-the-population-and-the-sample",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The right list, the right unit, and random, systematic, or haphazard",
+    "chapter": "Audit Sampling Concepts",
+    "sources": [
+      "/textbook/aud/audit-sampling/audit-sampling-concepts#choosing-the-population",
+      "/textbook/aud/audit-sampling/audit-sampling-concepts#selection-methods"
+    ]
+  },
+  {
+    "number": "9.9",
+    "title": "When one failure is too many",
+    "folder": "9-9-when-one-failure-is-too-many",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Discovery sampling, and what to do when a control does not pass",
+    "chapter": "Sampling for Tests of Controls",
+    "sources": [
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#discovery-sampling",
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails"
     ]
   },
   {
@@ -1303,6 +1784,45 @@
     ]
   },
   {
+    "number": "10.8",
+    "title": "How companies fake revenue",
+    "folder": "10-8-how-companies-fake-revenue",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Channel stuffing, side agreements, and the numbers that give them away",
+    "chapter": "Fraud Risk",
+    "sources": [
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk",
+      "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud"
+    ]
+  },
+  {
+    "number": "10.9",
+    "title": "Auditing depreciation and impairment",
+    "folder": "10-9-auditing-depreciation-and-impairment",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Recalculate, question the useful lives, and test management's cash flows",
+    "chapter": "Auditing Property, Plant, and Equipment",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evaluating-managements-impairment-test"
+    ]
+  },
+  {
+    "number": "10.10",
+    "title": "Auditing cost of sales and inventory prices",
+    "folder": "10-10-auditing-cost-of-sales-and-inventory-prices",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Price tests, overhead, idle capacity, and write-downs",
+    "chapter": "Auditing Inventory and Cost of Sales",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cost-of-sales",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#fixed-overhead-and-abnormal-capacity"
+    ]
+  },
+  {
     "number": "11.1",
     "title": "The search for unrecorded liabilities",
     "folder": "11-1-the-search-for-unrecorded-liabilities",
@@ -1412,6 +1932,84 @@
       "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party",
       "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions",
       "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions"
+    ]
+  },
+  {
+    "number": "11.8",
+    "title": "Related parties that nobody mentioned",
+    "folder": "11-8-related-parties-that-nobody-mentioned",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Where to look, and what to do after finding one",
+    "chapter": "Auditing Related Parties",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#related-parties-with-dominant-influence"
+    ]
+  },
+  {
+    "number": "11.9",
+    "title": "Auditing payroll",
+    "folder": "11-9-auditing-payroll",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "From the hiring file to the accrual, and ghosts on the payroll",
+    "chapter": "Auditing Debt and Equity",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#accrued-payroll"
+    ]
+  },
+  {
+    "number": "11.10",
+    "title": "Auditing expenses and vendor statements",
+    "folder": "11-10-auditing-expenses-and-vendor-statements",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Reconcile what vendors say, and test what was charged to expense",
+    "chapter": "Auditing Payables and Expenses",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#testing-expenses"
+    ]
+  },
+  {
+    "number": "11.11",
+    "title": "Auditing equity",
+    "folder": "11-11-auditing-equity",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Minutes, the transfer agent, treasury stock, and dividends",
+    "chapter": "Auditing Debt and Equity",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#authorization-and-documents",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#testing-dividends"
+    ]
+  },
+  {
+    "number": "11.12",
+    "title": "Testing what the notes say",
+    "folder": "11-12-testing-what-the-notes-say",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Presentation and disclosure, account by account",
+    "chapter": "Auditing Receivables and Revenue",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#presentation-and-disclosure"
+    ]
+  },
+  {
+    "number": "11.13",
+    "title": "Read the lawyer's reply",
+    "folder": "11-13-read-the-lawyers-reply",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Which answers are clear, which are not, and a lawyer who will not answer",
+    "chapter": "Litigation, Claims, and Assessments",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response"
     ]
   },
   {
@@ -1559,6 +2157,71 @@
     ]
   },
   {
+    "number": "12.10",
+    "title": "Can management's plan save the company?",
+    "folder": "12-10-can-managements-plan-save-the-company",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A loan, a sale, and a promise from the owner: probable or not",
+    "chapter": "Going Concern",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans",
+      "/textbook/aud/completing-the-audit-and-reporting/going-concern#support-from-an-owner-or-parent"
+    ]
+  },
+  {
+    "number": "12.11",
+    "title": "Known, judged, or projected",
+    "folder": "12-11-known-judged-or-projected",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Put three kinds of misstatement on one schedule, and evaluate last year's too",
+    "chapter": "Misstatements and Internal Control Deficiencies",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#types-of-misstatements",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#classification-misstatements"
+    ]
+  },
+  {
+    "number": "12.12",
+    "title": "Can another control make up for it?",
+    "folder": "12-12-can-another-control-make-up-for-it",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Compensating controls, and four deficiencies ranked",
+    "chapter": "Reporting on Internal Control",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#likelihood-magnitude-and-compensating-controls",
+      "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#putting-it-together"
+    ]
+  },
+  {
+    "number": "12.13",
+    "title": "Fix a draft representation letter",
+    "folder": "12-13-fix-a-draft-representation-letter",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What is missing, who signs, what date, and what a refusal does",
+    "chapter": "Written Representations",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request",
+      "/textbook/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations"
+    ]
+  },
+  {
+    "number": "12.14",
+    "title": "After the report is out",
+    "folder": "12-14-after-the-report-is-out",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A test nobody did, and a report used again in a stock offering",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933"
+    ]
+  },
+  {
     "number": "13.1",
     "title": "Build the auditor's report",
     "folder": "13-1-build-the-auditors-report",
@@ -1656,6 +2319,58 @@
     ]
   },
   {
+    "number": "13.7",
+    "title": "What changes when the auditor could not look",
+    "folder": "13-7-what-changes-when-the-auditor-could-not-look",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A scope limitation, line by line",
+    "chapter": "Sample Audit Reports",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes"
+    ]
+  },
+  {
+    "number": "13.8",
+    "title": "The two worst reports",
+    "folder": "13-8-the-two-worst-reports",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "An adverse opinion and a disclaimer, side by side",
+    "chapter": "Sample Audit Reports",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion"
+    ]
+  },
+  {
+    "number": "13.9",
+    "title": "Extra paragraphs in an issuer's report",
+    "folder": "13-9-extra-paragraphs-in-an-issuers-report",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Explanatory paragraphs, and key audit matters for a private company",
+    "chapter": "Emphasis of Matter and Other Matter Paragraphs",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers",
+      "/textbook/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers"
+    ]
+  },
+  {
+    "number": "13.10",
+    "title": "An adverse opinion on internal control",
+    "folder": "13-10-an-adverse-opinion-on-internal-control",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Clean statements, bad controls, and one report or two",
+    "chapter": "Reporting on Internal Control",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#what-the-report-contains",
+      "/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate"
+    ]
+  },
+  {
     "number": "14.1",
     "title": "Two years, one report: comparatives and consistency",
     "folder": "14-1-comparative-statements-and-consistency",
@@ -1721,6 +2436,58 @@
       "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks",
       "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes",
       "/textbook/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use"
+    ]
+  },
+  {
+    "number": "14.5",
+    "title": "Two years, two auditors, two opinions",
+    "folder": "14-5-two-years-two-auditors-two-opinions",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Naming the other auditor, reissuing, and changing last year's opinion",
+    "chapter": "Comparative Statements and Consistency",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period",
+      "/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years"
+    ]
+  },
+  {
+    "number": "14.6",
+    "title": "An opinion on one statement or one account",
+    "folder": "14-6-an-opinion-on-one-statement-or-one-account",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Its own materiality, and what an adverse opinion on the whole rules out",
+    "chapter": "Forming an Opinion and Reporting",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element",
+      "/textbook/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements"
+    ]
+  },
+  {
+    "number": "14.7",
+    "title": "Required, supplementary, or other information",
+    "folder": "14-7-required-supplementary-or-other-information",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Three labels, three levels of work, three paragraphs",
+    "chapter": "Supplementary Information",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories",
+      "/textbook/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi"
+    ]
+  },
+  {
+    "number": "14.8",
+    "title": "An interim review that finds a problem",
+    "folder": "14-8-an-interim-review-that-finds-a-problem",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A departure, a review that cannot be finished, and a Form 10-Q",
+    "chapter": "Review of Interim Financial Information",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#modifications-to-the-report",
+      "/textbook/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#an-incomplete-review"
     ]
   },
   {
@@ -1884,6 +2651,71 @@
       "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement",
       "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditors-reports",
       "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs"
+    ]
+  },
+  {
+    "number": "15.11",
+    "title": "The schedule of federal awards",
+    "folder": "15-11-the-schedule-of-federal-awards",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Whose spending counts, clusters, and a program-specific audit",
+    "chapter": "Uniform Guidance for Single Audits",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-schedule-of-expenditures-of-federal-awards-sefa",
+      "/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors"
+    ]
+  },
+  {
+    "number": "15.12",
+    "title": "Write the report on a forecast, a projection, or pro forma statements",
+    "folder": "15-12-write-the-report-on-a-forecast-a-projection-or-pro-forma-statements",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Who may use each, what the report must say, and what a CPA may never promise",
+    "chapter": "Attestation Engagements",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements",
+      "/textbook/aud/attestation-and-review-engagements/attestation-engagements#pro-forma-financial-information"
+    ]
+  },
+  {
+    "number": "15.13",
+    "title": "Three reports on the same claim",
+    "folder": "15-13-three-reports-on-the-same-claim",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "An examination, a review, and agreed-upon procedures, sentence by sentence",
+    "chapter": "Sample Accountant's Reports",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report"
+    ]
+  },
+  {
+    "number": "15.14",
+    "title": "Missing notes, no independence, and going concern",
+    "folder": "15-14-missing-notes-no-independence-and-going-concern",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "What each does to a compilation report and to a review report",
+    "chapter": "Sample Accountant's Reports",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#going-concern-in-a-review-report"
+    ]
+  },
+  {
+    "number": "15.15",
+    "title": "Yellow Book findings, training, and peer review",
+    "folder": "15-15-yellow-book-findings-training-and-peer-review",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "The parts of a finding, and what the auditor needs in order to do the work",
+    "chapter": "Governmental Auditing",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials",
+      "/textbook/aud/attestation-and-review-engagements/governmental-auditing#competence-and-continuing-professional-education"
     ]
   }
 ]
