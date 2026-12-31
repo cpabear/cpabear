@@ -5,17 +5,17 @@ description: "Comparing a SOC 2 or SOC 1 system description to its criteria, wit
 
 # Evaluating the System Description
 
-[The System Description](./the-system-description.md) explains what management's description of a service organization's system must contain: the minimum elements AT-C section 320 sets for a SOC 1® description, the nine SOC 2® description criteria in DC section 200, and how the service auditor builds its own understanding of the system and its boundaries. This chapter puts those pieces to work. The service auditor compares the draft description with its criteria, one criterion at a time, and decides whether each difference is a misstatement, whether it is material, and what happens to the report if management will not correct it. The stakes are real: a description that leaves out a vendor, an incident, or a change goes out in a report that customers and their auditors rely on, and it quietly narrows what the opinion covers.
+[The System Description](./the-system-description.md) explains what management's description of a service organization's system must contain: the minimum elements the attestation standards set for a SOC 1® description, the nine SOC 2® description criteria in DC section 200, and how the service auditor builds its own understanding of the system and its boundaries. This chapter puts those pieces to work. The service auditor compares the draft description with its criteria, one criterion at a time, and decides whether each difference is a misstatement, whether it is material, and what happens to the report if management will not correct it. The stakes are real: a description that leaves out a vendor, an incident, or a change goes out in a report that customers and their auditors rely on, and it quietly narrows what the opinion covers.
 
 The ISC blueprint tests this at the **Application** level: "Prepare a comparison of management's system description to suitable criteria in a SOC 1® engagement or to the description criteria in a SOC 2® engagement."
 
-The chapter starts with the comparison itself: the worksheet, the four kinds of description misstatement, and how materiality, intent, scope limitations, and management's corrections shape the opinion on the description. The centerpiece is a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison for **Bear Co.** Each row of a worksheet applies a criterion explained in [The SOC 2® Description Criteria, One by One](./the-system-description.md#the-soc-2-description-criteria-one-by-one) or [The SOC 1® Criteria in AT-C Section 320](./the-system-description.md#the-soc-1-criteria-in-at-c-section-320), and the expectations the draft is measured against come from [Understanding the System and Its Boundaries](./the-system-description.md#understanding-the-system-and-its-boundaries). The report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
+The chapter starts with the comparison itself: the worksheet, the four kinds of description misstatement, and how materiality, intent, scope limitations, and management's corrections shape the opinion on the description. The centerpiece is a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison for **Bear Co.** Each row of a worksheet applies a criterion explained in [The SOC 2® Description Criteria, One by One](./the-system-description.md#the-soc-2-description-criteria-one-by-one) or [The SOC 1® Description Criteria](./the-system-description.md#the-soc-1-criteria-in-at-c-section-320), and the expectations the draft is measured against come from [Understanding the System and Its Boundaries](./the-system-description.md#understanding-the-system-and-its-boundaries). The report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
 
 ---
 
 ## Comparing the Description to the Criteria {/* #comparing-the-description-to-the-criteria */}
 
-The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the AT-C 320.15 elements and .25 matters for SOC 1®. Work it in this order:
+The comparison is a worksheet with one row for each criterion: DC1 to DC9 for SOC 2®, or the minimum SOC 1® description elements and fair-presentation matters. Work it in this order:
 
 1. **Set expectations** from your understanding: the vendors that belong under DC7, the incidents under DC4, the changes under DC9.
 2. **Map the draft**, noting which passage answers each criterion. A criterion with no passage is already a finding.
@@ -80,7 +80,7 @@ Most misstatements end with an amended description. If management refuses to ame
 | A subservice organization omitted altogether | Often pervasive, because it distorts DC3, DC5, and DC7 at once |
 | An applicable Trust Services criterion omitted | Disclaimer of opinion, or withdrawal |
 
-The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; AT-C 320 also requires the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
+The opinion on the description is separate from the opinions on design and operating effectiveness, so one can be qualified while the others are not, but the SOC 2® guide says that if any of the three is adverse, the others should be adverse too. A SOC 1® report works the same way, with "fairly presented" in place of "in accordance with the description criteria"; The SOC 1® attestation standards also require the service auditor to describe in its report any significant changes the description leaves out. The wording is in [Types of Opinions and Report Modifications](./reporting-on-soc-engagements.md#types-of-opinions-and-report-modifications).
 
 <MultipleChoice id="MCQ-ISC-00712">
 
@@ -365,7 +365,7 @@ Outsourcing an activity does not make its criterion irrelevant: Polar's descript
 
 **Bear Co.** is having a SOC 1® Type 2 examination for October 1, 2025 to September 30, 2026. Besides processing payroll for 640 clients, it calculates, deposits, and files payroll taxes for 544 of them (85.0%). Its draft description states six control objectives (client input, master file changes, payroll calculation, direct deposits and output reports, logical access, and program changes), carves out Kingfisher Industries with CSOCs, and lists one CUEC: user entities reconcile payroll registers to their general ledger each pay period. The service auditor finds that Bear Co. reviews Kingfisher's SOC report each year and that the change log shows no significant changes.
 
-| AT-C 320 Criterion | The Draft Says | Finding | Conclusion |
+| SOC 1® Description Element | The Draft Says | Finding | Conclusion |
 |---|---|---|---|
 | Item 1: Services | Payroll processing | Tax service for 85.0% of clients not described | Not met |
 | Item 7 and .25a: Control objectives | Six, none for taxes | Taxes affect clients' payroll tax liabilities and expense | Not reasonable in the circumstances |

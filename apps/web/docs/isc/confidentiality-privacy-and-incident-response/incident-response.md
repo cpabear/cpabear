@@ -73,9 +73,9 @@ The common criteria trace a path. Under CC7.2 the entity monitors for anomalies 
 
 Every data breach is a security incident, but not every incident is a breach. Notification laws apply to breaches, and each law defines the term in its own words.
 
-The GDPR defines a **personal data breach** as "a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed" (Article 4(12)). The definition reaches all three security properties: disclosure and access (confidentiality), alteration (integrity), and destruction and loss (availability). Ransomware that encrypts a customer database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. A denial-of-service attack that takes down a public website holding no personal data is an incident but not a personal data breach.
+The GDPR defines a **personal data breach** as "a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed." The definition reaches all three security properties: disclosure and access (confidentiality), alteration (integrity), and destruction and loss (availability). Ransomware that encrypts a customer database is a personal data breach even if no record leaves the network, because the controller has lost the use of the data. A denial-of-service attack that takes down a public website holding no personal data is an incident but not a personal data breach.
 
-HIPAA defines a **breach** as the acquisition, access, use, or disclosure of protected health information in a manner its Privacy Rule does not permit, which compromises the information's security or privacy (45 CFR 164.402). It then excludes three narrow cases:
+HIPAA defines a **breach** as the acquisition, access, use, or disclosure of protected health information in a manner its Privacy Rule does not permit, which compromises the information's security or privacy. It then excludes three narrow cases:
 
 - an unintentional acquisition, access, or use by a workforce member acting in good faith and within the scope of authority, if the information is not further used or disclosed improperly;
 - an inadvertent disclosure from one person authorized to access protected health information to another at the same covered entity or business associate, if the information is not further used or disclosed improperly; and
@@ -96,7 +96,7 @@ Ransomware encrypts the personal data of Bear Co.'s employees. Bear, a controlle
 - It is a personal data breach only if the attackers could read the data
   > Reading the data would add a breach of confidentiality, but the loss of availability is enough on its own.
 
-Article 4(12) of the GDPR defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data. Ransomware that makes personal data unavailable causes a loss of that data, so this is a personal data breach even though nothing left the network. Bear must document it, and whether it must also notify the supervisory authority depends on whether the breach is likely to result in a risk to the employees, a judgment the quick restoration and the absence of exfiltration bear on.
+The GDPR defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data. Ransomware that makes personal data unavailable causes a loss of that data, so this is a personal data breach even though nothing left the network. Bear must document it, and whether it must also notify the supervisory authority depends on whether the breach is likely to result in a risk to the employees, a judgment the quick restoration and the absence of exfiltration bear on.
 
 </MultipleChoice>
 
@@ -366,7 +366,7 @@ Many incidents trigger legal duties to notify regulators or affected people with
 | **State breach notification laws** | Affected residents, and often the state attorney general | Varies by state |
 | **Cyber insurance policy** | The insurer | As the policy requires, often immediately |
 
-Of these regimes, only the GDPR (whose breach notice rules sit in Articles 33 and 34) and HIPAA (45 CFR 164.400-164.414) fall within the sections of the ISC References. Know their deadlines; treat the rest of the table as background for how a real plan is built.
+Of these regimes, only the GDPR and the HIPAA Breach Notification Rule fall within the ISC References. Know their deadlines; treat the rest of the table as background for how a real plan is built.
 
 :::note[SEC Cybersecurity Disclosure Rules]
 
@@ -410,7 +410,7 @@ Under Article 33 of the GDPR, a controller notifies the supervisory authority wi
 
 #### When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
 
-HIPAA's 60 days run from the day a breach is **discovered**, and the rule defines that day broadly. A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it. And the entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach (45 CFR 164.404(a)(2)). So the clock can start when a help desk analyst notices the problem, not when the report reaches the privacy officer, and a breach that went unnoticed only because no one reviewed the access logs may be treated as discovered when a reasonable review would have found it.
+HIPAA's 60 days run from the day a breach is **discovered**, and the rule defines that day broadly. A breach is treated as discovered on the first day it is known to the covered entity or, by exercising reasonable diligence, would have been known to it. And the entity is treated as knowing whatever any workforce member or agent knows, other than the person who committed the breach. So the clock can start when a help desk analyst notices the problem, not when the report reaches the privacy officer, and a breach that went unnoticed only because no one reviewed the access logs may be treated as discovered when a reasonable review would have found it.
 
 The 60 days are an outer limit, not a grace period. Notice must go out without unreasonable delay, so an entity that has what it needs by day 10 should not wait until day 60. The one permitted delay is at the request of law enforcement: when an official states that notice would impede a criminal investigation or damage national security, the entity delays for the period a written statement specifies, or for up to 30 days after an oral statement that is not confirmed in writing (164.412).
 
@@ -435,14 +435,14 @@ A breach is treated as discovered on the first day it is known, or by reasonable
 
 #### What the Notice to the Authority Contains {/* #what-the-notice-to-the-authority-contains */}
 
-A GDPR controller rarely knows everything about a breach within 72 hours, and the regulation does not ask it to wait until it does. Article 33(3) lists what the notice to the supervisory authority must contain, at a minimum:
+A GDPR controller rarely knows everything about a breach within 72 hours, and the regulation does not ask it to wait until it does. The GDPR lists what the notice to the supervisory authority must contain, at a minimum:
 
 - the nature of the breach, including, where possible, the categories and approximate number of people and of records concerned;
 - the name and contact details of the data protection officer or another contact point;
 - the likely consequences of the breach; and
 - the measures taken or proposed to address it, including, where appropriate, measures to reduce its possible harm.
 
-Where the controller cannot provide all of this at once, it may provide it **in phases**, without undue further delay (Article 33(4)). So the plan should have the team file an initial notice within the 72 hours with what it knows, then follow up as the investigation finds more; incomplete facts are not a reason to miss the deadline. Whether or not it notifies, the controller must document every breach: the facts, its effects, and the remedial action taken (Article 33(5)).
+Where the controller cannot provide all of this at once, it may provide it **in phases**, without undue further delay. So the plan should have the team file an initial notice within the 72 hours with what it knows, then follow up as the investigation finds more; incomplete facts are not a reason to miss the deadline. Whether or not it notifies, the controller must document every breach: the facts, its effects, and the remedial action taken.
 
 **Example:** **Illini Entertainment** becomes aware of a breach at 9 a.m. on a Monday. By Wednesday evening it knows which database the attacker reached but not how many customers were affected. It notifies the supervisory authority that evening with an estimate, the likely consequences, the steps taken so far, and its contact point, and it sends the final count the following week.
 

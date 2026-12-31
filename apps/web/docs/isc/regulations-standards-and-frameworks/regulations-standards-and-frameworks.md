@@ -403,7 +403,7 @@ Article 27 requires a controller or processor that is subject to the GDPR but no
 
 ### Principles of Processing {/* #principles-of-processing */}
 
-Article 5(1) sets out the six principles the blueprint refers to:
+The GDPR sets out six core principles for processing personal data that the blueprint refers to:
 
 | # | Principle | Meaning |
 |---|---|---|
@@ -414,7 +414,7 @@ Article 5(1) sets out the six principles the blueprint refers to:
 | 5 | **Storage limitation** | Keep data in identifiable form no longer than the purpose needs |
 | 6 | **Integrity and confidentiality** | Protect data with appropriate security against unauthorized processing, loss, destruction, or damage |
 
-Article 5(2) adds **accountability**: the controller is responsible for complying with these principles and must be able to demonstrate it. Some sources therefore count seven principles; the blueprint counts the six in Article 5(1).
+The GDPR also adds **accountability**: the controller is responsible for complying with these principles and must be able to demonstrate it. Some sources therefore count seven principles; the blueprint counts the six listed above.
 
 Processing is lawful only on one of six bases in Article 6: the data subject's consent, performance of a contract, a legal obligation, the vital interests of a person, a task in the public interest, or the legitimate interests of the controller or a third party (unless overridden by the data subject's rights).
 
@@ -431,7 +431,7 @@ Sun Bear Analytics, based in Dublin, still keeps the encrypted names and purchas
 - [o] Storage limitation
   > Storage limitation allows personal data to be kept in identifiable form only as long as the purpose needs. That purpose ended when the accounts closed.
 
-Storage limitation, one of the six principles in Article 5(1), requires a controller to keep personal data in a form that identifies people no longer than its purpose requires. Once the accounts closed and Sun Bear had no further use for the records, it should have deleted or anonymized them. Encryption serves the integrity and confidentiality principle, but it does not cure keeping data too long.
+Storage limitation, one of the GDPR's six data protection principles, requires a controller to keep personal data in a form that identifies people no longer than its purpose requires. Once the accounts closed and Sun Bear had no further use for the records, it should have deleted or anonymized them. Encryption serves the integrity and confidentiality principle, but it does not cure keeping data too long.
 
 </MultipleChoice>
 
@@ -954,7 +954,7 @@ Sun Bear Analytics, based in Dublin, still mails invoices to a customer's old ad
 - Storage limitation; restriction of processing
   > Sun Bear's two-year deletion rule meets storage limitation, which is not the problem here. Restriction pauses processing; it does not correct the record.
 
-The accuracy principle in Article 5(1) requires personal data to be accurate and kept up to date, with inaccurate data corrected or erased without delay. Sun Bear knew her address had changed and did not update it, so it failed that principle. The data subject's tool for fixing the record is the right to rectification. Data minimization and storage limitation concern how much data is collected and how long it is kept, and Sun Bear's practices on both are sound.
+The GDPR's accuracy principle requires personal data to be accurate and kept up to date, with inaccurate data corrected or erased without delay. Sun Bear knew her address had changed and did not update it, so it failed that principle. The data subject's tool for fixing the record is the right to rectification. Data minimization and storage limitation concern how much data is collected and how long it is kept, and Sun Bear's practices on both are sound.
 
 </MultipleChoice>
 

@@ -346,6 +346,17 @@ A deletion commitment is tested against its words. Bear promised erasure from al
 
 ---
 
+## Summary {/* #summary */}
+
+| Case | Category & Criteria | What the Evidence Showed | Classification & Report Effect |
+|---|---|---|---|
+| **Case 1: Processing Integrity** | PI1.2 (completeness of inputs) | Import check caught bad record counts cleanly, but no control detected a missing daily file | Design deficiency; test results show "no exceptions noted" on existing control, yet opinion on design (and Type 2 operation) is modified for PI1.2 |
+| **Case 2: Availability** | A1.2, A1.3 (backups and recovery testing) | One missed quarterly restore test exceeded tolerable rate, but another tested failover control met the recovery objective | Operating deviation reported in test results; unmodified opinion because another tested control satisfied the criterion in time |
+| **Case 3: Security** | CC6.2 (timely access removal) | Multiple late removals clustered during a staffing gap (systematic cause), with no compensating control | Operating deviation above tolerable rate; exception reported and opinion on operating effectiveness modified for CC6.2 even though no unauthorized access occurred |
+| **Case 4: Confidentiality & Privacy** | C1.2, P4.3 (timely data disposal) | One isolated missed deletion in 40 contracts within tolerable rate; legal-hold records kept as allowed by policy are not deviations | Isolated operating deviation reported with unmodified opinion; failing to cover backup copies in a "delete from all systems" promise is a design deficiency |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.

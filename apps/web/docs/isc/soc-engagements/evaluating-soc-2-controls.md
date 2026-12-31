@@ -222,7 +222,7 @@ When the event that triggers a control never occurs, the service auditor cannot 
 
 ## Investigating Deviations {/* #investigating-deviations */}
 
-AT-C section 320 sets out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
+The attestation standards for SOC engagements set out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
 ### Nature and Cause {/* #nature-and-cause */}
 
@@ -551,7 +551,7 @@ A Type 2 SOC 2® report usually presents the service auditor's tests of controls
 
 ### Writing the Test Result {/* #writing-the-test-result */}
 
-Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads "No exceptions noted." With deviations, the result must state (AT-C 320 sets this out, and the SOC 2® guide applies it):
+Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether it covered all items or a selection, with the number tested. With no deviations, the result reads "No exceptions noted." With deviations, the attestation standards and the SOC 2® guide require the result to state:
 
 - The **extent of testing** that found them, including the **number of items tested**.
 - The **number and nature** of the deviations.
@@ -783,6 +783,19 @@ Bear Co. presents Kingfisher Industries, its data center operator, by the inclus
 How a failure at a vendor is treated depends on how the vendor is presented. Under the carve-out method, the subservice organization's controls are excluded, and the service auditor tests the service organization's monitoring of them. Under the inclusive method, they are included in the description, covered by the subservice organization's own assertion, and tested, so 4 late removals in 25 are deviations within the examination. The service auditor investigates them, evaluates whether CC6.4 was met considering all controls that address it, and reports them in the results.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Takeaway |
+|---|---|
+| Design vs. operation | A design deficiency means a needed control is missing or too weak even if run perfectly; an operating deviation means a properly designed control failed to run as described |
+| Investigating deviations | Always investigate nature and cause to decide whether the failure is isolated or systematic, and whether fraud or another criterion is involved |
+| Sample sizes and extensions | Attribute sampling rates depend on control frequency and tolerable deviation rate; systematic deviations are scoped across the affected period rather than sampled away |
+| Compensating controls | A failed control does not automatically modify the opinion if another tested control meets the criterion in time, though the exception is still reported |
+| Carve-out vs. inclusive vendors | Under carve-out, test the service organization's monitoring of the vendor; under inclusive, evaluate the vendor's deviations directly inside the examination |
+| Never-implemented control | A described control that was never put in place is a description misstatement and potentially a design deficiency, not an operating deviation |
 
 ---
 

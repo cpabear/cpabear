@@ -134,7 +134,7 @@ Keep the two pervasive outcomes apart. An **adverse** opinion means the service 
 
 A deviation in test results does **not** automatically modify the opinion. The question is whether, considering all the evidence (including other controls that address the same objective or criterion), the control objective was still achieved or the criterion still met. A Type 2 report often contains exceptions alongside an unmodified opinion.
 
-When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). AT-C 205 requires a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
+When the opinion is modified, a paragraph before the opinion describes all the reasons for the modification, and the opinion is phrased to fit. A qualified opinion in a SOC 2® Type 2 report might read: "In our opinion, except for the effects of the matter giving rise to the modification described in the preceding paragraph, in all material respects... the controls stated in the description operated effectively throughout the period..." The opinion is expressed **directly on the subject matter** (the description and the controls). The attestation examination standards require a qualified or adverse opinion caused by a misstatement to be expressed that way, even if management revises its assertion to acknowledge the problem. A disclaimer, by contrast, does not describe the procedures the service auditor performed, because doing so might overshadow the disclaimer, but it still identifies any deficiencies the service auditor found.
 
 <MultipleChoice id="MCQ-ISC-00790">
 
@@ -172,7 +172,7 @@ The cause and its pervasiveness decide the modification. A scope limitation, an 
 
 ### Emphasis-of-Matter Paragraphs {/* #emphasis-of-matter-paragraphs */}
 
-Not every paragraph the service auditor adds to the report modifies the opinion. The attestation standards (AT-C section 205) let the service auditor add an **emphasis-of-matter paragraph** to draw users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that, in the service auditor's judgment, is so important that it is fundamental to users' understanding. The paragraph refers only to information already presented or disclosed, and adding it does not modify the opinion. A related **other-matter paragraph** points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.
+Not every paragraph the service auditor adds to the report modifies the opinion. The attestation examination standards let the service auditor add an **emphasis-of-matter paragraph** to draw users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that, in the service auditor's judgment, is so important that it is fundamental to users' understanding. The paragraph refers only to information already presented or disclosed, and adding it does not modify the opinion. A related **other-matter paragraph** points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.
 
 The limit lies in the condition. Emphasis can only point to something that is presented appropriately. If the description omits or misstates a matter that the criteria require, the description is misstated, and the remedy is a modified opinion, qualified or adverse depending on pervasiveness, not a paragraph of emphasis.
 
@@ -569,7 +569,7 @@ A Type 1 report addresses the description and the suitability of design of contr
 
 | Dimension | SOC 1® | SOC 2® |
 |---|---|---|
-| **Standard** | AT-C 320 (with AT-C 105 and 205), and the SOC 1® guide | AT-C 105 and 205, with the SOC 2® guide |
+| **Standard** | AICPA attestation standards for SOC 1® engagements and the SOC 1® guide | AICPA attestation examination standards and the SOC 2® guide |
 | **Criteria** | Control objectives relevant to user entities' ICFR | Trust Services Criteria (security, plus any other categories selected) and the description criteria |
 | **Primary users** | User auditors and user entity management | User entities and other specified parties: customers, business partners, regulators |
 | **Use** | Restricted (Type 1 and Type 2) | Restricted (Type 1 and Type 2); SOC 3® is the general-use alternative |
@@ -590,7 +590,7 @@ Kingfisher Industries receives two reports on the cloud ERP application it uses 
 - The 17 principles of the COSO framework; the Trust Services Criteria
   > COSO's principles are restated within the SOC 2® common criteria, but a SOC 1® report does not evaluate controls against them. It uses the control objectives that management specifies.
 
-The two kinds of examination differ first in their criteria. A SOC 1® engagement, under AT-C section 320, evaluates controls against control objectives that management specifies, which must be reasonable given the services that affect user entities' financial reporting. A SOC 2® engagement evaluates controls against the Trust Services Criteria for security and any other categories in scope, and evaluates the description against the description criteria in DC section 200. That is why Kingfisher's external auditor uses the SOC 1® report and its IT governance team the SOC 2® report.
+The two kinds of examination differ first in their criteria. A SOC 1® engagement evaluates controls against control objectives that management specifies, which must be reasonable given the services that affect user entities' financial reporting. A SOC 2® engagement evaluates controls against the Trust Services Criteria for security and any other categories in scope, and evaluates the description against the description criteria in DC section 200. That is why Kingfisher's external auditor uses the SOC 1® report and its IT governance team the SOC 2® report.
 
 </MultipleChoice>
 
@@ -599,15 +599,15 @@ The two kinds of examination differ first in their criteria. A SOC 1® engagemen
 Polar Inc. engages Honeycomb & Hollow LLP to perform a SOC 2® Type 2 examination of its cloud accounting platform, covering security and availability. Polar also receives a SOC 1® report on the same platform each year. Under which of the following professional standards does Honeycomb & Hollow perform the SOC 2® examination?
 
 - [o] The attestation standards for examinations, with the SOC 2® guide
-  > SOC 2® examinations are attestation engagements under the general requirements of AT-C section 105 and the examination requirements of AT-C section 205, applied through the AICPA's SOC 2® guide.
+  > SOC 2® examinations are attestation engagements performed under the AICPA's general and examination attestation standards, applied through the SOC 2® guide.
 - The attestation standard for controls relevant to user entities' financial reporting
-  > That standard, AT-C section 320, governs SOC 1® engagements, which address controls relevant to user entities' financial reporting. It does not apply to a SOC 2® examination.
+  > That separate attestation standard governs SOC 1® engagements, which address controls relevant to user entities' financial reporting. It does not apply to a SOC 2® examination.
 - The auditing standards for audits of financial statements
-  > The auditing standards in the AU-C sections govern audits of financial statements. A SOC examination is an attestation engagement on a system and its controls, not an audit.
+  > The auditing standards govern audits of financial statements. A SOC examination is an attestation engagement on a system and its controls, not an audit.
 - The attestation standards for agreed-upon procedures
-  > An agreed-upon procedures engagement, under AT-C section 215, reports findings without an opinion. A SOC 2® examination ends in an opinion, so it is performed under the examination standards.
+  > An agreed-upon procedures engagement reports findings without an opinion. A SOC 2® examination ends in an opinion, so it is performed under the examination standards.
 
-SOC 1® engagements are performed under AT-C section 320, together with the general requirements of AT-C sections 105 and 205, and the SOC 1® guide. SOC 2® examinations, like SOC 3® and SOC for Cybersecurity examinations, are performed under AT-C sections 105 and 205, with an AICPA guide for each. Polar's SOC 1® report on the same platform does not change the standards that govern its SOC 2® examination.
+SOC 1® engagements are performed under the attestation standards for reporting on controls at a service organization and the SOC 1® guide. SOC 2® examinations, like SOC 3® and SOC for Cybersecurity examinations, are performed under the general attestation examination standards, with an AICPA guide for each. Polar's SOC 1® report on the same platform does not change the standards that govern its SOC 2® examination.
 
 </MultipleChoice>
 
@@ -738,13 +738,13 @@ In Polar Inc.'s SOC 2® Type 2 examination, the service auditor concludes that P
 - Unmodified, on management's revised assertion, since it is now accurate
   > A revised assertion does not make the problem go away. The opinion is still modified, and it is expressed directly on the subject matter.
 - [o] Qualified, expressed directly on the controls, not on the assertion
-  > When a misstatement leads to a qualified or adverse opinion, AT-C section 205 requires the opinion to be expressed directly on the subject matter, even if management revises its assertion to acknowledge the problem.
+  > When a misstatement leads to a qualified or adverse opinion, the attestation examination standards require the opinion to be expressed directly on the subject matter, even if management revises its assertion to acknowledge the problem.
 - Qualified, expressed on management's revised assertion
   > The modification is right, but its form is not. A qualified opinion caused by a misstatement is expressed directly on the subject matter, not on the assertion.
 - Adverse, since management has acknowledged the problem
   > Management's acknowledgment does not make a confined problem pervasive. The problem is confined to CC8.1, so the opinion is qualified.
 
-The service auditor's opinion addresses the same matters as management's assertion, and a material problem confined to one criterion calls for a qualified opinion. Under AT-C section 205, a qualified or adverse opinion caused by a misstatement is expressed directly on the subject matter, here the controls, even when management revises its assertion to acknowledge the problem. A paragraph before the opinion describes the CC8.1 matter, and the opinion reads "except for" that matter.
+The service auditor's opinion addresses the same matters as management's assertion, and a material problem confined to one criterion calls for a qualified opinion. Under the attestation examination standards, a qualified or adverse opinion caused by a misstatement is expressed directly on the subject matter, here the controls, even when management revises its assertion to acknowledge the problem. A paragraph before the opinion describes the CC8.1 matter, and the opinion reads "except for" that matter.
 
 </MultipleChoice>
 

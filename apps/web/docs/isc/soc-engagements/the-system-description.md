@@ -12,7 +12,7 @@ The ISC blueprint tests the description at two skill levels:
 - **Remembering and Understanding:** "Explain the purpose and common sections of a system description subject to SOC 1® or SOC 2® engagements."
 - **Application:** "Obtain an understanding of the system addressed by a SOC 2® engagement, including the clear identification of the boundaries of the system as defined by the service organization."
 
-This chapter covers what the description is and who relies on it, its common sections, the SOC 1® criteria in AT-C section 320, and the nine SOC 2® description criteria. It then shows how the service auditor understands the system and its boundaries, with a worked example for **Bear Co.** That understanding is what the service auditor measures management's draft against. A third blueprint task, preparing a comparison of management's description with the criteria, is the subject of [Evaluating the System Description](./evaluating-the-system-description.md), which shows how the comparison is prepared and judged and works a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison. The parties and subservice organizations are introduced in [Planning and Performing SOC Engagements](./planning-and-performing-soc-engagements.md), and the report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
+This chapter covers what the description is and who relies on it, its common sections, the SOC 1® description criteria, and the nine SOC 2® description criteria. It then shows how the service auditor understands the system and its boundaries, with a worked example for **Bear Co.** That understanding is what the service auditor measures management's draft against. A third blueprint task, preparing a comparison of management's description with the criteria, is the subject of [Evaluating the System Description](./evaluating-the-system-description.md), which shows how the comparison is prepared and judged and works a case comparing **Polar Inc.**'s draft SOC 2® description with the criteria, followed by a shorter SOC 1® comparison. The parties and subservice organizations are introduced in [Planning and Performing SOC Engagements](./planning-and-performing-soc-engagements.md), and the report wording is in [Reporting on SOC Engagements](./reporting-on-soc-engagements.md).
 
 ---
 
@@ -20,11 +20,11 @@ This chapter covers what the description is and who relies on it, its common sec
 
 The description is management's account of the system: the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. **Service organization management** prepares it as the responsible party, and the **service auditor** evaluates it. The service auditor may answer management's questions, such as whether a vendor is a subservice organization, but should not draft the description: that would mean assuming a management responsibility and then evaluating its own work, which threatens independence.
 
-**User entities** read the description to understand the service, the risks it creates for them, and the complementary user entity controls (CUECs) they must perform. **User auditors** use a SOC 1® description to understand the part of a client's information system that runs at the service organization, as AU-C section 402 requires. **Other specified parties** of a SOC 2® report, such as business partners, prospective customers, and regulators, use it to judge the risks of dealing with the service organization. For all of them the description sets the scope, since the opinions on design and operating effectiveness cover the controls it states. It is also a subject matter of its own: an unmodified opinion on the description says nothing about whether the controls work.
+**User entities** read the description to understand the service, the risks it creates for them, and the complementary user entity controls (CUECs) they must perform. **User auditors** use a SOC 1® description to understand the part of a client's information system that runs at the service organization, as the auditing standards for service organizations require. **Other specified parties** of a SOC 2® report, such as business partners, prospective customers, and regulators, use it to judge the risks of dealing with the service organization. For all of them the description sets the scope, since the opinions on design and operating effectiveness cover the controls it states. It is also a subject matter of its own: an unmodified opinion on the description says nothing about whether the controls work.
 
 | Feature | SOC 1® | SOC 2® |
 |---|---|---|
-| **Criteria for the description** | The criteria in management's assertion, which must include at least the elements listed in AT-C section 320 | DC section 200, the 2018 description criteria (DC1-DC9), with implementation guidance revised in 2022 |
+| **Criteria for the description** | The criteria in management's assertion, which must include at least the minimum elements required by the SOC 1® attestation standards | DC section 200, the 2018 description criteria (DC1-DC9), with implementation guidance revised in 2022 |
 | **Opinion wording** | The description is **fairly presented** | The description is **presented in accordance with the description criteria** |
 | **Built around** | Control objectives that management specifies | Service commitments and system requirements, measured with the Trust Services Criteria |
 | **Content only it requires** | Classes of transactions, the records behind them, and the reports prepared for user entities | Principal commitments and requirements, the five system components, system incidents, and criteria that are not relevant |
@@ -53,13 +53,13 @@ The description is written by service organization management, not the service a
 Bear Co. is preparing two descriptions of its payroll system for the same period: one for a SOC 1® Type 2 examination and one for a SOC 2® Type 2 examination covering security. Which of the following disclosures must the SOC 2® description include that the minimum criteria the attestation standards set for a SOC 1® description do not require?
 
 - The complementary user entity controls the system's design assumes
-  > Both kinds of description list CUECs: AT-C 320 includes them with the control objectives and controls, and the SOC 2® description criteria in DC6.
+  > Both kinds of description list CUECs: the SOC 1® attestation standards include them with the control objectives and controls, and the SOC 2® description criteria in DC6.
 - The subservice organizations used and the method used to present them
-  > Both require it: AT-C 320 asks for the services a subservice organization performs and whether the carve-out or inclusive method is used, and DC7 does the same for SOC 2®.
+  > Both require it: the SOC 1® attestation standards ask for the services a subservice organization performs and whether the carve-out or inclusive method is used, and DC7 does the same for SOC 2®.
 - [o] System incidents that occurred during the period
   > Disclosure of system incidents is a SOC 2® requirement (DC4) with no counterpart in the minimum SOC 1® criteria, which are built around control objectives rather than commitments.
 - Relevant details of significant changes to the system during the period
-  > A Type 2 description must include relevant details of changes during the period under both AT-C 320 and DC9.
+  > A Type 2 description must include relevant details of changes during the period under both SOC 1® standards and DC9.
 
 The two sets of criteria overlap: both ask for the services, the procedures, the controls, CUECs, subservice organizations and the method used to present them, and, in a Type 2 description, changes during the period. Some content only a SOC 2® description requires, because it is built around service commitments and system requirements: the principal commitments and requirements (DC2), the five system components (DC3), system incidents (DC4), and criteria that are not relevant (DC8). A SOC 1® description instead covers classes of transactions, the records behind them, and the reports prepared for user entities.
 
@@ -71,7 +71,7 @@ The two sets of criteria overlap: both ask for the services, the procedures, the
 
 No format is prescribed. Management may organize the description by the components of internal control, by the components of the system, or by a framework, as long as every required disclosure appears somewhere. In practice it is Section III of the report (see [Form and Content of SOC 1® and SOC 2® Reports](./reporting-on-soc-engagements.md#form-and-content-of-soc-1-and-soc-2-reports)) and follows a familiar order:
 
-| Typical Section | SOC 1® (AT-C 320.15, items below) | SOC 2® (DC 200) |
+| Typical Section | SOC 1® (minimum elements below) | SOC 2® (DC 200) |
 |---|---|---|
 | Overview of the services in scope | Item 1 | DC1 |
 | Service commitments and system requirements | None; control objectives play this role | DC2 |
@@ -123,9 +123,9 @@ The description criteria say what a description must disclose, not how it is org
 
 ---
 
-## The SOC 1® Criteria in AT-C Section 320 {/* #the-soc-1-criteria-in-at-c-section-320 */}
+## The SOC 1® Description Criteria {/* #the-soc-1-criteria-in-at-c-section-320 */}
 
-In SOC 1® management chooses the criteria for its description and states them in its assertion, but AT-C 320.15 sets a floor. The criteria are suitable only if they include, at a minimum, whether the description presents how the system was designed and implemented, including, if applicable:
+In SOC 1® management chooses the criteria for its description and states them in its assertion, but the SOC 1® attestation standards set a floor. The criteria are suitable only if they include, at a minimum, whether the description presents how the system was designed and implemented, including, if applicable:
 
 1. The types of services provided, including, as appropriate, the classes of transactions processed.
 2. The procedures, automated and manual, by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities.
@@ -138,7 +138,7 @@ In SOC 1® management chooses the criteria for its description and states them i
 
 A Type 2 description must also include relevant details of changes during the period, and every description must not omit or distort information relevant to the system, though it serves the common needs of a broad range of users and need not include every detail one user might want.
 
-In evaluating fair presentation, AT-C 320.25 points the service auditor to four matters: whether the **control objectives are reasonable** in the circumstances, whether the **controls were implemented**, whether CUECs and CSOCs are **adequately described**, and whether a subservice organization's services and the method used are adequately described. The first has no SOC 2® counterpart: because management writes its own control objectives, the service auditor asks whether they cover the services that affect user entities' financial statements, while in SOC 2® the criteria are fixed.
+In evaluating fair presentation, the SOC 1® attestation standards point the service auditor to four matters: whether the **control objectives are reasonable** in the circumstances, whether the **controls were implemented**, whether CUECs and CSOCs are **adequately described**, and whether a subservice organization's services and the method used are adequately described. The first has no SOC 2® counterpart: because management writes its own control objectives, the service auditor asks whether they cover the services that affect user entities' financial statements, while in SOC 2® the criteria are fixed.
 
 <MultipleChoice id="MCQ-ISC-00665">
 
@@ -153,7 +153,7 @@ In a SOC 1® examination, the attestation standards direct the service auditor t
 - [o] Whether the control objectives are reasonable in the circumstances
   > In SOC 1® management writes its own control objectives, so the service auditor must judge whether they cover the services that matter to user entities' financial reporting. In SOC 2® the trust services criteria are set by the AICPA.
 
-AT-C 320 points the service auditor to four matters in evaluating fair presentation: whether the control objectives are reasonable in the circumstances, whether the controls were implemented, whether CUECs and CSOCs are adequately described, and whether a subservice organization's services and the method used to present it are adequately described. The last three have direct counterparts in the SOC 2® description criteria. The first exists only because SOC 1® criteria are built on objectives management writes itself: a payroll processor that also files its clients' payroll taxes but states no objective for that service has an incomplete set.
+The SOC 1® attestation standards point the service auditor to four matters in evaluating fair presentation: whether the control objectives are reasonable in the circumstances, whether the controls were implemented, whether CUECs and CSOCs are adequately described, and whether a subservice organization's services and the method used to present it are adequately described. The last three have direct counterparts in the SOC 2® description criteria. The first exists only because SOC 1® criteria are built on objectives management writes itself: a payroll processor that also files its clients' payroll taxes but states no objective for that service has an incomplete set.
 
 </MultipleChoice>
 
@@ -162,21 +162,21 @@ AT-C 320 points the service auditor to four matters in evaluating fair presentat
 Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc., whose auditor asks Bear Co. to explain it in detail in its SOC 1® Type 2 description. The description already covers the standard reports prepared for all clients. Must it include the custom report?
 
 - Yes, because the description must cover every report prepared for user entities
-  > AT-C 320 asks for the process used to prepare reports for user entities, described for the common needs of users. It does not require every report prepared for a single client.
+  > The SOC 1® attestation standards ask for the process used to prepare reports for user entities, described for the common needs of users. It does not require every report prepared for a single client.
 - [o] No, because it serves the common needs of a broad range of users
   > A SOC 1® description is prepared for the common needs of a broad range of user entities and their auditors, so it need not include every aspect that one user entity or its auditor may consider important.
 - Yes, because Grizzly Inc.'s auditor is one of the report's intended users
   > User auditors are intended users, but the description serves all of them together. One user auditor's request does not set its content.
 - No, because a SOC 1® description never describes reports for user entities
-  > The process used to prepare reports and other information for user entities is one of the minimum elements in AT-C 320, so Bear Co.'s standard reports belong in the description.
+  > The process used to prepare reports and other information for user entities is one of the minimum SOC 1® description elements, so Bear Co.'s standard reports belong in the description.
 
-AT-C 320 requires the description to include the elements it lists, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. It also recognizes that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
+The SOC 1® attestation standards require the description to include the minimum elements they list, among them the process used to prepare reports for user entities, and not to omit or distort information relevant to the system. It also recognizes that the description is prepared to meet the common needs of a broad range of user entities and their auditors, and so may not include every aspect of the system that each user entity and its auditor may consider important in its own environment. Grizzly's auditor can learn more about the custom report in other ways, such as through Grizzly itself.
 
 </MultipleChoice>
 
 ### Transactions, Errors, and Other Events {/* #transactions-errors-and-other-events */}
 
-Two of the AT-C 320.15 elements are easy to read past, and drafts often fall short on them. Item 2 follows each class of transactions through its whole life: initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. "Corrected as necessary" means the description also explains what happens when something goes wrong: how the system rejects or suspends an input that fails an edit check, who investigates it, and how the corrected item is resubmitted. A description that traces only the clean path leaves out the procedures that matter most to user auditors, because errors are where misstatements begin.
+Two of those minimum SOC 1® elements are easy to read past, and drafts often fall short on them. Item 2 follows each class of transactions through its whole life: initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. "Corrected as necessary" means the description also explains what happens when something goes wrong: how the system rejects or suspends an input that fails an edit check, who investigates it, and how the corrected item is resubmitted. A description that traces only the clean path leaves out the procedures that matter most to user auditors, because errors are where misstatements begin.
 
 Item 4 reaches beyond transactions altogether. Some amounts in user entities' financial statements come from events and conditions that the system captures on its own, with no transaction from the user entity behind them, such as interest that accrues each day or a rate that changes when an index moves. The description explains how the system captures each significant event or condition and how the result reaches the user entities' records and reports.
 
@@ -195,7 +195,7 @@ Bear Co.'s draft SOC 1® Type 2 description of its payroll system explains how e
 - The process used to prepare reports for user entities
   > The draft already describes how payroll registers are prepared and posted to the portal, which is the item 5 process.
 
-AT-C 320.15 asks the description to present the procedures by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. A draft that follows only the clean path leaves out how the system rejects or suspends inputs that fail its edit checks, who investigates them, and how corrected items are resubmitted. Those procedures keep errors from reaching employers' payroll records, so Bear Co. should add them. The 3% rejection rate shows why the gap matters.
+The SOC 1® attestation standards ask the description to present the procedures by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. A draft that follows only the clean path leaves out how the system rejects or suspends inputs that fail its edit checks, who investigates them, and how corrected items are resubmitted. Those procedures keep errors from reaching employers' payroll records, so Bear Co. should add them. The 3% rejection rate shows why the gap matters.
 
 </MultipleChoice>
 
@@ -220,24 +220,24 @@ Item 4 asks how the system captures significant events and conditions other than
 
 Every examination needs criteria that are **suitable** and **available** to the intended users, and the description is measured against criteria like any other subject matter. Under the attestation standards, suitable criteria are **relevant** to the subject matter, **objective** (free from bias), **measurable** (they permit reasonably consistent evaluations), and **complete** (a description prepared under them does not leave out relevant factors that could reasonably be expected to affect users' decisions).
 
-SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description criteria in DC section 200 were developed by the AICPA's Assurance Services Executive Committee for this purpose and are published, so they are suitable and available to anyone who reads the report. In SOC 1®, management selects its own criteria, which is why AT-C 320.15 sets the floor described above: criteria that leave out an applicable element are not complete, and so not suitable. Management makes its criteria available by stating them in its written assertion, which appears in the report, and the service auditor's opinion says that the description is fairly presented "based on the criteria described in" that assertion.
+SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description criteria in DC section 200 were developed by the AICPA's Assurance Services Executive Committee for this purpose and are published, so they are suitable and available to anyone who reads the report. In SOC 1®, management selects its own criteria, which is why the SOC 1® attestation standards set the floor described above: criteria that leave out an applicable element are not complete, and so not suitable. Management makes its criteria available by stating them in its written assertion, which appears in the report, and the service auditor's opinion says that the description is fairly presented "based on the criteria described in" that assertion.
 
-**Example:** **Bear Co.**'s draft SOC 1® assertion lists criteria that include every AT-C 320.15 element except item 6, because Bear Co. regards Kingfisher Industries as "just a landlord for our servers." Kingfisher's controls are needed to achieve Bear Co.'s control objectives, so criteria without item 6 would let the description omit a subservice organization that user auditors need to know about. The criteria are not complete, and Bear Co. must add the element before the service auditor can use them.
+**Example:** **Bear Co.**'s draft SOC 1® assertion lists criteria that include every minimum SOC 1® element except item 6, because Bear Co. regards Kingfisher Industries as "just a landlord for our servers." Kingfisher's controls are needed to achieve Bear Co.'s control objectives, so criteria without item 6 would let the description omit a subservice organization that user auditors need to know about. The criteria are not complete, and Bear Co. must add the element before the service auditor can use them.
 
 <MultipleChoice id="MCQ-ISC-00669">
 
 Kodiak Corp.'s system calculates the daily interest that banks record on their mortgage loans. Management's criteria for its SOC 1® Type 2 description include every element the attestation standards require except how the system captures significant events and conditions other than transactions, because "interest accrues automatically." How should the service auditor view the criteria?
 
 - As suitable, since management selects the criteria in a SOC 1® engagement
-  > Management does select the criteria, but AT-C 320 sets a minimum. Criteria that leave out an applicable element are not suitable, whoever chose them.
+  > Management does select the criteria, but the SOC 1® attestation standards set a minimum. Criteria that leave out an applicable element are not suitable, whoever chose them.
 - As suitable, as long as the assertion states which element was left out
   > Stating the gap makes the criteria available, not complete. The description could still leave out how the interest is calculated.
 - As not suitable, since only the AICPA may issue criteria for a description
-  > In SOC 1®, management selects the criteria, within the minimum AT-C 320 sets. The AICPA's description criteria in DC section 200 are for SOC 2®.
+  > In SOC 1®, management selects the criteria, within the minimum the SOC 1® attestation standards set. The AICPA's description criteria in DC section 200 are for SOC 2®.
 - [o] As not suitable, since without that element they are not complete
   > The daily accrual is a significant event other than a transaction, so the element applies. Criteria without it would let the description leave out something users need, which makes them incomplete.
 
-Suitable criteria are relevant, objective, measurable, and complete, and AT-C 320 makes the elements in AT-C 320.15 the minimum for a SOC 1® description: criteria that omit an applicable element are not suitable. Kodiak's system produces an amount the banks record with no transaction behind it, so the element on events and conditions other than transactions applies. That the interest accrues automatically is the reason the description must explain it, not a reason to leave it out. Kodiak should add the element to its criteria, and its description must then explain how the system calculates and posts the accrual.
+Suitable criteria are relevant, objective, measurable, and complete, and the attestation standards make those eight elements the minimum for a SOC 1® description: criteria that omit an applicable element are not suitable. Kodiak's system produces an amount the banks record with no transaction behind it, so the element on events and conditions other than transactions applies. That the interest accrues automatically is the reason the description must explain it, not a reason to leave it out. Kodiak should add the element to its criteria, and its description must then explain how the system calculates and posts the accrual.
 
 </MultipleChoice>
 
@@ -248,7 +248,7 @@ Bear Co.'s SOC 1® Type 2 report on its payroll system will be read by its user 
 - [o] Management states them in its assertion, which is part of the report
   > In SOC 1®, management selects the criteria and states them in its written assertion, which the report includes. The opinion refers to the criteria described there.
 - The AICPA publishes them for every service organization to use
-  > DC section 200 contains the description criteria for SOC 2® descriptions. SOC 1® criteria are management's own, built on the minimum in AT-C 320.
+  > DC section 200 contains the description criteria for SOC 2® descriptions. SOC 1® criteria are management's own, built on the minimum elements in the SOC 1® attestation standards.
 - The service auditor sends them to user auditors who request them
   > Readers do not have to ask. Management states the criteria in its assertion, so everyone who reads the report has them.
 - The engagement letter lists them, and Bear Co. provides it on request
@@ -826,7 +826,7 @@ Change logs record what goes through change management, typically software and i
 |---|---|
 | Purpose | Informs users, sets the scope of the opinion on controls, and is itself a subject matter of the opinion |
 | Preparer | Service organization management; the service auditor evaluates it and should not draft it |
-| SOC 1® criteria | Management's criteria, which must include the AT-C 320.15 elements; opinion on **fair presentation** |
+| SOC 1® criteria | Management's criteria, which must include the eight minimum SOC 1® elements; opinion on **fair presentation** |
 | SOC 2® criteria | DC1-DC9 in DC section 200; opinion on presentation **in accordance with the description criteria** |
 | Boundaries | The components needed to provide the services; say what is outside when users might be confused |
 | Understanding | Inquiry, inspection, observation, subservice organizations' reports, and walkthroughs set the expectations the draft is compared with |
@@ -882,7 +882,7 @@ A component that receives incident reports or reaches customer data is almost ne
 
 ## Practice Questions {/* #practice-questions */}
 
-1. {/* #PRB-ISC-00071 */} Which SOC 2® description criterion does a Type 1 description never address, and which three SOC 2® criteria have no counterpart in the minimum SOC 1® criteria of AT-C 320.15?
+1. {/* #PRB-ISC-00071 */} Which SOC 2® description criterion does a Type 1 description never address, and which three SOC 2® criteria have no counterpart in the minimum SOC 1® description elements?
 
 2. {/* #PRB-ISC-00072 */} **Kodiak Hosting**'s SOC 2® description says three things are outside the boundaries of its managed hosting system: the system that bills customers, the migration of new customers' data (done by a separate team with separate tools), and the vulnerability scanner the security team runs weekly. Evaluate each.
 
@@ -892,7 +892,7 @@ A component that receives incident reports or reaches customer data is almost ne
 
 :::tip[Answers]
 
-1. **DC9**, significant changes during the period, applies only to a Type 2 description, which covers a period. **DC2** (service commitments and system requirements), **DC4** (system incidents), and **DC8** (criteria not relevant) have no counterpart in AT-C 320.15; SOC 1® relies instead on management's control objectives, which the service auditor judges for reasonableness.
+1. **DC9**, significant changes during the period, applies only to a Type 2 description, which covers a period. **DC2** (service commitments and system requirements), **DC4** (system incidents), and **DC8** (criteria not relevant) have no counterpart in the minimum SOC 1® description elements; SOC 1® relies instead on management's control objectives, which the service auditor judges for reasonableness.
 
 2. The **billing system** can be outside: invoicing user entities is the description criteria's own example of a function that may be outside the system. The **migration** can be outside if it really is a separate system, but the description should say so clearly, since readers might assume the examination covered it. The **vulnerability scanner** belongs inside: tools that help operate controls are likely part of the system, and the controls that rely on it cannot be evaluated without it.
 
@@ -911,7 +911,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 Polar Inc. has a SOC 2® Type 2 report on Polar Ledger, and Bear Co. has a SOC 1® Type 2 report on its payroll system. Which of the following readers could be a specified party of Polar's report but could not be an intended user of Bear Co.'s report?
 
 - The external auditor of a company that uses the service
-  > A user auditor is an intended user of a SOC 1® report: it uses the description to understand the part of its client's information system that runs at the service organization, as AU-C section 402 requires.
+  > A user auditor is an intended user of a SOC 1® report: it uses the description to understand the part of its client's information system that runs at the service organization, as the auditing standards for service organizations require.
 - [o] A business deciding whether to become a customer
   > A prospective customer is not a user entity, so it is not among the intended users of a SOC 1® report. It can be a specified party of a SOC 2® report, using the description to judge the risks of doing business with the service organization.
 - A company that used the service during the period
@@ -919,7 +919,7 @@ Polar Inc. has a SOC 2® Type 2 report on Polar Ledger, and Bear Co. has a SOC 1
 - The management of the service organization itself
   > A SOC 1® report is intended for the service organization's management as well as for user entities and their auditors.
 
-Use of a SOC 1® report is restricted to the service organization's management, user entities of the system during some or all of the period, and the auditors of those user entities' financial statements, who rely on the description under AU-C section 402. A SOC 2® report's specified parties can be broader: besides user entities, they may include business partners, prospective customers, and regulators who know enough about the service to understand the report. A business still deciding whether to buy the service fits only the second group.
+Use of a SOC 1® report is restricted to the service organization's management, user entities of the system during some or all of the period, and the auditors of those user entities' financial statements, who rely on the description when auditing user entities that use service organizations. A SOC 2® report's specified parties can be broader: besides user entities, they may include business partners, prospective customers, and regulators who know enough about the service to understand the report. A business still deciding whether to buy the service fits only the second group.
 
 </MultipleChoice>
 
@@ -932,11 +932,11 @@ Bear Co. prepares two descriptions of its payroll system: one for a SOC 2® exam
 - The complementary user entity controls it lists
   > Both kinds of description list CUECs. They are controls the design assumes user entities perform, not the goals the service organization's controls aim at.
 - The classes of transactions the system processes
-  > The classes of transactions describe the services, item 1 of AT-C 320.15. They say what the system processes, not what its controls are meant to achieve.
+  > The classes of transactions describe the services, the first minimum SOC 1® description element. They say what the system processes, not what its controls are meant to achieve.
 - [o] The control objectives that management specifies
   > A SOC 1® description is built around control objectives that management specifies, which the service auditor judges for reasonableness, much as a SOC 2® description is built around commitments and requirements.
 
-A SOC 2® description is built around the service organization's principal commitments and system requirements, with the Trust Services Criteria as the measure of its controls. A SOC 1® description has no section for commitments and requirements: control objectives that management specifies play that role, and AT-C section 320 directs the service auditor to judge whether they are reasonable in the circumstances. CUECs and classes of transactions appear in a SOC 1® description too, but neither sets the goals the controls must meet.
+A SOC 2® description is built around the service organization's principal commitments and system requirements, with the Trust Services Criteria as the measure of its controls. A SOC 1® description has no section for commitments and requirements: control objectives that management specifies play that role, and the SOC 1® attestation standards direct the service auditor to judge whether they are reasonable in the circumstances. CUECs and classes of transactions appear in a SOC 1® description too, but neither sets the goals the controls must meet.
 
 </MultipleChoice>
 
@@ -949,11 +949,11 @@ In Bear Co.'s SOC 1® Type 2 examination, the service auditor follows one employ
 - Whether the control objectives are reasonable in the circumstances
   > Whether the objectives are reasonable depends on whether they cover the services that affect user entities' financial reporting, a judgment the walkthrough does not answer.
 - [o] Whether the controls stated in the description were implemented
-  > Following a run through the same people, systems, and documents and observing each control shows that the controls the description states are in place, one of the matters AT-C 320 directs the service auditor to evaluate.
+  > Following a run through the same people, systems, and documents and observing each control shows that the controls the description states are in place, one of the fair-presentation matters the SOC 1® attestation standards direct the service auditor to evaluate.
 - Whether the CUECs are complete and adequately described
   > CUECs are controls that user entities perform. Watching Bear Co.'s own staff process a payroll run does not show whether the CUECs are complete.
 
-In evaluating whether a SOC 1® description is fairly presented, AT-C section 320 directs the service auditor to consider, among other matters, whether the controls stated in the description were implemented. A walkthrough is the usual evidence: it follows one transaction through the same people, systems, and documents the staff use and shows that each control exists. Its limit is the one every walkthrough has: a single run shows that a control is in place, not that it operated throughout the period, which tests of operating effectiveness address.
+In evaluating whether a SOC 1® description is fairly presented, the SOC 1® attestation standards direct the service auditor to consider, among other matters, whether the controls stated in the description were implemented. A walkthrough is the usual evidence: it follows one transaction through the same people, systems, and documents the staff use and shows that each control exists. Its limit is the one every walkthrough has: a single run shows that a control is in place, not that it operated throughout the period, which tests of operating effectiveness address.
 
 </MultipleChoice>
 
@@ -1106,6 +1106,6 @@ Bear Co.'s SOC 1® Type 2 description for the year ended September 30, Year 2, c
 - [o] The changes and the subservice disclosures are both incomplete
   > A Type 2 description covers the whole period: it must give the relevant details of the move in March and present both providers, Kingfisher before the move and Kodiak after it, each with the method used and the CSOCs.
 
-A SOC 1® Type 2 description must include relevant details of changes to the system during the period, and AT-C section 320 asks for the services performed by any subservice organization and whether the carve-out or inclusive method is used, with the CSOCs among the controls. Moving the payroll servers from Kingfisher to Kodiak in March changed both: the description must describe the move and present Kodiak, with the method and CSOCs, for the part of the period after it. The change log missed the move; the minutes of the IT steering committee are the kind of record that reveals decisions like this one.
+A SOC 1® Type 2 description must include relevant details of changes to the system during the period, and the SOC 1® attestation standards ask for the services performed by any subservice organization and whether the carve-out or inclusive method is used, with the CSOCs among the controls. Moving the payroll servers from Kingfisher to Kodiak in March changed both: the description must describe the move and present Kodiak, with the method and CSOCs, for the part of the period after it. The change log missed the move; the minutes of the IT steering committee are the kind of record that reveals decisions like this one.
 
 </MultipleChoice>
