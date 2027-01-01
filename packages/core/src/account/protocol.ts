@@ -165,10 +165,23 @@ export type AdminHistoryList = {
 export const USAGE_DAYS = [7, 30, 90] as const;
 export type UsageDays = (typeof USAGE_DAYS)[number];
 
-export type UsageCounts = {
-  /** Questions the model answered. Saved answers cost nothing and are not
-   *  counted. */
+/** Questions to Ask AI, by how they were asked (AskWay in
+ *  site-data/protocol.ts). */
+export type AskedCounts = {
+  /** All of them. */
   questions: number;
+  /** In the reader's own words. */
+  typed: number;
+  /** Suggested questions, which the model answered, or a saved answer did. Saved
+   *  answers cost nothing, and are counted only for readers who allow data
+   *  about how they use the site, with or without an account. */
+  suggested: number;
+  saved: number;
+  /** Picked from the follow-up questions offered under an answer. */
+  followups: number;
+};
+
+export type UsageCounts = AskedCounts & {
   /** Tokens sent to the model, cached or not, and the cached ones alone. */
   inputTokens: number;
   cachedTokens: number;
@@ -180,11 +193,21 @@ export type UsageCounts = {
 
 export type AdminUsage = {
   days: UsageDays;
-  totals: UsageCounts & { readers: number };
+  /** `guests` is the questions of readers without an account. */
+  totals: UsageCounts & { readers: number; guests: number };
   /** Every day of the period (UTC), oldest first. */
-  daily: { day: string; questions: number; readers: number }[];
+  daily: (AskedCounts & { day: string; readers: number })[];
+  /** Each suggested question, the most asked first. */
+  presets: {
+    id: string;
+    label: string;
+    suggested: number;
+    saved: number;
+    up: number;
+    down: number;
+  }[];
   /** Readers who asked or rated something, the most questions first. */
-  users: (AdminReader & UsageCounts & { today: number; lastDay: string | null })[];
+  users: (AdminReader & UsageCounts & { lastDay: string | null })[];
   /** How many readers there are, across all pages. */
   total: number;
   page: number;

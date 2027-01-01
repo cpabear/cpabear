@@ -10,7 +10,7 @@ import {
 } from "react";
 
 import { type ExamTool, useExamLook, useExamTools } from "@site/src/components/Practice/settings";
-import { noteAnswer } from "@site/src/components/SiteData/collect";
+import { noteAnswer, noteSimulation } from "@site/src/components/SiteData/collect";
 import { Bar } from "./components/Bar";
 import { CardFoot, CardHead } from "./components/BookCard";
 import { CalculatorWindow } from "./components/Calculator";
@@ -218,7 +218,7 @@ export default function ExamShell(props: ExamShellProps) {
   const pick = (questionId: string, choiceId: string) => {
     dispatch({ type: "answer", questionId, choiceId });
     if (question?.kind === "mcq") {
-      noteAnswer(questionId, Number(choiceId));
+      noteAnswer(questionId, Number(choiceId), "exam", clock.times.questions[questionId] ?? 0);
       const correct = choiceId === question.answer ? 1 : 0;
       onResult?.({ questionId, kind: "mcq", correct, total: 1 });
     }
@@ -234,6 +234,11 @@ export default function ExamShell(props: ExamShellProps) {
     const responses = session.responses[questionId];
     // Reading the answer first, with nothing tried, is no result.
     if (responses && question?.kind === "tbs") {
+      // The home page's samples are not part of practice.
+      if (!preview) {
+        const spent = clock.times.questions[questionId] ?? 0;
+        noteSimulation(questionId, responses, "exam", spent);
+      }
       onResult?.({ questionId, kind: "tbs", ...scoreSimulation(question, responses) });
     }
   };

@@ -239,7 +239,8 @@ function validate(body: ChatRequest | null): ValidRequest | string {
           ]
         : [],
     );
-  return { conversationId, preset, message, path, section, question, quotes, view, saved };
+  const followup = !preset && body.followup === true;
+  return { conversationId, preset, message, followup, path, section, question, quotes, view, saved };
 }
 
 /* The chat so far */

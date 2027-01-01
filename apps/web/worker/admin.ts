@@ -12,8 +12,9 @@ import {
   type AdminUser,
   type AdminUserList,
   type SignInMethod,
-  type UsageCounts,
 } from "@cpabear/core/account/protocol";
+import { presetById } from "@cpabear/core/ask-ai/presets";
+import { parseSavedId } from "@cpabear/core/ask-ai/saved";
 import { currentUser, signInReady, type SessionUser } from "./auth";
 import type { Env } from "./env";
 import { ENTRY_COLUMNS, historyEntry, kindParam, retentionCutoff, type EntryRow } from "./history";
@@ -38,8 +39,9 @@ import { utcDay } from "./usage";
 // (chapter or practice), and offset.
 //
 // GET /api/admin/usage: how much readers use Ask AI, for /admin/usage: totals,
-// questions by day, and readers by questions asked. It counts and never
-// returns what anyone asked. Query: days (USAGE_DAYS) and page (from 0).
+// questions by day, each suggested question, and readers by questions asked. It
+// counts questions, and worker/adminStudy.ts lists them. Query: days
+// (USAGE_DAYS) and page (from 0).
 
 type Row = {
   id: string;
@@ -68,7 +70,7 @@ function iso(value: string | number | null): string | null {
 
 /** A LIKE pattern for text anywhere in a value, with % and _ taken
  *  literally. */
-function containing(text: string): string {
+export function containing(text: string): string {
   return `%${text.toLowerCase().replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
 }
 
@@ -87,11 +89,11 @@ export async function adminOrRefusal(request: Request, env: Env): Promise<Sessio
 }
 
 /** A page or an offset in the query: a whole number, from 0. */
-function numberParam(params: URLSearchParams, name: string): number {
+export function numberParam(params: URLSearchParams, name: string): number {
   return Math.max(0, Number.parseInt(params.get(name) ?? "0", 10) || 0);
 }
 
-const totalOf = (result: D1Result): number =>
+export const totalOf = (result: D1Result): number =>
   (result.results[0] as { total: number } | undefined)?.total ?? 0;
 
 export async function handleAdminUsers(request: Request, env: Env): Promise<Response> {
@@ -209,6 +211,19 @@ export async function handleAdminHistory(request: Request, env: Env): Promise<Re
 
 const DAY = 24 * 60 * 60 * 1000;
 
+/** How a question in a chat (a row "q" of ai_message) was asked: AskWay in
+ *  packages/core/src/site-data/protocol.ts, but for the saved answers. */
+export const ASKED_HOW = `case when "q"."prompt_id" is not null then 'suggested'
+  when json_extract("q"."context", '$.followup') then 'followup' else 'typed' end`;
+
+/** Each question "q" in a chat "c", with its answer "a", if it has one. A
+ *  question that a saved answer answered is in a chat only when the reader
+ *  went on to ask something else, and has "a"."saved_id". */
+export const ASKED_FROM = `from "ai_message" "q"
+  join "ai_conversation" "c" on "c"."id" = "q"."conversation_id"
+  left join "ai_message" "a" on "a"."conversation_id" = "q"."conversation_id"
+    and "a"."seq" = "q"."seq" + 1 and "a"."role" = 'assistant'`;
+
 export async function handleAdminUsage(request: Request, env: Env): Promise<Response> {
   const admin = await adminOrRefusal(request, env);
   if (admin instanceof Response) return admin;
@@ -216,75 +231,135 @@ export async function handleAdminUsage(request: Request, env: Env): Promise<Resp
   const params = new URL(request.url).searchParams;
   const days = USAGE_DAYS.find((n) => String(n) === params.get("days")) ?? 30;
   const page = numberParam(params, "page");
-  const today = utcDay();
   // Midnight UTC, `days` days back, today included.
-  const since = Date.parse(today) - (days - 1) * DAY;
-  const firstDay = utcDay(new Date(since));
+  const since = Date.parse(utcDay()) - (days - 1) * DAY;
 
-  // One row for each reader who asked or rated anything in the period.
-  const readers = `with "asked" as (
-      select "user_id", sum("questions") as "questions", max("day") as "lastDay",
-             sum(case when "day" = ?2 then "questions" else 0 end) as "today"
-      from "ai_usage" where "day" >= ?1 and "questions" > 0 group by "user_id"
-    ), "tokens" as (
-      select "c"."user_id",
-             sum(coalesce("m"."input_tokens", 0) + coalesce("m"."cache_read_tokens", 0)
-               + coalesce("m"."cache_write_tokens", 0)) as "inputTokens",
-             sum(coalesce("m"."cache_read_tokens", 0)) as "cachedTokens",
-             sum(coalesce("m"."output_tokens", 0)) as "outputTokens"
-      from "ai_message" "m" join "ai_conversation" "c" on "c"."id" = "m"."conversation_id"
-      where "m"."role" = 'assistant' and "m"."saved_id" is null and "m"."created_at" >= ?3
-      group by "c"."user_id"
-    ), "rated" as (
+  // One row for each question: the ones the model answered, from the chats, and
+  // the ones a saved answer did, from the data about how people use the site.
+  const asked = `"asked" as (
+      select "c"."user_id", "q"."created_at", ${ASKED_HOW} as "how", "q"."prompt_id" as "preset",
+             coalesce("a"."input_tokens", 0) + coalesce("a"."cache_read_tokens", 0)
+               + coalesce("a"."cache_write_tokens", 0) as "input",
+             coalesce("a"."cache_read_tokens", 0) as "cached",
+             coalesce("a"."output_tokens", 0) as "output"
+      ${ASKED_FROM}
+      where "q"."role" = 'user' and "a"."saved_id" is null and "q"."created_at" >= ?1
+      union all
+      select "user_id", "created_at", 'saved', json_extract("data", '$.preset'), 0, 0, 0
+      from "site_event"
+      where "kind" = 'ask' and "improve" = 1 and "created_at" >= ?1
+        and json_extract("data", '$.how') = 'saved'
+    )`;
+  const counts = `count(*) as "questions",
+    coalesce(sum("how" = 'typed'), 0) as "typed",
+    coalesce(sum("how" = 'suggested'), 0) as "suggested",
+    coalesce(sum("how" = 'saved'), 0) as "saved",
+    coalesce(sum("how" = 'followup'), 0) as "followups"`;
+  const tokens = `coalesce(sum("input"), 0) as "inputTokens",
+    coalesce(sum("cached"), 0) as "cachedTokens",
+    coalesce(sum("output"), 0) as "outputTokens"`;
+  const day = `date("created_at" / 1000, 'unixepoch')`;
+  const rated = `"rated" as (
       select "user_id", sum("rating" = 1) as "up", sum("rating" = -1) as "down"
-      from (select "user_id", "rating" from "ai_feedback" where "created_at" >= ?3
+      from (select "user_id", "rating" from "ai_feedback" where "created_at" >= ?1
             union all
-            select "user_id", "rating" from "ai_saved_feedback" where "created_at" >= ?3)
+            select "user_id", "rating" from "ai_saved_feedback" where "created_at" >= ?1)
       group by "user_id"
-    ), "reader" as (
+    )`;
+  // Everyone with an account who asked or rated anything in the period.
+  const readers = `with ${asked}, ${rated}, "reader" as (
       select "u"."id", "u"."name", "u"."email", "u"."image",
-             coalesce("a"."questions", 0) as "questions", coalesce("a"."today", 0) as "today",
-             "a"."lastDay", coalesce("t"."inputTokens", 0) as "inputTokens",
-             coalesce("t"."cachedTokens", 0) as "cachedTokens",
-             coalesce("t"."outputTokens", 0) as "outputTokens",
+             coalesce("n"."questions", 0) as "questions", coalesce("n"."typed", 0) as "typed",
+             coalesce("n"."suggested", 0) as "suggested", coalesce("n"."saved", 0) as "saved",
+             coalesce("n"."followups", 0) as "followups",
+             coalesce("n"."inputTokens", 0) as "inputTokens",
+             coalesce("n"."cachedTokens", 0) as "cachedTokens",
+             coalesce("n"."outputTokens", 0) as "outputTokens", "n"."lastDay",
              coalesce("r"."up", 0) as "up", coalesce("r"."down", 0) as "down"
       from "user" "u"
-      left join "asked" "a" on "a"."user_id" = "u"."id"
-      left join "tokens" "t" on "t"."user_id" = "u"."id"
+      left join (select "user_id", ${counts}, ${tokens}, max(${day}) as "lastDay"
+                 from "asked" where "user_id" is not null group by "user_id") "n"
+        on "n"."user_id" = "u"."id"
       left join "rated" "r" on "r"."user_id" = "u"."id"
-      where "a"."user_id" is not null or "t"."user_id" is not null or "r"."user_id" is not null
+      where "n"."user_id" is not null or "r"."user_id" is not null
     )`;
-  const [rows, sums, daily] = await env.DB.batch([
+  const [rows, all, sums, daily, presets, ratings] = await env.DB.batch([
     env.DB.prepare(
       `${readers} select * from "reader"
-       order by "questions" desc, "outputTokens" desc, "id" limit ?4 offset ?5`,
-    ).bind(firstDay, today, since, ADMIN_PAGE_SIZE, page * ADMIN_PAGE_SIZE),
+       order by "questions" desc, "outputTokens" desc, "id" limit ?2 offset ?3`,
+    ).bind(since, ADMIN_PAGE_SIZE, page * ADMIN_PAGE_SIZE),
     env.DB.prepare(
       `${readers} select count(*) as "total", coalesce(sum("questions" > 0), 0) as "readers",
-         coalesce(sum("questions"), 0) as "questions",
-         coalesce(sum("inputTokens"), 0) as "inputTokens",
-         coalesce(sum("cachedTokens"), 0) as "cachedTokens",
-         coalesce(sum("outputTokens"), 0) as "outputTokens",
-         coalesce(sum("up"), 0) as "up", coalesce(sum("down"), 0) as "down"
-       from "reader"`,
-    ).bind(firstDay, today, since),
+         coalesce(sum("up"), 0) as "up", coalesce(sum("down"), 0) as "down" from "reader"`,
+    ).bind(since),
     env.DB.prepare(
-      `select "day", sum("questions") as "questions", count(*) as "readers"
-       from "ai_usage" where "day" >= ?1 and "questions" > 0 group by "day"`,
-    ).bind(firstDay),
+      `with ${asked} select ${counts}, ${tokens},
+         coalesce(sum("user_id" is null), 0) as "guests" from "asked"`,
+    ).bind(since),
+    env.DB.prepare(
+      `with ${asked} select ${day} as "day", ${counts},
+         count(distinct "user_id") as "readers" from "asked" group by 1`,
+    ).bind(since),
+    env.DB.prepare(
+      `with ${asked} select "preset" as "id", coalesce(sum("how" = 'suggested'), 0) as "suggested",
+         coalesce(sum("how" = 'saved'), 0) as "saved"
+       from "asked" where "preset" is not null group by "preset"`,
+    ).bind(since),
+    // Ratings of answers to suggested questions. A saved answer's ID names its
+    // question (packages/core/src/ask-ai/saved.ts).
+    env.DB.prepare(
+      `select "q"."prompt_id" as "preset", null as "saved",
+              sum("f"."rating" = 1) as "up", sum("f"."rating" = -1) as "down"
+       from "ai_feedback" "f" join "ai_message" "a" on "a"."id" = "f"."message_id"
+       join "ai_message" "q" on "q"."conversation_id" = "a"."conversation_id"
+         and "q"."seq" = "a"."seq" - 1
+       where "f"."created_at" >= ?1 and "q"."prompt_id" is not null group by "q"."prompt_id"
+       union all
+       select null, "saved_id", sum("rating" = 1), sum("rating" = -1)
+       from "ai_saved_feedback" where "created_at" >= ?1 group by "saved_id"`,
+    ).bind(since),
   ]);
 
-  const { total, ...totals } = sums.results[0] as UsageCounts & { readers: number; total: number };
-  const byDay = new Map(
-    (daily.results as AdminUsage["daily"]).map((row) => [row.day, row]),
-  );
+  const { total, ...people } = all.results[0] as Pick<
+    AdminUsage["totals"],
+    "readers" | "up" | "down"
+  > & { total: number };
+  const byDay = new Map((daily.results as AdminUsage["daily"]).map((row) => [row.day, row]));
+  const none = { questions: 0, typed: 0, suggested: 0, saved: 0, followups: 0 };
+  const byPreset = new Map<string, AdminUsage["presets"][number]>();
+  const preset = (id: string) => {
+    let row = byPreset.get(id);
+    if (!row) {
+      row = { id, label: presetById(id)?.label ?? id, suggested: 0, saved: 0, up: 0, down: 0 };
+      byPreset.set(id, row);
+    }
+    return row;
+  };
+  for (const { id, ...row } of presets.results as { id: string; suggested: number; saved: number }[])
+    Object.assign(preset(id), row);
+  const given = ratings.results as {
+    preset: string | null;
+    saved: string | null;
+    up: number;
+    down: number;
+  }[];
+  for (const row of given) {
+    const id = row.preset ?? parseSavedId(row.saved ?? "")?.preset;
+    if (!id) continue;
+    preset(id).up += row.up;
+    preset(id).down += row.down;
+  }
+
   const body: AdminUsage = {
     days,
-    totals,
+    totals: { ...(sums.results[0] as Omit<AdminUsage["totals"], keyof typeof people>), ...people },
     daily: Array.from({ length: days }, (_, i) => {
-      const day = utcDay(new Date(since + i * DAY));
-      return byDay.get(day) ?? { day, questions: 0, readers: 0 };
+      const date = utcDay(new Date(since + i * DAY));
+      return byDay.get(date) ?? { day: date, readers: 0, ...none };
     }),
+    presets: [...byPreset.values()].sort(
+      (a, b) => b.suggested + b.saved - a.suggested - a.saved || a.label.localeCompare(b.label),
+    ),
     users: rows.results as AdminUsage["users"],
     total,
     page,

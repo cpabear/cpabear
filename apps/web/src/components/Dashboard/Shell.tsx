@@ -17,7 +17,9 @@ import {
   Clapperboard,
   FlaskConical,
   History,
+  ListChecks,
   LogIn,
+  MessagesSquare,
   PawPrint,
   Shapes,
   UserRound,
@@ -42,6 +44,8 @@ export type DashboardPage =
   | "users"
   | "all-history"
   | "usage"
+  | "questions"
+  | "answers"
   | "figures"
   | "bears"
   | "videos"
@@ -53,6 +57,20 @@ const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserR
   { key: "users", label: "Users", to: "/admin", icon: Users, admin: true },
   { key: "all-history", label: "Readers' history", to: "/admin/history", icon: History, admin: true },
   { key: "usage", label: "Ask AI usage", to: "/admin/usage", icon: ChartColumn, admin: true },
+  {
+    key: "questions",
+    label: "Ask AI questions",
+    to: "/admin/questions",
+    icon: MessagesSquare,
+    admin: true,
+  },
+  {
+    key: "answers",
+    label: "Practice answers",
+    to: "/admin/answers",
+    icon: ListChecks,
+    admin: true,
+  },
   { key: "figures", label: "Figures", to: "/admin/figures", icon: Shapes, admin: true },
   { key: "bears", label: "Bears", to: "/admin/bears", icon: PawPrint, admin: true },
   { key: "videos", label: "Videos", to: "/admin/videos", icon: Clapperboard, admin: true },

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState, type ComponentType, type SVGProps } from "react";
 import { useColorMode } from "@docusaurus/theme-common";
+import useBrokenLinks from "@docusaurus/useBrokenLinks";
 import { usePluginData } from "@docusaurus/useGlobalData";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
@@ -83,6 +84,8 @@ export function SectionHeading({
   title: string;
   children?: React.ReactNode;
 }) {
+  // So that the build knows a link here, as from the changelog, is not broken.
+  useBrokenLinks().collectAnchor(id);
   return (
     <div className={styles.sectionHeading}>
       <h2 id={id} className={styles.sectionTitle}>

@@ -7,6 +7,7 @@ import { onLeaveToSignIn, reportWork } from "@site/src/components/AskAI/store";
 import { formatNumber, parseEntry, storeNumber } from "@cpabear/core/simulation/format";
 import { Rich } from "@site/src/components/Exam/simulation/RichText";
 import { WhyView } from "@site/src/components/Exam/simulation/Why";
+import { noteSimulation } from "@site/src/components/SiteData/collect";
 import {
   answerKey,
   cellAddress,
@@ -91,7 +92,9 @@ export default function Simulation({
 
   const check = () => {
     setChecked(true);
-    if (Object.keys(responses).length > 0) onResult?.(score);
+    if (Object.keys(responses).length === 0) return;
+    noteSimulation(id, responses, "study");
+    onResult?.(score);
   };
   const startOver = () => {
     setChecked(false);

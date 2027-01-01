@@ -1,7 +1,7 @@
 import React, { useState, type KeyboardEvent, type PointerEvent } from "react";
-import { type AdminUsage } from "@cpabear/core/account/protocol";
-import { plural, styles } from "./shared";
-import { Bone, rowsOf } from "./Skeletons";
+import type { AdminUsage, AskedCounts } from "@cpabear/core/account/protocol";
+import { plural, styles, Tabs } from "./shared";
+import { Bone, rowsOf, TabBones } from "./Skeletons";
 
 /** "Dec 24", for a UTC date such as 2026-12-24. */
 export const formatDay = (day: string): string =>
@@ -11,6 +11,9 @@ export const formatDay = (day: string): string =>
     timeZone: "UTC",
   });
 
+const split = (day: AskedCounts): string =>
+  `${pickedOf(day).toLocaleString()} suggested, ${day.typed.toLocaleString()} custom`;
+
 /** A round number at or a little over the largest count, for the top of the
  *  axis: 4, 5, 8, 10, 20, 40, 50, ... */
 function niceMax(max: number): number {
@@ -19,13 +22,30 @@ function niceMax(max: number): number {
   return [1, 2, 4, 5, 8, 10].map((n) => n * unit).find((n) => n >= max)!;
 }
 
+/** The questions a reader picked rather than typed: the suggested ones, and the
+ *  follow-ups offered under an answer. */
+export const pickedOf = ({ suggested, saved, followups }: AskedCounts): number =>
+  suggested + saved + followups;
+
+const SHOWN = [
+  { value: "all", label: "All" },
+  { value: "picked", label: "Suggested" },
+  { value: "typed", label: "Custom" },
+] as const;
+type Shown = (typeof SHOWN)[number]["value"];
+
 /**
- * The questions asked each day, as bars. Pointing at a day, or moving to it
- * with the arrow keys, shows its numbers over the chart, and the same numbers
- * are in a table under it.
+ * The questions asked each day, as bars: all of them, or only the suggested
+ * ones or the readers' own. Pointing at a day, or moving to it with the arrow
+ * keys, shows its numbers over the chart, and the same numbers are in a table
+ * under it.
  */
 export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): React.JSX.Element {
   const [picked, setPicked] = useState<number | null>(null);
+  const [shown, setShown] = useState<Shown>("all");
+  const countOf = (day: AskedCounts): number =>
+    shown === "all" ? day.questions : shown === "typed" ? day.typed : pickedOf(day);
+  // One scale for all three, so that they can be compared.
   const top = niceMax(Math.max(...daily.map((day) => day.questions)));
   const at = picked === null ? null : Math.min(picked, daily.length - 1);
   const day = at === null ? null : daily[at];
@@ -52,6 +72,7 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
   return (
     <figure className={styles.chart}>
       <figcaption className={styles.sectionTitle}>Questions each day</figcaption>
+      <Tabs label="Which questions" options={SHOWN} value={shown} onChange={setShown} />
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>{top.toLocaleString()}</span>
         <div
@@ -64,7 +85,7 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
           aria-valuenow={at ?? daily.length - 1}
           aria-valuetext={
             day
-              ? `${formatDay(day.day)}: ${plural(day.questions, "question")} from ${plural(day.readers, "reader")}`
+              ? `${formatDay(day.day)}: ${plural(countOf(day), "question")}, ${split(day)}`
               : undefined
           }
           onPointerMove={point}
@@ -74,12 +95,12 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
           onBlur={() => setPicked(null)}
           onKeyDown={move}
         >
-          {daily.map(({ day: key, questions }, i) => (
-            <span key={key} className={styles.chartDay} data-on={i === at ? "" : undefined}>
+          {daily.map((each, i) => (
+            <span key={each.day} className={styles.chartDay} data-on={i === at ? "" : undefined}>
               <span
                 className={styles.chartBar}
-                style={{ height: `${(questions / top) * 100}%` }}
-                data-none={questions === 0 ? "" : undefined}
+                style={{ height: `${(countOf(each) / top) * 100}%` }}
+                data-none={countOf(each) === 0 ? "" : undefined}
               />
             </span>
           ))}
@@ -87,13 +108,14 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <span
               className={styles.chartTip}
               style={{
-                left: `clamp(4.5rem, ${((at! + 0.5) / daily.length) * 100}%, calc(100% - 4.5rem))`,
+                left: `clamp(6rem, ${((at! + 0.5) / daily.length) * 100}%, calc(100% - 6rem))`,
               }}
               aria-hidden
             >
-              <strong>{plural(day.questions, "question")}</strong>
+              <strong>{plural(countOf(day), "question")}</strong>
               <span>
-                {formatDay(day.day)}, {plural(day.readers, "reader")}
+                {formatDay(day.day)}
+                {shown === "all" && day.questions > 0 ? `: ${split(day)}` : null}
               </span>
             </span>
           ) : null}
@@ -110,20 +132,22 @@ export default function DailyChart({ daily }: { daily: AdminUsage["daily"] }): R
             <thead>
               <tr>
                 <th scope="col">Day</th>
-                <th scope="col" className={styles.alignRight}>
-                  Questions
-                </th>
-                <th scope="col" className={styles.alignRight}>
-                  Readers
-                </th>
+                {["Suggested", "Custom", "All", "Readers"].map((label) => (
+                  <th key={label} scope="col" className={styles.alignRight}>
+                    {label}
+                  </th>
+                ))}
               </tr>
             </thead>
             <tbody>
               {[...daily].reverse().map((row) => (
                 <tr key={row.day}>
                   <td>{formatDay(row.day)}</td>
-                  <td className={styles.alignRight}>{row.questions.toLocaleString()}</td>
-                  <td className={styles.alignRight}>{row.readers.toLocaleString()}</td>
+                  {[pickedOf(row), row.typed, row.questions, row.readers].map((count, i) => (
+                    <td key={i} className={styles.alignRight}>
+                      {count.toLocaleString()}
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>
@@ -139,6 +163,7 @@ export function ChartBones(): React.JSX.Element {
   return (
     <div className={styles.chart}>
       <div className={styles.sectionTitle}>Questions each day</div>
+      <TabBones widths={["1.25rem", "4rem", "3.25rem"]} />
       <div className={styles.chartFrame}>
         <span className={styles.chartTop}>
           <Bone width="1.5rem" />

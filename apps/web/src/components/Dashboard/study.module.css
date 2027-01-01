@@ -1,0 +1,222 @@
+/* The admin pages about what readers ask Ask AI and how they answer the
+   practice questions (/admin/questions and /admin/answers), and the table of
+   suggested questions on /admin/usage, in the dashboard's look: words and faint
+   rules, with no boxes. */
+
+.block {
+  margin-bottom: 2.5rem;
+}
+
+.block :global(table) {
+  margin-top: 0.5rem;
+}
+
+/* A list of questions or answers. Each starts at the top of its row, since a
+   question runs to several lines. */
+.row {
+  align-items: start;
+}
+
+.row > :first-child {
+  padding-top: 0.15rem;
+}
+
+/* What a reader typed, whole, with its line breaks. */
+.asked {
+  color: var(--ifm-font-color-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.meta {
+  margin-top: 0.2rem;
+  row-gap: 0.15rem;
+}
+
+.meta a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--dash-field-hover);
+  text-underline-offset: 0.2em;
+}
+
+.meta a:hover {
+  color: var(--ifm-link-color);
+}
+
+.right {
+  color: var(--cpab-right);
+}
+
+.wrong {
+  color: var(--cpab-wrong);
+}
+
+.comment {
+  margin: 0.35rem 0 0;
+  color: var(--ifm-font-color-base);
+  font-size: 0.875rem;
+}
+
+/* The choice, in line with its label. */
+.picked {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.picked p {
+  margin: 0;
+}
+
+.answer {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+}
+
+.answer summary {
+  width: fit-content;
+  color: var(--ifm-link-color);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+.answerText {
+  max-width: 44rem;
+  padding: 0.75rem 0 0.5rem;
+}
+
+/* The question at the head of its own page. */
+.question {
+  max-width: 44rem;
+  margin: 0.75rem 0 2rem;
+}
+
+/* The questions' names in the table: the ID, the first words, the chapter. */
+.name {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 14rem;
+  max-width: 34rem;
+}
+
+.name > :first-child {
+  width: fit-content;
+  font-weight: 500;
+}
+
+.chapter {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+/* A question's choices, or a simulation's responses: the words, a bar for the
+   share, and the numbers. */
+.parts {
+  margin: 0.75rem 0 2.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.part {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) 11rem;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0.6rem 0;
+  font-size: 0.875rem;
+}
+
+.partLabel {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.partLabel p {
+  margin: 0;
+}
+
+.partMark {
+  flex: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  color: var(--cpab-right);
+  transform: translateY(0.125rem);
+}
+
+.bar {
+  display: block;
+  height: 0.5rem;
+  border-radius: 0 4px 4px 0;
+  background: var(--ifm-color-emphasis-400);
+}
+
+.bar[data-correct] {
+  background: var(--cpab-right-accent);
+}
+
+.partCount {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.partCount strong {
+  margin-right: 0.4rem;
+  color: var(--ifm-font-color-base);
+}
+
+.files {
+  margin-top: 3.5rem;
+}
+
+.files ul {
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.files li {
+  margin: 0 0 0.6rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+.files li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-right: 0.4rem;
+}
+
+.selects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 760px) {
+  .part {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .partLabel {
+    grid-column: 1 / -1;
+  }
+
+  .selects {
+    flex: 1 0 100%;
+  }
+
+  /* As wide as their words, on two rows where a phone needs them. */
+  .selects > * {
+    flex: 1 0 auto;
+  }
+}

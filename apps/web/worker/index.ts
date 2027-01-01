@@ -1,8 +1,10 @@
 import { API, type Status } from "@cpabear/core/ask-ai/protocol";
 import { DASHBOARD_API } from "@cpabear/core/account/protocol";
+import { STUDY_API } from "@cpabear/core/account/study";
 import { SITE_DATA_API } from "@cpabear/core/site-data/protocol";
 import { handleAccount } from "./account";
 import { handleAdminHistory, handleAdminUsage, handleAdminUsers } from "./admin";
+import { handleAdminStudy } from "./adminStudy";
 import { configuredProviders, currentUser, getAuth, signInReady } from "./auth";
 import { handleChat, isAvailable } from "./chat";
 import { emailConfigured } from "./email";
@@ -29,7 +31,8 @@ import { handleVideos } from "./videos";
 //   /api/history          the reader's reading and practice history
 //                         (worker/history.ts)
 //   /api/admin/*          the admin pages' readers, history, and Ask AI usage
-//                         (worker/admin.ts)
+//                         (worker/admin.ts), and what readers ask and how they
+//                         answer the practice questions (worker/adminStudy.ts)
 //   /api/admin/videos/*   the videos' review page, and /api/videos/*, where
 //                         the workflow that renders them uploads them
 //                         (worker/videos.ts)
@@ -93,6 +96,12 @@ export default {
       }
       if (pathname === DASHBOARD_API.adminUsage && request.method === "GET") {
         return await handleAdminUsage(request, env);
+      }
+      if (
+        (Object.values(STUDY_API) as string[]).includes(pathname) &&
+        request.method === "GET"
+      ) {
+        return await handleAdminStudy(request, env, pathname);
       }
       if (pathname.startsWith("/api/admin/videos") || pathname.startsWith("/api/videos/")) {
         return await handleVideos(request, env, pathname);

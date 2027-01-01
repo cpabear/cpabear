@@ -1,18 +1,28 @@
+import { presetById } from "@cpabear/core/ask-ai/presets";
 import {
+  ASK_WAYS,
   CHOICE_DAYS,
   CHOICE_REVISION,
   isStudyPage,
   KEEP_DAYS,
+  PLACES,
   SITE_DATA_API,
   SITE_DATA_LIMITS,
+  VIEWS,
   type AnswerEvent,
+  type AskEvent,
+  type Attempt,
+  type CardEvent,
   type ChoiceRequest,
   type PageEvent,
   type Purposes,
   type SettingsEvent,
+  type SimulationEvent,
   type SiteDataRequest,
   type SiteDataStatus,
+  type SiteEvent,
 } from "@cpabear/core/site-data/protocol";
+import { markResponses } from "@cpabear/core/simulation/responses";
 import { currentUser, signInReady, type SessionUser } from "./auth";
 import { loadQuestion, pageAtPath } from "./context";
 import type { Env } from "./env";
@@ -29,8 +39,8 @@ import { apiError, fromOwnSite, json } from "./http";
 // Where consent comes first, a batch counts only if the reader chose to allow
 // it: the Worker checks that itself, from the country Cloudflare gives the
 // request. The country and the address are used for that and for the rate
-// limit, and never kept. A page must be in the build, and so must a question,
-// whose answer the Worker grades.
+// limit, and never kept. A page must be in the build, and so must a question or a
+// flashcard. The Worker grades the answers itself.
 //
 // Nothing is kept unless the SITE_DATA variable is on. Only production has it,
 // so previews, which share production's database, add nothing to it.
@@ -137,14 +147,83 @@ async function readPage(env: Env, { subject, data }: PageEvent): Promise<Row | n
   };
 }
 
+/** More tries at one question than anyone makes on one visit. */
+const TRIES_MAX = 1_000;
+
+/** What an answer comes with, or null when it is not valid. */
+function readAttempt(data: Attempt): Attempt | null {
+  const attempt = whole(data?.attempt, 1, TRIES_MAX);
+  const { place, view } = data ?? {};
+  if (attempt === null || !PLACES.includes(place) || !VIEWS.includes(view)) return null;
+  const seconds = whole(data.seconds, 0, SITE_DATA_LIMITS.seconds);
+  return { attempt, place, view, ...(seconds === null ? {} : { seconds }) };
+}
+
 async function readAnswer(env: Env, { subject, data }: AnswerEvent): Promise<Row | null> {
-  if (typeof subject !== "string") return null;
+  const attempt = readAttempt(data);
+  if (typeof subject !== "string" || !attempt) return null;
   const question = await loadQuestion(env, subject);
   if (question?.kind !== "multiple-choice") return null;
   const choice = whole(data?.choice, 0, question.choices.length - 1);
   if (choice === null) return null;
   const right = Boolean(question.choices[choice].correct);
-  return { kind: "answer", subject, data: { choice, right } };
+  return { kind: "answer", subject, data: { choice, right, ...attempt } };
+}
+
+/** A response is a number, or which option (simulation/responses.ts). */
+const RESPONSE_ID = /^[\w.-]{1,100}$/;
+const RESPONSE = new RegExp(`^(?:original|delete|-?[\\d.e+-]{1,${SITE_DATA_LIMITS.response}})$`);
+
+async function readSimulation(
+  env: Env,
+  { subject, data }: SimulationEvent,
+): Promise<Row | null> {
+  const attempt = readAttempt(data);
+  if (typeof subject !== "string" || !attempt) return null;
+  if (!data.responses || typeof data.responses !== "object") return null;
+  const question = await loadQuestion(env, subject);
+  if (question?.kind !== "simulation") return null;
+  const responses = Object.fromEntries(
+    Object.entries(data.responses)
+      .filter(
+        ([id, response]) =>
+          RESPONSE_ID.test(id) && typeof response === "string" && RESPONSE.test(response),
+      )
+      .slice(0, SITE_DATA_LIMITS.responses),
+  );
+  if (Object.keys(responses).length === 0) return null;
+  const marks = markResponses(question.task, responses).flat();
+  return {
+    kind: "simulation",
+    subject,
+    data: {
+      right: marks.filter(Boolean).length,
+      total: marks.length,
+      // 1 for each response that is right and 0 for each that is not, in the
+      // order of the answer key.
+      marks: marks.map(Number).join(""),
+      responses,
+      ...attempt,
+    },
+  };
+}
+
+async function readCard(env: Env, { subject, data }: CardEvent): Promise<Row | null> {
+  const seconds = whole(data?.seconds, 0, SITE_DATA_LIMITS.seconds);
+  if (seconds === null || typeof subject !== "string") return null;
+  const question = await loadQuestion(env, subject);
+  return question?.kind === "flashcard" ? { kind: "card", subject, data: { seconds } } : null;
+}
+
+async function readAsk(env: Env, { subject, data }: AskEvent): Promise<Row | null> {
+  const how = data?.how;
+  if (typeof subject !== "string" || subject.length > 300 || !ASK_WAYS.includes(how)) return null;
+  const known =
+    isStudyPage(subject) || (await pageAtPath(env, subject)) || (await loadQuestion(env, subject));
+  if (!known) return null;
+  if (how !== "saved" && how !== "suggested") return { kind: "ask", subject, data: { how } };
+  const preset = presetById(data.preset)?.id;
+  return preset ? { kind: "ask", subject, data: { how, preset } } : null;
 }
 
 function readSettings({ data }: SettingsEvent): Row | null {
@@ -168,12 +247,18 @@ function readSettings({ data }: SettingsEvent): Row | null {
 }
 
 async function readEvent(env: Env, value: unknown): Promise<Row | null> {
-  const event = (value ?? {}) as PageEvent | AnswerEvent | SettingsEvent;
+  const event = (value ?? {}) as SiteEvent;
   switch (event.kind) {
     case "page":
       return readPage(env, event);
     case "answer":
       return readAnswer(env, event);
+    case "simulation":
+      return readSimulation(env, event);
+    case "card":
+      return readCard(env, event);
+    case "ask":
+      return readAsk(env, event);
     case "settings":
       return readSettings(event);
     default:

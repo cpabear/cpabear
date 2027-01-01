@@ -99,7 +99,7 @@ export default function MultipleChoice({
     if (submitted) return;
     setSelected(index);
     setSubmitted(true);
-    if (id) noteAnswer(id, index);
+    if (id) noteAnswer(id, index, "study");
     onAnswer?.(Boolean(options[index].correct));
   };
 

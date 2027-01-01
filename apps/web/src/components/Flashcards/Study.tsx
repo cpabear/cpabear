@@ -20,6 +20,7 @@ import Outline from "./Outline";
 import Scrubber from "./Scrubber";
 import { pageBottom } from "@site/src/components/AskAI/sheet";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
+import { noteCard } from "@site/src/components/SiteData/collect";
 import { number } from "@cpabear/core/picks";
 import type { StudyCard } from "@cpabear/core/flashcards/session";
 import { useAskAi, useKeptTurned } from "./useAskAi";
@@ -151,6 +152,19 @@ function useSides(order: StudyCard[], index: number) {
   return { sides: chapters.peek(card.chapter.uid)?.[card.id], failed };
 }
 
+/** Notes each card the reader turns over, and how long its front was up. */
+function useNoted(card: StudyCard, revealed: boolean): void {
+  /** When the front came up, or null while the back is. */
+  const front = useRef<{ card: string; since: number } | null>(null);
+  useEffect(() => {
+    if (!revealed) front.current = { card: card.key, since: performance.now() };
+    else if (front.current?.card === card.key) {
+      noteCard(card.key, performance.now() - front.current.since);
+      front.current = null;
+    }
+  }, [card.key, revealed]);
+}
+
 export default function Study({
   order,
   index,
@@ -164,6 +178,7 @@ export default function Study({
   const { sides, failed } = useSides(order, index);
   const [revealed, turn] = useTurned(card);
   useAskAi(card, revealed);
+  useNoted(card, revealed);
   const [sidebar, toggleSidebar] = useSidebar();
   const [sheetOpen, setSheetOpen] = useState(false);
   const previousUrl = index > 0 ? urlOf(order[index - 1]) : null;

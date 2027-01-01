@@ -6,11 +6,11 @@ wrapperClassName: mdx-wrapper legal-page
 
 # Privacy Policy
 
-Last updated: December 26, 2026
+Last updated: January 1, 2027
 
 This policy covers cpabear.com and the services behind it, such as accounts and Ask AI. "We" is CPA Bear, the project that runs the site. The short version:
 
-- **You can use the book without an account.** We still collect a little data about how you use the site, but not your name or email address. In the European Economic Area and the United Kingdom, we ask you first. Anywhere, you can turn it off in <button type="button" data-privacy-choices="">Privacy choices</button>.
+- **You can use the book without an account.** We still collect data about how you use the site, but not your name or email address. In the European Economic Area and the United Kingdom, we ask you first. Anywhere, you can turn it off in <button type="button" data-privacy-choices="">Privacy choices</button>.
 - **With an account, we save your study data:** the chapters you open, how your practice goes, and what you ask Ask AI.
 - **We use this data to run CPA Bear, to improve it, and for research** on how people study for the CPA exam. What we publish never identifies you.
 - **With an account, you are in control.** You can pause or clear your history, and delete your account and everything tied to it, from your [account page](/account).
@@ -22,11 +22,13 @@ This policy covers cpabear.com and the services behind it, such as accounts and 
 Whether or not you have an account, we collect:
 
 - the textbook, practice, and flashcard pages you open, and how long you use them;
-- your first answer to each multiple-choice question during a visit, and whether it is right;
+- your answers to multiple-choice questions and simulations: what you chose or entered each time you answer, whether it is right, how many times you have tried the question during the visit, and, in the exam view, how long it was on your screen;
+- the flashcards you turn over, and how long you looked at each one first;
+- how you use Ask AI: when you ask something, whether you picked a suggested question or typed your own, and which page or question it was about, but not what you typed;
 - how you set up the site: the text size, light or dark mode, the width of your window, and whether you open the Ask AI panel, which side it is on, and how wide you make it;
 - whether you are on a phone, a tablet, or a computer.
 
-We use this data to improve CPA Bear and for research. For example, if most people make the Ask AI panel wider, we can change the width it starts with.
+We use this data to improve CPA Bear and for research. For example, if many people pick the same wrong answer to a question, we can explain that point better, and if most people make the Ask AI panel wider, we can change the width it starts with.
 
 If you are signed in, we keep this data with your account. If you are not, it does not include your name or email address, which we do not have, and nothing in it ties one visit to the next. Either way, we do not keep your IP address or your country with it.
 
@@ -52,7 +54,7 @@ Like any website, ours receives your IP address and browser type with each reque
 
 While you are signed in, we save:
 
-- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, how many you got right, and the question you were last on, so you can go back to it. Your history does not hold which choice you picked on each question.
+- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, how many you got right, and the question you were last on, so you can go back to it. Your history does not hold which choice you picked on each question. The data about how you use the site, above, does.
 - **Your Ask AI chats.** Your questions, the answers, and what came with each question so that Ask AI could answer it: the page, section, practice questions, or flashcard on your screen, and the choice you picked or the responses you entered. We also save which AI model answered, how long it took, and how much text it read and wrote.
 - **Your ratings** of answers, with any reason or comment you add.
 - **How many questions you ask each day,** for the daily limit.
@@ -66,7 +68,7 @@ Nothing on CPA Bear costs money today, so we collect no payment details. If we a
 ## What we use it for
 
 - **To run CPA Bear:** to sign you in, show your history, answer your questions, keep to the daily limit, send the emails you ask for (to verify your address or reset your password), and keep the site secure.
-- **To improve CPA Bear:** to find chapters and questions that confuse people, correct mistakes, improve Ask AI's answers, choose better settings to start with, and decide what to write or build next. People who work on CPA Bear may read chats, ratings, and history to do this.
+- **To improve CPA Bear:** to find chapters and questions that confuse people, correct mistakes, improve Ask AI's answers, choose better settings to start with, and decide what to write or build next. People who work on CPA Bear may read chats, ratings, history, and answers to practice questions to do this.
 - **For research:** to study how people prepare for the CPA exam, how well the practice questions work, and how an AI assistant helps or does not help. We may publish what we learn.
 
 These rules hold for research:
