@@ -942,7 +942,7 @@ Bear City's General Fund pays for and uses city hall, its water utility enterpri
 - [o] In the enterprise fund and the pension trust fund
   > Proprietary and fiduciary fund statements report the capital assets each fund holds, with depreciation. City hall appears only in the government-wide statements.
 
-Capital assets are reported in the government-wide statements and in the proprietary and fiduciary fund statements, which use the economic resources measurement focus. Governmental funds focus on current financial resources, so they report capital outlay as expenditures and report no capital assets. City hall is therefore reported only among governmental activities' capital assets in the government-wide statements, while the treatment plant and the pension office building also appear in their funds' statements.
+Capital assets are reported in the government-wide statements and in the proprietary and fiduciary fund statements, which use the economic resources measurement focus. Governmental funds focus on current financial resources, so they report capital outlay as expenditures and report no capital assets. City hall is therefore reported only among governmental activities' capital assets in the government-wide statements. The treatment plant is in those statements too, and in the enterprise fund's. The pension office building is in the pension trust fund's statements alone, because the government-wide statements leave fiduciary funds out.
 
 ```drawing
 id: FIG-BAR-01074
