@@ -8,12 +8,11 @@
    layout for a phone, and what a chapter's own rules would change.
 
    A drawing is laid out in pixels of a slide, whose labels are 36 of them
-   tall. --u is how large such a pixel is here. A wide drawing fills the
-   column, which makes its labels about as large as the text beside them: 16px
-   in the 748px of a small laptop's column, and 19px at most beside text of
-   18px. In a narrower column, where a drawing has less around its words, they
-   are at most 16px (--largest): Inter's letters at that size are as tall as
-   the text's at 18px. All of it grows and shrinks with the reader's text
+   tall. --u is how large such a pixel is here: as large as the column allows,
+   up to where the labels are 16px (--largest) beside text of 18px, since
+   Inter's letters at that size are as tall as the text's. A wide drawing gets
+   there in a column of 747px, such as a small laptop's, and keeps that width
+   in a wider one. All of it grows and shrinks with the reader's text
    size. --u is made of rem and of the column's width, never em, so it is the
    same length in every part of a drawing. */
 
@@ -77,7 +76,7 @@
 
 .cpab-drawing :is(.drawn, figcaption) {
   --wide: 1680;
-  --largest: 0.0293; /* of the text beside it, for a pixel: labels of 19px */
+  --largest: 0.0247; /* of the text beside it, for a pixel: labels of 16px */
   --u: min(
     var(--cpab-text-base) * var(--cpab-text-scale) * var(--largest),
     100cqw / var(--wide)
@@ -96,7 +95,6 @@
 
 .cpab-drawing .drawn.phone {
   --wide: 760;
-  --largest: 0.0247; /* labels of 16px */
 }
 
 /* The phone's layout in a column between a phone's and a wide one, such as a
