@@ -47,6 +47,15 @@ In 2026, Pat, age 52, withdraws \$40,000 from a traditional IRA funded only with
 
 Pat has no basis in the IRA, so the full \$40,000 is ordinary income. Because Pat is under 59½, the 10% additional tax applies unless an exception covers the withdrawal. The education exception covers the \$15,000 Pat spends on the daughter's qualified expenses in the same year, so the additional tax is 10% × \$25,000 = \$2,500.
 
+```drawing
+id: FIG-TCP-00949
+# All of it is income, but only the car bears the extra 10%
+text: A bar. Withdrawn and taxed: $40,000: $15,000 (college costs: no additional tax) and $25,000 (the car: 10%, or $2,500).
+stack max=40000 Withdrawn and taxed: $40,000
+- gray 15000 $15,000 ;; College costs: // no additional tax
+- green 25000 $25,000 ;; The car: 10%, or $2,500
+```
+
 </MultipleChoice>
 
 ### Roth IRA {/* #roth-ira */}
@@ -107,6 +116,18 @@ Riley, age 50, has two traditional IRAs: one of \$30,000, made up of \$20,000 of
 
 The pro rata rule combines all of Riley's traditional IRAs. The total is the year-end value of the IRA Riley still holds, \$70,000, plus the \$30,000 converted, or \$100,000, and Riley's basis is \$20,000. So 20% of the conversion, \$6,000, is a tax-free return of basis, and \$24,000 is ordinary income. A conversion does not bear the 10% additional tax. The other \$14,000 of basis stays with the rollover IRA, tracked on Form 8606.
 
+```drawing
+id: FIG-TCP-00950
+# A fifth of all the IRAs is basis, so a fifth is not taxed
+text: Bars to compare. Riley's traditional IRAs together: $100,000: $20,000 (basis) and $80,000 (never taxed yet). The conversion: $30,000: $6,000 (basis) and $24,000 (taxable).
+stack max=100000 Riley's traditional IRAs together: $100,000
+- green 20000 $20,000 ;; Basis
+- gray 80000 $80,000 ;; Never taxed yet
+stack max=30000 The conversion: $30,000
+- green 6000 $6,000 ;; Basis
+- gray 24000 $24,000 ;; Taxable
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00178">
@@ -123,6 +144,17 @@ Blake, age 45, made his first Roth IRA contribution in 2015 and has contributed 
   > This taxes the converted money a second time. Blake included the \$40,000 in income when he converted it, so withdrawing it is not taxable.
 
 Roth IRA withdrawals come out in order: regular contributions, then conversions (oldest first), then earnings. Blake's first \$10,000 is his contributions, tax-free and free of the additional tax. The other \$20,000 comes from the 2024 conversion. It was taxed when converted, so it is not income now, but its five-year period runs from January 1, 2024, through December 31, 2028, and Blake is under 59½, so the 10% additional tax applies: 10% × \$20,000 = \$2,000. The account's \$12,000 of earnings stays in the account.
+
+```drawing
+id: FIG-TCP-00951
+# The withdrawal reaches into the 2024 conversion
+text: A bar. Blake's Roth IRA, in the order it comes out: $10,000 (contributions: free), $20,000 (conversion: no income tax, but 10%), $20,000 (conversion: stays in) and $12,000 (earnings: stay in).
+stack max=62000 Blake's Roth IRA, in the order it comes out
+- gray 10000 $10,000 ;; Contributions: // free
+- green 20000 $20,000 ;; Conversion: // no income tax, but 10%
+- (hatch) 20000 $20,000 ;; Conversion: // stays in
+- (hatch) 12000 $12,000 ;; Earnings: // stay in
+```
 
 </MultipleChoice>
 
@@ -152,6 +184,16 @@ Jamie was born in 1951. She left Bear Co. in 2015 and now works full time for Po
 
 Jamie, born in 1951, has an applicable age of 73, which she reached in 2024, so RMDs from her traditional accounts began then. Two exceptions apply to her other accounts. Roth IRAs and, since 2024, Roth accounts in employer plans have no lifetime RMDs. And an employee who is not a 5% owner can delay RMDs from the current employer's plan until retiring. That delay does not reach the Bear Co. plan, so Jamie must take a 2026 RMD from it, based on its balance at the end of 2025.
 
+```drawing
+id: FIG-TCP-00952
+# Only a former employer's traditional account has an RMD
+text: Questions in order. Is it a traditional account? If no: No RMD: either Roth account. Has Jamie left that employer? If no: Can wait: Polar's 401(k). At the end: Bear's traditional 401(k).
+fork
+- Is it a traditional account? | No > No RMD: either Roth account
+- Has Jamie left that employer? | No > Can wait: Polar's 401(k)
+- (end) Bear's traditional 401(k)
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00180">
@@ -168,6 +210,17 @@ Morgan's account in Polar Co.'s 401(k) plan has a balance of \$90,000, of which 
   > This adds the IRA to the vested 401(k) balance before halving. IRAs cannot make loans, and the plan's limit looks only at the vested plan balance.
 
 A 401(k) plan may lend a participant up to the lesser of \$50,000 or the greater of half the vested balance or \$10,000. Morgan's vested balance is \$90,000 - \$20,000 = \$70,000, and half of it, \$35,000, is more than \$10,000 and less than \$50,000. The IRA does not count: an IRA cannot lend to its owner, and its balance does not raise the plan's limit.
+
+```drawing
+id: FIG-TCP-00953
+# Only half of the vested balance can be borrowed
+text: A bar. Morgan's 401(k): $90,000: $35,000 (the most Morgan can borrow), $35,000 (the other vested half) and $20,000 (not vested). The $35,000 is also under the $50,000 cap.
+stack max=90000 Morgan's 401(k): $90,000
+- green 35000 $35,000 ;; The most Morgan can borrow
+- gray 35000 $35,000 ;; The other vested half
+- (hatch) 20000 $20,000 ;; Not vested
+small The $35,000 is also under the $50,000 cap.
+```
 
 </MultipleChoice>
 
@@ -195,6 +248,19 @@ Casey, age 52, leaves Polar Co. in 2026 and asks its 401(k) plan to pay out his 
   > This treats only a direct rollover as tax-free. A distribution paid to the employee is also tax-free to the extent it is deposited in an IRA within 60 days.
 
 The plan withholds 20% of a distribution paid to the employee, but the whole \$100,000 is distributed. Casey deposited \$90,000 in an IRA within 60 days, so only \$10,000 is taxable. Casey left Polar at 52, before the year he turns 55, so the 10% additional tax applies: \$1,000. The \$20,000 withheld is credited against his 2026 tax. A direct rollover would have avoided both the withholding and the tax.
+
+```drawing
+id: FIG-TCP-00954
+# Casey is taxed on what did not reach the IRA
+text: Bars to compare. Distributed: $100,000: $80,000 (sent to Casey) and $20,000 (withheld). Put in an IRA within 60 days: $90,000: $80,000 (the check), $10,000 (savings) and $10,000 (taxable: not put in).
+stack max=100000 Distributed: $100,000
+- gray 80000 $80,000 ;; Sent to Casey
+- (hatch) 20000 $20,000 ;; Withheld
+stack max=100000 Put in an IRA within 60 days: $90,000
+- gray 80000 $80,000 ;; The check
+- gray 10000 $10,000 ;; Savings
+- green 10000 $10,000 ;; Taxable: // not put in
+```
 
 </MultipleChoice>
 
@@ -247,6 +313,16 @@ Several years ago, Taylor paid \$60,000 for a nonqualified deferred annuity, bou
   > The contract holds \$40,000 of earnings, which come out first, so all \$30,000 is ordinary income and bears the 10% additional tax.
 
 Before annuitization, withdrawals from a nonqualified annuity come out of earnings first. Taylor's contract holds \$100,000 - \$60,000 = \$40,000 of earnings, more than the \$30,000 withdrawn, so all of the withdrawal is ordinary income. Because Taylor is under 59½, the 10% additional tax applies to the taxable part: \$3,000. The other \$10,000 of earnings and the \$60,000 investment stay in the contract, still tax-deferred.
+
+```drawing
+id: FIG-TCP-00955
+# The withdrawal is all earnings, because earnings come first
+text: A bar. Taylor's annuity: $100,000: $30,000 (withdrawn: all taxable), $10,000 (earnings left) and $60,000 (what Taylor paid in).
+stack max=100000 Taylor's annuity: $100,000
+- green 30000 $30,000 ;; Withdrawn: all taxable
+- gray 10000 $10,000 ;; Earnings // left
+- dark 60000 $60,000 ;; What Taylor paid in
+```
 
 </MultipleChoice>
 
@@ -316,6 +392,21 @@ Bear Co. has 20 employees and sponsors a SIMPLE IRA plan. For 2026 it has chosen
 
 Under the matching option, Bear matches each employee's deferrals dollar for dollar up to 3% of that employee's compensation. Pat deferred \$6,000, more than 3% of \$70,000 (\$2,100), so her match is \$2,100. Quinn deferred nothing, so he receives no match. Had Bear chosen the 2% nonelective contribution instead, it would have contributed \$1,400 for Pat and \$800 for Quinn, \$2,200 in all, because that contribution goes to every eligible employee.
 
+```drawing
+id: FIG-TCP-00956
+# The match rewards deferring, and the 2% goes to everyone
+text: A table. Pat, who defers $6,000, 3% match: $2,100; 2% for everyone: $1,400. Quinn, who defers nothing, 3% match: 0; 2% for everyone: 800. Total, 3% match: $2,100; 2% for everyone: $2,200.
+table Bear contributes | 3% match | 2% for everyone
+- Pat, who defers $6,000 | $2,100 | $1,400
+- Quinn, who defers nothing | __0__ | 800
+- (total) Total | $2,100 | $2,200
+[phone]
+table Bear pays | 3% match | 2% for all
+- Pat | $2,100 | $1,400
+- Quinn | __0__ | 800
+- (total) Total | $2,100 | $2,200
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00186">
@@ -332,6 +423,18 @@ Lee, age 56, began participating in Kodiak Corp.'s SIMPLE IRA plan in September 
   > Lee withdrew within 2 years of first participating and is under 59½, so the additional tax is 25% of \$12,000.
 
 Lee first participated in September 2025 and withdrew in June 2026, within the 2-year period, and is under 59½ with no exception that applies. The additional tax is therefore 25% rather than 10%: 25% × \$12,000 = \$3,000. The exception for leaving a job at 55 or later does not help, because it applies only to employer plans, not to IRAs, SIMPLE IRAs included. The \$12,000 is also ordinary income.
+
+```drawing
+id: FIG-TCP-00957
+# Lee withdraws while the rate is still 25%
+text: A timeline. September 2025: Lee joins the plan. June 2026: $12,000 withdrawn. September 2027: Two years are up. A period: Additional tax of 25%. A period: Then 10%.
+timeline 0..34
+- 2 w=420 September 2025 ;; Lee joins the plan
+- 11 w=420 June 2026 ;; $12,000 withdrawn
+- 26 w=420 September 2027 ;; Two years are up
+- span green 2..26 Additional tax of 25%
+- span gray 26..34 Then 10%
+```
 
 </MultipleChoice>
 
@@ -389,6 +492,17 @@ Riley, a Panda Industries employee, can put \$10,000 of salary into either a tra
   > This leaves out the tax at withdrawal. Traditional 401(k) distributions are ordinary income.
 
 The traditional 401(k) invests the full \$10,000, which grows to \$25,000; after 32% tax at withdrawal, Riley keeps \$17,000. The Roth 401(k) invests \$7,800 after 22% tax, which grows to \$19,500 and comes out tax-free. Because Riley's rate is expected to rise, the Roth leaves \$2,500 more after tax: a pretax account wins only when the rate at withdrawal is lower than the rate today.
+
+```drawing
+id: FIG-TCP-00958
+# With a higher rate later, the Roth leaves more
+text: Bars to compare. Traditional: $10,000 grows to $25,000: $17,000 (kept) and $8,000 (tax at 32%). Roth: $7,800 grows to $19,500: $19,500 (kept, with the tax paid at the start).
+stack max=25000 Traditional: $10,000 grows to $25,000
+- gray 17000 $17,000 ;; Kept
+- (hatch) 8000 $8,000 ;; Tax at 32%
+stack max=25000 Roth: $7,800 grows to $19,500
+- green 19500 $19,500 ;; Kept, with the tax paid at the start
+```
 
 </MultipleChoice>
 
@@ -455,6 +569,23 @@ Kai is in the 24% federal bracket and is not subject to the net investment incom
   > Kai's state taxes this interest: 3.9% × (1 - 0.06) = 3.67%. It would yield 3.90% only if it were exempt from state tax too.
 
 After-tax yields: the Treasury note 5.0% × 0.76 = 3.80%; the corporate bond 5.3% × 0.70 = 3.71%; the out-of-state municipal bond 3.9% × 0.94 = 3.67%; and the in-state municipal bond 3.60%. The Treasury note wins because its higher yield bears only the federal tax. Treating Treasury interest as taxable by the state (3.50%) would wrongly favor the corporate bond, and treating all municipal interest as tax-free would wrongly favor the out-of-state bond.
+
+```drawing
+id: FIG-TCP-00959
+# Free of state tax, the Treasury note keeps the most
+text: A table. U.S. Treasury, Yield: 5.0%; Federal, 24%: Taxed; After tax: 3.80%. Corporate, Yield: 5.3%; Federal, 24%: Taxed; State, 6%: Taxed; After tax: 3.71%. Other state's municipal, Yield: 3.9%; State, 6%: Taxed; After tax: 3.67%. Own state's municipal, Yield: 3.6%; After tax: 3.60%.
+table Bond | Yield | Federal, 24% | State, 6% | After tax
+- U.S. Treasury | 5.0% | Taxed | | __3.80%__
+- Corporate | 5.3% | Taxed | Taxed | 3.71%
+- Other state's municipal | 3.9% | | Taxed | 3.67%
+- Own state's municipal | 3.6% | | | 3.60%
+[phone]
+table Bond | Yield | After tax
+- U.S. Treasury | 5.0% | __3.80%__
+- Corporate | 5.3% | 3.71%
+- Other state's | 3.9% | 3.67%
+- Own state's | 3.6% | 3.60%
+```
 
 </MultipleChoice>
 
@@ -561,6 +692,16 @@ In 2026, Harper withdraws \$26,000 from a 529 plan she owns for her son and uses
 
 Starting in 2026, a 529 plan can pay up to \$20,000 a year of K-12 expenses tax-free, up from \$10,000. Harper withdrew \$6,000 more than that, and every distribution carries the account's mix of contributions and earnings: \$40,000 ÷ \$100,000 = 40% earnings. So \$2,400 of the excess is ordinary income, which also bears the \$240 additional tax, and the other \$3,600 is a tax-free return of contributions.
 
+```drawing
+id: FIG-TCP-00960
+# Past the $20,000 limit, only the earnings are taxed
+text: A bar. Harper's withdrawal: $26,000: $20,000 (the 2026 limit for K-12: tax-free), $3,600 (60%: paid in) and $2,400 (40%: earnings).
+stack max=26000 Harper's withdrawal: $26,000
+- gray 20000 $20,000 ;; The 2026 limit for K-12: tax-free
+- gray 3600 $3,600 ;; 60%: paid in
+- green 2400 $2,400 ;; 40%: // earnings
+```
+
 </MultipleChoice>
 
 ### Trump Accounts {/* #trump-accounts */}
@@ -592,6 +733,18 @@ Robin's daughter, a U.S. citizen born in 2025, has a Trump account. In 2027, the
   > This treats the \$5,000 limit as applying to each contributor. It is a single limit for the account each year.
 
 A Trump account can receive \$5,000 of contributions a year (indexed only after 2027) from all sources combined, except rollovers, qualified general contributions from governments and charities, and the Treasury's pilot contribution. The employer's \$2,500 and Robin's \$1,000 count, so the grandparents can add \$5,000 - \$3,500 = \$1,500. The employer's \$2,500 is excluded from Robin's income, and the grandparents' and Robin's contributions are basis in the account.
+
+```drawing
+id: FIG-TCP-00961
+# The Treasury's $1,000 takes up no room
+text: Bars to compare. The 2027 limit: $5,000: $2,500 (Bear Co.), $1,000 (Robin) and $1,500 (left for the grandparents). Outside the limit: $1,000 (the Treasury).
+stack max=5000 The 2027 limit: $5,000
+- gray 2500 $2,500 ;; Bear Co.
+- gray 1000 $1,000 ;; Robin
+- green 1500 $1,500 ;; Left for the grandparents
+stack max=5000 Outside the limit
+- (hatch) 1000 $1,000 ;; The Treasury
+```
 
 </MultipleChoice>
 
@@ -637,6 +790,16 @@ In 2026, Morgan's son is a full-time, first-year student at Polar University. Hi
   > This counts all of the costs. The scholarship and the expenses used for the credit must both come out.
 
 The 529 plan can pay tuition, fees, and room and board for a student enrolled at least half-time: \$18,000 here. The \$5,000 scholarship covers part of the tuition, and the full AOTC needs \$4,000 of tuition paid with other money, so neither can also support a tax-free 529 distribution. That leaves \$18,000 - \$5,000 - \$4,000 = \$9,000: the last \$3,000 of tuition and the \$6,000 of room and board.
+
+```drawing
+id: FIG-TCP-00962
+# Each dollar of cost gets one tax break
+text: A bar. Tuition, fees, room, and board: $18,000: $5,000 (scholarship), $4,000 (tax credit) and $9,000 (the 529 plan: $3,000 of tuition and $6,000 of room and board).
+stack max=18000 Tuition, fees, room, and board: $18,000
+- gray 5000 $5,000 ;; Scholarship
+- dark 4000 $4,000 ;; Tax credit
+- green 9000 $9,000 ;; The 529 plan: $3,000 of tuition // and $6,000 of room and board
+```
 
 </MultipleChoice>
 
@@ -690,6 +853,16 @@ Dana, a degree candidate at Polar University, receives a \$20,000 scholarship fo
 
 A qualified scholarship is excluded from a degree candidate's income only to the extent it pays tuition, required fees, and required books, supplies, and equipment: \$13,000 here. The \$7,000 for room and board is taxable, and so is the \$5,000 stipend, because it pays for services the university requires. Dana includes \$12,000 in gross income.
 
+```drawing
+id: FIG-TCP-00963
+# Room, board, and pay for work are income
+text: A bar. From the university: $25,000: $13,000 (tuition, fees, and books: tax-free), $7,000 (room and board) and $5,000 (teaching stipend).
+stack max=25000 From the university: $25,000
+- gray 13000 $13,000 ;; Tuition, fees, and books: tax-free
+- green 7000 $7,000 ;; Room and board
+- green 5000 $5,000 ;; Teaching stipend
+```
+
 </MultipleChoice>
 
 ### U.S. Savings Bonds for Education {/* #us-savings-bonds-for-education */}
@@ -720,6 +893,18 @@ In 2026, Alex redeems Series EE savings bonds, bought in Alex's own name at age 
   > This treats the exclusion as all or nothing. When the proceeds exceed the qualified expenses, a proportional part of the interest is still excluded.
 
 Qualified expenses for the savings bond exclusion are tuition and required fees, \$9,000, reduced by the \$4,000 used to figure the AOTC, which leaves \$5,000. Room and board does not count. Because the \$10,000 of proceeds exceeds \$5,000, the excluded interest is \$4,000 × \$5,000 ÷ \$10,000 = \$2,000, and the other \$2,000 is taxable. Alex meets the other requirements: Alex was over 24 when the bonds were issued, holds them in Alex's own name, and has modified AGI below the phase-out range.
+
+```drawing
+id: FIG-TCP-00964
+# Half the proceeds are covered, so half the interest is free
+text: Bars to compare. Tuition and fees: $9,000: $4,000 (used for the credit) and $5,000 (left for the bonds). Bond proceeds: $10,000: $5,000 (covered: $2,000 of interest excluded) and $5,000 (not covered: $2,000 taxable).
+stack max=10000 Tuition and fees: $9,000
+- (hatch) 4000 $4,000 ;; Used for the credit
+- green 5000 $5,000 ;; Left for the bonds
+stack max=10000 Bond proceeds: $10,000
+- green 5000 $5,000 ;; Covered: $2,000 of interest excluded
+- gray 5000 $5,000 ;; Not covered: $2,000 taxable
+```
 
 </MultipleChoice>
 
@@ -761,6 +946,18 @@ Twenty years ago, Lee bought a whole life policy on Lee's own life. The policy i
 
 For a life insurance policy that is not a modified endowment contract, a cash withdrawal is a return of the owner's investment until the premiums paid are recovered. Lee's \$50,000 withdrawal returns all \$45,000 of basis tax-free, and the other \$5,000 is ordinary income. Had the policy been a MEC, the first \$35,000 (the cash value above basis) would have been taxable, along with a 10% additional tax if Lee were under 59½.
 
+```drawing
+id: FIG-TCP-00965
+# Lee's own premiums come out first
+text: Bars to compare. Lee's withdrawal: $50,000: $45,000 (premiums paid: tax-free) and $5,000 (gain: taxed). If the policy were a MEC: $35,000 (gain first: taxed) and $15,000 (premiums).
+stack max=50000 Lee's withdrawal: $50,000
+- green 45000 $45,000 ;; Premiums paid: tax-free
+- gray 5000 $5,000 ;; Gain: taxed
+stack max=50000 If the policy were a MEC
+- gray 35000 $35,000 ;; Gain first: taxed
+- green 15000 $15,000 ;; Premiums
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00199">
@@ -786,6 +983,19 @@ Drew kept no incidents of ownership in a policy after transferring it, and none 
   > This adds the policy transferred five years before death. Drew survived that transfer by more than three years, so the trust keeps those proceeds out of the estate.
 
 Life insurance proceeds are included in the insured's gross estate if the insured held any incidents of ownership or the estate is the beneficiary, and a transfer to an irrevocable life insurance trust removes a policy only if the insured survives the transfer by three years. Drew owned the \$500,000 policy, and the \$300,000 policy was transferred two years before death, so \$800,000 is included. The trust's \$400,000 policy and the daughter's \$200,000 policy are not. Estate inclusion is separate from income tax: every beneficiary receives the proceeds free of income tax under §101(a).
+
+```drawing
+id: FIG-TCP-00966
+# A gift in the last three years comes back into the estate
+text: A timeline. 5 years before: $400,000 policy given. 2 years before: $300,000 policy given. 2027: Drew dies. A period: Gifts here stay out. A period: Gifts here are included. The $500,000 policy that Drew still owned is included too.
+timeline -7..0.8
+- -5 w=420 5 years before ;; $400,000 policy given
+- -2 w=420 2 years before ;; $300,000 policy given
+- 0 w=300 2027 ;; Drew dies
+- span gray -7..-3 Gifts here stay out
+- span green -3..0 Gifts here are included
+small The $500,000 policy that Drew still owned is included too.
+```
 
 </MultipleChoice>
 
@@ -814,6 +1024,17 @@ Bear Co. owns a \$400,000 policy on the life of Avery, one of its two equal shar
 
 Bear sold the policy to Dana for value, and a sale to the insured's co-shareholder is not one of the exceptions, so the transfer-for-value rule applies. Dana excludes her \$35,000 purchase price plus the \$15,000 of premiums she paid afterward, \$50,000 in all, and includes \$400,000 - \$50,000 = \$350,000 in gross income. Had Bear sold the policy to Avery, or had Avery and Dana been partners in a partnership, the whole death benefit would have been tax-free.
 
+```drawing
+id: FIG-TCP-00967
+# A sale to a co-shareholder makes most of the benefit taxable
+text: Bars to compare. Sold to Dana, a co-shareholder: $50,000 (Dana's cost) and $350,000 (taxable). If sold to Avery, the insured: $400,000 (all tax-free).
+stack max=400000 Sold to Dana, a co-shareholder
+- gray 50000 $50,000 ;; Dana's // cost
+- green 350000 $350,000 ;; Taxable
+stack max=400000 If sold to Avery, the insured
+- gray 400000 $400,000 ;; All tax-free
+```
+
 </MultipleChoice>
 
 ### Long-Term Care Insurance {/* #long-term-care-insurance */}
@@ -838,6 +1059,19 @@ Lee, age 66, is retired, itemizes deductions, and has AGI of \$60,000 for 2026. 
   > This leaves out the 7.5% of AGI floor. Medical expenses are deductible only to the extent they exceed \$4,500.
 
 Premiums on a qualified long-term care contract are medical expenses only up to the age-based limit, here \$4,800 of Lee's \$5,500. Adding the \$2,000 of other medical expenses gives \$6,800, and the itemized deduction is the excess over 7.5% of the \$60,000 AGI: \$6,800 - \$4,500 = \$2,300. Benefits Lee later receives under the contract are generally tax-free up to the per diem limit or the actual cost of care.
+
+```drawing
+id: FIG-TCP-00968
+# One limit on the premiums, then the floor on the total
+text: Bars to compare. Lee pays $7,500: $4,800 (premiums, up to the limit), $700 (over the limit) and $2,000 (other costs). What counts: $6,800: $4,500 (the floor: 7.5% of AGI) and $2,300 (deduction).
+stack max=7500 Lee pays $7,500
+- gray 4800 $4,800 ;; Premiums, up to the limit
+- (hatch) 700 $700 ;; Over the // limit
+- gray 2000 $2,000 ;; Other costs
+stack max=7500 What counts: $6,800
+- gray 4500 $4,500 ;; The floor: 7.5% of AGI
+- green 2300 $2,300 ;; Deduction
+```
 
 </MultipleChoice>
 
@@ -946,6 +1180,17 @@ Robin and her husband, Quinn, live in a state that is not a community property s
 
 For spouses who hold property as joint tenants with right of survivorship, half of its value is included in the first spouse's gross estate, whoever paid for it. That half, worth \$500,000, takes a basis equal to its value at death. Robin's own half keeps its original basis, half of the \$400,000 cost, so her basis is \$200,000 + \$500,000 = \$700,000. Had the couple lived in a community property state and held the land as community property, both halves would have stepped up, for a basis of \$1,000,000.
 
+```drawing
+id: FIG-TCP-00969
+# Only Quinn's half steps up
+text: Bars to compare. Quinn's half: basis of $500,000: $500,000 (value at death). Robin's half: basis of $200,000: $200,000 (half of the cost) and $300,000 (gain that remains).
+stack max=500000 Quinn's half: basis of $500,000
+- green 500000 $500,000 ;; Value at death
+stack max=500000 Robin's half: basis of $200,000
+- gray 200000 $200,000 ;; Half of the cost
+- (hatch) 300000 $300,000 ;; Gain that remains
+```
+
 </MultipleChoice>
 
 ### Beneficiary Designations {/* #beneficiary-designations */}
@@ -1007,6 +1252,20 @@ What is the total value of the property that passes under Pat's will?
 
 Property passes under the will only if nothing else directs it. The residence, in Pat's name alone, has no survivorship or designation, so it passes under the will. The IRA passes by its beneficiary designation, but the designated beneficiary is Pat's estate, so it goes through probate and is distributed under the will. The brokerage account, bank account, and insurance go to the niece, daughter, and son. The total under the will is \$600,000 + \$300,000 = \$900,000. Naming the estate as an IRA beneficiary is usually a mistake: it puts the IRA through probate, and an estate is not a designated beneficiary, so it often must empty the account faster than the children could have.
 
+```drawing
+id: FIG-TCP-00970
+# Naming the estate sends the IRA through the will
+text: Under the will: $900,000: Residence: $600,000; IRA naming the estate: $300,000. Outside the will: $700,000: Insurance, to the son: $400,000; Brokerage account, to the niece: $250,000; Bank account, to the daughter: $50,000.
+buckets
+- Under the will: $900,000
+  - Residence: $600,000
+  - __IRA naming the estate: $300,000__
+- Outside the will: $700,000
+  - Insurance, to the son: $400,000
+  - Brokerage account, to the niece: $250,000
+  - Bank account, to the daughter: $50,000
+```
+
 </MultipleChoice>
 
 #### Inherited IRAs {/* #inherited-iras */}
@@ -1037,6 +1296,21 @@ Kim dies in 2026 at age 68, before her required beginning date. Her traditional 
   > An adult child is not an eligible designated beneficiary, so he must empty his inherited IRA within 10 years.
 
 Most individual beneficiaries must empty an inherited IRA by the end of the tenth year after the owner's death. Eligible designated beneficiaries may instead use their own life expectancies: the surviving spouse, the owner's child under 21 (until 21), a disabled or chronically ill beneficiary, and one not more than 10 years younger than the owner. Only Kim's brother fits. Her friend, grandson, and son must each empty their inherited IRAs by December 31, 2036, and because Kim died before her required beginning date, they need not take annual distributions before then.
+
+```drawing
+id: FIG-TCP-00971
+# Only the brother is close enough to Kim's age
+text: A timeline. Grandson: 12. Son: 40. Friend: 53. Brother: 61. Kim: 68. A period: The 10-year rule. A period: Life expectancy. Ages in 2026.
+timeline 6..76
+- 12 w=250 Grandson ;; 12
+- 40 w=200 Son ;; 40
+- 52.5 w=200 Friend ;; 53
+- 61 w=200 Brother ;; 61
+- 68 w=200 Kim ;; 68
+- span gray 6..58 The 10-year rule
+- span green 58..76 Life expectancy
+small Ages in 2026
+```
 
 </MultipleChoice>
 
@@ -1099,6 +1373,18 @@ Sam was born in March 1961. He retired from Bear Co. in 2024 and rolled his 401(
 
 The applicable age is 73 for people born from 1951 through 1959 and 75 for people born in 1960 or later. Sam turns 75 in 2036, so his first RMD is for 2036, and he may delay it until April 1, 2037. If he does, he must take two RMDs in 2037: the delayed one for 2036 and the one for 2037, due by December 31. He has retired, so no still-working delay applies, and his Roth IRA has no lifetime RMDs.
 
+```drawing
+id: FIG-TCP-00972
+# Waiting until April puts two RMDs in 2037
+text: A timeline. March 2036: Sam turns 75. April 1, 2037: Last day for the 2036 RMD. December 31, 2037: Last day for the 2037 RMD. A period: 2036: the first RMD year. A period: 2037: two RMDs, if Sam waits.
+timeline -0.25..2.35
+- 0.2 w=420 March 2036 ;; Sam turns 75
+- 1.25 w=480 __April 1, 2037__ ;; Last day for the 2036 RMD
+- 2 w=480 December 31, 2037 ;; Last day for the 2037 RMD
+- span gray 0..1 2036: the first RMD year
+- span green 1..2 2037: two RMDs, if Sam waits
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00209">
@@ -1116,6 +1402,18 @@ Mia, age 61, made her first Roth IRA contribution, for 2023, in June 2023 and ha
 
 Mia's five-year period began January 1, 2023, so it ends December 31, 2027, and a 2026 withdrawal is not qualified even though she is over 59½. The ordering rules apply: her \$18,000 of contributions comes out first, tax-free, and the next \$2,000 is earnings, which is ordinary income. Because she is over 59½, the 10% additional tax does not apply. Waiting until 2028 would have made the whole withdrawal tax-free.
 
+```drawing
+id: FIG-TCP-00973
+# At 61, Mia still has to wait out the five years
+text: A timeline. January 1, 2023: The clock starts. 2026: $2,000 of earnings is taxed. January 1, 2028: Earnings come out tax-free. A period: Five years, from the first contribution's tax year. A period: All free.
+timeline -0.5..6
+- 0 w=420 January 1, 2023 ;; The clock starts
+- 3.5 w=420 2026 ;; $2,000 of earnings // is taxed
+- 5 w=420 January 1, 2028 ;; Earnings come // out tax-free
+- span gray 0..5 Five years, from the first contribution's tax year
+- span green 5..6 All free
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00210">
@@ -1132,6 +1430,17 @@ Jordan, a retiree, paid \$90,000 for a nonqualified annuity that pays \$750 a mo
   > This taxes every payment in full. Jordan still has \$3,000 of investment to recover at the start of the year.
 
 The exclusion ratio is \$90,000 ÷ \$135,000, or two-thirds, so \$500 of each \$750 payment is tax-free and \$250 is taxable. After 174 payments, Jordan has recovered 174 × \$500 = \$87,000, leaving \$3,000. The first 6 payments this year recover it, and \$250 of each, \$1,500 in all, is taxable. The last 6 payments are fully taxable, \$4,500. The taxable total is \$6,000.
+
+```drawing
+id: FIG-TCP-00974
+# Halfway through the year, the investment runs out
+text: Columns. First 6 payments: $1,500 (Taxable), $3,000 (Return of investment). Last 6 payments: $4,500 (Taxable).
+columns h=360 $ stacked
+- (legend) green Taxable
+- (legend) gray Return of investment
+- First 6 payments | 1500 | 3000
+- Last 6 payments | 4500
+```
 
 </MultipleChoice>
 
@@ -1167,6 +1476,25 @@ In 2026, Avery, who is unmarried, contributes \$100,000 to a 529 plan for her gr
 
 The 5-year election lets a donor treat a 529 contribution as made ratably over 5 years, but only up to 5 times the annual exclusion: 5 × \$19,000 = \$95,000. Avery is treated as giving \$19,000 in each of 2026 through 2030, all covered by the annual exclusion. The \$5,000 excess is a gift in 2026, and because the \$19,000 spread to 2026 already uses that year's exclusion, it is a taxable gift. Avery reports the contribution and the election on Form 709.
 
+```drawing
+id: FIG-TCP-00975
+# The election covers five exclusions, and no more
+text: Columns. 2026: $19,000 (Annual exclusion), $5,000 (Taxable gift). 2027: $19,000 (Annual exclusion). 2028: $19,000 (Annual exclusion). 2029: $19,000 (Annual exclusion). 2030: $19,000 (Annual exclusion).
+columns h=360 $ stacked
+- (legend) gray Annual exclusion
+- (legend) green Taxable gift
+- 2026 | 19000 | 5000
+- 2027 | 19000
+- 2028 | 19000
+- 2029 | 19000
+- 2030 | 19000
+[phone]
+table Year | Excluded | Taxable
+- 2026 | $19,000 | __$5,000__
+- 2027 to 2030 | 76,000 | 0
+- (total) Total | $95,000 | $5,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00213">
@@ -1183,6 +1511,17 @@ Kai's daughter, a U.S. citizen born in 2025, has a Trump account. By the end of 
   > Only the parents' \$6,000 of after-tax contributions is basis, so the rest of the \$40,000 is taxable.
 
 A Trump account is a traditional IRA, so a withdrawal is ordinary income except for basis. Basis is only after-tax contributions, here the parents' \$6,000. The Treasury's pilot contribution and the employer contributions excluded under §128 are not basis, and neither are the earnings. Withdrawing the whole balance recovers all \$6,000 of basis, leaving \$34,000 taxable.
+
+```drawing
+id: FIG-TCP-00976
+# Only what the parents paid in is basis
+text: A bar. The account: $40,000: $6,000 (parents: tax-free), $8,500 (Treasury and employers) and $25,500 (earnings). The $34,000 in green is taxable.
+stack max=40000 The account: $40,000
+- gray 6000 $6,000 ;; Parents: // tax-free
+- green 8500 $8,500 ;; Treasury // and employers
+- green 25500 $25,500 ;; Earnings
+small The $34,000 in green is taxable.
+```
 
 </MultipleChoice>
 
@@ -1251,5 +1590,19 @@ Ben and his sister, Cara, bought land as tenants in common, each taking a one-ha
   > This treats the land as held in joint tenancy with right of survivorship. Tenants in common have no survivorship rights, and the contribution rule does not apply to them.
 
 Tenancy in common has no right of survivorship. Each owner holds a separate share that passes by will or intestacy through probate, and the gross estate includes the decedent's share at its value, here half of \$600,000. The contribution rule applies only to joint tenants with right of survivorship who are not spouses; had Ben and Cara held the land that way, \$480,000 (80% of \$600,000) would have been included, and the land would have passed to Cara outside probate. Ben's son takes a basis of \$300,000 in the half he inherits.
+
+```drawing
+id: FIG-TCP-00977
+# The form of ownership decides the share and who gets it
+text: A table. Tenants in common, In Ben's estate: Half: $300,000; Goes to: Ben's son, by will. Joint tenants with survivorship, In Ben's estate: 80% paid: $480,000; Goes to: Cara, outside probate.
+table How they hold the land | In Ben's estate | Goes to
+- Tenants in common | __Half: $300,000__ | Ben's son, by will
+- Joint tenants with survivorship | 80% paid: $480,000 | Cara, outside probate
+[phone]
+table Held as | In estate | Goes to
+- Common | __$300,000__ | Ben's son
+- Joint | $480,000 | Cara
+small Tenants in common, or joint tenants with right of survivorship
+```
 
 </MultipleChoice>

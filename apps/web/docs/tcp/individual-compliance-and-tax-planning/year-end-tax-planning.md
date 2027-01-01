@@ -53,6 +53,19 @@ Lee and Robin, both age 62, file jointly. Robin can take \$15,000 from a traditi
 
 A move between years is worth the difference between the tax it adds in one year and the tax it saves in the other, so both years must be projected. Taken in 2026, the \$15,000 would fill the 22% bracket from \$205,000 to \$211,400 (\$1,408) and put \$8,600 in the 24% bracket (\$2,064), a total of \$3,472. Taken in 2027, it fills the 12% bracket from \$90,000 to \$104,050 (\$1,686) and puts \$950 in the 22% bracket (\$209), a total of \$1,895. Waiting saves \$3,472 - \$1,895 = \$1,577. Because Robin is over 59½, there is no additional tax in either year.
 
+```drawing
+id: FIG-TCP-00910
+# The same $15,000 fits a lower bracket next year
+text: Bars to compare. Taken in 2026, on top of $205,000: $6,400 (22%) and $8,600 (24%). Taken in 2027, on top of $90,000: $14,050 (12%) and $950 (22%). The tax is $3,472 in 2026 or $1,895 in 2027.
+stack max=15000 Taken in 2026, on top of $205,000
+- gray 6400 $6,400 ;; 22%
+- dark 8600 $8,600 ;; 24%
+stack max=15000 Taken in 2027, on top of $90,000
+- green 14050 $14,050 ;; 12%
+- gray 950 $950 ;; 22%
+small The tax is $3,472 in 2026 or $1,895 in 2027.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00056">
@@ -69,6 +82,25 @@ On December 5, 2026, a CPA projects Hayden's 2026 income. Hayden's pay stubs sho
   > Wages of \$96,000, the \$12,000 bonus, \$68,000 of business profit, and the \$4,000 fund distribution estimate total \$180,000.
 
 The projection builds each line from year-to-date data, known events, and judgment items. Wages are \$88,000 to date plus the December paycheck, \$96,000, and the scheduled bonus adds \$12,000. The business bills unevenly, so instead of annualizing, the projection adds the expected December receipts and expenses to the books: \$44,000 + \$30,000 - \$6,000 = \$68,000. The fund's \$4,000 estimate is a judgment item, included and flagged. The total is \$180,000. The 2025 figure is useful for the safe harbor but not for this projection.
+
+```drawing
+id: FIG-TCP-00911
+# What has happened, plus what December will bring
+text: A table. Wages, To November 30: $88,000; December: $8,000; 2026: $96,000. Bonus, December: 12,000; 2026: 12,000. Business profit, To November 30: 44,000; December: 24,000; 2026: 68,000. Fund distribution, December: 4,000; 2026: 4,000. Total, To November 30: $132,000; December: $48,000; 2026: $180,000.
+table Hayden's income | To November 30 | December | 2026
+- Wages | $88,000 | $8,000 | $96,000
+- Bonus | | 12,000 | 12,000
+- Business profit | 44,000 | 24,000 | 68,000
+- Fund distribution | | 4,000 | 4,000
+- (total) Total | $132,000 | $48,000 | $180,000
+[phone]
+table Income | So far | December
+- Wages | $88,000 | $8,000
+- Bonus | | 12,000
+- Business | 44,000 | 24,000
+- Fund | | 4,000
+- (total) $180,000 | $132,000 | $48,000
+```
 
 </MultipleChoice>
 
@@ -133,6 +165,23 @@ Casey and Jo file jointly with 2026 MAGI of \$520,000, all from wages and pensio
 
 Before the conversion, the SALT cap is \$40,400 - 30% × \$15,000 = \$35,900, and taxable income is \$520,000 - \$35,900 - \$30,000 = \$454,100. With the conversion, MAGI is \$540,000, the cap is \$40,400 - 30% × \$35,000 = \$29,900, and taxable income is \$480,100. Taxable income rises by \$26,000, all within the 32% bracket, so tax rises by \$8,320: an effective rate of 41.6% (32% × 1.3) on the \$20,000 converted.
 
+```drawing
+id: FIG-TCP-00912
+# Every dollar converted also cuts the SALT cap by 30 cents
+text: The 2026 SALT cap by MAGI. It is $40,400 up to $505,000 of MAGI and falls 30 cents for each dollar above that. At $520,000, before the conversion, it is $35,900. At $540,000, after it, it is $29,900, so Casey and Jo lose $6,000 of deduction.
+chart h=460 x=495..550 y=20..50:10 $ xt="505 $505, 520 $520, 540 $540" right=40
+- line green 495,40.4 505,40.4 550,26.9
+- dot dark 520,35.9 at=521.5,40.5 ;; Before: $35.9
+- dot dark 540,29.9 at=540.5,35 ;; After: $29.9
+small The SALT cap by MAGI, in thousands. Taxable income rises by $20,000 and the lost $6,000.
+[phone]
+chart h=460 x=495..550 y=20..50:10 $ xt="505 $505, 520 $520, 540 $540" right=40
+- line green 495,40.4 505,40.4 550,26.9
+- dot dark 520,35.9 at=521.5,41.5 ;; Before: $35.9
+- dot dark 540,29.9 at=520,25.5 ;; After: $29.9
+small The SALT cap by MAGI, in thousands. Taxable income rises by $20,000 and the lost $6,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00058">
@@ -149,6 +198,25 @@ In 2026, Dana, who files as single and takes the \$16,100 standard deduction, ha
   > This cuts the allowance by a full dollar for each dollar of bonus. The allowance falls by 50 cents per dollar, and only for MAGI above \$100,000.
 
 Before the bonus, Dana's MAGI is under \$100,000, so the full \$25,000 allowance applies: taxable income is \$95,000 - \$25,000 - \$16,100 = \$53,900, and \$5,000 of the loss is suspended. With the bonus, MAGI is \$105,000, the allowance is \$25,000 - \$2,500 = \$22,500, and taxable income is \$105,000 - \$22,500 - \$16,100 = \$66,400. Taxable income rises by \$12,500, all in the 22% bracket, so tax rises by \$2,750: an effective rate of 27.5% on the bonus. The extra \$2,500 of suspended loss is not lost, but it waits for passive income or a sale of the house.
+
+```drawing
+id: FIG-TCP-00913
+# The bonus also shrinks the rental loss Dana can use
+text: A table. MAGI before the rental loss, No bonus: $95,000; With the bonus: $105,000. Rental loss allowed, No bonus: (25,000); With the bonus: (22,500). Standard deduction, No bonus: (16,100); With the bonus: (16,100). Taxable income, No bonus: $53,900; With the bonus: $66,400. Up $12,500 for a $10,000 bonus.
+table | No bonus | With the bonus
+- MAGI before the rental loss | $95,000 | $105,000
+- Rental loss allowed | (25,000) | __(22,500)__
+- Standard deduction | (16,100) | (16,100)
+- (total) Taxable income | $53,900 | $66,400
+small Up $12,500 for a $10,000 bonus.
+[phone]
+table | No bonus | Bonus
+- MAGI | $95,000 | $105,000
+- Rental loss | (25,000) | __(22,500)__
+- Standard deduction | (16,100) | (16,100)
+- (total) Taxable | $53,900 | $66,400
+small Up $12,500 for a $10,000 bonus.
+```
 
 </MultipleChoice>
 
@@ -208,6 +276,15 @@ In 2026, Terry, who is 63 and files as single, receives \$24,000 of Social Secur
   > Taxable income rises by the \$5,000 distribution plus \$4,250 of newly taxable benefits, \$9,250, all at 12%.
 
 Before the distribution, provisional income is \$28,000 + \$2,000 + \$12,000 = \$42,000, and the taxable benefits are 85% × (\$42,000 - \$34,000) + \$4,500 = \$11,300. With it, provisional income is \$47,000 and the taxable benefits are 85% × \$13,000 + \$4,500 = \$15,550, still less than 85% of the benefits (\$20,400). Taxable income rises by \$5,000 + \$4,250 = \$9,250, and tax by 12% × \$9,250 = \$1,110, an effective rate of 22.2%. The municipal bond interest is not taxable, but it counts in provisional income.
+
+```drawing
+id: FIG-TCP-00914
+# A $5,000 distribution makes $9,250 taxable
+text: A bar. Terry's taxable income rises by $9,250: $5,000 (the distribution) and $4,250 (benefits: 85 cents for each dollar).
+stack max=9250 Terry's taxable income rises by $9,250
+- gray 5000 $5,000 ;; The distribution
+- green 4250 $4,250 ;; Benefits: 85 cents // for each dollar
+```
 
 </MultipleChoice>
 
@@ -287,6 +364,17 @@ In 2026, Kai, who files as single, pays \$3,000 of interest on a 2025 car loan t
 
 With the December sale, Kai's MAGI is \$1,200 over the threshold. That is one full \$1,000 and part of another, so the deduction falls by 2 × \$200 = \$400, to \$2,600. Without the sale, MAGI is \$99,700 and the full \$3,000 is deductible. Postponing the sale lowers 2026 taxable income by the \$1,500 gain plus the \$400 of restored deduction, \$1,900. Because the phase-out falls in steps, the first dollar of each \$1,000 band costs a whole \$200 of deduction, and a small deferral can save far more than its own tax.
 
+```drawing
+id: FIG-TCP-00915
+# The deduction falls in steps, and Kai is two steps down
+text: Kai's car loan interest deduction by MAGI, as steps. It is $3,000 up to $100,000 of MAGI, $2,800 up to $101,000, and $2,600 up to $102,000. Without the December sale, MAGI is $99,700 and the deduction is $3,000. With it, MAGI is $101,200 and the deduction is $2,600.
+chart h=460 x=99..103 y=2000..3500:500 $ xt="100 $100, 101 $101, 102 $102" right=40
+- line green 99,3000 100,3000 100,2800 101,2800 101,2600 102,2600 102,2400 103,2400
+- dot dark 99.7,3000 at=99.2,3220 ;; January sale
+- dot dark 101.2,2600 at=101.3,2860 ;; December sale
+small The deduction by MAGI in thousands
+```
+
 </MultipleChoice>
 
 ### Changing Tax Law {/* #changing-tax-law */}
@@ -359,6 +447,17 @@ Kim, who itemizes, will be in the 24% bracket for 2026 and far into the 37% brac
 
 Kim's rate rises sharply in 2027, so the gift is worth more then, but less than the 37% rate suggests. Because Kim's itemized deductions are the smaller of the two amounts in the 2/37 formula, the extra \$10,000 increases the reduction by 2/37 × \$10,000 = \$541. The net \$9,459 of deduction saves 37% × \$9,459 = \$3,500, which is 35% of the gift. In 2026 the gift would save 24% × \$10,000 = \$2,400. Waiting saves \$3,500 - \$2,400 = \$1,100 over the two years.
 
+```drawing
+id: FIG-TCP-00916
+# In the 37% bracket, the gift saves 35%
+text: Bars to compare. Given in December 2026: saves $2,400: $2,400 (24%). Given in January 2027: saves $3,500: $3,500 (35%) and $200 (the 2/37 limit).
+stack max=3700 Given in December 2026: saves $2,400
+- gray 2400 $2,400 ;; 24%
+stack max=3700 Given in January 2027: saves $3,500
+- green 3500 $3,500 ;; 35%
+- (hatch) 200 $200 ;; The 2/37 // limit
+```
+
 </MultipleChoice>
 
 ### Prepaid Interest and Points {/* #prepaid-interest-and-points */}
@@ -385,6 +484,23 @@ Bailey, who itemizes, paid the 12 monthly installments on a home purchase mortga
   > This also deducts the \$1,815 of interest for January 2027. Interest paid in advance for a period after the year ends is deductible in the year it covers.
 
 A cash-method taxpayer deducts interest when it is paid, except that prepaid interest is deducted in the period it covers. All 12 payments made in 2026 count, including the \$1,850 of interest for December 2025, because it was paid in 2026 and covered a past period. The January 1, 2027, installment covers interest for December 2026, a period within the year, so its \$1,820 is deductible in 2026. The February 1 installment's \$1,815 covers January 2027 and is deductible in 2027. The 2026 deduction is \$21,600 + \$1,820 = \$23,420; the principal is never deductible.
+
+```drawing
+id: FIG-TCP-00917
+# What the interest is for decides the last two payments
+text: A table. Due January 1 to December 1, 2026, Interest for: December 2025 to November 2026; Deducted in 2026: $21,600. Due January 1, 2027, Interest for: December 2026; Deducted in 2026: 1,820. Due February 1, 2027, Interest for: January 2027; Deducted in 2026: 0. Total, Deducted in 2026: $23,420.
+table Paid in 2026 | Interest for | Deducted in 2026
+- Due January 1 to December 1, 2026 | December 2025 to November 2026 | $21,600
+- Due January 1, 2027 | December 2026 | 1,820
+- Due February 1, 2027 | __=yellow January 2027__ | 0
+- (total) Total | | $23,420
+[phone]
+table Due | Interest for | Deduct
+- All of 2026 | To November | $21,600
+- January 2027 | December | 1,820
+- February 2027 | __=yellow January__ | 0
+- (total) Total | | $23,420
+```
 
 </MultipleChoice>
 
@@ -429,6 +545,18 @@ On December 10, 2026, Charlie, who is not a dealer, sells land that Charlie has 
   > This reports the whole gain in the year of sale, as if Charlie had elected out of the installment method or the method did not apply.
 
 The installment method applies automatically when at least one payment is received after the year of sale. The gross profit is \$600,000 - \$240,000 = \$360,000, and with no liabilities assumed the contract price is the \$600,000 selling price, so the gross profit percentage is 60%. Charlie reports 60% × \$120,000 = \$72,000 of gain in 2026 and 60% × \$480,000 = \$288,000 in 2027, when Charlie expects a lower rate.
+
+```drawing
+id: FIG-TCP-00918
+# The gain follows the cash
+text: Bars to compare. The price: $600,000: $120,000 (paid in 2026) and $480,000 (paid in January 2027). The gain: $360,000: $72,000 (2026 income) and $288,000 (2027 income).
+stack max=600000 The price: $600,000
+- green 120000 $120,000 ;; Paid in 2026
+- gray 480000 $480,000 ;; Paid in January 2027
+stack max=360000 The gain: $360,000
+- green 72000 $72,000 ;; 2026 income
+- gray 288000 $288,000 ;; 2027 income
+```
 
 </MultipleChoice>
 
@@ -536,6 +664,22 @@ Blake is in the 24% bracket, pays 15% on long-term capital gains, and is not sub
 
 Giving Lot A, long-term property, earns a deduction at its \$20,000 value (\$4,800 at 24%), and selling Lot B produces a \$5,000 short-term gain taxed at 24% (\$1,200), a net saving of \$3,600. Giving Lot B, held one year or less, earns a deduction only at its \$15,000 basis (\$3,600), and selling Lot A produces a \$12,000 long-term gain taxed at 15% (\$1,800), a net saving of \$1,800. Giving the appreciated long-term lot is better by \$1,800: it is deductible at full value, and its larger gain is never taxed.
 
+```drawing
+id: FIG-TCP-00919
+# Lot A is worth more as a gift, and costs more to sell
+text: A table. Deduction at 24%, Give A, sell B: On $20,000: $4,800; Give B, sell A: On $15,000: $3,600. Tax on the other lot's gain, Give A, sell B: $5,000 at 24%: (1,200); Give B, sell A: $12,000 at 15%: (1,800). Net saving, Give A, sell B: $3,600; Give B, sell A: $1,800.
+table | Give A, sell B | Give B, sell A
+- Deduction at 24% | On $20,000: $4,800 | On $15,000: $3,600
+- Tax on the other lot's gain | $5,000 at 24%: (1,200) | $12,000 at 15%: (1,800)
+- (total) Net saving | __$3,600__ | $1,800
+[phone]
+table Blake | Give A | Give B
+- Deduction | $20,000 | $15,000
+- It saves, at 24% | $4,800 | $3,600
+- Tax on the lot sold | (1,200) | (1,800)
+- (total) Net saving | __$3,600__ | $1,800
+```
+
 </MultipleChoice>
 
 ### Bunching Medical Expenses {/* #bunching-medical-expenses */}
@@ -562,6 +706,19 @@ In 2026, Emerson, who files as single and itemizes, expects AGI of \$80,000. Thr
   > This deducts all the qualifying expenses. Medical expenses are deductible only to the extent they exceed 7.5% of AGI.
 
 The floor is 7.5% × \$80,000 = \$6,000. The \$4,000 paid through November counts, and so do the hearing aids, because a credit card charge is a payment in the year charged. The \$2,000 paid for a procedure to be performed in 2027 is a payment for future care and does not count for 2026. Qualifying expenses of \$9,000 less the \$6,000 floor leave a \$3,000 deduction.
+
+```drawing
+id: FIG-TCP-00920
+# The charge in December lifts Emerson over the floor
+text: Bars to compare. Paid in 2026: $11,000: $4,000 (to November), $5,000 (hearing aids, on the card) and $2,000 (2027 surgery: does not count). The $9,000 that counts: $6,000 (the floor: 7.5% of AGI) and $3,000 (deduction).
+stack max=11000 Paid in 2026: $11,000
+- gray 4000 $4,000 ;; To November
+- gray 5000 $5,000 ;; Hearing aids, on the card
+- (hatch) 2000 $2,000 ;; 2027 surgery: // does not count
+stack max=11000 The $9,000 that counts
+- gray 6000 $6,000 ;; The floor: 7.5% of AGI
+- green 3000 $3,000 ;; Deduction
+```
 
 </MultipleChoice>
 
@@ -600,6 +757,20 @@ Ignore the 0.5% floor and the percentage-of-AGI limits. What is Ellery's charita
 
 A check counts when mailed and a card gift when charged, so the \$3,000 and the \$2,000 belong to 2026. The Polar Inc. shares reached the charity in December and are deductible at their \$10,000 value, since they were held more than a year. The Grizzly Inc. shares did not reach the charity until January, and the pledge is not a gift until it is paid in February, so both belong to 2027. The 2026 deduction is \$15,000.
 
+```drawing
+id: FIG-TCP-00921
+# What is given by December 31 counts for 2026
+text: A timeline. December 22: Polar shares arrive: $10,000. December 30: Card charged: $2,000. December 31: Check mailed: $3,000. January 5: Grizzly shares arrive: $6,000. February: Pledge paid: $5,000. A period: 2026: $15,000. A period: 2027: $11,000.
+timeline 0..5 pad=0
+- 0.5 w=320 December 22 ;; Polar shares // arrive: $10,000
+- 1.5 w=320 December 30 ;; Card charged: // $2,000
+- 2.5 w=320 December 31 ;; Check mailed: // $3,000
+- 3.5 w=320 January 5 ;; Grizzly shares // arrive: $6,000
+- 4.5 w=320 February ;; Pledge paid: // $5,000
+- span green 0..3 2026: $15,000
+- span gray 3..5 2027: $11,000
+```
+
 </MultipleChoice>
 
 ### Qualified Charitable Distributions {/* #qualified-charitable-distributions */}
@@ -626,6 +797,17 @@ Each of the following people owns a traditional IRA, and each amount is within t
   > The trustee must pay the charity directly. A withdrawal that the owner then gives away is a taxable distribution followed by an ordinary gift.
 
 A QCD is a distribution from a traditional IRA, made on or after the date the owner reaches 70½, that the trustee pays directly to a public charity other than a donor-advised fund or a supporting organization. A university is a public charity, and the 71-year-old's distribution meets every test. The 69-year-old is too young, the donor-advised fund is an excluded recipient, and the 75-year-old's withdrawal passed through the owner's hands.
+
+```drawing
+id: FIG-TCP-00922
+# Each of the other three gifts fails one test
+text: Questions in order. Is the owner at least 70½? If no: Fails: the 69-year-old. Does the trustee pay the charity directly? If no: Fails: the 75-year-old's withdrawal. Is it a charity other than a donor-advised fund? If no: Fails: the gift to the fund. At the end: The 71-year-old's gift to the university.
+fork
+- Is the owner at least 70½? | No > Fails: the 69-year-old
+- Does the trustee pay the charity directly? | No > Fails: the 75-year-old's withdrawal
+- Is it a charity other than a donor-advised fund? | No > Fails: the gift to the fund
+- (end) The 71-year-old's gift to the university
+```
 
 </MultipleChoice>
 
@@ -808,6 +990,21 @@ Bellamy, who itemizes, would pay tax on added income at 28% under the AMT in 202
 
 The AMT reverses the usual year-end logic. Bellamy's marginal rate is 28% in 2026 and 32% in 2027, so income belongs in 2026 and deductions in 2027. State taxes are the clearest case: the AMT allows no deduction for them, so a December payment is wasted in 2026, while a January payment saves 32% in 2027.
 
+```drawing
+id: FIG-TCP-00923
+# Income costs less in 2026, and deductions save more in 2027
+text: A table. Income is taxed at, 2026, under the AMT: 28%; 2027: 32%. A gift to charity saves, 2026, under the AMT: 28%; 2027: 32%. State tax paid saves, 2026, under the AMT: Nothing; 2027: 32%.
+table For each dollar | 2026, under the AMT | 2027
+- Income is taxed at | __28%__ | 32%
+- A gift to charity saves | 28% | __32%__
+- State tax paid saves | __=yellow Nothing__ | __32%__
+[phone]
+table Each dollar | 2026 | 2027
+- Income costs | __28%__ | 32%
+- A gift saves | 28% | __32%__
+- State tax saves | __=yellow 0%__ | __32%__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00079">
@@ -824,6 +1021,21 @@ Arden and Skyler file jointly and expect AGI of \$300,000, a 24% bracket, and ot
   > This treats the second \$12,000 as a new deduction. Given directly in 2027, it would have been deductible too, so bunching saves only the floor it avoids.
 
 Starting in 2026, itemized charitable gifts are deductible only above 0.5% of AGI, here \$1,500. Giving \$12,000 each year yields \$10,500 of deductions each year, \$21,000 in all. Bunching yields \$24,000 - \$1,500 = \$22,500 in 2026 and nothing in 2027. The extra \$1,500 of deductions saves 24% × \$1,500 = \$360. The fund's grants to their charities in 2027 are not deductible.
+
+```drawing
+id: FIG-TCP-00924
+# One big gift meets the floor only once
+text: Bars to compare. $12,000 in each year: $21,000 deducted: Floor, $10,500 (2026), Floor and $10,500 (2027). $24,000 in 2026: $22,500 deducted: Floor and $22,500 (2026). The floor is $1,500 in each year with a gift.
+stack max=24000 $12,000 in each year: $21,000 deducted
+- (hatch) 1500 Floor
+- gray 10500 $10,500 ;; 2026
+- (hatch) 1500 Floor
+- gray 10500 $10,500 ;; 2027
+stack max=24000 $24,000 in 2026: $22,500 deducted
+- (hatch) 1500 Floor
+- green 22500 $22,500 ;; 2026
+small The floor is $1,500 in each year with a gift.
+```
 
 </MultipleChoice>
 
@@ -858,5 +1070,22 @@ In 2026, Wynn, age 74, files as single, takes the standard deduction, receives \
   > The QCD removes \$5,000 of IRA income and \$4,250 of taxable benefits, and Wynn gives up the \$1,000 non-itemizer deduction.
 
 With the whole RMD in cash, Wynn's provisional income is \$14,000 + \$20,000 + \$12,000 = \$46,000, so 85% × \$12,000 + \$4,500 = \$14,700 of benefits is taxable, and the \$5,000 cash gift earns the \$1,000 non-itemizer deduction. With the QCD, provisional income is \$41,000, so 85% × \$7,000 + \$4,500 = \$10,450 of benefits is taxable, and there is no cash gift to deduct. Taxable income falls by \$5,000 + \$4,250 - \$1,000 = \$8,250. Wynn's MAGI stays below \$75,000 either way, so the senior deduction is unchanged, and the QCD counts toward the RMD.
+
+```drawing
+id: FIG-TCP-00925
+# The transfer also keeps benefits out of income
+text: A running total: Paid to the church, $5,000; benefits no longer taxed, plus $4,250; cash gift deduction lost, minus $1,000; less taxable income, $8,250.
+bridge h=360 $
+- (start) Paid to // the church | 5000
+- Benefits no // longer taxed | +4250
+- Cash gift // deduction lost | -1000
+- (total) Less taxable // income | 8250
+[phone]
+table | Amount
+- Paid to the church | $5,000
+- Benefits no longer taxed | 4,250
+- Cash gift deduction lost | (1,000)
+- (total) Less taxable income | $8,250
+```
 
 </MultipleChoice>
