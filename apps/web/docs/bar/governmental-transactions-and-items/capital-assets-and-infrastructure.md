@@ -45,6 +45,17 @@ Bear City's museum pays \$80,000 for a collection of historical photographs that
 
 Works of art and historical treasures are generally capitalized. The exception is a collection that is held for public exhibition or research rather than financial gain, is protected and preserved, and is subject to a policy that proceeds from any sale be used to buy other collection items. Bear City's photographs meet all three conditions, so the city is encouraged, but not required, to capitalize them. If it does capitalize them, it does not depreciate them, because they are inexhaustible.
 
+```drawing
+id: FIG-BAR-01062
+# Three conditions make capitalizing a choice
+text: Questions in order. Is it held for the public, not for gain? If no: Must capitalize. Is it protected and preserved? If no: Must capitalize. Must sale proceeds buy other items for it? If no: Must capitalize. At the end: The city may choose.
+fork
+- Is it held for the public, not for gain? | No > Must capitalize
+- Is it protected and preserved? | No > Must capitalize
+- Must sale proceeds buy other items for it? | No > Must capitalize
+- (end) The city may choose
+```
+
 </MultipleChoice>
 
 ### Donated Items for Noncapitalized Collections {/* #donated-items-for-noncapitalized-collections */}
@@ -108,6 +119,17 @@ During Year 2, Bear City's General Fund bought police cars for \$300,000, and it
   > This treats the pump as a governmental fund expenditure. An enterprise fund is a proprietary fund, which reports and depreciates its capital assets.
 
 Governmental funds focus on current financial resources, so the General Fund reports the \$300,000 of police cars as a capital outlay expenditure. Proprietary funds, such as the water utility's enterprise fund, report capital assets, so the \$200,000 pump is an asset there and not a governmental fund expenditure. The government-wide statement of net position reports the capital assets of both governmental activities (\$300,000) and business-type activities (\$200,000), for additions of \$500,000. The cars' useful life matters only for depreciation.
+
+```drawing
+id: FIG-BAR-01063
+# The pump is never an expenditure, only an asset
+text: Bars to compare. Governmental funds: capital outlay expenditures: $300,000 (police cars). Government-wide: additions to capital assets: $300,000 (police cars) and $200,000 (the water utility's pump).
+stack max=500000 Governmental funds: capital outlay expenditures
+- gray 300000 $300,000 ;; Police cars
+stack max=500000 Government-wide: additions to capital assets
+- gray 300000 $300,000 ;; Police cars
+- green 200000 $200,000 ;; The water utility's pump
+```
 
 </MultipleChoice>
 
@@ -254,6 +276,17 @@ City hall serves essentially all functions, and Bear reports its depreciation as
 
 Depreciation is charged to the function that uses the asset. The fire station's depreciation is \$3,000,000 ÷ 40 = \$75,000, and the police vehicles' is (\$480,000 - \$60,000) ÷ 6 = \$70,000, so public safety reports \$145,000. The land is not depreciated, and city hall's \$200,000 (\$8,000,000 ÷ 40) appears on the unallocated depreciation line.
 
+```drawing
+id: FIG-BAR-01064
+# A building that serves everyone goes on a line of its own
+text: Bars to compare. Public safety: $145,000: $75,000 (fire station) and $70,000 (police vehicles). Unallocated: $200,000: $200,000 (city hall).
+stack max=200000 Public safety: $145,000
+- green 75000 $75,000 ;; Fire station
+- green 70000 $70,000 ;; Police vehicles
+stack max=200000 Unallocated: $200,000
+- gray 200000 $200,000 ;; City hall
+```
+
 </MultipleChoice>
 
 ### Changes in Useful Life {/* #changes-in-useful-life */}
@@ -284,6 +317,22 @@ Grizzly County placed a garage in service on January 1, Year 1, at a cost of \$4
   > The \$3,600,000 carrying amount less the revised \$180,000 salvage value, spread over the 12 remaining years.
 
 Depreciation for Years 1 through 8 was (\$4,800,000 - \$300,000) ÷ 30 = \$150,000 a year, or \$1,200,000 in all, leaving a carrying amount of \$3,600,000. The change in estimates is applied prospectively: (\$3,600,000 - \$180,000) ÷ 12 = \$285,000 a year from Year 9. Earlier years are not restated, and the replacement cost plays no part in depreciation.
+
+```drawing
+id: FIG-BAR-01065
+# The new estimates bend the line from Year 9 on
+text: The garage's carrying amount over time. It falls from $4,800,000 to $3,600,000 in the first 8 years. Under the old estimates it would go on falling to $300,000 at the end of Year 30. Under the new ones it falls faster, by $285,000 a year, to $180,000 at the end of Year 20.
+chart h=480 x=0..30 y=0..5000000:1000000 $ xt="0 Start, 8 Year 8, 20 Year 20, 30 Year 30"
+- line gray 0,4800000 8,3600000 30,300000 at=21,2600000 ;; Old: $150,000 a year
+- line green 8,3600000 20,180000 at=5,1500000 ;; New: $285,000 a year
+- dot dark 8,3600000 at=12,4200000 ;; $3,600,000 left
+[phone]
+chart h=480 x=0..30 y=0..5000000:1000000 $ xt="0 0, 8 8, 20 20, 30 30"
+- line gray 0,4800000 8,3600000 30,300000 at=21,2700000 ;; Old
+- line green 8,3600000 20,180000 at=8,1500000 ;; New
+- dot dark 8,3600000 at=15,4300000 ;; $3,600,000
+small Years in service. Old: $150,000 a year. New: $285,000.
+```
 
 </MultipleChoice>
 
@@ -323,6 +372,19 @@ What amount should Grizzly report as amortization expense for these assets in it
   > This ignores the renewal period for the water rights. The county expects to renew them for a nominal fee, so the renewal counts in their useful life.
 
 The permanent easement has no factor that limits its life, so it is not amortized. The water rights' useful life includes the renewal, because the county will seek it, the state routinely grants it, and the fee is nominal: \$1,200,000 ÷ 40 = \$30,000. Renewing the timber rights would cost their market price, which is not nominal, so they are amortized over their 10-year term: \$300,000 ÷ 10 = \$30,000. Total amortization is \$30,000 + \$30,000 = \$60,000.
+
+```drawing
+id: FIG-BAR-01066
+# A renewal counts only when it costs next to nothing
+text: Bars to compare. Water rights, $1,200,000 over 40 years: 20 years (first term) and 20 years (renewal for a nominal fee). Timber rights, $300,000 over 10 years: 10 years (first term) and Renewal at the market price. Each comes to $30,000 a year. The permanent easement is never amortized.
+stack max=40 Water rights, $1,200,000 over 40 years
+- gray 20 20 years ;; First term
+- green 20 20 years ;; Renewal for a nominal fee
+stack max=40 Timber rights, $300,000 over 10 years
+- gray 10 10 years ;; First term
+- (hatch) 10 Renewal at the market price
+small Each comes to $30,000 a year. The permanent easement is never amortized.
+```
 
 </MultipleChoice>
 
@@ -368,6 +430,18 @@ Polar County spent \$1,500,000 in Year 1 and \$900,000 in Year 2 to build a libr
   > This leaves the library in construction in progress. Once a project is placed in service, its costs move to the proper asset class and depreciation begins.
 
 Construction in progress holds the costs of projects not yet placed in service. When the library opened on October 1, Year 2, its accumulated costs of \$2,400,000 (\$1,500,000 + \$900,000) were reclassified to buildings. Only the fire station's \$2,200,000 remains. The \$100,000 of interest is an expense under GASB 89.
+
+```drawing
+id: FIG-BAR-01067
+# The library moves out on the day it opens
+text: A T account of Construction in progress: debit side, Library, Year 1, $1,500,000; debit side, Library, Year 2, $900,000; debit side, Fire station, $2,200,000; credit side, Library opens, $2,400,000; debit side, December 31, $2,200,000.
+tacct Construction in progress
+- left Library, Year 1 | 1,500,000
+- left Library, Year 2 | 900,000
+- left Fire station | 2,200,000
+- right Library opens | 2,400,000
+- left (total) December 31 | 2,200,000
+```
 
 </MultipleChoice>
 
@@ -435,6 +509,27 @@ On January 1, Year 2, Bear City began a four-year lease, with no purchase option
   > This adds the \$10,000 lease incentive to the lease asset. Incentives received from the lessor at or before commencement reduce the lease asset.
 
 Under GASB 87, the lease asset equals the initial lease liability (\$300,000), plus payments made at or before commencement (\$80,000) and initial direct costs needed to place the asset into service (\$6,000), less lease incentives received (\$10,000), or \$376,000. With no purchase option, it is amortized over the shorter of the lease term (four years) or the useful life (eight years): \$376,000 ÷ 4 = \$94,000.
+
+```drawing
+id: FIG-BAR-01068
+# What goes into the lease asset, and what comes off
+text: A running total: Payments to come, $300,000; first payment, plus $80,000; direct costs, plus $6,000; lease incentive, minus $10,000; lease asset, $376,000. Over 4 years, $94,000 a year.
+bridge h=360 min=250000 $
+- (start) Payments // to come | 300000
+- First // payment | +80000
+- Direct // costs | +6000
+- Lease // incentive | -10000
+- (total) Lease // asset | 376000
+small The columns start at $250,000. Over 4 years, $94,000 a year.
+[phone]
+table | Amount
+- Payments to come | $300,000
+- First payment | 80,000
+- Direct costs | 6,000
+- Lease incentive | (10,000)
+- (total) Lease asset | $376,000
+small Over 4 years, $94,000 a year.
+```
 
 </MultipleChoice>
 
@@ -610,6 +705,19 @@ Straight-line depreciation on the road network would have been \$1,200,000. What
 
 Under the modified approach, an eligible infrastructure network is not depreciated. Costs to preserve it, such as resurfacing and repairs, are expensed as incurred, and costs of additions and improvements that increase its capacity or efficiency are capitalized. Grizzly's expense is \$1,800,000 + \$300,000 = \$2,100,000, and the \$2,500,000 lane is added to infrastructure.
 
+```drawing
+id: FIG-BAR-01069
+# Upkeep takes the place of depreciation
+text: Bars to compare. Expensed: keeping the roads as they are: $1,800,000 (resurfacing) and $300,000 (repairs). Added to infrastructure: a road that can carry more: $2,500,000 (the new lane). Depreciation: none: $1,200,000 not recorded.
+stack max=2500000 Expensed: keeping the roads as they are
+- green 1800000 $1,800,000 ;; Resurfacing
+- green 300000 $300,000 ;; Repairs
+stack max=2500000 Added to infrastructure: a road that can carry more
+- gray 2500000 $2,500,000 ;; The new lane
+stack max=2500000 Depreciation: none
+- (hatch) 1200000 $1,200,000 not recorded
+```
+
 </MultipleChoice>
 
 ---
@@ -655,6 +763,19 @@ In Year 2, a fire damaged Polar County's community center. The decline in the bu
 
 Physical damage is measured with the restoration cost approach. Restoration cost is 15% of replacement cost (\$1,500,000 ÷ \$10,000,000), so the impairment loss is 15% of the \$6,000,000 carrying amount, or \$900,000. Because the \$400,000 insurance recovery was received in the same year, it is netted against the loss, leaving \$500,000.
 
+```drawing
+id: FIG-BAR-01070
+# The same 15%, taken from the old carrying amount
+text: Bars to compare. A new building today: $10,000,000: 15% ($1,500,000 to restore). Carrying amount: $6,000,000: 15% ($900,000 loss). Less the $400,000 from the insurer in the same year: $500,000.
+stack max=10000000 A new building today: $10,000,000
+- green 1500000 15% ;; $1,500,000 to restore
+- gray 8500000
+stack max=6000000 Carrying amount: $6,000,000
+- green 900000 15% ;; $900,000 loss
+- gray 5100000
+small Less the $400,000 from the insurer in the same year: $500,000.
+```
+
 </MultipleChoice>
 
 ### Other Measurement Approaches {/* #other-measurement-approaches */}
@@ -683,6 +804,18 @@ In Year 2, a new state fire code reduced the seating capacity of Polar County's 
   > This applies the 25% to the arena's historical cost and ignores accumulated depreciation. The share of service units lost is applied to the carrying amount.
 
 A change in laws or regulations is measured with the service units approach. The fire code cuts capacity by 2,000 of 8,000 seats, or 25%. The carrying amount is \$30,000,000 - \$12,000,000 = \$18,000,000, so the impairment loss is 25% × \$18,000,000 = \$4,500,000.
+
+```drawing
+id: FIG-BAR-01071
+# A quarter of the seats, a quarter of the carrying amount
+text: Bars to compare. Seats: 8,000: 6,000 (still allowed) and 2,000 (25% lost). Carrying amount: $18,000,000: $13,500,000 and $4,500,000 (25%: the loss).
+stack max=8000 Seats: 8,000
+- gray 6000 6,000 ;; Still allowed
+- green 2000 2,000 ;; 25% lost
+stack max=18000000 Carrying amount: $18,000,000
+- gray 13500000 $13,500,000
+- green 4500000 $4,500,000 ;; 25%: the loss
+```
 
 </MultipleChoice>
 
@@ -725,6 +858,16 @@ Polar County is preparing the capital asset note for its financial statements fo
   > A garage the county plans to demolish will not be sold. Held for sale requires a decision to pursue a sale.
 
 Under GASB 104, a capital asset is held for sale when the government has decided to pursue its sale and the sale is probable within one year of the statement date. Only the garage whose sale is probable in Year 3 meets both conditions. For it, Polar discloses historical cost and accumulated depreciation by major class, and the carrying amount of any debt it secures (here, none).
+
+```drawing
+id: FIG-BAR-01072
+# Four garages, and only one passes both tests
+text: Questions in order. Has the county decided to sell it? If no: Still undecided, or to be torn down. Is a sale probable within one year? If no: Sale only in Year 5. At the end: Sale in Year 3: held for sale.
+fork
+- Has the county decided to sell it? | No > Still undecided, or to be torn down
+- Is a sale probable within one year? | No > Sale only in Year 5
+- (end) Sale in Year 3: held for sale
+```
 
 </MultipleChoice>
 
@@ -774,6 +917,16 @@ What amount should Bear City add to machinery and equipment in its Year 2 govern
 
 The capitalization threshold applies per item, so the \$1,500 laptops are expensed. The copier's cost includes the charges to deliver and install it, \$12,000 + \$800 = \$12,800, and the vehicle's cost is \$45,000; its insurance is an expense of the period it covers. Machinery and equipment increases by \$12,800 + \$45,000 = \$57,800. In the General Fund itself, all of these purchases are expenditures.
 
+```drawing
+id: FIG-BAR-01073
+# Each item is tested alone, and only its own costs go in
+text: Questions in order. Does one item cost $5,000 or more? If no: Laptops, $1,500 each: expense. Is it a cost of getting the item ready? If no: Insurance: expense. At the end: Copier $12,800, vehicle $45,000.
+fork
+- Does one item cost $5,000 or more? | No > Laptops, $1,500 each: expense
+- Is it a cost of getting the item ready? | No > Insurance: expense
+- (end) Copier $12,800, vehicle $45,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01120">
@@ -791,6 +944,23 @@ Bear City's General Fund pays for and uses city hall, its water utility enterpri
 
 Capital assets are reported in the government-wide statements and in the proprietary and fiduciary fund statements, which use the economic resources measurement focus. Governmental funds focus on current financial resources, so they report capital outlay as expenditures and report no capital assets. City hall is therefore reported only among governmental activities' capital assets in the government-wide statements, while the treatment plant and the pension office building also appear in their funds' statements.
 
+```drawing
+id: FIG-BAR-01074
+# Governmental funds are the ones with no capital assets
+text: A table. City hall, General Fund, In its fund's statements: No; Government-wide: Yes. Treatment plant, enterprise fund, In its fund's statements: Yes; Government-wide: Yes. Pension office, trust fund, In its fund's statements: Yes; Government-wide: No. Fiduciary funds are left out of the government-wide statements.
+table Building | In its fund's statements | Government-wide
+- City hall, General Fund | __No__ | Yes
+- Treatment plant, enterprise fund | Yes | Yes
+- Pension office, trust fund | Yes | No
+small Fiduciary funds are left out of the government-wide statements.
+[phone]
+table Building | In its fund | Government-wide
+- City hall | __No__ | Yes
+- Treatment plant | Yes | Yes
+- Pension office | Yes | No
+small Fiduciary funds are left out of the government-wide statements.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01121">
@@ -807,6 +977,21 @@ On January 1, Year 2, Bear City's General Fund began a five-year lease of copier
   > This includes the initial direct costs in the other financing source. The General Fund paid those costs in cash, so they are an expenditure, not a source of financing.
 
 In the General Fund, the lease is recorded at commencement as a capital outlay expenditure and an other financing source of \$90,000, the initial lease liability, just as for a bond-financed purchase. The \$2,000 of initial direct costs is paid in cash and is an additional expenditure. In the government-wide statements, the lease asset is the \$90,000 lease liability plus the \$2,000 of initial direct costs, or \$92,000, amortized over the five-year lease term.
+
+```drawing
+id: FIG-BAR-01075
+# The same lease, told in two ways
+text: A table. Value of the payments, General Fund: Financing source, $90,000; Government-wide: Liability, $90,000. Direct costs, General Fund: Cash, $2,000; Government-wide: Cash, $2,000. What they pay for, General Fund: Expenditures, $92,000; Government-wide: Asset, $92,000.
+table Copiers | General Fund | Government-wide
+- Value of the payments | Financing source, __$90,000__ | Liability, $90,000
+- Direct costs | Cash, $2,000 | Cash, $2,000
+- (total) What they pay for | Expenditures, $92,000 | Asset, __$92,000__
+[phone]
+table | General Fund | Government-wide
+- $90,000 | Financing source | Liability
+- $2,000 | Cash | Cash
+- (total) $92,000 | Expenditures | Lease asset
+```
 
 </MultipleChoice>
 
@@ -849,6 +1034,17 @@ In Year 2, a storm caused a significant, unexpected decline in the service utili
   > This treats the current restoration cost as the loss. The restoration cost approach converts it to historical-cost terms with the ratio of restoration cost to replacement cost.
 
 Physical damage is measured with the restoration cost approach. Restoration cost is \$1,000,000 ÷ \$8,000,000 = 12.5% of replacement cost, and the carrying amount is \$6,000,000 - \$2,000,000 = \$4,000,000, so the impairment loss is 12.5% × \$4,000,000 = \$500,000. Because the insurer did not agree to pay until Year 3, the recovery cannot be netted against the Year 2 loss; it is reported in Year 3, when it is realized.
+
+```drawing
+id: FIG-BAR-01076
+# The insurer agreed a year too late to reduce the loss
+text: A timeline. The storm: Loss of $500,000. Insurer agrees and pays: $300,000 recovery.
+timeline 0..4 pad=0
+- year gray 0..2 Year 2
+- year gray 2..4 Year 3
+- 0.6 w=420 The storm ;; Loss of $500,000
+- 3 w=420 Insurer agrees and pays ;; __$300,000 recovery__
+```
 
 </MultipleChoice>
 

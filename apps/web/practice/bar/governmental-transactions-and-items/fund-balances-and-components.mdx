@@ -27,6 +27,26 @@ Panda Township's finance director is classifying the general fund's balance unde
 
 GASB 54 classifies fund balance first by form and then by constraint. Amounts not in spendable form or required to be kept intact are nonspendable. The rest is classified by the source and strength of the constraint on its use: restricted when outside parties (creditors, grantors, contributors, or other governments' laws) or a constitution or enabling legislation impose it, committed when the highest level of decision-making authority imposes it by formal action, assigned when the governing body or an official it has authorized expresses an intent, and unassigned, in the general fund, when nothing constrains it.
 
+```drawing
+id: FIG-BAR-01121
+# First the form of the money, then who limits its use
+text: Fund balance: Nonspendable: Not in spendable form, or kept intact; Spendable; Restricted: By outsiders or law; Committed: By formal action at the top; Assigned: By an intent; Unassigned: By no one.
+tree
+- Fund balance
+  - Nonspendable ;; Not in spendable form, or kept intact
+  - __Spendable__
+    - Restricted ;; By outsiders or law
+    - Committed ;; By formal action at the top
+    - Assigned ;; By an intent
+    - Unassigned ;; By no one
+[phone]
+table Spendable amounts | Who limits them
+- Restricted | Outsiders, or law
+- Committed | The top authority, formally
+- Assigned | An authorized intent
+- Unassigned | No one
+```
+
 </MultipleChoice>
 
 ## Nonspendable {/* #nonspendable */}
@@ -108,6 +128,23 @@ In October, Year 2, a council ordinance released \$100,000 of the animal shelter
   > This adds the state grant. A grantor's constraint is external, so the grant is restricted, the stronger classification, not committed.
 
 Committed fund balance is constrained by formal action of the highest level of decision-making authority, taken before year-end, and only the same body, through the same type of action, can change or remove it. The October ordinance cut the shelter commitment to \$350,000 - \$100,000 = \$250,000, and the December ordinance committed \$400,000 before year-end. Committed fund balance is \$250,000 + \$400,000 = \$650,000. The finance committee's \$120,000 is assigned, and the grant is restricted.
+
+```drawing
+id: FIG-BAR-01122
+# Only the council's own ordinances move this amount
+text: A running total: Animal shelter, $350,000; released in October, minus $100,000; fire engine, December, plus $400,000; committed, $650,000.
+bridge h=340 $
+- (start) Animal // shelter | 350000
+- Released in // October | -100000
+- Fire engine, // December | +400000
+- (total) Committed | 650000
+[phone]
+table | Amount
+- Animal shelter | $350,000
+- Released in October | (100,000)
+- Fire engine, December | 400,000
+- (total) Committed | $650,000
+```
 
 </MultipleChoice>
 
@@ -230,6 +267,17 @@ What amounts should Panda report as restricted and committed fund balance, respe
 
 GASB 54 classifies a stabilization amount by the source of its constraint. A requirement in state law is imposed from outside the township, so the \$400,000 is restricted. A board ordinance commits a stabilization amount only when it limits spending to specific circumstances that are not expected to occur routinely. A governor's disaster declaration qualifies, so the \$600,000 is committed. A shortfall of revenues below the budget can happen in any year, so the \$500,000 stays unassigned, despite the ordinance, and so does the informal \$250,000.
 
+```drawing
+id: FIG-BAR-01123
+# Four rainy day amounts, and only one is committed
+text: Questions in order. Does state law require it? If yes: Emergencies: restricted, $400,000. Did the board act by ordinance? If no: Repairs: unassigned, $250,000. Is it rare, like a declared disaster? If no: Shortfalls: unassigned, $500,000. At the end: Committed: $600,000.
+fork
+- Does state law require it? | Yes > Emergencies: restricted, $400,000
+- Did the board act by ordinance? | No > Repairs: unassigned, $250,000
+- Is it rare, like a declared disaster? | No > Shortfalls: unassigned, $500,000
+- (end) Committed: $600,000
+```
+
 </MultipleChoice>
 
 ## Journal Entries for Reclassifications {/* #journal-entries-for-reclassifications */}
@@ -257,6 +305,18 @@ Cr. Fund Balance (Committed)[e] 200,000
 ```
 
 Unassigned fund balance is not affected.
+
+```drawing
+id: FIG-BAR-01124
+# The money was already assigned when the council acted
+text: A timeline. March: The director assigns it. September: The council commits it. A period: Unassigned. A period: Assigned: $200,000. A period: Committed.
+timeline 0..12
+- 3 March ;; The director assigns it
+- 9 September ;; The council commits it
+- span gray 0..3 Unassigned
+- span gray 3..9 Assigned: $200,000
+- span green 9..12 Committed
+```
 
 </MultipleChoice>
 
