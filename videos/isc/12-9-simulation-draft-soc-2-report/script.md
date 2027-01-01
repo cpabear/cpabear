@@ -235,4 +235,4 @@ Here's what to keep, for this kind of simulation, and for your first job. [r1] W
 
 ## The end of the series (outro)
 
-And that's the last video in the ISC series. We started with one journal entry that somebody changed over a weekend, and we've ended with a report that tells other people whether they can trust a whole system. [links] This simulation's free on cpabear.com, along with others on {SOC|sock} reports, and the full chapter. [date] If there's a topic that you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.
+[links] And that's the last video in the ISC series. We started with one journal entry that somebody changed over a weekend, and we've ended with a report that tells other people whether they can trust a whole system. [date] If there's a topic that you're still not sure about, go back to its video, and then do its questions. Good luck on the exam.

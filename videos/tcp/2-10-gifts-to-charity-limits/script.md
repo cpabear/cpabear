@@ -230,4 +230,4 @@ Here are all six takeaways [ti1] on one screen. [r1] For long-term capital gain 
 
 ## Where to go next (outro)
 
-Check what you give, who gets it, and what comes back before pricing a charitable deduction. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Next up, we move to pass-through losses, starting with how much an owner is actually at risk to lose. [date] See you there.
+[links] Check what you give, who gets it, and what comes back before pricing a charitable deduction. [next] Next up, we move to pass-through losses, starting with how much an owner is actually at risk to lose. [date] Ready when you are.

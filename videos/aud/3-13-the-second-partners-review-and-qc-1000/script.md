@@ -332,4 +332,4 @@ Here is the whole picture [ti1] in six lines. [r1] An {EQR|E-Q-R} is required fo
 
 ## Where to go next (outro)
 
-Strong quality reviews and a live firm system catch weak judgments before a report ever leaves the office. [links] Read the full chapter and practice with questions and a simulation for free at cpabear.com. [next] In the next video, we move into planning the audit, opening last year's file to fix the audit strategy and the audit plan. [date] See you there.
+[links] Strong quality reviews and a live firm system catch weak judgments before a report ever leaves the office. [next] In the next video, we move into planning the audit, opening last year's file to fix the audit strategy and the audit plan. [date] Thanks for watching.

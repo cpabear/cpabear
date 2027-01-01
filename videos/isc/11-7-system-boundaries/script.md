@@ -213,4 +213,4 @@ answers
 
 ## Where to go next (outro)
 
-So ask if the service needs it, then ask if the promise needs it, and if a reader could get it wrong, say so. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] In the next video, we'll read all of Polar's draft description, one line at a time, and mark up what has to change. [date] See you there.
+[links] So ask if the service needs it, then ask if the promise needs it, and if a reader could get it wrong, say so. [next] In the next video, we'll read all of Polar's draft description, one line at a time, and mark up what has to change.

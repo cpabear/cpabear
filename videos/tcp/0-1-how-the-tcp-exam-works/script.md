@@ -199,4 +199,4 @@ Here it is on one screen. [r1] You get four hours, and there are four windows a 
 
 ## Where to go next (outro)
 
-So the next time Robin calls, ask her if she can wait five weeks. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, Dana gets stock options at work, and we'll send the same shares down two paths to see what each one costs her. [date] See you there.
+[links] So the next time Robin calls, ask her if she can wait five weeks. [next] In the next video, Dana gets stock options at work, and we'll send the same shares down two paths to see what each one costs her. [date] Come back when you're ready.

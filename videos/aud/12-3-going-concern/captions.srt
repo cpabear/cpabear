@@ -843,32 +843,19 @@ the opinion stays clean,
 with one more section.
 
 188
-00:09:36,284 --> 00:09:37,611
+00:09:36,283 --> 00:09:37,611
 So the numbers can all be right,
 
 189
-00:09:37,611 --> 00:09:40,164
+00:09:37,611 --> 00:09:40,216
 and there can still be
 something that you have to say.
 
 190
-00:09:40,164 --> 00:09:42,435
-The full chapter is free on cpabear.com,
-
-191
-00:09:42,435 --> 00:09:45,464
-along with practice
-questions and simulations.
-
-192
-00:09:45,464 --> 00:09:48,768
+00:09:40,216 --> 00:09:43,521
 In the next video, it's management's
 turn to put something in writing,
 
-193
-00:09:48,768 --> 00:09:50,904
+191
+00:09:43,521 --> 00:09:45,736
 and our letter comes back with changes.
-
-194
-00:09:50,904 --> 00:09:51,704
-See you there.

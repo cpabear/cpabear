@@ -198,4 +198,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on elasticity, supply and demand, and opportunity cost. [next] In the next video, somebody has a company for sale. Polar has to decide if it should buy a competitor, or sell a part of itself, and what the right price is for each one. [date] See you there.
+[links] [next] In the next video, somebody has a company for sale. Polar has to decide if it should buy a competitor, or sell a part of itself, and what the right price is for each one. [date] Enjoy the rest of your day.

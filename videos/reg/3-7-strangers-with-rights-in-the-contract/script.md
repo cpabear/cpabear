@@ -303,4 +303,4 @@ So let's put it together. [ti1] [r1] If a promise was made [r1w] before the pape
 
 ## Where to go next (outro)
 
-So when you read a contract, look for the names that aren't on it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, the contract is good, and we'll find out when it's finished, and when somebody is allowed to stop. [date] See you there.
+[links] So when you read a contract, look for the names that aren't on it. [next] In the next video, the contract is good, and we'll find out when it's finished, and when somebody is allowed to stop. [date] Thanks for listening.

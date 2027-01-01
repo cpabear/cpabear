@@ -355,4 +355,4 @@ Here's the whole thing. [o1] 301 and 806: the audit committee [z1] hires the aud
 
 ## Where to go next (outro)
 
-When you see a section number on the exam, think of the person first. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a company's directors, bonuses, and risks. [next] In the next video, we'll decide how big a mistake has to be before anybody cares, and we'll put a number on it. [date] See you there.
+[links] When you see a section number on the exam, think of the person first. [next] In the next video, we'll decide how big a mistake has to be before anybody cares, and we'll put a number on it.

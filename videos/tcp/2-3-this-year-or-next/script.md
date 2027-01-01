@@ -148,4 +148,4 @@ Ask the same thing about each one. Could Quinn have the money in December? [a] H
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about just this, 2026 or 2027. [next] In the next video, Arlo gives $8,000 to charity every year, and it hardly changes his tax. So we'll move two years of gifts to the same side of the line, and see what happens. [date] See you there.
+[links] [next] In the next video, Arlo gives $8,000 to charity every year, and it hardly changes his tax. So we'll move two years of gifts to the same side of the line, and see what happens. [date] Let this one sink in first.

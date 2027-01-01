@@ -335,4 +335,4 @@ So here are [ti1] six habits. [r1] Start on the due date, and ask what [k1] wasn
 
 ## Where to go next (outro)
 
-In a simulation like this, the math is short. Most of the work is reading the dates. [links] This one is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, a regulation says one thing, and the tax law says another. We'll see which one wins, and how much weight everything else has. [date] See you there.
+[links] In a simulation like this, the math is short. Most of the work is reading the dates. [next] In the next video, a regulation says one thing, and the tax law says another. We'll see which one wins, and how much weight everything else has. [date] That's plenty for one sitting.

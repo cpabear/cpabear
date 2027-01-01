@@ -203,4 +203,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions on credit policy and the five Cs. [next] In the next video, we'll go to the other end of the warehouse. How many tents should Panda order at a time, and when should it pay for them? One of those answers is worth 37% a year. [date] See you there.
+[links] [next] In the next video, we'll go to the other end of the warehouse. How many tents should Panda order at a time, and when should it pay for them? One of those answers is worth 37% a year. [date] See you in a minute, or see you tomorrow.

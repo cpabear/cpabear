@@ -305,4 +305,4 @@ Here's everyone again. [y1] If you're responsible for the whole return, you're [
 
 ## Where to go next (outro)
 
-So for each person, ask what they decided, and when. [links] The full chapter is free on cpabear.com, with practice questions. [next] In the next video, we'll see who can take a CPA's license away, and it isn't the IRS. [date] See you there.
+[links] So for each person, ask what they decided, and when. [next] In the next video, we'll see who can take a CPA's license away, and it isn't the IRS. [date] Take a break first, if you need one.

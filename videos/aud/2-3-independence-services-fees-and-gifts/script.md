@@ -327,4 +327,4 @@ So here are [ti1] Maya's answers. [r1] Extra work is fine, [r1b] if the client m
 
 ## Send-off (outro)
 
-Now you can answer all six of them. [links] There are practice questions on this at cpabear.com. [next] Next time, a client leaves without paying its bill, and she wants her records back. [date] See you there.
+[links] Now you can answer all six of them. [next] Next time, a client leaves without paying its bill, and she wants her records back. [date] We'll be here when you're ready.

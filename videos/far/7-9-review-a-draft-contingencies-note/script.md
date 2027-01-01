@@ -378,4 +378,4 @@ Here it is on one screen. [r1] For each loss, ask [r1b] how likely it is, and ho
 
 ## Where to go next (outro)
 
-So when you check a draft, read the lawyers' letter first, and let the facts correct the draft. [links] The simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll learn present value, which bonds, notes, and leases all need. [date] See you there.
+[links] So when you check a draft, read the lawyers' letter first, and let the facts correct the draft. [next] In the next video, we'll learn present value, which bonds, notes, and leases all need. [date] See you soon.

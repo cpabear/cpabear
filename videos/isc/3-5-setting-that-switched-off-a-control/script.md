@@ -163,4 +163,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody tells you that a control is automatic, ask what it's set to. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, somebody at the head office asks one big question, and the cash registers in 40 stores slow to a crawl. We'll see where a question like that belongs, and why the data there is laid out like a star. [date] See you there.
+[links] So when somebody tells you that a control is automatic, ask what it's set to. [next] In the next video, somebody at the head office asks one big question, and the cash registers in 40 stores slow to a crawl. We'll see where a question like that belongs, and why the data there is laid out like a star. [date] See you there.

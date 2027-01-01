@@ -336,4 +336,4 @@ So here's the list. [r1] Adjustments come off before AGI, and there's [k1] no ne
 
 ## Where to go next (outro)
 
-So before you look at the standard deduction, ask what comes off first. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work out a couple's adjustments. [next] In the next video, we'll do two adjustments with limits of their own, IRAs and HSAs, and see what happens when somebody puts in too much. [date] See you there.
+[links] So before you look at the standard deduction, ask what comes off first. [next] In the next video, we'll do two adjustments with limits of their own, IRAs and HSAs, and see what happens when somebody puts in too much.

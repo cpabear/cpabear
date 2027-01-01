@@ -329,4 +329,4 @@ Here it is on one screen. [r1] Component depreciation is allowed under GAAP and 
 
 ## Where to go next (outro)
 
-Every one of these methods still spreads historical cost, whether by part, by pool, or by ton. [links] The full chapter is free on cpabear.com, along with practice questions and fixed-asset simulations. [next] Next, we leave fixed assets behind and map out how to pick the right accounting method for debt and equity investments. [date] See you there.
+[links] Every one of these methods still spreads historical cost, whether by part, by pool, or by ton. [next] Next, we leave fixed assets behind and map out how to pick the right accounting method for debt and equity investments. [date] Hope to see you there.

@@ -418,4 +418,4 @@ Here it is on one screen. [r1] Draw the account, [r1b] with [z1] the start and t
 
 ## Where to go next (outro)
 
-So when a question leaves out the cash, draw the T account around it. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations on the statement of cash flows. [next] In the next video, we'll build the operating section again, this time by the direct method. [date] See you there.
+[links] So when a question leaves out the cash, draw the T account around it. [next] In the next video, we'll build the operating section again, this time by the direct method. [date] Until next time.

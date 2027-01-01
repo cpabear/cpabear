@@ -234,4 +234,4 @@ Start with the land that goes in. [a1] For both kinds of company, it goes in at 
 
 ## Where to go next (outro)
 
-That's the end of unit 7. [links] There's a simulation on cpabear.com where a partner puts in a storage yard, shares a bank loan, and has a big loss in the first year. You work out how much of it his basis lets him use. It's free, and so are the chapter and its practice questions. [next] In the next video, we'll start on trusts. We'll meet everybody who's in one, and find out which of them gets the tax bill. [date] See you there.
+[links] That's the end of unit 7. [next] In the next video, we'll start on trusts. We'll meet everybody who's in one, and find out which of them gets the tax bill. [date] See if you can guess the answer first.

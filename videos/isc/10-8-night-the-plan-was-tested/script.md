@@ -163,4 +163,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time somebody shows you a plan, look for the blank line. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, you do the comparing. It's a full simulation, with a plan, the times from a real ticket, and a manager who says that it all went well. [date] See you there.
+[links] So the next time somebody shows you a plan, look for the blank line. [next] In the next video, you do the comparing. It's a full simulation, with a plan, the times from a real ticket, and a manager who says that it all went well.

@@ -289,4 +289,4 @@ So when there's one more thing to say, ask [ti1] if it's in the statements. [r1]
 
 ## Where to go next (outro)
 
-So Cub gets a clean opinion, and one paragraph that says, please read Note 15. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a public company gets two opinions from its auditor: one on its statements, and one on the controls behind them. [date] See you there.
+[links] So Cub gets a clean opinion, and one paragraph that says, please read Note 15. [next] In the next video, a public company gets two opinions from its auditor: one on its statements, and one on the controls behind them. [date] One video at a time.

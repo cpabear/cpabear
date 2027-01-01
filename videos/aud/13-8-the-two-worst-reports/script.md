@@ -400,4 +400,4 @@ Here are [ti1] the two pervasive reports on one screen. [r1] Adverse answers a [
 
 ## Where to go next (outro)
 
-Knowing which sentences stay and which vanish turns the two worst reports into quick exam points. [links] Read the full sample reports free on cpabear.com, along with practice questions and simulations. [next] Next, we'll look at extra paragraphs in a public company's report, and key audit matters for a private company. [date] See you there.
+[links] Knowing which sentences stay and which vanish turns the two worst reports into quick exam points. [next] Next, we'll look at extra paragraphs in a public company's report, and key audit matters for a private company. [date] Happy studying.

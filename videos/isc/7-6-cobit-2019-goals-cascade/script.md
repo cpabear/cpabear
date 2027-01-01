@@ -141,4 +141,4 @@ Here are the four steps. [t1] Needs, [t2] enterprise goals, [t3] alignment goals
 
 ## Where to go next (outro)
 
-So when everything on your desk says urgent, follow it back up the page, and see if it gets to the top. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] That's the last of the frameworks. In the next video, we'll meet the people they're meant to keep out. An email comes in from the chief financial officer. It wants a payment sent this afternoon, and please don't call. The chief financial officer didn't write it. [date] See you there.
+[links] So when everything on your desk says urgent, follow it back up the page, and see if it gets to the top. [next] That's the last of the frameworks. In the next video, we'll meet the people they're meant to keep out. An email comes in from the chief financial officer. It wants a payment sent this afternoon, and please don't call. The chief financial officer didn't write it.

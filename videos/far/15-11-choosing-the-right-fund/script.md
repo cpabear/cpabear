@@ -347,4 +347,4 @@ So here's how [ti1] three questions find the fund. First, whose money is it? [r1
 
 ## Where to go next (outro)
 
-If you get stuck on a question like this, start with whose money it is. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] Next, we'll leave governments, and see what a public company has to tell its investors, and how fast. [date] See you there.
+[links] If you get stuck on a question like this, start with whose money it is. [next] Next, we'll leave governments, and see what a public company has to tell its investors, and how fast.

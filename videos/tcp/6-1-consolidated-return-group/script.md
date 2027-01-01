@@ -225,4 +225,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you add up anybody's income, draw the chart, and count the shares. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where a company joins in the middle of the year. [next] In the next video, Koala sells some land to one of its own subsidiaries. There's a gain, and nobody pays tax on it, at least for a while. [date] See you there.
+[links] So before you add up anybody's income, draw the chart, and count the shares. [next] In the next video, Koala sells some land to one of its own subsidiaries. There's a gain, and nobody pays tax on it, at least for a while. [date] Take a break first, if you need one.

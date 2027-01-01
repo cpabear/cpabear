@@ -323,4 +323,4 @@ Here's the whole thing. [j1] The top is net income, [j1b] less preferred dividen
 
 ## Where to go next (outro)
 
-So when a question gives you new shares, ask if any money came in. That tells you where to start counting. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll ask how small a slice could get, if everybody who could become a shareholder did. That's diluted earnings per share. [date] See you there.
+[links] So when a question gives you new shares, ask if any money came in. That tells you where to start counting. [next] In the next video, we'll ask how small a slice could get, if everybody who could become a shareholder did. That's diluted earnings per share. [date] One video at a time.

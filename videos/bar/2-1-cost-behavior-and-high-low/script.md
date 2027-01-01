@@ -197,4 +197,4 @@ Start with the month that you know. The variable part is $300,000, for 20,000 un
 
 ## Where to go next (outro)
 
-So whenever a cost doesn't move the way you expected, ask what part of it never moves at all. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on cost behavior. [next] In the next video, we'll put fixed costs, variable costs, and sales on one chart, and find the exact point where profit begins. [date] See you there.
+[links] So whenever a cost doesn't move the way you expected, ask what part of it never moves at all. [next] In the next video, we'll put fixed costs, variable costs, and sales on one chart, and find the exact point where profit begins. [date] Watch this one again first, if any of it was shaky.

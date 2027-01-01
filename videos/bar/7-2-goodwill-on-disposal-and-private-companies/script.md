@@ -178,4 +178,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody shows you a gain on selling a business, ask what happened to the goodwill. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where part of a unit gets sold. [next] In the next video, a company builds its own software, and we'll take the invoices one at a time to see which ones become an asset. [date] See you there.
+[links] So when somebody shows you a gain on selling a business, ask what happened to the goodwill. [next] In the next video, a company builds its own software, and we'll take the invoices one at a time to see which ones become an asset. [date] Take your time.

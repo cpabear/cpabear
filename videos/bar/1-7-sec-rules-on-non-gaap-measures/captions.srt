@@ -750,40 +750,27 @@ The name is honest, and the
 GAAP number goes first.
 
 169
-00:09:21,919 --> 00:09:25,599
+00:09:21,920 --> 00:09:25,600
 So the SEC doesn't ban adjusted numbers.
 
 170
-00:09:25,599 --> 00:09:27,999
+00:09:25,600 --> 00:09:28,000
 It wants you to see the real one first,
 
 171
-00:09:27,999 --> 00:09:30,559
+00:09:28,000 --> 00:09:30,538
 and to be able to check the other one.
 
 172
-00:09:30,559 --> 00:09:33,267
-The full chapter is free on cpabear.com,
-
-173
-00:09:33,267 --> 00:09:36,479
-along with practice
-questions on all of this.
-
-174
-00:09:36,479 --> 00:09:40,950
+00:09:30,538 --> 00:09:34,807
 In the next video, we'll look at
 measures with no dollar signs in them,
 
-175
-00:09:40,950 --> 00:09:42,627
+173
+00:09:34,807 --> 00:09:36,408
 such as hours of training,
 
-176
-00:09:42,627 --> 00:09:45,999
+174
+00:09:36,408 --> 00:09:39,950
 and see how a balanced
 scorecard ties them to profit.
-
-177
-00:09:45,999 --> 00:09:47,041
-See you there.

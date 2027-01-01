@@ -161,4 +161,4 @@ It's a building, the seller is a C corporation, and it's straight-line. So this 
 
 ## Where to go next (outro)
 
-So the next time you see a price, ask if it's above the cost or below it. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, somebody else has already filled in the form, and the software has a couple of complaints about it. We'll work through a full simulation, and review a draft {Form 4797|Form forty-seven ninety-seven}. [date] See you there.
+[links] So the next time you see a price, ask if it's above the cost or below it. [next] In the next video, somebody else has already filled in the form, and the software has a couple of complaints about it. We'll work through a full simulation, and review a draft {Form 4797|Form forty-seven ninety-seven}. [date] See you there.

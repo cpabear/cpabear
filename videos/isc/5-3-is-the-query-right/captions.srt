@@ -617,28 +617,19 @@ A query that runs has only told
 you that it was typed correctly.
 
 138
-00:06:45,568 --> 00:06:47,768
+00:06:45,568 --> 00:06:47,733
 Whether it's right is still your question.
 
 139
-00:06:47,768 --> 00:06:50,075
-The full chapter is free on cpabear.com,
-
-140
-00:06:50,075 --> 00:06:53,008
-along with practice
-questions on all of this.
-
-141
-00:06:53,008 --> 00:06:56,068
+00:06:47,733 --> 00:06:50,793
 In the next video, we'll put
 two sales systems together.
 
-142
-00:06:56,068 --> 00:07:00,168
+140
+00:06:50,793 --> 00:06:54,893
 They should come to $10,000,000,
 and they come out $200,000 short.
 
-143
-00:07:00,168 --> 00:07:01,048
+141
+00:06:54,893 --> 00:06:55,773
 See you there.

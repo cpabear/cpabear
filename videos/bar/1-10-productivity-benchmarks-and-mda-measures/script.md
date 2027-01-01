@@ -227,4 +227,4 @@ Here's the whole thing. [r1] Partial productivity tracks one input, so it [r1a] 
 
 ## Where to go next (outro)
 
-Good analysis puts every number on the same footing first, whether you're comparing two quarters in one plant or two rivals across an industry. [links] The full chapter is free on cpabear.com, along with practice questions on productivity, benchmarking, and EBITDAR. [next] Next, we begin Unit 2 on product costs, starting with fixed, variable, and mixed costs and the high-low method. [date] See you there.
+[links] Good analysis puts every number on the same footing first, whether you're comparing two quarters in one plant or two rivals across an industry. [next] Next, we begin Unit 2 on product costs, starting with fixed, variable, and mixed costs and the high-low method.

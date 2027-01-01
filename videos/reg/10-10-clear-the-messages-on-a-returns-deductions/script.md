@@ -352,4 +352,4 @@ Take six habits to every Form 1040 review when [ti1] clearing messages. [r1] Wor
 
 ## Where to go next (outro)
 
-Every message is just a pointer back to the source documents, so fix the cause and never override the math. [links] The full chapter is free on cpabear.com, with both Form 1040 drafts to work on your own and practice questions. [next] In the next video, we follow one family's tax from income to refund, putting brackets, capital gains, the net investment tax, credits, and payments in order. [date] See you there.
+[links] Every message is just a pointer back to the source documents, so fix the cause and never override the math. [next] In the next video, we follow one family's tax from income to refund, putting brackets, capital gains, the net investment tax, credits, and payments in order. [date] We'll be here when you're ready.

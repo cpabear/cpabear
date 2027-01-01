@@ -335,4 +335,4 @@ Here it is on one screen. [r1] If you buy it, it's [r1b] an asset, with the lega
 
 ## Where to go next (outro)
 
-So the next time you see a famous name, ask if the company bought it or built it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about patents and software. [next] In the next video, we'll look at software: which costs are assets when you buy it, and which ones when you rent it. [date] See you there.
+[links] So the next time you see a famous name, ask if the company bought it or built it. [next] In the next video, we'll look at software: which costs are assets when you buy it, and which ones when you rent it.

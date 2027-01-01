@@ -333,4 +333,4 @@ Here is Schedule M-3 in [ti1] one equation. [r1] It's required at [r1b] $10 mill
 
 ## Where to go next (outro)
 
-Check the column and check the sign, and every Schedule M-3 line solves itself. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we put Form 1120 together from start to finish, from gross sales through every limit, the tax, and the payments. [date] See you there.
+[links] Check the column and check the sign, and every Schedule M-3 line solves itself. [next] In the next video, we put Form 1120 together from start to finish, from gross sales through every limit, the tax, and the payments. [date] See you soon.

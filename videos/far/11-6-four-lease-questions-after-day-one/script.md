@@ -315,4 +315,4 @@ Here's the whole thing. After day one, [z0] check the date first. [r1] Interest 
 
 ## Where to go next (outro)
 
-So when a question gives you a date, draw a short line, and mark what's happened by then. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll work through a simulation about a lease where the rent changes, and then the plan does, too. [date] See you there.
+[links] So when a question gives you a date, draw a short line, and mark what's happened by then. [next] In the next video, we'll work through a simulation about a lease where the rent changes, and then the plan does, too. [date] That one's next.

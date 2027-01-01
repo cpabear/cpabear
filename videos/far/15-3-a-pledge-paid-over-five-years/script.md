@@ -343,4 +343,4 @@ Here's all of it. [y1] Take off what won't come, [y1b] and do it [y1c] first. [y
 
 ## Where to go next (outro)
 
-So a long promise is revenue on the first day, and the years after that only fill in the discount. [links] The full chapter is free on cpabear.com, with every entry from this video, and practice questions too. [next] In the next video, people give a charity their time, their goods, and the free use of a building, and only some of it counts. [date] See you there.
+[links] So a long promise is revenue on the first day, and the years after that only fill in the discount. [next] In the next video, people give a charity their time, their goods, and the free use of a building, and only some of it counts.

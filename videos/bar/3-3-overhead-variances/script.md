@@ -186,4 +186,4 @@ How did Polar get $1,600? [a] The crews worked 200 hours too many, and the rate 
 
 ## Where to go next (outro)
 
-So when somebody shows you overhead that's left over, ask how much was spent, and how much was just an empty workshop. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll change the recipe. Somebody swaps an expensive ingredient for a cheap one, and we'll find out if it saved anything. [date] See you there.
+[links] So when somebody shows you overhead that's left over, ask how much was spent, and how much was just an empty workshop. [next] In the next video, we'll change the recipe. Somebody swaps an expensive ingredient for a cheap one, and we'll find out if it saved anything. [date] Have something to write on.

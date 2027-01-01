@@ -382,4 +382,4 @@ Here it is on one screen. [r1] Of interest and dividends, [r1b] only [z1] divide
 
 ## Where to go next (outro)
 
-So when your total agrees, go back and check the sections anyway. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations on the statement of cash flows. [next] In the next video, we'll start with net income, and turn it into cash from operations. [date] See you there.
+[links] So when your total agrees, go back and check the sections anyway. [next] In the next video, we'll start with net income, and turn it into cash from operations.

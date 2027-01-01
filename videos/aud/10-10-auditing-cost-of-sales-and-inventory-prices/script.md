@@ -318,4 +318,4 @@ So tie cost of sales and [ti1] inventory prices together. [r1] Vouch unit costs 
 
 ## Where to go next (outro)
 
-Every dollar wrong in inventory valuation travels straight into cost of sales and profit, so test both sides of the equation. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we leave inventory behind and start the search for unrecorded liabilities by checking what the company paid in January. [date] See you there.
+[links] Every dollar wrong in inventory valuation travels straight into cost of sales and profit, so test both sides of the equation. [next] In the next video, we leave inventory behind and start the search for unrecorded liabilities by checking what the company paid in January.

@@ -270,4 +270,4 @@ Keep all six rules [ti1] on one screen. [r1] Section 267 disallows related losse
 
 ## Where to go next (outro)
 
-Draw the two basis boundaries for every related-party loss, and check whether the buyer is a controlled entity before calling a building's gain capital. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on related party transactions. Keep practicing with the questions and simulations on cpabear.com so every TCP property rule feels second nature on exam day. [date] See you there.
+[links] Draw the two basis boundaries for every related-party loss, and check whether the buyer is a controlled entity before calling a building's gain capital. [date] Thank you for studying with us, and good luck on TCP.

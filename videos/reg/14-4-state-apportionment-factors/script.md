@@ -335,4 +335,4 @@ Here's the whole thing. [r1] Property counts at [r1b] [r1c] its average cost, or
 
 ## The end of the series (outro)
 
-And that's the last video in the REG series. We started with who's allowed to talk to the IRS for a client, and we've ended with a corporation's tax in another state. That's a lot of law, one topic at a time. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you do this yourself. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Thank you for studying with us, and good luck on the exam.
+[links] And that's the last video in the REG series. We started with who's allowed to talk to the IRS for a client, and we've ended with a corporation's tax in another state. That's a lot of law, one topic at a time. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Thank you for studying with us, and good luck on the exam.

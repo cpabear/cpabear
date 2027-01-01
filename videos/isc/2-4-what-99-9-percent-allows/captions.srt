@@ -554,29 +554,16 @@ Nines of which hours?
 And how many minutes does that leave?
 
 124
-00:06:31,888 --> 00:06:34,198
-The full chapter is free on cpabear.com,
-
-125
-00:06:34,198 --> 00:06:37,808
-along with practice questions
-and a simulation on uptime.
-
-126
-00:06:38,068 --> 00:06:41,688
+00:06:31,958 --> 00:06:35,578
 In the next video, we'll put this
 whole unit to work on a simulation.
 
-127
-00:06:41,688 --> 00:06:44,552
+125
+00:06:35,578 --> 00:06:38,442
 There's an online grocer,
 with three backup schedules,
 
-128
-00:06:44,552 --> 00:06:48,188
+126
+00:06:38,442 --> 00:06:42,018
 and you have to say which recovery
 objectives each one meets.
-
-129
-00:06:48,188 --> 00:06:49,048
-See you there.

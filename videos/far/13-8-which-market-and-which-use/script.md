@@ -333,4 +333,4 @@ Let's put it on one screen. [z1] The principal market is the [z1b] biggest one t
 
 ## Where to go next (outro)
 
-So fair value isn't about what you would do. It's about what buyers would do, in the market that counts. [links] The full chapter is free on cpabear.com, along with practice questions, and simulations. [next] In the next video, a company chooses fair value for its own debt, and we'll meet funds that report a value of their own. [date] See you there.
+[links] So fair value isn't about what you would do. It's about what buyers would do, in the market that counts. [next] In the next video, a company chooses fair value for its own debt, and we'll meet funds that report a value of their own.

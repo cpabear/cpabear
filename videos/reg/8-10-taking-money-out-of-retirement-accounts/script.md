@@ -319,4 +319,4 @@ Keep six rules ready whenever money leaves [ti1] a retirement account. [r1] Dire
 
 ## Where to go next (outro)
 
-Check the box 7 code, check Form 8606, and check which account paid the money. [links] Both chapters are free on cpabear.com, along with practice questions, and simulations. [next] In the next video, we'll look at rent, prizes, and other income, from advance rent and gambling losses to state tax refunds. [date] See you there.
+[links] Check the box 7 code, check Form 8606, and check which account paid the money. [next] In the next video, we'll look at rent, prizes, and other income, from advance rent and gambling losses to state tax refunds. [date] Grab a pencil.

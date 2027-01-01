@@ -324,4 +324,4 @@ Here it is on one screen. [l1] An old mistake [l1b] goes in [j1] the opening bal
 
 ## Where to go next (outro)
 
-That's the statement of changes in equity. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, a bookkeeper hands us a draft balance sheet with some mistakes in it, and we'll find them. [date] See you there.
+[links] That's the statement of changes in equity. [next] In the next video, a bookkeeper hands us a draft balance sheet with some mistakes in it, and we'll find them.

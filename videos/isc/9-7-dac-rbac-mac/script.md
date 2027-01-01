@@ -345,4 +345,4 @@ answers
 
 ## Where to go next (outro)
 
-And Dev? Somebody at Polar took the file back, and then went to look at the rest of the column. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] All of this works while the files stay inside the company. In the next video, they're on somebody's own phone, and the phone's in the back of a taxi. [date] See you there.
+[links] And Dev? Somebody at Polar took the file back, and then went to look at the rest of the column. [next] All of this works while the files stay inside the company. In the next video, they're on somebody's own phone, and the phone's in the back of a taxi.

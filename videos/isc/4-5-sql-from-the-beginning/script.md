@@ -416,4 +416,4 @@ Here it is on one screen. [r1] In a table, [r1b] rows are things, and [z1] colum
 
 ## Where to go next (outro)
 
-So read every query as a question, and then ask if it's the right one. [links] The full chapter is free on cpabear.com, and you can run these queries right on the page, change them, and see what comes back. There are practice questions, too. [next] Next, we'll take a longer query and read it in the order it runs. You'll see why the first line is nearly the last one to run. [date] See you there.
+[links] So read every query as a question, and then ask if it's the right one. [next] Next, we'll take a longer query and read it in the order it runs. You'll see why the first line is nearly the last one to run. [date] Until next time.

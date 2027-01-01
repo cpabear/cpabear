@@ -704,37 +704,24 @@ The other one is the patient,
 and he isn't on this list.
 
 158
-00:07:14,869 --> 00:07:19,209
+00:07:14,874 --> 00:07:19,214
 So before you ask what's in the record,
 ask who wants it, and what for.
 
 159
-00:07:19,449 --> 00:07:21,734
-The full chapter is free on cpabear.com,
-
-160
-00:07:21,734 --> 00:07:25,589
-along with practice questions
-and a simulation on all of this.
-
-161
-00:07:25,809 --> 00:07:29,980
+00:07:19,452 --> 00:07:23,623
 In the next video, a U.S. company with
 no office in Europe finds out that
 
-162
-00:07:29,980 --> 00:07:31,829
+160
+00:07:23,623 --> 00:07:25,472
 a European law covers it.
 
-163
-00:07:31,829 --> 00:07:34,223
+161
+00:07:25,472 --> 00:07:27,865
 We'll read its sign-up
 form one line at a time,
 
-164
-00:07:34,223 --> 00:07:35,969
+162
+00:07:27,865 --> 00:07:29,612
 and see what has to change.
-
-165
-00:07:35,969 --> 00:07:36,889
-See you there.

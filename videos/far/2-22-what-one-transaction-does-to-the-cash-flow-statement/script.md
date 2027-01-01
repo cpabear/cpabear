@@ -355,4 +355,4 @@ Here's the whole guide to trace [ti1] one transaction cleanly across the stateme
 
 ## Where to go next (outro)
 
-When you trace every transaction from its journal entry through net income and all three sections, the indirect method clicks into place. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on the statement of cash flows. [next] In the next video, we'll move into cash and receivables and see exactly what counts as cash and cash equivalents on the balance sheet. [date] See you there.
+[links] When you trace every transaction from its journal entry through net income and all three sections, the indirect method clicks into place. [next] In the next video, we'll move into cash and receivables and see exactly what counts as cash and cash equivalents on the balance sheet. [date] Keep at it.

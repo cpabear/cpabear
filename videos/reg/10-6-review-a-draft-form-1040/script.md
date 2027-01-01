@@ -337,4 +337,4 @@ Here are [ti1] six habits to take with you. [r5] Read the notes, because they ha
 
 ## Where to go next (outro)
 
-Every number in that draft came from somewhere, and that's what made the mistakes hard to see. So always ask where it came from. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on reviewing a Form 1040. [next] In the next video, we'll take a stack of W-2s and 1099s, and match every box to its line on the return. [date] See you there.
+[links] Every number in that draft came from somewhere, and that's what made the mistakes hard to see. So always ask where it came from. [next] In the next video, we'll take a stack of W-2s and 1099s, and match every box to its line on the return.

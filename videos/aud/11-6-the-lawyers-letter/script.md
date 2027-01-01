@@ -371,4 +371,4 @@ So look for one of three words. [r1] If a loss is probable, [z1] record it, and 
 
 ## Where to go next (outro)
 
-So a letter can sound like good news, and not tell you anything. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company sells some old movie projectors for a very good price, and we find out who bought them. [date] See you there.
+[links] So a letter can sound like good news, and not tell you anything. [next] In the next video, a company sells some old movie projectors for a very good price, and we find out who bought them. [date] Make a guess before then.

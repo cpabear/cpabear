@@ -714,30 +714,16 @@ room before they need it.
 So it's A1.1, managing capacity.
 
 162
-00:07:19,313 --> 00:07:23,133
+00:07:19,310 --> 00:07:23,130
 So a clean test can hide a hole, and
 a failed one can still end well.
 
 163
-00:07:23,233 --> 00:07:25,853
+00:07:23,230 --> 00:07:25,770
 Always ask what the
 control never looks at.
 
 164
-00:07:25,853 --> 00:07:29,697
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-165
-00:07:29,697 --> 00:07:32,873
-and a simulation where you
-sort findings like these.
-
-166
-00:07:33,053 --> 00:07:37,873
+00:07:25,892 --> 00:07:30,672
 In the next video, 25 people leave
 Polar, and one month goes very wrong.
-
-167
-00:07:37,873 --> 00:07:38,753
-See you there.

@@ -635,42 +635,29 @@ they're both still running,
 so that's parallel again.
 
 144
-00:06:37,344 --> 00:06:39,449
+00:06:37,343 --> 00:06:39,448
 So before anybody turns
 the old system off,
 
 145
-00:06:39,449 --> 00:06:42,464
+00:06:39,448 --> 00:06:42,383
 ask them what they'll do if
 the new one doesn't work.
 
 146
-00:06:42,464 --> 00:06:44,948
-The full chapter is free on cpabear.com,
-
-147
-00:06:44,948 --> 00:06:49,104
-along with practice questions
-and a simulation on all of this.
-
-148
-00:06:49,264 --> 00:06:51,204
+00:06:42,513 --> 00:06:44,453
 In the next video, we go the other way.
 
-149
-00:06:51,204 --> 00:06:53,898
+147
+00:06:44,453 --> 00:06:47,147
 The changes are tiny, there
 are more than a dozen a day,
 
-150
-00:06:53,898 --> 00:06:56,324
+148
+00:06:47,147 --> 00:06:49,573
 and nobody presses a
 button to send them out.
 
-151
-00:06:56,324 --> 00:06:57,864
+149
+00:06:49,573 --> 00:06:51,093
 So where did the approval go?
-
-152
-00:06:57,864 --> 00:06:58,724
-See you there.

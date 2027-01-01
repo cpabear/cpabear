@@ -176,4 +176,4 @@ answers
 
 ## Where to go next (outro)
 
-So when you see four keys, don't look at the keys. Look at who should be able to open it. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, a hotel writes the same card number five different ways, and we'll see which of them can be turned back into the number, and by whom. [date] See you there.
+[links] So when you see four keys, don't look at the keys. Look at who should be able to open it. [next] In the next video, a hotel writes the same card number five different ways, and we'll see which of them can be turned back into the number, and by whom. [date] See you there.

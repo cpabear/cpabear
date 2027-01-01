@@ -328,4 +328,4 @@ So, there are three ways to get [ti1] from 100 items to all 4,000. [r1] With the
 
 ## Where to go next (outro)
 
-So the sample is only half of the job. The other half is asking what kind of mistake you found. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take a sample without any statistics, and still say what the mistakes in it mean. [date] See you there.
+[links] So the sample is only half of the job. The other half is asking what kind of mistake you found. [next] In the next video, we'll take a sample without any statistics, and still say what the mistakes in it mean. [date] Stretch your legs first.

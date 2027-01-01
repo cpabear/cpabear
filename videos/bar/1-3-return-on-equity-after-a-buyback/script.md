@@ -183,4 +183,4 @@ Start with the entry. [t1] Cash goes down by $200,000, [t2] and treasury stock t
 
 ## Where to go next (outro)
 
-A higher return can come from a better business, or from a bigger loan. Now you can tell which. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you compare two companies that somebody wants to buy. [next] In the next video, a division turns down a project that would make the company richer, and the reason is how we grade its manager. [date] See you there.
+[links] A higher return can come from a better business, or from a bigger loan. Now you can tell which. [next] In the next video, a division turns down a project that would make the company richer, and the reason is how we grade its manager.

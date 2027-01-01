@@ -326,4 +326,4 @@ So here's the whole thing. [z1] Assets go up with [zz1] a debit. [z2] Liabilitie
 
 ## Where to go next (outro)
 
-That's accounts, debits, and credits. [links] The full chapter is free on cpabear.com, with practice questions for all of this. [next] In the next video, it's December 31 at a small movie theater. It has paid for things it hasn't used, and it has used things it hasn't paid for. We'll fix both, with adjusting entries. [date] See you there.
+[links] That's accounts, debits, and credits. [next] In the next video, it's December 31 at a small movie theater. It has paid for things it hasn't used, and it has used things it hasn't paid for. We'll fix both, with adjusting entries.

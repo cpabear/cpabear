@@ -336,4 +336,4 @@ Let's put [ti1] the forgotten components on one screen. [r1] Risk assessment cov
 
 ## Where to go next (outro)
 
-When the exam hands you a report, a new app, or a fidelity bond, ask what purpose it serves and the right COSO component snaps into focus. [links] The full COSO Framework chapter, practice questions, and simulations are free on cpabear.com. [next] Next, we step into the auditor's shoes and work from the top down: from entity-level controls, to significant accounts, to the exact controls worth testing. [date] See you there.
+[links] When the exam hands you a report, a new app, or a fidelity bond, ask what purpose it serves and the right COSO component snaps into focus. [next] Next, we step into the auditor's shoes and work from the top down: from entity-level controls, to significant accounts, to the exact controls worth testing.

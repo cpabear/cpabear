@@ -237,4 +237,4 @@ A K-1 reports what the company passed through to its owner. [a1] [x1] So tax-exe
 
 ## Where to go next (outro)
 
-Seth's draft added up, and it was still wrong in five places. [links] There's a simulation on cpabear.com where you review a draft just like this one, over two years, and the company pays back part of the note. It's free, and so are the chapter and its practice questions. [next] In the next video, we'll go back to partnerships. A partner takes home some cash and a piece of land, and she may not owe any tax at all. [date] See you there.
+[links] Seth's draft added up, and it was still wrong in five places. [next] In the next video, we'll go back to partnerships. A partner takes home some cash and a piece of land, and she may not owe any tax at all.

@@ -346,4 +346,4 @@ Here's the whole close on one screen. [z1] Use [zz1] {DEALER|dealer}: debits for
 
 ## Where to go next (outro)
 
-That's closing the books. [links] The full Types of Accounts chapter and its practice questions are free on cpabear.com. [next] In the next video, we'll look at fixing a wrong entry: how to move from the entry that was made to the one that repairs it, and which errors cancel out a year later. [date] See you there.
+[links] That's closing the books. [next] In the next video, we'll look at fixing a wrong entry: how to move from the entry that was made to the one that repairs it, and which errors cancel out a year later. [date] Look over the recap once more before you go.

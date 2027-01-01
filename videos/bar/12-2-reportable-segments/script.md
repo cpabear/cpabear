@@ -199,4 +199,4 @@ answers
 
 ## Where to go next (outro)
 
-So Grizzly has to show you its bikes. It lost too much money to hide them. [links] The full chapter is free on cpabear.com, along with practice questions on all three tests. [next] In the next video, two people retire on the same day, and the market falls 20%. Only one of them notices. [date] See you there.
+[links] So Grizzly has to show you its bikes. It lost too much money to hide them. [next] In the next video, two people retire on the same day, and the market falls 20%. Only one of them notices. [date] Join us for that one.

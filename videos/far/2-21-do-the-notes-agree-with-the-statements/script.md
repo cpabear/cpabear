@@ -374,4 +374,4 @@ Here's the full checklist to check if the notes [ti1] match the statements. [r1]
 
 ## Where to go next (outro)
 
-When a note and a statement clash on exam day, trace both to the ledger and fix the side that broke the rule. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on financial statement notes. [next] In the next video, we'll follow six transactions one by one through net income, the indirect adjustments, and all three sections of the cash flow statement. [date] See you there.
+[links] When a note and a statement clash on exam day, trace both to the ledger and fix the side that broke the rule. [next] In the next video, we'll follow six transactions one by one through net income, the indirect adjustments, and all three sections of the cash flow statement.

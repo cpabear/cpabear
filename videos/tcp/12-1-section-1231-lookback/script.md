@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you call a gain long-term, look back five years. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a lookback of its own. [next] In the next video, we'll go back to the step that comes first, and that's recapture. One oven has two possible prices, and the price decides what kind of gain it is. [date] See you there.
+[links] So before you call a gain long-term, look back five years. [next] In the next video, we'll go back to the step that comes first, and that's recapture. One oven has two possible prices, and the price decides what kind of gain it is. [date] Work the numbers along with us.

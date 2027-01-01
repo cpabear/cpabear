@@ -152,4 +152,4 @@ Ursa's building was worth $900,000, so twice that is $1.8 million. Now go down t
 
 ## Where to go next (outro)
 
-T. J. Starker waited almost two years for the last of his land. Today, he'd get 180 days at most. [links] There's a simulation on cpabear.com that gives you five of these exchanges, and asks you which ones work. It's free, and so is the chapter. [next] So far, everybody wanted to let go of their building. In the next video, somebody's machine burns up, and the insurance company sends a check. The clock on that one is a lot longer. [date] See you there.
+[links] T. J. Starker waited almost two years for the last of his land. Today, he'd get 180 days at most. [next] So far, everybody wanted to let go of their building. In the next video, somebody's machine burns up, and the insurance company sends a check. The clock on that one is a lot longer. [date] See you then.

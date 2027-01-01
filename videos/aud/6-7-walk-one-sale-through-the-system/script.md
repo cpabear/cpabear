@@ -331,4 +331,4 @@ Let's put it all together. [r1] Follow one real sale, [z1] from the order to the
 
 ## Where to go next (outro)
 
-We followed one sale for $34,360, and it led us to 46 that nobody had billed. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll take three controls, and decide which one is good, which one was built wrong, and which one nobody's using. [date] See you there.
+[links] We followed one sale for $34,360, and it led us to 46 that nobody had billed. [next] In the next video, we'll take three controls, and decide which one is good, which one was built wrong, and which one nobody's using. [date] See if you can guess the answer first.

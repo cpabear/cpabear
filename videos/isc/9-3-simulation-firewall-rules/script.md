@@ -288,4 +288,4 @@ Here's what to take to the next one. [r1] Put the names on a map, [r1b] and ask 
 
 ## Where to go next (outro)
 
-That's one whole simulation, and at Harlow Brook, somebody does this review twice a year. [links] It's free on cpabear.com, along with others on security, and the full chapter. [next] In the next video, we'll look at a real breach, where one patch was missed, and the layers behind it didn't work. [date] See you there.
+[links] That's one whole simulation, and at Harlow Brook, somebody does this review twice a year. [next] In the next video, we'll look at a real breach, where one patch was missed, and the layers behind it didn't work. [date] See you there.

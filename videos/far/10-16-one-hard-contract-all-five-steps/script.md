@@ -378,4 +378,4 @@ Here is the whole five-step playbook [ti1] on one screen. [r1] Step 1 verifies a
 
 ## Where to go next (outro)
 
-Break even the messiest contract into the five steps in order, and every journal entry falls into place. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, Is it a lease, and which kind?, we'll move into lease accounting and test the five rules that classify every lease. [date] See you there.
+[links] Break even the messiest contract into the five steps in order, and every journal entry falls into place. [next] In the next video, Is it a lease, and which kind?, we'll move into lease accounting and test the five rules that classify every lease. [date] We'll see you there.

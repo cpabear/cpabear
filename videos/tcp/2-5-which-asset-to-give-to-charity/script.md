@@ -154,4 +154,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions. [next] In this video, we only had one loser to sell. In the next one, we'll do a full simulation. There are four of them, and a couple of traps. [date] See you there.
+[links] [next] In this video, we only had one loser to sell. In the next one, we'll do a full simulation. There are four of them, and a couple of traps.

@@ -170,4 +170,4 @@ image working-capital-pipes 1:1 w=400
 
 ## Where to go next (outro)
 
-So the next time that you see a company with three currencies, look for the one in the middle. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll take the second leg. We'll translate a whole subsidiary, line by line, and you'll see why the debits and credits don't match when you're done. [date] See you there.
+[links] So the next time that you see a company with three currencies, look for the one in the middle. [next] In the next video, we'll take the second leg. We'll translate a whole subsidiary, line by line, and you'll see why the debits and credits don't match when you're done. [date] Come back when you're ready.

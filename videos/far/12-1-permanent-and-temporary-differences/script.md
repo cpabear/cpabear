@@ -283,4 +283,4 @@ Here it is on one screen. Ask if the difference will [ti1] ever even out. [r1] I
 
 ## Where to go next (outro)
 
-So before you calculate anything, look ahead, and ask what happens in the later years. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll put numbers on the temporary ones, and watch a deferred tax liability grow, and then shrink. [date] See you there.
+[links] So before you calculate anything, look ahead, and ask what happens in the later years. [next] In the next video, we'll put numbers on the temporary ones, and watch a deferred tax liability grow, and then shrink. [date] Have a pencil and some paper ready.

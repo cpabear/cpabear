@@ -386,4 +386,4 @@ Take [ti1] five habits to the next one. [r1] Count the days back from the filing
 
 ## Where to go next (outro)
 
-So Rob and Tom worked in the same place, and one of them gets a lot more of his pay, only because of when he earned it. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter on debtors and creditors. [next] In the next video, somebody earns $100. We'll pay it to an employee, and then to a contractor, and see who owes the payroll tax. [date] See you there.
+[links] So Rob and Tom worked in the same place, and one of them gets a lot more of his pay, only because of when he earned it. [next] In the next video, somebody earns $100. We'll pay it to an employee, and then to a contractor, and see who owes the payroll tax.

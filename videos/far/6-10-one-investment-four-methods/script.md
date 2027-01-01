@@ -338,4 +338,4 @@ Here it is on one screen. [r1] Trading debt sits at fair value with [r1b] every 
 
 ## Where to go next (outro)
 
-Whenever a problem hands you an investment, spot the category first, and the entries fall right into place. [links] The full chapter is free on cpabear.com, along with practice questions and investment simulations. [next] Next, we move to intangible assets with rules of their own: crypto assets at fair value, franchise fees, and costs that never reach the balance sheet. [date] See you there.
+[links] Whenever a problem hands you an investment, spot the category first, and the entries fall right into place. [next] Next, we move to intangible assets with rules of their own: crypto assets at fair value, franchise fees, and costs that never reach the balance sheet.

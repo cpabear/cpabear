@@ -363,4 +363,4 @@ So here's how to work these questions. [z1] Keep three jobs apart: [z1b] authori
 
 ## Where to go next (outro)
 
-So it was never about whether you trust Fern. It's about what one person could do with nobody else looking. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll go behind that login, to a program that pays the bills, and the one person who can change it. [date] See you there.
+[links] So it was never about whether you trust Fern. It's about what one person could do with nobody else looking. [next] In the next video, we'll go behind that login, to a program that pays the bills, and the one person who can change it. [date] Talk to you soon.

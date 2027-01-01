@@ -340,4 +340,4 @@ Here's all of it on one screen. [r1] On the way in, take [r1b] the old shares [y
 
 ## Where to go next (outro)
 
-So whenever a stake grows or shrinks, look for the day that the say changes. Everything starts from there. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at assets that you can't touch, like patents and brand names. [date] See you there.
+[links] So whenever a stake grows or shrinks, look for the day that the say changes. Everything starts from there. [next] In the next video, we'll look at assets that you can't touch, like patents and brand names. [date] See you in the next one.

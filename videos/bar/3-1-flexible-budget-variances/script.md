@@ -185,4 +185,4 @@ It's the flexible budget variance, so we need the flexible budget and the actual
 
 ## Where to go next (outro)
 
-So the next time somebody is proud of being under budget, ask them which budget. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll take the costs, and split each one into the price that was paid and the quantity that was used. All you'll need is a rectangle. [date] See you there.
+[links] So the next time somebody is proud of being under budget, ask them which budget. [next] In the next video, we'll take the costs, and split each one into the price that was paid and the quantity that was used. All you'll need is a rectangle. [date] We'll be here when you're ready.

@@ -345,4 +345,4 @@ So take damages [ti1] one step at a time. [r1] Start with [r1w] the extra cost, 
 
 ## Where to go next (outro)
 
-So when somebody breaks a promise, don't start with the bill. Start with where that promise would have put you. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work out the damages. [next] In the next video, somebody sells goods, and the rules for making a contract change. [date] See you there.
+[links] So when somebody breaks a promise, don't start with the bill. Start with where that promise would have put you. [next] In the next video, somebody sells goods, and the rules for making a contract change.

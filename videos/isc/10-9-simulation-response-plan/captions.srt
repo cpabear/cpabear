@@ -725,35 +725,22 @@ because sometimes the right
 answer is to take it out.
 
 166
-00:07:03,129 --> 00:07:05,133
+00:07:03,133 --> 00:07:05,137
 So a report can have every time right,
 
 167
-00:07:05,133 --> 00:07:07,609
+00:07:05,137 --> 00:07:07,610
 and still be wrong about what they mean.
 
 168
-00:07:07,609 --> 00:07:09,726
-This simulation's free on cpabear.com,
-
-169
-00:07:09,726 --> 00:07:13,329
-along with others on protecting
-data, and the full chapter.
-
-170
-00:07:13,469 --> 00:07:15,790
+00:07:07,610 --> 00:07:09,931
 In the next video, a payroll company gets
 
-171
-00:07:15,790 --> 00:07:18,069
+169
+00:07:09,931 --> 00:07:12,210
 four messages on a Monday morning.
 
-172
-00:07:18,189 --> 00:07:21,729
+170
+00:07:12,330 --> 00:07:15,880
 All of them ask for a SOC report, and
 each of them needs a different one.
-
-173
-00:07:21,729 --> 00:07:22,549
-See you there.

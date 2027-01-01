@@ -206,4 +206,4 @@ answers
 
 ## Where to go next (outro)
 
-So before you test goodwill, ask what else is being tested. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, somebody buys one piece of a reporting unit, and we'll see how much of the goodwill leaves with it. [date] See you there.
+[links] So before you test goodwill, ask what else is being tested. [next] In the next video, somebody buys one piece of a reporting unit, and we'll see how much of the goodwill leaves with it. [date] Join us for that one.

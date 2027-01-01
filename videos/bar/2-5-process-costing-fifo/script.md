@@ -178,4 +178,4 @@ The two methods split only over the beginning inventory. So you need a lot of it
 
 ## Where to go next (outro)
 
-So when two answers come from the same tanks, look for the work that was done last month. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a company makes two bikes. One of them looks like its best product, and it's been losing money on every single one. [date] See you there.
+[links] So when two answers come from the same tanks, look for the work that was done last month. [next] In the next video, a company makes two bikes. One of them looks like its best product, and it's been losing money on every single one. [date] Thanks for listening.

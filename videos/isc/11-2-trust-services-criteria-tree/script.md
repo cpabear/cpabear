@@ -305,4 +305,4 @@ Management wants to cover availability, and it doesn't see a need for security. 
 
 ## Where to go next (outro)
 
-So when you get a promise, find its branch, and remember that the trunk comes with it. [links] The full chapter is free on cpabear.com, with practice questions and a simulation. [next] In the next video, we'll look at four companies that work for Polar, and decide which of them belong in that {SOC 2|sock two} report. [date] See you there.
+[links] So when you get a promise, find its branch, and remember that the trunk comes with it. [next] In the next video, we'll look at four companies that work for Polar, and decide which of them belong in that {SOC 2|sock two} report.

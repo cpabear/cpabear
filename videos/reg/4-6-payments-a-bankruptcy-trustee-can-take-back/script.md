@@ -337,4 +337,4 @@ Put every rule on one screen: check the clock, check for insiders, and check [ti
 
 ## Where to go next (outro)
 
-Before you label any pre-bankruptcy payment a clawback, check which clock it sits on and run through the six defenses. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Next, we leave bankruptcy behind and look at how federal law tells an employee from an independent contractor, and who pays the payroll tax. [date] See you there.
+[links] Before you label any pre-bankruptcy payment a clawback, check which clock it sits on and run through the six defenses. [next] Next, we leave bankruptcy behind and look at how federal law tells an employee from an independent contractor, and who pays the payroll tax. [date] Tell a friend what you learned today.

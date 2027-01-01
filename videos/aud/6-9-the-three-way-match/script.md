@@ -357,4 +357,4 @@ Let's put it together. Before you [ti1] pay a bill, [r1] the order, the receivin
 
 ## Send-off (outro)
 
-That bill came from a real supplier, the math was right, and it was still $1,000 too high. [links] For more practice on this, go to cpabear.com. [next] Next time, the money comes in instead of going out, and we'll follow a customer's check from the mail to the bank. [date] See you there.
+[links] That bill came from a real supplier, the math was right, and it was still $1,000 too high. [next] Next time, the money comes in instead of going out, and we'll follow a customer's check from the mail to the bank.

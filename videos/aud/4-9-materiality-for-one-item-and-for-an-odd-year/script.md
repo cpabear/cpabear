@@ -321,4 +321,4 @@ Keep these six rules ready on exam day. [r1] In an odd partial year, take out on
 
 ## Where to go next (outro)
 
-Materiality is never a blind rule: it follows what changes a reasonable user's decision. [links] The full chapter is free on cpabear.com, with practice questions and a simulation on materiality. [next] Next, we plug numbers into the audit risk model and see how inherent risk, control risk, and detection risk balance out. [date] See you there.
+[links] Materiality is never a blind rule: it follows what changes a reasonable user's decision. [next] Next, we plug numbers into the audit risk model and see how inherent risk, control risk, and detection risk balance out. [date] If you have time for one more, make it that one.

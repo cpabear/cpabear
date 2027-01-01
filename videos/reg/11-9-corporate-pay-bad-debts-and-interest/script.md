@@ -367,4 +367,4 @@ Here's what the return [ti1] takes. [r1] For a top person at a public company, i
 
 ## Where to go next (outro)
 
-So an expense can be completely real, and the return can still say "never," or "not yet." [links] The full chapter is free on cpabear.com, along with practice questions on all three limits. [next] In the next video, we'll take taxable income to the tax: 21%, less the credits, and less the payments during the year. [date] See you there.
+[links] So an expense can be completely real, and the return can still say "never," or "not yet." [next] In the next video, we'll take taxable income to the tax: 21%, less the credits, and less the payments during the year.

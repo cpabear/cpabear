@@ -317,4 +317,4 @@ Here are [ti1] the steps, in order. [r1] Find the day each asset was ready, [r1b
 
 ## Where to go next (outro)
 
-So before you use a rate, look at the dates of everything else that the company bought that year. [links] The full chapter is free on cpabear.com, along with its practice questions and flashcards. [next] In the next video, we'll look at a car that's used for work and for home, and what that does to these deductions. [date] See you there.
+[links] So before you use a rate, look at the dates of everything else that the company bought that year. [next] In the next video, we'll look at a car that's used for work and for home, and what that does to these deductions.

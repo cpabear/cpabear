@@ -165,4 +165,4 @@ image globe 1:1 w=380
 
 ## Where to go next (outro)
 
-So the exclusion is generous, but it's narrower than it sounds. [links] The full chapter is free on cpabear.com, along with practice questions, and more on the housing rules. [next] In the next video, we're back home, with a benefits form to fill in by Friday. We'll find out what an {FSA|F S A}, an HSA, and a 401(k) really save. [date] See you there.
+[links] So the exclusion is generous, but it's narrower than it sounds. [next] In the next video, we're back home, with a benefits form to fill in by Friday. We'll find out what an {FSA|F S A}, an HSA, and a 401(k) really save.

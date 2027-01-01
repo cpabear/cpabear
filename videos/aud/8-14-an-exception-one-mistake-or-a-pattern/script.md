@@ -356,4 +356,4 @@ Whenever a test of details turns up a difference, ask why it happened and [ti1] 
 
 ## Where to go next (outro)
 
-Every exception is a lead, and following its cause protects the whole audit. [links] Read the Substantive Procedures chapter, try the practice questions, and work the simulation free on cpabear.com. [next] Next, we step back near the end of the audit for the last look at the whole picture, and test what to do when management's explanation does not hold up. [date] See you there.
+[links] Every exception is a lead, and following its cause protects the whole audit. [next] Next, we step back near the end of the audit for the last look at the whole picture, and test what to do when management's explanation does not hold up.

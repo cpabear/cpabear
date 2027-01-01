@@ -327,4 +327,4 @@ Here's one year on one screen. [r1] First, add all of the income, [r1b] even tax
 
 ## Where to go next (outro)
 
-So when a question gives you a list of numbers, don't start subtracting. Put them in order first: income, cash, fines, and losses. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, an owner has a loss that's bigger than his stock basis. We'll see how lending money to the corporation can help, and why signing for the bank's loan doesn't. [date] See you there.
+[links] So when a question gives you a list of numbers, don't start subtracting. Put them in order first: income, cash, fines, and losses. [next] In the next video, an owner has a loss that's bigger than his stock basis. We'll see how lending money to the corporation can help, and why signing for the bank's loan doesn't. [date] Bye for now.

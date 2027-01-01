@@ -367,4 +367,4 @@ So here's the whole thing. [v1] Net income ends up in [vv1] retained earnings. [
 
 ## Where to go next (outro)
 
-That's how the five statements connect. [links] The full chapter is free on cpabear.com, with practice questions for all of this. [next] In the next video, we'll ask what makes a number useful in the first place. A company can report a figure that's true, and still mislead the people who read it. [date] See you there.
+[links] That's how the five statements connect. [next] In the next video, we'll ask what makes a number useful in the first place. A company can report a figure that's true, and still mislead the people who read it. [date] Watch this one again first, if any of it was shaky.

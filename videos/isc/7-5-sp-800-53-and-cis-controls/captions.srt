@@ -670,46 +670,33 @@ software you build or buy is safe.
 It doesn't say what people can install.
 
 150
-00:06:50,694 --> 00:06:54,014
+00:06:50,690 --> 00:06:54,010
 So when a control has a blank in it,
 don't look for the right number.
 
 151
-00:06:54,014 --> 00:06:55,034
+00:06:54,010 --> 00:06:55,080
 Look for theirs.
 
 152
-00:06:55,034 --> 00:06:57,236
-The full chapter is free on cpabear.com,
-
-153
-00:06:57,236 --> 00:07:00,114
-along with practice
-questions on all of this.
-
-154
-00:07:00,114 --> 00:07:04,934
+00:06:55,080 --> 00:06:59,900
 By now, Bear's IT department has a
 framework, a catalog, and a list of 18.
 
-155
-00:07:04,934 --> 00:07:07,254
+153
+00:06:59,900 --> 00:07:02,220
 It has more to do than it can ever finish.
 
-156
-00:07:07,254 --> 00:07:09,794
+154
+00:07:02,220 --> 00:07:04,760
 So what comes first, and who gets to say?
 
-157
-00:07:09,794 --> 00:07:13,214
+155
+00:07:04,760 --> 00:07:08,181
 In the next video, we'll start
 at the very top, with the board,
 
-158
-00:07:13,214 --> 00:07:16,714
+156
+00:07:08,181 --> 00:07:11,680
 and follow one goal all the
 way down to one person's desk.
-
-159
-00:07:16,714 --> 00:07:17,614
-See you there.

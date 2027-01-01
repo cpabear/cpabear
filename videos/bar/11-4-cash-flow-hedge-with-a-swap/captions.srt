@@ -582,37 +582,24 @@ the hedged item reaches earnings,
 and it goes on the same line.
 
 132
-00:08:05,459 --> 00:08:10,899
+00:08:05,457 --> 00:08:10,897
 So when you see a gain in AOCI,
 don't think of it as extra income.
 
 133
-00:08:10,899 --> 00:08:13,059
+00:08:10,897 --> 00:08:13,137
 Think of it as early.
 
 134
-00:08:13,059 --> 00:08:15,767
-The full chapter is free on cpabear.com,
-
-135
-00:08:15,767 --> 00:08:18,779
-along with practice
-questions on all of this.
-
-136
-00:08:18,779 --> 00:08:22,710
+00:08:13,137 --> 00:08:16,952
 In the next video, we'll work
 through a full simulation on this,
 
-137
-00:08:22,710 --> 00:08:26,944
+135
+00:08:16,952 --> 00:08:21,061
 with a three-year loan, a swap that
 goes up and then comes back down,
 
-138
-00:08:26,944 --> 00:08:28,899
+136
+00:08:21,061 --> 00:08:23,281
 and the entries for both years.
-
-139
-00:08:28,899 --> 00:08:29,925
-See you there.

@@ -274,4 +274,4 @@ Here it is on one screen. [r1] Step one: majority interest, where partners shari
 
 ## Where to go next (outro)
 
-That is how partnerships pick a tax year and when they end. [links] The full Partnerships chapter, practice questions, and a simulation are free on cpabear.com. [next] In the next video, we move to trusts and see who the parties are and who pays the tax. [date] See you there.
+[links] That is how partnerships pick a tax year and when they end. [next] In the next video, we move to trusts and see who the parties are and who pays the tax. [date] Take your time.

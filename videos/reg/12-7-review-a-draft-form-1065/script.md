@@ -348,4 +348,4 @@ Here are [ti1] six habits to take with you. [i1] Read the message, and find [i1b
 
 ## Where to go next (outro)
 
-A return can agree with itself and still be wrong, so go back to the agreement and the ledger each time. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, there's another draft, and the software has a message on almost every page. We'll find the paper that clears each one. [date] See you there.
+[links] A return can agree with itself and still be wrong, so go back to the agreement and the ledger each time. [next] In the next video, there's another draft, and the software has a message on almost every page. We'll find the paper that clears each one.

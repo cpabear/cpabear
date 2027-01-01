@@ -219,4 +219,4 @@ answers
 
 ## Where to go next (outro)
 
-So when you see a retirement plan, find out who'd be hurt if the market fell. That tells you what to expect in its report. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you build a pension plan's statements. [next] In the next video, we'll go inside Koala's 401(k), and follow everything that goes in and out of it for a year. [date] See you there.
+[links] So when you see a retirement plan, find out who'd be hurt if the market fell. That tells you what to expect in its report. [next] In the next video, we'll go inside Koala's 401(k), and follow everything that goes in and out of it for a year.

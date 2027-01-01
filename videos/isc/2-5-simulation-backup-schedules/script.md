@@ -251,4 +251,4 @@ Here's what to keep for the next one. [r1] List the sets you need before you cal
 
 ## Where to go next (outro)
 
-So 12 backups a day weren't better by themselves. What mattered was how many you need at once, and where they are. [links] This simulation's free on cpabear.com, along with others on availability, and the full chapter. [next] In the next video, we'll start on change management, with four kinds of tests, and the bug that each one catches. [date] See you there.
+[links] So 12 backups a day weren't better by themselves. What mattered was how many you need at once, and where they are. [next] In the next video, we'll start on change management, with four kinds of tests, and the bug that each one catches.

@@ -196,4 +196,4 @@ Here's what to take with you. [r1] Read the promise first, [r1b] to see what the
 
 ## Where to go next (outro)
 
-The term loan keeps the promise this year. It doesn't get Doverton to pay any faster, and somebody should tell the board that, too. [links] This simulation is free on cpabear.com, along with more like it and the full chapter. [next] Next, we go from a bank's favorite ratio to a number that companies love to talk about. We'll build EBITDA from net income, and then find out how much of it is really cash. [date] See you there.
+[links] The term loan keeps the promise this year. It doesn't get Doverton to pay any faster, and somebody should tell the board that, too. [next] Next, we go from a bank's favorite ratio to a number that companies love to talk about. We'll build EBITDA from net income, and then find out how much of it is really cash.

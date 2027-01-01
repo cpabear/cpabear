@@ -632,33 +632,20 @@ the customer table in the first
 place, so that check always passes.
 
 141
-00:06:59,799 --> 00:07:02,959
+00:06:59,784 --> 00:07:02,944
 A query can run perfectly and
 still leave something out.
 
 142
-00:07:02,959 --> 00:07:06,599
+00:07:02,944 --> 00:07:06,584
 So before you use the answer, count
 what went in, and count what came out.
 
 143
-00:07:06,719 --> 00:07:09,007
-The full chapter is free on cpabear.com,
-
-144
-00:07:09,007 --> 00:07:11,919
-along with practice
-questions on all of this.
-
-145
-00:07:12,139 --> 00:07:15,616
+00:07:06,719 --> 00:07:10,196
 In the next video, we'll look at three
 more queries that ran without an
 
-146
-00:07:15,616 --> 00:07:17,859
+144
+00:07:10,196 --> 00:07:12,479
 error, and find out what each one lost.
-
-147
-00:07:17,859 --> 00:07:18,719
-See you there.

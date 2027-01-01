@@ -319,4 +319,4 @@ Here it is on one screen, from the spending to [ti1] the interest that goes in. 
 
 ## Where to go next (outro)
 
-Every step here asks the same thing: how much of this interest is there only because the company is building? [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you build a bottling line and work all of this out. [next] In the next video, the asset is in use, so its cost starts to turn into expense. There's more than one way to do that, and we'll put them side by side. [date] See you there.
+[links] Every step here asks the same thing: how much of this interest is there only because the company is building? [next] In the next video, the asset is in use, so its cost starts to turn into expense. There's more than one way to do that, and we'll put them side by side.

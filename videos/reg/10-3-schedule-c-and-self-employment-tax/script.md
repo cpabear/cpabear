@@ -320,4 +320,4 @@ So go [ti1] step by step. [k1] Count what came in, and that's [k1b] all of it. [
 
 ## Where to go next (outro)
 
-So when you work for yourself, save for both taxes. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you sort a sole proprietor's expenses. [next] In the next video, two more taxes come in when income is high: one of 0.9%, and one of 3.8%. [date] See you there.
+[links] So when you work for yourself, save for both taxes. [next] In the next video, two more taxes come in when income is high: one of 0.9%, and one of 3.8%.

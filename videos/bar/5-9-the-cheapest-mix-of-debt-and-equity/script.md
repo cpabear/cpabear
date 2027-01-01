@@ -186,4 +186,4 @@ Here's the whole thing. [r1] Preferred stock carries [r1a] no tax shield, and fl
 
 ## Where to go next (outro)
 
-Knowing the cheapest mix of capital means looking past today's WACC to the next dollar raised, the risk of the project, and the real costs of pushing debt too far. [links] The full capital structure chapter is free on cpabear.com, with practice questions on break points, pure-play rates, and financing theories. [next] Next, we move into Unit 6 on risk, working capital, and the economy, starting with enterprise risk management and risk responses. [date] See you there.
+[links] Knowing the cheapest mix of capital means looking past today's WACC to the next dollar raised, the risk of the project, and the real costs of pushing debt too far. [next] Next, we move into Unit 6 on risk, working capital, and the economy, starting with enterprise risk management and risk responses.

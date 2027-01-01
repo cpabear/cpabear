@@ -204,4 +204,4 @@ answers
 
 ## Next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on a proprietary fund's operating statement. [next] In the next video, we'll look at money that the city holds but doesn't own. [date] See you there.
+[links] [next] In the next video, we'll look at money that the city holds but doesn't own. [date] That one's next.

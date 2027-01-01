@@ -327,4 +327,4 @@ Here it is on one screen. You record every change [ti1] in the year that it happ
 
 ## Where to go next (outro)
 
-So when a question tells you about a change, find its date first, and you'll know whose expense it is. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work through a whole simulation, with a new tax rate in the middle of it. [date] See you there.
+[links] So when a question tells you about a change, find its date first, and you'll know whose expense it is. [next] In the next video, we'll work through a whole simulation, with a new tax rate in the middle of it.
