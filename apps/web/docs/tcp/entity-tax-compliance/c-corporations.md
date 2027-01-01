@@ -462,18 +462,6 @@ Dana transfers land (FMV \$240,000, adjusted basis \$100,000) and equipment (FMV
 
 Dana's 90% gives her control. The \$30,000 of cash is allocated by FMV: \$24,000 to the land (\$240,000 of the \$300,000 total) and \$6,000 to the equipment. On the land, Dana realizes \$140,000 of gain and recognizes \$24,000; on the equipment, she realizes a \$30,000 loss and recognizes none. Under §362(a), Grizzly's basis in each asset is Dana's basis plus the gain she recognized on it: \$100,000 + \$24,000 = \$124,000 for the land and \$90,000 for the equipment. Because Grizzly's total basis in the two assets (\$214,000) is below their total FMV (\$300,000), §362(e)(2) does not reduce the equipment's basis. Dana's stock basis is \$190,000 - \$30,000 + \$24,000 = \$184,000.
 
-```drawing
-id: FIG-TCP-00361
-# Only the land had a gain to tax, so only its basis rises
-text: A table. Dana's gain or loss, Land: $140,000; Equipment: ($30,000). Share of the cash, Land: 24,000; Equipment: 6,000. Dana's basis, Land: 100,000; Equipment: 90,000. Gain taxed, Land: 24,000; Equipment: 0. Grizzly's basis, Land: $124,000; Equipment: $90,000.
-table | Land | Equipment
-- Dana's gain or loss | $140,000 | ($30,000)
-- Share of the cash | 24,000 | 6,000
-- Dana's basis | 100,000 | 90,000
-- Gain taxed | __24,000__ | 0
-- (total) Grizzly's basis | $124,000 | $90,000
-```
-
 </MultipleChoice>
 
 ### Nonliquidating Distributions {/* #nonliquidating-distributions */}
@@ -655,17 +643,6 @@ Riley is an employee and the sole shareholder of Polar Inc., which has ample E&P
   > The \$15,000 bargain element of the car, the cabin's \$9,000 fair rental value, and the \$8,000 of personal bills. The reasonable salary is compensation, not a dividend.
 
 Each item moves value from Polar to Riley for her benefit as a shareholder, not for her services, so each is a constructive dividend to the extent of E&P: the car's \$15,000 bargain element, the cabin's \$9,000 fair rental value, and the \$8,000 of personal bills, \$32,000 in all. Polar cannot deduct any of it, so it loses the \$8,000 travel deduction it claimed. The \$150,000 salary is reasonable, so it stays deductible compensation.
-
-```drawing
-id: FIG-TCP-00364
-# What Riley got from Polar without working for it
-text: A bar. Constructive dividends: $32,000: $15,000 (car sold below value), $9,000 (cabin's rental value) and $8,000 (personal bills). The $150,000 salary is reasonable, so none of it is a dividend.
-stack max=32000 Constructive dividends: $32,000
-- gray 15000 $15,000 ;; Car sold below value
-- green 9000 $9,000 ;; Cabin's rental value
-- gray 8000 $8,000 ;; Personal bills
-small The $150,000 salary is reasonable, so none of it is a dividend.
-```
 
 </MultipleChoice>
 
@@ -922,17 +899,6 @@ Dana, the sole shareholder of Bear Co., advances \$300,000 to the corporation an
 
 If the IRS treats the advance as equity, Bear Co.'s "interest" payments become nondeductible dividends and its repayments become distributions, taxable to Dana as dividends to the extent of Bear Co.'s E&P. The facts that support real debt are the ones an outside lender would insist on: a written note, a fixed maturity date, a reasonable stated rate, a repayment schedule that is followed, and a debt-to-equity ratio that is not excessive. Repayment only from earnings, thin capitalization, and ignored defaults all point toward equity.
 
-```drawing
-id: FIG-TCP-00370
-# Would an outside lender have made this advance?
-text: A table. Is repaid, A lender: On a fixed date; An owner: When earnings permit. Lends to a company with, A lender: Enough equity; An owner: Debt 14 times its equity. Missed payments, A lender: Are collected; An owner: Pass without protest. The advance is, A lender: Debt; An owner: Equity.
-table | A lender | An owner
-- Is repaid | On a fixed date | When earnings permit
-- Lends to a company with | Enough equity | Debt 14 times its equity
-- Missed payments | Are collected | Pass without protest
-- (total) The advance is | Debt | Equity
-```
-
 </MultipleChoice>
 
 #### When a Shareholder Loan Goes Bad {/* #when-a-shareholder-loan-goes-bad */}
@@ -1021,17 +987,6 @@ Bear Co., a U.S. corporation, earns the following items during the year. Which o
   > Dividends are sourced by the paying corporation's country of incorporation. The payer is a U.S. company, so the dividends are U.S.-source.
 
 The source rules look at a different fact for each kind of income: where services are performed, where property is used, where the payer resides, or where the paying corporation is incorporated. Only the royalties have a foreign source, because the patent is used in Canada. Where the customer is, where the bonds are held, and where the dividend payer earns its income do not change the result.
-
-```drawing
-id: FIG-TCP-00372
-# Something foreign in each, but only one foreign source
-text: A table. Royalties, What decides: The patent is used in Canada; Source: Foreign. Bond interest, What decides: A U.S. corporation pays; Source: U.S. Engineering fees, What decides: The work is done in Ohio; Source: U.S. Dividends, What decides: A U.S. corporation pays; Source: U.S.
-table Income | What decides | Source
-- Royalties | The patent is used in Canada | __Foreign__
-- Bond interest | A U.S. corporation pays | U.S.
-- Engineering fees | The work is done in Ohio | U.S.
-- Dividends | A U.S. corporation pays | U.S.
-```
 
 </MultipleChoice>
 
@@ -1275,16 +1230,6 @@ In 2026, Bear Co., a U.S. corporation, has \$800,000 of taxable income from its 
 
 A foreign branch is an unincorporated office of Bear Co., so its income and losses go on Bear Co.'s return as they arise: \$800,000 - \$200,000 = \$600,000. A foreign subsidiary is a separate foreign corporation. Its earnings are not taxed to Bear Co. as earned (apart from Subpart F income and NCTI), and its losses stay in the subsidiary, so Bear Co.'s taxable income stays at \$800,000. That is one reason a new foreign operation expected to lose money is often started as a branch.
 
-```drawing
-id: FIG-TCP-00378
-# A branch's loss comes home, and a subsidiary's stays abroad
-text: A table. U.S. operations, Branch: $800,000; Subsidiary: $800,000. Country Y's $200,000 loss, Branch: (200,000); Subsidiary: Stays there. U.S. taxable income, Branch: $600,000; Subsidiary: $800,000.
-table | Branch | Subsidiary
-- U.S. operations | $800,000 | $800,000
-- Country Y's $200,000 loss | (200,000) | __Stays there__
-- (total) U.S. taxable income | $600,000 | $800,000
-```
-
 </MultipleChoice>
 
 ### Controlled Foreign Corporations {/* #controlled-foreign-corporations */}
@@ -1325,17 +1270,6 @@ Each of the foreign corporations below has one class of stock. The shareholders 
   > U.S. persons own 54%, but none owns 10%, so none is a U.S. shareholder, and the corporation has no U.S. shareholders to count.
 
 A foreign corporation is a CFC when U.S. shareholders together own more than 50% of its vote or value, and only a U.S. person owning at least 10% is a U.S. shareholder. Count only the 10% owners, then test whether their total exceeds 50%. Bear Co.'s 30% and the citizen's 25% make 55%. In the other three, the qualifying owners hold 50%, 44%, and 0%.
-
-```drawing
-id: FIG-TCP-00379
-# Only U.S. owners of 10% or more add up
-text: A table. 30% and 25%, Counted: 55%; Over 50%?: Yes. 50%, Counted: 50%; Over 50%?: No. 44%, 8%, and 8%, Counted: 44%; Over 50%?: No. Six with 9% each, Counted: 0%; Over 50%?: No.
-table U.S. owners | Counted | Over 50%?
-- 30% and 25% | 55% | __Yes__
-- 50% | 50% | No
-- 44%, 8%, and 8% | 44% | No
-- Six with 9% each | 0% | No
-```
 
 </MultipleChoice>
 
@@ -1497,21 +1431,6 @@ Grizzly Inc., a U.S. corporation, operates a branch in Country Y. Before any ded
 
 The VAT is not an income tax, so it is deductible, not creditable: taxable income is \$1,030,000 - \$30,000 = \$1,000,000, and U.S. tax before credits is 21% × \$1,000,000 = \$210,000. The VAT is an expense of the branch, so foreign-source taxable income falls to \$330,000 - \$30,000 = \$300,000. The limitation is \$210,000 × \$300,000 / \$1,000,000 = \$63,000, more than the \$60,000 of income tax paid, so the credit is \$60,000, and U.S. tax is \$210,000 - \$60,000 = \$150,000.
 
-```drawing
-id: FIG-TCP-00383
-# A credit takes off the whole tax, a deduction only 21%
-text: A table. Amount, Income tax: $60,000; Value-added tax: $30,000. Used as, Income tax: A credit; Value-added tax: A deduction. U.S. tax saved, Income tax: $60,000; Value-added tax: $6,300.
-table Paid to Country Y | Income tax | Value-added tax
-- Amount | $60,000 | $30,000
-- Used as | A credit | A deduction
-- (total) U.S. tax saved | $60,000 | $6,300
-[phone]
-table Country Y | Income tax | VAT
-- Amount | $60,000 | $30,000
-- Used as | Credit | Deduction
-- (total) Saves | $60,000 | $6,300
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00251">
@@ -1528,18 +1447,6 @@ In 2026, Bear Co., a domestic C corporation, receives a \$500,000 dividend from 
   > This is the usual annual choice for foreign income taxes. Section 245A(d) takes away both options for taxes on a dividend that qualifies for §245A.
 
 Bear Co. includes the \$500,000 dividend in gross income and deducts all of it under §245A. Because the dividend bears no U.S. tax, §245A(d) allows neither a foreign tax credit nor a deduction for the \$50,000 withheld. The withholding tax is simply a cost of the dividend.
-
-```drawing
-id: FIG-TCP-00384
-# No U.S. tax on the dividend, so no relief for the other tax
-text: Bars to compare. Dividend from Polar SA: $500,000. Left to tax in the United States: $0, after the 100% deduction. Withheld abroad: $50,000 (a cost, and nothing more).
-stack max=500000 Dividend from Polar SA
-- gray 500000 $500,000
-stack max=500000 Left to tax in the United States
-- (hatch) 500000 $0, after the 100% deduction
-stack max=500000 Withheld abroad
-- green 50000 $50,000 ;; A cost, and nothing more
-```
 
 </MultipleChoice>
 
@@ -1582,19 +1489,6 @@ In 2026, Panda Industries has \$600,000 of gross income from operations, \$50,00
   > This deducts the \$50,000 carryforward from 2024. The loss year is computed on its own, without NOL carryovers from other years.
 
 Compute the loss year by itself. Gross income is \$650,000 and expenses are \$700,000, a \$50,000 loss before the DRD. Panda owns 25% of the payer, so its DRD is 65% × \$50,000 = \$32,500, allowed in full because it increases an NOL. The 2026 NOL is \$50,000 + \$32,500 = \$82,500. The \$20,000 net capital loss carries back 3 years and forward 5 under the capital loss rules, and the 2024 NOL carries forward separately, alongside the new one.
-
-```drawing
-id: FIG-TCP-00385
-# The capital loss and the old NOL stay out of the new one
-text: A table. Gross income: $650,000. Operating expenses: (700,000). Dividends-received deduction: (32,500). $20,000 capital loss: Has its own rules. $50,000 NOL from 2024: Carried separately. NOL for 2026: ($82,500).
-table | In the 2026 NOL
-- Gross income | $650,000
-- Operating expenses | (700,000)
-- Dividends-received deduction | (32,500)
-- $20,000 capital loss | __Has its own rules__
-- $50,000 NOL from 2024 | __Carried separately__
-- (total) NOL for 2026 | ($82,500)
-```
 
 </MultipleChoice>
 
@@ -1824,23 +1718,6 @@ Grizzly AG, a foreign corporation, sells industrial equipment to U.S. customers.
 
 A permanent establishment is a fixed place of business through which the enterprise carries on business, such as an office, branch, factory, or workshop, and a dependent agent who habitually concludes contracts in the enterprise's name creates one as well. Activities that are only preparatory or auxiliary, such as storing, displaying, or purchasing goods, do not create one, even at a fixed place. Only the employee who signs contracts brings Grizzly AG's sales profits within U.S. tax under the treaty; those profits would then be taxed as effectively connected income at 21%.
 
-```drawing
-id: FIG-TCP-00393
-# Signing the sales makes a permanent establishment
-text: A table. Warehouse, What goes on there: Storing goods; Creates one?: No. Showroom, What goes on there: Displaying goods; Creates one?: No. Office, What goes on there: Buying goods; Creates one?: No. Employee, What goes on there: Signing contracts; Creates one?: Yes.
-table In the United States | What goes on there | Creates one?
-- Warehouse | Storing goods | No
-- Showroom | Displaying goods | No
-- Office | Buying goods | No
-- Employee | Signing contracts | __Yes__
-[phone]
-table Here | Does | Creates one?
-- Warehouse | Stores | No
-- Showroom | Displays | No
-- Office | Buys | No
-- Employee | Signs contracts | __Yes__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00261">
@@ -1885,16 +1762,5 @@ For 2026, Bear Co., a U.S. corporation, has \$2,000,000 of general category taxa
   > This credits all of the Canadian tax. The credit cannot exceed the U.S. tax on foreign-source income.
 
 Sourcing comes first. Services income is sourced where the services are performed, so the \$500,000 earned in Canada is foreign-source even though the customer is in the United States. Royalties are sourced where the property is used, so the \$100,000 from the Mexican payer is U.S.-source. The limitation is \$420,000 × \$500,000 / \$2,000,000 = \$105,000, less than the \$140,000 of Canadian tax, so Bear Co. credits \$105,000 and carries the other \$35,000 back 1 year or forward 10.
-
-```drawing
-id: FIG-TCP-00395
-# Where the payer lives does not decide the source
-text: A table. $500,000 for services, What decides: Work done in Canada; Foreign: $500,000. $100,000 of royalties, What decides: Patent used in the U.S.; Foreign: 0. Foreign source, Foreign: $500,000. That is one-fourth of all income, so the limit is one-fourth of $420,000.
-table Income | What decides | Foreign
-- $500,000 for services | Work done in Canada | $500,000
-- $100,000 of royalties | Patent used in the U.S. | 0
-- (total) Foreign source | | $500,000
-small That is one-fourth of all income, so the limit is one-fourth of $420,000.
-```
 
 </MultipleChoice>

@@ -151,17 +151,6 @@ Riley's uncle died on January 10, 2026, leaving Riley a brokerage account. Under
 
 A qualified disclaimer is an irrevocable, unqualified written refusal delivered within 9 months after the transfer that created the interest, by a person who has not accepted the property or its benefits, and the property must pass without the disclaimant's direction. A refusal on June 1, 2026, before Riley takes anything, meets every test, so the account passes to his sister as if Riley had never received it, and Riley makes no gift. Had Riley accepted the account and then given it to his sister, he would have made a taxable gift.
 
-```drawing
-id: FIG-TCP-00188
-# Riley has 9 months to say no in writing
-text: A timeline. January 10: The uncle dies. June 1: Written refusal. October 10: Last day. A period: Riley must take nothing first.
-timeline 0..9
-- 0 w=420 January 10 ;; The uncle dies
-- 4.7 w=420 __June 1__ ;; Written refusal
-- 9 w=420 October 10 ;; Last day
-- span green 0..9 Riley must take nothing first
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00153">
@@ -319,20 +308,6 @@ In 2026, Sam pays \$40,000 of tuition and \$30,000 for room and board directly t
 
 The \$40,000 of tuition and the \$30,000 hospital bill are not gifts, because Sam paid them directly to the university and the provider. Room and board is not tuition, even when paid to the school, and the check is a gift to the grandson whatever he buys with it. Those two total \$55,000, and the grandson's \$19,000 annual exclusion leaves \$36,000 of taxable gifts. The planning lesson is to pay tuition and medical bills directly to the school or provider and to keep other support within the annual exclusion.
 
-```drawing
-id: FIG-TCP-00192
-# Only tuition and medical bills escape, paid directly
-text: Not gifts: Tuition, $40,000; Hospital bill, $30,000. Gifts of $55,000: Room and board, $30,000; The check, $25,000. $55,000 less the $19,000 exclusion is $36,000.
-buckets
-- Not gifts
-  - Tuition, $40,000
-  - Hospital bill, $30,000
-- Gifts of $55,000
-  - Room and board, $30,000
-  - The check, $25,000
-small $55,000 less the $19,000 exclusion is $36,000.
-```
-
 </MultipleChoice>
 
 ---
@@ -364,21 +339,6 @@ In 2026, Sam gives \$250,000 of cash to his wife, Kim, who is not a U.S. citizen
   > This applies the regular \$19,000 exclusion to the gift to Kim. A gift to a spouse who is not a U.S. citizen gets the larger \$194,000 exclusion.
 
 The marital deduction is allowed only for a spouse who is a U.S. citizen, because property given to a noncitizen spouse could leave the U.S. transfer tax system. In its place, gifts to a noncitizen spouse get an annual exclusion of \$194,000 for 2026, so \$250,000 - \$194,000 = \$56,000 is taxable. The gift to Sam's mother gets the ordinary \$19,000 exclusion, leaving \$11,000. Taxable gifts total \$67,000. Spreading the gifts to Kim over two years would have kept them within the exclusion.
-
-```drawing
-id: FIG-TCP-00193
-# No marital deduction for Kim, but a larger exclusion
-text: A table. Kim, not a citizen, Gift: $250,000; Exclusion: $194,000; Taxable: $56,000. Sam's mother, Gift: 30,000; Exclusion: 19,000; Taxable: 11,000. Taxable gifts, Taxable: $67,000.
-table Gift to | Gift | Exclusion | Taxable
-- Kim, not a citizen | $250,000 | $194,000 | $56,000
-- Sam's mother | 30,000 | 19,000 | 11,000
-- (total) Taxable gifts | | | $67,000
-[phone]
-table | Kim | Mother
-- Gift | $250,000 | $30,000
-- Exclusion | 194,000 | 19,000
-- (total) Taxable | $56,000 | $11,000
-```
 
 </MultipleChoice>
 
@@ -508,17 +468,6 @@ In 2027, Sam gives \$70,000 in cash to Sam's daughter and \$30,000 in cash to a 
   > This ignores the gift-splitting election and charges Sam with the full gifts: \$50,000 to the daughter and \$10,000 to the nephew after exclusions.
 
 Gift splitting treats each gift to a third party as made half by each spouse, and each spouse gets an annual exclusion for each donee. Sam's half is \$35,000 to the daughter (\$15,000 taxable) and \$15,000 to the nephew (fully excluded). The tuition is paid directly to the university, so it is not a gift and needs no exclusion. Sam reports \$15,000 of taxable gifts, and Pat reports the same \$15,000.
-
-```drawing
-id: FIG-TCP-00195
-# Sam's half of each gift, less Sam's own exclusions
-text: Bars to compare. To the daughter: half of $70,000: $20,000 (excluded) and $15,000 (taxable). To the nephew: half of $30,000: $15,000 (excluded).
-stack max=35000 To the daughter: half of $70,000
-- gray 20000 $20,000 ;; Excluded
-- green 15000 $15,000 ;; Taxable
-stack max=35000 To the nephew: half of $30,000
-- gray 15000 $15,000 ;; Excluded
-```
 
 </MultipleChoice>
 
@@ -806,18 +755,6 @@ Jordan, who is not married, owns all 1,000 shares of Panda Industries, a closely
 
 Each child receives 15% of a \$6,000,000 company, a pro rata share of \$900,000, but a 15% block cannot control the company and has no ready market, so it is worth \$900,000 × 80% = \$720,000. Each gift is valued separately, even though the family as a whole owns all of the stock. After a \$19,000 exclusion for each child, each gift is \$701,000 taxable, \$2,103,000 in all, \$540,000 less than without the discount. Any growth in the shares after the gift also stays out of Jordan's estate.
 
-```drawing
-id: FIG-TCP-00201
-# Each child gets 15%, and 15% controls nothing
-text: A bar. Panda Industries: $6,000,000: $900,000 (child 1), $900,000 (child 2), $900,000 (child 3) and $3,300,000 (Jordan). Each child's block is worth 20% less, $720,000. Less $19,000, it is $701,000.
-stack max=6000000 Panda Industries: $6,000,000
-- green 900000 $900,000 ;; Child 1
-- green 900000 $900,000 ;; Child 2
-- green 900000 $900,000 ;; Child 3
-- gray 3300000 $3,300,000 ;; Jordan
-small Each child's block is worth 20% less, $720,000. Less $19,000, it is $701,000.
-```
-
 </MultipleChoice>
 
 ### Paying Gift Tax Instead of Estate Tax {/* #paying-gift-tax-instead-of-estate-tax */}
@@ -945,25 +882,6 @@ In 2026, Pat sells a building worth \$500,000 to her daughter for \$300,000. Pat
 
 The bargain sale is a gift of \$500,000 - \$300,000 = \$200,000. Gift splitting treats half, \$100,000, as made by each spouse, and each has a \$19,000 annual exclusion for the daughter, so Pat and Sam each report \$81,000 of taxable gifts. Without the election, Pat alone would report \$200,000 - \$19,000 = \$181,000.
 
-```drawing
-id: FIG-TCP-00204
-# From a $500,000 building to Pat's taxable gift
-text: A running total: Value, $500,000; price paid, minus $300,000; Sam's half, minus $100,000; Pat's exclusion, minus $19,000; Pat's taxable gift, $81,000.
-bridge h=360 $
-- (start) Value | 500000
-- Price paid | -300000
-- Sam's half | -100000
-- Pat's // exclusion | -19000
-- (total) Pat's // taxable gift | 81000
-[phone]
-table | Amount
-- Value | $500,000
-- Price paid | (300,000)
-- Sam's half | (100,000)
-- Pat's exclusion | (19,000)
-- (total) Pat's taxable gift | $81,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00169">
@@ -1072,16 +990,6 @@ Morgan, who is not married, used all but \$200,000 of her \$15,000,000 basic exc
   > This limits the gift tax charitable deduction to the \$120,000 allowed for income tax. The gift tax charitable deduction has no percentage limit, so the whole gift to the charity is deductible.
 
 The gift to the charity is fully deductible for gift tax purposes, after its \$19,000 exclusion, so it adds nothing to taxable gifts, whatever the income tax limits. The son's gift is \$700,000 - \$19,000 = \$681,000 taxable. Morgan's remaining \$200,000 of basic exclusion amount shelters part of it, and the other \$481,000 is taxed at 40%: \$192,400. In the formal computation, the tentative tax on \$15,481,000 of cumulative gifts is \$6,138,200, the tentative tax on the earlier \$14,800,000 is \$5,865,800, and the \$80,000 of credit left reduces the \$272,400 difference to \$192,400.
-
-```drawing
-id: FIG-TCP-00208
-# The last $200,000 of exclusion, then tax at 40%
-text: A bar. The son's gift, less the $19,000 exclusion: $681,000: $200,000 (still covered) and $481,000 (tax: $192,400). The stock for the charity is deducted in full, so it adds nothing.
-stack max=681000 The son's gift, less the $19,000 exclusion: $681,000
-- gray 200000 $200,000 ;; Still covered
-- green 481000 $481,000 ;; Tax: $192,400
-small The stock for the charity is deducted in full, so it adds nothing.
-```
 
 </MultipleChoice>
 

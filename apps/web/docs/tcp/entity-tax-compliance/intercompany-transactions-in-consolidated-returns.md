@@ -74,16 +74,6 @@ On March 1, 2026, Kodiak Realty Inc. sells investment land with a basis of \$100
 
 The matching rule changes when S reports its gain; it does not change B's basis. Bear Co.'s basis is the \$160,000 it paid, so its corresponding item is a \$30,000 gain. Had the two been divisions of one corporation, Bear Co. would have had Kodiak Realty's \$100,000 basis and a \$90,000 gain, the recomputed corresponding item. Kodiak Realty takes the \$60,000 difference into account in 2027, so the group reports \$90,000 in all, the same as \$190,000 - \$100,000 for a single corporation.
 
-```drawing
-id: FIG-TCP-00429
-# Bear Co. reports only the gain over its own cost
-text: A bar. The outside price: $190,000: $100,000 (Kodiak Realty's basis), $60,000 (Kodiak Realty's gain) and $30,000 (Bear Co.'s).
-stack max=190000 The outside price: $190,000
-- gray 100000 $100,000 ;; Kodiak Realty's basis
-- dark 60000 $60,000 ;; Kodiak Realty's gain
-- green 30000 $30,000 ;; Bear Co.'s
-```
-
 </MultipleChoice>
 
 ### Inventory {/* #inventory */}
@@ -212,16 +202,6 @@ In 2026, Kodiak Realty Inc. sells investment land with a basis of \$200,000 to C
 
 Kodiak Realty's \$40,000 loss on the sale to Cub Supply is an intercompany item, deferred while the land stays in the group. When Cub Supply sells to an outsider in 2027, it reports a \$15,000 gain (\$175,000 - \$160,000), and Kodiak Realty takes its \$40,000 loss into account. The group's net \$25,000 loss equals a single corporation's result, \$175,000 - \$200,000.
 
-```drawing
-id: FIG-TCP-00432
-# The loss counts only when the land leaves the group
-text: A table. Kodiak Realty's loss, 2026: $0; 2027: ($40,000). Cub Supply's gain, 2026: 0; 2027: 15,000. The group, 2026: $0; 2027: ($25,000).
-table | 2026 | 2027
-- Kodiak Realty's loss | $0 | ($40,000)
-- Cub Supply's gain | 0 | 15,000
-- (total) The group | $0 | ($25,000)
-```
-
 </MultipleChoice>
 
 ### Depreciable Property {/* #depreciable-property */}
@@ -334,19 +314,6 @@ Bear Co., Cub Supply Inc., and Kodiak Realty Inc. file a consolidated return for
 
 Intercompany fees that the paying member deducts in the same year cancel out, as the rent does here. When the payer capitalizes the fee, there is nothing to match yet, so S's net intercompany income, the \$80,000 fee less its \$50,000 of related costs, is deferred. CTI is \$1,000,000 - \$30,000 = \$970,000. Bear Co. will take the \$30,000 into account as Kodiak Realty depreciates the building after placing it in service.
 
-```drawing
-id: FIG-TCP-00435
-# The rent cancels out, but the building fee cannot yet
-text: A table. $30,000 of rent, The payer: Deducts it now; In 2026 CTI: Cancels out. $80,000 building fee, The payer: Capitalizes it; In 2026 CTI: $30,000 profit waits.
-table Paid to Bear Co. | The payer | In 2026 CTI
-- $30,000 of rent | Deducts it now | Cancels out
-- $80,000 building fee | Capitalizes it | __$30,000 profit waits__
-[phone]
-table Paid | Payer | 2026
-- Rent | Deducts it | Cancels out
-- Building fee | Capitalizes | __$30,000 waits__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00303">
@@ -363,18 +330,6 @@ In 2026, Bear Co. installs a machine for Cub Supply Inc., a wholly owned member 
   > This takes the whole deferred profit into account when the machine is placed in service. It comes in only as Cub Supply depreciates the machine.
 
 Bear Co.'s intercompany item is its \$50,000 fee less the \$30,000 it spent on the job. Because Cub Supply capitalized the fee, the \$20,000 net profit was deferred in 2026. Once the machine is in service, Cub Supply deducts \$10,000 a year of depreciation on the fee, and Bear Co. takes \$20,000 ÷ 5 = \$4,000 of its profit into account each year from 2027 through 2031. The group's net deduction, \$6,000 a year, is depreciation on the \$30,000 that a single corporation would have spent.
-
-```drawing
-id: FIG-TCP-00436
-# The profit comes in over the machine's five years
-text: A bar. Bear Co.'s net profit of $20,000: $4,000 (2027), $4,000 (2028), $4,000 (2029), $4,000 (2030) and $4,000 (2031).
-stack max=20000 Bear Co.'s net profit of $20,000
-- green 4000 $4,000 ;; 2027
-- gray 4000 $4,000 ;; 2028
-- gray 4000 $4,000 ;; 2029
-- gray 4000 $4,000 ;; 2030
-- gray 4000 $4,000 ;; 2031
-```
 
 </MultipleChoice>
 
@@ -1171,16 +1126,6 @@ In 2026, Cub Supply Inc. distributes investment land with a basis of \$40,000 an
   > This recognizes the gain at the distribution, as §311(b) would for a distribution to an outside shareholder. Between members, the gain is an intercompany item and is deferred.
 
 Cub Supply's \$50,000 gain (\$90,000 - \$40,000) is an intercompany item, deferred in 2026 because the land stays in the group. It would normally be taken into account when Bear Co. sells the land, but at the end of 2027 Cub Supply leaves the group while Bear Co. still holds it. The matching rule can no longer work, so the acceleration rule takes the \$50,000 into account immediately before Cub Supply leaves, on the group's 2027 return. Because it is Cub Supply's income in the group, it also increases Bear Co.'s basis in the Cub Supply stock before the sale.
-
-```drawing
-id: FIG-TCP-00454
-# The gain cannot wait once Cub Supply is gone
-text: A timeline. A period: $50,000 of gain waits. 2026: Bear Co. gets the land. December 31, 2027: Taken in, as Cub Supply leaves.
-timeline 0..24
-- span gray 0..24 $50,000 of gain waits
-- 0 w=420 2026 ;; Bear Co. gets the land
-- 24 w=460 __December 31, 2027__ ;; Taken in, as // Cub Supply leaves
-```
 
 </MultipleChoice>
 

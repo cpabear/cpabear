@@ -244,16 +244,6 @@ Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly P
 
 When a partner lends money to the partnership and no other partner is liable on the loan, the lender bears the risk of loss, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
 
-```drawing
-id: FIG-TCP-00215
-# Sarah's own loan counts in full, not at 40%
-text: A bar. Added to Sarah's outside basis: $100,000: $60,000 (Sarah's own loan, all of it) and $40,000 (40% of the nonrecourse note). The bank's recourse loan is all Jamie's.
-stack max=100000 Added to Sarah's outside basis: $100,000
-- green 60000 $60,000 ;; Sarah's own loan, all of it
-- gray 40000 $40,000 ;; 40% of the nonrecourse note
-small The bank's recourse loan is all Jamie's.
-```
-
 </MultipleChoice>
 
 ### Reviewing a Basis Schedule {/* #reviewing-a-basis-schedule */}
@@ -395,23 +385,6 @@ Four partnerships want to elect out of the centralized partnership audit regime 
 
 A partnership may elect out of the centralized audit regime, one year at a time on a timely filed return, if it has 100 or fewer partners and every partner is an eligible type: an individual, a C corporation (or a foreign entity that would be one if it were domestic), an S corporation, or the estate of a deceased partner. Kodiak's 42 partners are all individuals and C corporations, so it qualifies. Bear has too many partners, and Grizzly and Polar each have a partner of an ineligible type, a trust and a partnership. The size of a partnership's gross receipts does not matter.
 
-```drawing
-id: FIG-TCP-00218
-# One partner of the wrong type keeps everyone in
-text: A table. Kodiak, Partners: 40 individuals and 2 C corporations; Can elect out?: Yes. Bear, Partners: 120 individuals; Can elect out?: No: over 100. Grizzly, Partners: 30 individuals and a trust; Can elect out?: No: the trust. Polar, Partners: 20 individuals and a partnership; Can elect out?: No: the partnership.
-table Partnership | Partners | Can elect out?
-- Kodiak | 40 individuals and 2 C corporations | __Yes__
-- Bear | 120 individuals | No: over 100
-- Grizzly | 30 individuals and a trust | No: the trust
-- Polar | 20 individuals and a partnership | No: the partnership
-[phone]
-table Partnership | Has | Elect out?
-- Kodiak | 2 C corporations | __Yes__
-- Bear | 120 partners | No
-- Grizzly | A trust | No
-- Polar | A partnership | No
-```
-
 </MultipleChoice>
 
 #### Organization and Syndication Costs {/* #organization-and-syndication-costs */}
@@ -523,16 +496,6 @@ On July 1, 2026, Pat receives a fully vested 20% interest in the capital and pro
   > Pat received a share of existing capital for services, so she has ordinary income equal to its FMV, 20% × \$500,000.
 
 A capital interest gives Pat a share of the capital Kodiak already has: if Kodiak liquidated right after she joined, she would receive 20% of its \$500,000 of assets. Received for services, it is compensation, so Pat reports ordinary income of 20% × \$500,000 = \$100,000, and her outside basis starts at that amount. A profits interest, a share only of future profits and appreciation, is generally not taxed when it is received. Kodiak's expected income is allocated to the partners as it is earned and does not change the value Pat received on July 1.
-
-```drawing
-id: FIG-TCP-00221
-# What Pat would get if Kodiak closed on July 1
-text: A bar. A capital interest: 20% of $500,000: $100,000 (income for Pat now) and $400,000 (the other partners). A profits interest would get nothing that day, and so is not taxed when received.
-stack max=500000 A capital interest: 20% of $500,000
-- green 100000 $100,000 ;; Income for Pat now
-- gray 400000 $400,000 ;; The other partners
-small A profits interest would get nothing that day, and so is not taxed when received.
-```
 
 </MultipleChoice>
 
@@ -686,15 +649,6 @@ Sarah's outside basis in Grizzly Partners LP is \$60,000, and her share of its p
   > This assigns all of Sarah's outside basis to the land, which happens only in a liquidating distribution. In a nonliquidating distribution she keeps the basis the land does not take.
 
 With no cash in the distribution, Sarah recognizes no gain. Her basis in the land is the lesser of Grizzly's \$30,000 inside basis or her \$60,000 outside basis, so it is \$30,000, and her outside basis falls by that amount to \$60,000 - \$30,000 = \$30,000. The land's \$20,000 of appreciation stays in its basis, to be taxed when Sarah sells it, and Grizzly recognizes no gain on the distribution.
-
-```drawing
-id: FIG-TCP-00225
-# Sarah's basis splits between the land and the interest
-text: A bar. Outside basis before: $60,000: $30,000 (goes to the land, as Grizzly had it) and $30,000 (stays in the interest).
-stack max=60000 Outside basis before: $60,000
-- green 30000 $30,000 ;; Goes to the land, as Grizzly had it
-- gray 30000 $30,000 ;; Stays in the interest
-```
 
 </MultipleChoice>
 
@@ -889,17 +843,6 @@ Alex's outside basis in Kodiak Partners is \$75,000, and Kodiak has no liabiliti
 
 The cash reduces Alex's outside basis to \$60,000, which must all go to the two parcels in a liquidation. They start with Kodiak's bases, \$40,000 in all, so they need a \$20,000 increase. The increase goes first to the parcels with unrealized appreciation, in proportion to it: Parcel X and Parcel Y each have \$20,000, so each gets \$10,000. Parcel X ends at \$20,000 and Parcel Y at \$40,000, and Alex recognizes no gain or loss.
 
-```drawing
-id: FIG-TCP-00230
-# Equal gains in value, so equal shares of the increase
-text: Columns. Parcel X: $20,000: $10,000 (Kodiak's basis), $10,000 (Alex's increase). Parcel Y: $40,000: $30,000 (Kodiak's basis), $10,000 (Alex's increase).
-columns h=360 $ stacked
-- (legend) gray Kodiak's basis
-- (legend) green Alex's increase
-- Parcel X: $20,000 | 10000 | 10000
-- Parcel Y: $40,000 | 30000 | 10000
-```
-
 </MultipleChoice>
 
 #### Character of Distributed Property (§735) {/* #character-of-distributed-property-735 */}
@@ -1006,16 +949,6 @@ On June 30, 2026, Sam sells his 25% interest in Kodiak Partners to Pat for \$80,
   > This uses Sam's January 1 basis. The income allocated to him for the part of the year before the sale increases his basis first.
 
 With no agreement to prorate, the interim closing method applies. Sam is allocated 25% × \$60,000 = \$15,000 of ordinary income for January through June, and that income raises his outside basis from \$50,000 to \$65,000. His capital gain on the sale is \$80,000 - \$65,000 = \$15,000; with no hot assets, none of it is ordinary under §751. Pat is allocated 25% × \$40,000 = \$10,000 for the rest of the year.
-
-```drawing
-id: FIG-TCP-00233
-# Six months of income raise the basis before the sale
-text: A bar. Sam's price: $80,000: $50,000 (basis on January 1), $15,000 (income to June 30) and $15,000 (capital gain).
-stack max=80000 Sam's price: $80,000
-- gray 50000 $50,000 ;; Basis on January 1
-- dark 15000 $15,000 ;; Income // to June 30
-- green 15000 $15,000 ;; Capital gain
-```
 
 </MultipleChoice>
 
@@ -1208,19 +1141,6 @@ Kodiak Partners, a calendar-year partnership with four partners, has a Section 7
 
 Selling 60% of the interests within 12 months once caused a technical termination, but that rule no longer applies. Kodiak terminates only if no part of its business continues to be carried on by any of its partners in a partnership, and here the business continues with three partners. Its tax year closes only for Alex and Blake, whose whole interests ended. Kodiak's §754 election stays in effect, so Pat's purchase gives him a §743(b) adjustment.
 
-```drawing
-id: FIG-TCP-00237
-# What the sale of 60% ends, and what goes on
-text: Ends on March 1: Alex's tax year with Kodiak; Blake's tax year with Kodiak. Goes on: Kodiak and its business; The Section 754 election.
-buckets
-- Ends on March 1
-  - Alex's tax year with Kodiak
-  - Blake's tax year with Kodiak
-- Goes on
-  - Kodiak and its business
-  - The __Section 754 election__
-```
-
 </MultipleChoice>
 
 ---
@@ -1261,18 +1181,6 @@ On January 1, 2026, Sarah, a limited partner with a 40% share of the profits and
   > This gives Sarah 40% of the recourse loan. A recourse liability goes to the partner who bears the economic risk of loss, here Jamie alone.
 
 The new recourse loan is allocated entirely to Jamie, so it does not change Sarah's basis. The repaid nonrecourse note had been shared by profit ratios, so repaying it reduces Sarah's share of liabilities by 40% × \$50,000 = \$20,000, a deemed cash distribution. Distributions come before losses: \$50,000 - \$5,000 - \$20,000 = \$25,000. Sarah deducts \$25,000 of the loss, and the other \$35,000 is suspended until she has basis again.
-
-```drawing
-id: FIG-TCP-00238
-# The new loan is Jamie's, and the old one was partly Sarah's
-text: A table. January 1: $50,000. New recourse loan: all Jamie's: 0. Nonrecourse note repaid: 40% of $50,000: (20,000). Cash: (5,000). Left for the loss: $25,000.
-table | Sarah's basis
-- January 1 | $50,000
-- New recourse loan: all Jamie's | 0
-- Nonrecourse note repaid: 40% of $50,000 | (20,000)
-- Cash | (5,000)
-- (total) Left for the loss | $25,000
-```
 
 </MultipleChoice>
 
@@ -1362,18 +1270,6 @@ Dana is a 40% partner in Kodiak Partners. Her outside basis at the start of 2026
 
 A guaranteed payment is treated like a payment to someone who is not a partner: Dana reports the \$30,000 as ordinary income, Kodiak deducts it, and neither the income nor the cash changes her outside basis. Her basis rises by her distributive share, 40% × \$20,000 = \$8,000, and falls by the \$10,000 distribution: \$50,000 + \$8,000 - \$10,000 = \$48,000.
 
-```drawing
-id: FIG-TCP-00241
-# The guaranteed payment never touches the basis
-text: A table. Start of 2026: $50,000. Guaranteed payment: No change. 40% of $20,000: 8,000. Cash distribution: (10,000). End of 2026: $48,000.
-table | Dana's outside basis
-- Start of 2026 | $50,000
-- Guaranteed payment | __No change__
-- 40% of $20,000 | 8,000
-- Cash distribution | (10,000)
-- (total) End of 2026 | $48,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00386">
@@ -1420,16 +1316,6 @@ Alex's outside basis in Kodiak Partners is \$100,000, which includes his \$30,00
   > This leaves out the relief from Alex's \$30,000 share of the liabilities, which is treated as a cash distribution.
 
 Being relieved of his \$30,000 share of Kodiak's liabilities is a deemed cash distribution, so Alex receives \$50,000 of cash in all against his \$100,000 basis and recognizes no gain. The remaining \$50,000 of basis is assigned to the land, more than Kodiak's \$40,000 basis in it, because in a liquidation the partner's whole basis must go somewhere. He recognizes no loss, because he received property other than cash, unrealized receivables, and inventory.
-
-```drawing
-id: FIG-TCP-00243
-# Debt relief uses up basis just as cash does
-text: A bar. Alex's outside basis: $100,000: $20,000 (cash), $30,000 (debt relief) and $50,000 (the land takes the rest).
-stack max=100000 Alex's outside basis: $100,000
-- gray 20000 $20,000 ;; Cash
-- dark 30000 $30,000 ;; Debt relief
-- green 50000 $50,000 ;; The land takes the rest
-```
 
 </MultipleChoice>
 

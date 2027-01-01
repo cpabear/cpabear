@@ -60,23 +60,6 @@ Grizzly Inc., a domestic corporation, owns all of the stock of Cub Supply Inc., 
 
 An affiliated group is a common parent and the includible corporations that it and the other members own at 80% of both vote and value. Den Builders qualifies because Grizzly (45%) and Cub Supply (40%), both members, together own 85%. Salmon Logistics fails the value test, Grizzly GmbH is a foreign corporation and not includible, and the 50% of Honey Supply held by Grizzly's shareholder is ownership by an individual, which cannot be combined with Grizzly's.
 
-```drawing
-id: FIG-TCP-00396
-# Shares held by two members add up to 85%
-text: A table. Den Builders, Members own: 45% and 40%: 85%; In the group?: Yes. Salmon Logistics, Members own: 85% of votes, 75% of value; In the group?: No. Grizzly GmbH, Members own: 100%, but it is foreign; In the group?: No. Honey Supply, Members own: 50%; In the group?: No.
-table Corporation | Members own | In the group?
-- Den Builders | 45% and 40%: 85% | __Yes__
-- Salmon Logistics | 85% of votes, 75% of value | No
-- Grizzly GmbH | 100%, but it is foreign | No
-- Honey Supply | 50% | No
-[phone]
-table Corporation | Owned | In?
-- Den Builders | 45% + 40% | __Yes__
-- Salmon Logistics | 75% of value | No
-- Grizzly GmbH | Foreign | No
-- Honey Supply | 50% | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00264">
@@ -211,18 +194,6 @@ The Bear Co. group files calendar-year consolidated returns. At the end of the d
 
 Once the Bear Co. group files consolidated returns, every includible corporation that becomes a member is part of the return from the day after it joins. Sloth Security becomes a member at the end of the day on March 31, so its \$75,000 loss for April through December is included in the group's 2026 return and offsets the other members' income. Its results for January through March go on its own separate return for the short year that ends when it joins. If Sloth Security filed a separate return for April through December anyway, its tax would still be computed on a consolidated basis.
 
-```drawing
-id: FIG-TCP-00400
-# From the day after it joins, its loss is the group's
-text: A timeline. January 1. March 31: Bear Co. buys it. December 31. A period: Own return. A period: Group's return: $75,000 loss.
-timeline 0..12
-- 0 w=420 January 1
-- 3 w=420 __March 31__ ;; Bear Co. buys it
-- 12 w=420 December 31
-- span gray 0..3 Own return
-- span green 3..12 Group's return: $75,000 loss
-```
-
 </MultipleChoice>
 
 #### Extensions and Estimated Tax {/* #extensions-and-estimated-tax */}
@@ -276,17 +247,6 @@ Panda Industries and its wholly owned subsidiary, Panda Retail, filed separate r
   > This adds a third year. After two consecutive consolidated returns, for 2026 and 2027, the payments for every later year must be consolidated.
 
 For its first two consolidated return years, 2026 and 2027, the Panda group may pay estimated tax either on a consolidated basis or separately by member. Having filed consolidated returns for two consecutive years, it must make consolidated payments for 2028 and every later year until it returns to separate returns.
-
-```drawing
-id: FIG-TCP-00402
-# After two consolidated years, the choice is gone
-text: A timeline. January 1, 2026: First consolidated year. January 1, 2028: Third consolidated year. A period: By member, or together. A period: Together only.
-timeline 0..4
-- 0 w=420 January 1, 2026 ;; First consolidated year
-- 2 w=420 January 1, 2028 ;; Third consolidated year
-- span green 0..2 By member, or together
-- span gray 2..4 Together only
-```
 
 </MultipleChoice>
 
@@ -490,21 +450,6 @@ Bear Co. and its wholly owned subsidiary Kodiak Realty Inc. have always filed se
   > The election is binding. The group must keep filing consolidated returns unless the IRS permits it to stop.
 
 Consolidation lets Kodiak Realty's 2026 operating loss offset Bear Co.'s 2026 income now, instead of carrying forward as an NOL that only Kodiak Realty could use. The other statements are false for a consolidated return: Bear Co.'s \$50,000 loss on the intercompany land sale is deferred until the land leaves the group, the charitable limits are applied once to group income, and the group must keep filing consolidated returns unless the IRS consents to a change.
-
-```drawing
-id: FIG-TCP-00407
-# Filing together puts Kodiak Realty's loss to work now
-text: A table. Kodiak Realty's $200,000 loss, Separate: Waits for its own income; Consolidated: Offsets Bear Co.'s in 2026. Charitable limits, Separate: For each corporation; Consolidated: Once, for the group. Return for 2027, Separate: Free to choose; Consolidated: Consolidated again.
-table | Separate | Consolidated
-- Kodiak Realty's $200,000 loss | Waits for its own income | __Offsets Bear Co.'s in 2026__
-- Charitable limits | For each corporation | Once, for the group
-- Return for 2027 | Free to choose | Consolidated again
-[phone]
-table | Separate | Together
-- $200,000 loss | Waits | __Used now__
-- Charitable limits | One each | One in all
-- 2027 return | Free choice | Together again
-```
 
 </MultipleChoice>
 
@@ -1085,16 +1030,6 @@ The IRS examines the Bear Co. group's 2026 consolidated return and proposes a de
 
 The common parent is the sole agent for every member in all matters relating to the group's tax for a consolidated return year: it files, signs, requests extensions, deals with the IRS in examinations, receives notices, and claims refunds. The IRS therefore deals with Bear Co. and sends it the notice of deficiency. Kodiak Realty does not act for itself, but it remains severally liable for the group's entire 2026 tax.
 
-```drawing
-id: FIG-TCP-00421
-# Bear Co. speaks for all, but both owe the whole tax
-text: A table. Deals with the IRS, Bear Co.: Yes; Kodiak Realty: No. Gets the notice, Bear Co.: Yes; Kodiak Realty: No. Owes the 2026 tax, Bear Co.: All of it; Kodiak Realty: All of it.
-table | Bear Co. | Kodiak Realty
-- Deals with the IRS | __Yes__ | No
-- Gets the notice | __Yes__ | No
-- Owes the 2026 tax | All of it | All of it
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00289">
@@ -1199,15 +1134,6 @@ Bear Co., Cub Supply Inc., and Kodiak Realty Inc. have filed consolidated return
 
 A member that leaves takes the part of the CNOL attributed to it that the group has not used by the end of the year it leaves. In 2026, the group deducts 80% × \$400,000 = \$320,000 of the CNOL, all of it Cub Supply's. The remaining \$500,000 - \$320,000 = \$180,000 goes with Cub Supply to its separate returns, starting with 2027, and the Bear Co. group has no CNOL left.
 
-```drawing
-id: FIG-TCP-00425
-# Cub Supply leaves with what the group did not use
-text: A bar. The CNOL from 2025: $500,000: $320,000 (used by the group: 80% of $400,000) and $180,000 (goes with Cub Supply).
-stack max=500000 The CNOL from 2025: $500,000
-- gray 320000 $320,000 ;; Used by the group: 80% of $400,000
-- green 180000 $180,000 ;; Goes with Cub Supply
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00293">
@@ -1255,7 +1181,7 @@ Buying all of Den Builders' stock is both an ownership change and a SRLY event, 
 
 ```drawing
 id: FIG-TCP-00427
-# This time the 80% limit is the lower one
+# Here the 80% limit is the lower one
 text: Bars to compare. Section 382 limit: $210,000. 80% of the group's $250,000: $200,000 and $50,000 (taxed).
 stack max=250000 Section 382 limit
 - gray 210000 $210,000

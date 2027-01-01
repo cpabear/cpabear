@@ -242,19 +242,6 @@ Panda Charitable Foundation is a Section 501(c)(3) public charity that has not e
 
 A §501(c)(3) organization may lobby on legislation, earn some unrelated business income, and pay reasonable compensation without losing its exemption. Participating or intervening in a campaign for or against a candidate for public office is different: the prohibition is absolute, so a single published endorsement is enough for the IRS to revoke the exemption.
 
-```drawing
-id: FIG-TCP-00639
-# Three things have a limit, and one is never allowed
-text: Allowed within limits: Lobbying on a bill; Some unrelated business; Reasonable pay. Never allowed: Backing a candidate, even once.
-buckets
-- Allowed within limits
-  - Lobbying on a bill
-  - Some unrelated business
-  - Reasonable pay
-- Never allowed
-  - __Backing a candidate__, // even once
-```
-
 </MultipleChoice>
 
 #### The §501(h) Lobbying Election {/* #the-501h-lobbying-election */}
@@ -501,17 +488,6 @@ Polar University is a private university described in Section 501(c)(3). In 2026
 
 For tax years beginning after 2025, §4968 applies only to private colleges and universities with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Polar meets the endowment test, and 8% would apply to its \$30,000,000 of net investment income if it had 3,000 or more tuition-paying students. With 2,800, it owes nothing.
 
-```drawing
-id: FIG-TCP-00644
-# Polar is too small for the tax, however rich it is
-text: Questions in order. Are there 3,000 paying students or more? (Polar has 2,800). If no: No tax. Are over half of them in the United States? If no: No tax. Is the endowment $500,000 a student or more? If no: No tax. At the end: Taxed on its investment income.
-fork
-- Are there 3,000 paying students or more? ;; Polar has 2,800 | No > __No tax__
-- Are over half of them in the United States? | No > No tax
-- Is the endowment $500,000 a student or more? | No > No tax
-- (end) Taxed on its investment income
-```
-
 </MultipleChoice>
 
 #### Private Foundation Excise Taxes {/* #private-foundation-excise-taxes */}
@@ -590,21 +566,6 @@ Sam is a substantial contributor to the Polar Family Foundation, a private found
 
 As a substantial contributor, Sam is a disqualified person, and a sale of property between him and the foundation is self-dealing even at a fair price. The amount involved is the \$300,000 price. Sam owes an initial tax of 10% × \$300,000 = \$30,000, and Pat, who approved the sale knowing it was self-dealing, owes 5% × \$300,000 = \$15,000, under the \$20,000 limit per act, for a total of \$45,000. If the sale is not undone within the taxable period, additional taxes follow: 200% on Sam, and 50% on Pat if she refuses to agree to the correction.
 
-```drawing
-id: FIG-TCP-00646
-# A fair price does not save the sale from tax
-text: A table. Initial tax, Sam, who sold: 10%; Pat, who approved: 5%. Amount, Sam, who sold: $30,000; Pat, who approved: $15,000. If it is not undone, Sam, who sold: 200% more; Pat, who approved: 50% more.
-table On the $300,000 price | Sam, who sold | Pat, who approved
-- Initial tax | 10% | 5%
-- Amount | __$30,000__ | __$15,000__
-- (total) If it is not undone | 200% more | 50% more
-[phone]
-table On $300,000 | Sam | Pat
-- Initial tax | 10% | 5%
-- Amount | __$30,000__ | __$15,000__
-- (total) Not undone | 200% | 50%
-```
-
 </MultipleChoice>
 
 ---
@@ -647,16 +608,6 @@ What amount of the shop's 2026 sales is gross unrelated business income?
   > This treats all sales as unrelated because the shop is a regularly carried on business. Income is unrelated only if the activity is also not substantially related to the exempt purpose.
 
 Income is unrelated business income only if it comes from a trade or business that is regularly carried on and not substantially related to the exempt purpose. The shop is a business carried on regularly, so the question is whether each line of goods is related. The art books and the reproductions of works in the collection contribute importantly to the museum's educational purpose; the souvenir apparel and novelty items do not. Gross unrelated business income is the \$60,000 of souvenir sales, against which the museum deducts the expenses directly connected with them. How the profits are spent does not change the answer.
-
-```drawing
-id: FIG-TCP-00647
-# Only the souvenirs teach visitors nothing
-text: A bar. The gift shop's sales: $270,000: $120,000 (art books: related), $90,000 (reproductions: related) and $60,000 (souvenirs: unrelated).
-stack max=270000 The gift shop's sales: $270,000
-- gray 120000 $120,000 ;; Art books: related
-- gray 90000 $90,000 ;; Reproductions: related
-- green 60000 $60,000 ;; Souvenirs: unrelated
-```
 
 </MultipleChoice>
 
@@ -1094,15 +1045,6 @@ Four nonprofit corporations each have articles of incorporation that limit their
 
 All four meet the organizational test, because their articles limit their purposes and dedicate their assets to exempt purposes. The operational test asks what the organization actually does: its primary activities must further exempt purposes, and no more than an insubstantial part of its activities may fall outside them. A restaurant open to the public is a commercial business, and when it is the main activity, the organization fails the test even if it spends the profits on education. The other three activities further education, pay reasonable compensation, or keep lobbying insubstantial.
 
-```drawing
-id: FIG-TCP-00656
-# Good papers do not save a group that runs a restaurant
-text: What the articles say: Education only: passes one test. What the group does: Runs a restaurant: fails the other.
-cards h=210
-- ![contract] What the articles say ;; Education only: // passes one test
-- ![restaurant] What the group does ;; Runs a restaurant: // __fails the other__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00490">
@@ -1147,17 +1089,6 @@ Honey Bear Food Pantry is a Section 501(c)(3) public charity whose gross receipt
   > The exemption is not suspended but revoked, and filing the missing returns does not restore it; the organization must apply again.
 
 An organization that fails to file a required annual return or notice for 3 consecutive years loses its exemption automatically, as of the due date of the third return. Small organizations are not excused: those whose gross receipts are normally \$50,000 or less file the Form 990-N e-Postcard, and the rule applies to them. Honey Bear must file a new application to be recognized as exempt again.
-
-```drawing
-id: FIG-TCP-00658
-# The third missed return ends the exemption
-text: A timeline. 2023 return: Missed. 2024 return: Missed. 2025 return: Missed: exemption lost. Honey Bear must apply again, small as it is.
-timeline 0..4
-- 1 w=420 2023 return ;; Missed
-- 2 w=420 2024 return ;; Missed
-- 3 w=420 2025 return ;; Missed: __exemption lost__
-small Honey Bear must apply again, small as it is.
-```
 
 </MultipleChoice>
 
@@ -1237,16 +1168,6 @@ Which of the following is unrelated business income to Polar University, a priva
 
 Income from a trade or business that is regularly carried on and not substantially related to the exempt purpose is unrelated business income unless an exclusion applies. Running a hotel would be an unrelated business if Polar did it directly, and an exempt organization's share of a partnership's unrelated business income keeps that character. The cafeteria is excluded because it serves students' convenience, the research income is excluded, and selling donated merchandise is excluded.
 
-```drawing
-id: FIG-TCP-00661
-# Hotel income stays business income on its way to Polar
-text: The hotel: A business that is not related. The partnership: Passes its income to the partners. Polar University: Taxed on its share.
-cards h=210
-- ![beach-hotel] The hotel ;; A business that is // not related
-- ![handshake] The partnership ;; Passes its income // to the partners
-- ![university] Polar University ;; __Taxed__ on its share
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00495">
@@ -1273,22 +1194,5 @@ The building is not used for any exempt purpose, and its average acquisition ind
   > This adds the dividends. Dividends on stock bought without debt are passive income, excluded from UBTI.
 
 The magazine advertising is a regularly carried on business unrelated to Panda's purpose, so its \$90,000 - \$50,000 = \$40,000 is UBTI. The building's rent would be excluded, but the building is debt-financed, so 25% of the rent (\$50,000) is gross UBTI and 25% of the depreciation and interest (\$20,000) is deductible against it, leaving \$30,000. The dividends are excluded. UBTI is \$40,000 + \$30,000 - \$1,000 = \$69,000, taxed at 21%.
-
-```drawing
-id: FIG-TCP-00662
-# The advertising counts in full, and the rent at 25%
-text: A table. Income, Advertising: $90,000; Building, at 25%: $50,000. Costs, Advertising: (50,000); Building, at 25%: (20,000). Left, Advertising: $40,000; Building, at 25%: $30,000. Together, less the $1,000 deduction: $69,000.
-table | Advertising | Building, at 25%
-- Income | $90,000 | $50,000
-- Costs | (50,000) | (20,000)
-- (total) Left | $40,000 | $30,000
-small Together, less the $1,000 deduction: $69,000.
-[phone]
-table | Magazine | Building, 25%
-- Income | $90,000 | $50,000
-- Costs | (50,000) | (20,000)
-- (total) Left | $40,000 | $30,000
-small Together, less the $1,000 deduction: $69,000.
-```
 
 </MultipleChoice>

@@ -94,16 +94,6 @@ On December 31, 2026, an investor buys 80% of the stock of Grizzly Inc., an owne
 
 The investor's 80-point increase is an ownership change, so Grizzly's use of its pre-change NOL is limited each year to the value of its stock just before the change times the long-term tax-exempt rate, \$6,000,000 × 3.0% = \$180,000. That limitation holds only if the new owners continue the old business, or use a significant part of its assets, for 2 years after the change. Grizzly's new owner stopped both within 3 months, so the limitation for every post-change year is zero, and Grizzly deducts none of the NOL in 2027. The 80% limit never comes into play.
 
-```drawing
-id: FIG-TCP-00497
-# The new owner's choice takes the limit to zero
-text: Questions in order. Is there an ownership change? If no: Only the 80% limit applies. Does the old business go on for 2 years? If no: $0 a year. At the end: $180,000 a year.
-fork
-- Is there an ownership change? | No > Only the 80% limit applies
-- Does the old business go on for 2 years? | No > __$0 a year__
-- (end) $180,000 a year
-```
-
 </MultipleChoice>
 
 ## Capital Losses {/* #capital-losses */}
@@ -124,18 +114,6 @@ Polar Inc., a calendar-year corporation, has \$250,000 of ordinary taxable incom
   > This carries the whole loss forward, as for a post-2017 NOL. A corporation's net capital loss carries back 3 years first, here to 2023.
 
 None of the 2026 loss offsets ordinary income. It carries back to the earliest of the 3 prior years first. In 2023, Polar's \$30,000 capital gain was partly sheltered by its \$18,000 operating loss, leaving \$12,000 of taxable income. A carryback cannot create or increase an NOL in the carryback year, so only \$12,000 of the loss is used there, producing a refund of 21% × \$12,000 = \$2,520. Polar had no capital gains in 2024 or 2025, so the remaining \$38,000 carries forward to 2027 through 2031 as a short-term capital loss.
-
-```drawing
-id: FIG-TCP-00498
-# Back to 2023 for $12,000, then forward with the rest
-text: A timeline. 2023: $12,000 used. 2026: A $50,000 loss. 2031: Last year. A period: Back 3 years. A period: Forward: $38,000.
-timeline 2023..2031
-- 2023 w=420 2023 ;; $12,000 used
-- 2026 ^ w=420 __2026__ ;; A $50,000 loss
-- 2031 w=420 2031 ;; Last year
-- span gray 2023..2026 Back 3 years
-- span green 2026..2031 Forward: $38,000
-```
 
 </MultipleChoice>
 
@@ -225,18 +203,6 @@ Bear Co., a calendar-year corporation, has \$100,000 of accumulated E&P on Janua
   > This ignores the current deficit and tests the distribution against the \$100,000 of accumulated E&P alone. A current deficit reduces accumulated E&P as of the distribution date.
 
 When current E&P is a deficit and accumulated E&P is positive, the two are netted as of the date of the distribution, with the current deficit prorated through the year unless the actual amount to that date is known. By June 30, half of the \$80,000 deficit, \$40,000, has arisen, leaving \$100,000 - \$40,000 = \$60,000. Dana's dividend is \$60,000. The other \$30,000 is a tax-free return of capital that reduces her stock basis from \$50,000 to \$20,000.
-
-```drawing
-id: FIG-TCP-00501
-# The deficit to date comes off first, and no more than that
-text: Bars to compare. E&P on January 1: $100,000: $60,000 (left on June 30) and $40,000 (half of the deficit). Paid on June 30: $90,000: $60,000 (dividend) and $30,000 (return of capital).
-stack max=100000 E&P on January 1: $100,000
-- green 60000 $60,000 ;; Left on June 30
-- (hatch) 40000 $40,000 ;; Half of the deficit
-stack max=100000 Paid on June 30: $90,000
-- green 60000 $60,000 ;; Dividend
-- gray 30000 $30,000 ;; Return of capital
-```
 
 </MultipleChoice>
 
@@ -329,18 +295,6 @@ Sloth Security, a calendar-year corporation, had \$20,000 of accumulated E&P on 
 
 Accumulated E&P rolls forward each year: the opening balance, plus current E&P (or minus a current deficit), minus the distributions charged to E&P. In 2025, Sloth Security had \$20,000 + \$10,000 = \$30,000 of E&P, so \$30,000 of the \$50,000 distribution was a dividend and the other \$20,000 a return of capital, which reduced E&P not at all. Accumulated E&P was \$0 on January 1, 2026. The \$15,000 deficit from operations in 2026 then reduces it to a \$15,000 deficit on January 1, 2027.
 
-```drawing
-id: FIG-TCP-00504
-# A payout can empty E&P, but only a loss takes it below zero
-text: A table. January 1, 2025: $20,000; 2026: $0. Current E&P, 2025: 10,000; 2026: (15,000). Paid out of E&P, 2025: (30,000); 2026: 0. December 31, 2025: $0; 2026: ($15,000). The other $20,000 paid in 2025 was a return of capital.
-table Accumulated E&P | 2025 | 2026
-- January 1 | $20,000 | $0
-- Current E&P | 10,000 | (15,000)
-- Paid out of E&P | (30,000) | 0
-- (total) December 31 | $0 | ($15,000)
-small The other $20,000 paid in 2025 was a return of capital.
-```
-
 </MultipleChoice>
 
 ## Liquidating Distributions {/* #liquidating-distributions */}
@@ -361,16 +315,6 @@ Grizzly Inc. adopts a plan of complete liquidation. It distributes to Casey, an 
   > This computes the loss correctly but carries over Grizzly's basis in the equipment. A shareholder in a taxable liquidation takes property at its FMV.
 
 Under §331, Casey treats the liquidating distribution as payment for her stock. Her amount realized is the cash plus the FMV of the equipment, \$40,000 + \$90,000 = \$130,000, and her stock basis is \$150,000, so she recognizes a \$20,000 capital loss, long-term because she held the stock for 6 years. Her basis in the equipment is its \$90,000 FMV. Grizzly's \$120,000 basis in the equipment matters only for Grizzly's own loss on the distribution, not for Casey.
-
-```drawing
-id: FIG-TCP-00505
-# What Casey gets falls $20,000 short of the stock's basis
-text: A bar. Casey's basis in the stock: $150,000: $40,000 (cash), $90,000 (equipment, at FMV) and $20,000 (loss).
-stack max=150000 Casey's basis in the stock: $150,000
-- gray 40000 $40,000 ;; Cash
-- green 90000 $90,000 ;; Equipment, at FMV
-- (hatch) 20000 $20,000 ;; Loss
-```
 
 </MultipleChoice>
 
@@ -540,15 +484,6 @@ Kodiak AG, a foreign corporation resident in a country that has no income tax tr
 
 The branch profits tax approximates the dividend tax a foreign parent would pay on a U.S. subsidiary's dividends. Its base, the dividend equivalent amount, is the branch's effectively connected E&P after U.S. income tax, reduced by any increase in U.S. net equity or increased by any decrease. Kodiak AG's net equity fell, so none of the year's earnings stayed in the branch, and \$100,000 of earlier earnings left as well: \$474,000 + \$100,000 = \$574,000. With no treaty to reduce the rate, the tax is 30% × \$574,000 = \$172,200, on top of the regular tax of 21% × \$600,000 = \$126,000.
 
-```drawing
-id: FIG-TCP-00510
-# Earlier earnings that go home are taxed too
-text: A bar. What the 30% tax applies to: $574,000: $474,000 (2026 earnings after tax) and $100,000 (kept in earlier years).
-stack max=574000 What the 30% tax applies to: $574,000
-- gray 474000 $474,000 ;; 2026 earnings after tax
-- green 100000 $100,000 ;; Kept in // earlier years
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00943">
@@ -607,23 +542,6 @@ What is Moon Bear Ltd.'s total U.S. tax on these items?
   > This taxes the Grizzly gain at 30%, as if it were FDAP income. Under FIRPTA, the gain is taxed as effectively connected income, at 21%.
 
 Interest on registered debt paid to a foreign corporation is normally exempt portfolio interest, but not when the recipient owns 10% or more of the payer's voting stock. Moon Bear Ltd. owns 20% of Polar, so its \$100,000 of Polar interest bears the 30% tax: \$30,000. The Treasury interest is portfolio interest and is exempt. Grizzly is a U.S. corporation at least half of whose assets are U.S. real property, so its stock is a U.S. real property interest, and under FIRPTA the \$200,000 gain is taxed as effectively connected income at 21%: \$42,000. The total is \$30,000 + \$42,000 = \$72,000.
-
-```drawing
-id: FIG-TCP-00512
-# A 20% stake in Polar ends the exemption for its interest
-text: A table. Polar's bonds, Why: Owns 10% or more of Polar; Tax: $30,000. Treasury notes, Why: Portfolio interest; Tax: 0. Grizzly stock, Why: At least half U.S. real property; Tax: 42,000. Total, Tax: $72,000.
-table Item | Why | Tax
-- Polar's bonds | Owns 10% or more of Polar | $30,000
-- Treasury notes | Portfolio interest | 0
-- Grizzly stock | At least half U.S. real property | 42,000
-- (total) Total | | $72,000
-[phone]
-table Item | Why | Tax
-- Polar's bonds | 20% owner | $30,000
-- Treasury notes | Exempt | 0
-- Grizzly stock | U.S. land | 42,000
-- (total) Total | | $72,000
-```
 
 </MultipleChoice>
 
