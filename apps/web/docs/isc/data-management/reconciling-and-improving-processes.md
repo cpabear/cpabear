@@ -71,6 +71,52 @@ Polar Inc.'s internal auditors plan a walkthrough of accounts payable. Invoices 
 
 A walkthrough selects a real transaction, or one for each significant variation, and traces it from initiation through processing, recording, and reporting. Polar's invoices take three paths, each with different controls: a match only, a match plus the manager's approval in the ERP, and an emailed approval with no match at all. One invoice from each shows how every path works and whether its controls are in place. The service invoices deserve particular attention, because nothing in the system records their approval.
 
+```drawing
+id: FIG-ISC-00373
+# Each path has controls that the others do not
+text: Three paths to payment. An invoice under $10,000 goes through the ERP match. One of $10,000 or more goes through the ERP match and then to the AP manager. An invoice for services has no purchase order and goes only through an approval by email.
+svg h=394 w=1376
+<text x="0" y="54" font-weight="500">Under $10,000</text>
+<text x="0" y="98" class="ax">A purchase order</text>
+<path d="M430 62L480 62" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M467.6 53.5L480 62L467.6 70.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M506 20H774A16 16 0 0 1 790 36V88A16 16 0 0 1 774 104H506A16 16 0 0 1 490 88V36A16 16 0 0 1 506 20Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="640" y="75" text-anchor="middle">ERP match</text>
+<path d="M804 62L1276 62" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1263.6 53.5L1276 62L1263.6 70.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1296" y="75">Paid</text>
+<text x="0" y="186" font-weight="500">$10,000 or more</text>
+<text x="0" y="230" class="ax">A purchase order</text>
+<path d="M430 194L480 194" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M467.6 185.5L480 194L467.6 202.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M506 152H774A16 16 0 0 1 790 168V220A16 16 0 0 1 774 236H506A16 16 0 0 1 490 220V168A16 16 0 0 1 506 152Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="640" y="207" text-anchor="middle">ERP match</text>
+<path d="M804 194L850 194" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M837.6 185.5L850 194L837.6 202.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M876 152H1144A16 16 0 0 1 1160 168V220A16 16 0 0 1 1144 236H876A16 16 0 0 1 860 220V168A16 16 0 0 1 876 152Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1010" y="207" text-anchor="middle">AP manager</text>
+<path d="M1174 194L1276 194" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1263.6 185.5L1276 194L1263.6 202.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1296" y="207">Paid</text>
+<text x="0" y="318" font-weight="500">Services</text>
+<text x="0" y="362" class="ax">No purchase order</text>
+<path d="M430 326L480 326" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M467.6 317.5L480 326L467.6 334.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M506 284H774A16 16 0 0 1 790 300V352A16 16 0 0 1 774 368H506A16 16 0 0 1 490 352V300A16 16 0 0 1 506 284Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="640" y="339" text-anchor="middle">Email approval</text>
+<path d="M804 326L1276 326" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1263.6 317.5L1276 326L1263.6 334.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1296" y="339">Paid</text>
+[phone]
+svg h=546 w=760
+<text x="0" y="40" font-weight="500">Under $10,000</text>
+<path d="M0 112L36 112" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M23.6 103.5L36 112L23.6 120.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M59 72H305A16 16 0 0 1 321 88V136A16 16 0 0 1 305 152H59A16 16 0 0 1 43 136V88A16 16 0 0 1 59 72Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="182" y="125" text-anchor="middle">ERP match</text>
+<path d="M332 112L680 112" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M667.6 103.5L680 112L667.6 120.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="692" y="125">Paid</text>
+<text x="0" y="230" font-weight="500">$10,000 or more</text>
+<path d="M0 302L36 302" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M23.6 293.5L36 302L23.6 310.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M59 262H305A16 16 0 0 1 321 278V326A16 16 0 0 1 305 342H59A16 16 0 0 1 43 326V278A16 16 0 0 1 59 262Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="182" y="315" text-anchor="middle">ERP match</text>
+<path d="M332 302L364 302" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M351.6 293.5L364 302L351.6 310.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M388 262H612A16 16 0 0 1 628 278V326A16 16 0 0 1 612 342H388A16 16 0 0 1 372 326V278A16 16 0 0 1 388 262Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="500" y="315" text-anchor="middle">AP manager</text>
+<path d="M640 302L680 302" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M667.6 293.5L680 302L667.6 310.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="692" y="315">Paid</text>
+<text x="0" y="420" font-weight="500">Services: no purchase order</text>
+<path d="M0 492L36 492" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M23.6 483.5L36 492L23.6 500.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M59 452H305A16 16 0 0 1 321 468V516A16 16 0 0 1 305 532H59A16 16 0 0 1 43 516V468A16 16 0 0 1 59 452Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="182" y="505" text-anchor="middle">Email approval</text>
+<path d="M332 492L680 492" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M667.6 483.5L680 492L667.6 500.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="692" y="505">Paid</text>
+```
+
 </MultipleChoice>
 
 ### Deciding What Each Difference Means {/* #deciding-what-each-difference-means */}
@@ -417,6 +463,19 @@ Which option has the shorter payback period, and which has the higher 3-year net
 | ERP invoice-capture module | 70,000 | 10.3 months | 150,000 |
 
 Each annual saving is \$120,000 less the option's annual cost. Payback is the one-time cost divided by the annual saving (\$10,000 ÷ \$40,000 × 12 = 3.0 months; \$60,000 ÷ \$70,000 × 12 = 10.3 months), and the 3-year net benefit is three years of savings less the one-time cost. Payback measures only how fast the one-time cost comes back and ignores everything after that, so the two measures can disagree. When both options pay back within a year, the net benefit and the qualitative questions, such as whether the change removes the root cause and keeps the control in the system of record, decide; here both favor the module.
+
+```drawing
+id: FIG-ISC-00374
+# The bot is ahead at first, and the module passes it
+text: The net benefit of each option over three years, after its one-time cost. The RPA bot goes from -$10,000 to $30,000, $70,000, and $110,000. The ERP module goes from -$60,000 to $10,000, $80,000, and $150,000, so it passes the bot in the second year.
+chart h=520 x=0..3 y=-100000..150000:50000 $ right=280 xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3"
+- line gray 0,-10000 1,30000 2,70000 3,110000 ;; RPA bot
+- line green 0,-60000 1,10000 2,80000 3,150000 ;; ERP module
+[phone]
+chart h=520 x=0..3 y=-100000..150000:50000 $ right=30 xt="0 Start, 3 Year 3"
+- line gray 0,-10000 1,30000 2,70000 3,110000 at=0.05,55000 ;; RPA bot
+- line green 0,-60000 1,10000 2,80000 3,150000 at=0.9,125000 ;; ERP module
+```
 
 </MultipleChoice>
 
@@ -952,6 +1011,41 @@ A treasury analyst at Polar Inc. exports the ERP system's payment file to a shar
 
 Between the ERP export and the bank upload, the payment file sits in a shared folder, where a payment could be added or an amount changed. The treasurer's approval in the portal would then approve the altered batch, because nothing ties it back to what the ERP proposed. Agreeing the batch's record count and total to the ERP's payment proposal before approval closes that gap. The case also recommends restricting the folder, or sending the file from the ERP to the bank over a secured connection, which removes the exposure altogether; a bank account number changed in the file with no change in amount would need those stronger measures, since the count and total would still agree.
 
+```drawing
+id: FIG-ISC-00375
+# The file is open to change between two systems
+text: The payment file goes from the ERP system, which proposed the payments, to a shared folder that is open to changes, then to the bank portal, where the treasurer approves the batch. A line from the bank portal back to the ERP shows the control: agree the count and the total.
+svg h=384 w=1540
+<picture name="database" x="150" y="160" width="150" height="150" />
+<picture name="filing-cabinet" x="560" y="160" width="150" height="150" />
+<picture name="bank" x="970" y="160" width="150" height="150" />
+<picture name="signing" x="1380" y="160" width="150" height="150" />
+<road y="105" from="247" to="463" />
+<road y="105" from="657" to="873" />
+<road y="105" from="1067" to="1283" />
+<text x="150" y="210" text-anchor="middle"><tspan x="150">ERP: the payments</tspan><tspan x="150" dy="42">it proposed</tspan></text>
+<text x="560" y="210" text-anchor="middle"><tspan x="560">Shared folder:</tspan><tspan x="560" dy="42">open to changes</tspan></text>
+<text x="970" y="210" text-anchor="middle"><tspan x="970">Bank portal:</tspan><tspan x="970" dy="42">the uploaded file</tspan></text>
+<text x="1380" y="210" text-anchor="middle"><tspan x="1380">Treasurer:</tspan><tspan x="1380" dy="42">approves the batch</tspan></text>
+<path d="M970 272L970 322L150 322L150 272" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M141.5 284.4L150 272L158.5 284.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="560" y="368" text-anchor="middle" font-weight="500" fill="var(--green-text)">Agree the count and the total</text>
+[phone]
+svg h=338 w=760
+<picture name="database" x="90" y="126" width="116" height="116" />
+<picture name="filing-cabinet" x="290" y="126" width="116" height="116" />
+<picture name="bank" x="490" y="126" width="116" height="116" />
+<picture name="signing" x="680" y="126" width="116" height="116" />
+<road y="86" from="162" to="218" />
+<road y="86" from="362" to="418" />
+<road y="86" from="562" to="608" />
+<text x="90" y="172" class="sm" text-anchor="middle"><tspan x="90">ERP</tspan><tspan x="90" dy="40">proposal</tspan></text>
+<text x="290" y="172" class="sm" text-anchor="middle"><tspan x="290">Shared</tspan><tspan x="290" dy="40">folder</tspan></text>
+<text x="490" y="172" class="sm" text-anchor="middle"><tspan x="490">Bank</tspan><tspan x="490" dy="40">portal</tspan></text>
+<text x="680" y="172" class="sm" text-anchor="middle"><tspan x="680">Treasurer</tspan><tspan x="680" dy="40">approves</tspan></text>
+<path d="M490 230L490 276L90 276L90 230" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M81.5 242.4L90 230L98.5 242.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="290" y="322" text-anchor="middle" font-weight="500" fill="var(--green-text)">Agree the count and the total</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00339">
@@ -968,5 +1062,17 @@ Polar Inc.'s ERP system captures 1,500 invoices a month. A clerk spends 1 minute
   > Checking 1,500 invoices at 1 minute each takes 25 hours, and 75 exceptions at 6 minutes each take 7.5 hours, for 32.5 hours a month.
 
 The clerk's time has two parts. Checking captured data takes 1,500 × 1 minute = 25 hours a month, whatever the match rate. Exceptions depend on it: at 95%, 5% of 1,500 = 75 invoices fail the match, and 75 × 6 minutes = 7.5 hours. The total is 32.5 hours, down from 47.5 hours at 85% (225 exceptions, 22.5 hours). Improving the purchase order data upstream so that fewer invoices fail is the same root-cause fix that a rework loop calls for.
+
+```drawing
+id: FIG-ISC-00376
+# A better match rate cuts only the exceptions
+text: Bars to compare. At an 85% match rate: 47.5 hours a month: 25 hours (checking every invoice) and 22.5 hours (225 exceptions). At a 95% match rate: 32.5 hours a month: 25 hours (checking every invoice) and 7.5 hours (75 exceptions).
+stack max=47.5 At an 85% match rate: 47.5 hours a month
+- gray 25 25 hours ;; Checking every invoice
+- green 22.5 22.5 hours ;; 225 exceptions
+stack max=47.5 At a 95% match rate: __32.5 hours__ a month
+- gray 25 25 hours ;; Checking every invoice
+- green 7.5 7.5 hours ;; 75 exceptions
+```
 
 </MultipleChoice>

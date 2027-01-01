@@ -69,6 +69,101 @@ Grizzly Inc.'s requisition spreadsheet has one row per requisition, with Requisi
 
 A table is in first normal form when every field holds a single, atomic value, there are no repeating groups, and a key identifies each row. The fix for a cell that holds a list is one row per item, so the table has 2 + 3 + 1 + 4 + 2 = 12 rows. Neither field alone can be the key: a requisition has several items, and an item can be on several requisitions. Together, RequisitionID and ItemCode identify each row. RequestedBy and Department now repeat on every row of their requisition, because they depend on RequisitionID alone, a partial dependency that second normal form removes.
 
+```drawing
+id: FIG-ISC-00401
+# Five lists open out into twelve rows
+text: Requisitions 301 to 305 are 5 rows, each with a list of items. In first normal form, 301 becomes 2 rows, 302 becomes 3, 303 stays 1, 304 becomes 4, and 305 becomes 2, for 12 rows with one item each.
+svg h=364 w=1568
+<text x="0" y="36" font-weight="500">5 rows, each with a list</text>
+<path d="M94 68H174A16 16 0 0 1 190 84V124A16 16 0 0 1 174 140H94A16 16 0 0 1 78 124V84A16 16 0 0 1 94 68Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="134" y="117" text-anchor="middle">301</text>
+<path d="M134 146L69 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M83.5 218.1L69 222L70.6 207.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M13 230H125V302H13Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="69" y="279" text-anchor="middle">301</text>
+<path d="M134 146L199 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M197.4 207.1L199 222L184.5 218.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M143 230H255V302H143Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="199" y="279" text-anchor="middle">301</text>
+<path d="M419 68H499A16 16 0 0 1 515 84V124A16 16 0 0 1 499 140H419A16 16 0 0 1 403 124V84A16 16 0 0 1 419 68Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="459" y="117" text-anchor="middle">302</text>
+<path d="M459 146L329 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M344 223.1L329 222L335.4 208.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M273 230H385V302H273Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="329" y="279" text-anchor="middle">302</text>
+<path d="M459 146L459 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M467.5 209.6L459 222L450.5 209.6" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M403 230H515V302H403Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="459" y="279" text-anchor="middle">302</text>
+<path d="M459 146L589 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M582.6 208.4L589 222L574 223.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M533 230H645V302H533Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="589" y="279" text-anchor="middle">302</text>
+<path d="M679 68H759A16 16 0 0 1 775 84V124A16 16 0 0 1 759 140H679A16 16 0 0 1 663 124V84A16 16 0 0 1 679 68Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="719" y="117" text-anchor="middle">303</text>
+<path d="M719 146L719 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M727.5 209.6L719 222L710.5 209.6" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M663 230H775V302H663Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="719" y="279" text-anchor="middle">303</text>
+<path d="M1004 68H1084A16 16 0 0 1 1100 84V124A16 16 0 0 1 1084 140H1004A16 16 0 0 1 988 124V84A16 16 0 0 1 1004 68Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1044" y="117" text-anchor="middle">304</text>
+<path d="M1044 146L849 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M863.6 225.4L849 222L857.5 209.6" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M793 230H905V302H793Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="849" y="279" text-anchor="middle">304</text>
+<path d="M1044 146L979 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M993.5 218.1L979 222L980.6 207.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M923 230H1035V302H923Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="979" y="279" text-anchor="middle">304</text>
+<path d="M1044 146L1109 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M1107.4 207.1L1109 222L1094.5 218.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M1053 230H1165V302H1053Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1109" y="279" text-anchor="middle">304</text>
+<path d="M1044 146L1239 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M1230.5 209.6L1239 222L1224.4 225.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M1183 230H1295V302H1183Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1239" y="279" text-anchor="middle">304</text>
+<path d="M1394 68H1474A16 16 0 0 1 1490 84V124A16 16 0 0 1 1474 140H1394A16 16 0 0 1 1378 124V84A16 16 0 0 1 1394 68Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1434" y="117" text-anchor="middle">305</text>
+<path d="M1434 146L1369 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M1383.5 218.1L1369 222L1370.6 207.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M1313 230H1425V302H1313Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1369" y="279" text-anchor="middle">305</text>
+<path d="M1434 146L1499 222" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M1497.4 207.1L1499 222L1484.5 218.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M1443 230H1555V302H1443Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1499" y="279" text-anchor="middle">305</text>
+<text x="0" y="350" font-weight="500">12 rows, each with one item</text>
+[phone]
+svg h=740 w=760
+<text x="0" y="36" font-weight="500"><tspan x="0">5 rows,</tspan><tspan x="0" dy="42">each with a list</tspan></text>
+<text x="758" y="36" text-anchor="end" font-weight="500"><tspan x="758">12 rows,</tspan><tspan x="758" dy="42">each with one item</tspan></text>
+<path d="M21 139H119A16 16 0 0 1 135 155V169A16 16 0 0 1 119 185H21A16 16 0 0 1 5 169V155A16 16 0 0 1 21 139Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="70" y="175" text-anchor="middle">301</text>
+<path d="M146 162L476 136" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M463 128.5L476 136L464.3 145.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 114H759V158H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="149" text-anchor="middle">301, item 1</text>
+<path d="M146 162L476 188" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M464.3 178.6L476 188L463 195.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 166H759V210H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="201" text-anchor="middle">301, item 2</text>
+<path d="M21 269H119A16 16 0 0 1 135 285V299A16 16 0 0 1 119 315H21A16 16 0 0 1 5 299V285A16 16 0 0 1 21 269Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="70" y="305" text-anchor="middle">302</text>
+<path d="M146 292L476 240" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M462.5 233.6L476 240L465.1 250.3" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 218H759V262H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="253" text-anchor="middle">302, item 1</text>
+<path d="M146 292L476 292" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M463.6 283.5L476 292L463.6 300.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 270H759V314H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="305" text-anchor="middle">302, item 2</text>
+<path d="M146 292L476 344" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M465.1 333.7L476 344L462.5 350.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 322H759V366H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="357" text-anchor="middle">302, item 3</text>
+<path d="M21 373H119A16 16 0 0 1 135 389V403A16 16 0 0 1 119 419H21A16 16 0 0 1 5 403V389A16 16 0 0 1 21 373Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="70" y="409" text-anchor="middle">303</text>
+<path d="M146 396L476 396" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M463.6 387.5L476 396L463.6 404.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 374H759V418H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="409" text-anchor="middle">303, item 1</text>
+<path d="M21 503H119A16 16 0 0 1 135 519V533A16 16 0 0 1 119 549H21A16 16 0 0 1 5 533V519A16 16 0 0 1 21 503Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="70" y="539" text-anchor="middle">304</text>
+<path d="M146 526L476 448" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M462 442.6L476 448L465.9 459.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 426H759V470H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="461" text-anchor="middle">304, item 1</text>
+<path d="M146 526L476 500" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M463 492.5L476 500L464.3 509.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 478H759V522H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="513" text-anchor="middle">304, item 2</text>
+<path d="M146 526L476 552" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M464.3 542.6L476 552L463 559.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 530H759V574H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="565" text-anchor="middle">304, item 3</text>
+<path d="M146 526L476 604" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M465.9 592.9L476 604L462 609.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 582H759V626H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="617" text-anchor="middle">304, item 4</text>
+<path d="M21 659H119A16 16 0 0 1 135 675V689A16 16 0 0 1 119 705H21A16 16 0 0 1 5 689V675A16 16 0 0 1 21 659Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="70" y="695" text-anchor="middle">305</text>
+<path d="M146 682L476 656" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M463 648.5L476 656L464.3 665.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 634H759V678H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="669" text-anchor="middle">305, item 1</text>
+<path d="M146 682L476 708" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M464.3 698.6L476 708L463 715.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M489 686H759V730H489Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="624" y="721" text-anchor="middle">305, item 2</text>
+```
+
 </MultipleChoice>
 
 ## Second Normal Form {/* #second-normal-form */}
@@ -110,6 +205,37 @@ Kodiak Corp.'s FixedAssets table has the primary key AssetID and the fields Acqu
   > Each asset belongs to one class, so AssetID determines AssetClass directly. AssetClass is the field the useful life depends on, and it stays in the table as a foreign key.
 
 Third normal form requires that no non-key field depend on another non-key field. The table has a single-field key, so it is in second normal form as soon as it is in first, and every field holds one value. The chain from AssetID to AssetClass to UsefulLife is a transitive dependency: the life describes the class, not the asset. Stored on every asset row, it repeats for every asset in the class, so a change in a class's life must be made on all of those rows, and missing one leaves two lives for one class. The fix moves UsefulLife to an AssetClasses table keyed by AssetClass and keeps AssetClass in FixedAssets as a foreign key.
+
+```drawing
+id: FIG-ISC-00402
+# The life comes from the class, not from the asset
+text: What determines each field. AssetID determines AcquisitionDate, Cost, and AssetClass directly. AssetClass then determines UsefulLife, so AssetID reaches UsefulLife only through the class.
+svg h=300 w=1356
+<path d="M5 108H295V192H5Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="150" y="163" text-anchor="middle" font-weight="500">`AssetID`</text>
+<path d="M306 129.2L464 46" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M449.1 44.3L464 46L457 59.3" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M488 8H832A16 16 0 0 1 848 24V68A16 16 0 0 1 832 84H488A16 16 0 0 1 472 68V24A16 16 0 0 1 488 8Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="660" y="59" text-anchor="middle">`AcquisitionDate`</text>
+<path d="M306 150L464 150" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M451.6 141.5L464 150L451.6 158.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M488 112H832A16 16 0 0 1 848 128V172A16 16 0 0 1 832 188H488A16 16 0 0 1 472 172V128A16 16 0 0 1 488 112Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="660" y="163" text-anchor="middle">`Cost`</text>
+<path d="M306 170.8L464 254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M457 240.7L464 254L449.1 255.7" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M488 216H832A16 16 0 0 1 848 232V276A16 16 0 0 1 832 292H488A16 16 0 0 1 472 276V232A16 16 0 0 1 488 216Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="660" y="267" text-anchor="middle">`AssetClass`</text>
+<path d="M858 254L1040 254" fill="none" stroke="var(--green)" stroke-width="6" /><path d="M1027.6 245.5L1040 254L1027.6 262.5" fill="none" stroke="var(--green)" stroke-width="6" />
+<path d="M1066 216H1334A16 16 0 0 1 1350 232V276A16 16 0 0 1 1334 292H1066A16 16 0 0 1 1050 276V232A16 16 0 0 1 1066 216Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1200" y="267" text-anchor="middle" font-weight="500">`UsefulLife`</text>
+<text x="1050" y="140" class="ax"><tspan x="1050">Set by the class,</tspan><tspan x="1050" dy="44">not by the asset</tspan></text>
+[phone]
+svg h=458 w=760
+<path d="M5 68H255V152H5Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="130" y="123" text-anchor="middle" font-weight="500">`AssetID`</text>
+<path d="M266 96.4L366 42" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M351.1 40.5L366 42L359.2 55.4" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M392 4H740A16 16 0 0 1 756 20V64A16 16 0 0 1 740 80H392A16 16 0 0 1 376 64V20A16 16 0 0 1 392 4Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="566" y="55" text-anchor="middle">`AcquisitionDate`</text>
+<path d="M266 116.4L366 142" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M356.1 130.7L366 142L351.9 147.1" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M392 104H740A16 16 0 0 1 756 120V164A16 16 0 0 1 740 180H392A16 16 0 0 1 376 164V120A16 16 0 0 1 392 104Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="566" y="155" text-anchor="middle">`Cost`</text>
+<path d="M266 136.4L366 242" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M363.6 227.2L366 242L351.3 238.8" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M392 204H740A16 16 0 0 1 756 220V264A16 16 0 0 1 740 280H392A16 16 0 0 1 376 264V220A16 16 0 0 1 392 204Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="566" y="255" text-anchor="middle">`AssetClass`</text>
+<path d="M566 288L566 366" fill="none" stroke="var(--green)" stroke-width="6" /><path d="M574.5 353.6L566 366L557.5 353.6" fill="none" stroke="var(--green)" stroke-width="6" />
+<path d="M392 374H740A16 16 0 0 1 756 390V434A16 16 0 0 1 740 450H392A16 16 0 0 1 376 434V390A16 16 0 0 1 392 374Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="566" y="425" text-anchor="middle" font-weight="500">`UsefulLife`</text>
+<text x="350" y="404" class="ax" text-anchor="end"><tspan x="350">Set by the class,</tspan><tspan x="350" dy="42">not the asset</tspan></text>
+```
 
 </MultipleChoice>
 
@@ -224,6 +350,251 @@ Panda Industries' billing database has Customers, Invoices, and Payments tables.
 
 Each kind of constraint tests one thing. A `CHECK` tests a condition on the fields of the row being saved, the primary key and `UNIQUE` compare one value across rows, and a foreign key looks up one row in another table. None of them adds anything up. The overpayment rule sums an invoice's installments in Payments and compares the total with the invoice's amount in Invoices, so it falls to a trigger or the application. Both can be bypassed or switched off, so an examiner finds out where the rule is applied and tests the data with a query that totals payments by invoice and lists each invoice whose payments exceed its amount.
 
+```drawing
+id: FIG-ISC-00403
+# No constraint adds up several rows
+text: Small grids that stand for tables, with the cells that each rule reads in green. A CHECK reads the row being saved. A key or UNIQUE compares one value across all rows. A foreign key looks up a row in another table. The overpayment rule has to add up several rows and compare them with another table.
+svg h=276 w=1540
+<path d="M0 0h41v29h-41Z" fill="var(--track)" />
+<path d="M46 0h41v29h-41Z" fill="var(--track)" />
+<path d="M92 0h41v29h-41Z" fill="var(--track)" />
+<path d="M138 0h41v29h-41Z" fill="var(--track)" />
+<path d="M0 34h41v29h-41Z" fill="var(--track)" />
+<path d="M46 34h41v29h-41Z" fill="var(--track)" />
+<path d="M92 34h41v29h-41Z" fill="var(--track)" />
+<path d="M138 34h41v29h-41Z" fill="var(--track)" />
+<path d="M0 68h41v29h-41Z" fill="var(--green)" />
+<path d="M46 68h41v29h-41Z" fill="var(--green)" />
+<path d="M92 68h41v29h-41Z" fill="var(--green)" />
+<path d="M138 68h41v29h-41Z" fill="var(--green)" />
+<path d="M0 102h41v29h-41Z" fill="var(--track)" />
+<path d="M46 102h41v29h-41Z" fill="var(--track)" />
+<path d="M92 102h41v29h-41Z" fill="var(--track)" />
+<path d="M138 102h41v29h-41Z" fill="var(--track)" />
+<path d="M0 136h41v29h-41Z" fill="var(--track)" />
+<path d="M46 136h41v29h-41Z" fill="var(--track)" />
+<path d="M92 136h41v29h-41Z" fill="var(--track)" />
+<path d="M138 136h41v29h-41Z" fill="var(--track)" />
+<text x="0" y="222" font-weight="500">`CHECK`</text>
+<text x="0" y="266" class="ax">The row being saved</text>
+<path d="M350 0h41v29h-41Z" fill="var(--green)" />
+<path d="M396 0h41v29h-41Z" fill="var(--track)" />
+<path d="M442 0h41v29h-41Z" fill="var(--track)" />
+<path d="M488 0h41v29h-41Z" fill="var(--track)" />
+<path d="M350 34h41v29h-41Z" fill="var(--green)" />
+<path d="M396 34h41v29h-41Z" fill="var(--track)" />
+<path d="M442 34h41v29h-41Z" fill="var(--track)" />
+<path d="M488 34h41v29h-41Z" fill="var(--track)" />
+<path d="M350 68h41v29h-41Z" fill="var(--green)" />
+<path d="M396 68h41v29h-41Z" fill="var(--track)" />
+<path d="M442 68h41v29h-41Z" fill="var(--track)" />
+<path d="M488 68h41v29h-41Z" fill="var(--track)" />
+<path d="M350 102h41v29h-41Z" fill="var(--green)" />
+<path d="M396 102h41v29h-41Z" fill="var(--track)" />
+<path d="M442 102h41v29h-41Z" fill="var(--track)" />
+<path d="M488 102h41v29h-41Z" fill="var(--track)" />
+<path d="M350 136h41v29h-41Z" fill="var(--green)" />
+<path d="M396 136h41v29h-41Z" fill="var(--track)" />
+<path d="M442 136h41v29h-41Z" fill="var(--track)" />
+<path d="M488 136h41v29h-41Z" fill="var(--track)" />
+<text x="350" y="222" font-weight="500">Key or `UNIQUE`</text>
+<text x="350" y="266" class="ax">One value, all rows</text>
+<path d="M700 0h41v29h-41Z" fill="var(--track)" />
+<path d="M746 0h41v29h-41Z" fill="var(--track)" />
+<path d="M792 0h41v29h-41Z" fill="var(--track)" />
+<path d="M838 0h41v29h-41Z" fill="var(--track)" />
+<path d="M700 34h41v29h-41Z" fill="var(--track)" />
+<path d="M746 34h41v29h-41Z" fill="var(--track)" />
+<path d="M792 34h41v29h-41Z" fill="var(--track)" />
+<path d="M838 34h41v29h-41Z" fill="var(--track)" />
+<path d="M700 68h41v29h-41Z" fill="var(--track)" />
+<path d="M746 68h41v29h-41Z" fill="var(--green)" />
+<path d="M792 68h41v29h-41Z" fill="var(--track)" />
+<path d="M838 68h41v29h-41Z" fill="var(--track)" />
+<path d="M700 102h41v29h-41Z" fill="var(--track)" />
+<path d="M746 102h41v29h-41Z" fill="var(--track)" />
+<path d="M792 102h41v29h-41Z" fill="var(--track)" />
+<path d="M838 102h41v29h-41Z" fill="var(--track)" />
+<path d="M700 136h41v29h-41Z" fill="var(--track)" />
+<path d="M746 136h41v29h-41Z" fill="var(--track)" />
+<path d="M792 136h41v29h-41Z" fill="var(--track)" />
+<path d="M838 136h41v29h-41Z" fill="var(--track)" />
+<path d="M940 0h41v29h-41Z" fill="var(--track)" />
+<path d="M986 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1032 0h41v29h-41Z" fill="var(--track)" />
+<path d="M940 34h41v29h-41Z" fill="var(--green)" />
+<path d="M986 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1032 34h41v29h-41Z" fill="var(--track)" />
+<path d="M940 68h41v29h-41Z" fill="var(--track)" />
+<path d="M986 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1032 68h41v29h-41Z" fill="var(--track)" />
+<path d="M940 102h41v29h-41Z" fill="var(--track)" />
+<path d="M986 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1032 102h41v29h-41Z" fill="var(--track)" />
+<path d="M940 136h41v29h-41Z" fill="var(--track)" />
+<path d="M986 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1032 136h41v29h-41Z" fill="var(--track)" />
+<text x="700" y="222" font-weight="500">Foreign key</text>
+<text x="700" y="266" class="ax">A row in another table</text>
+<path d="M1150 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1196 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1242 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1288 0h41v29h-41Z" fill="var(--green)" />
+<path d="M1150 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1196 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1242 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1288 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1150 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1196 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1242 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1288 68h41v29h-41Z" fill="var(--green)" />
+<path d="M1150 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1196 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1242 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1288 102h41v29h-41Z" fill="var(--green)" />
+<path d="M1150 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1196 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1242 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1288 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1390 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1436 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1482 0h41v29h-41Z" fill="var(--track)" />
+<path d="M1390 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1436 34h41v29h-41Z" fill="var(--track)" />
+<path d="M1482 34h41v29h-41Z" fill="var(--green)" />
+<path d="M1390 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1436 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1482 68h41v29h-41Z" fill="var(--track)" />
+<path d="M1390 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1436 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1482 102h41v29h-41Z" fill="var(--track)" />
+<path d="M1390 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1436 136h41v29h-41Z" fill="var(--track)" />
+<path d="M1482 136h41v29h-41Z" fill="var(--track)" />
+<text x="1150" y="222" font-weight="500">Overpayment rule</text>
+<text x="1150" y="266" class="ax">Several rows, added up</text>
+[phone]
+svg h=580 w=820
+<path d="M0 0h41v29h-41Z" fill="var(--track)" />
+<path d="M46 0h41v29h-41Z" fill="var(--track)" />
+<path d="M92 0h41v29h-41Z" fill="var(--track)" />
+<path d="M138 0h41v29h-41Z" fill="var(--track)" />
+<path d="M0 34h41v29h-41Z" fill="var(--track)" />
+<path d="M46 34h41v29h-41Z" fill="var(--track)" />
+<path d="M92 34h41v29h-41Z" fill="var(--track)" />
+<path d="M138 34h41v29h-41Z" fill="var(--track)" />
+<path d="M0 68h41v29h-41Z" fill="var(--green)" />
+<path d="M46 68h41v29h-41Z" fill="var(--green)" />
+<path d="M92 68h41v29h-41Z" fill="var(--green)" />
+<path d="M138 68h41v29h-41Z" fill="var(--green)" />
+<path d="M0 102h41v29h-41Z" fill="var(--track)" />
+<path d="M46 102h41v29h-41Z" fill="var(--track)" />
+<path d="M92 102h41v29h-41Z" fill="var(--track)" />
+<path d="M138 102h41v29h-41Z" fill="var(--track)" />
+<path d="M0 136h41v29h-41Z" fill="var(--track)" />
+<path d="M46 136h41v29h-41Z" fill="var(--track)" />
+<path d="M92 136h41v29h-41Z" fill="var(--track)" />
+<path d="M138 136h41v29h-41Z" fill="var(--track)" />
+<text x="0" y="218" font-weight="500">`CHECK`</text>
+<text x="0" y="260" class="ax">The row being saved</text>
+<path d="M424 0h41v29h-41Z" fill="var(--green)" />
+<path d="M470 0h41v29h-41Z" fill="var(--track)" />
+<path d="M516 0h41v29h-41Z" fill="var(--track)" />
+<path d="M562 0h41v29h-41Z" fill="var(--track)" />
+<path d="M424 34h41v29h-41Z" fill="var(--green)" />
+<path d="M470 34h41v29h-41Z" fill="var(--track)" />
+<path d="M516 34h41v29h-41Z" fill="var(--track)" />
+<path d="M562 34h41v29h-41Z" fill="var(--track)" />
+<path d="M424 68h41v29h-41Z" fill="var(--green)" />
+<path d="M470 68h41v29h-41Z" fill="var(--track)" />
+<path d="M516 68h41v29h-41Z" fill="var(--track)" />
+<path d="M562 68h41v29h-41Z" fill="var(--track)" />
+<path d="M424 102h41v29h-41Z" fill="var(--green)" />
+<path d="M470 102h41v29h-41Z" fill="var(--track)" />
+<path d="M516 102h41v29h-41Z" fill="var(--track)" />
+<path d="M562 102h41v29h-41Z" fill="var(--track)" />
+<path d="M424 136h41v29h-41Z" fill="var(--green)" />
+<path d="M470 136h41v29h-41Z" fill="var(--track)" />
+<path d="M516 136h41v29h-41Z" fill="var(--track)" />
+<path d="M562 136h41v29h-41Z" fill="var(--track)" />
+<text x="424" y="218" font-weight="500">Key or `UNIQUE`</text>
+<text x="424" y="260" class="ax">One value, all rows</text>
+<path d="M0 310h41v29h-41Z" fill="var(--track)" />
+<path d="M46 310h41v29h-41Z" fill="var(--track)" />
+<path d="M92 310h41v29h-41Z" fill="var(--track)" />
+<path d="M138 310h41v29h-41Z" fill="var(--track)" />
+<path d="M0 344h41v29h-41Z" fill="var(--track)" />
+<path d="M46 344h41v29h-41Z" fill="var(--track)" />
+<path d="M92 344h41v29h-41Z" fill="var(--track)" />
+<path d="M138 344h41v29h-41Z" fill="var(--track)" />
+<path d="M0 378h41v29h-41Z" fill="var(--track)" />
+<path d="M46 378h41v29h-41Z" fill="var(--green)" />
+<path d="M92 378h41v29h-41Z" fill="var(--track)" />
+<path d="M138 378h41v29h-41Z" fill="var(--track)" />
+<path d="M0 412h41v29h-41Z" fill="var(--track)" />
+<path d="M46 412h41v29h-41Z" fill="var(--track)" />
+<path d="M92 412h41v29h-41Z" fill="var(--track)" />
+<path d="M138 412h41v29h-41Z" fill="var(--track)" />
+<path d="M0 446h41v29h-41Z" fill="var(--track)" />
+<path d="M46 446h41v29h-41Z" fill="var(--track)" />
+<path d="M92 446h41v29h-41Z" fill="var(--track)" />
+<path d="M138 446h41v29h-41Z" fill="var(--track)" />
+<path d="M240 310h41v29h-41Z" fill="var(--track)" />
+<path d="M286 310h41v29h-41Z" fill="var(--track)" />
+<path d="M332 310h41v29h-41Z" fill="var(--track)" />
+<path d="M240 344h41v29h-41Z" fill="var(--green)" />
+<path d="M286 344h41v29h-41Z" fill="var(--track)" />
+<path d="M332 344h41v29h-41Z" fill="var(--track)" />
+<path d="M240 378h41v29h-41Z" fill="var(--track)" />
+<path d="M286 378h41v29h-41Z" fill="var(--track)" />
+<path d="M332 378h41v29h-41Z" fill="var(--track)" />
+<path d="M240 412h41v29h-41Z" fill="var(--track)" />
+<path d="M286 412h41v29h-41Z" fill="var(--track)" />
+<path d="M332 412h41v29h-41Z" fill="var(--track)" />
+<path d="M240 446h41v29h-41Z" fill="var(--track)" />
+<path d="M286 446h41v29h-41Z" fill="var(--track)" />
+<path d="M332 446h41v29h-41Z" fill="var(--track)" />
+<text x="0" y="528" font-weight="500">Foreign key</text>
+<text x="0" y="570" class="ax">A row in another table</text>
+<path d="M424 310h41v29h-41Z" fill="var(--track)" />
+<path d="M470 310h41v29h-41Z" fill="var(--track)" />
+<path d="M516 310h41v29h-41Z" fill="var(--track)" />
+<path d="M562 310h41v29h-41Z" fill="var(--green)" />
+<path d="M424 344h41v29h-41Z" fill="var(--track)" />
+<path d="M470 344h41v29h-41Z" fill="var(--track)" />
+<path d="M516 344h41v29h-41Z" fill="var(--track)" />
+<path d="M562 344h41v29h-41Z" fill="var(--track)" />
+<path d="M424 378h41v29h-41Z" fill="var(--track)" />
+<path d="M470 378h41v29h-41Z" fill="var(--track)" />
+<path d="M516 378h41v29h-41Z" fill="var(--track)" />
+<path d="M562 378h41v29h-41Z" fill="var(--green)" />
+<path d="M424 412h41v29h-41Z" fill="var(--track)" />
+<path d="M470 412h41v29h-41Z" fill="var(--track)" />
+<path d="M516 412h41v29h-41Z" fill="var(--track)" />
+<path d="M562 412h41v29h-41Z" fill="var(--green)" />
+<path d="M424 446h41v29h-41Z" fill="var(--track)" />
+<path d="M470 446h41v29h-41Z" fill="var(--track)" />
+<path d="M516 446h41v29h-41Z" fill="var(--track)" />
+<path d="M562 446h41v29h-41Z" fill="var(--track)" />
+<path d="M664 310h41v29h-41Z" fill="var(--track)" />
+<path d="M710 310h41v29h-41Z" fill="var(--track)" />
+<path d="M756 310h41v29h-41Z" fill="var(--track)" />
+<path d="M664 344h41v29h-41Z" fill="var(--track)" />
+<path d="M710 344h41v29h-41Z" fill="var(--track)" />
+<path d="M756 344h41v29h-41Z" fill="var(--green)" />
+<path d="M664 378h41v29h-41Z" fill="var(--track)" />
+<path d="M710 378h41v29h-41Z" fill="var(--track)" />
+<path d="M756 378h41v29h-41Z" fill="var(--track)" />
+<path d="M664 412h41v29h-41Z" fill="var(--track)" />
+<path d="M710 412h41v29h-41Z" fill="var(--track)" />
+<path d="M756 412h41v29h-41Z" fill="var(--track)" />
+<path d="M664 446h41v29h-41Z" fill="var(--track)" />
+<path d="M710 446h41v29h-41Z" fill="var(--track)" />
+<path d="M756 446h41v29h-41Z" fill="var(--track)" />
+<text x="424" y="528" font-weight="500">Overpayment rule</text>
+<text x="424" y="570" class="ax">Several rows, added up</text>
+```
+
 </MultipleChoice>
 
 ## Sample Rows {/* #sample-rows */}
@@ -268,6 +639,79 @@ A review of purchasing by buyer joins POLines to PurchaseOrders on PONumber with
   > This is buyer 31's total by BuyerID, including PO 7004's \$12,000. Grouped by name, that order falls under "D. Cole", a separate group.
 
 An inner join pairs each line with every PurchaseOrders row that has its number. PO 7001's line goes to Dana Cole: 200 × \$25.00 = \$5,000. PO 7003's one line, 1,000 × \$0.40 = \$400, matches two rows, so it is counted once for Dana Cole and once for Sam Ortiz. PO 7004's line, 40 × \$300.00 = \$12,000, goes to "D. Cole". Dana Cole's total is \$5,000 + \$400 = \$5,400. Two of the planted problems show in this one report. BuyerName, a transitive dependency on BuyerID, has already drifted, so buyer 31's \$17,400 of orders is split between two names. And the missing primary key on PurchaseOrders credits one line to two buyers. Grouping by BuyerID, with names read from a Buyers table, cures the first; renumbering the duplicate PO and declaring the key cures the second.
+
+```drawing
+id: FIG-ISC-00404
+# PO 7003 counts for two buyers, and buyer 31 has two names
+text: Each purchase order's lines, and the buyer's name that the join gives them to. 7001, for $5,000, goes to Dana Cole. 7003, for $400, goes to both Dana Cole and Sam Ortiz. 7004, for $12,000, goes to D. Cole. 7002, for $1,800, and 7005, for $14,800, go to Sam Ortiz. The totals are $5,400 for Dana Cole, $17,000 for Sam Ortiz, and $12,000 for D. Cole.
+svg h=414 w=1344
+<text x="0" y="34" class="ax">Purchase order lines</text>
+<text x="820" y="34" class="ax">Total for each name</text>
+<text x="12" y="110">7001</text>
+<text x="458" y="110" text-anchor="end">$5,000</text>
+<path class="gr" d="M0 132H470" />
+<text x="12" y="180">7002</text>
+<text x="458" y="180" text-anchor="end">$1,800</text>
+<path class="gr" d="M0 202H470" />
+<text x="12" y="250">7003</text>
+<text x="458" y="250" text-anchor="end">$400</text>
+<path class="gr" d="M0 272H470" />
+<text x="12" y="320">7004</text>
+<text x="458" y="320" text-anchor="end">$12,000</text>
+<path class="gr" d="M0 342H470" />
+<text x="12" y="390">7005</text>
+<text x="458" y="390" text-anchor="end">$14,800</text>
+<path class="gr" d="M0 412H470" />
+<path d="M836 75H1324A16 16 0 0 1 1340 91V143A16 16 0 0 1 1324 159H836A16 16 0 0 1 820 143V91A16 16 0 0 1 836 75Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="840" y="130" font-weight="500">Dana Cole</text>
+<text x="1320" y="130" text-anchor="end" font-weight="500">$5,400</text>
+<path d="M836 195H1324A16 16 0 0 1 1340 211V263A16 16 0 0 1 1324 279H836A16 16 0 0 1 820 263V211A16 16 0 0 1 836 195Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="840" y="250">Sam Ortiz</text>
+<text x="1320" y="250" text-anchor="end">$17,000</text>
+<path d="M836 315H1324A16 16 0 0 1 1340 331V383A16 16 0 0 1 1324 399H836A16 16 0 0 1 820 383V331A16 16 0 0 1 836 315Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="840" y="370">D. Cole</text>
+<text x="1320" y="370" text-anchor="end">$12,000</text>
+<path d="M482 167L806 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M795.7 226.1L806 237L792.1 242.7" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M482 377L806 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M791.3 234.1L806 237L798 249.7" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M482 307L806 357" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M795.1 346.7L806 357L792.5 363.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M482 97L806 117" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M794.2 107.8L806 117L793.1 124.7" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M482 237L806 117" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M791.4 113.4L806 117L797.3 129.2" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M482 237L806 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M793.6 228.5L806 237L793.6 245.5" fill="none" stroke="var(--road)" stroke-width="4" />
+[phone]
+svg h=414 w=760
+<text x="0" y="34" class="ax">Order lines</text>
+<text x="430" y="34" class="ax">Total for each name</text>
+<text x="12" y="110" class="sm">7001</text>
+<text x="250" y="110" class="sm" text-anchor="end">$5,000</text>
+<path class="gr" d="M0 132H262" />
+<text x="12" y="180" class="sm">7002</text>
+<text x="250" y="180" class="sm" text-anchor="end">$1,800</text>
+<path class="gr" d="M0 202H262" />
+<text x="12" y="250" class="sm">7003</text>
+<text x="250" y="250" class="sm" text-anchor="end">$400</text>
+<path class="gr" d="M0 272H262" />
+<text x="12" y="320" class="sm">7004</text>
+<text x="250" y="320" class="sm" text-anchor="end">$12,000</text>
+<path class="gr" d="M0 342H262" />
+<text x="12" y="390" class="sm">7005</text>
+<text x="250" y="390" class="sm" text-anchor="end">$14,800</text>
+<path class="gr" d="M0 412H262" />
+<path d="M446 75H742A16 16 0 0 1 758 91V143A16 16 0 0 1 742 159H446A16 16 0 0 1 430 143V91A16 16 0 0 1 446 75Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="450" y="130" class="sm" font-weight="500">Dana Cole</text>
+<text x="738" y="130" class="sm" text-anchor="end" font-weight="500">$5,400</text>
+<path d="M446 195H742A16 16 0 0 1 758 211V263A16 16 0 0 1 742 279H446A16 16 0 0 1 430 263V211A16 16 0 0 1 446 195Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="450" y="250" class="sm">Sam Ortiz</text>
+<text x="738" y="250" class="sm" text-anchor="end">$17,000</text>
+<path d="M446 315H742A16 16 0 0 1 758 331V383A16 16 0 0 1 742 399H446A16 16 0 0 1 430 383V331A16 16 0 0 1 446 315Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="450" y="370" class="sm">D. Cole</text>
+<text x="738" y="370" class="sm" text-anchor="end">$12,000</text>
+<path d="M274 167L416 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M408.6 223.9L416 237L401.2 239.1" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M274 377L416 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M401.2 239.7L416 237L413.1 251.7" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M274 307L416 357" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M407.1 344.9L416 357L401.5 360.9" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M274 97L416 117" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M404.9 106.9L416 117L402.6 123.7" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M274 237L416 117" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M401.1 118.5L416 117L412 131.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M274 237L416 237" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M403.6 228.5L416 237L403.6 245.5" fill="none" stroke="var(--road)" stroke-width="4" />
+```
 
 </MultipleChoice>
 

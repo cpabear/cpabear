@@ -609,6 +609,20 @@ What total fiduciary net position should Grizzly County report?
 
 Fiduciary funds report resources a government holds for others. The pension plan belongs in a pension trust fund and the school districts' share of the pool in an investment trust fund, for a total of \$52,000,000. The county's own share of the pool stays in the funds that own it. A pass-through grant is fiduciary only when the government has no administrative or direct financial involvement, so this one goes in a governmental fund, usually a special revenue fund. Resources held for the government's own programs, where only the earnings may be spent, belong in a permanent fund.
 
+```drawing
+id: FIG-BAR-00907
+# Whose money is it?
+text: Held for others: $52,000,000: $40,000,000 for the employees' pensions; $12,000,000 that school districts have in the pool. The county's own: $13,000,000: $8,000,000 that the county has in the pool; $2,000,000 grant that it manages; $3,000,000 endowment for its parks.
+buckets
+- Held for others: __$52,000,000__
+  - $40,000,000 for the employees' pensions
+  - $12,000,000 that school districts have in the pool
+- The county's own: $13,000,000
+  - $8,000,000 that the county has in the pool
+  - $2,000,000 grant that it manages
+  - $3,000,000 endowment for its parks
+```
+
 </MultipleChoice>
 
 ### Pass-Through Grants {/* #pass-through-grants */}
@@ -642,6 +656,16 @@ Bear City receives a \$1,500,000 federal grant to pass to an independent transit
   > Being liable for disallowed costs is direct financial involvement, so the grant is the city's own: grant revenue, and expenditures when the money is passed to the district.
 
 Under GASB Statement No. 24, a pass-through grant is reported as revenue and expenditures unless the government is only a cash conduit, with neither administrative nor direct financial involvement. Direct financial involvement includes matching requirements and liability for disallowed costs. Bear City has no administrative involvement, but its liability for disallowed costs is direct financial involvement, so it reports \$1,500,000 of grant revenue and \$1,500,000 of expenditures, usually in a special revenue fund.
+
+```drawing
+id: FIG-BAR-00908
+# One tie to the grant is enough
+text: Questions in order. Does the city choose or monitor who gets the money? If yes: Revenue and expenditures. Does it match the grant, or owe any disallowed costs? If yes: Revenue and expenditures. At the end: Only a cash conduit: custodial fund.
+fork
+- Does the city choose or monitor // who gets the money? | Yes > Revenue and expenditures
+- Does it match the grant, or owe // any disallowed costs? | Yes > __Revenue and expenditures__
+- (end) Only a cash conduit: custodial fund
+```
 
 </MultipleChoice>
 

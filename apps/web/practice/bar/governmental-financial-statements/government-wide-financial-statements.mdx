@@ -89,6 +89,20 @@ Bear City levied \$10,000,000 of property taxes for Year 2, its fiscal year. It 
 
 The general fund uses the current financial resources measurement focus and the modified accrual basis, so tax revenue must be measurable and available. Taxes collected during the year or within 60 days after it are available: \$9,000,000 + \$400,000 = \$9,400,000, and the other \$600,000 waits as a deferred inflow of resources. The government-wide statements use the economic resources measurement focus and the full accrual basis, so property taxes are revenue of the year for which they are levied, net of any amount not expected to be collected: all \$10,000,000. The \$600,000 difference is one of the items that reconcile the two sets of statements.
 
+```drawing
+id: FIG-BAR-00927
+# The general fund's year stays open for 60 more days
+text: A timeline. During Year 2: $9,000,000 collected. By day 60: $400,000. Later in Year 3: $600,000. A period: General fund: $9,400,000. Government-wide, the whole $10,000,000 is revenue of Year 2.
+timeline 0..18
+- 6 w=420 During Year 2 ;; $9,000,000 collected
+- 14 w=330 By day 60 ;; $400,000
+- 16.7 w=330 Later in Year 3 ;; $600,000
+- span green 0..14 General fund: $9,400,000
+- year gray 0..12 Year 2
+- year gray 12..18 Year 3
+small Government-wide, the whole $10,000,000 is revenue of Year 2.
+```
+
 </MultipleChoice>
 
 ## Format {/* #format */}
@@ -179,6 +193,19 @@ What amount should Grizzly County report as restricted net position?
   > This adds up the restricted assets. Restricted net position is restricted assets reduced by the liabilities related to them, including the debt behind unspent proceeds.
 
 Restricted net position is restricted assets less the liabilities and deferred inflows of resources related to them. Debt whose proceeds are unspent is left out of net investment in capital assets and goes in the same component as the proceeds. The covenants restrict the \$4,000,000 of unspent proceeds, so \$4,000,000 of the bonds is subtracted within restricted net position, and the two offset. The grant adds \$700,000 - \$100,000 = \$600,000. The other \$6,000,000 of bonds offsets the construction in progress in net investment in capital assets, which comes to zero.
+
+```drawing
+id: FIG-BAR-00928
+# Each part of the bonds goes where its cash went
+text: Bars to compare. Where the bond money is: $6,000,000 (courthouse so far) and $4,000,000 (restricted cash, not spent). Where the debt is subtracted: $6,000,000 (net investment in capital assets) and $4,000,000 (restricted net position). Both pairs come to zero. Only the grant's $600,000 is left as restricted.
+stack max=10000000 Where the bond money is
+- gray 6000000 $6,000,000 ;; Courthouse so far
+- green 4000000 $4,000,000 ;; Restricted cash, not spent
+stack max=10000000 Where the debt is subtracted
+- gray 6000000 $6,000,000 ;; Net investment in capital assets
+- green 4000000 $4,000,000 ;; Restricted net position
+small Both pairs come to zero. Only the grant's $600,000 is left as restricted.
+```
 
 </MultipleChoice>
 
@@ -311,6 +338,29 @@ Depreciation on the capital assets of governmental activities is \$2,500,000, an
   > This keeps the bond proceeds as an inflow. Government-wide, borrowing creates a liability and does not increase net position.
 
 Start from the net change in fund balances and apply the conversion checklist. Capitalize the capital outlay (+\$4,000,000) and record depreciation (-\$2,500,000). Remove the principal payment, which only reduced the liability (+\$1,500,000), and turn the bond proceeds into a liability (-\$3,000,000). Accrue the added interest (-\$50,000). \$1,000,000 + \$4,000,000 - \$2,500,000 + \$1,500,000 - \$3,000,000 - \$50,000 = \$950,000.
+
+```drawing
+id: FIG-BAR-00929
+# Five corrections that nearly cancel each other
+text: A running total: Change in the funds, $1,000,000; capital outlay, plus $4,000,000; depreciation, minus $2,500,000; principal paid, plus $1,500,000; bond proceeds, minus $3,000,000; accrued interest, minus $50,000; change in net position, $950,000.
+bridge h=400 $
+- (start) Change in // the funds | 1000000
+- Capital // outlay | +4000000
+- Depreciation | -2500000
+- Principal // paid | +1500000
+- Bond // proceeds | -3000000
+- Accrued // interest | -50000
+- (total) Change in // net position | 950000
+[phone]
+table | Amount
+- Change in the funds | $1,000,000
+- Capital outlay | 4,000,000
+- Depreciation | (2,500,000)
+- Principal paid | 1,500,000
+- Bond proceeds | (3,000,000)
+- Accrued interest | (50,000)
+- (total) Change in net position | $950,000
+```
 
 </MultipleChoice>
 
