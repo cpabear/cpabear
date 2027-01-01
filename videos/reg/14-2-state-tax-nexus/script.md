@@ -319,4 +319,4 @@ Here's the whole thing. [r1] First, look for a tie. [r1b] That's [r1c] being the
 
 ## Where to go next (outro)
 
-So when a question sends somebody across a state line, ask what they do there, and which tax it is. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, a company sells an old factory and a piece of empty land, for the same gain. One gain gets shared among its states, and the other goes to only one. [date] See you there.
+[links] So when a question sends somebody across a state line, ask what they do there, and which tax it is. [next] In the next video, a company sells an old factory and a piece of empty land, for the same gain. One gain gets shared among its states, and the other goes to only one. [date] Until then, take care.

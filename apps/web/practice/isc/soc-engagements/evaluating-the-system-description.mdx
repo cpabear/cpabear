@@ -27,6 +27,17 @@ Grizzly Inc.'s SOC 2® descriptions have always presented Kingfisher Industries,
 
 The SOC 2® guide gives four kinds of description misstatement: inappropriate information, omission of necessary information, a change without reasonable justification, and a misstatement of fact. Either the inclusive or the carve-out method can be appropriate, but switching from one to the other partway through the engagement needs a reasonable justification. Nothing about Kingfisher's services or role changed; the only new fact is that the service auditor found deviations in Kingfisher's controls, and the switch would take those controls, and their deviations, out of the examination. That is a change without reasonable justification. The service auditor asks management to restore the inclusive presentation and, if it refuses, evaluates whether the misstatement is material.
 
+```drawing
+id: FIG-ISC-00775
+# Only one thing happened before the switch
+text: A timeline. Past descriptions: Inclusive method. Year 2 tests: Deviations at Kingfisher. The new draft: Carve-out method. A period: Kingfisher's services and role: no change.
+timeline 0..3
+- 0 w=400 Past descriptions ;; Inclusive method
+- 1.5 w=420 Year 2 tests ;; __Deviations at Kingfisher__
+- 3 w=400 The new draft ;; Carve-out method
+- span gray 0..3 Kingfisher's services and role: no change
+```
+
 </MultipleChoice>
 
 ## Materiality and the Effect on the Report {/* #materiality-and-the-effect-on-the-report */}
@@ -68,6 +79,16 @@ A storage failure destroyed Panda Industries' change tickets for January through
   > A disclaimer answers a scope limitation whose possible effects could be both material and pervasive. There is no limitation here, because other records provided the evidence.
 
 A scope limitation is evidence the service auditor cannot obtain, not records that happen to be lost. When records are missing, the service auditor turns to other sources. Only if they do not fill the gap does it consider how far the possible effects reach: a qualified opinion for possible effects that could be material but are confined, and a disclaimer when they could be material and pervasive. Panda's deployment history and board minutes recorded every production change, so the service auditor obtained sufficient appropriate evidence that the disclosure of changes is complete. With no limitation and no misstatement, the opinion on the description is unmodified.
+
+```drawing
+id: FIG-ISC-00776
+# Lost records are a limitation only if nothing replaces them
+text: Questions in order. Did other evidence fill the gap? If yes: Unmodified, as for Panda. Could the possible effects be pervasive? If yes: Disclaimer. At the end: Qualified, if they could be material.
+fork
+- Did other evidence fill the gap? | Yes > __Unmodified, as for Panda__
+- Could the possible effects be pervasive? | Yes > Disclaimer
+- (end) Qualified, if they could be material
+```
 
 </MultipleChoice>
 
@@ -111,6 +132,18 @@ Polar Inc.'s draft SOC 2® Type 2 description for Year 2 says that a second engi
 
 DC5 asks for the controls designed to meet the applicable criteria, and a Type 2 description covers the whole period. Polar's draft describes only the pipeline, which governed changes from July 1; the Change Advisory Board's weekly approval governed the 146 changes before then. Both belong in the description, and the service auditor tests each for the part of the period in which it operated. Replacing the board with the pipeline is also a significant change, so DC9 requires the description to give its date and how change approval worked before and after it.
 
+```drawing
+id: FIG-ISC-00777
+# The draft tells only the second half of the year
+text: A timeline. January 1. July 1: The pipeline goes live. December 31. A period: Board: 146 changes, not in the draft. A period: Pipeline: 310 changes.
+timeline 0..12
+- 0 w=300 January 1
+- 6 w=400 July 1 ;; The pipeline goes live
+- 12 w=300 December 31
+- span green 0..6 __Board: 146 changes, not in the draft__
+- span gray 6..12 Pipeline: 310 changes
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-01173">
@@ -127,6 +160,17 @@ Grizzly Inc. commits to 99.9% availability in each calendar month, excluding mai
   > This subtracts only the 388.8 minutes by which the outage exceeded the 43.2 minutes the commitment allows. Availability counts all unannounced downtime.
 
 DC4 requires disclosure of an incident that resulted from a control failure or caused a significant failure to achieve a commitment, with its nature, timing, extent, and disposition, and a suitable disclosure of an outage gives the month's availability beside the commitment. September has 30 × 24 × 60 = 43,200 minutes, and the commitment allows 0.1% of them, 43.2 minutes, of unannounced downtime. The outage lasted 7 × 60 + 12 = 432 minutes, ten times the allowance, while the announced maintenance is excluded. Availability was (43,200 - 432) / 43,200 = 42,768 / 43,200 = 99.00%, below the 99.9% commitment. The service credits are part of the disposition but do not enter the calculation.
+
+```drawing
+id: FIG-ISC-00778
+# The announced two hours do not count
+text: Two bars on one scale of minutes. In September the platform was down for 432 minutes in the outage, which count, and for 120 minutes of announced maintenance, which do not. The 99.9% commitment allows 43.2 minutes.
+stack max=552 Minutes down in September
+- green 432 432 ;; The outage, which counts
+- (hatch) 120 120 ;; Announced, left out
+stack max=552 What 99.9% allows
+- gray 43.2 43.2 minutes
+```
 
 </MultipleChoice>
 
@@ -165,6 +209,23 @@ Polar Inc.'s SOC 2® description leaves its help desk portal, and the console th
   > The opinion on the description rests on its own evaluation of whether a material misstatement in it is confined or pervasive. Unmodified opinions on the controls do not make a misstatement less pervasive.
 
 A material description misstatement that management will not correct leads to a modified opinion on the description: qualified when it is confined to a specific part of the description, and adverse when it is pervasive, meaning not confined, a substantial part of the description, or fundamental to users' understanding. Polar's remaining misstatement is material, because 24 people can view customer ledgers through a path the report would not cover. But it is confined to the support function, and the rest of the description now meets the criteria, so the service auditor expresses a qualified opinion on the description, with a paragraph before the opinion explaining that DC3 requires disclosure of the components used to provide the services.
+
+```drawing
+id: FIG-ISC-00779
+# The gap is real, but it sits in one corner
+text: Two boxes. The larger one is the rest of Polar's system, which the description presents as the criteria ask. The smaller one is the support function, left out of the description, where 24 agents can view customers' ledgers.
+svg h=400
+<rect x="0" y="0" width="1080" height="270" fill="var(--building)" /><picture name="monitor" x="220" y="210" width="160" height="160" /><picture name="servers" x="540" y="210" width="160" height="160" /><picture name="database" x="860" y="210" width="160" height="160" />
+<text x="0" y="330" font-weight="500">The rest of the system</text><text class="ax" x="0" y="376">Described as the criteria ask</text>
+<rect x="1180" y="0" width="460" height="270" fill="var(--tint)" /><picture name="headphones" x="1410" y="210" width="160" height="160" />
+<text x="1180" y="330" font-weight="500">Support: left out</text><text class="ax" x="1180" y="376">24 agents can view ledgers</text>
+[phone]
+svg h=650 w=760
+<rect x="0" y="0" width="760" height="220" fill="var(--building)" /><picture name="monitor" x="140" y="180" width="140" height="140" /><picture name="servers" x="380" y="180" width="140" height="140" /><picture name="database" x="620" y="180" width="140" height="140" />
+<text x="0" y="272" font-weight="500">The rest of the system</text><text class="ax" x="0" y="318">Described as the criteria ask</text>
+<rect x="0" y="370" width="300" height="190" fill="var(--tint)" /><picture name="headphones" x="150" y="530" width="130" height="130" />
+<text x="330" y="440" font-weight="500">Support: left out</text><text class="ax" x="330" y="490">24 agents can view</text><text class="ax" x="330" y="536">customers' ledgers</text>
+```
 
 </MultipleChoice>
 

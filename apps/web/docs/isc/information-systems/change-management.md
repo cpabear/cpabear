@@ -5,7 +5,7 @@ description: "Change management: environments, testing, conversion approaches, p
 
 # Change Management
 
-<Picture name="dominoes" />
+<Picture name="jenga-system" />
 
 Information systems change constantly. Vendors release patches, developers fix bugs and add features, and administrators adjust configurations as the business grows. Each change is a chance to introduce an error, open a security hole, or knock a critical system offline. **Change management** is the set of processes and controls that govern how changes to systems are requested, approved, tested, put into production, and monitored afterward.
 
@@ -177,6 +177,8 @@ graph LR
 
 Keeping these environments separate is a control in its own right. Developers should not be able to change production directly; changes should move from development to staging to production through a controlled promotion step performed by someone other than the developer. Production data should not be copied into development or test environments unless it has been masked or anonymized.
 
+<Picture name="test-kitchen-first" />
+
 **Example:** At **Polar Inc.**, a developer fixes a billing calculation error in the development environment. The fix is promoted to staging, where the QA team runs it against a set of test cases. Only after the tests pass and the change is approved does the release manager promote it to production. The developer never touches the production system.
 
 :::tip[Exam Tip]
@@ -199,6 +201,17 @@ Kodiak Corp.'s programmers write each billing system change in development, the 
   > Each ticket records the request, the approvals, and the test results, so the change is documented.
 
 A controlled process separates writing a change from approving it and from moving it into production. Kodiak authorizes, tests, and documents its changes, but the programmer who wrote each change also promotes it, which means programmers can reach the production environment. Nothing then stops a programmer from promoting untested code or changing production directly. The fix is to remove programmers' access to production and have a release manager or operations team, independent of the programmers, promote approved changes.
+
+```drawing
+id: FIG-ISC-00447
+# The same person stands at both ends
+text: Writes it: Programmer. Tests it: QA team. Approves it: IT manager. Moves it live: The same programmer.
+cards h=180
+- ![brown-admin] Writes it ;; Programmer
+- ![polar-clerk] Tests it ;; QA team
+- ![panda-manager] Approves it ;; IT manager
+- ![brown-admin] __=yellow Moves it live__ ;; The same programmer
+```
 
 </MultipleChoice>
 
@@ -249,6 +262,19 @@ Polar Inc. changes the sales tax calculation in its billing system. Before the c
 
 Testing moves from unit to integration to system to acceptance testing as its scope widens. Regression testing is different in kind: it can be run at any of those levels, and it reruns tests the system has already passed to confirm that a change did not break existing features. Rerunning the full billing test set after a tax change is regression testing. Test libraries keep these test cases so they can be rerun after every change.
 
+```drawing
+id: FIG-ISC-00448
+# Regression tests go back over what did not change
+text: What changed: Sales tax calculation. What is tested again: Invoice numbering; Discounts; Credit memos.
+buckets
+- What changed
+  - Sales tax calculation
+- __What is tested again__
+  - Invoice numbering
+  - Discounts
+  - Credit memos
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00090">
@@ -266,11 +292,21 @@ Bear Co.'s developers have rewritten the sales tax module of its billing system 
 
 Testing widens in scope as a change moves toward production: unit testing checks one component, integration testing checks components working together, system testing checks the entire system against its specifications, and acceptance testing confirms that the system meets users' needs. A tax amount handed from the billing module to receivables and the ledger is a question of integration, because each module can work correctly alone and still pass the wrong figure to the next.
 
+```drawing
+id: FIG-ISC-00449
+# The module works alone, so now the handoffs are tested
+text: Sales tax module: Already tested on its own: Accounts receivable: Did the right tax arrive?; General ledger: Did the right tax arrive?.
+tree
+- Sales tax module ;; Already tested on its own
+  - Accounts receivable ;; Did the right tax arrive?
+  - General ledger ;; Did the right tax arrive?
+```
+
 </MultipleChoice>
 
 ### Acceptance Criteria and User Sign-Off {/* #acceptance-criteria-and-user-sign-off */}
 
-<Picture name="three-gates" />
+<Picture name="owner-signs-off" />
 
 Each level of testing has a natural owner. Developers run unit tests on their own code, a quality assurance (QA) or test team runs integration and system testing, and the users or the business owner of the system run acceptance testing, usually called **user acceptance testing (UAT)**. The owner matters most at the last step. Acceptance testing asks whether the change does what the business needs, and only the people who asked for the change can answer that. An IT employee who signs off on acceptance is grading IT's own work.
 
@@ -285,7 +321,7 @@ text: The four levels of testing in order, with who runs each. Developers run un
 slide: isc/3.1/strip
 svg h=370
 <trail y="220" stops="210, 630, 1050, 1470" />
-<picture name="code-screen" x="210" y="160" width="160" height="160" />
+<picture name="software-code-sprint" x="210" y="160" width="160" height="160" />
 <text x="210" y="308" text-anchor="middle" font-weight="500">Unit testing</text>
 <text class="ax" x="210" y="356" text-anchor="middle">Developers</text>
 <picture name="puzzle-fit" x="630" y="160" width="160" height="160" />
@@ -302,7 +338,7 @@ svg h=565 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
-<picture name="code-screen" x="54" y="108" width="108" height="108" />
+<picture name="software-code-sprint" x="54" y="108" width="108" height="108" />
 <text x="132" y="61" font-weight="500">Unit testing</text>
 <text class="ax" x="132" y="107">Developers</text>
 <picture name="puzzle-fit" x="54" y="256" width="108" height="108" />
@@ -330,6 +366,22 @@ Polar Inc. requires user acceptance testing of each payroll change. For a change
   > Acceptance testing asks whether the change meets the business's needs, so the users or the business owner must perform and approve it. An IT project manager who signs off is grading IT's own work.
 
 Each level of testing has a natural owner: developers for unit tests, the QA team for integration and system tests, and the users or business owner for acceptance. Polar's change went through every level, in the right order and the right environment, but the last step was performed and approved by IT. The payroll department never confirmed that the new overtime calculation meets its acceptance criteria, so the policy's requirement of user acceptance was not met.
+
+```drawing
+id: FIG-ISC-00450
+# The last test never reached the payroll department
+text: A table. Unit, Who should run it: Developer; Who ran it: Developer. Integration and system, Who should run it: QA team; Who ran it: QA team. Acceptance, Who should run it: Payroll users; Who ran it: IT project manager.
+table Level | Who should run it | Who ran it
+- Unit | Developer | Developer
+- Integration and system | QA team | QA team
+- Acceptance | Payroll users | __=yellow IT project manager__
+[phone]
+table Level | Should run it | Ran it
+- Unit | Developer | Developer
+- Integration | QA team | QA team
+- System | QA team | QA team
+- Acceptance | Payroll users | __=yellow Project manager__
+```
 
 </MultipleChoice>
 
@@ -429,7 +481,7 @@ Whatever the approach, converting to a new system means moving data into it: mas
 
 Before the move, the old data is cleaned: duplicate and obsolete records are removed and known errors fixed, so problems are not carried over. During the move, the team compares control totals from the old system with the same totals computed in the new one, as with batch controls over any input. A **record count** that differs means records were dropped or duplicated. If the count agrees but the **dollar total** differs, amounts were altered. If both agree but a **hash total** differs (the sum of a field with no meaning as a total, such as customer numbers), identifying fields were changed. Before go-live, the business owners reconcile key balances, such as the old system's closing trial balance and subledger totals, to the new system's opening balances and sign off on the conversion. The old data is kept, read-only, so converted records can be checked later.
 
-<Picture name="review-talk" />
+<Picture name="after-the-move-in" />
 
 The work does not end at go-live. A **post-implementation review**, held a few months later, asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
 
@@ -457,6 +509,17 @@ The team also notes that 40 of the invoices are more than 90 days past due. Whic
   > Invoices moved to the wrong vendors would almost always change the hash total of vendor numbers, and the hash totals agree.
 
 Each total answers a different question. The equal record counts (1,250) rule out dropped or duplicated invoices, and the equal hash totals of vendor numbers show that the identifying fields arrived intact. The dollar totals differ by \$3,480,000 - \$3,435,000 = \$45,000, so the amounts on some invoices were altered during the conversion. Panda's team must find and correct those invoices before the business owners sign off and the system goes live. How many invoices are past due has nothing to do with whether the conversion was accurate.
+
+```drawing
+id: FIG-ISC-00451
+# Two totals match, so the trouble is in the amounts
+text: Questions in order. Do the invoice counts match? If no: Invoices lost or added. Do the totals of vendor numbers match? If no: Wrong vendor numbers. Do the dollar totals match? If no: Some amounts altered. At the end: The invoices arrived intact.
+fork
+- Do the invoice counts match? | No > Invoices lost or added
+- Do the totals of vendor numbers match? | No > Wrong vendor numbers
+- Do the dollar totals match? | No > __Some amounts altered__
+- (end) The invoices arrived intact
+```
 
 </MultipleChoice>
 
@@ -508,6 +571,19 @@ Grizzly Inc.'s IT staff watch vendor advisories, rank each patch, test it in sta
 
 Patch management runs from monitoring and prioritizing through testing, scheduling, deploying, validating, and documenting. Grizzly's procedure stops at deployment, so nothing confirmed that the patch actually installed. A check after deployment, such as a scan or a report from the patching tool showing the patch level of each server, would have found the 6 failures at once, and documenting what was patched, where, and with what result would have shown that the job was not finished.
 
+```drawing
+id: FIG-ISC-00452
+# The ticket was closed one step too early
+text: A timeline. Watch: Vendor advisories. Rank: Each patch. Test: In staging. Deploy: To 40 servers. Validate: Skipped: 6 failures missed. Close: The ticket.
+timeline 0..5
+- 0 w=250 Watch ;; Vendor advisories
+- 1 w=250 Rank ;; Each patch
+- 2 w=250 Test ;; In staging
+- 3 w=250 Deploy ;; To 40 servers
+- 4 w=270 __=yellow Validate__ ;; Skipped: 6 failures missed
+- 5 w=250 Close ;; The ticket
+```
+
 </MultipleChoice>
 
 ### When a Patch Cannot Be Applied {/* #when-a-patch-cannot-be-applied */}
@@ -535,13 +611,23 @@ A computer that controls Polar Inc.'s packaging line runs an unsupported operati
 
 When the normal patch process cannot finish, the risk still has to be managed. Polar should document the vulnerability and why it cannot be patched, have the business owner approve an exception that expires when the replacement is due, and reduce the exposure with compensating controls: put the computer on its own network segment, block the vulnerable services, limit who can reach it, and monitor it closely. The replacement plan is part of the exception, and the exception is reviewed again when it expires.
 
+```drawing
+id: FIG-ISC-00453
+# The exception lasts only as long as the computer
+text: A timeline. Today: No patch will come. In about a year: Replaced, and the exception ends. A period: Isolated, restricted, and closely monitored.
+timeline 0..12
+- 0 w=420 Today ;; No patch will come
+- 12 w=420 In about a year ;; Replaced, and the exception ends
+- span green 0..12 Isolated, restricted, and closely monitored
+```
+
 </MultipleChoice>
 
 ---
 
 ## Emergency Changes {/* #emergency-changes */}
 
-<Picture name="fire-station" />
+<Picture name="night-repair-crew" />
 
 Some changes cannot wait for the normal cycle: a production failure in the middle of month-end close, or a flaw that attackers are actively exploiting. A sound policy allows for these without letting "emergency" become a back door around the controls. It defines what qualifies as an emergency and who may authorize one, often a designated manager who can approve by phone. It grants any access needed to fix production through a temporary, logged emergency account (sometimes called a firefighter or break-glass account) rather than standing developer access. And it requires every emergency change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency.
 
@@ -768,11 +854,22 @@ Bear Co.'s policy requires the application owner to approve each billing system 
 
 The authorization policy asks whether each change was approved by an appropriate person before deployment. Comparing the approval date with the deployment date is part of testing that control: an approval dated after deployment means the change went live unauthorized, even though someone signed off later. Only a genuine emergency change, handled under the emergency policy, may be approved after the fact.
 
+```drawing
+id: FIG-ISC-00454
+# Live before anyone had approved it
+text: A timeline. Passes its tests: In staging. Deployed. Approved: Two to five days later. A period: Live with no approval.
+timeline 0..7
+- 0 w=380 Passes its tests ;; In staging
+- 2 w=380 Deployed
+- 7 w=380 Approved ;; Two to five days later
+- span green 2..7 Live with no approval
+```
+
 </MultipleChoice>
 
 ### Continuous Integration and Continuous Deployment (CI/CD) {/* #continuous-integration-and-continuous-deployment-cicd */}
 
-<Picture name="cicd-release-gate" />
+<Picture name="bread-line-quality-gate" />
 
 Many organizations now use **continuous integration (CI)**, in which developers merge code into a shared repository frequently and each merge triggers automated builds and tests, and **continuous deployment (CD)**, in which code that passes the automated tests is released to production automatically. Changes may go live many times a day with no person pressing a button.
 
@@ -874,11 +971,21 @@ An IT auditor at Polar Inc. selects one change to the payroll application from t
 
 A walkthrough traces one transaction, here one change, through the process and compares what happens with the documentation. It is the usual way to confirm that controls are implemented, and it helps the auditor understand the process and spot design gaps. It is not a test of operating effectiveness, which needs a sample from the whole period, and it says nothing about changes that never entered the tracking system or about who else could reach production.
 
+```drawing
+id: FIG-ISC-00455
+# One change followed closely does not stand for them all
+text: A timeline. One change: From its request to its monitoring. To show that the controls kept working takes a sample from all of it.
+timeline 0..12
+- year gray 0..12 All the changes of the period
+- 4 w=600 One change ;; From its request to its monitoring
+small To show that the controls kept working takes a sample from all of it.
+```
+
 </MultipleChoice>
 
 ### Compensating Controls in Small IT Departments {/* #compensating-controls-in-small-it-departments */}
 
-<Picture name="software-code-sprint" />
+<Picture name="one-bear-it-shop" />
 
 Segregation of duties assumes there are enough people to split the work. A company with a one- or two-person IT department often cannot keep the person who writes or installs a change from also moving it into production. When duties cannot be separated, the answer is a **compensating control**: usually a detective control, performed by someone independent of IT, that would catch an unauthorized change after the fact.
 
@@ -919,6 +1026,21 @@ Polar Inc.'s only IT administrator makes every change to its accounting system. 
   > The reviewer's job is to confirm that each change was authorized, not to evaluate the code, and that does not take programming expertise.
 
 A compensating review is only as good as the population it starts from. The changes should come from a report the system generates from its own log, which the administrator cannot edit, delivered straight to the reviewer. Polar's controller reviews a list the administrator wrote himself, so the clean result of the auditor's reperformance shows only that the listed changes were approved. A change the administrator left off the list would never be seen.
+
+```drawing
+id: FIG-ISC-00456
+# The controller can check only what is on the list
+text: A table. Who prepares it, Administrator's list: The administrator; System's own log: The system. Can a change be left off?, Administrator's list: Yes; System's own log: No. The controller sees, Administrator's list: Only what was listed; System's own log: Every change.
+table | Administrator's list | System's own log
+- Who prepares it | The administrator | The system
+- Can a change be left off? | __=yellow Yes__ | No
+- The controller sees | Only what was listed | Every change
+[phone]
+table | Typed list | System's log
+- Prepared by | Administrator | The system
+- Can one be left off? | __=yellow Yes__ | No
+- Controller sees | What is listed | Every change
+```
 
 </MultipleChoice>
 
@@ -1028,6 +1150,19 @@ Attackers are exploiting a critical vulnerability in Bear Co.'s web servers. Und
 
 A critical vulnerability that attackers are already exploiting may justify the emergency change process, which shortens testing before deployment. The emergency policy then requires the change to be documented, tested, and formally approved after the fact within a set period, such as the next business day, with a review of whether it was a genuine emergency. The next-morning scan is the validation step of patch management; it confirms the installation but does not replace the after-the-fact approval and review.
 
+```drawing
+id: FIG-ISC-00457
+# The servers are safe, but the change is not finished
+text: A timeline. Approval: By phone. Brief test. Deployed. Scan: Installed everywhere. After the fact: Documents, full testing, formal approval. A period: The emergency itself.
+timeline 0..4
+- 0 w=300 Approval ;; By phone
+- 1 w=300 Brief test
+- 2 w=300 Deployed
+- 3 w=300 Scan ;; Installed everywhere
+- 4 w=330 __After the fact__ ;; Documents, full testing, formal approval
+- span gray 0..3 The emergency itself
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00111">
@@ -1103,5 +1238,20 @@ As Bear Co.'s emergency change policy provides, the on-call manager approved a f
   > A sound emergency policy allows approval by phone, followed by formal approval after the fact, because an emergency cannot wait for written sign-offs.
 
 A walkthrough follows one change through the process and compares what is observed with the documented policy. For normal changes, deployment by someone other than the developer is the rule. The emergency process is the designed exception: it grants temporary, logged access through an emergency account and requires documentation, testing, and formal approval after the fact. Bear's change followed each step, so the walkthrough shows no deviation. The auditor would still confirm that the failure was a genuine emergency and that the emergency account's activity log matches the ticket.
+
+```drawing
+id: FIG-ISC-00458
+# Do not judge an emergency by the normal rules
+text: A table. Approval, Normal change: Before it goes live; Emergency change: By phone, then formally afterward. Test results, Normal change: Before it goes live; Emergency change: Afterward, in the ticket. Who deploys it, Normal change: Someone else; Emergency change: The developer, in a logged account.
+table | Normal change | Emergency change
+- Approval | Before it goes live | By phone, then formally afterward
+- Test results | Before it goes live | Afterward, in the ticket
+- Who deploys it | Someone else | __The developer__, in a logged account
+[phone]
+table | Normal | Emergency
+- Formal approval | Before | Afterward
+- Test results | Before | Afterward
+- Deployed by | Someone else | __The developer__
+```
 
 </MultipleChoice>

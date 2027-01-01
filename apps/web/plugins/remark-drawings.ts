@@ -24,7 +24,16 @@
 // whoever changes one can find the other, and so that the drawing can have the
 // pictures that belong to that video alone.
 //
+// Words between backticks, in the title or in a block, are code, such as an SQL
+// keyword, and are set in the book's monospace: `LEFT JOIN`. Only the book reads
+// them, since a change to the shared code makes every video again.
+//
 // The look and the pictures are the videos' own (see drawings.ts).
+//
+// A multiple-choice question may have one in its overall explanation, where it
+// is a size smaller, like the text around it, and nowhere else, since anywhere
+// else it would give the answer away or crowd the choices
+// (remark-multiple-choice.ts checks that).
 //
 // Each drawing is drawn three times: for a wide column, for a phone, and, in
 // the phone's layout with more room across, for a column between the two, as on
@@ -55,6 +64,9 @@ type Node = {
   position?: { start: { line: number } };
 };
 
+/** Every `drawing` fence in a source, with what is inside it. */
+export const DRAWINGS = /^```drawing\n([\s\S]*?)^```/gm;
+
 type VFile = { path?: string };
 
 /** The videos' blocks, but for one that has more room in the book. */
@@ -71,6 +83,10 @@ const PHONE = 760;
 const PHONE_SVG = 820;
 /** The room between two parts that stand side by side. */
 const BETWEEN = 120;
+/** How tall the labels are, in the same pixels: a slide's on a phone, and a
+ *  little smaller in a wider column. drawing.css has the two numbers too, as
+ *  --label. */
+const LABEL = { wide: 34, middle: 34, phone: 36 };
 
 /** The videos, whose pictures the chapters share: those in pictures/, and
  *  those that belong to one video, for a drawing that is one of its slides. */
@@ -127,9 +143,10 @@ const widthOf = (args: string): number => Number(/(?:^| )w=(\d+)/.exec(args)?.[1
  * Draws the pen's marks on words. A slide is laid out first, and then the pen
  * goes around the words where they are. Here nobody knows that until a reader
  * opens the page, so each mark is drawn around about as much room as its words
- * take, and stretches to them.
+ * take, and stretches to them. "label" is how tall the words of an svg are
+ * that say nothing of their size, in the svg's own units.
  */
-const marked = (html: string, page: Page, problems: string[]): string => {
+const marked = (html: string, page: Page, problems: string[], label: number): string => {
   const drawnFor = (style: string, n: string, words: string, box: { x: number; y: number; w: number; h: number }) => {
     const paths = ink(page.strokes[Number(n)], { box, words });
     if (!paths || /pointer|link/.test(style)) {
@@ -144,7 +161,7 @@ const marked = (html: string, page: Page, problems: string[]): string => {
       /<g class="ink ([a-z ]+)" data-stroke="(\d+)"><\/g>(<text\b([^>]*)>((?:(?!<\/text>).)*))/gs,
       (_, style: string, n: string, text: string, attrs: string, words: string) => {
         const number = (name: string, or: number) => Number(new RegExp(`\\b${name}="([-\\d.]+)`).exec(attrs)?.[1] ?? or);
-        const size = number("font-size", 36);
+        const size = number("font-size", label);
         const w = (wideOf(plainOf(words)) * size) / 36;
         const anchor = /text-anchor="(\w+)"/.exec(attrs)?.[1];
         const x = number("x", 0) - (anchor === "middle" ? w / 2 : anchor === "end" ? w : 0);
@@ -164,6 +181,14 @@ const marked = (html: string, page: Page, problems: string[]): string => {
       return `<svg class="ink ${style}" viewBox="0 0 ${+w.toFixed(1)} ${h}" preserveAspectRatio="none" style="width:100%;height:100%">${paths}</svg>${words}`;
     },
   );
+};
+
+/** Sets what stands between backticks as code. */
+const coded = (html: string): string => {
+  const code = /`([^`<]+)`/g;
+  return html
+    .replace(/<text\b[^>]*>.*?<\/text>/gs, (text) => text.replace(code, '<tspan class="code">$1</tspan>'))
+    .replace(code, "<code>$1</code>");
 };
 
 /** How a block with no "| phone:" is drawn on a phone: a timeline runs down
@@ -203,6 +228,7 @@ export function drawingOf(source: string, id: string): DrawingParts {
   }
   if (!title) problems.push('no title: start it with "# "');
   if (!text) problems.push('no "text:" line that says what it shows');
+  if (title.split("`").length % 2 === 0) problems.push("a backtick in the title has no other");
 
   const draw = (name: "wide" | "middle" | "phone", width: number): string => {
     const phone = name !== "wide"; // a middle one has the phone's layout
@@ -251,11 +277,23 @@ export function drawingOf(source: string, id: string): DrawingParts {
         // An svg or a picture would grow with the room in a middle one, and an
         // svg's words with it. So each is at most as wide there as it is drawn.
         const most = name !== "middle" ? own : kind === "svg" ? widthOf(sized) : kind === "image" ? PHONE : own;
-        return block(page, sized, items, 0, Math.min(own, most), raw);
+        const across = Math.min(own, most);
+        const html = coded(block(page, sized, items, 0, across, raw));
+        if (html.includes("`")) problems.push(`a backtick in "${head}" has no other on its line`);
+        // An svg drawn narrower than its room grows to it. Its labels are as
+        // much smaller in its own units (--in), so that they come out as large
+        // as every other drawing's. One that shrinks keeps them as they are.
+        const grows = kind === "svg" && name !== "phone" && widthOf(sized) ? widthOf(sized) / across : 1;
+        return marked(
+          grows < 1 ? html.replace('<svg class="line"', `$& style="--in:${+grows.toFixed(3)}"`) : html,
+          page,
+          problems,
+          LABEL[name] * Math.min(grows, 1),
+        );
       });
       return `<div class="part" style="width:${own}px">${inside.join("")}</div>`;
     });
-    return still(marked(drawn.join(""), page, problems));
+    return still(drawn.join(""));
   };
   const [wide, middle, phone] = [draw("wide", WIDE), draw("middle", MIDDLE), draw("phone", PHONE)];
   if (problems.length) throw new Error([...new Set(problems)].join("; "));
@@ -279,15 +317,15 @@ function element(name: string, attributes: Record<string, string>): Node {
 export default function remarkDrawings() {
   return (tree: Node, file: VFile): void => {
     let count = 0;
-    const visit = (node: Node): void => {
+    const visit = (node: Node, asked: boolean): void => {
       node.children?.forEach((child, i) => {
         if (child.type !== "code" || child.lang !== "drawing") {
-          visit(child);
+          visit(child, asked || child.name === "MultipleChoice");
           return;
         }
         try {
           const drawn = drawingOf(child.value ?? "", `drawing-${++count}`);
-          node.children![i] = element("Drawing", drawn);
+          node.children![i] = element("Drawing", { ...drawn, ...(asked ? { size: "question" } : {}) });
         } catch (error) {
           const line = child.position?.start.line;
           throw new Error(
@@ -296,13 +334,18 @@ export default function remarkDrawings() {
         }
       });
     };
-    visit(tree);
+    visit(tree, false);
   };
 }
 
-/** A `drawing` fence as Ask AI reads it: its title and what it shows. */
+/** A `drawing` fence as Ask AI reads it: its title and what it shows, on a
+ *  line of its own. */
 export function drawingText(source: string): string {
   const title = /^# (.+)$/m.exec(source)?.[1].trim() ?? "";
   const text = /^text:\s*(.+)$/m.exec(source)?.[1].trim() ?? "";
   return `[Figure: ${title}${/[.?!:]$/.test(title) ? "" : "."} ${text}]`;
 }
+
+/** A question's text as Ask AI reads it, without its drawings, for the app,
+ *  which cannot show them yet. The words around one say all of it too. */
+export const withoutDrawings = (text: string): string => text.replace(/^\[Figure: .*\]$\n*/gm, "").trim();

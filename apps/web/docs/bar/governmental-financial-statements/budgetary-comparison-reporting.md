@@ -5,7 +5,7 @@ description: "Budgetary comparisons: which funds need one, GASB 103, and budget 
 
 # Budgetary Comparison Reporting
 
-<Picture name="gavel" />
+<Picture name="budget-becomes-law" />
 
 For a government, the budget is more than a plan. Once the legislative body adopts it, the budget is law: appropriations set the legal limit on what the government may spend. Readers of a government's annual report therefore want to know whether the government raised and spent money as the budget allowed. **Budgetary comparison reporting** answers that question by setting the original budget, the final budget, and actual results side by side for the government's main operating funds.
 
@@ -248,7 +248,7 @@ Net change in fund balance | $1,500,000 | $1,500,000 | - | $1,670,000 | $170,000
 ===
 ```
 
-<Picture name="paving" />
+<Picture name="over-budget-police-car" />
 
 Reading the schedule tells a story. During the year the council raised the sales tax estimate by \$200,000 and added \$250,000 of appropriations, mostly for public safety and general government. Actual sales taxes still fell \$80,000 short of the revised estimate. Public works spent \$2,550,000 against a final appropriation of \$2,500,000. If appropriations are legally controlled at the function level, that \$50,000 overspending is a violation of the budget, and it is exactly the kind of significant variance the notes to RSI must explain. The notes to RSI must also disclose any excess of expenditures over appropriations in the funds presented, and if the overspending is a significant violation of finance-related legal provisions, the notes to the basic financial statements disclose it as well, with the actions taken to address it.
 
@@ -288,6 +288,24 @@ Bear City's original general fund budget appropriated \$5,000,000 for public saf
 
 The original-to-final column shows how the budget changed during the year: \$5,300,000 - \$5,000,000 = a \$300,000 increase. The final-to-actual column compares budgetary-basis spending with the final appropriation: \$5,360,000 - \$5,300,000 = \$60,000 over, an unfavorable variance. Overspending an appropriation is the kind of significant variance the notes to RSI must explain, and if public safety is a legal level of budgetary control, it is also a violation of the budget.
 
+```drawing
+id: FIG-BAR-00909
+# The two variances are two steps to what was spent
+text: A running total: Original budget, $5,000,000; overtime added, plus $300,000; spent over the budget, plus $60,000; actual, budget basis, $5,360,000.
+bridge h=360 min=4800000 $
+- (start) Original // budget | 5000000
+- Overtime // added | +300000
+- Spent over // the budget | +60000
+- (total) Actual, // budget basis | 5360000
+small The columns start at $4,800,000.
+[phone]
+table | Amount
+- Original budget | $5,000,000
+- Overtime added | 300,000
+- Spent over the budget | 60,000
+- (total) Actual, budget basis | $5,360,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00990">
@@ -318,7 +336,7 @@ The final-to-actual variance is actual less final budget, line by line: property
 
 ### Legal Level of Budgetary Control {/* #legal-level-of-budgetary-control */}
 
-<Picture name="height-bar" />
+<Picture name="spending-line-guard" />
 
 A budget document is detailed, but not every line in it is legally binding. The **legal level of budgetary control** is the level at which spending may not legally exceed appropriations, and so the level at which only the governing body can change the budget. A council may control appropriations at the fund total, by department or function, or by object class (salaries, supplies, and so on) within each department. Below that level, management can move money between lines without council action; at that level or above, a change needs a budget amendment.
 
@@ -358,13 +376,28 @@ By what total amount did general fund spending exceed appropriations at the coun
 
 At the department level, roads spent \$2,380,000 against \$2,400,000 (\$20,000 under), parks spent \$1,240,000 against \$1,200,000 (\$40,000 over), and the sheriff spent \$3,470,000 against \$3,500,000 (\$30,000 under). Only parks exceeded its appropriation at the legal level of budgetary control, by \$40,000. That excess of expenditures over appropriations is disclosed in the notes to RSI, and the variance is explained there if it is significant.
 
+```drawing
+id: FIG-BAR-00910
+# Only the department's total counts
+text: A table. Roads, Salaries: $60,000 over; Supplies: $80,000 under; In total: $20,000 under. Parks, Salaries: 30,000 over; Supplies: 10,000 over; In total: 40,000 over. Sheriff, Salaries: 50,000 under; Supplies: 20,000 over; In total: 30,000 under.
+table Department | Salaries | Supplies | In total
+- Roads | $60,000 over | $80,000 under | $20,000 under
+- Parks | 30,000 over | 10,000 over | __40,000 over__
+- Sheriff | 50,000 under | 20,000 over | 30,000 under
+[phone]
+table Department | Lines over | In total
+- Roads | $60,000 | $20,000 under
+- Parks | 40,000 | __40,000 over__
+- Sheriff | 20,000 | 30,000 under
+```
+
 </MultipleChoice>
 
 ---
 
 ## Budgetary Basis and GAAP Basis {/* #budgetary-basis-and-gaap-basis */}
 
-<Picture name="delivery-truck" />
+<Picture name="ordered-not-arrived" />
 
 Many governments budget on a basis that differs from GAAP. The most common difference involves **encumbrances**, the commitments a government records when it orders goods or services it has not yet received, such as an open purchase order ([Budgetary Accounting and Encumbrances](../governmental-transactions-and-items/budgetary-accounting-and-encumbrances.md) covers the entries). Common differences include:
 
@@ -609,6 +642,19 @@ Grizzly County's general fund budget charges encumbrances against appropriations
   > This compares GAAP-basis expenditures with the final budget. The actual column is on the budgetary basis, the same basis as the budget.
 
 The actual column is on the budgetary basis, so start with GAAP-basis expenditures and reverse the reconciliation: subtract the \$120,000 of goods received against beginning encumbrances (GAAP expenditures this year, but charged to last year's budget) and add the \$200,000 of year-end encumbrances (charged to this year's budget, but not GAAP expenditures). Budgetary expenditures are \$8,850,000 - \$120,000 + \$200,000 = \$8,930,000. Final appropriations of \$9,000,000 less \$8,930,000 = \$70,000 under budget, a favorable variance for expenditures.
+
+```drawing
+id: FIG-BAR-00911
+# The budget counts the order, and GAAP counts the goods
+text: A table. $120,000, placed last year and received now, In the budget: Last year; Under GAAP: This year. $200,000, placed now and not received yet, In the budget: This year; Under GAAP: Next year.
+table Orders | In the budget | Under GAAP
+- $120,000, placed last year and received now | Last year | __This year__
+- $200,000, placed now and not received yet | __This year__ | Next year
+[phone]
+table Orders | Budget | GAAP
+- $120,000, received now | Last year | __This year__
+- $200,000, still open | __This year__ | Next year
+```
 
 </MultipleChoice>
 

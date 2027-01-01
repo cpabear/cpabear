@@ -121,6 +121,22 @@ The engagement partner orally discusses with the audit committee of Panda Indust
 
 Significant findings from the audit, such as the auditor's views on the qualitative aspects of accounting practices and significant difficulties encountered, must be communicated in writing only when, in the auditor's judgment, oral communication would not be adequate. Because the partner judged oral communication adequate, discussing the matters at the meeting is acceptable. Whenever a required matter is communicated orally, though, the auditor documents what was communicated, when, and to whom. The 60-day written deadline belongs to significant deficiencies and material weaknesses under GAAS.
 
+```drawing
+id: FIG-AUD-01607
+# Findings may be spoken, and deficiencies may not
+text: A table. In a meeting only?, Significant findings: Yes, if that is adequate; Significant deficiencies: No, always in writing too. After the meeting, Significant findings: Document what, when, and whom; Significant deficiencies: Send the letter. 60-day limit, Significant findings: No; Significant deficiencies: Yes.
+table | Significant findings | Significant deficiencies
+- In a meeting only? | Yes, if that is adequate | No, always in writing too
+- After the meeting | __Document what, when, and whom__ | Send the letter
+- 60-day limit | No | Yes
+[phone]
+table | Findings | Deficiencies
+- Spoken only? | If adequate | Never
+- Afterward | __Document it__ | Send the letter
+- 60-day limit | No | Yes
+small Significant findings, and significant deficiencies
+```
+
 </MultipleChoice>
 
 ### When the Plan Changes {/* #when-the-plan-changes */}
@@ -201,6 +217,17 @@ At Grizzly Industries, a nonissuer, a clerk can add vendors, and checks are sign
 
 The severity of a deficiency depends on the likelihood and magnitude of the misstatement that could result, not on whether one actually occurred, and the auditor evaluates deficiencies in combination as well as one by one. Letting a clerk add vendors and signing checks without reviewing support together leave the door open to payments to fictitious vendors. Because the combination creates a reasonable possibility of a material misstatement, it is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
 
+```drawing
+id: FIG-AUD-01608
+# Two open doors in a row let a false payment out
+text: A timeline. A clerk adds a fake vendor: Nobody checks. A fake invoice comes in. The check is signed: Nobody reads the invoice. The money is gone: It may be material.
+timeline 0..10 pad=0
+- 1.3 w=340 A clerk adds // a fake vendor ;; Nobody checks
+- 3.8 w=340 A fake invoice // comes in
+- 6.3 w=340 The check is signed ;; Nobody reads the invoice
+- 8.8 w=340 The money is gone ;; __It may be material__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00139">
@@ -217,6 +244,18 @@ The cash clerk at Ursa Security, a nonissuer, prepares the bank reconciliations,
   > A material weakness is a deficiency that creates a reasonable possibility, meaning more than remote, that a material misstatement will not be prevented, or detected and corrected, on a timely basis. No compensating control reduces the risk here.
 
 Severity depends on the likelihood and the magnitude of the misstatement that could result. In the definition of a material weakness, "reasonable possibility" means more than remote; it does not require a material misstatement to be probable. The auditor judges the chance of a material misstatement of cash to be more than remote and finds no compensating control, so the deficiency is a material weakness, which the auditor communicates in writing to those charged with governance and to management.
+
+```drawing
+id: FIG-AUD-01609
+# The line comes long before probable
+text: A timeline. More than remote: The line. Ursa's risk. Probable: Not required. A period: Remote. A period: Could be material: material weakness.
+timeline 0..10 pad=0
+- 3.5 w=400 More than remote ;; The line
+- 5.5 ^ w=400 Ursa's risk
+- 8.2 w=400 Probable ;; Not required
+- span gray 0..3.5 Remote
+- span green 3.5..10 Could be material: __material weakness__
+```
 
 </MultipleChoice>
 
@@ -276,6 +315,17 @@ The clerk who processes freight invoices at Panda Industries can approve them wi
   > Most of Panda's disbursements go through other processes that this deficiency does not affect. Only the freight payments are exposed to it.
 
 The magnitude of the misstatement that could result from a deficiency depends on the financial statement amounts or the total of the transactions exposed to it, and on the volume of activity. The clerk's combined duties affect the \$1,500,000 of freight payments, so that is what the auditor weighs against the \$300,000 materiality. The \$2,000 found in the sample does not cap the potential misstatement, and the \$22,000,000 of total disbursements includes payments the deficiency does not touch. Likelihood is a separate question: the auditor also considers how susceptible the payments are to fraud and whether another control would catch an improper one.
+
+```drawing
+id: FIG-AUD-01610
+# Look at all that the clerk can reach, and only that
+text: Bars to compare. Total disbursements: $22,000,000: $1,500,000 of freight: exposed to the clerk. Materiality: $300,000.
+stack max=22000000 Total disbursements: $22,000,000
+- green 1500000 __$1,500,000 of freight__: exposed to the clerk
+- gray 20500000
+stack max=22000000 Materiality
+- dark 300000 $300,000
+```
 
 </MultipleChoice>
 
@@ -363,6 +413,21 @@ In September, during interim work on the audit of Polar Inc., a nonissuer, the a
 
 Under AICPA auditing standards, the auditor communicates in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit, including those remediated during the audit, and also communicates them in writing to management. The written communication is best made by the report release date and is due no later than 60 days after it. Remediation does not erase the deficiency; it existed for part of the year, and those charged with governance need to know about it.
 
+```drawing
+id: FIG-AUD-01611
+# Fixed in October, and still in the letter
+text: A timeline. September: Found. October: Fixed. December 31. Report release: Best time for the letter. 60 days later: The last day. A period: It was there. A period: Control works. A period: In the letter.
+timeline 0..11 pad=0
+- 1 w=300 September ;; Found
+- 2.8 w=260 October ;; Fixed
+- 5 w=300 December 31
+- 7.5 w=360 Report release ;; Best time for the letter
+- 10 w=300 60 days later ;; The last day
+- span green 0..2.8 It was there
+- span gray 2.8..5 Control works
+- span green 5..10 __In the letter__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00144">
@@ -412,6 +477,20 @@ The board of Polar Inc., a nonissuer, wants management's written response, which
   > When management's written response is included in a document containing the auditor's written communication, the auditor may add a paragraph disclaiming an opinion on the response.
 
 AICPA auditing standards do not require the auditor's communication to include management's response or require the auditor to evaluate one. If management's written response is included in a document that contains the auditor's written communication, the auditor may add a paragraph stating that the response was not subjected to the auditing procedures applied in the audit and that the auditor expresses no opinion on it. The firm's own communication keeps its required elements, and its timing does not depend on when Polar completes its corrective actions.
+
+```drawing
+id: FIG-AUD-01612
+# One document, and only half of it is the auditor's
+text: Two parts of one document. The auditor's letter describes two significant deficiencies and their effects. Management's response describes its corrective actions, and the auditor adds that it gives no opinion on them.
+[left 47]
+doc The auditor's letter ;; Polar Inc.
+- Found | Two significant deficiencies
+- Effects | What could go wrong
+[right]
+doc Management's response ;; Polar Inc.
+- Plans | Its corrective actions
+- Auditor adds | __No opinion on this__
+```
 
 </MultipleChoice>
 
@@ -463,6 +542,15 @@ The auditor of Kodiak Partners, a nonissuer, finds a significant deficiency in t
   > The bookkeeper works under the deficient control but has no authority to change it. A significant deficiency goes to a senior level of management.
 
 Under AICPA auditing standards, the auditor of a nonissuer communicates significant deficiencies and material weaknesses in writing to those charged with governance and to management, and other deficiencies that merit management's attention to management, orally or in writing. The appropriate level of management is the one with the responsibility and authority to evaluate the deficiency and take the necessary remedial action. For a significant deficiency or a material weakness, that is likely to be the chief executive or chief financial officer. For a lesser deficiency, it may be the operating manager who is directly involved in the area.
+
+```drawing
+id: FIG-AUD-01613
+# Each finding goes to the person who can fix it
+text: The CEO or CFO: Significant deficiency in revenue, in writing. Tool room's supervisor: Lesser deficiency, orally or in writing.
+cards h=200
+- ![boss] The CEO or CFO ;; Significant deficiency in revenue, in writing
+- ![tool-cabinet] Tool room's supervisor ;; Lesser deficiency, orally or in writing
+```
 
 </MultipleChoice>
 
@@ -563,6 +651,17 @@ Last year, the auditor of Bear Co., a nonissuer, told management about a control
   > For a deficiency below the level of a significant deficiency, the auditor need not repeat a communication from an earlier year when management has decided not to fix it.
 
 For a nonissuer, what happens to an old deficiency depends on its level. A significant deficiency or a material weakness that remains is communicated in writing again each year, even if the board has accepted the risk. Any other deficiency that the auditor communicated to management in an earlier year need not be repeated when management has chosen not to fix it because of cost or for other reasons. The auditor may bring it up again when there is new management or new information. It still considers whether the deficiency has grown, because one that has become significant goes to those charged with governance in writing.
+
+```drawing
+id: FIG-AUD-01614
+# When last year's deficiency can rest
+text: Questions in order. Is it a significant deficiency or worse? If yes: In writing again, every year. Has it grown since last year? If yes: Judge its level again. Did management decide not to fix it? If no: Tell management again. At the end: Nothing more this year.
+fork
+- Is it a significant deficiency or worse? | Yes > In writing again, every year
+- Has it grown since last year? | Yes > Judge its level again
+- Did management decide not to fix it? | No > Tell management again
+- (end) Nothing more this year
+```
 
 </MultipleChoice>
 
@@ -680,6 +779,18 @@ The auditor of Polar Inc., a nonissuer, dates its report March 6, Year 2, and gr
 
 AICPA auditing standards require significant deficiencies and material weaknesses identified in the audit to be communicated in writing to management and those charged with governance. The communication is best made by the report release date and must be made no later than 60 days after it. Polar's report release date is March 13, Year 2 (the date the auditor grants permission to use the report), so the deadline is May 12, Year 2. For an issuer, PCAOB auditing standards require the written communication before the auditor's report is issued.
 
+```drawing
+id: FIG-AUD-01615
+# The 60 days start at release, not at the report date
+text: A timeline. March 6: Report date. March 13: Release. May 5: 60 days from the wrong date. May 12: The last day. A period: 60 days.
+timeline -12..66 pad=0
+- -7 ^ w=300 March 6 ;; Report date
+- 0 w=300 March 13 ;; Release
+- 53 ^ w=440 May 5 ;; 60 days from the wrong date
+- 60 w=300 __May 12__ ;; The last day
+- span green 0..60 60 days
+```
+
 </MultipleChoice>
 
 ### An Early Call Does Not Replace the Letter {/* #an-early-call-does-not-replace-the-letter */}
@@ -755,6 +866,16 @@ In an integrated audit of Bear Co., an accelerated filer, the auditor identifies
 
 In an integrated audit, the auditor reports publicly on internal control over financial reporting as well as on the financial statements. A material weakness leads to an adverse opinion on internal control, in addition to the written communication to the audit committee before the report is issued. The opinion on the financial statements can still be unqualified, because Bear corrected the misstatements and the statements are fairly presented. For a nonissuer that has not engaged its auditor for an integrated audit under AICPA standards, a material weakness is communicated privately and does not appear in the auditor's report.
 
+```drawing
+id: FIG-AUD-01616
+# One weakness, two opinions
+text: A material weakness, with every error corrected: Opinion on the statements: Unqualified: fairly presented; Opinion on internal control: Adverse: the weakness is still there.
+tree
+- A material weakness, with every error corrected
+  - Opinion on the statements ;; Unqualified: fairly presented
+  - Opinion on internal control ;; __Adverse__: the weakness is still there
+```
+
 </MultipleChoice>
 
 ### The Same Letter for an Issuer {/* #the-same-letter-for-an-issuer */}
@@ -808,6 +929,16 @@ In an audit of only the financial statements of Bear Co., an issuer, the auditor
 
 When the auditor audits only the financial statements of an issuer, PCAOB auditing standards do not explicitly require it to evaluate how effective the audit committee's oversight is. But if it becomes aware that the oversight of the company's external financial reporting and internal control over financial reporting is ineffective, it must communicate that in writing to the board of directors. A letter to the committee would leave the finding with the people it is about. The full board appoints the committee and can change it. In an integrated audit, the auditor's duty to write to the board is the same.
 
+```drawing
+id: FIG-AUD-01617
+# The letter goes one level above the problem
+text: Full board of directors: Gets the letter: Audit committee: Its oversight is ineffective; Management.
+tree
+- Full board of directors ;; __Gets the letter__
+  - Audit committee ;; Its oversight is ineffective
+    - Management
+```
+
 </MultipleChoice>
 
 ---
@@ -859,6 +990,21 @@ At Panda Industries, a nonissuer, the payroll clerk can add employees and proces
   > The deficiency is less severe than a material weakness yet important enough to merit the board's attention, which makes it a significant deficiency, communicated in writing to those charged with governance.
 
 Classification turns on likelihood and magnitude, after considering compensating controls. The manager's monthly comparison of new employees with hiring forms keeps a material misstatement from being reasonably possible, so the deficiency is not a material weakness, but the auditor judges it important enough to merit the board's attention, which is the definition of a significant deficiency. AICPA auditing standards require significant deficiencies to be communicated in writing to those charged with governance, and generally to management, no later than 60 days after the report release date. Discussing the matter at a meeting does not replace the written communication.
+
+```drawing
+id: FIG-AUD-01618
+# One monthly check lowers the finding by one level
+text: A table. Material misstatement, Without the check: Reasonably possible; With the check: Not reasonably possible. Level, Without the check: Material weakness; With the check: Significant deficiency. To the board, Without the check: In writing; With the check: In writing.
+table | Without the check | With the check
+- Material misstatement | Reasonably possible | Not reasonably possible
+- Level | Material weakness | __Significant deficiency__
+- To the board | In writing | In writing
+[phone]
+table Monthly check | Without | With
+- Material error possible? | Yes | No
+- Level | Material weakness | Significant deficiency
+- To the board | In writing | In writing
+```
 
 </MultipleChoice>
 

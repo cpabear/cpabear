@@ -220,4 +220,4 @@ When you get one of these on the exam, don't let the flag decide for you. [k1] I
 
 ## Where to go next (outro)
 
-That's one whole simulation, and it all came down to a few lines in a file. [links] It's free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, a company pays its people without spending any cash, and it still has to record a cost. It's stock options, from the first day to the last. [date] See you there.
+[links] That's one whole simulation, and it all came down to a few lines in a file. [next] In the next video, a company pays its people without spending any cash, and it still has to record a cost. It's stock options, from the first day to the last. [date] Get a glass of water first.

@@ -363,4 +363,4 @@ recap
 
 ## Where to go next (outro)
 
-So 2% against 6% was never the right comparison. It was 6.2 against 6. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we go from counting mistakes to counting dollars, and every dollar gets a number. [date] See you there.
+[links] So 2% against 6% was never the right comparison. It was 6.2 against 6. [next] In the next video, we go from counting mistakes to counting dollars, and every dollar gets a number.

@@ -2,6 +2,7 @@ import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import {
   ANY_TIMES,
   SCROLL,
+  breakdown,
   cell,
   decimals,
   exhibit,
@@ -481,7 +482,15 @@ export const simulations: TbsQuestion[] = [
           cell("Invoices that cite no purchase order on file, because the PO number is missing or matches no order"),
           libraryQuery(
             "Query C",
-            "The left join keeps every invoice, and one whose PONumber is NULL or matches no order comes back with a NULL po.PONumber, which WHERE keeps: 5106 and 5107. Query A finds only the missing numbers, and Query E only the unmatched ones, because NOT IN is unknown, not true, for a NULL PONumber. Query H's inner join has already dropped both.",
+            [
+              "The left join keeps every invoice, and one whose PONumber is NULL or matches no order comes back with a NULL po.PONumber, which WHERE keeps: 5106 and 5107. Query A finds only the missing numbers, and Query E only the unmatched ones, because NOT IN is unknown, not true, for a NULL PONumber. Query H's inner join has already dropped both.",
+              breakdown(
+                "LEFT JOIN PurchaseOrders AS po | keeps every invoice",
+                "",
+                "ON i.PONumber = po.PONumber | never true for a NULL",
+                "WHERE po.PONumber IS NULL | keeps those with no match",
+              ),
+            ],
           ),
         ],
         [
@@ -495,7 +504,17 @@ export const simulations: TbsQuestion[] = [
           cell("Purchase orders billed for more than the amount of the order"),
           libraryQuery(
             "Query G",
-            "Joining orders to their invoices, grouping by order, and comparing the total billed with POAmount in HAVING finds order 81003: $14,000 + $12,500 = $26,500 billed against $24,000. Query D tests each invoice on its own, and neither of 81003's invoices exceeds $24,000, so it misses the order.",
+            [
+              "Joining orders to their invoices, grouping by order, and comparing the total billed with POAmount in HAVING finds order 81003: $14,000 + $12,500 = $26,500 billed against $24,000. Query D tests each invoice on its own, and neither of 81003's invoices exceeds $24,000, so it misses the order.",
+              breakdown(
+                "GROUP BY po.PONumber, po.POAmount | makes one group an order",
+                "",
+                "HAVING",
+                "SUM(i.Amount) | all that was billed on it",
+                ">",
+                "po.POAmount | the order's amount",
+              ),
+            ],
           ),
         ],
       ]),

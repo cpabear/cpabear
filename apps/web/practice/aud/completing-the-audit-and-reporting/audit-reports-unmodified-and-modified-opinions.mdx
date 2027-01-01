@@ -48,6 +48,18 @@ The auditor's unmodified report on Panda Industries, a nonissuer, includes a goi
 
 Under AU-C 700, the nonissuer report opens with the Opinion section and the Basis for Opinion section. Sections that apply only in some audits come next: a going concern section, key audit matters when the auditor is engaged to report them, and emphasis-of-matter and other-matter paragraphs placed according to their content. Then come Responsibilities of Management for the Financial Statements and Auditor's Responsibilities for the Audit of the Financial Statements. Separate sections on supplementary information and required supplementary information, the Other Information section, and any other reporting responsibilities follow the auditor's responsibilities, just before the firm's signature, city and state, and date. So Panda's going concern section comes before the responsibilities sections, and its Other Information section comes after them.
 
+```drawing
+id: FIG-AUD-00619
+# Going concern comes early, and other information late
+text: A table. 1: Opinion, then Basis for Opinion. 2: Going concern. 3: Responsibilities of Management. 4: Auditor's Responsibilities. 5: Other Information.
+table Order | Section in Panda's report
+- 1 | Opinion, then Basis for Opinion
+- 2 | __Going concern__
+- 3 | Responsibilities of Management
+- 4 | Auditor's Responsibilities
+- 5 | __Other Information__
+```
+
 </MultipleChoice>
 
 ## The Issuer Report {/* #the-issuer-report */}
@@ -153,6 +165,16 @@ After year-end, Grizzly Industries, a nonissuer, agreed to sell the division tha
 
 An effect is pervasive if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the financial statements; or, for a disclosure, if it is fundamental to users' understanding of the statements. Grizzly's omission changes no amounts, which might make it look confined, but the third test is written for disclosures, and the auditor has concluded that the sale of the division producing 80% of revenue is fundamental to understanding the statements. Leaving out a required disclosure is a departure from the framework, so the problem is a misstatement, and its effect is material and pervasive. The opinion is adverse. Had the omitted information been material but not fundamental, the opinion would have been qualified.
 
+```drawing
+id: FIG-AUD-00622
+# One of the three tests is enough for pervasive
+text: A table. Spread over many accounts: No: no amounts change. A large part of the statements: No: no amounts change. Fundamental to users: Yes: 80% of revenue.
+table Is the effect pervasive? | Grizzly's omission
+- Spread over many accounts | No: no amounts change
+- A large part of the statements | No: no amounts change
+- Fundamental to users | __Yes: 80% of revenue__
+```
+
 </MultipleChoice>
 
 ## When the Auditor Cannot Obtain Enough Evidence {/* #when-the-auditor-cannot-obtain-enough-evidence */}
@@ -173,6 +195,16 @@ Engaged in January, the auditor of Kodiak Partners, a nonissuer, missed the Dece
   > A disclaimer requires a lack of evidence whose possible effects are material and pervasive. Here the auditor has the evidence it needs.
 
 A scope limitation is an inability to obtain sufficient appropriate audit evidence. It can arise from circumstances, such as an auditor engaged after year-end who could not observe the inventory count, or from limits that management imposes. Missing the count is a circumstance that can cause one, but it does not when other procedures fill the gap. Here the auditor counted the inventory in January and tested the transactions between December 31 and the count date, which gave it sufficient appropriate evidence about the year-end balance. With the evidence obtained and no misstatement found, there is nothing to qualify or disclaim, and the report carries an unmodified opinion. Had the auditor been unable to verify the inventory by any means, the opinion would have been qualified if the possible effects were material but not pervasive, or disclaimed if they were pervasive.
+
+```drawing
+id: FIG-AUD-00623
+# A January count still proves the December 31 inventory
+text: A timeline. December 31: Count missed. Later in January: Inventory counted. A period: Transactions tested, back to year-end.
+timeline 0..31 pad=60
+- 0 w=300 December 31 ;; Count missed
+- 24 w=420 Later in January ;; Inventory counted
+- span green 0..24 Transactions tested, back to year-end
+```
 
 </MultipleChoice>
 
@@ -216,6 +248,21 @@ Cub Entertainment, a nonissuer, has not consolidated a material subsidiary that 
 
 Each modification changes the opinion section's heading and wording and adds a basis section that explains the reason. A qualified opinion uses "except for" language, an adverse opinion states that the financial statements do not present fairly, and a disclaimer states that the auditor was engaged to audit the statements and does not express an opinion. Only a disclaimer also says "engaged to audit" rather than "audited," omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section. An adverse opinion rests on evidence the auditor did obtain, so Cub's report states that the evidence is sufficient and appropriate to provide a basis for the adverse opinion.
 
+```drawing
+id: FIG-AUD-00625
+# An adverse opinion needs evidence, and a disclaimer lacks it
+text: A table. The statements, Adverse opinion: Not presented fairly; Disclaimer: No opinion on them. The auditor, Adverse opinion: Audited them; Disclaimer: Was engaged to audit them. Evidence, Adverse opinion: Sufficient and appropriate; Disclaimer: No such statement.
+table | Adverse opinion | Disclaimer
+- The statements | Not presented fairly | No opinion on them
+- The auditor | Audited them | Was engaged to audit them
+- Evidence | __Sufficient and appropriate__ | No such statement
+[phone]
+table | Adverse | Disclaimer
+- The statements | Not fair | No opinion
+- The auditor | Audited them | Was engaged to audit them
+- Evidence | __Sufficient__ | Not said to be sufficient
+```
+
 </MultipleChoice>
 
 ## Describing the Matter in the Basis Section {/* #describing-the-matter-in-the-basis-section */}
@@ -236,6 +283,18 @@ Panda Industries, a nonissuer that uses FIFO, refuses to write down obsolete inv
   > This takes 75% of the full \$900,000 cost. The misstatement is only the excess of cost over net realizable value, \$600,000.
 
 When a material misstatement relates to specific amounts, AU-C 705 requires the basis for modification section to describe the misstatement and quantify its financial effects, unless that is impracticable. Under FIFO, inventory is carried at the lower of cost and net realizable value, so the write-down is \$900,000 - \$300,000 = \$600,000; replacement cost does not enter the measurement. Recording it would increase cost of sales by \$600,000 and decrease income tax expense by \$600,000 × 25% = \$150,000, so net income and equity are overstated by \$600,000 - \$150,000 = \$450,000. The section would state that inventory is overstated by \$600,000 and show each of these effects.
+
+```drawing
+id: FIG-AUD-00626
+# The write-down, and what is left of it after tax
+text: Bars to compare. Cost: $900,000: $600,000 (write-down) and $300,000 (net realizable value). The write-down, after tax: $450,000 (net income is too high) and $150,000 (tax, at 25%).
+stack max=900000 Cost: $900,000
+- green 600000 $600,000 ;; Write-down
+- gray 300000 $300,000 ;; Net realizable value
+stack max=900000 The write-down, after tax
+- green 450000 __$450,000__ ;; Net income is too high
+- (hatch) 150000 $150,000 ;; Tax, at 25%
+```
 
 </MultipleChoice>
 

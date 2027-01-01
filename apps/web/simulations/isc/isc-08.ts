@@ -2,6 +2,7 @@ import type { TbsQuestion } from "@cpabear/core/simulation/types";
 import {
   ANY_TIMES,
   SCROLL,
+  breakdown,
   cell,
   decimals,
   exhibit,
@@ -886,7 +887,14 @@ export const simulations: TbsQuestion[] = [
           ),
           repair(
             "Test for PostedAt >= 'Y2-10-01' AND PostedAt < 'Y3-01-01'",
-            "PostedAt holds a time as well as a date. Testing for anything before January 1 keeps every report posted on December 31, whatever the hour. Those last-day reports are the ones a cutoff test needs most.",
+            [
+              "PostedAt holds a time as well as a date. Testing for anything before January 1 keeps every report posted on December 31, whatever the hour. Those last-day reports are the ones a cutoff test needs most.",
+              breakdown(
+                "PostedAt >= 'Y2-10-01' | from the first moment of October",
+                "AND",
+                "PostedAt < 'Y3-01-01' | to the last of December 31",
+              ),
+            ],
           ),
         ],
         [
@@ -908,7 +916,14 @@ export const simulations: TbsQuestion[] = [
           ),
           repair(
             "Take the $500 test out of WHERE and add HAVING SUM(l.Amount) > 500",
-            "The limit applies to each employee's total, and a total exists only after GROUP BY has formed the groups. HAVING tests groups, while WHERE tests single rows, so the $500 test belongs in HAVING.",
+            [
+              "The limit applies to each employee's total, and a total exists only after GROUP BY has formed the groups. HAVING tests groups, while WHERE tests single rows, so the $500 test belongs in HAVING.",
+              breakdown(
+                "WHERE l.Category = 'Meals' | tests each line",
+                "GROUP BY r.EmpID | makes one group an employee",
+                "HAVING SUM(l.Amount) > 500 | tests each total",
+              ),
+            ],
           ),
         ],
         [
@@ -919,7 +934,15 @@ export const simulations: TbsQuestion[] = [
           ),
           repair(
             "Move the PostedAt tests from WHERE into the ON clause of the join",
-            "In ON, the dates decide which reports match, and every employee stays in the result. In WHERE, they decide which rows survive, which undoes the left join. An inner join would drop the same two employees.",
+            [
+              "In ON, the dates decide which reports match, and every employee stays in the result. In WHERE, they decide which rows survive, which undoes the left join. An inner join would drop the same two employees.",
+              breakdown(
+                "LEFT JOIN ExpenseReports AS r | keeps every employee",
+                "",
+                "ON e.EmpID = r.EmpID",
+                "AND r.PostedAt >= 'Y2-01-01' AND r.PostedAt < 'Y3-01-01' | matches Year 2 reports only",
+              ),
+            ],
           ),
         ],
       ]),

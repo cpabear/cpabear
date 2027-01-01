@@ -358,4 +358,4 @@ Put disclosure testing on one screen. [r1] Test completeness outside the draft n
 
 ## Where to go next (outro)
 
-Getting the balance sheet totals right is only half the audit; making sure the notes tell the full story is the other half. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we open a lawyer's reply letter sentence by sentence, separate clear answers from careful phrases, and see what happens when counsel refuses to answer. [date] See you there.
+[links] Getting the balance sheet totals right is only half the audit; making sure the notes tell the full story is the other half. [next] In the next video, we open a lawyer's reply letter sentence by sentence, separate clear answers from careful phrases, and see what happens when counsel refuses to answer.

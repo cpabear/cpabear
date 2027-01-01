@@ -354,4 +354,4 @@ Here's [ti1] the whole map. [y1] A bond to sell soon is trading: fair value, wit
 
 ## Where to go next (outro)
 
-So before you do any math on an investment, find it on the map. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll make the entries for bonds that are trading, and for bonds that are available for sale. [date] See you there.
+[links] So before you do any math on an investment, find it on the map. [next] In the next video, we'll make the entries for bonds that are trading, and for bonds that are available for sale.

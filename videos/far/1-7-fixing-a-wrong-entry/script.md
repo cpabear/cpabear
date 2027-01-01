@@ -320,4 +320,4 @@ Here it is on one screen. [r1] Adjusting updates timing without cash; correcting
 
 ## Where to go next (outro)
 
-That's fixing a wrong entry. [links] The full Adjusting Journal Entries chapter, practice questions, and simulation are free on cpabear.com. [next] In the next video, we'll take one trial balance, make every year-end adjustment, and build all five financial statements so every page ties together. [date] See you there.
+[links] That's fixing a wrong entry. [next] In the next video, we'll take one trial balance, make every year-end adjustment, and build all five financial statements so every page ties together.

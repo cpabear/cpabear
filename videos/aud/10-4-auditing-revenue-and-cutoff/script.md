@@ -338,4 +338,4 @@ So [ti1] that's how you go from a risk to a test. [rr1] Presume [l11] that there
 
 ## Where to go next (outro)
 
-A sale isn't a sale because somebody typed it in. It's a sale when the customer has control of the goods, and nobody has promised to take them back. [links] The full chapter is free on cpabear.com, with more practice questions and simulations. [next] In the next video, we'll go into a warehouse, and watch somebody count the inventory. [date] See you there.
+[links] A sale isn't a sale because somebody typed it in. It's a sale when the customer has control of the goods, and nobody has promised to take them back. [next] In the next video, we'll go into a warehouse, and watch somebody count the inventory.

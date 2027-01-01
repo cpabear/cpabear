@@ -167,4 +167,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time that something fails, don't ask who slipped. Ask if it could ever have worked. [links] The full chapter is free on cpabear.com, along with practice questions, and more of Polar's findings to sort. [next] In the next video, we'll test 25 days, find one where nobody did the review, and decide whether one is too many. [date] See you there.
+[links] So the next time that something fails, don't ask who slipped. Ask if it could ever have worked. [next] In the next video, we'll test 25 days, find one where nobody did the review, and decide whether one is too many.

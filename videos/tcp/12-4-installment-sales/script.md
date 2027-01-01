@@ -211,4 +211,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a buyer pays over time, ask what can't wait. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with two sales like these. [next] In the next video, we'll buy stock in a small company, and tell its story twice. In one, it fails, and in the other, it takes off. [date] See you there.
+[links] So when a buyer pays over time, ask what can't wait. [next] In the next video, we'll buy stock in a small company, and tell its story twice. In one, it fails, and in the other, it takes off.

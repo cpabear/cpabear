@@ -27,6 +27,18 @@ The auditor of Bear Co. finds that the shipping date on a \$240,000 sale's bill 
 
 Professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence, which includes questioning whether documents are authentic. A hand-altered date that moves a \$240,000 sale from Year 2 into Year 1 is such a condition, because recording a sale before the goods ship misstates the year's revenue. The skeptical response probes the explanation with evidence that could contradict it, such as the carrier's records or the customer's receiving records. It neither accepts the explanation, nor repeats it in writing, nor jumps to a conclusion of fraud.
 
+```drawing
+id: FIG-AUD-01521
+# Four days move the sale into another year
+text: A timeline around year-end. The altered date, December 30, puts the $240,000 sale in Year 1. The first date, January 3, puts it in Year 2.
+timeline -3..5 pad=0
+- year gray -3..0 Year 1
+- year gray 0..5 Year 2
+- -1.5 w=340 December 30 ;; Written in by hand
+- 2.5 w=340 January 3 ;; The first date
+- span green -1.5..2.5 $240,000 moves to Year 1
+```
+
 </MultipleChoice>
 
 ## Risk Assessment Procedures Designed Without Bias {/* #risk-assessment-procedures-designed-without-bias */}
@@ -68,6 +80,19 @@ Grizzly Industries, a nonissuer, bought new manufacturing equipment and launched
   > Setting materiality for the financial statements as a whole and performance materiality is one of the areas that call for the auditor's professional judgment.
 
 Professional judgment is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement. The areas that call for the most judgment are the auditor's own decisions: materiality and performance materiality, risk assessment, the nature, timing, and extent of procedures, whether management's estimates are reasonable, whether the evidence is sufficient, and the opinion. Useful lives, accounting policies, and the notes are management's decisions as preparer of the financial statements; the team's judgment is whether they are reasonable and free of material misstatement.
+
+```drawing
+id: FIG-AUD-01522
+# Management makes the choices, and the team tests them
+text: A table. Useful lives, policies, notes, Grizzly's management: Decides; The audit team: Judges if reasonable. Performance materiality, Grizzly's management: Has no part in it; The audit team: Decides.
+table | Grizzly's management | The audit team
+- Useful lives, policies, notes | Decides | Judges if reasonable
+- Performance materiality | Has no part in it | __Decides__
+[phone]
+table | Management | The team
+- Useful lives, policies, notes | Decides | Judges them
+- Performance materiality | No part | __Decides__
+```
 
 </MultipleChoice>
 
@@ -111,6 +136,17 @@ The warranty reserve of Ursa Security fell 40% while sales were steady. Manageme
 
 Skepticism and judgment work in a cycle. Skepticism identifies the issue (the reserve fell while sales were steady), judgment designs the response (examining claim records and inquiring of the service department), skepticism evaluates the results, and judgment forms the conclusion. With the procedures complete, the auditor next assesses critically whether the evidence is sufficient and whether management's explanation about the new supplier's parts holds up. Only then does judgment decide whether a misstatement exists and, if so, whether it is material.
 
+```drawing
+id: FIG-AUD-01523
+# Two steps are done, and skepticism has the next one
+text: A timeline. Skepticism: Sees the reserve fall 40%. Judgment: Picks claim records and inquiry. Skepticism: Does the evidence support the new parts? Judgment: Concludes.
+timeline 0..3 pad=40
+- 0 w=380 Skepticism ;; Sees the reserve fall 40%
+- 1 w=380 Judgment ;; Picks claim records and inquiry
+- 2 w=380 __Skepticism__ ;; Does the evidence support the new parts?
+- 3 w=300 Judgment ;; Concludes
+```
+
 </MultipleChoice>
 
 ## Unconscious Biases {/* #unconscious-biases */}
@@ -132,6 +168,15 @@ Using an AI-enabled tool to select unusual journal entries of Kodiak Corp. with 
 
 Automation bias is over-relying on output from systems, analytics, or AI tools. A tool's output can look precise and still be built on incomplete data. Here 46,500 - 41,000 = 5,500 entries never reached the tool, so the test covers only part of the population. A skeptical auditor asks how it knows the input is complete, for example by agreeing the count and total of the entries in the file to the general ledger, before relying on the tool's selection. Because biases are unconscious, structure counters them, such as a required reconciliation of data loaded into analytics tools and review by someone outside the team.
 
+```drawing
+id: FIG-AUD-01524
+# No exceptions, in the entries that the tool saw
+text: A bar. The 46,500 journal entries: 41,000 (in the tool: no exceptions) and 5,500 (never reached the tool).
+stack max=46500 The 46,500 journal entries
+- gray 41000 41,000 ;; In the tool: no exceptions
+- (hatch) 5500 5,500 ;; Never reached the tool
+```
+
 </MultipleChoice>
 
 ## Threats {/* #threats */}
@@ -152,6 +197,17 @@ The engagement partner auditing Ursa Security is a close friend of its CFO. The 
   > A long, close relationship with management is a familiarity threat, and it erodes skepticism by making management's explanations easier to accept.
 
 The threats described in the Code of Professional Conduct erode skepticism as well as independence, each in its own way. A familiarity threat, such as a long friendship with the CFO, makes management's explanations easier to accept, so the partner is more likely to take the CFO's word instead of probing it. A self-interest threat makes the team reluctant to raise contentious issues, an undue influence threat pressures the auditor to back down, and a self-review threat arises when the firm audits its own earlier work. The facts rule those out: the fee is small, management has never pressed the firm, and nothing suggests the firm audits its own work.
+
+```drawing
+id: FIG-AUD-01525
+# The facts rule out three of the four threats
+text: Questions in order. Does the firm audit its own earlier work? If yes: Self-review threat. Is the fee a large share of its revenue? If yes: Self-interest threat. Has management pressed the firm? If yes: Undue influence threat. At the end: A close friendship: familiarity threat.
+fork
+- Does the firm audit its own earlier work? | Yes > Self-review threat
+- Is the fee a large share of its revenue? | Yes > Self-interest threat
+- Has management pressed the firm? | Yes > Undue influence threat
+- (end) A close friendship: familiarity threat
+```
 
 </MultipleChoice>
 
@@ -194,5 +250,16 @@ In the first audit of Grizzly Industries, the manager copies the audit program o
   > Relying on the CFO's word accepts management's explanation without corroboration, another shortcut, and it does not change Grizzly's consignment arrangements.
 
 Under time or cognitive pressure, auditors fall back on mental shortcuts: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, or assuming an engagement is just like another one. Copying another client's program is the last of these. Because Grizzly ships on consignment, some of its inventory sits at distributors and its revenue generally is not recognized until the distributors sell the goods, risks the other client's program was not built for. Professional judgment chooses the nature, timing, and extent of procedures in the circumstances of this engagement.
+
+```drawing
+id: FIG-AUD-01526
+# On consignment, the sale comes long after the truck
+text: A timeline. Grizzly ships: No sale yet. The distributor sells: Revenue, generally. A period: Grizzly's inventory, at the distributor. The other client's program was not built to test this.
+timeline 0..10 pad=60
+- 0 w=330 Grizzly ships ;; No sale yet
+- 6 w=380 The distributor sells ;; Revenue, generally
+- span green 0..6 Grizzly's inventory, at the distributor
+small The other client's program was not built to test this.
+```
 
 </MultipleChoice>

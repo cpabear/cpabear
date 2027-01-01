@@ -38,6 +38,16 @@ Grizzly treats every investment that qualifies as a cash equivalent. What amount
 
 Cash includes currency, coins, and demand deposits. Cash equivalents are investments with an original maturity of three months or less, measured from the date the entity buys them. The Treasury bill qualifies; the Treasury note does not, even though it now matures within three months. The post-dated check is a receivable and the stamps are a prepaid expense. Cash and cash equivalents are \$1,800 + \$64,000 + \$15,000 = \$80,800.
 
+```drawing
+id: FIG-FAR-00559
+# The three months count from the day Grizzly buys
+text: Bars to compare. The Treasury bill: a cash equivalent: 2.5 months. The Treasury note: not one: 24 months, though only two are left now.
+stack max=24 The Treasury bill: a cash equivalent
+- green 2.5 2.5 months
+stack max=24 The Treasury note: not one
+- gray 24 24 months, though only two are left now
+```
+
 </MultipleChoice>
 
 ## Restricted Cash and Overdrafts {/* #restricted-cash-and-overdrafts */}
@@ -97,6 +107,16 @@ What amount should Polar report as cash and cash equivalents in its December 31,
   > This counts every investment that matures within three months of the balance sheet date (\$50,000 + \$15,000 + \$10,000), which ignores both the policy and the original maturity test.
 
 Under ASC 230, each entity chooses which investments that meet the definition of cash equivalents it treats as cash equivalents, and it discloses that policy. A policy can narrow the category but never widen it. Polar's policy leaves out the commercial paper, though it qualifies, and the September Treasury bill fails the three-month test whatever the policy says. Cash and cash equivalents are \$30,000 + \$20,000 = \$50,000; the other \$25,000 is reported as short-term investments.
+
+```drawing
+id: FIG-FAR-00561
+# An investment has to pass both tests
+text: A table. Treasury bills, $20,000, Three months or less?: Yes; In Polar's policy?: Yes: counted. Commercial paper, $15,000, Three months or less?: Yes; In Polar's policy?: No. September bill, $10,000, Three months or less?: No; In Polar's policy?: No.
+table | Three months or less? | In Polar's policy?
+- Treasury bills, $20,000 | Yes | Yes: counted
+- Commercial paper, $15,000 | Yes | No
+- September bill, $10,000 | No | No
+```
 
 </MultipleChoice>
 
@@ -288,6 +308,16 @@ Dr. Cash[a] 2,500
 
 The first entry raises gross receivables and the allowance by \$2,500 each, so net receivables do not change. The second reduces gross receivables by \$2,500, so net receivables fall by \$2,500, matched by the \$2,500 increase in cash; total assets do not change. Neither entry records revenue or expense.
 
+```drawing
+id: FIG-FAR-00567
+# The first entry changes nothing, and the second does
+text: A table. Receivables, Reinstate: $2,500; Collect: ($2,500). Less the allowance, Reinstate: (2,500). Net, Reinstate: $0; Collect: ($2,500).
+table | Reinstate | Collect
+- Receivables | $2,500 | ($2,500)
+- Less the allowance | (2,500) |
+- (total) Net | $0 | __($2,500)__
+```
+
 </MultipleChoice>
 
 ## Rollforwards and Reconciliations {/* #rollforwards-and-reconciliations */}
@@ -320,6 +350,26 @@ Grizzly had no recoveries of accounts written off. What amount should Grizzly re
   > This uses all \$1,190,000 of cash collected. The \$40,000 from cash sales never passed through receivables, so collections on account are \$1,150,000.
 
 First solve the allowance rollforward for write-offs: \$10,000 + \$11,000 - write-offs = \$13,000, so write-offs are \$8,000. Then solve the receivables rollforward for credit sales: \$210,000 + credit sales - \$18,000 of credit memos - \$8,000 of write-offs - \$1,150,000 collected on account = \$240,000, so credit sales are \$1,206,000.
+
+```drawing
+id: FIG-FAR-00568
+# The allowance gives the write-offs, and they give the sales
+text: A T account of Allowance: debit side, Written off, $8,000; credit side, Jan. 1, $10,000; credit side, Expense, $11,000; credit side, Dec. 31, $13,000. A T account of Accounts receivable: debit side, Jan. 1, $210,000; debit side, Sales, $1,206,000; credit side, Credit memos, $18,000; credit side, Written off, $8,000; credit side, Collected, $1,150,000; debit side, Dec. 31, $240,000.
+[left 50]
+tacct Allowance
+- left Written off | 8,000
+- right Jan. 1 | 10,000
+- right Expense | 11,000
+- right (total) Dec. 31 | 13,000
+[right]
+tacct Accounts receivable
+- left Jan. 1 | 210,000
+- left Sales | __1,206,000__
+- right Credit memos | 18,000
+- right Written off | 8,000
+- right Collected | 1,150,000
+- left (total) Dec. 31 | 240,000
+```
 
 </MultipleChoice>
 
@@ -426,5 +476,15 @@ On November 1, Year 2, Panda Industries borrowed \$200,000 from its bank and ple
   > In a pledge, the receivables in general serve as collateral. Panda records only the loan and discloses that its receivables are pledged.
 
 A pledge is the simplest secured borrowing. Panda keeps its receivables on the balance sheet as before, records the \$200,000 loan as a liability, and discloses the pledge. Only an assignment of specific receivables moves them to a separate account, and only a transfer that gives up control removes them as a sale.
+
+```drawing
+id: FIG-FAR-00572
+# The more a lender gets, the more the receivables move
+text: A table. Pledge in general: Stay where they are, and the notes disclose it. Assign certain ones: Stay, in an account of their own. Sell them: Leave the balance sheet.
+table | The receivables
+- Pledge in general | __Stay where they are__, and the notes disclose it
+- Assign certain ones | Stay, in an account of their own
+- Sell them | Leave the balance sheet
+```
 
 </MultipleChoice>

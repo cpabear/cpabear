@@ -27,6 +27,19 @@ Sloth Security is not an SEC filer. Its Year 1 financial statements were complet
 
 An entity that is not an SEC filer evaluates subsequent events through the date its financial statements are available to be issued: the date they are complete in a form and format that complies with GAAP and all approvals necessary for issuance have been obtained. Which approvals are necessary depends on the entity, and they can include its board and significant shareholders as well as management. Sloth's statements were complete on February 20, Year 2, but its last required approval, the majority shareholder's, came on March 11, Year 2. Sloth evaluates subsequent events through March 11 and discloses that date, stating that it is the date the statements were available to be issued. Events between March 11 and March 20 fall outside these statements.
 
+```drawing
+id: FIG-FAR-01537
+# The window stays open until the last approval
+text: A timeline. December 31: Year-end. February 20: Complete. March 4: Board approves. March 11: Shareholder approves. March 20: Sent to the lender. A period: Events that count.
+timeline 0..4 pad=130
+- 0 w=300 December 31 ;; Year-end
+- 1 w=300 February 20 ;; Complete
+- 2 w=300 March 4 ;; Board approves
+- 3 w=300 March 11 ;; __Shareholder approves__
+- 4 w=300 March 20 ;; Sent to the lender
+- span green 0..3 Events that count
+```
+
 </MultipleChoice>
 
 ## Type I: Recognized Subsequent Events {/* #type-i-recognized-subsequent-events */}
@@ -58,6 +71,20 @@ Dr. Credit loss expense[x] 40,000
     Cr. Allowance for credit losses[ca] 40,000
 ```
 
+```drawing
+id: FIG-FAR-01538
+# Go by the day of the cause, not of the claim
+text: A timeline. In Year 1: Customer's trouble begins. December 22: Injury in the store. December 31: Year-end. January 8: Truck accident. February: The news arrives. A period: In Year 1: $130,000. A period: In Year 2: $35,000.
+timeline 0..4 pad=130
+- 0 w=300 In Year 1 ;; Customer's trouble begins
+- 1 w=300 December 22 ;; Injury in the store
+- 2 w=300 December 31 ;; Year-end
+- 3 w=300 January 8 ;; Truck accident
+- 4 w=300 February ;; The news arrives
+- span green 0..2 In Year 1: $130,000
+- span gray 2..4 In Year 2: $35,000
+```
+
 </MultipleChoice>
 
 ## Type II: Nonrecognized Subsequent Events {/* #type-ii-nonrecognized-subsequent-events */}
@@ -78,6 +105,17 @@ On February 3, Year 2, before Kodiak Partners' December 31, Year 1, financial st
   > The flood is a material nonrecognized subsequent event, so Kodiak discloses its nature. With no estimate available, the note states that an estimate of its financial effect cannot be made.
 
 The flood arose after the balance sheet date, so it is a nonrecognized subsequent event: Kodiak's December 31, Year 1, balance sheet still reports the distribution center at its \$3,000,000 carrying amount. Because the loss is material, leaving the flood out would make the statements misleading, so Kodiak discloses it. The disclosure describes the nature of the event and either an estimate of its financial effect or a statement that an estimate cannot be made. Kodiak cannot yet estimate its net loss, so its note says so, and it recognizes the loss in Year 2, the period of the flood.
+
+```drawing
+id: FIG-FAR-01539
+# How much a note has to say about the flood
+text: Questions in order. Did the cause exist on December 31? If yes: Change the numbers. Would leaving it out mislead readers? If no: No note is needed. Can its effect be estimated? If yes: Disclose it with the estimate. At the end: Say that it cannot be estimated.
+fork
+- Did the cause exist on December 31? | Yes > Change the numbers
+- Would leaving it out mislead readers? | No > No note is needed
+- Can its effect be estimated? | Yes > Disclose it with the estimate
+- (end) Say that it cannot be estimated
+```
 
 </MultipleChoice>
 
@@ -105,6 +143,25 @@ Dr. Estimated liability[l] 100,000
     Cr. Loss from litigation[lo] 100,000
 ```
 
+```drawing
+id: FIG-FAR-01540
+# The settlement is in both, the bonds in only one
+text: A running total: Draft, $9,000,000; lawsuit, minus $100,000; balance sheet, $8,900,000; new bonds, plus $5,000,000; pro forma, $13,900,000.
+bridge h=360 $
+- (start) Draft | 9000000
+- Lawsuit | -100000
+- (total) Balance // sheet | 8900000
+- New bonds | +5000000
+- (total) Pro forma | 13900000
+[phone]
+table | Amount
+- Draft | $9,000,000
+- Lawsuit | (100,000)
+- (total) Balance sheet | $8,900,000
+- New bonds | 5,000,000
+- (total) Pro forma | $13,900,000
+```
+
 </MultipleChoice>
 
 ## Classifying Events in Practice {/* #classifying-events-in-practice */}
@@ -125,6 +182,17 @@ Polar Co. had 240,000 shares of common stock, its only equity securities, outsta
   > This ignores the split. A split effected before the statements are issued changes the number of shares without changing Polar's resources, so EPS for both years uses 480,000 shares.
 
 A stock split after year-end is a nonrecognized subsequent event, disclosed rather than recorded, but it is the exception that changes a number: because a split changes the share count without changing the company's resources, EPS for every period presented is computed on the new count. Both years use 240,000 × 2 = 480,000 shares, so Year 2 EPS is \$1,440,000 ÷ 480,000 = \$3.00 and Year 1 EPS is \$960,000 ÷ 480,000 = \$2.00. The cash dividend declared the same day is also a nonrecognized event. It changes neither the share count nor Year 2 income, so Polar discloses it and does not adjust EPS for it.
+
+```drawing
+id: FIG-FAR-01541
+# The split reaches back to both years
+text: A table. Net income, Year 1: $960,000; Year 2: $1,440,000. Shares before the split, Year 1: 240,000; Year 2: 240,000. Shares after it, Year 1: 480,000; Year 2: 480,000. Earnings per share, Year 1: $2.00; Year 2: $3.00.
+table | Year 1 | Year 2
+- Net income | $960,000 | $1,440,000
+- Shares before the split | 240,000 | 240,000
+- Shares after it | 480,000 | 480,000
+- (total) Earnings per share | $2.00 | $3.00
+```
 
 </MultipleChoice>
 
@@ -168,6 +236,26 @@ At December 31, Year 1, Cub Entertainment's film studio, depreciated at \$10,000
 
 When the held-for-sale criteria are first met after the balance sheet date but before the statements are available to be issued, the asset stays held and used in the year-end statements. Cub's studio passed the recoverability test at December 31, Year 1, so it is reported at its \$1,200,000 carrying amount with no Year 1 loss, and Cub discloses the planned sale. In Year 2, Cub depreciates the studio until the criteria are met: \$1,200,000 - \$10,000 = \$1,190,000 on January 31. It then classifies the studio as held for sale, stops depreciating it, and measures it at the lower of its carrying amount and its fair value less costs to sell, \$1,060,000 - \$60,000 = \$1,000,000. The Year 2 loss is \$1,190,000 - \$1,000,000 = \$190,000.
 
+```drawing
+id: FIG-FAR-01542
+# No loss until the studio is held for sale
+text: A running total: December 31, Year 1, $1,200,000; January depreciation, minus $10,000; January 31, Year 2, $1,190,000; loss, minus $190,000; fair value less costs to sell, $1,000,000.
+bridge h=360 min=900000 $
+- (start) December 31, // Year 1 | 1200000
+- January // depreciation | -10000
+- (total) January 31, // Year 2 | 1190000
+- Loss | -190000
+- (total) Fair value less // costs to sell | 1000000
+small The columns start at $900,000.
+[phone]
+table | Amount
+- December 31, Year 1 | $1,200,000
+- January depreciation | (10,000)
+- (total) January 31, Year 2 | $1,190,000
+- Loss | (190,000)
+- (total) Fair value less costs to sell | $1,000,000
+```
+
 </MultipleChoice>
 
 ## Reissued and Revised Financial Statements {/* #reissued-and-revised-financial-statements */}
@@ -188,5 +276,19 @@ At December 31, Year 1, a customer in financial difficulty owed Kodiak Corp. \$2
   > The February bankruptcy was recognized in the original statements: \$200,000 × 70% = \$140,000. The reissued statements keep that amount, because the July change came after the original statements were available to be issued.
 
 The February 10, Year 2, bankruptcy came before March 1, Year 2, when the original statements were available to be issued, and the customer's difficulties existed at year-end, so it was a recognized subsequent event: Kodiak raised the allowance to \$200,000 × (100% - 30%) = \$140,000 in its original Year 1 statements. The July estimate came after that date. In reissued statements, an entity does not recognize events that occurred between the original issuance (or available-to-be-issued) date and the reissuance date unless GAAP or regulatory requirements call for the adjustment, so the reissued balance sheet still reports \$140,000. Kodiak reflects the better July estimate in Year 2, as a change in estimate.
+
+```drawing
+id: FIG-FAR-01543
+# The July estimate belongs to Year 2
+text: A timeline. December 31: Allowance: $40,000. February 10: Bankruptcy: $140,000. March 1: Available to be issued. July: New estimate: $100,000. October: Reissued: $140,000. A period: In the Year 1 statements. A period: In Year 2.
+timeline 0..4 pad=130
+- 0 w=300 December 31 ;; Allowance: $40,000
+- 1 w=300 February 10 ;; Bankruptcy: $140,000
+- 2 w=300 March 1 ;; Available to be issued
+- 3 w=300 July ;; New estimate: $100,000
+- 4 w=300 October ;; Reissued: __$140,000__
+- span green 0..2 In the Year 1 statements
+- span gray 2..4 In Year 2
+```
 
 </MultipleChoice>

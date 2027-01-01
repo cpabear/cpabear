@@ -36,6 +36,17 @@ By December 31, Year 2, the common stock held by nonaffiliates was worth \$790 m
 
 Public float is the market value of voting and nonvoting common equity held by nonaffiliates, measured on the last business day of the second fiscal quarter. Kodiak's is \$520 million + \$210 million = \$730 million. The shares held by officers and directors are left out because they are affiliates, the preferred stock because it is not common equity, and the December 31 value because it is not the measurement date. With public float of \$730 million and revenue of about \$400 million, Kodiak is a large accelerated filer and not a smaller reporting company.
 
+```drawing
+id: FIG-FAR-01664
+# Common stock in outside hands is the float
+text: A bar. Kodiak's equity on June 30: $970 million: $520 million (voting, nonaffiliates), $210 million (nonvoting, nonaffiliates), $150 million (officers and directors) and $90 million (preferred).
+stack max=970 Kodiak's equity on June 30: $970 million
+- green 520 $520 million ;; Voting, nonaffiliates
+- green 210 $210 million ;; Nonvoting, // nonaffiliates
+- dark 150 $150 million ;; Officers and // directors
+- gray 90 $90 million ;; Preferred
+```
+
 </MultipleChoice>
 
 ## Form 10-K (Annual Report) {/* #form-10-k-annual-report */}
@@ -56,6 +67,17 @@ Polar Co. went public in Year 1 and has filed a Form 10-K for each year since. F
   > The auditor's attestation may be left out, but management's report may not. Only a newly public company's first 10-K omits management's report, and this is Polar's fourth.
 
 Management's report on internal control over financial reporting is required of all filers, except that a newly public company leaves it out of its first 10-K. The auditor's attestation on internal control is required only of accelerated and large accelerated filers, and emerging growth companies are exempt from it. Polar's Year 4 10-K is not its first, so it includes management's report. As an emerging growth company, Polar needs no auditor's attestation, even though it is an accelerated filer.
+
+```drawing
+id: FIG-FAR-01665
+# Being an emerging growth company spares it one report
+text: Questions in order. Is it the first 10-K since going public? If yes: Neither report. Is the filer accelerated, or large accelerated? If no: Management's report only. Is it an emerging growth company? If yes: Management's report only. At the end: Both reports.
+fork
+- Is it the first 10-K since going public? | Yes > Neither report
+- Is the filer accelerated, or large accelerated? | No > Management's report only
+- Is it an emerging growth company? | Yes > __Management's report only__
+- (end) Both reports
+```
 
 </MultipleChoice>
 
@@ -99,6 +121,19 @@ Panda Industries is an accelerated filer whose fiscal year ends March 31, and it
 
 In Form 10-Q, the statement of cash flows covers the year to date and the same period of the preceding year, while the income statement also presents the current quarter. Panda's fiscal year began April 1, Year 2, so the quarter ended September 30, Year 2, is its second, and the year to date is six months. Its statements of cash flows cover the six months ended September 30, Year 2 and Year 1; its income statements cover the three and six months ended on those dates; and its balance sheets are at September 30, Year 2, and March 31, Year 2, the end of the preceding fiscal year.
 
+```drawing
+id: FIG-FAR-01666
+# The second quarter's cash flows start in April
+text: A timeline. April 1: Fiscal year begins. June 30. September 30: Quarter ends. A period: Income statement: three months. A period: Income statement: six months. A period: Cash flows: six months only.
+timeline 0..6 pad=40
+- 0 w=320 April 1 ;; Fiscal year begins
+- 3 w=300 June 30
+- 6 w=320 September 30 ;; Quarter ends
+- span row=1 gray 3..6 Income statement: three months
+- span row=2 gray 0..6 Income statement: six months
+- span row=3 green 0..6 __Cash flows: six months only__
+```
+
 </MultipleChoice>
 
 ## Inventory in Interim Periods {/* #inventory-in-interim-periods */}
@@ -119,6 +154,24 @@ Grizzly Inc. holds inventory that cost \$400,000. Its net realizable value fell 
   > This recognizes the whole increase. The gain cannot exceed the losses recognized earlier in the year, so the inventory is not written up above cost.
 
 Under ASC 270, a decline in inventory value that is not expected to reverse by year-end is a loss in the quarter in which it occurs: \$50,000 in the first quarter and \$30,000 in the second, leaving the inventory at \$320,000. A recovery in a later quarter of the same fiscal year is a gain, limited to the losses recognized earlier in the year. The \$100,000 increase takes the value to \$420,000, \$20,000 above cost, so the third-quarter gain is \$80,000 and the inventory returns to its \$400,000 cost.
+
+```drawing
+id: FIG-FAR-01667
+# The recovery stops at what the inventory cost
+text: The inventory's carrying amount falls from its $400,000 cost to $350,000 in March and $320,000 in June, and returns to $400,000 in September, although the value is then $420,000.
+chart h=460 x=0..3 y=300000..450000:50000 $ xt="0 Start, 1 March, 2 June, 3 September" right=60
+- line gray 0,400000 3,400000 at=0.9,425000 ;; Cost
+- line green 0,400000 1,350000 2,320000 3,400000 at=1.9,372000 ;; On the books
+- dot dark 3,420000 at=2.4,435000 ;; Value: $420,000
+[phone]
+chart h=460 x=0..3 y=300000..450000:50000 $ xt="0 Start, 3 September" right=60
+- line gray 0,400000 3,400000
+- line green 0,400000 1,350000 2,320000 3,400000
+- dot dark 3,420000
+- note 0.3,416000 ;; Cost
+- note 0.1,314000 ;; On the books
+- note 1.55,436000 ;; Value: $420,000
+```
 
 </MultipleChoice>
 
@@ -169,6 +222,16 @@ No preferred dividends were declared in Year 1. In December, Year 2, the board d
 
 Basic EPS subtracts the preferred dividends for the current year: for cumulative preferred stock, the current year's dividend whether or not it is declared, and for noncumulative preferred stock, the dividends declared. Bear subtracts \$50,000 for the cumulative stock and \$30,000 for the noncumulative stock: (\$700,000 - \$50,000 - \$30,000) ÷ 125,000 = \$4.96. The \$50,000 paid for Year 1 was already subtracted in computing Year 1 EPS.
 
+```drawing
+id: FIG-FAR-01668
+# One of the three dividends paid belongs to last year
+text: A bar. Preferred dividends paid in Year 2: $130,000: $50,000 (cumulative, for Year 2), $30,000 (noncumulative) and $50,000 (cumulative, for Year 1: already subtracted).
+stack max=130000 Preferred dividends paid in Year 2: $130,000
+- green 50000 $50,000 ;; Cumulative, // for Year 2
+- green 30000 $30,000 ;; Noncumulative
+- (hatch) 50000 $50,000 ;; Cumulative, for Year 1: // already subtracted
+```
+
 </MultipleChoice>
 
 ## Net Losses and Discontinued Operations {/* #net-losses-and-discontinued-operations */}
@@ -189,6 +252,22 @@ Kodiak Corp. reported income from continuing operations of \$400,000 and a loss 
   > This is basic EPS from continuing operations, (\$400,000 - \$40,000) ÷ 80,000. The discontinued operations line has its own per-share amount.
 
 The preferred dividend is subtracted from income from continuing operations and from net income, but the per-share amount for discontinued operations is simply that line divided by the weighted average shares. Kodiak reports \$4.50 per share from continuing operations, (\$400,000 - \$40,000) ÷ 80,000; (\$1.50) from discontinued operations, \$120,000 ÷ 80,000; and \$3.00 for net income, (\$280,000 - \$40,000) ÷ 80,000. The amounts add across: \$4.50 - \$1.50 = \$3.00.
+
+```drawing
+id: FIG-FAR-01669
+# The preferred dividend skips the discontinued line
+text: A table. Continuing, Income: $400; Preferred dividend: -$40; For common: $360; Per share: $4.50. Discontinued, Income: -120; Preferred dividend: 0; For common: -120; Per share: -1.50. Net income, Income: $280; Preferred dividend: -$40; For common: $240; Per share: $3.00.
+table In thousands | Income | Preferred // dividend | For common | Per share
+- Continuing | $400 | -$40 | $360 | $4.50
+- Discontinued | -120 | __0__ | -120 | -1.50
+- (total) Net income | $280 | -$40 | $240 | $3.00
+[phone]
+table Preferred dividend | Before | After
+- Continuing | $400 | $360
+- Discontinued | -120 | __-120__
+- (total) Net income | $280 | $240
+small In thousands, before dividing by 80,000 shares
+```
 
 </MultipleChoice>
 
@@ -221,6 +300,19 @@ Weight each block of shares by the months it was outstanding:
 
 The price at which the treasury shares were reissued affects equity but not the share count.
 
+```drawing
+id: FIG-FAR-01670
+# Each level of shares counts for as long as it lasts
+text: 240,000 shares for January and February, 300,000 for March to May, 276,000 for June to October, and 288,000 for November and December average 278,000.
+chart h=460 x=0..12 y=200000..320000:40000 xt="2 March, 5 June, 10 November" right=60
+- line green 0,240000 2,240000 2,300000 5,300000 5,276000 10,276000 10,288000 12,288000
+- note 1.2,226000 ;; 240,000
+- note 3.5,312000 ;; 300,000
+- note 7.5,262000 ;; 276,000
+- note 10.1,301000 ;; 288,000
+small Weighted by their months, they average 278,000.
+```
+
 </MultipleChoice>
 
 ## Stock Dividends and Stock Splits {/* #stock-dividends-and-stock-splits */}
@@ -241,6 +333,18 @@ In its Year 1 income statement, Grizzly Inc. reported basic EPS of \$3.60, based
   > This leaves Year 1 as originally reported. A stock dividend changes the share count for every period presented, so prior-year EPS is restated.
 
 A stock dividend changes the number of shares without bringing in any resources, so the shares are retroactively adjusted for all periods presented, and prior-year EPS is restated. Grizzly's Year 1 shares become 200,000 × 1.20 = 240,000, and Year 1 basic EPS becomes \$720,000 ÷ 240,000 = \$3.00. The shares issued for cash on October 1, Year 2, are weighted from their issue date in Year 2 and have no effect on Year 1.
+
+```drawing
+id: FIG-FAR-01671
+# Only the stock dividend reaches back to Year 1
+text: A timeline. July 1: 20% more shares. October 1: Shares sold: no effect on Year 1. A period: Stock dividend: every share, in both years.
+timeline 0..24
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 18 ^ w=320 July 1 ;; 20% more shares
+- 21 w=420 October 1 ;; Shares sold: no effect // on Year 1
+- span green 0..24 Stock dividend: every share, in both years
+```
 
 </MultipleChoice>
 
@@ -291,6 +395,21 @@ What amount should Polar report as diluted EPS for Year 2?
   > This is basic EPS. The options and the bonds both lower EPS when they are added, so they are dilutive and included.
 
 Basic EPS is \$1,000,000 ÷ 200,000 = \$5.00. Rank the securities by incremental EPS: options \$0 (\$0 ÷ 20,000), bonds \$1.50 (\$60,000 ÷ 40,000), and preferred stock \$4.50 (\$90,000 ÷ 20,000). Adding the options gives \$1,000,000 ÷ 220,000 = \$4.55, and adding the bonds next gives \$1,060,000 ÷ 260,000 = \$4.08. Adding the preferred stock would give \$1,150,000 ÷ 280,000 = \$4.11, a rise, so it is antidilutive and excluded. Diluted EPS is \$4.08. The preferred stock looks dilutive against basic EPS, but not against EPS after the more dilutive securities are included.
+
+```drawing
+id: FIG-FAR-01672
+# Test each security against the EPS so far
+text: A table. Options, Adds per share: $0.00; EPS so far: $5.00; New EPS: $4.55. Bonds, Adds per share: 1.50; EPS so far: 4.55; New EPS: 4.08. Preferred stock, Adds per share: 4.50; EPS so far: 4.08; New EPS: Left out.
+table In order | Adds per share | EPS so far | New EPS
+- Options | $0.00 | $5.00 | $4.55
+- Bonds | 1.50 | 4.55 | __4.08__
+- Preferred stock | __=yellow 4.50__ | 4.08 | Left out
+[phone]
+table | Adds | EPS so far | New EPS
+- Options | $0.00 | $5.00 | $4.55
+- Bonds | 1.50 | 4.55 | __4.08__
+- Preferred | __=yellow 4.50__ | 4.08 | Left out
+```
 
 </MultipleChoice>
 

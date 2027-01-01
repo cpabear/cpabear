@@ -117,6 +117,19 @@ At December 31, Year 1, counsel considered a loss of \$200,000 to \$500,000 on a
 
 With no best estimate at the end of Year 1, Bear accrued the \$200,000 minimum. Once counsel names \$350,000 as the most likely amount, that amount becomes the accrual, and the \$350,000 - \$200,000 = \$150,000 increase is a change in estimate recognized in Year 2. The Year 1 statements are not restated, because the minimum was the right accrual on the information then available. Bear also discloses a reasonably possible additional loss of up to \$150,000 (\$500,000 - \$350,000). The \$900,000 the plaintiff seeks is not an estimate of the loss.
 
+```drawing
+id: FIG-FAR-01313
+# A better estimate adds to what was accrued
+text: Bars to compare. December 31, Year 1: $200,000 (accrued: the minimum) and $300,000 (disclosed). December 31, Year 2: $200,000 (already accrued), $150,000 (Year 2 loss) and $150,000 (disclosed).
+stack max=500000 December 31, Year 1
+- gray 200000 $200,000 ;; Accrued: the minimum
+- (hatch) 300000 $300,000 ;; Disclosed
+stack max=500000 December 31, Year 2
+- gray 200000 $200,000 ;; Already accrued
+- green 150000 $150,000 ;; Year 2 loss
+- (hatch) 150000 $150,000 ;; Disclosed
+```
+
 </MultipleChoice>
 
 ## What the Notes Disclose {/* #what-the-notes-disclose */}
@@ -159,6 +172,16 @@ In December, Year 1, Grizzly Inc. learns of two matters on which no claim has be
 
 An unasserted claim is tested in two steps. First, is it probable that a claim will be asserted? For the injury it is not, so Grizzly neither accrues nor discloses it, whatever its chance of success. For the defect, assertion is probable, so the usual test applies to the outcome: a loss is probable, and the range has no best estimate, so Grizzly accrues the \$90,000 minimum and discloses a reasonably possible additional loss of up to \$150,000 - \$90,000 = \$60,000.
 
+```drawing
+id: FIG-FAR-01315
+# A claim that nobody will make is left out
+text: Questions in order. Will somebody probably make a claim? If no: Injury: nothing, even at $300,000. Is a loss probable? If no: Disclose only. At the end: Tools: accrue $90,000.
+fork
+- Will somebody probably make a claim? | No > Injury: nothing, even at $300,000
+- Is a loss probable? | No > Disclose only
+- (end) Tools: accrue $90,000
+```
+
 </MultipleChoice>
 
 ## Insurance and Other Recoveries {/* #insurance-and-other-recoveries */}
@@ -180,6 +203,21 @@ At December 31, Year 1, counsel considers a loss of \$250,000 to \$400,000 on a 
 
 With no best estimate in the range, Polar accrues the \$250,000 minimum, measured without regard to insurance, and discloses a reasonably possible additional loss of up to \$150,000. A recovery from an insurer is a separate asset, recognized only when it is probable and only up to the loss recognized. With coverage denied and a recovery only reasonably possible, Polar recognizes no receivable and reports the full \$250,000 loss. If the insurer later accepts coverage, the recovery becomes probable, and Polar then recognizes a \$200,000 receivable (\$250,000 - \$50,000).
 
+```drawing
+id: FIG-FAR-01316
+# The insurer's answer changes only the receivable
+text: A table. Litigation liability, Denies coverage: $250,000; Accepts later: $250,000. Insurance receivable, Denies coverage: $0; Accepts later: 200,000. Net loss, Denies coverage: $250,000; Accepts later: $50,000.
+table If the insurer | Denies coverage | Accepts later
+- Litigation liability | $250,000 | $250,000
+- Insurance receivable | __$0__ | 200,000
+- (total) Net loss | $250,000 | $50,000
+[phone]
+table Insurer | Denies | Accepts
+- Liability | $250,000 | $250,000
+- Receivable | __$0__ | 200,000
+- (total) Net loss | $250,000 | $50,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01192">
@@ -196,6 +234,21 @@ At December 31, Year 1, Kodiak Corp. had a probable \$400,000 litigation loss, a
   > Netting removes the \$300,000 recovery from both sides of the balance sheet, so liabilities, and assets, are understated. The net loss in income is \$100,000 either way.
 
 A probable recovery is a separate asset, and the liability is reported in full: Kodiak should report a \$400,000 litigation liability and a \$300,000 insurance receivable. Offsetting requires amounts owed between the same two parties, and the plaintiff and the insurer are different parties. In the income statement, the recovery may reduce the related loss, so the net loss is \$400,000 - \$300,000 = \$100,000, the amount Kodiak reported. Netting leaves net income unchanged but understates total liabilities, and total assets, by \$300,000.
+
+```drawing
+id: FIG-FAR-01317
+# Netting hides $300,000 on both sides
+text: A table. Insurance receivable, As reported: $0; As it should be: $300,000. Litigation liability, As reported: $100,000; As it should be: 400,000. Loss in income, As reported: $100,000; As it should be: $100,000.
+table | As reported | As it should be
+- Insurance receivable | $0 | $300,000
+- Litigation liability | __$100,000__ | 400,000
+- (total) Loss in income | $100,000 | $100,000
+[phone]
+table | Reported | Correct
+- Receivable | $0 | $300,000
+- Liability | __$100,000__ | 400,000
+- (total) Loss | $100,000 | $100,000
+```
 
 </MultipleChoice>
 
@@ -238,6 +291,17 @@ Bear Co. issued its Year 1 statements on March 1, Year 2, with a \$100,000 litig
   > This restates Year 1 all the way to the settlement. Only information available before March 1, Year 2, belongs in Year 1; the last \$20,000 reflects later events.
 
 A settlement after the statements are issued is normally a change in estimate, but an accrual that ignored information available when the statements were prepared is an error, corrected by restating the earlier year. Counsel's February letter named \$300,000 as the best estimate before the Year 1 statements were issued, so Year 1 should have accrued \$300,000, and Bear restates it. The settlement exceeds that corrected accrual by \$320,000 - \$300,000 = \$20,000, a change in estimate recognized in Year 2.
+
+```drawing
+id: FIG-FAR-01319
+# The part that counsel's letter gave belongs to Year 1
+text: A bar. The $320,000 settlement: $100,000 (accrued in Year 1), $200,000 (in the letter: restate Year 1) and $20,000. The last $20,000 is a change in estimate, a Year 2 loss.
+stack max=320000 The $320,000 settlement
+- gray 100000 $100,000 ;; Accrued in Year 1
+- green 200000 $200,000 ;; In the letter: restate Year 1
+- dark 20000 $20,000
+small The last $20,000 is a change in estimate, a Year 2 loss.
+```
 
 </MultipleChoice>
 
@@ -329,6 +393,18 @@ On July 1, Year 1, Grizzly Inc. guaranteed a four-year, \$800,000 bank loan of P
 
 With no fee to point to, Grizzly estimates the fair value of its obligation to stand ready at the \$24,000 premium it would charge in a standalone, arm's-length transaction. Because the guarantee was issued on its own to an unrelated party for nothing in return, Grizzly debits guarantee expense and credits guarantee liability for \$24,000. It then reduces the liability by \$24,000 ÷ 48 = \$500 a month: 6 months in Year 1 and 12 in Year 2 release \$9,000, leaving \$15,000. Grizzly also discloses the \$800,000 maximum potential amount of future payments.
 
+```drawing
+id: FIG-FAR-01323
+# $500 a month is released, from July on
+text: A timeline. July 1, Year 1: $24,000. December 31, Year 2: $15,000 left. June 30, Year 5: $0. A period: 18 months: $9,000. A period: 30 months to go.
+timeline 0..48 pad=60
+- 0 w=360 July 1, Year 1 ;; $24,000
+- 18 w=420 December 31, Year 2 ;; __$15,000__ left
+- 48 w=360 June 30, Year 5 ;; $0
+- span gray 0..18 18 months: $9,000
+- span green 18..48 30 months to go
+```
+
 </MultipleChoice>
 
 ## Gain Contingencies {/* #gain-contingencies */}
@@ -391,6 +467,17 @@ At December 31, Year 1, Bear Co. is the defendant in four unrelated suits, none 
   > A remote loss that is not a guarantee is generally neither accrued nor disclosed, whatever the plaintiff demands.
 
 The decision framework asks two questions in order. Is a loss probable? If so, can its amount be reasonably estimated? Only a loss that passes both is accrued. A range counts as a reasonable estimate: with no best estimate in it, the minimum is accrued, so Bear accrues \$80,000 and discloses a reasonably possible additional loss of up to \$120,000. The reasonably possible suit and the probable but inestimable suit are disclosed, and the remote suit is neither accrued nor disclosed.
+
+```drawing
+id: FIG-FAR-01326
+# Four suits, and only one gets to the accrual
+text: Questions in order. Is the chance of loss more than remote? If no: $2,000,000 suit: nothing. Is the loss probable? If no: $120,000 suit: disclose. Can the amount be estimated? If no: Suit with no estimate: disclose. At the end: $80,000 to $200,000: accrue $80,000.
+fork
+- Is the chance of loss more than remote? | No > $2,000,000 suit: nothing
+- Is the loss probable? | No > $120,000 suit: disclose
+- Can the amount be estimated? | No > Suit with no estimate: disclose
+- (end) $80,000 to $200,000: accrue $80,000
+```
 
 </MultipleChoice>
 

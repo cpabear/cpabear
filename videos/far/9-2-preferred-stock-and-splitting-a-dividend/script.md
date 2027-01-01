@@ -338,4 +338,4 @@ Here's all of it on one screen. [za] The rate is a percentage [ya] of par. [zb] 
 
 ## Where to go next (outro)
 
-When you split a dividend, look for the word "cumulative" first. [links] The full chapter on stockholders' equity is free on cpabear.com, with practice questions and simulations. [next] In the next video, a company buys back its own stock, and we'll see what that does to its books. [date] See you there.
+[links] When you split a dividend, look for the word "cumulative" first. [next] In the next video, a company buys back its own stock, and we'll see what that does to its books. [date] Tell a friend what you learned today.

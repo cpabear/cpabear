@@ -338,4 +338,4 @@ Here's the whole thing. [r1] One, the deal has to [r1b] pass all [z1] five tests
 
 ## Where to go next (outro)
 
-So the next time you see an ad for a free phone, you'll know that there's a price for it in somebody's books. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll slow down on steps one and two: how many promises are in a bundle, when two contracts are really one, and what to do when a customer changes the order. [date] See you there.
+[links] So the next time you see an ad for a free phone, you'll know that there's a price for it in somebody's books. [next] In the next video, we'll slow down on steps one and two: how many promises are in a bundle, when two contracts are really one, and what to do when a customer changes the order.

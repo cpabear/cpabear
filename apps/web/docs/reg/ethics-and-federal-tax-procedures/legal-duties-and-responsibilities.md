@@ -38,6 +38,17 @@ For a \$6,000 fee, a CPA firm agreed to prepare Grizzly Inc.'s return and file i
 
 To recover for breach of contract, Grizzly must prove the contract, the firm's breach, and resulting damages. The engagement required filing by the due date, and the firm missed it by three months. Damages are the loss the breach caused: the \$12,000 of penalties. The \$80,000 of tax was owed whether or not the firm performed, and Grizzly would have paid the \$6,000 fee in any event, so neither is recoverable.
 
+```drawing
+id: FIG-REG-00767
+# Grizzly recovers only what the late filing cost it
+text: A bar. What Grizzly paid: $12,000 (penalties), $80,000 (tax, owed in any event) and $6,000. The $6,000 is the fee, which Grizzly would have paid in any event too.
+stack max=98000 What Grizzly paid
+- green 12000 __$12,000__ ;; Penalties
+- gray 80000 $80,000 ;; Tax, owed in any event
+- gray 6000 $6,000
+small The $6,000 is the fee, which Grizzly would have paid in any event too.
+```
+
 </MultipleChoice>
 
 ### Negligence {/* #negligence */}
@@ -113,6 +124,21 @@ Polar Co.'s engagement letter with its CPA limits the CPA's liability for any cl
   > Punitive damages are added to the client's actual losses, not substituted for them.
 
 Fraud requires a material misrepresentation, made with knowledge of its falsity or reckless disregard for the truth, intended to induce reliance, justifiable reliance, and damages. Polar proved each element. Fraud carries two consequences that negligence does not: contract terms limiting the CPA's liability generally do not apply, and a court may award punitive damages on top of the client's actual losses. Polar therefore recovers its \$90,000 of losses and may also receive punitive damages.
+
+```drawing
+id: FIG-REG-00769
+# Fraud takes the $8,000 limit away
+text: A table. The $8,000 limit, If it were negligence: Applies; Fraud, as proved: Does not apply. Punitive damages, If it were negligence: No; Fraud, as proved: If a court awards them. Polar's losses recovered, If it were negligence: Up to $8,000; Fraud, as proved: $90,000.
+table | If it were negligence | Fraud, as proved
+- The $8,000 limit | Applies | __Does not apply__
+- Punitive damages | No | If a court awards them
+- (total) Polar's losses recovered | Up to $8,000 | $90,000
+[phone]
+table | Negligence | Fraud
+- The $8,000 limit | Applies | __Does not__
+- Punitive damages | No | Possible
+- (total) Losses recovered | Up to $8,000 | $90,000
+```
 
 </MultipleChoice>
 
@@ -198,6 +224,16 @@ Under a signed engagement letter that excludes any audit or verification, a CPA 
 
 A CPA's duty to a client is defined by the engagement, and Polar's signed letter limited it to preparing the return from the bookkeeper's trial balance, with no audit or verification. A CPA in a limited engagement must report signs of a problem she actually notices, but nothing in the trial balance or Polar's answers suggested one. The CPA therefore breached no duty, and Polar's negligence claim fails.
 
+```drawing
+id: FIG-REG-00771
+# Two ways the CPA could have been liable, and neither fits
+text: Questions in order. Did the CPA agree to look for theft? If yes: The CPA has to look. Did anything hint at theft? If yes: The CPA has to tell Polar. At the end: No duty was breached.
+fork
+- Did the CPA agree to look for theft? | Yes > The CPA has to look
+- Did anything hint at theft? | Yes > The CPA has to tell Polar
+- (end) No duty was breached
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00085">
@@ -214,6 +250,17 @@ A CPA engaged only to prepare Kodiak Inc.'s return noticed several large checks 
   > Negligence damages are the losses the CPA's breach caused. Thefts that happened before she could have warned Kodiak, including those before the engagement, were not caused by her silence.
 
 A CPA engaged only to prepare a return has no general duty to search for theft, but one who notices signs of a problem during the work must tell the client. The CPA saw large, unexplained checks with no invoices and said nothing, which falls below the standard of a reasonably competent practitioner. Her breach caused the losses that a prompt warning would have prevented, the thefts over the following months, but not the thefts that had already happened.
+
+```drawing
+id: FIG-REG-00772
+# She answers for the thefts after she saw the checks
+text: A timeline. She sees the checks: And says nothing to Kodiak. Six months later: The thefts end. A period: Thefts before: not hers. A period: Thefts after: she is liable.
+timeline 0..10
+- 4 w=420 She sees the checks ;; And says nothing to Kodiak
+- 9.4 w=330 Six months later ;; The thefts end
+- span gray 0.4..4 Thefts before: not hers
+- span green 4..9.4 Thefts after: __she is liable__
+```
 
 </MultipleChoice>
 
@@ -286,6 +333,16 @@ Panda Industries tells its CPA that it will give its tax returns to Polar Bank t
   > The CPA knew the returns would go to Polar Bank to support the loan, so the bank is a foreseen user. The vendor was not a user the CPA knew about.
 
 Under the majority Restatement approach, a CPA is liable for negligence to the client and to the persons or limited group the CPA knew would receive and rely on the work. Panda told the CPA about Polar Bank before the work was done, so the bank can recover, and it would likely recover even under Ultramares, because the CPA knew both the bank's identity and its purpose. The vendor was unknown to the CPA, so it could recover only in a state following the foreseeable users approach, or if the CPA had committed fraud.
+
+```drawing
+id: FIG-REG-00773
+# The vendor can recover under the broadest approach only
+text: A table. Ultramares, Polar Bank: Likely; The vendor: No. The Restatement, as here, Polar Bank: Yes; The vendor: No. Foreseeable users, Polar Bank: Yes; The vendor: Yes.
+table Approach | Polar Bank | The vendor
+- Ultramares | Likely | No
+- The Restatement, as here | __Yes__ | No
+- Foreseeable users | Yes | Yes
+```
 
 </MultipleChoice>
 
@@ -381,6 +438,21 @@ Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be 
 
 Federal law has no general accountant-client privilege. The federally authorized tax practitioner privilege protects tax advice from a CPA or other authorized practitioner to the same extent as if it came from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings in federal court. It does not reach return preparation, criminal cases, or written communications promoting a tax shelter. Only the advice letter, sought in a civil IRS examination, is protected.
 
+```drawing
+id: FIG-REG-00775
+# Two things have to be right: the paper and the case
+text: A table. The IRS, in a civil examination, The advice letter: Protected; The return workpapers: Not protected. Prosecutors, in a criminal case, The advice letter: Not protected; The return workpapers: Not protected. A state, in its own audit, The advice letter: Up to state law; The return workpapers: Up to state law.
+table Who asks for it | The advice letter | The return workpapers
+- The IRS, in a civil examination | __Protected__ | Not protected
+- Prosecutors, in a criminal case | Not protected | Not protected
+- A state, in its own audit | Up to state law | Up to state law
+[phone]
+table Protected from | The letter | Workpapers
+- The IRS, in a civil case | __Yes__ | No
+- Prosecutors | No | No
+- A state | State law | State law
+```
+
 </MultipleChoice>
 
 #### Privilege Through the Client's Attorney {/* #privilege-through-the-clients-attorney */}
@@ -429,6 +501,17 @@ The IRS's Criminal Investigation division is investigating Grizzly Inc. for poss
   > Under a Kovel arrangement, the attorney-client privilege covers confidential communications with an accountant who helps the attorney give legal advice, and that privilege applies in criminal matters.
 
 Federal law has no general accountant-client privilege, and the tax practitioner privilege ends when a matter becomes criminal. The attorney-client privilege, which does apply in criminal matters, can extend to an accountant whom the attorney engages to help the attorney give legal advice. Grizzly's statements to the CPA its attorney engaged are therefore the most likely to be protected. Return preparation workpapers are not privileged, and a state privilege does not apply in a federal case.
+
+```drawing
+id: FIG-REG-00776
+# In a criminal case, the CPA has to work for the attorney
+text: Grizzly: Its attorney: Gives the legal advice; A CPA helping the attorney: Protected; Its own CPA: Not protected.
+tree
+- Grizzly
+  - Its attorney ;; Gives the legal advice
+    - A CPA helping the attorney ;; __Protected__
+  - Its own CPA ;; Not protected
+```
 
 </MultipleChoice>
 
@@ -557,6 +640,15 @@ Kodiak Partners sues its CPA for negligence after the IRS assesses \$60,000 of p
   > This ignores Kodiak's own negligence. Under comparative negligence, the client's share of fault reduces what it recovers.
 
 A client's own fault is a defense to a negligence claim, and its effect depends on the state. Under comparative negligence, followed by most states, the client's recovery is reduced by its share of fault. Kodiak bears 25% of the fault for the \$60,000 loss, so it recovers \$60,000 × 75% = \$45,000. Under contributory negligence, it would recover nothing.
+
+```drawing
+id: FIG-REG-00780
+# Kodiak bears its own quarter of the loss
+text: A bar. The loss of $60,000: $45,000 (the CPA's 75%) and $15,000 (Kodiak's 25%).
+stack max=60000 The loss of $60,000
+- green 45000 __$45,000__ ;; The CPA's 75%
+- (hatch) 15000 $15,000 ;; Kodiak's 25%
+```
 
 </MultipleChoice>
 

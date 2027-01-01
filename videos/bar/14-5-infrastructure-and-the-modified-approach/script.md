@@ -192,4 +192,4 @@ The city met the rules until Year 6, and then it didn't. [w1] So the first five 
 
 ## Where to go next (outro)
 
-As it turns out, neither county was wrong. One of them counts the wear, and the other one pays to stop it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a county's roads and bridges. [next] In the next video, a city's funds start paying each other, and we'll see which of those payments disappear when you look at the whole city. [date] See you there.
+[links] As it turns out, neither county was wrong. One of them counts the wear, and the other one pays to stop it. [next] In the next video, a city's funds start paying each other, and we'll see which of those payments disappear when you look at the whole city. [date] Think it over until then.

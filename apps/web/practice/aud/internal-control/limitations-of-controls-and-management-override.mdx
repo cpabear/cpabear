@@ -27,6 +27,16 @@ Grizzly Industries' monthly review investigates any region whose sales differ fr
 
 Internal control can provide only reasonable assurance, because every system has limitations that no amount of design can remove: faulty judgment, human error, collusion, management override, and cost versus benefit. Faulty judgment covers the decisions people make about how controls are designed and how to respond to what they find, which can be wrong, especially with incomplete information. Grizzly's review was performed exactly as designed, so no one made a slip in carrying it out, no one colluded, and no one bypassed it. The weakness came from the controller's decision to set the threshold at 20%, a judgment about the control's design that turned out to be wrong.
 
+```drawing
+id: FIG-AUD-01683
+# The mistake came before the review began
+text: A timeline. The controller sets 20%: Misjudges normal changes. The analyst reviews: Exactly as designed. The result: $400,000 gets through.
+timeline 0..2 pad=200
+- 0 w=420 The controller sets 20% ;; __=yellow Misjudges normal changes__
+- 1 w=420 The analyst reviews ;; Exactly as designed
+- 2 w=420 The result ;; $400,000 gets through
+```
+
 </MultipleChoice>
 
 ## Effect on the Risk of Material Misstatement {/* #effect-on-the-risk-of-material-misstatement */}
@@ -47,6 +57,18 @@ At Polar Inc., the cashier who deposits customer checks also posts the receipts 
   > An independent comparison of the checks received with the checks deposited is a compensating control. It makes it hard for the cashier to take receipts without being caught, which lowers the risk.
 
 In assessing how a control weakness affects the risk of material misstatement, the auditor considers whether compensating controls exist, how significant the weakness is to the financial statements, how likely it is to lead to a misstatement, and whether it creates an opportunity for fraud. Letting one person both deposit checks and post them to customers' accounts gives that person an opportunity to take receipts and conceal the theft in the subledger. The controller's comparison of the mailroom's independent list of checks with each deposit compensates for the weakness, so the auditor can assess a lower risk than the weakness alone would suggest. Long service is not a control, a large volume of collections makes the weakness more significant, and personal financial pressure adds an incentive to exploit it.
+
+```drawing
+id: FIG-AUD-01684
+# A list made before the cashier touches the checks
+text: A timeline. Mailroom: Lists the checks. Cashier: Deposits them. Cashier: Posts the receipts. Controller: Compares the list with the deposit. A period: One person does both.
+timeline 0..3 pad=150
+- 0 w=300 Mailroom ;; __Lists the checks__
+- 1 w=300 Cashier ;; Deposits them
+- 2 w=300 Cashier ;; Posts the receipts
+- 3 w=330 Controller ;; Compares the list with the deposit
+- span gray 1..2 One person does both
+```
 
 </MultipleChoice>
 
@@ -69,6 +91,17 @@ Kodiak Corp.'s policy requires two officers to approve every wire transfer over 
 
 Management override is different from a control deficiency. A deficiency means a control is poorly designed or not operating: a step that was never put in place, approvals given without review, or incompatible duties held by one person. Override means the control works for everyone else and management deliberately goes around it. Kodiak's two-officer approval operates for the other wires, and the CFO bypassed it for one with no explanation. Because management sits above the control system, the system cannot prevent override, which is why the auditor treats it as a risk of material misstatement due to fraud on every audit.
 
+```drawing
+id: FIG-AUD-01685
+# Going around a control that works is not a deficiency
+text: Questions in order. Was the second approval set up? If no: Deficiency. Are payee setup and payment kept apart? If no: Deficiency. Do the officers read the invoices? If no: Deficiency. At the end: Skipping it for one wire is override.
+fork
+- Was the second approval set up? | No > Deficiency
+- Are payee setup and payment kept apart? | No > Deficiency
+- Do the officers read the invoices? | No > Deficiency
+- (end) Skipping it for one wire is override
+```
+
 </MultipleChoice>
 
 ## Override Versus Management Intervention {/* #override-versus-management-intervention */}
@@ -89,6 +122,17 @@ Panda Industries requires credit approval before any shipment to a new customer.
   > A departure aimed at a reported result is the illegitimate purpose that defines override, not intervention.
 
 COSO distinguishes management override, the overruling of prescribed policies or procedures for an illegitimate purpose, from management intervention, a departure for a legitimate purpose, often to handle a nonrecurring or nonstandard transaction that routine controls were not built for. The purpose separates them, and the way the departure is handled usually reveals it. Intervention is done in the open: the reason is documented, the action is approved by someone with the authority to approve it, and the people who should know are told. Override is usually concealed, comes with little or no explanation, often falls near the end of a period, and is aimed at a reported result or a personal benefit. Prompt payment by the hospital says nothing about the purpose.
+
+```drawing
+id: FIG-AUD-01686
+# What makes the same shipment an intervention
+text: Questions in order. Is it for a legitimate purpose? (A hospital's emergency). If no: Override. Is the reason written down? If no: A sign of override. Do the right people know? If no: A sign of override. At the end: Intervention.
+fork
+- Is it for a legitimate purpose? ;; A hospital's emergency | No > Override
+- Is the reason written down? | No > A sign of override
+- Do the right people know? | No > A sign of override
+- (end) Intervention
+```
 
 </MultipleChoice>
 
@@ -131,6 +175,17 @@ Ignore income taxes. By what amount do the entries overstate Bear's Year 2 preta
 
 Management may record unsupported journal entries near the end of a period to inflate revenue, capitalize costs that should be expenses, or understate liabilities. Bear's first entry records sales of goods not shipped until Year 3, overstating Year 2 revenue by \$250,000; no cost of goods sold was recorded, so pretax income is overstated by the full \$250,000. The second entry removes the accrual for wages employees earned in December, understating liabilities and Year 2 wages expense by \$120,000. The third moves debt due in Year 3 out of current liabilities, which misstates the balance sheet but not income. Year 2 pretax income is overstated by \$250,000 + \$120,000 = \$370,000. All three entries carry the marks of override: made at year-end, at the CFO's direction, with no explanation.
 
+```drawing
+id: FIG-AUD-01687
+# Two entries raise income, and one only hides a debt
+text: Bars to compare. Pretax income: $370,000 too high: $250,000 (sales shipped in Year 3) and $120,000 (December's wages). Balance sheet only: $200,000 (debt moved out of current liabilities).
+stack max=370000 Pretax income: $370,000 too high
+- green 250000 $250,000 ;; Sales shipped in Year 3
+- green 120000 $120,000 ;; December's wages
+stack max=370000 Balance sheet only
+- (hatch) 200000 $200,000 ;; Debt moved out of current liabilities
+```
+
 </MultipleChoice>
 
 ## Other Override Techniques {/* #other-override-techniques */}
@@ -151,6 +206,18 @@ To meet a Year 2 profit target, Grizzly Industries' CFO may have had invoices fo
   > Payments made after year-end lead to invoices for goods and services received before it. Any for December work that were recorded as Year 3 expenses are liabilities that belonged in Year 2.
 
 Delaying the recognition of transactions, such as holding December vendor invoices until January, is one of the override techniques AU-C 240 describes. It understates Year 2 expenses and liabilities and overstates Year 2 income; the error reverses in Year 3, but each year's statements are misstated. Timing manipulation is tested through cutoff procedures aimed at the technique. For delayed expenses, the auditor examines payments made after year-end, and the invoices supporting them, for liabilities that belonged in the old year. Because Grizzly pays most vendors within 30 days, January's payments will lead to most of any December invoices that were held.
+
+```drawing
+id: FIG-AUD-01688
+# January's payment leads back to December
+text: A timeline across two years. The repairs are done in December, Year 2. Their invoice is held and recorded in January, Year 3, and it is paid in January, which is where the auditor starts.
+timeline -2..2 pad=0
+- year gray -2..0 Year 2
+- year gray 0..2 Year 3
+- -1 w=300 December ;; Repairs done
+- 1 w=420 January ;; __Paid: start here__
+- span green -1..1 The invoice, held until January
+```
 
 </MultipleChoice>
 
@@ -173,6 +240,23 @@ For four years, Bear Co.'s auditor has selected journal entries for testing by t
 
 Journal entry testing works best when management cannot predict it. The auditor selects entries and other adjustments made at the end of the reporting period, considers the need to test entries made throughout the period, and looks for the characteristics associated with fraudulent entries, such as entries to unusual or seldom-used accounts. When the same criteria are used year after year, management can learn them and keep an inappropriate entry just outside them. Varying the criteria, or adding tests management would not expect, incorporates unpredictability into the audit. More entries under the same criteria, advance notice, or a confirmation from the controller does none of that.
 
+```drawing
+id: FIG-AUD-01689
+# The controller knows where the auditor does not look
+text: The year's entries by date and amount. The two familiar criteria cover entries over $500,000 all year and every entry in the last three days. A midyear entry to a seldom-used account, for less than $500,000, lies outside both.
+chart h=480 x=0..12 y=0..1000000:500000 $ xt="0 January 1, 12 December 31" right=150
+- area gray 0,500000 12,500000 12,1000000 0,1000000 at=0.4,710000 ;; Always selected: over $500,000
+- area gray 11.6,0 12,0 12,500000 11.6,500000 at=7.9,330000 ;; And the last three days
+- dot green 5,140000 at=5.3,105000 ;; Midyear, seldom-used account
+[phone]
+svg h=560 w=760
+<rect x="0" y="0" width="760" height="210" fill="var(--track)" /><rect x="670" y="210" width="90" height="290" fill="var(--track)" />
+<text x="30" y="116">Always selected: over $500,000</text>
+<text x="640" y="272" text-anchor="end">And the last three days</text>
+<circle cx="330" cy="390" r="14" fill="var(--green)" /><text x="330" y="450" text-anchor="middle">Midyear, seldom-used account</text>
+<path d="M0 500H760" stroke="var(--line)" stroke-width="3" /><text class="ax" x="0" y="546">January 1</text><text class="ax" x="760" y="546" text-anchor="end">December 31</text>
+```
+
 </MultipleChoice>
 
 ## Finding Every Entry and Adjustment {/* #finding-every-entry-and-adjustment */}
@@ -193,6 +277,18 @@ Polar Inc.'s accounts receivable rose from \$1,200,000 to \$1,860,000 in the tri
   > This is the balance the listing rolls the account forward to, not its difference from the trial balance.
 
 Journal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from, and the listing is information produced by the entity, so the auditor obtains evidence that it is complete. In a roll-forward, the auditor starts with each account's opening balance, adds the activity in the listing, and agrees the result to the closing balance in the trial balance. Here, \$1,200,000 + \$8,400,000 - \$8,100,000 = \$1,500,000, while the trial balance shows \$1,860,000, a difference of \$360,000. Net debits of that amount are missing from the listing, or the listing contains credits that never posted. The auditor obtains the missing entries and adds them to the population before running its selection criteria.
+
+```drawing
+id: FIG-AUD-01690
+# The listing explains only part of the balance
+text: Bars to compare. The trial balance: $1,860,000. What the listing explains: $1,200,000 (opening), $300,000 (net debits) and $360,000 (missing).
+stack max=1860000 The trial balance
+- gray 1860000 $1,860,000
+stack max=1860000 What the listing explains
+- gray 1200000 $1,200,000 ;; Opening
+- green 300000 $300,000 ;; Net debits
+- (hatch) 360000 __=yellow $360,000__ ;; Missing
+```
 
 </MultipleChoice>
 
@@ -223,6 +319,29 @@ Which estimate's review most likely indicates management bias?
   > The Year 3 difference is the largest, but it is a single difference. An estimate can turn out differently without having been wrong, as when a case is lost unexpectedly; the review looks for a pattern.
 
 AU-C 240 requires a retrospective review that compares the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out. An estimate made with the information available at the time can turn out differently without having been wrong, so a single difference, however large, does not by itself show bias. What the review looks for is a pattern. Kodiak's warranty liability fell short every year, by 17% to 21%, always toward a lower liability and higher income, which suggests that management may be shading its current warranty estimate as well. The auditor responds with more skepticism and more persuasive evidence about the Year 4 warranty liability.
+
+```drawing
+id: FIG-AUD-01691
+# Only the warranty liability misses the same way every year
+text: How far actual outcomes exceeded three of the estimates in Years 1 to 3. The allowance and the obsolescence reserve move above and below zero. The warranty liability is 17%, 21%, and 19% too low. The litigation accrual was right twice and then 150% too low once.
+chart h=520 x=1..3 y=-10..30:10 % xt="1 Year 1, 2 Year 2, 3 Year 3" left=150 right=130
+- hline dark 0
+- line gray 1,6 2,-4 3,3
+- line gray 1,-5 2,2 3,-3
+- line green 1,17 2,21 3,19
+- note 1.1,24.2 ;; Warranty liability: always short
+- note 2.05,12.8 ;; Allowance and obsolescence: both ways
+small Outcomes over estimates. Not shown: litigation, 150% over once.
+[phone]
+chart h=560 x=1..3 y=-10..30:10 % xt="1 Year 1, 2 Year 2, 3 Year 3" left=140 right=70
+- hline dark 0
+- line gray 1,6 2,-4 3,3
+- line gray 1,-5 2,2 3,-3
+- line green 1,17 2,21 3,19
+- note 1.05,24.4 ;; Warranty: always short
+- note 1.35,12.8 ;; The other two: both ways
+small Outcomes over estimates. Not shown: litigation, 150% over once.
+```
 
 </MultipleChoice>
 

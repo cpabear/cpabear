@@ -204,4 +204,4 @@ answers
 
 ## Where to go next (outro)
 
-So with any payment that crosses a border, find the one fact that counts, and don't let the other country in the story distract you. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we go the other way. Koala wants to open some shops in Japan, and it has to choose between a branch and a separate company. [date] See you there.
+[links] So with any payment that crosses a border, find the one fact that counts, and don't let the other country in the story distract you. [next] In the next video, we go the other way. Koala wants to open some shops in Japan, and it has to choose between a branch and a separate company.

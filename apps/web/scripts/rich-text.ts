@@ -2,6 +2,7 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import remarkParse from "remark-parse";
 import { unified } from "unified";
+import { readBreakdown } from "@cpabear/core/breakdown";
 import { parseJournalEntry } from "@cpabear/core/journal";
 import { parseMath } from "@cpabear/core/math";
 import type { Align, Block, Inline, RichText } from "@cpabear/core/rich-text";
@@ -91,6 +92,10 @@ function block(node: Node): Block {
       if (node.lang === "journal") {
         if (parseJournalEntry(code).entries.length === 0) throw new Error("an empty journal entry");
         return { kind: "journal", code };
+      }
+      if (node.lang === "breakdown") {
+        readBreakdown(code);
+        return { kind: "breakdown", code };
       }
       // No card or question has a financial statement yet.
       if (node.lang === "statement") return fail({ type: "statement" });

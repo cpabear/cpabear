@@ -183,4 +183,4 @@ Start with what came in. [q1] $40,000 of interest, [q2] and $10,000 of dividends
 
 ## Where to go next (outro)
 
-So when you see a trust's receipts, ask which column you're in. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a trust that owns a rental. [next] In the next video, we'll work a whole simulation. There are two people to pay, and more money goes out than there is DNI. So who gets taxed? [date] See you there.
+[links] So when you see a trust's receipts, ask which column you're in. [next] In the next video, we'll work a whole simulation. There are two people to pay, and more money goes out than there is DNI. So who gets taxed?

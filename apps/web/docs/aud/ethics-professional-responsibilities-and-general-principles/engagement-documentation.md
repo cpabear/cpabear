@@ -160,6 +160,16 @@ In auditing Ursa Security's allowance for credit losses, a significant risk, the
 
 Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. Ursa's allowance involves a significant risk and led to an audit adjustment. For such a matter, the file documents the basis for the conclusion, the alternatives considered (here, the alternative loss-rate scenarios), and any consultation with others (the credit risk specialists).
 
+```drawing
+id: FIG-AUD-01599
+# A conclusion is only the first line of the record
+text: Ursa's workpaper on the allowance for credit losses, a significant risk. Under the conclusion and its basis, that the allowance goes up, it also gives the alternatives considered, which are other loss-rate scenarios, and who was consulted, the credit risk specialists.
+doc Allowance for credit losses ;; Ursa Security, a significant risk
+- Conclusion, and its basis | The allowance goes up
+- Alternatives considered | __Other loss-rate scenarios__
+- Who was consulted | __Credit risk specialists__
+```
+
 </MultipleChoice>
 
 ### Current File and Permanent File {/* #current-file-and-permanent-file */}
@@ -285,6 +295,18 @@ The auditor's report on Honey Entertainment, a nonissuer, is dated March 2, Year
 
 The documentation completion date for an audit of a nonissuer is no later than 60 days after the report release date, which is the date the auditor grants the entity permission to use the report. Here that is March 9, not the report date (March 2) or the date Honey Entertainment sent the statements to its lenders (March 20). Sixty days after March 9, Year 2, is May 8, Year 2. For an issuer audit, the PCAOB would allow only 14 days.
 
+```drawing
+id: FIG-AUD-01600
+# The 60 days start when Honey may use the report
+text: A timeline. March 2: Report date. March 9: Permission. March 20: Sent to lenders. May 8: File complete. A period: 60 days.
+timeline -11..67 pad=0
+- -7 ^ w=300 March 2 ;; Report date
+- 0 w=300 March 9 ;; Permission
+- 12.5 ^ w=300 March 20 ;; Sent to lenders
+- 60 w=300 __May 8__ ;; File complete
+- span green 0..60 60 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00123">
@@ -301,6 +323,18 @@ The auditor of Polar Inc., an issuer, dated its report March 3, Year 2, gave Pol
   > This counts from the date the firm finished assembling the file. The retention period runs from the report release date.
 
 For an issuer audit, PCAOB auditing standards require the firm to retain audit documentation for at least seven years from the report release date, which is the date the auditor grants the client permission to use the report. Polar's report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file itself had to be complete within 14 days of release, by March 24, Year 2, a deadline the firm met. A nonissuer's file would be kept for at least five years.
+
+```drawing
+id: FIG-AUD-01601
+# An issuer's file is kept two years longer
+text: A timeline. March 10, Year 2: Release. March 10, Year 7: Too early for Polar. March 10, Year 9: The first day it may go. A period: Issuer: 7 years. A period: Nonissuer: 5 years.
+timeline 1.6..9.9 pad=0
+- 2.2 w=340 March 10, Year 2 ;; Release
+- 7.2 w=380 March 10, Year 7 ;; Too early for Polar
+- 9.2 w=340 __March 10, Year 9__ ;; The first day it may go
+- span green 2.2..9.2 Issuer: 7 years
+- span gray row=2 2.2..7.2 Nonissuer: 5 years
+```
 
 </MultipleChoice>
 
@@ -342,6 +376,19 @@ For Polar Inc., a nonissuer, fieldwork ends on February 18, Year 2, the partner 
   > This is the report release date, when the firm grants permission to use the report. The report may be dated earlier, and the release date starts the 60-day assembly period.
 
 AICPA auditing standards require the report to be dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the audit documentation has been reviewed, that all the statements, including the related notes, have been prepared, and that management has asserted its responsibility for them. The last of these conditions was met on February 26, Year 2, so that is the earliest report date. The report release date of March 3, Year 2, starts the documentation completion period, which for a nonissuer ends 60 days later, on May 2, Year 2.
+
+```drawing
+id: FIG-AUD-01602
+# The last condition to be met sets the earliest date
+text: A timeline. February 18: Evidence. February 24: File reviewed. February 26: Notes done, statements accepted. March 3: Release. A period: Too early for a date. A period: The report may be dated.
+timeline -2..15 pad=0
+- 0 w=300 February 18 ;; Evidence
+- 6 ^ w=340 February 24 ;; File reviewed
+- 8 w=480 __February 26__ ;; Notes done, statements accepted
+- 13 w=300 March 3 ;; Release
+- span gray -2..8 Too early for a date
+- span green 8..15 The report may be dated
+```
 
 </MultipleChoice>
 
@@ -444,6 +491,21 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Panda Industries, a non
 
 AICPA and PCAOB auditing standards share the experienced auditor test and most of the content requirements: the identifying characteristics of the items tested, who performed and reviewed the work and when, and how information inconsistent with a final conclusion on a significant matter was addressed. The PCAOB adds an engagement completion document that identifies all significant findings or issues, a 14-day documentation completion date and 7-year retention, a presumption that undocumented work was not performed, and requirements for documenting the work of other auditors.
 
+```drawing
+id: FIG-AUD-01603
+# What the PCAOB adds for Polar
+text: A table. List of significant findings, Panda, a nonissuer: In the file; Polar, an issuer: In a completion document. File complete, Panda, a nonissuer: Within 60 days; Polar, an issuer: Within 14 days. File kept, Panda, a nonissuer: 5 years; Polar, an issuer: 7 years.
+table | Panda, a nonissuer | Polar, an issuer
+- List of significant findings | In the file | __In a completion document__
+- File complete | Within 60 days | Within 14 days
+- File kept | 5 years | 7 years
+[phone]
+table | Panda | Polar
+- Completion document | No | __Yes__
+- File complete | 60 days | 14 days
+- File kept | 5 years | 7 years
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00128">
@@ -460,6 +522,16 @@ A PCAOB inspector finds no documentation that the auditor of Grizzly Industries,
   > The presumption that undocumented work was not done can be overcome, but only with persuasive other evidence.
 
 PCAOB auditing standards presume that work the documentation does not show was not performed. To overcome the presumption, the auditor must demonstrate with persuasive other evidence that the procedures were performed, the evidence was obtained, and appropriate conclusions were reached. The senior's recollection is an oral explanation, which on its own is not persuasive other evidence, and any memo added now must carry its actual date and the reason it was added.
+
+```drawing
+id: FIG-AUD-01604
+# A memory alone does not bring a test back
+text: Questions in order. Does the file show the test? If yes: It was done. Is there persuasive other evidence? (The senior only remembers it). If no: Presumed not done. At the end: The firm can show that it was done.
+fork
+- Does the file show the test? | Yes > It was done
+- Is there persuasive other evidence? ;; The senior only remembers it | No > __Presumed not done__
+- (end) The firm can show that it was done
+```
 
 </MultipleChoice>
 
@@ -513,6 +585,17 @@ A workpaper for Panda Industries' payroll test lists the employee number and pay
 
 For the audit procedures performed, AICPA auditing standards require the auditor to record the identifying characteristics of the specific items tested, who performed the work and the date it was completed, who reviewed the work and the date and extent of the review, and the conclusions reached. Panda's workpaper has everything except the record of the senior's review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively.
 
+```drawing
+id: FIG-AUD-01605
+# One line of the workpaper is still blank
+text: The workpaper of Panda's payroll test has the 25 employee numbers and pay dates, the preparer's initials and date, and the conclusion. The line for who reviewed it, when, and how much is missing.
+doc Payroll test ;; Panda Industries
+- Items | 25 employee numbers, with pay dates
+- Prepared by | Initials and date
+- Conclusion | Written
+- Reviewed by, when, how much | __Missing__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00131">
@@ -546,6 +629,19 @@ The auditor of Grizzly Industries, an issuer, releases its report on March 2, Ye
   > March 12 falls within the 14-day assembly period for an issuer. April 10 is after the documentation completion date, when nothing may be deleted or discarded.
 
 For an issuer, PCAOB auditing standards require the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The remaining draft therefore stays in the file.
+
+```drawing
+id: FIG-AUD-01606
+# The same kind of draft, before and after the lock
+text: A timeline. March 2: Release. March 12: A draft goes. March 16: Day 14. April 10: A draft stays. A period: Drafts may go. A period: Nothing may go, and additions are marked.
+timeline -3..46 pad=0
+- 0 w=260 March 2 ;; Release
+- 9 ^ w=340 March 12 ;; A draft goes
+- 14 w=280 __March 16__ ;; Day 14
+- 39 w=340 April 10 ;; A draft stays
+- span green 0..14 Drafts may go
+- span gray 14..46 Nothing may go, and additions are marked
+```
 
 </MultipleChoice>
 

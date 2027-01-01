@@ -345,4 +345,4 @@ Here it is [ti1] on one screen. [r1] Always tax the ongoing core first, [r1b] [z
 
 ## Where to go next (outro)
 
-Ask which line caused the tax, and never trace a rate hike back to OCI, and this topic stays clean. [links] The full chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, we'll schedule deferred taxes over three years when different enacted rates apply to each future year. [date] See you there.
+[links] Ask which line caused the tax, and never trace a rate hike back to OCI, and this topic stays clean. [next] In the next video, we'll schedule deferred taxes over three years when different enacted rates apply to each future year. [date] Try explaining today's idea to somebody before then.

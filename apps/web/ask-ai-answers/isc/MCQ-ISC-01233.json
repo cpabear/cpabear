@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01233",
+  "hash": "bdafa56f17c6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The result answers what the query asked, right or wrong, because running without an error shows only that the query was well formed.\n\n**It includes every payment that was made in Year 2.** This assumes that a database warns you about missing rows. It does not. If the date test stops at December 30, the payments of December 31 are left out, and the result looks the same as a full one.\n\n**It answers what the query asked, right or wrong.** This is the answer. The table and the columns exist and the clauses are in order, so the database carried out the instruction. Whether it was the right instruction is for a person to judge.\n\n**It holds only payments that were made in Year 2.** This is the opposite mistake. A test with the wrong date, or no date test at all, lets payments of other years in, again with no error.\n\n**It agrees with the payments in the general ledger.** The query read one table and compared it with nothing. Agreement with the ledger has to be tested, by adding up the payments and setting the total beside the ledger's.\n\nThe number 1,140 sounds exact, and it says nothing by itself. It becomes useful once there is something to hold it against, such as the number of payments that the system says it made in Year 2.",
+      "followups": [
+        "How should the date test for Year 2 be written?",
+        "What would I compare the 1,140 rows with?",
+        "Who should review a query before it is used?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"it ran without an error\" proves.\n\nBefore a database runs a query, it checks the grammar and the names: are the clauses in order, and do the table and the columns exist? If so, it does what the query says. The result is the exact answer to **the question as written**.\n\nA data set for an audit has to pass a different test. It should be:\n\n- **Relevant:** every row belongs, which here means that every payment was made in Year 2.\n- **Complete:** every row that belongs is there, which here means that no Year 2 payment is missing.\n\nThe database checks neither, because it does not know the purpose. A query with the wrong dates is as good to it as one with the right dates.\n\nSo a person makes the second check. Read each clause against the purpose: is this the right table, and do the tests keep what they should and nothing else, down to the first and last day? Then compare the result with the source: does the number of rows, and the total, agree with an independent figure?\n\nThe analyst has 1,140 rows and no error. That is where the review starts, not where it ends. See [Errors and Wrong Answers](/textbook/isc/data-management/sql-queries#errors-and-wrong-answers).",
+      "followups": [
+        "Can a data set be relevant and not complete?",
+        "What is a control total?",
+        "Why are the first and last day of a period easy to get wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01233.mcq-explain-choices": 1,
+    "MCQ-ISC-01233.mcq-concept": 1
+  }
+}

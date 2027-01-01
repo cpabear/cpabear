@@ -92,6 +92,17 @@ Panda Records has a board of directors with an audit committee and an internal a
 
 Internal control is effected by the board, management, and other personnel, each in a different role. Management, led by the CEO, designs, implements, and maintains it; the board and its audit committee oversee it; internal auditors evaluate it; and other personnel carry out controls in their daily work. Outside parties, including the external auditor, are not part of the system.
 
+```drawing
+id: FIG-AUD-01498
+# Everyone inside has a part, and the CPA firm is outside
+text: The board and its audit committee: Oversee: Management, led by the CEO: Designs, implements, and maintains; Internal audit: Evaluates; Other personnel: Carry it out.
+tree
+- The board and its audit committee ;; Oversee
+  - __Management, led by the CEO__ ;; Designs, implements, and maintains
+    - Internal audit ;; Evaluates
+    - Other personnel ;; Carry it out
+```
+
 </MultipleChoice>
 
 ---
@@ -153,6 +164,17 @@ Management of Grizzly Industries concludes that all five COSO components and all
   > Points of focus are guidance that helps management judge whether a principle is present and functioning. Management may decide that some do not suit its entity.
 
 The COSO framework has three layers: 5 components, 17 principles, and points of focus. Effective internal control requires each component and each relevant principle to be present and functioning, and the components to operate together. Points of focus are characteristics that help management make that judgment; they are not a checklist, and management may conclude that some do not apply to its entity.
+
+```drawing
+id: FIG-AUD-01499
+# No question asks about the points of focus
+text: Questions in order. Are all five components in place and working? If no: Not effective. Is every relevant principle, too? If no: Not effective. Do the five work together? If no: Not effective. At the end: Effective, without those two.
+fork
+- Are all five components in place and working? | No > Not effective
+- Is every relevant principle, too? | No > Not effective
+- Do the five work together? | No > Not effective
+- (end) Effective, without those two
+```
 
 </MultipleChoice>
 
@@ -381,6 +403,21 @@ Honey Entertainment's cashiers handle large amounts of cash at its box offices. 
 
 After analyzing a risk's likelihood and impact, management chooses a response: accept it, avoid it by exiting the activity, reduce it through actions such as control activities, or share it with another party. A fidelity bond leaves the chance of a theft unchanged but moves part of the loss to the insurer, so COSO classifies it as sharing. Honey might pair it with a reduce response, such as surprise cash counts, for the part of the risk it keeps.
 
+```drawing
+id: FIG-AUD-01500
+# The bond moves the loss and leaves the theft as likely
+text: A table. Accept, Chance of a theft: The same; Honey's share of the loss: All of it. Reduce: cash counts, Chance of a theft: Lower; Honey's share of the loss: All of it. Share: fidelity bond, Chance of a theft: The same; Honey's share of the loss: Only a part.
+table Response | Chance of a theft | Honey's share of the loss
+- Accept | The same | All of it
+- Reduce: cash counts | __Lower__ | All of it
+- Share: fidelity bond | The same | __Only a part__
+[phone]
+table Response | Chance | Honey's loss
+- Accept | The same | All of it
+- Reduce: cash counts | __Lower__ | All of it
+- Share: the bond | The same | __A part__
+```
+
 </MultipleChoice>
 
 ---
@@ -605,6 +642,16 @@ Each year, Panda Records' internal audit department, which performs none of the 
 
 Monitoring activities determine whether each component of internal control, and the principles within it, is present and functioning. COSO distinguishes ongoing evaluations, built into business processes and performed as the work is done, from separate evaluations performed periodically by people outside the process, such as internal audit. Communicating the deficiencies found to those responsible for corrective action, including senior management and the board, is Principle 17.
 
+```drawing
+id: FIG-AUD-01501
+# A separate evaluation stands apart from the daily work
+text: A timeline. Internal audit's test: A separate evaluation. A period: Ongoing evaluations are part of the daily work.
+timeline 0..12 pad=0
+- year gray 0..12 One year of payroll
+- 8 w=420 Internal audit's test ;; __A separate evaluation__
+- span gray 0..12 Ongoing evaluations are part of the daily work
+```
+
 </MultipleChoice>
 
 ### Adjusting Monitoring to Risk {/* #adjusting-monitoring-to-risk */}
@@ -762,6 +809,21 @@ At Honey Entertainment, the payroll clerk adds new employees to the payroll mast
   > A required vacation can bring a scheme to light while someone else does the work, but the rest of the year the clerk can still authorize, record, and collect pay for a fictitious employee.
 
 Segregation of duties separates authorization, recordkeeping, and custody. Honey's clerk performs all three for payroll: adding employees with no one's approval (in effect, authorizing them), entering hours (recordkeeping), and handing out paychecks (custody). Having human resources, which is independent of payroll, approve every addition to the master file removes the clerk's ability to create a fictitious employee. Having someone other than the clerk hand out paychecks would also help, by separating custody.
+
+```drawing
+id: FIG-AUD-01502
+# One approval takes the invented employee away
+text: A table. Approves new employees, Now: Nobody; With the change: Human resources. Adds them, enters hours, Now: The clerk; With the change: The clerk. Hands out paychecks, Now: The clerk; With the change: The clerk, or better, someone else.
+table Job | Now | With the change
+- Approves new employees | Nobody | __Human resources__
+- Adds them, enters hours | The clerk | The clerk
+- Hands out paychecks | The clerk | The clerk, or better, someone else
+[phone]
+table Job | Now | After
+- Approves new employees | Nobody | __Human resources__
+- Enters hours | The clerk | The clerk
+- Hands out checks | The clerk | Better, someone else
+```
 
 </MultipleChoice>
 

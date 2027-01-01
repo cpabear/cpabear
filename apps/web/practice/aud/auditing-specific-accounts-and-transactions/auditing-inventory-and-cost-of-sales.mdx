@@ -48,6 +48,17 @@ Kodiak Partners wants to count its material inventory on October 31, two months 
 
 A count before year-end saves time, but it is only as good as the records that carry it to year-end. It suits an entity whose controls over receiving, shipping, and the perpetual records are effective, with a short gap between the count and the balance sheet date; the weaker those controls and the longer the gap, the more the auditor wants the count at or near year-end. A material difference between Kodiak's perpetual records and last year's count shows that the records have not been reliable, so a rollforward from October 31 would rest on records the auditor cannot trust. Prenumbered documents and good count instructions are strengths, and the warehouse's location does not affect the rollforward. Whenever the count is early, the auditor still obtains evidence that the changes between the count date and year-end were properly recorded.
 
+```drawing
+id: FIG-AUD-01275
+# For two months, Kodiak's records have to carry the count
+text: A timeline. Last year's count: The records were wrong. October 31: New count. December 31: Year-end. A period: The same records.
+timeline 0..12 pad=60
+- 0 w=420 Last year's count ;; __=yellow The records were wrong__
+- 8 w=300 October 31 ;; New count
+- 12 w=300 December 31 ;; Year-end
+- span green 8..12 The same records
+```
+
 </MultipleChoice>
 
 ## Inventory Held by Others {/* #inventory-held-by-others */}
@@ -98,6 +109,24 @@ What total write-down should the auditor expect Polar to record at December 31, 
 
 Net realizable value is the selling price less the costs to complete and sell, and January sales made before the report date are direct evidence of it. Item by item: Alpine's is \$52,000 - \$4,000 = \$48,000, above its \$40,000 cost, so it needs no write-down; Birch's is \$31,000 - \$3,000 = \$28,000, \$2,000 below cost; and Cedar's is \$20,000 - \$1,000 = \$19,000, \$6,000 below cost. The write-down is \$2,000 + \$6,000 = \$8,000. Because Polar applies the rule item by item, Alpine's excess cannot offset the others. The normal profit margin is not used: it matters only under the lower of cost or market rule, for entities using LIFO or the retail method.
 
+```drawing
+id: FIG-AUD-01276
+# Alpine's extra value does not help the other two
+text: Columns. Alpine: $40,000 (Cost), $48,000 (Net realizable value). Birch: $30,000 (Cost), $28,000 (Net realizable value). Cedar: $25,000 (Cost), $19,000 (Net realizable value).
+columns h=360 $
+- (legend) gray Cost
+- (legend) green Net realizable value
+- Alpine | 40000 | 48000
+- Birch | 30000 | 28000
+- Cedar | 25000 | 19000
+[phone]
+table | Cost | NRV | Loss
+- Alpine | $40,000 | $48,000 | $0
+- Birch | 30,000 | 28,000 | 2,000
+- Cedar | 25,000 | 19,000 | 6,000
+- (total) Total | | | $8,000
+```
+
 </MultipleChoice>
 
 ## Fixed Overhead and Abnormal Capacity {/* #fixed-overhead-and-abnormal-capacity */}
@@ -118,6 +147,18 @@ Panda Industries' fixed production overhead is \$1,800,000, and its normal capac
   > This uses the normal-capacity rate of \$12 a unit. Applied to 200,000 units, that rate would assign \$2,400,000, more than the \$1,800,000 incurred, and carry inventory above actual cost.
 
 Fixed production overhead is allocated on the basis of normal capacity, but when production is abnormally high, the rate per unit falls so that inventory is not carried above actual cost. Panda's normal-capacity rate is \$1,800,000 ÷ 150,000 = \$12, but at 200,000 units that rate would assign \$2,400,000, more than the overhead incurred. So the rate is \$1,800,000 ÷ 200,000 = \$9 a unit, each unit costs \$25 + \$9 = \$34, and ending inventory is 40,000 × \$34 = \$1,360,000. The auditor tests this by comparing the year's production with normal capacity and recalculating the overhead rate.
+
+```drawing
+id: FIG-AUD-01277
+# The normal rate would assign overhead that was never spent
+text: Bars to compare. 200,000 units at the normal $12: $2,400,000: $1,800,000 (incurred) and $600,000 (never spent). 200,000 units at $9: $1,800,000 (all that was incurred). Each unit costs $25 plus $9, or $34.
+stack max=2400000 200,000 units at the normal $12: $2,400,000
+- gray 1800000 $1,800,000 ;; Incurred
+- (hatch) 600000 $600,000 ;; Never spent
+stack max=2400000 200,000 units at $9
+- green 1800000 $1,800,000 ;; All that was incurred
+small Each unit costs $25 plus $9, or $34.
+```
 
 </MultipleChoice>
 
@@ -148,6 +189,21 @@ What amount should the auditor propose adding to Bear's December 31, Year 1, inv
 
 Title, not location or the date a transaction was recorded, decides what belongs in inventory. Goods bought FOB shipping point belong to the buyer once shipped, so the \$18,000 shipped on December 29 is Bear's inventory. The auditor proposes adding it, and moving the purchase and payable recorded in January into Year 1. Goods bought FOB destination remain the seller's until they arrive, so the \$12,000 is properly excluded; the error there is the payable recorded in December, which overstates accounts payable and purchases. Goods sold FOB shipping point leave the seller's inventory when shipped, so the \$9,000 is properly excluded; the error there is the sale recorded in January, which understates Year 1 revenue and receivables. Each inventory cutoff error has a partner in payables or revenue.
 
+```drawing
+id: FIG-AUD-01278
+# Three trucks on the road, and only one with Bear's goods
+text: A table. $18,000 purchase, Owner on December 31: Bear; What is wrong: Inventory and payable left out. $12,000 purchase, Owner on December 31: The supplier; What is wrong: Payable recorded too early. $9,000 sale, Owner on December 31: The customer; What is wrong: Sale recorded too late.
+table On the road | Owner on December 31 | What is wrong
+- $18,000 purchase | __Bear__ | Inventory and payable left out
+- $12,000 purchase | The supplier | Payable recorded too early
+- $9,000 sale | The customer | Sale recorded too late
+[phone]
+table On the road | Owner | What is wrong
+- $18,000 purchase | __Bear__ | Not in inventory
+- $12,000 purchase | Supplier | Payable too early
+- $9,000 sale | Customer | Sale too late
+```
+
 </MultipleChoice>
 
 ## Cost of Sales {/* #cost-of-sales */}
@@ -169,6 +225,18 @@ Kodiak Partners' gross margin has long been 30%, and its prices, product mix, an
 
 Cost of sales equals beginning inventory plus purchases minus ending inventory, so every dollar of overstated ending inventory is a dollar of understated cost of sales. With prices, mix, and suppliers unchanged, the auditor expects the usual 30% margin, or cost of sales of 70% × \$5,000,000 = \$3,500,000. That implies ending inventory of \$600,000 + \$3,600,000 - \$3,500,000 = \$700,000. Kodiak reports \$950,000, so ending inventory appears overstated by \$250,000, the same as the 5-point margin difference on \$5,000,000 of sales. The auditor would follow up with tests of the count, the pricing, and cutoff.
 
+```drawing
+id: FIG-AUD-01279
+# Extra inventory hides $250,000 of cost of sales
+text: Bars to compare. Goods available, as Kodiak splits them: $3,250,000 (cost of sales) and $950,000 (ending inventory). At the usual 30% margin: $3,500,000 (cost of sales) and $700,000 (ending inventory).
+stack max=4200000 Goods available, as Kodiak splits them
+- gray 3250000 $3,250,000 ;; Cost of sales
+- green 950000 $950,000 ;; Ending inventory
+stack max=4200000 At the usual 30% margin
+- gray 3500000 $3,500,000 ;; Cost of sales
+- green 700000 __$700,000__ ;; Ending inventory
+```
+
 </MultipleChoice>
 
 ## Opening Inventory in a First-Year Audit {/* #opening-inventory-in-a-first-year-audit */}
@@ -189,6 +257,25 @@ In a first-year audit of Cub Entertainment, the auditor observes a December 31, 
   > This runs the reconciliation forward instead of back, adding receipts and subtracting shipments: 42,000 + 180,000 - 175,000.
 
 In a first-year audit, the auditor did not observe the count at the beginning of the year, yet opening inventory flows into the current year's cost of sales. With reliable perpetual records, the auditor can reconcile the year-end count back to the opening quantity: units at the start = units at the end + units shipped - units received = 42,000 + 175,000 - 180,000 = 37,000. Cub's records show 40,000, so 3,000 units of the opening balance are unsupported, a possible misstatement of Year 1 cost of sales that the auditor investigates. If the auditor cannot obtain sufficient appropriate evidence about opening inventory, the effect falls on the opinion on results of operations and cash flows, not on financial position.
+
+```drawing
+id: FIG-AUD-01280
+# Going back in time, shipments return and receipts leave
+text: A running total: Count, December 31, 42,000; shipped in Year 1, plus 175,000; received in Year 1, minus 180,000; january 1, 37,000. Units. The records show 40,000 at January 1, so 3,000 have no support.
+bridge h=360
+- (start) Count, // December 31 | 42000
+- Shipped in // Year 1 | +175000
+- Received in // Year 1 | -180000
+- (total) January 1 | 37000
+small Units. The records show 40,000 at January 1, so 3,000 have no support.
+[phone]
+table | Amount
+- Count, December 31 | 42,000
+- Shipped in Year 1 | 175,000
+- Received in Year 1 | (180,000)
+- (total) January 1 | 37,000
+small Units. The records show 40,000 at January 1, so 3,000 have no support.
+```
 
 </MultipleChoice>
 

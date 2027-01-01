@@ -164,4 +164,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a company is growing, don't look at the profit first. Look at the month before the biggest one. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] All of this depends on the sales forecast. So in the next video, we'll make one from old records. And we'll see what one bad record can do to it. [date] See you there.
+[links] So when a company is growing, don't look at the profit first. Look at the month before the biggest one. [next] All of this depends on the sales forecast. So in the next video, we'll make one from old records. And we'll see what one bad record can do to it. [date] Let's keep going.

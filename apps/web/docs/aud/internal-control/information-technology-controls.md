@@ -44,6 +44,21 @@ Kodiak Corp. runs its general ledger and payables on a packaged accounting appli
 
 The kind of software affects which risks arising from IT matter. A packaged application whose source code the entity cannot modify carries little risk of unauthorized program changes, so the auditor focuses on logical access (who can use and administer it) and on configuration (who can change settings such as matching tolerances and approval limits, and how those changes are controlled). A custom or modifiable application calls for more attention to program change controls.
 
+```drawing
+id: FIG-AUD-01645
+# What can change depends on who holds the source code
+text: A table. The programs, Packaged, like Kodiak's: Hardly: the code is closed; Custom-built: Yes. The settings, Packaged, like Kodiak's: Yes, by the controller; Custom-built: Yes. Who can get in, Packaged, like Kodiak's: Yes; Custom-built: Yes.
+table What can change | Packaged, like Kodiak's | Custom-built
+- The programs | Hardly: the code is closed | __=yellow Yes__
+- The settings | __Yes, by the controller__ | Yes
+- Who can get in | __Yes__ | Yes
+[phone]
+table What can change | Packaged | Custom
+- The programs | Hardly | __=yellow Yes__
+- The settings | __Yes__ | Yes
+- Who can get in | __Yes__ | Yes
+```
+
 </MultipleChoice>
 
 ### Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
@@ -165,6 +180,17 @@ Polar Inc.'s IT department disables a user's ERP account only when the user's ma
 
 Access management rests on least privilege, segregation of incompatible access, control over privileged access, prompt removal of access when people leave or change jobs, and periodic access reviews. Polar's weakness is removal, which depends on managers remembering to ask. Driving removal from HR's termination records, backed by periodic reviews of user lists, closes the gap. Meanwhile, the auditor considers whether any former employee's account was used after the employee left.
 
+```drawing
+id: FIG-AUD-01646
+# The job ends, and the account goes on
+text: A timeline. A clerk leaves: HR's record could close it here. Today: Still active. A period: A clerk's account. A period: Nobody asked IT to close it.
+timeline 0..12
+- 4 w=520 A clerk leaves ;; __HR's record could close it here__
+- 12 w=330 Today ;; Still active
+- span gray 0..4 A clerk's account
+- span green 4..12 Nobody asked IT to close it
+```
+
 </MultipleChoice>
 
 #### Privileged Access {/* #privileged-access */}
@@ -218,6 +244,19 @@ Each change to Ursa Security's billing system requires a written request, separa
   > Restricting programmers' access to production supports the separation of development and production. The gap is the migration step they still perform.
 
 Change management controls make sure that changes to applications, databases, and infrastructure are authorized, tested, approved, and documented before they reach production. Key elements are formal change requests, testing in a separate environment, approval by IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. Ursa's process has every element but the last, so the code that runs in production may not be the code that was tested and approved.
+
+```drawing
+id: FIG-AUD-01647
+# Between approval and go-live, the code can still change
+text: A timeline. Written: By the programmer. Tested: Separately. Approved: By IT and the controller. Moved live: By the programmer. A period: Checked by others. A period: Could still change.
+timeline 0..3 pad=150
+- 0 w=300 Written ;; By the programmer
+- 1 w=300 Tested ;; Separately
+- 2 w=440 Approved ;; By IT and the controller
+- 3 w=330 Moved live ;; __=yellow By the programmer__
+- span green 0..2 Checked by others
+- span gray 2..3 Could still change
+```
 
 </MultipleChoice>
 
@@ -314,6 +353,19 @@ Grizzly Industries replaced its payroll system on July 1, Year 2, and reconciled
 
 The auditor tests controls for the particular time, or throughout the period, for which it intends to rely on them. When a system is replaced during the year, the old system's controls and the new system's are different controls, so the auditor needs evidence about each for the months it operated, plus evidence that balances were converted completely and accurately. Without tests of the old system's controls, Grizzly's auditor can rely on controls only for July through December and must respond substantively for the first half of the year.
 
+```drawing
+id: FIG-AUD-01648
+# One test in October says nothing about the spring
+text: A timeline. January 1. July 1: New system. October: Test. Year-end. A period: Old system: no evidence yet. A period: New system: tested.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 6 w=300 July 1 ;; New system
+- 9.5 w=300 October ;; Test
+- 12 w=250 Year-end
+- span gray 0..6 Old system: __=yellow no evidence yet__
+- span green 6..12 New system: tested
+```
+
 </MultipleChoice>
 
 ### Managing IT Operations {/* #managing-it-operations */}
@@ -338,6 +390,17 @@ Panda Industries runs a nightly batch job that posts the day's subledger activit
   > Backups let Panda recover lost data. They do not reveal that a posting job never ran.
 
 IT operations controls keep systems running as intended day to day: job scheduling, so batch processes run on time and in order; monitoring that alerts staff to failures; backup and recovery procedures that are periodically tested; and incident management for identifying and resolving problems. An alert on each failed job, with confirmation that it was rerun completely, would have caught Panda's failures the next day instead of at month-end, protecting the completeness of the ledger.
+
+```drawing
+id: FIG-AUD-01649
+# An alert finds the failure long before the close does
+text: A timeline. One night: The job fails. Next morning: Alert, and a rerun. Month-end close: Found at last. A period: With no alert, the ledger is incomplete.
+timeline 0..30 pad=40
+- 9 ^ w=420 One night ;; The job fails
+- 10 w=420 Next morning ;; __Alert, and a rerun__
+- 30 w=420 Month-end close ;; Found at last
+- span gray 9..30 With no alert, the ledger is incomplete
+```
 
 </MultipleChoice>
 
@@ -411,6 +474,18 @@ A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account
 
 Transposition errors in identification numbers are what a check digit is designed to catch. A validity check is still useful, because it stops numbers that belong to no customer, but it cannot tell one valid number from another. That is why systems with large customer or vendor files often use both.
 
+```drawing
+id: FIG-AUD-01650
+# A real customer's number gets past every check but one
+text: Questions in order. Is the account number filled in? If no: Completeness check stops it. Is the amount within the limits? If no: Limit check stops it. Does the customer exist? If no: Validity check stops it. Do the digits fit the formula? If no: Check digit stops 40217. At the end: The order is billed.
+fork
+- Is the account number filled in? | No > Completeness check stops it
+- Is the amount within the limits? | No > Limit check stops it
+- Does the customer exist? | No > Validity check stops it
+- Do the digits fit the formula? | No > __Check digit stops 40217__
+- (end) The order is billed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00350">
@@ -435,6 +510,17 @@ What does the difference most likely indicate?
   > A keying error in hours would change the total hours, which agree.
 
 Batch totals compare record counts, dollar or quantity totals, and hash totals of a batch before and after entry. A hash total is the sum of a field that has no meaning of its own, such as employee numbers; it exists only to show that the identifying data was entered exactly. Here the count and the hours agree and the hash total is off by 27, so an employee number was keyed wrong. A difference divisible by 9, like 27, often points to transposed digits. Left uncorrected, the error would pay one employee's hours to another employee.
+
+```drawing
+id: FIG-AUD-01651
+# How two swapped digits can make a difference of 27
+text: An example of one employee number. It is 4625 on the time card and was keyed as 4652, so the sum of the employee numbers is 27 too high.
+table For example | Employee number
+- On the time card | 4625
+- As keyed | __=yellow 4652__
+- (total) Difference | 27
+small Swapping two digits next to each other is always off by a multiple of 9.
+```
 
 </MultipleChoice>
 
@@ -582,6 +668,18 @@ In November, a ransomware attack locks Bear Co.'s billing system for two weeks. 
 
 Cyber incidents can affect the financial statements directly: data can be lost or corrupted, unauthorized transactions can be processed, and operations can be disrupted, which affects the completeness of recorded transactions. After an outage like Bear's, the auditor asks how transactions were recorded while the system was down and how the data was restored, tests the completeness of billings for that period, for example by matching shipping records with invoices, and evaluates the accounting for and disclosure of the incident's costs, any customer claims, and any insurance recoveries.
 
+```drawing
+id: FIG-AUD-01652
+# For two weeks, sales existed only on paper
+text: A timeline. November: The attack. Early December: Restored. December 31. A period: Shipped, on paper. A period: Was every sale entered?
+timeline 0..8 pad=40
+- 2 w=360 November ;; The attack
+- 4.4 w=420 Early December ;; Restored
+- 8 w=300 December 31
+- span gray 2..4.4 Shipped, on paper
+- span green 4.4..8 __Was every sale entered?__
+```
+
 </MultipleChoice>
 
 ---
@@ -719,6 +817,23 @@ At Panda Records, general IT controls over the royalty system are ineffective, a
 
 A weakness in a general IT control reaches every automated control and every report in the applications that it covers, and every manual control that uses one of those reports. So the test is not whether a person or a program performs the control, but where the control gets its facts. The weakness stops at the edge of the application: controls in another system, with its own effective general IT controls, are not affected, and neither is a control that uses no information from the affected system.
 
+```drawing
+id: FIG-AUD-01653
+# Ask where a control gets its facts, not who performs it
+text: A table. Overtime limit, Performed by: A program; Facts come from: Payroll system. Payroll register review, Performed by: A person; Facts come from: Payroll system. Count of goods, Performed by: A person; Facts come from: The shelves. Review of a royalty report, Performed by: A person; Facts come from: Royalty system.
+table Control | Performed by | Facts come from
+- Overtime limit | A program | Payroll system
+- Payroll register review | A person | Payroll system
+- Count of goods | A person | The shelves
+- Review of a royalty report | A person | __=yellow Royalty system__
+[phone]
+table Control | Facts come from
+- Overtime limit | Payroll system
+- Payroll register review | Payroll system
+- Count of goods | The shelves
+- Review of a royalty report | __=yellow Royalty system__
+```
+
 </MultipleChoice>
 
 #### Finding Out Whether It Did Harm {/* #finding-out-whether-it-did-harm */}
@@ -780,6 +895,19 @@ Bear Co.'s controls over changes to its sales system are weak. A log that nobody
 
 An automated control works the same way until its program changes, so each version of the program is a control of its own. A reliable log shows when one version ended and the next began. Here, the version tested in March ran from January through April, and one test supports reliance for those months. The version in use from May 1 needs a test of its own. If it does not work, the auditor turns to other evidence for May through December.
 
+```drawing
+id: FIG-AUD-01654
+# Each version of the program needs a test of its own
+text: A timeline. January 1. March: Tested. May 1: The calculation changes. December 31. A period: Old version: reliance. A period: New version: no test yet.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 2.5 w=300 March ;; __Tested__
+- 4 ^ w=420 May 1 ;; The calculation changes
+- 12 w=300 December 31
+- span green 0..4 Old version: reliance
+- span gray 4..12 New version: no test yet
+```
+
 </MultipleChoice>
 
 #### Looking for Another Control {/* #looking-for-another-control */}
@@ -812,6 +940,16 @@ Many users at Polar Inc. can change selling prices in the billing system, and no
 
 When a general IT control does not work, another control can take its place only if it passes two tests. Its facts must come from somewhere that the weakness does not reach, such as an outside party, a signed document, or a separate system. And it must cover the same risk: here, the price, not the arithmetic or the collection. The auditor then evaluates its design, determines that it has been implemented, and tests whether it worked before relying on it.
 
+```drawing
+id: FIG-AUD-01655
+# A control can take over only if it passes both tests
+text: Questions in order. Does it check the price itself? If no: Matching payments to the bank. Do its facts come from outside billing? If no: The system's own report. At the end: Comparing prices with contracts.
+fork
+- Does it check the price itself? | No > Matching payments to the bank
+- Do its facts come from outside billing? | No > The system's own report
+- (end) Comparing prices with contracts
+```
+
 </MultipleChoice>
 
 #### Testing the Numbers and the Reports {/* #testing-the-numbers-and-the-reports */}
@@ -841,6 +979,31 @@ Ursa Security's auditor cannot rely on controls over the system that lists unpai
   > The arithmetic is already known to be right. A list can add up correctly and still leave invoices out.
 
 When no control over a report can be relied on, the auditor tests the report itself. Adding it up and agreeing the total to the general ledger is a start, but the ledger may take its figures from the same system, so both could leave out the same invoice. Then the direction of the test matters. From the list to the files tests that each item is real and accurate, and from the files to the list tests completeness.
+
+```drawing
+id: FIG-AUD-01656
+# Only the files can show what the list leaves out
+text: The list of unpaid invoices on the left and the customers' files on the right. Going from the list to the files asks whether each invoice is real. Going from the files to the list asks whether any is missing, which is what the auditor wants to know.
+svg h=470
+<picture name="plan" x="170" y="380" width="230" height="230" />
+<text x="170" y="444" text-anchor="middle" font-weight="500">The list</text>
+<picture name="filing-cabinet" x="1400" y="380" width="250" height="250" />
+<text x="1400" y="444" text-anchor="middle" font-weight="500">Customers' files</text>
+<arrow x="350" y="40" width="850" class="gray" text="Is each invoice real?" />
+<text x="374" y="186">Finds what should not be listed</text>
+<arrow x="350" y="250" width="850" class="green" way="back" text="Is each invoice listed?" />
+<text x="400" y="396">Finds what is missing</text>
+[phone]
+svg h=690 w=760
+<picture name="plan" x="140" y="220" width="210" height="210" />
+<text x="140" y="280" text-anchor="middle" font-weight="500">The list</text>
+<picture name="filing-cabinet" x="600" y="220" width="210" height="210" />
+<text x="600" y="280" text-anchor="middle" font-weight="500">Customers' files</text>
+<arrow x="20" y="330" width="720" class="gray" text="Is each invoice real?" />
+<text x="44" y="472">Finds what should not be listed</text>
+<arrow x="20" y="520" width="720" class="green" way="back" text="Is each invoice listed?" />
+<text x="70" y="662">Finds what is missing</text>
+```
 
 </MultipleChoice>
 
@@ -896,6 +1059,18 @@ One programmer can change, unseen, the program that sets the prices on Grizzly I
 
 An IT control is judged through what depends on it. The auditor finds the controls and amounts that the weakness affects, then asks how likely a misstatement is and how large it could be. Here the program sets every price behind \$12 million of invoices, 40 times materiality, and there is no other check. A reasonable possibility of a material misstatement makes it a material weakness, whether or not one occurred. The \$20,000 found is evidence that the risk is real, not a measure of its size.
 
+```drawing
+id: FIG-AUD-01657
+# The errors found are a sliver of what could go wrong
+text: Bars to compare. Invoices that the program prices: $12,000,000 (any price could be wrong). Materiality: $300,000. Errors found: $20,000.
+stack max=12 Invoices that the program prices
+- dark 12 $12,000,000 ;; Any price could be wrong
+stack max=12 Materiality
+- green 0.3 $300,000
+stack max=12 Errors found
+- gray 0.02 $20,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01976">
@@ -912,6 +1087,18 @@ Honey Entertainment, an issuer, replaced its weak program change controls on Sep
   > The second part is right. But a weakness that was fixed and tested before year-end does not lead to an adverse opinion as of that date.
 
 The two audits look at different times. An issuer's opinion on internal control speaks as of year-end, so a fix counts if the new control has been in effect long enough for the auditor to test it, as Honey's had. The financial statements cover the whole year. For January through August, the weak controls leave no support for automated controls and reports, so the auditor needs other evidence for those months, such as a protected log of changes or more substantive testing.
+
+```drawing
+id: FIG-AUD-01658
+# The fix counts for December 31, not for the whole year
+text: A timeline. January 1. September 1: New controls. December 31: Unqualified opinion. A period: No reliance: other evidence needed. A period: Tested, effective.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 8 w=420 September 1 ;; New controls
+- 12 w=420 December 31 ;; __Unqualified opinion__
+- span gray 0..8 __=yellow No reliance__: other evidence needed
+- span green 8..12 Tested, effective
+```
 
 </MultipleChoice>
 

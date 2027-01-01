@@ -39,6 +39,21 @@ Dr. Cost of goods sold[x] 4,000
     Cr. Inventory[a] 4,000
 ```
 
+```drawing
+id: FIG-FAR-01439
+# The right inventory, by way of the wrong accounts
+text: A table. Inventory, The staff's entry: $9,000 lower; The right entries: $9,000 lower. Cost of goods sold, The staff's entry: $9,000 higher; The right entries: $4,000 higher. Accounts payable, The staff's entry: No change; The right entries: $5,000 lower.
+table | The staff's entry | The right entries
+- Inventory | $9,000 lower | $9,000 lower
+- Cost of goods sold | __$9,000 higher__ | $4,000 higher
+- Accounts payable | __No change__ | $5,000 lower
+[phone]
+table | Staff | Correct
+- Inventory | $9,000 lower | $9,000 lower
+- Cost of goods sold | __$9,000 higher__ | $4,000 higher
+- Accounts payable | __No change__ | $5,000 lower
+```
+
 </MultipleChoice>
 
 ## Review Findings {/* #review-findings-2 */}
@@ -102,6 +117,28 @@ Rebuild each line of the rollforward from its source before comparing. The FOB d
 
 The ledger moves from \$222,000 to \$214,800.
 
+```drawing
+id: FIG-FAR-01440
+# Three errors and the shrinkage, one at a time
+text: A running total: As recorded, $222,000; FOB destination, minus $6,000; no invoice yet, plus $4,000; returned, minus $3,000; shrinkage, minus $2,200; inventory, $214,800.
+bridge h=360 min=205000 $
+- (start) As recorded | 222000
+- FOB destination | -6000
+- No invoice yet | +4000
+- Returned | -3000
+- Shrinkage | -2200
+- (total) Inventory | 214800
+small The columns start at $205,000.
+[phone]
+table | Amount
+- As recorded | $222,000
+- FOB destination | (6,000)
+- No invoice yet | 4,000
+- Returned | (3,000)
+- Shrinkage | (2,200)
+- (total) Inventory | $214,800
+```
+
 </MultipleChoice>
 
 ## Rollforwards Under a Periodic System {/* #rollforwards-under-a-periodic-system */}
@@ -122,6 +159,21 @@ Kodiak Partners keeps perpetual inventory records, and Panda Industries uses a p
   > Panda needs no entry, but Kodiak does. Without one, Kodiak's perpetual records and ledger would keep showing goods that are no longer on hand.
 
 A perpetual system records cost of goods sold sale by sale, so the records show what should be on hand, and the count reveals what went missing. After adjusting the count to owned goods and correcting the records, Kodiak writes off the residual as shrinkage. A periodic system has no such records: the count sets ending inventory, and cost of goods sold is whatever the identity leaves over, so shrinkage is already inside it. Panda's gross profit estimate is a test that sizes the loss for investigation, not a basis for an entry.
+
+```drawing
+id: FIG-FAR-01472
+# Where each system puts the missing goods
+text: A table. Cost of goods sold, Kodiak: perpetual: Recorded at each sale; Panda: periodic: What the count leaves over. Missing goods, Kodiak: perpetual: The records exceed the count; Panda: periodic: Already in cost of goods sold. Separate entry?, Kodiak: perpetual: Yes; Panda: periodic: No.
+table | Kodiak: perpetual | Panda: periodic
+- Cost of goods sold | Recorded at each sale | What the count leaves over
+- Missing goods | The records exceed the count | Already in cost of goods sold
+- (total) Separate entry? | __Yes__ | __No__
+[phone]
+table | Perpetual | Periodic
+- Cost of goods sold | Sale by sale | What the count leaves over
+- Missing goods | Records exceed the count | Already in cost
+- (total) Entry? | __Yes__ | __No__
+```
 
 </MultipleChoice>
 
@@ -153,6 +205,25 @@ Panda's gross profit rate has been steady at 30% of net sales for several years.
 
 Net purchases are \$600,000 + \$15,000 - \$9,000 - \$6,000 = \$600,000, so goods available for sale are \$675,000. The gross profit method estimates cost of goods sold at \$840,000 × 70% = \$588,000 and ending inventory at \$675,000 - \$588,000 = \$87,000. The count of \$80,000 is \$7,000 lower, which points to shrinkage, or to a count or cutoff error, to investigate. Panda reports cost of goods sold of \$595,000 (\$675,000 - \$80,000), which already includes the \$7,000.
 
+```drawing
+id: FIG-FAR-01441
+# What should be on hand, against what was counted
+text: A running total: Goods available, $675,000; cost of sales: 70% of sales, minus $588,000; should be on hand, $87,000; shrinkage, minus $7,000; counted, $80,000.
+bridge h=360 $
+- (start) Goods // available | 675000
+- Cost of sales: // 70% of sales | -588000
+- (total) Should be // on hand | 87000
+- Shrinkage | -7000
+- (total) Counted | 80000
+[phone]
+table | Amount
+- Goods available | $675,000
+- Cost of sales: 70% of sales | (588,000)
+- (total) Should be on hand | $87,000
+- Shrinkage | (7,000)
+- (total) Counted | $80,000
+```
+
 </MultipleChoice>
 
 ## Damaged Goods Found in the Count {/* #damaged-goods-found-in-the-count */}
@@ -178,6 +249,20 @@ Under FIFO, damaged goods are measured at the lower of cost and net realizable v
 Dec 31, Year 2
 Dr. Loss on inventory write-down[lo] 3,060
     Cr. Inventory[a] 3,060
+```
+
+```drawing
+id: FIG-FAR-01442
+# What a broken tent will really bring in
+text: Bars to compare. The $90 price of a repaired tent: $69 (net realizable value), $15 (repair) and $6 (commission). The $120 it cost: $69 (new cost) and $51 (loss). 60 tents at $51 are $3,060.
+stack max=120 The $90 price of a repaired tent
+- green 69 $69 ;; Net realizable value
+- gray 15 $15 ;; Repair
+- gray 6 $6 ;; Commission
+stack max=120 The $120 it cost
+- green 69 $69 ;; New cost
+- (hatch) 51 $51 ;; Loss
+small 60 tents at $51 are $3,060.
 ```
 
 </MultipleChoice>
@@ -211,6 +296,22 @@ Count each asset's months in service during the year:
 
 Nothing in construction in progress is depreciated, so the line's depreciation starts when it is placed in service, on its full cost.
 
+```drawing
+id: FIG-FAR-01443
+# Each asset counts only its months in service
+text: A timeline. January 1. May 31. September 1. November 1. December 31. A period: Slicer: $2,500. A period: Van: $3,200. A period: Line: $2,000. With $30,000 on the equipment held all year, the total is $37,700.
+timeline 0..12 pad=90
+- 0 w=230 January 1
+- 5 w=230 May 31
+- 8 w=230 September 1
+- 10 w=230 November 1
+- 12 w=230 December 31
+- span gray 0..5 Slicer: $2,500
+- span green row=2 8..12 Van: $3,200
+- span gray 10..12 Line: $2,000
+small With $30,000 on the equipment held all year, the total is $37,700.
+```
+
 </MultipleChoice>
 
 ## Review Findings {/* #review-findings-3 */}
@@ -236,6 +337,17 @@ Reconcile cost and accumulated depreciation separately, because a net comparison
 Dec 31, Year 2
 Dr. Accumulated depreciation[ca] 14,000
     Cr. Equipment[a] 14,000
+```
+
+```drawing
+id: FIG-FAR-01444
+# A net $20,000 hides the grinder on both sides
+text: Bars to compare. Cost: the ledger is $14,000 higher: $14,000 (grinder). Accumulated depreciation: $34,000 higher: $14,000 (grinder) and $20,000 (impairment).
+stack max=34000 Cost: the ledger is $14,000 higher
+- green 14000 $14,000 ;; Grinder
+stack max=34000 Accumulated depreciation: $34,000 higher
+- green 14000 $14,000 ;; Grinder
+- gray 20000 $20,000 ;; Impairment
 ```
 
 </MultipleChoice>
@@ -292,6 +404,18 @@ Each line comes from its own source: the depreciation schedule, the impairment a
 
 The \$9,000 of proceeds affects only the loss on the sale: the machine's book value was \$10,800 (\$36,000 - \$25,200), so Grizzly records a \$1,800 loss.
 
+```drawing
+id: FIG-FAR-01445
+# The machine was depreciated until it was sold
+text: A timeline. January 1: $24,000 so far. April 30: Sold: $25,200 comes off. December 31. A period: 4 months: $1,200. A period: Not Grizzly's.
+timeline 0..12
+- 0 January 1 ;; $24,000 so far
+- 4 April 30 ;; Sold: $25,200 comes off
+- 12 December 31
+- span green 0..4 4 months: $1,200
+- span gray 4..12 Not Grizzly's
+```
+
 </MultipleChoice>
 
 ## Testing Additions {/* #testing-additions */}
@@ -312,6 +436,17 @@ A reviewer scans Grizzly Inc.'s Year 2 repairs and maintenance expense for large
   > Repainting maintains the building's condition. It neither extends the warehouse's life nor adds capacity, so it is expensed.
 
 Scanning repairs and maintenance expense finds costs that belong in an asset, such as the freight, installation, and testing needed to get a new machine ready for use, or an overhaul that extends an asset's life. Ordinary repairs and maintenance keep an asset in working order without extending its life or adding capacity, so they stay in expense. Correcting the overhaul moves its cost out of expense and into the asset, and depreciation on it runs from the month of the overhaul, not from the month the error is found.
+
+```drawing
+id: FIG-FAR-01446
+# Keeping it going is an expense, and adding life is not
+text: Questions in order. Does it get a new asset ready for use? If yes: Capitalize. Does it extend the asset's life? If yes: Capitalize: the oven's overhaul. Does it add capacity? If yes: Capitalize. At the end: Expense: cleaning, belts, and paint.
+fork
+- Does it get a new asset ready for use? | Yes > Capitalize
+- Does it extend the asset's life? | Yes > __Capitalize: the oven's overhaul__
+- Does it add capacity? | Yes > Capitalize
+- (end) Expense: cleaning, belts, and paint
+```
 
 </MultipleChoice>
 
@@ -347,6 +482,19 @@ Dr. Depreciation expense[x] 6,000
     Cr. Accumulated depreciation[ca] 6,000
 ```
 
+```drawing
+id: FIG-FAR-01447
+# Once the center opens, interest is an expense
+text: A timeline. January 1. October 1: In service. December 31. A period: $18,000 of interest: part of the cost. A period: $8,000: expense. Depreciation starts October 1: three months on $480,000 is $6,000.
+timeline 0..12
+- 0 January 1
+- 9 October 1 ;; In service
+- 12 December 31
+- span green 0..9 $18,000 of interest: part of the cost
+- span gray 9..12 $8,000: expense
+small Depreciation starts October 1: three months on $480,000 is $6,000.
+```
+
 </MultipleChoice>
 
 ## Cash Flows From the Rollforward {/* #cash-flows-from-the-rollforward */}
@@ -367,6 +515,25 @@ Polar Co.'s Year 2 additions to property, plant, and equipment total \$620,000, 
   > This includes the warehouse acquired for stock. An acquisition paid in shares uses no cash; it is disclosed as a noncash investing and financing activity.
 
 Start from the additions, remove what used no cash, and adjust for the change in what Polar owes for its purchases: \$620,000 - \$150,000 + \$60,000 - \$35,000 = \$495,000. The warehouse is disclosed as a noncash investing and financing activity, and depreciation uses no cash, so it does not enter the computation.
+
+```drawing
+id: FIG-FAR-01448
+# From additions to the cash paid for them
+text: A running total: Additions, $620,000; paid for in stock, minus $150,000; owed on January 1, plus $60,000; owed on December 31, minus $35,000; cash paid, $495,000.
+bridge h=360 $
+- (start) Additions | 620000
+- Paid for // in stock | -150000
+- Owed on // January 1 | +60000
+- Owed on // December 31 | -35000
+- (total) Cash paid | 495000
+[phone]
+table | Amount
+- Additions | $620,000
+- Paid for in stock | (150,000)
+- Owed on January 1 | 60,000
+- Owed on December 31 | (35,000)
+- (total) Cash paid | $495,000
+```
 
 </MultipleChoice>
 
@@ -395,6 +562,16 @@ Grizzly's only disposal was the sale of a packaging machine, on which its Year 2
 
 A disposal's investing inflow is its cash proceeds, which the rollforwards give through the book value they remove: cost of \$90,000 less accumulated depreciation of \$62,000 is \$28,000, and a \$5,000 loss means the machine sold for \$23,000. Under the indirect method, the loss is added back to net income in operating activities, so the whole \$23,000 appears in investing activities. Purchases of equipment are reported on their own line, never netted against the proceeds.
 
+```drawing
+id: FIG-FAR-01449
+# What the sale took out of the accounts
+text: A bar. The machine's $90,000 cost: $62,000 (depreciated), $23,000 (cash from the sale) and $5,000 (loss).
+stack max=90000 The machine's $90,000 cost
+- gray 62000 $62,000 ;; Depreciated
+- green 23000 $23,000 ;; Cash from the sale
+- dark 5000 $5,000 ;; Loss
+```
+
 </MultipleChoice>
 
 ## Review Findings {/* #review-findings-4 */}
@@ -415,6 +592,17 @@ On December 20, Year 2, Grizzly Inc. returned \$3,600 of cartons to Sun Bear Pac
   > The reversal debits inventory and credits accounts payable for \$3,600: cartons Grizzly no longer has, and an amount it no longer owes.
 
 The record that matches the source document is right. Grizzly returned the cartons and recorded the debit memo correctly; Sun Bear's statement is behind, a timing difference on the vendor's side that clears when Sun Bear issues its credit. Reversing the memo makes the records agree by making Grizzly's wrong: inventory and accounts payable are each overstated by \$3,600. The right response is to list the memo as a reconciling item and ask Sun Bear for its credit memo.
+
+```drawing
+id: FIG-FAR-01473
+# Sun Bear is behind, and Grizzly is right
+text: A timeline. December 20: Grizzly returns cartons and records a debit memo. December 31: No credit on the statement yet. Later: Sun Bear issues its credit. A period: Grizzly owes $3,600 less all along.
+timeline 0..18
+- 0 w=440 December 20 ;; Grizzly returns cartons and records a debit memo
+- 11 w=340 December 31 ;; No credit on the statement yet
+- 18 w=300 Later ;; Sun Bear issues its credit
+- span green 0..18 Grizzly owes $3,600 less all along
+```
 
 </MultipleChoice>
 
@@ -456,6 +644,26 @@ Dec 31, Year 2
 Dr. Inventory[a] 8,500
 Dr. Repairs and maintenance expense[x] 4,000
     Cr. Accrued liabilities[l] 12,500
+```
+
+```drawing
+id: FIG-FAR-01450
+# One invoice leaves, and two items come in
+text: A running total: In the account, $70,000; furniture: a payable, minus $15,000; inventory received, plus $8,500; December repairs, plus $4,000; accrued liabilities, $67,500.
+bridge h=360 min=40000 $
+- (start) In the account | 70000
+- Furniture: // a payable | -15000
+- Inventory // received | +8500
+- December // repairs | +4000
+- (total) Accrued // liabilities | 67500
+small The columns start at $40,000.
+[phone]
+table | Amount
+- In the account | $70,000
+- Furniture: a payable | (15,000)
+- Inventory received | 8,500
+- December repairs | 4,000
+- (total) Accrued liabilities | $67,500
 ```
 
 </MultipleChoice>
@@ -510,6 +718,19 @@ What happens to an accrual's difference depends on when the invoice arrives. The
 Dec 31, Year 2
 Dr. Accrued liabilities[l] 2,500
     Cr. Freight expense[x] 2,500
+```
+
+```drawing
+id: FIG-FAR-01451
+# The day the statements go out divides the invoices
+text: A timeline. December 31: Accruals. January 20: Freight: $37,500. March 10: Statements are issued. March 30: Legal: $29,500. A period: Changes the Year 2 accrual. A period: Year 3 expense.
+timeline 0..3.4
+- 0 w=300 December 31 ;; Accruals
+- 0.65 ^ w=340 January 20 ;; Freight: $37,500
+- 2.3 w=340 March 10 ;; Statements are issued
+- 3 ^ w=340 March 30 ;; Legal: $29,500
+- span green 0..2.3 Changes the Year 2 accrual
+- span gray 2.3..3.4 Year 3 expense
 ```
 
 </MultipleChoice>
@@ -570,5 +791,16 @@ Panda Industries' draft December 31, Year 2, balance sheet reports current asset
   > This counts only the \$40,000 taken out of cash. The same entry took \$40,000 out of accounts payable, so working capital is unchanged.
 
 A check is a payment only when it leaves the company's control, so the held checks are added back to both cash and accounts payable. Equal changes to current assets and current liabilities leave working capital at negative \$60,000, but they move the ratio. As drafted, it is \$180,000 ÷ \$240,000 = 0.75; corrected, \$220,000 ÷ \$280,000 = 0.79. Shrinking both sides of a ratio below 1 lowers it, so recording the checks early understated Panda's current ratio, the reverse of its effect on a company whose ratio is above 1.
+
+```drawing
+id: FIG-FAR-01452
+# The gap stays the same, but the ratio does not
+text: A table. Current assets, Draft: $180,000; Corrected: $220,000. Current liabilities, Draft: 240,000; Corrected: 280,000. Working capital, Draft: -$60,000; Corrected: -$60,000. Current ratio, Draft: 0.75; Corrected: 0.79.
+table | Draft | Corrected
+- Current assets | $180,000 | $220,000
+- Current liabilities | 240,000 | 280,000
+- Working capital | -$60,000 | -$60,000
+- (total) Current ratio | 0.75 | __0.79__
+```
 
 </MultipleChoice>

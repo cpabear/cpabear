@@ -34,6 +34,16 @@ What is the smallest single payment today that Panda should accept in place of t
 
 The single payment that leaves Panda as well off is the present value of the two later payments at its 10% discount rate. Each is a single sum, discounted with the present value of \$1 factor for its own number of periods: \$60,000 × 0.751315 = \$45,079 and \$80,000 × 0.620921 = \$49,674. Together they are worth \$94,753 today, so Panda should accept any single payment of at least that amount. The future value factors answer the opposite question, what an amount today grows to, and are not needed.
 
+```drawing
+id: FIG-BAR-00397
+# Both payments, brought back to today
+text: A timeline. Today: $94,753. Year 3: $60,000: Worth $45,079 today. Year 5: $80,000: Worth $49,674 today.
+timeline 0..5
+- 0 w=300 Today ;; __$94,753__
+- 3 w=420 Year 3: $60,000 ;; Worth $45,079 today
+- 5 w=420 Year 5: $80,000 ;; Worth $49,674 today
+```
+
 </MultipleChoice>
 
 ## Annuities {/* #annuities */}
@@ -62,6 +72,18 @@ What is the amount of each annual payment?
   > This grows the whole \$200,000 for five years with the future value factor and spreads the total evenly, as if none of the loan were repaid until the end. Each payment repays part of the balance, so interest is charged on a shrinking amount.
 
 The bank lends the present value of the five payments at 8%, so \$200,000 = payment × 3.992710, and the payment is \$200,000 ÷ 3.992710 = \$50,091. Over the five years Bear pays 5 × \$50,091 = \$250,455, of which \$50,455 is interest. The present value of \$1 factor would apply to a single payment, not a series, and the future value factor is not needed.
+
+```drawing
+id: FIG-BAR-00398
+# At today's value, the five payments add up to the loan
+text: A bar. Five payments of $50,091, each at its present value: $46,381 (Year 1), $42,945 (Year 2), $39,764 (Year 3), $36,819 (Year 4) and $34,091 (Year 5).
+stack max=200000 Five payments of $50,091, each at its present value
+- gray 46381 $46,381 ;; Year 1
+- gray 42945 $42,945 ;; Year 2
+- gray 39764 $39,764 ;; Year 3
+- gray 36819 $36,819 ;; Year 4
+- gray 34091 $34,091 ;; Year 5
+```
 
 </MultipleChoice>
 
@@ -105,6 +127,25 @@ Grizzly Inc. is considering a product line that needs \$300,000 of equipment, de
 
 Only incremental cash flows count. The line adds \$240,000 - \$130,000 = \$110,000 of pretax cash income, or \$77,000 after 30% tax. Depreciation of \$300,000 ÷ 5 = \$60,000 a year is not a cash flow, but it cuts taxes by \$60,000 × 30% = \$18,000. The annual after-tax cash flow is \$77,000 + \$18,000 = \$95,000. Adding depreciation back to net income gives the same answer: (\$110,000 - \$60,000) × 70% + \$60,000 = \$35,000 + \$60,000 = \$95,000. The allocated headquarters costs are left out because Grizzly incurs them either way, and the 12% required return is used later, to discount the cash flows.
 
+```drawing
+id: FIG-BAR-00400
+# Depreciation counts only through the tax it saves
+text: A running total: Revenue, $240,000; cash operating costs, minus $130,000; tax, minus $15,000; cash flow, $95,000. Tax is 30% of $50,000, which is what is left after $60,000 of depreciation.
+bridge h=360 $
+- (start) Revenue | 240000
+- Cash operating // costs | -130000
+- Tax | -15000
+- (total) Cash flow | 95000
+small Tax is 30% of $50,000, which is what is left after $60,000 of depreciation.
+[phone]
+table | Amount
+- Revenue | $240,000
+- Cash operating costs | (130,000)
+- Tax | (15,000)
+- (total) Cash flow | $95,000
+small Tax is 30% of $50,000, which is what is left after $60,000 of depreciation.
+```
+
 </MultipleChoice>
 
 ## Tax Depreciation and the Timing of Tax Savings {/* #tax-depreciation-and-the-timing-of-tax-savings */}
@@ -147,6 +188,16 @@ Kodiak Partners is screening four five-year projects, each of which requires an 
 
 The IRR is the discount rate that makes a project's NPV exactly zero. When all of a project's outlays come before all of its inflows, the cash flows change sign once, and there is only one IRR, however uneven the inflows. Cash flows that change sign more than once, such as a project with a large cleanup or decommissioning cost at the end, can produce more than one IRR. No single IRR can then be compared with the required return, but the NPV at the required return still gives a clear answer.
 
+```drawing
+id: FIG-BAR-00402
+# Cash that changes direction twice can have two IRRs
+text: A timeline. Today: Cash out. Year 5: Cash out again. A period: Cash in, Years 1 to 4.
+timeline 0..5
+- 0 Today ;; Cash out
+- 5 Year 5 ;; __=yellow Cash out again__
+- span green 0.7..4.3 Cash in, Years 1 to 4
+```
+
 </MultipleChoice>
 
 ## Mutually Exclusive Projects with Unequal Lives {/* #mutually-exclusive-projects-with-unequal-lives */}
@@ -174,6 +225,18 @@ What is the equivalent annual annuity of the system Cub should choose?
   > System A's equivalent annual annuity is \$30,000 ÷ 3.169865 = \$9,464, more than System B's \$8,997, so Cub should choose System A.
 
 The two NPVs cover different spans of time, so they cannot be compared directly. The equivalent annual annuity converts each into a level amount for every year of the system's own life: System A, \$30,000 ÷ 3.169865 = \$9,464; System B, \$48,000 ÷ 5.334926 = \$8,997. System A adds more value per year, so Cub should choose it. A check: buying System A now and again in four years gives \$30,000 + \$30,000 × 0.683013 = \$50,490 of NPV over eight years, more than System B's \$48,000.
+
+```drawing
+id: FIG-BAR-00403
+# Over the same eight years, System A is worth more
+text: Bars to compare. System A, bought now and again in four years: $50,490: $30,000 (the first) and $20,490 (the second, at today's value). System B, bought once: $48,000. Per year, that is $9,464 for System A and $8,997 for System B.
+stack max=50490 System A, bought now and again in four years: $50,490
+- green 30000 $30,000 ;; The first
+- green 20490 $20,490 ;; The second, at today's value
+stack max=50490 System B, bought once
+- gray 48000 $48,000
+small Per year, that is $9,464 for System A and $8,997 for System B.
+```
 
 </MultipleChoice>
 
@@ -256,6 +319,15 @@ Panda Industries is considering a project that costs \$250,000 today and is expe
 
 The profitability index is the present value of the future cash flows per dollar invested. Because NPV is that present value less the investment, the present value is \$250,000 + \$40,000 = \$290,000, and PI = \$290,000 ÷ \$250,000 = 1.16. An index above 1.0 agrees with the positive NPV: each dollar invested returns about \$1.16 in present value. The payback period is not needed.
 
+```drawing
+id: FIG-BAR-00406
+# Each dollar invested is worth $1.16 at today's value
+text: A bar. Present value of the inflows: $290,000: $250,000 (pays for the investment) and $40,000 (NPV).
+stack max=290000 Present value of the inflows: $290,000
+- gray 250000 $250,000 ;; Pays for the investment
+- green 40000 $40,000 ;; NPV
+```
+
 </MultipleChoice>
 
 ## EVA Versus Return on Investment {/* #eva-versus-return-on-investment */}
@@ -307,6 +379,19 @@ Of the fixed overhead, \$3 per unit is the salary of a supervisor whom Grizzly w
 
 Only costs that differ between making and buying matter. Making the valve costs Grizzly \$23 per unit that it could avoid: \$20 of variable cost and the \$3 supervisor's salary. The \$6 of allocated plant cost continues either way, and the \$30,000 spent on tooling is sunk. At \$24, buying costs \$1 more per unit than the costs it avoids, so it would lower operating income by \$10,000 a year (\$240,000 paid to the supplier against \$230,000 of costs avoided). On the numbers, Grizzly should keep making the valve.
 
+```drawing
+id: FIG-BAR-00408
+# Buying costs $1 a valve more than it saves
+text: Bars to compare. Making a valve: $29 on the books: $20 (variable costs), $3 and $6 (continues anyway). Buying a valve: $24. The $3 is the supervisor. Buying saves only $23.
+stack max=29 Making a valve: $29 on the books
+- gray 20 $20 ;; Variable costs
+- gray 3 $3
+- (hatch) 6 $6 ;; Continues anyway
+stack max=29 Buying a valve
+- green 24 $24
+small The $3 is the supervisor. Buying saves only $23.
+```
+
 </MultipleChoice>
 
 ## Lease or Buy Decisions {/* #lease-or-buy-decisions */}
@@ -334,6 +419,25 @@ What is the present value of the after-tax cost of buying the equipment?
   > This leaves out the tax saved by depreciation. Each year's \$50,000 of depreciation saves \$10,000 of tax, worth \$25,771 today.
 
 Because leasing substitutes for borrowing, both alternatives are discounted at the after-tax cost of debt, 10% × (1 - 20%) = 8%. At that rate, the after-tax loan payments have a present value equal to the \$150,000 borrowed. Depreciation of \$50,000 a year saves \$10,000 of tax a year, worth \$10,000 × 2.577097 = \$25,771. The fully depreciated equipment's sale brings \$25,000 × (1 - 20%) = \$20,000 after tax, worth \$20,000 × 0.793832 = \$15,877. The present value of the after-tax cost of buying is \$150,000 - \$25,771 - \$15,877 = \$108,352. Leasing would cost \$58,000 × 80% × 2.577097 = \$119,577, so buying is cheaper.
+
+```drawing
+id: FIG-BAR-00409
+# Tax savings and the sale cut the cost of buying
+text: A running total: Loan payments, $150,000; tax saved by depreciation, minus $25,771; sale, after tax, minus $15,877; cost of buying, $108,352. Leasing would cost $119,577.
+bridge h=360 min=80000 $
+- (start) Loan // payments | 150000
+- Tax saved by // depreciation | -25771
+- Sale, // after tax | -15877
+- (total) Cost of // buying | 108352
+small The columns start at $80,000. Leasing would cost $119,577.
+[phone]
+table | Amount
+- Loan payments | $150,000
+- Tax saved by depreciation | (25,771)
+- Sale, after tax | (15,877)
+- (total) Cost of buying | $108,352
+small Leasing would cost $119,577.
+```
 
 </MultipleChoice>
 
@@ -377,6 +481,18 @@ Polar Inc.'s common stock trades at \$50 a share. A European call option on the 
 
 The call's intrinsic value is the stock price less the exercise price, \$50 - \$45 = \$5.00, and its time value is the rest of the price, \$7.40 - \$5.00 = \$2.40. Only the stock price and the exercise price enter intrinsic value. Volatility, time to expiration, the risk-free rate, and dividends change an option's value only through its time value. Less time lowers the time value, which reaches zero at expiration, when the call is worth exactly its intrinsic value.
 
+```drawing
+id: FIG-BAR-00410
+# Time takes away only the time value
+text: Bars to compare. The call today, six months out: $7.40: $5.00 (intrinsic value) and $2.40 (time value). At expiration, if the stock is still at $50: $5.00 (intrinsic value) and Gone.
+stack max=7.4 The call today, six months out: $7.40
+- gray 5 $5.00 ;; Intrinsic value
+- green 2.4 $2.40 ;; Time value
+stack max=7.4 At expiration, if the stock is still at $50
+- gray 5 $5.00 ;; Intrinsic value
+- (hatch) 2.4 Gone
+```
+
 </MultipleChoice>
 
 ## Worked Example: Grizzly Industries {/* #worked-example-grizzly-industries */}
@@ -405,5 +521,20 @@ The present value of an ordinary annuity of \$1 for three periods at 10% is 2.48
   > This is Slow's undiscounted net cash flow, \$140,000 - \$100,000. NPV discounts each cash flow at the required return before subtracting the cost.
 
 Quick's cash flows are worth \$63,636 + \$33,058 + \$7,513 = \$104,207, an NPV of \$4,207. Slow's are worth \$18,182 + \$33,058 + \$60,105 = \$111,345, an NPV of \$11,345. The projects are mutually exclusive, so Panda should choose the one that adds more value, Slow, even though Quick pays back faster. Payback favors the project whose cash comes early, while NPV counts every cash flow at its present value.
+
+```drawing
+id: FIG-BAR-00411
+# Slow pays back later but is worth more today
+text: Bars to compare. Quick: $104,207: $63,636 (Year 1), $33,058 (Year 2) and $7,513 (Year 3). Slow: $111,345: $18,182 (Year 1), $33,058 (Year 2) and $60,105 (Year 3). At present value. Each project costs $100,000.
+stack max=111345 Quick: $104,207
+- gray 63636 $63,636 ;; Year 1
+- gray 33058 $33,058 ;; Year 2
+- gray 7513 $7,513 ;; Year 3
+stack max=111345 Slow: $111,345
+- green 18182 $18,182 ;; Year 1
+- green 33058 $33,058 ;; Year 2
+- green 60105 $60,105 ;; Year 3
+small At present value. Each project costs $100,000.
+```
 
 </MultipleChoice>

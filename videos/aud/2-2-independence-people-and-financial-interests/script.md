@@ -326,4 +326,4 @@ So when you get one of these, look at [ti1] the person before you look at the sh
 
 ## Send-off (outro)
 
-Now you can go through a whole firm, person by person. [links] For questions and a simulation on this, go to cpabear.com. [next] Next time, the client starts asking for favors: keep our books, sign our checks, and take this gift. [date] See you there.
+[links] Now you can go through a whole firm, person by person. [next] Next time, the client starts asking for favors: keep our books, sign our checks, and take this gift.

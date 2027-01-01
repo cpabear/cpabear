@@ -86,6 +86,17 @@ On February 1, Year 1, Polar Inc. agrees to buy all of the shares of Kodiak Corp
 
 The acquisition date is the date the acquirer obtains control of the acquiree, usually the closing date. Polar pays the cash, receives the shares, and obtains control on May 1, Year 1, so May 1 is the acquisition date and the measurement date for every fair value in the entry: Kodiak's identifiable net assets are measured at \$3,250,000, not the \$3,100,000 of February 1. Because Polar pays the cash and obtains control, it is the acquirer.
 
+```drawing
+id: FIG-BAR-01361
+# The day that Polar gets control sets every value
+text: A timeline. January 1: Profits count for Polar. February 1: The parties agree. April 15: Shareholders approve. May 1: Polar gets control.
+timeline 0..4
+- 0 w=340 January 1 ;; Profits count for Polar
+- 1 w=340 February 1 ;; The parties agree
+- 3.5 ^ w=340 April 15 ;; Shareholders approve
+- 4 w=340 __May 1__ ;; Polar gets control
+```
+
 </MultipleChoice>
 
 ## Recognizing Identifiable Assets and Liabilities {/* #recognizing-identifiable-assets-and-liabilities */}
@@ -149,6 +160,17 @@ On June 1, Year 1, Bear Co. pays \$3,000,000 in cash for all of the shares of Sl
 
 When the fair value of an assumed contingency cannot be determined, the acquirer recognizes it if it is probable that the liability had been incurred at the acquisition date and the amount can be reasonably estimated. Both conditions are met, so Bear recognizes a \$200,000 liability, even though Sloth never recorded it. The seller's promise is an indemnification asset, recognized at the same time and on the same basis as the liability, taking into account the \$150,000 limit; the seller can pay, so collectibility does not reduce it. Identifiable net assets are \$2,600,000 - \$200,000 + \$150,000 = \$2,550,000, and goodwill is \$3,000,000 - \$2,550,000 = \$450,000.
 
+```drawing
+id: FIG-BAR-01362
+# The seller's promise covers only part of the loss
+text: Bars to compare. Bear's liability for the lawsuit: $200,000. What the seller will reimburse: $150,000 (indemnification asset) and $50,000 (above the limit).
+stack max=200000 Bear's liability for the lawsuit
+- gray 200000 $200,000
+stack max=200000 What the seller will reimburse
+- green 150000 $150,000 ;; Indemnification asset
+- (hatch) 50000 $50,000 ;; Above the limit
+```
+
 </MultipleChoice>
 
 ## Deferred Income Taxes {/* #deferred-income-taxes */}
@@ -169,6 +191,27 @@ Panda Industries pays \$2,000,000 in cash for all of the shares of Grizzly Inc.,
   > This treats the warranty difference as taxable, adding \$25,000 to the deferred tax liability. A liability that will be deductible when paid creates a deferred tax asset, not a liability.
 
 The tax bases carry over, so marking Grizzly's assets and liabilities to fair value creates temporary differences, and the acquirer recognizes their deferred taxes as part of the identifiable net assets. The assets' fair values exceed their tax bases by \$600,000, a taxable difference, so the deferred tax liability is 25% × \$600,000 = \$150,000. The warranty liability's tax basis is zero, a deductible difference of \$100,000, so the deferred tax asset is 25% × \$100,000 = \$25,000. Identifiable net assets are \$2,200,000 - \$600,000 - \$150,000 + \$25,000 = \$1,475,000, and goodwill is \$2,000,000 - \$1,475,000 = \$525,000. No deferred tax is recognized on the nondeductible goodwill.
+
+```drawing
+id: FIG-BAR-01363
+# Two deferred taxes pull in opposite directions
+text: A running total: Assets, $2,200,000; liabilities, minus $600,000; deferred tax liability, minus $150,000; deferred tax asset, plus $25,000; net assets, $1,475,000. The price of $2,000,000 leaves $525,000 of goodwill.
+bridge h=380 min=1200000 $
+- (start) Assets | 2200000
+- Liabilities | -600000
+- Deferred // tax liability | -150000
+- Deferred // tax asset | +25000
+- (total) Net assets | 1475000
+small The columns start at $1,200,000. The price of $2,000,000 leaves $525,000 of goodwill.
+[phone]
+table | Amount
+- Assets | $2,200,000
+- Liabilities | (600,000)
+- Deferred tax liability | (150,000)
+- Deferred tax asset | 25,000
+- (total) Net assets | $1,475,000
+small The price of $2,000,000 leaves $525,000 of goodwill.
+```
 
 </MultipleChoice>
 
@@ -211,6 +254,18 @@ On January 1, Year 1, Bear Co. acquires all of Panda Industries and is obligated
   > This includes the whole value of Panda's options. The employees must still provide 3 years of service after the combination, so part of the value pays for that service.
 
 When the acquirer is obligated to replace the acquiree's awards, the part of the replacement included in the consideration transferred is the fair-value-based measure of the acquiree's award times the precombination service completed, divided by the greater of the total service period and the original service period. Bear's options extend vesting, so the total service period is 2 + 3 = 5 years, greater than the original 4. The consideration includes \$500,000 × 2/5 = \$200,000. The remaining \$550,000 - \$200,000 = \$350,000 is compensation cost recognized over the 3 years of postcombination service.
+
+```drawing
+id: FIG-BAR-01364
+# Two of the five years were worked before Bear came
+text: A timeline. January 1, Year 1: Bear takes over. The old vesting date. The new vesting date. A period: Price: $200,000. A period: Compensation cost: $350,000.
+timeline 0..5
+- 2 w=340 January 1, Year 1 ;; Bear takes over
+- 4 ^ w=340 The old vesting date
+- 5 w=340 The new vesting date
+- span gray 0..2 Price: $200,000
+- span green 2..5 Compensation cost: $350,000
+```
 
 </MultipleChoice>
 
@@ -317,6 +372,17 @@ On July 1, Year 2, Bear Co. pays \$900,000 in cash for 60% of the shares of Pand
 
 In a business combination achieved in stages, the acquirer remeasures its previously held interest to fair value on the date it obtains control and recognizes the difference from its carrying amount in earnings, as if it had sold the interest: \$600,000 - \$500,000 = \$100,000. Amounts it had recognized in OCI for that interest are reclassified the same way, adding \$20,000. Bear's Year 2 earnings include a gain of \$120,000. The \$600,000 fair value then enters the goodwill calculation along with the \$900,000 paid.
 
+```drawing
+id: FIG-BAR-01365
+# The gain has two parts, one of them from equity
+text: Bars to compare. The old 40%, at its $600,000 fair value: $500,000 (carrying amount) and $100,000 (gain). Translation gains waiting in equity: $20,000 (moved to earnings).
+stack max=600000 The old 40%, at its $600,000 fair value
+- gray 500000 $500,000 ;; Carrying amount
+- green 100000 $100,000 ;; Gain
+stack max=600000 Translation gains waiting in equity
+- green 20000 $20,000 ;; Moved to earnings
+```
+
 </MultipleChoice>
 
 ## Contingent Consideration {/* #contingent-consideration */}
@@ -337,6 +403,25 @@ On January 1, Year 1, Bear Co. acquires Panda Industries and records provisional
   > This also puts the \$25,000 increase from Panda's sales into goodwill. Changes that result from events after the acquisition date, such as progress toward a target, go to earnings and never adjust goodwill.
 
 Changes in the fair value of contingent consideration after the acquisition date go to earnings and never adjust goodwill, unless they are measurement period adjustments: new information, learned within one year, about facts that existed at the acquisition date. The April 30 valuation is that kind of information, so Bear lowers the liability and goodwill by \$10,000, to \$50,000 and \$290,000. The rise to \$75,000 results from Panda's sales after the acquisition, so Bear remeasures the liability through earnings with a \$25,000 loss, and goodwill stays at \$290,000.
+
+```drawing
+id: FIG-BAR-01366
+# One liability, two changes, and only one reaches goodwill
+text: A running total: Provisional earn-out, $60,000; new facts about January 1, minus $10,000; strong sales after that, plus $25,000; December 31, $75,000. The $10,000 comes off goodwill, and the $25,000 is a loss.
+bridge h=360 $
+- (start) Provisional // earn-out | 60000
+- New facts about // January 1 | -10000
+- Strong sales // after that | +25000
+- (total) December 31 | 75000
+small The $10,000 comes off goodwill, and the $25,000 is a loss.
+[phone]
+table | Amount
+- Provisional earn-out | $60,000
+- New facts about January 1 | (10,000)
+- Strong sales after that | 25,000
+- (total) December 31 | $75,000
+small The $10,000 comes off goodwill, and the $25,000 is a loss.
+```
 
 </MultipleChoice>
 
@@ -386,5 +471,24 @@ On April 1, Year 1, Bear Co. acquires 80% of the shares of Polar Inc. for \$500,
   > This adds the legal and advisory fees to goodwill instead of expensing them. Acquisition-related costs are expensed, which reduces retained earnings.
 
 Paying cash and recording the earn-out liability change assets and liabilities, not equity. Equity changes in four ways: common stock and additional paid-in capital rise by the shares' \$800,000 fair value (20,000 × \$40); additional paid-in capital falls by the \$20,000 of issue costs; the \$300,000 noncontrolling interest is reported in consolidated equity; and the \$50,000 of fees is expensed, reducing retained earnings. The increase is \$800,000 - \$20,000 + \$300,000 - \$50,000 = \$1,030,000. Goodwill, which does not affect equity, is (\$500,000 + \$800,000 + \$60,000 + \$300,000) - \$1,500,000 = \$160,000.
+
+```drawing
+id: FIG-BAR-01367
+# Four things change equity, and the cash price is not one
+text: A running total: Shares issued, $800,000; issue costs, minus $20,000; the other owners' 20%, plus $300,000; fees expensed, minus $50,000; increase in equity, $1,030,000.
+bridge h=380 $
+- (start) Shares // issued | 800000
+- Issue costs | -20000
+- The other // owners' 20% | +300000
+- Fees // expensed | -50000
+- (total) Increase // in equity | 1030000
+[phone]
+table | Amount
+- Shares issued | $800,000
+- Issue costs | (20,000)
+- The other owners' 20% | 300,000
+- Fees expensed | (50,000)
+- (total) Increase in equity | $1,030,000
+```
 
 </MultipleChoice>

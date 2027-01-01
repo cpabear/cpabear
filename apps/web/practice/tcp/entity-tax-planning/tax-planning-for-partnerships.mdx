@@ -27,6 +27,21 @@ Alex contributes investment land (FMV \$160,000, adjusted basis \$70,000) to Sun
 
 Sun Bear takes Alex's \$70,000 basis in the land, so its tax gain is \$210,000 - \$70,000 = \$140,000. Under §704(c), the \$90,000 built-in gain at contribution (\$160,000 - \$70,000) is allocated to Alex. The other \$50,000 arose after the contribution and is shared under the agreement: \$20,000 to Alex and \$30,000 to Pat. Alex is allocated \$110,000 and Pat \$30,000. Because the tax gain exceeds the built-in gain, the ceiling rule does not come into play.
 
+```drawing
+id: FIG-TCP-00883
+# Pat shares only the growth after the contribution
+text: A table. Before: $90,000, Alex: $90,000; Pat: $0. After: $50,000, shared 40% and 60%, Alex: 20,000; Pat: 30,000. Total, Alex: $110,000; Pat: $30,000.
+table Gain on the land | Alex | Pat
+- Before: $90,000 | $90,000 | $0
+- After: $50,000, shared 40% and 60% | 20,000 | 30,000
+- (total) Total | $110,000 | __$30,000__
+[phone]
+table Gain | Alex | Pat
+- Before: $90,000 | $90,000 | $0
+- After: $50,000 | 20,000 | 30,000
+- (total) Total | $110,000 | __$30,000__
+```
+
 </MultipleChoice>
 
 ## Section 704(c) Methods {/* #section-704c-methods */}
@@ -47,6 +62,17 @@ Riley contributes equipment (FMV \$120,000, adjusted basis \$45,000) to Bruin Pa
   > This is the whole difference between book depreciation (\$40,000) and tax depreciation (\$15,000). Only Sam's own shortfall needs curing; Riley, the contributor, is meant to bear the built-in gain.
 
 Book depreciation is based on the equipment's \$120,000 value at contribution: \$120,000 ÷ 3 = \$40,000 a year, or \$20,000 for each partner. Tax depreciation is based on Riley's \$45,000 carryover basis: \$45,000 ÷ 3 = \$15,000. The traditional method gives all \$15,000 to Sam, but the ceiling rule leaves him \$5,000 short of his \$20,000 book share. The curative allocation shifts \$5,000 of Bruin's other ordinary deductions from Riley to Sam, so Sam's tax deductions match his book deductions, and Riley bears her built-in gain a little at a time through smaller deductions.
+
+```drawing
+id: FIG-TCP-00884
+# Other deductions fill the gap in Sam's depreciation
+text: Bars to compare. Sam's half of book depreciation: $20,000. Sam's tax deductions: $15,000 (all of the tax depreciation) and $5,000 (shifted from Riley).
+stack max=20000 Sam's half of book depreciation
+- gray 20000 $20,000
+stack max=20000 Sam's tax deductions
+- gray 15000 $15,000 ;; All of the tax depreciation
+- green 5000 $5,000 ;; Shifted from Riley
+```
 
 </MultipleChoice>
 
@@ -69,6 +95,17 @@ Morgan contributes land held for investment (FMV \$90,000, adjusted basis \$130,
 
 Grizzly takes Morgan's \$130,000 basis, so its tax loss is \$130,000 - \$60,000 = \$70,000. Under §704(c)(1)(C), the \$40,000 built-in loss (\$130,000 basis - \$90,000 FMV at contribution) can be taken into account only by Morgan. For the other partners, the land's basis is treated as its \$90,000 value, so they share only in the \$30,000 decline after the contribution. Morgan's loss is \$40,000 + (30% × \$30,000) = \$49,000, and the other partners' loss is 70% × \$30,000 = \$21,000, which together account for the whole \$70,000.
 
+```drawing
+id: FIG-TCP-00885
+# Most of the loss was there before Grizzly
+text: A bar. Grizzly's loss: $70,000: $40,000 (built in: Morgan's alone), $9,000 (Morgan's 30%) and $21,000 (the others' 70%). The last two share the $30,000 decline after the contribution.
+stack max=70000 Grizzly's loss: $70,000
+- green 40000 $40,000 ;; Built in: Morgan's alone
+- green 9000 $9,000 ;; Morgan's // 30%
+- gray 21000 $21,000 ;; The others' 70%
+small The last two share the $30,000 decline after the contribution.
+```
+
 </MultipleChoice>
 
 ## Planning Points for Contributions {/* #planning-points-for-contributions */}
@@ -89,6 +126,21 @@ Dana owns a 60% interest in the capital and profits of Kodiak Partners. In 2026,
   > This treats the sale to Kodiak like a sale to an outsider. Because Dana owns more than 50% of Kodiak's capital and profits, §707(b) disallows the loss.
 
 Dana's loss on either sale is \$150,000 - \$110,000 = \$40,000. Under §707(b), no loss is allowed on a sale of property between a partnership and a partner who owns, directly or indirectly, more than 50% of its capital or profits, so a sale to Kodiak gives her no deduction. Selling to an unrelated buyer gives her a \$40,000 capital loss at once, which her \$200,000 of capital gains absorb in full, and she can then contribute the cash. Contributing the land itself would give no loss now either: Kodiak would take her \$150,000 basis, and §704(c)(1)(C) would reserve the built-in loss for her until Kodiak sold the land. Selling first and contributing the cash is the planning point for depreciated property.
+
+```drawing
+id: FIG-TCP-00886
+# The same loss, but the wrong buyer
+text: A table. Dana's share of the buyer, Kodiak: 60%; An outsider: 0%. Loss on the land, Kodiak: $40,000; An outsider: $40,000. Loss Dana can deduct, Kodiak: $0; An outsider: $40,000.
+table Dana sells to | Kodiak | An outsider
+- Dana's share of the buyer | __60%__ | 0%
+- Loss on the land | $40,000 | $40,000
+- (total) Loss Dana can deduct | $0 | $40,000
+[phone]
+table Dana sells to | Kodiak | Outsider
+- Owned by Dana | __60%__ | 0%
+- Loss | $40,000 | $40,000
+- (total) Deductible | $0 | $40,000
+```
 
 </MultipleChoice>
 
@@ -174,6 +226,17 @@ Pat's outside basis in Sun Bear Partners is \$30,000, and her share of Sun Bear'
 
 Cash comes first. The \$45,000 exceeds Pat's \$30,000 outside basis by \$15,000, which she recognizes as gain, generally capital, and her outside basis falls to zero. The land then takes the lesser of Sun Bear's \$20,000 inside basis or Pat's remaining outside basis, which is zero. The zero basis defers the land's gain rather than forgiving it: if Pat later sells the land for \$25,000, she recognizes \$25,000 of gain. Taking \$15,000 less cash would have avoided the current gain, which is why a partner should check basis before a large distribution.
 
+```drawing
+id: FIG-TCP-00887
+# The cash uses up the basis before the land gets any
+text: Bars to compare. The cash: $45,000: $30,000 (Pat's basis) and $15,000 (gain). Sun Bear's basis in the land: $20,000 (Pat's basis in it is $0).
+stack max=45000 The cash: $45,000
+- gray 30000 $30,000 ;; Pat's basis
+- green 15000 $15,000 ;; Gain
+stack max=45000 Sun Bear's basis in the land
+- (hatch) 20000 $20,000 ;; Pat's basis in it is __$0__
+```
+
 </MultipleChoice>
 
 ## Receiving Other Property Within 7 Years (§737) {/* #receiving-other-property-within-7-years-737 */}
@@ -216,6 +279,20 @@ In a nonliquidating distribution, Bruin Partners, a retailer, distributes to Dan
 
 Dana takes Bruin's basis in each item: \$40,000 in the inventory and \$30,000 in the land. Under §735, gain on distributed inventory sold within 5 years after the distribution is ordinary income, however the partner holds it, so her \$60,000 - \$40,000 = \$20,000 gain is ordinary. The land's character depends on how Dana holds it, and her holding period includes Bruin's six years, so her \$45,000 - \$30,000 = \$15,000 gain is long-term capital gain even though she sold two months after the distribution.
 
+```drawing
+id: FIG-TCP-00888
+# The land brings Bruin's six years along
+text: A timeline. 6 years before: Bruin has the land. Distribution. 2 months: Land sold: long-term gain. 4 years: Inventory sold: ordinary. 5 years. A period: Counts for the land. A period: Inventory is ordinary.
+timeline -6..5
+- -6 w=420 6 years before ;; Bruin has the land
+- 0 w=420 Distribution
+- 0.17 ^ w=420 2 months ;; Land sold: long-term gain
+- 4 w=420 4 years ;; Inventory sold: ordinary
+- 5 ^ w=300 5 years
+- span gray -6..0 Counts for the land
+- span green 0..5 Inventory is ordinary
+```
+
 </MultipleChoice>
 
 ## Hot Assets (§751) {/* #hot-assets-751 */}
@@ -246,6 +323,27 @@ What amount of ordinary income does Alex report on the sale?
 
 Alex's gain is \$180,000 - \$130,000 = \$50,000. Section 751 looks through to the hot assets. The inventory would produce \$45,000 - \$38,000 = \$7,000 of ordinary income, whether or not it is substantially appreciated. The equipment's gain is \$50,000 - \$20,000 = \$30,000, and its §1245 recapture is the lesser of that gain and the \$40,000 of depreciation taken (\$60,000 - \$20,000), so all \$30,000 is recapture, which §751 treats as an unrealized receivable. Alex's ordinary income is \$7,000 + \$30,000 = \$37,000, and the other \$13,000, from the land, is capital gain.
 
+```drawing
+id: FIG-TCP-00889
+# The equipment holds the most ordinary income
+text: Columns. Inventory: $38,000 (Basis), $7,000 (Gain). Equipment: $20,000 (Basis), $30,000 (Gain). Land: $42,000 (Basis), $13,000 (Gain). The gains on the inventory and the equipment are ordinary: $37,000.
+columns h=380 $ stacked
+- (legend) gray Basis
+- (legend) green Gain
+- Inventory | 38000 | 7000
+- Equipment | 20000 | 30000
+- Land | 42000 | 13000
+small The gains on the inventory and the equipment are ordinary: $37,000.
+[phone]
+columns h=380 $ stacked
+- (legend) gray Basis
+- (legend) green Gain
+- Inventory | 38 | 7
+- Equipment | 20 | 30
+- Land | 42 | 13
+small In thousands. The first two gains are ordinary: $37,000.
+```
+
 </MultipleChoice>
 
 ## Planning a Sale {/* #planning-a-sale */}
@@ -266,6 +364,15 @@ On December 31, 2026, Morgan sells her 25% interest in Sun Bear Partners, which 
   > The \$20,000 from inventory and the \$30,000 of recapture are §751 ordinary income, all of it taxed in the year of sale even though most of the price comes later.
 
 Morgan's gain is \$300,000 - \$150,000 = \$150,000. Section 751 makes the part attributable to hot assets ordinary income: \$20,000 from inventory and \$30,000 of §1245 recapture, \$50,000 in all. The installment method can defer only the \$100,000 of capital gain, which Morgan reports as she receives the payments, from 2026 through 2030. The \$50,000 of ordinary income is taxed in 2026, the year of sale, even though she received only \$60,000 of the \$300,000 price that year, so she should plan for the cash to pay that tax.
+
+```drawing
+id: FIG-TCP-00890
+# The note can put off only the capital gain
+text: A bar. Morgan's gain: $150,000: $50,000 (hot assets: all in 2026) and $100,000 (land: as the payments come in).
+stack max=150000 Morgan's gain: $150,000
+- green 50000 $50,000 ;; Hot assets: all in 2026
+- gray 100000 $100,000 ;; Land: as the payments come in
+```
 
 </MultipleChoice>
 
@@ -288,6 +395,19 @@ Riley's outside basis in Grizzly Partners is \$70,000, and Grizzly has no liabil
 
 Either way, the \$20,000 of cash comes first and reduces Riley's \$70,000 outside basis to \$50,000. In a nonliquidating distribution, the land takes the lesser of Grizzly's \$30,000 basis or Riley's \$50,000 remaining outside basis, so \$30,000, and Riley keeps a \$20,000 outside basis in her continuing interest. In a liquidating distribution, Riley has no interest left to hold basis, so the whole \$50,000 goes to the land, even though that is more than Grizzly's \$30,000 basis and more than the land's \$40,000 value. Riley recognizes no gain or loss either way.
 
+```drawing
+id: FIG-TCP-00891
+# With no interest left, the land takes all the basis
+text: Bars to compare. Nonliquidating: $20,000 (cash), $30,000 (land) and $20,000 (stays in the interest). Liquidating: $20,000 (cash) and $50,000 (land).
+stack max=70000 Nonliquidating
+- gray 20000 $20,000 ;; Cash
+- green 30000 $30,000 ;; Land
+- dark 20000 $20,000 ;; Stays in the interest
+stack max=70000 Liquidating
+- gray 20000 $20,000 ;; Cash
+- green 50000 $50,000 ;; Land
+```
+
 </MultipleChoice>
 
 ## Disguised Sales (§707(a)(2)(B)) {/* #disguised-sales-707a2b */}
@@ -308,6 +428,18 @@ Sam contributes land (FMV \$300,000, adjusted basis \$120,000) to Kodiak Partner
   > This treats all of the cash as gain, with no basis allocated to the part sold, and leaves the whole basis in the interest. A part sale allocates basis to the part sold.
 
 A contribution and a related distribution within 2 years are presumed to be a disguised sale under §707(a)(2)(B). The \$90,000 pays for \$90,000 ÷ \$300,000 = 30% of the land. Sam's amount realized is \$90,000, and his basis in the part sold is 30% × \$120,000 = \$36,000, so he recognizes \$54,000 of gain. The other 70% is a tax-free contribution, and its \$84,000 basis becomes his outside basis; the cash is sale proceeds, not a distribution, so it does not reduce that basis. Kodiak's basis in the land is \$90,000 for the part it bought plus \$84,000 for the part contributed, or \$174,000.
+
+```drawing
+id: FIG-TCP-00892
+# The cash is a sale price, so it does not reduce basis
+text: Bars to compare. The basis of the land: $120,000: $36,000 (the 30% sold) and $84,000 (the rest: Sam's outside basis). The cash: $90,000: $36,000 (basis) and $54,000 (gain).
+stack max=120000 The basis of the land: $120,000
+- gray 36000 $36,000 ;; The 30% sold
+- green 84000 $84,000 ;; The rest: Sam's outside basis
+stack max=120000 The cash: $90,000
+- gray 36000 $36,000 ;; Basis
+- dark 54000 $54,000 ;; Gain
+```
 
 </MultipleChoice>
 

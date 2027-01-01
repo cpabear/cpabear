@@ -238,4 +238,4 @@ Ask the same thing about each one. Would you ever add it up? [k1] [ok] The quant
 
 ## Where to go next (outro)
 
-So if you'd add it up, it goes in the middle. If it describes something, it's a point of the star. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on all of this. [next] In the next video, we'll look at those little numbers that tie one table to another, and at an invoice for $4,000 whose number points to nobody. [date] See you there.
+[links] So if you'd add it up, it goes in the middle. If it describes something, it's a point of the star. [next] In the next video, we'll look at those little numbers that tie one table to another, and at an invoice for $4,000 whose number points to nobody.

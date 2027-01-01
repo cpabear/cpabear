@@ -100,6 +100,16 @@ Panda declared dividends of \$50,000 during Year 2, and its income tax rate is 2
 
 Pretax income from continuing operations is \$1,500,000 - \$1,000,000 - \$100,000 = \$400,000, so income tax expense is \$100,000 and income from continuing operations is \$300,000. The discontinued component's \$120,000 loss is reported below that, net of its \$30,000 tax benefit, at \$90,000, so net income is \$210,000. The dividends reduce retained earnings, not income.
 
+```drawing
+id: FIG-FAR-00883
+# Each part of the statement carries its own tax
+text: A table. Before tax, Continuing: $400,000; Discontinued: ($120,000). Tax at 25%, Continuing: (100,000); Discontinued: 30,000. After tax, Continuing: $300,000; Discontinued: ($90,000).
+table | Continuing | Discontinued
+- Before tax | $400,000 | ($120,000)
+- Tax at 25% | __(100,000)__ | 30,000
+- (total) After tax | $300,000 | ($90,000)
+```
+
 </MultipleChoice>
 
 ## Net Sales and Cost of Goods Sold {/* #net-sales-and-cost-of-goods-sold */}
@@ -212,6 +222,18 @@ On September 1, Year 2, Panda Industries' toy division qualified as a discontinu
 
 A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell. Fair value less costs to sell is \$680,000 - \$30,000 = \$650,000, which is above the \$600,000 carrying amount, so there is no impairment loss, and the net assets are not written up. The loss from discontinued operations is the \$80,000 operating loss less its \$20,000 tax benefit, or \$60,000.
 
+```drawing
+id: FIG-FAR-00887
+# The division is worth more than its carrying amount
+text: Bars to compare. Carrying amount: $600,000. Fair value less costs to sell: $650,000: $600,000 and No write-up. The loss is the $80,000 from operations, less 25% tax: $60,000.
+stack max=650000 Carrying amount
+- green 600000 $600,000
+stack max=650000 Fair value less costs to sell: $650,000
+- gray 600000 $600,000
+- (hatch) 50000 No write-up
+small The loss is the $80,000 from operations, less 25% tax: $60,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01027">
@@ -228,6 +250,27 @@ At December 31, Year 2, Polar Co. wrote the net assets of its consulting divisio
   > This measures the loss on the sale from the \$900,000 carrying amount before the impairment: (\$170,000 + \$40,000) × 75%. That counts the Year 2 impairment loss a second time; the sale is measured against the written-down carrying amount of \$750,000.
 
 The \$150,000 impairment loss was reported in Year 2 and reduced the division's carrying amount to \$750,000. In Year 3, the loss on the sale is \$750,000 - \$730,000 = \$20,000. With the \$40,000 operating loss, the pretax loss from discontinued operations is \$60,000, and after the \$15,000 tax benefit it is \$45,000, reported below income from continuing operations. The loss on the sale may be shown on the face of the income statement or disclosed in the notes.
+
+```drawing
+id: FIG-FAR-00888
+# Only the last part of the drop belongs to Year 3
+text: A running total: Before the write-down, $900,000; Year 2 impairment, minus $150,000; December 31, Year 2, $750,000; Year 3 loss on the sale, minus $20,000; sold for, $730,000. Year 3: ($20,000 + $40,000) less 25% tax = $45,000.
+bridge h=360 min=600000 $
+- (start) Before the // write-down | 900000
+- Year 2 // impairment | -150000
+- (total) December 31, // Year 2 | 750000
+- Year 3 loss // on the sale | -20000
+- (total) Sold for | 730000
+small The columns start at $600,000. Year 3: ($20,000 + $40,000) less 25% tax = $45,000.
+[phone]
+table | Amount
+- Before the write-down | $900,000
+- Year 2 impairment | (150,000)
+- (total) December 31, Year 2 | $750,000
+- Year 3 loss on the sale | (20,000)
+- (total) Sold for | $730,000
+small Year 3: ($20,000 + $40,000) less 25% tax = $45,000.
+```
 
 </MultipleChoice>
 
@@ -329,5 +372,23 @@ Bear Co.'s functional currency is the U.S. dollar, and that of its subsidiary, B
   > Bear Canada will collect a fixed number of Canadian dollars, its own functional currency. Being owed by its U.S. parent does not make the balance foreign to Bear Canada; Bear, which owes Canadian dollars, bears the exchange risk.
 
 A transaction gain or loss arises only on a receivable or payable denominated in a currency other than the holder's functional currency. The rule works the same way from any functional currency: for Bear Canada, the U.S. dollar is a foreign currency, even though it is its parent's currency. Where the customer or supplier is located does not matter; only the currency in which the balance will be settled does.
+
+```drawing
+id: FIG-FAR-00891
+# A balance is foreign when it is not in the holder's currency
+text: A table. Bear owes a supplier, Settled in: U.S. dollars; Holder's currency: U.S. dollars. A customer owes Bear Canada, Settled in: Canadian dollars; Holder's currency: Canadian dollars. Bear Canada owes a supplier, Settled in: U.S. dollars; Holder's currency: Canadian dollars. Bear owes Bear Canada, Settled in: Canadian dollars; Holder's currency: Canadian dollars.
+table Balance | Settled in | Holder's currency
+- Bear owes a supplier | U.S. dollars | U.S. dollars
+- A customer owes Bear Canada | Canadian dollars | Canadian dollars
+- Bear Canada owes a supplier | __U.S. dollars__ | __Canadian dollars__
+- Bear owes Bear Canada | Canadian dollars | Canadian dollars
+[phone]
+table Balance | Settled in | Holder's
+- Bear owes a supplier | U.S. | U.S.
+- A customer owes Bear Canada | Canadian | Canadian
+- Bear Canada owes a supplier | __U.S.__ | __Canadian__
+- Bear owes Bear Canada | Canadian | Canadian
+small U.S. or Canadian dollars.
+```
 
 </MultipleChoice>

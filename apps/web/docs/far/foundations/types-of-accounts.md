@@ -88,6 +88,23 @@ What amount should Bear report as total liabilities in its December 31, Year 2, 
 
 Liabilities and adjunct accounts have credit balances; contra-liabilities have debit balances and reduce them: \$45,000 + \$9,000 + (\$200,000 + \$6,000) + (\$50,000 - \$4,000) = \$306,000. The allowance for credit losses also has a credit balance, but it is a contra-asset that reduces receivables, and treasury stock is a contra-equity account.
 
+```drawing
+id: FIG-FAR-00990
+# A credit balance alone does not make a liability
+text: A table. Premium on bonds, Balance: Credit; Total liabilities: Up $6,000. Discount on note, Balance: Debit; Total liabilities: Down $4,000. Allowance for credit losses, Balance: Credit; Total liabilities: No change: reduces assets. Treasury stock, Balance: Debit; Total liabilities: No change: reduces equity.
+table Account | Balance | Total liabilities
+- Premium on bonds | Credit | Up $6,000
+- Discount on note | Debit | __Down $4,000__
+- Allowance for credit losses | Credit | No change: reduces assets
+- Treasury stock | Debit | No change: reduces equity
+[phone]
+table Account | Balance | Liabilities
+- Premium | Credit | +$6,000
+- Discount | Debit | __-$4,000__
+- Allowance | Credit | No change
+- Treasury stock | Debit | No change
+```
+
 </MultipleChoice>
 
 ### Equity {/* #equity */}
@@ -255,6 +272,21 @@ Grizzly Inc. buys, sells, and repairs used trucks. Which of the following should
 
 The same kind of item can produce revenue or a gain. What decides it is whether the transaction is part of the entity's ongoing major or central operations (revenue, reported gross, with the related cost shown separately) or peripheral to them (a gain or loss, reported net). A truck on the sales lot is inventory; the tow truck is equipment.
 
+```drawing
+id: FIG-FAR-00994
+# One truck is inventory, and the other is equipment
+text: A table. Grizzly's main business?, Trucks on the lot: Yes; Its own tow truck: No. On the balance sheet, Trucks on the lot: Inventory; Its own tow truck: Equipment. A sale brings in, Trucks on the lot: Revenue, shown gross; Its own tow truck: A gain, shown net.
+table | Trucks on the lot | Its own tow truck
+- Grizzly's main business? | Yes | No
+- On the balance sheet | Inventory | Equipment
+- (total) A sale brings in | Revenue, shown gross | __A gain, shown net__
+[phone]
+table | On the lot | Tow truck
+- Main business? | Yes | No
+- It is | Inventory | Equipment
+- (total) A sale is | Revenue, gross | __A gain, net__
+```
+
 </MultipleChoice>
 
 ### Other Comprehensive Income {/* #other-comprehensive-income */}
@@ -354,6 +386,17 @@ Panda Industries' adjusted trial balance at December 31, Year 2, shows retained 
   > This closes the income statement accounts but not dividends. Dividends are temporary too and are closed directly to retained earnings.
 
 Closing moves every temporary account into retained earnings. The revenue, contra-revenue, expense, and gain accounts net to \$85,000 of income, and dividends take \$30,000 out: \$210,000 + \$85,000 - \$30,000 = \$265,000. Treasury stock is permanent, so it carries into Year 3 as a reduction of total equity, not of retained earnings.
+
+```drawing
+id: FIG-FAR-00996
+# Closing moves the year into retained earnings
+text: A T account of Retained earnings: credit side, Before closing, $210,000; credit side, Net income, $85,000; debit side, Dividends, $30,000; credit side, After closing, $265,000.
+tacct Retained earnings
+- right Before closing | 210,000
+- right Net income | 85,000
+- left Dividends | 30,000
+- right (total) After closing | 265,000
+```
 
 </MultipleChoice>
 
@@ -564,5 +607,34 @@ What is the total of the debit column of Bear's trial balance?
   > Cash, accounts receivable, equipment, treasury stock, dividends, sales returns and allowances, cost of goods sold, and wages expense: the accounts with normal debit balances.
 
 The debit column holds assets, expenses, dividends, and the contra accounts that reduce credit-balance accounts: \$20,000 + \$50,000 + \$100,000 + \$8,000 + \$4,000 + \$6,000 + \$120,000 + \$39,000 = \$347,000. The credit column holds the allowance and accumulated depreciation (contra-assets), accounts payable, common stock, retained earnings, and sales revenue, which also total \$347,000.
+
+```drawing
+id: FIG-FAR-01001
+# Contra accounts sit opposite to what they reduce
+text: A T account of Trial balance: debit side, Assets, $170,000; debit side, Expenses, $159,000; debit side, Dividends, $4,000; debit side, Treasury stock, $8,000; debit side, Sales returns, $6,000; credit side, Contra-assets, $32,000; credit side, Accounts payable, $25,000; credit side, Stock and earnings, $90,000; credit side, Sales, $200,000; debit side, Debits, $347,000; credit side, Credits, $347,000.
+tacct Trial balance
+- left Assets | 170,000
+- left Expenses | 159,000
+- left Dividends | 4,000
+- left __Treasury stock__ | 8,000
+- left __Sales returns__ | 6,000
+- right __Contra-assets__ | 32,000
+- right Accounts payable | 25,000
+- right Stock and earnings | 90,000
+- right Sales | 200,000
+- left (total) Debits | 347,000
+- right (total) Credits | 347,000
+[phone]
+table | Debit | Credit
+- Assets | $170,000 |
+- __Contra-assets__ | | $32,000
+- Liabilities, equity | | 115,000
+- __Treasury stock__ | 8,000 |
+- Dividends | 4,000 |
+- Sales | | 200,000
+- __Sales returns__ | 6,000 |
+- Expenses | 159,000 |
+- (total) Total | $347,000 | $347,000
+```
 
 </MultipleChoice>

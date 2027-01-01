@@ -27,6 +27,18 @@ At December 31, Year 1, Grizzly Industries' allowance included \$50,000 for a \$
 
 The test for each event is whether the condition existed at the balance sheet date. Polar had been paying late since the middle of Year 1, so its February bankruptcy confirms that the receivable was impaired at December 31: the expected loss is \$400,000 × (100% - 25%) = \$300,000, and with \$50,000 already in the allowance, Grizzly adds \$300,000 - \$50,000 = \$250,000. Ursa was healthy at year-end, and its failure stems from a flood in February, a condition that arose after the balance sheet date. Grizzly does not adjust its Year 1 statements for Ursa, but because the loss is material, it discloses the event.
 
+```drawing
+id: FIG-AUD-00607
+# Polar was in trouble at year-end, and Ursa was not
+text: Bars to compare. Polar's balance: $400,000: $100,000 (to collect), $50,000 (allowed) and $250,000 (to add to the allowance). Ursa's balance: $180,000: Flood in February: disclose only.
+stack max=400000 Polar's balance: $400,000
+- gray 100000 $100,000 ;; To collect
+- dark 50000 $50,000 ;; Allowed
+- green 250000 __$250,000__ ;; To add to the allowance
+stack max=400000 Ursa's balance: $180,000
+- (hatch) 180000 Flood in February: disclose only
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01664">
@@ -43,6 +55,18 @@ Polar Inc., an SEC filer, approved its Year 1 financial statements on February 2
   > Polar's evaluation does run to March 3, but the auditor's search ends at the report date. After that date, the auditor has no obligation to perform procedures on the statements.
 
 The entity and the auditor work to different dates. Under ASC 855, an SEC filer evaluates subsequent events through the date its financial statements are issued, here March 3, when Polar filed its Form 10-K, while other entities evaluate through the date their statements are available to be issued. The auditor's responsibility to search for subsequent events runs through the date of the auditor's report, February 26. After that date, the auditor performs no further procedures and responds only to facts that come to its attention.
+
+```drawing
+id: FIG-AUD-00608
+# Polar keeps looking five days longer than its auditor
+text: A timeline. The auditor searches for subsequent events through February 26, the report date. Polar evaluates them through March 3, when it files its Form 10-K. Both periods begin after December 31.
+timeline 36..64 pad=40
+- 57 w=250 February 26 ;; Report date
+- 62 w=250 March 3 ;; 10-K filed
+- span green 36..57 The auditor searches
+- span gray row=2 36..62 Polar evaluates
+small Both periods begin after December 31.
+```
 
 </MultipleChoice>
 
@@ -107,6 +131,18 @@ The auditor of Panda Industries, whose report will be dated March 9, Year 2, has
 
 Under AU-C 560, the auditor's procedures to identify subsequent events include reading the minutes of meetings of the owners, management, and those charged with governance held after the balance sheet date, and inquiring about matters discussed at meetings for which minutes are not yet available. The March 4 meeting falls in the period the auditor must cover, from December 31, Year 1, through the March 9 report date, so the auditor asks management and, when appropriate, the board what was discussed. Management's written representations, dated March 9, support that inquiry but do not replace it.
 
+```drawing
+id: FIG-AUD-00611
+# The report cannot wait for the minutes, so the auditor asks
+text: A timeline. December 31. March 4: Meeting: ask about it. March 9: Report date. April: Minutes approved. A period: Minutes read.
+timeline 0..3.7 pad=40
+- 0 w=300 December 31
+- 2.13 ^ w=300 March 4 ;; Meeting: __ask about it__
+- 2.29 w=300 March 9 ;; Report date
+- 3.4 w=300 April ;; Minutes approved
+- span green 0..1.9 Minutes read
+```
+
 </MultipleChoice>
 
 ## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
@@ -127,6 +163,17 @@ The auditor of Ursa Security dated its report on the Year 1 financial statements
   > The report date ends the search, not the duty to act. A fact that comes to light before release and might have changed the report is dealt with before the report goes out.
 
 The auditor's report is dated no earlier than the date the auditor has obtained sufficient appropriate evidence, and that date, March 5, ends its responsibility to search for subsequent events. After it, the auditor has no obligation to perform any audit procedures on the financial statements, even though it has not yet released the report. It responds only to subsequently discovered facts: facts that come to its attention after the report date and that, had they been known then, might have caused it to revise the report. The March 20 release date does not extend the search.
+
+```drawing
+id: FIG-AUD-00612
+# March 5 ends the search, but not the listening
+text: A timeline. March 5: Report date. March 20: Release. A period: Searches for events. A period: Responds to facts it learns of.
+timeline -6..15 pad=40
+- 0 w=300 March 5 ;; Report date
+- 15 w=300 March 20 ;; Release
+- span green -6..0 Searches for events
+- span gray 0..15 Responds to facts it learns of
+```
 
 </MultipleChoice>
 
@@ -191,6 +238,17 @@ After releasing its report on Bear Co., an audit firm finds that it never tested
 
 AU-C 585 applies when the auditor learns after the report release date that a procedure it considered necessary at the time of the audit was omitted. The firm first assesses the omission's importance to its present ability to support the opinion. Here the omission impairs that support and the lenders rely on the report, so the firm would promptly perform the omitted procedure or alternative procedures, but Bear's new owners refuse access, so it cannot. In that case, the auditor consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report. The steps for subsequently discovered facts apply only if the procedures reveal a fact that existed at the report date.
 
+```drawing
+id: FIG-AUD-00615
+# The work is needed, but the firm cannot do it
+text: Questions in order. Is the opinion still supported? If yes: Nothing more is required. Does anyone rely on the report? If no: No need to go back. Can the firm still do the work? If yes: Do it promptly. At the end: Consult legal counsel.
+fork
+- Is the opinion still supported? | Yes > Nothing more is required
+- Does anyone rely on the report? | No > No need to go back
+- Can the firm still do the work? | Yes > Do it promptly
+- (end) Consult legal counsel
+```
+
 </MultipleChoice>
 
 ## Dual Dating {/* #dual-dating */}
@@ -212,6 +270,18 @@ The auditor dated its report on Grizzly Industries March 5, Year 2. Before its r
 
 When management revises the statements after the report date but before release, the auditor performs procedures on the revision and dates the report in one of two ways. Dual dating keeps the original date for everything except the revised matter, which gets the later date: "March 5, Year 2, except for Note 9, as to which the date is March 20, Year 2." The auditor's added responsibility then covers only the sale. A single later date, March 20, would extend its responsibility for all subsequent events to that date.
 
+```drawing
+id: FIG-AUD-00616
+# Two dates add one note, and one later date adds everything
+text: A timeline. With two dates, the auditor covers all events through March 5 and then only Note 9 through March 20. With one later date, it covers all events through March 20.
+timeline -7..16 pad=40
+- 0 w=300 March 5
+- 15 w=300 March 20
+- span green -7..0 Two dates: all events
+- span green 0..15 Two dates: Note 9 only
+- span gray row=2 -7..15 One later date: all events
+```
+
 </MultipleChoice>
 
 ## Updating Evidence for the Later Date {/* #updating-evidence-for-the-later-date */}
@@ -232,6 +302,17 @@ The auditor of Polar Inc., an issuer, dates its report "March 5, Year 2, except 
   > A full letter as of the new date goes with a single later date. Under dual dating, the auditor may obtain a representation about Note 17 alone.
 
 The date on a report tells readers how far the auditor's work reaches. Under dual dating, the report speaks as of March 5 for everything except Note 17, so the auditor's work after March 5 is limited to the revised matter: it performs the procedures needed on the lease and the note, and it may obtain a written representation from management about that matter. It does not update counsel's response, extend its reading of minutes and interim statements, or obtain a full new representation letter. Those steps go with a single later date, which would make the whole report speak as of March 19.
+
+```drawing
+id: FIG-AUD-00617
+# With two dates, only one line of the work goes on
+text: A table. The lease and Note 17, Two dates: Yes; One later date: Yes. New letter from counsel, Two dates: No; One later date: Yes. Later minutes and interim statements, Two dates: No; One later date: Yes. Full representation letter, Two dates: No; One later date: Yes.
+table Work after March 5 | Two dates | One later date
+- The lease and Note 17 | __Yes__ | Yes
+- New letter from counsel | No | Yes
+- Later minutes and interim statements | No | Yes
+- Full representation letter | No | Yes
+```
 
 </MultipleChoice>
 

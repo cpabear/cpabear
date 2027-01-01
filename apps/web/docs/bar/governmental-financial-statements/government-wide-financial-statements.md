@@ -5,7 +5,7 @@ description: "The statement of net position and statement of activities, prepare
 
 # Government-Wide Financial Statements
 
-<Picture name="government" />
+<Picture name="whole-city-model" />
 
 Fund statements tell readers whether a government lived within this year's resources. They do not show whether the government as a whole is better or worse off: they leave out its roads and buildings, its long-term debt, and its pension liability. The **government-wide financial statements**, required by GASB Statement No. 34, fill that gap. They report the whole government, other than its fiduciary activities, on the **economic resources measurement focus** and the **full accrual basis of accounting**, much as a business would.
 
@@ -114,7 +114,7 @@ Discretely presented component units are reported to the right of the total prim
 
 ### Balances With Fiduciary Funds {/* #balances-with-fiduciary-funds */}
 
-<Picture name="pension-nest-egg" />
+<Picture name="owed-to-pension-fund" />
 
 Because fiduciary activities are left out of the government-wide statements, a balance between one of the government's own funds and a fiduciary fund has no partner inside those statements. The general fund may owe the pension trust fund employer contributions for the last month of the year, or a custodial fund may owe the general fund a fee for collecting taxes on behalf of other governments. In the fund statements, these appear as amounts due to or from other funds.
 
@@ -239,6 +239,18 @@ At December 31, Year 2, the governmental activities of Grizzly County report cap
   > This starts from capital assets at cost and ignores accumulated depreciation. The component uses capital assets net of depreciation.
 
 Net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire or build them. Debt whose proceeds are unspent is left out, because those proceeds are not yet in capital assets: \$50,000,000 - \$18,000,000 - (\$20,000,000 - \$4,000,000) = \$16,000,000. Compensated absences and the net pension liability are not capital-related debt, so they reduce unrestricted net position instead.
+
+```drawing
+id: FIG-BAR-00902
+# Only the debt already spent on capital assets counts
+text: Bars to compare. Capital assets, net of depreciation: $32,000,000: $16,000,000 (paid for with debt) and $16,000,000 (net investment). Bonds: $20,000,000: $16,000,000 (spent on the assets) and $4,000,000 (not spent: left out).
+stack max=32000000 Capital assets, net of depreciation: $32,000,000
+- gray 16000000 $16,000,000 ;; Paid for with debt
+- green 16000000 $16,000,000 ;; Net investment
+stack max=32000000 Bonds: $20,000,000
+- gray 16000000 $16,000,000 ;; Spent on the assets
+- (hatch) 4000000 $4,000,000 ;; Not spent: left out
+```
 
 </MultipleChoice>
 
@@ -399,6 +411,27 @@ What amount should Bear City report as internal balances for business-type activ
 
 The government-wide statements eliminate interfund balances within each activity type and report only the net amount owed between governmental and business-type activities, as internal balances. The \$200,000 that the special revenue fund owes the general fund is inside governmental activities, so it is eliminated. Between the two activity types, the general fund owes the water utility \$300,000 and the utility owes the general fund \$80,000, a net \$220,000 owed to business-type activities. Business-type activities report internal balances of \$220,000, governmental activities report (\$220,000), and the total column shows zero.
 
+```drawing
+id: FIG-BAR-00903
+# Only what crosses between the two columns is reported
+text: A diagram with two boxes. Inside governmental activities, a special revenue fund owes the general fund $200,000, which is eliminated. Between the boxes, the general fund owes the water utility $300,000 and the utility owes the general fund $80,000, a net $220,000 owed to business-type activities.
+svg h=430
+<rect x="0" y="0" width="980" height="330" fill="var(--track)" /><rect x="1240" y="0" width="440" height="330" fill="var(--track)" />
+<text x="36" y="58" class="ax">Governmental activities</text><text x="1270" y="58" class="ax">Business-type activities</text>
+<text x="36" y="200" font-weight="500">Special revenue</text><text x="720" y="200" font-weight="500">General fund</text><text x="1400" y="200" font-weight="500">Water utility</text>
+<path stroke="var(--quiet)" stroke-width="4" d="M340 187H700" stroke-dasharray="10 10" />
+<text x="520" y="164" text-anchor="middle">$200,000</text><text x="520" y="242" text-anchor="middle" class="ax">Eliminated</text>
+<pointer from="970 160" to="1370 160" class="green" bend="0" /><pointer from="1370 216" to="970 216" class="gray" bend="0" />
+<text x="1110" y="134" text-anchor="middle">$300,000</text><text x="1110" y="274" text-anchor="middle">$80,000</text>
+<text x="1110" y="400" text-anchor="middle" font-weight="500">Net: $220,000 owed to the utility</text>
+[phone]
+table Owed | Amount
+- To the utility by the general fund | $300,000
+- By the utility to the general fund | (80,000)
+- (total) Internal balances | $220,000
+small The $200,000 between two governmental funds is eliminated.
+```
+
 </MultipleChoice>
 
 ---
@@ -455,7 +488,7 @@ The statement of activities subtracts each function's program revenues (charges 
 
 #### Classifying Program Revenues {/* #classifying-program-revenues */}
 
-<Picture name="foundation-grant" />
+<Picture name="program-fees-swimming-pool" />
 
 Two rules decide which function a program revenue belongs to. Charges for services belong to the function that **generates** them. Grants and contributions belong to the function whose purposes they are **restricted** to.
 
@@ -514,6 +547,22 @@ What total amount of these grants should Bear City report as general revenues in
   > This also includes the training and roads grant. A multipurpose grant whose award identifies the amount for each program is program revenue of those functions.
 
 A grant is program revenue only when it is restricted to a function or program. The training and roads grant is a multipurpose grant, but its award identifies the amounts, so \$700,000 is program revenue of public safety and \$300,000 of public works. The health and parks grant is restricted, but without amounts for each program it is reported as a general revenue, as is the general aid grant. General revenues from these grants are \$400,000 + \$600,000 = \$1,000,000.
+
+```drawing
+id: FIG-BAR-00904
+# A shared grant needs named amounts to be program revenue
+text: A table. Training and roads, For a program?: Yes; Amount named?: Yes; Reported as: Program revenue. Health and parks, For a program?: Yes; Amount named?: No; Reported as: General revenue. General aid, For a program?: No; Amount named?: No; Reported as: General revenue.
+table Grant | For a program? | Amount named? | Reported as
+- Training and roads | Yes | Yes | Program revenue
+- Health and parks | Yes | __No__ | General revenue
+- General aid | No | No | General revenue
+[phone]
+table Grant | Program? | Amount?
+- Training, roads | Yes | Yes
+- Health, parks | Yes | __No__
+- General aid | No | No
+small Only the first is program revenue.
+```
 
 </MultipleChoice>
 
@@ -628,7 +677,7 @@ Net position, ending | $55,000,000 | $21,100,000 | $76,100,000
 ===
 ```
 
-<Picture name="tax-return" />
+<Picture name="taxes-fill-the-gap" />
 
 The ending net position ties to the statement of net position. Read the net (expense) revenue column as the burden each function places on general revenues. Negative amounts are functions supported by taxes, which is typical of governmental activities. Positive amounts are self-supporting, which is typical of business-type activities. Bear City had no unusual or infrequent items this year; if it had, they would appear after transfers.
 
@@ -956,6 +1005,25 @@ On July 1, Year 2, Bear City's general fund paid \$600,000 for a fire truck with
 
 The general fund uses the current financial resources measurement focus, so the \$600,000 purchase is an expenditure (capital outlay). The government-wide statements use the economic resources focus: the truck is a capital asset, and depreciation for July through December is \$600,000 / 10 × 6/12 = \$30,000. Depreciation of an asset used only by the fire department is a direct expense of public safety.
 
+```drawing
+id: FIG-BAR-00905
+# The fund reports the truck once, and the city over its life
+text: Columns. Year 2: $600,000 (General fund expenditure), $30,000 (Government-wide depreciation). Year 3:  (General fund expenditure), $60,000 (Government-wide depreciation). Year 4:  (General fund expenditure), $60,000 (Government-wide depreciation). Depreciation goes on at $60,000 a year until the last half year.
+columns h=360 $
+- (legend) gray General fund expenditure
+- (legend) green Government-wide depreciation
+- Year 2 | 600000 | 30000
+- Year 3 | | 60000
+- Year 4 | | 60000
+small Depreciation goes on at $60,000 a year until the last half year.
+[phone]
+table Year | Fund | City
+- Year 2 | $600,000 | $30,000
+- Year 3 | 0 | 60,000
+- Year 4 | 0 | 60,000
+small The fund reports an expenditure, and the city depreciation.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00850">
@@ -1048,5 +1116,24 @@ At December 31, Year 2, Bear City's governmental funds report total fund balance
   > This leaves out the bonds. The government-wide statements report all long-term debt, which the governmental funds leave out.
 
 Converting fund balances to net position adds the full accrual items that the funds leave out: \$5,000,000 + (\$55,000,000 - \$15,000,000) - \$18,000,000 - \$200,000 = \$26,800,000. Capital assets are reported net of depreciation, and the bonds and the accrued interest are liabilities of governmental activities.
+
+```drawing
+id: FIG-BAR-00906
+# Most of the net position is missing from the funds
+text: A running total: Fund balances, $5,000,000; capital assets, net, plus $40,000,000; bonds payable, minus $18,000,000; accrued interest, minus $200,000; net position, $26,800,000.
+bridge h=380 $
+- (start) Fund // balances | 5000000
+- Capital // assets, net | +40000000
+- Bonds // payable | -18000000
+- Accrued // interest | -200000
+- (total) Net // position | 26800000
+[phone]
+table | Amount
+- Fund balances | $5,000,000
+- Capital assets, net | 40,000,000
+- Bonds payable | (18,000,000)
+- Accrued interest | (200,000)
+- (total) Net position | $26,800,000
+```
 
 </MultipleChoice>

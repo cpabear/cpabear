@@ -598,34 +598,21 @@ It's the only one of the four that would
 notice something that isn't there.
 
 134
-00:06:14,117 --> 00:06:17,837
+00:06:14,130 --> 00:06:17,845
 So when there's no paper, look for
 the count, the log, and the keys.
 
 135
-00:06:17,837 --> 00:06:20,034
-The full chapter is free on cpabear.com,
-
-136
-00:06:20,034 --> 00:06:23,837
-along with practice questions
-and a simulation on all of this.
-
-137
-00:06:23,837 --> 00:06:26,617
+00:06:17,845 --> 00:06:20,625
 In the next video, we'll
 stay inside one company.
 
-138
-00:06:26,617 --> 00:06:30,122
+136
+00:06:20,625 --> 00:06:24,130
 A bad record's about to go in, and
 we'll see which check stops it,
 
-139
-00:06:30,122 --> 00:06:33,777
+137
+00:06:24,130 --> 00:06:27,825
 and then how to notice when one
 goes missing between two steps.
-
-140
-00:06:33,777 --> 00:06:34,657
-See you there.

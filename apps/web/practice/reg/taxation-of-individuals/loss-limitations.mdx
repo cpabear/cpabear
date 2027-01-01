@@ -69,6 +69,27 @@ In 2024, Bea paid \$30,000 for 40% of the stock of Kodiak Corp., an S corporatio
 
 An S corporation shareholder may deduct losses only up to stock basis plus debt basis. Bea's stock basis is her \$30,000 investment, plus her \$6,000 share of 2024 income, less the \$10,000 distribution in 2025: \$26,000. Her \$5,000 loan made directly to Kodiak gives her \$5,000 of debt basis, for \$31,000 in all. She may deduct \$31,000 of the \$40,000 loss as far as the basis limit goes, and the other \$9,000 is suspended and carries forward indefinitely until she has new basis. Because she works full time in the business, the passive activity rules do not limit the allowed part.
 
+```drawing
+id: FIG-REG-00455
+# Bea's basis, from her first day to the loss
+text: A running total: Paid for the stock, $30,000; 2024 income, plus $6,000; 2025 distribution, minus $10,000; her loan, plus $5,000; basis, $31,000. Of her $40,000 loss, $9,000 is over that.
+bridge h=380 $
+- (start) Paid for // the stock | 30000
+- 2024 income | +6000
+- 2025 // distribution | -10000
+- Her loan | +5000
+- (total) Basis | 31000
+small Of her $40,000 loss, $9,000 is over that.
+[phone]
+table | Amount
+- Paid for the stock | $30,000
+- 2024 income | 6,000
+- 2025 distribution | (10,000)
+- Her loan | 5,000
+- (total) Basis | $31,000
+small Of her $40,000 loss, $9,000 is over that.
+```
+
 </MultipleChoice>
 
 ## Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
@@ -89,6 +110,19 @@ At the start of 2026, Dan contributes \$8,000 of cash for an interest in Grizzly
   > This counts every liability, which is the basis rule. Dan's \$44,000 basis covers the whole loss, but ordinary nonrecourse debt is not at risk.
 
 Dan's basis is his \$8,000 of cash plus his share of all partnership liabilities, \$30,000 + \$6,000, or \$44,000, so the whole \$40,000 loss clears the basis hurdle. The amount at risk counts cash and qualified nonrecourse financing for real estate, generally a commercial lender's loan secured by the real property, but not other nonrecourse debt: \$8,000 + \$30,000 = \$38,000. So \$38,000 of the loss clears the at-risk limit, and \$2,000 is suspended until Dan's amount at risk increases. Because Grizzly's business is a rental, the \$38,000 then faces the passive activity rules.
+
+```drawing
+id: FIG-REG-00456
+# A bank's mortgage on real estate counts as at risk
+text: Bars to compare. Dan's basis: $44,000: $8,000 (cash), $30,000 (share of the bank's mortgage) and $6,000 (furniture). Dan's loss: $40,000: $38,000 (clears the at-risk limit) and $2,000 (waits).
+stack max=44000 Dan's basis: $44,000
+- dark 8000 $8,000 ;; Cash
+- dark 30000 $30,000 ;; Share of the bank's mortgage
+- gray 6000 $6,000 ;; Furniture
+stack max=44000 Dan's loss: $40,000
+- green 38000 __$38,000__ ;; Clears the at-risk limit
+- (hatch) 2000 $2,000 ;; Waits
+```
 
 </MultipleChoice>
 
@@ -111,6 +145,16 @@ Which of the following individuals materially participates in the business descr
 
 Any one of the seven tests makes a taxpayer a material participant. Ed meets the fifth: he materially participated in the store in at least 5 of the 10 years before 2026, so the store is a nonpassive activity for him even though he now works only 60 hours. Gil works more than 500 hours in all, but no single business gets more than 100 hours, so none is a significant participation activity. Hal's consulting firm is a personal service activity, and he falls one year short of the 3 prior years that test needs. Jo meets no test, because ownership alone is not participation.
 
+```drawing
+id: FIG-REG-00457
+# Six of the last ten years are enough for Ed
+text: Ten blocks, one for each year from 2016 to 2025. The first six are green, for the years that Ed ran the store full time. The test asks for any five of the ten.
+blocks 10 ;; 2016 | 2025
+- green 6
+- gray 4
+text Green: the years he ran the store full time. He needed five.
+```
+
 </MultipleChoice>
 
 ## The \$25,000 Rental Real Estate Allowance {/* #the-25000-rental-real-estate-allowance */}
@@ -131,6 +175,17 @@ In 2026, Lena, who files single, owns a rental house outright and actively parti
   > This applies the full \$25,000 allowance with no phase-out. At \$138,000 of modified AGI, the allowance is reduced by \$19,000.
 
 Rental activities are passive, so the loss first offsets Lena's passive income: the limited partnership's \$4,000 of net income absorbs \$4,000 of it, leaving \$14,000. Because she owns the house outright and actively participates, she may deduct up to \$25,000 of the rest against nonpassive income, reduced by 50% of her modified AGI over \$100,000: \$25,000 - 50% × (\$138,000 - \$100,000) = \$6,000. She deducts \$4,000 + \$6,000 = \$10,000 of the rental loss, and the other \$8,000 is suspended until she has more passive income or sells the house.
+
+```drawing
+id: FIG-REG-00458
+# Passive income first, and then the allowance
+text: A bar. Lena's rental loss: $18,000: $4,000 (passive income), $6,000 (her allowance) and $8,000 (suspended). $4,000 + $6,000 = $10,000 deducted.
+stack max=18000 Lena's rental loss: $18,000
+- gray 4000 $4,000 ;; Passive income
+- green 6000 $6,000 ;; Her allowance
+- (hatch) 8000 $8,000 ;; Suspended
+small $4,000 + $6,000 = $10,000 deducted
+```
 
 </MultipleChoice>
 
@@ -237,6 +292,16 @@ In February 2025, Ann bought 100 shares of Panda Industries stock for \$10,000. 
 
 Ann's September 1 sale produced a \$3,000 loss (\$10,000 - \$7,000), and she bought substantially identical shares 19 days later, so the loss is disallowed. The disallowed loss is added to the basis of the replacement shares, \$7,500 + \$3,000 = \$10,500, and the holding period of the shares sold, which began in February 2025, tacks on to them. On December 15, she sells the replacement shares for \$9,000, a \$1,500 loss (\$10,500 - \$9,000), and it is long-term because the holding period includes the more than 18 months she held the original shares. That sale is not itself a wash sale, because she buys no Panda shares within 30 days of it. Over the two sales, Ann deducts the same \$1,500 net loss she would have had without the rule; the wash sale only deferred part of it.
 
+```drawing
+id: FIG-REG-00463
+# The rule moves Ann's loss, and does not change the total
+text: A table. September 1, With the rule: $0; Without it: ($3,000). December 15, With the rule: (1,500); Without it: 1,500. Both sales, With the rule: ($1,500); Without it: ($1,500).
+table Ann's sales | With the rule | Without it
+- September 1 | $0 | ($3,000)
+- December 15 | __(1,500)__ | 1,500
+- (total) Both sales | ($1,500) | ($1,500)
+```
+
 </MultipleChoice>
 
 ## Partial Replacements and Purchases by a Spouse {/* #partial-replacements-and-purchases-by-a-spouse */}
@@ -279,6 +344,19 @@ In 2026, Mo rents his lake house at a fair rental for 150 days, receiving \$15,0
 
 Personal use includes days the owner or a family member uses the home, so Mo's personal use is 10 + 6 = 16 days, more than the greater of 14 days or 15 days (10% of the 150 days rented). He used the house as a residence and rented it for 15 days or more, so the rent is included and the rental expenses are deductible only up to it, in a fixed order. The \$6,000 of interest and taxes comes first, leaving \$9,000 of rent; that much of the \$11,000 of operating expenses is deductible, and none of the depreciation. The other \$2,000 of operating expenses and the \$4,000 of depreciation carry forward to 2027. Because the house is used as a residence, the passive activity rules and the \$25,000 allowance do not apply, so Mo's modified AGI and active participation do not matter.
 
+```drawing
+id: FIG-REG-00465
+# The rent stops in the middle of the operating costs
+text: A bar. Costs: $21,000: $6,000 (interest, taxes), $9,000 (operating), $2,000, $4,000 (depreciation) and Rent: $15,000. Dotted: carried forward to 2027.
+stack max=21000 Costs: $21,000
+- gray 6000 $6,000 ;; Interest, taxes
+- green 9000 __$9,000__ ;; Operating
+- (hatch) 2000 $2,000
+- (hatch) 4000 $4,000 ;; Depreciation
+- (mark) 15000 Rent: $15,000
+small Dotted: carried forward to 2027.
+```
+
 </MultipleChoice>
 
 ## Net Operating Losses for Individuals {/* #net-operating-losses-for-individuals */}
@@ -320,5 +398,24 @@ In 2026, Zoe, who files single, has a \$75,000 loss from her sole proprietorship
   > This is the negative taxable income with no adjustments. The capital loss deduction and the excess standard deduction are both added back.
 
 Zoe's taxable income is \$18,000 + \$1,500 - \$3,000 - \$75,000 - \$16,100, a negative \$74,600. Section 172(d) then adjusts it. No deduction is allowed for a net capital loss, so the \$3,000 is added back. Nonbusiness deductions, including the standard deduction, are allowed only up to nonbusiness income, here the \$1,500 of interest, so the other \$14,600 is added back. The NOL is \$74,600 - \$3,000 - \$14,600 = \$57,000, which equals the business loss less the wages, because wages count as business income in this computation.
+
+```drawing
+id: FIG-REG-00467
+# What has to come out of Zoe's negative income
+text: A running total: Below zero, $74,600; capital loss, minus $3,000; extra standard deduction, minus $14,600; NOL, $57,000. That is her $75,000 business loss less her $18,000 of wages.
+bridge h=380 $
+- (start) Below zero | 74600
+- Capital loss | -3000
+- Extra standard // deduction | -14600
+- (total) NOL | 57000
+small That is her $75,000 business loss less her $18,000 of wages.
+[phone]
+table | Amount
+- Below zero | $74,600
+- Capital loss | (3,000)
+- Extra standard deduction | (14,600)
+- (total) NOL | $57,000
+small That is her $75,000 business loss less her $18,000 of wages.
+```
 
 </MultipleChoice>

@@ -442,6 +442,16 @@ Kodiak Corp.'s legal counsel estimates a probable penalty at between \$200,000 a
 
 A probable penalty that can be reasonably estimated is accrued under U.S. GAAP at the best estimate within the range, or at the minimum only if no amount is a better estimate than another. Counsel's best estimate is \$450,000 and Kodiak has accrued \$200,000, so the liability is understated by \$450,000 - \$200,000 = \$250,000, which exceeds overall materiality of \$180,000. Kodiak must also disclose the reasonably possible loss above the accrual, up to \$250,000 more. If Kodiak will not correct the misstatement, the auditor considers a qualified or adverse opinion.
 
+```drawing
+id: FIG-AUD-01038
+# What Kodiak accrued, what it owes, and what it discloses
+text: A bar. The penalty, up to the top of counsel's range: $200,000 (accrued), $250,000 (missing, up to the best estimate) and $250,000 (disclose).
+stack max=700000 The penalty, up to the top of counsel's range
+- gray 200000 $200,000 ;; Accrued
+- green 250000 __$250,000__ ;; Missing, up to the best estimate
+- (hatch) 250000 $250,000 ;; Disclose
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00287">
@@ -458,6 +468,18 @@ Panda Industries, a nonissuer, is being investigated for violating state wage la
   > A reasonably possible fine must be disclosed. Its omission is a material misstatement that management will not correct, and because it is not pervasive, the opinion is qualified.
 
 Under U.S. GAAP, a loss contingency that is reasonably possible is not accrued but must be disclosed, with an estimate of the possible loss or range or a statement that no estimate can be made. Panda's omission is therefore a misstatement, and the auditor has the evidence to evaluate it. Because management will not correct a material misstatement whose effects are not pervasive, the opinion is qualified. An emphasis-of-matter paragraph applies only to matters already properly disclosed, and a disclaimer responds to a lack of evidence, not to an uncertainty the auditor can evaluate.
+
+```drawing
+id: FIG-AUD-01039
+# How Panda's missing note leads to a qualified opinion
+text: Questions in order. Is there enough evidence to judge it? If no: Qualified or disclaimer. Is the required disclosure missing? If no: Unmodified. Is the omission material? If no: Unmodified. Is it also pervasive? If yes: Adverse. At the end: Qualified.
+fork
+- Is there enough evidence to judge it? | No > Qualified or disclaimer
+- Is the required disclosure missing? | No > Unmodified
+- Is the omission material? | No > Unmodified
+- Is it also pervasive? | Yes > Adverse
+- (end) Qualified
+```
 
 </MultipleChoice>
 
@@ -552,6 +574,17 @@ The auditor of Polar Inc., an issuer, informs management and the audit committee
   > Section 10A escalates beyond informing management and the audit committee only when remedial action is not taken. Here it was, so no report to the board or the SEC is required.
 
 Section 10A begins with informing management and the audit committee of an illegal act unless it is clearly inconsequential. The auditor reports directly to the board only if the act is material, senior management and the board fail to take timely and appropriate remedial action, and that failure is expected to lead to a modified report or the auditor's resignation. Polar took remedial action, so the escalation to the board, and from there to the SEC, does not start. The auditor still evaluates the effect on the statements, which here properly reflect the matter.
+
+```drawing
+id: FIG-AUD-01040
+# Polar's remedy stops the process at the second question
+text: Questions in order. Is the illegal act material? If no: Stop. Is it left without a remedy? If no: Stop, Polar took action in time. Would that change the report or make the auditor resign? If no: Stop. At the end: Report to the board.
+fork
+- Is the illegal act material? | No > Stop
+- Is it left without a remedy? | No > __Stop__ ;; Polar took action in time
+- Would that change the report or make the auditor resign? | No > Stop
+- (end) Report to the board
+```
 
 </MultipleChoice>
 

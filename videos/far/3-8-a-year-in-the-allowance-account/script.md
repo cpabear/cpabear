@@ -375,4 +375,4 @@ Here is [ti1] the whole year on one screen. [r1] Write-offs bring [z1] no expens
 
 ## Where to go next (outro)
 
-Track the allowance T-account before touching December 31, and every CECL entry clicks. [links] The full Cash and Receivables chapter is free on cpabear.com, with practice questions and simulations. [next] In the next video, a buyer signs a note with no interest or a low rate, and we'll split the sale from the loan and sort out nontrade receivables. [date] See you there.
+[links] Track the allowance T-account before touching December 31, and every CECL entry clicks. [next] In the next video, a buyer signs a note with no interest or a low rate, and we'll split the sale from the loan and sort out nontrade receivables. [date] See you in a minute, or see you tomorrow.

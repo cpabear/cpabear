@@ -673,34 +673,24 @@ Could it work?
 And did it?
 
 149
-00:07:27,687 --> 00:07:28,999
+00:07:27,685 --> 00:07:29,071
 That's the ISC exam.
 
 150
-00:07:28,999 --> 00:07:32,277
-The textbook, the practice
-questions, the simulations,
-
-151
-00:07:32,277 --> 00:07:35,239
-and the flashcards are
-free on cpabear.com.
-
-152
-00:07:35,239 --> 00:07:37,816
+00:07:29,071 --> 00:07:31,647
 In the next video, we'll
 take one journal entry,
 
-153
-00:07:37,816 --> 00:07:40,287
+151
+00:07:31,647 --> 00:07:34,118
 look at the six layers
 of technology under it,
 
-154
-00:07:40,287 --> 00:07:43,599
+152
+00:07:34,118 --> 00:07:37,431
 and ask who'd notice if somebody
 changed the number down there.
 
-155
-00:07:43,599 --> 00:07:44,399
+153
+00:07:37,431 --> 00:07:38,231
 See you there.

@@ -219,4 +219,4 @@ answers
 
 ## Next (outro)
 
-[links] The three chapters are free on cpabear.com, along with their practice questions. [next] In the next video, we'll draw a line around the city itself, and decide which outside boards belong in its report. [date] See you there.
+[links] [next] In the next video, we'll draw a line around the city itself, and decide which outside boards belong in its report.

@@ -147,6 +147,17 @@ Before accepting the group audit of Grizzly Inc., a nonissuer, Honeycomb & Hollo
 
 What the group engagement partner does about blocked access depends on who blocks it. When group management does, and the limit would lead to a disclaimer of opinion, the partner does not accept a new engagement, or withdraws from a continuing one where the law allows it. If the law requires the entity to have an audit, the auditor performs what it can and disclaims an opinion. When the cause is outside management's control, such as a foreign privacy law, the auditor looks for another way to get the evidence.
 
+```drawing
+id: FIG-AUD-00940
+# It depends on who blocks the way
+text: Questions in order. Does management restrict the access? If no: Look for another way. Would it lead to a disclaimer? If no: May accept the audit. Does the law require an audit? If yes: Do what you can, and disclaim. At the end: Decline the audit.
+fork
+- Does management restrict the access? | No > Look for another way
+- Would it lead to a disclaimer? | No > May accept the audit
+- Does the law require an audit? | Yes > Do what you can, and disclaim
+- (end) Decline the audit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02057">
@@ -163,6 +174,16 @@ In the group audit of Panda Industries, a nonissuer, a foreign law keeps a compo
   > The law keeps the papers in the country. It does not prevent every review, and the group auditor stays responsible for the work.
 
 A restriction outside management's control is a problem to work around before it is a reason to modify the opinion. If a law keeps the working papers in the component auditor's country, the group auditor can go there and read them, read them remotely where the law allows it, or have the component auditor write a memorandum on the work and then discuss it. Only if none of this gives sufficient appropriate evidence is there a scope limitation, which leads to a qualified opinion or a disclaimer.
+
+```drawing
+id: FIG-AUD-00941
+# The papers cannot leave, but the auditor can travel
+text: Questions in order. Can the auditor read them there, or remotely? If yes: Review them. Can the firm write a memo and discuss it? If yes: Use the memo. At the end: Scope limitation.
+stairs
+- Can the auditor read them there, or remotely? | Yes > __Review them__
+- Can the firm write a memo and discuss it? | Yes > Use the memo
+- (end) Scope limitation
+```
 
 </MultipleChoice>
 
@@ -249,6 +270,19 @@ Kodiak Partners, a nonissuer, owns 90 small stores. None poses much risk by itse
 
 The group auditor does not forget the components that get no work of their own, because many small misstatements can add up. It may test them centrally, perform substantive analytical procedures on their combined numbers, or visit a few. Changing which ones it visits from year to year adds an element of unpredictability, which helps with the risk of fraud: a manager who cannot tell whether the auditor will come has less room to hide something.
 
+```drawing
+id: FIG-AUD-00943
+# No store can tell whether the auditor will come
+text: The 90 stores as small squares, once for each of three years. In each year, a few different stores are green: those that the auditor visits.
+svg h=246
+<text x="0" y="36">Year 1</text><rect x="0" y="60" width="23" height="23" fill="var(--line)" /><rect x="30" y="60" width="23" height="23" fill="var(--line)" /><rect x="60" y="60" width="23" height="23" fill="var(--line)" /><rect x="90" y="60" width="23" height="23" fill="var(--line)" /><rect x="120" y="60" width="23" height="23" fill="var(--line)" /><rect x="150" y="60" width="23" height="23" fill="var(--line)" /><rect x="180" y="60" width="23" height="23" fill="var(--line)" /><rect x="210" y="60" width="23" height="23" fill="var(--green)" /><rect x="240" y="60" width="23" height="23" fill="var(--line)" /><rect x="270" y="60" width="23" height="23" fill="var(--line)" /><rect x="300" y="60" width="23" height="23" fill="var(--line)" /><rect x="330" y="60" width="23" height="23" fill="var(--line)" /><rect x="360" y="60" width="23" height="23" fill="var(--line)" /><rect x="390" y="60" width="23" height="23" fill="var(--line)" /><rect x="420" y="60" width="23" height="23" fill="var(--line)" /><rect x="0" y="90" width="23" height="23" fill="var(--line)" /><rect x="30" y="90" width="23" height="23" fill="var(--line)" /><rect x="60" y="90" width="23" height="23" fill="var(--line)" /><rect x="90" y="90" width="23" height="23" fill="var(--line)" /><rect x="120" y="90" width="23" height="23" fill="var(--line)" /><rect x="150" y="90" width="23" height="23" fill="var(--line)" /><rect x="180" y="90" width="23" height="23" fill="var(--line)" /><rect x="210" y="90" width="23" height="23" fill="var(--line)" /><rect x="240" y="90" width="23" height="23" fill="var(--line)" /><rect x="270" y="90" width="23" height="23" fill="var(--line)" /><rect x="300" y="90" width="23" height="23" fill="var(--line)" /><rect x="330" y="90" width="23" height="23" fill="var(--line)" /><rect x="360" y="90" width="23" height="23" fill="var(--line)" /><rect x="390" y="90" width="23" height="23" fill="var(--line)" /><rect x="420" y="90" width="23" height="23" fill="var(--line)" /><rect x="0" y="120" width="23" height="23" fill="var(--line)" /><rect x="30" y="120" width="23" height="23" fill="var(--line)" /><rect x="60" y="120" width="23" height="23" fill="var(--line)" /><rect x="90" y="120" width="23" height="23" fill="var(--green)" /><rect x="120" y="120" width="23" height="23" fill="var(--line)" /><rect x="150" y="120" width="23" height="23" fill="var(--line)" /><rect x="180" y="120" width="23" height="23" fill="var(--line)" /><rect x="210" y="120" width="23" height="23" fill="var(--line)" /><rect x="240" y="120" width="23" height="23" fill="var(--line)" /><rect x="270" y="120" width="23" height="23" fill="var(--line)" /><rect x="300" y="120" width="23" height="23" fill="var(--line)" /><rect x="330" y="120" width="23" height="23" fill="var(--line)" /><rect x="360" y="120" width="23" height="23" fill="var(--line)" /><rect x="390" y="120" width="23" height="23" fill="var(--line)" /><rect x="420" y="120" width="23" height="23" fill="var(--line)" /><rect x="0" y="150" width="23" height="23" fill="var(--line)" /><rect x="30" y="150" width="23" height="23" fill="var(--line)" /><rect x="60" y="150" width="23" height="23" fill="var(--line)" /><rect x="90" y="150" width="23" height="23" fill="var(--line)" /><rect x="120" y="150" width="23" height="23" fill="var(--line)" /><rect x="150" y="150" width="23" height="23" fill="var(--line)" /><rect x="180" y="150" width="23" height="23" fill="var(--line)" /><rect x="210" y="150" width="23" height="23" fill="var(--green)" /><rect x="240" y="150" width="23" height="23" fill="var(--line)" /><rect x="270" y="150" width="23" height="23" fill="var(--line)" /><rect x="300" y="150" width="23" height="23" fill="var(--line)" /><rect x="330" y="150" width="23" height="23" fill="var(--line)" /><rect x="360" y="150" width="23" height="23" fill="var(--line)" /><rect x="390" y="150" width="23" height="23" fill="var(--line)" /><rect x="420" y="150" width="23" height="23" fill="var(--line)" /><rect x="0" y="180" width="23" height="23" fill="var(--line)" /><rect x="30" y="180" width="23" height="23" fill="var(--line)" /><rect x="60" y="180" width="23" height="23" fill="var(--line)" /><rect x="90" y="180" width="23" height="23" fill="var(--line)" /><rect x="120" y="180" width="23" height="23" fill="var(--line)" /><rect x="150" y="180" width="23" height="23" fill="var(--line)" /><rect x="180" y="180" width="23" height="23" fill="var(--line)" /><rect x="210" y="180" width="23" height="23" fill="var(--line)" /><rect x="240" y="180" width="23" height="23" fill="var(--line)" /><rect x="270" y="180" width="23" height="23" fill="var(--line)" /><rect x="300" y="180" width="23" height="23" fill="var(--line)" /><rect x="330" y="180" width="23" height="23" fill="var(--line)" /><rect x="360" y="180" width="23" height="23" fill="var(--line)" /><rect x="390" y="180" width="23" height="23" fill="var(--line)" /><rect x="420" y="180" width="23" height="23" fill="var(--line)" /><rect x="0" y="210" width="23" height="23" fill="var(--line)" /><rect x="30" y="210" width="23" height="23" fill="var(--line)" /><rect x="60" y="210" width="23" height="23" fill="var(--line)" /><rect x="90" y="210" width="23" height="23" fill="var(--line)" /><rect x="120" y="210" width="23" height="23" fill="var(--line)" /><rect x="150" y="210" width="23" height="23" fill="var(--green)" /><rect x="180" y="210" width="23" height="23" fill="var(--line)" /><rect x="210" y="210" width="23" height="23" fill="var(--line)" /><rect x="240" y="210" width="23" height="23" fill="var(--line)" /><rect x="270" y="210" width="23" height="23" fill="var(--line)" /><rect x="300" y="210" width="23" height="23" fill="var(--line)" /><rect x="330" y="210" width="23" height="23" fill="var(--line)" /><rect x="360" y="210" width="23" height="23" fill="var(--line)" /><rect x="390" y="210" width="23" height="23" fill="var(--line)" /><rect x="420" y="210" width="23" height="23" fill="var(--line)" /><text x="600" y="36">Year 2</text><rect x="600" y="60" width="23" height="23" fill="var(--line)" /><rect x="630" y="60" width="23" height="23" fill="var(--line)" /><rect x="660" y="60" width="23" height="23" fill="var(--line)" /><rect x="690" y="60" width="23" height="23" fill="var(--line)" /><rect x="720" y="60" width="23" height="23" fill="var(--line)" /><rect x="750" y="60" width="23" height="23" fill="var(--line)" /><rect x="780" y="60" width="23" height="23" fill="var(--line)" /><rect x="810" y="60" width="23" height="23" fill="var(--line)" /><rect x="840" y="60" width="23" height="23" fill="var(--line)" /><rect x="870" y="60" width="23" height="23" fill="var(--line)" /><rect x="900" y="60" width="23" height="23" fill="var(--line)" /><rect x="930" y="60" width="23" height="23" fill="var(--line)" /><rect x="960" y="60" width="23" height="23" fill="var(--line)" /><rect x="990" y="60" width="23" height="23" fill="var(--line)" /><rect x="1020" y="60" width="23" height="23" fill="var(--green)" /><rect x="600" y="90" width="23" height="23" fill="var(--line)" /><rect x="630" y="90" width="23" height="23" fill="var(--line)" /><rect x="660" y="90" width="23" height="23" fill="var(--line)" /><rect x="690" y="90" width="23" height="23" fill="var(--line)" /><rect x="720" y="90" width="23" height="23" fill="var(--line)" /><rect x="750" y="90" width="23" height="23" fill="var(--line)" /><rect x="780" y="90" width="23" height="23" fill="var(--line)" /><rect x="810" y="90" width="23" height="23" fill="var(--line)" /><rect x="840" y="90" width="23" height="23" fill="var(--line)" /><rect x="870" y="90" width="23" height="23" fill="var(--line)" /><rect x="900" y="90" width="23" height="23" fill="var(--line)" /><rect x="930" y="90" width="23" height="23" fill="var(--green)" /><rect x="960" y="90" width="23" height="23" fill="var(--line)" /><rect x="990" y="90" width="23" height="23" fill="var(--line)" /><rect x="1020" y="90" width="23" height="23" fill="var(--line)" /><rect x="600" y="120" width="23" height="23" fill="var(--line)" /><rect x="630" y="120" width="23" height="23" fill="var(--line)" /><rect x="660" y="120" width="23" height="23" fill="var(--line)" /><rect x="690" y="120" width="23" height="23" fill="var(--line)" /><rect x="720" y="120" width="23" height="23" fill="var(--line)" /><rect x="750" y="120" width="23" height="23" fill="var(--line)" /><rect x="780" y="120" width="23" height="23" fill="var(--line)" /><rect x="810" y="120" width="23" height="23" fill="var(--line)" /><rect x="840" y="120" width="23" height="23" fill="var(--line)" /><rect x="870" y="120" width="23" height="23" fill="var(--line)" /><rect x="900" y="120" width="23" height="23" fill="var(--line)" /><rect x="930" y="120" width="23" height="23" fill="var(--line)" /><rect x="960" y="120" width="23" height="23" fill="var(--line)" /><rect x="990" y="120" width="23" height="23" fill="var(--line)" /><rect x="1020" y="120" width="23" height="23" fill="var(--line)" /><rect x="600" y="150" width="23" height="23" fill="var(--line)" /><rect x="630" y="150" width="23" height="23" fill="var(--line)" /><rect x="660" y="150" width="23" height="23" fill="var(--line)" /><rect x="690" y="150" width="23" height="23" fill="var(--line)" /><rect x="720" y="150" width="23" height="23" fill="var(--line)" /><rect x="750" y="150" width="23" height="23" fill="var(--line)" /><rect x="780" y="150" width="23" height="23" fill="var(--line)" /><rect x="810" y="150" width="23" height="23" fill="var(--line)" /><rect x="840" y="150" width="23" height="23" fill="var(--line)" /><rect x="870" y="150" width="23" height="23" fill="var(--line)" /><rect x="900" y="150" width="23" height="23" fill="var(--line)" /><rect x="930" y="150" width="23" height="23" fill="var(--line)" /><rect x="960" y="150" width="23" height="23" fill="var(--line)" /><rect x="990" y="150" width="23" height="23" fill="var(--line)" /><rect x="1020" y="150" width="23" height="23" fill="var(--line)" /><rect x="600" y="180" width="23" height="23" fill="var(--line)" /><rect x="630" y="180" width="23" height="23" fill="var(--green)" /><rect x="660" y="180" width="23" height="23" fill="var(--line)" /><rect x="690" y="180" width="23" height="23" fill="var(--line)" /><rect x="720" y="180" width="23" height="23" fill="var(--line)" /><rect x="750" y="180" width="23" height="23" fill="var(--line)" /><rect x="780" y="180" width="23" height="23" fill="var(--line)" /><rect x="810" y="180" width="23" height="23" fill="var(--line)" /><rect x="840" y="180" width="23" height="23" fill="var(--line)" /><rect x="870" y="180" width="23" height="23" fill="var(--line)" /><rect x="900" y="180" width="23" height="23" fill="var(--line)" /><rect x="930" y="180" width="23" height="23" fill="var(--line)" /><rect x="960" y="180" width="23" height="23" fill="var(--line)" /><rect x="990" y="180" width="23" height="23" fill="var(--line)" /><rect x="1020" y="180" width="23" height="23" fill="var(--line)" /><rect x="600" y="210" width="23" height="23" fill="var(--line)" /><rect x="630" y="210" width="23" height="23" fill="var(--line)" /><rect x="660" y="210" width="23" height="23" fill="var(--line)" /><rect x="690" y="210" width="23" height="23" fill="var(--line)" /><rect x="720" y="210" width="23" height="23" fill="var(--line)" /><rect x="750" y="210" width="23" height="23" fill="var(--line)" /><rect x="780" y="210" width="23" height="23" fill="var(--line)" /><rect x="810" y="210" width="23" height="23" fill="var(--line)" /><rect x="840" y="210" width="23" height="23" fill="var(--line)" /><rect x="870" y="210" width="23" height="23" fill="var(--line)" /><rect x="900" y="210" width="23" height="23" fill="var(--line)" /><rect x="930" y="210" width="23" height="23" fill="var(--line)" /><rect x="960" y="210" width="23" height="23" fill="var(--line)" /><rect x="990" y="210" width="23" height="23" fill="var(--green)" /><rect x="1020" y="210" width="23" height="23" fill="var(--line)" /><text x="1200" y="36">Year 3</text><rect x="1200" y="60" width="23" height="23" fill="var(--line)" /><rect x="1230" y="60" width="23" height="23" fill="var(--line)" /><rect x="1260" y="60" width="23" height="23" fill="var(--line)" /><rect x="1290" y="60" width="23" height="23" fill="var(--green)" /><rect x="1320" y="60" width="23" height="23" fill="var(--line)" /><rect x="1350" y="60" width="23" height="23" fill="var(--line)" /><rect x="1380" y="60" width="23" height="23" fill="var(--line)" /><rect x="1410" y="60" width="23" height="23" fill="var(--line)" /><rect x="1440" y="60" width="23" height="23" fill="var(--line)" /><rect x="1470" y="60" width="23" height="23" fill="var(--line)" /><rect x="1500" y="60" width="23" height="23" fill="var(--line)" /><rect x="1530" y="60" width="23" height="23" fill="var(--line)" /><rect x="1560" y="60" width="23" height="23" fill="var(--line)" /><rect x="1590" y="60" width="23" height="23" fill="var(--line)" /><rect x="1620" y="60" width="23" height="23" fill="var(--line)" /><rect x="1200" y="90" width="23" height="23" fill="var(--line)" /><rect x="1230" y="90" width="23" height="23" fill="var(--line)" /><rect x="1260" y="90" width="23" height="23" fill="var(--line)" /><rect x="1290" y="90" width="23" height="23" fill="var(--line)" /><rect x="1320" y="90" width="23" height="23" fill="var(--line)" /><rect x="1350" y="90" width="23" height="23" fill="var(--line)" /><rect x="1380" y="90" width="23" height="23" fill="var(--line)" /><rect x="1410" y="90" width="23" height="23" fill="var(--line)" /><rect x="1440" y="90" width="23" height="23" fill="var(--line)" /><rect x="1470" y="90" width="23" height="23" fill="var(--line)" /><rect x="1500" y="90" width="23" height="23" fill="var(--line)" /><rect x="1530" y="90" width="23" height="23" fill="var(--line)" /><rect x="1560" y="90" width="23" height="23" fill="var(--line)" /><rect x="1590" y="90" width="23" height="23" fill="var(--line)" /><rect x="1620" y="90" width="23" height="23" fill="var(--line)" /><rect x="1200" y="120" width="23" height="23" fill="var(--line)" /><rect x="1230" y="120" width="23" height="23" fill="var(--line)" /><rect x="1260" y="120" width="23" height="23" fill="var(--line)" /><rect x="1290" y="120" width="23" height="23" fill="var(--line)" /><rect x="1320" y="120" width="23" height="23" fill="var(--line)" /><rect x="1350" y="120" width="23" height="23" fill="var(--line)" /><rect x="1380" y="120" width="23" height="23" fill="var(--line)" /><rect x="1410" y="120" width="23" height="23" fill="var(--line)" /><rect x="1440" y="120" width="23" height="23" fill="var(--line)" /><rect x="1470" y="120" width="23" height="23" fill="var(--line)" /><rect x="1500" y="120" width="23" height="23" fill="var(--line)" /><rect x="1530" y="120" width="23" height="23" fill="var(--line)" /><rect x="1560" y="120" width="23" height="23" fill="var(--line)" /><rect x="1590" y="120" width="23" height="23" fill="var(--line)" /><rect x="1620" y="120" width="23" height="23" fill="var(--line)" /><rect x="1200" y="150" width="23" height="23" fill="var(--green)" /><rect x="1230" y="150" width="23" height="23" fill="var(--line)" /><rect x="1260" y="150" width="23" height="23" fill="var(--line)" /><rect x="1290" y="150" width="23" height="23" fill="var(--line)" /><rect x="1320" y="150" width="23" height="23" fill="var(--line)" /><rect x="1350" y="150" width="23" height="23" fill="var(--line)" /><rect x="1380" y="150" width="23" height="23" fill="var(--line)" /><rect x="1410" y="150" width="23" height="23" fill="var(--line)" /><rect x="1440" y="150" width="23" height="23" fill="var(--line)" /><rect x="1470" y="150" width="23" height="23" fill="var(--line)" /><rect x="1500" y="150" width="23" height="23" fill="var(--line)" /><rect x="1530" y="150" width="23" height="23" fill="var(--line)" /><rect x="1560" y="150" width="23" height="23" fill="var(--green)" /><rect x="1590" y="150" width="23" height="23" fill="var(--line)" /><rect x="1620" y="150" width="23" height="23" fill="var(--line)" /><rect x="1200" y="180" width="23" height="23" fill="var(--line)" /><rect x="1230" y="180" width="23" height="23" fill="var(--line)" /><rect x="1260" y="180" width="23" height="23" fill="var(--line)" /><rect x="1290" y="180" width="23" height="23" fill="var(--line)" /><rect x="1320" y="180" width="23" height="23" fill="var(--line)" /><rect x="1350" y="180" width="23" height="23" fill="var(--line)" /><rect x="1380" y="180" width="23" height="23" fill="var(--line)" /><rect x="1410" y="180" width="23" height="23" fill="var(--line)" /><rect x="1440" y="180" width="23" height="23" fill="var(--line)" /><rect x="1470" y="180" width="23" height="23" fill="var(--line)" /><rect x="1500" y="180" width="23" height="23" fill="var(--line)" /><rect x="1530" y="180" width="23" height="23" fill="var(--line)" /><rect x="1560" y="180" width="23" height="23" fill="var(--green)" /><rect x="1590" y="180" width="23" height="23" fill="var(--line)" /><rect x="1620" y="180" width="23" height="23" fill="var(--line)" /><rect x="1200" y="210" width="23" height="23" fill="var(--line)" /><rect x="1230" y="210" width="23" height="23" fill="var(--line)" /><rect x="1260" y="210" width="23" height="23" fill="var(--line)" /><rect x="1290" y="210" width="23" height="23" fill="var(--line)" /><rect x="1320" y="210" width="23" height="23" fill="var(--line)" /><rect x="1350" y="210" width="23" height="23" fill="var(--line)" /><rect x="1380" y="210" width="23" height="23" fill="var(--line)" /><rect x="1410" y="210" width="23" height="23" fill="var(--line)" /><rect x="1440" y="210" width="23" height="23" fill="var(--line)" /><rect x="1470" y="210" width="23" height="23" fill="var(--line)" /><rect x="1500" y="210" width="23" height="23" fill="var(--line)" /><rect x="1530" y="210" width="23" height="23" fill="var(--line)" /><rect x="1560" y="210" width="23" height="23" fill="var(--line)" /><rect x="1590" y="210" width="23" height="23" fill="var(--line)" /><rect x="1620" y="210" width="23" height="23" fill="var(--line)" />
+small In green, the stores that the auditor visits.
+[phone]
+svg h=264
+<text x="0" y="36">Year 1</text><rect x="0" y="60" width="17" height="17" fill="var(--line)" /><rect x="22" y="60" width="17" height="17" fill="var(--line)" /><rect x="44" y="60" width="17" height="17" fill="var(--line)" /><rect x="66" y="60" width="17" height="17" fill="var(--line)" /><rect x="88" y="60" width="17" height="17" fill="var(--line)" /><rect x="110" y="60" width="17" height="17" fill="var(--line)" /><rect x="132" y="60" width="17" height="17" fill="var(--line)" /><rect x="154" y="60" width="17" height="17" fill="var(--green)" /><rect x="176" y="60" width="17" height="17" fill="var(--line)" /><rect x="198" y="60" width="17" height="17" fill="var(--line)" /><rect x="0" y="82" width="17" height="17" fill="var(--line)" /><rect x="22" y="82" width="17" height="17" fill="var(--line)" /><rect x="44" y="82" width="17" height="17" fill="var(--line)" /><rect x="66" y="82" width="17" height="17" fill="var(--line)" /><rect x="88" y="82" width="17" height="17" fill="var(--line)" /><rect x="110" y="82" width="17" height="17" fill="var(--line)" /><rect x="132" y="82" width="17" height="17" fill="var(--line)" /><rect x="154" y="82" width="17" height="17" fill="var(--line)" /><rect x="176" y="82" width="17" height="17" fill="var(--line)" /><rect x="198" y="82" width="17" height="17" fill="var(--line)" /><rect x="0" y="104" width="17" height="17" fill="var(--line)" /><rect x="22" y="104" width="17" height="17" fill="var(--line)" /><rect x="44" y="104" width="17" height="17" fill="var(--line)" /><rect x="66" y="104" width="17" height="17" fill="var(--line)" /><rect x="88" y="104" width="17" height="17" fill="var(--line)" /><rect x="110" y="104" width="17" height="17" fill="var(--line)" /><rect x="132" y="104" width="17" height="17" fill="var(--line)" /><rect x="154" y="104" width="17" height="17" fill="var(--line)" /><rect x="176" y="104" width="17" height="17" fill="var(--line)" /><rect x="198" y="104" width="17" height="17" fill="var(--line)" /><rect x="0" y="126" width="17" height="17" fill="var(--line)" /><rect x="22" y="126" width="17" height="17" fill="var(--line)" /><rect x="44" y="126" width="17" height="17" fill="var(--line)" /><rect x="66" y="126" width="17" height="17" fill="var(--green)" /><rect x="88" y="126" width="17" height="17" fill="var(--line)" /><rect x="110" y="126" width="17" height="17" fill="var(--line)" /><rect x="132" y="126" width="17" height="17" fill="var(--line)" /><rect x="154" y="126" width="17" height="17" fill="var(--line)" /><rect x="176" y="126" width="17" height="17" fill="var(--line)" /><rect x="198" y="126" width="17" height="17" fill="var(--line)" /><rect x="0" y="148" width="17" height="17" fill="var(--line)" /><rect x="22" y="148" width="17" height="17" fill="var(--line)" /><rect x="44" y="148" width="17" height="17" fill="var(--line)" /><rect x="66" y="148" width="17" height="17" fill="var(--line)" /><rect x="88" y="148" width="17" height="17" fill="var(--line)" /><rect x="110" y="148" width="17" height="17" fill="var(--line)" /><rect x="132" y="148" width="17" height="17" fill="var(--line)" /><rect x="154" y="148" width="17" height="17" fill="var(--line)" /><rect x="176" y="148" width="17" height="17" fill="var(--line)" /><rect x="198" y="148" width="17" height="17" fill="var(--line)" /><rect x="0" y="170" width="17" height="17" fill="var(--line)" /><rect x="22" y="170" width="17" height="17" fill="var(--line)" /><rect x="44" y="170" width="17" height="17" fill="var(--green)" /><rect x="66" y="170" width="17" height="17" fill="var(--line)" /><rect x="88" y="170" width="17" height="17" fill="var(--line)" /><rect x="110" y="170" width="17" height="17" fill="var(--line)" /><rect x="132" y="170" width="17" height="17" fill="var(--line)" /><rect x="154" y="170" width="17" height="17" fill="var(--line)" /><rect x="176" y="170" width="17" height="17" fill="var(--line)" /><rect x="198" y="170" width="17" height="17" fill="var(--line)" /><rect x="0" y="192" width="17" height="17" fill="var(--line)" /><rect x="22" y="192" width="17" height="17" fill="var(--line)" /><rect x="44" y="192" width="17" height="17" fill="var(--line)" /><rect x="66" y="192" width="17" height="17" fill="var(--line)" /><rect x="88" y="192" width="17" height="17" fill="var(--line)" /><rect x="110" y="192" width="17" height="17" fill="var(--line)" /><rect x="132" y="192" width="17" height="17" fill="var(--line)" /><rect x="154" y="192" width="17" height="17" fill="var(--line)" /><rect x="176" y="192" width="17" height="17" fill="var(--line)" /><rect x="198" y="192" width="17" height="17" fill="var(--line)" /><rect x="0" y="214" width="17" height="17" fill="var(--line)" /><rect x="22" y="214" width="17" height="17" fill="var(--line)" /><rect x="44" y="214" width="17" height="17" fill="var(--line)" /><rect x="66" y="214" width="17" height="17" fill="var(--line)" /><rect x="88" y="214" width="17" height="17" fill="var(--line)" /><rect x="110" y="214" width="17" height="17" fill="var(--line)" /><rect x="132" y="214" width="17" height="17" fill="var(--line)" /><rect x="154" y="214" width="17" height="17" fill="var(--line)" /><rect x="176" y="214" width="17" height="17" fill="var(--line)" /><rect x="198" y="214" width="17" height="17" fill="var(--line)" /><rect x="0" y="236" width="17" height="17" fill="var(--green)" /><rect x="22" y="236" width="17" height="17" fill="var(--line)" /><rect x="44" y="236" width="17" height="17" fill="var(--line)" /><rect x="66" y="236" width="17" height="17" fill="var(--line)" /><rect x="88" y="236" width="17" height="17" fill="var(--line)" /><rect x="110" y="236" width="17" height="17" fill="var(--line)" /><rect x="132" y="236" width="17" height="17" fill="var(--line)" /><rect x="154" y="236" width="17" height="17" fill="var(--line)" /><rect x="176" y="236" width="17" height="17" fill="var(--line)" /><rect x="198" y="236" width="17" height="17" fill="var(--line)" /><text x="270" y="36">Year 2</text><rect x="270" y="60" width="17" height="17" fill="var(--line)" /><rect x="292" y="60" width="17" height="17" fill="var(--line)" /><rect x="314" y="60" width="17" height="17" fill="var(--line)" /><rect x="336" y="60" width="17" height="17" fill="var(--line)" /><rect x="358" y="60" width="17" height="17" fill="var(--line)" /><rect x="380" y="60" width="17" height="17" fill="var(--line)" /><rect x="402" y="60" width="17" height="17" fill="var(--line)" /><rect x="424" y="60" width="17" height="17" fill="var(--line)" /><rect x="446" y="60" width="17" height="17" fill="var(--line)" /><rect x="468" y="60" width="17" height="17" fill="var(--line)" /><rect x="270" y="82" width="17" height="17" fill="var(--line)" /><rect x="292" y="82" width="17" height="17" fill="var(--line)" /><rect x="314" y="82" width="17" height="17" fill="var(--line)" /><rect x="336" y="82" width="17" height="17" fill="var(--line)" /><rect x="358" y="82" width="17" height="17" fill="var(--green)" /><rect x="380" y="82" width="17" height="17" fill="var(--line)" /><rect x="402" y="82" width="17" height="17" fill="var(--line)" /><rect x="424" y="82" width="17" height="17" fill="var(--line)" /><rect x="446" y="82" width="17" height="17" fill="var(--line)" /><rect x="468" y="82" width="17" height="17" fill="var(--line)" /><rect x="270" y="104" width="17" height="17" fill="var(--line)" /><rect x="292" y="104" width="17" height="17" fill="var(--line)" /><rect x="314" y="104" width="17" height="17" fill="var(--line)" /><rect x="336" y="104" width="17" height="17" fill="var(--line)" /><rect x="358" y="104" width="17" height="17" fill="var(--line)" /><rect x="380" y="104" width="17" height="17" fill="var(--line)" /><rect x="402" y="104" width="17" height="17" fill="var(--green)" /><rect x="424" y="104" width="17" height="17" fill="var(--line)" /><rect x="446" y="104" width="17" height="17" fill="var(--line)" /><rect x="468" y="104" width="17" height="17" fill="var(--line)" /><rect x="270" y="126" width="17" height="17" fill="var(--line)" /><rect x="292" y="126" width="17" height="17" fill="var(--line)" /><rect x="314" y="126" width="17" height="17" fill="var(--line)" /><rect x="336" y="126" width="17" height="17" fill="var(--line)" /><rect x="358" y="126" width="17" height="17" fill="var(--line)" /><rect x="380" y="126" width="17" height="17" fill="var(--line)" /><rect x="402" y="126" width="17" height="17" fill="var(--line)" /><rect x="424" y="126" width="17" height="17" fill="var(--line)" /><rect x="446" y="126" width="17" height="17" fill="var(--line)" /><rect x="468" y="126" width="17" height="17" fill="var(--line)" /><rect x="270" y="148" width="17" height="17" fill="var(--line)" /><rect x="292" y="148" width="17" height="17" fill="var(--line)" /><rect x="314" y="148" width="17" height="17" fill="var(--line)" /><rect x="336" y="148" width="17" height="17" fill="var(--line)" /><rect x="358" y="148" width="17" height="17" fill="var(--line)" /><rect x="380" y="148" width="17" height="17" fill="var(--line)" /><rect x="402" y="148" width="17" height="17" fill="var(--line)" /><rect x="424" y="148" width="17" height="17" fill="var(--line)" /><rect x="446" y="148" width="17" height="17" fill="var(--line)" /><rect x="468" y="148" width="17" height="17" fill="var(--line)" /><rect x="270" y="170" width="17" height="17" fill="var(--line)" /><rect x="292" y="170" width="17" height="17" fill="var(--line)" /><rect x="314" y="170" width="17" height="17" fill="var(--line)" /><rect x="336" y="170" width="17" height="17" fill="var(--line)" /><rect x="358" y="170" width="17" height="17" fill="var(--line)" /><rect x="380" y="170" width="17" height="17" fill="var(--line)" /><rect x="402" y="170" width="17" height="17" fill="var(--line)" /><rect x="424" y="170" width="17" height="17" fill="var(--line)" /><rect x="446" y="170" width="17" height="17" fill="var(--line)" /><rect x="468" y="170" width="17" height="17" fill="var(--line)" /><rect x="270" y="192" width="17" height="17" fill="var(--line)" /><rect x="292" y="192" width="17" height="17" fill="var(--green)" /><rect x="314" y="192" width="17" height="17" fill="var(--line)" /><rect x="336" y="192" width="17" height="17" fill="var(--line)" /><rect x="358" y="192" width="17" height="17" fill="var(--line)" /><rect x="380" y="192" width="17" height="17" fill="var(--line)" /><rect x="402" y="192" width="17" height="17" fill="var(--line)" /><rect x="424" y="192" width="17" height="17" fill="var(--line)" /><rect x="446" y="192" width="17" height="17" fill="var(--line)" /><rect x="468" y="192" width="17" height="17" fill="var(--line)" /><rect x="270" y="214" width="17" height="17" fill="var(--line)" /><rect x="292" y="214" width="17" height="17" fill="var(--line)" /><rect x="314" y="214" width="17" height="17" fill="var(--line)" /><rect x="336" y="214" width="17" height="17" fill="var(--line)" /><rect x="358" y="214" width="17" height="17" fill="var(--line)" /><rect x="380" y="214" width="17" height="17" fill="var(--line)" /><rect x="402" y="214" width="17" height="17" fill="var(--line)" /><rect x="424" y="214" width="17" height="17" fill="var(--line)" /><rect x="446" y="214" width="17" height="17" fill="var(--line)" /><rect x="468" y="214" width="17" height="17" fill="var(--line)" /><rect x="270" y="236" width="17" height="17" fill="var(--line)" /><rect x="292" y="236" width="17" height="17" fill="var(--line)" /><rect x="314" y="236" width="17" height="17" fill="var(--line)" /><rect x="336" y="236" width="17" height="17" fill="var(--line)" /><rect x="358" y="236" width="17" height="17" fill="var(--line)" /><rect x="380" y="236" width="17" height="17" fill="var(--line)" /><rect x="402" y="236" width="17" height="17" fill="var(--line)" /><rect x="424" y="236" width="17" height="17" fill="var(--line)" /><rect x="446" y="236" width="17" height="17" fill="var(--green)" /><rect x="468" y="236" width="17" height="17" fill="var(--line)" /><text x="540" y="36">Year 3</text><rect x="540" y="60" width="17" height="17" fill="var(--line)" /><rect x="562" y="60" width="17" height="17" fill="var(--line)" /><rect x="584" y="60" width="17" height="17" fill="var(--line)" /><rect x="606" y="60" width="17" height="17" fill="var(--green)" /><rect x="628" y="60" width="17" height="17" fill="var(--line)" /><rect x="650" y="60" width="17" height="17" fill="var(--line)" /><rect x="672" y="60" width="17" height="17" fill="var(--line)" /><rect x="694" y="60" width="17" height="17" fill="var(--line)" /><rect x="716" y="60" width="17" height="17" fill="var(--line)" /><rect x="738" y="60" width="17" height="17" fill="var(--line)" /><rect x="540" y="82" width="17" height="17" fill="var(--line)" /><rect x="562" y="82" width="17" height="17" fill="var(--line)" /><rect x="584" y="82" width="17" height="17" fill="var(--line)" /><rect x="606" y="82" width="17" height="17" fill="var(--line)" /><rect x="628" y="82" width="17" height="17" fill="var(--line)" /><rect x="650" y="82" width="17" height="17" fill="var(--line)" /><rect x="672" y="82" width="17" height="17" fill="var(--line)" /><rect x="694" y="82" width="17" height="17" fill="var(--line)" /><rect x="716" y="82" width="17" height="17" fill="var(--line)" /><rect x="738" y="82" width="17" height="17" fill="var(--line)" /><rect x="540" y="104" width="17" height="17" fill="var(--line)" /><rect x="562" y="104" width="17" height="17" fill="var(--line)" /><rect x="584" y="104" width="17" height="17" fill="var(--line)" /><rect x="606" y="104" width="17" height="17" fill="var(--line)" /><rect x="628" y="104" width="17" height="17" fill="var(--line)" /><rect x="650" y="104" width="17" height="17" fill="var(--line)" /><rect x="672" y="104" width="17" height="17" fill="var(--line)" /><rect x="694" y="104" width="17" height="17" fill="var(--line)" /><rect x="716" y="104" width="17" height="17" fill="var(--line)" /><rect x="738" y="104" width="17" height="17" fill="var(--line)" /><rect x="540" y="126" width="17" height="17" fill="var(--line)" /><rect x="562" y="126" width="17" height="17" fill="var(--line)" /><rect x="584" y="126" width="17" height="17" fill="var(--line)" /><rect x="606" y="126" width="17" height="17" fill="var(--line)" /><rect x="628" y="126" width="17" height="17" fill="var(--line)" /><rect x="650" y="126" width="17" height="17" fill="var(--line)" /><rect x="672" y="126" width="17" height="17" fill="var(--line)" /><rect x="694" y="126" width="17" height="17" fill="var(--line)" /><rect x="716" y="126" width="17" height="17" fill="var(--line)" /><rect x="738" y="126" width="17" height="17" fill="var(--line)" /><rect x="540" y="148" width="17" height="17" fill="var(--line)" /><rect x="562" y="148" width="17" height="17" fill="var(--line)" /><rect x="584" y="148" width="17" height="17" fill="var(--line)" /><rect x="606" y="148" width="17" height="17" fill="var(--line)" /><rect x="628" y="148" width="17" height="17" fill="var(--line)" /><rect x="650" y="148" width="17" height="17" fill="var(--green)" /><rect x="672" y="148" width="17" height="17" fill="var(--line)" /><rect x="694" y="148" width="17" height="17" fill="var(--line)" /><rect x="716" y="148" width="17" height="17" fill="var(--line)" /><rect x="738" y="148" width="17" height="17" fill="var(--line)" /><rect x="540" y="170" width="17" height="17" fill="var(--line)" /><rect x="562" y="170" width="17" height="17" fill="var(--line)" /><rect x="584" y="170" width="17" height="17" fill="var(--line)" /><rect x="606" y="170" width="17" height="17" fill="var(--line)" /><rect x="628" y="170" width="17" height="17" fill="var(--line)" /><rect x="650" y="170" width="17" height="17" fill="var(--line)" /><rect x="672" y="170" width="17" height="17" fill="var(--line)" /><rect x="694" y="170" width="17" height="17" fill="var(--green)" /><rect x="716" y="170" width="17" height="17" fill="var(--line)" /><rect x="738" y="170" width="17" height="17" fill="var(--line)" /><rect x="540" y="192" width="17" height="17" fill="var(--line)" /><rect x="562" y="192" width="17" height="17" fill="var(--line)" /><rect x="584" y="192" width="17" height="17" fill="var(--line)" /><rect x="606" y="192" width="17" height="17" fill="var(--line)" /><rect x="628" y="192" width="17" height="17" fill="var(--line)" /><rect x="650" y="192" width="17" height="17" fill="var(--line)" /><rect x="672" y="192" width="17" height="17" fill="var(--line)" /><rect x="694" y="192" width="17" height="17" fill="var(--line)" /><rect x="716" y="192" width="17" height="17" fill="var(--line)" /><rect x="738" y="192" width="17" height="17" fill="var(--line)" /><rect x="540" y="214" width="17" height="17" fill="var(--line)" /><rect x="562" y="214" width="17" height="17" fill="var(--line)" /><rect x="584" y="214" width="17" height="17" fill="var(--green)" /><rect x="606" y="214" width="17" height="17" fill="var(--line)" /><rect x="628" y="214" width="17" height="17" fill="var(--line)" /><rect x="650" y="214" width="17" height="17" fill="var(--line)" /><rect x="672" y="214" width="17" height="17" fill="var(--line)" /><rect x="694" y="214" width="17" height="17" fill="var(--line)" /><rect x="716" y="214" width="17" height="17" fill="var(--line)" /><rect x="738" y="214" width="17" height="17" fill="var(--line)" /><rect x="540" y="236" width="17" height="17" fill="var(--line)" /><rect x="562" y="236" width="17" height="17" fill="var(--line)" /><rect x="584" y="236" width="17" height="17" fill="var(--line)" /><rect x="606" y="236" width="17" height="17" fill="var(--line)" /><rect x="628" y="236" width="17" height="17" fill="var(--line)" /><rect x="650" y="236" width="17" height="17" fill="var(--line)" /><rect x="672" y="236" width="17" height="17" fill="var(--line)" /><rect x="694" y="236" width="17" height="17" fill="var(--line)" /><rect x="716" y="236" width="17" height="17" fill="var(--line)" /><rect x="738" y="236" width="17" height="17" fill="var(--line)" />
+small In green, the stores that the auditor visits.
+```
+
 </MultipleChoice>
 
 ### How Much Work at a Component {/* #how-much-work-at-a-component */}
@@ -333,6 +367,21 @@ In the group audit of Panda Industries, a nonissuer, group performance materiali
 
 To address aggregation risk, the group auditor sets component performance materiality lower than group performance materiality. All three amounts meet that requirement. The standards have no formula beyond it: the amounts need not be equal, and they need not add up to the group's. Each amount is a limit for planning the tests in one place, not a share of \$900,000, so a total of \$1,200,000 is not a flaw. The group auditor uses judgment for each one, with a lower amount where it expects more or larger misstatements.
 
+```drawing
+id: FIG-AUD-00945
+# Each one has only the group's amount to stay under
+text: Four bars. Group performance materiality is $900,000. Component performance materiality is $500,000, $400,000, and $300,000 for the three subsidiaries, each of them lower.
+stack max=900000 The group
+- gray 900000 $900,000
+stack max=900000 First subsidiary
+- green 500000 $500,000
+stack max=900000 Second
+- green 400000 $400,000
+stack max=900000 Third
+- green 300000 $300,000
+small Their total, $1,200,000, does not matter.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02062">
@@ -349,6 +398,21 @@ The group auditor of Bear Co., a nonissuer, will involve a component auditor at 
   > A component auditor does not choose its own amount. The group auditor sets it, below group performance materiality, to address aggregation risk.
 
 Component performance materiality is a tool for work that is done for the group audit. The component auditor in Mexico is on the engagement team, so the group auditor determines the amount for that subsidiary, lower than group performance materiality, and communicates it with the threshold for reporting misstatements. Birch & Burrow is a referred-to auditor. It audits the Canadian subsidiary's own financial statements and issues its own report, so it sets its own materiality, and the group auditor does not direct its audit.
+
+```drawing
+id: FIG-AUD-00946
+# Who sets the limit for the tests?
+text: A table. Its auditor is, Mexican subsidiary: A component auditor; Canadian subsidiary: A referred-to auditor. On the team?, Mexican subsidiary: Yes; Canadian subsidiary: No. Limit set by, Mexican subsidiary: Bear's group auditor; Canadian subsidiary: Birch & Burrow.
+table | Mexican subsidiary | Canadian subsidiary
+- Its auditor is | A component auditor | A referred-to auditor
+- On the team? | Yes | No
+- Limit set by | __Bear's group auditor__ | Birch & Burrow
+[phone]
+table | Mexico | Canada
+- On the team? | Yes | No
+- In the report? | No | Yes
+- Limit set by | __Group auditor__ | Birch & Burrow
+```
 
 </MultipleChoice>
 
@@ -422,6 +486,16 @@ The group engagement partner for Panda Industries, a nonissuer, uses a Canadian 
 
 Under AICPA auditing standards, a component auditor performs work on a component for the group audit and is part of the engagement team, so the report does not mention it and the group engagement partner is fully responsible. The only way to divide responsibility is to make reference to a referred-to auditor, a firm outside the engagement team that has issued its own audit report on the component's financial statements, and only when the conditions for making reference are met.
 
+```drawing
+id: FIG-AUD-00947
+# The firm is on the team, so the report leaves it out
+text: Questions in order. Is the firm part of the engagement team? (A component auditor is). If yes: No reference. Are the conditions for a reference met? If no: Do the work another way. At the end: May refer to its audit.
+fork
+- Is the firm part of the engagement team? ;; A component auditor is | Yes > __No reference__
+- Are the conditions for a reference met? | No > Do the work another way
+- (end) May refer to its audit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00593">
@@ -438,6 +512,17 @@ The group engagement partner for Grizzly Inc., a nonissuer that reports under U.
   > The component must use the same framework as the group, or the group auditor must evaluate the adjustments. Neither is true here.
 
 Making reference is a choice, available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group, or the group auditor must evaluate the adjustments. The group auditor still evaluates the referred-to auditor's competence and independence. A review report, a restricted report, or an unevaluated difference in framework rules out making reference, and the partner would instead be involved in work on the component.
+
+```drawing
+id: FIG-AUD-00948
+# Each of the other three fails one test
+text: Questions in order. Was it an audit, under GAAS or PCAOB standards? If no: Only a review. Is the report unrestricted? If no: For the lender only. Is it under U.S. GAAP, or the change evaluated? If no: IFRS, not evaluated. At the end: May make reference.
+fork
+- Was it an audit, under GAAS or PCAOB standards? | No > Only a review
+- Is the report unrestricted? | No > For the lender only
+- Is it under U.S. GAAP, or the change evaluated? | No > IFRS, not evaluated
+- (end) May make reference
+```
 
 </MultipleChoice>
 
@@ -583,6 +668,21 @@ The lead auditor of Grizzly Industries, an issuer, wants to divide responsibilit
 
 PCAOB standards let the lead auditor of an issuer divide responsibility with a referred-to auditor only under certain conditions. The first is the other firm's representation that it performed the audit and issued its report under PCAOB standards. The firm must also know the relevant requirements of the framework, the PCAOB, and the SEC, be registered with the PCAOB in some cases, and be independent and licensed. The AICPA's rule for a nonissuer is wider: an audit that met GAAS or PCAOB standards can support a reference.
 
+```drawing
+id: FIG-AUD-00953
+# For an issuer, only one kind of audit will do
+text: A table. PCAOB standards, Parent is an issuer: Yes; Parent is a nonissuer: Yes. GAAS alone, Parent is an issuer: No; Parent is a nonissuer: Yes. Can the parent's auditor refer to it?
+table The other firm's audit followed | Parent is an issuer | Parent is a nonissuer
+- PCAOB standards | __Yes__ | Yes
+- GAAS alone | __=yellow No__ | Yes
+small Can the parent's auditor refer to it?
+[phone]
+table Followed | Issuer | Nonissuer
+- PCAOB standards | __Yes__ | Yes
+- GAAS alone | __=yellow No__ | Yes
+small Can the parent's auditor refer to it?
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02068">
@@ -643,6 +743,20 @@ The group auditor of Cub Entertainment, a nonissuer, sets \$30,000 as the thresh
 
 The component auditor communicates corrected and uncorrected misstatements above the threshold that the group auditor set. That gives \$45,000 + \$70,000 = \$115,000. The \$18,000 is below \$30,000, so it stays out. The corrected one matters even though the numbers are now right: it tells the group auditor that the subsidiary's own controls did not stop the error, and the same error may have occurred at other components.
 
+```drawing
+id: FIG-AUD-00955
+# Over the threshold, corrected or not
+text: Three bars with a mark at the threshold of $30,000. The $18,000 misstatement is below it. The $45,000 one, which was corrected, and the $70,000 one are above it, so the component auditor communicates $115,000.
+stack max=80000 First
+- gray 18000 $18,000
+- (mark) 30000 Threshold: $30,000
+stack max=80000 Second, corrected
+- green 45000 $45,000
+stack max=80000 Third
+- green 70000 $70,000
+small Communicate $45,000 + $70,000 = $115,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02070">
@@ -659,6 +773,18 @@ A component auditor tested the trial balance of a subsidiary of Bear Co., a noni
   > The component auditor's evidence is about the earlier trial balance. The entries recorded since then have not been tested.
 
 The group auditor checks that the financial information on which the component auditor worked is the same information that went into the consolidation. Here it is not. Evidence about a trial balance that was changed afterward does not cover the final numbers, so someone has to test the later entries. They deserve attention for another reason as well: an entry that is recorded after the auditor has finished is one that nobody expected the auditor to see.
+
+```drawing
+id: FIG-AUD-00956
+# The tests stopped before the numbers did
+text: A timeline. Trial balance. Tests end. More entries: Not tested. Consolidation. A period: Covered by the work.
+timeline 0..3 pad=60
+- 0 w=300 Trial balance
+- 1 w=300 Tests end
+- 2 w=300 More entries ;; __=yellow Not tested__
+- 3 w=300 Consolidation
+- span green 0..1 Covered by the work
+```
 
 </MultipleChoice>
 
@@ -719,6 +845,15 @@ During the year, a subsidiary of Panda Industries, a nonissuer, sold goods to it
 
 To the group, goods that a subsidiary sold to its parent have only moved from one place to another. Until the parent sells them to someone outside, the subsidiary's profit has not been earned, and it must be eliminated from inventory. The parent holds goods with a transfer price of \$560,000, of which 25%, or \$140,000, is profit, so they cost the group \$420,000. The books of the subsidiary and of the parent can both be right, so only a test of the consolidation finds this error.
 
+```drawing
+id: FIG-AUD-00957
+# A quarter of the goods' price is unearned profit
+text: A bar. Goods the parent still holds: $560,000: $420,000 (what they cost the group) and $140,000 (profit to eliminate).
+stack max=560000 Goods the parent still holds: $560,000
+- gray 420000 $420,000 ;; What they cost the group
+- green 140000 $140,000 ;; __Profit to eliminate__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02072">
@@ -735,6 +870,19 @@ Which of the following procedures best addresses the risk that a company bought 
   > Those reports cover the components that the group auditor knew about. No one was asked to report on a company that was missed.
 
 The group auditor evaluates whether all of the entities and business units that the framework requires are included in the group statements. The risk is one of completeness, so the test has to start outside the consolidation, from a source that would show the purchase, such as agreements, minutes, or payments, and end at the list of consolidated entities. A test that starts from the consolidation itself can show that what is there is right, but not that something is missing.
+
+```drawing
+id: FIG-AUD-00958
+# A missing company shows only from outside the list
+text: Two lists. The purchase agreements include one for a company that is not among the consolidated entities. Going from the agreements to the list finds it. Starting from the list never would.
+svg h=350
+<text x="0" y="38" font-weight="600">Purchase agreements</text><path d="M0 58H560" stroke="var(--text)" stroke-width="3" /><text x="1120" y="38">Consolidated entities</text><path d="M1120 58H1680" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="560" height="40" fill="var(--line)" /><rect x="1120" y="78" width="560" height="40" fill="var(--line)" /><path d="M574 98H1106M1092 86L1106 98L1092 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="560" height="40" fill="var(--line)" /><rect x="1120" y="134" width="560" height="40" fill="var(--line)" /><path d="M574 154H1106M1092 142L1106 154L1092 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="560" height="40" fill="var(--green)" /><rect x="1122" y="192" width="556" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M574 210H1106M1092 198L1106 210L1092 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="560" height="40" fill="var(--line)" /><rect x="1120" y="246" width="560" height="40" fill="var(--line)" /><path d="M574 266H1106M1092 254L1106 266L1092 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="560" height="40" fill="var(--line)" /><rect x="1120" y="302" width="560" height="40" fill="var(--line)" /><path d="M574 322H1106M1092 310L1106 322L1092 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Starting from the consolidation, no one would look for the missing one.
+[phone]
+svg h=350
+<text x="0" y="38" font-weight="600">Purchase agreements</text><path d="M0 58H290" stroke="var(--text)" stroke-width="3" /><text x="470" y="38">Consolidated entities</text><path d="M470 58H760" stroke="var(--text)" stroke-width="3" /><rect x="0" y="78" width="290" height="40" fill="var(--line)" /><rect x="470" y="78" width="290" height="40" fill="var(--line)" /><path d="M304 98H456M442 86L456 98L442 110" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="134" width="290" height="40" fill="var(--line)" /><rect x="470" y="134" width="290" height="40" fill="var(--line)" /><path d="M304 154H456M442 142L456 154L442 166" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="190" width="290" height="40" fill="var(--green)" /><rect x="472" y="192" width="286" height="36" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><path d="M304 210H456M442 198L456 210L442 222" fill="none" stroke="var(--green)" stroke-width="4" /><rect x="0" y="246" width="290" height="40" fill="var(--line)" /><rect x="470" y="246" width="290" height="40" fill="var(--line)" /><path d="M304 266H456M442 254L456 266L442 278" fill="none" stroke="var(--quiet)" stroke-width="4" /><rect x="0" y="302" width="290" height="40" fill="var(--line)" /><rect x="470" y="302" width="290" height="40" fill="var(--line)" /><path d="M304 322H456M442 310L456 322L442 334" fill="none" stroke="var(--quiet)" stroke-width="4" />
+small Starting from the consolidation, no one would look for the missing one.
+```
 
 </MultipleChoice>
 
@@ -779,6 +927,17 @@ In the group audit of Sloth Security, a nonissuer, group materiality is \$600,00
   > Performance materiality is set for planning the tests. Uncorrected misstatements are evaluated against materiality, and all of them are counted.
 
 At the end of the audit, the group auditor adds up all of the uncorrected misstatements, whether a component auditor, its own team, or a test of the consolidation found them, and evaluates them against materiality for the group. Here, \$260,000 + \$210,000 + \$180,000 = \$650,000, which exceeds \$600,000, so the statements are materially misstated unless management corrects enough of it. No single amount is material. Only the total shows the problem, which is why the group auditor needs to hear of each one.
+
+```drawing
+id: FIG-AUD-00960
+# Only the third amount takes the total past the line
+text: A bar. Total: $650,000: $260,000 (one subsidiary), $210,000 (another), $180,000 (consolidation) and $600,000 is material.
+stack max=720000 Total: $650,000 | phone: stack max=860000 Total: $650,000
+- gray 260000 $260,000 ;; One subsidiary
+- gray 210000 $210,000 ;; Another
+- green 180000 $180,000 ;; Consolidation
+- (mark) 600000 $600,000 is material
+```
 
 </MultipleChoice>
 
@@ -880,6 +1039,16 @@ The group engagement partner for Bear Co., a nonissuer, finds that a Canadian co
 
 The group auditor evaluates whether each component auditor has the competence and capabilities the work calls for. A lack of independence or a serious concern about competence rules out using the firm's work, but a less serious concern, such as no experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits, and review of more of the component auditor's working papers. The component auditor stays on the engagement team, so the report does not mention it.
 
+```drawing
+id: FIG-AUD-00963
+# More involvement can cure a small doubt
+text: Questions in order. Is the firm independent? If no: Do not use its work. Is the doubt about its competence serious? If yes: Do not use its work. At the end: Use it, and review more.
+fork
+- Is the firm independent? | No > Do not use its work
+- Is the doubt about its competence serious? | Yes > Do not use its work
+- (end) Use it, and review more
+```
+
 </MultipleChoice>
 
 ### When the Work Is Not Adequate {/* #when-the-work-is-not-adequate */}
@@ -963,6 +1132,19 @@ The group auditor of Cub Entertainment, a nonissuer, reviews a component auditor
 
 The auditor, not the client, chooses the items to test. If the person who is responsible for the balances picks the sample, that person can steer it away from the ones that do not exist, and the test can come out clean while the balance is wrong. The working papers may look complete, so the group auditor finds the problem only by asking how the items were chosen. The confirmations are not adequate, and the group auditor decides on further procedures, starting with a new selection.
 
+```drawing
+id: FIG-AUD-00965
+# The controller can steer the test away from the bad ones
+text: Small squares for the subsidiary's customers. Some have dashed outlines: they do not exist. The controller picks only from the real ones, so the test comes out clean.
+svg h=190
+<text x="0" y="56">Customers</text><text x="0" y="158">The controller's picks</text><rect x="460" y="10" width="72" height="72" fill="var(--line)" /><rect x="460" y="112" width="72" height="72" fill="var(--green)" /><rect x="560" y="10" width="72" height="72" fill="var(--line)" /><rect x="662" y="12" width="68" height="68" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="760" y="10" width="72" height="72" fill="var(--line)" /><rect x="760" y="112" width="72" height="72" fill="var(--green)" /><rect x="860" y="10" width="72" height="72" fill="var(--line)" /><rect x="960" y="10" width="72" height="72" fill="var(--line)" /><rect x="960" y="112" width="72" height="72" fill="var(--green)" /><rect x="1062" y="12" width="68" height="68" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1160" y="10" width="72" height="72" fill="var(--line)" /><rect x="1260" y="10" width="72" height="72" fill="var(--line)" /><rect x="1260" y="112" width="72" height="72" fill="var(--green)" /><rect x="1362" y="12" width="68" height="68" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="1460" y="10" width="72" height="72" fill="var(--line)" /><rect x="1560" y="10" width="72" height="72" fill="var(--line)" /><rect x="1560" y="112" width="72" height="72" fill="var(--green)" />
+small Dashed: customers that do not exist. None of them gets a request.
+[phone]
+svg h=224
+<text x="0" y="40">Customers</text><text x="0" y="154">The controller's picks</text><rect x="0" y="56" width="48" height="48" fill="var(--line)" /><rect x="0" y="170" width="48" height="48" fill="var(--green)" /><rect x="62" y="56" width="48" height="48" fill="var(--line)" /><rect x="126" y="58" width="44" height="44" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="186" y="56" width="48" height="48" fill="var(--line)" /><rect x="186" y="170" width="48" height="48" fill="var(--green)" /><rect x="248" y="56" width="48" height="48" fill="var(--line)" /><rect x="310" y="56" width="48" height="48" fill="var(--line)" /><rect x="310" y="170" width="48" height="48" fill="var(--green)" /><rect x="374" y="58" width="44" height="44" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="434" y="56" width="48" height="48" fill="var(--line)" /><rect x="496" y="56" width="48" height="48" fill="var(--line)" /><rect x="496" y="170" width="48" height="48" fill="var(--green)" /><rect x="560" y="58" width="44" height="44" fill="none" stroke="var(--quiet)" stroke-width="3" stroke-dasharray="10 9" /><rect x="620" y="56" width="48" height="48" fill="var(--line)" /><rect x="682" y="56" width="48" height="48" fill="var(--line)" /><rect x="682" y="170" width="48" height="48" fill="var(--green)" />
+small Dashed: customers that do not exist. None of them gets a request.
+```
+
 </MultipleChoice>
 
 ## Group Audits Under AICPA and PCAOB Standards {/* #group-audits-under-aicpa-and-pcaob-standards */}
@@ -1002,6 +1184,18 @@ In the audit of Grizzly Industries, an issuer, Honeycomb & Hollow LLP plans to d
   > PCAOB standards allow a lead auditor to divide responsibility. They ask whether its own part is large enough, not whether it is the whole.
 
 For an issuer, the engagement partner determines whether the firm's participation is sufficient for it to be the lead auditor. Under PCAOB standards, it ordinarily is not if the referred-to auditors together audit more than 50% of the company's assets or revenues. Here they audit 57% of the assets, which leaves Honeycomb with 43%. To lead the audit, it would have to do more itself, or supervise one of the firms in place of dividing responsibility with it. The AICPA has no such percentage for a nonissuer.
+
+```drawing
+id: FIG-AUD-00966
+# Honeycomb would audit less than half
+text: A bar. Grizzly's assets: 43% (Honeycomb), 35% (one firm), 22% (other firm) and Half. The other two audit 35% + 22% = 57%.
+stack max=100 Grizzly's assets
+- green 43 43% ;; Honeycomb
+- gray 35 35% ;; One firm
+- gray 22 22% ;; Other firm
+- (mark) 50 Half
+small The other two audit 35% + 22% = 57%.
+```
 
 </MultipleChoice>
 
@@ -1088,6 +1282,16 @@ The report on the group financial statements of Grizzly Inc., a nonissuer, will 
   > Making reference requires the report to say that part of the group was audited by another auditor and to give the size of that part, in dollar amounts or percentages. Without its report presented, Birch & Burrow is not named.
 
 When the group auditor makes reference, its report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages, and the opinion on that part rests on the other auditor's report. Making reference divides responsibility, the one exception to the auditor's sole responsibility, but it does not modify the opinion. The referred-to auditor is named only when it gives permission and its report is presented with the group auditor's report. Here the second condition fails, so the report refers to another auditor without naming Birch & Burrow.
+
+```drawing
+id: FIG-AUD-00970
+# The firm's name needs both conditions
+text: Questions in order. Has the firm given its permission? (Birch & Burrow has). If no: "Another auditor". Is its report presented too? (It is not). If no: "Another auditor". At the end: Name the firm.
+fork
+- Has the firm given its permission? ;; Birch & Burrow has | No > "Another auditor"
+- Is its report presented too? ;; It is not | No > __"Another auditor"__
+- (end) Name the firm
+```
 
 </MultipleChoice>
 

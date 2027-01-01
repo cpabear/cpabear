@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01232",
+  "hash": "7961b2c11178",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01232.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The three branch totals account for every receipt, because $210,000 + $180,000 + $250,000 = $640,000, the total of the whole table.\n\n**The second query dropped receipts of $430,000.** This takes $640,000 less East's $210,000. East is only one of the three piles. The other $430,000 is in the other two rows, North's $180,000 and West's $250,000.\n\n**The company has receipts at four branches, not three.** `GROUP BY` returns a row for every branch in the table, so a fourth would be listed. Its receipts would also have left a gap between the three totals and $640,000, and there is none.\n\n**The second query counted some of the receipts twice.** Then the three totals would come to more than $640,000. Each receipt goes into one pile, the one for its branch, so grouping alone never counts a row twice.\n\n**The three branch totals account for every receipt.** This is the answer. The parts add up to the whole, so no receipt was lost or repeated between the two queries.\n\nThe check has a limit. It shows that the grouped result agrees with the table. It does not show that the table is right. A receipt that was never recorded is missing from both queries, and one coded to the wrong branch leaves the total the same.",
+      "followups": [
+        "How could I check that the table itself is complete?",
+        "What would show a receipt coded to the wrong branch?",
+        "What happens to a receipt with no branch?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    },
+    {
+      "id": "MCQ-ISC-01232.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a simple check on a summary: the parts should add up to the whole.\n\n`GROUP BY Branch` sorts the receipts into piles, one for each branch, and `SUM(Amount)` adds up each pile. Every receipt goes into exactly one pile, and none is left over. So the totals of the piles, added together, must equal the total of the table. Accountants call the second figure a **control total**: a number taken from the source, to compare a result with.\n\nThe direction of a difference says what to look for:\n\n- **The groups add up to less.** Rows were left out, by a filter or by a join that dropped them.\n- **The groups add up to more.** Rows were repeated, usually by a join that matched one row to several.\n\nHere the groups come to $210,000 + $180,000 + $250,000 = $640,000, which agrees. The summary is complete with respect to the table.\n\nThat phrase matters. The check compares a result with the table it came from. It cannot find a receipt that never reached the table, and it cannot see one that was recorded at the wrong branch or for the wrong amount. Those take a comparison with something outside, such as the bank's records. See [Counting and Adding Up](/textbook/isc/data-management/sql-queries#counting-and-adding-up).",
+      "followups": [
+        "Should I compare record counts as well as totals?",
+        "Can two errors cancel out in a control total?",
+        "How can a join make a total too high?"
+      ],
+      "model": "claude-code",
+      "written": "2027-01-01"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01232.mcq-explain-choices": 1,
+    "MCQ-ISC-01232.mcq-concept": 1
+  }
+}

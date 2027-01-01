@@ -309,4 +309,4 @@ So [r1] pick from every item that the control covers, [r1b] for the whole period
 
 ## Where to go next (outro)
 
-So don't ask how big the company is. Ask how much failure you can tolerate, and how sure you need to be. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we test 100 bills, and two of them fail. Can we still rely on the control? [date] See you there.
+[links] So don't ask how big the company is. Ask how much failure you can tolerate, and how sure you need to be. [next] In the next video, we test 100 bills, and two of them fail. Can we still rely on the control?

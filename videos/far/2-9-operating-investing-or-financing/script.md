@@ -310,4 +310,4 @@ Here it is on one screen. [r1] Cash includes [r1b] equivalents [z4] and restrict
 
 ## Where to go next (outro)
 
-That's the three sections. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on cash flows. [next] In the next video, we'll take the cash flows that people get wrong the most, and sort them one by one. [date] See you there.
+[links] That's the three sections. [next] In the next video, we'll take the cash flows that people get wrong the most, and sort them one by one. [date] Nice work getting through this one.

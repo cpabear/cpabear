@@ -331,4 +331,4 @@ Here's the whole thing. [z1] A promise is distinct if [z1b] it passes [z1c] both
 
 ## Where to go next (outro)
 
-So when a customer calls in the middle of an order, don't start with the new price. Start by asking what's distinct. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work out the price itself, when part of it is a bonus, a rebate, or a payment that goes the other way. [date] See you there.
+[links] So when a customer calls in the middle of an order, don't start with the new price. Start by asking what's distinct. [next] In the next video, we'll work out the price itself, when part of it is a bonus, a rebate, or a payment that goes the other way. [date] Jot down whatever surprised you today.

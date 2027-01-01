@@ -350,4 +350,4 @@ Here are [ti1] the steps on one screen. [r1] First, find the day it was acquired
 
 ## Where to go next (outro)
 
-So before you use any rate, ask what's left to put it on. [links] The full chapter is free on cpabear.com, along with practice questions on all three rules. [next] In the next video, a company buys most of its equipment late in the year, and that changes the deduction on everything it bought. [date] See you there.
+[links] So before you use any rate, ask what's left to put it on. [next] In the next video, a company buys most of its equipment late in the year, and that changes the deduction on everything it bought. [date] See you there.

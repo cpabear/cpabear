@@ -5,7 +5,7 @@ description: "Testing SOC 2 controls: design, operation, deviations, sample size
 
 # Evaluating SOC 2® Controls
 
-<Picture name="soc-trust-boundary" />
+<Picture name="good-plan-good-work" />
 
 A SOC 2® report is only as good as the service auditor's judgment about each control in it. For every control the service auditor asks two questions: would the control, working as described, meet the Trust Services criterion it addresses, and did it actually work that way all period? A wrong answer misleads every customer who reads the report. Calling a missing control a "deviation" understates the problem, and treating one late ticket as a failed control overstates it.
 
@@ -67,6 +67,18 @@ Polar Inc. commits to applying critical security patches within 7 days of releas
   > Patching Polar's own servers is Polar's responsibility, not something its customers do, so no CUEC is involved.
 
 Ask first whether the control, operating exactly as described, would provide reasonable assurance of meeting the commitment. A patch released the day after a monthly cycle would wait about four weeks to be installed, far beyond 7 days, so the control is not suitably designed. That is a design deficiency even though testing found no deviations. Unless another control closes the gap in time, it affects both the opinion on design and, in this Type 2 report, the opinion on operating effectiveness for the related criterion.
+
+```drawing
+id: FIG-ISC-00738
+# A patch that just misses a cycle waits about four weeks
+text: A timeline. Patch released: The day after a cycle. Day 7: Commitment. About day 28: Next monthly cycle. A period: In time. A period: Late, with every cycle on schedule.
+timeline 0..28
+- 0 w=380 Patch released ;; The day after a cycle
+- 7 w=320 Day 7 ;; Commitment
+- 28 w=320 About day 28 ;; Next monthly cycle
+- span gray 0..7 In time
+- span green 7..28 __Late, with every cycle on schedule__
+```
 
 </MultipleChoice>
 
@@ -155,7 +167,7 @@ id: FIG-ISC-00144
 # Too weak by design, or a slip in use
 text: Three findings to sort. A monthly review of user lists could never remove access within 24 hours, even done perfectly, so it is a design deficiency. A system that disables accounts within 24 hours, and missed 3 of them, is an operating deviation. Data kept under an approved legal hold is neither, because the control provides for it.
 cards h=220
-- ![calendar] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
+- ![access-list-review] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
 - ![zero-trust-keycard] An automatic shutoff ;; Works in 24 hours, but // missed 3 accounts: // __operating deviation__
 - ![locked-files] A legal hold ;; Data kept as the control // provides: neither
 ```
@@ -191,6 +203,25 @@ Bear Co.'s identity system disables accounts within 24 hours after a termination
   > The control is set off only by the HR system, which never contains contractors. It covers only part of the population, so even working perfectly it could not remove contractors' access on time.
 
 The cause of a finding can move it from one classification to another. Three late removals look like deviations, but investigation shows a cause built into the process: contractors never enter the HR system, so the control would miss them every time. A control that covers only part of the population is a design deficiency. The service auditor would identify all contractor departures in the period to measure the effect and evaluate whether CC6.2 was met, considering any other controls that address the risk in time.
+
+```drawing
+id: FIG-ISC-00739
+# The signal to remove access never comes for contractors
+text: Two paths. An employee's termination is recorded in the HR system, which tells the identity system to disable the account within 24 hours. A contractor's departure goes through procurement, which has no link to the identity system, so the account stays open 20 to 40 days too long.
+svg h=640
+<text x="0" y="36" font-weight="500">Employees</text>
+<picture name="id-badge" x="300" y="176" width="130" height="120" /><picture name="customer-cards" x="840" y="176" width="130" height="120" /><picture name="closed-door" x="1380" y="176" width="130" height="120" />
+<trail y="222" stops="300, 840, 1380" />
+<text x="300" y="282" text-anchor="middle">Leaves</text><text x="840" y="282" text-anchor="middle">HR system records it</text><text x="1380" y="282" text-anchor="middle">Off within 24 hours</text>
+<text x="0" y="376" font-weight="500">Contractors</text>
+<picture name="consultant" x="300" y="516" width="130" height="120" /><picture name="contract" x="840" y="516" width="130" height="120" /><picture name="open-door" x="1380" y="516" width="130" height="120" />
+<trail y="562" stops="300, 840" />
+<text x="300" y="622" text-anchor="middle">Leaves</text><text x="840" y="622" text-anchor="middle">Only procurement knows</text><text x="1380" y="622" text-anchor="middle" fill="var(--green-text)">Open 20 to 40 days too long</text>
+[phone]
+table Who leaves | Who knows | The account
+- Employee | HR system | Off within 24 hours
+- Contractor | Only procurement | __Weeks late__
+```
 
 </MultipleChoice>
 
@@ -236,13 +267,23 @@ Bear Co.'s security manager must approve any request to send a client's files un
 
 When the event that triggers a control never occurs, the service auditor cannot test the control's operation. After corroborating that no requests were made, here from the system's request log and configuration history, the results state that fact and that the control was not tested. "No exceptions noted" would overstate what the testing showed, and calling it an exception would treat an absence of occasions as a failure.
 
+```drawing
+id: FIG-ISC-00740
+# Nothing to test is not the same as nothing wrong
+text: Questions in order. Did any request come in during the period? If no: The control was not tested. Did every request have the manager's approval? If no: Exception noted. At the end: No exceptions noted.
+fork
+- Did any request come in during the period? | No > __The control was not tested__
+- Did every request have the manager's approval? | No > Exception noted
+- (end) No exceptions noted
+```
+
 </MultipleChoice>
 
 ---
 
 ## Investigating Deviations {/* #investigating-deviations */}
 
-<Picture name="search" />
+<Picture name="why-did-it-fail" />
 
 The attestation standards for SOC engagements set out the steps, and the SOC 2® guide applies the same approach. The service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are within the expected rate and acceptable (the control **operated effectively**), whether **more testing** of the control or of other controls is needed, or whether the control **did not operate effectively**. A deviation caused by fraud by service organization personnel also sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Four questions guide the investigation.
 
@@ -269,7 +310,7 @@ The service auditor investigates the nature and cause of every deviation. When t
 
 ### Isolated or Systematic {/* #isolated-or-systematic */}
 
-<Picture name="dominoes" />
+<Picture name="one-bad-apple" />
 
 An **isolated** deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A **systematic** deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.
 
@@ -321,6 +362,18 @@ Polar Inc.'s help desk must record in the ticket that it confirmed a caller's id
   > Examining a whole group of items suits a systematic cause tied to that technician. The cause here was a one-time interruption, not the technician's practice.
 
 Samples are planned on the expectation of no deviations, so one deviation in 25 is more than the sample can support on its own: the population rate could be as high as about 14.7% at 90% confidence. Because the cause is isolated, the service auditor can test 15 more items. If none deviates, 1 in 40 limits the population rate to about 9.4%, within the 10% tolerable rate, and the control is supported. Either way, the deviation is reported in the results with the number of items tested.
+
+```drawing
+id: FIG-ISC-00741
+# One miss in 25 could hide a rate of 14.7%
+text: Two pairs of columns against a tolerable rate of 10%. With 1 deviation in 25 tickets, the sample rate is 4%, but the rate in all tickets could be as high as 14.7%. With 1 in 40, the sample rate is 2.5%, and the rate in all tickets is no more than 9.4%.
+columns h=340
+- (legend) gray Rate in the sample
+- (legend) green Highest likely rate in all tickets
+- 1 in 25 | 4% | 14.7%
+- 1 in 40 | 2.5% | 9.4%
+small Tolerable rate: 10%. Highest rates are at 90% confidence.
+```
 
 </MultipleChoice>
 
@@ -436,6 +489,23 @@ The service auditor tests 25 of 400 changes to Bear Co.'s payroll application an
 
 The service auditor considers all relevant evidence, including the service organization's own monitoring, not just the items it sampled. Deviations found that way are investigated for nature and cause, followed by further testing if the cause could reach other items (here, every change the developer deployed), and weighed in deciding whether CC8.1 was met. They are reported in the results with the extent of testing, even though the sample itself was clean.
 
+```drawing
+id: FIG-ISC-00742
+# The 3 known changes count as much as the 25 sampled
+text: Two groups of changes that the service auditor knows about. All 25 in its sample were approved. The 3 in Bear's own October report, outside the sample, were not.
+svg h=290
+<many name="file-text" count="25" across="13" x="0" y="0" size="58" step="76" />
+<text x="0" y="200" font-weight="500">The sample</text><text class="ax" x="0" y="246">25 changes, all approved</text>
+<many name="file-text" count="3" across="3" x="1160" y="0" size="58" step="76" green="1 2 3" />
+<text x="1160" y="200" font-weight="500">Bear's own report</text><text class="ax" x="1160" y="246">3 changes, none approved</text>
+[phone]
+svg h=520 w=760
+<many name="file-text" count="25" across="13" x="0" y="0" size="46" step="58" />
+<text x="0" y="168" font-weight="500">The sample</text><text class="ax" x="0" y="214">25 changes, all approved</text>
+<many name="file-text" count="3" across="3" x="0" y="300" size="46" step="58" green="1 2 3" />
+<text x="0" y="410" font-weight="500">Bear's own report</text><text class="ax" x="0" y="456">3 changes, none approved</text>
+```
+
 </MultipleChoice>
 
 ---
@@ -510,11 +580,24 @@ Honeycomb & Hollow LLP samples 25 of 365 daily reviews of Polar Inc.'s backup jo
 
 If the review truly failed 10% of the time, the chance that 25 randomly chosen days would all be clean is $0.9^{25}$, about 7%. So a clean sample is strong evidence that the failure rate is lower: at 90% confidence, a clean sample of 25 shows a population deviation rate of no more than 8.8%, within the roughly 10% the sample sizes are built to tolerate. The size of the sample, not its share of the population, gives this assurance, and last year's results play no part.
 
+```drawing
+id: FIG-ISC-00743
+# If 1 review in 10 failed, 25 clean days would be rare
+text: Chance that every sampled day is clean when 1 review in 10 really fails. It is 59% for 5 days, 35% for 10, 21% for 15, 12% for 20, and only 7% for 25.
+columns h=340
+- gray 5 days | 59%
+- gray 10 days | 35%
+- gray 15 days | 21%
+- gray 20 days | 12%
+- green 25 days | 7%
+small Chance of a clean sample if the review fails 10% of the time
+```
+
 </MultipleChoice>
 
 ### Testing Automated Controls {/* #testing-automated-controls */}
 
-<Picture name="factory-machine" />
+<Picture name="test-once-machine" />
 
 An automated control, such as a setting that rejects short passwords or a job that disables accounts when HR records a termination, does the same thing every time until someone changes it. So instead of drawing a sample, the service auditor tests it once for each condition it is meant to handle (a password one character too short is rejected; a recorded termination leads to a disabled account), often called a test of one. That single test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).
 
@@ -573,7 +656,7 @@ An automated control is tested once for each condition it is meant to handle, of
 
 ### Is the Population Complete? {/* #is-the-population-complete */}
 
-<Picture name="lost-records" />
+<Picture name="missing-names-in-list" />
 
 A sample can speak only for the population it was drawn from. If the list of terminations, changes, or tickets leaves some out, the missing items never had a chance of being selected, and a clean sample says nothing about them. So before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, and the service auditor obtains evidence about its reliability: it checks the period and filters of the query or report that produced the list, and compares the list with an independent source. Tracing items from the independent source into the list is what tests completeness. Case 3 in [SOC 2® Control Cases](./soc-2-control-cases.md#case-3-security) does this by agreeing the count of terminations in the HR system to payroll records.
 
@@ -595,6 +678,21 @@ To test how Bear Co. disables departing employees' access (CC6.2), a service aud
   > The population must cover the whole period. Adding December's terminations, from a list whose period and filters the service auditor checks, gives every termination a chance of selection.
 
 A sample speaks only for the population it is drawn from, so the service auditor first makes sure the population is complete for the whole period. A list run on December 1 leaves out December, so the service auditor obtains the missing month, checks the query's period and filters, and compares the list with an independent source such as payroll records before selecting 25 terminations from the full year.
+
+```drawing
+id: FIG-ISC-00744
+# No one who left in December could be picked
+text: Twelve months of terminations. The HR list, run on December 1, covers January through November, with 190 terminations. December is not on the list, so no December termination could be selected.
+svg h=250
+<text class="ax" x="0" y="36">January 1</text><text class="ax" x="1679" y="36" text-anchor="end">December 31</text>
+<rect x="0" y="60" width="128" height="96" fill="var(--track)" /><rect x="141" y="60" width="128" height="96" fill="var(--track)" /><rect x="282" y="60" width="128" height="96" fill="var(--track)" /><rect x="423" y="60" width="128" height="96" fill="var(--track)" /><rect x="564" y="60" width="128" height="96" fill="var(--track)" /><rect x="705" y="60" width="128" height="96" fill="var(--track)" /><rect x="846" y="60" width="128" height="96" fill="var(--track)" /><rect x="987" y="60" width="128" height="96" fill="var(--track)" /><rect x="1128" y="60" width="128" height="96" fill="var(--track)" /><rect x="1269" y="60" width="128" height="96" fill="var(--track)" /><rect x="1410" y="60" width="128" height="96" fill="var(--track)" /><rect x="1551" y="60" width="128" height="96" fill="var(--tint)" />
+<text x="0" y="214">On the list: 190 terminations</text><text x="1679" y="214" text-anchor="end" fill="var(--green-text)">Not on it: December</text>
+[phone]
+svg h=230 w=760
+<text class="ax" x="0" y="36">January 1</text><text class="ax" x="760" y="36" text-anchor="end">December 31</text>
+<rect x="0" y="60" width="56" height="84" fill="var(--track)" /><rect x="64" y="60" width="56" height="84" fill="var(--track)" /><rect x="128" y="60" width="56" height="84" fill="var(--track)" /><rect x="192" y="60" width="56" height="84" fill="var(--track)" /><rect x="256" y="60" width="56" height="84" fill="var(--track)" /><rect x="320" y="60" width="56" height="84" fill="var(--track)" /><rect x="384" y="60" width="56" height="84" fill="var(--track)" /><rect x="448" y="60" width="56" height="84" fill="var(--track)" /><rect x="512" y="60" width="56" height="84" fill="var(--track)" /><rect x="576" y="60" width="56" height="84" fill="var(--track)" /><rect x="640" y="60" width="56" height="84" fill="var(--track)" /><rect x="704" y="60" width="56" height="84" fill="var(--tint)" />
+<text x="0" y="202">190 on the list</text><text x="760" y="202" text-anchor="end" fill="var(--green-text)">December missing</text>
+```
 
 </MultipleChoice>
 
@@ -692,6 +790,17 @@ Polar Inc.'s database administrator reviews and signs a daily report of changes 
 
 Each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description says what the service auditor did (inquiry, inspection, observation, or reperformance) and whether the test covered all items or a selection, with the number tested. Here the service auditor inspected 25 of 365 days, and with no deviations the results column reads "No exceptions noted." Whether the control operated effectively is a conclusion for the opinion.
 
+```drawing
+id: FIG-ISC-00745
+# What a reader sees beside the control
+text: A table. Criterion: CC6.3. Control: The administrator reviews and signs a daily report. Test: Inspected the signed report for 25 of the 365 days. Result: No exceptions noted.
+table Part of the entry | What it says
+- Criterion | CC6.3
+- Control | The administrator reviews and signs a daily report
+- __Test__ | Inspected the signed report for 25 of the 365 days
+- Result | No exceptions noted
+```
+
 </MultipleChoice>
 
 ### Management's Response {/* #managements-response */}
@@ -763,7 +872,7 @@ Operating deviations that leave a criterion unmet modify only the opinion on ope
 
 ### Using Internal Audit's Work {/* #using-internal-audits-work */}
 
-<Picture name="team" />
+<Picture name="borrowed-helpers" />
 
 Many service organizations have an internal audit function that tests controls during the year. The service auditor may use that work as evidence about operating effectiveness, but only after evaluating three things: the function's objectivity (its place in the organization and the policies that keep it apart from the operations it tests, such as reporting to the audit committee rather than to the managers whose controls it tests), its competence, and whether it applies a systematic and disciplined approach, including quality control. The more judgment a test calls for, or the higher the risk, the less the service auditor uses internal audit's work and the more it does itself. Before using the work, the service auditor tests it, for example by reperforming some of the items internal audit tested.
 
@@ -802,6 +911,16 @@ Honeycomb & Hollow LLP is deciding whether to use the work of Polar Inc.'s inter
   > A function that reports to the manager responsible for the controls it tests lacks objectivity, which sharply limits, and may rule out, use of its work for those controls.
 
 Before using internal audit's work, the service auditor evaluates the function's objectivity, its competence, and whether it applies a systematic and disciplined approach. Objectivity depends on the function's status and policies: reporting to the audit committee supports it, while reporting to the CIO, whose change management controls it tested, undermines it. Internal auditors are not independent of the service organization in any case, which is why the service auditor tests their work and makes all significant judgments itself.
+
+```drawing
+id: FIG-ISC-00746
+# Internal audit tests the work of its own boss
+text: The CIO: Change management: Runs the controls; Internal audit: Tests those controls.
+tree
+- The CIO
+  - Change management ;; Runs the controls
+  - Internal audit ;; __Tests those controls__
+```
 
 </MultipleChoice>
 
@@ -866,7 +985,7 @@ A described control that was never put in place is not a deviation. The descript
 
 ### Deviations at an Included Subservice Organization {/* #deviations-at-an-included-subservice-organization */}
 
-<Picture name="data-center" />
+<Picture name="supplier-room-opened" />
 
 The carve-out trap has a mirror image. Under the inclusive method, the subservice organization's relevant controls are part of the description, its management provides its own written assertion, and the service auditor tests its controls along with the service organization's. A failure at the subservice organization is then a deviation within the examination, not something outside it. The service auditor investigates its nature and cause, decides whether it is isolated or systematic, evaluates it with all the other controls that address the criterion, wherever they are performed, and reports it in the results like any other deviation. If the criterion is not met because of it, the opinion is modified just as it would be for a failure at the service organization itself.
 
@@ -981,6 +1100,18 @@ Grizzly Inc. commits to applying critical security patches within 10 days of rel
 
 A monthly cycle could not meet a 10-day commitment by itself, but the opinion turns on whether the criterion is met considering all the controls that address it. The expedited process is in the description, was tested and operated effectively, and acts in time, so together the controls are suitably designed and the opinion is unmodified. Had the expedited process been missing, the gap would modify the opinions on design and operating effectiveness.
 
+```drawing
+id: FIG-ISC-00747
+# The fast path makes up for the slow one
+text: Days to install a critical patch. Grizzly promises 10 days at most. The monthly cycle alone could take about 30 days. The expedited process takes 4 days at most.
+stack max=30 The commitment
+- gray 10 10 days
+stack max=30 Monthly cycle alone
+- (hatch) 30 Up to a month
+stack max=30 Expedited process
+- green 4 4 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00764">
@@ -997,6 +1128,16 @@ Bear Co.'s automated removal of departing users' access (CC6.2) was late for 4 o
   > Who performs a control does not matter, as long as it is described, tested, effective, and addresses the risk in time.
 
 Another control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. The laptop collection meets the first two conditions but not the third: a departed employee with a password and an authenticator app on a personal phone can still sign in from any browser. A collected hardware token needed for every sign-in would be different, because it would remove a credential.
+
+```drawing
+id: FIG-ISC-00748
+# The laptop was never one of the keys
+text: The laptop: Collected, but any browser will do. The password: Still in the user's head. The app: On the user's own phone.
+cards h=190
+- ![laptop] The laptop ;; Collected, but any browser will do
+- ![sticky-notes] The password ;; Still in the user's head
+- ![smartphone] The app ;; __On the user's own phone__
+```
 
 </MultipleChoice>
 
@@ -1032,6 +1173,19 @@ Polar Inc.'s identity platform is set to reject passwords shorter than 14 charac
 
 An automated control can usually be tested once, but only if the general IT controls protected it all period. When they did not, the service auditor looks for direct evidence about the rest of the period, and here it found that the setting was lowered for two months. A suitably designed automated control that is switched off or changed has not operated as designed, so the two months are a deviation in the password control under CC6.1, and the unapproved change is reported under the change management control and CC8.1.
 
+```drawing
+id: FIG-ISC-00749
+# The December test could not see March and April
+text: A timeline. March 1: Lowered to 8. April 30. December: Tested at 14. A period: Minimum 14. A period: Minimum 8. A period: Minimum 14.
+timeline 0..12
+- 2 w=270 March 1 ;; Lowered to 8
+- 4 w=270 April 30
+- 11.5 w=320 December ;; Tested at 14
+- span gray 0..2 Minimum 14
+- span green 2..4 __Minimum 8__
+- span gray 4..12 Minimum 14
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00767">
@@ -1048,6 +1202,43 @@ Before sampling Bear Co.'s terminations to test its access removal control (CC6.
   > Sample size comes from how often the control operates and the tolerable and expected rates, not from this comparison.
 
 A sample can speak only for the population it is drawn from, so the service auditor first obtains evidence that the population, information produced by the service organization, is complete and accurate. Agreeing the HR list to payroll records, and tracing from payroll back into the list, would reveal terminations missing from the list. Only then is the sample of 25 drawn.
+
+```drawing
+id: FIG-ISC-00750
+# Payroll shows who is missing from HR's list
+text: Two lists side by side. Final paychecks in payroll are traced into HR's list of terminations. Most lead to a name on the list. One leads to nothing, which shows a termination that the list left out.
+svg h=256 w=1500
+<text class="ax" x="16" y="34">Start: final paychecks in payroll</text>
+<text class="ax" x="866" y="34">HR's list of terminations</text>
+<rect x="0" y="195" width="560" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H560" />
+<path class="gr" d="M850 58H1480" />
+<path d="M574 96H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 160H836" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M574 224H836" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="10 9" />
+<text class="ax w" x="16" y="109">One former employee</text>
+<text class="ax w" x="16" y="173">Another</text>
+<text x="16" y="237">A third</text>
+<text class="ax w" x="866" y="109">On the list</text>
+<text class="ax w" x="866" y="173">On the list</text>
+<text x="866" y="237" fill="var(--green-text)">Missing: could never be sampled</text>
+[phone]
+svg h=256 w=760
+<text class="ax" x="16" y="34">Final paychecks</text>
+<text class="ax" x="446" y="34">HR's list</text>
+<rect x="0" y="195" width="330" height="58" fill="var(--tint)" />
+<path class="gr" d="M0 58H330" />
+<path class="gr" d="M436 58H760" />
+<path d="M340 96H426" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M340 160H426" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M340 224H426" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="10 9" />
+<text class="ax w" x="16" y="109">One employee</text>
+<text class="ax w" x="16" y="173">Another</text>
+<text x="16" y="237">A third</text>
+<text class="ax w" x="446" y="109">On the list</text>
+<text class="ax w" x="446" y="173">On the list</text>
+<text x="446" y="237" fill="var(--green-text)">Missing</text>
+```
 
 </MultipleChoice>
 
@@ -1066,6 +1257,18 @@ For a SOC 2® Type 2 examination that covers the calendar year, the service audi
 
 A Type 2 opinion covers the whole period. Testing at an interim date is common, but the service auditor must then obtain evidence for the rest of the period, usually by selecting more items from the remaining months: here about 8 days from September through December, bringing the sample to 25 days spread across the year.
 
+```drawing
+id: FIG-ISC-00751
+# The September test left four months unseen
+text: A timeline. January 1. September: The interim test. December 31. A period: 17 days tested. A period: About 8 more to test.
+timeline 0..12
+- 0 w=300 January 1
+- 8 w=360 September ;; The interim test
+- 12 w=300 December 31
+- span gray 0..8 17 days tested
+- span green 8..12 __About 8 more to test__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00769">
@@ -1083,6 +1286,17 @@ Panda Industries' control disables departing employees' access within 24 hours (
 
 When deviations have a systematic cause, the service auditor identifies every item the cause could have touched, here all 14 terminations in the maintenance window. The results then state the extent of testing, including the number of items tested, and the number and nature of the deviations, so they describe both the sample and the inspection of the window. Conclusions about significance belong in the opinion, and management's fixes in its own response.
 
+```drawing
+id: FIG-ISC-00752
+# The entry has two tests to tell about, not one
+text: Bars to compare. The sample: 25 terminations: 22 (on time) and 3 (late, all in the window). The maintenance window: all 14 terminations: 14 (late, by 3 to 9 days).
+stack max=25 The sample: 25 terminations
+- gray 22 22 ;; On time
+- green 3 3 ;; Late, all in the window
+stack max=25 The maintenance window: all 14 terminations
+- green 14 14 ;; Late, by 3 to 9 days
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00770">
@@ -1099,5 +1313,18 @@ For six weeks, systematic deviations in Panda Industries' suitably designed cont
   > Operating deviations that leave CC6.2 unmet qualify operating effectiveness, and the omitted system incident misstates the description under DC4.
 
 Operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness, here qualified because the problem is confined to CC6.2. Separately, the download is a system incident: a significant failure to achieve a commitment, caused by controls that did not operate effectively. Description criterion DC4 requires the description to disclose it, so its omission modifies the opinion on the description as well.
+
+```drawing
+id: FIG-ISC-00753
+# One failure, two opinions
+text: Operating effectiveness: Qualified: Access left open for six weeks; So CC6.2 was not met. Description: Modified too: 5,000 customer records taken; And the description is silent.
+buckets
+- ![stamp] Operating effectiveness ;; __Qualified__
+  - Access left open for six weeks
+  - So CC6.2 was not met
+- ![report] Description ;; __Modified too__
+  - 5,000 customer records taken
+  - And the description is silent
+```
 
 </MultipleChoice>

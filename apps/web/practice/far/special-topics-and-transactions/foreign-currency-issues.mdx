@@ -34,6 +34,16 @@ What net foreign currency transaction gain or loss should Polar report for Year 
 
 A foreign currency transaction is one settled in a currency other than the functional currency, and only the monetary items it leaves behind are remeasured. The German sale is denominated in euros, so its receivable is remeasured at December 31: €300,000 × (\$1.10 - \$1.06) = \$12,000 loss. The Canadian sale is invoiced in dollars, so it is not a foreign currency transaction for Polar, whatever the customer's location. The equipment was a foreign currency purchase, but it was paid at once, so no payable remains, and the equipment itself is nonmonetary and stays at €100,000 × \$1.10 = \$110,000. Polar reports a \$12,000 transaction loss in Year 1 net income.
 
+```drawing
+id: FIG-FAR-01549
+# Three deals, and only one is remeasured
+text: Questions in order. Is it settled in a currency other than the dollar? If no: The Canadian sale. Is a receivable or payable left on December 31? If no: The equipment, paid at once. At the end: The German sale: $12,000 loss.
+fork
+- Is it settled in a currency other than the dollar? | No > The Canadian sale
+- Is a receivable or payable left on December 31? | No > The equipment, paid at once
+- (end) The German sale: $12,000 loss
+```
+
 </MultipleChoice>
 
 ## Direct and Indirect Quotes {/* #direct-and-indirect-quotes */}
@@ -92,6 +102,18 @@ What amount should Grizzly report as a foreign currency transaction gain or loss
   > The machine arrived on December 1, so the payable is recorded at €500,000 × \$1.07 = \$535,000 and rises to €500,000 × \$1.11 = \$555,000 at year-end.
 
 The transaction date is the date the purchase is recorded under GAAP. For a machine shipped FOB destination, title and control pass when it arrives, December 1. Grizzly records the machine and the payable at €500,000 × \$1.07 = \$535,000. At December 31, the payable is remeasured to €500,000 × \$1.11 = \$555,000, a \$20,000 transaction loss in Year 1. The machine is nonmonetary and stays at \$535,000, so the euro's moves do not touch its cost or its depreciation.
+
+```drawing
+id: FIG-FAR-01550
+# Nothing is recorded until the machine arrives
+text: A timeline. October 20: Orders: records nothing. November 10: Shipped: records nothing. December 1, at $1.07: Arrives: records $535,000. December 31: Payable: $555,000. A period: $20,000 loss.
+timeline 0..72 pad=90
+- 0 w=340 October 20 ;; Orders: // records nothing
+- 21 w=340 November 10 ;; Shipped: // records nothing
+- 42 w=380 December 1, at $1.07 ;; Arrives: // records $535,000
+- 72 w=340 December 31 ;; Payable: $555,000
+- span green 42..72 $20,000 loss
+```
 
 </MultipleChoice>
 
@@ -177,6 +199,18 @@ What amount should Bear report as cost of goods sold for these goods for Year 1?
 
 Bear records the inventory and the payable at ¥30,000,000 × \$0.0070 = \$210,000. The inventory is nonmonetary, so it stays at that cost, and cost of goods sold is \$210,000 × 70% = \$147,000; the rest, \$63,000, stays in inventory. At December 31, only the payable is remeasured, to ¥30,000,000 × \$0.0074 = \$222,000, and the \$12,000 increase is a separate foreign currency transaction loss. The selling price of the goods does not affect their cost.
 
+```drawing
+id: FIG-FAR-01551
+# The goods keep their cost, and only the debt grows
+text: Bars to compare. The goods: $210,000: $147,000 (cost of goods sold) and $63,000 (inventory). The payable on December 31: $222,000: $210,000 (recorded October 1) and $12,000 (loss).
+stack max=222000 The goods: $210,000
+- green 147000 $147,000 ;; Cost of goods sold
+- gray 63000 $63,000 ;; Inventory
+stack max=222000 The payable on December 31: $222,000
+- gray 210000 $210,000 ;; Recorded October 1
+- dark 12000 $12,000 ;; Loss
+```
+
 </MultipleChoice>
 
 ## Foreign Currency Loans {/* #foreign-currency-loans */}
@@ -236,5 +270,21 @@ What net foreign currency transaction gain or loss should Panda report in its Ye
   > This measures the receivable's gain from the date of the sale, \$1.05, which counts again the \$6,000 gain Panda reported in Year 1. The Year 2 gain runs from the December 31, Year 1, rate.
 
 Measure each item from the later of its transaction date and the last balance sheet date. The receivable was remeasured to €200,000 × \$1.08 = \$216,000 at December 31, Year 1, and collected for €200,000 × \$1.12 = \$224,000: the euro strengthened, a gain on a receivable of \$8,000. The payable arose in Year 2 at €100,000 × \$1.14 = \$114,000 and is remeasured to €100,000 × \$1.10 = \$110,000: the euro weakened, a gain on a payable of \$4,000. Panda reports a net transaction gain of \$12,000 in Year 2 net income.
+
+```drawing
+id: FIG-FAR-01552
+# Year 2 gains only from its own part of each change
+text: A timeline. November 1: Sells: $210,000. December 31: $216,000. March 1: Collects $224,000. September 1: Owes $114,000. December 31: Owes $110,000. A period: $8,000. A period: $4,000 gain.
+timeline 0..17 pad=40
+- year gray 0..5 Year 1
+- year green 5..17 Year 2
+- 3 ^ w=300 November 1 ;; Sells: $210,000
+- 5 w=300 December 31 ;; $216,000
+- 7 ^ w=320 March 1 ;; Collects $224,000
+- 13 w=300 September 1 ;; Owes $114,000
+- 17 w=300 December 31 ;; Owes $110,000
+- span green 5..7 $8,000
+- span green 13..17 $4,000 gain
+```
 
 </MultipleChoice>

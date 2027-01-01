@@ -369,4 +369,4 @@ So first, ask [ti1] where the goods are. [ra] If they're not due yet, ask for as
 
 ## Where to go next (outro)
 
-So when a deal breaks, look at where the goods are, because that tells you what you can still do. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about sales of goods. [next] In the next video, a company can't pay back its loan, and three people have signed for it. We'll see how much each of them owes. [date] See you there.
+[links] So when a deal breaks, look at where the goods are, because that tells you what you can still do. [next] In the next video, a company can't pay back its loan, and three people have signed for it. We'll see how much each of them owes.

@@ -27,6 +27,16 @@ Polar Inc. is considering a packing line that would cost \$400,000, be depreciat
 
 Only incremental amounts belong in a cost-benefit analysis: costs and benefits that differ between buying the line and not buying it. The consultant's fee is sunk, and the building's depreciation is the same either way, so both stay out. The line's own depreciation of \$400,000 ÷ 4 = \$100,000 a year is not a cash cost, because the \$400,000 is already counted when it is spent, but it lowers Polar's taxes by \$100,000 × 25% = \$25,000 a year. Each year's net cash flow is the after-tax labor saving of \$150,000 × (1 - 25%) = \$112,500 plus that \$25,000, or \$137,500.
 
+```drawing
+id: FIG-BAR-00816
+# Two of the amounts would be there without the line
+text: Questions in order. Has it been paid already? If yes: The consultant's $30,000. Is it the same without the line? If yes: The building's $40,000. At the end: It counts: $25,000 of tax saved.
+fork
+- Has it been paid already? | Yes > The consultant's $30,000
+- Is it the same without the line? | Yes > The building's $40,000
+- (end) It counts: $25,000 of tax saved
+```
+
 </MultipleChoice>
 
 ## Discount the Benefits {/* #discount-the-benefits */}
@@ -139,6 +149,18 @@ Grizzly Inc.'s Basic grill has a contribution margin of \$30 and its Deluxe gril
 
 A breakeven point is only as good as the mix behind it. At the budgeted mix, the weighted-average contribution margin is 0.70 × \$30 + 0.30 × \$80 = \$45, and breakeven is \$990,000 ÷ \$45 = 22,000 grills. Shifting toward the Deluxe, the grill with the higher margin, raises the weighted average to 0.40 × \$30 + 0.60 × \$80 = \$60, so breakeven falls to \$990,000 ÷ \$60 = 16,500 grills: 6,600 Basic and 9,900 Deluxe. To check, 6,600 × \$30 + 9,900 × \$80 = \$198,000 + \$792,000 = \$990,000.
 
+```drawing
+id: FIG-BAR-00821
+# More Deluxe grills, and fewer grills to break even
+text: Bars to compare. At the budgeted mix: 22,000 grills: 15,400 (Basic, $30 each) and 6,600 (Deluxe, $80 each). At the new mix: 16,500 grills: 6,600 (Basic, $30 each) and 9,900 (Deluxe, $80 each).
+stack max=22000 At the budgeted mix: 22,000 grills
+- gray 15400 15,400 ;; Basic, $30 each
+- green 6600 6,600 ;; Deluxe, $80 each
+stack max=22000 At the new mix: 16,500 grills
+- gray 6600 6,600 ;; Basic, $30 each
+- green 9900 9,900 ;; Deluxe, $80 each
+```
+
 </MultipleChoice>
 
 ## Target Profit After Tax {/* #target-profit-after-tax */}
@@ -181,6 +203,17 @@ Kodiak Partners sells one product with a contribution margin ratio of 35%. Its f
 
 A target stated as a percentage of sales behaves like a variable cost: it grows with every dollar sold. Subtract it from the contribution margin ratio rather than adding it to fixed costs: \$480,000 ÷ (35% - 15%) = \$2,400,000. To check, sales of \$2,400,000 produce contribution margin of \$840,000 and operating income of \$840,000 - \$480,000 = \$360,000, which is 15% of sales. Last year's sales do not enter the calculation.
 
+```drawing
+id: FIG-BAR-00823
+# The goal takes 15 cents of every sales dollar
+text: A bar. Each dollar of sales: 65 cents (variable costs), 15 cents (the goal) and 20 cents (for fixed costs). $480,000 ÷ 20% = $2,400,000 of sales.
+stack max=100 Each dollar of sales
+- gray 65 65 cents ;; Variable costs
+- dark 15 15 cents ;; The goal
+- green 20 20 cents ;; For fixed costs
+small $480,000 ÷ 20% = $2,400,000 of sales
+```
+
 </MultipleChoice>
 
 ## Margin of Safety and Operating Leverage {/* #margin-of-safety-and-operating-leverage */}
@@ -201,6 +234,18 @@ Sun Bear Co. sells one product for \$50 a unit, with a variable cost of \$20 a u
   > This divides sales of \$1,250,000 by operating income of \$300,000. The degree of operating leverage uses contribution margin, \$750,000, not sales.
 
 The degree of operating leverage applies at one level of sales. At 25,000 units, contribution margin is 25,000 × \$30 = \$750,000 and operating income is \$750,000 - \$450,000 = \$300,000, so DOL is \$750,000 ÷ \$300,000 = 2.50. The margin of safety gives the same answer: breakeven is \$450,000 ÷ \$30 = 15,000 units, so the margin of safety is 10,000 ÷ 25,000 = 40%, and 1 ÷ 40% = 2.50. Moving further from breakeven widens the margin of safety and lowers the leverage. The tax rate does not matter, because DOL uses operating income.
+
+```drawing
+id: FIG-BAR-00824
+# Further from breakeven, income swings less
+text: Bars to compare. At 20,000 units: leverage of 4.0: 15,000 (to break even) and 5,000 (25% margin of safety). At 25,000 units: leverage of 2.5: 15,000 (to break even) and 10,000 (40% margin of safety).
+stack max=25000 At 20,000 units: leverage of 4.0
+- gray 15000 15,000 ;; To break even
+- green 5000 5,000 ;; 25% margin of safety
+stack max=25000 At 25,000 units: leverage of 2.5
+- gray 15000 15,000 ;; To break even
+- green 10000 10,000 ;; 40% margin of safety
+```
 
 </MultipleChoice>
 
@@ -223,6 +268,32 @@ Panda Industries can pay its sales staff salaries of \$240,000 a year plus commi
 
 After commissions, the salary plan leaves a contribution margin ratio of 40% - 5% = 35% and the commission plan 40% - 15% = 25%. The salary plan has \$240,000 more in fixed costs and earns 10 cents more on each sales dollar, so the plans tie at \$240,000 ÷ 10% = \$2,400,000 of sales. Below that, the commission plan, with its lower fixed costs, earns more; above it, the salary plan does. At \$3,000,000, the salary plan earns \$3,000,000 × 35% - \$740,000 = \$310,000, and the commission plan \$3,000,000 × 25% - \$500,000 = \$250,000. The \$500,000 of other fixed costs is the same under both plans and does not affect the indifference point.
 
+```drawing
+id: FIG-BAR-00825
+# Above $2,400,000 of sales, salaries pay off
+text: Operating income under each plan, by sales. The plans tie at $2,400,000 of sales. At $3,000,000, the salary plan earns $310,000 and the commission plan $250,000.
+chart h=500 x=1..4 y=-400000..800000:400000 $ xt="1 1, 2.4 2.4, 3 3, 4 4"
+- hline gray 0
+- line green 1,-390000 4,660000
+- line dark 1,-250000 4,500000
+- dot dark 2.4,100000
+- dot green 3,310000
+- note 1.95,210000 ;; They tie
+- note 2.45,440000 ;; Salaries: $310,000
+- note 3.1,160000 ;; Commissions: $250,000
+small Operating income, by millions of dollars of sales
+[phone]
+chart h=560 x=1..4 y=-400000..800000:400000 $ xt="1 1, 2.4 2.4, 3 3, 4 4"
+- hline gray 0
+- line green 1,-390000 4,660000
+- line dark 1,-250000 4,500000
+- dot dark 2.4,100000
+- note 1.5,210000 ;; They tie
+- note 2.1,560000 ;; Salaries
+- note 2.5,-130000 ;; Commissions
+small Operating income, by millions of dollars of sales
+```
+
 </MultipleChoice>
 
 ## The Assumptions Behind Breakeven {/* #the-assumptions-behind-breakeven */}
@@ -244,6 +315,15 @@ Kodiak Partners makes one tent model and had no beginning inventory. In Year 2, 
 
 Cost-volume-profit analysis assumes production equals sales, so no fixed overhead is deferred in inventory. Kodiak made 50,000 tents and sold 40,000. Under absorption costing, each tent made carries a share of fixed manufacturing overhead, so the 10,000 tents in ending inventory hold \$90,000 of the year's fixed overhead (\$9 a tent) that the income statement has not yet expensed. That deferred overhead is the whole \$90,000 of reported income. Under variable costing, which expenses all fixed costs in the period, Kodiak would show the zero operating income the model predicts at breakeven. When a fact pattern breaks an assumption, recompute rather than adjust the old answer.
 
+```drawing
+id: FIG-BAR-00826
+# The $90,000 is fixed cost parked in unsold tents
+text: A bar. 50,000 tents made: 40,000 (sold: just enough to break even) and 10,000 (unsold, holding $9 each).
+stack max=50000 50,000 tents made
+- gray 40000 40,000 ;; Sold: just enough to break even
+- green 10000 10,000 ;; Unsold, holding $9 each
+```
+
 </MultipleChoice>
 
 ## Testing a Price Change {/* #testing-a-price-change */}
@@ -264,6 +344,25 @@ Moon Bear Outdoors sells 15,000 lanterns a year at \$40 each, with variable cost
   > Moon Bear needs its current \$240,000 of contribution margin plus \$24,000 for the campaign, at \$12 a lantern: \$264,000 ÷ \$12 = 22,000 lanterns.
 
 The current contribution margin is 15,000 × (\$40 - \$24) = \$240,000, and operating income is \$240,000 - \$120,000 = \$120,000. At \$36, the margin falls to \$12 a lantern, and the campaign adds \$24,000 of fixed costs, so the volume that holds operating income is (\$240,000 + \$24,000) ÷ \$12 = 22,000 lanterns, about 47% more than now. A 10% price cut pays only if marketing expects sales to rise by more than 7,000 lanterns. To check, 22,000 × \$12 - (\$120,000 + \$24,000) = \$120,000.
+
+```drawing
+id: FIG-BAR-00827
+# It takes 7,000 more lanterns just to stand still
+text: A running total: Sold now, 15,000; for the lower price, plus 5,000; for the advertising, plus 2,000; needed, 22,000. At $12 a lantern instead of $16.
+bridge h=360
+- (start) Sold now | 15000
+- For the // lower price | +5000
+- For the // advertising | +2000
+- (total) Needed | 22000
+small At $12 a lantern instead of $16
+[phone]
+table | Lanterns
+- Sold now | 15,000
+- For the lower price | 5,000
+- For the advertising | 2,000
+- (total) Needed | 22,000
+small At $12 a lantern instead of $16
+```
 
 </MultipleChoice>
 

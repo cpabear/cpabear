@@ -67,6 +67,19 @@ What total amount of revenues and gains should Polar report in its Year 2 income
 
 Revenues and gains are \$800,000 + \$10,000 + (\$22,000 - \$15,000) = \$817,000. Revenues are reported gross, but gains and losses are reported net, so the truck sale shows only the excess of the proceeds over its carrying amount.
 
+```drawing
+id: FIG-FAR-00652
+# Much of the cash that came in is not income
+text: A table. Sales, Came in: $800,000; Reported: $800,000. Interest, Came in: 10,000; Reported: 10,000. Truck, net of $15,000, Came in: 22,000; Reported: 7,000. Customers, in advance, Came in: 20,000; Reported: 0. Stock issued, Came in: 100,000; Reported: 0. Revenues and gains, Reported: $817,000.
+table | Came in | Reported
+- Sales | $800,000 | $800,000
+- Interest | 10,000 | 10,000
+- Truck, net of $15,000 | 22,000 | __7,000__
+- Customers, in advance | 20,000 | 0
+- Stock issued | 100,000 | 0
+- (total) Revenues and gains | | $817,000
+```
+
 </MultipleChoice>
 
 ---
@@ -431,6 +444,16 @@ What amount should Polar report as gross profit in its Year 2 multiple-step inco
 
 Net sales are \$1,200,000 - \$40,000 - \$20,000 = \$1,140,000, and gross profit is \$1,140,000 - \$700,000 = \$440,000. The freight-out is a selling expense and the interest revenue is a nonoperating item, so both come below gross profit.
 
+```drawing
+id: FIG-FAR-00657
+# Gross profit is what net sales leave after the goods
+text: A bar. Sales: $1,200,000: $700,000 (cost of goods sold), $440,000 (gross profit) and $60,000 (returns and discounts).
+stack max=1200000 Sales: $1,200,000
+- gray 700000 $700,000 ;; Cost of goods sold
+- green 440000 $440,000 ;; Gross profit
+- (hatch) 60000 $60,000 ;; Returns and discounts
+```
+
 </MultipleChoice>
 
 ---
@@ -491,6 +514,17 @@ Polar Co. sells household products through 300 stores in North America and throu
 
 A disposal is reported as a discontinued operation when it involves a component of the entity, its operations and cash flows can be clearly distinguished from the rest of the entity, and it represents a strategic shift with a major effect on operations and financial results. Selling a business that provides a third of revenue in a major geographical area meets that test; the other actions are ordinary changes within continuing operations.
 
+```drawing
+id: FIG-FAR-00658
+# Only one of the four plans changes what Polar is
+text: A table. Sells its headquarters, Ends a component?: No; Strategic shift?: No. Sells its European business, Ends a component?: Yes; Strategic shift?: Yes. Closes 4 of 300 stores, Ends a component?: Yes; Strategic shift?: No. Moves production, Ends a component?: No; Strategic shift?: No.
+table What Polar does | Ends a component? | Strategic shift?
+- Sells its headquarters | No | No
+- Sells its European business | Yes | __Yes__
+- Closes 4 of 300 stores | Yes | No
+- Moves production | No | No
+```
+
 </MultipleChoice>
 
 #### Criteria Met After Year-End {/* #criteria-met-after-year-end */}
@@ -539,6 +573,18 @@ On January 20, Year 3, Polar Co.'s board approved a plan to sell its frozen food
   > The held-for-sale criteria were met after year-end, so the division is still held and used in the Year 2 statements, and the notes describe the planned sale.
 
 At December 31, Year 2, the division had not been disposed of and did not meet the held-for-sale criteria, so it does not qualify for discontinued operations in the Year 2 statements, even though they were issued after the board's decision. Its \$200,000 loss stays in income from continuing operations, and the notes describe the planned sale. In the Year 3 statements, the division will be reported in discontinued operations, and its Year 2 results will be reclassified there as well.
+
+```drawing
+id: FIG-FAR-00659
+# At year-end, no one had decided to sell
+text: A timeline. December 31: Year 2 ends. January 20: The board approves. March 15: Statements issued. A period: Not held for sale. A period: Held for sale: only in the notes.
+timeline 0..75 pad=150
+- 0 December 31 ;; Year 2 ends
+- 20 January 20 ;; The board approves
+- 75 March 15 ;; Statements issued
+- span green 0..20 Not held for sale
+- span gray 20..75 Held for sale: only in the notes
+```
 
 </MultipleChoice>
 
@@ -630,6 +676,25 @@ On October 1, Year 2, Bear Co.'s restaurant division met the held-for-sale crite
 
 The division's net assets are written down from \$1,500,000 to fair value less costs to sell of \$1,300,000 (\$1,350,000 - \$50,000), an impairment loss of \$200,000. Adding the \$160,000 operating loss gives a pretax loss of \$360,000, and the 25% tax benefit of \$90,000 leaves \$270,000, reported below income from continuing operations.
 
+```drawing
+id: FIG-FAR-00660
+# Two losses go in, and the tax benefit comes off
+text: A running total: Operating loss, $160,000; write-down to $1,300,000, plus $200,000; loss before tax, $360,000; tax benefit, at 25%, minus $90,000; loss, net of tax, $270,000.
+bridge h=360 $
+- (start) Operating // loss | 160000
+- Write-down to // $1,300,000 | +200000
+- (total) Loss // before tax | 360000
+- Tax benefit, // at 25% | -90000
+- (total) Loss, net // of tax | 270000
+[phone]
+table | Amount
+- Operating loss | $160,000
+- Write-down to $1,300,000 | 200,000
+- (total) Loss before tax | $360,000
+- Tax benefit, at 25% | (90,000)
+- (total) Loss, net of tax | $270,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00054">
@@ -654,6 +719,20 @@ Dr. Net assets of discontinued component[a]          120,000
 ```
 
 The division's net assets return to \$900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell.
+
+```drawing
+id: FIG-FAR-00661
+# The gain gives back the write-down, and no more
+text: Bars to compare. September 30: written down from $900,000: $780,000 and $120,000 loss. December 31: worth $940,000 after costs to sell: $780,000 and $120,000 gain. The last $40,000 is above the old carrying amount, so it is left out.
+stack max=940000 September 30: written down from $900,000
+- gray 780000 $780,000
+- (hatch) 120000 $120,000 loss
+stack max=940000 December 31: worth $940,000 after costs to sell
+- gray 780000 $780,000
+- green 120000 __$120,000__ gain
+- (hatch) 40000
+small The last $40,000 is above the old carrying amount, so it is left out.
+```
 
 </MultipleChoice>
 
@@ -730,6 +809,27 @@ Grizzly recognized a \$90,000 gain on the sale. Ignore income taxes. What total 
   > This leaves out the interest: \$800,000 - \$700,000 + \$90,000. Interest on debt that the buyer assumes is allocated to discontinued operations.
 
 Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and adding the \$90,000 gain gives \$160,000 of income from discontinued operations. The \$50,000 of head office costs is general corporate overhead, which stays in income from continuing operations.
+
+```drawing
+id: FIG-FAR-00663
+# Only what leaves with the division goes in
+text: A running total: Revenues, $800,000; operating expenses, minus $700,000; interest on the buyer's note, minus $30,000; gain on the sale, plus $90,000; discontinued operations, $160,000. The $50,000 of head office costs stays with Grizzly.
+bridge h=360 $
+- (start) Revenues | 800000
+- Operating // expenses | -700000
+- Interest on the // buyer's note | -30000
+- Gain on // the sale | +90000
+- (total) Discontinued // operations | 160000
+small The $50,000 of head office costs stays with Grizzly.
+[phone]
+table | Amount
+- Revenues | $800,000
+- Operating expenses | (700,000)
+- Interest on the buyer's note | (30,000)
+- Gain on the sale | 90,000
+- (total) Discontinued operations | $160,000
+small The $50,000 of head office costs stays with Grizzly.
+```
 
 </MultipleChoice>
 
@@ -890,6 +990,26 @@ Dr. Foreign currency transaction loss[lo] 6,000
 
 When the customer pays on February 1, Year 2, Panda receives \$146,000 for a receivable carried at \$142,000 and reports a \$4,000 gain in Year 2. The sales revenue stays at \$148,000; exchange rate changes after the sale are transaction gains and losses, not revenue.
 
+```drawing
+id: FIG-FAR-00665
+# Each year reports its own change in the receivable
+text: A running total: November 1, at $0.74, $148,000; Year 1 loss, minus $6,000; December 31, at $0.71, $142,000; Year 2 gain, plus $4,000; February 1, at $0.73, $146,000.
+bridge h=360 min=130000 $
+- (start) November 1, // at $0.74 | 148000
+- Year 1 loss | -6000
+- (total) December 31, // at $0.71 | 142000
+- Year 2 gain | +4000
+- (total) February 1, // at $0.73 | 146000
+small The columns start at $130,000.
+[phone]
+table | Amount
+- November 1, at $0.74 | $148,000
+- Year 1 loss | (6,000)
+- (total) December 31, at $0.71 | $142,000
+- Year 2 gain | 4,000
+- (total) February 1, at $0.73 | $146,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00059">
@@ -922,6 +1042,16 @@ Dr. Foreign currency transaction loss[lo]   2,000
 ```
 
 The \$2,000 loss is in Year 2 net income, and the inventory stays at \$50,000. When Grizzly pays \$51,200 (40,000 pounds × \$1.28) on February 1, Year 3, it reports an \$800 gain.
+
+```drawing
+id: FIG-FAR-00666
+# The payable follows the pound, and the inventory does not
+text: A table. One pound, At the purchase: $1.25; At year-end: $1.30. Inventory, At the purchase: $50,000; At year-end: $50,000. Accounts payable, At the purchase: $50,000; At year-end: $52,000.
+table | At the purchase | At year-end
+- One pound | $1.25 | $1.30
+- Inventory | $50,000 | __$50,000__
+- Accounts payable | $50,000 | __$52,000__
+```
 
 </MultipleChoice>
 
@@ -1090,6 +1220,22 @@ Cost of goods sold includes \$24,000 of freight on goods shipped to customers. W
 
 Moving an expense changes only the subtotals between its old line and its new one. Income before income taxes is \$142,000 either way.
 
+```drawing
+id: FIG-FAR-00668
+# Each expense that moves changes one subtotal
+text: A table. Gross profit, Draft: $320,000; Freight: +$24,000; Corrected: $344,000. Operating income, Draft: 142,000; Interest: +$18,000; Corrected: 160,000. Income before taxes, Draft: $142,000; Corrected: $142,000.
+table | Draft | Freight | Interest | Corrected
+- Gross profit | $320,000 | +$24,000 | | $344,000
+- Operating income | 142,000 | | +$18,000 | 160,000
+- (total) Income before taxes | $142,000 | | | $142,000
+[phone]
+table | Draft | Corrected
+- Gross profit | $320,000 | $344,000
+- Operating income | 142,000 | 160,000
+- (total) Before taxes | $142,000 | $142,000
+small Freight of $24,000 raises the first, and interest of $18,000 the second.
+```
+
 </MultipleChoice>
 
 ### Which Statement {/* #which-statement */}
@@ -1126,6 +1272,27 @@ Panda Industries' draft income statement for Year 2 shows income before income t
   > This adds back the dividends but leaves the unrealized gain in income: (\$300,000 + \$20,000) × 75%. Unrealized gains on available-for-sale debt securities bypass net income until the securities are sold.
 
 Neither item belongs on the income statement. Adding back the dividends and removing the unrealized gain gives income before income taxes of \$280,000. Tax on it is \$70,000, so net income is \$210,000. The dividends appear in the statement of changes in stockholders' equity, and the gain goes to other comprehensive income, net of tax, at \$30,000.
+
+```drawing
+id: FIG-FAR-00669
+# Two items leave the statement before the tax is figured
+text: A running total: Draft, before tax, $300,000; dividends, plus $20,000; gain on AFS securities, minus $40,000; corrected, before tax, $280,000; tax at 25%, minus $70,000; net income, $210,000.
+bridge h=360 $
+- (start) Draft, // before tax | 300000
+- Dividends | +20000
+- Gain on AFS // securities | -40000
+- (total) Corrected, // before tax | 280000
+- Tax at 25% | -70000
+- (total) Net income | 210000
+[phone]
+table | Amount
+- Draft, before tax | $300,000
+- Dividends | 20,000
+- Gain on AFS securities | (40,000)
+- (total) Corrected, before tax | $280,000
+- Tax at 25% | (70,000)
+- (total) Net income | $210,000
+```
 
 </MultipleChoice>
 
@@ -1195,6 +1362,18 @@ What amount should Kodiak report as gross profit for Year 2?
   > This reverses the first sale instead of the second: \$400,000 - \$15,000. Under FOB shipping point, the date of shipment decides the year, not the date of arrival.
 
 Under FOB shipping point, the customer takes over the goods when they are shipped. The first shipment left on December 30, so it is a Year 2 sale, although it arrived in January. The second left on January 3, so its revenue and its cost both belong to Year 3. Taking out \$60,000 of revenue and \$38,000 of cost lowers gross profit by \$22,000, to \$378,000, and the \$38,000 goes back to inventory.
+
+```drawing
+id: FIG-FAR-00670
+# The sale happens when the goods leave, not when they arrive
+text: A timeline. December 30: First sale leaves. December 31: Year 2 ends. January 3: Second sale leaves. January 6: Second sale arrives. Gross profit: $400,000 - ($60,000 - $38,000) = $378,000.
+timeline 0..7 pad=170
+- 0 w=300 December 30 ;; First sale leaves
+- 1 ^ w=300 December 31 ;; Year 2 ends
+- 4 w=300 January 3 ;; Second sale leaves
+- 7 w=300 January 6 ;; Second sale arrives
+small Gross profit: $400,000 - ($60,000 - $38,000) = $378,000
+```
 
 </MultipleChoice>
 
@@ -1448,6 +1627,28 @@ Panda Industries' Year 2 pretax income of \$800,000 includes a \$90,000 operatin
   > This is income from continuing operations before income taxes. Income from continuing operations is reported after its income tax expense.
 
 Pretax income from continuing operations is \$800,000 + \$90,000 - \$150,000 = \$740,000, and after 25% tax it is \$555,000. Discontinued operations are a \$60,000 pretax gain (\$150,000 - \$90,000), or \$45,000 net of tax, so net income is \$600,000. The dividends do not affect income.
+
+```drawing
+id: FIG-FAR-00675
+# Take out the toy division's loss, and its gain
+text: A running total: All pretax income, $800,000; division's loss, plus $90,000; gain on the sale, minus $150,000; continuing, before tax, $740,000; tax at 25%, minus $185,000; continuing operations, $555,000.
+bridge h=360 min=400000 $
+- (start) All pretax // income | 800000
+- Division's // loss | +90000
+- Gain on // the sale | -150000
+- (total) Continuing, // before tax | 740000
+- Tax at 25% | -185000
+- (total) Continuing // operations | 555000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- All pretax income | $800,000
+- Division's loss | 90,000
+- Gain on the sale | (150,000)
+- (total) Continuing, before tax | $740,000
+- Tax at 25% | (185,000)
+- (total) Continuing operations | $555,000
+```
 
 </MultipleChoice>
 

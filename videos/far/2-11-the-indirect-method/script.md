@@ -318,4 +318,4 @@ Here it is on one screen. [r1] Start [r1b] with [z5] net income. [r2] Noncash ex
 
 ## Where to go next (outro)
 
-That's the indirect method. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on cash flows. [next] In the next video, we'll build a full statement of cash flows from two balance sheets. [date] See you there.
+[links] That's the indirect method. [next] In the next video, we'll build a full statement of cash flows from two balance sheets. [date] We'll be here when you're ready.

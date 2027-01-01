@@ -48,6 +48,16 @@ An omitted pension disclosure led to a qualified opinion on the financial statem
 
 AU-C 806 lets the financial statement auditor give negative assurance on compliance with contractual terms that relate to accounting matters subjected to audit procedures. Two conditions apply: the opinion on the statements is unmodified or qualified, not adverse or a disclaimer, and the covenants relate to accounting matters. Grizzly's opinion is qualified, and its net worth and current ratio covenants are measured from the audited statements, so both conditions hold. The auditor may give the negative assurance in a separate report or in an other-matter paragraph of the auditor's report, stating that nothing came to its attention that caused it to believe Grizzly failed to comply, noting that the audit was not directed primarily toward obtaining knowledge of compliance, and restricting the report's use to Grizzly's management, those charged with governance, and the lender.
 
+```drawing
+id: FIG-AUD-00821
+# A qualified opinion still passes both tests
+text: Questions in order. Is the opinion unmodified or qualified? (Yes: qualified for the pension note). If no: No negative assurance. Are the covenants about accounting? (Yes: net worth and current ratio). If no: No negative assurance. At the end: Negative assurance, for restricted use.
+fork
+- Is the opinion unmodified or qualified? ;; Yes: qualified for the pension note | No > No negative assurance
+- Are the covenants about accounting? ;; Yes: net worth and current ratio | No > No negative assurance
+- (end) __Negative assurance__, for restricted use
+```
+
 </MultipleChoice>
 
 ## When the Auditor Finds Noncompliance {/* #when-the-auditor-finds-noncompliance */}
@@ -68,6 +78,20 @@ A debt-to-equity covenant violation makes Polar Inc.'s \$5,000,000 term loan cal
   > The violation makes the loan callable at the balance sheet date, and the waiver does not run for more than one year from that date, so the whole loan is current.
 
 Long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The bank's waiver runs from December 31, Year 2, only to September 30, Year 3, nine months, so the bank can still call the loan within the year. All \$5,000,000 is current: the \$500,000 due on June 30, Year 3, plus the \$4,500,000 that would otherwise be noncurrent. Had the waiver run past December 31, Year 3, only the \$500,000 would be current. Either way, an auditor's report on covenant compliance would describe the debt-to-equity violation rather than give negative assurance on that covenant.
+
+```drawing
+id: FIG-AUD-00822
+# The waiver ends three months too soon
+text: A timeline. December 31, Year 2: Balance sheet. June 30: $500,000 due. September 30: Waiver ends. December 31, Year 3. A period: The bank cannot call the loan. A period: It can. So all $5,000,000 is current. The waiver had to run past December 31, Year 3.
+timeline 0..12 pad=60
+- 0 w=300 December 31, Year 2 ;; Balance sheet
+- 6 w=300 June 30 ;; $500,000 due
+- 9 w=300 September 30 ;; Waiver ends
+- 12 w=300 December 31, Year 3
+- span gray 0..9 The bank cannot call the loan
+- span green 9..12 __=yellow It can__
+small So all $5,000,000 is current. The waiver had to run past December 31, Year 3.
+```
 
 </MultipleChoice>
 
@@ -90,6 +114,16 @@ A state agency requires Panda Industries, a nonissuer, to engage a CPA to examin
 
 When compliance is the principal objective, the engagement falls under AT-C 315. Before accepting it, the practitioner needs the responsible party to accept responsibility for the entity's compliance with the specified requirements and for its internal control over compliance, and to evaluate whether the entity complied. In the examination itself, the practitioner then requests a written assertion about whether the entity complied. The engagement does not require the CPA to audit Panda's financial statements, and it does not depend on Panda having complied: noncompliance, if any, is what the examination reports.
 
+```drawing
+id: FIG-AUD-00823
+# Responsibility comes first, and the assertion comes later
+text: A timeline. Before accepting: Panda accepts responsibility for compliance and controls. During the work: Panda asserts in writing whether it complied. The report: An opinion, and any noncompliance.
+timeline 0..3 pad=60
+- 0 w=420 __Before accepting__ ;; Panda accepts responsibility for compliance and controls
+- 1.5 w=400 During the work ;; Panda asserts in writing whether it complied
+- 3 w=340 The report ;; An opinion, and any noncompliance
+```
+
 </MultipleChoice>
 
 ## Modified Opinions on Compliance {/* #modified-opinions-on-compliance */}
@@ -110,6 +144,16 @@ In examining Kodiak Corp.'s compliance with state loan disclosure requirements, 
   > A disclaimer answers an inability to obtain sufficient appropriate evidence. The CPA tested every loan file, and the evidence shows that Kodiak did not comply.
 
 Compliance opinions follow the same logic as audit opinions. An unmodified opinion fits an entity that complied in all material respects, a qualified opinion fits material noncompliance that is not pervasive, an adverse opinion fits material and pervasive noncompliance, and a scope limitation leads to a qualified opinion or a disclaimer. Kodiak left a required disclosure out of 9,400 of its 10,200 loans, so the material noncompliance is pervasive, and the CPA expresses an adverse opinion that Kodiak did not comply. Because material noncompliance exists, the CPA reports directly on compliance rather than on management's assertion.
+
+```drawing
+id: FIG-AUD-00824
+# With 9,400 loans wrong, "except for" is not enough
+text: A bar. Kodiak's 10,200 loans in Year 2: 9,400 (no disclosure) and 800. Material and pervasive, so the opinion is adverse.
+stack max=10200 Kodiak's 10,200 loans in Year 2
+- green 9400 __9,400__ ;; No disclosure
+- gray 800 800
+small Material and pervasive, so the opinion is adverse.
+```
 
 </MultipleChoice>
 
@@ -173,5 +217,16 @@ In a single audit, a major job-training program's applicable compliance requirem
   > A manager who misunderstands the grant terms could cause noncompliance with many requirements at once, such as allowable costs, eligibility, and matching, which makes the risk pervasive.
 
 Under AU-C 935, the auditor assesses the risks of material noncompliance, whether due to fraud or error, for each applicable compliance requirement of each major program, and also considers whether any risks are pervasive because they could affect many requirements. A program manager who does not understand the grant terms could lead to unallowable costs, ineligible participants, missed matching, and wrong reports all at once. The other three conditions each raise the risk for a single requirement, through inherent risk or control risk of noncompliance. In either case, a higher assessed risk means the auditor can accept less detection risk, so it performs more extensive or more persuasive tests of compliance where the risk is high, and across the program where the risk is pervasive.
+
+```drawing
+id: FIG-AUD-00827
+# One weakness reaches every requirement
+text: A table. Unreviewed spreadsheet: Matching. New rule for first-time applicants: Eligibility. Reports with no second review: Reporting. Manager who misreads the grant: All four.
+table Condition | Requirements at risk
+- Unreviewed spreadsheet | Matching
+- New rule for first-time applicants | Eligibility
+- Reports with no second review | Reporting
+- Manager who misreads the grant | __All four__
+```
 
 </MultipleChoice>

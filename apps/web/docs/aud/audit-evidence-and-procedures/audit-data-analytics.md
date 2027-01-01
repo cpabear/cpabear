@@ -52,6 +52,20 @@ The audit team at Polar Inc. planned an ADA to find sales without a matching shi
 
 The AICPA's ADA process has five steps: plan the ADA; access and prepare the data; consider the relevance and reliability of the data; perform the ADA; and evaluate the results and conclude. Polar's team has planned and has accessed and prepared the data, so it now validates the data, asking whether they are complete and accurate and whether they could have been altered, before running the query. Results built on unreliable data are not good audit evidence.
 
+```drawing
+id: FIG-AUD-00895
+# Polar's team has two steps behind it, and three to go
+text: A timeline. Plan. Prepare data. Test the data. Run the query. Conclude. A period: Done. A period: Still to do.
+timeline 0..4 pad=60
+- 0 w=300 Plan
+- 1 w=300 Prepare data
+- 2 w=340 __Test the data__
+- 3 w=300 Run the query
+- 4 w=300 Conclude
+- span gray 0..1.5 Done
+- span green 1.5..4 Still to do
+```
+
 </MultipleChoice>
 
 ---
@@ -111,6 +125,19 @@ Bear Co.'s shipments table holds every shipment through February, Year 3. The au
   > Classification asks whether transactions were recorded in the proper accounts. Matching invoices to shipments says nothing about the accounts used.
 
 A query that joins two tables and lists the records in one table with no match in the other works like a test of direction. Starting from recorded invoices and looking for the shipments that support them is the database version of vouching, so it tests occurrence. Starting from shipments and looking for invoices is tracing, which tests completeness. Because the shipments table runs two months past year-end, an unmatched Year 2 invoice is not merely a late shipment; it has no shipment at all.
+
+```drawing
+id: FIG-AUD-00896
+# The list you start from decides what you can test
+text: A table. Recorded invoices, Look for: A shipment; What turns up: Sales with no goods sent; Assertion: Occurrence. Shipments, Look for: An invoice; What turns up: Goods sent, never billed; Assertion: Completeness.
+table Start from | Look for | What turns up | Assertion
+- Recorded invoices | A shipment | Sales with no goods sent | __Occurrence__
+- Shipments | An invoice | Goods sent, never billed | Completeness
+[phone]
+table Start from | Look for | Assertion
+- Invoices | A shipment | __Occurrence__
+- Shipments | An invoice | Completeness
+```
 
 </MultipleChoice>
 
@@ -382,6 +409,17 @@ Planning the audit of Polar Inc., the auditor wants to run a Benford's Law analy
 
 Benford's Law is a useful benchmark only for data that would naturally follow it: numerous amounts from ordinary activity that span several orders of magnitude. Assigned numbers such as check numbers, amounts with built-in limits such as capped meal claims, and amounts set by policy or price such as fixed fees all have leading digits shaped by something other than chance, so a departure from Benford's Law would be a false alarm. The 60,000 vendor invoices, from \$12 to \$2.5 million, fit the law's conditions. That every population was reconciled to the general ledger supports its completeness but does not make it suitable for the test.
 
+```drawing
+id: FIG-AUD-00903
+# Only the vendor invoices pass every test
+text: Questions in order. Do the amounts come from ordinary activity? If no: Check numbers: assigned in order. Are they free of a built-in limit? If no: Meal claims: capped at $75. Do they spread over a wide range? If no: Service fees: $40 or $90. At the end: 60,000 vendor invoices.
+fork
+- Do the amounts come from ordinary activity? | No > Check numbers: assigned in order
+- Are they free of a built-in limit? | No > Meal claims: capped at $75
+- Do they spread over a wide range? | No > Service fees: $40 or $90
+- (end) 60,000 vendor invoices
+```
+
 </MultipleChoice>
 
 ### Tests of Controls {/* #tests-of-controls */}
@@ -502,6 +540,23 @@ Polar Inc.'s Year 2 journal entry file shows debits to accounts receivable of \$
 
 The roll-forward checks that the journal entry file is complete before the auditor relies on it to select entries. Receivables, an asset, roll forward as beginning balance plus debits minus credits: \$820,000 + \$5,400,000 - \$5,150,000 = \$1,070,000. The trial balance shows \$1,000,000, so the file holds \$70,000 more net debits than the ledger reflects, whether from entries in the file that never posted or credits missing from the file. The auditor resolves the difference before selecting entries.
 
+```drawing
+id: FIG-AUD-00905
+# The file leaves $70,000 more than the trial balance
+text: A T account of Receivables, from the file: debit side, Beginning, $820,000; debit side, Debits, $5,400,000; credit side, Credits, $5,150,000; debit side, Ending, $1,070,000. A table. From the file: $1,070,000. Trial balance: 1,000,000. Gap: $70,000.
+[left 56]
+tacct Receivables, from the file
+- left Beginning | 820,000
+- left Debits | 5,400,000
+- right Credits | 5,150,000
+- left (total) Ending | 1,070,000
+[right]
+table Receivables |
+- From the file | $1,070,000
+- Trial balance | 1,000,000
+- (total) Gap | $70,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00551">
@@ -518,6 +573,19 @@ Grizzly Inc. closed its books for Year 2 on January 10, Year 3. As part of testi
   > These are the year's normal entries, including the closing entries made before the books were closed. They are not post-closing entries.
 
 Each journal entry has an effective date, the period it affects, and a posting date, the day it was entered. Post-closing entries are among the fraud characteristics auditors look for because they change the year's results after the books were closed. Finding them takes both dates: a posting date after January 10, Year 3, and an effective date in Year 2. A filter on effective date alone finds entries for the wrong year, and a filter on posting date alone mixes post-closing Year 2 entries with ordinary Year 3 activity.
+
+```drawing
+id: FIG-AUD-00906
+# Both dates together pick out the late changes
+text: A table. Year 2, Posted by January 10: Before the close; Posted after January 10: Select these. Year 3, Posted by January 10: Belongs to Year 3; Posted after January 10: Belongs to Year 3.
+table Effective in | Posted by January 10 | Posted after January 10
+- Year 2 | Before the close | __Select these__
+- Year 3 | Belongs to Year 3 | Belongs to Year 3
+[phone]
+table Effective in | By January 10 | After it
+- Year 2 | Before the close | __Select__
+- Year 3 | In Year 3 | In Year 3
+```
 
 </MultipleChoice>
 
@@ -571,6 +639,19 @@ The auditor of Grizzly Inc. wants to find customer invoices that took unusually 
   > A histogram shows how one variable is distributed. It can show that some invoices were slow, but not whether an invoice was slow for its size.
 
 Match the chart to the question. Bar charts compare categories, line charts show trends over time, histograms show the distribution of one variable, heat maps show concentrations of activity, and scatter plots show the relationship between two variables and the outliers from it. Here the objective is an outlier from a relationship (collection time for a given invoice size), so a scatter plot of amount against days to pay is the right tool. The auditor then investigates the outliers, for example by reading correspondence with those customers.
+
+```drawing
+id: FIG-AUD-00907
+# One invoice of ordinary size took far too long
+text: A scatter plot of invoices, with the amount along the bottom and the days until payment up the side. Most dots rise gently together from left to right. One dot, for an invoice of ordinary size, stands far above the others.
+svg h=480
+<circle cx="71" cy="382" r="9" fill="var(--quiet)" /><circle cx="132" cy="385" r="9" fill="var(--quiet)" /><circle cx="194" cy="362" r="9" fill="var(--quiet)" /><circle cx="255" cy="371" r="9" fill="var(--quiet)" /><circle cx="317" cy="371" r="9" fill="var(--quiet)" /><circle cx="378" cy="346" r="9" fill="var(--quiet)" /><circle cx="440" cy="310" r="9" fill="var(--quiet)" /><circle cx="502" cy="312" r="9" fill="var(--quiet)" /><circle cx="563" cy="309" r="9" fill="var(--quiet)" /><circle cx="625" cy="335" r="9" fill="var(--quiet)" /><circle cx="686" cy="311" r="9" fill="var(--quiet)" /><circle cx="748" cy="321" r="9" fill="var(--quiet)" /><circle cx="809" cy="322" r="9" fill="var(--quiet)" /><circle cx="871" cy="321" r="9" fill="var(--quiet)" /><circle cx="932" cy="309" r="9" fill="var(--quiet)" /><circle cx="994" cy="262" r="9" fill="var(--quiet)" /><circle cx="1055" cy="262" r="9" fill="var(--quiet)" /><circle cx="1117" cy="258" r="9" fill="var(--quiet)" /><circle cx="1178" cy="253" r="9" fill="var(--quiet)" /><circle cx="1240" cy="284" r="9" fill="var(--quiet)" /><circle cx="1302" cy="272" r="9" fill="var(--quiet)" /><circle cx="1363" cy="248" r="9" fill="var(--quiet)" /><circle cx="1425" cy="236" r="9" fill="var(--quiet)" /><circle cx="1486" cy="223" r="9" fill="var(--quiet)" /><circle cx="1548" cy="217" r="9" fill="var(--quiet)" /><circle cx="1609" cy="258" r="9" fill="var(--quiet)" /><circle cx="712" cy="71" r="10" fill="var(--text)" /><circle cx="712" cy="71" r="23" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M0 0V420H1680" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="24" y="36" class="ax">Days to pay</text><text x="1680" y="470" class="ax" text-anchor="end">Amount of the invoice</text><text x="756" y="85">Slow for its size: investigate</text>
+[phone]
+svg h=480
+<circle cx="53" cy="361" r="8" fill="var(--quiet)" /><circle cx="79" cy="352" r="8" fill="var(--quiet)" /><circle cx="105" cy="356" r="8" fill="var(--quiet)" /><circle cx="132" cy="370" r="8" fill="var(--quiet)" /><circle cx="158" cy="347" r="8" fill="var(--quiet)" /><circle cx="184" cy="364" r="8" fill="var(--quiet)" /><circle cx="210" cy="309" r="8" fill="var(--quiet)" /><circle cx="236" cy="308" r="8" fill="var(--quiet)" /><circle cx="262" cy="321" r="8" fill="var(--quiet)" /><circle cx="288" cy="331" r="8" fill="var(--quiet)" /><circle cx="315" cy="290" r="8" fill="var(--quiet)" /><circle cx="341" cy="304" r="8" fill="var(--quiet)" /><circle cx="367" cy="280" r="8" fill="var(--quiet)" /><circle cx="393" cy="277" r="8" fill="var(--quiet)" /><circle cx="419" cy="292" r="8" fill="var(--quiet)" /><circle cx="445" cy="292" r="8" fill="var(--quiet)" /><circle cx="472" cy="276" r="8" fill="var(--quiet)" /><circle cx="498" cy="280" r="8" fill="var(--quiet)" /><circle cx="524" cy="291" r="8" fill="var(--quiet)" /><circle cx="550" cy="277" r="8" fill="var(--quiet)" /><circle cx="576" cy="242" r="8" fill="var(--quiet)" /><circle cx="602" cy="282" r="8" fill="var(--quiet)" /><circle cx="628" cy="276" r="8" fill="var(--quiet)" /><circle cx="655" cy="237" r="8" fill="var(--quiet)" /><circle cx="681" cy="252" r="8" fill="var(--quiet)" /><circle cx="707" cy="232" r="8" fill="var(--quiet)" /><circle cx="326" cy="71" r="9" fill="var(--text)" /><circle cx="326" cy="71" r="21" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M0 0V420H760" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="20" y="34" class="ax">Days to pay</text><text x="760" y="470" class="ax" text-anchor="end">Amount of the invoice</text><text x="366" y="85">Slow for its size</text>
+```
 
 </MultipleChoice>
 
@@ -658,6 +739,21 @@ Using regression, an auditor models Polar Inc.'s monthly freight-out expense as 
 
 The auditor applies the model's intercept and coefficient to the period's actual driver: \$20,000 + (\$3.50 × 60,000) = \$230,000. The auditor compares recorded expense with that expectation and investigates a difference above the threshold set for the procedure. Units ordered and the prior year's shipments are not the driver the model uses for December, Year 2.
 
+```drawing
+id: FIG-AUD-00909
+# The model turns units shipped into freight expense
+text: A line chart of freight-out expense by units shipped. The line starts at $20,000 with no units and rises by $3.50 a unit. At the 60,000 units that Polar shipped in December, it is at $230,000.
+chart h=460 x=0..70 y=0..300000:100000 $ xt="0 0, 20 20, 40 40, 60 60"
+- line gray 0,20000 70,265000
+- dot green 60,230000 at=61,165000 ;; $230,000
+small Freight-out for a month, by thousands of units shipped
+[phone]
+chart h=460 x=0..70 y=0..300000:100000 $ xt="0 0, 20 20, 40 40, 60 60"
+- line gray 0,20000 70,265000
+- dot green 60,230000 at=45,110000 ;; $230,000
+small Freight-out for a month, by thousands of units shipped
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00555">
@@ -674,6 +770,17 @@ Bear Co. runs 40 retail stores. As a substantive analytical procedure for sales,
   > Traffic counts are independent of the sales records, the auditor tested them, and they explain 91% of the variation in sales, so the model meets all three tests.
 
 A regression model is judged on three questions: how well it fits ($R^2$, the share of the variation the drivers explain), whether the drivers are independent of the amount being audited, and whether the drivers' data are reliable. The receivables model fits best but fails independence, because receivables are built from the same sales entries. The headcount model rests on untested data, and the traffic model with an $R^2$ of 0.45 fits too poorly to give a precise expectation. Only the tested traffic counts with an $R^2$ of 0.91 pass all three.
+
+```drawing
+id: FIG-AUD-00910
+# Three questions leave one model
+text: Questions in order. Does the model fit past sales well? If no: Traffic model: 0.45 is low. Is its driver independent of sales? If no: Receivables model. Has the driver's data been tested? If no: Headcount model. At the end: Traffic model at 0.91.
+fork
+- Does the model fit past sales well? | No > Traffic model: 0.45 is low
+- Is its driver independent of sales? | No > Receivables model
+- Has the driver's data been tested? | No > Headcount model
+- (end) Traffic model at 0.91
+```
 
 </MultipleChoice>
 
@@ -727,6 +834,19 @@ To address a cutoff risk for Panda Industries' revenue, the auditor's ADA matche
   > A full-population ADA can provide direct evidence about assertions. The problem is this ADA's design, not the use of analytics.
 
 An ADA that finds no exceptions does not prove the assertion is free of misstatement. The auditor considers whether the analysis was designed well, whether the data were reliable, and whether the technique could have detected the misstatements that might exist. Here the data were reliable, but the design fails the last test: matching invoices to shipments by order number speaks to occurrence, while cutoff needs a comparison of invoice and shipment dates for sales near year-end. The auditor reruns the ADA with a date comparison or performs other cutoff procedures.
+
+```drawing
+id: FIG-AUD-00911
+# A late shipment still matches by order number
+text: A timeline. December: Billed. January: Shipped. A period: Same order number. The match is by order number, so nothing is flagged.
+timeline -1..1 pad=0
+- year gray -1..0 Year 2
+- year gray 0..1 Year 3
+- -0.2 w=300 December ;; Billed
+- 0.2 w=300 January ;; Shipped
+- span green -0.2..0.2 Same order number
+small The match is by order number, so nothing is flagged.
+```
 
 </MultipleChoice>
 
@@ -825,6 +945,19 @@ Planning the audit of Kodiak Partners, the auditor wants to see at a glance whet
   > A heat map shows concentrations of activity, so a user with many entries in late-night hours stands out at once.
 
 In risk assessment, ADAs look for journal entries posted at odd hours or by unusual users, two signs of possible management override. The objective is a concentration of activity across two categories, user and hour, which is what a heat map shows. Line charts show trends over time, histograms the distribution of one variable, and scatter plots the relationship between two variables. The auditor would then select the late-night entries for testing.
+
+```drawing
+id: FIG-AUD-00914
+# Late-night entries stand out at a glance
+text: A heat map with a row for each user and a column for each hour of the day. Most entries are posted in working hours, by everyone. One user has many entries at 11 in the evening and midnight, which stand out.
+svg h=395
+<text x="0" y="32" class="ax">Each user</text><rect x="200" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="260" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="320" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="380" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="440" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="500" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="560" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="620" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="680" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="740" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="800" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="860" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="920" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="980" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1040" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1100" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1160" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1220" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1280" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1340" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1400" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1460" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1520" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1580" y="0" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="200" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="260" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="320" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="380" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="440" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="500" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="560" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="620" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="680" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="740" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="800" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="860" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="920" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="980" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1040" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1100" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1160" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1220" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="1280" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1340" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1400" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1460" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1520" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1580" y="48" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="200" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="260" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="320" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="380" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="440" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="500" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="560" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="620" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="680" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="740" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="800" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="860" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="920" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="980" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1040" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1100" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1160" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1220" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="1280" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1340" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1400" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1460" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1520" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1580" y="96" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="200" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="260" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="320" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="380" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="440" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="500" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="560" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="620" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="680" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="740" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="800" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="860" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="920" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="980" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1040" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1100" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1160" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1220" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="1280" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1340" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1400" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1460" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1520" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1580" y="144" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="200" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="260" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="320" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="380" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="440" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="500" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="560" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="620" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="680" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="740" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="800" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="860" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="920" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="980" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1040" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1100" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1160" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1220" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1280" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="1340" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1400" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1460" y="192" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1520" y="192" width="54" height="42" rx="4" fill="var(--green)" /><rect x="1580" y="192" width="54" height="42" rx="4" fill="var(--green)" /><rect x="200" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="260" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="320" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="380" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="440" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="500" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="560" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="620" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="680" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="740" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="800" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="860" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="920" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="980" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1040" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1100" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1160" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="1220" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1280" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1340" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1400" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1460" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1520" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1580" y="240" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="200" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="260" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="320" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="380" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="440" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="500" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="560" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="620" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="680" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="740" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="800" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="860" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="920" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="980" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="1040" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1100" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1160" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1220" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="1280" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1340" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1400" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1460" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="1520" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="1580" y="288" width="54" height="42" rx="4" fill="var(--text)" opacity="0.07" />
+<text x="200" y="382" class="ax">Midnight</text><text x="947" y="382" class="ax" text-anchor="middle">Noon</text><text x="1634" y="382" class="ax" text-anchor="end">11 p.m.</text>
+[phone]
+svg h=460
+<text x="0" y="34" class="ax">A row for each user</text><rect x="0" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="64" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="128" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="192" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="256" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="320" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="384" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="448" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="512" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="576" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="640" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="704" y="56" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="0" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="64" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="128" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="192" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="256" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="320" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="384" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="448" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="512" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="576" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="640" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="704" y="106" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="0" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="64" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="128" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="192" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="256" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="320" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="384" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="448" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.38" /><rect x="512" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="576" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="640" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="704" y="156" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="0" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="64" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="128" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="192" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="256" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="320" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="384" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="448" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="512" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="576" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="640" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="704" y="206" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="0" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="64" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="128" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="192" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="256" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="320" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="384" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="448" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="512" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="576" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="640" y="256" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="704" y="256" width="56" height="42" rx="4" fill="var(--green)" /><rect x="0" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="64" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="128" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="192" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="256" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.3" /><rect x="320" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="384" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="448" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="512" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="576" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="640" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="704" y="306" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="0" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" /><rect x="64" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="128" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="192" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="256" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="320" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="384" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="448" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.34" /><rect x="512" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.46" /><rect x="576" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.05" /><rect x="640" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.06" /><rect x="704" y="356" width="56" height="42" rx="4" fill="var(--text)" opacity="0.07" />
+<text x="0" y="448" class="ax">Midnight</text><text x="412" y="448" class="ax" text-anchor="middle">Noon</text><text x="760" y="448" class="ax" text-anchor="end">11 p.m.</text>
+```
 
 </MultipleChoice>
 

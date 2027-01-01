@@ -81,6 +81,8 @@ Message 4 points to an error without naming it, and one error raised no message 
 
 ### Solution {/* #solution */}
 
+<Picture name="kayak-worth-more" />
+
 **Message 1: the property distribution at Sun Bear's basis.** A distribution of appreciated property reduces stock basis by its **FMV**. Sun Bear's \$18,000 gain under §311(b) is already in box 8a and has already increased Dana's basis; reducing basis by only \$12,000 would leave her \$18,000 of basis for value she has already taken out. The draft took the corporation's basis from the attached statement instead of the K-1 amount. Distributions are **\$55,000**, and Dana's basis in the stock she received is \$30,000.
 
 **Message 2: nondeductible expenses omitted.** The penalty and the disallowed meals cannot be deducted, but they still reduce stock basis, at step 3, after distributions and before losses. Enter **\$3,000** on line 8a.
@@ -191,11 +193,30 @@ What amount of the ordinary business loss is allowed under the basis limitation?
 
 Jordan's \$20,000 of basis (\$12,000 of stock and \$8,000 of debt) must absorb \$40,000 of losses and deductions, so 50% of each item is allowed: \$12,000 of the ordinary loss, \$3,000 of the §1231 loss, and \$5,000 of the charitable contributions. The other \$20,000 carries forward item by item, keeping its character, as Form 7203, Part III shows. Both stock basis and debt basis end at zero.
 
+```drawing
+id: FIG-TCP-00595
+# Half of every item gets through
+text: Columns. Ordinary loss: $12,000 (Allowed), $12,000 (Carried forward). Section 1231 loss: $3,000 (Allowed), $3,000 (Carried forward). Charitable gifts: $5,000 (Allowed), $5,000 (Carried forward). $20,000 of basis for $40,000 of items is 50%.
+columns h=360 $ stacked
+- (legend) green Allowed
+- (legend) gray Carried forward
+- Ordinary loss | 12000 | 12000
+- Section 1231 loss | 3000 | 3000
+- Charitable gifts | 5000 | 5000
+small $20,000 of basis for $40,000 of items is 50%.
+[phone]
+table Item | Allowed | Carried on
+- Ordinary loss | __$12,000__ | $12,000
+- Section 1231 loss | 3,000 | 3,000
+- Charitable gifts | 5,000 | 5,000
+- (total) Total | $20,000 | $20,000
+```
+
 </MultipleChoice>
 
 #### Dana's Basis and Holding Period in the Distributed Stock {/* #danas-basis-and-holding-period-in-the-distributed-stock */}
 
-<Picture name="shares" />
+<Picture name="holding-clock-restarts" />
 
 The corrected schedule settles one more figure that Dana's file needs: her basis in what she received. A shareholder who receives property from a corporation, S or C, takes it at its FMV (§301(d)), so Dana's basis in the publicly traded stock is \$30,000, the same amount that reduced her stock basis in Sun Bear. Her holding period starts the day after the distribution. Sun Bear's holding period since 2021 does not carry over, because her basis is not determined by reference to Sun Bear's, so if she sells the stock within a year of receiving it, her gain or loss is short-term.
 
@@ -216,6 +237,17 @@ On November 1, 2026, Polar Inc., an S corporation, distributes publicly traded s
 
 Polar recognizes a \$25,000 gain under §311(b) when it distributes the stock, and the gain passes through to Alex on his K-1, increasing his stock basis before the distribution reduces it by the \$40,000 FMV. Alex's basis in the stock he receives is its \$40,000 FMV (§301(d)), and because that basis is not determined by reference to Polar's, his holding period begins the day after the distribution. Selling for \$43,000 on April 1, 2027, he has a \$3,000 short-term capital gain. A partner who received the same stock would take the partnership's basis and add its holding period to his own.
 
+```drawing
+id: FIG-TCP-00596
+# Polar's gain was taxed first, so only $3,000 is left
+text: A bar. What Alex sells the stock for: $43,000: $15,000 (Polar's basis), $25,000 (gain at the distribution) and $3,000 (gain now). Alex's holding period began on November 2, 2026, so the gain is short-term.
+stack max=43000 What Alex sells the stock for: $43,000
+- gray 15000 $15,000 ;; Polar's basis
+- dark 25000 $25,000 ;; Gain at the distribution
+- green 3000 $3,000 ;; Gain now
+small Alex's holding period began on November 2, 2026, so the gain is short-term.
+```
+
 </MultipleChoice>
 
 ---
@@ -224,7 +256,7 @@ Polar recognizes a \$25,000 gain under §311(b) when it distributes the stock, a
 
 {/* #EX-TCP-00002 */}
 
-<Picture name="equal-shares" />
+<Picture name="indoor-climbing-gym" />
 
 Grizzly Partners LP is a calendar-year limited partnership that owns and runs an indoor climbing gym. Jamie, the only general partner, manages it; Sarah is the limited partner. They share profits and losses 50/50, and the agreement shares excess nonrecourse liabilities the same way.
 
@@ -297,6 +329,8 @@ The preparer made no entry for the refinancing because Grizzly's total debt did 
 - **The refinancing.** Total debt did not change, but Jamie's share did. He bore all of the recourse line; he bears half of the nonrecourse loan that replaced it. The \$40,000 decrease is a deemed cash distribution.
 - **Sarah's loan.** A loan from a partner on which no other partner is liable belongs entirely to the lender. None of it is Jamie's.
 - **The land mortgage.** The draft subtracted the whole \$20,000 of relief but never added back Jamie's \$10,000 share of the same debt as a partnership liability. The mortgage is less than the land's basis and the land has no built-in gain, so the regulations' special tiers for contributed property give him nothing extra, and the 50% profit share applies. Net relief is **\$10,000**.
+
+<Picture name="rope-ends-here" />
 
 **Not flagged: gain on distributions in excess of basis.** With the liabilities right, Jamie's basis before distributions is \$75,000 (\$44,000 + \$30,000 + \$1,000), and he received \$85,000 of money: \$35,000 of cash and \$50,000 of deemed cash. The \$10,000 excess is **gain under §731(a)**, treated as gain from the sale of his partnership interest and generally capital, on Form 8949.
 
@@ -372,6 +406,19 @@ What amount of gain must Dana recognize from her interest in Kodiak for 2026?
 
 Dana's basis before distributions is \$30,000 + \$10,000 of ordinary income + \$2,000 of tax-exempt interest = \$42,000. Her share of liabilities fell from \$20,000 to \$12,000, and that \$8,000 decrease is treated as a distribution of money, so she received \$58,000 of money in all. The \$16,000 excess over basis is gain under §731(a), generally capital gain, and her outside basis ends at zero. The \$24,000 guaranteed payment is ordinary and self-employment income, but it does not change her basis.
 
+```drawing
+id: FIG-TCP-00597
+# Less debt counts as cash, and the cash outruns the basis
+text: Bars to compare. Money received: $58,000: $50,000 (cash) and $8,000 (debt relief). Basis to cover it: $42,000: $30,000 (start of 2026), $12,000 (income and interest) and $16,000 (not covered: gain).
+stack max=58000 Money received: $58,000
+- gray 50000 $50,000 ;; Cash
+- dark 8000 $8,000 ;; Debt // relief
+stack max=58000 Basis to cover it: $42,000
+- gray 30000 $30,000 ;; Start of 2026
+- gray 12000 $12,000 ;; Income // and interest
+- green 16000 $16,000 ;; Not covered: gain
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00430">
@@ -388,6 +435,17 @@ Kim is a partner in Kodiak Partners. Her outside basis is \$20,000 immediately b
   > This gives the stock no basis. Cash comes out first, but the \$6,000 of basis left after it goes to the stock.
 
 Cash comes out of outside basis first: \$20,000 - \$14,000 = \$6,000. The stock then takes the lesser of Kodiak's \$9,000 basis and Kim's \$6,000 of remaining basis, so its basis is \$6,000, her outside basis falls to zero (§732(a)(2)), and neither Kim nor Kodiak recognizes gain on the distribution. The \$3,000 of basis the stock lost in the distribution shows up later as extra gain: \$16,000 - \$6,000 = \$10,000 when Kim sells.
+
+```drawing
+id: FIG-TCP-00598
+# Basis lost in the distribution comes back as gain
+text: A bar. What Kim sells the stock for: $16,000: $6,000 (Kim's basis), $3,000 (Kodiak's basis, lost) and $7,000 (growth). Kim's gain is the last two parts: $10,000.
+stack max=16000 What Kim sells the stock for: $16,000
+- gray 6000 $6,000 ;; Kim's basis
+- green 3000 $3,000 ;; Kodiak's // basis, lost
+- green 7000 $7,000 ;; Growth
+small Kim's gain is the last two parts: $10,000.
+```
 
 </MultipleChoice>
 
@@ -415,6 +473,18 @@ Kim's outside basis in Kodiak Partners is \$24,000 immediately before a nonliqui
   > Kodiak adds Kim's \$6,000 of §731 gain and the \$15,000 by which its basis in the land exceeds Kim's zero basis.
 
 The \$30,000 of cash exceeds Kim's \$24,000 outside basis by \$6,000, which is gain under §731(a)(1), and no basis is left for the land, so Kim takes it at zero. With a §754 election in effect, Kodiak increases the basis of its remaining property by both amounts: \$6,000 + (\$15,000 - \$0) = \$21,000. The land's \$25,000 FMV does not enter the calculation. Under §755, the increase goes to Kodiak's remaining capital assets and §1231 property.
+
+```drawing
+id: FIG-TCP-00599
+# Kodiak adds Kim's gain and the basis the land lost
+text: Bars to compare. Cash to Kim: $30,000: $24,000 (covered by outside basis) and $6,000 (gain). Kodiak's basis in the land: $15,000: $15,000 (lost: Kim's basis is $0). The increase is both amounts, $21,000.
+stack max=30000 Cash to Kim: $30,000
+- gray 24000 $24,000 ;; Covered by outside basis
+- green 6000 $6,000 ;; Gain
+stack max=30000 Kodiak's basis in the land: $15,000
+- green 15000 $15,000 ;; Lost: Kim's basis is $0
+small The increase is both amounts, $21,000.
+```
 
 </MultipleChoice>
 
@@ -540,6 +610,27 @@ Limited partner Pat's 2026 Schedule K-1 from Panda Warehouses LP shows a \$50,00
 
 The loss passes through the limits in order. Basis lets \$45,000 through and suspends \$5,000 under §704(d). The amount at risk is \$45,000 less the \$15,000 seller note, or \$30,000, so \$15,000 is suspended under §465. The \$30,000 left is passive, and as a limited partner Pat cannot use the \$25,000 allowance for active participation, so it offsets only the \$12,000 of passive income from the rental house; \$18,000 is suspended under §469. His amount at risk ends at zero, because it falls by the whole \$30,000 that cleared the at-risk limit.
 
+```drawing
+id: FIG-TCP-00600
+# Three limits in a row, and each holds back a part
+text: A running total: Loss on the K-1, $50,000; basis, minus $5,000; at risk, minus $15,000; passive activity, minus $18,000; deducted, $12,000. The $12,000 is as much as the rental house earned.
+bridge h=360 $
+- (start) Loss on // the K-1 | 50000
+- Basis | -5000
+- At risk | -15000
+- Passive // activity | -18000
+- (total) Deducted | 12000
+small The $12,000 is as much as the rental house earned.
+[phone]
+table | Amount
+- Loss on the K-1 | $50,000
+- Basis | (5,000)
+- At risk | (15,000)
+- Passive activity | (18,000)
+- (total) Deducted | $12,000
+small The $12,000 is as much as the rental house earned.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00433">
@@ -556,6 +647,18 @@ Riley, who is single, had an excess business loss of \$44,000 for 2026, and he h
   > This deducts the whole carryforward. A net operating loss arising after 2017 can offset no more than 80% of taxable income in the year it is used.
 
 An excess business loss is added back on Form 461 and becomes a net operating loss carryforward to the next year, where it follows the ordinary NOL rules rather than §461(l) again. For an NOL arising after 2017, the deduction is limited to 80% of taxable income computed without the NOL and QBI deductions: 80% × \$50,000 = \$40,000. Riley deducts \$40,000 in 2027 and carries the other \$4,000 forward with no time limit.
+
+```drawing
+id: FIG-TCP-00601
+# The loss may cover 80% of the income, and no more
+text: Bars to compare. Taxable income for 2027: $50,000: $40,000 (the 80% that a loss can cover) and $10,000 (taxed). The loss from 2026: $44,000: $40,000 (deducted in 2027) and $4,000 (carried on).
+stack max=50000 Taxable income for 2027: $50,000
+- green 40000 $40,000 ;; The 80% that a loss can cover
+- gray 10000 $10,000 ;; Taxed
+stack max=50000 The loss from 2026: $44,000
+- green 40000 $40,000 ;; Deducted in 2027
+- (hatch) 4000 $4,000 ;; Carried on
+```
 
 </MultipleChoice>
 
@@ -576,7 +679,7 @@ id: FIG-TCP-00087
 # Each file held an error that no message flagged
 text: One error in each exercise that the software did not flag. The mortgage on Dana's land was $15,000 above her basis, which is taxed as gain. Jamie received $10,000 more cash and deemed cash than his basis, which is also gain. And Riley's carryforwards were added together, although each comes back under its own rule.
 cards h=220
-- ![farmland] Dana's land ;; Its mortgage is $15,000 // above her basis
+- ![mortgaged-land-into-partnership] Dana's land ;; Its mortgage is $15,000 // above her basis
 - ![jar-over] Jamie's cash ;; It is $10,000 more // than his basis
 - ![sorter] Riley's carryforwards ;; Each has a rule // of its own
 ```
@@ -618,6 +721,16 @@ At the start of 2026, limited partner Jordan's amount at risk in Panda Warehouse
   > This leaves the amount at risk unchanged, as if only contributions, distributions, and debt moved it. Losses that clear the at-risk limit reduce it, just as they reduce basis.
 
 The loss clears basis (\$65,000) and the amount at risk (\$50,000) in full, then meets the passive limit: \$12,000 offsets Jordan's passive income, and \$18,000 is suspended under §469. Both running balances fall by the whole \$30,000 that cleared them, so his outside basis ends at \$35,000 and his amount at risk at \$20,000. Carrying \$38,000 forward would let \$18,000 of at-risk amount that this loss already used support a second loss.
+
+```drawing
+id: FIG-TCP-00603
+# The whole loss uses up at-risk amount, deducted or not
+text: A bar. Jordan's amount at risk: $50,000: $12,000 (deducted), $18,000 (suspended as passive) and $20,000 (carried to 2027).
+stack max=50000 Jordan's amount at risk: $50,000
+- gray 12000 $12,000 ;; Deducted
+- dark 18000 $18,000 ;; Suspended as passive
+- green 20000 $20,000 ;; Carried to 2027
+```
 
 </MultipleChoice>
 
@@ -670,6 +783,20 @@ Dana owns all of Sun Bear Outfitters Inc., an S corporation with no accumulated 
 
 The net increase is the year's income less all of its decreases, including the distribution and the losses carried in: \$60,000 - \$10,000 - \$45,000 = \$5,000. It restores debt basis first, to \$5,000, immediately before the repayment. With \$5,000 of basis in a \$50,000 note, each dollar repaid carries 10 cents of basis, so \$2,500 of the \$25,000 is a tax-free recovery and \$22,500 is capital gain, because the loan is evidenced by a written note. Stock basis gets the other \$55,000 of income, the distribution reduces it to \$45,000, and the carried losses use all of it, so Dana deducts them in full.
 
+```drawing
+id: FIG-TCP-00605
+# Only $5,000 of the year's income restores debt basis
+text: Bars to compare. Income for 2027: $60,000: $10,000 (distribution), $45,000 (losses carried in) and $5,000 (left). The note: $50,000: $5,000 (basis) and $45,000 (no basis: gain when repaid). Half the note is repaid: $2,500 is tax-free, and $22,500 is gain.
+stack max=60000 Income for 2027: $60,000
+- gray 10000 $10,000 ;; Distribution
+- gray 45000 $45,000 ;; Losses carried in
+- green 5000 $5,000 ;; Left
+stack max=60000 The note: $50,000
+- green 5000 $5,000 ;; Basis
+- (hatch) 45000 $45,000 ;; No basis: gain when repaid
+small Half the note is repaid: $2,500 is tax-free, and $22,500 is gain.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00438">
@@ -686,6 +813,27 @@ Jamie, the general partner of Grizzly Partners LP, and Sarah, its limited partne
   > Sarah gains half of the refinanced loan (\$40,000), half of the lot mortgage (\$10,000), and all of her own loan (\$30,000).
 
 Sarah's share starts at \$50,000, half of the building mortgage; the recourse line was all Jamie's. Refinancing it with nonrecourse debt moves half of it to Sarah (\$40,000), the lot mortgage adds \$10,000, and her own loan is allocated entirely to her (\$30,000), so her share rises by \$80,000 to \$130,000. The increase is treated as a contribution of money that raises her outside basis. Jamie's share, by contrast, falls from \$130,000 to \$100,000.
+
+```drawing
+id: FIG-TCP-00606
+# Three changes each give Sarah more of the debt
+text: A running total: Half of the old mortgage, $50,000; half of the new loan, plus $40,000; half of the lot's mortgage, plus $10,000; all of Sarah's loan, plus $30,000; Sarah's share, $130,000. Up $80,000. Jamie alone bore the old line of credit.
+bridge h=360 $
+- (start) Half of the // old mortgage | 50000
+- Half of the // new loan | +40000
+- Half of the // lot's mortgage | +10000
+- All of // Sarah's loan | +30000
+- (total) Sarah's // share | 130000
+small Up $80,000. Jamie alone bore the old line of credit.
+[phone]
+table | Amount
+- Half of the old mortgage | $50,000
+- Half of the new loan | 40,000
+- Half of the lot's mortgage | 10,000
+- All of Sarah's loan | 30,000
+- (total) Sarah's share | $130,000
+small Up $80,000. Jamie alone bore the old line of credit.
+```
 
 </MultipleChoice>
 
@@ -720,5 +868,17 @@ Limited partner Riley enters 2027 with an outside basis of zero in Panda Warehou
   > The \$20,000 released from the at-risk limit joins the \$35,000 of passive losses, and the house's \$25,000 of passive income absorbs \$25,000 of the \$55,000.
 
 Replacing the seller note with qualified nonrecourse financing leaves Riley's basis unchanged, so the \$10,000 suspended under §704(d) stays suspended, but it increases his amount at risk by \$20,000. That releases the \$20,000 suspended under §465, which then meets the passive limit along with the \$35,000 already carried there: \$55,000 of passive losses against \$25,000 of passive income from the rental house. Riley deducts \$25,000, and \$30,000 remains suspended under §469. His wages and portfolio income cannot absorb passive losses, and as a limited partner he cannot use the \$25,000 allowance.
+
+```drawing
+id: FIG-TCP-00608
+# Freed by one limit, the $20,000 meets the next
+text: Bars to compare. Losses that reach the passive limit: $55,000: $35,000 (already waiting there) and $20,000 (freed by the mortgage). What becomes of them in 2027: $25,000 (deducted against rent) and $30,000 (still suspended).
+stack max=55000 Losses that reach the passive limit: $55,000
+- gray 35000 $35,000 ;; Already waiting there
+- dark 20000 $20,000 ;; Freed by the mortgage
+stack max=55000 What becomes of them in 2027
+- gray 25000 $25,000 ;; Deducted against rent
+- green 30000 $30,000 ;; Still suspended
+```
 
 </MultipleChoice>

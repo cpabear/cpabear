@@ -138,6 +138,19 @@ Vera's husband, Hugo, died on March 3, 2026, after earning \$40,000 of wages tha
 
 A survivor may usually file a joint return with a spouse who died during the year, but not after remarrying before the year ends. Vera married Ned on December 12, so for 2026 she files jointly with him (or separately). Hugo's marital status is tested on the date of his death, when he was married to Vera. Because she cannot join him in a joint return, his executor files his final return as married filing separately, and Hugo's \$40,000 of wages appears only on that return.
 
+```drawing
+id: FIG-REG-01121
+# Vera's year has two husbands, and room for one joint return
+text: A timeline. March 3: Hugo dies. December 12: Marries Ned. December 31: Married to Ned. A period: Hugo. A period: . Hugo's status is tested on March 3: married filing separately.
+timeline 0..12 pad=0
+- 2.1 w=340 March 3 ;; Hugo dies
+- 11.4 w=340 December 12 ;; Marries Ned
+- 12 ^ w=420 December 31 ;; Married to Ned
+- span gray 0..2.1 Hugo
+- span gray 11.4..12
+small Hugo's status is tested on March 3: married filing separately.
+```
+
 </MultipleChoice>
 
 ### 2. Qualifying Surviving Spouse (QSS) {/* #2-qualifying-surviving-spouse-qss */}
@@ -245,6 +258,16 @@ Pat is unmarried and paid more than half the cost of keeping up her own home for
 
 Head of household requires a qualifying person who is related to the taxpayer. A qualifying person usually must live in the taxpayer's home for more than half the year, but a dependent parent is the exception: it is enough that the taxpayer pays more than half the cost of keeping up the parent's main home, including a nursing home or home for the elderly. The friend fails the relationship requirement, the brother is not a dependent because of his income, and the married daughter cannot be a dependent because she files a joint return.
 
+```drawing
+id: FIG-REG-01122
+# Who makes Pat a head of household?
+text: Questions in order. Is the person related to Pat? If no: The friend. Is the person Pat's dependent? If no: The brother and the married daughter. At the end: Her mother, even in a nursing home.
+fork
+- Is the person related to Pat? | No > The friend
+- Is the person Pat's dependent? | No > The brother and the married daughter
+- (end) Her mother, even in a nursing home
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00429">
@@ -273,6 +296,18 @@ For purposes of the head of household test, what is the total cost of keeping up
   > This counts every amount Lena paid. Clothing, education, and medical care are not costs of keeping up a home.
 
 The costs of keeping up a home include rent, mortgage interest, property taxes, insurance, repairs, utilities, and food eaten in the home, but not clothing, education, medical care, vacations, or life insurance. Lena's costs are \$14,400 + \$3,000 + \$6,000 + \$600 = \$24,000. To meet the head of household test, she must pay more than half of that, more than \$12,000; since she pays all of it, she qualifies.
+
+```drawing
+id: FIG-REG-01123
+# What it costs to keep up Lena's home
+text: A bar. What she pays: $31,500: $15,000 (rent and insurance), $6,000 (food), $3,000 (utilities) and $7,500 (not for the home). $24,000 counts. Clothing, tuition, and medical care do not.
+stack max=31500 What she pays: $31,500
+- green 15000 $15,000 ;; Rent and insurance
+- green 6000 $6,000 ;; Food
+- green 3000 $3,000 ;; Utilities
+- (hatch) 7500 $7,500 ;; Not for the home
+small $24,000 counts. Clothing, tuition, and medical care do not.
+```
 
 </MultipleChoice>
 
@@ -308,6 +343,18 @@ Ann and Ben are married and file separate returns for 2026. Ann's AGI is \$40,00
   > This gives Ben the MFS standard deduction. When one spouse filing separately itemizes, the other cannot take the standard deduction.
 
 Filing separately can help a spouse with large medical expenses, because the 7.5% floor is measured on that spouse's own AGI: Ann deducts \$9,000 - \$3,000 = \$6,000, while the \$10,500 floor on their combined AGI would have left nothing. The cost is that when one spouse filing separately itemizes, the other must itemize as well. Ben's standard deduction is \$0, so he deducts only his \$6,000 of itemized deductions instead of \$16,100.
+
+```drawing
+id: FIG-REG-01124
+# Ann's own floor is low enough to clear
+text: Bars to compare. On her own return: $9,000: $3,000 (her floor) and $6,000 (deducted). On a joint return: $9,000: $9,000 (all of it under the floor of $10,500). The cost: Ben has to itemize his $6,000 and give up $16,100.
+stack max=10500 On her own return: $9,000
+- (hatch) 3000 $3,000 ;; Her floor
+- green 6000 __$6,000__ ;; Deducted
+stack max=10500 On a joint return: $9,000
+- (hatch) 9000 $9,000 ;; All of it under the floor of $10,500
+small The cost: Ben has to itemize his $6,000 and give up $16,100.
+```
 
 </MultipleChoice>
 
@@ -401,6 +448,17 @@ Apart from the rules that apply to every dependent, four people each meet the te
 
 Three rules apply to every dependent, whether a qualifying child or a qualifying relative. The dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico, which rules out Ivan's niece and allows Ana's father. The dependent cannot file a joint return other than one filed only to claim a refund, which rules out Omar's son. And a taxpayer who is someone else's dependent cannot claim a dependent, which rules out Tess.
 
+```drawing
+id: FIG-REG-01125
+# Three rules, and the one person who passes them all
+text: Questions in order. Is the taxpayer someone's dependent? If yes: Tess's son. Does the person file jointly to report income? If yes: Omar's son. From the United States, Canada, or Mexico? If no: Ivan's niece, in Brazil. At the end: Ana's father, in Mexico.
+fork
+- Is the taxpayer someone's dependent? | Yes > Tess's son
+- Does the person file jointly to report income? | Yes > Omar's son
+- From the United States, Canada, or Mexico? | No > Ivan's niece, in Brazil
+- (end) Ana's father, in Mexico
+```
+
 </MultipleChoice>
 
 ### Qualifying Child: The CARES Test {/* #qualifying-child-the-cares-test */}
@@ -462,6 +520,16 @@ Rosa, her 6-year-old son, Leo, and her father, Hank, live together all of 2026 i
 
 When a child is the qualifying child of more than one person, the tiebreakers decide. A parent wins over a non-parent, so if Rosa and Hank both claim Leo, Rosa wins. If Rosa does not claim him, another eligible person may claim him only if that person's AGI is higher than the parent's, and Hank's \$60,000 is higher than Rosa's \$30,000. The family can therefore choose which of them claims Leo.
 
+```drawing
+id: FIG-REG-01126
+# Leo's mother chooses first
+text: Questions in order. Does Rosa claim Leo? If yes: Rosa: a parent wins. Is Hank's AGI higher than hers? If no: Hank may not. At the end: Hank may: $60,000 is more than $30,000.
+fork
+- Does Rosa claim Leo? | Yes > Rosa: a parent wins
+- Is Hank's AGI higher than hers? | No > Hank may not
+- (end) Hank may: $60,000 is more than $30,000
+```
+
 </MultipleChoice>
 
 #### Birth or Death During the Year {/* #birth-or-death-during-the-year */}
@@ -488,6 +556,18 @@ Four unmarried taxpayers each paid all the costs of keeping up a home for 2026. 
   > Di's son lived with her for 5 months, less than half the year. Moving out is not a temporary absence, and he was alive all year, so the usual test applies.
 
 A qualifying person generally must live with the taxpayer for more than half the year. For a child born or who dies during the year, the test is measured over the part of the year the child was alive, so Ari's daughter, who lived with him from birth to year-end, is his qualifying child and qualifies him as head of household. A stillborn child never qualifies, and the nephew and Di's son, who were alive all year, lived with the taxpayers for only 5 months.
+
+```drawing
+id: FIG-REG-01127
+# More than half of the year, or of a shorter life
+text: Bars to compare. Ari's daughter, born on November 2: Not born yet and All with him. Cy's nephew, age 10: 7 months (somewhere else) and 5 months (with Cy).
+stack max=12 Ari's daughter, born on November 2
+- (hatch) 10 Not born yet
+- green 2 __All with him__
+stack max=12 Cy's nephew, age 10
+- (hatch) 7 7 months ;; Somewhere else
+- gray 5 5 months ;; With Cy
+```
 
 </MultipleChoice>
 
@@ -559,6 +639,16 @@ Leah provides more than half of the support of her father, Milo. In 2026, he rec
 
 Gross income for the qualifying relative test is income that is not exempt from tax, with rents measured at gross receipts. Milo's is \$2,500 + \$4,800 = \$7,300. The \$3,000 of state bond interest and the \$16,000 of nontaxable benefits do not count, but the \$4,200 of rental expenses cannot be subtracted either. Because \$7,300 is not less than \$5,300, Milo fails the test, and Leah cannot claim him as a dependent even though she provides more than half of his support.
 
+```drawing
+id: FIG-REG-01128
+# Milo's rent counts before any of its costs
+text: A bar. Income: $7,300: $2,500 (savings interest), $4,800 (rent, with nothing taken off) and $5,300 limit.
+stack max=7300 Income: $7,300
+- gray 2500 $2,500 ;; Savings interest
+- green 4800 __$4,800__ ;; Rent, with nothing taken off
+- (mark) 5300 $5,300 limit
+```
+
 </MultipleChoice>
 
 #### What Counts as Support {/* #what-counts-as-support */}
@@ -597,6 +687,19 @@ Dev's father, Sal, lives all of 2026 in Dev's home, in a room with a fair rental
 
 Total support is what is actually spent on the person for necessities, with lodging at its fair rental value: \$7,200 + \$3,600 + \$2,400 + \$4,800 = \$18,000. The life insurance premiums are not support, and the benefits Sal deposits in savings are not spent on his support. Dev provides \$7,200 + \$3,600 + \$2,400 = \$13,200, more than half of \$18,000, so Sal passes the support test for Dev.
 
+```drawing
+id: FIG-REG-01129
+# The room counts at what it would rent for
+text: A bar. Spent: $18,000: $7,200 (room), $3,600 (food), $2,400 (insurance), $4,800 (from Sal) and Half. Green is Dev's: $13,200. Life insurance and savings do not count.
+stack max=18000 Spent: $18,000
+- green 7200 __$7,200__ ;; Room
+- green 3600 $3,600 ;; Food
+- green 2400 $2,400 ;; Insurance
+- gray 4800 $4,800 ;; From Sal
+- (mark) 9000 Half
+small Green is Dev's: $13,200. Life insurance and savings do not count.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00439">
@@ -613,6 +716,17 @@ Ada's son, Tom, age 20, is a full-time student who lives with her except when he
   > The gross income test applies only to a qualifying relative. A qualifying child can have any amount of income.
 
 A qualifying child must not provide more than half of his own support. Because Tom is Ada's child and a full-time student, his scholarship is left out of the computation. His support is then \$4,000 + \$3,000 + \$2,000 = \$9,000, and his \$4,000 share is less than half. Tom also meets the relationship, age (under 24 and a full-time student), and residency tests, and there is no gross income test for a qualifying child, so he is Ada's qualifying child.
+
+```drawing
+id: FIG-REG-01130
+# Leave out the scholarship, and Tom pays less than half
+text: A bar. His support: $4,000 (Tom), $3,000 (Ada), $2,000 (grandmother) and Half.
+stack max=9000 His support
+- gray 4000 $4,000 ;; Tom
+- green 3000 $3,000 ;; Ada
+- green 2000 $2,000 ;; Grandmother
+- (mark) 4500 Half
+```
 
 </MultipleChoice>
 
@@ -645,6 +759,16 @@ Dana files as head of household for 2026. Her MAGI is \$260,000, which includes 
   > This applies 3.8% to the \$60,000 of MAGI above the threshold. The base is the lesser of that excess or net investment income.
 
 The net investment income tax is 3.8% of the lesser of net investment income or MAGI (modified adjusted gross income: for this tax, AGI plus any excluded foreign earned income) above a threshold set by filing status: \$250,000 for joint filers and qualifying surviving spouses, \$125,000 for married filing separately, and \$200,000 for everyone else, including heads of household. Dana's MAGI is \$60,000 over \$200,000, and her net investment income is \$25,000, so the tax is 3.8% × \$25,000 = \$950.
+
+```drawing
+id: FIG-REG-01131
+# The tax falls on the smaller amount
+text: Bars to compare. Dana's MAGI over $200,000: $60,000. Her net investment income: $25,000 (3.8% is $950).
+stack max=60000 Dana's MAGI over $200,000
+- gray 60000 $60,000
+stack max=60000 Her net investment income
+- green 25000 __$25,000__ ;; 3.8% is $950
+```
 
 </MultipleChoice>
 
@@ -710,6 +834,17 @@ Ray moved out of the home he shared with his wife, Jo, on September 1, 2026, and
 
 Marital status is determined on the last day of the year, and a taxpayer legally separated under a decree of separate maintenance is unmarried. Jo is therefore unmarried for all of 2026, even though Ray lived in the home until September. She paid all the costs of a home where her dependent daughter lived all year, so she files as head of household. The six-month test for being considered unmarried would have failed, but Jo does not need it.
 
+```drawing
+id: FIG-REG-01132
+# The decree does what the calendar could not
+text: A timeline. July 1. September 1: Ray moves out. November 15: Decree: unmarried. A period: Ray lives there: too long for the six-month test.
+timeline 0..12 pad=0
+- 6 w=300 July 1
+- 8 w=340 September 1 ;; Ray moves out
+- 10.5 ^ w=420 November 15 ;; Decree: __unmarried__
+- span gray 0..8 Ray lives there: too long for the six-month test
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00443">
@@ -743,6 +878,17 @@ Ivy's husband died in 2025. For 2026, she has not remarried, her dependent son, 
   > The threshold is \$250,000 for both joint filers and qualifying surviving spouses, compared with \$200,000 for a single filer.
 
 A qualifying surviving spouse uses the joint return's brackets and standard deduction, and the net investment income tax uses the same \$250,000 threshold for both. The child tax credit is different: its phase-out begins at \$400,000 of MAGI only for a joint return and at \$200,000 for everyone else, including a qualifying surviving spouse. Ivy qualifies for the status because her husband died in the prior year, she has not remarried, and her dependent son lives with her all year.
+
+```drawing
+id: FIG-REG-01133
+# Ivy gets almost everything a joint return has
+text: A table. Brackets, Joint: Joint; Ivy: Joint. Standard deduction, Joint: Joint; Ivy: Joint. 3.8% tax starts at, Joint: $250,000; Ivy: $250,000. Child credit shrinks from, Joint: $400,000; Ivy: $200,000.
+table 2026 | Joint | Ivy
+- Brackets | Joint | Joint
+- Standard deduction | Joint | Joint
+- 3.8% tax starts at | $250,000 | $250,000
+- Child credit shrinks from | $400,000 | __$200,000__
+```
 
 </MultipleChoice>
 
@@ -794,5 +940,19 @@ Lou and Pam are divorced. In 2026, their 8-year-old son lives with Pam for 250 n
   > The child and dependent care credit stays with the custodial parent, who also paid for the care.
 
 The custodial parent is the one the child lived with for more nights, here Pam. When she releases the dependency claim on Form 8332, Lou may claim the son as a dependent and take the child tax credit. Pam keeps the benefits that depend on the child living with her: head of household status, the earned income credit, and the child and dependent care credit.
+
+```drawing
+id: FIG-REG-01134
+# The form moves the credit, and not the home
+text: Lou, with Form 8332: The claim for the son; Child tax credit. Pam, with 250 nights: Head of household; Earned income credit; Dependent care credit.
+buckets
+- Lou, with Form 8332
+  - The claim for the son
+  - __Child tax credit__
+- Pam, with 250 nights
+  - Head of household
+  - Earned income credit
+  - Dependent care credit
+```
 
 </MultipleChoice>

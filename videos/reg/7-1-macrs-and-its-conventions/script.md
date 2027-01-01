@@ -371,4 +371,4 @@ Here it is on one screen, [ti1] in order. [r1] How many years? [r1b] That's [r1c
 
 ## Where to go next (outro)
 
-So when a first-year deduction looks wrong, check what else the company bought that year. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where a company buys two buildings and sells an old one. [next] In the next video, we'll see how a business can deduct a whole machine in its first year, and when it can't. [date] See you there.
+[links] So when a first-year deduction looks wrong, check what else the company bought that year. [next] In the next video, we'll see how a business can deduct a whole machine in its first year, and when it can't. [date] Come back when you're ready.

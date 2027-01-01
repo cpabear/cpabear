@@ -325,4 +325,4 @@ So here's a review, from start to finish. [r1] We have to be [z1] independent. I
 
 ## Where to go next (outro)
 
-So the next time you read "not aware of," you'll know how much work is behind it, and how much isn't. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the CPA finds a mistake, and the client won't fix it. [date] See you there.
+[links] So the next time you read "not aware of," you'll know how much work is behind it, and how much isn't. [next] In the next video, the CPA finds a mistake, and the client won't fix it. [date] Before you go, write down the one thing you want to remember.

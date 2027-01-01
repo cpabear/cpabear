@@ -335,4 +335,4 @@ So, [r1] look inside, at what the business does, and [z1] at how it's run. [r2] 
 
 ## Where to go next (outro)
 
-The designer worries Panda, and the customer worries its auditor. Now you know why. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll meet the people who run a public company, and see what the law makes each of them sign, watch, and test. [date] See you there.
+[links] The designer worries Panda, and the customer worries its auditor. Now you know why. [next] In the next video, we'll meet the people who run a public company, and see what the law makes each of them sign, watch, and test. [date] Before you go, put today's rule in your own words.

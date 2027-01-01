@@ -184,6 +184,23 @@ Cost of goods sold included \$180,000 of fixed manufacturing overhead. Selling a
 
 Regroup the costs by behavior. Variable costs are \$840,000 - \$180,000 = \$660,000 of manufacturing cost plus \$60,000 of commissions, a total of \$720,000, so the contribution margin is \$480,000 and the CM ratio is 40%. Fixed costs are the \$180,000 of manufacturing overhead and \$180,000 - \$60,000 = \$120,000 of selling and administrative expenses, a total of \$300,000. Breakeven is \$300,000 ÷ 0.40 = \$750,000 of sales. As a check, the contribution margin on \$750,000 of sales is \$300,000, which just covers fixed costs.
 
+```drawing
+id: FIG-BAR-00630
+# Sort the costs by behavior before finding breakeven
+text: A table. In cost of goods sold, Variable: $660,000; Fixed: $180,000. In selling and administrative, Variable: 60,000; Fixed: 120,000. Total, Variable: $720,000; Fixed: $300,000. Variable costs are 60% of sales, so 40% is left: $300,000 ÷ 0.40 = $750,000.
+table | Variable | Fixed
+- In cost of goods sold | $660,000 | $180,000
+- In selling and administrative | 60,000 | 120,000
+- (total) Total | $720,000 | $300,000
+small Variable costs are 60% of sales, so 40% is left: $300,000 ÷ 0.40 = $750,000.
+[phone]
+table | Variable | Fixed
+- Goods sold | $660,000 | $180,000
+- Selling and administrative | 60,000 | 120,000
+- (total) Total | $720,000 | $300,000
+small That leaves 40% of sales: $300,000 ÷ 0.40 = $750,000.
+```
+
 </MultipleChoice>
 
 ## Breakeven When Fixed Costs Step Up {/* #breakeven-when-fixed-costs-step-up */}
@@ -205,6 +222,23 @@ Sun Bear Co. sells a camp chair for \$30, and its variable cost is \$18 a chair.
 
 The contribution margin is \$30 - \$18 = \$12 a chair. On one shift, breakeven would be \$132,000 ÷ \$12 = 11,000 chairs, more than one shift can make, so there is no breakeven point in the one-shift range: at 10,000 chairs, Sun Bear loses \$120,000 - \$132,000 = \$12,000. With two shifts, breakeven is \$156,000 ÷ \$12 = 13,000 chairs, which falls inside the two-shift range, so it is the answer. The expected 14,000 chairs would earn (14,000 × \$12) - \$156,000 = \$12,000.
 
+```drawing
+id: FIG-BAR-00631
+# One shift runs out of chairs before it breaks even
+text: Sun Bear Co.'s operating income as volume rises. On one shift it still loses $12,000 at 10,000 chairs, the most that shift can make. The second shift adds $24,000 of fixed costs, so the loss grows to $36,000, and income reaches zero at 13,000 chairs.
+chart h=520 x=6000..15000 y=-60000..40000:20000 $ xt="6000 6, 8000 8, 10000 10, 13000 13, 15000 15"
+- line dark 6000,-60000 10000,-12000 at=7000,-6000 ;; One shift
+- line green 10000,-36000 15000,24000 at=12600,-35000 ;; Two shifts
+- dot green 13000,0 at=11000,20000 ;; Breakeven: 13,000
+small Operating income, by thousands of chairs
+[phone]
+chart h=560 x=6000..15000 y=-60000..40000:20000 $ xt="6000 6, 8000 8, 10000 10, 13000 13"
+- line dark 6000,-60000 10000,-12000 at=6300,-9000 ;; One shift
+- line green 10000,-36000 15000,24000 at=11700,-45000 ;; Two shifts
+- dot green 13000,0 at=8700,25000 ;; Breakeven: 13,000
+small Operating income, by thousands of chairs
+```
+
 </MultipleChoice>
 
 ## Variance Analysis {/* #variance-analysis */}
@@ -225,5 +259,20 @@ Panda Industries budgets its monthly maintenance cost as \$4,000 plus \$1.50 per
   > The flexible budget applies the cost formula to actual activity: \$4,000 + (\$1.50 × 6,000).
 
 A flexible budget restates the budget for the volume actually achieved, using the budgeted cost behavior. At 6,000 machine hours, maintenance should cost \$4,000 + (\$1.50 × 6,000) = \$13,000. Actual cost of \$12,600 is \$400 less, a favorable flexible budget variance. The static budget of \$11,500 makes Panda look \$1,100 over budget, but that comparison mixes the cost of working 1,000 more hours than planned with how well Panda controlled its spending.
+
+```drawing
+id: FIG-BAR-00632
+# Budget for the hours that were actually used
+text: Bars to compare. Static budget, 5,000 hours: $11,500: $4,000 (fixed) and $7,500 (hours at $1.50). Flexible budget, 6,000 hours: $13,000: $4,000 (fixed) and $9,000 (hours at $1.50). Actual cost: $12,600.
+stack max=13000 Static budget, 5,000 hours: $11,500
+- gray 4000 $4,000 ;; Fixed
+- gray 7500 $7,500 ;; Hours at $1.50
+stack max=13000 Flexible budget, 6,000 hours: __$13,000__
+- gray 4000 $4,000 ;; Fixed
+- green 9000 $9,000 ;; Hours at $1.50
+stack max=13000 Actual cost
+- dark 12600 $12,600
+- (hatch) 400
+```
 
 </MultipleChoice>

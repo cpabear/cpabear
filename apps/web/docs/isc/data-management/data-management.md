@@ -5,7 +5,7 @@ description: "Data extraction, warehouses and lakes, star and snowflake schemas,
 
 # Data Management
 
-<Picture name="dashboard-inspector" />
+<Picture name="data-kitchen" />
 
 Almost every audit procedure and management decision now starts with a data set: a trial balance exported from the ledger, a list of journal entries pulled with a query, or sales figures combined from three regional systems. If the extraction misses records, or the query filters out the wrong ones, every conclusion built on that data inherits the error. That is why the ISC exam asks CPAs to understand how data is extracted, stored, structured, queried, and combined.
 
@@ -81,6 +81,8 @@ ETL is not the only order the three steps can come in. In **ELT (extract, load, 
 
 ELT suits large, varied data and analysts who want to try new transformations without going back to the sources, and it is how a data lake works: store first, structure when the data is used. Its control risk is the mirror image of its flexibility. Raw data, with its duplicates and errors, sits in the target before anyone validates it, so the target needs a clear separation between raw tables and validated ones, restricted access to the raw data, and a rule that reports draw only on the validated tables. Record counts and control totals still apply, now to each transformation run inside the target.
 
+<Picture name="raw-data-lake" />
+
 **Example:** Polar Inc. loads raw ERP and CRM data into its cloud warehouse each night and transforms it there. When the controller asks for a new grouping of revenue, the analysts rerun the transformation on the raw data already loaded instead of extracting a year of data again.
 
 ```drawing
@@ -110,6 +112,37 @@ Each night, Bear Co. loads raw data unchanged into a cloud data warehouse, then 
   > The approach is right, but ELT has no staging step before loading: the raw data goes straight into the warehouse, which is why the separation of raw and validated tables matters.
 
 In ELT, data is extracted, loaded raw into the target, and transformed there, using the target's own processing, and the raw data stays available for new transformations. In ETL, data is transformed in a staging area before loading, and only the transformed data reaches the target. Bear's team loads first and transforms later, so it uses ELT. Because unvalidated raw data now sits in the warehouse, the key control is to keep the raw tables apart from the validated reporting tables, restrict access to the raw data, and require reports to use only the validated tables. Record counts and control totals still belong in each transformation.
+
+```drawing
+id: FIG-ISC-00337
+# Raw and validated tables share one warehouse
+text: Raw data is loaded into the cloud data warehouse, where it sits in raw tables that few people may open. It is cleaned there and put in validated reporting tables. Reports read only the reporting tables.
+svg h=292 w=1560
+<path d="M18 120H202A16 16 0 0 1 218 136V208A16 16 0 0 1 202 224H18A16 16 0 0 1 2 208V136A16 16 0 0 1 18 120Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="110" y="185" text-anchor="middle">Raw data</text>
+<path d="M232 172L392 172" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M379.6 163.5L392 172L379.6 180.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="312" y="150" class="ax" text-anchor="middle">Load</text>
+<path d="M420 4H1290V288H420Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<text x="446" y="48" class="ax">Cloud data warehouse</text>
+<path d="M466 110H714A16 16 0 0 1 730 126V218A16 16 0 0 1 714 234H466A16 16 0 0 1 450 218V126A16 16 0 0 1 466 110Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="590" y="164" text-anchor="middle"><tspan x="590">Raw tables</tspan><tspan x="590" dy="42">Few may open</tspan></text>
+<path d="M742 172L952 172" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M939.6 163.5L952 172L939.6 180.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="847" y="150" class="ax" text-anchor="middle">Clean</text>
+<path d="M976 110H1244A16 16 0 0 1 1260 126V218A16 16 0 0 1 1244 234H976A16 16 0 0 1 960 218V126A16 16 0 0 1 976 110Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1110" y="164" text-anchor="middle"><tspan x="1110">Reporting tables</tspan><tspan x="1110" dy="42">Validated</tspan></text>
+<path d="M1272 172L1392 172" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1379.6 163.5L1392 172L1379.6 180.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1410" y="185" font-weight="500">Reports</text>
+[phone]
+svg h=396 w=760
+<path d="M26 6H254A16 16 0 0 1 270 22V86A16 16 0 0 1 254 102H26A16 16 0 0 1 10 86V22A16 16 0 0 1 26 6Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="140" y="67" text-anchor="middle">Raw data</text>
+<path d="M140 110L140 214" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M148.5 201.6L140 214L131.5 201.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="166" y="166" class="ax">Load</text>
+<path d="M2 190H758V392H2Z" fill="none" stroke="var(--text)" stroke-width="4" style="stroke:var(--road)" />
+<text x="734" y="374" class="ax" text-anchor="end">Cloud data warehouse</text>
+<path d="M41 220H279A16 16 0 0 1 295 236V316A16 16 0 0 1 279 332H41A16 16 0 0 1 25 316V236A16 16 0 0 1 41 220Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="160" y="268" text-anchor="middle"><tspan x="160">Raw tables</tspan><tspan x="160" dy="42">Few may open</tspan></text>
+<path d="M304 276L436 276" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M423.6 267.5L436 276L423.6 284.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="370" y="254" class="ax" text-anchor="middle">Clean</text>
+<path d="M463 220H721A16 16 0 0 1 737 236V316A16 16 0 0 1 721 332H463A16 16 0 0 1 447 316V236A16 16 0 0 1 463 220Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="592" y="268" text-anchor="middle"><tspan x="592">Reporting tables</tspan><tspan x="592" dy="42">Validated</tspan></text>
+<path d="M592 222L592 84" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M583.5 96.4L592 84L600.5 96.4" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="592" y="58" text-anchor="middle" font-weight="500">Reports</text>
+```
 
 </MultipleChoice>
 
@@ -154,6 +187,51 @@ Polar Inc.'s data science team wants to keep several years of raw web server log
 
 The key contrast is when structure is imposed. A warehouse, and the marts built from it, applies structure before data is loaded, which makes the data consistent and reliable for reporting. A lake stores data first and applies structure when someone reads it, which is flexible enough for varied raw data such as logs, documents, and recordings, at the cost of less control. Polar's team wants raw data kept for later exploration without deciding its structure now, so a data lake fits.
 
+```drawing
+id: FIG-ISC-00338
+# A lake waits until someone reads the data
+text: Two lines of three steps. In a data warehouse, sales figures are structured, then loaded, then read. In a data lake, logs, scans, and recordings are loaded, then kept, and then read and structured at the same time.
+svg h=312 w=1640
+<text x="0" y="44" font-weight="500">Data warehouse</text>
+<text x="0" y="88" class="ax">Sales figures, ready for reports</text>
+<path d="M760 32L1480 32" fill="none" stroke="var(--road)" stroke-width="4" />
+<circle cx="760" cy="32" r="15" fill="var(--green)" stroke="var(--green)" stroke-width="4" />
+<text x="760" y="94" text-anchor="middle" font-weight="500" fill="var(--green-text)">Structure it</text>
+<circle cx="1120" cy="32" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="1120" y="94" text-anchor="middle">Load it</text>
+<circle cx="1480" cy="32" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="1480" y="94" text-anchor="middle">Read it</text>
+<text x="0" y="214" font-weight="500">Data lake</text>
+<text x="0" y="258" class="ax">Logs, scans, and recordings</text>
+<path d="M760 202L1480 202" fill="none" stroke="var(--road)" stroke-width="4" />
+<circle cx="760" cy="202" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="760" y="264" text-anchor="middle">Load it</text>
+<circle cx="1120" cy="202" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="1120" y="264" text-anchor="middle">Keep it</text>
+<circle cx="1480" cy="202" r="15" fill="var(--green)" stroke="var(--green)" stroke-width="4" />
+<text x="1480" y="264" text-anchor="middle" font-weight="500" fill="var(--green-text)"><tspan x="1480">Read it, and</tspan><tspan x="1480" dy="44">structure it</tspan></text>
+[phone]
+svg h=470 w=760
+<text x="0" y="36" font-weight="500">Data warehouse</text>
+<text x="0" y="78" class="ax">Sales figures, ready for reports</text>
+<path d="M120 120L630 120" fill="none" stroke="var(--road)" stroke-width="4" />
+<circle cx="120" cy="120" r="15" fill="var(--green)" stroke="var(--green)" stroke-width="4" />
+<text x="120" y="182" text-anchor="middle" font-weight="500" fill="var(--green-text)">Structure it</text>
+<circle cx="375" cy="120" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="375" y="182" text-anchor="middle">Load it</text>
+<circle cx="630" cy="120" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="630" y="182" text-anchor="middle">Read it</text>
+<text x="0" y="272" font-weight="500">Data lake</text>
+<text x="0" y="314" class="ax">Logs, scans, and recordings</text>
+<path d="M120 356L630 356" fill="none" stroke="var(--road)" stroke-width="4" />
+<circle cx="120" cy="356" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="120" y="418" text-anchor="middle">Load it</text>
+<circle cx="375" cy="356" r="15" fill="var(--page)" stroke="var(--road)" stroke-width="4" />
+<text x="375" y="418" text-anchor="middle">Keep it</text>
+<circle cx="630" cy="356" r="15" fill="var(--green)" stroke="var(--green)" stroke-width="4" />
+<text x="630" y="418" text-anchor="middle" font-weight="500" fill="var(--green-text)"><tspan x="630">Read it, and</tspan><tspan x="630" dy="44">structure it</tspan></text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00119">
@@ -175,7 +253,7 @@ Organizations choose storage by what they need to do with the data. A warehouse 
 
 ### Operational Databases and Data Warehouses {/* #operational-databases-and-data-warehouses */}
 
-<Picture name="typing" />
+<Picture name="orders-and-archive-halls" />
 
 The storage types above hold data for analysis. The data starts in **operational databases**, the databases behind the ERP, CRM, and other systems that run the business. They are built for **online transaction processing (OLTP)**: many users entering and updating small transactions at the same time, such as one sales order or one payment, quickly and reliably. Their tables are normalized so that each fact is updated in one place. A data warehouse is built for **online analytical processing (OLAP)**: fewer users running large queries that read and summarize millions of rows, often across years.
 
@@ -223,7 +301,7 @@ Operational databases are built for online transaction processing: many users ma
 
 ## Database Schemas {/* #database-schemas */}
 
-<Picture name="budget-blueprint-desk" />
+<Picture name="star-schema-model" />
 
 A **database schema** is the logical design of a database: which tables exist and how they relate. Data warehouses commonly use one of two designs, both built around a **fact table** that holds the measurements (sales amounts, quantities) and **dimension tables** that describe them (date, product, customer, store).
 
@@ -275,6 +353,45 @@ Polar Inc.'s data warehouse has a sales fact table joined directly to four dimen
 
 Both designs are built around a fact table of measurements and dimension tables that describe them. A star schema keeps each dimension in one denormalized table joined directly to the fact table, so queries need fewer joins and run faster, at the cost of some repeated data. A snowflake schema normalizes the dimensions into sub-tables, such as a separate category table, which reduces redundancy and storage but adds joins. Polar's product dimension repeats the category on every row, so the warehouse uses a star schema. The repetition is acceptable because a controlled ETL process loads the table and users do not edit it.
 
+```drawing
+id: FIG-ISC-00339
+# The category sits on the product row
+text: A star schema. Sales facts is in the middle, and the date, customer, store, and product tables around it are each joined to it directly. The product table holds the category too.
+svg h=376 w=1560
+<path d="M600 188L150 54" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M600 188L1050 54" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M600 188L150 322" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M600 188L1050 322" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M21 2H279A16 16 0 0 1 295 18V90A16 16 0 0 1 279 106H21A16 16 0 0 1 5 90V18A16 16 0 0 1 21 2Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="150" y="67" text-anchor="middle">Date</text>
+<path d="M921 2H1179A16 16 0 0 1 1195 18V90A16 16 0 0 1 1179 106H921A16 16 0 0 1 905 90V18A16 16 0 0 1 921 2Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="1050" y="67" text-anchor="middle">Customer</text>
+<path d="M21 270H279A16 16 0 0 1 295 286V358A16 16 0 0 1 279 374H21A16 16 0 0 1 5 358V286A16 16 0 0 1 21 270Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="150" y="335" text-anchor="middle">Store</text>
+<path d="M921 270H1179A16 16 0 0 1 1195 286V358A16 16 0 0 1 1179 374H921A16 16 0 0 1 905 358V286A16 16 0 0 1 921 270Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1050" y="314" text-anchor="middle" font-weight="500"><tspan x="1050">Product, with</tspan><tspan x="1050" dy="42">its category</tspan></text>
+<path d="M455 136H745V240H455Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="600" y="201" text-anchor="middle" font-weight="500">Sales facts</text>
+<text x="1230" y="174" class="ax">Every table is one</text>
+<text x="1230" y="218" class="ax">join from the sales</text>
+[phone]
+svg h=410 w=760
+<path d="M380 204L140 54" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M380 204L620 54" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M380 204L140 354" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M380 204L620 354" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M21 2H259A16 16 0 0 1 275 18V90A16 16 0 0 1 259 106H21A16 16 0 0 1 5 90V18A16 16 0 0 1 21 2Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="140" y="67" text-anchor="middle">Date</text>
+<path d="M501 2H739A16 16 0 0 1 755 18V90A16 16 0 0 1 739 106H501A16 16 0 0 1 485 90V18A16 16 0 0 1 501 2Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="620" y="67" text-anchor="middle">Customer</text>
+<path d="M21 302H259A16 16 0 0 1 275 318V390A16 16 0 0 1 259 406H21A16 16 0 0 1 5 390V318A16 16 0 0 1 21 302Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="140" y="367" text-anchor="middle">Store</text>
+<path d="M501 302H739A16 16 0 0 1 755 318V390A16 16 0 0 1 739 406H501A16 16 0 0 1 485 390V318A16 16 0 0 1 501 302Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="620" y="346" text-anchor="middle" font-weight="500"><tspan x="620">Product, with</tspan><tspan x="620" dy="42">its category</tspan></text>
+<path d="M245 152H515V256H245Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="217" text-anchor="middle" font-weight="500">Sales facts</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00122">
@@ -298,7 +415,7 @@ A star schema puts measurements in a fact table and descriptions in dimension ta
 
 Every fact table has a **grain**: the level of detail that one row represents. Polar Inc.'s sales fact table above has one row per sales line, the finest detail the sales system records. A fact table could instead hold one row per store per day, with each store's daily totals. The grain decides which questions the table can answer. A table can always be summed up to a coarser level (sales lines add up to daily store totals, and daily totals to monthly ones), but it can never be broken down below its grain. A row of daily store totals cannot say which customers bought or which products, because those details were summed away before loading, and the row has no customer or product key to join to a dimension.
 
-<Picture name="search" />
+<Picture name="coarse-and-fine-sieve" />
 
 So when a data set comes from a warehouse, check its grain against the question. An analysis of sales by customer needs a fact table whose grain includes the customer. A fact table at too coarse a grain cannot answer the question at all, while one at a finer grain than needed is simply summed with `GROUP BY`.
 
@@ -424,6 +541,19 @@ Grizzly Inc. must keep journal entry detail for seven years but purges it from i
 
 A backup is a copy of current data for restoring systems after a loss, kept on a short rotation; an archive keeps the records themselves in long-term storage for their retention period, indexed for retrieval and protected from change. Grizzly purged the Year 2 detail from its database at the end of Year 4, and the last backup that held it was overwritten 90 days later, so the detail no longer exists, though the seven-year requirement runs to the end of Year 9. Grizzly needed an archive: before purging, move the detail to long-term storage, keep it for seven years, and test that it can be retrieved.
 
+```drawing
+id: FIG-ISC-00340
+# The request comes after the last copy is gone
+text: A timeline. End of Year 2. End of Year 4: Purged from the ledger. In Year 6: Auditor asks. End of Year 9: Seven years up. A period: In the ledger or a backup. A period: Gone, and still required.
+timeline 2..9
+- 2 w=300 End of Year 2
+- 4 w=330 End of Year 4 ;; Purged from the ledger
+- 5.5 w=300 In Year 6 ;; Auditor asks
+- 9 w=300 End of Year 9 ;; Seven years up
+- span green 2..4.25 In the ledger or a backup
+- span gray 4.25..9 __=yellow Gone__, and still required
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00127">
@@ -440,6 +570,17 @@ Under Polar Inc.'s retention schedule, a monthly job destroys contracts seven ye
   > A hold suspends destruction only while it lasts. It does not start a new retention period.
 
 A retention schedule sets when each class of data is destroyed, but a legal hold overrides it for the data it covers. Once litigation is pending or reasonably anticipated, the company must preserve the relevant records, so the general counsel's hold suspends the scheduled deletion of the customer's contract, and the monthly deletion job must skip it, until the hold is released. Deleting the contract on schedule could bring sanctions for destroying evidence. The hold does not start a new retention period: once it is released, the normal schedule applies again, and the contract, by then past its destruction date, can be destroyed.
+
+```drawing
+id: FIG-ISC-00341
+# The hold outlasts the destruction date
+text: A timeline. March: Legal hold. April: Scheduled destruction. Hold released: Now it can go. A period: Kept as long as the hold lasts.
+timeline 0..4.4
+- 0 w=260 March ;; Legal hold
+- 1 w=330 April ;; Scheduled destruction
+- 4 w=330 Hold released ;; Now it can go
+- span green 0..4 __Kept as long as the hold lasts__
+```
 
 </MultipleChoice>
 
@@ -474,9 +615,9 @@ The blueprint asks whether a database applies three integrity rules, enforced by
 
 **Structured Query Language (SQL)** is the standard language for working with relational databases, and the usual way data is extracted from them. A query names the columns to return (`SELECT`), the tables to read (`FROM`, with `JOIN` to combine tables), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`, with aggregate functions such as `SUM` and `COUNT`), and how to sort the result (`ORDER BY`). String functions such as `UPPER` and `TRIM` clean text so values can be compared.
 
-<Picture name="audit" />
+<Picture name="wrong-net-for-fish" />
 
-The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own, [SQL Queries](./sql-queries.md) and [SQL Joins and Query Review](./sql-joins-and-query-review.md), which work through a sample database with the results of every query.
+The blueprint asks you to examine a standard query and decide whether the data it retrieves is **relevant and complete**. That task has enough traps (inner joins that silently drop unmatched rows, `WHERE` conditions that skip missing values, date ranges that lose the last day of the period) that it has two chapters of its own. [SQL Queries](./sql-queries.md) starts from the beginning, for readers who have never seen a query, and [SQL Joins and Query Review](./sql-joins-and-query-review.md) goes on to queries that read more than one table. Both work through a sample database, with queries you can run.
 
 <MultipleChoice id="MCQ-ISC-00129">
 
@@ -492,6 +633,35 @@ Kodiak Corp.'s Payments table has one row per payment, with VendorID, PaymentDat
   > `ORDER BY` sorts the result. Sorting by total would put the largest vendors first but would still list every vendor.
 
 A query names the columns to return (`SELECT`), the tables to read (`FROM`), the rows to keep (`WHERE`), how to group and total them (`GROUP BY` and `HAVING`), and how to sort the result (`ORDER BY`). Here `WHERE` keeps the Year 2 payments, `GROUP BY VendorID` forms one group per vendor, and `HAVING SUM(Amount) > 100000` keeps the groups whose total exceeds \$100,000. The rule of thumb: `WHERE` filters rows, and `HAVING` filters totals.
+
+```drawing
+id: FIG-ISC-00342
+# The total exists only after the rows are grouped
+text: Four steps. WHERE keeps the Year 2 payments out of all payments. GROUP BY makes a total for each vendor. HAVING keeps the totals over $100,000.
+svg h=132 w=1600
+<path d="M21 14H239A16 16 0 0 1 255 30V110A16 16 0 0 1 239 126H21A16 16 0 0 1 5 110V30A16 16 0 0 1 21 14Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="130" y="83" text-anchor="middle">All payments</text>
+<path d="M467 14H685A16 16 0 0 1 701 30V110A16 16 0 0 1 685 126H467A16 16 0 0 1 451 110V30A16 16 0 0 1 467 14Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="576" y="62" text-anchor="middle"><tspan x="576">Year 2</tspan><tspan x="576" dy="42">payments</tspan></text>
+<path d="M267 70L437 70" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M424.6 61.5L437 70L424.6 78.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="353" y="46" text-anchor="middle">`WHERE`</text>
+<path d="M913 14H1131A16 16 0 0 1 1147 30V110A16 16 0 0 1 1131 126H913A16 16 0 0 1 897 110V30A16 16 0 0 1 913 14Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="1022" y="62" text-anchor="middle"><tspan x="1022">A total for</tspan><tspan x="1022" dy="42">each vendor</tspan></text>
+<path d="M713 70L883 70" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M870.6 61.5L883 70L870.6 78.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="799" y="46" text-anchor="middle">`GROUP BY`</text>
+<path d="M1359 14H1577A16 16 0 0 1 1593 30V110A16 16 0 0 1 1577 126H1359A16 16 0 0 1 1343 110V30A16 16 0 0 1 1359 14Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1468" y="62" text-anchor="middle" font-weight="500"><tspan x="1468">Totals over</tspan><tspan x="1468" dy="42">$100,000</tspan></text>
+<path d="M1159 70L1329 70" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1316.6 61.5L1329 70L1316.6 78.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="1245" y="46" text-anchor="middle" font-weight="500">`HAVING`</text>
+[phone]
+svg h=642 w=760
+<path d="M21 2H339A16 16 0 0 1 355 18V86A16 16 0 0 1 339 102H21A16 16 0 0 1 5 86V18A16 16 0 0 1 21 2Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="180" y="65" text-anchor="middle">All payments</text>
+<path d="M21 180H339A16 16 0 0 1 355 196V264A16 16 0 0 1 339 280H21A16 16 0 0 1 5 264V196A16 16 0 0 1 21 180Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="180" y="243" text-anchor="middle">Year 2 payments</text>
+<path d="M180 110L180 170" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M188.5 157.6L180 170L171.5 157.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="214" y="154">`WHERE`</text>
+<path d="M21 358H339A16 16 0 0 1 355 374V442A16 16 0 0 1 339 458H21A16 16 0 0 1 5 442V374A16 16 0 0 1 21 358Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="180" y="400" text-anchor="middle"><tspan x="180">A total for</tspan><tspan x="180" dy="42">each vendor</tspan></text>
+<path d="M180 288L180 348" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M188.5 335.6L180 348L171.5 335.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="214" y="332">`GROUP BY`</text>
+<path d="M21 536H339A16 16 0 0 1 355 552V620A16 16 0 0 1 339 636H21A16 16 0 0 1 5 620V552A16 16 0 0 1 21 536Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="180" y="578" text-anchor="middle" font-weight="500"><tspan x="180">Totals over</tspan><tspan x="180" dy="42">$100,000</tspan></text>
+<path d="M180 466L180 526" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M188.5 513.6L180 526L171.5 513.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="214" y="510" font-weight="500">`HAVING`</text>
+```
 
 </MultipleChoice>
 
@@ -509,6 +679,21 @@ Bear Co.'s Customers table has a Region field, which is NULL for 40 customers wh
   > Comparing NULL with 'East' gives unknown, not true, so `WHERE` discards the 40 rows. Adding `OR Region IS NULL` would bring them back.
 
 NULL marks a missing or unknown value. Any comparison with NULL, including `<>`, is neither true nor false but unknown, and `WHERE` keeps only the rows whose condition is true, so the 40 customers drop out of a list meant to cover everyone outside the East. The result looks complete and is not. This is one of the traps the blueprint's relevance and completeness task targets: whenever a filtered field can be empty, ask what the query does with the empty rows, and test for them with `IS NULL`.
+
+```drawing
+id: FIG-ISC-00343
+# Unknown is not the same as true
+text: A table. West, Region <> 'East': True; In the list?: Yes. East, Region <> 'East': False; In the list?: No. NULL, 40 customers, Region <> 'East': Unknown; In the list?: No.
+table Region | `Region <> 'East'` | In the list?
+- West | True | Yes
+- East | False | No
+- `NULL`, 40 customers | __Unknown__ | __No__
+[phone]
+table Region | Not East? | Listed?
+- West | True | Yes
+- East | False | No
+- `NULL` | __Unknown__ | __No__
+```
 
 </MultipleChoice>
 
@@ -576,6 +761,19 @@ After closing Year 2, Panda Industries combines online store orders, which inclu
 
 Integrating data means resolving differences in format, duplicates, quality, timing, and meaning, and then reconciling the result to the sources. The combined total exceeds the ledger by \$240,000, and 6% sales tax on \$4,000,000 of online revenue is \$240,000, so the store's order totals add up to \$4,240,000. The same idea, a sale's amount, means different things in the two systems: the store records what the customer paid, while the ledger records revenue net of tax. The analyst should use the store's net sales amount, or remove the tax, and confirm that the combined total agrees with the ledger's \$5,000,000.
 
+```drawing
+id: FIG-ISC-00344
+# The extra $240,000 is sales tax
+text: Bars to compare. Ledger revenue: $5,000,000: $4,000,000 (online) and $1,000,000 (wholesale). Combined data: $5,240,000: $4,000,000 (online), $1,000,000 (wholesale) and $240,000 (6% tax).
+stack max=5240000 Ledger revenue: $5,000,000
+- dark 4000000 $4,000,000 ;; Online
+- gray 1000000 $1,000,000 ;; Wholesale
+stack max=5240000 Combined data: $5,240,000
+- dark 4000000 $4,000,000 ;; Online
+- gray 1000000 $1,000,000 ;; Wholesale
+- green 240000 $240,000 ;; 6% tax
+```
+
 </MultipleChoice>
 
 ### Data Quality Dimensions {/* #data-quality-dimensions */}
@@ -609,6 +807,16 @@ Bear Co.'s ERP system checks every customer credit limit as it is entered: the l
   > \$80,000 is a whole-dollar amount within the allowed range, so it is valid. That is why the system's check accepted it.
 
 Validity asks whether a value fits its required format, type, and range; accuracy asks whether it matches the real world. \$80,000 is a whole-dollar amount from \$1,000 to \$100,000, so it is valid and the input check accepts it, but it does not match the \$8,000 the credit manager approved, so it is inaccurate. Input validation cannot catch an error like this. Accuracy needs a comparison with the source, such as a review of new and changed credit limits against the approved credit applications by someone other than the clerk.
+
+```drawing
+id: FIG-ISC-00345
+# Both amounts pass the check, and only one is right
+text: A timeline. $8,000: Approved. $80,000: Keyed. A period: Accepted as valid: $1,000 to $100,000.
+timeline 0..100000
+- 8000 w=300 $8,000 ;; Approved
+- 80000 w=300 __=yellow $80,000__ ;; Keyed
+- span green 1000..100000 Accepted as valid: $1,000 to $100,000
+```
 
 </MultipleChoice>
 
@@ -744,6 +952,37 @@ In Polar Inc.'s snowflake schema, each row of the sales fact table holds an amou
 
 A snowflake schema normalizes dimensions into sub-tables, so the category name is not on the product row; it sits in a category table reached through category_id. To total sales by category name, the query joins the fact table to the product table on product_id and the product table to the category table on category_id, two joins, then groups by category name and sums the amount. A star schema would need only one join, which is why star schemas query faster and snowflake schemas store less redundant data. The other dimensions are not needed for this question.
 
+```drawing
+id: FIG-ISC-00346
+# Two steps from a sale to its category name
+text: Sales facts is joined to the product table on product_id, which is join 1, and the product table to the category table on category_id, which is join 2. The date, customer, and store tables are not needed.
+svg h=280 w=1428
+<path d="M20 16H260A16 16 0 0 1 276 32V112A16 16 0 0 1 260 128H20A16 16 0 0 1 4 112V32A16 16 0 0 1 20 16Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="140" y="85" text-anchor="middle">Sales facts</text>
+<path d="M284 72L566 72" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="425" y="48" text-anchor="middle">`product_id`</text>
+<text x="425" y="112" text-anchor="middle" font-weight="500" fill="var(--green-text)">Join 1</text>
+<path d="M586 16H834A16 16 0 0 1 850 32V112A16 16 0 0 1 834 128H586A16 16 0 0 1 570 112V32A16 16 0 0 1 586 16Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="710" y="85" text-anchor="middle">Product</text>
+<path d="M858 72L1140 72" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="999" y="48" text-anchor="middle">`category_id`</text>
+<text x="999" y="112" text-anchor="middle" font-weight="500" fill="var(--green-text)">Join 2</text>
+<path d="M1160 16H1408A16 16 0 0 1 1424 32V112A16 16 0 0 1 1408 128H1160A16 16 0 0 1 1144 112V32A16 16 0 0 1 1160 16Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="1284" y="85" text-anchor="middle" font-weight="500">Category name</text>
+<path d="M20 196H260A16 16 0 0 1 276 212V260A16 16 0 0 1 260 276H20A16 16 0 0 1 4 260V212A16 16 0 0 1 20 196Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><text x="140" y="249" class="ax" text-anchor="middle">Date</text>
+<path d="M320 196H560A16 16 0 0 1 576 212V260A16 16 0 0 1 560 276H320A16 16 0 0 1 304 260V212A16 16 0 0 1 320 196Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><text x="440" y="249" class="ax" text-anchor="middle">Customer</text>
+<path d="M620 196H860A16 16 0 0 1 876 212V260A16 16 0 0 1 860 276H620A16 16 0 0 1 604 260V212A16 16 0 0 1 620 196Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><text x="740" y="249" class="ax" text-anchor="middle">Store</text>
+<text x="1030" y="249" class="ax">Not needed</text>
+[phone]
+svg h=540 w=760
+<path d="M26 6H294A16 16 0 0 1 310 22V90A16 16 0 0 1 294 106H26A16 16 0 0 1 10 90V22A16 16 0 0 1 26 6Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="160" y="69" text-anchor="middle">Sales facts</text>
+<path d="M160 110L160 216" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="190" y="176">Join 1 on `product_id`</text>
+<path d="M26 220H294A16 16 0 0 1 310 236V304A16 16 0 0 1 294 320H26A16 16 0 0 1 10 304V236A16 16 0 0 1 26 220Z" fill="none" stroke="var(--text)" stroke-width="4" /><text x="160" y="283" text-anchor="middle">Product</text>
+<path d="M160 324L160 430" fill="none" stroke="var(--green)" stroke-width="5" />
+<text x="190" y="390">Join 2 on `category_id`</text>
+<path d="M26 434H294A16 16 0 0 1 310 450V518A16 16 0 0 1 294 534H26A16 16 0 0 1 10 518V450A16 16 0 0 1 26 434Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" /><text x="160" y="497" text-anchor="middle" font-weight="500">Category name</text>
+<text x="400" y="40" class="ax">Not needed: date,</text>
+<text x="400" y="84" class="ax">customer, store</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00139">
@@ -795,6 +1034,22 @@ Bear Co.'s analyst is matching vendor names from a newly acquired subsidiary's s
 
 String functions clean text so that values can be compared. `TRIM` removes leading and trailing spaces, and `UPPER` converts letters to capitals, so comparing `UPPER(TRIM(SubName))` with `UPPER(TRIM(BearName))` matches `' POLAR INC.'` with `'Polar Inc.'`. This is one step in resolving duplicate records when integrating data from different sources, here the same vendor held in two systems under different spellings. Names that differ in other ways, such as "Inc." and "Incorporated," still need a mapping table or a review, and the combined vendor list should then be reconciled to both sources.
 
+```drawing
+id: FIG-ISC-00347
+# Two functions make the two names match
+text: A table. As stored, Subsidiary: ' POLAR INC.'; Bear: 'Polar Inc.'. After TRIM, Subsidiary: 'POLAR INC.'; Bear: 'Polar Inc.'. After UPPER, Subsidiary: 'POLAR INC.'; Bear: 'POLAR INC.'.
+table | Subsidiary | Bear
+- As stored | `' POLAR INC.'` | `'Polar Inc.'`
+- After `TRIM` | `'POLAR INC.'` | `'Polar Inc.'`
+- After `UPPER` | __`'POLAR INC.'`__ | __`'POLAR INC.'`__
+[phone]
+table Name | Reads
+- Subsidiary, stored | `' POLAR INC.'`
+- Subsidiary, cleaned | __`'POLAR INC.'`__
+- Bear, stored | `'Polar Inc.'`
+- Bear, cleaned | __`'POLAR INC.'`__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00142">
@@ -811,6 +1066,18 @@ Each day, Grizzly Inc. matches orders extracted from its CRM system at 6 p.m. to
   > The CRM extract stops at 6 p.m. but the ERP extract runs to midnight, so evening orders that ship that night reach the data set only as shipments. A common cutoff removes the gap.
 
 Sources updated or extracted at different times do not agree at a given moment. Grizzly's CRM extract stops at 6 p.m., but the ERP extract runs to midnight, so orders entered and shipped in the evening reach the data set as shipments without orders. The fix is a common cutoff: extract both sources as of the same time, or filter both to the same cutoff timestamp, and confirm the parameters each extract used. Dates in different formats, duplicate customer records, and different definitions of a term are other integration challenges, but none explains a gap that appears only between 6 p.m. and midnight.
+
+```drawing
+id: FIG-ISC-00348
+# Six hours of shipments have no orders beside them
+text: A timeline. 6 p.m.: CRM extract. No orders here. Midnight: ERP extract. A period: Orders. A period: Shipments.
+timeline 12..24
+- 18 w=300 6 p.m. ;; CRM extract
+- 21 ^ __No orders here__
+- 24 w=300 Midnight ;; ERP extract
+- span green 12..18 Orders
+- span row=2 gray 12..24 Shipments
+```
 
 </MultipleChoice>
 

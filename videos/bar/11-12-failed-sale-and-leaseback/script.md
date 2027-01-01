@@ -150,4 +150,4 @@ Here's the full sale-and-leaseback map. [r1] A sale-leaseback fails if the lease
 
 ## Where to go next (outro)
 
-Check control first, then compare sale price to fair value, and every sale-and-leaseback question on BAR solves cleanly in seconds. [links] The full Leases chapter is free on cpabear.com, with practice questions on failed sales and off-market pricing. [next] Next, we move into Unit 12 on public company reporting and employee benefit plans, starting with segment notes, MD&A, and Inline XBRL. [date] See you there.
+[links] Check control first, then compare sale price to fair value, and every sale-and-leaseback question on BAR solves cleanly in seconds. [next] Next, we move into Unit 12 on public company reporting and employee benefit plans, starting with segment notes, MD&A, and Inline XBRL.

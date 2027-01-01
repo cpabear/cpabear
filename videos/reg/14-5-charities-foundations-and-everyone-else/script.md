@@ -349,4 +349,4 @@ Here's the summary. [r1] Private foundations owe [r1b] 1.39% tax, [r1c] 5% payou
 
 ## Where to go next (outro)
 
-Separate the group's exemption from the donor's deduction, and check what each type may not do. [links] The full Tax-Exempt Organizations chapter is free on cpabear.com, with practice questions and a simulation. [next] In our final REG video, we cover multistate tax: combined reporting, property gains, state adjustments, and pass-through entity taxes. [date] See you there.
+[links] Separate the group's exemption from the donor's deduction, and check what each type may not do. [next] In our final REG video, we cover multistate tax: combined reporting, property gains, state adjustments, and pass-through entity taxes. [date] Talk to you soon.

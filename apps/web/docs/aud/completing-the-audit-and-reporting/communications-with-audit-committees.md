@@ -232,6 +232,20 @@ The auditor of Bear Co., an issuer, differed with management over four significa
 
 For an issuer, the auditor communicates disagreements with management about significant matters, whether or not they were satisfactorily resolved. PCAOB auditing standards leave out differences of opinion that were based on incomplete facts or preliminary information and that were resolved when the auditor obtained more facts before the report was issued. The auditor and management differed about the date of the sale only because the auditor had not yet seen the contract. In the other three, each side knew the facts and still held its own view.
 
+```drawing
+id: FIG-AUD-01259
+# Only one of the four came from a missing fact
+text: The auditor lacked a fact: The date of the sale: the contract settled it. Both sides knew the facts: The wording of a note; The size of an allowance; The scope of the counts. The last three are disagreements, whether or not they were settled.
+buckets
+- The auditor lacked a fact
+  - __The date of the sale__: // the contract settled it
+- Both sides knew the facts
+  - The wording of a note
+  - The size of an allowance
+  - The scope of the counts
+small The last three are disagreements, whether or not they were settled.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02015">
@@ -248,6 +262,24 @@ A loan coming due raised substantial doubt about whether Polar Inc., an issuer, 
   > The conclusion is the auditor's own. The committee is told about it and the reasons for it, and is not asked to approve it.
 
 When there is a question about going concern, PCAOB auditing standards have the auditor of an issuer tell the audit committee which conditions and events led it to believe that there was substantial doubt. What comes next depends on the outcome. If management's plans alleviate the doubt, the auditor communicates the basis for that conclusion, including the elements of the plans that are most significant. If the doubt remains, it communicates the effects on the financial statements, the adequacy of the disclosures, and the effects on the auditor's report. Polar's plan alleviated the doubt, so the auditor communicates the loan coming due and why the refinancing resolves it.
+
+```drawing
+id: FIG-AUD-01260
+# The committee hears about the doubt either way
+text: The loan raises substantial doubt: The plan alleviates it: What raised it, and why it is resolved; It remains: What raised it, and the effects on the notes and the report.
+tree
+- The loan raises substantial doubt
+  - The plan alleviates it ;; __What raised it, and // why it is resolved__
+  - It remains ;; What raised it, and the effects // on the notes and the report
+[phone]
+buckets
+- If the plan alleviates it
+  - What raised the doubt
+  - __Why it is resolved__
+- If it remains
+  - What raised the doubt
+  - The effects on the notes // and the report
+```
 
 </MultipleChoice>
 
@@ -320,6 +352,17 @@ Grizzly Industries, an issuer, earns about \$20 million a year before tax. Which
 
 A critical accounting estimate is one where the matter is highly uncertain, so that it takes a great deal of judgment or is likely to change, and where the effect on the company's financial condition or operating performance is material. Both parts have to be present. The cleanup could cost anywhere from a quarter of Grizzly's annual pretax income to one and a half times that income. For such an estimate, the auditor of an issuer communicates how management developed it, which significant assumptions are highly subjective, any significant changes in the process or the assumptions, and the basis for its own conclusion that the estimate is reasonable.
 
+```drawing
+id: FIG-AUD-01261
+# The cleanup could cost more than the company earns in a year
+text: Bars to compare. Pretax income in a year: $20 million. Cleanup of the site: $5 million to $30 million: $5 million (at least) and $25 million (nobody knows yet).
+stack max=30 Pretax income in a year
+- gray 20 $20 million
+stack max=30 Cleanup of the site: $5 million to $30 million
+- green 5 $5 million ;; At least
+- (hatch) 25 $25 million ;; Nobody knows yet
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02017">
@@ -344,6 +387,16 @@ What total effect on pretax income, if any, points to possible management bias t
   > This is the total that Panda recorded. The possible bias lies in the differences between the recorded amounts and those best supported by the evidence.
 
 Estimates that are each reasonable may still lean in one direction as a group. PCAOB auditing standards have the auditor of an issuer communicate its evaluation of differences between the estimates best supported by the audit evidence and those in the financial statements, when the differences are individually reasonable but indicate possible management bias. Panda recorded less than the best-supported amount three times: \$260,000 - \$220,000 = \$40,000, \$155,000 - \$130,000 = \$25,000, and \$380,000 - \$300,000 = \$80,000. Lower liabilities and a lower allowance mean lower expenses, so pretax income is higher by \$40,000 + \$25,000 + \$80,000 = \$145,000.
+
+```drawing
+id: FIG-AUD-01262
+# Each gap is small, but all three raise income
+text: A bar. Pretax income is higher by $145,000: $80,000 (lawsuit), $40,000 (sales returns) and $25,000 (credit losses).
+stack max=145000 Pretax income is higher by $145,000
+- green 80000 $80,000 ;; Lawsuit
+- gray 40000 $40,000 ;; Sales returns
+- dark 25000 $25,000 ;; Credit losses
+```
 
 </MultipleChoice>
 
@@ -426,6 +479,22 @@ Two other accounting firms will audit the subsidiaries of Bear Co., an issuer, i
   > The auditor does not settle its responsibility for other auditors' work by a statement to the committee. What it has to explain is why it can lead the audit.
 
 As part of the overall audit strategy, PCAOB auditing standards have the auditor of an issuer tell the audit committee the names, locations, and planned responsibilities of other independent accounting firms, and of other persons not employed by the auditor, that will perform audit procedures. If other auditors will perform significant parts of the audit, it also communicates the basis for its determination that it can serve as lead auditor. The report carries one firm's name, so the committee should know how much of the work that firm does itself and why that is enough for it to lead.
+
+```drawing
+id: FIG-AUD-01263
+# One report, signed by one firm, with work from three
+text: The audit of Bear Co.: Lead auditor: Why its part is enough to lead; Firm in Japan: Name, place, and planned work; Firm in Chile: Name, place, and planned work.
+tree
+- The audit of Bear Co.
+  - Lead auditor ;; __Why its part // is enough to lead__
+  - Firm in Japan ;; Name, place, // and planned work
+  - Firm in Chile ;; Name, place, // and planned work
+[phone]
+list
+- Lead auditor ;; __Why its part is enough to lead__
+- Firm in Japan ;; Name, place, and planned work
+- Firm in Chile ;; Name, place, and planned work
+```
 
 </MultipleChoice>
 
@@ -590,6 +659,16 @@ Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc.
 
 For issuers, PCAOB independence rules apply before the firm accepts an initial engagement and at least annually after that. Each time, the firm describes in writing all relationships between the firm or its affiliates and the company or persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses the potential effects of those relationships with the audit committee, and documents the discussion. In the annual communication, the firm also affirms in writing that it is independent. GAAS has no comparable written requirement for nonissuers.
 
+```drawing
+id: FIG-AUD-01264
+# The first letter comes before the first audit
+text: A timeline. First letter: Describe and discuss. Engagement accepted. Every year after: Describe, discuss, and affirm.
+timeline 0..2 pad=170
+- 0 w=440 First letter ;; __Describe and discuss__
+- 1 w=440 Engagement accepted
+- 2 w=440 Every year after ;; Describe, discuss, and affirm
+```
+
 </MultipleChoice>
 
 ### A Relationship That Two Letters Left Out {/* #a-relationship-that-two-letters-left-out */}
@@ -623,6 +702,16 @@ Honeycomb & Hollow LLP is deciding which of its relationships to describe in its
 
 PCAOB independence rules require the auditor of an issuer to describe in writing to the audit committee all relationships between the firm or its affiliates and the company, or persons in financial reporting oversight roles there, that may reasonably be thought to bear on independence. The firm does this before accepting an initial engagement and at least annually afterward, discusses the potential effects with the committee, and documents the discussion. In the annual communication, it also affirms in writing that it is independent. The test is wide on purpose: the committee, not the firm or management, should be able to judge how a relationship looks.
 
+```drawing
+id: FIG-AUD-01265
+# The letter covers more than the real problems
+text: Questions in order. Does it impair independence? If yes: The firm could not affirm. Could it reasonably seem to matter? If no: Left out. At the end: Described in the letter.
+fork
+- Does it impair independence? | Yes > The firm could not affirm
+- Could it reasonably seem to matter? | No > Left out
+- (end) Described in the letter
+```
+
 </MultipleChoice>
 
 ### What the Committee Weighs Before It Approves a Service {/* #what-the-committee-weighs-before-it-approves-a-service */}
@@ -652,6 +741,23 @@ The auditor of Polar Inc., an issuer, proposes a tax service and a nonaudit serv
   > Neither rule asks for management's approval, and it is no substitute for the audit committee's approval of either service.
 
 An issuer's audit committee approves the auditor's services in advance, and for two kinds of permitted services PCAOB independence rules say what the committee must receive first. For tax services, the firm describes in writing the scope, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction. For nonaudit services related to internal control over financial reporting, only the scope has to be described in writing. For both, the firm then discusses with the committee the potential effects on its independence and documents the discussion.
+
+```drawing
+id: FIG-AUD-01266
+# Tax services need more in writing
+text: A table. Scope, Tax service: Yes; Control service: Yes. Fee structure, Tax service: Yes; Control service: No. Side agreements, Tax service: Yes; Control service: No. Fees for promotion, Tax service: Yes; Control service: No.
+table In writing | Tax service | Control service
+- Scope | Yes | Yes
+- Fee structure | __Yes__ | No
+- Side agreements | __Yes__ | No
+- Fees for promotion | __Yes__ | No
+[phone]
+table | Tax | Controls
+- Scope | Yes | Yes
+- Fee structure | __Yes__ | No
+- Side agreements | __Yes__ | No
+- Fees for promotion | __Yes__ | No
+```
 
 </MultipleChoice>
 
@@ -871,6 +977,17 @@ While reviewing the second-quarter interim financial information of Grizzly Indu
 
 When the auditor of an issuer reviews interim financial information and identifies matters of the kind that it would communicate in the annual audit, or becomes aware of a significant deficiency or a material weakness, it communicates them to the audit committee, or at least its chair, in a timely manner and before the company files its quarterly report with the SEC. The reason is the same as for the annual report: the committee should know about the problem while it can still act, before investors receive the figures.
 
+```drawing
+id: FIG-AUD-01267
+# The quarterly filing is the deadline
+text: A timeline. Quarterly review: Deficiency found. Quarterly report filed. Annual audit report: Too late. A period: Tell the committee.
+timeline 0..4 pad=90
+- 0 w=380 Quarterly review ;; Deficiency found
+- 1.4 w=380 Quarterly report filed
+- 4 w=380 Annual audit report ;; __=yellow Too late__
+- span green 0..1.4 __Tell the committee__
+```
+
 </MultipleChoice>
 
 ---
@@ -911,6 +1028,17 @@ During interim fieldwork, the controller of Kodiak Partners, a nonissuer, repeat
 
 Significant difficulties encountered during the audit, such as long delays in getting information, are among the significant findings the auditor communicates to those charged with governance. The timing guidance calls for significant findings to be communicated on a timely basis during the audit, so a difficulty that is still affecting the work goes to the committee while the committee can still do something about it. The 60-day outer limit after the report release date belongs to significant deficiencies and material weaknesses.
 
+```drawing
+id: FIG-AUD-01268
+# Tell the committee while it can still help
+text: A timeline. Interim fieldwork: Schedules come late. Report released. 60 days later: Limit for the letter on controls. A period: Report the difficulty now.
+timeline 0..4 pad=90
+- 0 w=380 Interim fieldwork ;; Schedules come late
+- 2.4 w=380 Report released
+- 4 w=380 60 days later ;; Limit for the letter on controls
+- span green 0..2.4 __Report the difficulty now__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01035">
@@ -936,6 +1064,16 @@ Management corrects the inventory pricing error and declines to correct the othe
   > This includes the \$64,000 inventory error, which management corrected. Only uncorrected misstatements make up this communication.
 
 The auditor accumulates misstatements other than those that are clearly trivial and communicates to those charged with governance the ones management declines to correct, whether or not they are material. The \$3,500 item is clearly trivial and the \$64,000 item was corrected, so the uncorrected misstatements communicated are \$22,000 + \$41,000 = \$63,000. The auditor also communicates their effect, individually and in the aggregate, including any effect of uncorrected misstatements from prior periods, and asks that they be corrected.
+
+```drawing
+id: FIG-AUD-01269
+# The committee hears about what is still wrong
+text: A bar. Misstatements that the auditor found: $130,500: $63,000 (not corrected: $22,000 and $41,000), $64,000 (corrected) and $3,500 (trivial).
+stack max=130500 Misstatements that the auditor found: $130,500
+- green 63000 $63,000 ;; Not corrected: $22,000 and $41,000
+- gray 64000 $64,000 ;; Corrected
+- (hatch) 3500 $3,500 ;; Trivial
+```
 
 </MultipleChoice>
 

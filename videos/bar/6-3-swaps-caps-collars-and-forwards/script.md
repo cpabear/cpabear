@@ -208,4 +208,4 @@ Net it first. [a] 200 million yen is coming in, [b] and 350 million is going out
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions, and there's a simulation on hedging currencies, interest rates, and commodity prices. [next] In the next video, we'll meet Panda Industries. It makes a profit, and it has $8,000,000 that it can't touch. We'll find out where it is, and what it's worth to get some of it back. [date] See you there.
+[links] [next] In the next video, we'll meet Panda Industries. It makes a profit, and it has $8,000,000 that it can't touch. We'll find out where it is, and what it's worth to get some of it back.

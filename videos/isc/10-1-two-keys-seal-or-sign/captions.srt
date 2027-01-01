@@ -647,37 +647,28 @@ And Polar's private key would never
 leave Polar, so Bear doesn't have it.
 
 146
-00:06:38,928 --> 00:06:41,908
+00:06:38,934 --> 00:06:41,914
 So when you see four keys,
 don't look at the keys.
 
 147
-00:06:41,908 --> 00:06:43,808
+00:06:41,914 --> 00:06:43,889
 Look at who should be able to open it.
 
 148
-00:06:43,808 --> 00:06:46,164
-The full chapter is free on cpabear.com,
-
-149
-00:06:46,164 --> 00:06:50,128
-along with practice questions
-and a simulation on all of this.
-
-150
-00:06:50,388 --> 00:06:53,980
+00:06:43,889 --> 00:06:47,481
 In the next video, a hotel writes
 the same card number five different
 
-151
-00:06:53,980 --> 00:06:56,443
+149
+00:06:47,481 --> 00:06:49,944
 ways, and we'll see which
 of them can be turned
 
-152
-00:06:56,443 --> 00:06:58,648
+150
+00:06:49,944 --> 00:06:52,149
 back into the number, and by whom.
 
-153
-00:06:58,648 --> 00:06:59,468
+151
+00:06:52,149 --> 00:06:52,969
 See you there.

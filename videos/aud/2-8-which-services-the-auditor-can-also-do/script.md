@@ -365,4 +365,4 @@ Let's go over it. [r1] For a private client, most jobs are a yes, if the client 
 
 ## See you there (outro)
 
-When a question gives you a service, find two things before you answer: who the client is, and who decides. [links] The chapter has more of these jobs, side by side, with questions and a simulation. [next] Next, we'll take twelve short independence cases: a trust, a sister, a savings account, even a baseball game. Each one comes down to one question. [date] See you there.
+[links] When a question gives you a service, find two things before you answer: who the client is, and who decides. [next] Next, we'll take twelve short independence cases: a trust, a sister, a savings account, even a baseball game. Each one comes down to one question. [date] Thanks for studying with us.

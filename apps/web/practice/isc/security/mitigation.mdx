@@ -321,6 +321,18 @@ After a breach, Grizzly Inc.'s investigators combine firewall, VPN gateway, and 
 
 Logs are evidence only if they can be trusted: every system's clock must follow a common time source, the logs must be protected from change by the people whose actions they record, and they must be kept long enough to investigate an incident found later. Grizzly met the last two requirements but not the first. With synchronized clocks, the firewall, VPN, and file server entries could be merged into one timeline showing whether the download followed the sign-in.
 
+```drawing
+id: FIG-ISC-00596
+# Before the sign-in, or after it?
+text: A timeline. 11 minutes earlier. Download: As the file server's clock says. 11 minutes later. A period: Where the VPN's clock might put it. If the sign-in falls inside this band, no one can say which came first.
+timeline 0..22
+- 0 w=360 11 minutes earlier
+- 11 w=420 Download ;; As the file server's clock says
+- 22 w=360 11 minutes later
+- span gray 0..22 Where the VPN's clock might put it
+small If the sign-in falls inside this band, no one can say which came first.
+```
+
 </MultipleChoice>
 
 ## Identification and Authentication {/* #identification-and-authentication */}
@@ -341,6 +353,25 @@ In a trial of a facial recognition system, 40 of 2,000 attempts by enrolled Kodi
   > These are the right two rates in the wrong order. Rejecting enrolled employees is false rejection, and accepting people who are not enrolled is false acceptance.
 
 The false acceptance rate is the share of unauthorized users wrongly let in: 6 ÷ 400 = 1.50%. The false rejection rate is the share of authorized users wrongly kept out: 40 ÷ 2,000 = 2.00%. The vendor's crossover error rate, the point at which the two rates are equal, is used to compare systems' accuracy and plays no part in computing the trial's rates.
+
+```drawing
+id: FIG-ISC-00597
+# Each error has its own group to be divided by
+text: All the attempts: Enrolled: 2,000; 40 kept out: 2.00% false rejection; Not enrolled: 400; 6 let in: 1.50% false acceptance.
+tree
+- All the attempts
+  - Enrolled: 2,000
+    - 40 kept out ;; __2.00% false rejection__
+  - Not enrolled: 400
+    - 6 let in ;; __1.50% false acceptance__
+[phone]
+tree
+- All the attempts
+  - Enrolled: 2,000
+    - 40 kept out ;; __2.00%__
+  - Not enrolled: 400
+    - 6 let in ;; __1.50%__
+```
 
 </MultipleChoice>
 
@@ -363,6 +394,17 @@ Bear Co.'s database has a built-in administrator account that cannot be removed.
 
 Accountability ties each action in the logs to the person who took it, and a shared account breaks that link. The rule is one ID per person. Where a system requires a shared account, such as a built-in administrator account, it is controlled: the password is kept in a vault, each person checks it out under his or her own ID, the vault records who had it and when, and the password is changed after each use. Bear could then match each change made with the built-in account to the administrator who held the password at the time.
 
+```drawing
+id: FIG-ISC-00598
+# The vault's record gives the shared account a name
+text: A timeline. Password checked out: Under a personal ID. Change made: Logged as the built-in account. Password changed: The old one is useless. A period: One known person holds it.
+timeline 0..2
+- 0 w=420 Password checked out ;; Under a personal ID
+- 1 w=460 Change made ;; Logged as the built-in account
+- 2 w=420 Password changed ;; The old one is useless
+- span green 0..2 __One known person holds it__
+```
+
 </MultipleChoice>
 
 ## Phishing-Resistant MFA {/* #phishing-resistant-mfa */}
@@ -383,6 +425,15 @@ Kodiak Corp.'s remote sign-in requires a password and approval of a push notific
   > Flooding a user with approval requests until she taps Approve is MFA fatigue. Number matching makes the user type a number shown on the sign-in screen into the app, and she cannot see the attacker's screen, so a tired tap no longer approves the sign-in.
 
 Push notifications stop an attacker who has only a stolen password, but an attacker who has the password can send approval requests over and over until a tired or confused user taps Approve. This tactic is MFA fatigue. Number matching blunts it: the user must type into the app a number shown on the screen where the sign-in started, which a user who did not start the sign-in cannot see. SIM swapping is a different attack, aimed at codes sent by text message. Phishing-resistant methods, such as FIDO2 security keys, go further and remove the step a user can be tricked into.
+
+```drawing
+id: FIG-ISC-00599
+# She cannot type a number she cannot see
+text: Attacker's screen: Shows the number. Her phone: Asks for the number.
+cards h=210
+- ![monitor] Attacker's screen ;; Shows the number
+- ![smartphone] Her phone ;; __Asks for the number__
+```
 
 </MultipleChoice>
 
@@ -405,6 +456,16 @@ Grizzly Inc.'s four network administrators each have one user ID with full admin
 
 Privileged accounts get tighter treatment than ordinary ones: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. Grizzly's administrators read email and browse the web with accounts that hold full rights, so one phishing email that takes over such an account hands the attacker the network. With separate accounts, the account exposed to email and the web holds only ordinary rights. Access reviews and logging still matter, but neither changes what a phished everyday account can do.
 
+```drawing
+id: FIG-ISC-00600
+# A phishing email now reaches only ordinary rights
+text: One administrator: Everyday account: Email and web, ordinary rights; Second account: Full rights, no email.
+tree
+- One administrator
+  - Everyday account ;; Email and web, __ordinary rights__
+  - Second account ;; Full rights, no email
+```
+
 </MultipleChoice>
 
 ## Rule-Based and Attribute-Based Access Control {/* #rule-based-and-attribute-based-access-control */}
@@ -425,5 +486,15 @@ Polar Inc.'s firewall checks every incoming connection, whoever sends it, agains
   > Role-based access control attaches permissions to job roles, as Polar's accounting system does. The firewall's rules ignore the sender's job, and the shared abbreviation RBAC makes the two easy to mix up.
 
 Rule-based access control applies rules an administrator sets to every request, whoever makes it, such as a firewall's rule list or a rule that no one may sign in to a system on weekends. Role-based access control, which Polar's accounting system uses, attaches permissions to job roles instead. Both are sometimes abbreviated RBAC, so read the scenario, not the acronym. Attribute-based access control weighs attributes of the user, resource, action, and environment against a policy, and discretionary access control leaves access to each resource's owner.
+
+```drawing
+id: FIG-ISC-00601
+# No rule asks who is sending
+text: Questions in order. Is it web traffic to the public web server? If yes: Allowed. Is it email to the mail gateway? If yes: Allowed. At the end: Blocked.
+fork
+- Is it web traffic to the public web server? | Yes > Allowed
+- Is it email to the mail gateway? | Yes > Allowed
+- (end) Blocked
+```
 
 </MultipleChoice>

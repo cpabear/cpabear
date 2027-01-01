@@ -95,6 +95,16 @@ Polar Co. contracts to sell a customer 1,000 distinct units of a product for \$5
 
 The added units are distinct, but their price does not reflect their standalone selling price, so the modification is not a separate contract. Because the remaining units are distinct from the 400 already delivered, Polar accounts for it prospectively, as if it had ended the old contract and signed a new one for the 800 undelivered units. The consideration for them is \$30,000 still due under the original contract plus \$7,000 for the added units, or \$46.25 a unit. Revenue for the 500 units is \$23,125, and the \$20,000 already recognized for the first 400 units is not adjusted.
 
+```drawing
+id: FIG-FAR-00498
+# The 800 units left share one new price
+text: A bar. Still to come: $37,000 for 800 units: $30,000 (600 units at $50) and $7,000 (200 units at $35). $37,000 ÷ 800 = $46.25 a unit, and 500 units × $46.25 = $23,125.
+stack max=37000 Still to come: $37,000 for 800 units
+- gray 30000 $30,000 ;; 600 units at $50
+- green 7000 $7,000 ;; 200 units at $35
+small $37,000 ÷ 800 = $46.25 a unit, and 500 units × $46.25 = $23,125.
+```
+
 </MultipleChoice>
 
 ---
@@ -128,6 +138,18 @@ Kodiak Corp. contracts to sell a customer a packaging machine, together with sta
   > This counts either the warranty or the shipping as a separate obligation. An assurance-type warranty is accrued as a cost, not a performance obligation, and shipping before the customer obtains control is a fulfillment cost.
 
 A promise is a separate performance obligation if the good or service is capable of being distinct and is distinct within the context of the contract. The machine, the standard installation, and the maintenance each qualify. A warranty that only assures the product works as agreed is not a performance obligation; its expected cost is accrued. Shipping done while Kodiak still controls the machine is part of fulfilling the promise to deliver it, not a separate service.
+
+```drawing
+id: FIG-FAR-00499
+# Three of the five promises stand on their own
+text: A table. Machine: Yes. Installation: Yes, others could do it. Maintenance: Yes. One-year warranty: No, its cost is accrued. Shipping: No, Kodiak still has control.
+table Promise | An obligation of its own?
+- Machine | Yes
+- Installation | Yes, others could do it
+- Maintenance | Yes
+- One-year warranty | No, its cost is accrued
+- Shipping | No, Kodiak still has control
+```
 
 </MultipleChoice>
 
@@ -222,6 +244,24 @@ Dr. Contract liability[l] 112,360
     Cr. Revenue[r] 112,360
 ```
 
+```drawing
+id: FIG-FAR-00501
+# An early payment earns interest until delivery
+text: A running total: Paid on day one, $100,000; interest, Year 1, plus $6,000; interest, Year 2, plus $6,360; revenue at delivery, $112,360.
+bridge h=360 min=80000 $
+- (start) Paid on // day one | 100000
+- Interest, // Year 1 | +6000
+- Interest, // Year 2 | +6360
+- (total) Revenue at // delivery | 112360
+small The columns start at $80,000.
+[phone]
+table | Amount
+- Paid on day one | $100,000
+- Interest, Year 1 | 6,000
+- Interest, Year 2 | 6,360
+- (total) Revenue at delivery | $112,360
+```
+
 </MultipleChoice>
 
 ### Noncash Consideration {/* #noncash-consideration */}
@@ -246,6 +286,19 @@ On April 1, Year 1, Polar Co. agreed to provide a customer with one year of cons
   > This recognizes the whole transaction price in Year 1. Polar performs over the year, so it recognizes revenue as it performs: 9 of 12 months by December 31.
 
 Noncash consideration is measured at its fair value at contract inception: 2,000 × \$15 = \$30,000. The rise to \$18 comes only from the form of the consideration, a share price, so it does not change the transaction price. Polar satisfies its obligation evenly over the year, and by December 31, Year 1, it has performed for 9 months, so Year 1 revenue is \$30,000 × 9/12 = \$22,500.
+
+```drawing
+id: FIG-FAR-00502
+# The share price on the first day sets the revenue
+text: A timeline. April 1, Year 1: Shares at $15. December 31, Year 1: Shares at $18. March 31, Year 2. A period: Year 1 revenue: $22,500. A period: Year 2: $7,500. 2,000 shares × $15 = $30,000 for the 12 months.
+timeline 0..12
+- 0 April 1, Year 1 ;; Shares at __$15__
+- 9 December 31, Year 1 ;; Shares at $18
+- 12 March 31, Year 2
+- span green 0..9 Year 1 revenue: $22,500
+- span gray 9..12 Year 2: $7,500
+small 2,000 shares × $15 = $30,000 for the 12 months
+```
 
 </MultipleChoice>
 
@@ -278,6 +331,25 @@ During Year 1, Bear Co. sold \$600,000 of products to Grizzly Inc., a retailer. 
   > This treats both payments as expenses. A payment to a customer reduces the transaction price unless it buys a distinct good or service, and even then the excess over fair value does.
 
 Consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service. The shelf placement fee buys nothing distinct, so it reduces revenue by \$30,000. The advertising is distinct, so Bear expenses \$12,000, its fair value, as advertising, and the \$8,000 excess reduces revenue. Revenue is \$600,000 - \$30,000 - \$8,000 = \$562,000.
+
+```drawing
+id: FIG-FAR-00503
+# Money that buys Bear nothing distinct comes off revenue
+text: A running total: Sales, $600,000; shelf placement, minus $30,000; paid over the ads' value, minus $8,000; revenue, $562,000. The other $12,000 is advertising expense.
+bridge h=360 min=500000 $
+- (start) Sales | 600000
+- Shelf // placement | -30000
+- Paid over the // ads' value | -8000
+- (total) Revenue | 562000
+small The columns start at $500,000. The other $12,000 is advertising expense.
+[phone]
+table | Amount
+- Sales | $600,000
+- Shelf placement | (30,000)
+- Paid over the ads' value | (8,000)
+- (total) Revenue | $562,000
+small The other $12,000 is advertising expense.
+```
 
 </MultipleChoice>
 
@@ -324,6 +396,17 @@ In December, Year 1, Grizzly Inc. delivered 1,000 units to a new customer at a c
   > This uses the stated price. Grizzly's practice shows it will accept less, so the expected concession comes out of the transaction price before any revenue is recognized.
 
 Grizzly's customary practice is to accept less than the contract price, so the consideration is variable: the \$60,000 it expects to give up is an implicit price concession, and the transaction price is \$300,000 - \$60,000 = \$240,000. Collectibility is assessed on that amount, and the customer has the ability and intention to pay it, so a contract exists. Control of the units transferred in December, so Grizzly recognizes \$240,000 of revenue in Year 1, whatever it has collected so far. The \$180,000 cost of the units is cost of goods sold.
+
+```drawing
+id: FIG-FAR-00504
+# Revenue is what Grizzly expects, not what it has been paid
+text: Bars to compare. Contract price: $300,000: $240,000 (expected: revenue) and $60,000 (price concession). Paid by December 31: $150,000.
+stack max=300000 Contract price: $300,000
+- green 240000 $240,000 ;; Expected: revenue
+- (hatch) 60000 $60,000 ;; Price concession
+stack max=300000 Paid by December 31
+- gray 150000 $150,000
+```
 
 </MultipleChoice>
 
@@ -380,6 +463,16 @@ Bear Co. sells a package of hardware, a software license, and two years of suppo
 
 The residual approach is allowed only when a standalone selling price is highly variable or uncertain, as the license's is. The license's standalone selling price is the total transaction price less the observable standalone selling prices of the other goods and services: \$150,000 - \$90,000 - \$20,000 = \$40,000. The hardware is allocated \$90,000 and the support \$20,000.
 
+```drawing
+id: FIG-FAR-00506
+# The license gets what the other two leave
+text: A bar. The package: $150,000: $90,000 (hardware), $20,000 (support) and $40,000 (license).
+stack max=150000 The package: $150,000
+- gray 90000 $90,000 ;; Hardware
+- dark 20000 $20,000 ;; Support
+- green 40000 $40,000 ;; License
+```
+
 </MultipleChoice>
 
 ### Allocating Discounts {/* #allocating-discounts */}
@@ -408,6 +501,17 @@ Grizzly Inc. sells products A, B, and C to a customer for \$120,000. Their stand
   > This is product B's standalone selling price, which ignores the discount. The \$120,000 transaction price is less than the \$140,000 total of standalone selling prices, so some obligations must get less.
 
 The \$20,000 discount equals the discount Grizzly regularly gives on B and C sold together (\$100,000 - \$80,000), and A is regularly sold alone at its full price. That is observable evidence that the discount relates entirely to B and C, so A is allocated \$40,000 and B and C share \$80,000 in proportion to their standalone selling prices: B gets \$80,000 × \$55,000 ÷ \$100,000 = \$44,000, and C gets \$36,000.
+
+```drawing
+id: FIG-FAR-00507
+# The whole $20,000 discount belongs to B and C
+text: A table. Product A, Sold alone: $40,000; Allocated: $40,000. Product B, Sold alone: 55,000; Allocated: 44,000. Product C, Sold alone: 45,000; Allocated: 36,000. Total, Sold alone: $140,000; Allocated: $120,000.
+table | Sold alone | Allocated
+- Product A | $40,000 | $40,000
+- Product B | 55,000 | __44,000__
+- Product C | 45,000 | 36,000
+- (total) Total | $140,000 | $120,000
+```
 
 </MultipleChoice>
 
@@ -447,6 +551,30 @@ On April 1, Year 1, Polar Co. began a 12-month contract to monitor a hospital's 
   > This is nine months at the full price. The credit is variable consideration that lowers the price Polar is entitled to for November, so it reduces revenue.
 
 A variable amount is allocated entirely to one distinct service in a series when it relates specifically to that service and the result fits the objective of allocating the price. Both tests are met: the credit depends only on November's response times, and it leaves November with a price that matches what the hospital received. Polar has provided nine months of service in Year 1, April through December, so revenue is 9 × \$20,000 - \$6,000 = \$174,000.
+
+```drawing
+id: FIG-FAR-00508
+# November alone takes the $6,000
+text: Columns of Polar's revenue in each month from April to December of Year 1: $20,000 in every month but November, which has $14,000. The nine months come to $174,000.
+columns h=300 max=24 $
+- gray Apr. | 20
+- gray May | 20
+- gray June | 20
+- gray July | 20
+- gray Aug. | 20
+- gray Sept. | 20
+- gray Oct. | 20
+- green Nov. | 14
+- gray Dec. | 20
+small In thousands of dollars. The nine months come to $174,000.
+[phone]
+stack max=20000 Each of the other eight months
+- gray 20000 $20,000
+stack max=20000 November
+- green 14000 $14,000
+- (hatch) 6000 $6,000 ;; Taken off
+small The nine months come to $174,000.
+```
 
 </MultipleChoice>
 
@@ -597,6 +725,17 @@ On January 1, Year 1, Kodiak Corp. delivered a machine and began three years of 
   > This recognizes the whole bonus because it has been earned. The part allocated to the 18 months of maintenance still to come waits for that service.
 
 The bonus is allocated on the inception standalone selling prices: 75% (\$240,000 ÷ \$320,000), or \$45,000, to the machine and 25%, or \$15,000, to the maintenance. The machine was delivered in Year 1, so its share is revenue on June 30, Year 2. The maintenance is half done, so \$7,500 of its share is revenue on that date and the other \$7,500 is recognized over the next 18 months. Revenue on June 30, Year 2, is \$45,000 + \$7,500 = \$52,500. Year 1 is not restated.
+
+```drawing
+id: FIG-FAR-00510
+# Most of the bonus is for work already done
+text: Bars to compare. The machine's share: $45,000: $45,000 (delivered in Year 1). The maintenance's share: $15,000: $7,500 (done) and $7,500 (to come).
+stack max=45000 The machine's share: $45,000
+- green 45000 $45,000 ;; Delivered in Year 1
+stack max=45000 The maintenance's share: $15,000
+- green 7500 $7,500 ;; Done
+- (hatch) 7500 $7,500 ;; To come
+```
 
 </MultipleChoice>
 
@@ -871,6 +1010,15 @@ What amount should Kodiak report as gross profit or loss on the contract for Yea
 
 In Year 1, progress was 40% (\$1,800,000 ÷ \$4,500,000), so Kodiak recognized \$2,000,000 of revenue and \$200,000 of gross profit. By the end of Year 2, total estimated costs are \$5,200,000 (\$3,900,000 incurred plus \$1,300,000 to complete), so the contract will lose \$200,000. The whole expected loss must be recognized by the end of Year 2, so Year 2 shows a \$400,000 loss: \$200,000 to reverse Year 1's profit and \$200,000 for the expected loss. Cost-to-cost accounting gives a Year 2 loss of \$350,000 (progress is 75%, so cumulative revenue is \$3,750,000), and Kodiak adds a \$50,000 provision for the loss on the remaining 25% of the work.
 
+```drawing
+id: FIG-FAR-00516
+# Year 2 takes back a profit, and then takes the whole loss
+text: A bar. Year 2's loss: $400,000: $200,000 (takes back Year 1's profit) and $200,000 (what the contract will lose).
+stack max=400000 Year 2's loss: $400,000
+- gray 200000 $200,000 ;; Takes back Year 1's profit
+- green 200000 $200,000 ;; What the contract will lose
+```
+
 </MultipleChoice>
 
 #### When Progress Cannot Be Reasonably Measured {/* #when-progress-cannot-be-reasonably-measured */}
@@ -928,6 +1076,18 @@ Kodiak Partners is building a clinic on a customer's land for \$3,000,000 and me
   > This divides all \$700,000 of costs by the \$2,400,000 expected without the waste, which gives revenue of \$875,000. Wasted costs are left out of the measure of progress.
 
 Costs of a significant inefficiency that the price did not allow for do not show progress, so they are left out of the cost-to-cost measure and expensed as incurred. Progress is (\$700,000 - \$100,000) ÷ \$2,400,000 = 25%, and revenue is 25% × \$3,000,000 = \$750,000. Gross profit is \$750,000 - \$700,000 = \$50,000. Without the mistake it would have been \$150,000, so the whole \$100,000 falls on Year 1.
+
+```drawing
+id: FIG-FAR-00518
+# The wasted concrete is a cost, but not progress
+text: Bars to compare. Costs: $700,000: $600,000 (progress: 25% of $2,400,000) and $100,000 (waste). Revenue, 25% of $3,000,000: $750,000: $700,000 (covers the costs) and $50,000 (profit).
+stack max=750000 Costs: $700,000
+- green 600000 $600,000 ;; Progress: 25% of $2,400,000
+- (hatch) 100000 $100,000 ;; Waste
+stack max=750000 Revenue, 25% of $3,000,000: $750,000
+- gray 700000 $700,000 ;; Covers the costs
+- green 50000 $50,000 ;; Profit
+```
 
 </MultipleChoice>
 
@@ -1016,6 +1176,17 @@ Panda has no evidence that the discount relates to any one of them. What amount 
 
 Allocate the \$90,000 transaction price in proportion to standalone selling prices: each obligation gets 90% of its price (\$90,000 / \$100,000). The machine and the installation are satisfied at a point in time on October 1, so their \$72,000 and \$9,000 are recognized in Year 1. The maintenance is satisfied over time, so its \$9,000 is earned at \$375 a month (\$9,000 / 24), and three months fall in Year 1. Revenue for Year 1 is \$72,000 + \$9,000 + \$1,125 = \$82,125, and the remaining \$7,875 is a contract liability at December 31.
 
+```drawing
+id: FIG-FAR-00519
+# Three months of the maintenance are earned by year-end
+text: A table. Machine, Allocated: $72,000; In Year 1: $72,000. Installation, Allocated: 9,000; In Year 1: 9,000. Maintenance, Allocated: 9,000; In Year 1: 1,125. Contract, Allocated: $90,000; In Year 1: $82,125.
+table | Allocated | In Year 1
+- Machine | $72,000 | $72,000
+- Installation | 9,000 | 9,000
+- Maintenance | 9,000 | __1,125__
+- (total) Contract | $90,000 | $82,125
+```
+
 </MultipleChoice>
 
 #### Customer Acceptance Clauses {/* #customer-acceptance-clauses */}
@@ -1098,6 +1269,17 @@ Revenue is recognized when each performance obligation is satisfied, so Kodiak r
 Dec 20, Year 1
 Dr. Contract asset[a] 4,000
     Cr. Revenue[r] 4,000
+```
+
+```drawing
+id: FIG-FAR-00521
+# The $4,000 waits for product Y
+text: A timeline. December 20: Product X delivered. February: Product Y delivered. A period: Contract asset: $4,000. Once Y is delivered, the whole $10,000 is a receivable.
+timeline 0..2
+- 0 December 20 ;; Product X delivered
+- 2 February ;; Product Y delivered
+- span green 0..2 Contract asset: $4,000
+small Once Y is delivered, the whole $10,000 is a receivable.
 ```
 
 </MultipleChoice>
@@ -1226,6 +1408,20 @@ On December 1, Year 1, Bear Co. signed a noncancellable contract to deliver a ma
   > This would be the result if the \$40,000 were already due on December 31. A payment due under a noncancellable contract creates a receivable and a contract liability, but a bill that is not yet due does not.
 
 A contract liability starts when the customer pays or when a payment becomes due, whichever comes first. At December 31, Year 1, the customer has paid \$10,000, so Bear reports a \$10,000 contract liability. For the other \$40,000, neither side has performed: Bear has not delivered, and the payment is not due until January 20, Year 2. Sending a bill does not change that. If the machine is still undelivered on January 20, Bear will then record a \$40,000 receivable and add \$40,000 to the contract liability.
+
+```drawing
+id: FIG-FAR-00522
+# A bill changes nothing until the payment is due
+text: A timeline. December 1: $10,000 paid. December 15: Bill for $40,000. December 31. January 20: $40,000 is due. February: Delivery. A period: Contract liability: $10,000. A period: Then $50,000.
+timeline 0..3
+- 0 December 1 ;; $10,000 paid
+- 0.5 ^ w=300 December 15 ;; Bill for $40,000
+- 1 December 31
+- 1.7 w=300 January 20 ;; $40,000 is due
+- 3 February ;; Delivery
+- span green 0..1.7 Contract liability: $10,000
+- span gray 1.7..3 Then $50,000
+```
 
 </MultipleChoice>
 
@@ -1566,6 +1762,18 @@ By December 31, Year 1, Kodiak Partners had recognized \$1,940,000 of revenue on
 
 The customer holds back \$200,000 until the hotel is finished and inspected. That right depends on something other than time, so the retainage is part of the contract's net balance, not a receivable. Kodiak has also billed \$60,000 ahead of its work (\$2,000,000 - \$1,940,000). The two are netted because they come from one contract: \$200,000 - \$60,000 = \$140,000, a contract asset. Comparing the \$1,940,000 of revenue with the \$1,800,000 that Kodiak has an unconditional right to gives the same amount.
 
+```drawing
+id: FIG-FAR-00529
+# Money held back for an inspection is not a receivable
+text: Bars to compare. Billed: $2,000,000: $1,800,000 (paid) and $200,000 (held back). Work done: $1,940,000: $1,800,000 (paid) and $140,000 (contract asset).
+stack max=2000000 Billed: $2,000,000
+- gray 1800000 $1,800,000 ;; Paid
+- (hatch) 200000 $200,000 ;; Held back
+stack max=2000000 Work done: $1,940,000
+- gray 1800000 $1,800,000 ;; Paid
+- green 140000 $140,000 ;; Contract asset
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01609">
@@ -1695,6 +1903,17 @@ Polar Co. agreed to build an office building for \$1,000,000 at estimated total 
 
 In Year 1, progress was 50% (\$400,000 ÷ \$800,000), so Polar recognized \$500,000. The parking level is not distinct from the work already done, so the modification is accounted for as part of the existing contract with a cumulative catch-up: the price becomes \$1,300,000 and total estimated costs \$1,000,000. At the end of Year 2, costs to date are \$750,000, so progress is 75%, cumulative revenue is \$975,000, and Year 2 revenue is \$975,000 - \$500,000 = \$475,000. The billings affect only the contract asset or contract liability.
 
+```drawing
+id: FIG-FAR-00532
+# The parking level joins the job already under way
+text: Bars to compare. Year 1: 50% of $1,000,000: $500,000. Year 2: 75% of $1,300,000 = $975,000: $500,000 (Year 1) and $475,000 (Year 2).
+stack max=1300000 Year 1: 50% of $1,000,000
+- gray 500000 $500,000
+stack max=1300000 Year 2: 75% of $1,300,000 = $975,000
+- gray 500000 $500,000 ;; Year 1
+- green 475000 $475,000 ;; Year 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00538">
@@ -1745,5 +1964,15 @@ Grizzly Inc. builds machines in its own plant under four contracts signed in Yea
   > The machine has no alternative use to Grizzly, and Grizzly can enforce payment for the work it has done so far, which together meet the third over-time criterion.
 
 A performance obligation is satisfied over time if the customer consumes the benefits as the entity performs, the customer controls the asset as it is built, or the asset has no alternative use to the entity and the entity has an enforceable right to payment for performance to date. The first two criteria are not met for any of these contracts. Only the custom machine with a right to payment for work done meets the third, so it is recognized over time; the other three machines are recognized at the point in time when the customer obtains control.
+
+```drawing
+id: FIG-FAR-00535
+# Two conditions, and both must hold
+text: Questions in order. Is the machine of no other use to Grizzly? If no: The two standard machines. Must the customer pay for the work so far? If no: The custom one, paid on delivery. At the end: The other custom machine: over time.
+fork
+- Is the machine of no other use to Grizzly? | No > The two standard machines
+- Must the customer pay for the work so far? | No > The custom one, paid on delivery
+- (end) The other custom machine: over time
+```
 
 </MultipleChoice>

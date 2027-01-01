@@ -27,6 +27,16 @@ Honey Entertainment uses a cloud software company to process its sales and recei
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process sit partly or entirely at the service organization, and they are part of the user entity's system of internal control. The user auditor must understand them, just as it would the entity's own controls, to see how they affect the risks of material misstatement. It needs evidence that they worked when it plans to rely on them, which Honey's auditor does not. Visiting every provider would be impractical for both sides, so service organizations engage a service auditor once and give the SOC report to all their customers and their auditors. The software company's 2,000 customers do not change what Honey's auditor must do.
 
+```drawing
+id: FIG-AUD-01704
+# Understand the controls, and test them only to rely
+text: Questions in order. Is the service significant to the statements? If no: Only a vendor. Will the auditor rely on its controls? If yes: Also get evidence that they worked. At the end: Understand the controls.
+fork
+- Is the service significant to the statements? | No > Only a vendor
+- Will the auditor rely on its controls? | Yes > Also get evidence that they worked
+- (end) Understand the controls
+```
+
 </MultipleChoice>
 
 ## Degree of Interaction {/* #degree-of-interaction */}
@@ -67,7 +77,7 @@ Ursa Security outsources payroll to a payroll processor with about 900 customers
 - A regulator reviewing the processor's data security
   > Data security falls under the Trust Services Criteria of a SOC 2 report, whose specified parties can include regulators. A SOC 1 report is not addressed to them.
 
-SOC reports differ in subject matter and in who may use them. A SOC 1 report, issued under AT-C 320, covers controls at the service organization relevant to user entities' internal control over financial reporting, and its use is restricted to management of the service organization, user entities, and user auditors. A SOC 2 report covers the Trust Services Criteria and goes to specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators. A SOC 3 report covers the same criteria for general use. Ursa's auditor is a user auditor, so it is an intended user of the SOC 1 report. The processor's number of customers does not matter.
+SOC reports differ in subject matter and in who may use them. A SOC 1 report covers controls at the service organization relevant to user entities' internal control over financial reporting, and its use is restricted to management of the service organization, user entities, and user auditors. A SOC 2 report covers the Trust Services Criteria and goes to specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators. A SOC 3 report covers the same criteria for general use. Ursa's auditor is a user auditor, so it is an intended user of the SOC 1 report. The processor's number of customers does not matter.
 
 </MultipleChoice>
 
@@ -89,6 +99,23 @@ Kodiak Partners' investment custodian issued SOC 1 Type 1 reports in prior years
   > The description of the system lists the complementary user entity controls in both types, because the controls are designed on that assumption whether or not they are tested.
 
 SOC 1 reports come in two types. A Type 1 report covers whether management's description of the system is fairly presented and the controls are suitably designed as of a specified date, and it includes no tests of controls. A Type 2 report covers the same matters plus whether the controls operated effectively throughout a specified period, and the service auditor describes its tests and their results. Those tests are what let a user auditor use a Type 2 report as evidence that the controls worked; a Type 1 report alone cannot support reliance on controls.
+
+```drawing
+id: FIG-AUD-01705
+# A Type 2 report is a Type 1 report plus the tests
+text: A table. Management's assertion, Type 1: Yes; Type 2: Yes. Opinion on the design, Type 1: Yes; Type 2: Yes. Customers' own controls, listed, Type 1: Yes; Type 2: Yes. Tests and their results, Type 1: No; Type 2: Yes.
+table In the report | Type 1 | Type 2
+- Management's assertion | Yes | Yes
+- Opinion on the design | Yes | Yes
+- Customers' own controls, listed | Yes | Yes
+- Tests and their results | No | __Yes__
+[phone]
+table In the report | Type 1 | Type 2
+- Assertion | Yes | Yes
+- Design | Yes | Yes
+- Customers' controls | Yes | Yes
+- Tests, results | No | __Yes__
+```
 
 </MultipleChoice>
 
@@ -236,5 +263,15 @@ A service organization with only a SOC 1 Type 1 report processes royalty revenue
   > An emphasis-of-matter paragraph draws attention to a matter presented in the financial statements. The service organization's controls are not such a matter.
 
 If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements, the result is a scope limitation, and the opinion is qualified when the possible effects are material but not pervasive. A Type 1 report gives no evidence that controls operated, and Honey's records cannot be tested substantively, so the qualification fits. The user auditor does not refer to a service auditor's work in a report with an unmodified opinion unless law or regulation requires it. When a reference is relevant to explaining a modification, as here, the report states that the reference does not diminish the user auditor's responsibility for the opinion.
+
+```drawing
+id: FIG-AUD-01706
+# A reference only where it explains a modified opinion
+text: Questions in order. Is the opinion modified? If no: No reference. Does the reference help to explain why? If no: No reference. At the end: Refer, and keep full responsibility.
+fork
+- Is the opinion modified? | No > No reference
+- Does the reference help to explain why? | No > No reference
+- (end) Refer, and keep full responsibility
+```
 
 </MultipleChoice>

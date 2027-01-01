@@ -323,4 +323,4 @@ So here's what the Yellow Book puts on top of an audit. [r1] You need it when a 
 
 ## Where to go next (outro)
 
-So when it's the public's money, the public gets to know more about it. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll add that third layer. A foundation has eight federal programs, and you'll work out which of them to test. [date] See you there.
+[links] So when it's the public's money, the public gets to know more about it. [next] In the next video, we'll add that third layer. A foundation has eight federal programs, and you'll work out which of them to test.

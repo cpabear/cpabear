@@ -212,4 +212,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a former C corporation has a lot of passive income, don't just ask what's cheapest this year. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a company's old gains and its passive income. [next] In the next video, a partner puts land into a partnership. The old gain in it comes with it, and there are three ways that it can find its way back. [date] See you there.
+[links] So when a former C corporation has a lot of passive income, don't just ask what's cheapest this year. [next] In the next video, a partner puts land into a partnership. The old gain in it comes with it, and there are three ways that it can find its way back. [date] We'll see you there.

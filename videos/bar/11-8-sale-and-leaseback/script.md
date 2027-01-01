@@ -201,4 +201,4 @@ answers
 
 ## Where to go next (outro)
 
-So what happened on Monday? Look for control first, and then compare the price with what the building's worth. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you classify the leaseback and write the entries. [next] In the next video, we'll sit on the lessee's side again, with the whole contract in front of us, and we'll decide which clauses go into the liability. [date] See you there.
+[links] So what happened on Monday? Look for control first, and then compare the price with what the building's worth. [next] In the next video, we'll sit on the lessee's side again, with the whole contract in front of us, and we'll decide which clauses go into the liability.

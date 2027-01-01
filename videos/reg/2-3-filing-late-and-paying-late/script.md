@@ -329,4 +329,4 @@ Here's the whole thing. [r1] Start with [k1] the unpaid tax, and not the whole t
 
 ## Where to go next (outro)
 
-So if you remember one thing, file on time, even if you can't pay. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you work out these penalties from a client's records. [next] In the next video, the return is on time, but the tax on it is wrong. One person was careless, and one person lied, and we'll see what each of them pays. [date] See you there.
+[links] So if you remember one thing, file on time, even if you can't pay. [next] In the next video, the return is on time, but the tax on it is wrong. One person was careless, and one person lied, and we'll see what each of them pays.

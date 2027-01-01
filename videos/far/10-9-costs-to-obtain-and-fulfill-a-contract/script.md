@@ -298,4 +298,4 @@ Here's the whole thing. [r1] If you'd have the cost even if you lost, [r1b] it's
 
 ## Where to go next (outro)
 
-So the next time a salesperson celebrates a big win, you'll know that the commission may be on its way to the balance sheet. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll walk into a warehouse full of bikes, and work out which ones have been sold, and who gets to record the sale. [date] See you there.
+[links] So the next time a salesperson celebrates a big win, you'll know that the commission may be on its way to the balance sheet. [next] In the next video, we'll walk into a warehouse full of bikes, and work out which ones have been sold, and who gets to record the sale. [date] Before you go, put today's rule in your own words.

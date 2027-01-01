@@ -210,4 +210,4 @@ answers
 
 ## Next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on the statement of activities. [next] In the next video, we'll move to the governmental funds, and drop a year of transactions into their columns. [date] See you there.
+[links] [next] In the next video, we'll move to the governmental funds, and drop a year of transactions into their columns.

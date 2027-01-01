@@ -220,4 +220,4 @@ Here is the availability testing checklist in [ti1] a SOC 2 engagement. [r1] Und
 
 ## Where to go next (outro)
 
-Availability is proven by capacity math and real restore logs, never by a binder on a shelf. [links] The full Availability chapter is free on cpabear.com, with practice questions and a simulation. [next] Next, we shift from keeping systems up to changing them safely: the four tests every update should pass before production. [date] See you there.
+[links] Availability is proven by capacity math and real restore logs, never by a binder on a shelf. [next] Next, we shift from keeping systems up to changing them safely: the four tests every update should pass before production. [date] Look over the recap once more before you go.

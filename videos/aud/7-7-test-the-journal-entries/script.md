@@ -351,4 +351,4 @@ So here's how to test [ti1] journal entries. [k1] First, [y1] roll the accounts 
 
 ## Where to go next (outro)
 
-An entry that looks odd isn't proof of anything, so go and get the support. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we'll test a control: how you do it, when, and how often is enough. [date] See you there.
+[links] An entry that looks odd isn't proof of anything, so go and get the support. [next] In the next video, we'll test a control: how you do it, when, and how often is enough.

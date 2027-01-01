@@ -69,6 +69,16 @@ Dr. Cash[a] 500,000
 
 The preferred stock's dividend rate does not affect the allocation.
 
+```drawing
+id: FIG-FAR-00951
+# The preferred gets what the common does not explain
+text: A bar. One price for both: $500,000: $336,000 (8,000 common shares at $42), $100,000 (preferred: par) and $64,000 (APIC).
+stack max=500000 One price for both: $500,000
+- gray 336000 $336,000 ;; 8,000 common shares at $42
+- dark 100000 $100,000 ;; Preferred: par
+- green 64000 $64,000 ;; APIC
+```
+
 </MultipleChoice>
 
 ## Issuing Stock for Noncash Consideration {/* #issuing-stock-for-noncash-consideration */}
@@ -153,6 +163,23 @@ At January 1, Year 2, Bear Co. had issued 300,000 shares of common stock, of whi
 
 Before the dividend, 280,000 shares were outstanding (300,000 issued less 20,000 in treasury). The 5% stock dividend distributed 14,000 shares, leaving 314,000 issued and 294,000 outstanding. Retiring 10,000 treasury shares reduced the shares issued to 304,000 and left 294,000 outstanding, with 10,000 shares still in treasury.
 
+```drawing
+id: FIG-FAR-00954
+# Retiring treasury shares changes only one of the counts
+text: A table. January 1, Issued: 300,000; Outstanding: 280,000. 5% stock dividend, Issued: 14,000; Outstanding: 14,000. Treasury shares retired, Issued: (10,000); Outstanding: 0. December 31, Issued: 304,000; Outstanding: 294,000.
+table | Issued | Outstanding
+- January 1 | 300,000 | 280,000
+- 5% stock dividend | 14,000 | 14,000
+- Treasury shares retired | (10,000) | 0
+- (total) December 31 | 304,000 | 294,000
+[phone]
+table | Issued | Outstanding
+- January 1 | 300,000 | 280,000
+- 5% dividend | 14,000 | 14,000
+- Retired | (10,000) | 0
+- (total) At year-end | 304,000 | 294,000
+```
+
 </MultipleChoice>
 
 ## Preferred Stock {/* #preferred-stock */}
@@ -203,6 +230,17 @@ The preferred stock's par is \$1,000,000 (10,000 × \$100) and the common stock'
 | **Total** | **\$70,000** | **\$330,000** |
 
 Shared in proportion to par (25% and 75%), the remaining \$200,000 would give the preferred stock another \$50,000, for a total of 10% of its par. Its participation stops at 7%, so it receives only \$20,000 more, and the common stockholders receive the rest. The stock is noncumulative, so the skipped Year 1 dividend is lost, and the market price of the common stock plays no part.
+
+```drawing
+id: FIG-FAR-00956
+# The preferred stops at 7% of its par
+text: A bar. An equal 10% of par for everyone would be $100,000: $50,000 (its own 5%), $20,000 (up to 7%) and $30,000 (to the common). The common gets $400,000 - $70,000 = $330,000.
+stack max=100000 An equal 10% of par for everyone would be $100,000
+- gray 50000 $50,000 ;; Its own 5%
+- green 20000 $20,000 ;; Up to 7%
+- (hatch) 30000 $30,000 ;; To the common
+small The common gets $400,000 - $70,000 = $330,000.
+```
 
 </MultipleChoice>
 
@@ -289,6 +327,23 @@ Dr. Retained Earnings[e] 7,000
 
 APIC is \$15,000 lower than under the cost method, and retained earnings \$7,000 lower, but the deduction for treasury stock is \$22,000 smaller (\$10,000 instead of \$32,000). Total stockholders' equity falls by the \$32,000 paid either way.
 
+```drawing
+id: FIG-FAR-00959
+# Two ways to record the same $32,000
+text: A table. Treasury stock, Cost method: -$32,000; Par value method: -$10,000. APIC, Cost method: 0; Par value method: -15,000. Retained earnings, Cost method: 0; Par value method: -7,000. Total equity, Cost method: -$32,000; Par value method: -$32,000.
+table Change in | Cost method | Par value method
+- Treasury stock | -$32,000 | -$10,000
+- APIC | 0 | __-15,000__
+- Retained earnings | 0 | -7,000
+- (total) Total equity | -$32,000 | -$32,000
+[phone]
+table Change in | Cost | Par value
+- Treasury stock | -$32,000 | -$10,000
+- APIC | 0 | __-15,000__
+- Retained earnings | 0 | -7,000
+- (total) Equity | -$32,000 | -$32,000
+```
+
 </MultipleChoice>
 
 ## Cash Dividends {/* #cash-dividends */}
@@ -317,6 +372,21 @@ Dr. Dividends Payable[l] 200,000
 ```
 
 The payment reduces assets and liabilities by the same amount and leaves stockholders' equity unchanged.
+
+```drawing
+id: FIG-FAR-00960
+# Equity fell in December, so January leaves it alone
+text: A table. Assets, December 1: declared: 0; January 10: paid: -$200,000. Liabilities, December 1: declared: +$200,000; January 10: paid: -$200,000. Equity, December 1: declared: -$200,000; January 10: paid: 0.
+table | December 1: declared | January 10: paid
+- Assets | 0 | -$200,000
+- Liabilities | +$200,000 | -$200,000
+- Equity | -$200,000 | __0__
+[phone]
+table | Declared | Paid
+- Assets | 0 | -$200,000
+- Liabilities | +$200,000 | -$200,000
+- Equity | -$200,000 | __0__
+```
 
 </MultipleChoice>
 
@@ -382,6 +452,15 @@ Dr. Retained Earnings[e] 190,000
 
 The loss closes to retained earnings through net income, so retained earnings falls by \$60,000 + \$190,000 = \$250,000, the land's carrying amount before remeasurement. The loss and the dividend are still reported separately. The earlier appraisal is not used.
 
+```drawing
+id: FIG-FAR-00962
+# The loss and the dividend add up to the old book value
+text: A bar. The land on the books: $250,000: $190,000 (dividend, at fair value) and $60,000 (loss, in net income).
+stack max=250000 The land on the books: $250,000
+- green 190000 $190,000 ;; Dividend, at fair value
+- dark 60000 $60,000 ;; Loss, in net income
+```
+
 </MultipleChoice>
 
 ## Stock Dividends {/* #stock-dividends */}
@@ -432,6 +511,21 @@ Panda Industries has 200,000 shares of \$1 par common stock outstanding, which t
 
 An ordinary stock split reduces the par value per share in proportion, so total par is unchanged and only a memo entry is made. When the par value is not changed, the transaction is a stock split effected in the form of a dividend, and the par value of the new shares, 200,000 × \$1 = \$200,000, is transferred to common stock, as for a large stock dividend. Afterward, Panda has 400,000 shares outstanding and common stock of \$400,000, and total stockholders' equity is unchanged.
 
+```drawing
+id: FIG-FAR-00964
+# The par stays at $1, so common stock doubles
+text: A table. Shares, An ordinary split: 400,000; Panda's split: 400,000. Par of each, An ordinary split: $0.50; Panda's split: $1.00. Common stock, An ordinary split: $200,000; Panda's split: $400,000.
+table | An ordinary split | Panda's split
+- Shares | 400,000 | 400,000
+- Par of each | $0.50 | $1.00
+- (total) Common stock | $200,000 | $400,000
+[phone]
+table | Ordinary | Panda's
+- Shares | 400,000 | 400,000
+- Par of each | $0.50 | $1.00
+- (total) Total par | $200,000 | $400,000
+```
+
 </MultipleChoice>
 
 ## Prior Period Adjustments {/* #prior-period-adjustments */}
@@ -481,5 +575,16 @@ Polar Co. presents comparative financial statements for Year 2 and Year 3. At th
   > This uses the difference at the end of Year 3, net of tax (\$40,000 × 75%), as if the cumulative effect ran through the year of change. It covers only the periods before the earliest period presented.
 
 A change in accounting principle is applied retrospectively: every period presented is restated as if FIFO had always been used, and the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the earliest period presented. Polar presents Year 2 and Year 3, so the adjustment is made at January 1, Year 2: \$20,000 × (1 - 0.25) = \$15,000. The \$12,000 by which the difference grew during Year 2 appears in restated Year 2 income, and the \$8,000 it grew during Year 3 is part of Year 3 income under FIFO.
+
+```drawing
+id: FIG-FAR-00966
+# Only the gap before Year 2 adjusts the opening balance
+text: Columns. December 31, Year 1: $20,000. December 31, Year 2: $32,000. December 31, Year 3: $40,000. FIFO inventory is higher by these amounts. After 25% tax, $20,000 is $15,000.
+columns h=360 $
+- green December 31, // Year 1 | 20000
+- gray December 31, // Year 2 | 32000
+- gray December 31, // Year 3 | 40000
+small FIFO inventory is higher by these amounts. After 25% tax, $20,000 is $15,000.
+```
 
 </MultipleChoice>

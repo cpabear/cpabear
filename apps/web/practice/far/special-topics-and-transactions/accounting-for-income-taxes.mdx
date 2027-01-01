@@ -27,6 +27,28 @@ Kodiak Corp.'s Year 1 tax return reports taxable income of \$520,000. Kodiak's Y
 
 Taxable income equals pretax financial income plus or minus the permanent and temporary differences, so pretax financial income is found by undoing each one. The municipal bond interest is in book income but not taxable income, so add it. The fine reduced book income but not taxable income, so subtract it. The extra tax depreciation made taxable income lower than book income, so add it. The rent was taxed before it was earned, so it is in taxable income but not yet in book income: subtract it. Pretax financial income is \$520,000 + \$24,000 - \$6,000 + \$40,000 - \$15,000 = \$563,000. Working forward checks it: \$563,000 - \$24,000 + \$6,000 - \$40,000 + \$15,000 = \$520,000. The tax rate is not needed.
 
+```drawing
+id: FIG-FAR-01453
+# Walking back from the tax return to the books
+text: A running total: Taxable income, $520,000; bond interest, plus $24,000; fine, minus $6,000; extra depreciation, plus $40,000; rent, minus $15,000; pretax income, $563,000.
+bridge h=360 min=480000 $
+- (start) Taxable // income | 520000
+- Bond // interest | +24000
+- Fine | -6000
+- Extra // depreciation | +40000
+- Rent | -15000
+- (total) Pretax // income | 563000
+small The columns start at $480,000.
+[phone]
+table | Amount
+- Taxable income | $520,000
+- Bond interest | 24,000
+- Fine | (6,000)
+- Extra depreciation | 40,000
+- Rent | (15,000)
+- (total) Pretax income | $563,000
+```
+
 </MultipleChoice>
 
 ## Permanent Differences {/* #permanent-differences */}
@@ -47,6 +69,18 @@ Grizzly Inc.'s Year 1 pretax financial income of \$400,000 is after a \$25,000 f
   > The fine never reverses, so it creates no deferred taxes, and it raises tax relative to book income: \$89,250 of tax on \$400,000 of pretax income is about 22.3%.
 
 A permanent difference affects book income or taxable income, but not both, and it never reverses. Grizzly's \$25,000 fine reduced book income, but it will never reduce taxable income, so there is no future deduction and no deferred tax asset. Taxable income is \$400,000 + \$25,000 = \$425,000, and income tax expense, all of it current, is \$425,000 × 21% = \$89,250. Divided by \$400,000 of pretax financial income, that is an effective rate of about 22.3%, above the 21% statutory rate. Nondeductible expenses push the effective rate up; nontaxable income, such as municipal bond interest, pulls it down.
+
+```drawing
+id: FIG-FAR-01454
+# The fine is taxed, though the books took it off
+text: Bars to compare. Pretax income: $400,000. Taxable income: $425,000: $400,000 and $25,000 (the fine). 21% of $425,000 is $89,250, or 22.3% of $400,000.
+stack max=425000 Pretax income
+- gray 400000 $400,000
+stack max=425000 Taxable income: $425,000
+- gray 400000 $400,000
+- green 25000 $25,000 ;; The fine
+small 21% of $425,000 is $89,250, or 22.3% of $400,000.
+```
 
 </MultipleChoice>
 
@@ -77,6 +111,19 @@ Bear's Year 1 taxable income was \$600,000, the enacted tax rate is 21% for all 
   > This treats all four differences as future taxable amounts. The warranty liability and the rent collected in advance will reduce future taxable income, so they create a deferred tax asset.
 
 Classify each temporary difference by what it will do when it reverses. Bear has deducted more depreciation for tax than for books, and it has reported the installment gain in its books but not yet on its return, so both will increase future taxable income: \$140,000 × 21% = \$29,400 of deferred tax liability. The warranty costs will be deducted when paid, and the rent was taxed before it was earned, so both will decrease future taxable income: \$60,000 × 21% = \$12,600 of deferred tax asset. In Bear's first year both balances start at zero, so deferred tax expense is \$29,400 - \$12,600 = \$16,800. Taxable income affects only current tax.
+
+```drawing
+id: FIG-FAR-01455
+# What will be taxed later, against what is taxed already
+text: Bars to compare. More tax later: $140,000: $90,000 (depreciation) and $50,000 (land sale). Less tax later: $60,000: $40,000 (warranty) and $20,000 (rent). Deferred tax expense is 21% of the $80,000 between them: $16,800.
+stack max=140000 More tax later: $140,000
+- gray 90000 $90,000 ;; Depreciation
+- dark 50000 $50,000 ;; Land sale
+stack max=140000 Less tax later: $60,000
+- green 40000 $40,000 ;; Warranty
+- green 20000 $20,000 ;; Rent
+small Deferred tax expense is 21% of the $80,000 between them: $16,800.
+```
 
 </MultipleChoice>
 
@@ -147,6 +194,25 @@ In Year 1, Panda Industries sold land for \$500,000 and recognized a \$200,000 g
   > This applies the rate to the \$375,000 receivable. Only the gain in the receivable, 40% of it, will be taxable; the rest is the recovery of the land's cost.
 
 The gain is book income in Year 1 but taxable only as the cash is collected, so the untaxed part is a future taxable amount, which creates a deferred tax liability. The gross profit percentage is \$200,000 ÷ \$500,000 = 40%. Panda collected \$125,000 in Year 1, so \$50,000 of the gain was taxed then, and the \$375,000 still to be collected holds \$150,000 of gain. The deferred tax liability is \$150,000 × 21% = \$31,500. It reverses as Panda collects \$125,000 a year in Years 2 through 4, each collection adding \$50,000 of gain to taxable income.
+
+```drawing
+id: FIG-FAR-01456
+# The gain is taxed as the cash comes in
+text: Columns. Year 1: $50,000. Year 2: $50,000. Year 3: $50,000. Year 4: $50,000. The liability is 21% of the last three, $150,000: $31,500.
+columns h=340 $
+- gray Year 1 | 50000
+- green Year 2 | 50000
+- green Year 3 | 50000
+- green Year 4 | 50000
+small The liability is 21% of the last three, $150,000: $31,500.
+[phone]
+table Year | Collected | Gain taxed
+- Year 1 | $125,000 | $50,000
+- Year 2 | 125,000 | __50,000__
+- Year 3 | 125,000 | __50,000__
+- Year 4 | 125,000 | __50,000__
+small The liability is 21% of the last three: $31,500.
+```
 
 </MultipleChoice>
 
@@ -237,6 +303,19 @@ Grizzly Inc. had a \$500,000 federal net operating loss in Year 1, subject to cu
   > This is total income tax expense for Year 3, \$600,000 × 21%. It includes the \$71,400 of deferred tax asset used up, which is deferred tax expense, not current.
 
 Under current federal law, an NOL is carried forward indefinitely, but the deduction in any year is limited to 80% of taxable income computed before it. In Year 2, Grizzly could deduct only \$200,000 × 80% = \$160,000, leaving \$340,000 of the loss. In Year 3, the limit is \$600,000 × 80% = \$480,000, more than the \$340,000 left, so Grizzly deducts all of it. Taxable income is \$600,000 - \$340,000 = \$260,000, and current tax expense is \$260,000 × 21% = \$54,600. Grizzly also uses up the rest of its deferred tax asset, \$340,000 × 21% = \$71,400, as deferred tax expense.
+
+```drawing
+id: FIG-FAR-01457
+# Year 2 used up part of the loss
+text: Bars to compare. Year 2 income: $200,000: $160,000 (covered: 80%) and $40,000 (taxed). Year 3 income: $600,000: $340,000 (covered by what is left) and $260,000 (taxed). Year 3's current tax is 21% of $260,000, or $54,600.
+stack max=600000 Year 2 income: $200,000
+- gray 160000 $160,000 ;; Covered: 80%
+- dark 40000 $40,000 ;; Taxed
+stack max=600000 Year 3 income: $600,000
+- gray 340000 $340,000 ;; Covered by what is left
+- green 260000 $260,000 ;; Taxed
+small Year 3's current tax is 21% of $260,000, or $54,600.
+```
 
 </MultipleChoice>
 

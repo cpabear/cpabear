@@ -213,6 +213,18 @@ Dr. Notes payable[l] 135,000
 
 The equipment's useful life affects its depreciation, not the interest on the loan.
 
+```drawing
+id: FIG-FAR-00468
+# The same payment, but less of it is interest each year
+text: A table. Owed on January 1, Year 1: $405,800; Year 2: $280,800. Installment, Year 1: 157,464; Year 2: 157,464. Interest, at 8%, Year 1: 32,464; Year 2: 22,464. Principal repaid, Year 1: 125,000; Year 2: 135,000. Owed on December 31, Year 1: $280,800; Year 2: $145,800.
+table | Year 1 | Year 2
+- Owed on January 1 | $405,800 | $280,800
+- Installment | 157,464 | 157,464
+- Interest, at 8% | 32,464 | __22,464__
+- Principal repaid | 125,000 | 135,000
+- (total) Owed on December 31 | $280,800 | $145,800
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00420">
@@ -229,6 +241,16 @@ On January 1, Year 1, Grizzly Inc. signed a \$464,100, 10% note payable, due in 
   > This is the balance that will remain after the Year 2 installment, which is the noncurrent portion. The current portion is the principal due within the next year.
 
 Year 1 interest was \$464,100 × 10% = \$46,410, so the first installment repaid \$100,000 of principal and left \$364,100. In Year 2, interest will be \$364,100 × 10% = \$36,410, so the installment will repay \$146,410 - \$36,410 = \$110,000 of principal. Grizzly reports \$110,000 as a current liability and the other \$254,100 as noncurrent. The fall in market rates changes nothing: the note is carried at amortized cost, using the rate at issuance.
+
+```drawing
+id: FIG-FAR-00469
+# Only the principal due in Year 2 is current
+text: A bar. The $464,100 note, by when its principal is paid: $100,000 (paid in Year 1), $110,000 (Year 2: current) and $254,100 (later: noncurrent).
+stack max=464100 The $464,100 note, by when its principal is paid
+- (hatch) 100000 $100,000 ;; Paid in Year 1
+- green 110000 $110,000 ;; Year 2: __current__
+- gray 254100 $254,100 ;; Later: noncurrent
+```
 
 </MultipleChoice>
 
@@ -269,6 +291,17 @@ On January 1, Year 1, Polar Co. issued \$500,000 of 10-year bonds with a stated 
   > The 9% coupon is above the 8% market rate, so investors pay more than face value, and Polar pays the stated 9% on the face amount each year.
 
 The stated rate and the face amount fix the cash Polar pays: \$500,000 × 9% = \$45,000 each December 31, whatever the bonds sold for. The market rate sets the price. Investors who can earn only 8% on similar bonds will pay more than \$500,000 for bonds that pay 9%, so the bonds sell at a premium, and their carrying value starts above face value.
+
+```drawing
+id: FIG-FAR-00470
+# Bonds that pay more than the market sell for more
+text: Bars to compare. Polar's bonds pay 9% of $500,000 a year: $45,000. Similar bonds pay 8%: $40,000 and Why buyers pay a premium.
+stack max=45000 Polar's bonds pay 9% of $500,000 a year
+- green 45000 $45,000
+stack max=45000 Similar bonds pay 8%
+- gray 40000 $40,000
+- (hatch) 5000 Why buyers pay a premium
+```
 
 </MultipleChoice>
 
@@ -334,6 +367,18 @@ Jan 1, Year 1
 Dr. Cash[a] 216,222
     Cr. Bonds payable[l] 200,000
     Cr. Premium on bonds payable[l] 16,222
+```
+
+```drawing
+id: FIG-FAR-00471
+# The price is the face amount and the coupons, at 4%
+text: Bars to compare. Worth today: $216,222: $135,113 (the $200,000 face amount) and $81,109 (ten coupons of $10,000). Face amount: $200,000 and $16,222 (premium).
+stack max=216222 Worth today: $216,222
+- gray 135113 $135,113 ;; The $200,000 face amount
+- dark 81109 $81,109 ;; Ten coupons of $10,000
+stack max=216222 Face amount
+- gray 200000 $200,000
+- green 16222 $16,222 ;; Premium
 ```
 
 </MultipleChoice>
@@ -404,6 +449,23 @@ Dr. Cash[a] 337,639
 Dr. Discount on bonds payable[cl] 54,361
 Dr. Debt issue costs[cl] 8,000
     Cr. Bonds payable[l] 400,000
+```
+
+```drawing
+id: FIG-FAR-00472
+# Issue costs come off the price, like more discount
+text: A running total: Face amount, worth today, $182,555; 20 coupons, worth today, plus $163,084; issue costs, minus $8,000; carrying amount, $337,639.
+bridge h=360 $
+- (start) Face amount, // worth today | 182555
+- 20 coupons, // worth today | +163084
+- Issue costs | -8000
+- (total) Carrying // amount | 337639
+[phone]
+table | Amount
+- Face amount, worth today | $182,555
+- 20 coupons, worth today | 163,084
+- Issue costs | (8,000)
+- (total) Carrying amount | $337,639
 ```
 
 </MultipleChoice>
@@ -487,6 +549,18 @@ Dr. Interest expense[x]        93,660
 ```
 
 Because the carrying amount of a discount bond rises each year, so does its interest expense.
+
+```drawing
+id: FIG-FAR-00473
+# The bonds grow, and so does their interest
+text: Bars to compare. Year 1: 10% of $924,184 is $92,418: $80,000 (paid in cash) and $12,418 (added to the bonds). Year 2: 10% of $936,602 is $93,660: $80,000 (paid in cash) and $13,660 (added to the bonds).
+stack max=93660 Year 1: 10% of $924,184 is $92,418
+- gray 80000 $80,000 ;; Paid in cash
+- green 12418 $12,418 ;; Added to the bonds
+stack max=93660 Year 2: 10% of $936,602 is __$93,660__
+- gray 80000 $80,000 ;; Paid in cash
+- green 13660 $13,660 ;; Added to the bonds
+```
 
 </MultipleChoice>
 
@@ -575,6 +649,16 @@ On January 1, Year 1, Kodiak Corp. issued \$800,000 face amount of 10-year bonds
   > Nondetachable warrants make the bonds, in substance, convertible debt, so all of the proceeds are debt: the face value plus an \$8,000 premium.
 
 Warrants that can be exercised only by surrendering the bonds cannot be held or sold apart from them, so the bonds and warrants are a single security, accounted for like convertible bonds. Kodiak records all \$808,000 as debt, with an \$8,000 premium, and allocates nothing to additional paid-in capital. The banker's estimates would matter only if the warrants were detachable.
+
+```drawing
+id: FIG-FAR-00475
+# A warrant that is tied to the bond gets no amount
+text: A table. Can be sold alone, Detachable: Yes; Tied to the bond: No. How many securities, Detachable: Two; Tied to the bond: One. The $808,000, Detachable: Split between them; Tied to the bond: All debt.
+table Warrants | Detachable | Tied to the bond
+- Can be sold alone | Yes | No
+- How many securities | Two | One
+- (total) The $808,000 | Split between them | __All debt__
+```
 
 </MultipleChoice>
 
@@ -680,6 +764,18 @@ Dr. Interest expense[x] 8,000
 
 Year 1 interest expense is \$12,000 + \$8,000 = \$20,000, and the \$8,000 is reported as interest payable. The bonds were issued at par, so there is no premium or discount to amortize.
 
+```drawing
+id: FIG-FAR-00477
+# Ten months of interest, whether paid yet or not
+text: A timeline. March 1: Bonds issued. September 1: Pays $12,000. December 31: Year ends. A period: $12,000 paid. A period: $8,000 accrued.
+timeline 0..10
+- 0 March 1 ;; Bonds issued
+- 6 September 1 ;; Pays $12,000
+- 10 December 31 ;; Year ends
+- span gray 0..6 $12,000 paid
+- span green 6..10 $8,000 accrued
+```
+
 </MultipleChoice>
 
 ---
@@ -750,6 +846,17 @@ At December 31, Year 1, a covenant violation made Bear Co.'s \$2,000,000 long-te
 
 Debt that is callable at the balance sheet date because of a covenant violation is a current liability unless, before the statements are issued, the lender waives or loses its right to demand repayment for more than one year from the balance sheet date, or the agreement provides a grace period in which a cure is probable. Only the waiver signed February 20, Year 2, and running to April 1, Year 3, meets the test: Bear obtained it before March 15, Year 2, and it covers 15 months from December 31, Year 1.
 
+```drawing
+id: FIG-FAR-00478
+# Signed in time, and long enough
+text: A timeline. December 31, Year 1: Balance sheet date. February 20, Year 2: Signed before the statements are issued. December 31, Year 2: One year later. April 1, Year 3: The waiver ends.
+timeline 0..16 pad=170
+- 0 w=340 December 31, Year 1 ;; Balance sheet date
+- 2 ^ w=620 February 20, Year 2 ;; Signed before the statements are issued
+- 12 w=340 December 31, Year 2 ;; One year later
+- 15 ^ w=400 April 1, Year 3 ;; __The waiver ends__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00430">
@@ -766,6 +873,18 @@ Kodiak Corp.'s loan agreement requires times interest earned of at least 3.0, de
   > Earnings before interest and taxes are \$320,000 (\$180,000 + \$60,000 + \$80,000), and \$320,000 ÷ \$80,000 = 4.00.
 
 Compliance is measured with the definitions in the agreement. Earnings before interest and taxes are net income plus income tax expense plus interest expense: \$180,000 + \$60,000 + \$80,000 = \$320,000. Times interest earned is \$320,000 ÷ \$80,000 = 4.00, above the required 3.0, so Kodiak meets the covenant. A candidate who divided net income by interest (2.25) would wrongly conclude that the covenant was violated and the debt might be callable. The dividends and the current ratio do not enter this calculation.
+
+```drawing
+id: FIG-FAR-00479
+# Earnings before interest cover the interest four times
+text: Bars to compare. Earnings before interest and taxes: $320,000: $180,000 (net income), $60,000 (income tax) and $80,000 (interest). Interest expense: $80,000.
+stack max=320000 Earnings before interest and taxes: $320,000
+- gray 180000 $180,000 ;; Net income
+- dark 60000 $60,000 ;; Income tax
+- green 80000 $80,000 ;; Interest
+stack max=320000 Interest expense
+- green 80000 $80,000
+```
 
 </MultipleChoice>
 
@@ -806,6 +925,16 @@ Which of the following is a troubled debt restructuring for the borrower?
   > The original lender is repaid in full and grants nothing, and a borrower that can borrow elsewhere at market rates has received no concession. The old note is simply extinguished.
 
 A troubled debt restructuring requires both financial difficulty on the debtor's part and a concession by the creditor that it would not otherwise grant. The concession test compares the debtor's effective borrowing rate on the restructured debt with the effective rate on the old debt: a lower rate is a concession. Only the borrower in default whose rate is cut below the old effective rate has both elements, so only that change is accounted for as a troubled debt restructuring. Changes that are not troubled debt restructurings go to the test for modification or extinguishment.
+
+```drawing
+id: FIG-FAR-00480
+# It takes both trouble and a concession
+text: Questions in order. Is the borrower in financial difficulty? If no: Strong credit: not troubled. Is the new effective rate below the old one? If no: No concession. At the end: A troubled debt restructuring.
+fork
+- Is the borrower in financial difficulty? | No > Strong credit: not troubled
+- Is the new effective rate below the old one? | No > No concession
+- (end) A troubled debt restructuring
+```
 
 </MultipleChoice>
 
@@ -912,6 +1041,19 @@ Dr. Interest payable[l] 80,000
     Cr. Gain on restructuring[g] 172,000
 ```
 
+```drawing
+id: FIG-FAR-00482
+# The gain is what Grizzly will never have to pay
+text: Bars to compare. On the books: $880,000: $800,000 (note) and $80,000 (interest). Payments under the new terms: $708,000: $600,000 (new principal), $108,000 (interest) and $172,000 (the gain).
+stack max=880000 On the books: $880,000
+- gray 800000 $800,000 ;; Note
+- dark 80000 $80,000 ;; Interest
+stack max=880000 Payments under the new terms: $708,000
+- gray 600000 $600,000 ;; New principal
+- dark 108000 $108,000 ;; Interest
+- (hatch) 172000 __$172,000__ ;; The gain
+```
+
 </MultipleChoice>
 
 #### Combination of Types {/* #combination-of-types */}
@@ -1002,6 +1144,18 @@ On January 1, Year 3, Grizzly Inc., which is not in financial difficulty, and it
   > This is the undiscounted interest Grizzly will save (2.5% × \$1,000,000 × 4 years). In a modification, the lower interest shows up over the remaining term through a new effective rate, not as a gain now.
 
 Because Grizzly is not in financial difficulty, the change is not a troubled debt restructuring, so the 10% test decides between modification and extinguishment. The note was issued at par, so the remaining cash flows under the original terms are worth \$1,000,000 at 9%. The new cash flows are worth \$919,000 at the same rate, a difference of \$81,000, or 8.1%. That is less than 10%, so the terms are not substantially different. Grizzly keeps the note at its \$1,000,000 carrying amount, recognizes no gain, and from now on uses the effective rate that equates the new payments with that amount (here 6.5%). The note's fair value would matter only in an extinguishment.
+
+```drawing
+id: FIG-FAR-00484
+# A change of 8.1% leaves the old note in place
+text: Bars to compare. The old payments, at 9%: $1,000,000. The new payments, at 9%: $919,000 and 10% less.
+stack max=1100000 The old payments, at 9%
+- gray 1000000 $1,000,000
+stack max=1100000 The new payments, at 9%
+- green 919000 $919,000
+- (hatch) 81000
+- (mark) 900000 10% less
+```
 
 </MultipleChoice>
 
@@ -1099,6 +1253,26 @@ Bear Co.'s \$400,000 of 6% bonds pay interest each June 30 and December 31 and y
 
 Bear first brings the bonds up to date. Interest expense for January through March is \$380,000 × 4% × 3/6 = \$7,600, of which \$6,000 (\$400,000 × 6% × 3/12) is accrued interest and \$1,600 amortizes the discount, so the carrying amount on April 1 is \$381,600. The reacquisition price is \$400,000 × 102% = \$408,000, and the loss is \$408,000 - \$381,600 = \$26,400. Bear pays \$414,000 in all, but the \$6,000 for accrued interest settles interest payable.
 
+```drawing
+id: FIG-FAR-00486
+# First bring the bonds up to April 1
+text: A running total: Carrying amount, December 31, $380,000; discount for three months, plus $1,600; carrying amount, April 1, $381,600; loss, plus $26,400; call price, at 102, $408,000.
+bridge h=360 min=370000 $
+- (start) Carrying amount, // December 31 | 380000
+- Discount for // three months | +1600
+- (total) Carrying amount, // April 1 | 381600
+- Loss | +26400
+- (total) Call price, // at 102 | 408000
+small The columns start at $370,000.
+[phone]
+table | Amount
+- Carrying amount, December 31 | $380,000
+- Discount for three months | 1,600
+- (total) Carrying amount, April 1 | $381,600
+- Loss | 26,400
+- (total) Call price, at 102 | $408,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00438">
@@ -1123,6 +1297,18 @@ Dr. Premium on bonds payable[l] 9,000
     Cr. Debt issue costs[cl] 3,000
     Cr. Cash[a] 297,000
     Cr. Gain on extinguishment[g] 9,000
+```
+
+```drawing
+id: FIG-FAR-00487
+# Retire 30% of the bonds, and 30% of what goes with them
+text: A table. Face amount, Whole issue: $1,000,000; The 30% retired: $300,000. Premium, Whole issue: 30,000; The 30% retired: 9,000. Issue costs, Whole issue: (10,000); The 30% retired: (3,000). Carrying amount, Whole issue: $1,020,000; The 30% retired: $306,000. Panda pays $297,000 for them, so the gain is $9,000.
+table | Whole issue | The 30% retired
+- Face amount | $1,000,000 | $300,000
+- Premium | 30,000 | 9,000
+- Issue costs | (10,000) | (3,000)
+- (total) Carrying amount | $1,020,000 | $306,000
+small Panda pays $297,000 for them, so the gain is $9,000.
 ```
 
 </MultipleChoice>
@@ -1211,6 +1397,18 @@ Dr. Bonds payable[l] 500,000
     Cr. Additional paid-in capital[e] 413,000
 ```
 
+```drawing
+id: FIG-FAR-00489
+# The carrying amount moves from debt to equity
+text: Bars to compare. Bonds: a carrying amount of $488,000: $488,000 and Discount. 15,000 shares, at the same $488,000: $75,000 (par value) and $413,000 (additional paid-in capital).
+stack max=500000 Bonds: a carrying amount of $488,000
+- gray 488000 $488,000
+- (hatch) 12000 Discount
+stack max=500000 15,000 shares, at the same $488,000
+- dark 75000 $75,000 ;; Par value
+- green 413000 $413,000 ;; Additional paid-in capital
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00441">
@@ -1235,6 +1433,16 @@ Dr. Induced conversion expense[x] 300,000
     Cr. Discount on bonds payable[cl] 50,000
     Cr. Common stock[e] 90,000
     Cr. Additional paid-in capital[e] 2,160,000
+```
+
+```drawing
+id: FIG-FAR-00490
+# Only the extra shares are an expense
+text: A bar. The 90,000 shares that Kodiak issues: 80,000 (owed under the original terms) and 10,000 (extra). 10,000 extra shares at $30, the price when holders accepted, are $300,000.
+stack max=90000 The 90,000 shares that Kodiak issues
+- gray 80000 80,000 ;; Owed under the original terms
+- green 10000 10,000 ;; Extra
+small 10,000 extra shares at $30, the price when holders accepted, are $300,000.
 ```
 
 </MultipleChoice>
@@ -1284,6 +1492,18 @@ On January 1, Year 1, Grizzly Inc. issued \$400,000 of four-year, 9% bonds that 
 
 With semiannual payments, the market rate is 4% per period and each coupon is \$400,000 × 9% ÷ 2 = \$18,000. The first period's interest expense is \$413,465 × 4% = \$16,539, so \$18,000 - \$16,539 = \$1,461 of premium is amortized and the carrying amount falls to \$412,004. The second period's expense is \$412,004 × 4% = \$16,480. Year 1 interest expense is \$16,539 + \$16,480 = \$33,019. Because the carrying amount of a premium bond falls each period, so does its interest expense.
 
+```drawing
+id: FIG-FAR-00492
+# Each half-year has its own carrying amount
+text: A table. Carrying amount at the start, First half: $413,465; Second half: $412,004. Interest expense, at 4%, First half: 16,539; Second half: 16,480. Coupon paid, First half: 18,000; Second half: 18,000. Premium amortized, First half: $1,461; Second half: $1,520. Year 1 interest expense is $16,539 + $16,480 = $33,019.
+table | First half | Second half
+- Carrying amount at the start | $413,465 | $412,004
+- Interest expense, at 4% | 16,539 | 16,480
+- Coupon paid | 18,000 | 18,000
+- (total) Premium amortized | $1,461 | $1,520
+small Year 1 interest expense is $16,539 + $16,480 = $33,019.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00444">
@@ -1324,6 +1544,20 @@ Polar Co.'s loan agreement limits its debt-to-equity ratio to 1.5, with debt def
   > This uses the bonds' \$1,000,000 face amount, so total liabilities are \$1,380,000: \$1,380,000 ÷ \$900,000 = 1.53. The balance sheet reports the bonds net of the unamortized discount and issue costs, and the agreement uses balance sheet amounts.
 
 The agreement defines debt as total liabilities in the balance sheet, where the bonds appear at face value less the unamortized discount and the unamortized debt issue costs: \$1,000,000 - \$40,000 - \$20,000 = \$940,000. Total liabilities are \$300,000 + \$80,000 + \$940,000 = \$1,320,000, and \$1,320,000 ÷ \$900,000 = 1.47, within the 1.5 limit. Measured at face value, the ratio would be 1.53, and Polar would wrongly appear to be in violation. Net income does not enter this ratio.
+
+```drawing
+id: FIG-FAR-00494
+# At face value, the bonds would seem to break the limit
+text: Bars to compare. As reported: 1.47: $380,000 (other liabilities), $940,000 (bonds) and Limit. At face value: 1.53: $380,000 (other liabilities), $1,000,000 (bonds) and Limit.
+stack max=1500000 As reported: 1.47
+- gray 380000 $380,000 ;; Other liabilities
+- green 940000 $940,000 ;; Bonds
+- (mark) 1350000 Limit
+stack max=1500000 At face value: 1.53
+- gray 380000 $380,000 ;; Other liabilities
+- dark 1000000 $1,000,000 ;; Bonds
+- (mark) 1350000 Limit
+```
 
 </MultipleChoice>
 
@@ -1366,6 +1600,25 @@ On January 1, Year 4, Bear Co., which is not in financial difficulty, and its le
   > This leaves out the \$30,000 fee. In an extinguishment, fees paid to the lender are included in the gain or loss.
 
 Because Bear is not in financial difficulty, the 10% test decides between modification and extinguishment. The note was issued at par, so its remaining cash flows are worth \$2,000,000 at 8%. The new cash flows, including the fee, are worth \$1,750,000, a difference of \$250,000, or 12.5%. That is at least 10%, so the old note is extinguished and the new note is recorded at its \$1,820,000 fair value. The gain is the old carrying amount less the new note's fair value and the fee paid to the lender: \$2,000,000 - \$1,820,000 - \$30,000 = \$150,000. The \$10,000 of attorneys' fees is an issue cost of the new note, deducted from its carrying amount and amortized over its term.
+
+```drawing
+id: FIG-FAR-00496
+# The old note goes, and the new one comes at fair value
+text: A running total: Old note, $2,000,000; new note, at fair value, minus $1,820,000; fee to the lender, minus $30,000; gain, $150,000. The terms changed by 12.5%, past the 10% line.
+bridge h=360 $
+- (start) Old note | 2000000
+- New note, at // fair value | -1820000
+- Fee to // the lender | -30000
+- (total) Gain | 150000
+small The terms changed by 12.5%, past the 10% line.
+[phone]
+table | Amount
+- Old note | $2,000,000
+- New note, at fair value | (1,820,000)
+- Fee to the lender | (30,000)
+- (total) Gain | $150,000
+small The terms changed by 12.5%, past the 10% line.
+```
 
 </MultipleChoice>
 

@@ -203,4 +203,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you change a cycle like this one. [next] In the next video, Panda goes the other way. It gives its customers more time to pay, so that it can sell more. We'll find out if that's worth it. [date] See you there.
+[links] [next] In the next video, Panda goes the other way. It gives its customers more time to pay, so that it can sell more. We'll find out if that's worth it. [date] Nice work getting through this one.

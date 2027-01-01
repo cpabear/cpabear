@@ -2,6 +2,53 @@
   "chapter": "isc-sql-joins-and-query-review",
   "cards": [
     {
+      "question": "isc-sql-joins-and-query-review.what-on-does",
+      "hash": "5704b6936416",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.what-on-does.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An invoice carries a vendor's number, and the vendor's name is in another table. A join follows the number to the name. `ON` is the instruction for following it: put an invoice beside a vendor when these two columns hold the same value.\n\n**The two sides.** One is usually a **primary key**, the column that tells the rows of its table apart, here VendorID in Vendors. The other is a **foreign key**, a column that holds one of those values and so points to a row, here VendorID in Invoices.\n\n**Why the table's name is there.** Both tables have a column called VendorID, so the query has to say which it means. Most queries shorten the tables to an alias, such as `i.VendorID = v.VendorID`.\n\n**The names need not match.** Invoices might call its column SupplierNo. What counts is that the two hold the same kind of value.\n\n**What happens without a match.** In a plain `JOIN`, an invoice whose vendor is not in the list drops out, with no error. If one vendor is in the list twice, its invoices appear twice.\n\n**What it is confused with.** `ON` says which rows belong together, and `WHERE` says which of them to keep. A query that leaves out the matching condition pairs every invoice with every vendor.",
+          "followups": [
+            "What does an alias do in a join?",
+            "How can I find invoices that have no vendor?",
+            "What happens if the ON condition is left out?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.what-on-does.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has two small tables. Trips: trip 1 by driver 7, trip 2 by driver 5, and trip 3 by driver 7. Drivers: 5 is Ana, 6 is Sam, and 7 is Lee.\n\n```sql\nSELECT Trips.TripID, Drivers.Name\nFROM Trips\nJOIN Drivers\n  ON Trips.DriverID = Drivers.DriverID\n```\n\n1. **Trip 1** has driver 7. In Drivers, 7 is Lee.\n2. **Trip 2** has driver 5, which is Ana.\n3. **Trip 3** has driver 7 again, so Lee appears twice.\n4. **The result has 3 rows,** one for each trip. Sam drove none, and is not in it.\n\n**Change one fact.** Suppose trip 2 had been entered with driver 9. No row in Drivers has that number, so nothing satisfies the condition. The result has 2 rows, trips 1 and 3, both by Lee. There is no error to say that trip 2 is missing, and a count of the Trips table is what shows it.",
+          "followups": [
+            "How would I show Sam with no trips?",
+            "What if the Drivers table listed driver 7 twice?",
+            "How would a foreign key rule have stopped driver 9?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.what-on-does.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong condition after `ON` seldom fails. It connects real records to the wrong partners, and every line still looks plausible.\n\nSuppose Grizzly Inc. tests whether anyone approved their own purchase. The Purchases table has BuyerID and ApproverID, and both point to employees. An analyst joins on BuyerID and labels the name \"Approver\". The list names an approver for all 1,800 purchases, and nobody notices that they are the buyers.\n\nThe auditor compares those names with a list of authorized approvers and finds 600 that are not on it. Two weeks go into asking managers to explain approvals that they never gave. Meanwhile the real approvers were not examined at all, and one of them had signed $95,000 of their own orders.\n\nOne look at the condition would have shown it: BuyerID leads to the buyer.\n\nWhen you read a join, say it as a sentence, such as \"find the employee whose number is in the approver column\", and check that the columns say the same.",
+          "followups": [
+            "How would I join to get both names?",
+            "How do I write a test for self-approval?",
+            "Where can I find out what each column means?"
+          ],
+          "model": "claude-code",
+          "written": "2027-01-01"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.what-on-does.card-detail": 1,
+        "isc-sql-joins-and-query-review.what-on-does.card-example": 1,
+        "isc-sql-joins-and-query-review.what-on-does.card-matters": 1
+      }
+    },
+    {
       "question": "isc-sql-joins-and-query-review.inner-join",
       "hash": "955984854bf3",
       "answers": [

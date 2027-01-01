@@ -27,6 +27,16 @@ Andean Bear S.A., a wholly owned subsidiary of Bear Co., keeps its books in its 
 
 A subsidiary's functional currency is normally judged from the indicators, and Andean Bear's local sales market, prices, costs, and financing would make its local currency the functional currency. There is one override: when a subsidiary operates in a highly inflationary economy, its statements are remeasured as if the reporting currency were its functional currency, whatever the indicators say. Remeasurement uses the temporal method, and the remeasurement gain or loss is reported in net income, not in other comprehensive income.
 
+```drawing
+id: FIG-BAR-01451
+# High inflation is the first question, before the indicators
+text: Questions in order. Is the economy highly inflationary? If yes: Remeasure: net income. Is the dollar its functional currency? If yes: Remeasure: net income. At the end: Translate: OCI.
+fork
+- Is the economy highly inflationary? | Yes > __Remeasure: net income__
+- Is the dollar its functional currency? | Yes > Remeasure: net income
+- (end) Translate: OCI
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01569">
@@ -72,6 +82,18 @@ What amount should be reported for the equipment, net of accumulated depreciatio
   > This goes back to the \$1.50 rate when the equipment was bought, as if Black Bear had always been remeasured. The change is reported prospectively, and earlier periods are not restated.
 
 A change in functional currency is reported prospectively from the date it occurs. When it runs from the local currency to the reporting currency, the translated amounts of nonmonetary assets at the end of the prior period become their historical basis for remeasurement. The equipment's basis is £400,000 × \$1.25 = \$500,000, and Year 4 depreciation of £100,000 is remeasured at the same rate, \$125,000, leaving £300,000 × \$1.25 = \$375,000. The \$70,000 cumulative translation adjustment stays in AOCI; the change neither reverses nor releases it.
+
+```drawing
+id: FIG-BAR-01452
+# The change freezes the equipment at $1.25
+text: A timeline. A period: Translated: moved with the pound. A period: Remeasured: fixed. Bought: $1.50. January 1, Year 4: £400,000 is $500,000 from now on. December 31: £300,000, still at $1.25: $375,000.
+timeline 0..10
+- span green 0..6 Translated: moved with the pound
+- span gray 6..10 Remeasured: fixed
+- 0 w=300 Bought ;; $1.50
+- 6 w=440 January 1, Year 4 ;; £400,000 is __$500,000__ from now on
+- 10 w=440 December 31 ;; £300,000, still at $1.25: $375,000
+```
 
 </MultipleChoice>
 
@@ -124,6 +146,17 @@ What amount should Bear report as the Year 3 translation adjustment from Alpine 
 
 Translated net income is CHF 150,000 × \$1.10 = \$165,000, and dividends are CHF 50,000 × \$1.12 = \$56,000, so retained earnings are \$760,000 + \$165,000 - \$56,000 = \$869,000. Net assets are (CHF 2,000,000 - CHF 800,000) × \$1.08 = \$1,296,000, and common stock stays at CHF 500,000 × \$0.95 = \$475,000. The cumulative translation adjustment is the plug: \$1,296,000 - \$475,000 - \$869,000 = a \$48,000 debit. It moved from a \$30,000 credit to a \$48,000 debit, a \$78,000 loss in OCI. As a check, opening net assets of CHF 1,100,000 lost CHF 1,100,000 × \$0.07 = \$77,000, the income lost CHF 150,000 × \$0.02 = \$3,000, and the dividends, paid out at \$1.12, escaped CHF 50,000 × \$0.04 = \$2,000 of the fall: \$77,000 + \$3,000 - \$2,000 = \$78,000.
 
+```drawing
+id: FIG-BAR-01453
+# The adjustment crossed zero on its way down
+text: A timeline. A period: A $78,000 loss in Year 3. January 1: $30,000 credit. Zero. December 31: $48,000 debit.
+timeline 0..78 pad=60
+- span green 0..78 A $78,000 loss in Year 3
+- 0 w=400 January 1 ;; $30,000 credit
+- 30 Zero
+- 78 w=400 December 31 ;; $48,000 debit
+```
+
 </MultipleChoice>
 
 ## Reading and Choosing Exchange Rates {/* #reading-and-choosing-exchange-rates */}
@@ -170,6 +203,18 @@ Polar Ski AG, a subsidiary of Bear Co., uses the Swiss franc as its functional c
 
 Revenues are translated at the rates on the dates they are recognized. A weighted-average rate is only a practical stand-in for those rates, and the average must be weighted by when the revenue was earned. Polar Ski earned 80% of its revenue in the first quarter, when the franc was cheaper, so the simple average of \$1.16 would overstate revenues. Weighting by volume gives CHF 4,000,000 × \$1.10 + CHF 1,000,000 × \$1.18 = \$5,580,000, an effective rate of about \$1.116.
 
+```drawing
+id: FIG-BAR-01454
+# A quarter of the year brought in 80% of the revenue
+text: Bars to compare. The year, by time: 3 months (at $1.10) and 9 months (at $1.18). The year, by revenue: CHF 4,000,000 (at $1.10) and CHF 1,000,000 (at $1.18).
+stack max=12 The year, by time
+- green 3 3 months ;; At $1.10
+- gray 9 9 months ;; At $1.18
+stack max=5000000 The year, by revenue
+- green 4000000 CHF 4,000,000 ;; At $1.10
+- gray 1000000 CHF 1,000,000 ;; At $1.18
+```
+
 </MultipleChoice>
 
 ## Presenting the Translation Adjustment {/* #presenting-the-translation-adjustment */}
@@ -199,6 +244,19 @@ Both subsidiaries' functional currencies are their local currencies. Bear intend
 
 Only translation adjustments go to OCI, presented net of tax or before tax with the tax effect on its own line. Whether there is a tax effect depends on whether the parent records deferred taxes on its investment: a parent that intends to reinvest a subsidiary's earnings indefinitely records none. Brown Bear's \$80,000 gain therefore has no tax effect, and Grizzly Canada's \$20,000 gain carries \$5,000 of deferred tax, leaving \$15,000. OCI net of tax is \$80,000 + \$15,000 = \$95,000, and the \$12,000 transaction gain is in net income.
 
+```drawing
+id: FIG-BAR-01455
+# Only one of the two gains in OCI is taxed
+text: Gains from exchange rates: OCI: $95,000; Brown Bear: $80,000, no tax; Grizzly Canada: $20,000, less $5,000 of tax; Net income; Euro receivable: $12,000.
+tree
+- Gains from exchange rates
+  - OCI ;; $95,000
+    - Brown Bear ;; $80,000, no tax
+    - Grizzly Canada ;; $20,000, less $5,000 of tax
+  - Net income
+    - Euro receivable ;; $12,000
+```
+
 </MultipleChoice>
 
 ## When the Subsidiary Is Not Wholly Owned {/* #when-the-subsidiary-is-not-wholly-owned */}
@@ -219,6 +277,27 @@ Bear Co. owns 75% of Spirit Bear Ltd., whose functional currency is the British 
   > This applies Bear's 75% instead of the NCI's 25% to the net income, the translation loss, and the dividends.
 
 The NCI's share of the translation adjustment is attributed to it just like its share of net income, and both are carried in the NCI balance rather than in Bear's AOCI. The NCI's comprehensive income is 25% × (\$160,000 - \$40,000) = \$30,000, and its dividends are 25% × £50,000 × \$1.24 = \$15,500, at the rate when they were declared and paid. The NCI is \$250,000 + \$30,000 - \$15,500 = \$264,500.
+
+```drawing
+id: FIG-BAR-01456
+# The others carry their own 25% of the translation loss
+text: A running total: January 1, $250,000; income, plus $40,000; translation loss, minus $10,000; dividends, at $1.24, minus $15,500; December 31, $264,500. The noncontrolling interest.
+bridge h=360 min=200000 $
+- (start) January 1 | 250000
+- gray Income | +40000
+- green Translation // loss | -10000
+- Dividends, // at $1.24 | -15500
+- (total) December 31 | 264500
+small The noncontrolling interest. The columns start at $200,000.
+[phone]
+table | Amount
+- January 1 | $250,000
+- Income | 40,000
+- Translation loss | (10,000)
+- Dividends, at $1.24 | (15,500)
+- (total) December 31 | $264,500
+small The noncontrolling interest. 
+```
 
 </MultipleChoice>
 

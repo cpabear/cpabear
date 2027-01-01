@@ -51,6 +51,19 @@ Kodiak Corp.'s policy manual says the controller approves every manual journal e
 
 A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, described well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. Each control should be described as it actually operates. Kodiak's approval covers only entries over \$50,000, so the matrix should say so, and the auditor evaluates whether the unreviewed entries leave a risk unaddressed.
 
+```drawing
+id: FIG-AUD-01659
+# Write down what the system does, not what the manual says
+text: A table. Over $50,000, The manual says: Controller approves; The ERP does: Controller approves. $50,000 or less, The manual says: Controller approves; The ERP does: Nobody reviews.
+table Manual entry | The manual says | The ERP does
+- Over $50,000 | Controller approves | Controller approves
+- $50,000 or less | Controller approves | __=yellow Nobody reviews__
+[phone]
+table Entry | Manual | ERP
+- Over $50,000 | Approved | Approved
+- $50,000 or less | Approved | __=yellow No review__
+```
+
 </MultipleChoice>
 
 ### Choosing the Controls to Test {/* #choosing-the-controls-to-test */}
@@ -249,6 +262,16 @@ Warehouse staff at Sloth Security must report each customer return, so that acco
 
 Controls over one risk often work in layers. The report is meant to get every return credited, and the comparison is meant to find one that was not. When the comparison finds two, it shows that it works, and it shows that the reports were not made as designed in two cases. In the matrix, the auditor records the second fact against the reporting control as well. A control that depends on someone remembering to report has now missed two returns, so the auditor would give it less weight than the comparison.
 
+```drawing
+id: FIG-AUD-01660
+# The second net caught what the first one let through
+text: Questions in order. Did the staff report the return? If yes: Credited at once. Did the comparison find it? If no: Never credited. At the end: Credited late, like these two.
+fork
+- Did the staff report the return? | Yes > Credited at once
+- Did the comparison find it? | No > Never credited
+- (end) Credited late, like these two
+```
+
 </MultipleChoice>
 
 #### An Empty Box Is a Finding {/* #an-empty-box-is-a-finding */}
@@ -416,6 +439,19 @@ In September, the auditor of Panda Industries, a nonissuer, observes the control
 
 Design and implementation answer whether a control could prevent or detect a material misstatement and whether it is in use. They support the risk assessment and the design of further procedures, but not reliance: control risk stays at the maximum until the auditor tests operating effectiveness across the period of reliance. For a manual control such as a monthly review, that means testing a sample of months.
 
+```drawing
+id: FIG-AUD-01661
+# One month seen, and eleven still unknown
+text: Twelve small calendars, one for each month. September is the only one in color, since the auditor saw the review of that month alone. The other eleven are gray.
+svg h=190 w=1640
+<many picture="calendar" count="12" across="12" x="0" y="0" size="116" step="138" green="9 9" />
+<text x="1162" y="176" text-anchor="middle">Review seen</text>
+[phone]
+svg h=330 w=820
+<many picture="calendar" count="12" across="6" x="0" y="0" size="110" step="138" green="9 9" />
+<text x="0" y="316">In color: the review that was seen</text>
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00400">
@@ -475,6 +511,15 @@ Kodiak Corp.'s ERP blocks payment of any invoice that does not agree with a purc
   > Automated controls can be effectively designed on their own. The weakness here is what the control leaves out.
 
 A control is effectively designed only if, operated as prescribed, it can prevent or detect a material misstatement in the assertion it addresses. One test of design is coverage: does the control reach every transaction type, location, and system the risk affects? A match that skips services leaves the occurrence and accuracy of a third of purchases unaddressed, so it is a design deficiency even though it works on the invoices it checks. The auditor would look for another control over service purchases, such as approval of each service invoice by the manager who ordered the service.
+
+```drawing
+id: FIG-AUD-01662
+# The match never sees a third of the purchases
+text: A bar. Kodiak's purchases: 65% (goods: matched before payment) and 35% (services: never matched).
+stack max=100 Kodiak's purchases
+- gray 65 65% ;; Goods: matched before payment
+- green 35 35% ;; Services: __=yellow never matched__
+```
 
 </MultipleChoice>
 
@@ -539,6 +584,17 @@ At Panda Industries, a dock supervisor compares each outgoing load with its bill
 
 A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. A control that leaves no record cannot be inspected, so observation is the natural procedure. One observation shows implementation, not that the comparison happened for every load all year; that would take a test of operating effectiveness.
 
+```drawing
+id: FIG-AUD-01663
+# What a control leaves behind decides how to look at it
+text: What does the control leave?: A signature: Inspect it; A system setting: Try to get past it; Nothing at all: Watch it happen.
+tree
+- What does the control leave?
+  - A signature ;; Inspect it
+  - A system setting ;; Try to get past it
+  - Nothing at all ;; __Watch it happen__
+```
+
 </MultipleChoice>
 
 ### Documenting the Conclusion {/* #documenting-the-conclusion */}
@@ -580,6 +636,17 @@ The auditor of Ursa Security, a nonissuer, identified 14 controls: 4 over signif
   > AICPA auditing standards (GAAS) require the auditor to document its evaluation of design and its determination of implementation for each identified control.
 
 AICPA auditing standards (GAAS) require the auditor to identify controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate, and then to evaluate the design of each and determine whether it has been implemented. The documentation requirement follows the same list: the evaluation and the determination are documented for each identified control, here all 14, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.
+
+```drawing
+id: FIG-AUD-01664
+# The write-up covers all 14, not only the 5 to be tested
+text: A bar. Identified controls: 4 (significant risks), 3 (journal entries), 5 (to be tested) and 2 (the auditor's judgment).
+stack max=14 Identified controls
+- gray 4 4 ;; Significant risks
+- gray 3 3 ;; Journal entries
+- green 5 5 ;; To be tested
+- gray 2 2 ;; The auditor's judgment
+```
 
 </MultipleChoice>
 
@@ -641,6 +708,18 @@ The auditor of Polar Inc., an issuer, finds a material weakness in revenue contr
 
 In an integrated audit, a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. Because that opinion is as of December 31, a control that management fixes before year-end can support an unqualified opinion if it operates long enough to be tested. The financial statement audit is a different matter: control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.
 
+```drawing
+id: FIG-AUD-01665
+# Seven bad months, and a clean December 31
+text: A timeline. January 1. August 1: New control. December 31: The opinion is as of this day. A period: Material weakness: no reliance. A period: Tested, effective.
+timeline 0..12 pad=40
+- 0 w=300 January 1
+- 7 w=420 August 1 ;; New control
+- 12 w=420 December 31 ;; __The opinion is as of this day__
+- span gray 0..7 Material weakness: no reliance
+- span green 7..12 Tested, effective
+```
+
 </MultipleChoice>
 
 ---
@@ -695,6 +774,17 @@ Control of Ursa Security's goods passes to customers at shipment (FOB shipping p
   > Occurrence is addressed by creating invoices only from confirmed shipments, so that every recorded sale happened. The date determines when it is recorded.
 
 Each feature of an automated invoicing control maps to an assertion. Invoicing only confirmed shipments addresses occurrence, billing shipped quantities at sales order prices addresses accuracy, and dating each invoice with the ship date addresses cutoff. Under FOB shipping point terms the sale belongs in the period the goods leave the warehouse, so a shipment on December 31 must be recorded as a December sale, whenever the invoice reaches the ledger.
+
+```drawing
+id: FIG-AUD-01666
+# The ship date keeps a December sale in December
+text: A timeline around year-end. The goods leave the warehouse on December 31, and the invoice reaches the ledger in January. The invoice carries the ship date, so the sale is recorded in December.
+timeline -4..4 pad=0
+- year gray -4..0 December
+- year gray 0..4 January
+- -0.25 w=420 December 31 ;; Goods leave: __the sale's date__
+- 2.2 w=420 Days later ;; The invoice reaches the ledger
+```
 
 </MultipleChoice>
 
@@ -853,6 +943,21 @@ Each month at Panda Industries, a staff accountant reconciles the accounts recei
 
 A subledger-to-ledger reconciliation compares two records of the same balance, so it detects errors that make them disagree, such as a batch posted to one and not the other or a manual entry to the control account with no subledger detail. It cannot detect errors that reach both records the same way, such as a wrong price, or transactions that reach neither, such as an unbilled shipment. That is why a sound order-to-cash process pairs it with controls over pricing, credit, and the completeness of billing.
 
+```drawing
+id: FIG-AUD-01667
+# The reconciliation sees only what makes two records differ
+text: A table. Batch posted to one, Subledger: Has it; Ledger: Lacks it; Do they agree?: No: found. Wrong price, Subledger: Wrong; Ledger: Wrong; Do they agree?: Yes. Unbilled shipment, Subledger: Lacks it; Ledger: Lacks it; Do they agree?: Yes.
+table Error | Subledger | Ledger | Do they agree?
+- Batch posted to one | Has it | Lacks it | __No: found__
+- Wrong price | Wrong | Wrong | Yes
+- Unbilled shipment | Lacks it | Lacks it | Yes
+[phone]
+table Error | Sub- // ledger | Ledger | Agree?
+- Batch posted once | Yes | No | __No__
+- Wrong price | Wrong | Wrong | Yes
+- Not billed | No | No | Yes
+```
+
 </MultipleChoice>
 
 ### Solution {/* #solution */}
@@ -938,6 +1043,19 @@ Cub Entertainment's warehouse system sends each day's shipments to the ERP in a 
 
 A completeness risk needs a control that starts from the population that should have been recorded. A report of shipments with no matching invoice compares the warehouse system, where every shipment is recorded, with the ERP's invoices, so a failed interface shows up as unmatched shipments. Controls that work only on recorded data, such as a subledger-to-ledger reconciliation, cannot detect transactions that never reached the ledger.
 
+```drawing
+id: FIG-AUD-01668
+# The shipment is missing from both records that agree
+text: A timeline. Warehouse system: Has the shipment. Invoices: Nothing. Subledger: Nothing. Ledger: Nothing. A period: The report looks here. A period: Reconciliation.
+timeline 0..3 pad=150
+- 0 w=330 Warehouse system ;; Has the shipment
+- 1 w=330 Invoices ;; Nothing
+- 2 w=330 Subledger ;; Nothing
+- 3 w=330 Ledger ;; Nothing
+- span green 0..1 __The report looks here__
+- span gray 2..3 Reconciliation
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00416">
@@ -954,6 +1072,16 @@ At Kodiak Corp., customer service clerks can change customers' billing addresses
   > The auditor must keep control of confirmation requests and replies. Letting the clerks handle them would give the people who could conceal a misstatement the chance to intercept them.
 
 When clerks can both change customer records and issue credits, a clerk could give a cooperating customer a stream of small credits and change its billing address so that its statements never show them. The same weakness makes the customer master file unreliable as a source of confirmation addresses. The auditor responds by verifying addresses independently of the master file and keeping control of the requests and replies, alongside an analysis of credit memos by clerk, customer, and amount.
+
+```drawing
+id: FIG-AUD-01669
+# A changed address can bring back a friendly answer
+text: A timeline. A clerk: Changes the customer's address. The auditor: Mails the request to it. The clerk's helper: Says that all is well.
+timeline 0..2 pad=200
+- 0 w=420 A clerk ;; Changes the customer's address
+- 1 w=420 The auditor ;; Mails the request to it
+- 2 w=420 The clerk's helper ;; __=yellow Says that all is well__
+```
 
 </MultipleChoice>
 
@@ -1193,6 +1321,22 @@ A CPA firm performs an integrated audit of Polar Inc., an issuer. For Panda Indu
 
 This question combines the standards on walkthroughs, the choice of key controls, and the line between design and implementation and operating effectiveness. In every audit, the auditor evaluates the design and implementation of the controls it identifies. Testing operating effectiveness is required when the auditor relies on controls, when substantive procedures alone are not enough, and in an integrated audit, where PCAOB standards call for tests of the controls important to the conclusion on each relevant assertion.
 
+```drawing
+id: FIG-AUD-01670
+# The issuer's audit asks one question more
+text: A table. Could the control work?, Polar, issuer: Yes; Panda, nonissuer: Yes. Is it in use?, Polar, issuer: Yes; Panda, nonissuer: Yes. Did it work, as tested?, Polar, issuer: Yes, key controls; Panda, nonissuer: Not needed. What the firm has to find out about the controls over revenue.
+table | Polar, issuer | Panda, nonissuer
+- Could the control work? | Yes | Yes
+- Is it in use? | Yes | Yes
+- Did it work, as tested? | __Yes, key controls__ | Not needed
+small What the firm has to find out about the controls over revenue
+[phone]
+table Must it ask? | Polar | Panda
+- Could it work? | Yes | Yes
+- Is it in use? | Yes | Yes
+- Did it work? | __Yes__ | No
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02169">
@@ -1219,6 +1363,17 @@ Which of the following should the auditor select to test?
 
 This question combines the choice of a key control with the two questions about each control. A control is worth testing only if it could address the risk when it works as designed, and only if the company is using it. The clerk's review fails on design, because the reviewer is not independent. The CFO's comparison is not precise enough. The supervisors' review is well designed and not in operation. That leaves HR's approval, which is also direct: it stops each name, one at a time. The auditor would then test its operation, with the general IT controls that keep anyone from getting around it.
 
+```drawing
+id: FIG-AUD-01671
+# Three controls drop out before any is tested
+text: Questions in order. Is the reviewer independent? If no: The clerk's review of her own list. Could it spot one false name? If no: The CFO's comparison with budget. Is it still in use? If no: The supervisors' review. At the end: HR's approval: test this one.
+fork
+- Is the reviewer independent? | No > The clerk's review of her own list
+- Could it spot one false name? | No > The CFO's comparison with budget
+- Is it still in use? | No > The supervisors' review
+- (end) HR's approval: test this one
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00421">
@@ -1235,6 +1390,17 @@ Kodiak Corp.'s nightly interface from its warehouse system to its ERP logs any s
   > Every rejected record is investigated and corrected, so follow-up is sound. The problem is when that happens.
 
 This question combines hand-offs between systems with the design questions. An interface is a hand-off, where transactions can be lost, so a review of its error log is a sensible control. But a control is effectively designed only if it operates early and often enough for errors to be corrected before they reach the statements. Kodiak's review covers every rejected record and is performed by an independent supervisor, but it runs too late: errors from the last weeks of the year are corrected only in the next year.
+
+```drawing
+id: FIG-AUD-01672
+# December's errors are fixed after the year is closed
+text: A timeline around year-end. Shipments are rejected in late December, Year 1's books close, and the supervisor corrects the errors about three weeks later, in January.
+timeline -3..5 pad=40
+- -1.5 w=300 Late December ;; Shipments rejected
+- 0 ^ w=300 Books close
+- 3 w=420 Three weeks later ;; __=yellow Corrected, too late__
+- span gray -1.5..3 The sales are missing
+```
 
 </MultipleChoice>
 
@@ -1270,6 +1436,17 @@ Panda Industries' monthly review of slow-moving inventory is properly designed. 
 
 AICPA auditing standards (GAAS) distinguish two kinds of deficiency. A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to perform it effectively. Panda's review is well designed but is performed by someone who cannot do it, so it is a deficiency in operation, and control risk for the valuation of inventory stays at the maximum.
 
+```drawing
+id: FIG-AUD-01673
+# The review is right, and the reviewer is not
+text: Questions in order. Is there a control? If no: Deficiency in design. Would it work if done as designed? If no: Deficiency in design. Can the clerk do it as designed? If no: Deficiency in operation. At the end: No deficiency.
+fork
+- Is there a control? | No > Deficiency in design
+- Would it work if done as designed? | No > Deficiency in design
+- Can the clerk do it as designed? | No > __Deficiency in operation__
+- (end) No deficiency
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02171">
@@ -1287,6 +1464,15 @@ In an integrated audit of Grizzly Inc., an issuer, the auditor planned to test t
 
 This question combines the choice of controls to test with the response to a design that falls short. In an integrated audit, the auditor tests the controls that are important to its conclusion for each relevant assertion, and it need not test redundant ones. A control is redundant only in relation to another that already addresses the risk. Once the block is found to skip wires, half of the payments have no other control over duplicates, so the auditor evaluates the design and implementation of the manager's review and tests its operation. If the review does not cover wires either, the auditor evaluates how severe the gap is.
 
+```drawing
+id: FIG-AUD-01674
+# The second review looked redundant, until the wires
+text: A bar. Payments to vendors, by amount: Half (the system blocks duplicates) and Half (wires: only the manager's review).
+stack max=100 Payments to vendors, by amount
+- gray 50 Half ;; The system blocks duplicates
+- green 50 Half ;; Wires: __only the manager's review__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02172">
@@ -1303,6 +1489,16 @@ Koala Co.'s system pays a vendor's invoice only if its price agrees with the pur
   > A control has to use reliable information. Here a buyer can change the price that the invoice is compared with, so the match stops only what the buyers let it stop.
 
 This question combines the design questions with segregation of duties, and it asks for two weaknesses to be read together. The match scores well on coverage and timing: it reaches every invoice, before the payment. It fails on information, because the prices on the orders can be changed by the people who deal with the vendors, and no one would notice. Locking an order once it is placed, or having someone independent agree each change to the vendor's quote, would repair the design.
+
+```drawing
+id: FIG-AUD-01675
+# The match agrees with a price that was moved
+text: A timeline. Order placed: At the agreed price. Buyer changes the price: Nobody reviews it. Invoice comes: The prices agree.
+timeline 0..2 pad=200
+- 0 w=420 Order placed ;; At the agreed price
+- 1 w=420 Buyer changes the price ;; Nobody reviews it
+- 2 w=420 Invoice comes ;; __=yellow The prices agree__
+```
 
 </MultipleChoice>
 

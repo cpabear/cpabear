@@ -37,11 +37,22 @@ Bruin Literacy Fund is drafting the articles of incorporation it will file with 
 
 The organizational test looks only at the governing documents. They must limit the organization's purposes to exempt purposes, must not empower it to engage, other than insubstantially, in activities that do not further those purposes, and must dedicate its assets to exempt purposes when it dissolves, for example by requiring a distribution to another §501(c)(3) organization or to a government for a public purpose. A clause that returns the assets to members fails the test however the organization actually operates.
 
+```drawing
+id: FIG-TCP-00636
+# The founding papers must pass all three parts
+text: Questions in order. Do they limit its purposes to exempt ones? If no: Fails. Do they keep other activities insubstantial? If no: Fails. Do the assets stay with exempt purposes at the end? If no: Fails: members get them. At the end: Passes the organizational test.
+fork
+- Do they limit its purposes to exempt ones? | No > Fails
+- Do they keep other activities insubstantial? | No > Fails
+- Do the assets stay with exempt purposes at the end? | No > __Fails: members get them__
+- (end) Passes the organizational test
+```
+
 </MultipleChoice>
 
 ### Exempt Purposes {/* #exempt-purposes */}
 
-<Picture name="donation" />
+<Picture name="charity-soup-table" />
 
 Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, and preventing cruelty to children or animals.** "Charitable" is broad. It includes relieving the poor, advancing education or religion, and lessening the burdens of government. One purpose earns the exemption but not the deduction: gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
 
@@ -99,6 +110,17 @@ Four organizations were formed in 2026, and each meets the organizational and op
 
 A §501(c)(3) organization generally must apply on Form 1023, or on Form 1023-EZ if it is small enough, and an application filed within 27 months from the end of the month of formation makes the recognition retroactive to the date the organization was formed. Two kinds of organizations need not apply: churches, whatever their size, and organizations other than private foundations whose gross receipts are normally \$5,000 or less. The private foundation falls outside both exceptions, so it must apply even though its receipts are small.
 
+```drawing
+id: FIG-TCP-00637
+# A private foundation must apply, however small it is
+text: Questions in order. Is it a church? If yes: Need not apply. Is it a private foundation? If yes: Must apply. Are receipts normally $5,000 or less? If yes: Need not apply. At the end: Must apply.
+fork
+- Is it a church? | Yes > Need not apply
+- Is it a private foundation? | Yes > __Must apply__
+- Are receipts normally $5,000 or less? | Yes > Need not apply
+- (end) Must apply
+```
+
 </MultipleChoice>
 
 #### The Public Support Test {/* #the-public-support-test */}
@@ -109,7 +131,7 @@ Some organizations are public charities because of what they are: churches, scho
 
 Two rules decide most questions. First, gifts from any one donor count as public support only up to 2% of total support for the period, so a founder's large gift counts in full in total support but only in part as public support. Grants from governmental units and from other publicly supported charities are not limited. Second, total support includes gifts, grants, membership fees, and gross investment income such as interest and dividends, but not gains from selling capital assets.
 
-<Picture name="donation-jar" />
+<Picture name="many-small-givers" />
 
 An organization below one-third can still be a public charity if its public support is at least 10% and the facts and circumstances, such as a continuing effort to attract new public support, show that it is publicly supported. One funded mainly by fees from its exempt activities, such as admissions to a theater, can qualify instead under a similar one-third test in §509(a)(2) that counts those fees as public support. An organization that passes no test is a private foundation.
 
@@ -162,6 +184,25 @@ What percentage of Kodiak's total support is public support under the mechanical
   > This counts all of Alex's \$500,000 as public support. Gifts from any one donor count as public support only up to 2% of total support for the period.
 
 Total support is \$500,000 + \$200,000 + \$100,000 + \$200,000 = \$1,000,000; the gain on selling the donated stock is left out, because total support excludes gains on capital assets. The 2% limit is 2% × \$1,000,000 = \$20,000, which caps Alex's gifts, and no other donor gave more than that. Public support is \$20,000 + \$200,000 + \$100,000 = \$320,000, or 32%, just short of one-third. Kodiak can still be a public charity under the facts-and-circumstances test, because its public support is at least 10%, but only if its other facts show that it is publicly supported; otherwise it is a private foundation.
+
+```drawing
+id: FIG-TCP-00638
+# The founder's $500,000 counts for only $20,000
+text: A table. Alex, up to 2% of the total, Total support: $500,000; Public support: $20,000. Other individuals, Total support: 200,000; Public support: 200,000. The state, Total support: 100,000; Public support: 100,000. Interest and dividends, Total support: 200,000; Public support: 0. Total, Total support: $1,000,000; Public support: $320,000.
+table Source | Total support | Public support
+- Alex, up to 2% of the total | $500,000 | __$20,000__
+- Other individuals | 200,000 | 200,000
+- The state | 100,000 | 100,000
+- Interest and dividends | 200,000 | 0
+- (total) Total | $1,000,000 | $320,000
+[phone]
+table Source | Support | Public
+- Alex, up to 2% | $500,000 | __$20,000__
+- Other donors | 200,000 | 200,000
+- The state | 100,000 | 100,000
+- Investments | 200,000 | 0
+- (total) Total | $1,000,000 | $320,000
+```
 
 </MultipleChoice>
 
@@ -244,6 +285,26 @@ Grizzly Foundation, a Section 501(c)(3) public charity, has elected the expendit
 
 The lobbying nontaxable amount is 20% of the first \$500,000 (\$100,000), 15% of the next \$500,000 (\$75,000), 10% of the next \$500,000 (\$50,000), and 5% of the last \$500,000 (\$25,000), or \$250,000, and the grassroots limit is one-quarter of that, \$62,500. Lobbying exceeds its limit by \$290,000 - \$250,000 = \$40,000, and grassroots lobbying exceeds its limit by \$70,000 - \$62,500 = \$7,500. The tax is 25% of the larger excess: 25% × \$40,000 = \$10,000. Grizzly keeps its exemption, because its lobbying does not normally exceed 150% of its limits.
 
+```drawing
+id: FIG-TCP-00640
+# Each half million of spending allows less lobbying
+text: Columns. First $500,000: 20%: $100,000. Next $500,000: 15%: $75,000. Next $500,000: 10%: $50,000. Last $500,000: 5%: $25,000. The limit is $250,000. Grizzly spent $290,000, and 25% of the excess is $10,000.
+columns h=340 $
+- gray First // $500,000: 20% | 100000
+- gray Next // $500,000: 15% | 75000
+- gray Next // $500,000: 10% | 50000
+- gray Last // $500,000: 5% | 25000
+small The limit is $250,000. Grizzly spent $290,000, and 25% of the excess is $10,000.
+[phone]
+table Spending | Lobbying allowed
+- First $500,000 at 20% | $100,000
+- Next $500,000 at 15% | 75,000
+- Next $500,000 at 10% | 50,000
+- Last $500,000 at 5% | 25,000
+- (total) The limit | $250,000
+small Grizzly spent $290,000, and 25% of the $40,000 excess is $10,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00474">
@@ -269,6 +330,20 @@ What is Panda's excise tax on excess lobbying expenditures for 2026, and what ha
   > This taxes all \$160,000 of the 2026 lobbying. The 25% tax applies only to the excess over the nontaxable amount.
 
 For 2026, Panda's lobbying exceeds its \$100,000 nontaxable amount by \$60,000, so it owes 25% × \$60,000 = \$15,000 under §4911. Whether it keeps its exemption depends on whether its lobbying normally exceeds 150% of its limits, measured over the current year and the three years before it: \$560,000 of lobbying against \$400,000 of nontaxable amounts is 140%, so Panda keeps its exemption. Had its lobbying for the four years exceeded \$600,000, Panda would have lost it.
+
+```drawing
+id: FIG-TCP-00641
+# Over the limit every year, but short of losing its exemption
+text: Bars to compare. Lobbying in four years: $560,000: $120,000 (2023), $130,000 (2024), $150,000 (2025) and $160,000 (2026). Where Panda would lose it: 150% of its limits: $600,000. For 2026 alone, the tax is 25% of the $60,000 excess: $15,000.
+stack max=600000 Lobbying in four years: $560,000
+- gray 120000 $120,000 ;; 2023
+- gray 130000 $130,000 ;; 2024
+- gray 150000 $150,000 ;; 2025
+- green 160000 $160,000 ;; 2026
+stack max=600000 Where Panda would lose it: 150% of its limits
+- dark 600000 $600,000
+small For 2026 alone, the tax is 25% of the $60,000 excess: $15,000.
+```
 
 </MultipleChoice>
 
@@ -310,6 +385,17 @@ Bruin Literacy Fund is a Section 501(c)(3) public charity. For 2026 its gross re
 
 A public charity can file Form 990-EZ only if its gross receipts are under \$200,000 and its total assets are under \$500,000. Bruin's assets exceed the limit, so it files Form 990 even though its receipts are small. Its \$800 of advertising income is unrelated business income, but it is below the \$1,000 of gross unrelated business income that requires Form 990-T, and with the \$1,000 specific deduction it would produce no tax anyway.
 
+```drawing
+id: FIG-TCP-00642
+# Bruin's assets, not its receipts, call for Form 990
+text: Questions in order. Are receipts under $200,000? (They are $180,000). If no: Form 990. Are assets under $500,000? (They are $620,000). If no: Form 990. At the end: Form 990-EZ is enough. With $800 of unrelated income, under $1,000, it files no Form 990-T.
+fork
+- Are receipts under $200,000? ;; They are $180,000 | No > Form 990
+- Are assets under $500,000? ;; They are $620,000 | No > __Form 990__
+- (end) Form 990-EZ is enough
+small With $800 of unrelated income, under $1,000, it files no Form 990-T.
+```
+
 </MultipleChoice>
 
 ---
@@ -327,6 +413,8 @@ Revoking an exemption punishes the whole organization and the people it serves. 
 | **Initial tax on the disqualified person** | **25%** of the excess benefit |
 | **Additional tax if not corrected** within the taxable period | **200%** of the excess benefit |
 | **Tax on an organization manager** who knowingly approved it | **10%** of the excess benefit, up to \$20,000 per transaction |
+
+<Picture name="overpaid-director" />
 
 > **Example:** The executive director of an educational §501(c)(3) organization is paid \$500,000 when comparable positions pay \$300,000. The \$200,000 excess benefit triggers a 25% tax of **\$50,000** on the executive director. If the director does not correct it by repaying the excess, an additional 200% tax of **\$400,000** applies.
 
@@ -354,6 +442,23 @@ Grizzly Foundation, a Section 501(c)(3) public charity, pays its executive direc
   > This adds the 200% additional tax of \$600,000. That tax applies only if the excess benefit is not corrected within the taxable period, and it is not an initial tax.
 
 The excess benefit is the \$300,000 by which the pay exceeds the value of the services (\$560,000 - \$260,000). The executive director owes an initial tax of 25% × \$300,000 = \$75,000, and the board chair owes 10% × \$300,000 = \$30,000, limited to \$20,000, for a total of \$95,000. Grizzly itself pays no tax and keeps its exemption; intermediate sanctions fall on the insiders.
+
+```drawing
+id: FIG-TCP-00643
+# The chair's tax stops at $20,000, the director's does not
+text: A table. Rate, Director: 25%; Board chair: 10%. Rate times the excess, Director: $75,000; Board chair: $30,000. Cap, Director: None; Board chair: $20,000. Initial tax, Director: $75,000; Board chair: $20,000.
+table On the $300,000 excess | Director | Board chair
+- Rate | 25% | 10%
+- Rate times the excess | $75,000 | $30,000
+- Cap | None | $20,000
+- (total) Initial tax | $75,000 | __$20,000__
+[phone]
+table | Director | Chair
+- Rate | 25% | 10%
+- On $300,000 | $75,000 | $30,000
+- Cap | None | $20,000
+- (total) Tax | $75,000 | __$20,000__
+```
 
 </MultipleChoice>
 
@@ -389,7 +494,7 @@ For tax years beginning after 2025, §4968 applies only to private colleges and 
 
 #### Private Foundation Excise Taxes {/* #private-foundation-excise-taxes */}
 
-<Picture name="foundation-grant" />
+<Picture name="family-foundation-board" />
 
 A private foundation, usually funded by one family or company, owes a set of excise taxes that public charities do not. Two come up most often.
 
@@ -426,6 +531,25 @@ What is the foundation's excise tax on its net investment income for 2026?
   > This taxes the \$800,000 of contributions too. Gifts a foundation receives are not investment income.
 
 Net investment income is the dividends, interest, and gain on investment property, less the expenses of producing them: \$150,000 + \$50,000 + \$40,000 - \$30,000 = \$210,000. The §4940 tax is 1.39% × \$210,000 = \$2,919. The contributions are not investment income, and the grants are how the foundation carries out its purpose; they do not reduce net investment income, though they count toward the foundation's required annual distributions.
+
+```drawing
+id: FIG-TCP-00645
+# Only what the investments earn is taxed
+text: A running total: Dividends and interest, $200,000; gain on stock, plus $40,000; management fees, minus $30,000; net investment income, $210,000. The tax is 1.39%, or $2,919. Gifts and grants stay out of it.
+bridge h=360 $
+- (start) Dividends // and interest | 200000
+- Gain on // stock | +40000
+- Management // fees | -30000
+- (total) Net investment // income | 210000
+small The tax is 1.39%, or $2,919. Gifts and grants stay out of it.
+[phone]
+table | Amount
+- Dividends and interest | $200,000
+- Gain on stock | 40,000
+- Management fees | (30,000)
+- (total) Net investment income | $210,000
+small The tax is 1.39%, or $2,919. Gifts and grants stay out of it.
+```
 
 </MultipleChoice>
 
@@ -519,6 +643,17 @@ Grizzly Foundation, a Section 501(c)(3) organization with no debt, leases a buil
 
 Rent from real property is excluded from UBTI, and rent from personal property leased with it is excluded too if it is incidental, 10% or less of the total. Here \$40,000 / \$200,000 = 20%, so the personal property rent is unrelated business income, and the \$160,000 attributable to the building is still excluded. In computing UBTI, Grizzly deducts the expenses directly connected with the furniture and equipment, such as their depreciation, and the \$1,000 specific deduction.
 
+```drawing
+id: FIG-TCP-00648
+# The furniture is too large a part of the rent to ignore
+text: Bars to compare. The rent: $200,000: $40,000 (furniture: 20%) and $160,000 (the building: excluded). The most that counts as incidental: 10%: $20,000.
+stack max=200000 The rent: $200,000
+- green 40000 $40,000 ;; Furniture: 20%
+- gray 160000 $160,000 ;; The building: excluded
+stack max=200000 The most that counts as incidental: 10%
+- dark 20000 $20,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00482">
@@ -544,6 +679,17 @@ What amount of this income is gross unrelated business income?
   > This adds the royalties. Royalties are excluded passive income unless they come from a controlled entity, and the publisher is unrelated to Panda.
 
 Passive investment income is generally excluded from UBTI, but some of it is taxed anyway. Interest, rents, royalties, and annuities from a controlled entity are unrelated business income to the extent they reduce its taxable income, and Panda Holdings deducts all \$30,000. All income from S corporation stock is unrelated business income, so Panda's \$20,000 share is too. The dividends on publicly traded stock bought without debt and the royalties from an unrelated publisher stay excluded. Gross unrelated business income is \$30,000 + \$20,000 = \$50,000.
+
+```drawing
+id: FIG-TCP-00649
+# Two kinds of passive income are taxed anyway
+text: A bar. Panda's investment income: $115,000: $30,000 (interest that Holdings deducts), $20,000 (S corporation income), $50,000 (dividends: excluded) and $15,000 (royalties: excluded).
+stack max=115000 Panda's investment income: $115,000
+- green 30000 $30,000 ;; Interest that // Holdings deducts
+- green 20000 $20,000 ;; S corporation // income
+- gray 50000 $50,000 ;; Dividends: excluded
+- gray 15000 $15,000 ;; Royalties: // excluded
+```
 
 </MultipleChoice>
 
@@ -579,6 +725,27 @@ What is the club's unrelated business taxable income for 2026?
   > The nonmember sales net of their direct costs (\$30,000) plus the \$40,000 of investment income, less the \$1,000 specific deduction, is \$69,000.
 
 A social club's UBTI is all of its gross income other than exempt function income, less the deductions directly connected with that income and the \$1,000 specific deduction. The members' dues and fees are exempt function income, so they and the costs of serving members drop out. The nonmember dining produces \$80,000 - \$50,000 = \$30,000, and the \$40,000 of interest and dividends is taxed in full, so UBTI is \$30,000 + \$40,000 - \$1,000 = \$69,000, taxed at 21%.
+
+```drawing
+id: FIG-TCP-00650
+# A club is taxed on whatever does not come from members
+text: A running total: Nonmember dining, $80,000; its direct costs, minus $50,000; investment income, plus $40,000; deduction, minus $1,000; taxable, $69,000. Members' dues and the costs of serving members drop out.
+bridge h=360 $
+- (start) Nonmember // dining | 80000
+- Its direct // costs | -50000
+- Investment // income | +40000
+- Deduction | -1000
+- (total) Taxable | 69000
+small Members' dues and the costs of serving members drop out.
+[phone]
+table | Amount
+- Nonmember dining | $80,000
+- Its direct costs | (50,000)
+- Investment income | 40,000
+- Deduction | (1,000)
+- (total) Taxable | $69,000
+small Members' dues and the costs of serving members drop out.
+```
 
 </MultipleChoice>
 
@@ -622,6 +789,17 @@ The Bear Museum, an educational Section 501(c)(3) organization with no debt, rai
 
 Income is unrelated business income only if it comes from a trade or business that is regularly carried on and not substantially related to the exempt purpose, and no exclusion applies. The weekly car wash with paid staff meets every element, and the use of its profits does not matter. The volunteer car wash is excluded, the annual one is not regularly carried on, and the parking lot rent is excluded rent from real property.
 
+```drawing
+id: FIG-TCP-00651
+# Only the weekly wash with paid staff gets through
+text: Questions in order. Is it carried on regularly? If no: The yearly wash is out. Is it work by paid staff? If no: The volunteers' wash is out. Is it more than renting out land? If no: The parking lot is out. At the end: The weekly car wash is taxed.
+fork
+- Is it carried on regularly? | No > The yearly wash is out
+- Is it work by paid staff? | No > The volunteers' wash is out
+- Is it more than renting out land? | No > The parking lot is out
+- (end) The weekly car wash is taxed
+```
+
 </MultipleChoice>
 
 #### Sponsorship or Advertising {/* #sponsorship-or-advertising */}
@@ -639,6 +817,8 @@ A qualified sponsorship payment is excluded because the sponsor receives no subs
 
 Two other limits apply. A payment for an acknowledgment in a periodical the organization publishes on a regular schedule, such as a monthly magazine, is never a qualified sponsorship payment, and neither is a payment that depends on attendance, broadcast ratings, or other measures of public exposure. When a sponsor does receive a substantial return benefit, such as advertising, only the part of its payment above the benefit's fair market value is a qualified sponsorship payment.
 
+<Picture name="museum-banner" />
+
 > **Example:** Polar Bank pays the Bear Museum \$50,000 to sponsor its annual exhibition. The museum's banners read "This exhibition is made possible by Polar Bank," with the bank's logo and web address. The payment is a qualified sponsorship payment, and none of it is unrelated business income. If the banners read "Polar Bank: the lowest mortgage rates in the city," they would be advertising.
 
 <MultipleChoice id="MCQ-TCP-00485">
@@ -655,6 +835,16 @@ The Bear Museum, an educational Section 501(c)(3) organization, receives \$40,00
   > A name, a logo, and a web address only acknowledge the sponsor, so Panda receives no substantial return benefit, and its payment is excluded.
 
 A qualified sponsorship payment is one for which the sponsor receives no substantial return benefit beyond the use or acknowledgment of its name, logo, or product lines. Panda's banners only acknowledge it. Polar's banner uses qualitative and comparative language and Grizzly's offers a discount, both of which make the message advertising, and Kodiak's payment is tied to attendance, which the Code excludes from the definition. The payments that are not qualified sponsorship payments are tested under the general rules for unrelated business income.
+
+```drawing
+id: FIG-TCP-00652
+# A thank-you passes, and an advertisement does not
+text: Questions in order. Does the message only name the sponsor? (No praise and no offers). If no: Polar and Grizzly are out. Is the amount free of attendance? If no: Kodiak is out. At the end: Panda's payment qualifies.
+fork
+- Does the message only name the sponsor? ;; No praise and no offers | No > Polar and Grizzly are out
+- Is the amount free of attendance? | No > Kodiak is out
+- (end) Panda's payment qualifies
+```
 
 </MultipleChoice>
 
@@ -684,11 +874,32 @@ Grizzly Foundation, a Section 501(c)(3) organization formed as a nonprofit corpo
 
 UBTI is gross unrelated business income less the deductions directly connected with it and the \$1,000 specific deduction. The garage's wages and depreciation are directly connected, so UBTI is \$120,000 - \$40,000 - \$15,000 - \$1,000 = \$64,000. Grizzly is a corporation, so its tax is 21% × \$64,000 = \$13,440. The fundraising costs serve the exempt programs and cannot be deducted against the garage income, and the bank interest is passive investment income excluded from UBTI.
 
+```drawing
+id: FIG-TCP-00653
+# Only the garage's own costs come off its revenue
+text: A running total: Garage revenue, $120,000; wages, minus $40,000; depreciation, minus $15,000; deduction, minus $1,000; taxable, $64,000. The tax is 21%, or $13,440. Fundraising and bank interest stay out.
+bridge h=360 $
+- (start) Garage // revenue | 120000
+- Wages | -40000
+- Depreciation | -15000
+- Deduction | -1000
+- (total) Taxable | 64000
+small The tax is 21%, or $13,440. Fundraising and bank interest stay out.
+[phone]
+table | Amount
+- Garage revenue | $120,000
+- Wages | (40,000)
+- Depreciation | (15,000)
+- Deduction | (1,000)
+- (total) Taxable | $64,000
+small The tax is 21%, or $13,440. Fundraising and bank interest stay out.
+```
+
 </MultipleChoice>
 
 ### Debt-Financed Property {/* #debt-financed-property */}
 
-<Picture name="office" />
+<Picture name="mortgaged-office-of-charity" />
 
 When an exempt organization buys income-producing property with borrowed money, part of the income (and part of any gain on sale) becomes UBTI, even if it would otherwise be excluded as rent or a capital gain. The taxable share is the **debt-financed percentage**: average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed.
 
@@ -723,6 +934,19 @@ What is Panda's unrelated business taxable income for 2026?
   > The debt-financed percentage is 50%, so half of the \$144,000 of net rent, \$72,000, is taxed, less the \$1,000 specific deduction.
 
 The debt-financed percentage is average acquisition indebtedness divided by average adjusted basis: \$800,000 / \$1,600,000 = 50%. Half of the rent (\$120,000) is gross UBTI, and half of the depreciation and interest (\$48,000) is deductible against it, leaving \$72,000. After the \$1,000 specific deduction, UBTI is \$71,000, taxed at the 21% corporate rate because Panda is a corporation (\$14,910).
+
+```drawing
+id: FIG-TCP-00654
+# Half of the building is debt, so half of its income counts
+text: Bars to compare. The rent: $240,000: $120,000 (counts) and $120,000 (excluded). Depreciation and interest: $96,000: $48,000 (deducted) and $48,000 (not deducted). The $72,000 that is left, less $1,000, makes $71,000.
+stack max=240000 The rent: $240,000
+- green 120000 $120,000 ;; Counts
+- gray 120000 $120,000 ;; Excluded
+stack max=240000 Depreciation and interest: $96,000
+- green 48000 $48,000 ;; Deducted
+- gray 48000 $48,000 ;; Not deducted
+small The $72,000 that is left, less $1,000, makes $71,000.
+```
 
 </MultipleChoice>
 
@@ -765,6 +989,27 @@ Neither the garage nor the magazine advertising is related to the museum's exemp
   > This adds the thrift shop's \$18,000 of net income. Selling donated merchandise is excluded from unrelated business income.
 
 Only the garage and the advertising are unrelated businesses, and each is computed on its own: the garage earns \$30,000, and the advertising loses \$8,000, which cannot reduce the garage's income. The dividends are excluded passive income, and the thrift shop is excluded because it sells donated goods. UBTI is \$30,000 - \$1,000 specific deduction = \$29,000, and the \$8,000 advertising loss carries forward against that business.
+
+```drawing
+id: FIG-TCP-00655
+# The advertising loss helps no one but the advertising
+text: A table. Garage, Net income: $30,000; Taxed now: $30,000. Advertising, Net income: (8,000); Taxed now: 0. Dividends, Net income: 14,000; Taxed now: 0. Thrift shop, Net income: 18,000; Taxed now: 0. Specific deduction, Taxed now: (1,000). Taxable, Taxed now: $29,000.
+table Activity | Net income | Taxed now
+- Garage | $30,000 | $30,000
+- Advertising | (8,000) | __0__
+- Dividends | 14,000 | 0
+- Thrift shop | 18,000 | 0
+- Specific deduction | | (1,000)
+- (total) Taxable | | $29,000
+[phone]
+table Activity | Net | Taxed
+- Garage | $30,000 | $30,000
+- Advertising | (8,000) | __0__
+- Dividends | 14,000 | 0
+- Thrift shop | 18,000 | 0
+- Deduction | | (1,000)
+- (total) Taxable | | $29,000
+```
 
 </MultipleChoice>
 
@@ -821,6 +1066,17 @@ Cub Scholarship Fund, a Section 501(c)(3) organization formed in 2025 to award c
 
 Every §501(c)(3) organization is presumed to be a private foundation unless it shows that it is a public charity. Cub's support comes almost entirely from one family, and a single donor's gifts count as public support only up to 2% of total support, so Cub fails the public support tests and is a private foundation. Private foundations file Form 990-PF regardless of size, so the small-organization returns, Form 990-EZ and the Form 990-N e-Postcard, are not available to Cub even though its receipts are under \$50,000.
 
+```drawing
+id: FIG-TCP-00657
+# One family's gift decides the form, not the size of it
+text: Questions in order. Is it a private foundation? (One family gave nearly everything). If yes: Form 990-PF. Are receipts normally $50,000 or less? If yes: Form 990-N. Are receipts and assets small enough? If yes: Form 990-EZ. At the end: Form 990.
+fork
+- Is it a private foundation? ;; One family gave nearly everything | Yes > __Form 990-PF__
+- Are receipts normally $50,000 or less? | Yes > Form 990-N
+- Are receipts and assets small enough? | Yes > Form 990-EZ
+- (end) Form 990
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00491">
@@ -855,6 +1111,21 @@ Grizzly University, a private university described in Section 501(c)(3), has had
 
 For tax years beginning after 2025, §4968 reaches private colleges and universities with at least 3,000 tuition-paying students, more than half of them in the United States. Grizzly has 3,200, and 1,800 of them, about 56%, are in the United States. The rate depends on the endowment per student: \$1,500,000 falls in the 4% tier for \$750,000 to \$2,000,000. The tax is 4% × \$40,000,000 = \$1,600,000.
 
+```drawing
+id: FIG-TCP-00659
+# Grizzly's endowment falls in the 4% part of the scale
+text: A timeline. $500,000. $750,000. $1,500,000: Grizzly, per student. $2,000,000. A period: None. A period: 1.4%. A period: 4%. A period: 8%.
+timeline 0..3 pad=40
+- 0.5 w=300 $500,000
+- 0.75 ^ w=300 $750,000
+- 1.5 w=420 __$1,500,000__ ;; Grizzly, per student
+- 2 ^ w=300 $2,000,000
+- span gray 0..0.5 None
+- span gray 0.5..0.75 1.4%
+- span green 0.75..2 4%
+- span gray 2..3 8%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00493">
@@ -871,6 +1142,18 @@ Grizzly Foundation, a Section 501(c)(3) public charity, pays its executive direc
   > This adds the 200% additional tax on the director, which applies only if the excess benefit is not corrected within the taxable period. It is not an initial tax.
 
 The two taxes are separate, and both can apply to the same pay. Under §4958, the excess benefit is the pay above what comparable organizations pay, \$1,300,000 - \$900,000 = \$400,000, and the director owes an initial tax of 25% × \$400,000 = \$100,000. Under §4960, Grizzly owes 21% of the pay above \$1,000,000 to any employee: 21% × \$300,000 = \$63,000. The total is \$100,000 + \$63,000 = \$163,000, and Grizzly keeps its exemption.
+
+```drawing
+id: FIG-TCP-00660
+# The same pay crosses two lines, and each has its own tax
+text: Bars to compare. The excess over what others pay: $900,000 and $400,000 (the director owes 25%: $100,000). The excess over $1,000,000: $1,000,000 and $300,000 (Grizzly owes 21%: $63,000).
+stack max=1300000 The excess over what others pay
+- gray 900000 $900,000
+- green 400000 $400,000 ;; The director owes 25%: $100,000
+stack max=1300000 The excess over $1,000,000
+- gray 1000000 $1,000,000
+- green 300000 $300,000 ;; Grizzly owes 21%: // $63,000
+```
 
 </MultipleChoice>
 

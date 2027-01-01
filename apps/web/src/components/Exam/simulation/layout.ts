@@ -42,6 +42,11 @@ export const EXAM_PANE: Pane = { right: 997, top: 115, gap: 0, foot: BOTTOM_MARG
 /** In the book's look, whose bar is outside the exam's room, and whose card has
  *  Previous, Next, and Start over at its foot (book.css). */
 export const BOOK_PANE: Pane = { right: 1004, top: 12, gap: 8, foot: 66 };
+/** In the home page's preview, which has a narrower column for the task so that
+ *  an exhibit has room beside it, from this width of the preview on
+ *  (simulation.css). */
+export const PREVIEW_PANE: Pane = { ...EXAM_PANE, right: 604 };
+export const PREVIEW_WIDTH = 1069;
 /** From the workspace's top to under the exhibits bar, when its links take two rows. */
 const EXHIBITS_BAR = 197;
 

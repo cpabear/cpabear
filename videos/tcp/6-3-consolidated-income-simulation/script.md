@@ -250,4 +250,4 @@ So here's what to take to the next one. [r1] Decide who's in, [r1b] and then bri
 
 ## Where to go next (outro)
 
-That's a whole consolidated return, from three incomes down to one. [links] This simulation is free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, we leave the country. We'll meet a foreign company with work to do here, and find out which of its income the U.S. can tax. [date] See you there.
+[links] That's a whole consolidated return, from three incomes down to one. [next] In the next video, we leave the country. We'll meet a foreign company with work to do here, and find out which of its income the U.S. can tax.

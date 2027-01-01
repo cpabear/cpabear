@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01469",
-  "hash": "693850e1a7dd",
+  "hash": "2ebc5ee6b8e6",
   "answers": [
     {
       "id": "MCQ-AUD-01469.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-01469.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the three types of SOC reports and who each is for. In plain English: a SOC 1 report is built for financial statement audits, so it goes to the people involved in those audits. SOC 2 and SOC 3 reports answer broader questions about a system for other audiences.\n\n**The rule.** A SOC 1 report, issued under AT-C 320, covers controls at the service organization relevant to user entities' internal control over financial reporting. Its use is restricted to management of the service organization, user entities, and user auditors. A SOC 2 report, under AT-C 205, covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, evaluated against the AICPA Trust Services Criteria, and goes to specified parties with sufficient knowledge of the system. A SOC 3 report covers the same criteria in a short general-use report, which can be posted on a website.\n\n**Applied here.** The processor's report is a SOC 1 report, so its intended users are the processor's management, its customers such as Ursa, and their auditors. Ursa's auditor is a user auditor and so is an intended user. A lender to the processor is not. Public investors would need a SOC 3 report, and a regulator interested in data security fits a SOC 2 report. The number of customers the processor has makes no difference to who may use the report.\n\nSee [Types of SOC Reports](/textbook/aud/internal-control/soc-reports#types-of-soc-reports).",
+      "text": "The question tests the three types of SOC reports and who each is for. In plain English: a SOC 1 report is built for financial statement audits, so it goes to the people involved in those audits. SOC 2 and SOC 3 reports answer broader questions about a system for other audiences.\n\n**The rule.** A SOC 1 report covers controls at the service organization relevant to user entities' internal control over financial reporting. Its use is restricted to management of the service organization, user entities, and user auditors. A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, evaluated against the AICPA Trust Services Criteria, and goes to specified parties with sufficient knowledge of the system. A SOC 3 report covers the same criteria in a short general-use report, which can be posted on a website.\n\n**Applied here.** The processor's report is a SOC 1 report, so its intended users are the processor's management, its customers such as Ursa, and their auditors. Ursa's auditor is a user auditor and so is an intended user. A lender to the processor is not. Public investors would need a SOC 3 report, and a regulator interested in data security fits a SOC 2 report. The number of customers the processor has makes no difference to who may use the report.\n\nSee [Types of SOC Reports](/textbook/aud/internal-control/soc-reports#types-of-soc-reports).",
       "followups": [
         "Why can't a SOC 2 report replace a SOC 1 report?",
         "What is a control objective in a SOC 1 report?",

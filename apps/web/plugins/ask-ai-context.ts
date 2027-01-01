@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from "node:path";
 import { diagramId } from "./figure-ids";
 import type { FoundQuestion } from "./question-ids";
-import { drawingText } from "./remark-drawings";
+import { DRAWINGS, drawingText } from "./remark-drawings";
 import type {
   AskAiChoice,
   AskAiPage,
@@ -128,7 +128,8 @@ export function cleanLines(
           continue;
         }
       }
-      if (!drawing) out.push(line);
+      // A runnable query's fence also names its database, for the page alone.
+      if (!drawing) out.push(line.replace(/^(\s*[`~]+sql)\s.*$/, "$1"));
       continue;
     }
     if (fence !== null) {
@@ -175,9 +176,11 @@ export function parseMultipleChoice(lines: string[]): {
   choices: AskAiChoice[];
   explanation: string;
 } {
-  const body = lines.filter(
-    (line) => !MCQ_OPEN.test(line) && !MCQ_CLOSE.test(line),
-  );
+  const body = lines
+    .filter((line) => !MCQ_OPEN.test(line) && !MCQ_CLOSE.test(line))
+    .join("\n")
+    .replace(DRAWINGS, (_, source: string) => drawingText(source))
+    .split("\n");
   const stem: string[] = [];
   const explanation: string[] = [];
   const choices: { text: string[]; note: string[]; correct: boolean }[] = [];

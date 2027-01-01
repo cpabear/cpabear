@@ -5,7 +5,7 @@ description: "Remeasurement by the temporal method, highly inflationary economie
 
 # Foreign Currency Remeasurement and Consolidation
 
-<Picture name="globe" />
+<Picture name="parent-abroad" />
 
 [Foreign Currency Translation](./foreign-currency-translation.md) showed how a subsidiary whose functional currency is its local currency is translated into dollars, with the translation adjustment in other comprehensive income (OCI). Not every subsidiary fits that pattern. A Mexican subsidiary that sells mainly to U.S. customers and is financed in dollars by its parent keeps its books in pesos, but its business runs in dollars, so its functional currency is the dollar. Its statements are **remeasured** instead, to give the dollar amounts it would have reported had it kept its books in dollars from the start, and the exchange rate effect goes to net income. The same happens, whatever the indicators say, to a subsidiary in a highly inflationary economy. Because the two methods send exchange rate effects to different places, applying the wrong one misstates both net income and OCI.
 
@@ -55,8 +55,8 @@ id: FIG-BAR-00145
 # Money moves with the rate, and things do not
 text: What takes which rate in remeasurement. Cash, receivables, payables, and debt are fixed amounts of the local currency, so they take today's rate. Inventory, buildings, and equipment keep the rate of the day they were bought.
 cards
-- ![cash] Cash, receivables, and debt ;; __Today's rate__
-- ![factory] Inventory and fixed assets ;; The rate on the day // they were bought
+- ![new-chest] Cash, receivables, and debt ;; __Today's rate__
+- ![sawmill] Inventory and fixed assets ;; The rate on the day // they were bought
 ```
 
 <MultipleChoice id="MCQ-BAR-00681">
@@ -82,6 +82,23 @@ The exchange rate at December 31, Year 2, is \$0.050 per peso. What amount shoul
 
 Under the temporal method, cost of goods sold follows the historical rates of the inventory sold, so it is remeasured in pieces: beginning inventory of MXN 1,000,000 × \$0.040 = \$40,000, plus purchases of MXN 6,000,000 × \$0.045 = \$270,000, less ending inventory of MXN 1,500,000 × \$0.047 = \$70,500, for \$239,500. Ending inventory appears in the remeasured balance sheet at the same \$70,500.
 
+```drawing
+id: FIG-BAR-01388
+# Each group of goods keeps the rate of its own day
+text: A running total: On hand, at $0.040, $40,000; bought, at $0.045, plus $270,000; left at the end, at $0.047, minus $70,500; cost of goods sold, $239,500.
+bridge h=360 $
+- (start) On hand, // at $0.040 | 40000
+- gray Bought, // at $0.045 | +270000
+- green Left at the end, // at $0.047 | -70500
+- (total) Cost of // goods sold | 239500
+[phone]
+table | Amount
+- On hand, at $0.040 | $40,000
+- Bought, at $0.045 | 270,000
+- Left at the end, at $0.047 | (70,500)
+- (total) Cost of goods sold | $239,500
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00682">
@@ -103,7 +120,7 @@ Under the temporal method, monetary items (cash and amounts to be received or pa
 
 ### Example: Bear Co. Remeasures Panda Industries {/* #example-bear-co-remeasures-panda-industries */}
 
-<Picture name="conveyor" />
+<Picture name="peso-factory-ships-north" />
 
 Bear Co. owns 100% of Panda Industries, a subsidiary in Mexico that keeps its books in pesos (MXN). Panda sells mainly to U.S. customers and is financed in dollars by Bear Co., so its functional currency is the U.S. dollar.
 
@@ -194,6 +211,19 @@ Bear Co.'s Australian subsidiary, Cub Mining Ltd., keeps its books in Australian
 
 Because Cub's functional currency is the U.S. dollar, its Australian-dollar books are remeasured under the temporal method, and the remeasurement gain or loss goes to net income. Monetary items take the current rate, while equipment and inventory keep their historical rates and are not affected. Cub's monetary liabilities exceed its monetary assets, so when the Australian dollar strengthens, the net liability costs more U.S. dollars to settle, and Cub reports a remeasurement loss. OCI is not affected.
 
+```drawing
+id: FIG-BAR-01389
+# Cub owes Australian dollars, so their rise costs it
+text: A table. Owes more than it holds, The currency rises: Loss; It falls: Gain. Holds more than it owes, The currency rises: Gain; It falls: Loss.
+table Money in the local currency | The currency rises | It falls
+- Owes more than it holds | __Loss__ | Gain
+- Holds more than it owes | Gain | Loss
+[phone]
+table The currency | Rises | Falls
+- Owes more than it holds | __Loss__ | Gain
+- Holds more than it owes | Gain | Loss
+```
+
 </MultipleChoice>
 
 ### Computing the Remeasurement Gain or Loss Directly {/* #computing-the-remeasurement-gain-or-loss-directly */}
@@ -227,6 +257,21 @@ Bear Co.'s French subsidiary, Sloth SARL, keeps its books in euros, but its func
   > This treats only the monetary liabilities as exposed (€800,000 × \$0.10). Monetary assets are remeasured at the current rate too, so the exposure is the net monetary position.
 
 Under the temporal method, only monetary items are exposed to rate changes, so the remeasurement gain or loss comes from the net monetary position. Sloth began with a net monetary liability of €800,000 - €300,000 = €500,000, and the euro fell \$0.10, a gain of \$50,000. The €200,000 of net monetary items from operations arrived at the \$1.15 average rate and fell to \$1.10, a loss of \$10,000. The remeasurement gain is \$40,000. The inventory and equipment keep their historical rates and do not affect it.
+
+```drawing
+id: FIG-BAR-01390
+# A falling euro helps the debt and hurts the cash
+text: A table. Net debt on January 1, Euros: €500,000; The euro fell: $0.10; Effect: $50,000 gain. Cash from operations, Euros: €200,000; The euro fell: $0.05; Effect: $10,000 loss. Remeasurement, Effect: $40,000 gain.
+table | Euros | The euro fell | Effect
+- Net debt on January 1 | €500,000 | $0.10 | __$50,000 gain__
+- Cash from operations | €200,000 | $0.05 | $10,000 loss
+- (total) Remeasurement | | | $40,000 gain
+[phone]
+table | Fell by | Effect
+- €500,000 of net debt | $0.10 | __$50,000 gain__
+- €200,000 of cash | $0.05 | $10,000 loss
+- (total) Remeasurement | | $40,000 gain
+```
 
 </MultipleChoice>
 
@@ -288,7 +333,7 @@ Under the temporal method, a nonmonetary item takes the rate on the date of the 
 
 ## Highly Inflationary Economies {/* #highly-inflationary-economies */}
 
-<Picture name="price-basket" />
+<Picture name="money-by-the-wheelbarrow" />
 
 Translation at current rates works only when the functional currency holds its value reasonably well. Suppose a subsidiary bought a building for 10,000,000 local currency units (LCU) when one LCU was worth \$0.10, so the building cost \$1,000,000. After three years of high inflation, the LCU is worth \$0.04. Translated at the current rate, the building would appear at \$400,000, eroded by the currency alone (the "disappearing plant" problem).
 
@@ -331,6 +376,16 @@ What amount should Polar report for the land in its December 31, Year 3, consoli
   > This goes back to the rate when the land was bought, as if the change in method were retroactive. The change is applied prospectively, starting from the translated amounts at the end of Year 2.
 
 The statements of a foreign entity in a highly inflationary economy are remeasured as if the reporting currency were its functional currency. When an economy becomes highly inflationary, the change is applied prospectively: the translated amounts of nonmonetary assets and liabilities at the end of the prior period become their historical basis. The land was translated at \$600,000 at December 31, Year 2, and as a nonmonetary asset it stays at \$600,000. The CTA already in AOCI stays there until the subsidiary is sold or liquidated.
+
+```drawing
+id: FIG-BAR-01391
+# High inflation freezes the land at $600,000
+text: Columns. Bought, at $0.20: $1,000,000. End of Year 2, at $0.12: $600,000. End of Year 3, still at $0.12: $600,000.
+columns h=360 $
+- gray Bought, // at $0.20 | 1000000
+- gray End of Year 2, // at $0.12 | 600000
+- green End of Year 3, // still at $0.12 | 600000
+```
 
 </MultipleChoice>
 
@@ -383,7 +438,7 @@ When a subsidiary keeps its books in a local currency that is neither its functi
 
 ### Example: Cub Entertainment {/* #example-cub-entertainment */}
 
-<Picture name="projector" />
+<Picture name="three-currency-studio" />
 
 Cub Entertainment operates in Hong Kong and keeps its books in Hong Kong dollars (HK\$), but its business is tied to the Japanese market, so its functional currency is the yen. Its parent, Bear Co., reports in U.S. dollars. Cub began operations on January 1, Year 1, when it issued common stock for HK\$1,000,000 and bought equipment for HK\$600,000 in cash. During the year it earned cash revenues of HK\$800,000, paid cash expenses of HK\$500,000, and recorded depreciation of HK\$60,000. At December 31 it has cash of HK\$700,000, equipment, net, of HK\$540,000, no liabilities, and retained earnings of HK\$240,000.
 
@@ -429,7 +484,7 @@ id: FIG-BAR-00149
 # Cub's year lands in two places
 text: Cub Entertainment's statements go from Hong Kong dollars, the currency of its books, to yen, its functional currency, and then to U.S. dollars, the currency of Bear Co.'s reports. Remeasurement into yen gives a gain of 1,100,000 yen in net income. Translation into U.S. dollars gives a loss of $18,620 in OCI.
 svg h=284
-<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report" x="1530" y="170" width="200" height="164" />
+<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report-anatomy" x="1530" y="170" width="200" height="164" />
 <road y="100" from="276" to="730" /><road y="100" from="950" to="1424" />
 <text x="500" y="60" text-anchor="middle">Remeasured</text><text x="1185" y="60" text-anchor="middle">Translated</text>
 <text x="160" y="226" text-anchor="middle">Hong Kong dollars</text><text class="ax" x="160" y="274" text-anchor="middle">Cub's books</text>
@@ -439,7 +494,7 @@ svg h=284
 <text class="ax" x="1185" y="158" text-anchor="middle"><tspan x="1185">$18,620 loss</tspan><tspan x="1185" dy="44">in OCI</tspan></text>
 [phone]
 svg h=920 w=760
-<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report" x="70" y="916" width="140" height="120" />
+<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report-anatomy" x="70" y="916" width="140" height="120" />
 <path d="M70 142V376M70 542V776" fill="none" stroke="var(--line)" stroke-width="3" />
 <text x="170" y="50">Hong Kong dollars</text><text class="ax" x="170" y="98">Cub's books</text>
 <text x="170" y="222">Remeasured</text><text class="ax" x="170" y="270">A gain of ¥1,100,000</text><text class="ax" x="170" y="318">in net income</text>
@@ -470,6 +525,25 @@ What amounts should Bear report from Cub in its Year 2 consolidated net income a
   > Remeasuring the cash into yen gives a gain of HK\$500,000 × (¥18 - ¥16) = ¥1,000,000, or \$7,500 at the average rate, in net income. Translating the yen statements gives an \$8,500 loss in OCI.
 
 Remeasure first, then translate. In yen, the cash was ¥8,000,000 on January 1 (HK\$500,000 × ¥16) and ¥9,000,000 on December 31 (× ¥18), so the remeasurement gain is ¥1,000,000, reported in net income and translated at the average rate: \$7,500. Translation then compares the yen net assets in dollars: ¥9,000,000 × \$0.0070 = \$63,000 at year-end, against ¥8,000,000 × \$0.0080 = \$64,000 at the start. The \$1,000 decrease equals the \$7,500 of net income plus an \$8,500 translation loss in OCI (\$8,000 on the opening net assets and \$500 on the year's income).
+
+```drawing
+id: FIG-BAR-01392
+# The cash lost $1,000, in two parts that go to two places
+text: A running total: January 1, $64,000; remeasured: net income, plus $7,500; translated: OCI, minus $8,500; December 31, $63,000. All of it is the same HK$500,000.
+bridge h=360 min=50000 $
+- (start) January 1 | 64000
+- green Remeasured: // net income | +7500
+- gray Translated: // OCI | -8500
+- (total) December 31 | 63000
+small The columns start at $50,000. All of it is the same HK$500,000.
+[phone]
+table | Amount
+- January 1 | $64,000
+- Remeasured: net income | 7,500
+- Translated: OCI | (8,500)
+- (total) December 31 | $63,000
+small All of it is the same HK$500,000.
+```
 
 </MultipleChoice>
 
@@ -550,6 +624,16 @@ What amount should Bear report as goodwill in its December 31, Year 2, consolida
 
 Goodwill and fair value adjustments from acquiring a foreign entity are treated as that entity's assets and liabilities, in its functional currency, and translated at the current rate. At December 31, Year 2, goodwill is £200,000 × \$1.25 = \$250,000. The \$30,000 decline from \$280,000 at acquisition has gone through OCI as part of the translation adjustments (\$10,000 of it in Year 2, as the pound fell from \$1.30 to \$1.25). It is not an impairment loss.
 
+```drawing
+id: FIG-BAR-01393
+# The goodwill stays £200,000, but its dollars fall
+text: Columns. Acquired, at $1.40: $280,000. End of Year 1, at $1.30: $260,000. End of Year 2, at $1.25: $250,000.
+columns h=360 $
+- gray Acquired, // at $1.40 | 280000
+- gray End of Year 1, // at $1.30 | 260000
+- green End of Year 2, // at $1.25 | 250000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00694">
@@ -566,6 +650,18 @@ Bear Co.'s U.K. subsidiary, Grizzly Ltd., uses the British pound as its function
   > This also includes the \$50,000 loss on the loan. A loan whose settlement is not planned or anticipated in the foreseeable future is of a long-term investment nature, and its exchange gains and losses go to OCI with the translation adjustment.
 
 Both receivables are foreign currency transactions for Bear, because they are denominated in pounds. A transaction gain or loss on an intercompany balance normally goes to net income and is not eliminated, because the group really is exposed to the rate: the trade receivable loses £200,000 × (\$1.28 - \$1.25) = \$6,000. The exception is a balance of a long-term investment nature: the loan's loss of £1,000,000 × (\$1.30 - \$1.25) = \$50,000 goes to OCI with the translation adjustment. Grizzly, whose functional currency is the pound, has no exchange effect on either balance.
+
+```drawing
+id: FIG-BAR-01394
+# Same falling pound, two different places for the loss
+text: Losses as the pound fell: Loan, no repayment planned: £1,000,000 × $0.05 = $50,000; To OCI; Goods, due January 30: £200,000 × $0.03 = $6,000; To net income.
+tree
+- Losses as the pound fell
+  - Loan, no repayment planned ;; £1,000,000 × $0.05 = $50,000
+    - To OCI
+  - Goods, due January 30 ;; £200,000 × $0.03 = $6,000
+    - __To net income__
+```
 
 </MultipleChoice>
 
@@ -599,6 +695,15 @@ Bear Co.'s wholly owned German subsidiary, Sun Bear GmbH, uses the euro as its f
   > This eliminates the whole profit on the sale. The half that Bear resold to outside customers is realized, so only the profit in the goods Bear still holds is eliminated.
 
 The profit on the intercompany sale is €200,000 - €150,000 = €50,000, and half of it is still in Bear's ending inventory: €25,000. ASC 830 eliminates intercompany profit at the exchange rate on the date of the sale: €25,000 × \$1.10 = \$27,500. The average and year-end rates do not change it, and the \$140,000 Bear received from outside customers does not enter the calculation.
+
+```drawing
+id: FIG-BAR-01395
+# Half the profit is still sitting in Bear's inventory
+text: A bar. Sun Bear's profit of €50,000: €25,000 (goods resold: earned) and €25,000 (goods on hand: $27,500 at October 1's rate).
+stack max=50000 Sun Bear's profit of €50,000
+- gray 25000 €25,000 ;; Goods resold: earned
+- green 25000 €25,000 ;; Goods on hand: $27,500 at October 1's rate
+```
 
 </MultipleChoice>
 
@@ -644,6 +749,24 @@ What amount should Grizzly report as the translation adjustment from Cub Nordic 
 
 The acquisition date is the starting point: the net assets acquired are translated at the April 1 rate of \$0.096, and only income earned after that date enters consolidated results, at the April to December average of \$0.094. At year-end, net assets of SEK 10,900,000 × \$0.090 = \$981,000 compare with \$960,000 of net assets acquired plus \$84,600 of post-acquisition income (SEK 900,000 × \$0.094), or \$1,044,600, so the translation adjustment is a \$63,600 loss. The January 1 rate, the full-year average, and the income earned before April 1 do not enter the calculation.
 
+```drawing
+id: FIG-BAR-01396
+# The adjustment is what the two rates leave unexplained
+text: A running total: Bought, at $0.096, $960,000; income, at $0.094, plus $84,600; translation adjustment, minus $63,600; year-end, at $0.090, $981,000.
+bridge h=360 min=800000 $
+- (start) Bought, // at $0.096 | 960000
+- gray Income, // at $0.094 | +84600
+- green Translation // adjustment | -63600
+- (total) Year-end, // at $0.090 | 981000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- Bought, at $0.096 | $960,000
+- Income, at $0.094 | 84,600
+- Translation adjustment | (63,600)
+- (total) Year-end, at $0.090 | $981,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00697">
@@ -669,6 +792,18 @@ What amount of Kodiak Australia's net income should Bear include in its Year 2 c
   > This includes the whole year's income at the full-year average rate. Income earned before October 1 is part of the net assets Bear acquired, not part of consolidated net income.
 
 Consolidated net income includes a subsidiary's income only from the acquisition date. Kodiak Australia earned its A\$400,000 evenly, so A\$100,000 of it was earned from October through December. That income is translated at the average rate for those months: A\$100,000 × \$0.64 = \$64,000. The October 1 rate is used for the net assets acquired, not for income, and the December 31 rate is used for the year-end balance sheet.
+
+```drawing
+id: FIG-BAR-01397
+# Bear gets only the income earned on its watch
+text: A timeline. A period: A$300,000, before Bear owned it. A period: A$100,000. January 1. October 1: Acquired, at $0.65. December 31: Average since then: $0.64.
+timeline 0..12
+- span gray 0..9 A$300,000, before Bear owned it
+- span green 9..12 A$100,000
+- 0 January 1
+- 9 w=300 October 1 ;; Acquired, at $0.65
+- 12 ^ w=420 December 31 ;; Average since then: __$0.64__
+```
 
 </MultipleChoice>
 
@@ -756,6 +891,18 @@ Polar Inc.'s foreign subsidiary has its local currency unit (LCU) as its functio
 
 When an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the rate on the date of the change, and those amounts become their new local currency basis: \$450,000 ÷ \$0.09 = LCU 5,000,000. From then on, the subsidiary's statements are translated with the current rate method, so at December 31, Year 5, the land is LCU 5,000,000 × \$0.085 = \$425,000. The decrease from \$450,000 is part of the translation adjustment in OCI.
 
+```drawing
+id: FIG-BAR-01398
+# The land gets a new local cost when high inflation ends
+text: A timeline. A period: Remeasured: fixed at $450,000. A period: Translated each year. Bought: LCU 1,500,000. January 1, Year 5: $450,000 ÷ $0.09 = LCU 5,000,000. December 31: × $0.085 = $425,000.
+timeline 0..10
+- span gray 0..6 Remeasured: fixed at $450,000
+- span green 6..10 Translated each year
+- 0 w=300 Bought ;; LCU 1,500,000
+- 6 w=420 January 1, Year 5 ;; $450,000 ÷ $0.09 = __LCU 5,000,000__
+- 10 w=340 December 31 ;; × $0.085 = $425,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00700">
@@ -772,6 +919,21 @@ Cub Alpine AG, a subsidiary of Bear Co., keeps its books in Swiss francs, but it
   > This translates the franc books directly into U.S. dollars, as if the franc were the functional currency. Books kept in a currency other than the functional currency are first remeasured into it, with the gain or loss in net income.
 
 Two steps apply. First, the franc books are remeasured into euros: monetary items take the current rate, so Cub Alpine's net monetary liability in francs costs more euros after the franc strengthens, a remeasurement loss in net income. Then the euro statements are translated into U.S. dollars: all assets and liabilities take the current rate, so the positive net assets are worth more dollars after the euro strengthens, a translation gain in OCI.
+
+```drawing
+id: FIG-BAR-01399
+# The francs are a debt, but the euros are net assets
+text: A table. What the rate touches, Francs to euros: Net debt in francs; Euros to dollars: All the net assets. The currency rises, so, Francs to euros: It costs more; Euros to dollars: They are worth more. Effect, Francs to euros: Loss in net income; Euros to dollars: Gain in OCI.
+table | Francs to euros | Euros to dollars
+- What the rate touches | Net debt in francs | All the net assets
+- The currency rises, so | It costs more | They are worth more
+- (total) Effect | __Loss__ in net income | __Gain__ in OCI
+[phone]
+table Into | Euros | Dollars
+- The rate touches | Net debt | Net assets
+- As it rises | Costs more | Worth more
+- (total) Effect | __Loss__ in net income | __Gain__ in OCI
+```
 
 </MultipleChoice>
 
@@ -798,6 +960,17 @@ What amount should Bear report as depreciation of the fair value adjustment in i
 
 Fair value adjustments from acquiring a foreign entity are treated as that entity's assets and liabilities, in its functional currency. The adjustment is depreciated in pounds, £100,000 ÷ 10 = £10,000 a year, and that expense is translated like Grizzly's other expenses, at the \$1.22 average rate: \$12,200. In the balance sheet, the remaining adjustment of £80,000 is translated at the \$1.20 year-end rate, \$96,000.
 
+```drawing
+id: FIG-BAR-01400
+# Used up at the average rate, left at the year-end rate
+text: A bar. The £100,000 adjustment, over 10 years: £10,000 (Year 1), £10,000 (Year 2) and £80,000 (left on December 31: $96,000, at $1.20). Year 2's £10,000 is $12,200, at the average of $1.22.
+stack max=100000 The £100,000 adjustment, over 10 years
+- gray 10000 £10,000 ;; Year 1
+- green 10000 £10,000 ;; Year 2
+- gray 80000 £80,000 ;; Left on December 31: $96,000, at $1.20
+small Year 2's £10,000 is $12,200, at the average of $1.22.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00702">
@@ -814,5 +987,16 @@ Bear Co. acquired 100% of Panda Industries, a Mexican subsidiary whose functiona
   > Panda is remeasured with the dollar as its functional currency, so goodwill, a nonmonetary asset, keeps its historical dollar amount.
 
 Goodwill from acquiring a foreign entity follows the method used for that entity. For a subsidiary whose functional currency is a foreign currency, goodwill is kept in that currency and translated at the current rate. Panda's functional currency is the dollar, so its statements are remeasured under the temporal method, and goodwill, like other nonmonetary assets, keeps its historical rate: MXN 20,000,000 × \$0.065 = \$1,300,000, with no exchange effect in any year.
+
+```drawing
+id: FIG-BAR-01401
+# A dollar subsidiary's goodwill does not shrink with the peso
+text: Bars to compare. Panda's functional currency is the dollar: $1,300,000. If it were the peso: $1,000,000, at today's $0.050 and $300,000 to OCI.
+stack max=1300000 Panda's functional currency is the dollar
+- green 1300000 $1,300,000
+stack max=1300000 If it were the peso
+- gray 1000000 $1,000,000, at today's $0.050
+- (hatch) 300000 $300,000 to OCI
+```
 
 </MultipleChoice>

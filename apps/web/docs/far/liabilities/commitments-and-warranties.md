@@ -105,6 +105,28 @@ Under a noncancelable take-or-pay contract that Polar Co. used to finance its pl
 
 The contract is noncancelable, was negotiated as part of the supplier's financing, and has more than one year left, so it is an unconditional purchase obligation that must be disclosed. The fixed and determinable portion at December 31, Year 2, is \$500,000 for each of Year 3 through Year 6, \$2,000,000 in total. Kodiak also discloses its purchases under the contract, \$600,000 in each of Year 1 and Year 2. No loss is recognized, because the \$56 market price is above the \$50 contract price.
 
+```drawing
+id: FIG-FAR-01171
+# Only the minimum for the four years left is fixed
+text: Columns. Year 1, bought: $600,000. Year 2, bought: $600,000. Year 3: $500,000. Year 4: $500,000. Year 5: $500,000. Year 6: $500,000.
+columns h=320 $
+- gray Year 1, // bought | 600000
+- gray Year 2, // bought | 600000
+- green Year 3 | 500000
+- green Year 4 | 500000
+- green Year 5 | 500000
+- green Year 6 | 500000
+[phone]
+table | Bought | Minimum
+- Year 1 | $600,000 |
+- Year 2 | 600,000 |
+- Year 3 | | $500,000
+- Year 4 | | 500,000
+- Year 5 | | 500,000
+- Year 6 | | 500,000
+- (total) Fixed | | $2,000,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00393">
@@ -121,6 +143,17 @@ At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts w
   > This contract has all three features: it is noncancelable, it was negotiated as part of the supplier's financing, and more than one year remains.
 
 U.S. GAAP requires disclosure of an unrecorded unconditional purchase obligation that is noncancelable (or cancelable only on a remote contingency or with a penalty large enough that continuing is reasonably assured), was negotiated as part of arranging financing for the facilities that will provide the goods or services, and has a remaining term of more than one year. Only the 18-month contract has all three. Grizzly discloses its nature and term, the fixed and determinable portion in total and for each of the next five years, any variable components, and the amounts purchased in each year presented.
+
+```drawing
+id: FIG-FAR-01172
+# Three tests, and only one contract passes them all
+text: Questions in order. Is it noncancelable? If no: The one that Grizzly may cancel. Did it help the supplier finance its plant? If no: The ordinary supply contract. Is more than a year left? If no: The one with 8 months left. At the end: The 18-month contract: disclose.
+fork
+- Is it noncancelable? | No > The one that Grizzly may cancel
+- Did it help the supplier finance its plant? | No > The ordinary supply contract
+- Is more than a year left? | No > The one with 8 months left
+- (end) The 18-month contract: disclose
+```
 
 </MultipleChoice>
 
@@ -163,6 +196,15 @@ A loss on a firm, noncancelable purchase commitment is recognized when the marke
 Dec 31, Year 1
 Dr. Loss on purchase commitment[lo] 24,000
     Cr. Liability on purchase commitment[l] 24,000
+```
+
+```drawing
+id: FIG-FAR-01173
+# The firm sale protects 4,000 of the units
+text: A bar. 10,000 units at $20, now worth $16: 6,000 units (lose $4 each: $24,000) and 4,000 units (covered by a firm sale: no loss).
+stack max=10000 10,000 units at $20, now worth $16
+- green 6000 6,000 units ;; Lose $4 each: $24,000
+- gray 4000 4,000 units ;; Covered by a firm sale: no loss
 ```
 
 </MultipleChoice>
@@ -230,6 +272,18 @@ On November 15, Year 1, Bear Co. signed a noncancelable seven-year lease for ret
 
 A lessee recognizes a right-of-use asset and a lease liability at the commencement date, when the lessor makes the asset available for use. At December 31, Year 1, the space is not yet available, so Bear records nothing. Because the lease creates significant rights and obligations, Bear discloses it with its other lease information, and on April 1, Year 2, it measures and records the lease.
 
+```drawing
+id: FIG-FAR-01175
+# Bear has signed, but the space is not ready
+text: A timeline. November 15, Year 1: Bear signs. December 31, Year 1: Balance sheet date. April 1, Year 2: The space is available. A period: Only in the notes. A period: Recorded.
+timeline -0.5..6.5 pad=0
+- 0 w=420 November 15, Year 1 ;; Bear signs
+- 1.5 ^ w=420 December 31, Year 1 ;; Balance sheet date
+- 4.5 w=420 April 1, Year 2 ;; The space is available
+- span gray 0..4.5 __Only in the notes__
+- span green 4.5..6.5 Recorded
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00397">
@@ -253,6 +307,19 @@ What amount should Kodiak recognize as its lease liability at commencement, befo
   > This uses the 6% rate in effect when Kodiak signed. The lease is measured at the commencement date, with the incremental borrowing rate on that date.
 
 The lease liability is measured at the commencement date, at the present value of the lease payments not yet paid. With the implicit rate not readily determinable, Kodiak uses its incremental borrowing rate on January 1, Year 2, 7%. Payments are made at the start of each year, so \$100,000 × 4.387211 = \$438,721. The right-of-use asset is \$438,721 plus the \$4,000 of initial direct costs, or \$442,721.
+
+```drawing
+id: FIG-FAR-01176
+# Five payments, each at the start of a year
+text: A timeline. January 1, Year 2: $100,000. Year 3: $100,000. Year 4: $100,000. Year 5: $100,000. Year 6: $100,000. A period: Worth $438,721 on the first day, at that day's 7%.
+timeline 0..5 pad=60
+- 0 w=300 January 1, // Year 2 ;; $100,000
+- 1 w=300 Year 3 ;; $100,000
+- 2 w=300 Year 4 ;; $100,000
+- 3 w=300 Year 5 ;; $100,000
+- 4 w=300 Year 6 ;; $100,000
+- span green 0..5 Worth $438,721 on the first day, at that day's 7%
+```
 
 </MultipleChoice>
 
@@ -385,6 +452,18 @@ Grizzly Inc. sold 2,000 scooters during Year 1 for \$900 each, with a one-year a
 
 The assurance-type warranty is accrued when the scooters are sold: \$50,000 of warranty expense, with the \$18,000 of repairs charged against the liability, leaving \$32,000. The extended warranties are service-type warranties: the \$90,000 collected is a contract liability (unearned warranty revenue) at December 31, Year 1, recognized as revenue over the second and third years after each sale, when the coverage applies.
 
+```drawing
+id: FIG-FAR-01178
+# The extended coverage has not started yet
+text: A timeline. The sale. One year later. Three years later. A period: Assurance: $50,000 expense. A period: Extended: the $90,000 is earned here.
+timeline 0..3 pad=60
+- 0 w=360 The sale
+- 1 w=360 One year later
+- 3 w=360 Three years later
+- span gray 0..1 Assurance: $50,000 expense
+- span green 1..3 Extended: the $90,000 is earned here
+```
+
 </MultipleChoice>
 
 #### Changes in Warranty Estimates {/* #changes-in-warranty-estimates */}
@@ -452,6 +531,17 @@ Polar Co. sells \$150 heaters with a two-year assurance-type warranty. Its warra
 
 The accrual for Year 2 sales is 10,000 × 3% × \$100 = \$30,000. After paying \$35,000 of claims on Year 1 sales, \$25,000 of the liability remains for them, but \$40,000 is now expected, so Polar increases the liability by \$15,000. The increase is a change in estimate, charged to Year 2 warranty expense: \$30,000 + \$15,000 = \$45,000. The ending liability is \$60,000 + \$45,000 - \$50,000 = \$55,000, which is the \$40,000 expected on Year 1 sales plus the \$15,000 left on Year 2 sales.
 
+```drawing
+id: FIG-FAR-01179
+# Year 1's sales will cost $15,000 more than planned
+text: Bars to compare. Still expected on Year 1 sales: $40,000: $25,000 (left in the liability) and $15,000 (expense of Year 2). Expected on Year 2 sales: $30,000 (expense of Year 2).
+stack max=40000 Still expected on Year 1 sales: $40,000
+- gray 25000 $25,000 ;; Left in the liability
+- green 15000 $15,000 ;; Expense of Year 2
+stack max=40000 Expected on Year 2 sales
+- green 30000 $30,000 ;; Expense of Year 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00401">
@@ -468,6 +558,25 @@ During Year 2, Kodiak Corp. accrued \$30,000 of expected claims on 5,000 e-bikes
   > This folds the revision into the accruals for new warranties. The reconciliation shows changes in estimates for preexisting warranties on their own line.
 
 The rollforward of the warranty liability presents the beginning balance, accruals for warranties issued during the period, changes in estimates for preexisting warranties, payments, and the ending balance. Kodiak's reads \$90,000 + \$30,000 + \$12,000 - \$70,000 = \$62,000. Showing the \$12,000 separately tells readers that part of Year 2's \$42,000 of warranty expense revises earlier estimates rather than covering new sales.
+
+```drawing
+id: FIG-FAR-01180
+# New sales and old estimates have lines of their own
+text: A running total: January 1, $90,000; Year 2 sales, plus $30,000; old estimates raised, plus $12,000; claims paid, minus $70,000; December 31, $62,000.
+bridge h=340 $
+- (start) January 1 | 90000
+- __Year 2 // sales__ | +30000
+- __Old estimates // raised__ | +12000
+- Claims // paid | -70000
+- (total) December 31 | 62000
+[phone]
+table | Amount
+- January 1 | $90,000
+- __Year 2 sales__ | 30,000
+- __Old estimates raised__ | 12,000
+- Claims paid | (70,000)
+- (total) December 31 | $62,000
+```
 
 </MultipleChoice>
 
@@ -526,6 +635,16 @@ Grizzly Inc. sells scooters with a three-year warranty that covers defects and a
   > Neither kind of warranty waits for the work to be done. The cost of assurance coverage is accrued at the sale, and service coverage takes part of the price.
 
 A warranty that only assures a product works is accrued as a cost at the sale, and coverage beyond that is a separate performance obligation that takes part of the price. When a warranty includes both and the company cannot reasonably account for them separately, revenue recognition rules treat both together as one performance obligation, so Grizzly defers part of each scooter's price and recognizes it over the three years.
+
+```drawing
+id: FIG-FAR-01182
+# When the two parts cannot be told apart, they are one
+text: Questions in order. Does it do more than promise a working scooter? If no: Accrue the cost at the sale. Can the two parts be accounted for separately? If yes: Accrue one, and defer the other. At the end: One performance obligation.
+fork
+- Does it do more than promise a working scooter? | No > Accrue the cost at the sale
+- Can the two parts be accounted for separately? | Yes > Accrue one, and defer the other
+- (end) One performance obligation
+```
 
 </MultipleChoice>
 
@@ -672,6 +791,24 @@ During Year 1, Bear Co. sold 50,000 food processors for \$60 each. Each came wit
 
 A cash rebate is variable consideration. Bear expects to pay 50,000 × 30% = 15,000 rebates of \$12, or \$180,000, so net sales revenue is \$3,000,000 - \$180,000 = \$2,820,000. Of the \$180,000, \$108,000 has been paid, and the other \$72,000 is a refund liability at December 31, Year 1.
 
+```drawing
+id: FIG-FAR-01185
+# Every expected rebate comes off sales, paid or not
+text: A running total: Gross sales, $3,000,000; rebates paid, minus $108,000; rebates still expected, minus $72,000; net sales, $2,820,000.
+bridge h=340 min=2700000 $
+- (start) Gross sales | 3000000
+- Rebates // paid | -108000
+- Rebates // still expected | -72000
+- (total) Net sales | 2820000
+small The columns start at $2,700,000.
+[phone]
+table | Amount
+- Gross sales | $3,000,000
+- Rebates paid | (108,000)
+- Rebates still expected | (72,000)
+- (total) Net sales | $2,820,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00407">
@@ -688,6 +825,18 @@ During Year 1, Grizzly Inc. sold 20,000 helmets for \$50 each, each with a \$15 
   > This is all the rebates now expected, including the 4,000 already paid. Rebates paid reduce the refund liability.
 
 Grizzly first recorded a refund liability of 20,000 × 40% × \$15 = \$120,000. At year-end it updates the estimate to 20,000 × 30% = 6,000 rebates, or \$90,000, and the \$30,000 decrease increases revenue. After the \$60,000 paid on 4,000 rebates, the liability is \$90,000 - \$60,000 = \$30,000. Grizzly's Year 1 net sales revenue is \$1,000,000 - \$90,000 = \$910,000.
+
+```drawing
+id: FIG-FAR-01186
+# Fewer claims shrink what Grizzly still owes
+text: Bars to compare. First estimate, 40% of buyers: $120,000: $60,000 (paid) and $60,000 (still to pay). New estimate, 30% of buyers: $90,000: $60,000 (paid) and $30,000 (still to pay).
+stack max=120000 First estimate, 40% of buyers: $120,000
+- gray 60000 $60,000 ;; Paid
+- (hatch) 60000 $60,000 ;; Still to pay
+stack max=120000 New estimate, 30% of buyers: $90,000
+- gray 60000 $60,000 ;; Paid
+- green 30000 $30,000 ;; Still to pay
+```
 
 </MultipleChoice>
 
@@ -807,6 +956,16 @@ Bear Co. is reviewing papers for its December 31, Year 1, balance sheet. It has 
   > A lease goes on the books on the day the asset is available for use. Until then it is only disclosed, if it creates significant rights and obligations.
 
 Two questions decide each paper: is the company bound, and does it already owe or has it already lost something? The unsigned guarantee fails the first. The machines and the lease pass the first and fail the second, so at most they lead to a note. For the finished work, both answers are yes: Bear records construction in progress and a payable for it.
+
+```drawing
+id: FIG-FAR-01189
+# Being bound is not the same as owing
+text: Questions in order. Is Bear bound? If no: The guarantee it has not signed. Does Bear already owe, or has it lost something? If no: The machines and the lease. At the end: The finished work: a liability.
+fork
+- Is Bear bound? | No > The guarantee it has not signed
+- Does Bear already owe, or has it lost something? | No > The machines and the lease
+- (end) The finished work: a liability
+```
 
 </MultipleChoice>
 
@@ -958,6 +1117,19 @@ On December 12, Year 1, Panda Industries' board authorized a guarantee of a supp
 
 Authorizing is not signing. At December 31, Year 1, Panda was free to change its mind, so no obligation existed and no liability is recognized. It signed in January, before it issued the statements. That new obligation did not exist at year-end, so it is a nonrecognized subsequent event, which Panda describes in the notes because it is significant. Panda records the \$16,000 fee as a guarantee liability in Year 2.
 
+```drawing
+id: FIG-FAR-01192
+# The board's vote binds nobody, and the signature does
+text: A timeline. December 12: The board authorizes. December 31: Year 1 ends. January 20: Panda signs. March 5: Statements are issued. A period: No obligation. A period: Bound.
+timeline -6..92 pad=0
+- 0 w=400 December 12 ;; The board authorizes
+- 19 ^ w=400 December 31 ;; Year 1 ends
+- 39 w=400 __January 20__ ;; Panda signs
+- 83 w=400 March 5 ;; Statements are issued
+- span gray 0..39 No obligation
+- span green 39..92 Bound
+```
+
 </MultipleChoice>
 
 ### Read the Old Papers Again {/* #read-the-old-papers-again */}
@@ -991,6 +1163,17 @@ A firm commitment is tested again at the end of each year. At December 31, Year 
 Dec 31, Year 2
 Dr. Estimated loss on purchase commitment[lo] 20,000
     Cr. Estimated liability on purchase commitment[l] 20,000
+```
+
+```drawing
+id: FIG-FAR-01193
+# The same contract is tested at the end of each year
+text: A table. Units not yet delivered, Year 1: 20,000; Year 2: 10,000. Contract price, Year 1: $15; Year 2: $15. Market price, Year 1: $16; Year 2: $13. Loss, Year 1: $0; Year 2: $20,000.
+table December 31 | Year 1 | Year 2
+- Units not yet delivered | 20,000 | 10,000
+- Contract price | $15 | $15
+- Market price | $16 | $13
+- (total) Loss | $0 | __$20,000__
 ```
 
 </MultipleChoice>
@@ -1158,6 +1341,16 @@ Polar accrues the \$300,000 minimum of the range and recognizes the probable rec
 Dec 31, Year 1
 Dr. Insurance receivable[a] 200,000
     Cr. Litigation liability[l] 200,000
+```
+
+```drawing
+id: FIG-FAR-01195
+# Netting hides $200,000, but the loss is the same
+text: A table. Litigation liability, Correct: $300,000; Draft: $100,000. Insurance receivable, Correct: 200,000; Draft: None. Loss, Correct: $100,000; Draft: $100,000.
+table | Correct | Draft
+- Litigation liability | $300,000 | $100,000
+- Insurance receivable | 200,000 | __None__
+- (total) Loss | $100,000 | $100,000
 ```
 
 </MultipleChoice>
@@ -1336,6 +1529,21 @@ Bear Co. began selling appliances in Year 1 with a two-year assurance-type warra
 
 The expected cost of an assurance-type warranty is expensed in the year of the sale, whenever the repairs are made: (1% + 2%) × \$900,000 = \$27,000 for Year 2. The liability at December 31, Year 2, is the \$45,000 accrued on both years' sales (3% × \$1,500,000) less the \$25,000 of claims paid, or \$20,000.
 
+```drawing
+id: FIG-FAR-01198
+# Both years of repairs belong to the year of the sale
+text: A table. In the year of sale, 1%, Year 1 sales: $6,000; Year 2 sales: $9,000. In the year after, 2%, Year 1 sales: 12,000; Year 2 sales: 18,000. Expense, Year 1 sales: $18,000; Year 2 sales: $27,000.
+table Expected repairs | Year 1 sales | Year 2 sales
+- In the year of sale, 1% | $6,000 | $9,000
+- In the year after, 2% | 12,000 | 18,000
+- (total) Expense | $18,000 | __$27,000__
+[phone]
+table Repairs in | Year 1 sales | Year 2 sales
+- Same year | $6,000 | $9,000
+- Year after | 12,000 | 18,000
+- (total) Expense | $18,000 | __$27,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00415">
@@ -1387,6 +1595,22 @@ During Year 1, Panda Industries sold 100,000 boxes of cereal at \$4 each, with a
   > This treats the rebates as premium expense. A cash rebate refunds part of the price, so it reduces revenue rather than adding to expense.
 
 A cash rebate is variable consideration: revenue is \$400,000 - (100,000 × 20% × \$1) = \$380,000, and the \$8,000 of rebates still expected is a refund liability. The bowls are a premium offer accounted for by accruing their cost: 100,000 × 50% ÷ 5 = 10,000 bowls, at \$2 each, \$20,000 of premium expense.
+
+```drawing
+id: FIG-FAR-01200
+# Cash back cuts revenue, and a free bowl is an expense
+text: A table. Expected, Rebate: 20,000 rebates; Bowl: 10,000 bowls. Cost of each, Rebate: $1; Bowl: $2. Reported, Rebate: $20,000 less revenue; Bowl: $20,000 expense.
+table | Rebate | Bowl
+- Expected | 20,000 rebates | 10,000 bowls
+- Cost of each | $1 | $2
+- (total) Reported | __$20,000 less revenue__ | __$20,000 expense__
+[phone]
+table | Rebate | Bowl
+- Expected | 20,000 | 10,000
+- Cost of each | $1 | $2
+- (total) Revenue | __-$20,000__ |
+- (total) Expense | | __$20,000__
+```
 
 </MultipleChoice>
 

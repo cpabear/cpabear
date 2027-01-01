@@ -609,41 +609,28 @@ is really one more password,
 and somebody who knows you might guess it.
 
 136
-00:06:19,853 --> 00:06:22,233
+00:06:19,852 --> 00:06:22,232
 So the next time a system
 asks you for two things,
 
 137
-00:06:22,233 --> 00:06:24,593
+00:06:22,232 --> 00:06:24,645
 check whether they're two different kinds.
 
 138
-00:06:24,593 --> 00:06:26,852
-The full chapter is free on cpabear.com,
-
-139
-00:06:26,852 --> 00:06:29,793
-along with practice
-questions on all of this.
-
-140
-00:06:29,793 --> 00:06:31,773
+00:06:24,645 --> 00:06:26,625
 Once you're in, there's another question.
 
-141
-00:06:31,773 --> 00:06:32,773
+139
+00:06:26,625 --> 00:06:27,625
 What can you open?
 
-142
-00:06:32,913 --> 00:06:35,877
+140
+00:06:27,765 --> 00:06:30,729
 In the next video, we'll take
 five people and five files,
 
-143
-00:06:35,877 --> 00:06:38,813
+141
+00:06:30,729 --> 00:06:33,685
 and decide who gets what,
 in three different ways.
-
-144
-00:06:38,813 --> 00:06:39,693
-See you there.

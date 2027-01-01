@@ -265,4 +265,4 @@ Here is the whole lesson on one screen. [r1] Section 721 contributions are tax-f
 
 ## Where to go next (outro)
 
-That is how property and debt set partnership basis from day one. [links] The full Partnerships chapter, practice questions, and a simulation are free on cpabear.com. [next] In the next video, we look at two transfers Section 721 does not protect: interests received for services, and disguised sales. [date] See you there.
+[links] That is how property and debt set partnership basis from day one. [next] In the next video, we look at two transfers Section 721 does not protect: interests received for services, and disguised sales. [date] That's one more video behind you.

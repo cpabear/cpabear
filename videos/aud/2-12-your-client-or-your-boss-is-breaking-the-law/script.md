@@ -315,4 +315,4 @@ Let's review all six rules. [r1] For NOCLAR in practice, Step 1 is [z1] understa
 
 ## Where to go next (outro)
 
-Whether you audit the statements or work inside the company, integrity means checking the facts first and escalating in order. [links] The full chapters are free on cpabear.com, with practice questions and simulations. [next] Next, we turn to public companies and see what the PCAOB adds on tax services, preapproval, and integrity. [date] See you there.
+[links] Whether you audit the statements or work inside the company, integrity means checking the facts first and escalating in order. [next] Next, we turn to public companies and see what the PCAOB adds on tax services, preapproval, and integrity. [date] Let this one sink in first.

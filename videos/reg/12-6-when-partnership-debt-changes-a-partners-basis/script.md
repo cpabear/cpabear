@@ -317,4 +317,4 @@ So each time, ask whose loan it is [ti1] after the change. [r1] A new loan goes 
 
 ## Where to go next (outro)
 
-When the debt changes, cut it up again, and compare each share before and after. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, we'll review a draft Form 1065, with a partnership agreement, a ledger, and a few messages from the software. [date] See you there.
+[links] When the debt changes, cut it up again, and compare each share before and after. [next] In the next video, we'll review a draft Form 1065, with a partnership agreement, a ledger, and a few messages from the software. [date] Try it before we do.

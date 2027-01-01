@@ -1,5 +1,7 @@
 import { useSyncExternalStore } from "react";
 
+import { PREVIEW_WIDTH } from "./simulation/layout";
+
 /**
  * The room the exam has. It fills the window, except beside the Ask AI panel,
  * which takes a strip at its right or its left. Everything in the exam goes by
@@ -82,6 +84,11 @@ function createScreen(width: number, height: number) {
  * spreadsheet.
  */
 export const useSmallScreen = createScreen(700, 500);
+
+/** The home page's preview with room for an exhibit beside its task
+ *  (PREVIEW_WIDTH in simulation/layout.ts), which simulation.css repeats. */
+export const useWidePreview = (): boolean =>
+  useSyncExternalStore(onExamArea, () => examArea().width >= PREVIEW_WIDTH, () => false);
 
 /** A phone, or a tablet held upright: narrower than a simulation's task column,
  *  whose tables then fit the screen. Repeated in simulation.css. */

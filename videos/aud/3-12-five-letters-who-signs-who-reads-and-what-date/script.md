@@ -321,4 +321,4 @@ Wrap up all five letters [ti1] in six lines. [r1] Engagement and control letters
 
 ## Where to go next (outro)
 
-Check the letterhead, the signer, and the date first, and almost every audit letter question unlocks right away. [links] Read all five complete sample letters and try practice questions and simulations for free at cpabear.com. [next] Next time, a second partner steps in to review the engagement before the report goes out, and we unpack what changed for firms under QC 1000. [date] See you there.
+[links] Check the letterhead, the signer, and the date first, and almost every audit letter question unlocks right away. [next] Next time, a second partner steps in to review the engagement before the report goes out, and we unpack what changed for firms under QC 1000. [date] We'll meet you there.

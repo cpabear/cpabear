@@ -84,6 +84,18 @@ The lead partner on the audit of Bruin Foods, a nonissuer, works in the firm's B
 
 First find the covered member, then look at the interest. Off the audit team, the AICPA Code covers those who can influence the audit, the other partners in the lead partner's office, and the partners and managers who give the client 10 hours or more of other services in the year. Only the consulting manager with 14 hours fits. Two shares are a direct financial interest, and no amount of a direct interest is small enough.
 
+```drawing
+id: FIG-AUD-01578
+# Ten hours of other work bring a manager in
+text: Bars to compare. The AICPA's line: 10 hours. Dallas consulting manager: 14 hours (covered). Dallas tax manager: 6 hours (not covered).
+stack max=16 The AICPA's line
+- dark 10 10 hours
+stack max=16 Dallas consulting manager
+- green 14 __14 hours__ ;; Covered
+stack max=16 Dallas tax manager
+- gray 6 6 hours ;; Not covered
+```
+
 </MultipleChoice>
 
 ### A Fund That Holds the Client {/* #a-fund-that-holds-the-client */}
@@ -138,6 +150,15 @@ An audit senior on the team for Kodiak Corp., a nonissuer, has \$80,000 in a sma
 
 A person who invests in a mutual fund has an indirect interest in the companies that the fund owns. If the fund is diversified and the person owns 5% or less of it, the AICPA Code treats that interest as immaterial. This fund is not diversified, so the senior works out how much of Kodiak is behind the investment, \$80,000 × 15% = \$12,000, and compares it with their net worth. If \$12,000 is material, independence is impaired.
 
+```drawing
+id: FIG-AUD-01579
+# Only part of the fund money is in Kodiak
+text: A bar. The senior's $80,000 in the fund: $12,000 (Kodiak, 15%) and Other companies.
+stack max=80000 The senior's $80,000 in the fund
+- green 12000 __$12,000__ ;; Kodiak, 15%
+- gray 68000 Other companies
+```
+
 </MultipleChoice>
 
 ### The Partner Who Is a Trustee {/* #the-partner-who-is-a-trustee */}
@@ -168,6 +189,17 @@ The lead partner on the audit of Cub Supply, a nonissuer, is the trustee of a fr
 
 Being named as a trustee does not impair independence in itself. Under the AICPA Code, serving as the trustee of a trust with an interest in the client does so in three cases: the covered member can make the trust's investment decisions, alone or with others; the trust owns more than 10% of the client; or more than 10% of the trust's assets are invested in the client. Only the power to pick the investments is one of them here.
 
+```drawing
+id: FIG-AUD-01580
+# Any one of three facts is enough
+text: Questions in order. Can the partner pick the investments? If yes: Not independent. Does the trust own over 10% of Cub? (It owns 3%). If yes: Not independent. Is over 10% of the trust in Cub? (It has 8% there). If yes: Not independent. At the end: Independent.
+fork
+- Can the partner pick the investments? | Yes > __Not independent__
+- Does the trust own over 10% of Cub? ;; It owns 3% | Yes > Not independent
+- Is over 10% of the trust in Cub? ;; It has 8% there | Yes > Not independent
+- (end) Independent
+```
+
 </MultipleChoice>
 
 ### Shares Sold Before the Engagement {/* #shares-sold-before-the-engagement */}
@@ -195,6 +227,19 @@ Polar Inc., an issuer, hires a CPA firm to audit its Year 3 statements. A partne
   > The audit committee approves services. It has no part in this exception.
 
 The SEC's rules cover the year under audit as well as the engagement, so shares owned during Year 3 would ordinarily be a problem. An exception helps a firm with a new client. It applies if the firm did not audit the client's statements for the year before, and if everyone was independent before the firm signed the engagement letter or began any audit procedure, planning included, whichever came first. The partner's sale meets the second condition. That another firm audited Year 2 meets the first.
+
+```drawing
+id: FIG-AUD-01581
+# A new client gives the firm a clean start
+text: A timeline. Shares sold. Letter signed: The audit work can begin. A period: Another firm's audit. A period: Partner owns Polar shares.
+timeline 0..12 pad=0
+- 7.8 w=340 Shares sold
+- 10.4 w=400 Letter signed ;; The audit work can begin
+- span green 0..4 Another firm's audit
+- span gray 4..7.8 Partner owns Polar shares
+- year gray 0..4 Year 2
+- year gray 4..12 Year 3
+```
 
 </MultipleChoice>
 
@@ -229,6 +274,18 @@ An audit manager on the audit of Ursa Bank, a nonissuer, has a home mortgage fro
   > A later due date is a change in terms. The loan is then treated like a new one from an audit client, which is not allowed.
 
 The AICPA Code lets a covered member keep a home mortgage from a bank that is an audit client if it was made before the bank became a client, or before the borrower became a covered member, under the bank's normal terms, and if it is kept current and its terms do not change. New terms, such as a later due date or a lower rate, make it like a new loan, and a covered member may not take a new home mortgage from an audit client.
+
+```drawing
+id: FIG-AUD-01582
+# New terms turn the old loan into a new one
+text: A timeline. Loan made: Normal terms. The bank becomes a client. Five more years to repay. A period: The old loan may stay. A period: Like a new loan: not allowed.
+timeline 0..12 pad=0
+- 1.5 w=340 Loan made ;; Normal terms
+- 4.5 w=400 The bank becomes a client
+- 8 w=420 __Five more years to repay__
+- span green 1.5..8 The old loan may stay
+- span gray 8..12 Like a new loan: not allowed
+```
 
 </MultipleChoice>
 
@@ -294,6 +351,18 @@ Cub Supply, an issuer, sells office furniture to businesses and in its own store
 
 Under the SEC's rules, the firm and its covered persons may have no direct business relationship with an audit client, or with an officer who can affect its decisions, however small. Only an indirect relationship is tested for materiality. An exception covers a consumer in the ordinary course of business, so the firm and its staff may buy the client's furniture. A course that the two sell together is a joint business. For a nonissuer, the AICPA Code would ask whether it is material to the firm or to the client.
 
+```drawing
+id: FIG-AUD-01583
+# A customer is fine, and a business partner is not
+text: The firm buys from Cub: Desks at the usual prices; A chair from the store. The firm and Cub sell together: A course, however small.
+buckets h=200
+- ![sofa-showroom] The firm buys from Cub
+  - Desks at the usual prices
+  - A chair from the store
+- ![staff-class] The firm and Cub sell together
+  - __A course, however small__
+```
+
 </MultipleChoice>
 
 ### The Lender That Owns the Client's Shares {/* #the-lender-that-owns-the-clients-shares */}
@@ -325,6 +394,16 @@ A CPA firm has a loan from Ursa Capital, which is not a client. The firm audits 
   > Ursa is a beneficial owner with significant influence over Bruin, so it could use the firm's loan to lean on the audit.
 
 A firm's loan from an owner of its audit client matters when that owner could use the loan to put pressure on the audit. So the SEC's rule asks whether the lender is a beneficial owner of the client's shares, known through reasonable inquiry, that has significant influence over the client. A 40% stake with two seats on the board gives Ursa that influence. Shares held only for customers do not, however large the holding. The AICPA Code draws the line in the same place.
+
+```drawing
+id: FIG-AUD-01584
+# The firm's lender has a hand in its client
+text: Ursa Capital: The audit firm: Owes Ursa a loan; Bruin Foods: 40% is Ursa's, with two directors.
+tree
+- Ursa Capital
+  - The audit firm ;; Owes Ursa a loan
+  - Bruin Foods ;; __40% is Ursa's__, with two directors
+```
 
 </MultipleChoice>
 
@@ -361,6 +440,18 @@ The brother of an audit senior on the Panda Industries team works for Panda, an 
   > This job fails under neither. The work is legal, and he does not prepare the accounting records or oversee those who do.
 
 A brother is a close relative, called a close family member by the SEC, and the two sets of rules draw their lines at different heights. The AICPA Code stops a close relative in a key position, such as one with primary responsibility for significant accounting functions that support material parts of the statements. The SEC stops one in an accounting role, which takes only more than minimal influence over the contents of the accounting records. Someone who supervises the payables of one small branch falls between the two.
+
+```drawing
+id: FIG-AUD-01585
+# His job falls between the two lines
+text: A timeline. Driver: No part in the records. Supervisor of payables: One small branch. CFO: A key position. A period: Too much for the SEC. A period: Too much for the AICPA.
+timeline 0..12 pad=0
+- 1.5 w=340 Driver ;; No part in the records
+- 6 w=420 __Supervisor of payables__ ;; One small branch
+- 10.5 w=340 CFO ;; A key position
+- span green 4..12 Too much for the SEC
+- span gray row=2 8.4..12 Too much for the AICPA
+```
 
 </MultipleChoice>
 
@@ -403,6 +494,21 @@ An audit senior worked on the audit of Panda Industries, an issuer, until June 3
 
 A former member of the audit team may not take a financial reporting oversight role, such as controller, at an issuer audit client without a one-year cooling-off period. The year is the one before the audit procedures began for the period that includes the hire, and those procedures are treated as beginning on the day after the annual report for the year before is filed. Here they began on March 2, Year 4, so the year runs back to March 2, Year 3. The senior worked on the audit until June 30, Year 3, so the hire impairs independence.
 
+```drawing
+id: FIG-AUD-01586
+# Count back from the start of the audit, not from the hire
+text: A timeline. March 2. June 30: Leaves the team. March 2: The audit begins. July 10: Hired. A period: The year that counts. A period: On the audit team.
+timeline 0..19.6 pad=0
+- 2.05 w=300 March 2
+- 6 w=320 June 30 ;; Leaves the team
+- 14.05 w=320 March 2 ;; The audit begins
+- 18.3 w=220 July 10 ;; Hired
+- span green 2.05..14.05 The year that counts
+- span gray row=2 0..6 On the audit team
+- year gray 0..12 Year 3
+- year gray 12..19.6 Year 4
+```
+
 </MultipleChoice>
 
 ### The Client's Accountant Joins the Firm {/* #the-clients-accountant-joins-the-firm */}
@@ -430,6 +536,19 @@ A person was payroll manager at Cub Supply, a nonissuer with a calendar year, un
   > This adds a cooling-off year. The rule has no waiting period after the last year that the job touched.
 
 A former employee of the client may not be on the audit team, or in a position to influence the audit, for any period that includes the former job. The job ended on March 15, Year 3, so the bar covers the audit of Year 3 as a whole, and the person may join the team for Year 4. They also have to cut their financial ties to the client before they become a covered member, and this person did.
+
+```drawing
+id: FIG-AUD-01587
+# Ten weeks in the job block the whole year
+text: A timeline. March 15: Leaves Cub. May: Joins the firm. A period: Kept off the Year 3 audit. A period: Free for Year 4.
+timeline 0..18 pad=0
+- 2.5 w=300 March 15 ;; Leaves Cub
+- 5.8 w=320 May ;; Joins the firm
+- span gray 0..12 Kept off the Year 3 audit
+- span green 12..18 Free for Year 4
+- year gray 0..12 Year 3
+- year gray 12..18 Year 4
+```
 
 </MultipleChoice>
 
@@ -567,6 +686,16 @@ Polar Inc., an issuer, has an audit committee that will preapprove any service t
 
 PCAOB ethics and independence rules bar tax services for a person in a financial reporting oversight role at an issuer audit client, or for that person's immediate family. The audit committee cannot preapprove its way around the rule. One exception is for a person who has such a role only because they serve on the client's board, so the auditor may prepare the director's return. For a nonissuer, no rule in the AICPA Code prohibits a return for an officer.
 
+```drawing
+id: FIG-AUD-01588
+# It matters how the person got the role
+text: Oversees Polar's financial reporting: Helps to run the company: CEO, controller: no return; Sits only on the board: The return is allowed.
+tree
+- Oversees Polar's financial reporting
+  - Helps to run the company ;; CEO, controller: no return
+  - Sits only on the board ;; __The return is allowed__
+```
+
 </MultipleChoice>
 
 ### The Plan's Books {/* #the-plans-books */}
@@ -592,6 +721,16 @@ Grizzly Inc., a nonissuer, sponsors a 401(k) plan that is subject to ERISA. A CP
   > This is a service to the sponsor that does not touch the plan's financial records.
 
 An audit of a plan that is subject to ERISA has to meet the DOL's independence rules as well as the AICPA Code. The DOL lets the sponsor hire the firm for other professional services, but a firm that maintains the plan's financial records may not audit the plan. The AICPA Code would allow the same bookkeeping if a capable person at Grizzly oversaw it and the other general requirements were met. The firm has to pass both tests, so it must choose between the plan's records and its audit.
+
+```drawing
+id: FIG-AUD-01589
+# Keeping the plan's records has to pass two sets of rules
+text: Questions in order. Does the AICPA Code allow it? (Yes, if a capable person oversees it). If no: Not independent. Do the Department of Labor's rules? (Never, for the plan's own records). If no: Not independent. At the end: Independent of the plan.
+fork
+- Does the AICPA Code allow it? ;; Yes, if a capable person oversees it | No > Not independent
+- Do the Department of Labor's rules? ;; Never, for the plan's own records | No > __Not independent__
+- (end) Independent of the plan
+```
 
 </MultipleChoice>
 
@@ -722,6 +861,16 @@ The lead partner on the audit of Bear Co., a nonissuer, works in Miami. A consul
 
 Take the facts in order. The rules are the AICPA's, because Bear is a nonissuer. The manager is a covered member, because a manager who gives an audit client 10 hours or more of other services in the year is one, whatever the office. A spouse is immediate family, so the manager is treated as if the shares were the manager's own. The tie is a direct financial interest, so the \$300 does not matter: independence is impaired until the shares are gone.
 
+```drawing
+id: FIG-AUD-01590
+# Three links lead from Tampa to Bear
+text: The manager: Covered, with 22 hours of advice. The spouse: Counts as the manager. Bear's shares: Direct, so $300 is too much.
+cards h=190
+- ![laptop] The manager ;; Covered, with 22 hours of advice
+- ![couple] The spouse ;; Counts as the manager
+- ![shares] Bear's shares ;; Direct, so __$300 is too much__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02132">
@@ -738,6 +887,19 @@ A partner on the audit team for Polar Inc., an issuer, has \$10,000 in a fund th
   > This applies the test of materiality to both. The SEC does not use it once the fund passes the 20% line.
 
 The partner's part of Polar is \$10,000 × 22% = \$2,200, held through the fund. Under the AICPA Code, that is an indirect interest, which impairs independence only if it is material to the partner. Against a net worth of \$4,000,000, it is not. The SEC treats an investment in a fund that is not diversified, and that has 20% or more of its investments in the client, as a direct investment. For a direct investment the amount does not matter, so the firm is not independent of Polar.
+
+```drawing
+id: FIG-AUD-01591
+# One set looks at the amount, the other at the fund
+text: A table. AICPA Code, The question: Is $2,200 material to $4,000,000?; The answer: No: independent. SEC, The question: Is 22% of the fund 20% or more?; The answer: Yes: impaired.
+table | The question | The answer
+- AICPA Code | Is $2,200 material to $4,000,000? | No: independent
+- SEC | Is 22% of the fund 20% or more? | __Yes: impaired__
+[phone]
+table The question | Answer
+- AICPA: is $2,200 material to $4,000,000? | No
+- SEC: is 22% of the fund 20% or more? | __Yes__
+```
 
 </MultipleChoice>
 
@@ -756,6 +918,19 @@ Bruin Bank becomes an audit client. A partner who will be on the team already ha
 
 The AICPA Code lets a covered member keep a home mortgage and other secured loans that were obtained before the bank became a client, if they are on normal terms, stay current, and do not change. The SEC's exceptions are narrower. Among loans secured by property, an earlier one may stay only if it is a mortgage on the borrower's primary residence. The boat loan is secured but is no such mortgage, so it impairs independence for an issuer alone. Insured deposits are allowed under both, because the bank's failure would cost the partner nothing.
 
+```drawing
+id: FIG-AUD-01592
+# Only the AICPA Code has room for the boat
+text: A table. Mortgage on the partner's home, AICPA Code: May stay; SEC: May stay. Loan secured by a sailboat, AICPA Code: May stay; SEC: Impairs independence.
+table A loan from before the audit | AICPA Code | SEC
+- Mortgage on the partner's home | May stay | May stay
+- Loan secured by a sailboat | May stay | __Impairs independence__
+[phone]
+table An earlier loan | AICPA | SEC
+- On the home | Stays | Stays
+- On the boat | Stays | __Impairs__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02134">
@@ -773,6 +948,19 @@ On October 1, Year 2, a CPA firm signs its first engagement letter with Cub Supp
 
 Under the AICPA Code, most of the rules on money, such as those on shares and loans, apply during the period of the professional engagement, which began on October 1. So the shares sold in August and the debt repaid in September do not matter. The rule on key positions held by immediate family reaches further, to the period that the statements cover. The manager's spouse was controller for part of Year 2, so the manager would be auditing the spouse's work, and it does not help that the job ended in July.
 
+```drawing
+id: FIG-AUD-01593
+# The rule on jobs reaches back further than the rule on money
+text: A timeline. July: The spouse's job ends. August and September: Shares sold, debt repaid. October 1: Letter signed. A period: Family in key positions: the whole year. A period: Shares and loans.
+timeline 0..13 pad=0
+- 6 w=420 July ;; The spouse's job ends
+- 7.9 ^ w=460 August and September ;; Shares sold, debt repaid
+- 10 w=300 October 1 ;; Letter signed
+- span green 0..12 Family in key positions: the whole year
+- span gray row=2 10..13 Shares and loans
+- year gray 0..12 Year 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-02135">
@@ -789,6 +977,19 @@ Panda Industries, a nonissuer, has not paid a significant fee for tax work that 
   > Clients usually owe something during an audit. The rule asks how large the unpaid fee is and how old.
 
 An unpaid fee can make the auditor want the client to stay in business, much as a lender would. The AICPA Code looks at the fee on the date of the report. If it is significant and is for services provided more than one year before that date, the threat is not at an acceptable level without safeguards. The tax work was finished on January 20, Year 1, and the report is dated March 5, Year 2, more than 13 months later. Payment before that date would solve the problem.
+
+```drawing
+id: FIG-AUD-01594
+# The bill turns one year old before the report
+text: A timeline. January 20, Year 1: Tax work done. November: Audit begins. January 20, Year 2: One year old. March 5, Year 2: Report date. A period: Up to one year. A period: Too old.
+timeline -1.6..16 pad=0
+- 0 w=340 January 20, Year 1 ;; Tax work done
+- 9.8 w=300 November ;; Audit begins
+- 12 ^ w=340 January 20, Year 2 ;; One year old
+- 13.5 w=340 __March 5, Year 2__ ;; Report date
+- span gray 0..12 Up to one year
+- span green 12..16 Too old
+```
 
 </MultipleChoice>
 

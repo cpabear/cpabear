@@ -320,4 +320,4 @@ So keep the two questions apart. Whose is it? [l1] For pay, it's [i1] the person
 
 ## Where to go next (outro)
 
-Don't look at who got the check, or at the date on it. Ask whose it is, and then ask when they could have had it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation. [next] In the next video, somebody dies partway through a year. We'll see which income goes on their last return, and which goes to somebody else. [date] See you there.
+[links] Don't look at who got the check, or at the date on it. Ask whose it is, and then ask when they could have had it. [next] In the next video, somebody dies partway through a year. We'll see which income goes on their last return, and which goes to somebody else.

@@ -156,4 +156,4 @@ answers
 
 ## Where to go next (outro)
 
-So Nora's gift saves her $810, not $2,000. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that works through the kiddie tax with a 529 plan. [next] In the next video, somebody moves overseas for work, and a big part of the salary isn't taxed here at all. But the rest of it gets a surprise. [date] See you there.
+[links] So Nora's gift saves her $810, not $2,000. [next] In the next video, somebody moves overseas for work, and a big part of the salary isn't taxed here at all. But the rest of it gets a surprise.

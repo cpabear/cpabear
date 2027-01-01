@@ -5,7 +5,7 @@ description: "A government's bonds and other long-term liabilities, in the funds
 
 # General and Proprietary Long-Term Liabilities
 
-<Picture name="city-bond" />
+<Picture name="city-owes-list" />
 
 A government's long-term obligations go well beyond its bonds. It also owes its employees accumulated leave, its retirees pensions and health care, and claimants the settlements of lawsuits. Where each obligation is reported depends on which activities it belongs to. **General long-term liabilities** belong to governmental activities and appear only in the government-wide statements. **Proprietary long-term liabilities** belong to business-type activities and appear in both the proprietary fund statements and the government-wide statements.
 
@@ -55,6 +55,21 @@ What amount should Bear report as long-term liabilities of governmental activiti
 
 General long-term liabilities belong to governmental activities: the police station bonds, the compensated absences of police and fire employees, and the governmental activities' share of the net pension liability, for \$5,000,000 + \$600,000 + \$1,800,000 = \$7,400,000. The water utility's revenue bonds, the general obligation bonds it will repay from water charges, and its \$400,000 share of the net pension liability are proprietary long-term liabilities, reported in the enterprise fund and in business-type activities.
 
+```drawing
+id: FIG-BAR-01077
+# Who will pay it back decides where it goes
+text: Governmental activities: $7,400,000: Police station bonds, $5,000,000; Leave of police and fire staff, $600,000; Its share of pensions, $1,800,000. The water utility: $5,400,000: Revenue bonds, $3,000,000; General obligation bonds, $2,000,000; Its share of pensions, $400,000.
+buckets
+- Governmental activities: $7,400,000
+  - Police station bonds, $5,000,000
+  - Leave of police and fire staff, $600,000
+  - Its share of pensions, $1,800,000
+- The water utility: $5,400,000
+  - Revenue bonds, $3,000,000
+  - __General obligation bonds__, $2,000,000
+  - Its share of pensions, $400,000
+```
+
 </MultipleChoice>
 
 ---
@@ -99,6 +114,16 @@ What total amount of these obligations should Bear City report as liabilities in
 
 Governmental funds report short-term borrowings and long-term debt that has matured. Tax anticipation notes are always fund liabilities. Bond anticipation notes are fund liabilities unless all legal steps to refinance them have been taken and the government has demonstrated the ability to complete the refinancing; the library notes meet that test, so they are general long-term liabilities, reported only in the government-wide statements. The general obligation bonds, including the principal due in June, Year 3, have not matured. Fund liabilities are \$500,000 + \$800,000 = \$1,300,000.
 
+```drawing
+id: FIG-BAR-01078
+# When a city's borrowing is a debt of the fund
+text: Questions in order. Is it a short-term note, or already due? If no: Bonds: not a fund liability. Is long-term refinancing assured? If yes: Library notes: not either. At the end: Tax and road notes: $1,300,000.
+fork
+- Is it a short-term note, or already due? | No > Bonds: not a fund liability
+- Is long-term refinancing assured? | Yes > Library notes: not either
+- (end) Tax and road notes: $1,300,000
+```
+
 </MultipleChoice>
 
 ### Claims and Judgments {/* #claims-and-judgments */}
@@ -135,6 +160,31 @@ What amount should Grizzly report as its liability for claims and judgments in i
 
 A claim is recognized when a loss is probable and reasonably estimable. Within a range, the best estimate is recognized, or the minimum when no amount is better than another: \$600,000 for the contractor and \$250,000 for the motorist. Claims incurred but not reported are included at \$180,000. The former employee's lawsuit is only reasonably possible, so it is disclosed in the notes but not recognized. The liability is \$600,000 + \$250,000 + \$180,000 = \$1,030,000.
 
+```drawing
+id: FIG-BAR-01079
+# The best estimate, or else the low end
+text: Two probable claims, each a range. The contractor's runs from $400,000 to $900,000 with a best estimate of $600,000, which is recognized. The motorist's runs from $250,000 to $500,000 with no better amount, so the low end, $250,000, is recognized.
+svg h=350
+<text x="0" y="92" font-weight="500">Contractor</text>
+<text x="1071" y="36" text-anchor="middle">$600,000, the best estimate</text>
+<rect x="746" y="56" width="814" height="50" fill="var(--track)" /><rect x="1066" y="48" width="10" height="66" fill="var(--green)" />
+<text class="ax" x="746" y="152">$400,000</text><text class="ax" x="1560" y="152" text-anchor="end">$900,000</text>
+<text x="0" y="282" font-weight="500">Motorist</text>
+<text x="501" y="226">$250,000, the low end</text>
+<rect x="501" y="246" width="408" height="50" fill="var(--track)" /><rect x="501" y="238" width="10" height="66" fill="var(--green)" />
+<text class="ax" x="909" y="342" text-anchor="end">$500,000</text>
+small With $180,000 of claims not yet reported: $1,030,000.
+[phone]
+svg h=350 w=760
+<text x="0" y="36" font-weight="500">Contractor: $600,000, the best estimate</text>
+<rect x="217" y="58" width="543" height="50" fill="var(--track)" /><rect x="429" y="50" width="10" height="66" fill="var(--green)" />
+<text class="ax" x="217" y="152">$400,000</text><text class="ax" x="760" y="152" text-anchor="end">$900,000</text>
+<text x="0" y="226" font-weight="500">Motorist: $250,000, the low end</text>
+<rect x="54" y="248" width="272" height="50" fill="var(--track)" /><rect x="54" y="240" width="10" height="66" fill="var(--green)" />
+<text class="ax" x="326" y="342" text-anchor="end">$500,000</text>
+small With $180,000 of claims not yet reported: $1,030,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01128">
@@ -161,6 +211,19 @@ What amounts should Bear City report as claims liabilities in its general fund b
   > This reports the whole liability in the fund. A governmental fund reports only the amount that has matured and will be paid with current financial resources.
 
 Government-wide, the liability includes all probable, estimable claims, including those incurred but not reported, and the claim adjustment expenses specific and incremental to particular claims: \$50,000 + \$300,000 + \$120,000 + \$30,000 = \$500,000. The general fund reports only the \$50,000 of claims that have been settled and are due.
+
+```drawing
+id: FIG-BAR-01080
+# The fund shows only the claims that are due
+text: Bars to compare. General fund: $50,000: $50,000 (settled and due). Government-wide: $500,000: $50,000 (due), $300,000 (reported), $120,000 (not yet reported) and $30,000 (attorneys).
+stack max=500000 General fund: $50,000
+- green 50000 $50,000 ;; Settled and due
+stack max=500000 Government-wide: $500,000
+- green 50000 $50,000 ;; Due
+- gray 300000 $300,000 ;; Reported
+- dark 120000 $120,000 ;; Not yet reported
+- gray 30000 $30,000 ;; Attorneys
+```
 
 </MultipleChoice>
 
@@ -265,6 +328,18 @@ On January 1, Year 1, Polar County issued \$2,000,000 of 5%, 10-year general obl
 
 Under the effective interest method, Year 1 interest expense is \$2,162,218 × 4% = \$86,489. The cash interest is \$2,000,000 × 5% = \$100,000, so Year 1 amortization is \$13,511, and the carrying amount at the end of Year 1 is \$2,148,707. Year 2 interest expense is \$2,148,707 × 4% = \$85,948, and that year's amortization is \$14,052.
 
+```drawing
+id: FIG-BAR-01081
+# Each year's $100,000 payment holds less interest
+text: Bars to compare. Year 1: 4% of $2,162,218: $86,489 (interest expense) and $13,511 (premium). Year 2: 4% of $2,148,707: $85,948 (interest expense) and $14,052 (premium).
+stack max=100000 Year 1: 4% of $2,162,218
+- green 86489 $86,489 ;; Interest expense
+- gray 13511 $13,511 ;; Premium
+stack max=100000 Year 2: 4% of $2,148,707
+- green 85948 $85,948 ;; Interest expense
+- gray 14052 $14,052 ;; Premium
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01131">
@@ -281,6 +356,25 @@ On January 1, Year 1, Grizzly County issued \$5,000,000 of 4%, 5-year general ob
   > This is the face amount. Government-wide, bonds are carried at face less the unamortized discount, which is not fully amortized until maturity.
 
 Year 1 interest expense is \$4,783,526 × 5% = \$239,176. The cash interest is \$5,000,000 × 4% = \$200,000, so \$39,176 of the discount is amortized, and the carrying amount rises to \$4,822,702. Year 2 interest expense is \$4,822,702 × 5% = \$241,135, amortization is \$41,135, and the carrying amount at December 31, Year 2, is \$4,863,837.
+
+```drawing
+id: FIG-BAR-01082
+# A discount bond climbs toward its face amount
+text: A running total: Issued, $4,783,526; Year 1 discount, plus $39,176; Year 2 discount, plus $41,135; end of Year 2, $4,863,837. The face amount is $5,000,000.
+bridge h=340 min=4700000 $
+- (start) Issued | 4783526
+- Year 1 // discount | +39176
+- Year 2 // discount | +41135
+- (total) End of // Year 2 | 4863837
+small The columns start at $4,700,000. The face amount is $5,000,000.
+[phone]
+table | Amount
+- Issued | $4,783,526
+- Year 1 discount | 39,176
+- Year 2 discount | 41,135
+- (total) End of Year 2 | $4,863,837
+small The face amount is $5,000,000.
+```
 
 </MultipleChoice>
 
@@ -325,6 +419,19 @@ On April 1, Year 1, Bear City issues \$4,000,000 of 6%, 10-year general obligati
 
 The discount is \$4,000,000 × 3% = \$120,000, amortized at \$1,000 a month over the 120-month term. Government-wide, interest for April through December is \$4,000,000 × 6% × 9/12 = \$180,000, plus \$9,000 of discount amortization, for interest expense of \$189,000; the \$60,000 accrued since October 1 is interest payable. The debt service fund records only the interest that came due during the year: \$4,000,000 × 6% × 6/12 = \$120,000 on October 1. The option to report debt service due early in the next year does not apply, because the city provided no resources for the April 1 payment in Year 1, and that payment is due three months after year-end.
 
+```drawing
+id: FIG-BAR-01083
+# Three months of interest are owed but not yet due
+text: A timeline. April 1: Bonds issued. October 1: First payment. December 31. A period: $120,000: due, in both statements. A period: $60,000: accrued. Government-wide, $9,000 of discount makes the expense $189,000.
+timeline 0..9
+- 0 w=360 April 1 ;; Bonds issued
+- 6 w=420 October 1 ;; First payment
+- 9 w=360 December 31
+- span gray 0..6 $120,000: due, in both statements
+- span green 6..9 $60,000: accrued
+small Government-wide, $9,000 of discount makes the expense $189,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01133">
@@ -341,6 +448,24 @@ On March 1, Year 2, Bear City issued \$6,000,000 of general obligation bonds at 
   > The face amount is an other financing source, the \$120,000 discount is an other financing use, and the \$50,000 of issuance costs is an expenditure.
 
 A governmental fund records no bond liability. It reports the face amount of the bonds, \$6,000,000, as an other financing source, the \$120,000 discount (\$6,000,000 × 2%) as an other financing use, and the \$50,000 of issuance costs as an expenditure. Together they account for the \$5,830,000 of cash received: \$6,000,000 - \$120,000 - \$50,000.
+
+```drawing
+id: FIG-BAR-01084
+# What happens to the $6,000,000 on the way to the fund
+text: A running total: Face: a source, $6,000,000; discount: a use, minus $120,000; costs: an expenditure, minus $50,000; cash received, $5,830,000.
+bridge h=360 min=5600000 $
+- (start) Face: // a source | 6000000
+- Discount: // a use | -120000
+- Costs: an // expenditure | -50000
+- (total) Cash // received | 5830000
+small The columns start at $5,600,000.
+[phone]
+table | Amount
+- Face: a source | $6,000,000
+- Discount: a use | (120,000)
+- Costs: an expenditure | (50,000)
+- (total) Cash received | $5,830,000
+```
 
 </MultipleChoice>
 
@@ -405,6 +530,19 @@ On July 1, Year 1, Bear City issued \$6,000,000 of 5%, 10-year serial bonds at 1
   > This is the interest that came due during Year 2 (January 1 and July 1, both on \$6,000,000), which is what the debt service fund records. Government-wide, interest expense is accrued for the periods in Year 2, net of amortization.
 
 The premium is amortized at \$120,000 ÷ 20 = \$6,000 per period. For January through June, interest is \$6,000,000 × 5% × ½ = \$150,000, less \$6,000, or \$144,000. After the \$600,000 installment on July 1, interest for July through December is \$5,400,000 × 5% × ½ = \$135,000, less \$6,000, or \$129,000. Interest expense for Year 2 is \$144,000 + \$129,000 = \$273,000.
+
+```drawing
+id: FIG-BAR-01085
+# The July payment shrinks the second half's interest
+text: A timeline. January 1. July 1: $600,000 repaid. December 31. A period: $6,000,000 owed: $150,000. A period: $5,400,000 owed: $135,000. Less $12,000 of premium: $273,000.
+timeline 0..12
+- 0 w=300 January 1
+- 6 w=420 July 1 ;; $600,000 repaid
+- 12 w=340 December 31
+- span gray 0..6 $6,000,000 owed: $150,000
+- span green 6..12 $5,400,000 owed: $135,000
+small Less $12,000 of premium: $273,000.
+```
 
 </MultipleChoice>
 
@@ -581,6 +719,17 @@ What amount should Bear City report as long-term liabilities due within one year
 
 Long-term liabilities with average maturities of more than one year are split into the amount due within one year and the amount due in more than one year. The current portion is the bond principal maturing in Year 3, \$1,200,000; the lease principal due in Year 3, \$180,000 - \$30,000 = \$150,000; and the compensated absences expected to be used or paid in Year 3, \$350,000. The total is \$1,700,000.
 
+```drawing
+id: FIG-BAR-01086
+# What Bear City must pay down in Year 3
+text: A bar. Due within one year: $1,700,000: $1,200,000 (bond principal), $350,000 (leave) and $150,000 (lease). The other $30,000 of the lease payments is interest to come.
+stack max=1700000 Due within one year: $1,700,000
+- gray 1200000 $1,200,000 ;; Bond principal
+- dark 350000 $350,000 ;; Leave
+- green 150000 $150,000 ;; Lease
+small The other $30,000 of the lease payments is interest to come.
+```
+
 </MultipleChoice>
 
 ---
@@ -639,6 +788,17 @@ Kodiak County's pension plan has a qualifying trust whose assets are projected t
   > The employer's own borrowing rate plays no part in GASB 68. The rate blends the plan's expected return and the 20-year municipal bond rate.
 
 GASB 68 requires a single discount rate that reflects the long-term expected rate of return on plan investments for as long as the plan's fiduciary net position is projected to be enough to pay benefits, and a 20-year, tax-exempt municipal bond rate (AA/Aa or higher) for the periods after that. Kodiak's plan assets cover payments through Year 40, so the rate blends 7% for those years with 4% for later ones.
+
+```drawing
+id: FIG-BAR-01087
+# The rate changes in the year the money runs out
+text: A timeline. Today. Year 40: The plan's assets run out. A period: 7%: what the assets earn. A period: 4%: the municipal bond rate.
+timeline 0..80
+- 0 w=300 Today
+- 40 w=460 Year 40 ;; The plan's assets run out
+- span green 0..40 7%: what the assets earn
+- span gray 40..80 4%: the municipal bond rate
+```
 
 </MultipleChoice>
 
@@ -718,6 +878,27 @@ Actual earnings on plan investments in Year 2 were \$1,500,000 less than project
 
 Pension expense is \$2,000,000 + \$3,500,000 + \$900,000 - \$2,800,000 - \$600,000 + \$100,000 + (\$1,500,000 ÷ 5) = \$3,400,000. The other \$1,200,000 of the earnings shortfall is a deferred outflow of resources, recognized in expense over the next four years. Employer contributions are not part of the calculation.
 
+```drawing
+id: FIG-BAR-01088
+# Projected earnings count, and a fifth of the shortfall
+text: A running total: Service, interest, new terms, $6,400,000; projected earnings, minus $2,800,000; employees pay in, minus $600,000; running the plan, plus $100,000; shortfall, one fifth, plus $300,000; pension expense, $3,400,000.
+bridge h=360 $
+- (start) Service, interest, // new terms | 6400000
+- Projected // earnings | -2800000
+- Employees // pay in | -600000
+- Running // the plan | +100000
+- Shortfall, // one fifth | +300000
+- (total) Pension // expense | 3400000
+[phone]
+table | Amount
+- Service, interest, new terms | $6,400,000
+- Projected earnings | (2,800,000)
+- Employees pay in | (600,000)
+- Running the plan | 100,000
+- Shortfall, one fifth | 300,000
+- (total) Pension expense | $3,400,000
+```
+
 </MultipleChoice>
 
 ### Changes in the Net Pension Liability {/* #changes-in-the-net-pension-liability */}
@@ -789,6 +970,29 @@ What amount should Polar report as its net pension liability in its December 31,
 
 The total pension liability is \$80,000,000 + \$2,500,000 + \$5,600,000 - \$1,000,000 - \$4,000,000 = \$83,100,000. The fiduciary net position is \$65,000,000 + \$3,000,000 + \$1,000,000 + \$5,500,000 - \$4,000,000 - \$200,000 = \$70,300,000. The net pension liability is \$83,100,000 - \$70,300,000 = \$12,800,000. The experience gain reduces the liability at once, although it reaches pension expense over several years.
 
+```drawing
+id: FIG-BAR-01089
+# Paying benefits lowers both sides
+text: A T account of Total pension liability: debit side, Benefits, $4,000; debit side, Gain, $1,000; credit side, Start, $80,000; credit side, Service, $2,500; credit side, Interest, $5,600; credit side, End, $83,100. A T account of Plan net position: debit side, Start, $65,000; debit side, Paid in, $4,000; debit side, Earned, $5,500; debit side, End, $70,300; credit side, Benefits, $4,000; credit side, Costs, $200. In thousands. The gap at the end is $12,800,000.
+[left 48]
+tacct Total pension liability
+- left Benefits | __4,000__
+- left Gain | 1,000
+- right Start | 80,000
+- right Service | 2,500
+- right Interest | 5,600
+- right (total) End | 83,100
+[right]
+tacct Plan net position
+- left Start | 65,000
+- left Paid in | 4,000
+- left Earned | 5,500
+- left (total) End | 70,300
+- right Benefits | __4,000__
+- right Costs | 200
+small In thousands. The gap at the end is $12,800,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01142">
@@ -814,6 +1018,19 @@ The average expected remaining service life is four years for all employees in t
 
 The experience loss is recognized in pension expense over four years, so \$300,000 is recognized in Year 2 and \$900,000 remains deferred. The earnings shortfall is recognized over a closed five-year period, so \$200,000 is recognized and \$800,000 remains. Deferred outflows of resources are \$900,000 + \$800,000 = \$1,700,000. The assumption change decreased the liability, so its unrecognized \$600,000 is a deferred inflow of resources.
 
+```drawing
+id: FIG-BAR-01090
+# A loss waits as a deferred outflow until it is expense
+text: Bars to compare. Experience loss: over four years: $300,000 (Year 2 expense) and $900,000 (deferred outflow). Earnings shortfall: over five years: $200,000 (Year 2 expense) and $800,000 (deferred outflow). The assumption change went the other way: a deferred inflow.
+stack max=1200000 Experience loss: over four years
+- green 300000 $300,000 ;; Year 2 expense
+- gray 900000 $900,000 ;; Deferred outflow
+stack max=1200000 Earnings shortfall: over five years
+- green 200000 $200,000 ;; Year 2 expense
+- gray 800000 $800,000 ;; Deferred outflow
+small The assumption change went the other way: a deferred inflow.
+```
+
 </MultipleChoice>
 
 ---
@@ -826,7 +1043,7 @@ The experience loss is recognized in pension expense over four years, so \$300,0
 2. Trust assets are **dedicated** to providing OPEB under the plan's terms.
 3. Trust assets are **legally protected** from the creditors of the employers, any nonemployer contributing entities, the plan administrator, and the plan members.
 
-<Picture name="retired" />
+<Picture name="pay-as-you-go-health" />
 
 Many governments do not have such a trust. They pay retiree health premiums from the General Fund as the bills come due ("pay-as-you-go"). The 2027 blueprint covers both cases. Money a government has merely set aside for retiree health care, in its own reserve or in a trust that fails any of the three criteria, does not count as plan assets: it does not reduce the liability, and the plan is accounted for as one not administered through a trust.
 
@@ -873,6 +1090,17 @@ The trust for Bear City's retiree health plan holds \$2,000,000 that is dedicate
   > With no qualifying trust, Bear reports the total OPEB liability, measured with the municipal bond rate, and the trust's assets do not reduce it.
 
 A trust qualifies only if contributions are irrevocable, its assets are dedicated to paying OPEB, and its assets are legally protected from creditors. Bear can withdraw its contributions, so the plan is accounted for as one not administered through a trust. The city reports the total OPEB liability, discounted at the 20-year, tax-exempt municipal bond rate for all periods: \$9,000,000. The \$2,000,000 in the trust is an asset of the city, not a reduction of the liability.
+
+```drawing
+id: FIG-BAR-01091
+# One missing condition, and the trust does not count
+text: Questions in order. Is the money only for the benefits? If no: Total liability. Is it safe from creditors? If no: Total liability. Can the city never take it back? If no: Bear: $9,000,000 in total. At the end: Subtract the trust's assets.
+fork
+- Is the money only for the benefits? | No > Total liability
+- Is it safe from creditors? | No > Total liability
+- Can the city never take it back? | No > __Bear: $9,000,000 in total__
+- (end) Subtract the trust's assets
+```
 
 </MultipleChoice>
 
@@ -938,6 +1166,19 @@ The county also holds \$1,000,000 in a general fund reserve that its board has s
   > This does not subtract the benefit payments. In a plan with no trust, the benefits the employer pays to retirees reduce the total OPEB liability.
 
 With no qualifying trust, there are no plan assets, so Grizzly reports its total OPEB liability. The liability increases by service cost, interest, and the experience loss, and decreases by the benefits paid: \$8,000,000 + \$400,000 + \$300,000 + \$240,000 - \$350,000 = \$8,590,000. The experience loss is recognized in OPEB expense over four years (\$60,000 in Year 2), and the other \$180,000 is a deferred outflow of resources, but the liability includes the whole amount now.
+
+```drawing
+id: FIG-BAR-01092
+# The whole experience loss is in the liability now
+text: A T account of Total OPEB liability: debit side, Benefits paid, $350,000; credit side, January 1, $8,000,000; credit side, Service cost, $400,000; credit side, Interest, $300,000; credit side, Experience loss, $240,000; credit side, December 31, $8,590,000.
+tacct Total OPEB liability
+- left Benefits paid | 350,000
+- right January 1 | 8,000,000
+- right Service cost | 400,000
+- right Interest | 300,000
+- right Experience loss | __240,000__
+- right (total) December 31 | 8,590,000
+```
 
 </MultipleChoice>
 
@@ -1016,7 +1257,7 @@ Under GASB 101, unused leave is a liability when it is attributable to services 
 
 ### Measurement {/* #measurement-1 */}
 
-<Picture name="pay-stubs" />
+<Picture name="unused-vacation" />
 
 Unused leave is generally measured at each employee's **pay rate as of the statement date**. Leave that has been used but not paid is measured at the amount to be paid. Both include **salary-related payments** that are directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes.
 
@@ -1034,6 +1275,16 @@ At December 31, Year 2, Grizzly County expects its employees to use 15,000 hours
   > (15,000 + 5,000) hours × \$32 for unused leave, plus 500 hours × \$32 for leave used but not yet paid.
 
 Unused leave that is expected to be used is measured at the pay rate as of the statement date, \$32, not the rate when it was earned or next year's rate: 20,000 hours × \$32 = \$640,000. Leave used but not yet paid is measured at the amount to be paid: 500 hours × \$32 = \$16,000. The liability is \$640,000 + \$16,000 = \$656,000.
+
+```drawing
+id: FIG-BAR-01093
+# Three pay rates, and year-end's is the one to use
+text: A timeline. Earlier years: Leave earned at $30. December 31, Year 2: Measured at $32. January 1, Year 3: The rate is $33.60.
+timeline 0..10
+- 1.5 w=420 Earlier years ;; Leave earned at $30
+- 6 w=420 December 31, Year 2 ;; __Measured at $32__
+- 8.8 w=380 January 1, Year 3 ;; The rate is $33.60
+```
 
 </MultipleChoice>
 
@@ -1060,6 +1311,17 @@ At December 31, Year 2, Bear City's compensated absences liability is \$900,000 
   > This reports the full liability in the General Fund. A governmental fund reports only the amount normally paid with expendable available financial resources, the matured \$40,000.
 
 Governmental funds report only the compensated absences normally paid with expendable available financial resources: leave that has matured, such as payouts owed to employees who left before year-end. Proprietary funds, like the government-wide statements, report the full liability. The General Fund reports \$40,000 and the water utility \$200,000, for \$240,000. The government-wide statements report the full \$1,100,000.
+
+```drawing
+id: FIG-BAR-01094
+# The General Fund shows only leave that is due
+text: Bars to compare. General Fund: $40,000 of $900,000: Government-wide only and $40,000 (due now). Water utility: all $200,000: $200,000 (due now or later).
+stack max=900000 General Fund: $40,000 of $900,000
+- (hatch) 860000 Government-wide only
+- green 40000 $40,000 ;; Due now
+stack max=900000 Water utility: all $200,000
+- green 200000 $200,000 ;; Due now or later
+```
 
 </MultipleChoice>
 
@@ -1165,6 +1427,18 @@ What amount should Polar report as total indebtedness of the primary government 
 
 Total indebtedness includes the long-term liabilities of governmental and business-type activities: general obligation bonds of \$20,000,000 - \$400,000 = \$19,600,000; the landfill liability, \$6,000,000 × 25% = \$1,500,000; the probable lawsuit loss of \$250,000; and the net OPEB liability, \$7,000,000 - \$3,500,000 = \$3,500,000. The total is \$24,850,000.
 
+```drawing
+id: FIG-BAR-01095
+# Only part of these two amounts is debt
+text: Bars to compare. Landfill closure: $6,000,000: $1,500,000 (25% used: owed now) and Owed as the landfill fills. Retiree health plan: $7,000,000: $3,500,000 (owed now) and $3,500,000 (already in the trust).
+stack max=7000000 Landfill closure: $6,000,000
+- green 1500000 $1,500,000 ;; 25% used: owed now
+- (hatch) 4500000 Owed as the landfill fills
+stack max=7000000 Retiree health plan: $7,000,000
+- green 3500000 $3,500,000 ;; Owed now
+- gray 3500000 $3,500,000 ;; Already in the trust
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-01153">
@@ -1181,6 +1455,18 @@ Bear City participates in a cost-sharing multiple-employer defined benefit pensi
   > This is Bear's share of the total pension liability alone, 3% × \$800,000,000. The plan's fiduciary net position is subtracted.
 
 The collective net pension liability is the total pension liability less the plan's fiduciary net position: \$800,000,000 - \$850,000,000 = -\$50,000,000. Because plan assets exceed the liability, the plan has a collective net pension asset of \$50,000,000, and Bear, as a cost-sharing employer, reports its 3% proportionate share, a net pension asset of \$1,500,000.
+
+```drawing
+id: FIG-BAR-01096
+# The plan holds more than it owes
+text: Bars to compare. What the plan owes: $800,000,000. What the plan holds: $800,000,000 and $50,000,000. Bear's 3% of the extra is an asset of $1,500,000.
+stack max=850000000 What the plan owes
+- gray 800000000 $800,000,000
+stack max=850000000 What the plan holds
+- gray 800000000 $800,000,000
+- green 50000000 $50,000,000
+small Bear's 3% of the extra is an asset of $1,500,000.
+```
 
 </MultipleChoice>
 

@@ -10,8 +10,6 @@ node_modules
 .wrangler
 # Message Batches waiting for apps/web/scripts/write-ask-ai-answers.ts --collect
 .ask-ai-batches
-/apps/web/content/illustration-styles/.batch.json
-/apps/web/content/illustration-styles/requests.jsonl
 # The videos' narration and renders (see videos/README.md)
 /.venv
 /videos/**/*.mp4

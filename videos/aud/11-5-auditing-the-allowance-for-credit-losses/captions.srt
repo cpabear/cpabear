@@ -766,19 +766,10 @@ and watch if every mistake
 leans the same way.
 
 171
-00:09:31,502 --> 00:09:33,915
-The full chapter is free on cpabear.com,
-
-172
-00:09:33,915 --> 00:09:37,022
-along with practice
-questions and simulations.
-
-173
-00:09:37,162 --> 00:09:40,502
+00:09:31,487 --> 00:09:34,827
 In the next video, we'll see what
 a lawyer's letter really says.
 
-174
-00:09:40,622 --> 00:09:41,562
+172
+00:09:34,947 --> 00:09:35,887
 See you there.

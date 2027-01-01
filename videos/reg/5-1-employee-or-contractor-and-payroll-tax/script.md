@@ -390,4 +390,4 @@ Here's the whole thing. [r1] Both sides pay FICA. [r2] Only the employee pays th
 
 ## Where to go next (outro)
 
-So the next time you see a delivery van, or get into somebody's car, ask who controls how that work gets done. Then you'll know who pays the tax. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you sort out the workers yourself. [next] In the next video, we'll count employees, part-timers and all, to see if a company has to offer health coverage. [date] See you there.
+[links] So the next time you see a delivery van, or get into somebody's car, ask who controls how that work gets done. Then you'll know who pays the tax. [next] In the next video, we'll count employees, part-timers and all, to see if a company has to offer health coverage. [date] See you there.

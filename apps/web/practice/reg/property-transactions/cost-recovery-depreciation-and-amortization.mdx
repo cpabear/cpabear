@@ -27,6 +27,21 @@ In January 2026, Rosa buys a building with three floors of the same size. The gr
 
 A building is residential rental property, with a 27.5-year recovery period, only if 80% or more of its gross rental income for the year comes from dwelling units. When the owner lives in part of the building, the fair rental value of that part counts as rent from a dwelling unit. Rosa's gross rental income is \$20,000 + \$50,000 + \$50,000 = \$120,000, and \$100,000 of it comes from the two apartments, or 83.3%. The building is classified as a whole, so the rented parts, the bakery's floor included, are depreciated over 27.5 years. The part Rosa lives in is personal-use property and is not depreciated, and the land is never depreciable.
 
+```drawing
+id: FIG-REG-00976
+# Rosa's own apartment counts as rent from a dwelling
+text: Bars to compare. With her apartment: 83.3%: $50,000 (tenant), $50,000 (Rosa's own), $20,000 (bakery) and 80%. Without it: 71.4%: $50,000 (tenant), $20,000 (bakery) and 80%.
+stack max=120000 With her apartment: 83.3%
+- green 50000 $50,000 ;; Tenant
+- green 50000 $50,000 ;; Rosa's own
+- gray 20000 $20,000 ;; Bakery
+- (mark) 96000 80%
+stack max=120000 Without it: 71.4%
+- green 50000 $50,000 ;; Tenant
+- gray 20000 $20,000 ;; Bakery
+- (mark) 56000 80%
+```
+
 </MultipleChoice>
 
 ## Methods {/* #methods */}
@@ -47,6 +62,21 @@ In June 2026, Panda Industries places in service \$240,000 of qualified improvem
   > This uses 200% declining balance, \$240,000 × 2/15 × 1/2, the method for 3-, 5-, 7-, and 10-year property. Qualified improvement property uses straight-line.
 
 Qualified improvement property, an improvement to the interior of a nonresidential building made after the building was first placed in service, is 15-year property. Most 15-year property uses 150% declining balance, but QIP is depreciated straight-line. It is not 39-year real property, so it uses the half-year convention rather than the mid-month convention. A full year's depreciation is \$240,000 ÷ 15 = \$16,000, and 2026 gets half of it, \$8,000.
+
+```drawing
+id: FIG-REG-00977
+# Interior improvements take a rule from each neighbor
+text: A table. Period, Most 15-year property: 15 years; The improvements: 15 years; The building: 39 years. Method, Most 15-year property: 150% declining; The improvements: Straight-line; The building: Straight-line. Convention, Most 15-year property: Half-year; The improvements: Half-year; The building: Mid-month.
+table | Most 15-year // property | The // improvements | The building
+- Period | 15 years | 15 years | 39 years
+- Method | 150% declining | __Straight-line__ | Straight-line
+- Convention | Half-year | __Half-year__ | Mid-month
+[phone]
+table | Most 15-year | Interior | Building
+- Period | 15 years | 15 years | 39 years
+- Method | Declining | __Straight__ | Straight
+- First year | Half | __Half__ | By month
+```
 
 </MultipleChoice>
 
@@ -69,6 +99,18 @@ In 2022, Bear Co. placed in service a \$25,000 machine, 5-year property, which i
 
 MACRS depreciates 5-year property by 200% declining balance and switches to straight-line, spreading the basis not yet recovered evenly over the rest of the recovery period, when that gives a larger deduction. The basis not yet recovered at the start of 2026 is \$25,000 - \$20,680 = \$4,320. Because the half-year convention started the 5-year period in the middle of 2022, it ends in the middle of 2027, leaving 1.5 years. Straight-line gives \$4,320 ÷ 1.5 = \$2,880, more than declining balance's \$4,320 × 40% = \$1,728, so the 2026 deduction is \$2,880, and the last \$1,440 falls in 2027. The table rate for the fifth recovery year gives the same amount: \$25,000 × 11.52% = \$2,880. The book depreciation does not affect the tax computation.
 
+```drawing
+id: FIG-REG-00978
+# In 2026, straight-line gives the larger deduction
+text: Bars to compare. Declining balance: 40% of what is left: $1,728. Straight-line over the 1.5 years left: $2,880 (2026) and $1,440 (2027).
+stack max=4320 Declining balance: 40% of what is left
+- gray 1728 $1,728
+- (hatch) 2592
+stack max=4320 Straight-line over the 1.5 years left
+- green 2880 $2,880 ;; 2026
+- (hatch) 1440 $1,440 ;; 2027
+```
+
 </MultipleChoice>
 
 ## The Alternative Depreciation System {/* #the-alternative-depreciation-system */}
@@ -89,6 +131,21 @@ Kodiak Corp. is a calendar-year real property business that has elected out of t
   > This depreciates the land too: \$2,200,000 ÷ 30 × 8.5/12. Land is never depreciable, so the \$400,000 allocated to it comes out first.
 
 ADS is required for the buildings and qualified improvement property of a real property business that elects out of the business interest limit. It depreciates residential rental property straight-line over 30 years instead of 27.5, and real property still uses the mid-month convention. The basis is \$2,200,000 - \$400,000 = \$1,800,000, so a full year's ADS depreciation is \$1,800,000 ÷ 30 = \$60,000. Placed in service in April, the building gets half of April plus May through December, or 8.5 months: \$60,000 × 8.5/12 = \$42,500. The bank loan does not matter; ADS is required for property financed with tax-exempt bonds, not with ordinary loans.
+
+```drawing
+id: FIG-REG-00979
+# Opting out of the interest limit costs 2.5 more years
+text: A table. Years, Regular: 27.5; ADS: 30. A full year, Regular: $65,455; ADS: $60,000. 8.5 months of 2026, Regular: $46,364; ADS: $42,500.
+table The building, $1,800,000 | Regular | ADS
+- Years | 27.5 | __30__
+- A full year | $65,455 | $60,000
+- (total) 8.5 months of 2026 | $46,364 | __$42,500__
+[phone]
+table | Regular | ADS
+- Years | 27.5 | __30__
+- A full year | $65,455 | $60,000
+- (total) 8.5 months | $46,364 | __$42,500__
+```
 
 </MultipleChoice>
 
@@ -119,6 +176,17 @@ What is Grizzly's 2026 depreciation deduction for the copier?
 
 The half-year convention treats property placed in service or disposed of during the year as if it happened at the midpoint of the year, so in the year of disposition the asset gets half of that year's full depreciation. The copier's recovery years are 2024, 2025, and 2026, so 2026 is the third, with a full-year rate of 19.20% of the \$40,000 unadjusted basis, or \$7,680. Half of that, \$3,840, is allowed for 2026. The \$18,000 sale price matters for the gain on the sale, not for depreciation.
 
+```drawing
+id: FIG-REG-00980
+# The August sale counts as a midyear sale
+text: A timeline. June 30: Treated as sold. August: Sold. A period: Half of $7,680: $3,840.
+timeline 0..12 pad=0
+- 6 w=360 June 30 ;; Treated as sold
+- 7.6 ^ w=360 August ;; Sold
+- span green 0..6 Half of $7,680: $3,840
+- year gray 0..12 2026, the third year
+```
+
 </MultipleChoice>
 
 ## Mid-Quarter Convention {/* #mid-quarter-convention */}
@@ -139,6 +207,17 @@ Panda Industries, a calendar-year corporation, places two assets in service in 2
   > This applies the half-year convention: \$5,714 + \$12,000. More than 40% of the year's basis was placed in service in the fourth quarter, so the mid-quarter convention applies.
 
 The mid-quarter convention replaces the half-year convention for all property placed in service during the year, other than 27.5- and 39-year real property, when more than 40% of the year's depreciable basis was placed in service in the fourth quarter. The test looks at all of the year's property together, not class by class. Panda placed \$60,000 of its \$100,000 in service in November, 60%, so both assets use the convention. The furniture, placed in service in the first quarter, gets 10.5 months at the 200% declining balance rate of 2/7: \$40,000 × 2/7 × 10.5/12 = \$10,000. The computers, placed in service in the fourth quarter, get 1.5 months at 40%: \$60,000 × 40% × 1.5/12 = \$3,000. The total is \$13,000.
+
+```drawing
+id: FIG-REG-00981
+# November's computers put both assets on mid-quarter
+text: A timeline. A period: Furniture: 10.5 months, $10,000. Mid-February. Mid-November: Computers: 1.5 months, $3,000.
+timeline 0..12 pad=0
+- span green row=1 1.5..12 Furniture: 10.5 months, $10,000
+- 1.5 w=400 Mid-February
+- 10.5 w=440 Mid-November ;; Computers: 1.5 months, $3,000
+- year gray 0..12 2026
+```
 
 </MultipleChoice>
 
@@ -232,6 +311,27 @@ On December 5, 2024, Kodiak Corp. signed a written binding contract to buy new 5
 
 When a taxpayer uses more than one provision on the same asset, Section 179 applies first, then bonus depreciation on the remaining basis, then regular MACRS on whatever basis is left. Kodiak's binding contract dates the acquisition to December 2024, so the equipment is on the old phase-down schedule: 20% bonus depreciation for property placed in service in 2026. Section 179 expenses \$100,000, leaving \$200,000. Bonus depreciation is \$200,000 × 20% = \$40,000, leaving \$160,000. MACRS is \$160,000 × 20% = \$32,000. The total is \$100,000 + \$40,000 + \$32,000 = \$172,000.
 
+```drawing
+id: FIG-REG-00982
+# Each rule takes its piece of what is left
+text: A running total: Cost, $300,000; Section 179, minus $100,000; bonus, 20%, minus $40,000; MACRS, 20%, minus $32,000; later years, $128,000. $100,000 + $40,000 + $32,000 = $172,000.
+bridge h=380 $
+- (start) Cost | 300000
+- Section 179 | -100000
+- Bonus, // 20% | -40000
+- MACRS, // 20% | -32000
+- (total) Later // years | 128000
+small $100,000 + $40,000 + $32,000 = $172,000
+[phone]
+table | Amount
+- Cost | $300,000
+- Section 179 | (100,000)
+- Bonus, 20% | (40,000)
+- MACRS, 20% | (32,000)
+- (total) Later years | $128,000
+small $100,000 + $40,000 + $32,000 = $172,000
+```
+
 </MultipleChoice>
 
 ## Partial Business Use and Recapture {/* #partial-business-use-and-recapture */}
@@ -252,6 +352,17 @@ In May 2026, Lena, a sole proprietor, buys a new passenger automobile, 5-year pr
   > This deducts the full cap for a car without bonus depreciation. The cap is only a ceiling, and Lena's depreciation on the business portion is lower.
 
 A passenger automobile's depreciation is the smaller of the depreciation figured on the business portion of its cost and the annual cap multiplied by the business-use percentage. Lena's business portion is \$45,000 × 80% = \$36,000, and first-year MACRS on it is \$36,000 × 20% = \$7,200. She elected out of bonus depreciation, so the lower cap applies, reduced for personal use: \$12,300 × 80% = \$9,840. The deduction is the smaller amount, \$7,200. Because business use is more than 50%, regular MACRS is available, and the cap limits the deduction only when it is the lower figure.
+
+```drawing
+id: FIG-REG-00983
+# The cap matters only when it is the lower bar
+text: Bars to compare. MACRS on the business part: $7,200 (20% of $36,000). The $12,300 cap: $9,840 (80% business) and $2,460 (20% personal).
+stack max=12300 MACRS on the business part
+- green 7200 __$7,200__ ;; 20% of $36,000
+stack max=12300 The $12,300 cap
+- gray 9840 $9,840 ;; 80% business
+- (hatch) 2460 $2,460 ;; 20% personal
+```
 
 </MultipleChoice>
 
@@ -294,5 +405,20 @@ In 2024, Bear Co., a calendar-year corporation, paid and capitalized research co
   > This spreads the \$450,000 unamortized domestic balance over 2025 and 2026 (\$225,000 a year) and adds the foreign amortization. Spreading was the other choice the law allowed; Bear elected to deduct all of it in 2025.
 
 Domestic research costs paid in 2022 through 2024 had to be amortized over 5 years, and foreign research costs over 15 years, each starting at the midpoint of the year paid. For its first tax year beginning after 2024, a taxpayer may deduct the unamortized balance of its domestic costs all at once or spread it over two years, but foreign costs keep their 15-year amortization. Bear amortized \$500,000 ÷ 5 × 1/2 = \$50,000 of its domestic costs in 2024 and deducted the remaining \$450,000 in 2025, so nothing is left for 2026. The foreign costs were amortized \$300,000 ÷ 15 × 1/2 = \$10,000 in 2024 and \$20,000 in each full year after, so 2026 gets \$20,000. The \$200,000 of new domestic costs is deducted separately under §174A.
+
+```drawing
+id: FIG-REG-00984
+# Only the U.S. costs could be deducted early
+text: A table. 2024, United States: $50,000; Mexico: $10,000. 2025, United States: 450,000; Mexico: 20,000. 2026, United States: $0; Mexico: $20,000.
+table Deducted | United States | Mexico
+- 2024 | $50,000 | $10,000
+- 2025 | 450,000 | 20,000
+- (total) 2026 | $0 | __$20,000__
+[phone]
+table Deducted | U.S. | Mexico
+- 2024 | $50,000 | $10,000
+- 2025 | 450,000 | 20,000
+- (total) 2026 | $0 | __$20,000__
+```
 
 </MultipleChoice>

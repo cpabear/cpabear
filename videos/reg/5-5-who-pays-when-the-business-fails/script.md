@@ -363,4 +363,4 @@ Here's the whole thing. [r1] In a general partnership, there's [z1] no wall for 
 
 ## Where to go next (outro)
 
-So when a business can't pay, look for the wall, and then ask which side of it each owner is on. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about two families and all the businesses that they own. [next] In the next video, a director cheats his own corporation, and we'll see who can sue him, and who gets the money. [date] See you there.
+[links] So when a business can't pay, look for the wall, and then ask which side of it each owner is on. [next] In the next video, a director cheats his own corporation, and we'll see who can sue him, and who gets the money.

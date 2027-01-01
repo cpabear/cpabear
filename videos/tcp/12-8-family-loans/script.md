@@ -199,4 +199,4 @@ If it's a demand loan, you use the short-term rate, [x1] but you still use one. 
 
 ## The end of the series (outro)
 
-And that's the last video in the TCP series. We started with Dana's stock options, and we've ended with interest that nobody paid. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with four family loans in it. [date] Good luck on the exam.
+[links] And that's the last video in the TCP series. We started with Dana's stock options, and we've ended with interest that nobody paid. If there's a topic that you're still not sure about, go back to its video, and then do its questions. [date] Good luck on the exam.

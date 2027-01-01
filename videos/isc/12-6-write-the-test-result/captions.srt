@@ -680,34 +680,20 @@ It says what you did, and to how many.
 That's the one.
 
 157
-00:06:24,763 --> 00:06:27,703
+00:06:24,765 --> 00:06:27,685
 So the next time you want to
 write "minor," write the number.
 
 158
-00:06:27,703 --> 00:06:31,683
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-159
-00:06:31,683 --> 00:06:35,143
-and a simulation where you
-write this section yourself.
-
-160
-00:06:35,143 --> 00:06:38,623
+00:06:27,685 --> 00:06:31,165
 In the next video, all of these
 results come together in the opinion.
 
-161
-00:06:38,623 --> 00:06:40,402
+159
+00:06:31,165 --> 00:06:32,944
 There are three of them in one report,
 
-162
-00:06:40,402 --> 00:06:43,043
+160
+00:06:32,944 --> 00:06:35,625
 and we'll work out which
 one each problem changes.
-
-163
-00:06:43,043 --> 00:06:43,923
-See you there.

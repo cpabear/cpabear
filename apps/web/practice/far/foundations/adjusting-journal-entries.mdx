@@ -33,6 +33,18 @@ Dr. Interest receivable[a] 6,000
     Cr. Interest income[r] 6,000
 ```
 
+```drawing
+id: FIG-FAR-01250
+# Interest builds up again after each payment
+text: A timeline. March 1, Year 1: Lends $80,000. March 1, Year 2: Collects $7,200. December 31: Year-end. A period: 12 months: collected. A period: 10 months: $6,000.
+timeline 0..24 pad=40
+- 0 w=300 March 1, Year 1 ;; Lends $80,000
+- 12 w=300 March 1, Year 2 ;; Collects $7,200
+- 22 w=300 December 31 ;; Year-end
+- span gray 0..12 12 months: collected
+- span green 12..22 10 months: $6,000
+```
+
 </MultipleChoice>
 
 ## Deferred Revenue {/* #deferred-revenue */}
@@ -159,5 +171,20 @@ Dr. Accounts payable[l] 4,500
 ```
 
 This entry touches two balance sheet accounts, which an adjusting entry never does. The count of supplies on hand matters only for the separate adjusting entry that moves the supplies used to expense.
+
+```drawing
+id: FIG-FAR-01254
+# The correction moves only the side that was wrong
+text: A table. Accounts payable, Should be: Debit; To fix it: Debit. Accounts receivable, Recorded: Debit; To fix it: Credit. Cash, Recorded: Credit; Should be: Credit; To fix it: Nothing.
+table The payment | Recorded | Should be | To fix it
+- Accounts payable | | Debit | __Debit__
+- Accounts receivable | Debit | | __Credit__
+- Cash | Credit | Credit | Nothing
+[phone]
+table Account | Was | Should be | Fix
+- Payable | | Debit | __Debit__
+- Receivable | Debit | | __Credit__
+- Cash | Credit | Credit | None
+```
 
 </MultipleChoice>

@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time that somebody says, "That isn't our debt, we only own 10%," ask who guaranteed it, and who's running the place. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation that sorts out several VIEs. [next] In the next video, the votes are back. We'll buy more of a company, sell some of it, and then lose control, and only one of those reaches net income. [date] See you there.
+[links] So the next time that somebody says, "That isn't our debt, we only own 10%," ask who guaranteed it, and who's running the place. [next] In the next video, the votes are back. We'll buy more of a company, sell some of it, and then lose control, and only one of those reaches net income. [date] See you then.

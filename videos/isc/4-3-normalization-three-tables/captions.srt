@@ -607,29 +607,16 @@ And there's no part of a key to
 depend on, when the key is one field.
 
 137
-00:06:12,955 --> 00:06:16,675
+00:06:12,954 --> 00:06:16,714
 So you ask what each fact is really
 about, and you put it there, once.
 
 138
-00:06:16,675 --> 00:06:19,106
-The full chapter is free on cpabear.com,
-
-139
-00:06:19,106 --> 00:06:22,235
-along with practice
-questions on all of this.
-
-140
-00:06:22,235 --> 00:06:25,802
+00:06:16,714 --> 00:06:20,281
 In the next video, we'll open the
 database that Polar buys things with,
 
-141
-00:06:25,802 --> 00:06:29,235
+139
+00:06:20,281 --> 00:06:23,654
 hold it up against its own rules,
 and find six things wrong.
-
-142
-00:06:29,235 --> 00:06:30,055
-See you there.

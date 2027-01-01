@@ -147,6 +147,20 @@ The charts and diagrams of `drawing` fences have the colors of the videos' slide
 | Quiet labels | `#606770` | `#a3a8af` |
 | Rules and grid lines | `#dadde1` | `#3a3d41` |
 
+#### SQL blocks
+
+The code in a chapter's SQL block takes the palette's text colors, one for each kind of word, so it passes 4.5:1 on the page in both modes. Everything else in the code is the text color.
+
+| In the code | Role | Variable |
+|---|---|---|
+| Keywords, such as `SELECT` | Note, azure | `--cpab-note` |
+| Functions and types, such as `SUM` | Info, teal | `--cpab-info` |
+| Text in quotes | Right answer, green | `--cpab-right` |
+| Numbers | Warning, orange | `--cpab-warning` |
+| Comments | A quiet gray | `#606770` light, `#a3a8af` dark, in `src/components/SqlBlock/styles.module.css` |
+
+The panda on a bamboo stalk that floats while SQLite starts is the panda logo from the brand page, 160px wide (`static/img/sql/panda.webp`), with a light rim along its hat on the dark page (`panda-dark.webp`), as the logo bear has.
+
 #### Home page
 
 The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
@@ -179,7 +193,7 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 The exam view of a practice set or session (`src/components/Exam`) is light in both color modes and has two looks.
 
-The book's look, the default, takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
+The book's look takes the palette's light values and a few grays of its own, at the top of `book.css`, so that the question's card stands out from the page:
 
 | Color | Value | Used for |
 |---|---|---|
@@ -191,7 +205,7 @@ The book's look, the default, takes the palette's light values and a few grays o
 | Small azure | `#0092e4` | The small bookmark on the number of a question with a reminder: a step deeper again, for 3:1 on the page's gray |
 | Pale azure | `#d3ebff` | The square of that number, unless it is the current one, whose square stays ink |
 
-The CPA exam's look copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
+The CPA exam's look, the default, copies that exam's screen, so it stays outside the Glacier palette. Its colors are the `--exam-*` variables at the top of `exam.css`. The calculator's keys keep them in both looks, and so does the spreadsheet, whose others are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|

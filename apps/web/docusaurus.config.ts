@@ -16,8 +16,10 @@ import remarkPictures from "./plugins/remark-pictures";
 import remarkRealExamples from "./plugins/remark-real-examples";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
+import remarkSql from "./plugins/remark-sql";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import remarkPracticeSet from "./plugins/remark-practice-set";
+import rehypeInlineSql from "./plugins/rehype-inline-sql";
 import rehypeSectionCodes from "./plugins/rehype-section-codes";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
@@ -49,11 +51,12 @@ const practiceSets: PluginConfig = [
     showLastUpdateTime: hasFullGitHistory(),
     remarkPlugins: [
       remarkMath,
+      remarkDrawings,
       [remarkMultipleChoice, { label: "Question" }],
       remarkQuestionIds,
       remarkPracticeSet,
     ],
-    rehypePlugins: [rehypeKatex, rehypeSectionCodes],
+    rehypePlugins: [rehypeKatex, rehypeSectionCodes, rehypeInlineSql],
   },
 ];
 
@@ -124,20 +127,22 @@ const config: Config = {
           // the ID comments on open-ended questions and exercises into anchors;
           // remarkPracticeAnswers moves each open-ended question's answer
           // under it, as a <PracticeQuestion>. rehypeSectionCodes sets the
-          // sections' codes (FAR, AUD, ...) in their own typeface.
+          // sections' codes (FAR, AUD, ...) in their own typeface, and
+          // rehypeInlineSql colors the SQL in the text of the SQL chapters.
           // remarkDrawings draws the `drawing` fences, remarkRealExamples
           // finds the logos of the real examples, and remarkPictures sets the
           // pictures beside the text.
           remarkPlugins: [
             remarkMath,
             remarkDrawings,
+            remarkSql,
             remarkRealExamples,
             remarkPictures,
             remarkMultipleChoice,
             remarkQuestionIds,
             remarkPracticeAnswers,
           ],
-          rehypePlugins: [rehypeKatex, rehypeSectionCodes],
+          rehypePlugins: [rehypeKatex, rehypeSectionCodes, rehypeInlineSql],
         },
         pages: {
           remarkPlugins: [remarkDrawings],
@@ -230,7 +235,7 @@ const config: Config = {
         "(((history.state||{}).state||{}).practiceView||" +
         "localStorage.getItem('cpabear-practice-view'))!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
-        "if(localStorage.getItem('cpabear-exam-look')==='exam'){" +
+        "if(localStorage.getItem('cpabear-exam-look')!=='book'){" +
         "document.documentElement.setAttribute('data-exam-look','exam');}" +
         "}catch(e){}})();",
     },
@@ -282,6 +287,18 @@ const config: Config = {
           },
         } as object;
       },
+    }),
+    // SQLite, which the runnable SQL (src/components/SqlBlock) loads with the
+    // first run, goes with the site's other files rather than at its root.
+    () => ({
+      name: "sqlite-file",
+      configureWebpack: () => ({
+        module: {
+          rules: [
+            { test: /sqlite3\.wasm$/, type: "asset/resource", generator: { filename: "assets/files/[name]-[contenthash][ext]" } },
+          ],
+        },
+      }),
     }),
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context

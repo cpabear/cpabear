@@ -133,6 +133,17 @@ On October 1, Year 1, Grizzly Mutual Insurance paid agents \$500,000 of commissi
 
 A regulatory basis follows the rules the regulator sets, and statutory accounting principles differ from GAAP in areas such as the immediate expensing of policy acquisition costs. Grizzly therefore expenses all \$500,000 of commissions in Year 1 and reports no asset for them. Under GAAP, it would instead defer the costs and amortize them over the one-year policy term, leaving \$500,000 - \$125,000 = \$375,000 deferred at December 31, Year 1.
 
+```drawing
+id: FIG-AUD-01440
+# The regulator's rules expense all of it on day one
+text: Bars to compare. Statutory basis: $500,000 expensed in Year 1: $500,000 (expense, so no asset). GAAP: three of twelve months expensed in Year 1: $125,000 (expense) and $375,000 (asset at December 31).
+stack max=500000 Statutory basis: $500,000 expensed in Year 1
+- green 500000 $500,000 ;; Expense, so no asset
+stack max=500000 GAAP: three of twelve months expensed in Year 1
+- gray 125000 $125,000 ;; Expense
+- dark 375000 $375,000 ;; Asset at December 31
+```
+
 </MultipleChoice>
 
 ### Frameworks That Are Not Special-Purpose {/* #frameworks-that-are-not-special-purpose */}
@@ -175,6 +186,26 @@ Honeycomb & Hollow LLP has been engaged to audit the financial statements of fou
   > FRF for SMEs is not GAAP. It is a special-purpose framework in the other-basis category, so the audit and the report follow the special-purpose framework rules.
 
 A special-purpose framework is one of the five bases AICPA auditing standards recognize: cash, tax, regulatory, contractual, and other. Frameworks set by the bodies the AICPA's Council designates, such as the FASB, the GASB, and the IASB, are general-purpose, and that includes GAAP with the private company alternatives and IFRS as issued by the IASB; statements under them are reported on as general-purpose financial statements. The AICPA's FRF for SMEs is a set of principles a privately held company may choose instead of GAAP, and it falls in the other-basis category. Kodiak's report therefore follows the special-purpose framework rules, with a Basis of Accounting paragraph and no restricted-use alert.
+
+```drawing
+id: FIG-AUD-01441
+# A framework can differ from U.S. GAAP and still be general
+text: Framework: General-purpose; IFRS: Grizzly; GASB: Bear City; GAAP: Panda; Special-purpose; FRF for SMEs: Kodiak.
+tree
+- Framework
+  - General-purpose
+    - IFRS ;; Grizzly
+    - GASB ;; Bear City
+    - GAAP ;; Panda
+  - __Special-purpose__
+    - FRF for SMEs ;; Kodiak
+[phone]
+table Client | Framework | Kind
+- Grizzly | IFRS | General
+- Bear City | GASB | General
+- Panda | GAAP | General
+- Kodiak | FRF for SMEs | __Special__
+```
 
 </MultipleChoice>
 
@@ -240,6 +271,15 @@ Sloth Bear Advisors' cash-basis financial statements are titled "Balance Sheet" 
   > The description of the framework and how it differs from GAAP is required. Removing it would make the statements less adequate, not more.
 
 In an audit of special-purpose financial statements under GAAS, the auditor evaluates whether the statements are suitably titled, whether they adequately describe the framework and how it differs from GAAP (without quantifying the differences), and whether they include informative disclosures for items similar to GAAP items. Titles such as "balance sheet" and "income statement" imply GAAP, so the auditor would ask Sloth Bear Advisors to retitle them, for example "Statement of Assets and Liabilities Arising From Cash Transactions" and "Statement of Revenues Collected and Expenses Paid."
+
+```drawing
+id: FIG-AUD-01442
+# The titles promise GAAP, so the titles have to change
+text: A table. Balance Sheet: Statement of Assets and Liabilities Arising From Cash Transactions. Income Statement: Statement of Revenues Collected and Expenses Paid.
+table Title now | Title that names the basis
+- Balance Sheet | Statement of Assets and Liabilities // __Arising From Cash Transactions__
+- Income Statement | Statement of Revenues __Collected__ // and Expenses __Paid__
+```
 
 </MultipleChoice>
 
@@ -480,6 +520,21 @@ Sloth Bear Advisors' cash-basis financial statements leave out \$90,000 of unpai
 
 The auditor's opinion on special-purpose statements is measured against the special-purpose framework. Sloth Bear's statements follow the cash basis, which records no receivables or payables, so the \$90,000 of unpaid invoices and \$30,000 owed to vendors are differences from GAAP, not misstatements. The opinion is unmodified, and the report includes the Basis of Accounting paragraph, which refers to Note 1, states that the cash basis is a basis other than GAAP, and states that the opinion is not modified with respect to this matter.
 
+```drawing
+id: FIG-AUD-01443
+# A difference from GAAP is not a misstatement here
+text: A table. $90,000 due from clients, On the cash basis: Right; Under GAAP: Would be an asset. $30,000 owed to vendors, On the cash basis: Right; Under GAAP: Would be a liability. The auditor measures against it?, On the cash basis: Yes; Under GAAP: No.
+table Left out | On the cash basis | Under GAAP
+- $90,000 due from clients | __Right__ | Would be an asset
+- $30,000 owed to vendors | __Right__ | Would be a liability
+- The auditor measures against it? | __Yes__ | No
+[phone]
+table Left out | Cash basis | GAAP
+- $90,000 due from clients | __Right__ | An asset
+- $30,000 owed to vendors | __Right__ | A liability
+- Used for the opinion? | __Yes__ | No
+```
+
 </MultipleChoice>
 
 ---
@@ -527,6 +582,17 @@ Sloth Bear Advisors uses the cash basis. In Year 2, it billed clients \$900,000,
 
 The cash basis records revenue when cash is received, so the statement reports collections, not billings. Collections equal billings plus the invoices unpaid at the start of the year, less those still unpaid at the end: \$900,000 + \$70,000 - \$110,000 = \$860,000. The \$620,000 of expenses paid appears on the same statement but does not affect revenues collected.
 
+```drawing
+id: FIG-AUD-01444
+# What came in is what is no longer owed
+text: A T account of Unpaid client invoices: debit side, January 1, $70,000; debit side, Billed, $900,000; credit side, Collected, $860,000; debit side, December 31, $110,000.
+tacct Unpaid client invoices
+- left January 1 | 70,000
+- left Billed | 900,000
+- right __Collected__ | 860,000
+- left (total) December 31 | 110,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01127">
@@ -556,6 +622,18 @@ As a partnership, Kodiak pays no income tax. What amount should Kodiak report as
 
 The income tax basis follows the methods the entity uses on its tax return: MACRS depreciation and the direct write-off method for bad debts. Net income is \$1,500,000 - \$900,000 - \$260,000 - \$20,000 = \$320,000. Distributions to partners are not expenses, so the \$200,000 does not reduce net income, and a partnership records no income tax.
 
+```drawing
+id: FIG-AUD-01445
+# The tax return picks the method, line by line
+text: A table. Revenue, Tax basis: $1,500,000; GAAP: $1,500,000. Operating expenses, Tax basis: (900,000); GAAP: (900,000). Depreciation, Tax basis: (260,000); GAAP: (150,000). Bad debts, Tax basis: (20,000); GAAP: (35,000). Net income, Tax basis: $320,000; GAAP: $415,000.
+table | Tax basis | GAAP
+- Revenue | $1,500,000 | $1,500,000
+- Operating expenses | (900,000) | (900,000)
+- Depreciation | (260,000) | (150,000)
+- Bad debts | (20,000) | (35,000)
+- (total) Net income | __$320,000__ | $415,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01128">
@@ -572,6 +650,25 @@ Honeycomb & Hollow LLP is accepting four engagements to audit special-purpose fi
   > State law prescribes the regulatory basis, so management had no choice of framework.
 
 Before accepting the engagement, the auditor understands the purpose of the statements, their intended users, and the steps management took to determine that the framework is acceptable. When management has a choice of frameworks, it is responsible for choosing an acceptable one: the engagement letter describes that responsibility, and the report's description of management's responsibilities includes determining that the framework is acceptable in the circumstances. A regulatory basis is prescribed by a regulator or by law, and a contractual basis by an agreement, so Grizzly Mutual, Polar, and Bear City had no choice to make. Sloth Bear could have used GAAP, so its management chose the cash basis.
+
+```drawing
+id: FIG-AUD-01446
+# Only Sloth Bear's management had a choice to make
+text: Who picked the framework?: Someone else; The regulator or state law: Grizzly Mutual, Bear City; The loan agreement: Polar; Management; Nothing requires it: Sloth Bear.
+tree
+- Who picked the framework?
+  - Someone else
+    - The regulator // or state law ;; Grizzly Mutual, Bear City
+    - The loan // agreement ;; Polar
+  - __Management__
+    - Nothing // requires it ;; Sloth Bear
+[phone]
+table Client | Who picked the framework
+- Grizzly Mutual | The insurance regulator
+- Bear City | State law
+- Polar | The loan agreement
+- Sloth Bear | __Its own management__
+```
 
 </MultipleChoice>
 
@@ -606,5 +703,16 @@ Honeycomb & Hollow LLP audits four sets of financial statements, each fairly pre
   > Accounting provisions in an agreement with a third party other than a regulator form a contractual basis, and a report on contractual-basis statements must include an alert restricting its use.
 
 A restricted-use alert is required for statements on a contractual basis and for regulatory-basis statements not intended for general use. Panda's statements follow the accounting provisions of an agreement with a party other than a regulator, so they are on a contractual basis, and the report must restrict its use to the specified parties, such as Panda's management and the franchisor. Kodiak's tax basis and Sloth Bear's cash basis need no alert. Grizzly Mutual's statutory statements are intended for general use, so the report gives an opinion on GAAP (usually adverse) and an opinion on the statutory basis, and an alert would not be appropriate.
+
+```drawing
+id: FIG-AUD-01447
+# Panda's basis comes from an agreement, so it needs the alert
+text: Questions in order. Does an agreement set the basis? (Panda: yes). If yes: Alert required. Does a regulator set the basis? (Kodiak and Sloth Bear: no). If no: No alert. Is the report only for the regulator? (Grizzly Mutual: no). If yes: Alert required. At the end: No alert, but an opinion on GAAP.
+fork
+- Does an agreement set the basis? ;; Panda: yes | Yes > __Alert required__
+- Does a regulator set the basis? ;; Kodiak and Sloth Bear: no | No > No alert
+- Is the report only for the regulator? ;; Grizzly Mutual: no | Yes > Alert required
+- (end) No alert, but an opinion on GAAP
+```
 
 </MultipleChoice>

@@ -239,4 +239,4 @@ Here are all six takeaways [ti1] on one screen. [r1] Hurdle 1 is basis, [r1b] bu
 
 ## Where to go next (outro)
 
-Work the four limits in strict order, and you will know where every dollar of a pass-through loss belongs. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Next up, we move on to gift taxes, and see which family transfers actually count as taxable gifts. [date] See you there.
+[links] Work the four limits in strict order, and you will know where every dollar of a pass-through loss belongs. [next] Next up, we move on to gift taxes, and see which family transfers actually count as taxable gifts. [date] Have a pencil and some paper ready.

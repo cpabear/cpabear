@@ -670,37 +670,24 @@ users if it's what they wanted.
 Nobody has asked them yet.
 
 150
-00:06:54,090 --> 00:06:57,697
+00:06:54,091 --> 00:06:57,698
 So when somebody tells you that a
 change was tested, ask which test,
 
 151
-00:06:57,697 --> 00:06:59,090
+00:06:57,698 --> 00:06:59,091
 and ask who ran it.
 
 152
-00:06:59,210 --> 00:07:01,432
-The full chapter is free on cpabear.com,
-
-153
-00:07:01,432 --> 00:07:05,190
-along with practice questions
-and a simulation on all of this.
-
-154
-00:07:05,290 --> 00:07:08,322
+00:06:59,193 --> 00:07:02,224
 In the next video, an auditor
 gets a pile of change tickets,
 
-155
-00:07:08,322 --> 00:07:10,510
+153
+00:07:02,224 --> 00:07:04,413
 and every one of them looks perfect.
 
-156
-00:07:10,670 --> 00:07:13,030
+154
+00:07:04,573 --> 00:07:06,973
 We'll find the two changes
 that aren't in the pile.
-
-157
-00:07:13,030 --> 00:07:13,850
-See you there.

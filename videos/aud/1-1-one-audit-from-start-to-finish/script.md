@@ -362,4 +362,4 @@ So here's an audit, [ti1] from start to finish. [r1] It's a check from outside, 
 
 ## Where to go next (outro)
 
-So the next time that you see an auditor's one-page report, you'll know about the eight months behind it. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, another company needs financial statements, but it may not need an audit. We'll see what else a CPA can do, and what each one is worth to a bank. [date] See you there.
+[links] So the next time that you see an auditor's one-page report, you'll know about the eight months behind it. [next] In the next video, another company needs financial statements, but it may not need an audit. We'll see what else a CPA can do, and what each one is worth to a bank. [date] Come back when you're ready.

@@ -96,6 +96,11 @@
 
 :root {
   --ifm-code-font-size: 95%;
+
+  /* Inline code: a soft gray, raised a very little. The fill is a tint of the
+     text's color, so it works on the page and on a colored fill alike. */
+  --cpab-code-fill: rgb(28 30 33 / 0.05);
+  --cpab-code-shadow: 0 0.5px 1px rgb(28 30 33 / 0.16), 0 1px 2px rgb(28 30 33 / 0.06);
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 
   --ifm-font-family-base: "Inter", system-ui, sans-serif;
@@ -163,6 +168,9 @@
   --ifm-color-primary-lightest: #61d88a;
   --cpab-link-on-fill: var(--ifm-color-primary);
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  /* On a dark page, light from above does what the shadow does on a light one. */
+  --cpab-code-fill: rgb(255 255 255 / 0.085);
+  --cpab-code-shadow: inset 0 0.5px 0 rgb(255 255 255 / 0.1), 0 1px 1.5px rgb(0 0 0 / 0.45);
 
   --cpab-highlight: #f1eb00;
 
@@ -228,6 +236,37 @@ pre,
 kbd {
   letter-spacing: 0;
   font-variant-ligatures: none;
+}
+
+/* Inline code has no border. Where it wraps, each line has a box of its own. */
+:not(pre) > code {
+  padding: 0.12em 0.32em;
+  border: 0;
+  border-radius: 0.3em;
+  background: var(--cpab-code-fill);
+  box-shadow: var(--cpab-code-shadow);
+  font-size: 0.9em;
+  vertical-align: baseline;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* SQL in the text, in the colors of the runnable blocks
+   (plugins/rehype-inline-sql.ts). */
+:not(pre) > code .sql-word {
+  color: var(--cpab-note);
+}
+
+:not(pre) > code :is(.sql-function, .sql-type) {
+  color: var(--cpab-info);
+}
+
+:not(pre) > code .sql-text {
+  color: var(--cpab-right);
+}
+
+:not(pre) > code .sql-number {
+  color: var(--cpab-warning);
 }
 
 /* Site-wide rule: no all-caps labels. Docusaurus and Infima uppercase

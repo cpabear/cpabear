@@ -171,4 +171,4 @@ All four of them are part of one story, so put them in order. [a1] Polar trains 
 
 ## Where to go next (outro)
 
-Profit tells you how the company did. The other three tell you how it's going to do. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a scorecard to sort and finish. That's the end of unit 1. [next] In the next video, we'll go inside the company and start with its costs. A freezer runs three times as long, and the electric bill doesn't even double. We'll find out why. [date] See you there.
+[links] Profit tells you how the company did. The other three tell you how it's going to do. That's the end of unit 1. [next] In the next video, we'll go inside the company and start with its costs. A freezer runs three times as long, and the electric bill doesn't even double. We'll find out why. [date] See if you can guess the answer first.

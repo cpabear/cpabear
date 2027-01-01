@@ -1,172 +1,90 @@
-import React, { useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
+import ErrorBoundary from "@docusaurus/ErrorBoundary";
 import Link from "@docusaurus/Link";
-import { ArrowRight, Check, ClipboardList, FileText, RotateCcw, X } from "lucide-react";
+import { ArrowRight, ClipboardList } from "lucide-react";
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
+import { ExamLookContext } from "@site/src/components/Practice/settings";
 import { SectionPicker } from "./HeroInteractive";
 import SectionCode from "@site/src/components/SectionCode";
 import { SESSION_PATH } from "@cpabear/core/practice/session";
-import { SectionHeading, sectionById, useHomeContent, type SectionId } from "./shared";
-import { SIMULATIONS, type Simulation } from "./simulations";
+import { SectionHeading, sectionById, useHomeContent } from "./shared";
+import { SIMULATIONS, type SampleSection } from "./simulations";
 import styles from "./styles.module.css";
 
 // A short task-based simulation to try, in place of Dataslope's "Try the
 // playground": a window on a striped shell, with a light moving around its
-// border, that holds a sample for the section picked above it. Under it, a
-// link opens the section's full simulations (simulations/).
+// border, that holds the exam view itself (src/components/Exam) in the CPA
+// exam's look, on a sample for the section picked above it. Its code loads as
+// the reader nears it. Under it, a link opens the section's full simulations
+// (simulations/).
 
-function ExhibitView({ simulation }: { simulation: Simulation }) {
-  const [index, setIndex] = useState(0);
-  const exhibit = simulation.exhibits[index];
+const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
+
+/** How far off the screen the window may be when its code starts to load. */
+const NEAR = "600px";
+
+/** The sample, as a test of one simulation. */
+function Sample({ section, inView }: { section: SampleSection; inView: boolean }) {
+  const sample = SIMULATIONS[section];
+  const exam = useMemo(
+    () => ({
+      title: `${section.toUpperCase()}: ${sample.title}`,
+      items: [{ id: sample.id, kind: sample.kind, summary: sample.title }],
+    }),
+    [section, sample],
+  );
   return (
-    <div className={styles.tbsExhibits}>
-      <div className={styles.tbsExhibitTabs} role="tablist" aria-label="Exhibits">
-        {simulation.exhibits.map((e, i) => (
-          <button
-            key={e.title}
-            type="button"
-            role="tab"
-            aria-selected={i === index}
-            className={styles.tbsExhibitTab}
-            data-active={i === index || undefined}
-            onClick={() => setIndex(i)}
-          >
-            <FileText size={14} aria-hidden="true" />
-            Exhibit {i + 1}: {e.title}
-          </button>
-        ))}
-      </div>
-      <div className={styles.tbsExhibitBody} role="tabpanel">
-        {exhibit.paragraphs.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-        {exhibit.table ? (
-          <div className={styles.tbsTableWrap}>
-            <table className={styles.tbsTable}>
-              <thead>
-                <tr>
-                  {exhibit.table.head.map((h) => (
-                    <th key={h}>{h}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {exhibit.table.rows.map((row) => (
-                  <tr key={row[0]}>
-                    {row.map((cell, i) => (
-                      <td key={i}>{cell}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        ) : null}
-      </div>
-    </div>
+    <ExamLookContext.Provider value="exam">
+      <ExamShell
+        exam={exam}
+        questionOf={() => sample}
+        visible
+        preview={{ running: inView, exhibits: [sample.exhibits[0].id] }}
+      />
+    </ExamLookContext.Provider>
   );
 }
 
-/** The sample simulation, with exhibits on the left and the response grid on
- *  the right. */
-function MockSimulation({ simulation }: { simulation: Simulation }) {
-  const [answers, setAnswers] = useState<Record<number, string>>({});
-  const [checked, setChecked] = useState(false);
-  const right = simulation.rows.filter((row, i) => answers[i] === row.answer).length;
-  const complete = simulation.rows.every((_, i) => answers[i]);
-
+/** The window's contents: the exam's screen, or its bands until it has loaded. */
+function Screen({ section }: { section: SampleSection }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(false);
+  const [inView, setInView] = useState(false);
+  useEffect(() => {
+    const coming = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setNear(true);
+        coming.disconnect();
+      },
+      { rootMargin: NEAR },
+    );
+    const here = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.5 });
+    coming.observe(box.current!);
+    here.observe(box.current!);
+    return () => {
+      coming.disconnect();
+      here.disconnect();
+    };
+  }, []);
   return (
-    <div className={styles.tbs}>
-      <div className={styles.tbsGrid}>
-        <ExhibitView simulation={simulation} />
-        <div className={styles.tbsResponse}>
-          <h3 className={styles.tbsTitle}>{simulation.title}</h3>
-          <p className={styles.tbsInstructions}>{simulation.instructions}</p>
-          <ol className={styles.tbsRows}>
-            {simulation.rows.map((row, i) => {
-              const state = checked ? (answers[i] === row.answer ? "right" : "wrong") : undefined;
-              return (
-                <li key={row.label} className={styles.tbsRow} data-state={state}>
-                  <div className={styles.tbsRowMain}>
-                    <span className={styles.tbsRowText}>
-                      <span className={styles.tbsRowLabel}>{row.label}</span> {row.text}
-                    </span>
-                    <span className={styles.tbsRowControl}>
-                      {state ? (
-                        <span className={styles.tbsMark} data-state={state}>
-                          {state === "right" ? (
-                            <Check size={12} strokeWidth={3.5} aria-label="Right" />
-                          ) : (
-                            <X size={12} strokeWidth={3.5} aria-label="Wrong" />
-                          )}
-                        </span>
-                      ) : null}
-                      <select
-                        className={styles.tbsSelect}
-                        value={answers[i] ?? ""}
-                        disabled={checked}
-                        aria-label={`${row.label}: ${row.text}`}
-                        onChange={(event) => setAnswers({ ...answers, [i]: event.target.value })}
-                      >
-                        <option value="" disabled>
-                          Select
-                        </option>
-                        {simulation.options.map((option) => (
-                          <option key={option} value={option}>
-                            {option}
-                          </option>
-                        ))}
-                      </select>
-                    </span>
-                  </div>
-                  {checked ? (
-                    <p className={styles.tbsWhy}>
-                      {state === "wrong" ? <strong>{row.answer}. </strong> : null}
-                      {row.why}
-                    </p>
-                  ) : null}
-                </li>
-              );
-            })}
-          </ol>
-          <div className={styles.tbsActions}>
-            {checked ? (
-              <>
-                <span className={styles.tbsScore} role="status">
-                  {right} of {simulation.rows.length} right
-                </span>
-                <button
-                  type="button"
-                  className={styles.tbsReset}
-                  onClick={() => {
-                    setAnswers({});
-                    setChecked(false);
-                  }}
-                >
-                  <RotateCcw size={14} aria-hidden="true" />
-                  Try again
-                </button>
-              </>
-            ) : (
-              <button
-                type="button"
-                className={styles.tbsCheck}
-                disabled={!complete}
-                onClick={() => setChecked(true)}
-              >
-                Check answers
-              </button>
-            )}
-          </div>
-        </div>
-      </div>
+    <div ref={box} className={styles.simulationScreen}>
+      {near && (
+        <ErrorBoundary
+          fallback={() => <p className={styles.simulationFailed}>The sample could not be loaded. Try reloading the page.</p>}
+        >
+          <Suspense fallback={null}>
+            <Sample key={section} section={section} inView={inView} />
+          </Suspense>
+        </ErrorBoundary>
+      )}
     </div>
   );
 }
 
 export default function SimulationPreview() {
-  const [section, setSection] = useState<SectionId>("far");
+  const [section, setSection] = useState<SampleSection>("far");
   const [linkHover, setLinkHover] = useState(false);
-  const simulation = SIMULATIONS.find((s) => s.section === section) ?? SIMULATIONS[0];
   const { name } = sectionById(section);
   const { simulations } = useHomeContent().counts;
   const total = Object.values(simulations).reduce((sum, count) => sum + count, 0);
@@ -176,13 +94,14 @@ export default function SimulationPreview() {
       <SectionHeading id="simulations" title="Try a simulation">
         On the exam, a task-based simulation gives you a case with exhibits and
         asks for a response to each part of it. Try a short one for any of the
-        core sections, then practice with {total} longer ones across all six.
+        core sections, on a screen laid out like the exam's, then practice with{" "}
+        {total} longer ones across all six.
       </SectionHeading>
 
       <div className={styles.simulationPicker}>
         <SectionPicker
           value={section}
-          onValueChange={setSection}
+          onValueChange={(picked) => setSection(picked as SampleSection)}
           options={["far", "aud", "reg"]}
         />
       </div>
@@ -196,10 +115,10 @@ export default function SimulationPreview() {
               <span />
             </span>
             <span className={styles.windowTitle}>
-              {name}: {simulation.title}
+              {name}: {SIMULATIONS[section].title}
             </span>
           </div>
-          <MockSimulation key={section} simulation={simulation} />
+          <Screen section={section} />
         </div>
         {/* Slower than on Magic UI's button, since it has farther to go. */}
         <ShimmerBorder shimmerColor="var(--cpab-link-accent)" shimmerDuration="8s" />
@@ -225,6 +144,10 @@ export default function SimulationPreview() {
           <ArrowRight size={18} className={styles.connectorArrow} aria-hidden="true" />
         </Link>
       </div>
+
+      <p className={styles.affiliation}>
+        Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+      </p>
     </div>
   );
 }

@@ -314,4 +314,4 @@ So here's how to build a good expectation. [r1] Write your number down [r1b] bef
 
 ## Send-off (outro)
 
-The next time you open a bill, try it: guess first. [links] For practice questions and simulations on this, go to cpabear.com. [next] Next time, we put two numbers from the books side by side, and see which ratios point to trouble. [date] See you there.
+[links] The next time you open a bill, try it: guess first. [next] Next time, we put two numbers from the books side by side, and see which ratios point to trouble. [date] Let this one sink in first.

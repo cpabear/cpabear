@@ -27,6 +27,17 @@ Grizzly Inc. owns 80% of the stock of Den Builders Inc., which owns 80% of the s
 
 An affiliated group is one or more chains of includible corporations under a common parent. The common parent must directly own at least 80% of the vote and value of one includible corporation, and every other member must be owned at that level, directly, by one or more members. Grizzly owns 80% of Den Builders, so Den Builders is a member. Den Builders, a member, owns 80% of Cub Supply, so Cub Supply is a member too; ownership is not multiplied down the chain, and Grizzly's 64% indirect interest does not matter. Grizzly Export is a DISC, one of the corporations §1504(b) leaves out of the group. The group is Grizzly, Den Builders, and Cub Supply.
 
+```drawing
+id: FIG-TCP-00517
+# Each link needs 80%, and the links are not multiplied
+text: Grizzly Inc.: The common parent: Den Builders: 80%: in; Cub Supply: 80% of it held by Den Builders: in; Grizzly Export: 100%, but a DISC: out.
+tree
+- Grizzly Inc. ;; The common parent
+  - Den Builders ;; 80%: in
+    - Cub Supply ;; 80% of it held by Den Builders: in
+  - Grizzly Export ;; 100%, but a DISC: out
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00950">
@@ -107,6 +118,17 @@ On April 13, 2027, Bear Co., the common parent of a calendar-year consolidated g
 
 Bear Co., as common parent, extends the consolidated return for the whole group by filing one Form 7004 by the original due date, April 15, 2027, with a list of every member's name, address, and employer identification number attached. The extension is automatic and runs 6 months, to October 15, 2027, so the return filed on October 4 is timely. The extension covers only the time to file. The \$90,000 balance was due on April 15, 2027, so it bears interest, and penalties for paying late, from that date until it is paid on October 4.
 
+```drawing
+id: FIG-TCP-00521
+# More time to file is not more time to pay
+text: A timeline. April 15, 2027: The tax is due. October 4: Return and $90,000. October 15: The return is due. A period: Interest on $90,000.
+timeline 0..183
+- 0 w=420 April 15, 2027 ;; The tax is due
+- 172 ^ w=420 October 4 ;; Return and $90,000
+- 183 w=420 October 15 ;; The return is due
+- span green 0..172 Interest on $90,000
+```
+
 </MultipleChoice>
 
 ## Members Joining and Leaving {/* #members-joining-and-leaving */}
@@ -170,6 +192,27 @@ Bear Co. and its wholly owned domestic subsidiaries, Cub Supply Inc. and Kodiak 
 
 Two of the main advantages of a consolidated return show up here. Losses offset income now: Kodiak Realty's \$200,000 operating loss reduces Bear Co.'s and Cub Supply's 2026 income instead of waiting until Kodiak Realty is profitable. And intercompany dividends are simply excluded, so Bear Co.'s \$50,000 dividend from Cub Supply drops out. CTI is \$500,000 - \$50,000 + \$100,000 - \$200,000 = \$350,000, and the tax is 21% × \$350,000 = \$73,500. Filing separately, Bear Co. and Cub Supply would pay tax on \$550,000, or \$115,500, and Kodiak Realty would carry its loss forward.
 
+```drawing
+id: FIG-TCP-00524
+# The loss works now, and the inside dividend drops out
+text: A running total: Bear Co., $500,000; dividend from Cub Supply, minus $50,000; Cub Supply, plus $100,000; Kodiak Realty's loss, minus $200,000; CTI, $350,000. 21% of $350,000 is $73,500.
+bridge h=360 $
+- (start) Bear Co. | 500000
+- Dividend from // Cub Supply | -50000
+- Cub Supply | +100000
+- Kodiak // Realty's loss | -200000
+- (total) CTI | 350000
+small 21% of $350,000 is $73,500.
+[phone]
+table | Amount
+- Bear Co. | $500,000
+- Dividend from Cub Supply | (50,000)
+- Cub Supply | 100,000
+- Kodiak Realty's loss | (200,000)
+- (total) CTI | $350,000
+small 21% of $350,000 is $73,500.
+```
+
 </MultipleChoice>
 
 ## The Order of the Computation {/* #the-order-of-the-computation */}
@@ -191,6 +234,16 @@ Bear Co. and its wholly owned subsidiary Cub Supply Inc. file a consolidated ret
 
 CTI starts with each member's separate taxable income, \$400,000 + \$150,000 = \$550,000, and then adjusts for intercompany transactions. Bear Co.'s \$40,000 profit on the inventory is deferred only for the goods still inside the group at year-end, half of them, or \$20,000 of profit. The other \$20,000 is taken into account in 2026, because Cub Supply resold those goods to outsiders. The \$30,000 of rent is income to Bear Co. and a deduction to Cub Supply in the same year, so the two cancel without any entry. CTI is \$550,000 - \$20,000 = \$530,000.
 
+```drawing
+id: FIG-TCP-00525
+# Only the profit on goods still inside the group waits
+text: A bar. Bear Co.'s profit on the goods: $40,000: $20,000 (resold to outsiders: counts now) and $20,000 (still at Cub Supply: waits). CTI is $550,000 less the $20,000 that waits.
+stack max=40000 Bear Co.'s profit on the goods: $40,000
+- green 20000 $20,000 ;; Resold to outsiders: counts now
+- (hatch) 20000 $20,000 ;; Still at Cub Supply: waits
+small CTI is $550,000 less the $20,000 that waits.
+```
+
 </MultipleChoice>
 
 ## Items Computed for the Group as a Whole {/* #items-computed-for-the-group-as-a-whole */}
@@ -211,6 +264,23 @@ In 2026, Cub Supply Inc. receives a \$100,000 dividend from Polar Inc., in which
   > This adds a 100% DRD on Kodiak Realty's \$60,000 dividend. A dividend between members is excluded from CTI, so it never reaches the DRD.
 
 The DRD is a consolidated item. Dividends from corporations outside the group get the usual deduction: 50% when the recipient owns less than 20% of the payer, and 65% when it owns at least 20%. The Polar dividend gives 50% × \$100,000 = \$50,000, and the Grizzly dividend 65% × \$40,000 = \$26,000. The taxable income limit is measured on CTI of \$1,500,000, so it does not reduce either amount, though Cub Supply's own \$80,000 would have limited its deduction to \$40,000 had it filed alone. Kodiak Realty's dividend to Bear Co. is an intercompany dividend, excluded when the group adjusts for intercompany transactions. The group's DRD is \$50,000 + \$26,000 = \$76,000.
+
+```drawing
+id: FIG-TCP-00526
+# Outside dividends get a deduction, and inside ones drop out
+text: A table. Polar, $100,000, Stake: 10%; Deduction: 50%: $50,000. Grizzly, $40,000, Stake: 25%; Deduction: 65%: $26,000. Kodiak Realty, $60,000, Stake: A member; Deduction: Left out of income. Group, Deduction: $76,000.
+table Dividend from | Stake | Deduction
+- Polar, $100,000 | 10% | 50%: $50,000
+- Grizzly, $40,000 | 25% | 65%: $26,000
+- Kodiak Realty, $60,000 | __A member__ | Left out of income
+- (total) Group | | $76,000
+[phone]
+table Dividend | Stake | Deduction
+- Polar | 10% | $50,000
+- Grizzly | 25% | 26,000
+- Kodiak | __A member__ | None
+- (total) Group | | $76,000
+```
 
 </MultipleChoice>
 
@@ -249,6 +319,29 @@ The Panda Industries consolidated group is subject to the business interest expe
   > ATI is \$2,550,000, and the limit is \$50,000 + 30% × \$2,550,000, less than the \$900,000 of interest the group paid.
 
 ATI is CTI computed without business interest expense or income, the NOL deduction, depreciation, and amortization: \$1,000,000 + \$900,000 - \$50,000 + \$600,000 + \$100,000 = \$2,550,000. The limit is business interest income plus 30% of ATI: \$50,000 + \$765,000 = \$815,000. The group deducts \$815,000 of its \$900,000 of bank interest, and the other \$85,000 carries forward indefinitely, treated as business interest expense in 2027.
+
+```drawing
+id: FIG-TCP-00528
+# From CTI back up to adjusted taxable income
+text: A running total: CTI, $1,000,000; interest paid, plus $900,000; interest earned, minus $50,000; depreciation, plus $600,000; amortization, plus $100,000; ATI, $2,550,000. Limit: 30% of it, or $765,000, plus the $50,000 of interest earned.
+bridge h=360 $
+- (start) CTI | 1000000
+- Interest // paid | +900000
+- Interest // earned | -50000
+- Depreciation | +600000
+- Amortization | +100000
+- (total) ATI | 2550000
+small Limit: 30% of it, or $765,000, plus the $50,000 of interest earned.
+[phone]
+table | Amount
+- CTI | $1,000,000
+- Interest paid | 900,000
+- Interest earned | (50,000)
+- Depreciation | 600,000
+- Amortization | 100,000
+- (total) ATI | $2,550,000
+small Limit: 30% of it, or $765,000, plus the $50,000 of interest earned.
+```
 
 </MultipleChoice>
 

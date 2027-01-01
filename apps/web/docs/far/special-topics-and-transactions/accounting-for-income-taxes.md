@@ -51,6 +51,25 @@ Kodiak Corp. reported Year 1 pretax financial income of \$600,000, after includi
 
 Both items are permanent differences. The \$50,000 of life insurance proceeds is book income that is never taxed, and the \$8,000 of premiums is a book expense that is never deductible. Taxable income is \$600,000 - \$50,000 + \$8,000 = \$558,000, and income tax expense is \$558,000 × 21% = \$117,180. Because permanent differences create no deferred taxes, they change the effective tax rate: \$117,180 ÷ \$600,000 is about 19.5%, not 21%. The estimated payments reduce the amount payable to \$17,180 but do not change the expense.
 
+```drawing
+id: FIG-FAR-01384
+# Taxable income leaves out both permanent differences
+text: A running total: Pretax income, $600,000; insurance proceeds, minus $50,000; premiums, plus $8,000; taxable income, $558,000. Tax at 21% is $117,180.
+bridge h=360 min=500000 $
+- (start) Pretax // income | 600000
+- Insurance // proceeds | -50000
+- Premiums | +8000
+- (total) Taxable // income | 558000
+small The columns start at $500,000. Tax at 21% is $117,180.
+[phone]
+table | Amount
+- Pretax income | $600,000
+- Insurance proceeds | (50,000)
+- Premiums | 8,000
+- (total) Taxable income | $558,000
+small Tax at 21% is $117,180.
+```
+
 </MultipleChoice>
 
 ### Temporary Differences {/* #temporary-differences */}
@@ -114,6 +133,16 @@ Which of the following, arising in the current year, creates a deferred tax asse
   > The rent is taxed now but becomes book income later, when it is earned. In those later years Panda's taxable income will be lower than its book income, a future deductible amount, which creates a deferred tax asset.
 
 Classify a temporary difference by what it will do when it reverses. A difference that will increase future taxable income creates a deferred tax liability; one that will decrease it creates a deferred tax asset. Unearned rent is taxed before it is recognized in the books, so when Panda earns it, it will be book income that is not taxed again, and Panda records a deferred tax asset now. Municipal bond interest never reverses, so it creates neither.
+
+```drawing
+id: FIG-FAR-01385
+# Tax first and income later make an asset
+text: A timeline. This year: Rent is collected and taxed. Later: Rent is earned, with no more tax. A period: Tax paid ahead: a deferred tax asset.
+timeline 0..3
+- 0 w=420 This year ;; Rent is collected and taxed
+- 3 w=420 Later ;; Rent is earned, with no more tax
+- span green 0..3 Tax paid ahead: a deferred tax asset
+```
 
 </MultipleChoice>
 
@@ -206,6 +235,18 @@ Grizzly Inc. reported pretax income from continuing operations of \$600,000 for 
 
 Intraperiod tax allocation charges continuing operations with the tax on continuing operations alone. Their taxable income is \$600,000 - \$20,000 = \$580,000, so income tax expense is \$121,800, and income from continuing operations is \$478,200. The discontinued operations bear their own tax of \$150,000 × 21% = \$31,500 and are reported at \$118,500, net of tax. Net income is \$478,200 + \$118,500 = \$596,700, and the year's total tax is \$153,300.
 
+```drawing
+id: FIG-FAR-01386
+# Each part of income pays its own tax
+text: Bars to compare. Continuing operations: $600,000: $478,200 (after tax) and $121,800 (tax). Discontinued operations: $150,000: $118,500 (after tax) and $31,500 (tax).
+stack max=600000 Continuing operations: $600,000
+- green 478200 $478,200 ;; After tax
+- gray 121800 $121,800 ;; Tax
+stack max=600000 Discontinued operations: $150,000
+- dark 118500 $118,500 ;; After tax
+- gray 31500 $31,500 ;; Tax
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00574">
@@ -227,6 +268,16 @@ The deferred tax on an item of other comprehensive income is allocated to OCI wi
 Dr. Fair value adjustment, AFS securities[a] 60,000
     Cr. Deferred tax liability[l] 12,600
     Cr. Unrealized holding gain, net of tax (OCI)[oci] 47,400
+```
+
+```drawing
+id: FIG-FAR-01387
+# The tax on the gain goes where the gain goes
+text: A table. Before tax, Net income: $500,000; OCI: $60,000. Tax at 21%, Net income: (105,000); OCI: (12,600). After tax, Net income: $395,000; OCI: $47,400.
+table | Net income | OCI
+- Before tax | $500,000 | $60,000
+- Tax at 21% | (105,000) | __(12,600)__
+- (total) After tax | $395,000 | $47,400
 ```
 
 </MultipleChoice>
@@ -297,6 +348,25 @@ On January 1, Year 1, Grizzly Inc. bought equipment for \$400,000. For its books
 
 Book depreciation is \$400,000 ÷ 8 = \$50,000 a year, so the book basis at December 31, Year 2, is \$400,000 - \$100,000 = \$300,000. The tax basis is \$400,000 - \$120,000 - \$40,000 = \$240,000. The book basis exceeds the tax basis by \$60,000, which will produce taxable amounts as it reverses, so the deferred tax liability is \$60,000 × 21% = \$12,600. It was \$70,000 × 21% = \$14,700 at the end of Year 1, so Grizzly records a \$2,100 deferred tax benefit in Year 2. Fair value plays no part in either basis.
 
+```drawing
+id: FIG-FAR-01388
+# After two years, the gap is $60,000
+text: Columns. Bought: $400,000 (Book basis), $400,000 (Tax basis). Year 1: $350,000 (Book basis), $280,000 (Tax basis). Year 2: $300,000 (Book basis), $240,000 (Tax basis). The deferred tax liability is 21% of the gap: $12,600.
+columns h=360 $
+- (legend) gray Book basis
+- (legend) green Tax basis
+- Bought | 400000 | 400000
+- Year 1 | 350000 | 280000
+- Year 2 | 300000 | 240000
+small The deferred tax liability is 21% of the gap: $12,600.
+[phone]
+table Basis | Book | Tax
+- Bought | $400,000 | $400,000
+- Year 1 | 350,000 | 280,000
+- Year 2 | 300,000 | 240,000
+small The liability is 21% of the last gap, $60,000: $12,600.
+```
+
 </MultipleChoice>
 
 ### Deferred Tax Asset {/* #deferred-tax-asset */}
@@ -353,6 +423,18 @@ At December 31, Year 2, Panda Industries' inventory had a book cost of \$600,000
   > The tax basis of \$620,000 exceeds the book basis of \$550,000 by \$70,000, and \$70,000 × 21% = \$14,700.
 
 The book basis of the inventory is \$600,000 - \$50,000 = \$550,000. The tax basis is \$600,000 + \$20,000 = \$620,000, because the reserve is not deductible yet and the extra costs were capitalized. The \$70,000 excess of tax basis over book basis will be deducted when the goods are sold or scrapped, so Panda reports a deferred tax asset of \$70,000 × 21% = \$14,700.
+
+```drawing
+id: FIG-FAR-01389
+# The tax basis is higher, so deductions are still to come
+text: Bars to compare. Book basis, after the reserve: $550,000. Tax basis: $620,000: $550,000 and $70,000 (reserve and extra costs). The deferred tax asset is 21% of $70,000, or $14,700.
+stack max=620000 Book basis, after the reserve
+- gray 550000 $550,000
+stack max=620000 Tax basis: $620,000
+- gray 550000 $550,000
+- green 70000 $70,000 ;; Reserve and extra costs
+small The deferred tax asset is 21% of $70,000, or $14,700.
+```
 
 </MultipleChoice>
 
@@ -474,6 +556,25 @@ Dr. Deferred tax asset[a] 5,250
     Cr. Deferred tax liability[l] 14,700
 ```
 
+```drawing
+id: FIG-FAR-01390
+# Deferred taxes bring the expense back to 21% of $870,000
+text: A running total: Current tax, $173,250; depreciation: taxed later, plus $14,700; rent: taxed already, minus $5,250; income tax expense, $182,700. $870,000 is income without the bond interest.
+bridge h=360 min=150000 $
+- (start) Current tax | 173250
+- Depreciation: // taxed later | +14700
+- Rent: // taxed already | -5250
+- (total) Income tax // expense | 182700
+small The columns start at $150,000. $870,000 is income without the bond interest.
+[phone]
+table | Amount
+- Current tax | $173,250
+- Depreciation: taxed later | 14,700
+- Rent: taxed already | (5,250)
+- (total) Income tax expense | $182,700
+small $870,000 is income without the bond interest.
+```
+
 </MultipleChoice>
 
 ---
@@ -529,6 +630,23 @@ Dr. Income tax expense[x] 40,000
 Dr. Deferred tax asset[a] 40,000
     Cr. Income taxes payable[l] 50,000
     Cr. Valuation allowance[ca] 30,000
+```
+
+```drawing
+id: FIG-FAR-01391
+# The allowance takes back most of the benefit
+text: A running total: Current tax, $50,000; growth of the asset, minus $40,000; valuation allowance, plus $30,000; income tax expense, $40,000.
+bridge h=360 $
+- (start) Current tax | 50000
+- Growth of // the asset | -40000
+- Valuation // allowance | +30000
+- (total) Income tax // expense | 40000
+[phone]
+table | Amount
+- Current tax | $50,000
+- Growth of the asset | (40,000)
+- Valuation allowance | 30,000
+- (total) Income tax expense | $40,000
 ```
 
 </MultipleChoice>
@@ -594,6 +712,16 @@ At December 31, Year 1, Bear Co. had a taxable temporary difference of \$60,000 
 
 Deferred tax expense is the change in the deferred tax balances. At year-end, the liability is the cumulative temporary difference times the enacted rate for the years it reverses: \$90,000 × 25% = \$22,500. It was \$12,000 at the start of the year, so deferred tax expense is \$10,500. Of that, \$7,500 comes from the new \$30,000 of difference and \$3,000 from applying the higher rate to the \$60,000 that existed when the law was enacted; the whole effect of an enacted rate change goes to income tax expense in the period of enactment.
 
+```drawing
+id: FIG-FAR-01392
+# The old difference costs more, and there is a new one
+text: A bar. Liability at December 31, Year 2: $22,500: $12,000 (recorded in Year 1), $3,000 (higher rate) and $7,500 (new $30,000, at 25%).
+stack max=22500 Liability at December 31, Year 2: $22,500
+- gray 12000 $12,000 ;; Recorded in Year 1
+- dark 3000 $3,000 ;; Higher rate
+- green 7500 $7,500 ;; New $30,000, at 25%
+```
+
 </MultipleChoice>
 
 ### Reversals at Different Enacted Rates {/* #reversals-at-different-enacted-rates */}
@@ -627,6 +755,18 @@ At December 31, Year 1, Polar Co. has a \$120,000 warranty liability, deductible
   > This applies the current 30% rate. Deferred taxes are measured at the enacted rates for the years in which the differences reverse.
 
 The warranty liability will produce deductions as it is paid, so each payment is valued at the rate enacted for the year it is deducted: \$70,000 × 25% + \$50,000 × 20% = \$17,500 + \$10,000 = \$27,500. The 30% rate for Year 1 applies to the year's current tax, not to the deferred tax asset.
+
+```drawing
+id: FIG-FAR-01393
+# Each payment saves tax at the rate of its own year
+text: A timeline. $70,000 is paid: Saves $17,500. $50,000 is paid: Saves $10,000.
+timeline 0..3 pad=0
+- year gray 0..1 Year 1: 30%
+- year green 1..2 Year 2: 25%
+- year green 2..3 Year 3: 20%
+- 1.5 w=420 $70,000 is paid ;; Saves $17,500
+- 2.5 w=420 $50,000 is paid ;; Saves $10,000
+```
 
 </MultipleChoice>
 
@@ -700,6 +840,16 @@ Dec 31, Year 2
 Dr. Income tax expense[x] 84,000
     Cr. Income taxes payable[l] 16,800
     Cr. Deferred tax asset[a] 67,200
+```
+
+```drawing
+id: FIG-FAR-01394
+# An old loss can cover only 80% of this year's income
+text: A bar. Year 2 income before the deduction: $400,000: $320,000 (covered by the loss) and $80,000 (taxed). Current tax is 21% of $80,000, or $16,800.
+stack max=400000 Year 2 income before the deduction: $400,000
+- gray 320000 $320,000 ;; Covered by the loss
+- green 80000 $80,000 ;; Taxed
+small Current tax is 21% of $80,000, or $16,800.
 ```
 
 </MultipleChoice>
@@ -815,6 +965,20 @@ Dr. Income tax expense[x] 20,000
     Cr. Liability for unrecognized tax benefits[l] 20,000
 ```
 
+```drawing
+id: FIG-FAR-01395
+# The most that Polar has over a 50% chance of keeping
+text: Bars to compare. All $50,000: 45% and 50%. At least $30,000: 45%, 15% and 50%. $50,000 - $30,000 = $20,000 of unrecognized tax benefits.
+stack max=100 All $50,000
+- gray 45 45%
+- (mark) 50 50%
+stack max=100 At least $30,000
+- green 45 45%
+- green 15 15%
+- (mark) 50 50%
+small $50,000 - $30,000 = $20,000 of unrecognized tax benefits.
+```
+
 </MultipleChoice>
 
 ### Later Changes in Uncertain Tax Positions {/* #later-changes-in-uncertain-tax-positions */}
@@ -880,6 +1044,18 @@ In its December 31, Year 1, financial statements, issued in March, Year 2, Kodia
   > The ruling is new information that makes the position fail the more-likely-than-not threshold, so Kodiak derecognizes the benefit in Year 2, the period of the change.
 
 A benefit recognized earlier is derecognized in the first period in which the position no longer meets the more-likely-than-not threshold. The court ruling is new information that arrived in September, Year 2, so the change belongs to Year 2: Kodiak records a \$50,000 liability for unrecognized tax benefits and \$50,000 of income tax expense in Year 2, along with any interest and penalties that now apply. Year 1 is not restated. The date the Year 1 statements were issued does not matter here: a ruling that came in February, Year 2, before they were issued, would also be recorded in Year 2, because a tax position is measured on the information available at the balance sheet date.
+
+```drawing
+id: FIG-FAR-01396
+# The ruling is news of Year 2
+text: A timeline. December 31, Year 1: $50,000 recognized. March: Statements are issued. September: The court rules. A period: More likely than not. A period: No longer.
+timeline 0..12
+- 0 w=380 December 31, Year 1 ;; $50,000 recognized
+- 3 w=380 March ;; Statements are issued
+- 9 w=380 September ;; The court rules
+- span gray 0..9 More likely than not
+- span green 9..12 No longer
+```
 
 </MultipleChoice>
 
@@ -949,6 +1125,17 @@ Grizzly Inc. owns 30% of Kodiak Corp., a domestic corporation, and uses the equi
   > This uses all \$300,000 of Kodiak's undistributed earnings. Grizzly's temporary difference is only its 30% share, the amount by which its investment account grew beyond the dividends it received.
 
 Under the equity method, Grizzly's book income from Kodiak is 30% × \$500,000 = \$150,000, but only the \$60,000 of dividends it received is taxable in Year 1. The other \$90,000 raises the investment's book basis above its tax basis, a temporary difference that will be taxed when it comes back as dividends. After the 65% dividends-received deduction, 35% of it, \$31,500, will be taxable, so the deferred tax liability is \$31,500 × 21% = \$6,615. The indefinite reversal exception does not apply, because Kodiak is a domestic equity-method investee, not a foreign subsidiary.
+
+```drawing
+id: FIG-FAR-01397
+# What is left to tax after the dividends-received deduction
+text: A bar. Grizzly's share of Kodiak's income: $150,000: $60,000 (dividends in Year 1), $58,500 (never taxed) and $31,500 (taxed later). The deferred tax liability is 21% of $31,500, or $6,615.
+stack max=150000 Grizzly's share of Kodiak's income: $150,000
+- gray 60000 $60,000 ;; Dividends in Year 1
+- (hatch) 58500 $58,500 ;; Never taxed
+- green 31500 $31,500 ;; Taxed later
+small The deferred tax liability is 21% of $31,500, or $6,615.
+```
 
 </MultipleChoice>
 
@@ -1043,6 +1230,19 @@ Grizzly Inc. reported pretax financial income of \$1,000,000 for Year 1. That am
 
 Taxable income is \$1,000,000 - \$60,000 + \$10,000 - \$80,000 = \$870,000, so current tax expense is \$182,700. The depreciation difference adds deferred tax expense of \$80,000 × 21% = \$16,800, for total income tax expense of \$199,500. Temporary differences shift tax between years without changing total expense, so only the permanent differences move the effective rate: (\$1,000,000 - \$60,000 + \$10,000) × 21% = \$199,500, which is 19.95% of pretax income.
 
+```drawing
+id: FIG-FAR-01398
+# Depreciation changes this year's tax, not the total
+text: A table. Pretax income, Taxed this year: $1,000,000; Taxed in all: $1,000,000. Bond interest, Taxed this year: (60,000); Taxed in all: (60,000). Fines, Taxed this year: 10,000; Taxed in all: 10,000. Extra depreciation, Taxed this year: (80,000); Taxed in all: 0. Amount taxed, Taxed this year: $870,000; Taxed in all: $950,000. 21% of $950,000 is $199,500: 19.95% of pretax income.
+table | Taxed this year | Taxed in all
+- Pretax income | $1,000,000 | $1,000,000
+- Bond interest | (60,000) | (60,000)
+- Fines | 10,000 | 10,000
+- Extra depreciation | (80,000) | __0__
+- (total) Amount taxed | $870,000 | $950,000
+small 21% of $950,000 is $199,500: 19.95% of pretax income.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00591">
@@ -1083,6 +1283,23 @@ Dr. Income tax expense[x] 134,400
 Dr. Deferred tax asset[a] 2,100
     Cr. Income taxes payable[l] 126,000
     Cr. Deferred tax liability[l] 10,500
+```
+
+```drawing
+id: FIG-FAR-01399
+# Deferred expense is how far the balances moved
+text: A table. Liability, January 1: $21,000; December 31: $31,500; Expense: $10,500. Asset, January 1: 4,200; December 31: 6,300; Expense: (2,100). Current tax, Expense: 126,000. Income tax expense, Expense: $134,400.
+table | January 1 | December 31 | Expense
+- Liability | $21,000 | $31,500 | $10,500
+- Asset | 4,200 | 6,300 | (2,100)
+- Current tax | | | 126,000
+- (total) Income tax expense | | | $134,400
+[phone]
+table Year 2 | Expense
+- Current tax | $126,000
+- Liability: $21,000 to $31,500 | 10,500
+- Asset: $4,200 to $6,300 | (2,100)
+- (total) Income tax expense | $134,400
 ```
 
 </MultipleChoice>
@@ -1126,6 +1343,18 @@ At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$50,000 for \$
 
 Current tax expense is \$500,000 × 25% = \$125,000. The deductible differences will reverse when the 20% rate applies, so the deferred tax asset is remeasured to \$200,000 × 20% = \$40,000, a \$10,000 decrease. The whole effect of the rate change goes to income tax expense in Year 2, the period of enactment, so total income tax expense is \$125,000 + \$10,000 = \$135,000.
 
+```drawing
+id: FIG-FAR-01400
+# A lower rate makes the same deductions worth less
+text: Bars to compare. $200,000 of deductions at 25%: $50,000. $200,000 of deductions at 20%: $40,000 and $10,000 (Year 2 expense). Total expense is $125,000 + $10,000 = $135,000.
+stack max=50000 $200,000 of deductions at 25%
+- gray 50000 $50,000
+stack max=50000 $200,000 of deductions at 20%
+- gray 40000 $40,000
+- (hatch) 10000 $10,000 ;; Year 2 expense
+small Total expense is $125,000 + $10,000 = $135,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00595">
@@ -1147,6 +1376,17 @@ Recognition comes first: a tax benefit is recognized only if the position is mor
 Dec 31, Year 1
 Dr. Income tax expense[x] 80,000
     Cr. Liability for unrecognized tax benefits[l] 80,000
+```
+
+```drawing
+id: FIG-FAR-01401
+# The position fails the first test, so nothing counts
+text: Bars to compare. Kodiak's chance: 40% and 50%. Benefit claimed: $80,000: All $80,000 is a liability.
+stack max=100 Kodiak's chance
+- gray 40 40%
+- (mark) 50 50%
+stack max=100 Benefit claimed: $80,000
+- green 100 All $80,000 is a liability
 ```
 
 </MultipleChoice>

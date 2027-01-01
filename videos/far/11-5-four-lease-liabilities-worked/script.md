@@ -333,4 +333,4 @@ Here's what each clause does [z0] to the liability. [r1] If the rent includes re
 
 ## Where to go next (outro)
 
-So when a lease looks hard, find the clause that's different, and ask which of the three questions it changes. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, we'll come back to Bear's leases after the first day, when the numbers start to move. [date] See you there.
+[links] So when a lease looks hard, find the clause that's different, and ask which of the three questions it changes. [next] In the next video, we'll come back to Bear's leases after the first day, when the numbers start to move. [date] Come back when you're ready.

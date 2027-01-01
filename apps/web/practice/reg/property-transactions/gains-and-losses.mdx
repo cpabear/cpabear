@@ -119,6 +119,18 @@ Kai, a self-employed consultant, received 3 units of a cryptocurrency in January
 
 Digital assets are property. Kai's fee is ordinary income at the units' fair market value when he received them, 3 × \$2,000 = \$6,000, and that amount becomes his basis. Exchanging one digital asset for another is a taxable disposition, so in August he recognizes \$7,500 - \$6,000 = \$1,500 of capital gain, short-term because he held the units only from January to August. His basis in the new units is their \$7,500 value. Their rise in value to \$9,000 is not taxed until he disposes of them.
 
+```drawing
+id: FIG-REG-00445
+# Kai is taxed twice in 2026, and not a third time
+text: A timeline. January: 3 units worth $6,000: income. August: Swapped at $7,500. December 31: Worth $9,000. A period: $1,500 capital gain. A period: Not taxed yet.
+timeline 1..12
+- 1 w=400 January ;; 3 units worth $6,000: income
+- 8 w=400 August ;; Swapped at $7,500
+- 12 w=400 December 31 ;; Worth $9,000
+- span green 1..8 $1,500 capital gain
+- span gray 8..12 Not taxed yet
+```
+
 </MultipleChoice>
 
 ## Netting Gains and Losses {/* #netting-gains-and-losses */}
@@ -149,6 +161,18 @@ What amounts of her net gain are taxed at maximum rates of 25% and 28%, respecti
   > This leaves the net short-term loss in its own group. A net loss in one group offsets net gains in the other groups.
 
 Netting within each group gives a net short-term loss of \$18,000 (\$4,000 - \$22,000), a 28% group gain of \$10,000 on the antiques, which are collectibles, a 25% group gain of \$12,000, and a 0/15/20% group gain of \$5,000. A net short-term loss offsets the 28% group first, eliminating it, and the remaining \$8,000 offsets the 25% group, leaving \$4,000. The \$5,000 gain on stock is untouched and is taxed at 0%, 15%, or 20%. Lena has \$4,000 taxed at up to 25% and nothing at 28%.
+
+```drawing
+id: FIG-REG-00446
+# What the $18,000 short-term loss cancels
+text: A bar. Lena's long-term gains and their top rates: $10,000 (antiques, 28%), $8,000 (building, 25%), $4,000 (building, 25%) and $5,000 (stock, 20%). Dotted: canceled by the loss.
+stack max=27000 Lena's long-term gains and their top rates
+- (hatch) 10000 $10,000 ;; Antiques, 28%
+- (hatch) 8000 $8,000 ;; Building, 25%
+- green 4000 $4,000 ;; Building, 25%
+- gray 5000 $5,000 ;; Stock, 20%
+small Dotted: canceled by the loss.
+```
 
 </MultipleChoice>
 
@@ -213,6 +237,18 @@ Mia bought a house in 2016 and has lived in it as her principal residence ever s
 
 The \$500,000 exclusion on a joint return requires that either spouse meet the ownership test, that both spouses meet the use test by living in the home as their principal residence for at least 2 of the 5 years before the sale, and that the exclusion not have been used in the 2 years before the sale. Mia's ownership covers the couple, Noah's exclusion 3 years ago is outside the 2-year window, and nothing requires reinvesting the proceeds. If Noah had lived in the house for only 18 months, he would fail the use test, and the couple could not exclude the full \$500,000.
 
+```drawing
+id: FIG-REG-00449
+# Noah needs two years in the house
+text: A timeline. 5 years before the sale. 2 years before: The latest he could move in. 18 months before: Noah moves in. The sale. A period: Too short.
+timeline 0..5
+- 0 w=400 5 years before the sale
+- 3 w=400 2 years before ;; The latest he could move in
+- 3.5 ^ w=400 18 months before ;; Noah moves in
+- 5 w=400 The sale
+- span dark 3.5..5 Too short
+```
+
 </MultipleChoice>
 
 ## Depreciation and Nonqualified Use {/* #depreciation-and-nonqualified-use */}
@@ -233,6 +269,20 @@ Elle, who is single, bought a house on January 1, 2019, and used it as her princ
   > This denies the exclusion because the house was a rental when sold. Elle lived in it as her principal residence for 3 of the 5 years before the sale, so she meets the use test.
 
 Elle owned the house for 8 years and lived in it as her principal residence from 2022 through 2024, 3 of the 5 years before the sale, so she meets the ownership and use tests. The 2 rental years came after she moved out and fall within the 5 years before the sale, so they are not nonqualified use. The only gain she cannot exclude is the \$14,000 equal to the depreciation she claimed, which is taxed as unrecaptured §1250 gain at up to 25%. She excludes the other \$200,000, which is within her \$250,000 limit.
+
+```drawing
+id: FIG-REG-00450
+# Renting after she moves out costs her little
+text: A timeline. January 2019: Elle moves in. January 2022: 5-year window opens. January 2025: She rents it out. December 2026: She sells it. A period: Her home, for 3 years of the window. A period: Rented. Only the $14,000 of depreciation is taxed.
+timeline 2019..2027
+- 2019 w=340 January 2019 ;; Elle moves in
+- 2022 w=340 January 2022 ;; 5-year window opens
+- 2025 w=340 January 2025 ;; She rents it out
+- 2027 w=340 December 2026 ;; She sells it
+- span green 2019..2025 Her home, for 3 years of the window
+- span gray 2025..2027 Rented
+small Only the $14,000 of depreciation is taxed.
+```
 
 </MultipleChoice>
 
@@ -255,6 +305,18 @@ In March 2022, Kenji bought 200 shares of Grizzly Inc. stock for \$10,000. On No
 
 Kenji's November 20, 2025, sale produced a \$3,000 loss (\$7,000 - \$10,000). Because he bought identical shares 15 days later, it was a wash sale: the loss was disallowed and added to the basis of the new shares, \$7,500 + \$3,000 = \$10,500. The holding period of the old shares, bought in March 2022, tacks on to the new ones, so the February 2026 sale is long-term. Kenji's loss is \$9,000 - \$10,500 = \$1,500, a long-term capital loss. Without the basis adjustment he would have had a \$1,500 gain, so the \$3,000 difference is the disallowed loss, recovered on this sale.
 
+```drawing
+id: FIG-REG-00451
+# The first loss moves into the second sale
+text: A table. Cost, Old: $10,000; New: $7,500. Loss held back, New: 3,000. Price, Old: 7,000; New: 9,000. Loss, Old: $3,000; New: $1,500. The old loss is disallowed, and the new one is deductible.
+table Kenji's shares | Old | New
+- Cost | $10,000 | $7,500
+- Loss held back | | 3,000
+- Price | 7,000 | 9,000
+- (total) Loss | $3,000 | __$1,500__
+small The old loss is disallowed, and the new one is deductible.
+```
+
 </MultipleChoice>
 
 ## Related Party Losses (§267) {/* #related-party-losses-267 */}
@@ -275,5 +337,17 @@ Owen owns 80% of the stock of Kodiak Corp., and an unrelated investor owns the r
   > This treats Kodiak as unrelated to Owen. An individual and a corporation in which the individual owns more than 50% of the stock are related parties under §267.
 
 Owen owns more than 50% of Kodiak's stock, so they are related parties, and his \$20,000 loss (\$70,000 - \$90,000) is disallowed. Kodiak takes a cost basis of \$70,000, so its sale for \$105,000 produces a \$35,000 realized gain. Kodiak may reduce that gain by Owen's disallowed loss and recognizes \$35,000 - \$20,000 = \$15,000. Because Kodiak's gain is larger than the disallowed loss, the whole loss is used and none of it is lost.
+
+```drawing
+id: FIG-REG-00452
+# Kodiak is taxed only above Owen's basis
+text: A timeline. $70,000: Kodiak's cost. $90,000: Owen's basis. $105,000: Kodiak's price. A period: $20,000, free of tax. A period: $15,000 gain.
+timeline 65..110 pad=40
+- 70 $70,000 ;; Kodiak's cost
+- 90 $90,000 ;; Owen's basis
+- 105 $105,000 ;; Kodiak's price
+- span gray 70..90 $20,000, free of tax
+- span green 90..105 $15,000 gain
+```
 
 </MultipleChoice>

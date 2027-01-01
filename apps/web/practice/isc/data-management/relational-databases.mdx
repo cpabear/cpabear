@@ -52,6 +52,26 @@ Bear's credit manager is reviewing the customers with open balances. How many of
 
 Follow each open invoice's CustomerID to the Customers table. Invoices 5002 and 5005 lead to Grizzly Inc. (102), 5003 to Polar Inc. (101), 5006 to Kodiak Partners (104), and 5008 to Panda Industries (103): four customers. Invoice 5007 leads to customer 199, who is not in Customers. It is an orphan, a \$4,000 open receivable from a customer Bear does not know, with no credit limit to check, which the credit manager should follow up rather than count. Sun Bear Sporting has no invoices, which breaks no rule.
 
+```drawing
+id: FIG-ISC-00508
+# Six open invoices, but only four customers
+text: Six open invoices: Grizzly Inc.: 5002 and 5005; Polar Inc.: 5003; Kodiak Partners: 5006; Panda Industries: 5008; Customer 199: 5007: not in Customers.
+tree
+- Six open invoices
+  - Grizzly Inc. ;; 5002 and 5005
+  - Polar Inc. ;; 5003
+  - Kodiak Partners ;; 5006
+  - Panda Industries ;; 5008
+  - __=yellow Customer 199__ ;; 5007: not in Customers
+[phone]
+table Customer | Open invoices
+- Grizzly Inc. | 5002 and 5005
+- Polar Inc. | 5003
+- Kodiak Partners | 5006
+- Panda Industries | 5008
+- __=yellow 199, not on file__ | 5007
+```
+
 </MultipleChoice>
 
 ## Data Types {/* #data-types */}
@@ -252,6 +272,19 @@ How many rows break one of the two rules Polar left out?
 
 ManagerID is a self-referencing foreign key: it holds the primary key of another row in the same table, one manager with many direct reports. Two rules apply. Every ManagerID must match an existing employee or be NULL, and `CHECK (ManagerID <> EmployeeID)` stops anyone from being his or her own manager. Rows 10, 11, 12, and 14 pass both. Row 13 names the treasurer as the treasurer's own manager, so the treasurer could approve his or her own expense reports, and row 15 routes the buyer's approvals to someone who is not in the table. Two rows break a rule, and because the rules were never declared, only a query of the data finds them.
 
+```drawing
+id: FIG-ISC-00509
+# Two employees are not under anyone in the chart
+text: Chief executive: 10, no manager: Controller: 11; Payables clerk: 12; Payroll clerk: 14. Treasurer: 13, his or her own manager. Buyer: 15, manager 19 is not in the table.
+tree
+- Chief executive ;; 10, no manager
+  - Controller ;; 11
+    - Payables clerk ;; 12
+    - Payroll clerk ;; 14
+- __=yellow Treasurer__ ;; 13, his or her own manager
+- __=yellow Buyer__ ;; 15, manager 19 is not in the table
+```
+
 </MultipleChoice>
 
 ## Entity Integrity {/* #entity-integrity */}
@@ -272,6 +305,19 @@ Kodiak Corp.'s Invoices table is meant to use InvoiceID as its primary key, but 
   > A customer may have many invoices, on one day or many. Only two rows sharing one InvoiceID would break entity integrity.
 
 Entity integrity is the rule that every table has a primary key and that no primary key value is NULL or duplicated, so every record can be identified without ambiguity. An invoice with no number cannot have a payment applied to it, be selected for testing by number, or be pointed to by its lines. The other findings belong to other rules: an orphan breaks referential integrity, a negative amount breaks a rule on the field's values, and a customer with several invoices breaks nothing. The auditor would also test for duplicated InvoiceIDs, correct the data, and then declare the primary key so the database refuses both problems.
+
+```drawing
+id: FIG-ISC-00510
+# Three findings break three different rules
+text: Entity: Each record has a key: InvoiceID is NULL. Referential: Each link leads somewhere: CustomerID matches no customer. Domain: Each value makes sense: Amount is negative.
+buckets
+- Entity ;; Each record has a key
+  - __InvoiceID is NULL__
+- Referential ;; Each link leads somewhere
+  - CustomerID matches no customer
+- Domain ;; Each value makes sense
+  - Amount is negative
+```
 
 </MultipleChoice>
 
@@ -294,6 +340,17 @@ Bear Co.'s new database has four tables: Customers; Products; Invoices, whose Cu
 
 Referential integrity requires every foreign key value to match an existing record in the parent table. With enforcement on, the database checks each row as it is inserted, so a row is accepted only if every parent it names is already there. Customers and Products refer to no other table and can load first, in either order. Invoices needs Customers, and InvoiceLines needs both Invoices and Products. Loading with enforcement turned off would accept any order, and with it orphans such as an invoice for a customer who does not exist.
 
+```drawing
+id: FIG-ISC-00511
+# Every table waits for the tables it refers to
+text: A timeline. Customers: Refers to nothing. Products: Refers to nothing. Invoices: Needs Customers. InvoiceLines: Needs Invoices and Products.
+timeline 0..3
+- 0 w=380 Customers ;; Refers to nothing
+- 1 w=380 Products ;; Refers to nothing
+- 2 w=380 Invoices ;; Needs Customers
+- 3 w=380 InvoiceLines ;; Needs Invoices and Products
+```
+
 </MultipleChoice>
 
 ## Links Between Databases {/* #links-between-databases */}
@@ -314,6 +371,16 @@ Each night, an interface copies the credit department's list of approved custome
   > One customer too many and one too few leave both sides at 2,480. Only a comparison of the customer numbers themselves shows the two differences.
 
 A foreign key works only inside one database, so Grizzly declares it to a copy of the CRM's customers, and the copy becomes the weak point. The control has two parts: the foreign key keeps every order pointing to a customer in the copy, and a regular reconciliation shows that the copy is complete and current. Record counts catch missing or extra rows only when the errors do not offset. Here they do, and the removed customer's orders are still accepted, though the credit department no longer approves the customer. The reconciliation should compare the customer numbers themselves as well as the counts.
+
+```drawing
+id: FIG-ISC-00512
+# Two errors that cancel leave the count the same
+text: A table. New customer, CRM: Listed; Nightly copy: Missing. Removed customer, CRM: Gone; Nightly copy: Still listed. Customers, CRM: 2,480; Nightly copy: 2,480.
+table | CRM | Nightly copy
+- New customer | Listed | __=yellow Missing__
+- Removed customer | Gone | __=yellow Still listed__
+- (total) Customers | 2,480 | 2,480
+```
 
 </MultipleChoice>
 
@@ -369,6 +436,18 @@ A user deletes a customer that has two orders, each with three lines. What happe
 
 Referential actions run along a chain, from each parent to its children. Deleting the customer cascades to its two orders, so the database must delete them too, but each order still has lines whose foreign key declares `RESTRICT`, which refuses to delete a parent that children still point to. A statement completes or fails as a whole, so the customer, its orders, and their lines all stay as they were. Panda has the two rules the wrong way around. `RESTRICT` belongs between a master file and its transactions, so a customer with orders cannot be deleted, and `CASCADE` belongs between a document and its own parts, so deleting a draft order deletes its lines.
 
+```drawing
+id: FIG-ISC-00513
+# The last link refuses, so the whole delete fails
+text: A delete that runs along a chain. CASCADE passes it from the customer to the customer's two orders. RESTRICT refuses it at the next link, from the orders to their six lines, so nothing is deleted.
+timeline 0..2
+- 0 w=380 Customer
+- 1 w=380 Two orders
+- 2 w=380 Six lines
+- span gray 0..1 `CASCADE` passes it on
+- span green 1..2 `RESTRICT` refuses it
+```
+
 </MultipleChoice>
 
 ## Deactivating Instead of Deleting {/* #deactivating-instead-of-deleting */}
@@ -389,6 +468,16 @@ Kodiak Corp. retires vendors it no longer uses by filling in each vendor's Inact
   > A warning can be ignored, and imports and direct inserts never pass through the screen. The rule would sit in one application, not in the database.
 
 A foreign key asks only whether the vendor's row exists, and a deactivated vendor's row still does, so the foreign key accepts the payment. Refusing it takes a rule that reads InactiveDate. Placed in the application, the rule protects only what passes through the application. Placed in a trigger, a routine the database runs automatically when a row is inserted or changed, it applies to every insert. A trigger can still be switched off, so the auditor also tests the data with a query for payments dated after each vendor's InactiveDate.
+
+```drawing
+id: FIG-ISC-00514
+# The foreign key asks one question, the trigger another
+text: Questions in order. Is the vendor in the table? If no: Refused by the foreign key. Is InactiveDate still empty? If no: Refused by the trigger. At the end: Saved.
+stairs
+- Is the vendor // in the table? | No > Refused by the // foreign key
+- Is InactiveDate // still empty? | No > __Refused by // the trigger__
+- (end) Saved
+```
 
 </MultipleChoice>
 
@@ -451,7 +540,15 @@ Grizzly Inc.'s Vendors table declares TaxID as `VARCHAR(20)` with no constraint,
 - [o] `TaxID IS NULL OR TRIM(TaxID) = ''`
   > A vendor is listed if its TaxID is missing or if nothing is left once its spaces are trimmed away, which covers all three cases.
 
-In most databases an empty string, `''`, is a value, and so is a string of spaces, so a vendor saved with either looks complete to any test that searches only for NULLs. `TRIM` removes the spaces, so `TRIM(TaxID) = ''` catches both empty and all-space values, and `IS NULL` catches the missing ones. Joined with `OR`, the two tests list every vendor with no TIN. Placeholders such as 00-0000000 would still slip past both, so the auditor also counts how often each TaxID occurs, which brings placeholders to the top of the list.
+In most databases an empty string, `''`, is a value, and so is a string of spaces, so a vendor saved with either looks complete to any test that searches only for NULLs. `TRIM` removes the spaces, so `TRIM(TaxID) = ''` catches both empty and all-space values, and `IS NULL` catches the missing ones.
+
+```breakdown
+TaxID IS NULL | nothing was saved
+OR
+TRIM(TaxID) = '' | blank, or only spaces
+```
+
+Joined with `OR`, the two tests list every vendor with no TIN. Placeholders such as 00-0000000 would still slip past both, so the auditor also counts how often each TaxID occurs, which brings placeholders to the top of the list.
 
 </MultipleChoice>
 
@@ -516,6 +613,18 @@ Grizzly's database treats NULLs in a `UNIQUE` field as most databases do. How ma
 
 Read each row against each constraint. Customer 311 passes: its TIN is NULL, which `UNIQUE` accepts and nothing else forbids, and rep 7 exists. Customer 312 is refused, because `UNIQUE` refuses a second 36-1234567. Customer 313 passes: a credit limit of 0 meets the `CHECK`, and rep 9 exists. Customer 314 is refused by the foreign key, because rep 11 is not in SalesReps. The second customer 310 is refused by the primary key. That is 3 refused and 2 accepted. The design still accepts a customer with no TIN, which is a finding if the data dictionary says every customer must have one.
 
+```drawing
+id: FIG-ISC-00515
+# Each refused row fails a different test
+text: Questions in order. Is the CustomerID new? If no: The second customer 310. Is the TaxID new, or NULL? If no: Customer 312. Is the credit limit zero or more? If no: None of the five. Is the sales rep on file? If no: Customer 314. At the end: Customers 311 and 313 are added.
+fork
+- Is the CustomerID new? | No > The second customer 310
+- Is the TaxID new, or NULL? | No > Customer 312
+- Is the credit limit zero or more? | No > None of the five
+- Is the sales rep on file? | No > Customer 314
+- (end) Customers 311 and 313 are added
+```
+
 </MultipleChoice>
 
 ## Unique Keys, NULLs, and Indexes {/* #unique-keys-nulls-and-indexes */}
@@ -564,6 +673,17 @@ Polar Inc.'s inventory application stores its data in SQLite. The schema declare
 
 Reading the table definitions is not enough, because a declared rule may not be applied. SQLite, the database built into many applications, enforces foreign keys only on connections that turn enforcement on (`PRAGMA foreign_keys = ON`). With it off, the `REFERENCES` clause is ignored, and the order is saved as an orphan with no vendor to check, pay, or report. The examiner confirms how enforcement is set and runs the orphan check, a left join from PurchaseOrders to Vendors that keeps the orders with no matching vendor, which should return nothing.
 
+```drawing
+id: FIG-ISC-00516
+# The rule is written down, but nobody switched it on
+text: Questions in order. Is a foreign key declared? If no: Any vendor number is saved. Is enforcement turned on? If no: Any vendor number is saved. Is vendor 880 in Vendors? If no: The order is refused. At the end: The order is saved.
+fork
+- Is a foreign key declared? | No > Any vendor number is saved
+- Is enforcement turned on? | No > __Any vendor number is saved__
+- Is vendor 880 in Vendors? | No > The order is refused
+- (end) The order is saved
+```
+
 </MultipleChoice>
 
 ## What a Data Dictionary Records {/* #what-a-data-dictionary-records */}
@@ -584,6 +704,16 @@ Bear Co.'s data dictionary entry for Invoices.Status lists Open, Paid, and Dispu
   > The auditor examines the data and its controls. Approving changes to the client's systems is management's responsibility.
 
 A data dictionary records, for each field, its owner: who is accountable for the data and approves changes to it. The source is a different element, the system, screen, or calculation that supplies the values. Adding Written Off widens what the field accepts and changes what every report filtering on Status sees, so the controller approves it. The change then goes through change management: the administrator updates the `CHECK` or the lookup table, and the dictionary's allowed values are updated with it, so the two do not drift apart.
+
+```drawing
+id: FIG-ISC-00517
+# Supplying the data, owning it, and changing the rule
+text: Cash application: Supplies the values, and asks. Controller: Owns the field, and approves. Administrator: Makes the change.
+cards h=210
+- ![brown-clerk] Cash application ;; Supplies the values, and asks
+- ![panda-manager] __Controller__ ;; Owns the field, and approves
+- ![brown-admin] Administrator ;; Makes the change
+```
 
 </MultipleChoice>
 
@@ -648,6 +778,27 @@ What are Panda's net sales for the rows shown?
   > This subtracts the credit memo total from the invoice total as if credit memos were stored as positive amounts. Subtracting -\$2,000 adds \$2,000.
 
 The dictionary is the auditor's guide before any query, and one thing it settles is whether amounts are signed. Panda stores credit memos as negative amounts, so a plain total of Amount already nets them: \$10,000 + \$6,000 - \$1,500 + \$4,000 - \$500 = \$18,000, which is \$20,000 of invoices less \$2,000 of credit memos. An auditor who skipped the dictionary and assumed every amount was positive would subtract the credit memos as if they were positive and reach \$22,000, or would subtract them from a total that already includes them and reach \$16,000.
+
+```drawing
+id: FIG-ISC-00518
+# The signs do the netting
+text: A running total: 9101 Invoice, $10,000; 9102 Invoice, plus $6,000; 9103 Credit memo, minus $1,500; 9104 Invoice, plus $4,000; 9105 Credit memo, minus $500; net sales, $18,000.
+bridge h=360 $
+- (start) 9101 // Invoice | 10000
+- 9102 // Invoice | +6000
+- 9103 // Credit memo | -1500
+- 9104 // Invoice | +4000
+- 9105 // Credit memo | -500
+- (total) Net sales | 18000
+[phone]
+table | Amount
+- 9101 Invoice | $10,000
+- 9102 Invoice | 6,000
+- 9103 Credit memo | (1,500)
+- 9104 Invoice | 4,000
+- 9105 Credit memo | (500)
+- (total) Net sales | $18,000
+```
 
 </MultipleChoice>
 

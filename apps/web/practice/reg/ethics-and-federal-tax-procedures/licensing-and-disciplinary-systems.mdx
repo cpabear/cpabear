@@ -69,6 +69,18 @@ Nadia, a CPA, performs audits. Her board requires 80 hours of CPE every two year
 
 A typical board's CPE rule has a total, an ethics component, and a minimum number of accounting and auditing hours for CPAs who perform attest work, and a CPA must meet every part. Nadia's 86 hours meet the 80-hour total, and her 4 hours of ethics meet the ethics component. Because she performs audits, she also needs 24 hours in accounting and auditing, and she has 16: 24 - 16 = 8 hours. Her extra tax hours cannot fill that gap. After 8 more accounting and auditing hours, she will have 94 hours in all. A CPA who does not meet the requirement can face nonrenewal or suspension of the license.
 
+```drawing
+id: FIG-REG-00972
+# Six hours over in all, eight hours short in one part
+text: Bars to compare. All hours: 80 needed: 86 hours and 80. Accounting and auditing: 24 needed: 16 and 8 (missing).
+stack max=86 All hours: 80 needed
+- gray 86 86 hours
+- (mark) 80 80
+stack max=86 Accounting and auditing: 24 needed
+- green 16 16
+- (hatch) 8 __8__ ;; Missing
+```
+
 </MultipleChoice>
 
 ## Firm Permits {/* #firm-permits */}
@@ -90,6 +102,16 @@ Grizzly CPAs has its only office in State Y, where it holds a permit and its par
 
 Under the UAA, a firm needs a permit from a state's board if it has an office in the state and performs attest services or uses the title "CPA" or "CPA firm". Grizzly has no office in State X, so that test does not reach it. A firm with no office in a state also needs that state's permit to perform attest services there, unless it meets the UAA's ownership and peer review requirements and does the work through a CPA with practice privileges. The Kodiak audit is an attest service, and Grizzly has never had a peer review, so it does not meet those requirements. Tax preparation, consulting, and bookkeeping are not attest services, so Grizzly may perform them for State X clients without a State X permit. The partners' State Y licenses let them serve State X clients under the practice privilege, but the privilege of the individual CPAs does not excuse the firm from the permit.
 
+```drawing
+id: FIG-REG-00973
+# When an out-of-state firm needs State X's permit
+text: Questions in order. Is the work an attest service? If no: Tax, consulting, bookkeeping: no permit. Does the firm meet the ownership and peer review requirements? If yes: No permit. At the end: The Kodiak audit needs a permit.
+fork
+- Is the work an attest service? | No > Tax, consulting, bookkeeping: no permit
+- Does the firm meet the ownership // and peer review requirements? | Yes > No permit
+- (end) The Kodiak audit needs a permit
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00914">
@@ -106,6 +128,20 @@ Bruin & Cub LLP has an office in State X and applies there for a permit to perfo
   > The UAA allows non-CPA owners who actively participate in the firm or an affiliated entity. The two non-CPAs work in the firm full-time, so their ownership is not the problem.
 
 Under the UAA, a firm with an office in the state needs a permit to perform attest services or use the CPA title, and to get and keep one it must meet two ownership rules. A simple majority of its ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state, and every non-CPA owner must be an individual who actively participates in the firm or an affiliated entity. Bruin & Cub's non-CPA owners work in the firm full-time, so the second rule is met, and its CPAs hold 60% of the financial interests. But they hold only 45% of the voting rights, so the firm fails the majority rule and does not qualify until its CPAs hold more than 50% of the votes as well.
+
+```drawing
+id: FIG-REG-00974
+# The firm has to pass the half mark twice
+text: Bars to compare. Financial interests: 60% (CPAs), 40% (others) and Half. Voting rights__: 45% (CPAs), 55% (others) and Half.
+stack max=100 Financial interests
+- green 60 60% ;; CPAs
+- gray 40 40% ;; Others
+- (mark) 50 Half
+stack max=100 __=yellow Voting rights__
+- green 45 45% ;; CPAs
+- gray 55 55% ;; Others
+- (mark) 50 Half
+```
 
 </MultipleChoice>
 
@@ -169,6 +205,16 @@ Quinn has worked as a licensed CPA in State A for six years. She moves her princ
   > The practice privilege covers only states other than the CPA's principal place of business. Quinn's is now State B, so she needs a State B license.
 
 A CPA who moves her principal place of business to a new state cannot rely on the practice privilege there and must get a license from the new state's board. The usual route is reciprocity: the board grants a license on the strength of the one she holds, without a new exam. It looks at whether her education, examination, and experience are substantially equivalent to its own requirements, and many states, following the UAA, also accept four years of experience within the ten years before the application. Quinn's education falls short of equivalence, but her six years of experience meet the alternative, so State B may license her. Once she has a State B license, she may serve clients back in State A under its practice privilege.
+
+```drawing
+id: FIG-REG-00975
+# Experience is the second way in
+text: Questions in order. Are her education, exam, and experience substantially equivalent? If yes: Licensed by reciprocity. Does she have four years of experience in the last ten? If no: Not by reciprocity. At the end: Six years: licensed by reciprocity.
+fork
+- Are her education, exam, and experience // substantially equivalent? | Yes > Licensed by reciprocity
+- Does she have four years of experience // in the last ten? | No > Not by reciprocity
+- (end) Six years: licensed by reciprocity
+```
 
 </MultipleChoice>
 

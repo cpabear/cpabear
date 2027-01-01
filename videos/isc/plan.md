@@ -1,6 +1,6 @@
 # The ISC series
 
-A series of 91 videos for the ISC section (78 original voiced videos plus 13 expansion lessons in the modern Rob format), about 14.3 hours in total. The average is 9.3 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
+A series of 92 videos for the ISC section (78 original voiced videos, 13 expansion lessons in the modern Rob format, and 4.5, which teaches SQL from the beginning in that format), about 14.5 hours in total. The average is 9.5 minutes, and the longest is 12. The order follows the book, with the moves explained under Units.
 
 - **Lesson** (26 videos): one idea, a drawing that builds as you talk, and one question at the end.
 - **Worked problem** (47): one case, with something to look at from start to finish. A query is run, a schedule is worked, a document is marked up, or a test is carried to its conclusion. One question at the end.
@@ -20,7 +20,7 @@ The questions have short stems: a median of 47 words. 62 of the 72 are 55 words 
 | 1. Infrastructure, the cloud, and ERP systems | 8 | 75 |
 | 2. Availability | 6 | 59 |
 | 3. Change management | 7 | 66 |
-| 4. Data and databases | 4 | 38 |
+| 4. Data and databases | 5 | 47 |
 | 5. SQL and combined data | 5 | 50 |
 | 6. Business processes | 5 | 46 |
 | 7. Laws and frameworks | 6 | 55 |
@@ -29,7 +29,7 @@ The questions have short stems: a median of 47 words. 62 of the 72 are 55 words 
 | 10. Confidentiality, privacy, and incident response | 10 | 96 |
 | 11. Planning a SOC engagement | 11 | 104 |
 | 12. Testing and reporting in a SOC engagement | 9 | 85 |
-| **Total** | **91** | **863** |
+| **Total** | **92** | **872** |
 
 Seven topics leave the book's order, each so that a viewer meets the idea it rests on first, or sees two halves of one subject together:
 
@@ -86,7 +86,7 @@ They cover all three formats and all three content areas, with five kinds of pic
 5. **Pause on the question.** Show it, tell the viewer to stop the video, then solve it and say why each wrong choice is wrong.
 6. **Send them on** to the chapter section, its practice set, and the simulation.
 
-Keep one company's facts through a run of videos where the book does: Bear Co.'s sample database in 4.2, 5.1, 5.2, and 5.3, Bear's payroll system in 11.7, and Polar's SOC 2 engagement from its draft description (11.8) through the four control cases (12.3 to 12.5).
+Keep one company's facts through a run of videos where the book does: Bear Co.'s sample database in 4.2, 4.5, 5.1, 5.2, and 5.3, Bear's payroll system in 11.7, and Polar's SOC 2 engagement from its draft description (11.8) through the four control cases (12.3 to 12.5).
 
 ## The videos
 
@@ -154,6 +154,7 @@ Real cases:
 | 4.2 | Keys, and the invoice with no customer | Worked problem | 10 | Bear's customer and invoice tables side by side, with a line from each invoice to its customer and one line that ends nowhere | [ISC-00164](https://cpabear.com/ref/MCQ-ISC-00164) |  | [Relational Databases](https://cpabear.com/textbook/isc/data-management/relational-databases#the-sample-database) |
 | 4.3 | One spreadsheet becomes three tables: normalization | Worked problem | 10 | One wide table with its repeated facts ringed, cut into smaller tables one normal form at a time | [ISC-00204](https://cpabear.com/ref/MCQ-ISC-00204) |  | [Normalization and Database Review](https://cpabear.com/textbook/isc/data-management/normalization-and-database-review#normalization) |
 | 4.4 | What the dictionary says and what the rows say | Worked problem | 9 | Polar's data dictionary above its rows, with a mark on each row that breaks a rule and the rule it breaks lit above it | [ISC-00211](https://cpabear.com/ref/MCQ-ISC-00211) | TBS-ISC-00012 | [Relational Databases](https://cpabear.com/textbook/isc/data-management/relational-databases#the-data-dictionary), [Normalization and Database Review](https://cpabear.com/textbook/isc/data-management/normalization-and-database-review#examining-a-databases-structure) |
+| 4.5 | SQL from the beginning: your first queries | Lesson | 9 | Bear Co.'s customers tested one row at a time by a `WHERE` line, eight invoices that run along lines into three piles, and a bridge from the three totals to the whole table's |  |  | [SQL Queries](https://cpabear.com/textbook/isc/data-management/sql-queries#sql-from-the-beginning), [SQL Joins and Query Review](https://cpabear.com/textbook/isc/data-management/sql-joins-and-query-review#your-first-join) |
 
 ### 5. SQL and combined data
 

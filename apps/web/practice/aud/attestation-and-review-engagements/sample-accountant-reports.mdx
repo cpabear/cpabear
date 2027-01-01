@@ -90,6 +90,16 @@ A loan officer who usually reads auditors' reports on the financial statements o
 
 A review report differs from an auditor's report in three ways. The review report describes the work as primarily analytical procedures and inquiries and says that a review is substantially less in scope than an audit; it gives limited assurance, in a negative-form conclusion that the accountant is "not aware of any material modifications"; and that conclusion comes last, after the opening paragraph and the sections on management's and the accountant's responsibilities, whereas an auditor's report now starts with the opinion. In other respects the two look alike: each has a title with the word "independent," an addressee, a section on management's responsibility, and a signature, city and state, and date.
 
+```drawing
+id: FIG-AUD-00791
+# One report opens with its result, the other closes with it
+text: A table. First, Auditor's report: The opinion; Review report: An opening paragraph. Then, Auditor's report: The basis and responsibilities; Review report: The responsibilities. Last, Auditor's report: Signature, city, and date; Review report: The conclusion, then signature.
+table | Auditor's report | Review report
+- First | __The opinion__ | An opening paragraph
+- Then | The basis and responsibilities | The responsibilities
+- Last | Signature, city, and date | __The conclusion__, then signature
+```
+
 </MultipleChoice>
 
 ## Qualified Conclusion {/* #qualified-conclusion */}
@@ -152,6 +162,16 @@ Polar Inc.'s management signed a representation letter dated March 10, Year 3, t
   > Releasing the report later does not change its date, and the representations are dated as of the report date, March 17.
 
 The review report is dated no earlier than the date on which the accountant has sufficient appropriate review evidence for the conclusion, and AR-C 90 requires management's written representations to be dated as of the date of the review report. When the work runs past the planned date, the report date moves later and management updates its representations to the new date. Birch & Burrow resolved the lawsuit question on March 17, Year 3, so the report is dated March 17, and so are the updated representations. The March 24 delivery date does not matter.
+
+```drawing
+id: FIG-AUD-00794
+# The letter has to move with the report date
+text: A timeline. March 10: Letter signed. March 17: Evidence complete: the report and the updated letter. March 24: Report released.
+timeline 0..14 pad=60
+- 0 w=300 March 10 ;; Letter signed
+- 7 w=400 __March 17__ ;; Evidence complete: the report and the updated letter
+- 14 w=300 March 24 ;; Report released
+```
 
 </MultipleChoice>
 
@@ -237,6 +257,27 @@ First Den Bank, considering a \$2,000,000 line of credit, engages a CPA firm to 
 
 An agreed-upon procedures engagement draws no conclusions, so materiality plays no part in deciding which findings to report: the report lists every exception, however small. The one exception is a threshold that the engaging party and the practitioner agree on in advance, which the report must then describe. The threshold has to come from that agreement; the practitioner cannot set one on its own view of what matters to the user. First Den Bank's engagement letter sets none, so the report lists all five differences: \$35, \$90, \$240, \$1,800, and \$3,100. The size of the line of credit does not change that.
 
+```drawing
+id: FIG-AUD-00798
+# A $500 cutoff would hide three of the five
+text: Columns. Hidden: $35. Hidden: $90. Hidden: $240. Listed: $1,800. Listed: $3,100. No threshold was agreed in advance, so the report lists all five.
+columns h=360 $
+- green Hidden | 35
+- green Hidden | 90
+- green Hidden | 240
+- Listed | 1800
+- Listed | 3100
+small No threshold was agreed in advance, so the report lists all five.
+[phone]
+columns h=360 $
+- green Hide | 35
+- green Hide | 90
+- green Hide | 240
+- List | 1800
+- List | 3100
+small No threshold was agreed in advance, so the report lists all five.
+```
+
 </MultipleChoice>
 
 ## Comparing the Reports {/* #comparing-the-reports */}
@@ -257,5 +298,16 @@ A lender requires a CPA's report with at least limited assurance on the Year 2 f
   > An audit gives reasonable assurance, which meets the requirement but goes beyond the limited assurance the lender asks for.
 
 Engagements can be ranked by the assurance they give. A preparation, a compilation, and an agreed-upon procedures engagement give none; a review, of financial statements under AR-C 90 or of other subject matter under AT-C 210, gives limited assurance; and an examination, like an audit, gives reasonable assurance. The lender wants at least limited assurance on historical financial statements, and the lowest level that meets it is a review under AR-C 90, which Birch & Burrow may perform because it is independent of Polar. Its report would conclude that the accountant is not aware of any material modifications that should be made to the statements.
+
+```drawing
+id: FIG-AUD-00799
+# The lowest step that still reaches the lender's line
+text: A table. Compilation, Assurance: None; Enough?: No. Agreed-upon procedures, Assurance: None; Enough?: No. Review, Assurance: Limited; Enough?: Yes. Audit, Assurance: Reasonable; Enough?: More than needed.
+table Engagement | Assurance | Enough?
+- Compilation | None | No
+- Agreed-upon procedures | None | No
+- (hl) Review | Limited | Yes
+- Audit | Reasonable | More than needed
+```
 
 </MultipleChoice>

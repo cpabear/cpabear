@@ -48,6 +48,18 @@ On April 1, Year 2, Grizzly County's general fund paid \$48,000 for a two-year m
 
 Under the consumption method, a payment for services that extend over more than one period is recorded as a prepaid asset, and only the expired portion is an expenditure. The contract costs \$48,000 ÷ 24 = \$2,000 a month, and nine months (April through December) expired in Year 2, so the expenditure is \$18,000. The remaining 15 months, \$30,000, are prepaid maintenance, and because a prepaid item is not in spendable form, an equal \$30,000 of fund balance is nonspendable. The government-wide statements report the same \$18,000 as expense. The \$50,000 appropriation is a budgetary amount and affects neither figure.
 
+```drawing
+id: FIG-BAR-01140
+# Nine months are spent, and fifteen are still to come
+text: A timeline. April 1, Year 2: $48,000 paid. December 31. The contract ends. A period: $18,000 spent. A period: $30,000 prepaid: nonspendable.
+timeline 0..24
+- 0 w=340 April 1, Year 2 ;; $48,000 paid
+- 9 w=340 December 31
+- 24 w=340 The contract ends
+- span gray 0..9 $18,000 spent
+- span green 9..24 $30,000 prepaid: nonspendable
+```
+
 </MultipleChoice>
 
 ## Debt Service {/* #debt-service */}
@@ -68,6 +80,17 @@ On January 1, Year 2, Polar County had \$3,000,000 of 5% bonds outstanding. Inte
   > This accrues the February 15 payment under the optional exception. The exception covers only debt service due no more than one month after year-end, and February 15 is a month and a half away.
 
 Under modified accrual, principal and interest on general long-term debt are expenditures when they are due, and interest is not accrued between payment dates. The full \$3,000,000 was outstanding until the August 15 principal payment, so interest of \$3,000,000 × 5% × 6/12 = \$75,000 was due on February 15 and again on August 15, and the \$300,000 principal installment was due August 15: \$75,000 + \$75,000 + \$300,000 = \$450,000. A government that has provided resources for debt service due early in the next year may accrue it, but only for amounts due no more than one month after year-end. The February 15, Year 3, payment falls outside that window, so it is a Year 3 expenditure even though the resources were transferred in December. The transfer itself is a transfer in to the debt service fund, not an expenditure.
+
+```drawing
+id: FIG-BAR-01141
+# The February payment falls outside the one-month window
+text: A timeline. December 31: The money is in the fund. January 31: The window closes. February 15: $67,500 due: Year 3. A period: May be recorded early.
+timeline 11.5..14
+- 12 w=420 December 31 ;; The money is in the fund
+- 13 w=300 January 31 ;; The window closes
+- 13.5 ^ w=420 February 15 ;; __$67,500 due: Year 3__
+- span green 12..13 May be recorded early
+```
 
 </MultipleChoice>
 
@@ -99,6 +122,25 @@ What amount should Kodiak report as compensated absences expenditures in its Gen
   > This adds the \$90,000 increase in the unmatured liability. Leave that employees will use in later years is not normally liquidated with expendable available financial resources, so it is reported only government-wide.
 
 Under GASB 101, a governmental fund recognizes compensated absences for the amount normally liquidated with expendable available financial resources, which in practice is leave that has matured: leave used, and accumulated leave owed to employees who have left. Year 2's matured leave is the \$310,000 used and paid, the \$14,000 owed to December retirees, and the \$6,000 used in late December, or \$330,000, and the \$20,000 still owed is a General Fund liability. The \$25,000 paid in January matured in Year 1 and was a Year 1 expenditure, so paying it reduced the fund liability instead. The \$90,000 increase in the unmatured liability is reported only in the government-wide statements.
+
+```drawing
+id: FIG-BAR-01142
+# The year leave matures decides, not the year it is paid
+text: A table. Retired in December, Year 1, Matured: Year 1; Paid: Year 2; Year 2 expenditure: $0. Used during Year 2, Matured: Year 2; Paid: Year 2; Year 2 expenditure: 310,000. Retired in December, Year 2, Matured: Year 2; Paid: Year 3; Year 2 expenditure: 14,000. Used in late December, Matured: Year 2; Paid: Year 3; Year 2 expenditure: 6,000. Total, Year 2 expenditure: $330,000.
+table Leave | Matured | Paid | Year 2 expenditure
+- Retired in December, Year 1 | Year 1 | Year 2 | $0
+- Used during Year 2 | Year 2 | Year 2 | 310,000
+- Retired in December, Year 2 | Year 2 | Year 3 | 14,000
+- Used in late December | Year 2 | Year 3 | 6,000
+- (total) Total | | | $330,000
+[phone]
+table Leave | Matured | Amount
+- Retired last year | Year 1 | $0
+- Used and paid | Year 2 | 310,000
+- Retired, unpaid | Year 2 | 14,000
+- Used, unpaid | Year 2 | 6,000
+- (total) Year 2 | | $330,000
+```
 
 </MultipleChoice>
 
@@ -202,6 +244,16 @@ During the year, supplies on hand rose from \$20,000 to \$32,000, accrued intere
   > This adds the \$25,000 decrease in compensated absences. When the unmatured liability falls, employees earned less leave than matured during the year, so the expense is lower than the expenditure.
 
 Start from the fund's expenditures of \$2,820,000. Remove the \$600,000 capital outlay and add \$150,000 of depreciation, and remove the \$200,000 of principal, which only reduces the liability government-wide. Under the purchase method the fund charged all supplies bought, but \$12,000 (\$32,000 - \$20,000) went into inventory, so subtract it. Add the \$6,000 increase in accrued interest. Subtract the \$25,000 decrease in the unmatured compensated absences liability, because the expense is the leave earned, which was less than the leave that matured. \$2,820,000 - \$600,000 + \$150,000 - \$200,000 - \$12,000 + \$6,000 - \$25,000 = \$2,139,000.
+
+```drawing
+id: FIG-BAR-01143
+# More on the shelf lowers expense, and more owed raises it
+text: A table. Supplies on hand, In Year 2: Up $12,000; Expense: -$12,000. Accrued interest owed, In Year 2: Up $6,000; Expense: +6,000. Unmatured leave owed, In Year 2: Down $25,000; Expense: -25,000.
+table Balance | In Year 2 | Expense
+- Supplies on hand | Up $12,000 | -$12,000
+- Accrued interest owed | Up $6,000 | +6,000
+- Unmatured leave owed | Down $25,000 | -25,000
+```
 
 </MultipleChoice>
 

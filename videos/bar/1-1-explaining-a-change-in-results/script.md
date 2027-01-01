@@ -166,4 +166,4 @@ Two of the lines grew, so work out each one. [q1] Revenue was $800,000. Add 25%,
 
 ## Where to go next (outro)
 
-So the change is only where you start looking. The reason is what people need from you. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you explain a year's results against last year and the budget. [next] In the next video, we'll put two companies side by side instead of two years, and find out that they were never counting the same way. [date] See you there.
+[links] So the change is only where you start looking. The reason is what people need from you. [next] In the next video, we'll put two companies side by side instead of two years, and find out that they were never counting the same way. [date] Talk to you soon.

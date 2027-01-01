@@ -241,6 +241,28 @@ Kodiak Partners has unadjusted Year 1 pretax income of \$150,000. At December 31
 
 Each adjustment touches one income statement account and one balance sheet account. Accrued interest adds \$2,000 of revenue; accrued wages add \$7,000 of expense; three months of insurance have expired (\$18,000 × 3/12 = \$4,500 of expense); and one month of the advance has been earned (\$12,000 × 1/4 = \$3,000 of revenue). \$150,000 + \$2,000 - \$7,000 - \$4,500 + \$3,000 = \$143,500.
 
+```drawing
+id: FIG-FAR-01004
+# Four adjustments on the way to the right income
+text: A running total: Before, $150,000; interest earned, plus $2,000; wages owed, minus $7,000; insurance used up, minus $4,500; one month earned, plus $3,000; adjusted, $143,500.
+bridge h=360 min=135000 $
+- (start) Before | 150000
+- Interest // earned | +2000
+- Wages // owed | -7000
+- Insurance // used up | -4500
+- One month // earned | +3000
+- (total) Adjusted | 143500
+small The columns start at $135,000.
+[phone]
+table | Amount
+- Before | $150,000
+- Interest earned | 2,000
+- Wages owed | (7,000)
+- Insurance used up | (4,500)
+- One month earned | 3,000
+- (total) Adjusted | $143,500
+```
+
 </MultipleChoice>
 
 ## Why Adjusting Entries Matter {/* #why-adjusting-entries-matter */}
@@ -352,6 +374,16 @@ At December 31, Year 1, Grizzly Inc. failed to accrue \$9,000 of loan interest, 
 
 The missed accrual is a counterbalancing error. In Year 1, interest expense is understated, so net income and retained earnings are overstated by \$9,000 and interest payable is understated. In Year 2, the payment is debited entirely to interest expense, so Year 2 expense is overstated and net income understated by \$9,000. By December 31, Year 2, the two cancel in retained earnings, and because Grizzly accrued correctly at the end of Year 2, its balance sheet at that date is right.
 
+```drawing
+id: FIG-FAR-01006
+# The same $9,000, wrong twice, in opposite directions
+text: A table. Interest expense, Year 1: Too low; Year 2: Too high. Net income, Year 1: Too high; Year 2: Too low. Ending retained earnings, Year 1: Too high; Year 2: Correct.
+table | Year 1 | Year 2
+- Interest expense | Too low | Too high
+- Net income | Too high | __Too low__
+- (total) Ending retained earnings | Too high | __Correct__
+```
+
 </MultipleChoice>
 
 ## Correcting Entries Are Different {/* #correcting-entries-are-different */}
@@ -402,6 +434,24 @@ Kodiak Partners collected \$410,000 from clients during Year 2 and paid \$140,00
 
 Revenue is the cash collected, adjusted for the two accounts that separate earning from collecting. Fees receivable rose \$8,000, so Kodiak earned \$8,000 more than it collected for work already done (an accrual). Unearned fees fell \$6,000, so Kodiak earned \$6,000 more from advances than it received in new ones (a deferral). \$410,000 + \$8,000 + \$6,000 = \$424,000. The salaries are an expense and do not affect revenue.
 
+```drawing
+id: FIG-FAR-01008
+# Kodiak earned more than it collected, in two ways
+text: A running total: Collected, $410,000; receivables grew, plus $8,000; advances worked off, plus $6,000; fee revenue, $424,000.
+bridge h=340 min=395000 $
+- (start) Collected | 410000
+- Receivables // grew | +8000
+- Advances // worked off | +6000
+- (total) Fee // revenue | 424000
+small The columns start at $395,000.
+[phone]
+table | Amount
+- Collected | $410,000
+- Receivables grew | 8,000
+- Advances worked off | 6,000
+- (total) Fee revenue | $424,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00899">
@@ -425,6 +475,17 @@ Dr. Supplies expense[x] 19,000
     Cr. Supplies on hand[a] 19,000
 ```
 
+```drawing
+id: FIG-FAR-01009
+# What was there and is gone was used
+text: A T account of Supplies on hand: debit side, January 1, $3,200; debit side, Received, $18,500; credit side, Used, $19,000; debit side, December 31, $2,700.
+tacct Supplies on hand
+- left January 1 | 3,200
+- left Received | 18,500
+- right __Used__ | 19,000
+- left (total) December 31 | 2,700
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00900">
@@ -441,6 +502,18 @@ On April 1, Year 1, Grizzly Inc. paid \$36,000 for 12 months of warehouse rent, 
   > This is the adjustment Grizzly would make had it debited the payment to prepaid rent. It charged expense instead, so the adjustment runs the other way.
 
 Ask how the cash was first recorded. Grizzly debited \$36,000 to rent expense, but by December 31 only nine months, \$27,000, have been used. The adjustment moves the unused \$9,000 to prepaid rent, leaving rent expense at \$27,000 and prepaid rent at \$9,000, the same balances Grizzly would have reached had it debited prepaid rent first. The renewal terms do not affect Year 1.
+
+```drawing
+id: FIG-FAR-01010
+# Three of the 12 months are still ahead
+text: A timeline. April 1: Pays $36,000. December 31: Year-end. March 31: Lease ends. A period: $27,000 of rent expense. A period: $9,000 prepaid.
+timeline 0..12 pad=40
+- 0 w=300 April 1 ;; Pays $36,000
+- 9 w=300 December 31 ;; Year-end
+- 12 w=300 March 31 ;; Lease ends
+- span gray 0..9 $27,000 of rent expense
+- span green 9..12 $9,000 prepaid
+```
 
 </MultipleChoice>
 

@@ -196,4 +196,4 @@ answers
 
 ## Where to go next (outro)
 
-So the next time a profit goes up and sales don't, go and look in the warehouse. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, a company misses its budget, and we'll find out if it sold too few, or spent too much. [date] See you there.
+[links] So the next time a profit goes up and sales don't, go and look in the warehouse. [next] In the next video, a company misses its budget, and we'll find out if it sold too few, or spent too much.

@@ -212,6 +212,24 @@ What amount should Bear report as the excess of revenues over expenses in its Ye
 
 The modified cash basis starts with cash receipts and payments and adds the accrual treatments the entity has chosen. Bear capitalizes the equipment and records the loan as a liability, so the purchase, the loan proceeds, and the principal repayment do not affect income, but depreciation does. Interest and wages are recorded only when paid: \$310,000 - \$190,000 - \$3,000 - \$2,000 = \$115,000.
 
+```drawing
+id: FIG-FAR-01617
+# Much of the cash never touches income
+text: In income: Collected: $310,000; Expenses paid: $190,000; Interest paid: $2,000; Depreciation: $3,000. Only in assets and debts: Equipment: $48,000; Loan received: $40,000; Principal repaid: $10,000. Not recorded yet: Unpaid wages: $7,000.
+buckets
+- In income
+  - Collected: $310,000
+  - Expenses paid: $190,000
+  - Interest paid: $2,000
+  - __Depreciation: $3,000__
+- Only in assets and debts
+  - Equipment: $48,000
+  - Loan received: $40,000
+  - Principal repaid: $10,000
+- Not recorded yet
+  - Unpaid wages: $7,000
+```
+
 </MultipleChoice>
 
 ---
@@ -288,6 +306,24 @@ What amount should Polar report as consulting revenue for Year 2 on the accrual 
 
 Accrual revenue = cash collected + ending receivables - beginning receivables + beginning unearned revenue - ending unearned revenue = \$480,000 + \$55,000 - \$40,000 + \$12,000 - \$20,000 = \$487,000. The \$310,000 paid for salaries and rent affects expenses, not revenue.
 
+```drawing
+id: FIG-FAR-01618
+# Clients owe more, and more of them paid ahead
+text: A running total: Cash collected, $480,000; receivables rose, plus $15,000; unearned fees rose, minus $8,000; accrual revenue, $487,000.
+bridge h=360 min=460000 $
+- (start) Cash // collected | 480000
+- Receivables // rose | +15000
+- Unearned // fees rose | -8000
+- (total) Accrual // revenue | 487000
+small The columns start at $460,000.
+[phone]
+table | Amount
+- Cash collected | $480,000
+- Receivables rose | 15,000
+- Unearned fees rose | (8,000)
+- (total) Accrual revenue | $487,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00804">
@@ -312,6 +348,18 @@ What amount should Panda report as operating expenses for Year 2 on the accrual 
   > This adds the \$8,000 decrease in accrued expenses. When accrued expenses fall, part of the cash paid settled expenses of the prior year, so the decrease is subtracted.
 
 Accrual expense = cash paid + ending accrued liabilities - beginning accrued liabilities + beginning prepaids - ending prepaids = \$420,000 + \$18,000 - \$26,000 + \$9,000 - \$15,000 = \$406,000. Part of the cash Panda paid settled expenses it had accrued in Year 1, and part paid in advance for Year 3, so its Year 2 expense is less than the cash paid. The receivables affect revenue, not expenses.
+
+```drawing
+id: FIG-FAR-01619
+# Some of the cash paid for Year 1, and some for Year 3
+text: Bars to compare. Cash paid in Year 2: $420,000: $379,000 (for Year 2) and $41,000 ($26,000 for Year 1, $15,000 for Year 3). Expense of Year 2: $406,000: $379,000 (paid in Year 2) and $27,000 ($18,000 still owed, $9,000 paid in Year 1).
+stack max=420000 Cash paid in Year 2: $420,000
+- green 379000 $379,000 ;; For Year 2
+- (hatch) 41000 $41,000 ;; $26,000 for Year 1, // $15,000 for Year 3
+stack max=420000 Expense of Year 2: $406,000
+- green 379000 $379,000 ;; Paid in Year 2
+- dark 27000 $27,000 ;; $18,000 still owed, // $9,000 paid in Year 1
+```
 
 </MultipleChoice>
 
@@ -410,6 +458,18 @@ What amount should Kodiak report as revenue for Year 2 on the accrual basis?
 
 Accrual revenue is the cash collected, adjusted for the change in gross receivables, plus the accounts written off, which were revenue when Kodiak billed them but will never be collected: \$520,000 + \$48,000 - \$60,000 + \$9,000 = \$517,000. The allowance does not affect revenue. It is used for credit loss expense, which on the accrual basis would be \$9,000 + \$7,000 - \$5,000 = \$11,000.
 
+```drawing
+id: FIG-FAR-01620
+# The $9,000 was billed, so it was revenue
+text: A T account of Accounts receivable: debit side, Beginning, $60,000; debit side, Billed, $517,000; credit side, Collected, $520,000; credit side, Written off, $9,000; debit side, Ending, $48,000.
+tacct Accounts receivable
+- left Beginning | 60,000
+- left __Billed__ | 517,000
+- right Collected | 520,000
+- right Written off | 9,000
+- left (total) Ending | 48,000
+```
+
 </MultipleChoice>
 
 ### Converting Net Income and Equity {/* #converting-net-income-and-equity */}
@@ -492,6 +552,21 @@ What amount should Grizzly report as net income for Year 2 on the accrual basis?
 
 Apply each change once to cash-basis net income: \$150,000 + \$12,000 increase in receivables - \$3,000 decrease in prepaid insurance - \$6,000 increase in accrued wages + \$6,000 decrease in unearned revenue - \$12,000 of depreciation = \$147,000.
 
+```drawing
+id: FIG-FAR-01621
+# Assets and liabilities pull income in opposite directions
+text: A table. It rose, An asset: Receivables: add $12,000; A liability: Accrued wages: subtract $6,000. It fell, An asset: Prepaid insurance: subtract $3,000; A liability: Unearned revenue: add $6,000. Then subtract $12,000 of depreciation, which the cash basis never records.
+table In Year 2 | An asset | A liability
+- It rose | Receivables: // add $12,000 | Accrued wages: // subtract $6,000
+- It fell | Prepaid insurance: // subtract $3,000 | Unearned revenue: // add $6,000
+small Then subtract $12,000 of depreciation, which the cash basis never records.
+[phone]
+table | Asset | Liability
+- Rose | Receivables: // +$12,000 | Wages: // -$6,000
+- Fell | Insurance: // -$3,000 | Unearned: // +$6,000
+small Then subtract $12,000 of depreciation, which the cash basis never records.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00808">
@@ -517,6 +592,20 @@ Accounts receivable rose by \$20,000 during Year 2. What amount should Bear repo
   > \$410,000, plus receivables of \$65,000 and prepaid rent of \$9,000, less accrued salaries of \$22,000 and customer deposits of \$15,000.
 
 Accrual equity is modified cash basis equity plus the assets that basis leaves out, less the liabilities it leaves out, all at their year-end balances: \$410,000 + \$65,000 + \$9,000 - \$22,000 - \$15,000 = \$447,000. The customer deposits are unearned revenue, a liability until Bear ships the orders. The \$20,000 change in receivables would help convert Year 2 income, not year-end equity.
+
+```drawing
+id: FIG-FAR-01622
+# Half of what the basis leaves out is equity
+text: Bars to compare. Assets left out: $74,000: $65,000 (receivables) and $9,000 (prepaid rent). Who has a claim on them: $22,000 (employees), $15,000 (customers) and $37,000 (the owners). Equity of $410,000 becomes $447,000.
+stack max=74000 Assets left out: $74,000
+- gray 65000 $65,000 ;; Receivables
+- gray 9000 $9,000 ;; Prepaid rent
+stack max=74000 Who has a claim on them
+- dark 22000 $22,000 ;; Employees
+- dark 15000 $15,000 ;; Customers
+- green 37000 $37,000 ;; The owners
+small Equity of $410,000 becomes $447,000.
+```
 
 </MultipleChoice>
 
@@ -572,6 +661,19 @@ What amount should Polar report as the excess of revenues over expenses before i
   > This reverses both adjustments. Tax depreciation is higher than GAAP depreciation, which lowers income, and the tax method deducts warranty costs only when paid, which raises it.
 
 Income tax basis statements use the methods of the tax return, so depreciation is \$75,000 instead of \$60,000, and warranty cost is the \$15,000 paid instead of the \$25,000 accrued: \$400,000 - \$15,000 + \$10,000 = \$395,000. Items that never appear on the return, such as tax-exempt interest and nondeductible fines, are still reported, often on separate lines or in the notes, so the statements show every transaction. There are no deferred taxes, because there are no book-tax differences to defer.
+
+```drawing
+id: FIG-FAR-01623
+# Only the items on the return change to its amounts
+text: On the return, in another amount: Depreciation: $15,000 more; Warranty cost: $10,000 less. Never on the return: Municipal interest: stays in; Fine: stays in.
+buckets
+- On the return, in another amount
+  - Depreciation: $15,000 more
+  - Warranty cost: $10,000 less
+- Never on the return
+  - Municipal interest: __stays in__
+  - Fine: __stays in__
+```
 
 </MultipleChoice>
 
@@ -634,6 +736,18 @@ Panda Industries, an accrual-method taxpayer, prepares its financial statements 
 
 Income tax basis statements use the methods of the tax return, and advance rent is taxable when received. GAAP income includes only the \$15,000 earned from October to December, so the adjustment is the \$45,000 that GAAP defers: \$300,000 + \$45,000 = \$345,000. The municipal bond interest stays in, because income tax basis statements report every transaction, including revenue that is never taxed.
 
+```drawing
+id: FIG-FAR-01624
+# The tax return counts the whole year's rent at once
+text: A timeline. October 1: $60,000 received: all taxed in Year 2. A period: $15,000. A period: GAAP: $45,000 in Year 3.
+timeline 0..24
+- year gray 0..12 Year 2
+- year gray 12..24 Year 3
+- 9 w=520 October 1 ;; $60,000 received: // __all taxed in Year 2__
+- span green 9..12 $15,000
+- span gray 12..21 GAAP: $45,000 in Year 3
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00812">
@@ -650,6 +764,18 @@ Grizzly Inc., an accrual-method taxpayer, prepares its financial statements on t
   > This accrues the estimated loss in Year 2, as GAAP does for a loss that is probable and can be reasonably estimated (GAAP would then adjust the accrual to the \$75,000 settlement, which came before the statements were issued). The income tax basis reports the loss only when it is paid.
 
 Income tax basis statements follow the tax return, and tax law deducts a lawsuit loss only when the liability is fixed and paid. Grizzly reports no loss in Year 2, when it had only an estimate, and reports the \$75,000 it paid in Year 3. Under GAAP, by contrast, it would accrue the probable loss in Year 2, at the \$75,000 settlement amount, because the settlement came before the Year 2 statements were issued.
+
+```drawing
+id: FIG-FAR-01625
+# One lawsuit, two different years
+text: A timeline. December: Probable: GAAP accrues the loss. March: Pays $75,000: the tax basis reports the loss. April 15: Year 2 statements issued.
+timeline 0..6 pad=120
+- year gray 0..2 Year 2
+- year gray 2..6 Year 3
+- 1 w=420 December ;; Probable: GAAP // accrues the loss
+- 4 w=420 March ;; Pays $75,000: __the tax // basis reports the loss__
+- 5.5 ^ w=420 April 15 ;; Year 2 statements issued
+```
 
 </MultipleChoice>
 
@@ -794,6 +920,17 @@ What amount should Bear report as total assets in its statement of assets, liabi
 
 A modified cash basis statement reports cash plus the accrual items the entity has chosen to record. Bear records inventory and equipment, net of depreciation, but not receivables or prepaids: \$85,000 + \$60,000 + (\$120,000 - \$45,000) = \$220,000. The loan and the payables affect liabilities, not total assets, and Bear's policy leaves the payables out.
 
+```drawing
+id: FIG-FAR-01626
+# What Bear's policies keep off the statement
+text: A bar. Total assets: $220,000: $85,000 (cash), $60,000 (inventory), $75,000 (equipment, net) and $46,000 (receivables and prepaids).
+stack max=266000 Total assets: $220,000
+- green 85000 $85,000 ;; Cash
+- green 60000 $60,000 ;; Inventory
+- green 75000 $75,000 ;; Equipment, net
+- (hatch) 46000 $46,000 ;; Receivables // and prepaids
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00815">
@@ -819,6 +956,26 @@ What amount should Grizzly report as gross profit for Year 2 on the accrual basi
 
 Sales are \$900,000 + \$95,000 - \$70,000 = \$925,000. Purchases are \$560,000 + \$75,000 - \$60,000 = \$575,000, and cost of goods sold is \$140,000 + \$575,000 - \$110,000 = \$605,000. Gross profit is \$925,000 - \$605,000 = \$320,000.
 
+```drawing
+id: FIG-FAR-01627
+# A shortcut: change the cash margin, one balance at a time
+text: A running total: Collected, less paid, $340,000; receivables rose, plus $25,000; inventory fell, minus $30,000; payables rose, minus $15,000; gross profit, $320,000.
+bridge h=360 min=250000 $
+- (start) Collected, // less paid | 340000
+- Receivables // rose | +25000
+- Inventory // fell | -30000
+- Payables // rose | -15000
+- (total) Gross // profit | 320000
+small The columns start at $250,000.
+[phone]
+table | Amount
+- Collected, less paid | $340,000
+- Receivables rose | 25,000
+- Inventory fell | (30,000)
+- Payables rose | (15,000)
+- (total) Gross profit | $320,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00816">
@@ -836,6 +993,17 @@ Panda Industries, an accrual-method taxpayer, prepares its financial statements 
 
 Income tax basis statements use the methods of the tax return. Tax law uses the specific charge-off method, so credit losses are deducted when specific accounts are written off: \$25,000 for Year 2. GAAP instead estimates expected credit losses through an allowance, giving \$25,000 + \$16,000 - \$10,000 = \$31,000.
 
+```drawing
+id: FIG-FAR-01628
+# GAAP also counts the growth of the allowance
+text: Bars to compare. Income tax basis: $25,000 (accounts written off). GAAP: $31,000: $25,000 (accounts written off) and $6,000 (the allowance rose).
+stack max=31000 Income tax basis
+- green 25000 $25,000 ;; Accounts written off
+stack max=31000 GAAP: $31,000
+- gray 25000 $25,000 ;; Accounts written off
+- dark 6000 $6,000 ;; The allowance rose
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00817">
@@ -852,5 +1020,16 @@ Kodiak Corp., a cash-method taxpayer, prepares its financial statements on the i
   > This reports revenue on the accrual basis, \$400,000 - \$30,000 + \$45,000 = \$415,000. Kodiak files on the cash method, so its income tax basis revenue is the cash it collected.
 
 Income tax basis statements follow the methods of the return. On the tax cash method, revenue is recognized when collected and expenses when paid, except that equipment is capitalized and recovered through tax depreciation: \$400,000 - \$250,000 - \$12,000 = \$138,000.
+
+```drawing
+id: FIG-FAR-01629
+# The year the cash comes in is what counts
+text: A bar. Year 2 revenue: $400,000: $370,000 (collected for Year 2 work) and $45,000 (not collected yet). The short piece is $30,000 for Year 1 work. After $262,000 of expenses, $138,000 is left.
+stack max=445000 Year 2 revenue: $400,000
+- green 370000 $370,000 ;; Collected for Year 2 work
+- green 30000
+- (hatch) 45000 $45,000 ;; Not collected yet
+small The short piece is $30,000 for Year 1 work. After $262,000 of expenses, $138,000 is left.
+```
 
 </MultipleChoice>

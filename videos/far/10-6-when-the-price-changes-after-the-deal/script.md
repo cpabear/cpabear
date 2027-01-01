@@ -334,4 +334,4 @@ Here's all of it on one screen. [r1] Share the change [r1b] with [s5] the same s
 
 ## Where to go next (outro)
 
-So when a price changes, ask two things. Was it part of the first deal, and how much of the work is done? [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll follow one long-term contract, year by year, in one schedule. [date] See you there.
+[links] So when a price changes, ask two things. Was it part of the first deal, and how much of the work is done? [next] In the next video, we'll follow one long-term contract, year by year, in one schedule. [date] Try the numbers yourself as we go.

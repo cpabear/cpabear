@@ -2,7 +2,7 @@
 
 Updated December 31, 2026. The notes behind this report, with all 246 proposed videos, are in [research_notes](../research_notes/CPA%20Bear%20video%20plan/).
 
-**Done so far:** all 246 of 246 expansion lessons are written: all 84 AUD lessons (first 20 on December 29 and remaining 64 on December 31, 2026), all 62 FAR lessons (first 22 on December 30 and remaining 40 on December 31, 2026), all 47 REG lessons (first 19 on December 30 and remaining 28 on December 31, 2026), and all 20 BAR, 13 ISC, and 20 TCP expansion lessons (December 31, 2026). The tables below count the series as it was before them.
+**Done so far:** all 246 of 246 expansion lessons are written: all 84 AUD lessons (first 20 on December 29 and remaining 64 on December 31, 2026), all 62 FAR lessons (first 22 on December 30 and remaining 40 on December 31, 2026), all 47 REG lessons (first 19 on December 30 and remaining 28 on December 31, 2026), and all 20 BAR, 13 ISC, and 20 TCP expansion lessons (December 31, 2026). The tables below count the series as it was before them. ISC 4.5, which teaches SQL from the beginning, is not one of the 246: the owner asked for it on January 1, 2027.
 
 ## Recommendation
 
@@ -87,7 +87,7 @@ Most of the new lessons are worked cases. The videos already explain nearly ever
 - **FAR:** goodwill and business combinations, which moved to BAR
 - **REG:** the alternative minimum tax, forming a corporation under Section 351, distributions, and the corporate penalty taxes. The REG blueprint does not name them.
 - **BAR:** more costing and variances. They have 31% of their area's time now and 11% of its tasks.
-- **ISC:** more SQL. Data management has 47% of its area's time now and 28% of its tasks.
+- **ISC:** more SQL. Data management has 47% of its area's time now and 28% of its tasks. One lesson is the exception, for candidates who have never seen a query (4.5).
 - **TCP:** more on C corporation losses and consolidated groups, which have 53% of their area's time and 35% of its tasks. One lesson on foreign subsidiaries is the exception.
 - **Padding.** If a topic does not fill 10 minutes with something new, it should go into another lesson, even if a section ends a little short of its target.
 

@@ -48,6 +48,23 @@ Kodiak Corp.'s auditor plans to rely on controls for the occurrence, accuracy, a
 
 When several controls address a risk, the auditor need not test them all. It tests the controls important to its conclusion, preferring ones that address the risk directly and precisely, that cover several assertions or locations at once, and that need less evidence to test. Kodiak's automated invoicing control acts on every invoice and addresses occurrence, accuracy, and cutoff together, and with effective general IT controls it may need only one test, so it is the efficient key control. The budget review is too imprecise, the unbilled-shipments review addresses completeness, and the reconciliation finds only differences between two records.
 
+```drawing
+id: FIG-AUD-01698
+# One control fills all three boxes
+text: A table. Automated billing of shipments, Occurrence: Yes; Accuracy: Yes; Cutoff: Yes. Review against budget, Occurrence: Too rough; Accuracy: Too rough; Cutoff: Too rough. Shipments with no invoice, Occurrence: No; Accuracy: No; Cutoff: No. Subledger to ledger, Occurrence: No; Accuracy: No; Cutoff: No.
+table Control | Occurrence | Accuracy | Cutoff
+- Automated billing of shipments | __Yes__ | __Yes__ | __Yes__
+- Review against budget | Too rough | Too rough | Too rough
+- Shipments with no invoice | No | No | No
+- Subledger to ledger | No | No | No
+[phone]
+table Control | Occurs | Price | Date
+- Automated billing | __Yes__ | __Yes__ | __Yes__
+- Budget review | Rough | Rough | Rough
+- Unbilled list | No | No | No
+- Subledger to ledger | No | No | No
+```
+
 </MultipleChoice>
 
 ## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
@@ -68,6 +85,17 @@ Panda Industries is a nonissuer. Its auditor has identified the controls below a
   > A walkthrough is how design and implementation are usually evaluated. Seeing a control in a walkthrough does not create a requirement to test its operation; reliance does.
 
 In every audit, the auditor evaluates the design and implementation of the controls it identifies: controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate. Testing operating effectiveness is a further step, required when the auditor plans to rely on a control, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. Panda is a nonissuer and substantive procedures are enough, so only the control the auditor plans to rely on must be tested, across the period of reliance.
+
+```drawing
+id: FIG-AUD-01699
+# Any one of three reasons calls for a test of operation
+text: Questions in order. Is it an integrated audit? If yes: Test the key controls. Do substantive tests fall short alone? If yes: Test. Will the auditor rely on it? If yes: Test this one. At the end: Design and implementation are enough.
+fork
+- Is it an integrated audit? | Yes > Test the key controls
+- Do substantive tests fall short alone? | Yes > Test
+- Will the auditor rely on it? | Yes > __Test this one__
+- (end) Design and implementation are enough
+```
 
 </MultipleChoice>
 
@@ -107,6 +135,18 @@ Each month, Cub Entertainment's sales director, who has no access to billing, ag
 
 Among the design questions, information asks whether the information a control uses is complete and accurate. Cub's review is precise, timely, and performed by someone independent, but it works from a hand-built list that no one agrees to the ERP. A credit memo left off the list, by error or on purpose, is never reviewed, so the review cannot be counted on to cover every credit. The design would be sound if the director worked from a system report whose logic is tested, or if someone agreed the spreadsheet's count and total to the ERP.
 
+```drawing
+id: FIG-AUD-01700
+# What the typed list leaves out, the director never sees
+text: A timeline. The ERP: Has every credit memo. The assistant's list: May leave one out. The director: Checks what is on the list. A period: Nobody checks this step. A period: A careful review.
+timeline 0..2 pad=200
+- 0 w=420 The ERP ;; Has every credit memo
+- 1 w=420 The assistant's list ;; May leave one out
+- 2 w=420 The director ;; Checks what is on the list
+- span gray 0..1 __=yellow Nobody checks this step__
+- span green 1..2 A careful review
+```
+
 </MultipleChoice>
 
 ## Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
@@ -143,11 +183,11 @@ Kodiak Corp.'s ERP requires the controller to approve each manual journal entry 
 - Control risk for the occurrence of revenue can now be assessed below the maximum
   > Design and implementation support the risk assessment, not reliance. Control risk stays at the maximum until operating effectiveness is tested.
 - No further work on the approval is needed, because the ERP requires it
-  > The ERP routes each entry to the controller, but the review itself is manual. Whether she examined each entry with care throughout the year is a question of operation.
+  > The ERP routes each entry to the controller, but the review itself is manual. Whether the controller examined each entry with care throughout the year is a question of operation.
 - [o] Reliance would require testing a sample of entries across the year
   > The approval is manual, so evidence that it operated throughout the period takes a sample of entries from across the period of reliance. Until then, control risk stays at the maximum.
 
-AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and a good conclusion also says what the result means for the audit plan. For an automated control with effective general IT controls, the walkthrough can also support operating effectiveness for the year. A manual control is different: the controller must review every entry, every month, and October's three entries show only that she did so then. So the conclusion records that reliance would require a sample of entries across the period, and that until then control risk stays at the maximum. Approval of manual entries is also one of the journal entry controls AU-C 315 requires the auditor to identify in every audit.
+GAAS requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and a good conclusion also says what the result means for the audit plan. For an automated control with effective general IT controls, the walkthrough can also support operating effectiveness for the year. A manual control is different: the controller must review every entry, every month, and October's three entries show only that this happened then. So the conclusion records that reliance would require a sample of entries across the period, and that until then control risk stays at the maximum. Approval of manual entries is also one of the journal entry controls GAAS requires the auditor to identify in every audit.
 
 </MultipleChoice>
 
@@ -169,6 +209,16 @@ Polar Inc. lets the buyers who issue purchase orders also record the receipt of 
   > Significant deficiencies, not only material weaknesses, are communicated in writing to those charged with governance. The auditor first evaluates severity, alone and in combination with other deficiencies.
 
 When a control is not effectively designed, the auditor does not rely on it or test it, and control risk for the affected assertions is at the maximum. The auditor then looks for other controls that address the same risk and evaluates their design and implementation. It changes the nature, timing, and extent of substantive procedures: more persuasive procedures, at or near year-end, over larger samples or whole populations. It considers fraud, since a buyer who can record receipts has the opportunity to have a vendor paid for goods never delivered. And it evaluates severity, communicating significant deficiencies and material weaknesses in writing to those charged with governance.
+
+```drawing
+id: FIG-AUD-01701
+# Two of the three papers come from the same hands
+text: A table. Purchase order: The buyer. Receiving report: The buyer. Invoice: The vendor.
+table Paper in the match | Who makes it
+- Purchase order | __=yellow The buyer__
+- Receiving report | __=yellow The buyer__
+- Invoice | The vendor
+```
 
 </MultipleChoice>
 
@@ -212,6 +262,19 @@ Grizzly Inc.'s ERP is set to hold any order that takes a customer over its credi
 
 A credit check compares the customer's exposure after the order, its open balance plus the new order, with its credit limit at the moment the order is entered. The order is 90 × \$210 = \$18,900 for the tents plus 50 × \$95 = \$4,750 for the stoves, or \$23,650. The exposure is \$61,500 + \$23,650 = \$85,150, which is \$5,150 over the \$80,000 limit, so a check working as designed should have held the order. If it was not held, the auditor asks why, for example whether the check is switched off for some customers. The backorder does not change the computation, and the past-due amount is already in the open balance, though it is worth noting for the valuation of receivables.
 
+```drawing
+id: FIG-AUD-01702
+# The balance and the order together pass the limit
+text: Bars to compare. After the order: $85,150: $61,500 (open balance), $18,900 (tents) and $4,750 (stoves). Credit limit: $80,000 and $5,150 (over).
+stack max=85150 After the order: $85,150
+- gray 61500 $61,500 ;; Open balance
+- green 18900 $18,900 ;; Tents
+- green 4750 $4,750 ;; Stoves
+stack max=85150 Credit limit
+- dark 80000 $80,000
+- (hatch) 5150 __$5,150__ ;; Over
+```
+
 </MultipleChoice>
 
 ## Risk and Control Matrix {/* #risk-and-control-matrix */}
@@ -253,5 +316,17 @@ At Sloth Security, an independent AP supervisor reviewed a complete, accurate da
   > A detective control can address completeness when it starts from the population that should be recorded. This report starts from goods received, which is exactly that population.
 
 A control is effectively designed if, operated as prescribed, it could prevent or detect a material misstatement, and it is placed in operation if it exists and the entity is using it. Sloth's review starts from goods received, the population that should be recorded, uses a complete and accurate report, and is assigned to someone independent, so its design is sound. But no one has performed it since June, so it has not been in operation since then: a deficiency in operation affecting the completeness of payables and the related costs. Control risk for completeness is at the maximum, the auditor evaluates the deficiency's severity, and it expands its search for unrecorded liabilities at year-end. A review that resumes later in the year cannot be relied on for the months it was missed.
+
+```drawing
+id: FIG-AUD-01703
+# A good design all year, and nobody using it since June
+text: A timeline of the year. The review is well designed from January to December. It is in use only until June, when the supervisor leaves, and then the report goes to a mailbox that no one reads.
+timeline 0..12 pad=40
+- 0 w=300 January
+- 5.5 w=420 June ;; The supervisor leaves
+- 12 w=300 December
+- span green 0..12 Well designed
+- span gray row=2 0..5.5 In use
+```
 
 </MultipleChoice>

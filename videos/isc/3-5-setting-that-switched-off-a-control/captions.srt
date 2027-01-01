@@ -589,43 +589,34 @@ you're only making sure that
 the wrong settings stay wrong.
 
 135
-00:06:01,377 --> 00:06:04,053
+00:06:01,375 --> 00:06:04,051
 So when somebody tells you
 that a control is automatic,
 
 136
-00:06:04,053 --> 00:06:05,497
+00:06:04,051 --> 00:06:05,540
 ask what it's set to.
 
 137
-00:06:05,497 --> 00:06:07,821
-The full chapter is free on cpabear.com,
-
-138
-00:06:07,821 --> 00:06:11,737
-along with practice questions
-and a simulation on all of this.
-
-139
-00:06:11,877 --> 00:06:15,698
+00:06:05,540 --> 00:06:09,361
 In the next video, somebody at the
 head office asks one big question,
 
-140
-00:06:15,698 --> 00:06:18,937
+138
+00:06:09,361 --> 00:06:12,600
 and the cash registers in
 40 stores slow to a crawl.
 
-141
-00:06:18,937 --> 00:06:20,876
+139
+00:06:12,600 --> 00:06:14,539
 We'll see where a question
 like that belongs,
 
-142
-00:06:20,876 --> 00:06:23,257
+140
+00:06:14,539 --> 00:06:16,920
 and why the data there
 is laid out like a star.
 
-143
-00:06:23,457 --> 00:06:24,317
+141
+00:06:17,120 --> 00:06:17,980
 See you there.

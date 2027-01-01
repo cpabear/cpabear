@@ -330,4 +330,4 @@ Here's the whole thing. [r1] Record the losses you expect [r1b] from the first d
 
 ## Where to go next (outro)
 
-So the next time you read that a company's credit losses jumped, ask what it lost, and what it only expects to lose. [links] The full chapter is free on cpabear.com, along with practice questions and simulations on this topic. [next] In the next video, a customer signs a note, and the company takes it to a bank before it's due. [date] See you there.
+[links] So the next time you read that a company's credit losses jumped, ask what it lost, and what it only expects to lose. [next] In the next video, a customer signs a note, and the company takes it to a bank before it's due.

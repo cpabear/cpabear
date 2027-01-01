@@ -220,4 +220,4 @@ answers
 
 ## Where to go next (outro)
 
-So if you ever test an alarm, don't only ask whether it rings. Ask who's supposed to come. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation on these stages. [next] In the next video, we'll draw a map of one company, and every way into it. Then we'll put a different kind of attacker at each door. [date] See you there.
+[links] So if you ever test an alarm, don't only ask whether it rings. Ask who's supposed to come. [next] In the next video, we'll draw a map of one company, and every way into it. Then we'll put a different kind of attacker at each door.

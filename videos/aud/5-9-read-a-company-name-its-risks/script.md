@@ -327,4 +327,4 @@ So here's how you read a company and name its risks. [r1] Filter business risks 
 
 ## Where to go next (outro)
 
-Naming the exact level, account, and assertion turns a thick stack of client memos into a sharp audit plan. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we zoom in on the risks at the very top of the scale, what a significant risk forces you to do, and the stand-back check on every material item you left off the list. [date] See you there.
+[links] Naming the exact level, account, and assertion turns a thick stack of client memos into a sharp audit plan. [next] In the next video, we zoom in on the risks at the very top of the scale, what a significant risk forces you to do, and the stand-back check on every material item you left off the list.

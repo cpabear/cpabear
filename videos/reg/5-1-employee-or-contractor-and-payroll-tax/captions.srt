@@ -882,25 +882,15 @@ ask who controls how that work gets done.
 Then you'll know who pays the tax.
 
 198
-00:10:20,940 --> 00:10:24,769
-The full chapter is free on cpabear.com,
-along with practice questions,
-
-199
-00:10:24,769 --> 00:10:28,200
-and a simulation where you
-sort out the workers yourself.
-
-200
-00:10:28,380 --> 00:10:31,463
+00:10:21,000 --> 00:10:24,083
 In the next video, we'll count
 employees, part-timers and all,
 
-201
-00:10:31,463 --> 00:10:34,220
+199
+00:10:24,083 --> 00:10:26,840
 to see if a company has
 to offer health coverage.
 
-202
-00:10:34,220 --> 00:10:35,120
+200
+00:10:26,840 --> 00:10:27,740
 See you there.

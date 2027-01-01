@@ -27,6 +27,16 @@ A vendor bills Polar Inc. for 400 cases at \$26.00 each. The purchase order call
 
 The three-way match compares the vendor's invoice (what the vendor bills) with the purchase order (what Polar ordered, and at what price) and with the receiving record (what actually arrived), so that Polar pays only for goods it ordered and received, at the agreed price. Here the quantities agree across all three documents at 400 cases, so the quantity comparisons pass. The price does not: the invoice bills \$26.00 a case against the purchase order's \$25.00, or \$10,400 against \$10,000, an overbilling of \$400. The invoice fails the match and goes to the buyer as an exception to resolve before payment.
 
+```drawing
+id: FIG-ISC-00405
+# The quantities agree, and the price does not
+text: A table. Purchase order, Cases: 400; Price a case: $25.00. Receiving record, Cases: 400; Price a case: Not shown. Vendor's invoice, Cases: 400; Price a case: $26.00.
+table Document | Cases | Price a case
+- Purchase order | 400 | $25.00
+- Receiving record | 400 | Not shown
+- Vendor's invoice | 400 | __$26.00__
+```
+
 </MultipleChoice>
 
 ## Flowcharts {/* #flowcharts */}
@@ -68,6 +78,41 @@ In Kodiak Corp.'s level 0 data flow diagram, drawn in the Yourdon and DeMarco st
   > A small circle with a letter is a flowchart's on-page connector. A DFD has only four elements, and a numbered circle named for work is a process.
 
 A DFD has only four elements: external entities, processes, data stores, and data flows. Drawing styles differ only in shapes: Gane and Sarson draw a process as a rounded rectangle, and Yourdon and DeMarco draw it as a circle. In either style, a process is numbered, named for the work it does, and transforms the data flowing into it into the data flowing out. Kodiak's "2 Prepare invoice" reads shipment data from data store D1 and sends an invoice to the customer, an external entity, so each of its flows starts or ends at a process, as every data flow must.
+
+```drawing
+id: FIG-ISC-00406
+# The work happens in the circle
+text: Part of a data flow diagram. Shipment data goes from the data store D1 Shipments into a circle, the process 2 Prepare invoice. The invoice goes from the circle to the customer, an external entity.
+svg h=246 w=1364
+<path d="M10 42H270M10 138H270" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="140" y="103" text-anchor="middle">D1 Shipments</text>
+<circle cx="700" cy="90" r="86" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="700" y="83" class="sm" text-anchor="middle"><tspan x="700">2 Prepare</tspan><tspan x="700" dy="40">invoice</tspan></text>
+<path d="M1120 42H1360V138H1120Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1240" y="103" text-anchor="middle">Customer</text>
+<path d="M284 90L600 90" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M587.6 81.5L600 90L587.6 98.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="442" y="68" class="ax" text-anchor="middle">Shipment data</text>
+<path d="M800 90L1106 90" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1093.6 81.5L1106 90L1093.6 98.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="952" y="68" class="ax" text-anchor="middle">Invoice</text>
+<text x="140" y="236" class="ax" text-anchor="middle">Data store</text>
+<text x="700" y="236" text-anchor="middle" font-weight="500">Process</text>
+<text x="1240" y="236" class="ax" text-anchor="middle">External entity</text>
+[phone]
+svg h=542 w=760
+<path d="M40 6H300M40 94H300" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="170" y="63" text-anchor="middle">D1 Shipments</text>
+<circle cx="170" cy="272" r="86" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="170" y="265" class="sm" text-anchor="middle"><tspan x="170">2 Prepare</tspan><tspan x="170" dy="40">invoice</tspan></text>
+<path d="M50 450H290V538H50Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="170" y="507" text-anchor="middle">Customer</text>
+<path d="M170 106L170 174" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M178.5 161.6L170 174L161.5 161.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="196" y="152" class="ax">Shipment data</text>
+<path d="M170 370L170 438" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M178.5 425.6L170 438L161.5 425.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="196" y="416" class="ax">Invoice</text>
+<text x="400" y="63" class="ax">Data store</text>
+<text x="400" y="285" font-weight="500">Process</text>
+<text x="400" y="507" class="ax">External entity</text>
+```
 
 </MultipleChoice>
 
@@ -111,6 +156,37 @@ In Bear Co.'s BPMN diagram, a dashed arrow from the customer's pool points to a 
 
 In BPMN, an event is something that happens, drawn as a circle: a thin border for a start event, a thick border for an end event, and a double thin border for an intermediate event on the flow between activities. Bear's process starts when the customer's order arrives by message flow, the dashed arrow from the customer's pool, which triggers the start event in the sales lane. Sequence flows then carry the work through the lanes to "Send invoice," and the end event with the thick border closes the process. The work itself is drawn as activities, rounded rectangles, and the points where the flow splits or merges as gateways, diamonds.
 
+```drawing
+id: FIG-ISC-00407
+# The thicker the border, the nearer the end
+text: Three circles joined by arrows. A thin border is a start event: the order arrives. A double thin border is an intermediate event, on the way. A thick border is an end event: the invoice is sent.
+svg h=216 w=1320
+<circle cx="180" cy="56" r="46" fill="var(--tint)" stroke="var(--text)" stroke-width="3" />
+<text x="180" y="160" text-anchor="middle" font-weight="500">Start event</text>
+<text x="180" y="206" class="ax" text-anchor="middle">The order arrives</text>
+<circle cx="660" cy="56" r="46" fill="none" stroke="var(--text)" stroke-width="3" />
+<circle cx="660" cy="56" r="36" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="660" y="160" text-anchor="middle">Intermediate event</text>
+<text x="660" y="206" class="ax" text-anchor="middle">On the way</text>
+<circle cx="1140" cy="56" r="46" fill="var(--tint)" stroke="var(--text)" stroke-width="13" />
+<text x="1140" y="160" text-anchor="middle" font-weight="500">End event</text>
+<text x="1140" y="206" class="ax" text-anchor="middle">The invoice is sent</text>
+<path d="M240 56L590 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M577.6 47.5L590 56L577.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M720 56L1066 56" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1053.6 47.5L1066 56L1053.6 64.5" fill="none" stroke="var(--text)" stroke-width="4" />
+[phone]
+svg h=400 w=760
+<circle cx="60" cy="56" r="46" fill="var(--tint)" stroke="var(--text)" stroke-width="3" />
+<text x="150" y="48" font-weight="500">Start event</text>
+<text x="150" y="92" class="ax">The order arrives</text>
+<circle cx="60" cy="198" r="46" fill="none" stroke="var(--text)" stroke-width="3" />
+<circle cx="60" cy="198" r="36" fill="none" stroke="var(--text)" stroke-width="3" />
+<text x="150" y="190">Intermediate event</text>
+<text x="150" y="234" class="ax">On the way</text>
+<circle cx="60" cy="340" r="46" fill="var(--tint)" stroke="var(--text)" stroke-width="13" />
+<text x="150" y="332" font-weight="500">End event</text>
+<text x="150" y="376" class="ax">The invoice is sent</text>
+```
+
 </MultipleChoice>
 
 ## Gateway Types {/* #gateway-types */}
@@ -131,6 +207,71 @@ Kodiak Corp. requires both the purchasing manager and the controller to approve 
   > Taking every path whose condition is true is what an inclusive gateway, marked O, does. An exclusive gateway takes exactly one path, chosen by its condition.
 
 The marker in a gateway's diamond says how the flow splits and merges. An exclusive gateway (X) takes exactly one path, chosen by its condition. A parallel gateway (+) takes every path, and its merge waits until all of them arrive. An inclusive gateway (O) takes every path whose condition is true. Kodiak's diagram, with an X before the two approvals, means each large order gets one approval or the other, so either the model is wrong or the process does not enforce the policy, and the reviewer should find out which. Drawn with parallel gateways, both approvals would run at the same time, and the merge would hold the order until both were done, which is what the policy requires.
+
+```drawing
+id: FIG-ISC-00408
+# An X gives one approval where the policy asks for two
+text: Two sketches. As drawn, with gateways marked X, the order goes to the purchasing manager or to the controller, one or the other. As required, with gateways marked with a plus sign, it goes to both, and the second gateway waits for both.
+svg h=372 w=1604
+<text x="0" y="36" font-weight="500">As drawn: one or the other</text>
+<text x="0" y="80" class="ax">An exclusive gateway takes one path</text>
+<path d="M4 238L50 192L96 238L50 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M37 223L63 253M63 223L37 253" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M624 238L670 192L716 238L670 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M657 223L683 253M683 223L657 253" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M50 188L50 152L150 152" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M137.6 143.5L150 152L137.6 160.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M560 152L670 152L670 184" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M678.5 171.6L670 184L661.5 171.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M179 109H531A16 16 0 0 1 547 125V179A16 16 0 0 1 531 195H179A16 16 0 0 1 163 179V125A16 16 0 0 1 179 109Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="355" y="165" text-anchor="middle">Purchasing manager</text>
+<path d="M50 288L50 324L150 324" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M137.6 315.5L150 324L137.6 332.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M560 324L670 324L670 292" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M661.5 304.4L670 292L678.5 304.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M179 281H531A16 16 0 0 1 547 297V351A16 16 0 0 1 531 367H179A16 16 0 0 1 163 351V297A16 16 0 0 1 179 281Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="355" y="337" class="ax" text-anchor="middle">Controller</text>
+<text x="880" y="36" font-weight="500">As required: both</text>
+<text x="880" y="80" class="ax">A parallel gateway waits for both</text>
+<path d="M884 238L930 192L976 238L930 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M930 218V258M910 238H950" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1504 238L1550 192L1596 238L1550 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1550 218V258M1530 238H1570" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M930 188L930 152L1030 152" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1017.6 143.5L1030 152L1017.6 160.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1440 152L1550 152L1550 184" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1558.5 171.6L1550 184L1541.5 171.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1059 109H1411A16 16 0 0 1 1427 125V179A16 16 0 0 1 1411 195H1059A16 16 0 0 1 1043 179V125A16 16 0 0 1 1059 109Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1235" y="165" text-anchor="middle">Purchasing manager</text>
+<path d="M930 288L930 324L1030 324" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1017.6 315.5L1030 324L1017.6 332.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1440 324L1550 324L1550 292" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1541.5 304.4L1550 292L1558.5 304.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M1059 281H1411A16 16 0 0 1 1427 297V351A16 16 0 0 1 1411 367H1059A16 16 0 0 1 1043 351V297A16 16 0 0 1 1059 281Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="1235" y="337" text-anchor="middle">Controller</text>
+[phone]
+svg h=800 w=760
+<text x="0" y="36" font-weight="500">As drawn: one or the other</text>
+<text x="0" y="80" class="ax">An exclusive gateway takes one path</text>
+<path d="M4 238L50 192L96 238L50 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M37 223L63 253M63 223L37 253" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M624 238L670 192L716 238L670 284Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M657 223L683 253M683 223L657 253" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M50 188L50 152L150 152" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M137.6 143.5L150 152L137.6 160.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M560 152L670 152L670 184" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M678.5 171.6L670 184L661.5 171.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M179 109H531A16 16 0 0 1 547 125V179A16 16 0 0 1 531 195H179A16 16 0 0 1 163 179V125A16 16 0 0 1 179 109Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="355" y="165" text-anchor="middle">Purchasing manager</text>
+<path d="M50 288L50 324L150 324" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M137.6 315.5L150 324L137.6 332.5" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M560 324L670 324L670 292" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" /><path d="M661.5 304.4L670 292L678.5 304.4" fill="none" stroke="var(--road)" stroke-width="4" />
+<path d="M179 281H531A16 16 0 0 1 547 297V351A16 16 0 0 1 531 367H179A16 16 0 0 1 163 351V297A16 16 0 0 1 179 281Z" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="10 10" />
+<text x="355" y="337" class="ax" text-anchor="middle">Controller</text>
+<text x="0" y="464" font-weight="500">As required: both</text>
+<text x="0" y="508" class="ax">A parallel gateway waits for both</text>
+<path d="M4 666L50 620L96 666L50 712Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M50 646V686M30 666H70" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M624 666L670 620L716 666L670 712Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M670 646V686M650 666H690" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M50 616L50 580L150 580" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M137.6 571.5L150 580L137.6 588.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M560 580L670 580L670 612" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M678.5 599.6L670 612L661.5 599.6" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M179 537H531A16 16 0 0 1 547 553V607A16 16 0 0 1 531 623H179A16 16 0 0 1 163 607V553A16 16 0 0 1 179 537Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="355" y="593" text-anchor="middle">Purchasing manager</text>
+<path d="M50 716L50 752L150 752" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M137.6 743.5L150 752L137.6 760.5" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M560 752L670 752L670 720" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M661.5 732.4L670 720L678.5 732.4" fill="none" stroke="var(--green)" stroke-width="5" />
+<path d="M179 709H531A16 16 0 0 1 547 725V779A16 16 0 0 1 531 795H179A16 16 0 0 1 163 779V725A16 16 0 0 1 179 709Z" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<text x="355" y="765" text-anchor="middle">Controller</text>
+```
 
 </MultipleChoice>
 
@@ -153,6 +294,47 @@ In Polar Inc.'s BPMN diagram, "Buyer selects winning bid" starts when bids are o
 
 An intermediate event sits on the sequence flow between two activities, and a timer there is a wait built into the process. A boundary event sits on the edge of an activity and fires if the activity is still under way when its time runs out, and the flow leaving it shows what happens then. A solid double border makes it interrupting: the activity stops and gives way to the new path. A dashed double border makes it non-interrupting: the activity carries on, and the new path runs alongside it. Polar's policy cancels the selection after 10 days and sends the request back, so it is an interrupting boundary timer on "Buyer selects winning bid."
 
+```drawing
+id: FIG-ISC-00409
+# The border says whether the work goes on
+text: Two activities, each with a timer on its edge. With a solid double border, the timer stops the work: the buyer's selection ends and the request is returned. With a dashed double border, the work goes on while something else happens as well.
+svg h=308 w=1660
+<text x="0" y="36" font-weight="500">Solid border: the work stops</text>
+<path d="M20 66H360A16 16 0 0 1 376 82V178A16 16 0 0 1 360 194H20A16 16 0 0 1 4 178V82A16 16 0 0 1 20 66Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="127" text-anchor="middle">Buyer selects bid</text>
+<circle cx="300" cy="194" r="34" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<circle cx="300" cy="194" r="26" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<path d="M300 179V194H311" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M300 234L300 286L388 286" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M375.6 277.5L388 286L375.6 294.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="404" y="299">Return the request</text>
+<text x="860" y="36" font-weight="500">Dashed border: the work goes on</text>
+<path d="M880 66H1220A16 16 0 0 1 1236 82V178A16 16 0 0 1 1220 194H880A16 16 0 0 1 864 178V82A16 16 0 0 1 880 66Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1050" y="127" text-anchor="middle">Buyer selects bid</text>
+<circle cx="1160" cy="194" r="34" fill="var(--tint)" stroke="var(--text)" stroke-width="4" stroke-dasharray="11 8" />
+<circle cx="1160" cy="194" r="26" fill="var(--page)" stroke="var(--text)" stroke-width="4" stroke-dasharray="11 8" />
+<path d="M1160 179V194H1171" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1160 234L1160 286L1248 286" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1235.6 277.5L1248 286L1235.6 294.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1264" y="299">Something else as well</text>
+[phone]
+svg h=650 w=760
+<text x="0" y="36" font-weight="500">Solid border: the work stops</text>
+<path d="M20 66H360A16 16 0 0 1 376 82V178A16 16 0 0 1 360 194H20A16 16 0 0 1 4 178V82A16 16 0 0 1 20 66Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="127" text-anchor="middle">Buyer selects bid</text>
+<circle cx="300" cy="194" r="34" fill="var(--tint)" stroke="var(--text)" stroke-width="4" />
+<circle cx="300" cy="194" r="26" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<path d="M300 179V194H311" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M300 234L300 286L388 286" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M375.6 277.5L388 286L375.6 294.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="404" y="299">Return the request</text>
+<text x="0" y="378" font-weight="500">Dashed border: the work goes on</text>
+<path d="M20 408H360A16 16 0 0 1 376 424V520A16 16 0 0 1 360 536H20A16 16 0 0 1 4 520V424A16 16 0 0 1 20 408Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="190" y="469" text-anchor="middle">Buyer selects bid</text>
+<circle cx="300" cy="536" r="34" fill="var(--tint)" stroke="var(--text)" stroke-width="4" stroke-dasharray="11 8" />
+<circle cx="300" cy="536" r="26" fill="var(--page)" stroke="var(--text)" stroke-width="4" stroke-dasharray="11 8" />
+<path d="M300 521V536H311" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M300 576L300 628L388 628" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M375.6 619.5L388 628L375.6 636.5" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="404" y="641">Something else, too</text>
+```
+
 </MultipleChoice>
 
 ## Which Notation Answers Which Question {/* #which-notation-answers-which-question */}
@@ -173,6 +355,45 @@ An auditor wants one model of Grizzly Inc.'s vendor payment process that shows t
   > Sequence flows show the order of the activities, including the approval, and lanes put each activity in the role that performs it, so a conflict of duties shows at a glance.
 
 Each notation answers its own question. The order of the steps and the decisions are shown by a flowchart or a BPMN diagram, and who performs each step, and whether incompatible duties are separated, by BPMN lanes or a flowchart drawn in department columns. Grizzly's auditor needs both in one model, and a BPMN diagram with a lane for each role gives both: the approval activity sits in the approver's lane at its place in the sequence, and if the release of payments sits in the same lane, the conflict shows at once. A DFD shows data, not sequence, its context diagram shows only the boundary, and a system flowchart follows the computer's processing rather than the people.
+
+```drawing
+id: FIG-ISC-00410
+# Two duties in one lane show at a glance
+text: A sketch of a BPMN diagram with three lanes. The clerk prepares a payment. Both the approval and the release of the payment sit in the approver's lane, which is the conflict. The treasurer's lane is empty.
+svg h=318 w=1306
+<path d="M2 106H1302V210H2Z" fill="var(--tint)" />
+<path d="M2 2H1302V314H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="67">Clerk</text>
+<path d="M2 106H1302" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="171">Approver</text>
+<path d="M2 210H1302" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="275">Treasurer</text>
+<path d="M336 20H504A16 16 0 0 1 520 36V72A16 16 0 0 1 504 88H336A16 16 0 0 1 320 72V36A16 16 0 0 1 336 20Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="420" y="67" text-anchor="middle">Prepare</text>
+<path d="M676 124H844A16 16 0 0 1 860 140V176A16 16 0 0 1 844 192H676A16 16 0 0 1 660 176V140A16 16 0 0 1 676 124Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="760" y="171" text-anchor="middle">Approve</text>
+<path d="M1036 124H1204A16 16 0 0 1 1220 140V176A16 16 0 0 1 1204 192H1036A16 16 0 0 1 1020 176V140A16 16 0 0 1 1036 124Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="1120" y="171" text-anchor="middle">Release</text>
+<path d="M526 54L760 54L760 120" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M768.5 107.6L760 120L751.5 107.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M868 158L1010 158" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M997.6 149.5L1010 158L997.6 166.5" fill="none" stroke="var(--text)" stroke-width="4" />
+[phone]
+svg h=318 w=760
+<path d="M2 106H754V210H2Z" fill="var(--tint)" />
+<path d="M2 2H754V314H2Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="67">Clerk</text>
+<path d="M2 106H754" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="171">Approver</text>
+<path d="M2 210H754" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="20" y="275">Treasurer</text>
+<path d="M232 20H352A16 16 0 0 1 368 36V72A16 16 0 0 1 352 88H232A16 16 0 0 1 216 72V36A16 16 0 0 1 232 20Z" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="292" y="67" text-anchor="middle">Prepare</text>
+<path d="M392 124H512A16 16 0 0 1 528 140V176A16 16 0 0 1 512 192H392A16 16 0 0 1 376 176V140A16 16 0 0 1 392 124Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="452" y="171" text-anchor="middle">Approve</text>
+<path d="M590 124H710A16 16 0 0 1 726 140V176A16 16 0 0 1 710 192H590A16 16 0 0 1 574 176V140A16 16 0 0 1 590 124Z" fill="var(--page)" stroke="var(--text)" stroke-width="4" />
+<text x="650" y="171" text-anchor="middle">Release</text>
+<path d="M374 54L452 54L452 120" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M460.5 107.6L452 120L443.5 107.6" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M536 158L564 158" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M551.6 149.5L564 158L551.6 166.5" fill="none" stroke="var(--text)" stroke-width="4" />
+```
 
 </MultipleChoice>
 
@@ -241,6 +462,17 @@ Polar processes 1,500 invoices a month, worth about \$7.8 million, and staff tim
 
 Value-added analysis sorts each step by whom it serves. Non-value-adding steps, such as keying data that already exists electronically, moving documents from desk to desk, waiting, and rework, serve no one and are the ones to eliminate. Business value-adding steps, such as an approval, are needed to control the business and stay. Polar's typing (4 minutes) and walking (2 minutes) are non-value-adding, 6 minutes an invoice, and the approval is business value-adding. Polar handles 1,500 × 12 = 18,000 invoices a year, so the non-value-adding time is 18,000 × 6 = 108,000 minutes, or 1,800 hours, which at \$40 an hour costs \$72,000 a year. The \$7.8 million of invoices does not enter the calculation.
 
+```drawing
+id: FIG-ISC-00411
+# Six of the nine minutes serve no one
+text: A bar. Staff time on each invoice: 4 minutes (typing), 2 minutes (walking) and 3 minutes (approval: it stays). 6 minutes on 18,000 invoices a year are 1,800 hours, at $40 an hour.
+stack max=9 Staff time on each invoice
+- green 4 4 minutes ;; Typing
+- green 2 2 minutes ;; Walking
+- gray 3 3 minutes ;; Approval: it stays
+small 6 minutes on 18,000 invoices a year are 1,800 hours, at $40 an hour.
+```
+
 </MultipleChoice>
 
 ## Cycle Time and Capacity {/* #cycle-time-and-capacity */}
@@ -262,6 +494,18 @@ Kodiak Corp. measured its invoice approval process. An invoice takes 5 working d
 
 Cycle time efficiency is touch time divided by cycle time. Before the change, the cycle is 5 × 8 = 40 hours, or 2,400 minutes, and the efficiency is 24 ÷ 2,400 = 1%. Removing 3 days of waiting leaves 2 working days: 2 × 8 = 16 hours, or 960 minutes. Touch time is unchanged at 24 minutes, so the efficiency is 24 ÷ 960 = 2.5%. Removing waits, not working faster, is what moves cycle time: halving the 24 minutes of work would have saved only 12 minutes of a 2,400-minute cycle. The monthly volume does not enter the calculation.
 
+```drawing
+id: FIG-ISC-00412
+# The work stays the same, and the waiting shrinks
+text: Bars to compare. Before: 2,400 minutes, of which 1.0% is work: 2,376 minutes (waiting) and 24 (work). After: 960 minutes, of which 2.5% is work: 936 minutes (waiting) and 24 (work).
+stack max=2440 Before: 2,400 minutes, of which 1.0% is work
+- gray 2376 2,376 minutes ;; Waiting
+- green 24 24 ;; Work
+stack max=2440 After: 960 minutes, of which __2.5%__ is work
+- gray 936 936 minutes ;; Waiting
+- green 24 24 ;; Work
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00969">
@@ -278,5 +522,23 @@ Bear Co.'s invoice process has three steps in sequence, each with its own team: 
   > Approval at 75 becomes the new bottleneck, so the process falls from 80 to 75 an hour. After any change, the slowest step sets the limit.
 
 Capacity is how many items a step can handle in a period. The step with the lowest capacity is the bottleneck, and the process as a whole can handle no more than its bottleneck. Bear's process handles 80 invoices an hour, set by matching, below the month-end arrivals of 95. Adding capacity anywhere else adds nothing to the output. Raising matching to 110 lifts the process to its next slowest step, approval at 100, enough for the 95 arriving. Shifting staff from approval to matching relieves matching but makes approval, at 75, the slowest step, so the process handles fewer invoices than before.
+
+```drawing
+id: FIG-ISC-00413
+# Only the slowest step is worth speeding up
+text: A table. Capture to 300, Capture: 300; Matching: 80; Approval: 100; Process: 80. Approval to 140, Capture: 150; Matching: 80; Approval: 140; Process: 80. Staff moved, Capture: 150; Matching: 105; Approval: 75; Process: 75. Matching to 110, Capture: 150; Matching: 110; Approval: 100; Process: 100.
+table Change | Capture | Matching | Approval | Process
+- Capture to 300 | 300 | 80 | 100 | 80
+- Approval to 140 | 150 | 80 | 140 | 80
+- Staff moved | 150 | 105 | 75 | 75
+- __Matching to 110__ | 150 | 110 | 100 | __100__
+[phone]
+table Change | Slowest step | An hour
+- None | Matching | 80
+- Capture to 300 | Matching | 80
+- Approval to 140 | Matching | 80
+- Staff moved | Approval | 75
+- __Matching to 110__ | Approval | __100__
+```
 
 </MultipleChoice>

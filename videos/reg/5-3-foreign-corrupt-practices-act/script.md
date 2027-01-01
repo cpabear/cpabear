@@ -370,4 +370,4 @@ Here's the whole thing. [r1] The bribery part covers every U.S. company, [r2] an
 
 ## Where to go next (outro)
 
-So when you see a payment in another country, ask what it was for, and then ask what the books say. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a list of payments to sort. [next] In the next video, we'll look at partners, and at how one of them can sign for all the others. [date] See you there.
+[links] So when you see a payment in another country, ask what it was for, and then ask what the books say. [next] In the next video, we'll look at partners, and at how one of them can sign for all the others.

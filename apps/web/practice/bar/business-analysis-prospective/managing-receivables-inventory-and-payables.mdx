@@ -154,6 +154,18 @@ The holding cost is 25% × \$40 = \$10 a unit, so EOQ = $\sqrt{2 \times 18{,}000
 
 At the economic order quantity, ordering cost equals holding cost, and their total is at its lowest. Ordering three times the EOQ costs Polar \$4,000 a year more than it needs to.
 
+```drawing
+id: FIG-BAR-00417
+# At the best order size, the two costs are equal
+text: Bars to compare. 1,800 at a time: $10,000: $9,000 (holding) and $1,000 (ordering). 600 at a time: $6,000: $3,000 (holding) and $3,000 (ordering).
+stack max=10000 1,800 at a time: $10,000
+- gray 9000 $9,000 ;; Holding
+- dark 1000 $1,000 ;; Ordering
+stack max=10000 600 at a time: $6,000
+- green 3000 $3,000 ;; Holding
+- dark 3000 $3,000 ;; Ordering
+```
+
 </MultipleChoice>
 
 ## How the EOQ Responds to Change {/* #how-the-eoq-responds-to-change */}
@@ -219,6 +231,19 @@ Sun Bear Sporting places 15 orders a year for a bicycle, each when its inventory
 
 With no safety stock, Sun Bear runs 50 short 20% of the time and 100 short 10% of the time, an expected 20 bicycles per order (0.2 × 50 + 0.1 × 100), or 300 a year over 15 orders, which cost \$9,000 at \$30 each. With 50 bicycles of safety stock, it runs 50 short 10% of the time, 5 per order and 75 a year, which cost \$2,250. Each block of safety stock pays while it saves more in stockouts than it costs to hold. Because a stockout here is a lost sale rather than a small rush charge, full protection pays.
 
+```drawing
+id: FIG-BAR-00420
+# Full protection costs the least here
+text: Bars to compare. No safety stock: $9,000: $9,000 (lost sales). 50 bicycles: $3,250: $2,250 (lost sales) and $1,000 (holding). 100 bicycles: $2,000: $2,000 (holding).
+stack max=9000 No safety stock: $9,000
+- gray 9000 $9,000 ;; Lost sales
+stack max=9000 50 bicycles: $3,250
+- gray 2250 $2,250 ;; Lost sales
+- dark 1000 $1,000 ;; Holding
+stack max=9000 100 bicycles: $2,000
+- green 2000 $2,000 ;; Holding
+```
+
 </MultipleChoice>
 
 ## Just-in-Time {/* #just-in-time */}
@@ -283,6 +308,16 @@ What percentage of the six products' total annual dollar usage do Sun Bear's A i
 
 ABC analysis ranks items by annual dollar usage, units used a year times unit cost: headlamps \$400,000, tents \$300,000, kayaks \$100,000, camp stoves \$90,000, water bottles \$60,000, and tent stakes \$50,000, a total of \$1,000,000. The two A items, headlamps and tents, are a third of the products but 70% of the dollar usage, the typical pattern. They get the tightest control, and the others simpler control.
 
+```drawing
+id: FIG-BAR-00422
+# Two of the six products make up 70% of the dollars
+text: A bar. Annual dollar usage: $1,000,000: $400,000 (headlamps), $300,000 (tents) and $300,000 (the other four).
+stack max=1000000 Annual dollar usage: $1,000,000
+- green 400000 $400,000 ;; Headlamps
+- green 300000 $300,000 ;; Tents
+- gray 300000 $300,000 ;; The other four
+```
+
 </MultipleChoice>
 
 ## Financing with Inventory {/* #financing-with-inventory */}
@@ -341,6 +376,17 @@ Panda Industries buys \$3,600,000 a year from a supplier whose terms are 1.5/10,
   > This uses a 365-day year. The question gives a 360-day year, which makes 12 periods of 30 days, not 12.17.
 
 Simple annual cost = $\frac{0.015}{0.985} \times \frac{360}{40 - 10} = 18.27\%$. Use whichever year the question gives. At 18.27%, skipping the discount costs far more than the 6.67% line, so Panda should borrow to pay on day 10. The discount is worth \$54,000 a year (1.5% × \$3,600,000).
+
+```drawing
+id: FIG-BAR-00425
+# Skipping the discount buys 30 days for $1.50
+text: A timeline. Invoice: $100. Day 10: Pay $98.50. Day 40: Pay $100. A period: 30 days for $1.50: 18.27% a year.
+timeline 0..40
+- 0 Invoice ;; $100
+- 10 w=340 Day 10 ;; Pay $98.50
+- 40 w=340 Day 40 ;; Pay $100
+- span green 10..40 30 days for $1.50: 18.27% a year
+```
 
 </MultipleChoice>
 
@@ -446,5 +492,26 @@ Grizzly Inc. has current assets of \$4,000,000 and current liabilities of \$2,00
   > This assumes that equal increases in current assets and current liabilities leave the ratio unchanged. That holds for working capital, but a current ratio above 1.0 falls when equal amounts are added to both.
 
 To have \$1,800,000 to use, Grizzly must borrow \$1,800,000 ÷ (1 - 0.10) = \$2,000,000 and leave \$200,000 on deposit. Current assets become \$4,000,000 + \$1,800,000 of receivables and inventory + \$200,000 of compensating balance = \$6,000,000, and current liabilities become \$2,000,000 + \$2,000,000 = \$4,000,000. The current ratio falls from 2.00 to 1.50. Funding a permanent need with the bank line also breaks the matching principle; a five-year term loan of \$1,800,000 would have raised the ratio to \$5,800,000 ÷ \$2,000,000 = 2.90.
+
+```drawing
+id: FIG-BAR-00430
+# Both sides grow by $2,000,000, so the ratio falls
+text: A table. Now, Current assets: $4,000,000; Current liabilities: $2,000,000. Receivables and inventory, Current assets: 1,800,000. Left at the bank, Current assets: 200,000. Bank line, Current liabilities: 2,000,000. After, Current assets: $6,000,000; Current liabilities: $4,000,000. The current ratio goes from 2.00 to 1.50.
+table | Current assets | Current liabilities
+- Now | $4,000,000 | $2,000,000
+- Receivables and inventory | 1,800,000 |
+- Left at the bank | 200,000 |
+- Bank line | | 2,000,000
+- (total) After | $6,000,000 | $4,000,000
+small The current ratio goes from 2.00 to 1.50.
+[phone]
+table | Assets | Liabilities
+- Now | $4,000,000 | $2,000,000
+- Put to use | 1,800,000 |
+- At the bank | 200,000 |
+- Bank line | | 2,000,000
+- (total) After | $6,000,000 | $4,000,000
+small The current ratio goes from 2.00 to 1.50.
+```
 
 </MultipleChoice>

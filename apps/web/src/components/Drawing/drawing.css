@@ -8,12 +8,13 @@
    layout for a phone, and what a chapter's own rules would change.
 
    A drawing is laid out in pixels of a slide, whose labels are 36 of them
-   tall. --u is how large such a pixel is here. A wide drawing fills the
-   column, which makes its labels about as large as the text beside them: 16px
-   in the 748px of a small laptop's column, and 19px at most beside text of
-   18px. In a narrower column, where a drawing has less around its words, they
-   are at most 16px (--largest): Inter's letters at that size are as tall as
-   the text's at 18px. All of it grows and shrinks with the reader's text
+   tall. --u is how large such a pixel is here: as large as the column allows,
+   up to where 36 of them are 16px (--largest) beside text of 18px. A wide
+   drawing gets there in a column of 747px, such as a small laptop's, and keeps
+   that width in a wider one. Its labels are 34 of them there (--label), which
+   comes to 15px: at 16px they stand out from the text, since there is so much
+   room around them. A phone's stay at 36, and so does a drawing that has to
+   shrink to its column. All of it grows and shrinks with the reader's text
    size. --u is made of rem and of the column's width, never em, so it is the
    same length in every part of a drawing. */
 
@@ -42,8 +43,9 @@
 }
 
 /* The colors that a drawing names in itself, each written there with its
-   value for a light page (see still.ts in packages/core/src/drawing) */
-[data-theme="dark"] .cpab-drawing {
+   value for a light page (see still.ts in packages/core/src/drawing). The exam
+   view stays light in dark mode. */
+[data-theme="dark"] .cpab-drawing:not(.exam-screen *) {
   --quiet: #a3a8af;
   --line: #3a3d41;
   --track: #2c2f33;
@@ -77,7 +79,7 @@
 
 .cpab-drawing :is(.drawn, figcaption) {
   --wide: 1680;
-  --largest: 0.0293; /* of the text beside it, for a pixel: labels of 19px */
+  --largest: 0.0247; /* of the text beside it, for a pixel: labels of 16px */
   --u: min(
     var(--cpab-text-base) * var(--cpab-text-scale) * var(--largest),
     100cqw / var(--wide)
@@ -85,18 +87,19 @@
 }
 
 .cpab-drawing .drawn {
+  --label: 36;
+  --label-size: calc(var(--label) * var(--u));
   display: flex;
   flex-wrap: wrap;
   gap: calc(72 * var(--u)) calc(120 * var(--u));
   width: calc(var(--wide) * var(--u)); /* it starts where the text does */
   color: var(--text);
-  font-size: calc(36 * var(--u));
+  font-size: var(--label-size);
   line-height: 1.35;
 }
 
 .cpab-drawing .drawn.phone {
   --wide: 760;
-  --largest: 0.0247; /* labels of 16px */
 }
 
 /* The phone's layout in a column between a phone's and a wide one, such as a
@@ -133,9 +136,43 @@
 
 .cpab-drawing figcaption {
   margin: 0 0 1.25em;
-  font-size: max(1em, 36 * var(--u)); /* no smaller than the labels under it */
+  font-size: 1em;
   font-weight: 600;
   line-height: 1.35;
+}
+
+/* The title and the labels of a drawing that has all the room it needs, or nearly */
+@container drawing (min-width: 28.5em) {
+  .cpab-drawing .drawn {
+    --label: 34;
+  }
+
+  .cpab-drawing figcaption {
+    font-size: 0.9444em; /* 17px beside text of 18px */
+  }
+}
+
+@container drawing (min-width: 38em) and (max-width: 40em) {
+  .cpab-drawing .drawn {
+    --label: 36;
+  }
+}
+
+/* In a question's explanation, whose text is a size smaller than a chapter's,
+   so is a drawing: labels of 13px beside text of 14.4px, and 14px on a phone.
+   Its own font size sets the widths where it changes its layout. */
+.cpab-drawing[data-size="question"] {
+  margin: 1.5em 0;
+  font-size: calc(var(--cpab-text-base) * var(--cpab-text-scale) * 0.875);
+}
+
+.cpab-drawing[data-size="question"] :is(.drawn, figcaption) {
+  --largest: 0.0213;
+}
+
+.cpab-drawing[data-size="question"] figcaption {
+  margin-bottom: 1em;
+  font-size: 0.9143em; /* 14.4px, as the explanation's text */
 }
 
 .cpab-drawing-text {
@@ -165,8 +202,24 @@
   font-size: 36px; /* in the svg's own units, which grow with it */
 }
 
+/* --in is for an svg drawn narrower than its room, which grows to it. */
 .cpab-drawing .drawn svg.line {
-  font-size: 36px;
+  font-size: calc(var(--label) * var(--in, 1) * 1px);
+}
+
+/* Words between backticks: code, such as an SQL keyword. They are as tall as
+   the words around them, and take their weight and color. */
+.cpab-drawing :is(code, .code) {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: inherit;
+  font-variant-ligatures: none;
+  letter-spacing: 0;
+  vertical-align: baseline;
 }
 
 /* A tree has more room in the book than on a slide, over and under the words
@@ -365,7 +418,7 @@
 }
 
 /* A paper's shadow does not show on a dark page, so it has an edge there. */
-[data-theme="dark"] .cpab-drawing .drawn .doc {
+[data-theme="dark"] .cpab-drawing:not(.exam-screen *) .drawn .doc {
   background: #242526;
   box-shadow: 0 0 0 1px var(--line);
 }

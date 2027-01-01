@@ -341,4 +341,4 @@ So here are [ti1] five checks for the losses on a draft. [r1] For a stock sale, 
 
 ## Where to go next (outro)
 
-This was our last video on individuals. [links] The full chapter is free on cpabear.com, with another draft that's full of losses, for you to correct on your own. [next] In the next video, we'll start on corporations, and see why their taxable income isn't the same as the income on their books. [date] See you there.
+[links] This was our last video on individuals. [next] In the next video, we'll start on corporations, and see why their taxable income isn't the same as the income on their books. [date] We'll meet you there.

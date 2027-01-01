@@ -19,7 +19,7 @@ The chapter starts with the functional currency, which decides whether a subsidi
 
 ## Functional Currency {/* #functional-currency */}
 
-<Picture name="register" />
+<Picture name="three-coin-purses" />
 
 Three currencies can be involved. The **local currency** is the one the subsidiary keeps its books in, usually the currency of the country where it operates. The **functional currency** is the currency of the primary economic environment in which the subsidiary operates: the currency in which it mainly generates and spends cash. The **reporting currency** is the one the consolidated statements are presented in, which for a U.S. parent is the U.S. dollar. The local and functional currencies are usually the same, but not always.
 
@@ -119,6 +119,18 @@ On January 1, Year 4, the functional currency of Polar Brasil Ltda., Bear Co.'s 
 
 When the functional currency changes from the reporting currency to a foreign currency, the change is reported prospectively. On the date of the change, nonmonetary assets, which remeasurement had carried at historical rates, are translated at the current rate, and the adjustment goes to OCI, where it starts the subsidiary's cumulative translation adjustment. The building was carried at BRL 2,000,000 × \$0.30 = \$600,000 and is now translated at \$0.20, or \$400,000: a \$200,000 loss in OCI. The December 31 rate of \$0.18 affects the building's year-end amount and the Year 4 translation adjustment, not the effect of the change itself.
 
+```drawing
+id: FIG-BAR-01375
+# The change lets the building's dollars start to move
+text: A timeline. A period: Remeasured: fixed at $600,000. A period: Translated: moves. Bought: $0.30 a real. January 1, Year 4: Falls to $400,000, at $0.20. December 31: $0.18.
+timeline 0..10
+- span gray 0..6 Remeasured: fixed at $600,000
+- span green 6..10 Translated: moves
+- 0 w=300 Bought ;; $0.30 a real
+- 6 w=440 January 1, Year 4 ;; Falls to __$400,000__, at $0.20
+- 10 w=340 December 31 ;; $0.18
+```
+
 </MultipleChoice>
 
 ---
@@ -176,6 +188,24 @@ What amount should appear as retained earnings in Polar's translated balance she
 
 Under the current rate method, retained earnings are not translated at any single rate. They roll forward in dollars from the prior year's translated balance: \$520,000 + \$195,000 - \$51,200 = \$663,800. Assets and liabilities are translated at the year-end rate of \$1.25, and the difference that results is the translation adjustment in OCI, not a change in retained earnings. The January 1 rate affects the year's translation adjustment but not retained earnings.
 
+```drawing
+id: FIG-BAR-01376
+# Each year's income joins at the rate of its own year
+text: A running total: Carried forward, $520,000; net income, at $1.30, plus $195,000; dividends, at $1.28, minus $51,200; retained earnings, $663,800.
+bridge h=360 min=400000 $
+- (start) Carried // forward | 520000
+- green Net income, // at $1.30 | +195000
+- Dividends, // at $1.28 | -51200
+- (total) Retained // earnings | 663800
+small The columns start at $400,000.
+[phone]
+table | Amount
+- Carried forward | $520,000
+- Net income, at $1.30 | 195,000
+- Dividends, at $1.28 | (51,200)
+- (total) Retained earnings | $663,800
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00659">
@@ -201,6 +231,21 @@ What amount should appear as net income in Sun Bear's Year 2 income statement tr
 
 Under the current rate method, revenues and expenses are translated at the rates when they were recognized, and a weighted-average rate stands in for those rates when they occur evenly. That includes cost of goods sold and depreciation: only remeasurement under the temporal method ties them to the historical rates of the related assets. Net income is €300,000 × \$1.15 = \$345,000. The equipment itself is translated at the \$1.20 year-end rate in the balance sheet, and its \$1.40 historical rate is not used.
 
+```drawing
+id: FIG-BAR-01377
+# Translation does not look back to old rates
+text: A table. Cost of goods sold, Translated: Average rate; If remeasured: When the goods were bought. Depreciation, Translated: Average: $1.15; If remeasured: When it was bought: $1.40. Equipment, Translated: Year-end: $1.20; If remeasured: When it was bought: $1.40.
+table | Translated | If remeasured
+- Cost of goods sold | __Average rate__ | When the goods were bought
+- Depreciation | __Average: $1.15__ | When it was bought: $1.40
+- Equipment | Year-end: $1.20 | When it was bought: $1.40
+[phone]
+table Rate for | Translated | Remeasured
+- Cost of sales | __Average__ | Goods' own
+- Depreciation | __$1.15__ | $1.40
+- Equipment | $1.20 | $1.40
+```
+
 </MultipleChoice>
 
 ### Example: Bear Co. Translates Grizzly Ltd. {/* #example-bear-co-translates-grizzly-ltd */}
@@ -215,7 +260,7 @@ Bear Co. owns 100% of Grizzly Ltd., a U.K. subsidiary whose functional currency 
 | When common stock was issued | \$1.50 |
 | When dividends were declared | \$1.23 |
 
-<Picture name="ledger" />
+<Picture name="pounds-to-dollars" />
 
 Grizzly's Year 2 figures in pounds: total assets £960,000, total liabilities £400,000, common stock £200,000, beginning retained earnings £300,000, revenues £500,000, expenses £420,000, and dividends declared £20,000. From last year's translation, beginning retained earnings were \$380,000 and beginning AOCI was a debit of \$55,000.
 
@@ -283,6 +328,23 @@ What amount should Bear Co. report as the foreign currency translation loss in o
 
 Under the current rate method, net assets are translated at the year-end rate, income at the average rate, and dividends at the declaration-date rate, and the translation adjustment is the balancing figure, reported in OCI. Ending net assets are €660,000 × \$1.10 = \$726,000, and opening net assets were €600,000 × \$1.20 = \$720,000. The \$6,000 increase equals net income of €90,000 × \$1.15 = \$103,500, less dividends of €30,000 × \$1.14 = \$34,200, plus the translation adjustment, so the adjustment is \$6,000 - \$103,500 + \$34,200 = a \$63,300 loss. The euro weakened during the year, so a loss is what you should expect. The \$1.30 historical rate for common stock does not change the year's adjustment.
 
+```drawing
+id: FIG-BAR-01378
+# What each group of euros lost by year-end, at $1.10
+text: A table. Opening net assets, Euros: €600,000; Came in at: $1.20; Lost: $60,000. Net income, Euros: 90,000; Came in at: 1.15; Lost: 4,500. Dividends, already out, Euros: (30,000); Came in at: 1.14; Lost: (1,200). Translation loss, Lost: $63,300.
+table | Euros | Came in at | Lost
+- Opening net assets | €600,000 | $1.20 | $60,000
+- Net income | 90,000 | 1.15 | 4,500
+- Dividends, already out | (30,000) | 1.14 | (1,200)
+- (total) Translation loss | | | $63,300
+[phone]
+table | Euros | Lost
+- Opening, at $1.20 | €600,000 | $60,000
+- Income, at $1.15 | 90,000 | 4,500
+- Dividends, at $1.14 | (30,000) | (1,200)
+- (total) Translation loss | | $63,300
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00661">
@@ -333,6 +395,21 @@ What effect does translating Polar Holdings' statements have on Bear's Year 2 ot
 
 With indirect quotes (pounds per dollar), divide the pound amounts by the rate to get dollars. Polar Holdings' net assets translate to £720,000 ÷ 0.72 = \$1,000,000 at January 1 and £720,000 ÷ 0.80 = \$900,000 at December 31. With no income, dividends, or stock issued, the whole \$100,000 decrease is the translation adjustment, a loss in OCI. The pound weakened, which is what a rising indirect quote means. The weighted-average rate is not needed, because there are no revenues or expenses to translate.
 
+```drawing
+id: FIG-BAR-01379
+# A rising quote in pounds means a falling pound
+text: A table. Pounds for one dollar, January 1: £0.72; December 31: £0.80. Dollars for one pound, January 1: $1.39; December 31: $1.25. £720,000 in dollars, January 1: $1,000,000; December 31: $900,000.
+table | January 1 | December 31
+- Pounds for one dollar | £0.72 | £0.80
+- Dollars for one pound | $1.39 | $1.25
+- (total) £720,000 in dollars | $1,000,000 | __$900,000__
+[phone]
+table | January 1 | December 31
+- Pounds for $1 | £0.72 | £0.80
+- Dollars for £1 | $1.39 | $1.25
+- (total) £720,000 | $1,000,000 | __$900,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00663">
@@ -358,6 +435,17 @@ What amount should appear as net income in Grizzly France's Year 2 income statem
   > This translates net income at the January 1 rate. Revenues, expenses, gains, and losses take the rates on the dates they are recognized, not the opening rate.
 
 Revenues, expenses, gains, and losses are translated at the rates on the dates they are recognized. A weighted-average rate is a practical substitute for items spread evenly over the year, so the revenues and expenses take the \$1.15 average: €300,000 × \$1.15 = \$345,000. The gain on the land sale was recognized on one date and takes that date's rate: €100,000 × \$1.08 = \$108,000. Translated net income is \$453,000.
+
+```drawing
+id: FIG-BAR-01380
+# The land was sold on one day, not all year
+text: A timeline. A period: €300,000, evenly over the year: average of $1.15. January 1. October 1: €100,000 gain, at $1.08. December 31.
+timeline 0..12
+- span gray 0..12 €300,000, evenly over the year: average of $1.15
+- 0 January 1
+- 9 w=420 __October 1__ ;; €100,000 gain, at $1.08
+- 12 December 31
+```
 
 </MultipleChoice>
 
@@ -497,6 +585,19 @@ Bear Co. owns 80% of Cub Outfitters Ltd., a U.K. subsidiary whose functional cur
 
 Consolidated statements combine 100% of the subsidiary, so consolidated net income is \$900,000 + \$250,000 = \$1,150,000, and consolidated OCI includes the whole \$40,000 translation gain, for comprehensive income of \$1,190,000. The attribution lines then split it: the NCI gets 20% × (\$250,000 + \$40,000) = \$58,000, and Bear Co. gets \$1,190,000 - \$58,000 = \$1,132,000.
 
+```drawing
+id: FIG-BAR-01381
+# Put in all of Cub first, and split the total last
+text: Bars to compare. Consolidated comprehensive income: $1,190,000: $900,000 (Bear's own), $250,000 (Cub's income) and $40,000 (gain). Who it belongs to: $1,132,000 (Bear) and $58,000 (the other 20%).
+stack max=1190000 Consolidated comprehensive income: $1,190,000
+- gray 900000 $900,000 ;; Bear's own
+- green 250000 $250,000 ;; Cub's income
+- green 40000 $40,000 ;; Gain
+stack max=1190000 Who it belongs to
+- gray 1132000 $1,132,000 ;; Bear
+- dark 58000 $58,000 ;; The other 20%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00667">
@@ -603,6 +704,27 @@ On January 1, Year 2, Polar Inc.'s 25% equity method investment in Bruin Canada 
 
 The equity method is applied to the investee's translated statements. Polar records 25% × \$120,000 = \$30,000 of equity in earnings and 25% × \$40,000 = \$10,000 of translation gain in its own OCI, both added to the investment. Its dividend of 25% × CAD 80,000 = CAD 20,000 was received at \$0.75, so it reduces the investment by \$15,000. The investment is \$400,000 + \$30,000 + \$10,000 - \$15,000 = \$425,000. The original cost and the year-end rate do not enter the calculation.
 
+```drawing
+id: FIG-BAR-01382
+# Polar's investment moves with its share of Bruin's year
+text: A running total: January 1, $400,000; income, plus $30,000; translation gain, plus $10,000; dividend, at $0.75, minus $15,000; December 31, $425,000. Polar's 25% share of each.
+bridge h=360 min=350000 $
+- (start) January 1 | 400000
+- gray Income | +30000
+- green Translation // gain | +10000
+- Dividend, // at $0.75 | -15000
+- (total) December 31 | 425000
+small Polar's 25% share of each. The columns start at $350,000.
+[phone]
+table | Amount
+- January 1 | $400,000
+- Income | 30,000
+- Translation gain | 10,000
+- Dividend, at $0.75 | (15,000)
+- (total) December 31 | $425,000
+small Polar's 25% share of each. 
+```
+
 </MultipleChoice>
 
 ### Translating the Statement of Cash Flows {/* #translating-the-statement-of-cash-flows */}
@@ -638,6 +760,26 @@ Bear Co.'s subsidiary Sun Bear GmbH, whose functional currency is the euro, had 
   > This applies the full year's rate change to the ending cash of €300,000. Only the opening cash was held for the whole year; the year's cash flows came and went at other rates.
 
 Each cash flow is translated at the rate when it occurred, and the effect of exchange rate changes on cash is the balancing line in the reconciliation of the change in cash. Translated cash rose from €200,000 × \$1.10 = \$220,000 to €300,000 × \$1.20 = \$360,000, or \$140,000. The translated cash flows are \$172,500 from operations less \$56,000 for equipment, or \$116,500, so the effect of exchange rate changes is \$140,000 - \$116,500 = \$23,500. As a check: €200,000 × \$0.10 + €150,000 × \$0.05 - €50,000 × \$0.08 = \$20,000 + \$7,500 - \$4,000 = \$23,500.
+
+```drawing
+id: FIG-BAR-01383
+# The exchange rates explain what the cash flows do not
+text: A running total: January 1, at $1.10, $220,000; operations, at $1.15, plus $172,500; equipment, at $1.12, minus $56,000; exchange rates, plus $23,500; December 31, at $1.20, $360,000.
+bridge h=360 min=150000 $
+- (start) January 1, // at $1.10 | 220000
+- gray Operations, // at $1.15 | +172500
+- Equipment, // at $1.12 | -56000
+- green Exchange // rates | +23500
+- (total) December 31, // at $1.20 | 360000
+small The columns start at $150,000.
+[phone]
+table | Amount
+- January 1, at $1.10 | $220,000
+- Operations, at $1.15 | 172,500
+- Equipment, at $1.12 | (56,000)
+- Exchange rates | 23,500
+- (total) December 31, at $1.20 | $360,000
+```
 
 </MultipleChoice>
 
@@ -755,6 +897,16 @@ Cr. Investment in Kodiak SA[a] 400,000
 Cr. Gain on Sale of Investment[g] 80,000
 ```
 
+```drawing
+id: FIG-BAR-01384
+# How much of the adjustment a partial sale releases
+text: A table. Half of an equity method stake: Half: $30,000. Part of a subsidiary, control kept: None. Part of a subsidiary, control lost: All.
+table What is sold | To net income
+- Half of an equity method stake | __Half: $30,000__
+- Part of a subsidiary, control kept | None
+- Part of a subsidiary, control lost | All
+```
+
 </MultipleChoice>
 
 ---
@@ -827,6 +979,21 @@ Grizzly Canada Ltd., a subsidiary of Bear Co., keeps its books in Canadian dolla
 
 The functional currency decides the method. Grizzly Canada's sales market, sales prices, costs, and financing are all local, so its functional currency is the Canadian dollar, and its statements are translated under the current rate method. Translation puts every asset and liability at the current rate, so the exposure is the net assets, not the net monetary position. With positive net assets and a weakening Canadian dollar, the translation adjustment is a loss, reported in OCI, and net income is not affected.
 
+```drawing
+id: FIG-BAR-01385
+# What the weaker Canadian dollar hits depends on the method
+text: A table. What is exposed, Translated: All the net assets; If remeasured: Money owed, net. The Canadian dollar falls, Translated: Loss; If remeasured: Gain. Reported in, Translated: OCI; If remeasured: Net income.
+table | Translated | If remeasured
+- What is exposed | All the net assets | Money owed, net
+- The Canadian dollar falls | __Loss__ | Gain
+- Reported in | __OCI__ | Net income
+[phone]
+table | Translated | Remeasured
+- Exposed | Net assets | Net debt
+- A falling rate | __Loss__ | Gain
+- Goes to | __OCI__ | Net income
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00675">
@@ -851,6 +1018,26 @@ What amount should Bear report as the Year 3 translation adjustment from Polar N
   > This applies the full year's rate change to ending net assets of €680,000. The income and the new stock came in during the year, at \$1.14 and \$1.12, so they were exposed only to the rise from those rates.
 
 Ending net assets are €680,000 × \$1.20 = \$816,000. Opening net assets were €500,000 × \$1.10 = \$550,000, net income adds €80,000 × \$1.14 = \$91,200, and the new stock, translated at the historical rate when it was issued, adds €100,000 × \$1.12 = \$112,000, for \$753,200. The translation adjustment is the \$62,800 difference, a gain because the euro strengthened. The \$1.30 rate for the original stock affects the balance sheet's equity accounts but not the year's adjustment.
+
+```drawing
+id: FIG-BAR-01386
+# New stock explains part of the growth, and the rate the rest
+text: A running total: January 1, at $1.10, $550,000; income, at $1.14, plus $91,200; new stock, at $1.12, plus $112,000; translation gain, plus $62,800; december 31, at $1.20, $816,000.
+bridge h=360 min=400000 $
+- (start) January 1, // at $1.10 | 550000
+- gray Income, // at $1.14 | +91200
+- gray New stock, // at $1.12 | +112000
+- green Translation // gain | +62800
+- (total) December 31, // at $1.20 | 816000
+small The columns start at $400,000.
+[phone]
+table | Amount
+- January 1, at $1.10 | $550,000
+- Income, at $1.14 | 91,200
+- New stock, at $1.12 | 112,000
+- Translation gain | 62,800
+- (total) December 31, at $1.20 | $816,000
+```
 
 </MultipleChoice>
 
@@ -902,6 +1089,18 @@ On December 31, Year 3, Bear Co. sells its wholly owned subsidiary Grizzly Deuts
   > This leaves out the reclassification adjustment. The \$60,000 CTA is released into net income as part of the gain on the sale, so OCI shows it as a reclassification, or the same gain would be counted twice in comprehensive income.
 
 On the sale of the entire investment, the whole CTA, \$50,000 + \$10,000 = \$60,000, is removed from AOCI and reported in net income as part of the gain on the sale: \$900,000 - \$870,000 + \$60,000 = \$90,000. Year 3 OCI shows the year's \$10,000 translation gain and a \$60,000 reclassification adjustment, a net \$50,000 decrease, so that the gain recognized in OCI in earlier years and in Year 3 is not counted again in comprehensive income when it moves into net income.
+
+```drawing
+id: FIG-BAR-01387
+# The sale empties AOCI, this year's gain included
+text: A T account of AOCI: translation adjustment: credit side, January 1, $50,000; credit side, Gain in Year 3, $10,000; debit side, To net income on the sale, $60,000; credit side, December 31, $0. Year 3 OCI: a $10,000 gain less $60,000 is a $50,000 decrease.
+tacct AOCI: translation adjustment
+- right January 1 | 50,000
+- right Gain in Year 3 | 10,000
+- left To net income on the sale | 60,000
+- right (total) December 31 | 0
+small Year 3 OCI: a $10,000 gain less $60,000 is a $50,000 decrease.
+```
 
 </MultipleChoice>
 

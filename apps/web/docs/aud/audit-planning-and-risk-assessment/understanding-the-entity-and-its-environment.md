@@ -170,6 +170,21 @@ Management's going concern forecast assumes that Bear Co. can raise its only pro
 
 Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it.
 
+```drawing
+id: FIG-AUD-01108
+# The higher price drives away more than it brings in
+text: Columns. This year 100,000 at $50: $5,000,000. The forecast 100,000 at $55: $5,500,000. The auditor 80,000 at $55: $4,400,000.
+columns h=340 $
+- gray This year // 100,000 at $50 | 5000000
+- gray The forecast // 100,000 at $55 | 5500000
+- green The auditor // 80,000 at $55 | 4400000
+[phone]
+table | Units | Price | Revenue
+- This year | 100,000 | $50 | $5,000,000
+- Forecast | 100,000 | $55 | 5,500,000
+- Auditor | 80,000 | $55 | __$4,400,000__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00200">
@@ -186,6 +201,16 @@ Polar Inc. sells lumber and other building products. Its going concern forecast 
   > The CPI measures prices paid by consumers and tends to lag the business cycle. It says little about whether construction demand is about to recover.
 
 Economic indicators are grouped by when they move relative to the economy. Leading indicators, such as building permits, new orders, stock prices, and the gap between long-term and short-term interest rates, change first. Coincident indicators, such as GDP, industrial production, and payroll employment, move with it. Lagging indicators, such as the unemployment rate and consumer price inflation, change afterward. An auditor testing a forecast of recovery looks to leading indicators, preferably ones tied to the entity's own market.
+
+```drawing
+id: FIG-AUD-01109
+# Permits move first, so they can hint at a recovery
+text: A timeline. Building permits: Leading: change first. The economy recovers: Coincident: output changes now. Unemployment rate: Lagging: changes afterward.
+timeline 0..10 pad=40
+- 0 w=420 __Building permits__ ;; Leading: change first
+- 5 w=420 The economy recovers ;; Coincident: output changes now
+- 10 w=420 Unemployment rate ;; Lagging: changes afterward
+```
 
 </MultipleChoice>
 
@@ -251,6 +276,19 @@ Grizzly Inc. sold 2,000,000 budget frozen meals this year, and management foreca
 
 Income elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in income. It is negative for inferior goods, which buyers replace with better products as their income rises. Here the quantity change is -0.5 × 6% = -3%, so expected sales are 2,000,000 × 0.97 = 1,940,000 units. The forecast's 6% growth is not plausible, and the auditor should challenge it.
 
+```drawing
+id: FIG-AUD-01110
+# As buyers earn more, they trade up from budget meals
+text: A chart of units sold. From 2,000,000 this year, management's forecast goes up 6% to 2,120,000. With an income elasticity of -0.5, the auditor expects a fall of 3% to 1,940,000.
+chart h=420 x=0..1 y=1900000..2150000:50000 xt="0 This year, 1 Next year"
+- line gray 0,2000000 1,2120000 ;; Forecast: 2,120,000
+- line green 0,2000000 1,1940000 ;; Expected: 1,940,000
+[phone]
+chart h=420 x=0..1 y=1900000..2150000:50000 xt="0 Now, 1 Next year"
+- line gray 0,2000000 1,2120000 ;; Forecast
+- line green 0,2000000 1,1940000 ;; Expected
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00202">
@@ -267,6 +305,19 @@ Polar Inc. makes ink cartridges for one printer brand, whose maker raises printe
   > This ignores the negative sign. A negative cross-price elasticity means that the products are complements, so a higher printer price reduces cartridge demand.
 
 Cross-price elasticity of demand equals the percentage change in the quantity demanded of one product divided by the percentage change in the price of another. It is negative for complements and positive for substitutes. Printers and their cartridges are used together, so the 10% increase in printer prices reduces cartridge demand by about 0.8 × 10% = 8%. The cartridges' own price elasticity measures the response to a change in Polar's price, which did not change.
+
+```drawing
+id: FIG-AUD-01111
+# What another product's price does to demand for yours
+text: A table. Used together: a printer, Its price rises: Your demand falls; Its price falls: Your demand rises. Used instead: a rival, Its price rises: Your demand rises; Its price falls: Your demand falls.
+table The other product | Its price rises | Its price falls
+- Used together: a printer | __Your demand falls__ | Your demand rises
+- Used instead: a rival | Your demand rises | Your demand falls
+[phone]
+table Other product | Price rises | Price falls
+- A printer: used together | __Demand falls__ | Demand rises
+- A rival: used instead | Demand rises | Demand falls
+```
 
 </MultipleChoice>
 
@@ -349,6 +400,17 @@ Grizzly Inc. is an issuer. Its auditor is gaining an understanding of how the co
 
 The Sarbanes-Oxley Act divides governance responsibilities among several parties. The audit committee, made up of independent directors, appoints, compensates, and oversees the external auditor and sets up procedures for complaints, including confidential reports from employees (Section 301). The CEO and CFO certify each annual and quarterly report (Section 302). Management reports on internal control over financial reporting (Section 404(a)), and for larger public companies the auditor attests to it (Section 404(b)).
 
+```drawing
+id: FIG-AUD-01112
+# Four parties, and each has its own duty under the Act
+text: Audit committee: Hires the auditor. CEO and CFO: Certify each report. Management: Reports on internal control. Auditor: Attests to it, at larger companies.
+cards h=210
+- ![board] Audit committee ;; __Hires the auditor__
+- ![signs-report] CEO and CFO ;; Certify each report
+- ![boss] Management ;; Reports on internal control
+- ![audit] Auditor ;; Attests to it, at larger companies
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00205">
@@ -426,6 +488,19 @@ In discussing business risks with Kodiak Corp.'s management, the auditor learns 
   > A gradual shift in tastes is a business risk for Kodiak's strategy, but it does not by itself point to a misstatement in this year's statements.
 
 Business risk is broader than the risk of material misstatement, and the auditor is not responsible for identifying or assessing every business risk. It concentrates on those that could lead to a material misstatement. Some, like a large customer's bankruptcy, affect the current statements immediately, here through the allowance for credit losses. Others, such as a possible competitor years from now, the retirement of a key person, or a slow change in tastes, matter to the business but create no risk of misstatement in the Year 2 statements.
+
+```drawing
+id: FIG-AUD-01113
+# Only the bankruptcy reaches the Year 2 statements
+text: A timeline. In Year 2, a customer with a large balance files for bankruptcy, which affects the allowance at December 31. After Year 2, a competitor may open, the founder may retire, and the brand may slowly fade.
+timeline 0..4 pad=0
+- year green 0..1 Year 2
+- year gray 1..4 Later years
+- 0.5 w=330 __Customer bankrupt__ ;; A higher allowance
+- 1.9 w=300 New competitor
+- 2.7 w=300 Founder retires
+- 3.5 w=300 Brand fades
+```
 
 </MultipleChoice>
 
@@ -539,6 +614,23 @@ The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and
 
 Under AICPA auditing standards, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
 
+```drawing
+id: FIG-AUD-01114
+# Two checks are always due, and one only for reliance
+text: A control that addresses an assertion-level risk: Always: Is it well designed? Is it in use?; Only if relied on, or if other tests fall short: Did it work all period?.
+tree
+- A control that addresses an assertion-level risk
+  - Always ;; __Is it well designed? Is it in use?__
+  - Only if relied on, or if other tests fall short ;; Did it work all period?
+[phone]
+buckets
+- Always
+  - __Is it well designed?__
+  - __Is it in use?__
+- Only if relied on, or if other tests fall short
+  - Did it work all period?
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00210">
@@ -555,6 +647,16 @@ In obtaining an understanding of Panda Industries' system of internal control, t
   > An automated edit in the sales application is a process-level control, even though its reliability depends on IT general controls.
 
 Entity-level controls operate across the whole organization: the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most work indirectly, by making process-level controls more reliable, so a weakness in them tends to affect many assertions at once. The three-way match, the credit check, and the credit limit edit each address transactions within a single process.
+
+```drawing
+id: FIG-AUD-01115
+# One control stands over every process
+text: Audit committee oversight: Sales: Credit check, credit limit edit; Purchasing: Three-way match.
+tree
+- __Audit committee oversight__
+  - Sales ;; Credit check, credit limit edit
+  - Purchasing ;; Three-way match
+```
 
 </MultipleChoice>
 
@@ -683,6 +785,23 @@ Bear's fixed costs are \$200,000 a year. Management has budgeted 14,000 units be
 
 A firm maximizes profit by producing up to the point where marginal revenue equals marginal cost. Below that point, each additional unit adds more revenue than cost; beyond it, each unit adds more cost than revenue. Marginal revenue and marginal cost are both \$28 at 12,000 units. Management's plan to maximize revenue would overproduce, and the auditor should question a forecast built on it. Fixed costs do not change with output, so they do not affect the profit-maximizing level.
 
+```drawing
+id: FIG-AUD-01116
+# Past 12,000 units, each unit costs more than it brings in
+text: Two lines against units produced. Marginal revenue falls from $40 at 8,000 units to $28 at 12,000 and $0 at 14,000. Marginal cost goes from $26 to $22, then up to $28 and $36. They cross at 12,000 units, where profit is highest.
+chart h=460 x=8..14 y=0..40:10 $ xt="8 8, 10 10, 12 12, 14 14"
+- line green 8,40 10,34 12,28 14,0 ;; Marginal revenue
+- line gray 8,26 10,22 12,28 14,36 ;; Marginal cost
+- dot dark 12,28 at=11.4,34 ;; Most profit
+small Units produced, in thousands.
+[phone]
+chart h=460 x=8..14 y=0..40:10 $ xt="8 8, 10 10, 12 12, 14 14"
+- line green 8,40 10,34 12,28 14,0 ;; Revenue
+- line gray 8,26 10,22 12,28 14,36 ;; Cost
+- dot dark 12,28
+small Of the last unit. Units produced, in thousands.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00215">
@@ -717,6 +836,16 @@ In testing goodwill for impairment, Grizzly Inc. discounted a reporting unit's c
 
 Two parts of the understanding combine here. Bond yields are an economic indicator, and rising yields raise the discount rates used in impairment tests and fair value models. Among accounting policies, the auditor considers whether significant estimates rest on supportable assumptions. Keeping last year's 8% rate after yields rose about 3 points overstates the present value of the reporting unit's cash flows, and so its fair value, which may understate or hide a goodwill impairment.
 
+```drawing
+id: FIG-AUD-01117
+# An old rate can hide an impairment
+text: A table. Discount rate, At last year's rate: 8%; At today's yields: About 11%. Value of the cash flows, At last year's rate: Too high; At today's yields: Lower. Impairment, At last year's rate: Hidden or too small; At today's yields: In full.
+table | At last year's rate | At today's yields
+- Discount rate | 8% | About 11%
+- Value of the cash flows | Too high | Lower
+- Impairment | __Hidden or too small__ | In full
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00217">
@@ -750,5 +879,17 @@ Polar Inc.'s board minutes show approval in December, Year 2, of a plan to close
   > Sales the plant made in Year 2 really occurred. Lower future sales are a business risk, not a misstatement of Year 2 revenue.
 
 Board minutes are the primary record of what the board approved, and they can reveal plans that management has not mentioned. An approved plan to close a plant and scrap its equipment is a strategic decision with an immediate effect on the statements: disposing of assets well before the end of their useful lives is an indicator that their carrying amount may not be recoverable, so the equipment must be tested for impairment at December 31, Year 2. The closing date in Year 3 does not defer the risk.
+
+```drawing
+id: FIG-AUD-01118
+# The plan existed at year-end, and so did the loss in value
+text: A timeline. December: Board approves the plan. December 31: Test for impairment. March: Plant closes.
+timeline 0..4 pad=0
+- year gray 0..1.5 Year 2
+- year gray 1.5..4 Year 3
+- 0.8 w=330 December ;; Board approves the plan
+- 1.45 ^ w=330 December 31 ;; __Test for impairment__
+- 3.2 w=330 March ;; Plant closes
+```
 
 </MultipleChoice>

@@ -90,6 +90,17 @@ Polar Inc.'s employee stock purchase plan is open only to officers. Officers buy
 
 An employee stock purchase plan is noncompensatory only if all three conditions are met: any discount is no more than 5% or is justified by avoided issuance costs, substantially all employees who meet limited employment qualifications may participate on an equitable basis, and the plan has no option features beyond those allowed. Polar's discount and features would pass, but a plan open only to officers fails the second condition, so the plan is compensatory. The discount on the shares bought is compensation cost: 5,000 × (\$60 × 4%) = \$12,000, recognized over the January 1 to June 30 offering period, all in Year 1.
 
+```drawing
+id: FIG-BAR-01354
+# One failed test out of three makes a plan compensatory
+text: Questions in order. Is the discount small enough? If no: Compensatory. May substantially all employees join? If no: Compensatory: officers only. Has it only the option features allowed? If no: Compensatory. At the end: Noncompensatory: no cost.
+fork
+- Is the discount small enough? | No > Compensatory
+- May substantially all employees join? | No > __Compensatory: officers only__
+- Has it only the option features allowed? | No > Compensatory
+- (end) Noncompensatory: no cost
+```
+
 </MultipleChoice>
 
 ## Example: Bear Co. Stock Options {/* #example-bear-co-stock-options */}
@@ -160,6 +171,17 @@ On January 1, Year 1, Bear Co. grants employees 5,000 nonqualified stock options
 
 Bear recognized total cost of 5,000 × \$12 = \$60,000 and a deferred tax asset of \$60,000 × 25% = \$15,000. On exercise, the deduction is the intrinsic value, (\$48 - \$40) × 5,000 = \$40,000, a tax benefit of \$10,000. The benefit is smaller than the deferred tax asset it replaces, so the \$5,000 shortfall is a tax deficiency, which increases income tax expense in Year 4. Nothing goes to additional paid-in capital.
 
+```drawing
+id: FIG-BAR-01355
+# The deduction falls short of what Bear counted on
+text: Bars to compare. Deferred tax asset: 25% of the $60,000 cost: $15,000. Tax benefit: 25% of the $40,000 deduction: $10,000 and $5,000 short (added to tax expense).
+stack max=15000 Deferred tax asset: 25% of the $60,000 cost
+- gray 15000 $15,000
+stack max=15000 Tax benefit: 25% of the $40,000 deduction
+- gray 10000 $10,000
+- green 5000 $5,000 short ;; Added to tax expense
+```
+
 </MultipleChoice>
 
 ## Liability-Classified Awards {/* #liability-classified-awards */}
@@ -208,6 +230,23 @@ Dr. SAR Liability[l] 5,000
 Cr. Compensation Expense[x] 5,000
 ```
 
+```drawing
+id: FIG-BAR-01356
+# The price fell faster than the service added up
+text: A running total: Liability, Year 1, $30,000; another year of service, at $5, plus $12,500; first year falls from $12 to $5, minus $17,500; liability, Year 2, $25,000.
+bridge h=360 $
+- (start) Liability, // Year 1 | 30000
+- Another year // of service, at $5 | +12500
+- First year falls // from $12 to $5 | -17500
+- (total) Liability, // Year 2 | 25000
+[phone]
+table | Amount
+- Liability, Year 1 | $30,000
+- Another year of service, at $5 | 12,500
+- First year falls from $12 to $5 | (17,500)
+- (total) Liability, Year 2 | $25,000
+```
+
 </MultipleChoice>
 
 ## Settlement Choices and Share Withholding {/* #settlement-choices-and-share-withholding */}
@@ -228,6 +267,20 @@ On January 1, Year 1, Panda Industries, a public company that pays no dividends,
   > This recognizes the full year-end value of the RSUs. Only one of the two years of service is complete, so only half of it has been recognized.
 
 Withholding shares to pay an employee's taxes leaves an award in equity only if the shares withheld are worth no more than the tax at the maximum statutory rate. Panda's plan allows more, so the entire award is a liability and is remeasured at each reporting date. With no dividends, an RSU's fair value is the share price, so at December 31, Year 1, the liability and the Year 1 cost are 10,000 × \$26 × 1/2 = \$130,000.
+
+```drawing
+id: FIG-BAR-01357
+# The withholding rule changes which share price counts
+text: A table. Share price used, As equity: $20, grant date; As a liability: $26, year-end. Year 1 cost, half the service, As equity: $100,000; As a liability: $130,000. After that, As equity: Never remeasured; As a liability: Remeasured until settled.
+table | As equity | As a liability
+- Share price used | $20, grant date | __$26, year-end__
+- Year 1 cost, half the service | $100,000 | __$130,000__
+- After that | Never remeasured | Remeasured until settled
+[phone]
+table | As equity | As a liability
+- Share price | $20, grant date | __$26, year-end__
+- Year 1 cost | $100,000 | __$130,000__
+```
 
 </MultipleChoice>
 
@@ -292,6 +345,15 @@ On January 1, Year 1, Grizzly Inc. grants employees 20,000 stock options with a 
 
 When an entity estimates forfeitures, cumulative cost always equals the current estimate of options that will vest times the portion of service completed, and at vesting the estimate becomes the actual count. Through Year 3, Grizzly expected 18,000 options (90% of 20,000) to vest and recognized 18,000 × \$5 × 3/4 = \$67,500. At vesting, 18,800 options vest, so total cost is 18,800 × \$5 = \$94,000, and Year 4 expense is \$94,000 - \$67,500 = \$26,500.
 
+```drawing
+id: FIG-BAR-01358
+# 800 more options vested than Grizzly expected
+text: A bar. Year 4 expense: $26,500: $22,500 (a fourth year for the 18,000 expected) and $4,000 (800 more, for all 4 years).
+stack max=26500 Year 4 expense: $26,500
+- gray 22500 $22,500 ;; A fourth year for the 18,000 expected
+- green 4000 $4,000 ;; 800 more, for all 4 years
+```
+
 </MultipleChoice>
 
 ## Modifications {/* #modifications */}
@@ -313,6 +375,19 @@ On January 1, Year 1, Panda Industries grants employees 12,000 stock options wit
 
 A modification is treated as an exchange of the original award for a new one. The incremental cost is the fair value of the modified options less the fair value of the original options immediately before the modification: (\$6 - \$2) × 12,000 = \$48,000. It does not matter that \$6 is below the \$10 grant-date fair value. Because the options were expected to vest, Panda still recognizes the full \$120,000 of original cost, so total cost is \$168,000: \$60,000 in Years 1 and 2, and \$108,000, or \$54,000 a year, in Years 3 and 4.
 
+```drawing
+id: FIG-BAR-01359
+# Compare $6 with $2, not with the old $10
+text: Bars to compare. On the grant date: $10. Just before the repricing: $2. Just after the repricing: $2 and $4 of new value (times 12,000 options is $48,000).
+stack max=10 On the grant date
+- gray 10 $10
+stack max=10 Just before the repricing
+- gray 2 $2
+stack max=10 Just after the repricing
+- gray 2 $2
+- green 4 $4 of new value ;; Times 12,000 options is $48,000
+```
+
 </MultipleChoice>
 
 ## Profits Interests {/* #profits-interests */}
@@ -333,5 +408,15 @@ On January 1, Year 1, Kodiak Partners LLC grants a manager Class C units, an equ
   > This remeasures the units at their year-end fair value. The units are equity-classified, measured once at the grant date, and no cost is recognized before a sale is probable.
 
 The Class C units give the manager an equity interest, so they are a share-based payment under Topic 718, and because Kodiak can never be required to pay cash, they are equity-classified and measured at the \$90,000 grant-date fair value. Being in scope does not decide when cost is recognized: the units vest only on a sale of the company, which is a performance condition. A sale, like an IPO, is generally not considered probable until it happens, so Kodiak recognizes no cost in Year 1, even though a sale is being negotiated. It will recognize the \$90,000 when the sale closes.
+
+```drawing
+id: FIG-BAR-01360
+# A sale counts when it closes, not while it is discussed
+text: A timeline. January 1, Year 1: Worth $90,000. December 31, Year 1: A sale is being negotiated: $0. The sale closes: $90,000 of cost.
+timeline 0..2
+- 0 w=340 January 1, Year 1 ;; Worth $90,000
+- 1 w=420 December 31, Year 1 ;; A sale is being negotiated: $0
+- 1.6 w=340 The sale closes ;; __$90,000 of cost__
+```
 
 </MultipleChoice>

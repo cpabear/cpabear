@@ -27,6 +27,23 @@ In 2026, Logan starts a furniture-making sole proprietorship, works in it full t
 
 The amount at risk is what Logan could actually lose: the cash put in, plus borrowed amounts for which Logan is personally liable or has pledged property not used in the activity. The stock-secured loan is nonrecourse, but Logan would lose the stock if the loan went unpaid, so it is at risk up to the stock's \$30,000 fair market value. The equipment loan is nonrecourse and secured only by property used in the business, so it is not at risk. Logan's amount at risk at year end is \$25,000 + \$30,000 = \$55,000, so \$55,000 of the loss clears §465 and \$35,000 is suspended until the amount at risk increases. Because Logan works full time in the business, the allowed part is not passive.
 
+```drawing
+id: FIG-TCP-00287
+# What Logan could really lose
+text: A table. Cash, Amount: $25,000; At risk: $25,000. Loan secured by Logan's own stock, Amount: 40,000; At risk: 30,000. Loan secured by the equipment, Amount: 50,000; At risk: 0. Total, At risk: $55,000.
+table Source | Amount | At risk
+- Cash | $25,000 | $25,000
+- Loan secured by Logan's own stock | 40,000 | 30,000
+- Loan secured by the equipment | 50,000 | 0
+- (total) Total | | $55,000
+[phone]
+table Source | Amount | At risk
+- Cash | $25,000 | $25,000
+- Loan on own stock | 40,000 | 30,000
+- Loan on equipment | 50,000 | 0
+- (total) Total | | $55,000
+```
+
 </MultipleChoice>
 
 ## When the Amount at Risk Falls Below Zero {/* #when-the-amount-at-risk-falls-below-zero */}
@@ -47,6 +64,15 @@ Devon, a limited partner, contributed \$20,000 of cash to Kodiak Partners in 202
   > This recaptures the whole negative amount at risk. The inclusion cannot exceed the losses allowed from the activity in earlier years, less amounts already recaptured, here \$14,000.
 
 Devon's amount at risk was \$20,000 - \$14,000 = \$6,000 at the end of 2025. The \$30,000 distribution leaves it at \$6,000 - \$30,000 = negative \$24,000 at the end of 2026. Recapture is the negative amount, but no more than the losses allowed in earlier years less amounts already recaptured: \$14,000 - \$0 = \$14,000. Devon includes \$14,000 in gross income for 2026, and the same \$14,000 is treated as a deduction from Kodiak for 2027, deductible as Devon's amount at risk rises. The distribution itself is tax-free under the basis rules, because Devon's basis of \$20,000 + \$50,000 - \$14,000 = \$56,000 exceeds it.
+
+```drawing
+id: FIG-TCP-00288
+# Recapture stops at the losses already deducted
+text: A bar. At risk at the end of 2026: $24,000 below zero: $14,000 (income: the losses deducted before) and $10,000 (no recapture).
+stack max=24000 At risk at the end of 2026: $24,000 below zero
+- green 14000 $14,000 ;; Income: the losses deducted before
+- (hatch) 10000 $10,000 ;; No recapture
+```
 
 </MultipleChoice>
 
@@ -89,6 +115,17 @@ Each of the following individuals owns an interest in a trade or business that i
   > Test 5 requires material participation in any 5 of the 10 preceding years, and 4 falls short. Fifty hours, with employees doing most of the work, meets no other test.
 
 A taxpayer materially participates by meeting any one of the seven tests. The owner who works alone meets test 2: participation that is substantially all of the participation by all individuals, employees included, is material however few the hours. The limited partner is held to tests 1, 5, and 6, and 400 hours in a first year meets none of them. The owner with 95 hours fails test 3, which requires more than 100 hours, and test 2, because the employees do most of the work. The owner with 4 prior years falls one year short of test 5, and 50 hours meets no test for the current year. For those three, income or loss from the business is passive.
+
+```drawing
+id: FIG-TCP-00290
+# Ninety hours are enough when they are all the hours
+text: A table. Works alone, Needs: Nearly all the work; Has: All of it. Limited partner, Needs: Over 500 hours; Has: 400. One of four people, Needs: Over 100 hours; Has: 95. Owner with past years, Needs: 5 of 10 years; Has: 4.
+table Who | Needs | Has
+- Works alone | Nearly all the work | __All of it__
+- Limited partner | Over 500 hours | 400
+- One of four people | Over 100 hours | 95
+- Owner with past years | 5 of 10 years | 4
+```
 
 </MultipleChoice>
 
@@ -216,6 +253,17 @@ Ainsley's MAGI for 2026 is \$110,000. Ainsley owns a rental house outright, acti
 
 The \$25,000 allowance is for losses from rental real estate in which the taxpayer actively participates. At \$110,000 of MAGI it is \$25,000 - 50% × (\$110,000 - \$100,000) = \$20,000. With no passive income to net against, the house's \$18,000 loss is within the allowance and offsets nonpassive income in full. Kodiak's \$9,000 loss comes from a manufacturing business, not a rental, so the allowance does not reach it, however much of the allowance is left. It is suspended and carried forward until Ainsley has passive income or disposes of the interest.
 
+```drawing
+id: FIG-TCP-00296
+# The unused allowance cannot reach Kodiak's loss
+text: Bars to compare. The allowance: $20,000: $18,000 (the house's loss) and $2,000 (unused). Kodiak's loss, which is not from a rental: $9,000 (suspended).
+stack max=20000 The allowance: $20,000
+- green 18000 $18,000 ;; The house's loss
+- (hatch) 2000 $2,000 ;; Unused
+stack max=20000 Kodiak's loss, which is not from a rental
+- gray 9000 $9,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 ## When an Activity Stops Being Passive {/* #when-an-activity-stops-being-passive */}
@@ -236,6 +284,17 @@ At the end of 2025, Rowan had \$30,000 of suspended passive losses from Polar Ou
   > This treats the suspended losses as nonpassive now that Rowan materially participates. They can offset only the activity's own income, of which there is none in 2026, and other passive income.
 
 Polar Outfitters is a former passive activity in 2026. Because Rowan materially participates this year, the year's \$12,000 loss is nonpassive and is deducted against wages. The \$30,000 suspended from earlier years does not become nonpassive. It could offset the activity's own income for the year, but the activity has a loss, so it keeps its passive character: it offsets the \$5,000 of passive income from the partnership, and \$25,000 stays suspended until Polar Outfitters produces income or Rowan sells the interest in a fully taxable disposition. In all, Rowan deducts \$12,000 + \$5,000 = \$17,000.
+
+```drawing
+id: FIG-TCP-00297
+# Only this year's loss turns nonpassive
+text: Bars to compare. The 2026 loss: $12,000 (against wages). The suspended losses: $30,000: $5,000 (partnership income) and $25,000 (suspended).
+stack max=30000 The 2026 loss
+- green 12000 $12,000 ;; Against wages
+stack max=30000 The suspended losses: $30,000
+- green 5000 $5,000 ;; Partnership // income
+- (hatch) 25000 $25,000 ;; Suspended
+```
 
 </MultipleChoice>
 
@@ -258,6 +317,25 @@ For 2026, Peyton, who is single, has a \$300,000 loss from a sole proprietorship
 
 The excess business loss limit applies last, to the business losses that cleared the earlier hurdles for the year. Kodiak's \$40,000 of losses stayed out of the computation while suspended under §469. The sale, a fully taxable disposition of the entire interest, released them, and with no gain on the sale and no other passive income, all \$40,000 is nonpassive and joins the sole proprietorship's \$300,000 loss as a deduction from a trade or business. Business income is the \$20,000 from Polar Inc.; the dividends are portfolio income. The excess business loss is \$340,000 - \$20,000 - \$256,000 = \$64,000, which becomes part of Peyton's NOL carryforward to 2027.
 
+```drawing
+id: FIG-TCP-00298
+# The released losses join the count
+text: A running total: Sole proprietorship, $300,000; released Kodiak losses, plus $40,000; Polar's income, minus $20,000; threshold, minus $256,000; excess business loss, $64,000.
+bridge h=360 $
+- (start) Sole // proprietorship | 300000
+- Released // Kodiak losses | +40000
+- Polar's // income | -20000
+- Threshold | -256000
+- (total) Excess // business loss | 64000
+[phone]
+table | Amount
+- Sole proprietorship | $300,000
+- Released Kodiak losses | 40,000
+- Polar's income | (20,000)
+- Threshold | (256,000)
+- (total) Excess business loss | $64,000
+```
+
 </MultipleChoice>
 
 ## The Carryforward as a Net Operating Loss {/* #the-carryforward-as-a-net-operating-loss */}
@@ -278,6 +356,16 @@ Remy's \$60,000 excess business loss for 2026 became Remy's only NOL carryforwar
   > This treats the carryforward as still limited to business income. Once it is an NOL, it can offset wages, up to the 80% limit.
 
 An excess business loss becomes part of the taxpayer's NOL, and the §172 rules take over: it carries forward indefinitely, and each year's NOL deduction is limited to 80% of taxable income computed without the NOL deduction and the QBI deduction. Remy's limit is 80% × \$90,000 = \$72,000. The NOL is only \$60,000, so all of it is deducted, Remy reports \$90,000 - \$60,000 = \$30,000 of taxable income, and nothing carries to 2028. The NOL deduction is not a business deduction for §461(l), so the excess business loss limit does not apply to it again.
+
+```drawing
+id: FIG-TCP-00299
+# The whole NOL fits under the 80% limit
+text: A bar. Income: $90,000: $60,000 (the whole NOL), $30,000 (taxed) and The limit: $72,000.
+stack max=90000 Income: $90,000
+- green 60000 $60,000 ;; The whole NOL
+- gray 30000 $30,000 ;; Taxed
+- (mark) 72000 The limit: $72,000
+```
 
 </MultipleChoice>
 
@@ -300,6 +388,18 @@ Sutton has suspended passive losses of \$20,000 from Kodiak Partners and \$45,00
 
 The fully taxable sale of the entire Kodiak interest to an unrelated buyer releases Kodiak's \$20,000 of suspended losses, which first offset the \$50,000 gain on the sale. That leaves \$30,000 of net passive income from Kodiak and no Kodiak loss to treat as nonpassive. Grizzly's suspended losses are not released, because Sutton still owns that interest, but they are passive losses, and passive losses offset passive income. So \$30,000 of them is deducted against the rest of the gain, and the other \$15,000 stays suspended until Sutton has more passive income or disposes of the Grizzly interest.
 
+```drawing
+id: FIG-TCP-00300
+# Kodiak's gain has room for Grizzly's losses too
+text: Bars to compare. The gain on Kodiak: $50,000: $20,000 (Kodiak's losses) and $30,000 (Grizzly's losses). Grizzly's losses: $45,000: $30,000 (used) and $15,000 (suspended).
+stack max=50000 The gain on Kodiak: $50,000
+- gray 20000 $20,000 ;; Kodiak's losses
+- green 30000 $30,000 ;; Grizzly's losses
+stack max=50000 Grizzly's losses: $45,000
+- green 30000 $30,000 ;; Used
+- (hatch) 15000 $15,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 ## Reviewing Basis Schedules and Supporting Documentation {/* #reviewing-basis-schedules-and-supporting-documentation */}
@@ -320,5 +420,15 @@ Sage, a limited partner in Kodiak Partners, does not materially participate and 
   > This reduces neither, because Sage deducts nothing for 2026. Basis and the amount at risk each fall by the loss that cleared them, whether or not a later limit suspends it.
 
 Work the hurdles in order. Sage's \$60,000 basis covers the whole \$50,000 loss, so basis falls to \$10,000. The amount at risk leaves out the \$25,000 of nonrecourse debt, so only \$35,000 clears §465 and \$15,000 is suspended there. The amount at risk falls by that \$35,000, to \$0. With no passive income, the passive activity rules then suspend all \$35,000 under §469, and Sage deducts nothing for 2026. Both balances still fall, each by the loss that cleared it, and the suspended amounts are tracked separately: \$15,000 under §465 and \$35,000 under §469.
+
+```drawing
+id: FIG-TCP-00301
+# Each balance falls by the loss that clears it
+text: A table. Before the loss, Basis: $60,000; At risk: $35,000. Loss that clears, Basis: (50,000); At risk: (35,000). End of 2026, Basis: $10,000; At risk: $0.
+table | Basis | At risk
+- Before the loss | $60,000 | $35,000
+- Loss that clears | (50,000) | (35,000)
+- (total) End of 2026 | $10,000 | $0
+```
 
 </MultipleChoice>

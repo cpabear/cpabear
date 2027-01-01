@@ -404,6 +404,20 @@
     ]
   },
   {
+    "number": "4.5",
+    "title": "SQL from the beginning: your first queries",
+    "folder": "4-5-sql-from-the-beginning",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Bear Co.'s customers tested one row at a time by a WHERE line, eight invoices that run along lines into three piles, and a bridge from the three totals to the whole table's",
+    "chapter": "SQL Queries",
+    "sources": [
+      "/textbook/isc/data-management/sql-queries#sql-from-the-beginning",
+      "/textbook/isc/data-management/sql-queries#the-sample-database",
+      "/textbook/isc/data-management/sql-joins-and-query-review#your-first-join"
+    ]
+  },
+  {
     "number": "5.1",
     "title": "Read a query in the order it runs",
     "folder": "5-1-query-in-the-order-it-runs",

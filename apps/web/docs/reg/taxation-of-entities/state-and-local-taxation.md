@@ -68,6 +68,19 @@ Bear Co. manufactures furniture in Illinois and owns no property in Indiana. Whi
 
 P.L. 86-272 bars a state from imposing a net income tax on a company whose only in-state activity is soliciting orders for tangible personal property, with the orders approved and filled from outside the state. Salespeople, shipping by common carrier, and advertising all fit that pattern. Installing and repairing furniture is a service performed in the state, so it goes beyond solicitation, and Indiana may tax Bear Co.'s income if it otherwise has nexus.
 
+```drawing
+id: FIG-REG-01196
+# The protection covers selling, and stops at service
+text: A timeline. Advertises. Salespeople ask for orders. Ships from Illinois. Installs and repairs. A period: Asking for orders: protected. A period: Service: not protected.
+timeline 0..4.6
+- 0 w=330 Advertises
+- 1 w=330 Salespeople ask for orders
+- 2 w=330 Ships from Illinois
+- 3 w=330 __Installs and repairs__
+- span green 0..2.8 Asking for orders: protected
+- span gray 3..4.6 Service: not protected
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00865">
@@ -84,6 +97,16 @@ Polar Co. makes kitchen equipment in Illinois. Its only activity in State W is s
   > This extends P.L. 86-272 to every tax. It does not limit gross receipts taxes, and Polar's sales exceed the economic nexus threshold, so the gross receipts tax applies.
 
 Two questions decide the answer: whether State W has nexus, and whether P.L. 86-272 blocks the tax. Polar's sales exceed the economic nexus threshold, so State W has nexus even though Polar has no physical presence there. P.L. 86-272 then protects Polar from the net income tax, because its only activity in State W is soliciting orders for tangible personal property that are approved and filled from outside the state. The statute does not reach taxes measured by gross receipts, so State W may impose its gross receipts tax.
+
+```drawing
+id: FIG-REG-01197
+# The shield stops one kind of tax and not the other
+text: A table. Sales give State W nexus?, Net income tax: Yes; Gross receipts tax: Yes. P.L. 86-272 blocks it?, Net income tax: Yes; Gross receipts tax: No. State W may tax?, Net income tax: No; Gross receipts tax: Yes.
+table | Net income tax | Gross receipts tax
+- Sales give State W nexus? | Yes | Yes
+- P.L. 86-272 blocks it? | __Yes__ | No
+- (total) State W may tax? | No | Yes
+```
 
 </MultipleChoice>
 
@@ -135,6 +158,16 @@ What amount of use tax does Polar Co. owe State K?
 
 A buyer owes use tax on taxable goods it uses, stores, or consumes in its state when the seller did not collect the state's sales tax. The office furniture fits: its seller had no nexus in State K and charged no tax, so Polar owes 6% × \$30,000 = \$1,800. The computers already bore State K sales tax, and the merchandise was bought for resale, so it will be taxed only when Polar sells it at retail.
 
+```drawing
+id: FIG-REG-01198
+# Which purchases still owe State K something?
+text: Questions in order. Did the seller collect State K's tax? If yes: The computers: already taxed. Will Polar resell it? If yes: The merchandise: taxed when sold. At the end: The furniture: 6% x $30,000 = $1,800.
+fork
+- Did the seller collect State K's tax? | Yes > The computers: already taxed
+- Will Polar resell it? | Yes > The merchandise: taxed when sold
+- (end) The furniture: 6% x $30,000 = $1,800
+```
+
 </MultipleChoice>
 
 ---
@@ -182,6 +215,20 @@ Under UDITPA, what amount of this nonbusiness income is allocated to State A?
   > This allocates all nonbusiness income to the commercial domicile. Rents and gains from real property go to the state where the property sits.
 
 UDITPA allocates nonbusiness income to one state instead of apportioning it. Rents from real property, and gains on its sale, go to the state where the property is located: the \$90,000 of rent to State B and the \$40,000 gain to State C. Nonbusiness interest and dividends go to the commercial domicile, so State A receives \$25,000 + \$15,000 = \$40,000.
+
+```drawing
+id: FIG-REG-01199
+# Land stays where it is, and investments go home
+text: State A, the home state: Interest: $25,000; Dividends: $15,000. State B: Rent from its building: $90,000. State C: Gain on its land: $40,000.
+buckets
+- State A, the home state
+  - Interest: $25,000
+  - Dividends: $15,000
+- State B
+  - Rent from its building: $90,000
+- State C
+  - Gain on its land: $40,000
+```
 
 </MultipleChoice>
 
@@ -299,6 +346,18 @@ What is Polar's State X property factor?
 
 The property factor compares the average value of real and tangible personal property used in the state with the same property everywhere. Owned property is valued at original cost, and rented property at 8 times its annual rent: (\$2,000,000 + \$800,000) ÷ (\$6,000,000 + \$2,000,000) = \$2,800,000 ÷ \$8,000,000 = 35.0%. Net book value plays no part.
 
+```drawing
+id: FIG-REG-01200
+# Each dollar of rent counts as eight dollars of property
+text: Bars to compare. State X: $2,800,000: $2,000,000 (owned, at cost) and $800,000 (rent x 8). Everywhere: $8,000,000: $6,000,000 (owned, at cost) and $2,000,000 (rent x 8).
+stack max=8000000 State X: $2,800,000
+- gray 2000000 $2,000,000 ;; Owned, at cost
+- green 800000 $800,000 ;; Rent x 8
+stack max=8000000 Everywhere: $8,000,000
+- gray 6000000 $6,000,000 ;; Owned, at cost
+- green 2000000 $2,000,000 ;; Rent x 8
+```
+
 </MultipleChoice>
 
 #### Throwback sales {/* #throwback-sales */}
@@ -360,6 +419,16 @@ Grizzly Inc. makes outdoor gear at a factory in State A and also ships from a wa
   > P.L. 86-272 bars State C from taxing Grizzly's income, so Grizzly is not taxable there, and the sale is thrown back to State A, where the goods were shipped from.
 
 A sale of goods is in State A's numerator if it is delivered to a customer in State A or, under the throwback rule, if it is shipped from State A to a state where Grizzly is not taxable. Grizzly is taxable in State B, where it has an office, and in State H, where installing the gear goes beyond solicitation. In State C its only activity is soliciting orders, so P.L. 86-272 protects it, and the sales shipped there from State A are thrown back to State A. The State D sales were shipped from State W, so State A cannot claim them.
+
+```drawing
+id: FIG-REG-01201
+# A sale has to pass both tests to be thrown back
+text: Questions in order. Did the gear leave from State A? If no: State D: it left from State W. Is Grizzly taxable where it went? If yes: State B, an office; State H, installation. At the end: State C: back to State A.
+fork
+- Did the gear leave from State A? | No > State D: it left from State W
+- Is Grizzly taxable where it went? | Yes > State B, an office; State H, installation
+- (end) State C: back to State A
+```
 
 </MultipleChoice>
 
@@ -431,6 +500,18 @@ Bear has \$4,000,000 of apportionable business income. What amount of business i
 
 Under a single sales factor formula, the apportionment percentage is the sales factor alone. Sales of tangible goods are assigned to the state of delivery, so State M's sales are the \$2,000,000 delivered to customers there, 12.5% of the total, and State M taxes \$500,000 of Bear's business income. Bear's large property and payroll in State M do not count, which is why a single sales factor favors companies that make goods in the state and sell them elsewhere.
 
+```drawing
+id: FIG-REG-01202
+# State M uses only the smallest of three shares
+text: Bars to compare. Property in State M: not counted: 80%. Payroll in State M: not counted: 75%. Sales delivered in State M: 12.5%.
+stack max=100 Property in State M: not counted
+- gray 80 80%
+stack max=100 Payroll in State M: not counted
+- gray 75 75%
+stack max=100 Sales delivered in State M
+- green 12.5 __12.5%__
+```
+
 </MultipleChoice>
 
 ### Comprehensive example {/* #comprehensive-example */}
@@ -486,6 +567,18 @@ What is Grizzly's State B taxable income?
 
 The ratios are 20% for property, 10% for payroll, and 40% for sales. With sales double-weighted, the apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, and 27.5% × \$3,000,000 = \$825,000. Nonbusiness income is allocated: rent from real property goes to the state where the property sits (State B, \$200,000), and nonbusiness dividends go to the commercial domicile (State A). State B taxable income is \$825,000 + \$200,000 = \$1,025,000.
 
+```drawing
+id: FIG-REG-01203
+# Sales go into the average twice
+text: Columns. Property: 20. Payroll: 10. Sales: 40. Sales again: 40. State B's share of each, in percent. The average of the four is 27.5%.
+columns h=340
+- gray Property | 20
+- gray Payroll | 10
+- green Sales | 40
+- green Sales again | 40
+small State B's share of each, in percent. The average of the four is 27.5%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00876">
@@ -502,6 +595,27 @@ Bear Co. does business in State A and State B. Its federal taxable income of \$1
   > Modified income is \$1,000,000 + \$60,000 + \$20,000 - \$40,000 = \$1,040,000, and 40% of it is apportioned to State A.
 
 Starting from federal taxable income of \$1,000,000, State A adds back the \$60,000 of state income taxes deducted federally and the \$20,000 of State B bond interest excluded federally, and it subtracts the \$40,000 of U.S. Treasury interest, which states cannot tax. Modified income is \$1,040,000. There is no nonbusiness income to remove, so the whole amount is apportioned: 40% × \$1,040,000 = \$416,000.
+
+```drawing
+id: FIG-REG-01204
+# From federal income to the income that State A apportions
+text: A running total: Federal, $1,000,000; state income taxes, plus $60,000; state B bond interest, plus $20,000; treasury interest, minus $40,000; modified, $1,040,000. State A's 40% is $416,000.
+bridge h=360 min=900000 $
+- (start) Federal | 1000000
+- State income // taxes | +60000
+- State B bond // interest | +20000
+- Treasury // interest | -40000
+- (total) Modified | 1040000
+small The columns start at $900,000. State A's 40% is $416,000.
+[phone]
+table | Amount
+- Federal | $1,000,000
+- State income taxes | 60,000
+- State B bond interest | 20,000
+- Treasury interest | (40,000)
+- (total) Modified | $1,040,000
+small State A's 40% is $416,000.
+```
 
 </MultipleChoice>
 
@@ -557,6 +671,18 @@ Polar Inc.'s two subsidiaries form a unitary business. Polar Manufacturing opera
 
 Combined reporting treats the unitary group as one business. The members' income is combined, with intercompany sales eliminated, for \$2,000,000, and the total is apportioned to State M with factors that include every member: 30% × \$2,000,000 = \$600,000. Under separate entity reporting, State M would tax only Polar Manufacturing's \$200,000, which is why combined reporting keeps the group from shifting profit to the subsidiary in the no-tax state.
 
+```drawing
+id: FIG-REG-01205
+# Combined reporting reaches the profit in State N
+text: Bars to compare. Each company on its own: $1,800,000 (in State N, which has no tax) and $200,000 (state M). One business, with State M's share at 30%: $1,400,000 and $600,000 (state M).
+stack max=2000000 Each company on its own
+- (hatch) 1800000 $1,800,000 ;; In State N, which has no tax
+- green 200000 $200,000 ;; State M
+stack max=2000000 One business, with State M's share at 30%
+- (hatch) 1400000 $1,400,000
+- green 600000 __$600,000__ ;; State M
+```
+
 </MultipleChoice>
 
 ---
@@ -585,6 +711,17 @@ Sarah owns 60% and Marcus 40% of Bear Co., an S corporation with 2026 ordinary b
   > This ignores the entity-level tax. Under the election, Bear deducts the tax in computing ordinary business income, which reduces each shareholder's share.
 
 With a PTET election, the S corporation pays the state tax and deducts it in computing ordinary business income: \$500,000 - \$30,000 = \$470,000, of which Sarah's 60% is \$282,000. Because the tax never reaches her Schedule A, it does not use up any of her SALT cap. Her itemized deduction for state and local taxes is just the \$15,000 of property tax on her home, well within the cap.
+
+```drawing
+id: FIG-REG-01206
+# The state tax comes off before the owners share
+text: A bar. Bear's income: $500,000: $282,000 (Sarah's 60%), $188,000 (Marcus's 40%) and $30,000 (state tax). Sarah's Schedule A has only her $15,000 of property tax.
+stack max=500000 Bear's income: $500,000
+- green 282000 $282,000 ;; Sarah's 60%
+- gray 188000 $188,000 ;; Marcus's 40%
+- (hatch) 30000 $30,000 ;; State tax
+small Sarah's Schedule A has only her $15,000 of property tax.
+```
 
 </MultipleChoice>
 
@@ -645,6 +782,17 @@ Panda Industries is commercially domiciled in State A, which follows UDITPA's al
 
 Business income is apportioned with State A's single sales factor: 20% × \$5,000,000 = \$1,000,000. Nonbusiness income is allocated: the dividends to State A, the commercial domicile, and the rent to State B, where the building is located. Panda's State A taxable income is \$1,000,000 + \$100,000 = \$1,100,000.
 
+```drawing
+id: FIG-REG-01207
+# Only business income goes through the 20%
+text: Panda's income: Business: $5,000,000: 20% to State A: $1,000,000; Dividends: $100,000: All to State A, its home; Rent: $200,000: All to State B, with the building.
+tree
+- Panda's income
+  - Business: $5,000,000 ;; 20% to State A: $1,000,000
+  - Dividends: $100,000 ;; All to State A, its home
+  - Rent: $200,000 ;; All to State B, with the building
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00881">
@@ -668,6 +816,17 @@ Kodiak has \$3,000,000 of apportionable business income. What amount of business
   > This counts the contractors' fees as payroll, for a 40% payroll factor (\$1,000,000 ÷ \$2,500,000). The payroll factor measures compensation paid to employees.
 
 The payroll factor compares compensation paid to employees working in the state with compensation paid to all employees, so fees paid to independent contractors stay out of both the numerator and the denominator: \$500,000 ÷ \$2,000,000 = 25%. With equal weights, the apportionment percentage is (40% + 25% + 25%) ÷ 3 = 30%, and State A's share of business income is 30% × \$3,000,000 = \$900,000.
+
+```drawing
+id: FIG-REG-01208
+# Contractors' fees are in neither number
+text: A bar. Kodiak's payments for services: $2,500,000: $500,000 (state A employees), $1,500,000 (other employees) and $500,000 (contractors). $500,000 of $2,000,000 is a payroll factor of 25%.
+stack max=2500000 Kodiak's payments for services: $2,500,000
+- green 500000 $500,000 ;; State A employees
+- gray 1500000 $1,500,000 ;; Other employees
+- (hatch) 500000 $500,000 ;; Contractors
+small $500,000 of $2,000,000 is a payroll factor of 25%.
+```
 
 </MultipleChoice>
 
@@ -702,5 +861,15 @@ State M requires combined reporting for unitary businesses. Which of the followi
   > The two are commonly owned, and the subsidiary sells what the parent makes, so their operations are integrated and form a unitary business.
 
 Combined reporting applies to related corporations that are commonly owned and engaged in a unitary business, meaning their operations are integrated, interdependent, or contribute to one another. A manufacturer and the wholly owned subsidiary that sells its output meet both tests, so State M combines their income, eliminates intercompany sales, and apportions the total. An unrelated retailer and a 10%-owned supplier fail the ownership test, and sister companies in unrelated businesses run separately fail the integration test.
+
+```drawing
+id: FIG-REG-01209
+# Owned together, and run together
+text: Questions in order. Are the two commonly owned? If no: The retailer and the 10%-owned supplier. Do their operations depend on each other? If no: The hotel chain and the farm. At the end: The maker and its sales subsidiary.
+fork
+- Are the two commonly owned? | No > The retailer and the 10%-owned supplier
+- Do their operations depend on each other? | No > The hotel chain and the farm
+- (end) The maker and its sales subsidiary
+```
 
 </MultipleChoice>

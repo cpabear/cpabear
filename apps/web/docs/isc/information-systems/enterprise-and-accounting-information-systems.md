@@ -5,7 +5,7 @@ description: "ERP and accounting information systems, transaction cycles, and pr
 
 # Enterprise and Accounting Information Systems
 
-<Picture name="dominoes" />
+<Picture name="one-sale-many-ripples" />
 
 A sale at a modern company does not get typed into a journal. Someone enters an order, and the system takes it from there: it checks credit, reserves inventory, triggers shipping, creates an invoice, and posts revenue, receivables, and cost of goods sold to the general ledger. The systems that do this work are **enterprise resource planning (ERP) systems** and **accounting information systems (AIS)**. Because so much of the accounting happens inside them, a CPA has to understand how they are built, what other systems feed them, and which controls keep their processing complete and accurate.
 
@@ -15,7 +15,7 @@ This chapter describes ERP systems and the business processes an AIS supports, t
 
 ## Enterprise Resource Planning (ERP) Systems {/* #enterprise-resource-planning-erp-systems */}
 
-<Picture name="team" />
+<Picture name="shared-big-table" />
 
 An **ERP system** is an integrated software platform that runs an organization's core business processes from one shared database. Instead of separate programs for finance, purchasing, sales, and human resources, each with its own copy of the data, the ERP system's modules all read from and write to the same records.
 
@@ -87,7 +87,7 @@ Integration is the strength of an ERP system: one entry updates every module it 
 
 ### Master Data Controls {/* #master-data-controls */}
 
-<Picture name="customer-cards" />
+<Picture name="address-card-master" />
 
 Every module of an ERP system draws on the same **master data**: the relatively permanent records about customers, vendors, employees, products, prices, and the chart of accounts. Transactions come and go, but each one picks up its details from the master records. A vendor's bank account is entered once and used for every payment to that vendor, and a customer's credit limit is set once and checked against every order. That makes a single change to master data as powerful as thousands of transactions: change one vendor's bank account, and every later payment to that vendor goes to the new account.
 
@@ -110,6 +110,16 @@ Kodiak Corp.'s ERP system assigns access by role, and Kodiak's purchases run thr
 
 Master data is used by every transaction that draws on it, so the people who maintain it should not also process those transactions. An employee who can add a vendor and enter that vendor's invoices can invent a supplier and bill the company, and the ERP system will pay the invoices like any others. Separating vendor master maintenance from invoice processing, and reviewing a system report of new vendors, addresses the risk. The other combinations pair a transaction right with read-only access or involve no payments.
 
+```drawing
+id: FIG-ISC-00435
+# One person supplies everything that the system needs to pay
+text: Adds a vendor: The employee. Enters its invoice: The same employee. Pays it: The ERP system, like any other.
+cards h=200
+- ![business-card] Adds a vendor ;; The employee
+- ![invoice] Enters its invoice ;; __=yellow The same employee__
+- ![check] Pays it ;; The ERP system, like any other
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00029">
@@ -127,13 +137,23 @@ An email on what appears to be the letterhead of Panda Industries, a regular sup
 
 A change to a vendor's bank account redirects every later payment to that vendor, which makes it a favorite request of fraudsters. The defense is independent verification before the change is made: Polar calls Panda using contact details already on file, never ones supplied with the request, and changes the record only if Panda confirms. A later review of the master data change report is a useful detective control, but it may find the change only after money has been lost.
 
+```drawing
+id: FIG-ISC-00436
+# Who picks up depends on whose number Polar calls
+text: Polar makes a call: The number in the email: Reaches whoever sent the email; The number on file: Reaches Panda.
+tree
+- Polar makes a call
+  - The number in the email ;; Reaches whoever sent the email
+  - __The number on file__ ;; Reaches Panda
+```
+
 </MultipleChoice>
 
 ---
 
 ## Accounting Information Systems (AIS) {/* #accounting-information-systems-ais */}
 
-<Picture name="ledger" />
+<Picture name="transactions-funnel-to-books" />
 
 An **accounting information system (AIS)** is the part of an organization's information system that collects, records, stores, and processes financial data to produce information for decision makers. An AIS may be a set of modules within an ERP system or a standalone application. The blueprint lists the key business processes an AIS supports:
 
@@ -164,6 +184,21 @@ At Kodiak Corp., an accounts payable clerk compares each vendor's invoice with t
 
 The purchase-to-pay cycle spans two AIS business processes. Purchasing ends when the goods are received, with the requisition, the purchase order, and the receiving report as its records. Disbursements begins with the vendor's invoice: the three-way match of invoice, purchase order, and receiving report, then the authorization and payment. The facts about the buyer and the receiving dock describe purchasing, but the comparison the question asks about is the first control in disbursements.
 
+```drawing
+id: FIG-ISC-00437
+# The vendor's invoice opens the next process
+text: A timeline. Requisition. Purchase order. Receiving report. Vendor's invoice. Three-way match. Payment. A period: Purchasing. A period: Disbursements.
+timeline 0..5
+- 0 w=250 Requisition
+- 1 w=250 Purchase order
+- 2 w=250 Receiving report
+- 3 w=250 Vendor's invoice
+- 4 w=250 __Three-way match__
+- 5 w=250 Payment
+- span gray 0..2.5 Purchasing
+- span green 2.5..5 Disbursements
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00031">
@@ -185,7 +220,7 @@ Each AIS business process has its own activities and documents. A material requi
 
 ### Batch and Real-Time Processing {/* #batch-and-real-time-processing */}
 
-<Picture name="filing-pile" />
+<Picture name="payroll-batch-oven" />
 
 An AIS records transactions in one of two ways. In **batch processing**, transactions are collected over a period and processed together in a single run: a week of time cards becomes a payroll run, and a day's customer checks become a cash receipts run. Batch processing is efficient for large volumes of similar transactions that do not need an immediate response, and it suits batch totals, because each batch has a clear beginning and end. Its drawback is timing. Between runs the master files are out of date, so a customer's balance does not reflect payments received since the last run.
 
@@ -302,7 +337,7 @@ The audit trail links each reported amount to its transactions and each transact
 
 ## Systems That Interact with ERP and AIS {/* #systems-that-interact-with-erp-and-ais */}
 
-<Picture name="bike-website" />
+<Picture name="connected-shop-plugs" />
 
 An ERP system rarely works alone. It receives orders from e-commerce sites, sends payment files to banks, exchanges documents with customers and suppliers, sends data to payroll providers and data warehouses, and in some industries reads from or writes to a blockchain. The blueprint asks you to **recognize** these other systems, and it names two: electronic data interchange and blockchain.
 
@@ -322,6 +357,17 @@ Bear Co.'s website sends orders to its ERP system through an encrypted interface
   > Alteration in transit is a different interface risk, addressed here by encryption. The queued orders arrived intact but failed the edit checks.
 
 An interface must deliver data complete, accurate, and authorized, without losing or duplicating it. Edit checks protect accuracy and validity by stopping bad records at the interface, but the records they stop are not discarded: they wait in an error queue. The queue is a control only if someone reviews it. Left alone, it becomes a place where transactions disappear, so completeness fails: Bear's customers do not get their goods, and Bear does not record the sales or receivables.
+
+```drawing
+id: FIG-ISC-00438
+# A stopped order is not a handled order
+text: Orders from the website: Pass the edit checks: Filled and billed; Fail the edit checks: Wait in the error queue; 140 orders: Nobody has looked for three weeks.
+tree
+- Orders from the website
+  - Pass the edit checks ;; Filled and billed
+  - Fail the edit checks ;; Wait in the error queue
+    - __140 orders__ ;; Nobody has looked for three weeks
+```
 
 </MultipleChoice>
 
@@ -505,11 +551,23 @@ Panda Industries plans to replace its ERP suite's sales module with another vend
 
 An integrated suite keeps its modules on one shared database, with few interfaces to control. Choosing a best-of-breed application for one function buys better features but adds a connection: Panda's orders will now be entered in one database and sent to another. That interface needs the usual controls, such as record counts and control totals compared on both sides, an error queue that someone reviews, and a reconciliation of orders sent with orders billed, and Panda must decide which system holds the authoritative customer and product records.
 
+```drawing
+id: FIG-ISC-00439
+# One shared database becomes two, with a crossing between
+text: Order system: Takes each order. New interface: Every order crosses it. ERP system: Bills and posts the order.
+cards h=190
+- ![database] Order system ;; Takes each order
+- ![router] __New interface__ ;; Every order crosses it
+- ![database] ERP system ;; Bills and posts the order
+```
+
 </MultipleChoice>
 
 ---
 
 ## Controls Over Processing Integrity {/* #controls-over-processing-integrity */}
+
+<Picture name="clean-water-pipeline" />
 
 **Processing integrity** means that system processing is complete, valid, accurate, timely, and authorized to meet the entity's objectives. It is one of the five Trust Services categories, so it can be the subject of a SOC 2® engagement as well as an everyday control concern.
 
@@ -532,7 +590,7 @@ Input validation deserves special attention because errors are cheapest to stop 
 | **Batch totals** | Compares control totals (record counts, dollar totals, hash totals) before and after processing | The total of invoices entered must equal the batch control total |
 | **Duplicate check** | Rejects a transaction already entered | The system refuses a second payment of the same invoice number |
 
-<Picture name="calculator-tape" />
+<Picture name="sum-of-employee-cards" />
 
 A **hash total** is the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total and shows up.
 
@@ -641,6 +699,18 @@ Grizzly Inc. entered and paid a vendor's invoice twice, once from a mailed copy 
 
 Each input validation control catches a different kind of error. The second entry here was valid, within range, and complete, so validity, range, and completeness checks all pass it. What made it wrong is that it repeated a transaction already recorded, and only a duplicate check, which compares a new invoice's vendor and invoice number with those already entered, would stop it.
 
+```drawing
+id: FIG-ISC-00440
+# The second copy passes every check but the last
+text: Questions in order. Is the vendor number valid? If no: Validity check stops it. Is the amount within the limit? If no: Range check stops it. Are all the fields filled in? If no: Completeness check stops it. Is the invoice number new? If no: Duplicate check stops it. At the end: Paid.
+fork
+- Is the vendor number valid? | No > Validity check stops it
+- Is the amount within the limit? | No > Range check stops it
+- Are all the fields filled in? | No > Completeness check stops it
+- Is the invoice number new? | No > __Duplicate check stops it__
+- (end) Paid
+```
+
 </MultipleChoice>
 
 ### Processing Integrity in a SOC 2® Engagement {/* #processing-integrity-in-a-soc-2-engagement */}
@@ -672,6 +742,16 @@ Honeycomb & Hollow LLP is performing a SOC 2® Type 2 engagement on Kingfisher I
 
 Each SOC 2® finding is either a design deficiency, where a needed control is missing or would not meet the criterion even if performed perfectly, or an operating deviation, where a suitably designed control was not performed as designed. Three of the findings describe controls that exist and are suitable but were skipped, switched off, or done carelessly. Only the portal finding describes a risk that no control addresses: nothing would show that every claim received was posted, which the processing integrity criteria over complete inputs and processing (PI1.2 and PI1.3) require. The service auditor treats it as a design deficiency whether or not any claim was actually lost.
 
+```drawing
+id: FIG-ISC-00441
+# First ask whether the control would work if performed
+text: Questions in order. Is there a control that would address the risk? If no: Design deficiency: the portal. Was it performed as designed? If no: Operating deviation: the others. At the end: No finding.
+fork
+- Is there a control that would address the risk? | No > __Design deficiency:__ the portal
+- Was it performed as designed? | No > Operating deviation: the others
+- (end) No finding
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00042">
@@ -693,7 +773,7 @@ The processing integrity criteria follow the flow of data. PI1.1 comes first: th
 
 ### Run-to-Run Totals and Sequence Checks {/* #run-to-run-totals-and-sequence-checks */}
 
-<Picture name="three-gates" />
+<Picture name="baton-relay-count" />
 
 Input controls stop errors at entry. Two of the processing controls in the first table catch what happens afterward, as data moves through the system.
 
@@ -728,6 +808,18 @@ Panda Industries' time entry run compares the hours keyed for each batch of time
 
 Each control total works between two specific points. Batch totals and hash totals checked at entry compare a figure prepared before keying with what was keyed, so they confirm the input. A run-to-run total compares the closing totals of one processing run with the opening totals of the next, so it is the control that sees records lost, duplicated, or altered between runs. Panda's card was keyed correctly and lost later, so only the run-to-run total would catch it.
 
+```drawing
+id: FIG-ISC-00442
+# Each total watches its own stretch of the road
+text: A timeline. Time cards: With a control slip. Time entry run: The card was keyed here. Gross pay run: The card never arrived. A period: Batch total of hours. A period: Run-to-run total of hours.
+timeline 0..2
+- 0 w=420 Time cards ;; With a control slip
+- 1 w=420 Time entry run ;; The card was keyed here
+- 2 w=420 Gross pay run ;; The card never arrived
+- span gray 0..1 Batch total of hours
+- span green 1..2 Run-to-run total of hours
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00044">
@@ -749,7 +841,7 @@ Prenumbered documents are a control only if someone accounts for the numbers. A 
 
 ### Output Controls {/* #output-controls */}
 
-<Picture name="pay-stubs" />
+<Picture name="payslips-sealed" />
 
 Output is where processing reaches people: reports, payroll registers, checks, invoices, and files sent to banks and customers. Output controls make sure it is complete and accurate and that it reaches only the people entitled to it.
 
@@ -780,7 +872,7 @@ Output controls cover two things: whether output is complete and accurate, and w
 
 ## Reconciling Actual Processes to Documented Procedures {/* #reconciling-actual-processes-to-documented-procedures */}
 
-<Picture name="watched-count" />
+<Picture name="desk-differs-from-chart" />
 
 Organizations document their processes as **flowcharts**, **business process diagrams** (often in the standard Business Process Model and Notation, BPMN), and **narratives** that describe the steps, controls, and people in words, and the blueprint asks you to reconcile what actually happens in a key process to what that documentation says. The tool is a **walkthrough**: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation. Each difference is then sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed (a deviation), and a walkthrough shows only that a control is implemented, not that it operated throughout a period. The [Reconciling and Improving Processes](../data-management/reconciling-and-improving-processes.md#reconciling-the-observed-process-to-the-documented-process) chapter explains the method and works a full purchase-to-pay case.
 
@@ -816,6 +908,19 @@ In a walkthrough of Kodiak Corp.'s sales process, every step matches the flowcha
 
 A walkthrough sorts each finding by what it means. When the process and its documentation agree but neither includes a control the risks call for, the gap is in the design: performing the documented steps perfectly would still let goods ship to customers who cannot pay. A deviation needs a documented control that was skipped, out-of-date documentation needs a process that has moved away from its flowchart, and an inefficient step is work that adds nothing. Kodiak should add a credit check for new customers before shipment.
 
+```drawing
+id: FIG-ISC-00443
+# Two questions sort what a walkthrough finds
+text: A table. Process matches the flowchart, The risk is covered: Control is in place; The risk is not covered: Missing from the design. Process differs from it, The risk is covered: Flowchart is out of date; The risk is not covered: A control was skipped.
+table | The risk is covered | The risk is not covered
+- Process matches the flowchart | Control is in place | __Missing from the design__
+- Process differs from it | Flowchart is out of date | A control was skipped
+[phone]
+table Process and flowchart | Risk covered | Risk not covered
+- Match | In place | __Design gap__
+- Differ | Old flowchart | Control skipped
+```
+
 </MultipleChoice>
 
 ---
@@ -825,6 +930,8 @@ A walkthrough sorts each finding by what it means. When the process and its docu
 The blueprint also asks you to determine changes that would improve how an AIS performs. Three are named.
 
 **Robotic process automation (RPA)** uses software "bots" to perform repetitive, rule-based tasks that people used to do by hand: matching invoices to purchase orders and receiving reports, comparing bank transactions to the ledger, posting recurring journal entries, or compiling standard reports. Bots work quickly, around the clock, and consistently, and they log what they do. The catch is that a bot automates whatever process it is given, flaws included. Bots also break when the systems they read from change, and each bot needs its own credentials, which should carry only the access the task requires. So RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access.
+
+<Picture name="robot-matches-invoices" />
 
 **Example:** **Grizzly Inc.**'s accounts payable clerks match 2,000 vendor invoices a month to purchase orders and receiving reports by hand, at about 6 minutes each, or 200 hours a month. The work follows fixed rules and draws on stable systems, so it suits RPA. A bot matches the invoices that agree and routes the rest to a clerk. If 90% match automatically, the clerks review only 200 exceptions a month, about 20 hours of work. Grizzly Inc. should also add the bot's own controls: approval and testing of its matching rules, a clerk who works the exception queue every day, and a bot account that can match invoices but cannot approve payments.
 
@@ -969,6 +1076,17 @@ Kodiak Corp.'s ERP system receives customer orders by EDI, authenticates each tr
 
 EDI lets orders flow into the ERP system with little human review, so the edit checks that a clerk would once have applied by eye must be built into the system. Authentication, encryption, and acknowledgments protect the exchange itself: who sent the document, whether it was changed in transit, and whether it arrived. None of them questions the content. A limit check on incoming orders does, holding a quantity far outside the customer's normal range until someone confirms it.
 
+```drawing
+id: FIG-ISC-00444
+# The order is real, unchanged, and a hundred times too big
+text: Questions in order. Did a real trading partner send it? If no: An impostor's order. Did it arrive unchanged? If no: Tampering on the way. Is the quantity in the normal range? If no: Held: 50,000, not 500. At the end: Processed.
+fork
+- Did a real trading partner send it? | No > An impostor's order
+- Did it arrive unchanged? | No > Tampering on the way
+- Is the quantity in the normal range? | No > __Held: 50,000, not 500__
+- (end) Processed
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00053">
@@ -1002,6 +1120,18 @@ Kingfisher Industries' payroll system rejected every hourly rate above \$5,000, 
   > An automated range check is a sound design. The problem is where its limit is set, not that a system performs it.
 
 A range (limit) check confirms that a value falls within set bounds, and it is only as good as the bounds. With real rates between \$15 and \$90, a \$5,000 ceiling stops almost nothing, so the control would not provide reasonable assurance of accurate inputs (PI1.2) even if it operated perfectly all period. That makes the finding a design deficiency, not an operating deviation: the system did exactly what the control says. Setting the ceiling near the highest real rate would have rejected the \$650 entries.
+
+```drawing
+id: FIG-ISC-00445
+# The limit sits far above any mistake worth catching
+text: Bars to compare. The highest real hourly rate: $90. The mistake, $65 keyed as $650: $650 (accepted). The system's limit: $5,000.
+stack max=5000 The highest real hourly rate
+- gray 90 $90
+stack max=5000 The mistake, $65 keyed as $650
+- green 650 __$650__ ;; Accepted
+stack max=5000 The system's limit
+- gray 5000 $5,000
+```
 
 </MultipleChoice>
 
@@ -1053,5 +1183,20 @@ Bear Co.'s RPA bot matches vendor invoices to purchase orders and receiving repo
   > Matching invoices to purchase orders and receiving reports is repetitive and rule-based, the kind of task RPA suits.
 
 RPA needs controls of its own: change management over the bot's logic, monitoring of its output, and least-privilege access. Bear has the first two. The third fails because the bot runs under a supervisor's ID that combines matching with approving payments and maintaining vendor master data, rights that should be separated even for people. Bear should give the bot its own account that can match invoices and route exceptions but cannot approve payments or change vendor records, so that the log also shows which actions the bot took.
+
+```drawing
+id: FIG-ISC-00446
+# The bot borrowed a key that opens too many doors
+text: A table. Match invoices, The bot's task needs it: Yes; The supervisor's ID has it: Yes. Approve payments, The bot's task needs it: No; The supervisor's ID has it: Yes. Change vendor records, The bot's task needs it: No; The supervisor's ID has it: Yes.
+table Right | The bot's task needs it | The supervisor's ID has it
+- Match invoices | Yes | Yes
+- Approve payments | No | __=yellow Yes__
+- Change vendor records | No | __=yellow Yes__
+[phone]
+table Right | Bot needs it | The ID has it
+- Match invoices | Yes | Yes
+- Approve payments | No | __=yellow Yes__
+- Change vendors | No | __=yellow Yes__
+```
 
 </MultipleChoice>

@@ -317,4 +317,4 @@ So here's how you [ti1] test an allowance. [r1] For the ages, go back to [r1b] t
 
 ## The end (outro)
 
-An allowance for credit losses isn't just a math check: test the ages, the rates, the forecast, and the big customers, and watch if every mistake leans the same way. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll see what a lawyer's letter really says. [date] See you there.
+[links] An allowance for credit losses isn't just a math check: test the ages, the rates, the forecast, and the big customers, and watch if every mistake leans the same way. [next] In the next video, we'll see what a lawyer's letter really says. [date] See you there.

@@ -108,6 +108,21 @@ In planning the audit of Polar Inc., which of the following decisions would the 
 
 The overall audit strategy sets the scope, timing, and direction of the audit: what is in scope, the reporting objectives and key dates, significant factors such as materiality and higher-risk areas, and the resources to be used, including specialists. The audit plan turns the strategy into procedures. It describes the nature, timing, and extent of the planned risk assessment procedures and further audit procedures, such as how many receivables to confirm and when.
 
+```drawing
+id: FIG-AUD-01103
+# The strategy sets the direction, and the plan says how many
+text: Audit strategy: What is in scope; Deadlines and key dates; Materiality, and the risky areas; Who does the work. Audit plan: Which procedures, and when; How many receivables to confirm.
+buckets
+- Audit strategy
+  - What is in scope
+  - Deadlines and key dates
+  - Materiality, and the risky areas
+  - Who does the work
+- Audit plan
+  - Which procedures, and when
+  - __How many receivables to confirm__
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00178">
@@ -270,6 +285,16 @@ The audit of Grizzly Inc., a nonissuer, is subject to an engagement quality revi
 
 Under AICPA auditing standards, the engagement partner takes overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout it. The partner may assign the design and performance of procedures, and reviews, to other team members, but remains responsible for being satisfied that the evidence is sufficient and the auditor's report appropriate. An engagement quality review is an objective evaluation, not a transfer of that responsibility.
 
+```drawing
+id: FIG-AUD-01104
+# The work is handed out, and the responsibility is not
+text: Senior: Does the revenue procedures. Manager: Reviews the work. Engagement partner: Answers for the evidence.
+cards h=210
+- ![brown-clerk] Senior ;; Does the revenue procedures
+- ![panda-manager] Manager ;; Reviews the work
+- ![polar-portrait] Engagement partner ;; __Answers for the evidence__
+```
+
 </MultipleChoice>
 
 ### Consultation and Differences of Opinion {/* #consultation-and-differences-of-opinion */}
@@ -313,6 +338,16 @@ Honeycomb & Hollow LLP's audit of Bear Co., a nonissuer, is subject to an engage
   > An emphasis-of-matter paragraph draws attention to a matter properly presented or disclosed in the statements. It is not a way to report an unresolved disagreement within the firm.
 
 When differences of opinion arise within the team, or between the team and the engagement quality reviewer or those consulted, the team follows the firm's policies for dealing with and resolving them. The engagement partner takes responsibility for their resolution, determines that the conclusions are documented and implemented, and does not date the auditor's report until they are resolved. An engagement quality review adds a separate restriction: the partner may not release the report until the review is complete, and a disagreement with the reviewer keeps the review from being completed.
+
+```drawing
+id: FIG-AUD-01105
+# An open disagreement holds up the date, then the release
+text: Questions in order. Is the difference resolved under firm policy? If no: Do not date the report. Is the quality review complete? If no: Do not release the report. At the end: Release the report.
+fork
+- Is the difference resolved under firm policy? | No > Do not date the report
+- Is the quality review complete? | No > Do not release the report
+- (end) Release the report
+```
 
 </MultipleChoice>
 
@@ -431,6 +466,18 @@ The auditor's report on Bear Co., a nonissuer, is dated March 1, Year 2, and its
 
 For a nonissuer, AICPA auditing standards set the documentation completion date no later than 60 days after the report release date, March 15 + 60 days = May 14, Year 2. After that date, nothing may be deleted or discarded before the end of the retention period, at least 5 years from the report release date. For an issuer, PCAOB standards require assembly within 14 days of the report release date and retention for 7 years.
 
+```drawing
+id: FIG-AUD-01106
+# The clock starts at the release, not at the report date
+text: A timeline. March 1: Report date. March 15: Release. March 29: An issuer's 14 days. May 14: File complete. A period: 60 days for a nonissuer.
+timeline 0..74 pad=60
+- 0 w=240 March 1 ;; Report date
+- 14 w=240 March 15 ;; Release
+- 28 ^ w=420 March 29 ;; An issuer's 14 days
+- 74 w=240 __May 14__ ;; File complete
+- span green 14..74 60 days for a nonissuer
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00188">
@@ -543,5 +590,15 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, for the year ended 
   > PCAOB standards require audit documentation to be retained for 7 years from the report release date, February 27, Year 2.
 
 For an issuer, PCAOB standards require the auditor to retain audit documentation for 7 years from the report release date, the date the auditor grants permission to use its report: February 27, Year 2, plus 7 years is February 27, Year 9. The final file must be assembled within 14 days of the report release date, and after that nothing may be deleted or discarded before the retention period ends. For a nonissuer, the AICPA requires retention for at least 5 years.
+
+```drawing
+id: FIG-AUD-01107
+# An issuer's audit file is kept two years longer
+text: A timeline. February 27, Year 2: Report released. February 27, Year 7: A nonissuer's 5 years end. February 27, Year 9: Grizzly's 7 years end.
+timeline 0..7 pad=60
+- 0 w=420 February 27, Year 2 ;; Report released
+- 5 w=420 February 27, Year 7 ;; A nonissuer's 5 years end
+- 7 w=420 __February 27, Year 9__ ;; Grizzly's 7 years end
+```
 
 </MultipleChoice>

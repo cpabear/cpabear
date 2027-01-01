@@ -307,4 +307,4 @@ So here's the order for the exam. [r1] First, is it QBI? That's [k1] the profit,
 
 ## Where to go next (outro)
 
-Two people can earn the same profit and get very different deductions, so look at what they do, and at how much they earn. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a couple in the middle of the range. [next] In the next video, a partner gets a form called a Schedule K-1, and we'll send each number on it to the right place. [date] See you there.
+[links] Two people can earn the same profit and get very different deductions, so look at what they do, and at how much they earn. [next] In the next video, a partner gets a form called a Schedule K-1, and we'll send each number on it to the right place. [date] Jot down whatever surprised you today.

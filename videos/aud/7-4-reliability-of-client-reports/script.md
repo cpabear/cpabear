@@ -325,4 +325,4 @@ So let's put it together. [r1] For completeness, [z1] count it, and look at anot
 
 ## Where to go next (outro)
 
-So when a report looks perfect, find out where it came from before you use it. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll ask a client for its payroll data, and clean it up before we test it. [date] See you there.
+[links] So when a report looks perfect, find out where it came from before you use it. [next] In the next video, we'll ask a client for its payroll data, and clean it up before we test it. [date] Ready when you are.

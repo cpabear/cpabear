@@ -325,4 +325,4 @@ Here it is on one screen. [z1] If the company owes you, you have [z1b] debt basi
 
 ## Where to go next (outro)
 
-So when a question mentions a loan, don't look at who signed. Look at who's owed. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll follow one owner for three years, with losses that wait, basis that comes back, and a loan that's paid back too soon. [date] See you there.
+[links] So when a question mentions a loan, don't look at who signed. Look at who's owed. [next] In the next video, we'll follow one owner for three years, with losses that wait, basis that comes back, and a loan that's paid back too soon. [date] We'll meet you there.

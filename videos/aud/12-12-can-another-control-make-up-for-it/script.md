@@ -342,4 +342,4 @@ Here are compensating controls [ti1] in six lines. [r1] A backup [z1] lowers sev
 
 ## Where to go next (outro)
 
-Never accept a backup control on a title alone: check its assertion, test it, and measure its precision against materiality. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll pick up a draft representation letter and fix every flaw before anyone signs. [date] See you there.
+[links] Never accept a backup control on a title alone: check its assertion, test it, and measure its precision against materiality. [next] In the next video, we'll pick up a draft representation letter and fix every flaw before anyone signs.

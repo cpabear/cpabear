@@ -358,4 +358,4 @@ Here it is on one screen. [r1] You owe it if it has [r1b] already happened. [r2]
 
 ## Where to go next (outro)
 
-So at year-end, don't look for bills. Look for what has already happened. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a company decides to close one of its plants. You'd think that it owes something from that day on, but the decision alone puts nothing on the balance sheet. [date] See you there.
+[links] So at year-end, don't look for bills. Look for what has already happened. [next] In the next video, a company decides to close one of its plants. You'd think that it owes something from that day on, but the decision alone puts nothing on the balance sheet. [date] Until then, take care.

@@ -15,7 +15,6 @@ import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { HtmlClassNameProvider } from "@docusaurus/theme-common";
 import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
-import { durationOf } from "@site/src/components/Exam/types";
 import { examSection } from "@cpabear/core/sections";
 import { indexes } from "./data";
 import { useExamScreen, useSwitchView } from "./examScreen";
@@ -112,8 +111,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
 
   const { questions, request, failed, reader } = useQuestionStore(session.options);
   const exam = useMemo(
-    () =>
-      items?.length ? { title: session.title, durationSeconds: durationOf(items), items } : null,
+    () => (items?.length ? { title: session.title, items } : null),
     [items, session.title],
   );
   const total = useMemo(() => {

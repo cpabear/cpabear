@@ -263,4 +263,4 @@ Here's what to take to the next one. [r1] Ask who's selling, [r1b] the owners, o
 
 ## Where to go next (outro)
 
-That's one whole simulation. [links] It's free on cpabear.com, along with more like it, and the full chapter. [next] In the next video, it's December, and a company finds two old losses that it never used. One of them can wait, and the other one can't. [date] See you there.
+[links] That's one whole simulation. [next] In the next video, it's December, and a company finds two old losses that it never used. One of them can wait, and the other one can't. [date] Happy studying.

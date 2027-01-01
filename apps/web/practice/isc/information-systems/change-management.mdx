@@ -69,6 +69,16 @@ Grizzly Inc.'s QA team tests each change on the same server where developers con
 
 A controlled process keeps changes in separate environments: development, where developers write code; staging, where testers and QA staff test changes in conditions that mirror production as closely as possible; and production, the live system. A change moves from development to staging when the code is complete, and to production once it is tested and approved. Grizzly has skipped the middle environment. Because developers keep editing on the server where testing happens, a passing test does not show that the code later copied to production is the code that passed, and a development server need not resemble production at all. The fix is a separate staging environment that receives a fixed version of the code, with that same tested version promoted to production.
 
+```drawing
+id: FIG-ISC-00499
+# What was tested may not be what went live
+text: A timeline. Tests pass: On the shared server. Developers keep editing: The same copy. Copied to production: Is it still the code that passed?
+timeline 0..2
+- 0 w=420 Tests pass ;; On the shared server
+- 1 w=420 Developers keep editing ;; The same copy
+- 2 w=420 Copied to production ;; __=yellow Is it still the code that passed?__
+```
+
 </MultipleChoice>
 
 ## Types of Testing {/* #types-of-testing */}
@@ -111,6 +121,18 @@ After a developer demonstrated a finished change to Bear Co.'s billing system, t
 
 User acceptance testing is measured against acceptance criteria: the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. Criteria set in advance keep the test honest. Bear's billing manager wrote the criteria from a demonstration of the finished change, so they record what the change does rather than what billing needed, and the sign-off confirms little more than that the change matches itself. An error in the build could be written into the criteria and then accepted. The other facts describe sound practice: users run and sign the acceptance, in staging, after the QA team's system tests.
 
+```drawing
+id: FIG-ISC-00500
+# The criteria came after the answer was known
+text: A timeline. Requested: The criteria belong here. Built. Demonstrated: The criteria were written here. Tested. Signed off.
+timeline 0..4
+- 0 w=320 Requested ;; __The criteria belong here__
+- 1 w=320 Built
+- 2 w=320 Demonstrated ;; __=yellow The criteria were written here__
+- 3 w=320 Tested
+- 4 w=320 Signed off
+```
+
 </MultipleChoice>
 
 ## System Conversion Approaches {/* #system-conversion-approaches */}
@@ -131,6 +153,16 @@ All three of Polar Inc.'s offices start using a new ERP system's general ledger 
   > A pilot conversion puts the new system into use for one group or location first, then everywhere. All three of Polar's offices start each module together.
 
 The conversion approaches trade risk against cost. A direct cutover switches everything at once, the cheapest and riskiest approach. A parallel conversion runs both systems side by side, the safest and most expensive. A pilot conversion limits where the new system goes live, and a phased conversion limits which parts of it go live; both carry moderate risk and cost. Polar brings in the general ledger, payables, and payroll modules one at a time across all of its offices, so it is using a phased conversion, and a problem that surfaces in one stage is confined to that module's processes.
+
+```drawing
+id: FIG-ISC-00501
+# Every office changes, one module at a time
+text: A table. General ledger, January: New; April: New; July: New. Payables, January: Old; April: New; July: New. Payroll, January: Old; April: Old; July: New.
+table Module | January | April | July
+- General ledger | __New__ | New | New
+- Payables | Old | __New__ | New
+- Payroll | Old | Old | __New__
+```
 
 </MultipleChoice>
 
@@ -183,6 +215,21 @@ Following a sound patch management process, which patch should Grizzly deploy fi
 
 Patch management runs from monitoring through prioritizing, testing, scheduling, deploying, validating, and documenting. Prioritizing ranks each patch by two factors: the severity of the vulnerability and the importance of the affected system. The payment module patch is the only one that is high on both, a critical vulnerability on the website customers pay through. Even so, it is still tested in a non-production environment before it is deployed, scheduled for a window that limits disruption, and validated afterward. The order in which the patches were released has no bearing on their priority.
 
+```drawing
+id: FIG-ISC-00502
+# Only one patch is high on both counts
+text: A table. Critical, On the test server: Operating system patch; On a business system: Payment module patch. Medium, On a business system: Web server patch. Low, On a business system: Database patch.
+table Severity | On the test server | On a business system
+- Critical | Operating system patch | __Payment module patch__
+- Medium | | Web server patch
+- Low | | Database patch
+[phone]
+table Severity | Test server | Business system
+- Critical | Operating system | __Payment module__
+- Medium | | Web server
+- Low | | Database
+```
+
 </MultipleChoice>
 
 ## When a Patch Cannot Be Applied {/* #when-a-patch-cannot-be-applied */}
@@ -225,6 +272,16 @@ Panda Industries logged 54 of its 180 production changes this year as emergencie
 
 A sound emergency policy allows urgent fixes without letting "emergency" become a back door around the controls. Panda's policy has the expected elements, and the sample shows that they were followed. But 54 / 180 = 30% of all changes went through the shorter route, and a high share of changes labeled "emergency" is a warning sign in itself: changes that could have waited may be skipping the normal assessment, approval, and testing before deployment. The auditor should examine whether the logged emergencies met the policy's definition and compare the emergency account's activity log with the change tickets.
 
+```drawing
+id: FIG-ISC-00503
+# Three in ten changes took the shorter route
+text: A bar. 180 changes this year: 126 (not logged as emergencies) and 54 (logged as emergencies: 30%). All 15 in the sample followed the emergency rules, but were they emergencies?
+stack max=180 180 changes this year
+- gray 126 126 ;; Not logged as emergencies
+- green 54 54 ;; Logged as emergencies: 30%
+small All 15 in the sample followed the emergency rules, but were they emergencies?
+```
+
 </MultipleChoice>
 
 ## Standard Changes {/* #standard-changes */}
@@ -245,6 +302,16 @@ Bear Co. plans to move its general ledger database to new servers, which its IT 
   > The person who makes a change should not be the one who approves it, and a change this risky calls for the wider review of a change advisory board.
 
 Many organizations follow the ITIL categories to match the review a change gets to its risk. Standard changes are low-risk and routine, approved once as a type; emergency changes take an expedited route because they cannot wait; and normal changes follow the full process of request, assessment, approval, testing, and scheduling. Higher-risk normal changes often go to a change advisory board. Bear's move has never been done before, affects three other applications, and must be timed around the month-end close: the risk, effect on other systems, and timing that a change advisory board weighs.
+
+```drawing
+id: FIG-ISC-00504
+# It can wait, and it is not routine
+text: Questions in order. Can it wait? If no: Emergency change. Is it new or risky? If no: Standard change. At the end: Normal change, to the advisory board.
+stairs
+- Can it // wait? | No > Emergency change
+- Is it new // or risky? | No > Standard change
+- (end) Normal change, // to the advisory board
+```
 
 </MultipleChoice>
 
@@ -288,6 +355,17 @@ Panda Industries' payables application blocks duplicate invoices, a setting reco
 
 Selecting parameters for acquired software does not end at go-live. Settings need attention again whenever the vendor releases an upgrade, because an upgrade can add new parameters with default values or reset existing ones. Testing an upgrade therefore includes comparing the settings afterward with the baseline configuration. Panda's regression tests checked functions, not settings, and none of them entered a duplicate invoice, so the reset went unnoticed until duplicates had been paid. A comparison with the baseline in staging, and again in production after the upgrade, would have shown the duplicate check switched off.
 
+```drawing
+id: FIG-ISC-00505
+# The upgrade switched the check off in staging first
+text: A timeline. Baseline: Duplicate check is on. Upgrade in staging: Check is reset to off. Compare here. Upgrade goes live: Check is still off. 14 duplicates paid.
+timeline 0..3
+- 0 w=380 Baseline ;; Duplicate check is on
+- 1 w=380 Upgrade in staging ;; Check is reset to off. __Compare here__
+- 2 w=380 Upgrade goes live ;; Check is still off
+- 3 w=380 14 duplicates paid
+```
+
 </MultipleChoice>
 
 ## Testing Change Control Policies {/* #testing-change-control-policies */}
@@ -320,6 +398,18 @@ How many of the 6 changes are exceptions to Grizzly's policy?
 
 Testing change control policies means checking each sampled change against every policy: authorization before deployment, documented testing, and deployment by someone other than the developer. Changes 1 and 6 meet all three. Change 2 was approved on April 9, two days after it was deployed, so it reached production unauthorized. Change 3 has no test results in its ticket, so there is no evidence that it was tested. Change 5 was deployed by the developer who wrote it, a segregation of duties exception. Change 4 was an emergency handled as the emergency procedure allows: temporary, logged access and approval by the next business day. That makes 3 exceptions.
 
+```drawing
+id: FIG-ISC-00506
+# Each exception fails a different test
+text: Questions in order. Was it approved before it was deployed? If no: Change 2. Are the test results in the ticket? If no: Change 3. Did someone else deploy it? If no: Change 5. At the end: Changes 1 and 6 pass. Change 4 was an emergency, and it followed the emergency rules.
+fork
+- Was it approved before it was deployed? | No > Change 2
+- Are the test results in the ticket? | No > Change 3
+- Did someone else deploy it? | No > Change 5
+- (end) Changes 1 and 6 pass
+small Change 4 was an emergency, and it followed the emergency rules.
+```
+
 </MultipleChoice>
 
 ## Compensating Controls in Small IT Departments {/* #compensating-controls-in-small-it-departments */}
@@ -340,5 +430,17 @@ Each month, Kodiak Corp.'s accounting system emails the CFO a log of all changes
   > A compensating control for a small IT department is usually detective, performed after the fact. A monthly review of the period's changes is the usual design.
 
 When a small IT staff cannot separate writing a change from moving it into production, the usual compensating control has three parts: a system log of every production change that the IT staff cannot edit or switch off without a trace, a review outside IT by someone with enough authority who matches each change to an approved request, and follow-up on any change without a match, documented so that there is evidence the review happened. Kodiak's design has the right source and the right reviewer, but the CFO leaves no record. There is nothing to show that the control operated and nothing for an auditor to inspect or reperform, so it cannot be relied on, however faithfully she performs it.
+
+```drawing
+id: FIG-ISC-00507
+# A review that leaves no trace proves nothing
+text: Questions in order. Does the log come from the system? If no: IT could leave one out. Is the reviewer outside IT? If no: IT reviews itself. Is each change matched to a request? If no: Bad ones stay hidden. Is the review written down? If no: No evidence it happened. At the end: A sound compensating control.
+fork
+- Does the log come from the system? | No > IT could leave one out
+- Is the reviewer outside IT? | No > IT reviews itself
+- Is each change matched to a request? | No > Bad ones stay hidden
+- Is the review written down? | No > __No evidence it happened__
+- (end) A sound compensating control
+```
 
 </MultipleChoice>

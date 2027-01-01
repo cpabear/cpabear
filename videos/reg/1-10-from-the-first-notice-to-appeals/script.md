@@ -341,4 +341,4 @@ Here's every clock from the first notice [ti1] to Appeals. [r1] Income under 109
 
 ## Where to go next (outro)
 
-Whenever an exam question hands you an IRS letter, name the notice first, count its exact clock, and start interest at the original due date. [links] The full chapter is free on cpabear.com, with practice questions on audits, notices, and interest. [next] Next up is Which court, and whose decision counts: paying first or not, appeals circuits, small tax cases, and which decisions bind your judge. [date] See you there.
+[links] Whenever an exam question hands you an IRS letter, name the notice first, count its exact clock, and start interest at the original due date. [next] Next up is Which court, and whose decision counts: paying first or not, appeals circuits, small tax cases, and which decisions bind your judge. [date] See you then.

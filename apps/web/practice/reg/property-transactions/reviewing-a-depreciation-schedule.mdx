@@ -106,6 +106,27 @@ In the 40% test for the mid-quarter convention, what percentage of the basis cou
 
 The 40% test compares the basis placed in service in the fourth quarter with the basis of all property placed in service during the year, leaving out residential rental and nonresidential real property. Basis is measured after any Section 179 deduction and any personal-use portion, but before bonus depreciation. The warehouse is left out. The SUV counts at \$60,000 × 70% = \$42,000, the computers at \$18,000, and the machinery at \$80,000 - \$20,000 = \$60,000. The fourth quarter holds \$60,000 ÷ \$120,000 = 50.0%, more than 40%, so the mid-quarter convention applies to the SUV, the computers, and the machinery. The warehouse uses the mid-month convention either way.
 
+```drawing
+id: FIG-REG-00990
+# Three costs change on their way into the test
+text: A table. Warehouse, Cost: $500,000; Counted: $0. SUV, 70% business, Cost: 60,000; Counted: 42,000. Computers, Cost: 18,000; Counted: 18,000. Machinery, November, Cost: 80,000; Counted: 60,000. Total, Cost: $658,000; Counted: $120,000. November's $60,000 is half of the $120,000.
+table Asset | Cost | Counted
+- Warehouse | $500,000 | __$0__
+- SUV, 70% business | 60,000 | 42,000
+- Computers | 18,000 | 18,000
+- Machinery, November | 80,000 | 60,000
+- (total) Total | $658,000 | $120,000
+small November's $60,000 is half of the $120,000.
+[phone]
+table Asset | Cost | Counted
+- Warehouse | $500,000 | __$0__
+- SUV | 60,000 | 42,000
+- Computers | 18,000 | 18,000
+- Machinery | 80,000 | 60,000
+- (total) Total | $658,000 | $120,000
+small November's $60,000 is half of the $120,000.
+```
+
 </MultipleChoice>
 
 ## Solution {/* #solution */}
@@ -126,6 +147,17 @@ In July 2026, Grizzly Inc. buys a warehouse built in 1998 for \$2,340,000 and pl
   > This is the draft's amount, which makes both errors: it depreciates the land and uses the half-year convention, \$2,340,000 ÷ 39 × 6/12.
 
 Land is never depreciable, so the \$468,000 allocated to it comes out: the building's basis is \$2,340,000 - \$468,000 = \$1,872,000. A nonresidential building is 39-year straight-line property under the mid-month convention, which treats it as placed in service in the middle of July, so 2026 gets 5.5 months: half of July plus August through December. A full year is \$1,872,000 ÷ 39 = \$48,000, so the 2026 deduction is \$48,000 × 5.5/12 = \$22,000. The land stays on the schedule with no recovery period, because its cost is part of the property's basis for a later sale.
+
+```drawing
+id: FIG-REG-00991
+# The building starts in mid-July, and the land never does
+text: A timeline. Mid-July: Any day in July. A period: 5.5 months: $22,000. $1,872,000 without the land, over 39 years.
+timeline 0..12 pad=0
+- 6.5 w=420 Mid-July ;; Any day in July
+- span green 6.5..12 5.5 months: $22,000
+- year gray 0..12 2026: $48,000 for a full year
+small $1,872,000 without the land, over 39 years
+```
 
 </MultipleChoice>
 

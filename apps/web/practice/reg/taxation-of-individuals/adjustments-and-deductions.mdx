@@ -27,6 +27,19 @@ Kim, age 40, files single for 2026. Without any IRA contribution, her AGI would 
 
 Adjustments reduce AGI, and AGI drives later limits such as the 7.5% floor on medical expenses, so an adjustment can save more than its own amount. Without the contribution, Kim's AGI is \$64,000, her floor is 7.5% × \$64,000 = \$4,800, and her medical deduction is \$7,000 - \$4,800 = \$2,200. With it, her AGI is \$60,000, her floor is \$4,500, and her medical deduction is \$2,500. Her taxable income falls by the \$4,000 adjustment plus the \$300 larger medical deduction, \$4,300 in all.
 
+```drawing
+id: FIG-REG-01222
+# The contribution lowers the medical floor, too
+text: Bars to compare. Medical costs without it: $7,000: $4,800 (7.5% of $64,000) and $2,200 (deducted). Medical costs with it: $7,000: $4,500 (7.5% of $60,000) and $2,500 (deducted). $4,000, and $300 more of medical costs, is $4,300.
+stack max=7000 Medical costs without it: $7,000
+- (hatch) 4800 $4,800 ;; 7.5% of $64,000
+- green 2200 $2,200 ;; Deducted
+stack max=7000 Medical costs with it: $7,000
+- (hatch) 4500 $4,500 ;; 7.5% of $60,000
+- green 2500 __$2,500__ ;; Deducted
+small $4,000, and $300 more of medical costs, is $4,300.
+```
+
 </MultipleChoice>
 
 ## Educator Expenses {/* #educator-expenses */}
@@ -174,6 +187,21 @@ Pia runs a design business as a sole proprietorship and has one employee, her as
 
 The self-employed adjustments mirror benefits an employer would otherwise provide to the owner herself: one-half of her own self-employment tax, health insurance for herself, her spouse, and her dependents, and contributions to her own retirement plan. What Pia pays for her employee, including the employee's SEP-IRA contribution, health insurance, and the employer's share of payroll taxes, is an ordinary business expense that reduces her net profit on Schedule C. Only the contribution to her own SEP-IRA is an adjustment to income.
 
+```drawing
+id: FIG-REG-01223
+# The same benefits, for two people, in two places
+text: For Pia: an adjustment: Her own SEP-IRA; Her own health insurance; Half of her SE tax. For her assistant: Schedule C: The assistant's SEP-IRA; The assistant's health insurance; The employer's payroll tax.
+buckets
+- For Pia: an adjustment
+  - __Her own SEP-IRA__
+  - Her own health insurance
+  - Half of her SE tax
+- For her assistant: Schedule C
+  - The assistant's SEP-IRA
+  - The assistant's health insurance
+  - The employer's payroll tax
+```
+
 </MultipleChoice>
 
 ## Standard Deduction {/* #standard-deduction */}
@@ -248,6 +276,17 @@ Ines and her husband file jointly for 2026, with AGI of \$90,000, and itemize. O
 
 An improvement made mainly for medical care is a medical expense only to the extent its cost exceeds the increase in the home's value. The filtration system cost \$9,000 and added \$10,000 of value, so none of its cost counts. Its operating and maintenance costs count anyway (\$700), and the ramp and wider doorways, which add no value, count in full (\$6,000). The total is \$700 + \$6,000 = \$6,700, which joins the couple's other medical expenses before the 7.5%-of-AGI floor is subtracted.
 
+```drawing
+id: FIG-REG-01224
+# Cost counts only above the value it adds
+text: A table. Air filter, Cost: $9,000; Added value: $10,000; Counts: $0. Running it, Cost: 700; Added value: 0; Counts: 700. Ramp and doorways, Cost: 6,000; Added value: 0; Counts: 6,000. Medical expenses, Counts: $6,700.
+table | Cost | Added value | Counts
+- Air filter | $9,000 | $10,000 | $0
+- Running it | 700 | 0 | 700
+- Ramp and doorways | 6,000 | 0 | 6,000
+- (total) Medical expenses | | | $6,700
+```
+
 </MultipleChoice>
 
 ## State and Local Taxes (SALT) {/* #state-and-local-taxes-salt */}
@@ -301,6 +340,17 @@ Vera, who files single, has MAGI of \$620,000 in 2026 and itemizes her deduction
 
 Vera deducts the larger of income tax or general sales tax, so her taxes before the cap are \$45,000 + \$20,000 = \$65,000. Her MAGI is \$620,000 - \$505,000 = \$115,000 over the threshold, so the reduction is 30% × \$115,000 = \$34,500, which would leave a cap of \$40,400 - \$34,500 = \$5,900. The cap never falls below \$10,000, so it is \$10,000, and because her \$65,000 of taxes exceeds it, she deducts \$10,000.
 
+```drawing
+id: FIG-REG-01225
+# The floor stops the cut
+text: Bars to compare. The 2026 cap: $40,400: $5,900 (left) and $34,500 (30% of the $115,000 over). The least that the cap can be: $10,000 (what Vera deducts).
+stack max=40400 The 2026 cap: $40,400
+- gray 5900 $5,900 ;; Left
+- (hatch) 34500 $34,500 ;; 30% of the $115,000 over
+stack max=40400 The least that the cap can be
+- green 10000 __$10,000__ ;; What Vera deducts
+```
+
 </MultipleChoice>
 
 ## When Taxes Are Deductible {/* #when-taxes-are-deductible */}
@@ -343,6 +393,17 @@ In 2026, Rosa, who itemizes her deductions, makes four gifts to public charities
 
 Every charitable gift needs records, and the requirements grow with the gift's size and kind. A gift of \$250 or more requires a written acknowledgment from the charity, noncash gifts over \$500 are reported on Form 8283, and noncash gifts over \$5,000, other than publicly traded securities, generally require a qualified appraisal. The land is the only noncash gift over \$5,000 that is not a publicly traded security. The stock and the furniture still go on Form 8283, because each is a noncash gift over \$500, and the cash needs only the acknowledgment Rosa already has.
 
+```drawing
+id: FIG-REG-01226
+# Which of Rosa's gifts needs an appraisal?
+text: Questions in order. Is it something other than cash? If no: The $8,000 of cash. Is it worth more than $5,000? If no: The furniture: Form 8283 only. Is it publicly traded stock? If yes: The stock: the market sets its value. At the end: The land, worth $7,000.
+fork
+- Is it something other than cash? | No > The $8,000 of cash
+- Is it worth more than $5,000? | No > The furniture: Form 8283 only
+- Is it publicly traded stock? | Yes > The stock: the market sets its value
+- (end) The land, worth $7,000
+```
+
 </MultipleChoice>
 
 ## Benefits Received and Services Donated {/* #benefits-received-and-services-donated */}
@@ -363,6 +424,18 @@ During 2026, Nadia pays \$450 at a public charity's auction for a weekend stay a
   > This adds the depreciation and insurance to the gas and oil. For driving a personal car, the deduction is the actual cost of gas and oil or 14 cents a mile, plus parking and tolls.
 
 A charitable deduction is for what the donor gives up. Nadia's auction payment exceeds the value of the stay she received by \$450 - \$300 = \$150, and only that excess is a contribution. For her driving she may deduct either the actual cost of gas and oil (\$240) or 14 cents a mile (1,500 × \$0.14 = \$210), plus tolls; depreciation and insurance are not part of either method. Taking the larger amount, her contributions are \$150 + \$240 + \$30 = \$420.
+
+```drawing
+id: FIG-REG-01227
+# Two ways to count the driving, without wear on the car
+text: Bars to compare. What the car cost her: $640: $240 (gas and oil) and $400 (depreciation and insurance). At 14 cents a mile: $210. $240, $30 of tolls, and $150 from the auction make $420.
+stack max=640 What the car cost her: $640
+- green 240 __$240__ ;; Gas and oil
+- (hatch) 400 $400 ;; Depreciation and insurance
+stack max=640 At 14 cents a mile
+- gray 210 $210
+small $240, $30 of tolls, and $150 from the auction make $420.
+```
 
 </MultipleChoice>
 
@@ -385,6 +458,18 @@ In 2015, Owen and Pia bought their main home with a mortgage secured by the home
 
 Interest on acquisition debt secured by a qualified residence is deductible on up to \$750,000 of debt, but debt incurred on or before December 15, 2017 keeps the older \$1,000,000 limit. Owen and Pia's \$1,200,000 average balance exceeds even that limit, so only a proportionate share of the interest is deductible: \$48,000 × (\$1,000,000 ÷ \$1,200,000) = \$40,000. The home equity loan is not acquisition debt, because its proceeds did not buy, build, or substantially improve the home, so its \$3,000 of interest is personal interest.
 
+```drawing
+id: FIG-REG-01228
+# An older mortgage keeps the older limit
+text: Bars to compare. Their loan, from 2015: $1,200,000: $1,000,000 (counts: $40,000 of interest) and $200,000 (over). The same loan, if it were from 2018 or later: $750,000 (counts) and $450,000 (over).
+stack max=1200000 Their loan, from 2015: $1,200,000
+- green 1000000 __$1,000,000__ ;; Counts: $40,000 of interest
+- (hatch) 200000 $200,000 ;; Over
+stack max=1200000 The same loan, if it were from 2018 or later
+- gray 750000 $750,000 ;; Counts
+- (hatch) 450000 $450,000 ;; Over
+```
+
 </MultipleChoice>
 
 ## Points on a Home Mortgage {/* #points-on-a-home-mortgage */}
@@ -405,6 +490,16 @@ On January 1, 2024, Max refinanced the mortgage on his main home with a new 15-y
   > This deducts all of the points again, including the \$480 already deducted for 2024 and 2025. Only the points not yet deducted remain.
 
 Points paid to refinance a mortgage are deducted ratably over the term of the new loan, here \$3,600 ÷ 15 years = \$240 a year. If the home is sold and the loan paid off early, any points not yet deducted are deducted in that year. Max deducted \$480 for 2024 and 2025, so \$3,600 - \$480 = \$3,120 remained when he paid off the loan in 2026, and he deducts all of it for 2026. The sale price does not affect the points.
+
+```drawing
+id: FIG-REG-01229
+# Paying off the loan frees the rest of the points
+text: A bar. Points that Max paid in 2024: $3,600: $240 (2024), $240 (2025) and $3,120 (2026, when he sells the home).
+stack max=3600 Points that Max paid in 2024: $3,600
+- gray 240 $240 ;; 2024
+- gray 240 $240 ;; 2025
+- green 3120 __$3,120__ ;; 2026, when he sells the home
+```
 
 </MultipleChoice>
 
@@ -427,6 +522,18 @@ In 2026, Nell pays \$9,000 of interest on a margin loan used to buy taxable stoc
 
 Investment interest is deductible only up to net investment income. Taxable interest and nonqualified dividends count automatically, so Nell's net investment income without the election is \$2,000 + \$1,000 = \$3,000. Qualified dividends and net long-term capital gain count only if she elects to give up their lower rates. To deduct all \$9,000 of interest, she needs \$9,000 - \$3,000 = \$6,000 more, so she elects \$6,000 and keeps the lower rates on the other \$10,000. The tax-exempt municipal bond interest is not investment income. Without the election, she would deduct \$3,000 and carry \$6,000 forward.
 
+```drawing
+id: FIG-REG-01230
+# Nell elects only as much as she needs
+text: Bars to compare. The interest she paid: $9,000: $3,000 (covered already) and $6,000 (needs an election). Her qualified dividends and gain: $16,000: $6,000 (ordinary rates) and $10,000 (keeps the lower rates).
+stack max=16000 The interest she paid: $9,000
+- gray 3000 $3,000 ;; Covered already
+- green 6000 $6,000 ;; Needs an election
+stack max=16000 Her qualified dividends and gain: $16,000
+- green 6000 __$6,000__ ;; Ordinary rates
+- gray 10000 $10,000 ;; Keeps the lower rates
+```
+
 </MultipleChoice>
 
 ## Casualty and Theft Losses {/* #casualty-and-theft-losses */}
@@ -448,6 +555,19 @@ In March 2027, a flood in a federally declared disaster area lowers the value of
 
 Each loss is the lesser of the decline in value or the adjusted basis, less reimbursements and \$100 for the event. The car's decline (\$10,000) is less than its basis, so its loss is \$10,000 - \$3,000 - \$100 = \$6,900. The painting's basis (\$4,000) is less than its \$7,000 decline, so its loss is \$4,000 - \$100 = \$3,900. Both losses come from federally declared disasters, so both qualify. The year's total of \$10,800 is reduced by 10% × \$70,000 = \$7,000, leaving a \$3,800 itemized deduction.
 
+```drawing
+id: FIG-REG-01231
+# Two disasters, each measured by its smaller amount
+text: A table. Loss in value, Car: $10,000; Painting: $7,000. Basis, Car: 18,000; Painting: 4,000. Insurance, Car: (3,000); Painting: 0. Floor for each event, Car: (100); Painting: (100). Loss, Car: $6,900; Painting: $3,900. $10,800, less 10% of AGI, or $7,000, is $3,800.
+table | Car | Painting
+- Loss in value | __$10,000__ | $7,000
+- Basis | 18,000 | __4,000__
+- Insurance | (3,000) | 0
+- Floor for each event | (100) | (100)
+- (total) Loss | $6,900 | $3,900
+small $10,800, less 10% of AGI, or $7,000, is $3,800.
+```
+
 </MultipleChoice>
 
 ## Gambling Losses {/* #gambling-losses */}
@@ -468,6 +588,18 @@ In 2026, Hoyt, who files single, earns \$60,000 of wages. Over the year he wins 
   > This deducts all of the losses. Gambling losses are deductible only up to the year's winnings, and starting in 2026 only 90% of them.
 
 Hoyt includes all \$8,000 of winnings in gross income. Starting in 2026, his deduction is the lesser of 90% of his wagering losses or his winnings, and only as an itemized deduction. Ninety percent of \$8,500 is \$7,650, less than the \$8,000 of winnings, so he deducts \$7,650. His gambling adds \$350 to taxable income even though he lost \$500 on the year, and the \$850 of losses he cannot deduct does not carry to another year.
+
+```drawing
+id: FIG-REG-01232
+# Hoyt lost money and still pays tax on $350
+text: Bars to compare. What he won: $8,000: $7,650 (covered by losses) and $350 (taxed). What he lost: $8,500: $7,650 (90%: deducted) and $850 (10%: lost).
+stack max=8500 What he won: $8,000
+- gray 7650 $7,650 ;; Covered by losses
+- green 350 __$350__ ;; Taxed
+stack max=8500 What he lost: $8,500
+- gray 7650 $7,650 ;; 90%: deducted
+- (hatch) 850 $850 ;; 10%: lost
+```
 
 </MultipleChoice>
 
@@ -511,6 +643,17 @@ Cole and Dina file jointly for 2026, with taxable income of \$463,500 before the
 
 Taxable income of \$463,500 is \$60,000 above the \$403,500 threshold, or \$60,000 ÷ \$150,000 = 40% of the way through the joint phase-in range. The business is not an SSTB, so only the W-2 wage and property limit phases in. Twenty percent of QBI is \$40,000. With no qualified property, the limit is 50% × \$50,000 = \$25,000, a shortfall of \$15,000, and 40% of it, \$6,000, applies. The deduction is \$40,000 - \$6,000 = \$34,000, well under 20% of taxable income (\$92,700).
 
+```drawing
+id: FIG-REG-01233
+# Two fifths into the range, they lose two fifths of the gap
+text: A bar. 20% of the business income: $40,000: $25,000 (half of the wages), $9,000 (kept: 60%) and $6,000 (lost: 40%). The deduction is $25,000 + $9,000 = $34,000.
+stack max=40000 20% of the business income: $40,000
+- gray 25000 $25,000 ;; Half of the wages
+- green 9000 $9,000 ;; Kept: 60%
+- (hatch) 6000 $6,000 ;; Lost: 40%
+small The deduction is $25,000 + $9,000 = $34,000.
+```
+
 </MultipleChoice>
 
 ## Senior Deduction (2025-2028) {/* #senior-deduction-2025-2028 */}
@@ -531,6 +674,18 @@ Walt, age 68, and June, age 66, file a joint return for 2026, with both of their
   > This subtracts the \$2,400 reduction once from the combined \$12,000. Each spouse's \$6,000 is reduced separately, which is why the deduction disappears at \$250,000 of MAGI.
 
 For 2025 through 2028, each taxpayer who is 65 or older by year-end may deduct \$6,000, on top of the standard deduction, and on a joint return each qualifying spouse gets one. Each \$6,000 is reduced by 6% of MAGI over \$150,000 on a joint return: 6% × (\$190,000 - \$150,000) = \$2,400. Walt and June each have \$6,000 - \$2,400 = \$3,600, for a total of \$7,200. The deduction does not change how their Social Security benefits are taxed.
+
+```drawing
+id: FIG-REG-01234
+# The cut comes off each spouse's $6,000
+text: Bars to compare. Walt: $6,000: $3,600 (deducted) and $2,400 (6% of $40,000). June: $6,000: $3,600 (deducted) and $2,400 (the same $40,000).
+stack max=6000 Walt: $6,000
+- green 3600 __$3,600__ ;; Deducted
+- (hatch) 2400 $2,400 ;; 6% of $40,000
+stack max=6000 June: $6,000
+- green 3600 __$3,600__ ;; Deducted
+- (hatch) 2400 $2,400 ;; The same $40,000
+```
 
 </MultipleChoice>
 
@@ -553,6 +708,17 @@ In 2026, Gabe, an hourly employee who files single, has a regular rate of \$30 a
 
 Qualified overtime compensation is only the premium the FLSA requires above the regular rate: the "half" in time and a half, here \$15 an hour. Overtime paid because of a union contract, and any premium above the FLSA half-time amount, does not count. Gabe's \$12,000 is \$6,000 of regular-rate pay, a \$3,000 FLSA premium, and \$3,000 paid only under the union contract. His \$3,000 deduction is under the \$12,500 cap, and his MAGI is below the \$150,000 point where the phase-down begins. All \$12,000 is still wages subject to Social Security and Medicare taxes.
 
+```drawing
+id: FIG-REG-01235
+# The law requires half more, and the union the rest
+text: A bar. One overtime hour: $60: $30 (regular rate), $15 (required by the FLSA) and $15 (union contract). 200 hours at $15 make $3,000.
+stack max=60 One overtime hour: $60
+- gray 30 $30 ;; Regular rate
+- green 15 __$15__ ;; Required by the FLSA
+- (hatch) 15 $15 ;; Union contract
+small 200 hours at $15 make $3,000.
+```
+
 </MultipleChoice>
 
 ## Car Loan Interest (2025-2028) {/* #car-loan-interest-2025-2028 */}
@@ -573,5 +739,16 @@ In 2026, four individuals each pay interest on a loan taken out to buy an SUV un
   > The loan was incurred after 2024, the SUV is new, and its final assembly occurred in the United States, so the interest qualifies, up to \$10,000 a year.
 
 For 2025 through 2028, an individual may deduct up to \$10,000 a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle, the vehicle's final assembly must occur in the United States, and its original use must begin with the taxpayer. Only the 2026 loan for a new SUV assembled in Ohio meets every test. Interest on the other three loans is nondeductible personal interest.
+
+```drawing
+id: FIG-REG-01236
+# Three SUVs each fail one test
+text: Questions in order. Was the loan taken out after 2024? If no: The 2024 loan. Is the SUV new? If no: The used SUV. Was it assembled in the United States? If no: The SUV from Mexico. At the end: The 2026 loan for a new SUV from Ohio.
+fork
+- Was the loan taken out after 2024? | No > The 2024 loan
+- Is the SUV new? | No > The used SUV
+- Was it assembled in the United States? | No > The SUV from Mexico
+- (end) The 2026 loan for a new SUV from Ohio
+```
 
 </MultipleChoice>

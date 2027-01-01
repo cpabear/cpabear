@@ -230,4 +230,4 @@ Here it is on one screen. [r1] You get four hours, and there are four windows a 
 
 ## Where to go next (outro)
 
-That's the ISC exam. [links] The textbook, the practice questions, the simulations, and the flashcards are free on cpabear.com. [next] In the next video, we'll take one journal entry, look at the six layers of technology under it, and ask who'd notice if somebody changed the number down there. [date] See you there.
+[links] That's the ISC exam. [next] In the next video, we'll take one journal entry, look at the six layers of technology under it, and ask who'd notice if somebody changed the number down there. [date] See you there.

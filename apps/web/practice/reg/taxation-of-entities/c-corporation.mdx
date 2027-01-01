@@ -59,6 +59,27 @@ Panda also has a \$40,000 NOL carryforward from 2024. What is Panda's 2026 taxab
 
 Taxable income before special deductions is gross income less cost of goods sold and the ordinary deductions. Gross profit is \$1,200,000 - \$700,000 = \$500,000. Dividends received and interest are gross income in full, which brings the total to \$575,000, and the operating expenses reduce it to \$295,000. The special deductions come next: the dividends-received deduction (50% × \$60,000 = \$30,000) and the NOL deduction. The \$50,000 of dividends Panda paid is never deductible.
 
+```drawing
+id: FIG-REG-01098
+# Special deductions come after this line
+text: A running total: Gross profit, $500,000; dividends, plus $60,000; interest, plus $15,000; operating expenses, minus $280,000; before special deductions, $295,000. The DRD and the NOL come next. Dividends paid never come off.
+bridge h=360 $
+- (start) Gross // profit | 500000
+- Dividends | +60000
+- Interest | +15000
+- Operating // expenses | -280000
+- (total) Before special // deductions | 295000
+small The DRD and the NOL come next. Dividends paid never come off.
+[phone]
+table | Amount
+- Gross profit | $500,000
+- Dividends | 60,000
+- Interest | 15,000
+- Operating expenses | (280,000)
+- (total) Before special deductions | $295,000
+small The DRD and the NOL come next. Dividends paid never come off.
+```
+
 </MultipleChoice>
 
 ## Compensation {/* #compensation */}
@@ -89,6 +110,21 @@ Bear's three other highest-paid officers each received less than \$1,000,000, an
 
 A publicly held corporation may deduct no more than \$1,000,000 a year of pay to each covered employee: the CEO, the CFO, the three other highest-paid officers, and anyone who was a covered employee in any year after 2016. The CEO's \$1,400,000 is limited to \$1,000,000, and the CFO's \$900,000 is under the limit. The former COO was covered in 2021 and stays covered, so the \$1,300,000 of deferred compensation is also limited to \$1,000,000. The head of research is not an officer and, for 2026, is not covered. Bear deducts \$1,000,000 + \$900,000 + \$1,000,000 + \$1,600,000 = \$4,500,000, and \$700,000 is nondeductible.
 
+```drawing
+id: FIG-REG-01099
+# The $1 million cap follows the COO into retirement
+text: Bars to compare. CEO: $1,400,000: $1,000,000 (deductible) and $400,000 (over the cap). Former COO: $1,300,000: $1,000,000 (deductible) and $300,000 (over the cap). Head of research, who is not covered: $1,600,000 (all deductible). The CFO's $900,000 is under the cap.
+stack max=1600000 CEO: $1,400,000
+- gray 1000000 $1,000,000 ;; Deductible
+- (hatch) 400000 $400,000 ;; Over the cap
+stack max=1600000 Former COO: $1,300,000
+- green 1000000 $1,000,000 ;; Deductible
+- (hatch) 300000 $300,000 ;; Over the cap
+stack max=1600000 Head of research, who is not covered
+- gray 1600000 $1,600,000 ;; All deductible
+small The CFO's $900,000 is under the cap.
+```
+
 </MultipleChoice>
 
 ## Worthless stock and bonds {/* #worthless-stock-and-bonds */}
@@ -109,6 +145,18 @@ Polar Co., a C corporation, owns all the stock (basis \$300,000) of Cub Co., an 
   > This treats the Den stock as an ordinary loss too. Polar owns only 30% of Den, short of the 80% needed for an affiliated corporation, so that loss is capital.
 
 A security that becomes wholly worthless is treated as sold for \$0 on the last day of the tax year, which normally produces a capital loss. A corporation gets an ordinary loss instead on stock of an affiliated corporation: one in which it owns at least 80% of the voting power and value and that earns more than 90% of its gross receipts from sources other than passive income. Cub qualifies, so Polar deducts \$300,000 as an ordinary loss. Den does not, so its \$50,000 loss is capital: \$20,000 offsets the capital gain, and the remaining \$30,000 net capital loss is carried back 3 years and forward 5. Taxable income falls by \$300,000 + \$20,000 = \$320,000.
+
+```drawing
+id: FIG-REG-01100
+# Cub's loss is ordinary because Polar controls it
+text: A table. Polar's share, Cub: 100%; Den: 30%. Kind of loss, Cub: Ordinary; Den: Capital. Basis, Cub: $300,000; Den: $50,000. Deducted, Cub: $300,000; Den: $20,000. An ordinary loss needs a share of at least 80%. The other $30,000 on Den carries over.
+table Worthless stock | Cub | Den
+- Polar's share | 100% | __30%__
+- Kind of loss | Ordinary | Capital
+- Basis | $300,000 | $50,000
+- (total) Deducted | $300,000 | $20,000
+small An ordinary loss needs a share of at least 80%. The other $30,000 on Den carries over.
+```
 
 </MultipleChoice>
 
@@ -131,6 +179,25 @@ Kodiak Inc., a C corporation, has average annual gross receipts of \$60 million,
 
 Kodiak's gross receipts are well above the threshold, so §163(j) applies. ATI is taxable income computed without business interest expense and income, NOL deductions, and depreciation, amortization, and depletion: \$700,000 + \$250,000 + \$50,000 = \$1,000,000. With no business interest income, the limit is 30% × \$1,000,000 = \$300,000. Kodiak deducts \$300,000, and the other \$120,000 carries forward indefinitely. The NOL carryforward is deducted separately and does not reduce ATI.
 
+```drawing
+id: FIG-REG-01101
+# Add back what ATI leaves out
+text: A running total: Taxable income, $700,000; depreciation, plus $250,000; amortization, plus $50,000; ATI, $1,000,000. The limit is 30% of ATI, $300,000, so $120,000 of the $420,000 carries forward.
+bridge h=360 $
+- (start) Taxable // income | 700000
+- Depreciation | +250000
+- Amortization | +50000
+- (total) ATI | 1000000
+small The limit is 30% of ATI, $300,000, so $120,000 of the $420,000 carries forward.
+[phone]
+table | Amount
+- Taxable income | $700,000
+- Depreciation | 250,000
+- Amortization | 50,000
+- (total) ATI | $1,000,000
+small The limit is 30% of ATI, $300,000, so $120,000 of the $420,000 carries forward.
+```
+
 </MultipleChoice>
 
 ## Charitable contributions {/* #charitable-contributions */}
@@ -152,6 +219,17 @@ Salmon Entertainment Inc., an accrual-method, calendar-year C corporation, has 2
 
 The floor is 1% × \$500,000 = \$5,000, and the cap is 10% × \$500,000 = \$50,000. Only the contributions between the two are deductible, so Salmon deducts \$50,000 - \$5,000 = \$45,000, the most allowed (9% of modified taxable income). The \$20,000 above the cap carries forward 5 years, and because the cap was exceeded, the \$5,000 disallowed by the floor carries forward as well: \$25,000 in all. The dividends Salmon paid do not enter the computation.
 
+```drawing
+id: FIG-REG-01102
+# Over the cap, even the floor carries forward
+text: A bar. Salmon's gifts: $70,000: $5,000 (floor), $45,000 (deducted) and $20,000 (over the cap). The two ends, $25,000 in all, carry forward to 2027.
+stack max=70000 Salmon's gifts: $70,000
+- (hatch) 5000 $5,000 ;; Floor
+- green 45000 $45,000 ;; Deducted
+- (hatch) 20000 $20,000 ;; Over the cap
+small The two ends, $25,000 in all, carry forward to 2027.
+```
+
 </MultipleChoice>
 
 ## Contributions of property {/* #contributions-of-property */}
@@ -172,6 +250,17 @@ In 2026, Bear Co., a C corporation, gives public charities two paintings held as
   > This counts both paintings at fair market value. Tangible personal property that the charity puts to a use unrelated to its exempt purpose counts only at basis.
 
 Both paintings are long-term capital gain property, which normally counts at fair market value. Tangible personal property is the exception: if the charity puts it to a use unrelated to its exempt purpose, it counts only at basis. The museum displays its painting, a use related to its purpose, so that gift counts at \$60,000. The hospital sells its painting to raise money, which is unrelated to caring for patients, so that gift counts at its \$10,000 basis. The total, \$70,000, is then subject to the 1% floor and the 10% cap.
+
+```drawing
+id: FIG-REG-01103
+# An unrelated use loses the growth in value
+text: Bars to compare. On the museum's wall, worth $60,000: $60,000 (all of it counts). Sold by the hospital, worth $30,000: $10,000 (basis) and $20,000 (does not count).
+stack max=60000 On the museum's wall, worth $60,000
+- green 60000 $60,000 ;; All of it counts
+stack max=60000 Sold by the hospital, worth $30,000
+- green 10000 $10,000 ;; Basis
+- (hatch) 20000 $20,000 ;; Does not count
+```
 
 </MultipleChoice>
 
@@ -215,6 +304,20 @@ In 2026, Panda Industries, a C corporation, receives dividends on stock it has h
 
 The DRD percentage depends on how much of the paying corporation Panda owns. Bruin, 85% owned, is in Panda's affiliated group, so its \$100,000 dividend is deductible in full. Grizzly, 30% owned, qualifies for 65%: \$39,000. Den, 5% owned, qualifies for 50%: \$20,000. Because Panda's taxable income is large, the limit does not apply, and the DRD is \$100,000 + \$39,000 + \$20,000 = \$159,000.
 
+```drawing
+id: FIG-REG-01104
+# The more Panda owns, the less of a dividend is taxed
+text: Bars to compare. Bruin, 85% owned: $100,000 (all deducted). Grizzly, 30% owned: $39,000 (65% deducted) and $21,000 (taxed). Den, 5% owned: $20,000 (50% deducted) and $20,000 (taxed).
+stack max=100000 Bruin, 85% owned
+- green 100000 $100,000 ;; All deducted
+stack max=100000 Grizzly, 30% owned
+- green 39000 $39,000 ;; 65% deducted
+- gray 21000 $21,000 ;; Taxed
+stack max=100000 Den, 5% owned
+- green 20000 $20,000 ;; 50% deducted
+- gray 20000 $20,000 ;; Taxed
+```
+
 </MultipleChoice>
 
 ## Organizational and start-up costs {/* #organizational-and-start-up-costs */}
@@ -236,6 +339,18 @@ Sun Bear Inc., a calendar-year corporation, was incorporated and began business 
 
 Organizational expenditures and start-up costs are separate categories. Each has its own \$5,000 first-year deduction, reduced by the amount by which that category exceeds \$50,000, and the rest is amortized over 180 months from the month business begins. The \$4,800 of organizational expenditures is under \$5,000, so all of it is deducted. Start-up costs of \$53,000 exceed \$50,000 by \$3,000, so their first-year deduction is \$2,000, and the remaining \$51,000 is amortized: \$51,000 ÷ 180 × 3 = \$850. The stock commissions are neither. The total is \$4,800 + \$2,000 + \$850 = \$7,650.
 
+```drawing
+id: FIG-REG-01105
+# Each kind of cost has a $5,000 of its own
+text: A table. Costs, Organizing: $4,800; Start-up: $53,000. Deducted at once, Organizing: 4,800; Start-up: 2,000. October to December, Organizing: 0; Start-up: 850. Deducted in 2026, Organizing: $4,800; Start-up: $2,850. Start-up costs are $3,000 over $50,000, so their $5,000 shrinks to $2,000.
+table | Organizing | Start-up
+- Costs | $4,800 | $53,000
+- Deducted at once | 4,800 | 2,000
+- October to December | 0 | 850
+- (total) Deducted in 2026 | $4,800 | $2,850
+small Start-up costs are $3,000 over $50,000, so their $5,000 shrinks to $2,000.
+```
+
 </MultipleChoice>
 
 ## Net operating losses {/* #net-operating-losses */}
@@ -256,6 +371,18 @@ Polar Co., a calendar-year C corporation, had a \$300,000 net operating loss in 
   > This deducts the NOL without limit in 2026 (\$250,000), leaving only \$50,000 for 2027. An NOL that arose after 2017 may offset only 80% of taxable income.
 
 An NOL that arose after 2017 cannot be carried back, so the 2023 and 2024 income does not matter. It carries forward indefinitely, but each year's deduction is limited to 80% of taxable income before the NOL deduction. In 2026, Polar deducts 80% × \$250,000 = \$200,000, leaving \$100,000 of the NOL. In 2027 the limit is 80% × \$200,000 = \$160,000, more than the NOL left, so Polar deducts the whole \$100,000. Its 2027 taxable income is \$200,000 - \$100,000 = \$100,000.
+
+```drawing
+id: FIG-REG-01106
+# The loss only moves forward, at most 80% a year
+text: Bars to compare. Income in 2026: $250,000: $200,000 (NOL, stopped at 80%) and $50,000 (taxed). Income in 2027: $200,000: $100,000 (the rest of the NOL) and $100,000 (taxed).
+stack max=250000 Income in 2026: $250,000
+- green 200000 $200,000 ;; NOL, stopped at 80%
+- gray 50000 $50,000 ;; Taxed
+stack max=250000 Income in 2027: $200,000
+- green 100000 $100,000 ;; The rest of the NOL
+- gray 100000 $100,000 ;; Taxed
+```
 
 </MultipleChoice>
 
@@ -299,6 +426,18 @@ Bear Co., a calendar-year C corporation, has 2026 worldwide taxable income of \$
 
 The foreign tax credit limit is the U.S. tax times the share of worldwide taxable income from foreign sources, figured separately for each category of income. General category: \$210,000 × \$200,000 ÷ \$1,000,000 = \$42,000, less than the \$60,000 paid, so Bear credits \$42,000 and carries the other \$18,000 back 1 year and forward 10. Passive category: \$210,000 × \$100,000 ÷ \$1,000,000 = \$21,000, more than the \$5,000 paid, so Bear credits \$5,000. The credit is \$42,000 + \$5,000 = \$47,000. Without separate categories, the lightly taxed passive income would have let Bear credit \$63,000.
 
+```drawing
+id: FIG-REG-01107
+# Spare room in one category cannot help the other
+text: Bars to compare. General: tax paid, $60,000: $42,000 (credited, up to the limit) and $18,000 (over the limit). Passive: a limit of $21,000: $5,000 (credited) and $16,000 (room not used).
+stack max=60000 General: tax paid, $60,000
+- green 42000 $42,000 ;; Credited, up to the limit
+- (hatch) 18000 $18,000 ;; Over the limit
+stack max=60000 Passive: a limit of $21,000
+- green 5000 $5,000 ;; Credited
+- gray 16000 $16,000 ;; Room not used
+```
+
 </MultipleChoice>
 
 ## Estimated tax payments {/* #estimated-tax-payments */}
@@ -320,6 +459,18 @@ Grizzly Inc., a C corporation, had tax of \$80,000 for the 12-month year ended J
 
 A corporation's installments are due on the 15th day of the 4th, 6th, 9th, and 12th months of its tax year. For a year that begins July 1, 2026, those are October 15 and December 15, 2026, and March 15 and June 15, 2027. Each must be at least 25% of the lesser of 100% of the current year's tax (\$120,000) and 100% of the prior year's tax (\$80,000), because the prior year was a full 12-month year with a positive tax. Grizzly is not a large corporation, so it may use the prior-year amount for every installment: 25% × \$80,000 = \$20,000, with the fourth due June 15, 2027.
 
+```drawing
+id: FIG-REG-01108
+# Count the months from July, not from January
+text: A timeline. July 1, 2026: The year begins. October 15: Month 4. December 15: Month 6. March 15: Month 9. June 15, 2027: Month 12.
+timeline 0..12
+- 0 w=300 July 1, 2026 ;; The year begins
+- 3.5 w=300 October 15 ;; Month 4
+- 5.5 ^ w=300 December 15 ;; Month 6
+- 8.5 w=300 March 15 ;; Month 9
+- 11.5 w=300 __June 15, 2027__ ;; Month 12
+```
+
 </MultipleChoice>
 
 ## Formation {/* #formation */}
@@ -340,5 +491,16 @@ In 2026, Jordan transfers land with a basis of \$50,000 and a fair market value 
   > Section 351 does not apply, so Jordan recognizes the \$70,000 gain on the land and takes a \$120,000 cost basis in the stock.
 
 Section 351 defers gain only when the persons who transfer property for stock together control the corporation, owning at least 80%, immediately afterward. Jordan is the only transferor and ends up with 25%, and the existing shareholders transferred nothing, so the exchange is taxable, like a sale of the land for stock worth \$120,000. Jordan recognizes \$120,000 - \$50,000 = \$70,000 of gain and takes a \$120,000 basis in the stock, its cost.
+
+```drawing
+id: FIG-REG-01109
+# One transferor with 25% is far from control
+text: Bars to compare. Bruin's stock after the exchange: 25% (Jordan) and 75% (old owners, who transferred nothing). What Section 351 asks of the transferors: At least 80%.
+stack max=100 Bruin's stock after the exchange
+- green 25 25% ;; Jordan
+- gray 75 75% ;; Old owners, who transferred nothing
+stack max=100 What Section 351 asks of the transferors
+- (hatch) 80 At least 80%
+```
 
 </MultipleChoice>

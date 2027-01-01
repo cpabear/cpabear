@@ -24,7 +24,7 @@ import { bookValue } from "@cpabear/core/drawing/still";
 import { kindOf, readBears } from "./bear-ids";
 import { besideText } from "./remark-pictures";
 import { logosIn } from "./remark-real-examples";
-import { drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
+import { DRAWINGS, drawingOf, PICTURES_URL, VIDEOS } from "./remark-drawings";
 
 const SHARED = /[\\/]packages[\\/]core[\\/]src[\\/]drawing[\\/]drawing\.css$/;
 /** Stronger than the chapters' own rules for tables, headings, and lists. */
@@ -39,14 +39,17 @@ export const bookStyles = {
       rule.selectors = rule.selectors.map((selector) => SCOPE + selector);
     });
     root.walkDecls((decl) => {
+      // The labels' own size, which the book makes smaller where there is room
+      if (decl.prop === "font-size") decl.value = decl.value.replace(/\b36px\b/, "var(--label-size)");
       decl.value = bookValue(decl.prop, decl.value);
     });
   },
 };
 
-/** The places in videos/ of the pictures that a chapter's drawings show. */
+/** The places in videos/ of the pictures that the drawings of a chapter or a
+ *  practice set show. */
 export const picturesIn = (source: string): string[] =>
-  [...source.matchAll(/^```drawing\n([\s\S]*?)^```/gm)].flatMap(([, fence]) => picturesOf(fence));
+  [...source.matchAll(DRAWINGS)].flatMap(([, fence]) => picturesOf(fence));
 
 /** One drawing's. They are kept, since more than one plugin asks (bears.ts) and
  *  the drawing has to be made to know. */
@@ -82,7 +85,7 @@ export default function drawings(context: LoadContext): Plugin {
           .filter(({ file }) => kindOf(file) === "video")
           .map(({ file }) => file.slice("videos/".length)),
       );
-      for (const dir of ["docs", "src/pages"]) {
+      for (const dir of ["docs", "practice", "src/pages"]) {
         const files = await readdir(path.join(context.siteDir, dir), { recursive: true });
         for (const file of files.filter((name) => /\.mdx?$/.test(name))) {
           const source = await readFile(path.join(context.siteDir, dir, file), "utf8");

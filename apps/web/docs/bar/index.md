@@ -8,6 +8,8 @@ description: "Study for the BAR CPA exam: a free textbook on every topic of the 
 
 # Business Analysis and Reporting (BAR)
 
+<Picture name="discipline-choice" />
+
 **Business Analysis and Reporting** is one of the three Discipline sections of the CPA exam, alongside Information Systems and Controls (ISC) and Tax Compliance and Planning (TCP). Every candidate takes the three Core sections (AUD, FAR, and REG) and chooses one Discipline. BAR is the natural choice if your career runs toward financial reporting, financial analysis, or technical accounting, because it goes past FAR in two directions: it asks you to **analyze** results rather than just record them, and it covers advanced topics such as business combinations, derivatives, and governmental reporting in more depth.
 
 This section of the CPA Bear Book follows the 2027 BAR blueprint. Whether you are computing the net present value of a capital project for **Panda Industries**, judging when **Cub Entertainment** should recognize revenue on a multi-element contract, or reconciling a city's fund statements to its government-wide statements, the chapters ahead walk you through the ideas, the rules, and worked examples.
@@ -48,6 +50,8 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ### Area I: Business Analysis (40-50%) {/* #area-i-business-analysis-40-50 */}
 
+<Picture name="read-between-numbers" />
+
 This is the largest area and the one that makes BAR different from FAR. Instead of recording transactions, you interpret them.
 
 - **Financial statement analysis**: comparing results with prior periods and budgets, explaining variances, interpreting ratios, and using data analytics outputs to explain results. If **Bear Co.** reports a falling current ratio while revenue grows, you should be able to say what that signals about working capital.
@@ -61,6 +65,8 @@ This is the largest area and the one that makes BAR different from FAR. Instead 
 - **Economic and market influences**: supply, demand, and elasticity; inflation; opportunity cost; and how market conditions shape strategy and acquisition decisions.
 
 ### Area II: Technical Accounting and Reporting (35-45%) {/* #area-ii-technical-accounting-and-reporting-35-45 */}
+
+<Picture name="deeper-end" />
 
 Some of these topics also appear in FAR, such as revenue recognition and leases, and BAR tests them at greater depth, often through contracts and agreements you must interpret. Others are tested only in BAR: the acquisition method, goodwill and other indefinite-lived intangibles, variable interest entities, foreign currency translation and remeasurement, stock compensation, lessor accounting, derivatives and hedging, and employee benefit plan statements. FAR keeps consolidation procedures (the eliminations and adjustments themselves), foreign currency transactions, and the core of lessee accounting.
 
@@ -76,6 +82,8 @@ Some of these topics also appear in FAR, such as revenue recognition and leases,
 - **Leases**: lessor classification and accounting, seller-lessee accounting for sale and leaseback transactions, and interpreting lease agreements to check a lessee's accounting.
 - **Public company reporting**: Regulation S-X and Regulation S-K, XBRL, and segment reporting under ASC 280.
 - **Employee benefit plans**: the financial statements of defined benefit and defined contribution pension plans themselves (the statements of net assets available for benefits and of changes in net assets available for benefits, plus accumulated plan benefit information for defined benefit plans) and their note disclosures.
+
+<Picture name="read-the-lease" />
 
 FAR may ask you to compute a lessee's lease liability. BAR is more likely to hand you the lease agreement and ask whether the lessor has a sales-type or operating lease, or whether the lessee recorded it correctly. Plan to review each topic with that kind of analysis in mind.
 

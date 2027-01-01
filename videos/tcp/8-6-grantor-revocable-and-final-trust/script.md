@@ -309,4 +309,4 @@ Here is the lifecycle on one screen. [r1] Keep any of the five strings, [r1b] an
 
 ## Where to go next (outro)
 
-That's grantor trusts, revocable trusts, and a trust's final year. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on trusts. [next] Next up, we move into entity tax planning, comparing a C corporation with a pass-through over one year's profit. [date] See you there.
+[links] That's grantor trusts, revocable trusts, and a trust's final year. [next] Next up, we move into entity tax planning, comparing a C corporation with a pass-through over one year's profit.

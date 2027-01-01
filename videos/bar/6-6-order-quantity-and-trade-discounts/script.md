@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-[links] The full chapter is free on cpabear.com, along with practice questions and a simulation on order sizes, safety stock, and discounts. [next] In the next video, we'll raise a price. A ferry company does it twice on the same day, by the same 20%. One time it makes more money, and the other time it makes less. [date] See you there.
+[links] [next] In the next video, we'll raise a price. A ferry company does it twice on the same day, by the same 20%. One time it makes more money, and the other time it makes less.

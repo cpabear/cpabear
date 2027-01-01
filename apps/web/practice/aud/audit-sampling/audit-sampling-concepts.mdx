@@ -69,6 +69,19 @@ The auditor of Bear Co. wants to test whether the sales recorded in Bear's Year 
 
 A sample can only tell the auditor about the population it was drawn from, so the population must point in the right direction. To test whether recorded items are real (occurrence), the auditor samples from the recorded items, here the invoices in Bear's Year 1 sales journal, and looks for support such as shipping documents. To test completeness, the auditor would go the other way, sampling shipping documents and tracing them into the journal. Before selecting the sample, the auditor also obtains evidence that the journal is complete, for example by footing it and agreeing its total to the general ledger.
 
+```drawing
+id: FIG-AUD-01187
+# The direction of the test depends on the question
+text: A table. Did the recorded sales occur?, Start from: The sales journal; Look for: Shipping documents. Was every sale recorded?, Start from: Shipping documents; Look for: The sales journal.
+table The question | Start from | Look for
+- Did the recorded sales occur? | __The sales journal__ | Shipping documents
+- Was every sale recorded? | Shipping documents | The sales journal
+[phone]
+table | Start from | Look for
+- Are they real? | __Sales journal__ | Shipping documents
+- Are all there? | Shipping documents | Sales journal
+```
+
 </MultipleChoice>
 
 ## What Counts as a Misstatement or Deviation {/* #what-counts-as-a-misstatement-or-deviation */}
@@ -99,6 +112,18 @@ How many deviations should the auditor count in evaluating the sample?
 
 The auditor defines a deviation before testing, in light of the procedure's objective: here, approval before payment. The 3 vouchers without approval are deviations. When the auditor cannot perform the designed procedure or a suitable alternative on a selected item, as with the 2 lost vouchers, AU-C 530 requires treating the item as a deviation. When the procedure does not apply to a selected item, as with the properly voided check, the auditor performs it on a replacement item, so the sample still has 60 items. The 2 misclassified expenses were approved, so they are not deviations from this control, though the auditor follows them up. Deviations total 3 + 2 = 5. The auditor also considers whether the reason the vouchers are missing points to a risk of fraud.
 
+```drawing
+id: FIG-AUD-01188
+# Two of the four kinds of exception are deviations
+text: A bar. Exceptions found in the 60 checks: 3 (no approval), 2 (lost voucher), 2 (wrong account) and 1 (void: replaced). The deviations are 3 + 2 = 5.
+stack max=8 Exceptions found in the 60 checks
+- green 3 3 ;; No approval
+- green 2 2 ;; Lost voucher
+- gray 2 2 ;; Wrong account
+- (hatch) 1 1 ;; Void: replaced
+small The deviations are 3 + 2 = 5.
+```
+
 </MultipleChoice>
 
 ## Selection Methods {/* #selection-methods */}
@@ -120,6 +145,20 @@ The auditor of Sloth Security uses systematic selection to choose 50 of 4,000 sa
 
 Systematic selection picks every nth item after a random start. The interval is the population divided by the sample size: 4,000 ÷ 50 = 80. Starting at invoice 37, the auditor selects 37, then 37 + 80 = 117, then 117 + 80 = 197, and so on to 37 + 49 × 80 = 3,957, the 50th. Because the start is random, the selection can be used in statistical sampling, provided no pattern in the population lines up with the interval. Selecting every nth dollar would be monetary unit selection.
 
+```drawing
+id: FIG-AUD-01189
+# The third invoice is two steps of 80 from the start
+text: A timeline. 37: The random start. 117: Second. 197: Third. 277: Fourth. A period: 80. A period: 80. A period: 80.
+timeline 0..290 pad=0
+- 37 w=260 37 ;; The random start
+- 117 w=260 117 ;; Second
+- 197 w=260 __197__ ;; Third
+- 277 w=260 277 ;; Fourth
+- span gray 37..117 80
+- span gray 117..197 80
+- span gray 197..277 80
+```
+
 </MultipleChoice>
 
 ## What Makes a Sample Statistical {/* #what-makes-a-sample-statistical */}
@@ -140,6 +179,19 @@ An auditor pulls 75 vendor invoices from Polar Inc.'s files without any structur
   > The procedure was applied to fewer than all the invoices, intended to be representative, and its results are evaluated for the whole population. That is audit sampling, of the nonstatistical kind.
 
 Under AU-C 530, a statistical sample has two features: random selection of the sample items, and a statistical technique to evaluate the results, including measurement of sampling risk. A sample that lacks either is nonstatistical. Polar's auditor has the second but not the first: haphazard selection, picking items without a structured technique while avoiding conscious bias, is not random-based, so it cannot support a statistical sample, however rigorous the evaluation. The approach is nonstatistical sampling, which is acceptable when properly applied. To make it statistical, the auditor would select the invoices with random-based selection, such as a random number generator.
+
+```drawing
+id: FIG-AUD-01190
+# A statistical sample needs both features
+text: A table. Measured with a formula, Random selection: Statistical; Haphazard selection: Nonstatistical. Judged by the auditor, Random selection: Nonstatistical; Haphazard selection: Nonstatistical.
+table Sampling risk | Random selection | Haphazard selection
+- Measured with a formula | Statistical | __Nonstatistical__
+- Judged by the auditor | Nonstatistical | Nonstatistical
+[phone]
+table Sampling risk | Random | Haphazard
+- Measured | Statistical | __Nonstatistical__
+- Judged | Nonstatistical | Nonstatistical
+```
 
 </MultipleChoice>
 
@@ -182,6 +234,24 @@ An auditor confirms a random sample of Sloth Security's receivables and projects
   > Assessing control risk too low is the effectiveness risk in a test of controls. Confirming balances is a test of details, where the matching risk is incorrect acceptance.
 
 Sampling risk can push the auditor in either direction. In a test of details, the risk of incorrect acceptance is that the sample suggests the balance is fairly stated when it is materially misstated, and the risk of incorrect rejection is the reverse. Here the projected \$30,000 fell below tolerable misstatement of \$120,000, so the auditor accepted the balance, though it was overstated by \$400,000. That is incorrect acceptance, and because it can end in an inappropriate opinion, it threatens the audit's effectiveness. Its counterpart in a test of controls is the risk of assessing control risk too low. Sample size planning focuses on these two risks, the ones that make things look better than they are.
+
+```drawing
+id: FIG-AUD-01191
+# The sample looked fine, and the balance was not
+text: Bars to compare. Projected: $30,000 and Tolerable: $120,000. Actual overstatement: $400,000.
+stack max=400000 Projected
+- gray 30000 $30,000
+- (mark) 120000 Tolerable: $120,000
+stack max=400000 Actual overstatement
+- green 400000 $400,000
+[phone]
+stack max=400000 Projected
+- gray 30000 $30,000
+stack max=400000 Tolerable
+- gray 120000 $120,000
+stack max=400000 Actual overstatement
+- green 400000 $400,000
+```
 
 </MultipleChoice>
 

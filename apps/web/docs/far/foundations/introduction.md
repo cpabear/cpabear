@@ -65,6 +65,19 @@ Grizzly's net income for Year 2 was \$90,000. Which of the following conclusions
 
 Liquidity is the ability to meet obligations in the near term, and solvency the ability to meet them over the long term. Grizzly's current assets are four times its current liabilities (\$800,000 / \$200,000), so it looks liquid. Its total liabilities, \$200,000 + \$3,800,000 = \$4,000,000, are more than six times its \$600,000 of equity, so a long-term lender would worry about its solvency. Grizzly's \$90,000 of net income does not change either conclusion.
 
+```drawing
+id: FIG-FAR-00979
+# Enough for the coming year, but a lot of long-term debt
+text: Bars to compare. Current assets: $800,000 (four times what is due within a year). Liabilities: $4,000,000: $3,800,000 (long-term debt) and $200,000 (current). Stockholders' equity: $600,000.
+stack max=4000000 Current assets
+- green 800000 $800,000 ;; Four times what is due within a year
+stack max=4000000 Liabilities: $4,000,000
+- dark 3800000 $3,800,000 ;; Long-term debt
+- gray 200000 $200,000 ;; Current
+stack max=4000000 Stockholders' equity
+- green 600000 $600,000
+```
+
 </MultipleChoice>
 
 ## A Complete Set of Financial Statements {/* #a-complete-set-of-financial-statements */}
@@ -278,6 +291,25 @@ What amount should Kodiak report as net income for December, Year 1, under accru
 
 Under accrual accounting, Kodiak recognizes the \$15,000 of services it performed in December, although it collects in January, and the \$4,000 of utilities it used in December, although it pays in January: \$15,000 - \$4,000 = \$11,000. The \$20,000 advance is unearned revenue and the \$6,000 insurance payment is a prepaid asset; both affect income only in Year 2.
 
+```drawing
+id: FIG-FAR-00983
+# December's income is not December's cash
+text: A table. Advance for January, December cash: $20,000. December services, December income: $15,000. Year 2 insurance, December cash: (6,000). December utilities, December income: (4,000). Total, December cash: $14,000; December income: $11,000.
+table Transaction | December cash | December income
+- Advance for January | $20,000 |
+- December services | | $15,000
+- Year 2 insurance | (6,000) |
+- December utilities | | (4,000)
+- (total) Total | $14,000 | __$11,000__
+[phone]
+table | Cash | Income
+- Advance for January | $20,000 |
+- December services | | $15,000
+- Year 2 insurance | (6,000) |
+- December utilities | | (4,000)
+- (total) Total | $14,000 | __$11,000__
+```
+
 </MultipleChoice>
 
 ### Offsetting Assets and Liabilities {/* #offsetting-assets-and-liabilities */}
@@ -330,6 +362,17 @@ Panda has a legally enforceable right to set off the amounts it owes to and is o
   > This reports every balance gross. All four conditions are met for the Polar balances, and Panda reports net whenever GAAP permits.
 
 A right of setoff requires that two parties owe each other determinable amounts, that Panda has the right to set off, that it intends to, and that the right is enforceable at law. All four are met for Polar, so Panda reports a net receivable of \$120,000 - \$45,000 = \$75,000. With Grizzly, Panda has the right but not the intent, so the \$60,000 receivable and \$20,000 payable stay gross. Receivables are \$75,000 + \$60,000 = \$135,000, and payables are \$20,000 + \$25,000 = \$45,000.
+
+```drawing
+id: FIG-FAR-00984
+# The right to set off is not enough without the intent
+text: A table. Polar: right and intent, Receivable: $75,000. Grizzly: right, no intent, Receivable: 60,000; Payable: $20,000. Kodiak: Panda owes it, Payable: 25,000. Reported, Receivable: $135,000; Payable: $45,000.
+table Company | Receivable | Payable
+- Polar: right and intent | __$75,000__ |
+- Grizzly: right, no intent | 60,000 | $20,000
+- Kodiak: Panda owes it | | 25,000
+- (total) Reported | $135,000 | $45,000
+```
 
 </MultipleChoice>
 
@@ -428,6 +471,17 @@ Panda Industries bought available-for-sale (AFS) debt securities in Year 1. At D
 
 OCI for the period appears in the statement of comprehensive income, and its running total, accumulated other comprehensive income, appears in the equity section of the balance sheet (and in the AOCI column of the statement of changes in stockholders' equity). Panda's statement of comprehensive income shows the \$8,000 Year 2 decline; its balance sheet carries the \$20,000 cumulative decline in AOCI. Neither amount is part of net income or the statement of cash flows.
 
+```drawing
+id: FIG-FAR-00987
+# One statement has the year's decline, the other the total
+text: Bars to compare. In AOCI on the balance sheet: $20,000: $12,000 (in Year 1) and $8,000 (in Year 2). In the Year 2 statement of comprehensive income: $8,000 (in Year 2).
+stack max=20000 In AOCI on the balance sheet: $20,000
+- green 12000 $12,000 ;; In Year 1
+- green 8000 $8,000 ;; In Year 2
+stack max=20000 In the Year 2 statement of comprehensive income
+- gray 8000 $8,000 ;; In Year 2
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00010">
@@ -444,6 +498,18 @@ On December 20, Year 1, Polar Co.'s board declared a cash dividend of \$30,000, 
   > This reports the cash outflow when the dividend is declared. The statement of cash flows reports it when it is paid, in Year 2.
 
 A dividend is a distribution to owners, not an expense, so it does not affect net income. Declaring it on December 20, Year 1, reduces retained earnings by \$30,000 and creates a \$30,000 liability, dividends payable, on the December 31, Year 1, balance sheet. The payment on January 15, Year 2, is a Year 2 financing outflow. The record date does not affect either amount.
+
+```drawing
+id: FIG-FAR-00988
+# Declared in Year 1, and paid in Year 2
+text: A timeline. Declared, December 20: Retained earnings: down $30,000. Record date, January 5: No effect. Paid, January 15: Financing outflow: $30,000.
+timeline -6..30 pad=0
+- year gray -6..11 Year 1
+- year gray 11..30 Year 2
+- 0 w=440 Declared, December 20 ;; Retained earnings: down $30,000
+- 16 ^ w=440 Record date, January 5 ;; No effect
+- 26 w=440 Paid, January 15 ;; Financing outflow: $30,000
+```
 
 </MultipleChoice>
 
@@ -487,5 +553,27 @@ What amount should Bear report as total stockholders' equity at December 31, Yea
   > This adds the unrealized loss as if it were a gain: \$900,000 + \$240,000 + \$18,000 + \$60,000 - \$50,000. A loss on AFS debt securities reduces other comprehensive income and therefore equity.
 
 Equity changes through comprehensive income and through transactions with owners. Comprehensive income is net income plus OCI: \$240,000 - \$18,000 = \$222,000. The owner transactions add the \$60,000 stock issuance and subtract the \$50,000 of dividends. Ending equity is \$900,000 + \$222,000 + \$60,000 - \$50,000 = \$1,132,000.
+
+```drawing
+id: FIG-FAR-00989
+# The gain is in net income already, so it adds nothing more
+text: A running total: January 1, $900,000; net income, plus $240,000; unrealized loss, minus $18,000; stock issued, plus $60,000; dividends, minus $50,000; December 31, $1,132,000.
+bridge h=360 min=800000 $
+- (start) January 1 | 900000
+- Net // income | +240000
+- Unrealized // loss | -18000
+- Stock // issued | +60000
+- Dividends | -50000
+- (total) December 31 | 1132000
+small The columns start at $800,000.
+[phone]
+table | Amount
+- January 1 | $900,000
+- Net income | 240,000
+- Unrealized loss | (18,000)
+- Stock issued | 60,000
+- Dividends | (50,000)
+- (total) December 31 | $1,132,000
+```
 
 </MultipleChoice>
