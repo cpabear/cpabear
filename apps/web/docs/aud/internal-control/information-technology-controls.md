@@ -103,18 +103,18 @@ The match is not the only thing at stake. Suppose that the same system also refu
 text: Four boxes stand on one wide base. The boxes are what Polar Inc.'s ERP system does: it matches three documents, refuses unknown vendors, stops a second payment, and prints the report of unpaid invoices. The base is general IT controls: who can get in, who can change the programs, and how the system runs.
 slide: aud/6.3/base/2
 svg h=510 w=1640
-<rect x="0" y="0" width="395" height="290" fill="var(--track)" /><icon name="files" x="197" y="34" size="70" /><text x="197" y="166" text-anchor="middle">Matches three</text><text x="197" y="212" text-anchor="middle">documents</text><text class="ax sm" x="197" y="264" text-anchor="middle">Application control</text>
-<rect x="415" y="0" width="395" height="290" fill="var(--track)" /><icon name="user-x" x="612" y="34" size="70" /><text x="612" y="166" text-anchor="middle">Refuses unknown</text><text x="612" y="212" text-anchor="middle">vendors</text><text class="ax sm" x="612" y="264" text-anchor="middle">Application control</text>
-<rect x="830" y="0" width="395" height="290" fill="var(--track)" /><icon name="copy-x" x="1027" y="34" size="70" /><text x="1027" y="166" text-anchor="middle">Stops a second</text><text x="1027" y="212" text-anchor="middle">payment</text><text class="ax sm" x="1027" y="264" text-anchor="middle">Application control</text>
-<rect x="1245" y="0" width="395" height="290" fill="var(--track)" /><icon name="printer" x="1442" y="34" size="70" /><text x="1442" y="166" text-anchor="middle">Lists the unpaid</text><text x="1442" y="212" text-anchor="middle">invoices</text><text class="ax sm" x="1442" y="264" text-anchor="middle">Report</text>
+<rect x="0" y="0" width="395" height="290" fill="var(--track)" /><picture name="three-folders" x="197" y="146" width="136" height="136" /><text x="197" y="182" text-anchor="middle">Matches three</text><text x="197" y="226" text-anchor="middle">documents</text><text class="ax sm" x="197" y="270" text-anchor="middle">Application control</text>
+<rect x="415" y="0" width="395" height="290" fill="var(--track)" /><picture name="closed-door" x="612" y="146" width="136" height="136" /><text x="612" y="182" text-anchor="middle">Refuses unknown</text><text x="612" y="226" text-anchor="middle">vendors</text><text class="ax sm" x="612" y="270" text-anchor="middle">Application control</text>
+<rect x="830" y="0" width="395" height="290" fill="var(--track)" /><picture name="refund-check" x="1027" y="146" width="136" height="136" /><text x="1027" y="182" text-anchor="middle">Stops a second</text><text x="1027" y="226" text-anchor="middle">payment</text><text class="ax sm" x="1027" y="270" text-anchor="middle">Application control</text>
+<rect x="1245" y="0" width="395" height="290" fill="var(--track)" /><picture name="pay-stubs" x="1442" y="146" width="136" height="136" /><text x="1442" y="182" text-anchor="middle">Lists the unpaid</text><text x="1442" y="226" text-anchor="middle">invoices</text><text class="ax sm" x="1442" y="270" text-anchor="middle">Report</text>
 <rect x="0" y="302" width="1640" height="190" fill="var(--tint)" /><text x="820" y="370" text-anchor="middle" font-weight="500">General IT controls</text>
 <text x="275" y="448" text-anchor="middle">Who can get in</text><text x="820" y="448" text-anchor="middle">Who can change the programs</text><text x="1365" y="448" text-anchor="middle">How the system runs</text>
 [phone]
 svg h=880
-<rect x="0" y="0" width="402" height="280" fill="var(--track)" /><icon name="files" x="201" y="30" size="66" /><text x="201" y="156" text-anchor="middle">Matches three</text><text x="201" y="202" text-anchor="middle">documents</text><text class="ax sm" x="201" y="254" text-anchor="middle">Application control</text>
-<rect x="418" y="0" width="402" height="280" fill="var(--track)" /><icon name="user-x" x="619" y="30" size="66" /><text x="619" y="156" text-anchor="middle">Refuses unknown</text><text x="619" y="202" text-anchor="middle">vendors</text><text class="ax sm" x="619" y="254" text-anchor="middle">Application control</text>
-<rect x="0" y="296" width="402" height="280" fill="var(--track)" /><icon name="copy-x" x="201" y="326" size="66" /><text x="201" y="452" text-anchor="middle">Stops a second</text><text x="201" y="498" text-anchor="middle">payment</text><text class="ax sm" x="201" y="550" text-anchor="middle">Application control</text>
-<rect x="418" y="296" width="402" height="280" fill="var(--track)" /><icon name="printer" x="619" y="326" size="66" /><text x="619" y="452" text-anchor="middle">Lists the unpaid</text><text x="619" y="498" text-anchor="middle">invoices</text><text class="ax sm" x="619" y="550" text-anchor="middle">Report</text>
+<rect x="0" y="0" width="402" height="280" fill="var(--track)" /><picture name="three-folders" x="201" y="137" width="130" height="130" /><text x="201" y="174" text-anchor="middle">Matches three</text><text x="201" y="218" text-anchor="middle">documents</text><text class="ax sm" x="201" y="262" text-anchor="middle">Application control</text>
+<rect x="418" y="0" width="402" height="280" fill="var(--track)" /><picture name="closed-door" x="619" y="137" width="130" height="130" /><text x="619" y="174" text-anchor="middle">Refuses unknown</text><text x="619" y="218" text-anchor="middle">vendors</text><text class="ax sm" x="619" y="262" text-anchor="middle">Application control</text>
+<rect x="0" y="296" width="402" height="280" fill="var(--track)" /><picture name="refund-check" x="201" y="433" width="130" height="130" /><text x="201" y="470" text-anchor="middle">Stops a second</text><text x="201" y="514" text-anchor="middle">payment</text><text class="ax sm" x="201" y="558" text-anchor="middle">Application control</text>
+<rect x="418" y="296" width="402" height="280" fill="var(--track)" /><picture name="pay-stubs" x="619" y="433" width="130" height="130" /><text x="619" y="470" text-anchor="middle">Lists the unpaid</text><text x="619" y="514" text-anchor="middle">invoices</text><text class="ax sm" x="619" y="558" text-anchor="middle">Report</text>
 <rect x="0" y="592" width="820" height="270" fill="var(--tint)" /><text x="410" y="656" text-anchor="middle" font-weight="500">General IT controls</text><text x="410" y="720" text-anchor="middle">Who can get in</text><text x="410" y="772" text-anchor="middle">Who can change the programs</text><text x="410" y="824" text-anchor="middle">How the system runs</text>
 ```
 
@@ -680,19 +680,19 @@ Start with the application. The weakness reaches every automated control and eve
 text: Two systems at Cave Bear Hotels, each with what stands on it. On the booking system, where nobody approves changes, stand the guests' bills, the discount limit, and the list of unpaid bills, so all three are in doubt. On the payroll system, where every change is approved, stands the workers' overtime, which is not affected.
 slide: aud/6.5/reach
 svg h=516
-<rect x="0" y="0" width="310" height="300" fill="var(--track)" /><icon name="receipt-text" x="155" y="42" size="74" /><text x="155" y="190" text-anchor="middle">Guests'</text><text x="155" y="242" text-anchor="middle">bills</text>
-<rect x="330" y="0" width="310" height="300" fill="var(--track)" /><icon name="badge-percent" x="485" y="42" size="74" /><text x="485" y="190" text-anchor="middle">Discount</text><text x="485" y="242" text-anchor="middle">limit</text>
-<rect x="660" y="0" width="310" height="300" fill="var(--track)" /><icon name="printer" x="815" y="42" size="74" /><text x="815" y="190" text-anchor="middle">List of</text><text x="815" y="242" text-anchor="middle">unpaid bills</text>
+<rect x="0" y="0" width="310" height="300" fill="var(--track)" /><picture name="guest-check" x="155" y="166" width="150" height="150" /><text x="155" y="218" text-anchor="middle">Guests'</text><text x="155" y="266" text-anchor="middle">bills</text>
+<rect x="330" y="0" width="310" height="300" fill="var(--track)" /><picture name="price-tag" x="485" y="166" width="150" height="150" /><text x="485" y="218" text-anchor="middle">Discount</text><text x="485" y="266" text-anchor="middle">limit</text>
+<rect x="660" y="0" width="310" height="300" fill="var(--track)" /><picture name="bills" x="815" y="166" width="150" height="150" /><text x="815" y="218" text-anchor="middle">List of</text><text x="815" y="266" text-anchor="middle">unpaid bills</text>
 <rect x="0" y="316" width="970" height="200" fill="var(--track)" /><text x="485" y="400" text-anchor="middle" font-weight="500">The booking system</text><text x="485" y="466" text-anchor="middle">Nobody approves changes</text>
-<rect x="1150" y="0" width="530" height="300" fill="var(--tint)" /><icon name="clock" x="1415" y="42" size="74" class="green" /><text x="1415" y="190" text-anchor="middle">Workers'</text><text x="1415" y="242" text-anchor="middle">overtime</text>
+<rect x="1150" y="0" width="530" height="300" fill="var(--tint)" /><picture name="overtime" x="1415" y="166" width="150" height="150" /><text x="1415" y="218" text-anchor="middle">Workers'</text><text x="1415" y="266" text-anchor="middle">overtime</text>
 <rect x="1150" y="316" width="530" height="200" fill="var(--tint)" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
 [phone]
 svg w=760 h=894
-<rect x="0" y="0" width="244" height="240" fill="var(--track)" /><icon name="receipt-text" x="122" y="32" size="60" /><text x="122" y="156" text-anchor="middle">Guests'</text><text x="122" y="204" text-anchor="middle">bills</text>
-<rect x="258" y="0" width="244" height="240" fill="var(--track)" /><icon name="badge-percent" x="380" y="32" size="60" /><text x="380" y="156" text-anchor="middle">Discount</text><text x="380" y="204" text-anchor="middle">limit</text>
-<rect x="516" y="0" width="244" height="240" fill="var(--track)" /><icon name="printer" x="638" y="32" size="60" /><text x="638" y="156" text-anchor="middle">Unpaid</text><text x="638" y="204" text-anchor="middle">bills</text>
+<rect x="0" y="0" width="244" height="240" fill="var(--track)" /><picture name="guest-check" x="122" y="125" width="110" height="110" /><text x="122" y="168" text-anchor="middle">Guests'</text><text x="122" y="212" text-anchor="middle">bills</text>
+<rect x="258" y="0" width="244" height="240" fill="var(--track)" /><picture name="price-tag" x="380" y="125" width="110" height="110" /><text x="380" y="168" text-anchor="middle">Discount</text><text x="380" y="212" text-anchor="middle">limit</text>
+<rect x="516" y="0" width="244" height="240" fill="var(--track)" /><picture name="bills" x="638" y="125" width="110" height="110" /><text x="638" y="168" text-anchor="middle">Unpaid</text><text x="638" y="212" text-anchor="middle">bills</text>
 <rect x="0" y="254" width="760" height="160" fill="var(--track)" /><text x="380" y="322" text-anchor="middle" font-weight="500">The booking system</text><text x="380" y="376" text-anchor="middle">Nobody approves changes</text>
-<rect x="0" y="494" width="760" height="226" fill="var(--tint)" /><icon name="clock" x="380" y="532" size="60" class="green" /><text x="380" y="668" text-anchor="middle">Workers' overtime</text>
+<rect x="0" y="494" width="760" height="226" fill="var(--tint)" /><picture name="overtime" x="380" y="625" width="110" height="110" /><text x="380" y="680" text-anchor="middle">Workers' overtime</text>
 <rect x="0" y="734" width="760" height="160" fill="var(--tint)" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
 ```
 
@@ -847,11 +847,11 @@ An IT control often would not prevent or detect a misstatement by itself, so its
 # From a weak IT control to the financial statements
 text: The chain that decides how serious the weakness is. Nobody approves changes to the booking system, so any guest's bill could be wrong, and the bills add up to $9 million of room revenue. A material misstatement is reasonably possible, so it is a material weakness.
 slide: aud/6.5/serious/2
-svg h=264
-<trail y="120" stops="260, 840, 1420" />
-<icon name="shield-alert" x="260" y="4" size="80" /><text x="260" y="196" text-anchor="middle">Nobody approves</text><text x="260" y="248" text-anchor="middle">the changes</text>
-<icon name="receipt-text" x="840" y="4" size="80" /><text x="840" y="196" text-anchor="middle">Any bill</text><text x="840" y="248" text-anchor="middle">could be wrong</text>
-<icon name="banknote" x="1420" y="4" size="80" /><text x="1420" y="196" text-anchor="middle">$9 million</text><text x="1420" y="248" text-anchor="middle">of room revenue</text>
+svg h=360
+<trail y="216" stops="260, 840, 1420" />
+<picture name="no-review" x="260" y="180" width="180" height="180" /><text x="260" y="292" text-anchor="middle">Nobody approves</text><text x="260" y="344" text-anchor="middle">the changes</text>
+<picture name="guest-check" x="840" y="180" width="180" height="180" /><text x="840" y="292" text-anchor="middle">Any bill</text><text x="840" y="344" text-anchor="middle">could be wrong</text>
+<picture name="cash" x="1420" y="180" width="180" height="180" /><text x="1420" y="292" text-anchor="middle">$9 million</text><text x="1420" y="344" text-anchor="middle">of room revenue</text>
 text A material misstatement is reasonably possible: __=yellow a material weakness__
 [phone]
 list numbers

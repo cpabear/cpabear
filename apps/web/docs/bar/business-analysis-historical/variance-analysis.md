@@ -347,17 +347,17 @@ The choice matters for two reasons. Measuring at purchase is the more common met
 ```drawing
 # The price variance depends on when it is measured
 text: Panda Industries' bamboo in pounds. It bought 6,500 pounds, on which the price variance is $1,300. It used 6,300, on which the price variance would be $1,260. The standard allowed 6,000, so the quantity variance is $1,500, for 300 pounds.
-svg h=350
-<icon name="truck" x="250" y="10" size="110" class="gray" /><icon name="factory" x="840" y="10" size="110" class="gray" /><icon name="clipboard-list" x="1430" y="10" size="110" class="gray" />
-<trail y="150" stops="250, 840, 1430" />
-<text x="250" y="226" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="280">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
-<text x="840" y="226" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="280">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
-<text x="1430" y="226" text-anchor="middle" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" text-anchor="middle"><tspan x="1430" y="280">$1,500 quantity variance,</tspan><tspan x="1430" dy="44">either way</tspan></text>
+svg h=444
+<picture name="delivery-truck" x="250" y="180" width="180" height="180" /><picture name="factory" x="840" y="180" width="180" height="180" /><picture name="checklist" x="1430" y="180" width="180" height="180" />
+<trail y="210" stops="250, 840, 1430" />
+<text x="250" y="286" text-anchor="middle" font-weight="500">Bought: 6,500 pounds</text><text class="ax" text-anchor="middle"><tspan x="250" y="390">$1,300 price variance,</tspan><tspan x="250" dy="44">measured at purchase</tspan></text>
+<text x="840" y="286" text-anchor="middle" font-weight="500">Used: 6,300 pounds</text><text class="ax" text-anchor="middle"><tspan x="840" y="390">$1,260 price variance,</tspan><tspan x="840" dy="44">measured at use</tspan></text>
+<text x="1430" y="286" text-anchor="middle" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" text-anchor="middle"><tspan x="1430" y="390">$1,500 quantity variance,</tspan><tspan x="1430" dy="44">either way</tspan></text>
 [phone]
 svg h=580 w=760
-<icon name="truck" x="50" y="20" size="90" class="gray" /><text x="140" y="42" font-weight="500">Bought: 6,500 pounds</text><text class="ax" x="140" y="88">$1,300 price variance,</text><text class="ax" x="140" y="130">measured at purchase</text>
-<icon name="factory" x="50" y="230" size="90" class="gray" /><text x="140" y="252" font-weight="500">Used: 6,300 pounds</text><text class="ax" x="140" y="298">$1,260 price variance,</text><text class="ax" x="140" y="340">measured at use</text>
-<icon name="clipboard-list" x="50" y="440" size="90" class="gray" /><text x="140" y="462" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" x="140" y="508">$1,500 quantity variance,</text><text class="ax" x="140" y="550">either way</text>
+<picture name="delivery-truck" x="70" y="130" width="130" height="130" /><text x="158" y="42" font-weight="500">Bought: 6,500 pounds</text><text class="ax" x="158" y="88">$1,300 price variance,</text><text class="ax" x="158" y="130">measured at purchase</text>
+<picture name="factory" x="70" y="340" width="130" height="130" /><text x="158" y="252" font-weight="500">Used: 6,300 pounds</text><text class="ax" x="158" y="298">$1,260 price variance,</text><text class="ax" x="158" y="340">measured at use</text>
+<picture name="checklist" x="70" y="550" width="130" height="130" /><text x="158" y="462" font-weight="500">Allowed: 6,000 pounds</text><text class="ax" x="158" y="508">$1,500 quantity variance,</text><text class="ax" x="158" y="550">either way</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00136">

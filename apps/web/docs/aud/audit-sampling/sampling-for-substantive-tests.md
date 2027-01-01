@@ -850,19 +850,19 @@ Kodiak Corp., a nonissuer, makes canoes, and its customers owe it \$1,600,000 at
 # Half of the dollars, so half of the sample
 text: Kodiak Corp.'s 665 customers in three groups. All 5 store chains, which owe $400,000, are tested. 30 of the 60 shops, which owe $600,000, are tested. 30 of the 600 small customers, which also owe $600,000, are tested.
 slide: aud/9.6/pick/2
-svg h=430
+svg h=442
 <text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
 <text x="440" y="40">30 of the 60 shops</text><text x="440" y="84" class="ax">$600,000</text>
 <text x="1040" y="40">30 of the 600 small customers</text><text x="1040" y="84" class="ax">$600,000</text>
-<many name="building-2" count="5" across="3" x="0" y="116" size="72" step="96" green="1 2 3 4 5" />
-<many name="store" count="60" across="10" x="440" y="116" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<many picture="supermarket" count="5" across="3" x="0" y="116" size="104" step="116" green="5" />
+<many picture="shop" count="60" across="10" x="440" y="116" size="50" step="54" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
 <many name="circle" count="600" across="40" x="1040" y="116" size="11" step="16" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
 [phone]
 svg h=1010 w=800
 <text x="0" y="40">All 5 store chains</text><text x="0" y="84" class="ax">$400,000</text>
-<many name="building-2" count="5" across="5" x="0" y="108" size="72" step="96" green="1 2 3 4 5" />
+<many picture="supermarket" count="5" across="5" x="0" y="104" size="92" step="108" green="5" />
 <text x="0" y="250">30 of the 60 shops</text><text x="0" y="294" class="ax">$600,000</text>
-<many name="store" count="60" across="15" x="0" y="318" size="40" step="52" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
+<many picture="shop" count="60" across="15" x="0" y="318" size="50" step="53" green="1 3 4 6 9 10 12 15 16 18 20 21 23 26 27 29 30 32 35 36 38 41 43 44 47 49 52 54 57 60" />
 <text x="0" y="600">30 of the 600 small customers</text><text x="0" y="644" class="ax">$600,000</text>
 <many name="circle" count="600" across="40" x="0" y="668" size="14" step="20" green="8 31 47 66 89 104 127 142 163 188 201 226 239 262 281 297 318 335 356 377 391 414 433 452 470 493 511 536 558 587" />
 ```

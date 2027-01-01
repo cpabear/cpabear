@@ -458,21 +458,21 @@ A **donor-advised fund (DAF)** makes bunching practical. Its sponsor is a public
 ```drawing
 # One deduction now, grants over the years
 text: A client pays three years of gifts into a donor-advised fund in Year 1. The client deducts all three in Year 1 and nothing in Years 2 and 3. The fund makes one grant to charity in each of the three years.
-svg h=330
+svg h=400
 <text x="750" y="34" text-anchor="middle" font-weight="500">Year 1</text><text x="1130" y="34" text-anchor="middle" font-weight="500">Year 2</text><text x="1510" y="34" text-anchor="middle" font-weight="500">Year 3</text>
-<text x="0" y="136" font-weight="500">The client deducts</text>
-<icon name="banknote" x="650" y="84" size="80" class="green" /><icon name="banknote" x="750" y="84" size="80" class="green" /><icon name="banknote" x="850" y="84" size="80" class="green" />
-<path d="M0 206H1680" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="290" font-weight="500">The fund gives to charity</text>
-<icon name="banknote" x="750" y="238" size="80" /><icon name="banknote" x="1130" y="238" size="80" /><icon name="banknote" x="1510" y="238" size="80" />
+<text x="0" y="142" font-weight="500">The client deducts</text>
+<picture name="cash" x="610" y="194" width="136" height="130" /><picture name="cash" x="750" y="194" width="136" height="130" /><picture name="cash" x="890" y="194" width="136" height="130" />
+<path d="M0 226H1680" stroke="var(--line)" stroke-width="2" />
+<text x="0" y="334" font-weight="500">The fund gives to charity</text>
+<picture name="cash" x="750" y="384" width="136" height="130" /><picture name="cash" x="1130" y="384" width="136" height="130" /><picture name="cash" x="1510" y="384" width="136" height="130" />
 [phone]
-svg h=440 w=760
-<text x="130" y="34" text-anchor="middle" class="ax">Year 1</text><text x="390" y="34" text-anchor="middle" class="ax">Year 2</text><text x="640" y="34" text-anchor="middle" class="ax">Year 3</text>
+svg h=496 w=760
+<text x="160" y="34" text-anchor="middle" class="ax">Year 1</text><text x="420" y="34" text-anchor="middle" class="ax">Year 2</text><text x="670" y="34" text-anchor="middle" class="ax">Year 3</text>
 <text x="0" y="110" font-weight="500">The client deducts</text>
-<icon name="banknote" x="40" y="134" size="76" class="green" /><icon name="banknote" x="130" y="134" size="76" class="green" /><icon name="banknote" x="220" y="134" size="76" class="green" />
-<path d="M0 240H760" stroke="var(--line)" stroke-width="2" />
-<text x="0" y="306" font-weight="500">The fund gives to charity</text>
-<icon name="banknote" x="130" y="330" size="76" /><icon name="banknote" x="390" y="330" size="76" /><icon name="banknote" x="640" y="330" size="76" />
+<picture name="cash" x="52" y="234" width="104" height="100" /><picture name="cash" x="160" y="234" width="104" height="100" /><picture name="cash" x="268" y="234" width="104" height="100" />
+<path d="M0 264H760" stroke="var(--line)" stroke-width="2" />
+<text x="0" y="336" font-weight="500">The fund gives to charity</text>
+<picture name="cash" x="160" y="460" width="104" height="100" /><picture name="cash" x="420" y="460" width="104" height="100" /><picture name="cash" x="670" y="460" width="104" height="100" />
 ```
 
 <Picture name="shares" />

@@ -625,15 +625,15 @@ The four-phase model remains the standard way textbooks describe the work, so ex
 ```drawing
 # New findings send the team back to analysis
 text: The four phases of incident response, with Illini Entertainment's incident in them. Preparation comes before anything happens: the plan, the roles, and practice. In detection and analysis, the team sees unusual queries. In containment, eradication, and recovery, it isolates the server, patches the flaw, and restores clean data, and new findings can send it back to analysis. In post-incident activity, the lessons learned lead to automated patching.
-svg h=430
-<text x="842" y="36" text-anchor="middle" fill="var(--green-text)">New findings</text>
-<pointer from="1050 108" to="640 108" class="green" bend="0.2" />
-<icon name="clipboard-list" x="190" y="130" size="68" /><icon name="search" x="625" y="130" size="68" class="green" /><icon name="shield" x="1060" y="130" size="68" /><icon name="lightbulb" x="1495" y="130" size="68" />
-<trail y="240" stops="190, 625, 1060, 1495" />
-<text x="190" y="306" text-anchor="middle" font-weight="500">Preparation</text><text class="ax" x="190" y="354" text-anchor="middle">The plan and practice</text>
-<text x="625" y="306" text-anchor="middle" font-weight="500"><tspan x="625">Detection</tspan><tspan x="625" dy="46">and analysis</tspan></text><text class="ax" x="625" y="404" text-anchor="middle">Unusual queries</text>
-<text x="1060" y="306" text-anchor="middle" font-weight="500"><tspan x="1060">Containment, eradication,</tspan><tspan x="1060" dy="46">and recovery</tspan></text><text class="ax" x="1060" y="404" text-anchor="middle">Isolate, patch, restore</text>
-<text x="1495" y="306" text-anchor="middle" font-weight="500"><tspan x="1495">Post-incident</tspan><tspan x="1495" dy="46">activity</tspan></text><text class="ax" x="1495" y="404" text-anchor="middle">Automated patching</text>
+svg h=492
+<text x="842" y="30" text-anchor="middle" fill="var(--green-text)">New findings</text>
+<pointer from="1040 84" to="650 84" class="green" bend="0.12" />
+<picture name="checklist" x="190" y="260" width="150" height="150" /><picture name="magnifier" x="625" y="260" width="150" height="150" /><picture name="firewall" x="1060" y="260" width="150" height="150" /><picture name="lightbulb" x="1495" y="260" width="150" height="150" />
+<trail y="302" stops="190, 625, 1060, 1495" />
+<text x="190" y="368" text-anchor="middle" font-weight="500">Preparation</text><text class="ax" x="190" y="416" text-anchor="middle">The plan and practice</text>
+<text x="625" y="368" text-anchor="middle" font-weight="500"><tspan x="625">Detection</tspan><tspan x="625" dy="46">and analysis</tspan></text><text class="ax" x="625" y="466" text-anchor="middle">Unusual queries</text>
+<text x="1060" y="368" text-anchor="middle" font-weight="500"><tspan x="1060">Containment, eradication,</tspan><tspan x="1060" dy="46">and recovery</tspan></text><text class="ax" x="1060" y="466" text-anchor="middle">Isolate, patch, restore</text>
+<text x="1495" y="368" text-anchor="middle" font-weight="500"><tspan x="1495">Post-incident</tspan><tspan x="1495" dy="46">activity</tspan></text><text class="ax" x="1495" y="466" text-anchor="middle">Automated patching</text>
 [phone]
 timeline 0..3
 - 0 Preparation ;; The plan, the roles, and practice
@@ -691,14 +691,14 @@ Each item of evidence also needs a **chain of custody**: a record of who collect
 ```drawing
 # Save the memory before you shut the server down
 text: The order in which Illini Security keeps evidence from a file server with malware on it. First it disconnects the server from the network, with the power still on. Next it captures the memory, which would vanish without power. Only then does it shut the server down. Last, a forensic firm images the disk and records the image's hash. Every transfer from the capture on is logged on a chain-of-custody form.
-svg h=400
-<icon name="unplug" x="190" y="0" size="68" /><icon name="memory-stick" x="625" y="0" size="68" class="green" /><icon name="power" x="1060" y="0" size="68" /><icon name="hard-drive" x="1495" y="0" size="68" />
-<trail y="114" stops="190, 625, 1060, 1495" />
-<text x="190" y="182" text-anchor="middle" font-weight="500">Disconnect it</text><text class="ax" x="190" y="230" text-anchor="middle">The power stays on</text>
-<text x="625" y="182" text-anchor="middle" font-weight="500">Capture the memory</text><text class="ax" x="625" y="230" text-anchor="middle">Gone without power</text>
-<text x="1060" y="182" text-anchor="middle" font-weight="500">Shut it down</text><text class="ax" x="1060" y="230" text-anchor="middle">Only now</text>
-<text x="1495" y="182" text-anchor="middle" font-weight="500">Image the disk</text><text class="ax" x="1495" y="230" text-anchor="middle">And record its hash</text>
-<rect x="490" y="300" width="1190" height="84" fill="var(--track)" /><text x="1085" y="355" text-anchor="middle">Chain of custody: every transfer is logged</text>
+svg h=492
+<picture name="unplugged" x="190" y="160" width="160" height="160" /><picture name="chip" x="625" y="160" width="160" height="160" /><picture name="power-button" x="1060" y="160" width="160" height="160" /><picture name="hard-drive" x="1495" y="160" width="160" height="160" />
+<trail y="206" stops="190, 625, 1060, 1495" />
+<text x="190" y="274" text-anchor="middle" font-weight="500">Disconnect it</text><text class="ax" x="190" y="322" text-anchor="middle">The power stays on</text>
+<text x="625" y="274" text-anchor="middle" font-weight="500">Capture the memory</text><text class="ax" x="625" y="322" text-anchor="middle">Gone without power</text>
+<text x="1060" y="274" text-anchor="middle" font-weight="500">Shut it down</text><text class="ax" x="1060" y="322" text-anchor="middle">Only now</text>
+<text x="1495" y="274" text-anchor="middle" font-weight="500">Image the disk</text><text class="ax" x="1495" y="322" text-anchor="middle">And record its hash</text>
+<rect x="490" y="392" width="1190" height="84" fill="var(--track)" /><text x="1085" y="447" text-anchor="middle">Chain of custody: every transfer is logged</text>
 [phone]
 timeline 0..3
 - 0 Disconnect it ;; The power stays on

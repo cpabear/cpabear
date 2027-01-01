@@ -1015,27 +1015,27 @@ A loss on a sale or exchange between **related parties** (**Section 267**) is di
 # Up, down, and to the side, but no farther
 text: A family tree around the seller. In green, the seller's related parties: parents and grandparents, brothers and sisters, a spouse, and children and grandchildren. In gray, the relatives who do not count: aunts and uncles, nieces and nephews, and in-laws.
 slide: reg/6.9/family/2
-svg h=460
-<path d="M960 104V205M960 285V390M600 285V390M1010 245H1240M1335 245H1570M600 205V155H960M355 60H915" fill="none" stroke="var(--line)" stroke-width="4" />
-<g><icon name="user" x="960" y="217" size="56" /><text x="916" y="259" text-anchor="end" font-weight="500">The seller</text></g>
-<g><icon name="users" x="960" y="32" size="56" class="green" /><text x="1020" y="74">Parents, grandparents</text></g>
-<g><icon name="users" x="960" y="402" size="56" class="green" /><text x="1020" y="444">Children, grandchildren</text></g>
-<g><icon name="user" x="600" y="217" size="56" class="green" /><text x="560" y="259" text-anchor="end">Brothers, sisters</text></g>
-<g><icon name="user" x="1288" y="217" size="56" class="green" /><text x="1288" y="325" text-anchor="middle">Spouse</text></g>
-<g><icon name="user" x="1620" y="217" size="56" class="gray" /><text class="ax" x="1620" y="325" text-anchor="middle">In-laws</text></g>
-<g><icon name="user" x="310" y="32" size="56" class="gray" /><text class="ax" x="270" y="74" text-anchor="end">Aunts, uncles</text></g>
-<g><icon name="user" x="600" y="402" size="56" class="gray" /><text class="ax" x="560" y="444" text-anchor="end">Nieces, nephews</text></g>
-small Green: a related party. Gray: not one
+svg h=580
+<path d="M960 120V232M960 352V462M600 352V462M1024 292H1226M1352 292H1554M600 232V172H960M380 62H890" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="brown-portrait" x="960" y="350" width="116" height="116" /><text x="884" y="304" text-anchor="end" font-weight="500">The seller</text>
+<picture name="elder-bears" x="960" y="122" width="120" height="120" /><text x="1040" y="74">Parents, grandparents</text>
+<picture name="bear-cubs" x="960" y="578" width="130" height="130" /><text x="1040" y="534">Children, grandchildren</text>
+<picture name="brown-clerk" x="600" y="350" width="116" height="116" /><text x="526" y="304" text-anchor="end">Brothers, sisters</text>
+<picture name="polar-portrait" x="1288" y="350" width="116" height="116" /><text x="1288" y="400" text-anchor="middle">Spouse</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="polar-clerk" x="1620" y="350" width="116" height="116" /></g><text class="ax" x="1620" y="400" text-anchor="middle">In-laws</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-admin" x="310" y="118" width="116" height="116" /></g><text class="ax" x="240" y="74" text-anchor="end">Aunts, uncles</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bear-cubs" x="600" y="578" width="116" height="116" /></g><text class="ax" x="526" y="534" text-anchor="end">Nieces, nephews</text>
+small Full color: a related party. Gray: not one
 [phone]
-svg w=820 h=615
-<path d="M480 100V228M480 310V445M140 408V445M522 270H695M140 226V165H480" fill="none" stroke="var(--line)" stroke-width="4" />
-<g><icon name="users" x="480" y="28" size="56" class="green" /><text x="524" y="56">Parents,</text><text x="524" y="100">grandparents</text></g>
-<g><icon name="user" x="480" y="242" size="56" /><text x="436" y="284" text-anchor="end" font-weight="500">The seller</text></g>
-<g><icon name="user" x="140" y="242" size="56" class="green" /><text x="0" y="345" class="clear">Brothers,</text><text x="0" y="389" class="clear">sisters</text></g>
-<g><icon name="user" x="740" y="242" size="56" class="green" /><text x="740" y="345" text-anchor="middle">Spouse</text></g>
-<g><icon name="users" x="480" y="457" size="56" class="green" /><text x="524" y="485">Children,</text><text x="524" y="529">grandchildren</text></g>
-<g><icon name="user" x="140" y="457" size="56" class="gray" /><text class="ax" x="0" y="560">Nieces,</text><text x="0" y="604">nephews</text></g>
-small Green: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
+svg w=820 h=720
+<path d="M480 124V262M480 376V504M140 462V504M548 318H672M140 260V192H480" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="elder-bears" x="480" y="122" width="120" height="120" /><text x="552" y="56">Parents,</text><text x="552" y="100">grandparents</text>
+<picture name="brown-portrait" x="480" y="374" width="112" height="112" /><text x="410" y="330" text-anchor="end" font-weight="500">The seller</text>
+<picture name="brown-clerk" x="140" y="374" width="112" height="112" /><text x="0" y="414">Brothers,</text><text x="0" y="456">sisters</text>
+<picture name="polar-portrait" x="740" y="374" width="112" height="112" /><text x="740" y="414" text-anchor="middle">Spouse</text>
+<picture name="bear-cubs" x="480" y="622" width="120" height="120" /><text x="552" y="556">Children,</text><text x="552" y="600">grandchildren</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bear-cubs" x="140" y="622" width="112" height="112" /></g><text class="ax" x="0" y="668">Nieces,</text><text class="ax" x="0" y="710">nephews</text>
+small Full color: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
 ```
 
 :::info[Real-world example: McWilliams v. Commissioner]

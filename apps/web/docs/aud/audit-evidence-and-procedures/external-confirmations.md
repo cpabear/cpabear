@@ -288,21 +288,21 @@ A client who insists on mailing the requests, or a response that arrives at the 
 # The request and the reply never pass through the client
 text: The auditor picks the balances, checks the addresses, and sends the request straight to the bank or customer, which answers from its own records and sends the reply straight back to the auditor. The client may authorize the request, which banks often require, but never sends it.
 slide: aud/8.7/direct
-svg h=560
-<g><icon name="briefcase-business" x="210" y="70" size="84" /><text x="210" y="212" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="262" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="308" text-anchor="middle" class="ax">checks the addresses</text></g>
-<g><icon name="landmark" x="1430" y="70" size="84" /><text x="1430" y="212" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="262" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="308" text-anchor="middle" class="ax">own records</text></g>
-<g><icon name="building-2" x="820" y="350" size="84" /><text x="820" y="492" text-anchor="middle" font-weight="500">The client</text><text x="820" y="542" text-anchor="middle" class="ax">May authorize it, but never sends it</text></g>
-<pointer from="330 96" to="1310 96" class="green" bend="-0.04" /><text x="820" y="42" text-anchor="middle">1. The request</text>
-<pointer from="1310 136" to="330 136" class="green" bend="-0.04" /><text x="820" y="212" text-anchor="middle">2. The reply</text>
-<pointer from="910 390" to="1260 330" class="gray" bend="0.12" />
+svg h=640
+<picture name="audit" x="210" y="210" width="220" height="210" /><text x="210" y="266" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="316" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="362" text-anchor="middle" class="ax">checks the addresses</text>
+<picture name="teller" x="1430" y="210" width="230" height="200" /><text x="1430" y="266" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="316" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="362" text-anchor="middle" class="ax">own records</text>
+<picture name="office" x="820" y="520" width="200" height="190" /><text x="820" y="576" text-anchor="middle" font-weight="500">The client</text><text x="820" y="626" text-anchor="middle" class="ax">May authorize it, but never sends it</text>
+<pointer from="340 96" to="1290 96" class="green" bend="-0.04" /><text x="820" y="42" text-anchor="middle">1. The request</text>
+<pointer from="1290 136" to="340 136" class="green" bend="-0.04" /><text x="820" y="212" text-anchor="middle">2. The reply</text>
+<pointer from="930 430" to="1270 376" class="gray" bend="0.12" />
 [phone]
-svg w=760 h=940
-<g><icon name="briefcase-business" x="80" y="10" size="84" /><text x="170" y="42" font-weight="500">The auditor</text><text x="170" y="90" class="ax">Picks the balances and</text><text x="170" y="136" class="ax">checks the addresses</text></g>
-<g><icon name="landmark" x="80" y="420" size="84" /><text x="170" y="452" font-weight="500">The bank or customer</text><text x="170" y="500" class="ax">Answers from its own records</text></g>
-<g><icon name="building-2" x="80" y="790" size="84" /><text x="170" y="822" font-weight="500">The client</text><text x="170" y="870" class="ax">May authorize the request,</text><text x="170" y="916" class="ax">but never sends it</text></g>
-<pointer from="58 115" to="58 398" class="green" bend="0.06" /><text x="170" y="246">1. The request goes down</text>
-<pointer from="102 398" to="102 115" class="green" bend="0.06" /><text x="170" y="304">2. The reply comes back</text>
-<pointer from="80 768" to="80 525" class="gray" bend="0.08" />
+svg w=760 h=990
+<picture name="audit" x="84" y="160" width="160" height="160" /><text x="190" y="56" font-weight="500">The auditor</text><text x="190" y="104" class="ax">Picks the balances and</text><text x="190" y="150" class="ax">checks the addresses</text>
+<picture name="teller" x="84" y="590" width="160" height="146" /><text x="190" y="504" font-weight="500">The bank or customer</text><text x="190" y="552" class="ax">Answers from its own records</text>
+<picture name="office" x="84" y="984" width="160" height="150" /><text x="190" y="880" font-weight="500">The client</text><text x="190" y="928" class="ax">May authorize the request,</text><text x="190" y="974" class="ax">but never sends it</text>
+<pointer from="62 180" to="62 426" class="green" bend="0.06" /><text x="190" y="290">1. The request goes down</text>
+<pointer from="106 426" to="106 180" class="green" bend="0.06" /><text x="190" y="348">2. The reply comes back</text>
+<pointer from="84 812" to="84 612" class="gray" bend="0.08" />
 ```
 
 Peregrine Financial Group, a futures broker that held its customers' money, shows what happens when the client is allowed in. In the audit for 2011, [the CFTC found](https://www.cftc.gov/PressRoom/PressReleases/6675-13), its auditor "relied on Peregrine's accounting staff to prepare the confirmation request and identify the proper recipient." According to the CFTC, the request went to "a post office box that was secretly controlled by" its chief executive, who forged a bank employee's signature and confirmed a false balance. In July 2012, [the CFTC said](https://www.cftc.gov/PressRoom/PressReleases/6300-12), Peregrine claimed to hold more than \$220 million of its customers' money and held about \$5.1 million.

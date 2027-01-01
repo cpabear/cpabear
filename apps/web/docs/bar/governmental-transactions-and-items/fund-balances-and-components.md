@@ -243,22 +243,22 @@ A government may adopt a different policy, for example spending unassigned befor
 ```drawing
 # The most constrained money is spent first
 text: The usual order of spending. Restricted money goes first, by most governments' own policy. Then come committed, assigned, and unassigned money, which is the default order when a government has no policy.
-svg h=228
-<trail y="100" stops="210, 630, 1050, 1470" />
-<icon name="lock" x="210" y="0" size="68" class="green" />
-<text x="210" y="168" text-anchor="middle" font-weight="500">Restricted</text><text class="ax" x="210" y="214" text-anchor="middle">By most policies</text>
-<icon name="gavel" x="630" y="0" size="68" />
-<text x="630" y="168" text-anchor="middle" font-weight="500">Committed</text><text class="ax" x="630" y="214" text-anchor="middle">By default</text>
-<icon name="bookmark" x="1050" y="0" size="68" />
-<text x="1050" y="168" text-anchor="middle" font-weight="500">Assigned</text><text class="ax" x="1050" y="214" text-anchor="middle">By default</text>
-<icon name="wallet" x="1470" y="0" size="68" />
-<text x="1470" y="168" text-anchor="middle" font-weight="500">Unassigned</text><text class="ax" x="1470" y="214" text-anchor="middle">By default</text>
+svg h=320
+<trail y="192" stops="210, 630, 1050, 1470" />
+<picture name="padlock" x="210" y="160" width="160" height="160" />
+<text x="210" y="260" text-anchor="middle" font-weight="500">Restricted</text><text class="ax" x="210" y="306" text-anchor="middle">By most policies</text>
+<picture name="gavel" x="630" y="160" width="160" height="160" />
+<text x="630" y="260" text-anchor="middle" font-weight="500">Committed</text><text class="ax" x="630" y="306" text-anchor="middle">By default</text>
+<picture name="four-envelopes" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="260" text-anchor="middle" font-weight="500">Assigned</text><text class="ax" x="1050" y="306" text-anchor="middle">By default</text>
+<picture name="wallet" x="1470" y="160" width="160" height="160" />
+<text x="1470" y="260" text-anchor="middle" font-weight="500">Unassigned</text><text class="ax" x="1470" y="306" text-anchor="middle">By default</text>
 [phone]
-cards
-- :lock: Restricted ;; First, by most policies
-- :gavel: Committed ;; Next, by default
-- :bookmark: Assigned ;; Then this, by default
-- :wallet: Unassigned ;; Last, by default
+cards h=190
+- ![padlock] Restricted ;; First, by most policies
+- ![gavel] Committed ;; Next, by default
+- ![four-envelopes] Assigned ;; Then this, by default
+- ![wallet] Unassigned ;; Last, by default
 ```
 
 <MultipleChoice id="MCQ-BAR-01087">

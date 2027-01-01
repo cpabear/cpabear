@@ -831,8 +831,8 @@ Two of these rules have their own mechanics. The extra tax that LIFO recapture a
 # Three conversions cost no tax now, and one costs two
 text: Moves between three kinds of entities. From a partnership to a C corporation is tax-free if the owners have 80% control. From a C corporation to an S corporation, and from an S corporation back to a C corporation, no tax is due at once, apart from a LIFO reserve. From a C corporation to a partnership is taxed as a liquidation, once to the corporation and once to the shareholders.
 svg h=330
-<icon name="users" x="120" y="96" size="84" /><icon name="building-2" x="840" y="96" size="84" /><icon name="store" x="1560" y="96" size="84" />
-<text x="120" y="242" text-anchor="middle" font-weight="500">Partnership</text><text x="840" y="242" text-anchor="middle" font-weight="500">C corporation</text><text x="1560" y="242" text-anchor="middle" font-weight="500">S corporation</text>
+<picture name="two-partners" x="120" y="227" width="190" height="190" /><picture name="office" x="840" y="227" width="190" height="190" /><picture name="shop" x="1560" y="227" width="190" height="190" />
+<text x="120" y="284" text-anchor="middle" font-weight="500">Partnership</text><text x="840" y="284" text-anchor="middle" font-weight="500">C corporation</text><text x="1560" y="284" text-anchor="middle" font-weight="500">S corporation</text>
 <arrow x="240" y="20" width="460" class="green" size="34" text="Tax-free with control" /><arrow x="240" y="150" width="460" class="gray" way="back" size="34" text="Taxed twice" />
 <arrow x="980" y="20" width="450" class="green" size="34" text="No tax now" /><arrow x="980" y="150" width="450" class="green" way="back" size="34" text="No tax now" />
 [phone]

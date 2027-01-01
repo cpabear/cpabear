@@ -1265,15 +1265,15 @@ The dictionary is also the auditor's guide before any query: which date drives c
 ```drawing
 # Compare three sources two at a time
 text: The three comparisons an examiner makes, and the kind of problem each finds. The dictionary against the schema finds a rule nobody enforces. The dictionary against the data finds a value the rules forbid. The schema against the data finds a constraint that was switched off.
-svg h=230
-<icon name="book-open" x="36" y="0" size="72" /><icon name="file-code" x="206" y="0" size="72" /><path d="M92 36H150" fill="none" stroke="var(--road)" stroke-width="4" /><text x="0" y="152" font-weight="500">Dictionary and schema</text><text x="0" y="200" class="ax">A rule nobody enforces</text>
-<icon name="book-open" x="626" y="0" size="72" /><icon name="table-2" x="796" y="0" size="72" /><path d="M682 36H740" fill="none" stroke="var(--road)" stroke-width="4" /><text x="590" y="152" font-weight="500">Dictionary and data</text><text x="590" y="200" class="ax">A value the rules forbid</text>
-<icon name="file-code" x="1216" y="0" size="72" /><icon name="table-2" x="1386" y="0" size="72" /><path d="M1272 36H1330" fill="none" stroke="var(--road)" stroke-width="4" /><text x="1180" y="152" font-weight="500">Schema and data</text><text x="1180" y="200" class="ax">A constraint switched off</text>
+svg h=240
+<picture name="catalog" x="66" y="118" width="118" height="118" /><path d="M138 62H188" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="260" y="118" width="118" height="118" /><text x="0" y="186" font-weight="500">Dictionary and schema</text><text x="0" y="234" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="656" y="118" width="118" height="118" /><path d="M728 62H778" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="850" y="118" width="118" height="118" /><text x="590" y="186" font-weight="500">Dictionary and data</text><text x="590" y="234" class="ax">A value the rules forbid</text>
+<picture name="code-screen" x="1246" y="118" width="118" height="118" /><path d="M1318 62H1368" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="1440" y="118" width="118" height="118" /><text x="1180" y="186" font-weight="500">Schema and data</text><text x="1180" y="234" class="ax">A constraint switched off</text>
 [phone]
 svg h=460 w=760
-<icon name="book-open" x="36" y="10" size="64" /><icon name="file-code" x="176" y="10" size="64" /><path d="M84 42H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="34" font-weight="500">Dictionary and schema</text><text x="260" y="82" class="ax">A rule nobody enforces</text>
-<icon name="book-open" x="36" y="190" size="64" /><icon name="table-2" x="176" y="190" size="64" /><path d="M84 222H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="214" font-weight="500">Dictionary and data</text><text x="260" y="262" class="ax">A value the rules forbid</text>
-<icon name="file-code" x="36" y="370" size="64" /><icon name="table-2" x="176" y="370" size="64" /><path d="M84 402H128" fill="none" stroke="var(--road)" stroke-width="4" /><text x="260" y="394" font-weight="500">Schema and data</text><text x="260" y="442" class="ax">A constraint switched off</text>
+<picture name="catalog" x="54" y="112" width="104" height="104" /><path d="M112 62H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="code-screen" x="200" y="112" width="104" height="104" /><text x="280" y="54" font-weight="500">Dictionary and schema</text><text x="280" y="102" class="ax">A rule nobody enforces</text>
+<picture name="catalog" x="54" y="284" width="104" height="104" /><path d="M112 234H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="284" width="104" height="104" /><text x="280" y="226" font-weight="500">Dictionary and data</text><text x="280" y="274" class="ax">A value the rules forbid</text>
+<picture name="code-screen" x="54" y="456" width="104" height="104" /><path d="M112 406H142" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="spreadsheet" x="200" y="456" width="104" height="104" /><text x="280" y="398" font-weight="500">Schema and data</text><text x="280" y="446" class="ax">A constraint switched off</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00184">

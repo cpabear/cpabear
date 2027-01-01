@@ -213,10 +213,10 @@ Two more kinds of malware are built to avoid notice. A **logic bomb** is malicio
 ```drawing
 # A file scan finds only what it has seen before
 text: Antivirus software compares the files on a disk with the signatures of known malware, so it catches a known virus. A logic bomb is new code inside a legitimate program, so it has no signature, and the control is a review of every program change. Fileless malware runs in memory and leaves no file to scan, so the control is software that watches for unusual behavior.
-cards
-- :file-check: Known virus ;; Matches a signature, // so the scan finds it
-- :timer: Logic bomb ;; New code, no signature: // __review program changes__
-- :memory-stick: Fileless malware ;; Runs in memory, no file: // __watch behavior__
+cards h=200
+- ![bug] Known virus ;; Matches a signature, // so the scan finds it
+- ![hourglass] Logic bomb ;; New code, no signature: // __review program changes__
+- ![chip] Fileless malware ;; Runs in memory, no file: // __watch behavior__
 ```
 
 <MultipleChoice id="MCQ-ISC-00433">
@@ -468,20 +468,20 @@ Buffer overflows, SQL injection, and cross-site scripting all exploit software t
 ```drawing
 # Each attack strikes at its own place on the way
 text: A web request goes from the customer's browser over the network to the application and then to the database. Cross-site scripting runs a script in the browser. A replay attack captures a login on the network and sends it again. A buffer overflow writes past the application's memory. SQL injection turns what is typed into part of the database's query.
-svg h=330
-<icon name="globe" x="180" y="0" size="68" /><icon name="wifi" x="620" y="0" size="68" /><icon name="server" x="1060" y="0" size="68" /><icon name="database" x="1500" y="0" size="68" />
-<trail y="110" stops="180, 620, 1060, 1500" />
-<text x="180" y="178" text-anchor="middle" font-weight="500">Browser</text><text x="620" y="178" text-anchor="middle" font-weight="500">Network</text><text x="1060" y="178" text-anchor="middle" font-weight="500">Application</text><text x="1500" y="178" text-anchor="middle" font-weight="500">Database</text>
-<text x="180" y="240" text-anchor="middle">Cross-site scripting</text><text class="ax" x="180" y="286" text-anchor="middle">Runs its own script</text>
-<text x="620" y="240" text-anchor="middle">Replay attack</text><text class="ax" x="620" y="286" text-anchor="middle">Sends a login again</text>
-<text x="1060" y="240" text-anchor="middle">Buffer overflow</text><text class="ax" x="1060" y="286" text-anchor="middle">Writes past memory</text>
-<text x="1500" y="240" text-anchor="middle">SQL injection</text><text class="ax" x="1500" y="286" text-anchor="middle">Rewrites the query</text>
+svg h=422
+<picture name="laptop" x="180" y="160" width="160" height="160" /><picture name="router" x="620" y="160" width="160" height="160" /><picture name="servers" x="1060" y="160" width="160" height="160" /><picture name="database" x="1500" y="160" width="160" height="160" />
+<trail y="202" stops="180, 620, 1060, 1500" />
+<text x="180" y="270" text-anchor="middle" font-weight="500">Browser</text><text x="620" y="270" text-anchor="middle" font-weight="500">Network</text><text x="1060" y="270" text-anchor="middle" font-weight="500">Application</text><text x="1500" y="270" text-anchor="middle" font-weight="500">Database</text>
+<text x="180" y="332" text-anchor="middle">Cross-site scripting</text><text class="ax" x="180" y="378" text-anchor="middle">Runs its own script</text>
+<text x="620" y="332" text-anchor="middle">Replay attack</text><text class="ax" x="620" y="378" text-anchor="middle">Sends a login again</text>
+<text x="1060" y="332" text-anchor="middle">Buffer overflow</text><text class="ax" x="1060" y="378" text-anchor="middle">Writes past memory</text>
+<text x="1500" y="332" text-anchor="middle">SQL injection</text><text class="ax" x="1500" y="378" text-anchor="middle">Rewrites the query</text>
 [phone]
-cards
-- :globe: Browser ;; Cross-site scripting runs its own script
-- :wifi: Network ;; A replay attack sends a captured login again
-- :server: Application ;; A buffer overflow writes past its memory
-- :database: Database ;; SQL injection rewrites the query
+cards h=200
+- ![laptop] Browser ;; Cross-site scripting runs its own script
+- ![router] Network ;; A replay attack sends a captured login again
+- ![servers] Application ;; A buffer overflow writes past its memory
+- ![database] Database ;; SQL injection rewrites the query
 ```
 
 <MultipleChoice id="MCQ-ISC-00442">
@@ -569,16 +569,17 @@ Both models carry the same lesson: the earlier in the chain the defender detects
 ```drawing
 # Stop the attack while it is still getting in
 text: Six stages of a cyber-attack in order: reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Reconnaissance is hard to detect. An alert while the attacker gains access or escalates privileges stops the attack before any data leaves. By network exploitation, the attacker is taking the data.
-svg h=330
-<text x="556" y="36" text-anchor="middle" fill="var(--green-text)">Alerts here save the data</text>
-<icon name="search" x="130" y="74" size="60" class="gray" /><icon name="key-round" x="414" y="74" size="60" class="green" /><icon name="crown" x="698" y="74" size="60" class="green" /><icon name="door-open" x="982" y="74" size="60" /><icon name="network" x="1266" y="74" size="60" /><icon name="eraser" x="1550" y="74" size="60" />
-<trail y="180" stops="130, 414, 698, 982, 1266, 1550" />
-<text class="sm" x="130" y="244" text-anchor="middle">Reconnaissance</text>
-<text class="sm" x="414" y="244" text-anchor="middle"><tspan x="414">Gaining</tspan><tspan x="414" dy="42">access</tspan></text>
-<text class="sm" x="698" y="244" text-anchor="middle"><tspan x="698">Escalation of</tspan><tspan x="698" dy="42">privileges</tspan></text>
-<text class="sm" x="982" y="244" text-anchor="middle"><tspan x="982">Maintaining</tspan><tspan x="982" dy="42">access</tspan></text>
-<text class="sm" x="1266" y="244" text-anchor="middle"><tspan x="1266">Network</tspan><tspan x="1266" dy="42">exploitation</tspan></text>
-<text class="sm" x="1550" y="244" text-anchor="middle"><tspan x="1550">Covering</tspan><tspan x="1550" dy="42">tracks</tspan></text>
+svg h=416
+<rect x="286" y="0" width="540" height="388" fill="var(--tint)" />
+<text x="556" y="48" text-anchor="middle" font-weight="500" fill="var(--green-text)">Alerts here save the data</text>
+<picture name="magnifier" x="130" y="224" width="150" height="150" /><picture name="green-key" x="414" y="224" width="150" height="150" /><picture name="crown" x="698" y="224" width="150" height="150" /><picture name="open-door" x="982" y="224" width="150" height="150" /><picture name="network" x="1266" y="224" width="150" height="150" /><picture name="eraser" x="1550" y="224" width="150" height="150" />
+<trail y="266" stops="130, 414, 698, 982, 1266, 1550" />
+<text class="sm" x="130" y="330" text-anchor="middle">Reconnaissance</text>
+<text class="sm" x="414" y="330" text-anchor="middle"><tspan x="414">Gaining</tspan><tspan x="414" dy="42">access</tspan></text>
+<text class="sm" x="698" y="330" text-anchor="middle"><tspan x="698">Escalation of</tspan><tspan x="698" dy="42">privileges</tspan></text>
+<text class="sm" x="982" y="330" text-anchor="middle"><tspan x="982">Maintaining</tspan><tspan x="982" dy="42">access</tspan></text>
+<text class="sm" x="1266" y="330" text-anchor="middle"><tspan x="1266">Network</tspan><tspan x="1266" dy="42">exploitation</tspan></text>
+<text class="sm" x="1550" y="330" text-anchor="middle"><tspan x="1550">Covering</tspan><tspan x="1550" dy="42">tracks</tspan></text>
 [phone]
 timeline 0..6
 - 0 Reconnaissance ;; Hard to detect

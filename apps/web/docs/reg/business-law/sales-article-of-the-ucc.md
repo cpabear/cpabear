@@ -391,26 +391,26 @@ svg w=1800 h=520
 <g><picture name="warehouse" x="1640" y="350" width="270" height="235" /><text x="1640" y="408" text-anchor="middle" font-weight="500">Grizzly Inc.</text></g>
 <text x="350" y="60" font-weight="500">Shipment contract</text><text x="1450" y="60" text-anchor="end">Grizzly bears the loss</text>
 <road y="126" from="356" to="1444" around="900" class="green" />
-<icon name="flame" x="900" y="92" size="68" />
+<picture name="burned" x="900" y="211" width="190" height="150" />
 <path d="M347 92V206" stroke="var(--green)" stroke-width="6" fill="none" /><text x="370" y="200" class="ax">The risk passes here</text>
 <text x="350" y="340" font-weight="500">Destination contract</text><text x="1450" y="340" text-anchor="end">Kodiak bears the loss</text>
 <road y="406" from="356" to="1444" around="900" />
-<icon name="flame" x="900" y="372" size="68" />
+<picture name="burned" x="900" y="491" width="190" height="150" />
 <path d="M1453 372V486" stroke="var(--green)" stroke-width="6" fill="none" /><text x="1430" y="480" text-anchor="end" class="ax">The risk passes here</text>
 [phone]
-svg h=850
+svg h=882
 <g><picture name="factory" x="115" y="180" width="205" height="180" /><text x="0" y="236" font-weight="500">Kodiak Inc.</text></g>
 <g><picture name="warehouse" x="705" y="180" width="205" height="180" /><text x="820" y="236" text-anchor="end" font-weight="500">Grizzly Inc.</text></g>
 <text x="0" y="344" font-weight="500">Shipment contract</text>
 <road y="410" from="14" to="806" around="410" class="green" />
-<icon name="flame" x="410" y="376" size="68" />
-<path d="M3 376V484" stroke="var(--green)" stroke-width="6" fill="none" /><text x="24" y="482" class="ax">The risk passes here</text>
-<text x="24" y="530">Grizzly bears the loss</text>
-<text x="0" y="650" font-weight="500">Destination contract</text>
-<road y="716" from="14" to="806" around="410" />
-<icon name="flame" x="410" y="682" size="68" />
-<path d="M817 682V790" stroke="var(--green)" stroke-width="6" fill="none" /><text x="796" y="788" text-anchor="end" class="ax">The risk passes here</text>
-<text x="796" y="836" text-anchor="end">Kodiak bears the loss</text>
+<picture name="burned" x="410" y="462" width="150" height="112" />
+<path d="M3 376V500" stroke="var(--green)" stroke-width="6" fill="none" /><text x="24" y="498" class="ax">The risk passes here</text>
+<text x="24" y="546">Grizzly bears the loss</text>
+<text x="0" y="666" font-weight="500">Destination contract</text>
+<road y="732" from="14" to="806" around="410" />
+<picture name="burned" x="410" y="784" width="150" height="112" />
+<path d="M817 698V822" stroke="var(--green)" stroke-width="6" fill="none" /><text x="796" y="820" text-anchor="end" class="ax">The risk passes here</text>
+<text x="796" y="868" text-anchor="end">Kodiak bears the loss</text>
 ```
 
 > **Example:** Bear Co., a merchant, sells office furniture to a customer who will pick it up. Bear Co. calls to say the furniture is ready, but a fire destroys it overnight before the customer arrives. Bear Co. bears the loss, because a merchant seller keeps the risk until the buyer actually receives the goods.

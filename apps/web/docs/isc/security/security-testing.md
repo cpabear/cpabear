@@ -215,14 +215,14 @@ Management decides what to do. Its response to each finding (the action it will 
 ```drawing
 # Fix the cause, or the finding comes back
 text: Two ways to answer one finding, that Polar Inc.'s signatures are six months out of date. Updating the signatures fixes only the condition, and since the task still belongs to no one, the same finding turns up at the next test. Assigning the task to a role and automating the updates, with alerts on failure, fixes the cause, and the finding does not come back.
-svg h=500
+svg h=652
 <text class="ax" x="300" y="36" text-anchor="middle">The finding</text><text class="ax" x="840" y="36" text-anchor="middle">The fix</text><text class="ax" x="1380" y="36" text-anchor="middle">The next test</text>
-<icon name="calendar-x" x="300" y="74" size="64" /><icon name="refresh-cw" x="840" y="74" size="64" /><icon name="calendar-x" x="1380" y="74" size="64" />
-<trail y="180" stops="300, 840, 1380" />
-<text x="300" y="242" text-anchor="middle">Signatures out of date</text><text x="840" y="242" text-anchor="middle">Update them once</text><text x="1380" y="242" text-anchor="middle">Out of date again</text>
-<icon name="calendar-x" x="300" y="324" size="64" /><icon name="user-round-check" x="840" y="324" size="64" class="green" /><icon name="calendar-check" x="1380" y="324" size="64" class="green" />
-<trail y="430" stops="300, 840, 1380" />
-<text x="300" y="492" text-anchor="middle">Signatures out of date</text><text x="840" y="492" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="492" text-anchor="middle">Up to date</text>
+<picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
+<trail y="256" stops="300, 840, 1380" />
+<text x="300" y="318" text-anchor="middle">Signatures out of date</text><text x="840" y="318" text-anchor="middle">Update them once</text><text x="1380" y="318" text-anchor="middle">Out of date again</text>
+<picture name="unplugged" x="300" y="540" width="140" height="140" /><picture name="id-badge" x="840" y="540" width="140" height="140" /><picture name="shield" x="1380" y="540" width="140" height="140" />
+<trail y="582" stops="300, 840, 1380" />
+<text x="300" y="644" text-anchor="middle">Signatures out of date</text><text x="840" y="644" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="644" text-anchor="middle">Up to date</text>
 [phone]
 buckets
 - Fix the condition
@@ -475,17 +475,17 @@ To learn whether everything in the system is supported, start from the system an
 ```drawing
 # Where a trace starts decides what it can find
 text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
-svg h=470
+svg h=536
 <arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
-<icon name="clipboard-list" x="290" y="140" size="84" /><text x="290" y="282" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="328" text-anchor="middle">Who left</text>
-<icon name="users" x="1390" y="140" size="84" /><text x="1390" y="282" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="328" text-anchor="middle">Active accounts</text>
-<arrow x="180" y="370" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
+<picture name="notes" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
+<picture name="customer-cards" x="1390" y="286" width="150" height="150" /><text x="1390" y="348" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="394" text-anchor="middle">Active accounts</text>
+<arrow x="180" y="436" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
-svg h=560
+svg h=620
 <arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
-<icon name="clipboard-list" x="160" y="170" size="80" /><text x="160" y="306" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="354" text-anchor="middle">Who left</text>
-<icon name="users" x="600" y="170" size="80" /><text x="600" y="306" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="354" text-anchor="middle">Active accounts</text>
-<arrow x="0" y="420" width="760" class="gray" way="back" text="Back: whose account is this?" />
+<picture name="notes" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
+<picture name="customer-cards" x="600" y="306" width="140" height="140" /><text x="600" y="366" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="414" text-anchor="middle">Active accounts</text>
+<arrow x="0" y="480" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00520">
@@ -544,14 +544,14 @@ The Trust Services Criteria point to both kinds of testing. A point of focus for
 # How much the testers can see when they start
 text: Three penetration tests, by what the testers know at the start. In a black-box test, they know nothing beyond what is public. In a gray-box test, they have some information, such as a user account or a network diagram. In a white-box test, they have everything, down to the source code.
 svg h=310
-<rect x="0" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="100" y="57" size="76" class="gray" /><icon name="network" x="250" y="57" size="76" class="gray" /><icon name="code-xml" x="400" y="57" size="76" class="gray" /><text x="0" y="248" font-weight="500">Black-box</text><text class="ax" x="0" y="294">Only what is public</text>
-<rect x="590" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="690" y="57" size="76" class="green" /><icon name="network" x="840" y="57" size="76" class="green" /><icon name="code-xml" x="990" y="57" size="76" class="gray" /><text x="590" y="248" font-weight="500">Gray-box</text><text class="ax" x="590" y="294">An account or a diagram</text>
-<rect x="1180" y="0" width="500" height="190" fill="var(--track)" /><icon name="user-round" x="1280" y="57" size="76" class="green" /><icon name="network" x="1430" y="57" size="76" class="green" /><icon name="code-xml" x="1580" y="57" size="76" class="green" /><text x="1180" y="248" font-weight="500">White-box</text><text class="ax" x="1180" y="294">Everything, source code too</text>
+<rect x="0" y="0" width="500" height="190" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="100" y="163" width="136" height="136" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="network" x="250" y="163" width="136" height="136" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="400" y="163" width="136" height="136" /></g><text x="0" y="248" font-weight="500">Black-box</text><text class="ax" x="0" y="294">Only what is public</text>
+<rect x="590" y="0" width="500" height="190" fill="var(--track)" /><picture name="id-badge" x="690" y="163" width="136" height="136" /><picture name="network" x="840" y="163" width="136" height="136" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="990" y="163" width="136" height="136" /></g><text x="590" y="248" font-weight="500">Gray-box</text><text class="ax" x="590" y="294">An account or a diagram</text>
+<rect x="1180" y="0" width="500" height="190" fill="var(--track)" /><picture name="id-badge" x="1280" y="163" width="136" height="136" /><picture name="network" x="1430" y="163" width="136" height="136" /><picture name="code-screen" x="1580" y="163" width="136" height="136" /><text x="1180" y="248" font-weight="500">White-box</text><text class="ax" x="1180" y="294">Everything, source code too</text>
 [phone]
 svg h=950 w=760
-<rect x="0" y="0" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="47" size="76" class="gray" /><icon name="network" x="380" y="47" size="76" class="gray" /><icon name="code-xml" x="608" y="47" size="76" class="gray" /><text x="0" y="228" font-weight="500">Black-box</text><text class="ax" x="0" y="274">Only what is public</text>
-<rect x="0" y="330" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="377" size="76" class="green" /><icon name="network" x="380" y="377" size="76" class="green" /><icon name="code-xml" x="608" y="377" size="76" class="gray" /><text x="0" y="558" font-weight="500">Gray-box</text><text class="ax" x="0" y="604">An account or a diagram</text>
-<rect x="0" y="660" width="760" height="170" fill="var(--track)" /><icon name="user-round" x="152" y="707" size="76" class="green" /><icon name="network" x="380" y="707" size="76" class="green" /><icon name="code-xml" x="608" y="707" size="76" class="green" /><text x="0" y="888" font-weight="500">White-box</text><text class="ax" x="0" y="934">Everything, source code too</text>
+<rect x="0" y="0" width="760" height="170" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="152" y="155" width="140" height="140" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="network" x="380" y="155" width="140" height="140" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="608" y="155" width="140" height="140" /></g><text x="0" y="228" font-weight="500">Black-box</text><text class="ax" x="0" y="274">Only what is public</text>
+<rect x="0" y="330" width="760" height="170" fill="var(--track)" /><picture name="id-badge" x="152" y="485" width="140" height="140" /><picture name="network" x="380" y="485" width="140" height="140" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="608" y="485" width="140" height="140" /></g><text x="0" y="558" font-weight="500">Gray-box</text><text class="ax" x="0" y="604">An account or a diagram</text>
+<rect x="0" y="660" width="760" height="170" fill="var(--track)" /><picture name="id-badge" x="152" y="815" width="140" height="140" /><picture name="network" x="380" y="815" width="140" height="140" /><picture name="code-screen" x="608" y="815" width="140" height="140" /><text x="0" y="888" font-weight="500">White-box</text><text class="ax" x="0" y="934">Everything, source code too</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00522">

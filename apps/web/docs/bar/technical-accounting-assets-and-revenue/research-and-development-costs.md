@@ -459,20 +459,17 @@ Cr. Obligation Under R&D Funding Arrangement[l] 500,000
 ```drawing
 # A related funder turns the money into a loan
 text: Bear Co. receives $500,000 for a new adhesive from a partnership that its chief executive controls. The agreement asks for repayment only if the adhesive succeeds, but because of the relationship Bear is presumed to repay in any case, so it records a liability.
-svg h=210
-<rect x="0" y="0" width="470" height="210" fill="var(--track)" /><rect x="1290" y="0" width="390" height="210" fill="var(--track)" />
-<text x="235" y="72" text-anchor="middle" font-weight="500">Partnership</text><text class="ax" x="235" y="118" text-anchor="middle"><tspan x="235">Controlled by Bear's</tspan><tspan x="235" dy="42">chief executive</tspan></text>
-<text x="1485" y="92" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="1485" y="138" text-anchor="middle">Records a liability</text>
-<arrow x="490" y="14" width="780" height="84" class="green" text="$500,000 for the adhesive" />
-<arrow x="490" y="112" width="780" height="84" class="gray" way="back" text="Presumed repayment" />
+svg h=330
+<picture name="two-partners" x="235" y="176" width="200" height="176" /><text x="235" y="230" text-anchor="middle" font-weight="500">Partnership</text><text class="ax" x="235" y="276" text-anchor="middle"><tspan x="235">Controlled by Bear's</tspan><tspan x="235" dy="42">chief executive</tspan></text>
+<picture name="office" x="1485" y="176" width="200" height="176" /><text x="1485" y="230" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="1485" y="276" text-anchor="middle">Records a liability</text>
+<arrow x="420" y="14" width="880" height="84" class="green" text="$500,000 for the adhesive" />
+<arrow x="420" y="116" width="880" height="84" class="gray" way="back" text="Presumed repayment" />
 [phone]
 svg h=506 w=760
-<rect x="0" y="0" width="760" height="130" fill="var(--track)" />
-<text x="380" y="56" text-anchor="middle" font-weight="500">Partnership</text><text class="ax" x="380" y="100" text-anchor="middle">Controlled by Bear's chief executive</text>
-<icon name="arrow-down" x="90" y="168" size="64" class="green" /><text x="150" y="213">$500,000 for the adhesive</text>
-<icon name="arrow-up" x="90" y="268" size="64" /><text x="150" y="313">Presumed repayment</text>
-<rect x="0" y="370" width="760" height="130" fill="var(--track)" />
-<text x="380" y="426" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="380" y="470" text-anchor="middle">Records a liability</text>
+<picture name="two-partners" x="178" y="150" width="180" height="150" /><text x="178" y="200" text-anchor="middle" font-weight="500">Partnership</text><text class="ax" x="178" y="244" text-anchor="middle"><tspan x="178">Controlled by Bear's</tspan><tspan x="178" dy="42">chief executive</tspan></text>
+<picture name="office" x="605" y="150" width="180" height="150" /><text x="605" y="200" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="605" y="244" text-anchor="middle">Records a liability</text>
+<arrow x="0" y="314" width="760" height="86" class="green" text="$500,000 for the adhesive" />
+<arrow x="0" y="416" width="760" height="86" class="gray" way="back" text="Presumed repayment" />
 ```
 
 <MultipleChoice id="MCQ-BAR-00583">

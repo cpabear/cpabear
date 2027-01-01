@@ -47,33 +47,23 @@ Integration cuts both ways, though. If the sales module lets a clerk override pr
 # One wrong price reaches every module it feeds
 text: A clerk overrides a price in the sales module, and nobody approves it. Because the modules of an ERP system share their data, the wrong price flows by itself into revenue, receivables, and margin reports.
 slide: isc/1.4/hub
-svg h=326
-<icon name="tag" x="44" y="122" size="88" class="green" />
-<text x="120" y="154" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
-<text class="ax" x="120" y="202">A clerk overrides it in the sales module</text>
-<path d="M830 166C1000 166 1010 36 1180 36" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="trending-up" x="1240" y="4" size="64" />
-<text x="1310" y="49" font-weight="500">Revenue</text>
-<path d="M830 166C1000 166 1010 160 1180 160" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="receipt-text" x="1240" y="128" size="64" />
-<text x="1310" y="173" font-weight="500">Receivables</text>
-<path d="M830 166C1000 166 1010 284 1180 284" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="chart-column" x="1240" y="252" size="64" />
-<text x="1310" y="297" font-weight="500">Margin reports</text>
+svg h=450
+<picture name="price-tag" x="80" y="300" width="160" height="160" />
+<text x="190" y="216" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="190" y="264">A clerk overrides it in the sales module</text>
+<path d="M900 226C1040 226 1040 70 1170 70" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M900 226H1170" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M900 226C1040 226 1040 382 1170 382" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="trend" x="1260" y="136" width="136" height="136" /><text x="1360" y="84" font-weight="500">Revenue</text>
+<picture name="bills" x="1260" y="292" width="136" height="136" /><text x="1360" y="240" font-weight="500">Receivables</text>
+<picture name="bar-chart" x="1260" y="448" width="136" height="136" /><text x="1360" y="396" font-weight="500">Margin reports</text>
 [phone]
-svg h=388 w=760
-<icon name="tag" x="44" y="0" size="80" class="green" />
-<text x="112" y="34" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
-<text class="ax" x="112" y="80">A clerk overrides it in Sales</text>
-<path d="M44 104C44 200 100 130 100 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="trending-up" x="100" y="256" size="62" />
-<text x="100" y="374" text-anchor="middle" font-weight="500">Revenue</text>
-<path d="M44 104C44 200 370 130 370 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="receipt-text" x="370" y="256" size="62" />
-<text x="370" y="374" text-anchor="middle" font-weight="500">Receivables</text>
-<path d="M44 104C44 200 620 130 620 236" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="chart-column" x="620" y="256" size="62" />
-<text x="620" y="374" text-anchor="middle" font-weight="500">Margin reports</text>
+svg h=500 w=760
+<picture name="price-tag" x="70" y="140" width="140" height="140" />
+<text x="160" y="62" font-weight="500" fill="var(--green-text)">A price nobody approved</text>
+<text class="ax" x="160" y="110">A clerk overrides it in Sales</text>
+<path d="M70 156C70 250 100 210 100 290" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M70 156C70 250 366 190 366 290" fill="none" stroke="var(--road)" stroke-width="4" /><path d="M70 156C70 250 626 180 626 290" fill="none" stroke="var(--road)" stroke-width="4" />
+<picture name="trend" x="100" y="436" width="136" height="136" /><text x="100" y="486" text-anchor="middle" font-weight="500">Revenue</text>
+<picture name="bills" x="366" y="436" width="136" height="136" /><text x="366" y="486" text-anchor="middle" font-weight="500">Receivables</text>
+<picture name="bar-chart" x="626" y="436" width="136" height="136" /><text x="626" y="486" text-anchor="middle" font-weight="500">Margin reports</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00027">
@@ -345,37 +335,37 @@ EDI speeds up the order-to-cash (selling and collecting) and purchase-to-pay (bu
 ```drawing
 # Checks stand in for the person who typed it
 text: What happens to a purchase order that Polar Inc. sends to Bear Co. by EDI. Bear Co.'s system checks it against its customer master file and approved price list, turns it into a sales order in the ERP system with no retyping, and sends Polar Inc. an acknowledgment.
-svg h=286
-<trail y="110" stops="210, 630, 1050, 1470" />
-<icon name="file-text" x="210" y="0" size="68" />
-<text x="210" y="178" text-anchor="middle" font-weight="500">Purchase order</text>
-<text class="ax" x="210" y="226" text-anchor="middle">Polar Inc. sends it</text>
-<icon name="list-checks" x="630" y="0" size="68" class="green" />
-<text x="630" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
-<text class="ax" x="630" y="226" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
-<icon name="file-check" x="1050" y="0" size="68" />
-<text x="1050" y="178" text-anchor="middle" font-weight="500">Sales order</text>
-<text class="ax" x="1050" y="226" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
-<icon name="mail-check" x="1470" y="0" size="68" />
-<text x="1470" y="178" text-anchor="middle" font-weight="500">Acknowledgment</text>
-<text class="ax" x="1470" y="226" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
+svg h=378
+<trail y="202" stops="210, 630, 1050, 1470" />
+<picture name="form" x="210" y="160" width="160" height="160" />
+<text x="210" y="270" text-anchor="middle" font-weight="500">Purchase order</text>
+<text class="ax" x="210" y="318" text-anchor="middle">Polar Inc. sends it</text>
+<picture name="checklist" x="630" y="160" width="160" height="160" />
+<text x="630" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="630" y="318" text-anchor="middle"><tspan x="630">Customer file and</tspan><tspan x="630" dy="46">price list</tspan></text>
+<picture name="invoice" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="270" text-anchor="middle" font-weight="500">Sales order</text>
+<text class="ax" x="1050" y="318" text-anchor="middle"><tspan x="1050">In Bear Co.&apos;s ERP,</tspan><tspan x="1050" dy="46">with no retyping</tspan></text>
+<picture name="envelope" x="1470" y="160" width="160" height="160" />
+<text x="1470" y="270" text-anchor="middle" font-weight="500">Acknowledgment</text>
+<text class="ax" x="1470" y="318" text-anchor="middle"><tspan x="1470">Goes back to</tspan><tspan x="1470" dy="46">Polar Inc.</tspan></text>
 [phone]
-svg h=520 w=760
-<path d="M34 322V412" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="file-text" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Purchase order</text>
-<text class="ax" x="104" y="82">Polar Inc. sends it</text>
-<icon name="list-checks" x="34" y="126" size="58" class="green" />
-<text x="104" y="162" font-weight="500" fill="var(--green-text)">Checks</text>
-<text class="ax" x="104" y="208">Customer file and price list</text>
-<icon name="file-check" x="34" y="252" size="58" />
-<text x="104" y="288" font-weight="500">Sales order</text>
-<text class="ax" x="104" y="334"><tspan x="104">In Bear Co.&apos;s ERP,</tspan><tspan x="104" dy="46">with no retyping</tspan></text>
-<icon name="mail-check" x="34" y="424" size="58" />
-<text x="104" y="460" font-weight="500">Acknowledgment</text>
-<text class="ax" x="104" y="506">Goes back to Polar Inc.</text>
+svg h=611 w=760
+<path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 412V482" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="form" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Purchase order</text>
+<text class="ax" x="132" y="107">Polar Inc. sends it</text>
+<picture name="checklist" x="54" y="256" width="108" height="108" />
+<text x="132" y="209" font-weight="500" fill="var(--green-text)">Checks</text>
+<text class="ax" x="132" y="255">Customer file and price list</text>
+<picture name="invoice" x="54" y="404" width="108" height="108" />
+<text x="132" y="357" font-weight="500">Sales order</text>
+<text class="ax" x="132" y="403"><tspan x="132">In Bear Co.&apos;s ERP,</tspan><tspan x="132" dy="46">with no retyping</tspan></text>
+<picture name="envelope" x="54" y="598" width="108" height="108" />
+<text x="132" y="551" font-weight="500">Acknowledgment</text>
+<text class="ax" x="132" y="597">Goes back to Polar Inc.</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00035">

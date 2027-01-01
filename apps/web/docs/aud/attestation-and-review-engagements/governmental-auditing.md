@@ -215,7 +215,7 @@ GAGAS requires an external audit organization, such as a CPA firm, to make its m
 
 ## Additional Reporting in a GAGAS Financial Audit {/* #additional-reporting-in-a-gagas-financial-audit */}
 
-<Picture name="report" />
+<Picture name="typing" />
 
 The defining feature of a GAGAS financial audit is the extra reporting. The auditor's report states that the audit was conducted in accordance with GAGAS (in practice, the opinion cites both GAAS and *Government Auditing Standards*, issued by the Comptroller General of the United States). Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.
 
@@ -239,11 +239,11 @@ Suppose that Bear City's own rules require two signatures on every payment over 
 # The four elements of Bear City's finding
 text: The four elements in Bear City's finding. The criteria are what should be: two signatures on each payment over $5,000. The condition is what is: 7 of 50 payments have one signature. The cause is why it happened: a signer left, and nobody took over. The effect is the consequence: $62,000 was paid with no second look.
 slide: aud/15.8/finding/2
-cards
-- :scale: Criteria ;; What should be: two signatures on each payment over $5,000
-- :search-check: Condition ;; What is: 7 of the 50 payments have only one
-- :circle-help: Cause ;; Why it happened: a signer left, and nobody took over
-- :coins: Effect ;; The consequence: $62,000 was paid with no second look
+cards h=200
+- ![law-scale] Criteria ;; What should be: two signatures on each payment over $5,000
+- ![magnifier] Condition ;; What is: 7 of the 50 payments have only one
+- ![shrug] Cause ;; Why it happened: a signer left, and nobody took over
+- ![cash] Effect ;; The consequence: $62,000 was paid with no second look
 ```
 
 **Example:** Polar Foundation, a nonprofit that receives state and federal grants, has a GAGAS audit. The auditor issues an unmodified opinion on the financial statements. The separate report on internal control and compliance describes the scope of testing, reports one significant deficiency in how grant expenditures are tracked, and states that the tests disclosed no instances of noncompliance required to be reported.
@@ -387,24 +387,24 @@ svg h=590
 <g><text x="1538" y="36" text-anchor="middle" font-weight="500">Internal control</text><text x="1538" y="82" text-anchor="middle" font-weight="500">over compliance</text><text class="ax" x="1538" y="128" text-anchor="middle">No opinion</text></g>
 <path class="gr" d="M0 158H1680M0 302H1680M0 446H1680" />
 <g><text x="0" y="243">GAAS audit</text></g>
-<icon name="file-text" x="400" y="188" size="84" class="green" />
+<picture name="report" x="400" y="292" width="124" height="124" />
 <g><text x="0" y="387">GAGAS audit</text></g>
-<icon name="file-text" x="400" y="332" size="84" class="gray" /><icon name="file-text" x="720" y="332" size="84" class="green" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="400" y="436" width="124" height="124" /></g><picture name="report" x="720" y="436" width="124" height="124" />
 <g><text x="0" y="531">Single audit</text></g>
-<icon name="file-text" x="400" y="476" size="84" class="gray" /><icon name="file-text" x="720" y="476" size="84" class="gray" /><icon name="file-text" x="1128" y="476" size="84" class="green" /><icon name="file-text" x="1538" y="476" size="84" class="green" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="400" y="580" width="124" height="124" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="720" y="580" width="124" height="124" /></g><picture name="report" x="1128" y="580" width="124" height="124" /><picture name="report" x="1538" y="580" width="124" height="124" />
 small In a single audit, the first opinion comes with one on the schedule of federal awards
 [phone]
 svg h=708
 <g><text x="428" y="36" text-anchor="middle" font-weight="500">GAAS</text><text x="564" y="36" text-anchor="middle" font-weight="500">GAGAS</text><text x="700" y="36" text-anchor="middle" font-weight="500">Single</text></g>
 <path class="gr" d="M0 66H760M0 192H760M0 364H760M0 536H760" />
 <g><text x="0" y="120">Financial statements</text><text class="ax" x="0" y="164">Opinion</text></g>
-<icon name="file-text" x="428" y="91" size="76" class="green" /><icon name="file-text" x="564" y="91" size="76" class="gray" /><icon name="file-text" x="700" y="91" size="76" class="gray" />
+<picture name="report" x="428" y="184" width="110" height="110" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="564" y="184" width="110" height="110" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="700" y="184" width="110" height="110" /></g>
 <g><text x="0" y="246">Internal control</text><text x="0" y="290">and compliance</text><text class="ax" x="0" y="334">No opinion</text></g>
-<icon name="file-text" x="564" y="240" size="76" class="green" /><icon name="file-text" x="700" y="240" size="76" class="gray" />
+<picture name="report" x="564" y="333" width="110" height="110" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="report" x="700" y="333" width="110" height="110" /></g>
 <g><text x="0" y="418">Compliance, for each</text><text x="0" y="462">major program</text><text class="ax" x="0" y="506">Opinion</text></g>
-<icon name="file-text" x="700" y="412" size="76" class="green" />
+<picture name="report" x="700" y="505" width="110" height="110" />
 <g><text x="0" y="590">Internal control</text><text x="0" y="634">over compliance</text><text class="ax" x="0" y="678">No opinion</text></g>
-<icon name="file-text" x="700" y="584" size="76" class="green" />
+<picture name="report" x="700" y="677" width="110" height="110" />
 small In a single audit, the first opinion comes with one on the schedule of federal awards
 ```
 

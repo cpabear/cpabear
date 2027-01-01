@@ -105,21 +105,21 @@ slide: aud/2.9/invest/3
 svg h=516
 <text x="0" y="36" font-weight="500">A diversified fund</text><text x="900" y="36" font-weight="500">A fund that is not diversified</text>
 <many name="building-2" count="100" across="20" x="0" y="76" size="30" step="38" green="1" />
-<icon name="building-2" x="966" y="100" size="132" class="green" /><icon name="building-2" x="1156" y="100" size="132" class="gray" /><icon name="building-2" x="1346" y="100" size="132" class="gray" /><icon name="building-2" x="1536" y="100" size="132" class="gray" />
+<picture name="office" x="966" y="256" width="180" height="180" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="1156" y="256" width="180" height="180" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="1346" y="256" width="180" height="180" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="1536" y="256" width="180" height="180" /></g>
 <text x="0" y="330">1% of the fund is Panda Industries</text><text x="900" y="330">25% of the fund is Panda Industries</text>
 <text x="0" y="386">$60,000 × 1% = $600</text><text x="900" y="386">$60,000 × 25% = $15,000</text>
 <text x="0" y="456" style="fill:var(--green-text)" font-weight="500">Independent, under both</text><text x="900" y="456" font-weight="500">AICPA: is it material?<tspan x="900" dy="46">SEC: any amount impairs</tspan></text>
 [phone]
-svg w=820 h=900
+svg w=820 h=930
 <text x="0" y="36" font-weight="500">A diversified fund</text>
 <many name="building-2" count="100" across="20" x="0" y="66" size="32" step="40" green="1" />
 <text x="0" y="316">1% of it is Panda Industries<tspan x="0" dy="50">$60,000 × 1% = $600</tspan></text>
 <text x="0" y="420" style="fill:var(--green-text)" font-weight="500">Independent, under both</text>
 <path class="gr" d="M0 466H820" />
 <text x="0" y="530" font-weight="500">A fund that is not diversified</text>
-<icon name="building-2" x="60" y="566" size="110" class="green" /><icon name="building-2" x="210" y="566" size="110" class="gray" /><icon name="building-2" x="360" y="566" size="110" class="gray" /><icon name="building-2" x="510" y="566" size="110" class="gray" />
-<text x="0" y="736">25% of it is Panda Industries<tspan x="0" dy="50">$60,000 × 25% = $15,000</tspan></text>
-<text x="0" y="842" font-weight="500">AICPA: is it material?<tspan x="0" dy="48">SEC: any amount impairs</tspan></text>
+<picture name="office" x="76" y="726" width="150" height="150" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="226" y="726" width="150" height="150" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="376" y="726" width="150" height="150" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="office" x="526" y="726" width="150" height="150" /></g>
+<text x="0" y="766">25% of it is Panda Industries<tspan x="0" dy="50">$60,000 × 25% = $15,000</tspan></text>
+<text x="0" y="872" font-weight="500">AICPA: is it material?<tspan x="0" dy="48">SEC: any amount impairs</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-AUD-02114">

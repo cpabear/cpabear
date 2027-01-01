@@ -411,7 +411,8 @@ th {
    them, in chapters and in practice questions alike, and take their natural
    width (wrapping and scrolling when they do not fit), centered. Tables no wider than half the text
    column get data-narrow from src/clientModules/tableLayout.ts and sit at the
-   list indent instead. */
+   list indent instead. Tables that follow one another share one left edge: that
+   indent, or, when one of them is wider, the text's own (data-left). */
 .markdown table {
   width: fit-content;
   max-width: 100%;
@@ -420,6 +421,11 @@ th {
 
 .markdown table[data-narrow] {
   margin-left: var(--ifm-list-left-padding);
+  margin-right: 0;
+}
+
+.markdown table[data-left] {
+  margin-left: 0;
   margin-right: 0;
 }
 

@@ -498,32 +498,32 @@ For a manufacturer, the inventory process follows goods as they move: received i
 ```drawing
 # Every move leaves a record
 text: Goods pass through five places, and each move has its own record. From the vendor to the storeroom it is a receiving report, from the storeroom to production a materials requisition, from production to finished goods a move ticket, and from finished goods to the customer a shipping document.
-svg h=262
-<trail y="150" stops="100, 470, 840, 1210, 1580" />
-<g><icon name="truck" x="100" y="0" size="72" /><text x="100" y="118" text-anchor="middle" font-weight="500">Vendor</text></g>
-<g><icon name="warehouse" x="470" y="0" size="72" /><text x="470" y="118" text-anchor="middle" font-weight="500">Storeroom</text></g>
-<g><icon name="factory" x="840" y="0" size="72" /><text x="840" y="118" text-anchor="middle" font-weight="500">Production</text></g>
-<g><icon name="package" x="1210" y="0" size="72" /><text x="1210" y="118" text-anchor="middle" font-weight="500">Finished goods</text></g>
-<g><icon name="store" x="1580" y="0" size="72" /><text x="1580" y="118" text-anchor="middle" font-weight="500">Customer</text></g>
-<text x="285" y="206" text-anchor="middle" class="ax">Receiving</text><text x="285" y="250" text-anchor="middle" class="ax">report</text>
-<text x="655" y="206" text-anchor="middle" class="ax">Materials</text><text x="655" y="250" text-anchor="middle" class="ax">requisition</text>
-<text x="1025" y="206" text-anchor="middle" class="ax">Move</text><text x="1025" y="250" text-anchor="middle" class="ax">ticket</text>
-<text x="1395" y="206" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="250" text-anchor="middle" class="ax">document</text>
+svg h=350
+<trail y="238" stops="100, 470, 840, 1210, 1580" />
+<g><picture name="truck" x="100" y="160" width="160" height="160" /><text x="100" y="206" text-anchor="middle" font-weight="500">Vendor</text></g>
+<g><picture name="warehouse" x="470" y="160" width="160" height="160" /><text x="470" y="206" text-anchor="middle" font-weight="500">Storeroom</text></g>
+<g><picture name="factory" x="840" y="160" width="160" height="160" /><text x="840" y="206" text-anchor="middle" font-weight="500">Production</text></g>
+<g><picture name="packages" x="1210" y="160" width="160" height="160" /><text x="1210" y="206" text-anchor="middle" font-weight="500">Finished goods</text></g>
+<g><picture name="store" x="1580" y="160" width="160" height="160" /><text x="1580" y="206" text-anchor="middle" font-weight="500">Customer</text></g>
+<text x="285" y="294" text-anchor="middle" class="ax">Receiving</text><text x="285" y="338" text-anchor="middle" class="ax">report</text>
+<text x="655" y="294" text-anchor="middle" class="ax">Materials</text><text x="655" y="338" text-anchor="middle" class="ax">requisition</text>
+<text x="1025" y="294" text-anchor="middle" class="ax">Move</text><text x="1025" y="338" text-anchor="middle" class="ax">ticket</text>
+<text x="1395" y="294" text-anchor="middle" class="ax">Shipping</text><text x="1395" y="338" text-anchor="middle" class="ax">document</text>
 [phone]
-svg h=846 w=760
-<g><icon name="truck" x="156" y="6" size="72" /><text x="230" y="55" font-weight="500">Vendor</text></g>
-<path d="M156 92L156 184M164.9 169.5L156 184L147.1 169.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="151" class="ax">Receiving report</text>
-<g><icon name="warehouse" x="156" y="196" size="72" /><text x="230" y="245" font-weight="500">Storeroom</text></g>
-<path d="M156 282L156 374M164.9 359.5L156 374L147.1 359.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="341" class="ax">Materials requisition</text>
-<g><icon name="factory" x="156" y="386" size="72" /><text x="230" y="435" font-weight="500">Production</text></g>
-<path d="M156 472L156 564M164.9 549.5L156 564L147.1 549.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="531" class="ax">Move ticket</text>
-<g><icon name="package" x="156" y="576" size="72" /><text x="230" y="625" font-weight="500">Finished goods</text></g>
-<path d="M156 662L156 754M164.9 739.5L156 754L147.1 739.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<text x="230" y="721" class="ax">Shipping document</text>
-<g><icon name="store" x="156" y="766" size="72" /><text x="230" y="815" font-weight="500">Customer</text></g>
+svg h=890 w=760
+<g><picture name="truck" x="156" y="122" width="120" height="120" /><text x="230" y="75" font-weight="500">Vendor</text></g>
+<path d="M156 124L156 186M164.9 171.5L156 186L147.1 171.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="171" class="ax">Receiving report</text>
+<g><picture name="warehouse" x="156" y="312" width="120" height="120" /><text x="230" y="265" font-weight="500">Storeroom</text></g>
+<path d="M156 314L156 376M164.9 361.5L156 376L147.1 361.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="361" class="ax">Materials requisition</text>
+<g><picture name="factory" x="156" y="502" width="120" height="120" /><text x="230" y="455" font-weight="500">Production</text></g>
+<path d="M156 504L156 566M164.9 551.5L156 566L147.1 551.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="551" class="ax">Move ticket</text>
+<g><picture name="packages" x="156" y="692" width="120" height="120" /><text x="230" y="645" font-weight="500">Finished goods</text></g>
+<path d="M156 694L156 756M164.9 741.5L156 756L147.1 741.5" fill="none" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="230" y="741" class="ax">Shipping document</text>
+<g><picture name="store" x="156" y="882" width="120" height="120" /><text x="230" y="835" font-weight="500">Customer</text></g>
 ```
 
 - **Materials requisitions.** The storeroom releases materials only against an approved, prenumbered requisition tied to a production order, so nothing leaves without being charged to a job.

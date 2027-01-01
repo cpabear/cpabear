@@ -34,21 +34,21 @@ With asymmetric encryption, the direction matters. To send someone a confidentia
 ```drawing
 # Lock with their public key, sign with your private one
 text: Two uses of a key pair. To keep a message secret, the sender locks it with the recipient's public key, and only the recipient's private key opens it. To sign a message, the sender uses the sender's own private key, and anyone can check the signature with the sender's public key.
-svg h=430
-<text x="0" y="66" font-weight="500">Keep a message secret</text><text class="ax" x="0" y="114">Only the recipient reads it</text>
-<icon name="lock" x="820" y="24" size="64" /><road y="56" from="960" to="1320" /><icon name="key-round" x="1460" y="24" size="64" class="green" />
-<text x="820" y="146" text-anchor="middle">Recipient's public key</text><text x="1460" y="146" text-anchor="middle">Recipient's private key</text>
-<text x="0" y="306" font-weight="500">Sign a message</text><text class="ax" x="0" y="354">Anyone can check who sent it</text>
-<icon name="key-round" x="820" y="264" size="64" class="green" /><road y="296" from="960" to="1320" /><icon name="badge-check" x="1460" y="264" size="64" />
-<text x="820" y="386" text-anchor="middle">Sender's private key</text><text x="1460" y="386" text-anchor="middle">Sender's public key</text>
+svg h=562
+<text x="0" y="132" font-weight="500">Keep a message secret</text><text class="ax" x="0" y="180">Only the recipient reads it</text>
+<picture name="padlock" x="820" y="154" width="130" height="130" /><road y="122" from="960" to="1320" /><picture name="green-key" x="1460" y="154" width="130" height="130" />
+<text x="820" y="212" text-anchor="middle">Recipient's public key</text><text x="1460" y="212" text-anchor="middle">Recipient's private key</text>
+<text x="0" y="438" font-weight="500">Sign a message</text><text class="ax" x="0" y="486">Anyone can check who sent it</text>
+<picture name="green-key" x="820" y="460" width="130" height="130" /><road y="428" from="960" to="1320" /><picture name="approval-seal" x="1460" y="460" width="130" height="130" />
+<text x="820" y="518" text-anchor="middle">Sender's private key</text><text x="1460" y="518" text-anchor="middle">Sender's public key</text>
 [phone]
-svg h=700 w=760
+svg h=852 w=760
 <text x="0" y="36" font-weight="500">Keep a message secret</text>
-<icon name="lock" x="150" y="84" size="64" /><road y="116" from="250" to="510" /><icon name="key-round" x="610" y="84" size="64" class="green" />
-<text x="150" y="200" text-anchor="middle"><tspan x="150">Recipient's</tspan><tspan x="150" dy="46">public key</tspan></text><text x="610" y="200" text-anchor="middle"><tspan x="610">Recipient's</tspan><tspan x="610" dy="46">private key</tspan></text>
-<text x="0" y="386" font-weight="500">Sign a message</text>
-<icon name="key-round" x="150" y="434" size="64" class="green" /><road y="466" from="250" to="510" /><icon name="badge-check" x="610" y="434" size="64" />
-<text x="150" y="550" text-anchor="middle"><tspan x="150">Sender's</tspan><tspan x="150" dy="46">private key</tspan></text><text x="610" y="550" text-anchor="middle"><tspan x="610">Sender's</tspan><tspan x="610" dy="46">public key</tspan></text>
+<picture name="padlock" x="150" y="224" width="140" height="140" /><road y="192" from="250" to="510" /><picture name="green-key" x="610" y="224" width="140" height="140" />
+<text x="150" y="276" text-anchor="middle"><tspan x="150">Recipient's</tspan><tspan x="150" dy="46">public key</tspan></text><text x="610" y="276" text-anchor="middle"><tspan x="610">Recipient's</tspan><tspan x="610" dy="46">private key</tspan></text>
+<text x="0" y="462" font-weight="500">Sign a message</text>
+<picture name="green-key" x="150" y="650" width="140" height="140" /><road y="618" from="250" to="510" /><picture name="approval-seal" x="610" y="650" width="140" height="140" />
+<text x="150" y="702" text-anchor="middle"><tspan x="150">Sender's</tspan><tspan x="150" dy="46">private key</tspan></text><text x="610" y="702" text-anchor="middle"><tspan x="610">Sender's</tspan><tspan x="610" dy="46">public key</tspan></text>
 ```
 
 :::tip[Exam Tip]
@@ -411,17 +411,17 @@ DLP is only as good as its rules. It can protect only the kinds of data it has b
 ```drawing
 # Three steps stop 500 numbers at the door
 text: How Illini Security's DLP tool stops an email. It inspects the content and finds 500 Social Security numbers in a spreadsheet. It considers the context: the email goes to a personal address. It enforces the policy by blocking the email and alerting the security team.
-svg h=340
-<icon name="scan-search" x="260" y="0" size="72" /><icon name="mail" x="840" y="0" size="72" /><icon name="ban" x="1420" y="0" size="72" class="green" />
-<trail y="118" stops="260, 840, 1420" />
-<text x="260" y="188" text-anchor="middle" font-weight="500">Inspect the content</text><text class="ax" x="260" y="236" text-anchor="middle"><tspan x="260">500 Social Security</tspan><tspan x="260" dy="46">numbers in a file</tspan></text>
-<text x="840" y="188" text-anchor="middle" font-weight="500">Consider the context</text><text class="ax" x="840" y="236" text-anchor="middle"><tspan x="840">On the way to a</tspan><tspan x="840" dy="46">personal address</tspan></text>
-<text x="1420" y="188" text-anchor="middle" font-weight="500">Enforce the policy</text><text class="ax" x="1420" y="236" text-anchor="middle"><tspan x="1420">Block the email and</tspan><tspan x="1420" dy="46">alert the security team</tspan></text>
+svg h=438
+<picture name="magnifier" x="260" y="170" width="170" height="170" /><picture name="envelope" x="840" y="170" width="170" height="170" /><picture name="siren" x="1420" y="170" width="170" height="170" />
+<trail y="216" stops="260, 840, 1420" />
+<text x="260" y="286" text-anchor="middle" font-weight="500">Inspect the content</text><text class="ax" x="260" y="334" text-anchor="middle"><tspan x="260">500 Social Security</tspan><tspan x="260" dy="46">numbers in a file</tspan></text>
+<text x="840" y="286" text-anchor="middle" font-weight="500">Consider the context</text><text class="ax" x="840" y="334" text-anchor="middle"><tspan x="840">On the way to a</tspan><tspan x="840" dy="46">personal address</tspan></text>
+<text x="1420" y="286" text-anchor="middle" font-weight="500">Enforce the policy</text><text class="ax" x="1420" y="334" text-anchor="middle"><tspan x="1420">Block the email and</tspan><tspan x="1420" dy="46">alert the security team</tspan></text>
 [phone]
-cards
-- :scan-search: Inspect the content ;; 500 Social Security numbers in a file
-- :mail: Consider the context ;; On the way to a personal address
-- :ban: Enforce the policy ;; __Block the email__ and alert the security team
+cards h=200
+- ![magnifier] Inspect the content ;; 500 Social Security numbers in a file
+- ![envelope] Consider the context ;; On the way to a personal address
+- ![siren] Enforce the policy ;; __Block the email__ and alert the security team
 ```
 
 <MultipleChoice id="MCQ-ISC-00549">

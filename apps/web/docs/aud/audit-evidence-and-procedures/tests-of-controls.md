@@ -89,27 +89,20 @@ For a manual control, such as the matching that Grizzly's clerk does, the audito
 # The initials are there, and the match still failed
 text: Three documents for one purchase at Grizzly. The purchase order and the receiving report show 100 units, and the vendor's invoice shows 120 units and carries the clerk's initials. Inspecting the invoice for initials finds nothing wrong. Matching the three documents again finds the 20 extra units.
 slide: aud/8.1/four/3
-svg h=300
-<rect x="2" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="file-text" x="64" y="36" size="52" /><text x="112" y="78" font-weight="500">Purchase order</text>
-<text x="38" y="164">100 units</text>
-<rect x="582" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="package-check" x="644" y="36" size="52" /><text x="692" y="78" font-weight="500">Receiving report</text>
-<text x="618" y="164">100 units</text>
-<rect x="1162" y="2" width="516" height="286" rx="8" fill="none" stroke="var(--line)" stroke-width="3" />
-<icon name="receipt-text" x="1224" y="36" size="52" /><text x="1272" y="78" font-weight="500">Vendor's invoice</text>
-<rect x="1186" y="118" width="166" height="62" rx="8" class="hl" fill="var(--tint)" /><text x="1198" y="164">120 units</text>
-<text x="1198" y="250" class="ax">Initialed by the clerk</text>
+svg h=340
+<picture name="form" x="100" y="160" width="200" height="160" /><text x="20" y="216" font-weight="500">Purchase order</text><text x="20" y="268">100 units</text>
+<picture name="packages" x="680" y="160" width="200" height="160" /><text x="600" y="216" font-weight="500">Receiving report</text><text x="600" y="268">100 units</text>
+<picture name="invoice" x="1260" y="160" width="200" height="160" /><text x="1180" y="216" font-weight="500">Vendor's invoice</text><text x="1180" y="268">120 units</text><text x="1180" y="320" class="ax">Initialed by the clerk</text>
 list plain
 - Inspection: the initials are there
 - Reperformance: the invoice bills for __20 units too many__
 [phone]
-svg h=330
-<icon name="file-text" x="28" y="20" size="50" /><text x="80" y="58">Purchase order</text><text x="740" y="58" text-anchor="end">100 units</text>
-<path class="gr" d="M0 96H760" />
-<icon name="package-check" x="28" y="120" size="50" /><text x="80" y="158">Receiving report</text><text x="740" y="158" text-anchor="end">100 units</text>
-<path class="gr" d="M0 196H760" />
-<icon name="receipt-text" x="28" y="220" size="50" /><text x="80" y="258">Vendor's invoice</text><text x="740" y="258" text-anchor="end">120 units</text>
+svg h=400
+<picture name="form" x="62" y="116" width="120" height="110" /><text x="150" y="74">Purchase order</text><text x="760" y="74" text-anchor="end">100 units</text>
+<path class="gr" d="M0 130H760" />
+<picture name="packages" x="62" y="252" width="120" height="110" /><text x="150" y="210">Receiving report</text><text x="760" y="210" text-anchor="end">100 units</text>
+<path class="gr" d="M0 266H760" />
+<picture name="invoice" x="62" y="388" width="120" height="110" /><text x="150" y="346">Vendor's invoice</text><text x="760" y="346" text-anchor="end">120 units</text>
 list plain
 - Inspection: the initials are there
 - Reperformance: the invoice bills // for __20 units too many__
@@ -619,12 +612,12 @@ This happened to many employers at once. In December 2021, a ransomware attack o
 # The first report covers nothing after June 2021
 text: Four dates at Harford County. June 2021, the auditor's tests stop. December 2021, the time system goes down. March 2022, the report comes out. May 2022, a second report looks at July 2021 through April 2022.
 slide: aud/8.2/hook/3
-svg h=260
-<trail y="116" stops="210, 630, 1050, 1470" />
-<icon name="clipboard-check" x="210" y="4" size="74" /><text x="210" y="192" text-anchor="middle">June 2021</text><text class="ax" x="210" y="244" text-anchor="middle">The tests stop here</text>
-<icon name="clock-alert" x="630" y="4" size="74" /><text x="630" y="192" text-anchor="middle">December 2021</text><text class="ax" x="630" y="244" text-anchor="middle">The time system fails</text>
-<icon name="file-text" x="1050" y="4" size="74" /><text x="1050" y="192" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="244" text-anchor="middle">The report</text>
-<icon name="search-check" x="1470" y="4" size="74" /><text x="1470" y="192" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="244" text-anchor="middle">A second report</text>
+svg h=352
+<trail y="208" stops="210, 630, 1050, 1470" />
+<picture name="plan" x="210" y="170" width="170" height="170" /><text x="210" y="284" text-anchor="middle">June 2021</text><text class="ax" x="210" y="336" text-anchor="middle">The tests stop here</text>
+<picture name="unplugged" x="630" y="170" width="170" height="170" /><text x="630" y="284" text-anchor="middle">December 2021</text><text class="ax" x="630" y="336" text-anchor="middle">The time system fails</text>
+<picture name="report" x="1050" y="170" width="170" height="170" /><text x="1050" y="284" text-anchor="middle">March 2022</text><text class="ax" x="1050" y="336" text-anchor="middle">The report</text>
+<picture name="marked-return" x="1470" y="170" width="170" height="170" /><text x="1470" y="284" text-anchor="middle">May 2022</text><text class="ax" x="1470" y="336" text-anchor="middle">A second report</text>
 [phone]
 timeline 0..11
 - 0 June 2021 ;; The tests stop here

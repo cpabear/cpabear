@@ -309,7 +309,7 @@ text: A bar in two parts: component performance materiality of $450,000 for the 
 slide: aud/8.12/limit/2
 stack max=800000 Total: $700,000 | phone: stack max=900000 Total: $700,000
 - green 450000 $450,000 ;; The factory
-- green 250000 $250,000 ;; Moon Bear Ecuador
+- gray 250000 $250,000 ;; Moon Bear Ecuador
 - (mark) 600000 $600,000 for the group
 ```
 

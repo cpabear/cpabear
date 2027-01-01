@@ -372,7 +372,7 @@ text: Thirty small branches of Grizzly Industries, an issuer, each with less tha
 slide: aud/4.1/other/2
 [left 50]
 svg w=800 h=270
-<many name="store" count="30" across="10" x="10" y="40" size="56" step="80" green="17 17" />
+<many picture="shop" count="30" across="10" x="10" y="40" size="72" step="80" green="17 17" />
 [right]
 list plain
 - All 30 branches: test their // one billing system

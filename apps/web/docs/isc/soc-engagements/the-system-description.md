@@ -818,31 +818,31 @@ One question decides each item: is it needed to provide the payroll service or t
 ```drawing
 # What belongs inside Bear Co.'s payroll system
 text: The boundary of Bear Co.'s payroll system. Inside are the client portal, payroll application, and databases, Kingfisher Industries' data center, the security tools, and the service line for clients. Outside are the billing system, employers' own timekeeping systems, Bear Co.'s human resources system, and office cleaning. One thing crosses in: the human resources system's notice of who has left, which starts the removal of access.
-svg h=440
+svg h=540
 <text x="0" y="36" font-weight="500">Inside</text><text x="1130" y="36" font-weight="500">Outside</text>
-<rect x="0" y="60" width="1060" height="370" fill="var(--building)" />
-<icon name="app-window" x="60" y="82" size="56" /><text x="116" y="122">Portal, payroll application, databases</text>
-<icon name="server" x="60" y="170" size="56" /><text x="116" y="210">Kingfisher's data center</text>
-<icon name="shield" x="60" y="258" size="56" /><text x="116" y="298">Security tools</text>
-<icon name="headphones" x="60" y="346" size="56" /><text x="116" y="386">Service line for clients</text>
-<icon name="receipt" x="1158" y="82" size="56" class="gray" /><text class="ax" x="1214" y="122">Billing system</text>
-<icon name="clock" x="1158" y="170" size="56" class="gray" /><text class="ax" x="1214" y="210">Employers' time systems</text>
-<icon name="contact" x="1158" y="258" size="56" class="gray" /><text class="ax" x="1214" y="298">Bear Co.'s HR system</text>
-<icon name="brush-cleaning" x="1158" y="346" size="56" class="gray" /><text class="ax" x="1214" y="386">Office cleaning</text>
-<arrow x="560" y="250" width="540" class="green" way="back" text="Notice of who left" />
+<rect x="0" y="60" width="1060" height="476" fill="var(--building)" />
+<picture name="laptops" x="80" y="176" width="104" height="104" /><text x="156" y="136">Portal, payroll application, databases</text>
+<picture name="servers" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
+<picture name="shield" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
+<picture name="headphones" x="80" y="524" width="104" height="104" /><text x="156" y="484">Service line for clients</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="1180" y="176" width="100" height="100" /></g><text class="ax" x="1252" y="136">Billing system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="1180" y="292" width="100" height="100" /></g><text class="ax" x="1252" y="252">Employers' time systems</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="1180" y="524" width="100" height="100" /></g><text class="ax" x="1252" y="484">Office cleaning</text>
+<arrow x="560" y="314" width="552" class="green" way="back" text="Notice of who left" />
 [phone]
-svg h=860 w=760
-<text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="350" fill="var(--building)" />
-<icon name="app-window" x="56" y="78" size="52" /><text x="108" y="116">Portal, application, databases</text>
-<icon name="server" x="56" y="162" size="52" /><text x="108" y="200">Kingfisher's data center</text>
-<icon name="shield" x="56" y="246" size="52" /><text x="108" y="284">Security tools</text>
-<icon name="headphones" x="56" y="330" size="52" /><text x="108" y="368">Service line for clients</text>
-<text x="0" y="480" font-weight="500">Outside</text>
-<icon name="receipt" x="56" y="506" size="52" class="gray" /><text class="ax" x="108" y="544">Billing system</text>
-<icon name="clock" x="56" y="590" size="52" class="gray" /><text class="ax" x="108" y="628">Employers' time systems</text>
-<icon name="contact" x="56" y="674" size="52" class="gray" /><text class="ax" x="108" y="712">Bear Co.'s HR system</text>
-<icon name="brush-cleaning" x="56" y="804" size="52" class="gray" /><text class="ax" x="108" y="842">Office cleaning</text>
-<text x="108" y="758" fill="var(--green-text)">Its notice of who left comes in</text>
+svg h=1036 w=760
+<text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="436" fill="var(--building)" />
+<picture name="laptops" x="68" y="166" width="96" height="96" /><text x="136" y="130">Portal, application, databases</text>
+<picture name="servers" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
+<picture name="shield" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
+<picture name="headphones" x="68" y="484" width="96" height="96" /><text x="136" y="448">Service line for clients</text>
+<text x="0" y="566" font-weight="500">Outside</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="68" y="686" width="96" height="96" /></g><text class="ax" x="136" y="650">Billing system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="68" y="792" width="96" height="96" /></g><text class="ax" x="136" y="756">Employers' time systems</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="68" y="1028" width="96" height="96" /></g><text class="ax" x="136" y="992">Office cleaning</text>
+<text x="136" y="890" fill="var(--green-text)">Its notice of who left comes in</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00691">

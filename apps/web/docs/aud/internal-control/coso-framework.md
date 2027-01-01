@@ -280,20 +280,20 @@ Change has a principle of its own because it can take a control away without any
 # The second person was part of the paper
 text: Two paths for the same bill. Paid by check, the bill comes in, one person writes the check, two people sign it, and the bank pays. Paid online, the bill comes in, one person types it in, nobody signs, and the bank pays.
 slide: aud/6.1/risk
-svg h=640 w=1620
+svg h=828 w=1620
 <text x="0" y="36" font-weight="500">A bill paid by check</text>
-<trail y="192" stops="170, 600, 1030, 1460" />
-<icon name="receipt-text" x="170" y="88" size="66" /><text x="170" y="256" text-anchor="middle">Bill comes in</text>
-<icon name="pen-line" x="600" y="88" size="66" /><text x="600" y="256" text-anchor="middle">One person writes it</text>
-<icon name="signature" x="1030" y="88" size="66" /><text x="1030" y="256" text-anchor="middle">Two people sign</text>
-<icon name="landmark" x="1460" y="88" size="66" /><text x="1460" y="256" text-anchor="middle">Bank pays</text>
-<wave y="318" />
-<text x="0" y="406" font-weight="500">The same bill, paid online</text>
-<trail y="562" stops="170, 600, 1460" />
-<icon name="receipt-text" x="170" y="458" size="66" /><text x="170" y="626" text-anchor="middle">Bill comes in</text>
-<icon name="keyboard" x="600" y="458" size="66" /><text x="600" y="626" text-anchor="middle">One person types it in</text>
-<icon name="user-x" x="1030" y="458" size="66" class="ax" /><text x="1030" y="626" text-anchor="middle" font-weight="500">Nobody signs</text>
-<icon name="landmark" x="1460" y="458" size="66" /><text x="1460" y="626" text-anchor="middle">Bank pays</text>
+<trail y="286" stops="170, 600, 1030, 1460" />
+<picture name="bills" x="170" y="248" width="160" height="160" /><text x="170" y="350" text-anchor="middle">Bill comes in</text>
+<picture name="check" x="600" y="248" width="160" height="160" /><text x="600" y="350" text-anchor="middle">One person writes it</text>
+<picture name="second-partner-review" x="1030" y="248" width="160" height="160" /><text x="1030" y="350" text-anchor="middle">Two people sign</text>
+<picture name="teller" x="1460" y="248" width="160" height="160" /><text x="1460" y="350" text-anchor="middle">Bank pays</text>
+<wave y="412" />
+<text x="0" y="500" font-weight="500">The same bill, paid online</text>
+<trail y="750" stops="170, 600, 1460" />
+<picture name="bills" x="170" y="712" width="160" height="160" /><text x="170" y="814" text-anchor="middle">Bill comes in</text>
+<picture name="keyboard" x="600" y="712" width="160" height="160" /><text x="600" y="814" text-anchor="middle">One person types it in</text>
+<picture name="no-review" x="1030" y="712" width="160" height="160" /><text x="1030" y="814" text-anchor="middle" font-weight="500">Nobody signs</text>
+<picture name="teller" x="1460" y="712" width="160" height="160" /><text x="1460" y="814" text-anchor="middle">Bank pays</text>
 [phone]
 table tight A bill | By check | Online
 - Comes in | Yes | Yes
@@ -347,19 +347,19 @@ svg h=620
 <rect x="220" y="0" width="700" height="250" fill="var(--track)" /><rect x="930" y="0" width="700" height="250" fill="var(--ahead)" /><rect x="220" y="260" width="700" height="250" fill="var(--track)" /><rect x="930" y="260" width="700" height="250" fill="var(--track)" />
 <text x="0" y="136" font-weight="500">Severe</text><text x="0" y="396" font-weight="500">Minor</text>
 <text x="570" y="572" text-anchor="middle" font-weight="500">Unlikely</text><text x="1280" y="572" text-anchor="middle" font-weight="500">Likely</text>
-<icon name="flame" x="570" y="30" size="66" /><text x="570" y="150" text-anchor="middle">A fire at the only warehouse</text><text class="ax" x="570" y="200" text-anchor="middle">Reduce it, and share the rest</text>
+<picture name="burned" x="570" y="154" width="140" height="140" /><text x="570" y="188" text-anchor="middle">A fire at the only warehouse</text><text class="ax" x="570" y="232" text-anchor="middle">Reduce it, and share the rest</text>
 <text x="1280" y="136" text-anchor="middle">Calls for a strong response</text>
 <text x="570" y="396" text-anchor="middle">May need no action</text>
-<icon name="paperclip" x="1280" y="290" size="66" /><text x="1280" y="410" text-anchor="middle">Theft of office supplies</text><text class="ax" x="1280" y="460" text-anchor="middle">Accept it</text>
+<picture name="paper-clips" x="1280" y="414" width="140" height="140" /><text x="1280" y="448" text-anchor="middle">Theft of office supplies</text><text class="ax" x="1280" y="492" text-anchor="middle">Accept it</text>
 [phone]
 svg h=760
 <rect x="130" y="0" width="340" height="320" fill="var(--track)" /><rect x="480" y="0" width="340" height="320" fill="var(--ahead)" /><rect x="130" y="330" width="340" height="320" fill="var(--track)" /><rect x="480" y="330" width="340" height="320" fill="var(--track)" />
 <text x="0" y="172" font-weight="500">Severe</text><text x="0" y="502" font-weight="500">Minor</text>
 <text x="300" y="710" text-anchor="middle" font-weight="500">Unlikely</text><text x="650" y="710" text-anchor="middle" font-weight="500">Likely</text>
-<icon name="flame" x="300" y="26" size="60" /><text x="300" y="142" text-anchor="middle">A fire at the</text><text x="300" y="188" text-anchor="middle">only warehouse</text><text class="ax" x="300" y="242" text-anchor="middle">Reduce it, and</text><text class="ax" x="300" y="286" text-anchor="middle">share the rest</text>
+<picture name="burned" x="300" y="128" width="116" height="116" /><text x="300" y="166" text-anchor="middle">A fire at the</text><text x="300" y="210" text-anchor="middle">only warehouse</text><text class="ax" x="300" y="256" text-anchor="middle">Reduce it, and</text><text class="ax" x="300" y="298" text-anchor="middle">share the rest</text>
 <text x="650" y="150" text-anchor="middle">Calls for a</text><text x="650" y="196" text-anchor="middle">strong response</text>
 <text x="300" y="480" text-anchor="middle">May need</text><text x="300" y="526" text-anchor="middle">no action</text>
-<icon name="paperclip" x="650" y="372" size="60" /><text x="650" y="488" text-anchor="middle">Theft of</text><text x="650" y="534" text-anchor="middle">office supplies</text><text class="ax" x="650" y="588" text-anchor="middle">Accept it</text>
+<picture name="paper-clips" x="650" y="470" width="116" height="116" /><text x="650" y="510" text-anchor="middle">Theft of</text><text x="650" y="554" text-anchor="middle">office supplies</text><text class="ax" x="650" y="602" text-anchor="middle">Accept it</text>
 ```
 
 <MultipleChoice id="MCQ-AUD-00301">

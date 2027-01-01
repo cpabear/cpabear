@@ -217,15 +217,15 @@ All three apply at the same time. GAAS is the foundation, the Yellow Book sits o
 # A single audit rests on three layers of rules
 text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements and the compliance audit rules. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
 slide: aud/15.8/layers/3
-svg h=440
-<g><rect x="300" y="2" width="1080" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="840" y="106" text-anchor="middle">Major programs, the SEFA, and the schedule of findings</text></g>
-<g><rect x="150" y="150" width="1380" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="206" text-anchor="middle" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="840" y="254" text-anchor="middle">Ethics, competence, quality management, and the GAGAS reports</text></g>
-<g><rect x="2" y="298" width="1676" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="354" text-anchor="middle" font-weight="500">GAAS, from the AICPA</text><text class="ax" x="840" y="402" text-anchor="middle">The opinion on the statements, and the compliance audit rules</text></g>
+svg h=442
+<g><rect x="300" y="0" width="1380" height="142" fill="var(--track)" /><picture name="government" x="378" y="129" width="116" height="116" /><text x="470" y="60" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="470" y="108">Major programs, the SEFA, and the schedule of findings</text></g>
+<g><rect x="150" y="150" width="1530" height="142" fill="var(--track)" /><picture name="yellow-book" x="228" y="279" width="116" height="116" /><text x="470" y="210" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="470" y="258">Ethics, competence, quality management, and the GAGAS reports</text></g>
+<g><rect x="0" y="300" width="1680" height="142" fill="var(--track)" /><picture name="audit" x="78" y="429" width="116" height="116" /><text x="470" y="360" font-weight="500">GAAS, from the AICPA</text><text class="ax" x="470" y="408">The opinion on the statements, and the compliance audit rules</text></g>
 [phone]
-svg h=574
-<g><rect x="80" y="2" width="600" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance (OMB)</text><text class="ax" x="380" y="106" text-anchor="middle">Major programs, the SEFA, and</text><text class="ax" x="380" y="152" text-anchor="middle">the schedule of findings</text></g>
-<g><rect x="41" y="196" width="678" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="252" text-anchor="middle" font-weight="500">The Yellow Book (GAO)</text><text class="ax" x="380" y="300" text-anchor="middle">Ethics, competence, quality</text><text class="ax" x="380" y="346" text-anchor="middle">management, and the GAGAS reports</text></g>
-<g><rect x="2" y="390" width="756" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="446" text-anchor="middle" font-weight="500">GAAS (AICPA)</text><text class="ax" x="380" y="494" text-anchor="middle">The opinion on the statements, and</text><text class="ax" x="380" y="540" text-anchor="middle">the compliance audit rules</text></g>
+svg h=602 w=760
+<g><rect x="0" y="0" width="760" height="194" fill="var(--track)" /><picture name="government" x="82" y="159" width="124" height="124" /><text x="172" y="54" font-weight="500">The Uniform Guidance (OMB)</text><text class="ax" x="172" y="102">Major programs, the SEFA,</text><text class="ax" x="172" y="150">and the schedule of findings</text></g>
+<g><rect x="0" y="204" width="760" height="194" fill="var(--track)" /><picture name="yellow-book" x="82" y="363" width="124" height="124" /><text x="172" y="258" font-weight="500">The Yellow Book (GAO)</text><text class="ax" x="172" y="306">Ethics, competence, quality</text><text class="ax" x="172" y="354">management, GAGAS reports</text></g>
+<g><rect x="0" y="408" width="760" height="194" fill="var(--track)" /><picture name="audit" x="82" y="567" width="124" height="124" /><text x="172" y="462" font-weight="500">GAAS (AICPA)</text><text class="ax" x="172" y="510">The opinion on the statements,</text><text class="ax" x="172" y="558">and the compliance audit rules</text></g>
 ```
 
 <MultipleChoice id="MCQ-AUD-01216">

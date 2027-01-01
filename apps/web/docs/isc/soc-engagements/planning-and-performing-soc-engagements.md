@@ -236,19 +236,19 @@ The Trust Services Criteria are not tied to SOC 2® reports. A practitioner can 
 ```drawing
 # Security is the base for all the others
 text: A wide base with four blocks on it. The base is security, evaluated by the common criteria, which apply in every SOC 2 engagement. The four blocks are the categories management may add: availability, processing integrity, confidentiality, and privacy.
-svg h=330
-<rect x="0" y="0" width="411" height="160" fill="var(--track)" /><icon name="activity" x="205" y="26" size="52" class="gray" /><text x="205" y="130" text-anchor="middle">Availability</text>
-<rect x="423" y="0" width="411" height="160" fill="var(--track)" /><icon name="calculator" x="628" y="26" size="52" class="gray" /><text x="628" y="130" text-anchor="middle">Processing integrity</text>
-<rect x="846" y="0" width="411" height="160" fill="var(--track)" /><icon name="lock" x="1051" y="26" size="52" class="gray" /><text x="1051" y="130" text-anchor="middle">Confidentiality</text>
-<rect x="1269" y="0" width="411" height="160" fill="var(--track)" /><icon name="user-round" x="1474" y="26" size="52" class="gray" /><text x="1474" y="130" text-anchor="middle">Privacy</text>
-<rect x="0" y="172" width="1680" height="150" fill="var(--tint)" /><icon name="shield" x="70" y="217" size="60" class="green" /><text x="124" y="238" font-weight="500">Security</text><text x="124" y="284">The common criteria, in every SOC 2 report</text>
+svg h=414
+<rect x="0" y="0" width="411" height="230" fill="var(--track)" /><picture name="power-button" x="205.5" y="164" width="140" height="140" /><text x="205.5" y="204" text-anchor="middle">Availability</text>
+<rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="calculator-tape" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
+<rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="padlock" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
+<rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="id-badge" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
+<rect x="0" y="242" width="1680" height="170" fill="var(--tint)" /><picture name="shield" x="90" y="398" width="142" height="142" /><text x="190" y="318" font-weight="500">Security</text><text x="190" y="366">The common criteria, in every SOC 2 report</text>
 [phone]
-svg h=490 w=760
-<rect x="0" y="0" width="374" height="150" fill="var(--track)" /><icon name="activity" x="187" y="22" size="52" class="gray" /><text x="187" y="122" text-anchor="middle">Availability</text>
-<rect x="386" y="0" width="374" height="150" fill="var(--track)" /><icon name="calculator" x="573" y="22" size="52" class="gray" /><text x="573" y="122" text-anchor="middle">Processing integrity</text>
-<rect x="0" y="162" width="374" height="150" fill="var(--track)" /><icon name="lock" x="187" y="184" size="52" class="gray" /><text x="187" y="284" text-anchor="middle">Confidentiality</text>
-<rect x="386" y="162" width="374" height="150" fill="var(--track)" /><icon name="user-round" x="573" y="184" size="52" class="gray" /><text x="573" y="284" text-anchor="middle">Privacy</text>
-<rect x="0" y="324" width="760" height="150" fill="var(--tint)" /><icon name="shield" x="60" y="371" size="56" class="green" /><text x="110" y="390" font-weight="500">Security</text><text x="110" y="436">The common criteria, in every report</text>
+svg h=630 w=760
+<rect x="0" y="0" width="374" height="220" fill="var(--track)" /><picture name="power-button" x="187" y="154" width="130" height="130" /><text x="187" y="194" text-anchor="middle">Availability</text>
+<rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="calculator-tape" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
+<rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="padlock" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
+<rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="id-badge" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
+<rect x="0" y="464" width="760" height="164" fill="var(--tint)" /><picture name="shield" x="64" y="604" width="112" height="112" /><text x="128" y="538" font-weight="500">Security</text><text x="128" y="584">The common criteria, in every report</text>
 ```
 
 The **common criteria** apply in every SOC 2® engagement. They are the complete criteria for the security category and the foundation for every other category. They have two parts.
@@ -866,15 +866,15 @@ Typical CUECs include managing the user entity's own user accounts in the servic
 ```drawing
 # The report tests only the part in the middle
 text: Three parties whose controls together achieve the objectives. The vendor, for example, guards the data center. The service organization reviews the vendor each year. Each customer removes access for its people who leave. The service auditor tests only the service organization's controls. The other two are listed in the description as assumed, and not tested.
-svg h=330
-<rect x="0" y="0" width="552" height="250" fill="var(--track)" /><icon name="server" x="276" y="30" size="68" class="gray" /><text x="276" y="160" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="208" text-anchor="middle">Guards the data center</text><text x="276" y="308" text-anchor="middle">Listed, not tested</text>
-<rect x="564" y="0" width="552" height="250" fill="var(--tint)" /><icon name="building-2" x="840" y="30" size="68" class="green" /><text x="840" y="160" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="208" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="308" text-anchor="middle" fill="var(--green-text)">Tested</text>
-<rect x="1128" y="0" width="552" height="250" fill="var(--track)" /><icon name="users" x="1404" y="30" size="68" class="gray" /><text x="1404" y="160" text-anchor="middle" font-weight="500">Each customer</text><text class="ax" x="1404" y="208" text-anchor="middle">Removes people who leave</text><text x="1404" y="308" text-anchor="middle">Listed, not tested</text>
+svg h=406
+<rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
+<rect x="564" y="0" width="552" height="326" fill="var(--tint)" /><picture name="office" x="840" y="168" width="146" height="146" /><text x="840" y="236" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="284" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="384" text-anchor="middle" fill="var(--green-text)">Tested</text>
+<rect x="1128" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="1404" y="168" width="146" height="146" /></g><text x="1404" y="236" text-anchor="middle" font-weight="500">Each customer</text><text class="ax" x="1404" y="284" text-anchor="middle">Removes people who leave</text><text x="1404" y="384" text-anchor="middle">Listed, not tested</text>
 [phone]
 svg h=580 w=760
-<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><icon name="server" x="66" y="58" size="64" class="gray" /><text x="136" y="58" font-weight="500">The vendor</text><text class="ax" x="136" y="104">Guards the data center</text><text x="136" y="150">Listed, not tested</text>
-<rect x="0" y="192" width="760" height="180" fill="var(--tint)" /><icon name="building-2" x="66" y="250" size="64" class="green" /><text x="136" y="250" font-weight="500">The service organization</text><text class="ax" x="136" y="296">Reviews the vendor each year</text><text x="136" y="342" fill="var(--green-text)">Tested</text>
-<rect x="0" y="384" width="760" height="180" fill="var(--track)" /><icon name="users" x="66" y="442" size="64" class="gray" /><text x="136" y="442" font-weight="500">Each customer</text><text class="ax" x="136" y="488">Removes people who leave</text><text x="136" y="534">Listed, not tested</text>
+<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
+<rect x="0" y="192" width="760" height="180" fill="var(--tint)" /><picture name="office" x="84" y="347" width="130" height="130" /><text x="172" y="250" font-weight="500">The service organization</text><text class="ax" x="172" y="296">Reviews the vendor each year</text><text x="172" y="342" fill="var(--green-text)">Tested</text>
+<rect x="0" y="384" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="84" y="539" width="130" height="130" /></g><text x="172" y="442" font-weight="500">Each customer</text><text class="ax" x="172" y="488">Removes people who leave</text><text x="172" y="534">Listed, not tested</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00634">
@@ -1114,20 +1114,19 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 ```drawing
 # When did it happen, and when did it come to light?
 text: Polar Inc.'s report covers 2025 and is dated February 27, 2026. Between the two dates the service auditor asks about events, and after the report date it has no duty to look for facts. An account compromised in November and discovered on January 15 is evidence about the period, so it can change the opinion. A move to a new data center on January 20 came after the period, so it does not change the opinion but may need to be disclosed.
-svg h=420
+svg h=424
 <rect x="0" y="0" width="900" height="96" fill="var(--ahead)" /><text x="36" y="61">2025, the period</text>
 <rect x="912" y="0" width="468" height="96" fill="var(--tint)" /><text x="948" y="61">Until February 27, 2026</text>
 <rect x="1392" y="0" width="288" height="96" fill="var(--track)" /><text x="1428" y="61">After</text>
-<text x="0" y="172">An account broken into in November,</text><text x="0" y="218">found on January 15</text><arrow x="760" y="140" width="300" class="green" way="back" /><text x="1100" y="192" fill="var(--green-text)">Can change the opinion</text>
-<text x="0" y="332">A new data center on January 20</text><circle cx="1050" cy="320" r="11" fill="var(--text)" /><text x="1100" y="332">Does not change the opinion</text>
+<picture name="laptop-thief" x="66" y="262" width="132" height="132" /><text x="160" y="184">An account broken into in November,</text><text x="160" y="230">found on January 15</text><arrow x="860" y="152" width="200" class="green" way="back" /><text x="1100" y="208" fill="var(--green-text)">Can change the opinion</text>
+<picture name="servers" x="66" y="422" width="132" height="132" /><text x="160" y="366">A new data center on January 20</text><text x="1100" y="366">Does not change the opinion</text>
 [phone]
-svg h=600 w=760
+svg h=640 w=760
 <rect x="0" y="0" width="400" height="90" fill="var(--ahead)" /><text x="24" y="57">2025, the period</text>
 <rect x="410" y="0" width="350" height="90" fill="var(--tint)" /><text x="434" y="57">Until February 27</text>
-<arrow x="340" y="120" width="140" class="green" way="back" />
-<text x="0" y="250">An account broken into in November,</text><text x="0" y="296">found on January 15</text><text x="0" y="342" fill="var(--green-text)">Can change the opinion</text>
-<circle cx="500" cy="410" r="11" fill="var(--text)" />
-<text x="0" y="480">A new data center on January 20</text><text x="0" y="526">Does not change the opinion</text>
+<arrow x="340" y="116" width="140" class="green" way="back" />
+<picture name="laptop-thief" x="65" y="376" width="130" height="130" /><text x="160" y="250">An account broken into</text><text x="160" y="296">in November, found</text><text x="160" y="342">on January 15</text><text x="160" y="390" fill="var(--green-text)">Can change the opinion</text>
+<picture name="servers" x="65" y="616" width="130" height="130" /><text x="160" y="510">A new data center</text><text x="160" y="556">on January 20</text><text x="160" y="604">Does not change the opinion</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00643">

@@ -78,47 +78,47 @@ These records are also the auditor's evidence, and the direction of a test matte
 # Only the system's own log shows the missing ticket
 text: Five changes in the system's own log, which lists every change that was made, each traced to an approved ticket. Four lead to a ticket, and one leads to none. A test that starts from the tickets, which list the changes that were asked for, could never find that one.
 slide: isc/3.2/back
-svg h=292
-<icon name="file-code" x="680" y="0" size="68" />
-<path d="M680 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="680" y="200" size="68" />
-<icon name="file-code" x="900" y="0" size="68" />
-<path d="M900 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="900" y="200" size="68" />
-<icon name="file-code" x="1120" y="0" size="68" />
-<path d="M1120 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="1120" y="200" size="68" />
-<icon name="file-code" x="1340" y="0" size="68" class="green" />
-<path d="M1340 82V186" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
-<icon name="file-code" x="1560" y="0" size="68" />
-<path d="M1560 82V186" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="1560" y="200" size="68" />
-<text x="0" y="32" font-weight="500">The system&apos;s own log</text>
-<text class="ax" x="0" y="78">Every change that was made</text>
-<text x="0" y="232" font-weight="500">Approved tickets</text>
-<text class="ax" x="0" y="278">Every change that was asked for</text>
-<text x="1340" y="248" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
+svg h=350
+<picture name="code-screen" x="680" y="126" width="126" height="126" />
+<path d="M680 136V198" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="680" y="332" width="126" height="126" />
+<picture name="code-screen" x="900" y="126" width="126" height="126" />
+<path d="M900 136V198" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="900" y="332" width="126" height="126" />
+<picture name="code-screen" x="1120" y="126" width="126" height="126" />
+<path d="M1120 136V198" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="1120" y="332" width="126" height="126" />
+<picture name="code-screen" x="1340" y="126" width="126" height="126" />
+<path d="M1340 136V198" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
+<picture name="code-screen" x="1560" y="126" width="126" height="126" />
+<path d="M1560 136V198" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="1560" y="332" width="126" height="126" />
+<text x="0" y="56" font-weight="500">The system&apos;s own log</text>
+<text class="ax" x="0" y="102">Every change that was made</text>
+<text x="0" y="262" font-weight="500">Approved tickets</text>
+<text class="ax" x="0" y="308">Every change that was asked for</text>
+<text x="1340" y="284" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
 [phone]
-svg h=480 w=760
-<icon name="file-code" x="60" y="110" size="62" />
-<path d="M60 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="60" y="290" size="62" />
-<icon name="file-code" x="220" y="110" size="62" />
-<path d="M220 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="220" y="290" size="62" />
-<icon name="file-code" x="380" y="110" size="62" />
-<path d="M380 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="380" y="290" size="62" />
-<icon name="file-code" x="540" y="110" size="62" class="green" />
-<path d="M540 186V276" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
-<icon name="file-code" x="700" y="110" size="62" />
-<path d="M700 186V276" fill="none" stroke="var(--road)" stroke-width="3" />
-<icon name="ticket-check" x="700" y="290" size="62" />
+svg h=520 w=760
+<picture name="code-screen" x="62" y="218" width="118" height="118" />
+<path d="M62 228V280" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="62" y="406" width="118" height="118" />
+<picture name="code-screen" x="221" y="218" width="118" height="118" />
+<path d="M221 228V280" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="221" y="406" width="118" height="118" />
+<picture name="code-screen" x="380" y="218" width="118" height="118" />
+<path d="M380 228V280" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="380" y="406" width="118" height="118" />
+<picture name="code-screen" x="539" y="218" width="118" height="118" />
+<path d="M539 228V280" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="12 10" />
+<picture name="code-screen" x="698" y="218" width="118" height="118" />
+<path d="M698 228V280" fill="none" stroke="var(--road)" stroke-width="3" />
+<picture name="ticket" x="698" y="406" width="118" height="118" />
 <text x="0" y="32" font-weight="500">The system&apos;s own log</text>
 <text class="ax" x="0" y="78">Every change that was made</text>
-<text x="540" y="334" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
-<text x="0" y="418" font-weight="500">Approved tickets</text>
-<text class="ax" x="0" y="464">Every change that was asked for</text>
+<text x="539" y="360" text-anchor="middle" font-weight="500" fill="var(--green-text)">No ticket</text>
+<text x="0" y="462" font-weight="500">Approved tickets</text>
+<text class="ax" x="0" y="508">Every change that was asked for</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00085">
@@ -280,37 +280,37 @@ UAT is measured against **acceptance criteria**: the conditions a change must me
 # The people who asked for the change test it last
 text: The four levels of testing in order, with who runs each. Developers run unit tests on their own code. The quality assurance (QA) team runs integration and system testing. The users who asked for the change run acceptance testing, the last step, because only they can say whether it does what the business needs.
 slide: isc/3.1/strip
-svg h=240
-<trail y="110" stops="210, 630, 1050, 1470" />
-<icon name="code" x="210" y="0" size="68" />
-<text x="210" y="178" text-anchor="middle" font-weight="500">Unit testing</text>
-<text class="ax" x="210" y="226" text-anchor="middle">Developers</text>
-<icon name="puzzle" x="630" y="0" size="68" />
-<text x="630" y="178" text-anchor="middle" font-weight="500">Integration testing</text>
-<text class="ax" x="630" y="226" text-anchor="middle">The QA team</text>
-<icon name="monitor-check" x="1050" y="0" size="68" />
-<text x="1050" y="178" text-anchor="middle" font-weight="500">System testing</text>
-<text class="ax" x="1050" y="226" text-anchor="middle">The QA team</text>
-<icon name="user-check" x="1470" y="0" size="68" class="green" />
-<text x="1470" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
-<text class="ax" x="1470" y="226" text-anchor="middle">The users who asked</text>
+svg h=332
+<trail y="202" stops="210, 630, 1050, 1470" />
+<picture name="code-screen" x="210" y="160" width="160" height="160" />
+<text x="210" y="270" text-anchor="middle" font-weight="500">Unit testing</text>
+<text class="ax" x="210" y="318" text-anchor="middle">Developers</text>
+<picture name="puzzle-fit" x="630" y="160" width="160" height="160" />
+<text x="630" y="270" text-anchor="middle" font-weight="500">Integration testing</text>
+<text class="ax" x="630" y="318" text-anchor="middle">The QA team</text>
+<picture name="robot-test" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="270" text-anchor="middle" font-weight="500">System testing</text>
+<text class="ax" x="1050" y="318" text-anchor="middle">The QA team</text>
+<picture name="client-visit" x="1470" y="160" width="160" height="160" />
+<text x="1470" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
+<text class="ax" x="1470" y="318" text-anchor="middle">The users who asked</text>
 [phone]
-svg h=474 w=760
-<path d="M34 322V366" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="code" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Unit testing</text>
-<text class="ax" x="104" y="82">Developers</text>
-<icon name="puzzle" x="34" y="126" size="58" />
-<text x="104" y="162" font-weight="500">Integration testing</text>
-<text class="ax" x="104" y="208">The QA team</text>
-<icon name="monitor-check" x="34" y="252" size="58" />
-<text x="104" y="288" font-weight="500">System testing</text>
-<text class="ax" x="104" y="334">The QA team</text>
-<icon name="user-check" x="34" y="378" size="58" class="green" />
-<text x="104" y="414" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
-<text class="ax" x="104" y="460">The users who asked</text>
+svg h=565 w=760
+<path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="code-screen" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Unit testing</text>
+<text class="ax" x="132" y="107">Developers</text>
+<picture name="puzzle-fit" x="54" y="256" width="108" height="108" />
+<text x="132" y="209" font-weight="500">Integration testing</text>
+<text class="ax" x="132" y="255">The QA team</text>
+<picture name="robot-test" x="54" y="404" width="108" height="108" />
+<text x="132" y="357" font-weight="500">System testing</text>
+<text class="ax" x="132" y="403">The QA team</text>
+<picture name="client-visit" x="54" y="552" width="108" height="108" />
+<text x="132" y="505" font-weight="500" fill="var(--green-text)">Acceptance testing</text>
+<text class="ax" x="132" y="551">The users who asked</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00091">
@@ -592,45 +592,45 @@ Pre-authorization changes the auditor's question. A standard change with no indi
 ```drawing
 # Approval comes once, each time, or afterward
 text: When three kinds of change are approved, with a badge for an approval and a rocket for a change that goes live. A standard change needs one approval of its type, in advance, and then each instance goes live without its own. A normal change is approved each time before it goes live. An emergency change goes live first, and its formal approval follows within a set period, such as the next business day.
-svg h=490
-<text x="0" y="34" font-weight="500">Standard change</text>
-<text class="ax" x="0" y="82"><tspan x="0">Its type is approved once,</tspan><tspan x="0" dy="44">in advance</tspan></text>
-<icon name="badge-check" x="720" y="24" size="72" class="green" />
-<icon name="rocket" x="945" y="24" size="72" />
-<icon name="rocket" x="1170" y="24" size="72" />
-<icon name="rocket" x="1395" y="24" size="72" />
-<icon name="rocket" x="1620" y="24" size="72" />
-<text x="0" y="210" font-weight="500">Normal change</text>
-<text class="ax" x="0" y="258"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
-<icon name="badge-check" x="720" y="200" size="72" class="green" />
-<icon name="rocket" x="945" y="200" size="72" />
-<icon name="badge-check" x="1395" y="200" size="72" class="green" />
-<icon name="rocket" x="1620" y="200" size="72" />
-<text x="0" y="386" font-weight="500">Emergency change</text>
-<text class="ax" x="0" y="434"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
-<icon name="rocket" x="720" y="376" size="72" />
-<icon name="badge-check" x="945" y="376" size="72" class="green" />
-small A badge is an approval, a rocket a change that goes live.
+svg h=510
+<text x="0" y="44" font-weight="500">Standard change</text>
+<text class="ax" x="0" y="92"><tspan x="0">Its type is approved once,</tspan><tspan x="0" dy="44">in advance</tspan></text>
+<picture name="approval-seal" x="720" y="138" width="128" height="128" />
+<picture name="rocket-ship" x="945" y="138" width="128" height="128" />
+<picture name="rocket-ship" x="1170" y="138" width="128" height="128" />
+<picture name="rocket-ship" x="1395" y="138" width="128" height="128" />
+<picture name="rocket-ship" x="1620" y="138" width="128" height="128" />
+<text x="0" y="220" font-weight="500">Normal change</text>
+<text class="ax" x="0" y="268"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
+<picture name="approval-seal" x="720" y="314" width="128" height="128" />
+<picture name="rocket-ship" x="945" y="314" width="128" height="128" />
+<picture name="approval-seal" x="1395" y="314" width="128" height="128" />
+<picture name="rocket-ship" x="1620" y="314" width="128" height="128" />
+<text x="0" y="396" font-weight="500">Emergency change</text>
+<text class="ax" x="0" y="444"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
+<picture name="rocket-ship" x="720" y="490" width="128" height="128" />
+<picture name="approval-seal" x="945" y="490" width="128" height="128" />
+small A seal is an approval, a rocket a change that goes live.
 [phone]
-svg h=700 w=760
+svg h=882 w=760
 <text x="0" y="34" font-weight="500">Standard change</text>
 <text class="ax" x="0" y="82"><tspan x="0">Its type is approved once,</tspan><tspan x="0" dy="44">in advance</tspan></text>
-<icon name="badge-check" x="34" y="146" size="60" class="green" />
-<icon name="rocket" x="184" y="146" size="60" />
-<icon name="rocket" x="334" y="146" size="60" />
-<icon name="rocket" x="484" y="146" size="60" />
-<icon name="rocket" x="634" y="146" size="60" />
-<text x="0" y="270" font-weight="500">Normal change</text>
-<text class="ax" x="0" y="318"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
-<icon name="badge-check" x="34" y="382" size="60" class="green" />
-<icon name="rocket" x="184" y="382" size="60" />
-<icon name="badge-check" x="484" y="382" size="60" class="green" />
-<icon name="rocket" x="634" y="382" size="60" />
-<text x="0" y="506" font-weight="500">Emergency change</text>
-<text class="ax" x="0" y="554"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
-<icon name="rocket" x="34" y="618" size="60" />
-<icon name="badge-check" x="184" y="618" size="60" class="green" />
-small A badge is an approval, a rocket a change that goes live.
+<picture name="approval-seal" x="60" y="265" width="118" height="118" />
+<picture name="rocket-ship" x="210" y="265" width="118" height="118" />
+<picture name="rocket-ship" x="360" y="265" width="118" height="118" />
+<picture name="rocket-ship" x="510" y="265" width="118" height="118" />
+<picture name="rocket-ship" x="660" y="265" width="118" height="118" />
+<text x="0" y="340" font-weight="500">Normal change</text>
+<text class="ax" x="0" y="388"><tspan x="0">Each one is approved</tspan><tspan x="0" dy="44">before it goes live</tspan></text>
+<picture name="approval-seal" x="60" y="571" width="118" height="118" />
+<picture name="rocket-ship" x="210" y="571" width="118" height="118" />
+<picture name="approval-seal" x="510" y="571" width="118" height="118" />
+<picture name="rocket-ship" x="660" y="571" width="118" height="118" />
+<text x="0" y="646" font-weight="500">Emergency change</text>
+<text class="ax" x="0" y="694"><tspan x="0">Formal approval follows,</tspan><tspan x="0" dy="44">often the next business day</tspan></text>
+<picture name="rocket-ship" x="60" y="877" width="118" height="118" />
+<picture name="approval-seal" x="210" y="877" width="118" height="118" />
+small A seal is an approval, a rocket a change that goes live.
 ```
 
 <MultipleChoice id="MCQ-ISC-00099">
@@ -783,37 +783,37 @@ The control objectives do not change, but the controls move into the pipeline:
 # Every test passed, but nobody else saw the code
 text: Illini Security's pipeline in four steps. A developer writes the code, then merges it into the main branch with no review by anyone else, which is the deficiency. Automated tests run on every commit, and the change is deployed to production automatically when they pass. So no independent person authorizes any change before it is live.
 slide: isc/3.4/gates
-svg h=286
-<trail y="110" stops="210, 630, 1050, 1470" />
-<icon name="code" x="210" y="0" size="68" />
-<text x="210" y="178" text-anchor="middle" font-weight="500">Written</text>
-<text class="ax" x="210" y="226" text-anchor="middle">By a developer</text>
-<icon name="user-x" x="630" y="0" size="68" class="green" />
-<text x="630" y="178" text-anchor="middle" font-weight="500" fill="var(--green-text)">Merged</text>
-<text class="ax" x="630" y="226" text-anchor="middle"><tspan x="630">With no review by</tspan><tspan x="630" dy="46">anyone else</tspan></text>
-<icon name="list-checks" x="1050" y="0" size="68" />
-<text x="1050" y="178" text-anchor="middle" font-weight="500">Tested</text>
-<text class="ax" x="1050" y="226" text-anchor="middle"><tspan x="1050">Automatically, on</tspan><tspan x="1050" dy="46">every commit</tspan></text>
-<icon name="rocket" x="1470" y="0" size="68" />
-<text x="1470" y="178" text-anchor="middle" font-weight="500">Live</text>
-<text class="ax" x="1470" y="226" text-anchor="middle"><tspan x="1470">Deployed when the</tspan><tspan x="1470" dy="46">tests pass</tspan></text>
+svg h=378
+<trail y="202" stops="210, 630, 1050, 1470" />
+<picture name="code-screen" x="210" y="160" width="160" height="160" />
+<text x="210" y="270" text-anchor="middle" font-weight="500">Written</text>
+<text class="ax" x="210" y="318" text-anchor="middle">By a developer</text>
+<picture name="open-door" x="630" y="160" width="160" height="160" />
+<text x="630" y="270" text-anchor="middle" font-weight="500" fill="var(--green-text)">Merged</text>
+<text class="ax" x="630" y="318" text-anchor="middle"><tspan x="630">With no review by</tspan><tspan x="630" dy="46">anyone else</tspan></text>
+<picture name="robot-test" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="270" text-anchor="middle" font-weight="500">Tested</text>
+<text class="ax" x="1050" y="318" text-anchor="middle"><tspan x="1050">Automatically, on</tspan><tspan x="1050" dy="46">every commit</tspan></text>
+<picture name="rocket-ship" x="1470" y="160" width="160" height="160" />
+<text x="1470" y="270" text-anchor="middle" font-weight="500">Live</text>
+<text class="ax" x="1470" y="318" text-anchor="middle"><tspan x="1470">Deployed when the</tspan><tspan x="1470" dy="46">tests pass</tspan></text>
 [phone]
-svg h=474 w=760
-<path d="M34 322V366" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 196V240" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V114" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="code" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Written</text>
-<text class="ax" x="104" y="82">By a developer</text>
-<icon name="user-x" x="34" y="126" size="58" class="green" />
-<text x="104" y="162" font-weight="500" fill="var(--green-text)">Merged</text>
-<text class="ax" x="104" y="208">With no review by anyone else</text>
-<icon name="list-checks" x="34" y="252" size="58" />
-<text x="104" y="288" font-weight="500">Tested</text>
-<text class="ax" x="104" y="334">Automatically, on every commit</text>
-<icon name="rocket" x="34" y="378" size="58" />
-<text x="104" y="414" font-weight="500">Live</text>
-<text class="ax" x="104" y="460">Deployed when the tests pass</text>
+svg h=565 w=760
+<path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="code-screen" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Written</text>
+<text class="ax" x="132" y="107">By a developer</text>
+<picture name="open-door" x="54" y="256" width="108" height="108" />
+<text x="132" y="209" font-weight="500" fill="var(--green-text)">Merged</text>
+<text class="ax" x="132" y="255">With no review by anyone else</text>
+<picture name="robot-test" x="54" y="404" width="108" height="108" />
+<text x="132" y="357" font-weight="500">Tested</text>
+<text class="ax" x="132" y="403">Automatically, on every commit</text>
+<picture name="rocket-ship" x="54" y="552" width="108" height="108" />
+<text x="132" y="505" font-weight="500">Live</text>
+<text class="ax" x="132" y="551">Deployed when the tests pass</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00103">

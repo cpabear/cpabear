@@ -81,21 +81,21 @@ External information that **reaches the auditor through the company** is a middl
 # PCAOB: two ways to test what came through the company
 text: Under the PCAOB's rule for issuers, bank data goes from the bank to Bear Co. and then to the auditor. The auditor either tests Bear's controls over the data or tests the data itself, for example by comparing it with a copy that comes straight from the bank.
 slide: aud/7.4/out/2
-svg h=440
-<trail y="140" stops="180, 840, 1500" />
-<icon name="landmark" x="180" y="36" size="64" /><text x="180" y="206" text-anchor="middle" font-weight="500">The bank</text>
-<icon name="building-2" x="840" y="36" size="64" /><text x="840" y="206" text-anchor="middle" font-weight="500">Bear Co.</text><text x="840" y="256" text-anchor="middle">Test its controls over the data</text>
-<icon name="search" x="1500" y="36" size="64" /><text x="1500" y="206" text-anchor="middle" font-weight="500">The auditor</text>
-<road curve="180 240 200 360 1480 360 1500 240" class="green" />
-<text x="840" y="400" text-anchor="middle">Or compare it with the bank's own copy</text>
+svg h=510
+<trail y="210" stops="180, 840, 1500" />
+<picture name="bank" x="180" y="170" width="170" height="170" /><text x="180" y="276" text-anchor="middle" font-weight="500">The bank</text>
+<picture name="office" x="840" y="170" width="170" height="170" /><text x="840" y="276" text-anchor="middle" font-weight="500">Bear Co.</text><text x="840" y="326" text-anchor="middle">Test its controls over the data</text>
+<picture name="audit" x="1500" y="170" width="170" height="170" /><text x="1500" y="276" text-anchor="middle" font-weight="500">The auditor</text>
+<road curve="180 310 200 430 1480 430 1500 310" class="green" />
+<text x="840" y="470" text-anchor="middle">Or compare it with the bank's own copy</text>
 [phone]
-svg h=470
-<trail y="140" stops="90, 380, 670" />
-<icon name="landmark" x="90" y="40" size="60" /><text x="90" y="202" text-anchor="middle" font-weight="500">The bank</text>
-<icon name="building-2" x="380" y="40" size="60" /><text x="380" y="202" text-anchor="middle" font-weight="500">Bear Co.</text><text x="380" y="250" text-anchor="middle">Test its controls</text>
-<icon name="search" x="670" y="40" size="60" /><text x="670" y="202" text-anchor="middle" font-weight="500">The auditor</text>
-<road curve="90 236 110 370 650 370 670 236" class="green" />
-<text x="380" y="396" text-anchor="middle">Or compare it with<tspan x="380" dy="46">the bank's own copy</tspan></text>
+svg h=520
+<trail y="190" stops="90, 380, 670" />
+<picture name="bank" x="90" y="150" width="150" height="150" /><text x="90" y="252" text-anchor="middle" font-weight="500">The bank</text>
+<picture name="office" x="380" y="150" width="150" height="150" /><text x="380" y="252" text-anchor="middle" font-weight="500">Bear Co.</text><text x="380" y="300" text-anchor="middle">Test its controls</text>
+<picture name="audit" x="670" y="150" width="150" height="150" /><text x="670" y="252" text-anchor="middle" font-weight="500">The auditor</text>
+<road curve="90 286 110 420 650 420 670 286" class="green" />
+<text x="380" y="446" text-anchor="middle">Or compare it with<tspan x="380" dy="46">the bank's own copy</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-AUD-00466">
@@ -503,12 +503,12 @@ The same risks can be placed along the route that the schedule takes from the si
 # Where can Polar's lease schedule go wrong?
 text: The route of the lease schedule. From the 240 signed contracts, some may never reach the tool, a completeness risk. The AI tool may misread or invent a term, an accuracy risk. Management may edit the output or steer it, a risk of authenticity and bias. The auditor gets the schedule at the end of the route.
 slide: aud/7.4/auth
-svg h=350
-<trail y="150" stops="200, 627, 1053, 1480" />
-<icon name="files" x="200" y="48" size="60" /><text x="200" y="216" text-anchor="middle" font-weight="500">240 contracts</text><text x="200" y="266" text-anchor="middle">Is one missing?</text><text x="200" y="316" text-anchor="middle" class="ax">Completeness</text>
-<icon name="bot" x="627" y="48" size="60" /><text x="627" y="216" text-anchor="middle" font-weight="500">AI tool</text><text x="627" y="266" text-anchor="middle">Is a term wrong?</text><text x="627" y="316" text-anchor="middle" class="ax">Accuracy</text>
-<icon name="user" x="1053" y="48" size="60" /><text x="1053" y="216" text-anchor="middle" font-weight="500">Management</text><text x="1053" y="266" text-anchor="middle">Was it changed?</text><text x="1053" y="316" text-anchor="middle" class="ax">Authenticity, bias</text>
-<icon name="search" x="1480" y="48" size="60" /><text x="1480" y="216" text-anchor="middle" font-weight="500">The auditor</text><text x="1480" y="266" text-anchor="middle">Gets the schedule</text>
+svg h=412
+<trail y="212" stops="200, 627, 1053, 1480" />
+<picture name="contract" x="200" y="170" width="170" height="170" /><text x="200" y="278" text-anchor="middle" font-weight="500">240 contracts</text><text x="200" y="328" text-anchor="middle">Is one missing?</text><text x="200" y="378" text-anchor="middle" class="ax">Completeness</text>
+<picture name="robot" x="627" y="170" width="170" height="170" /><text x="627" y="278" text-anchor="middle" font-weight="500">AI tool</text><text x="627" y="328" text-anchor="middle">Is a term wrong?</text><text x="627" y="378" text-anchor="middle" class="ax">Accuracy</text>
+<picture name="boss" x="1053" y="170" width="170" height="170" /><text x="1053" y="278" text-anchor="middle" font-weight="500">Management</text><text x="1053" y="328" text-anchor="middle">Was it changed?</text><text x="1053" y="378" text-anchor="middle" class="ax">Authenticity, bias</text>
+<picture name="audit" x="1480" y="170" width="170" height="170" /><text x="1480" y="278" text-anchor="middle" font-weight="500">The auditor</text><text x="1480" y="328" text-anchor="middle">Gets the schedule</text>
 [phone]
 list numbers
 - 240 contracts: is one missing? ;; Completeness

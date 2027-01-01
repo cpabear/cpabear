@@ -819,25 +819,25 @@ Brief physical possession, such as goods passing through a warehouse for a day, 
 ```drawing
 # Polar controls the goods, or only passes on the order
 text: Two $100 sales in Polar Inc.'s online store. In the first, the goods go from the supplier to Polar's warehouse and then to the customer, so Polar is the principal and reports $100 of revenue. In the second, the supplier ships straight to the customer, so Polar is an agent and reports its $20 fee.
-svg h=470
-<text x="0" y="40" font-weight="500">Principal</text><text class="ax" x="0" y="90">Reports the full $100</text>
-<icon name="factory" x="560" y="12" size="76" /><icon name="warehouse" x="1070" y="8" size="80" class="green" /><icon name="house" x="1580" y="12" size="76" />
-<road y="50" from="640" to="1500" around="1070" class="green" />
-<text class="ax" x="560" y="140" text-anchor="middle">Supplier</text><text x="1070" y="140" text-anchor="middle">Polar's warehouse</text><text class="ax" x="1580" y="140" text-anchor="middle">Customer</text>
-<text x="0" y="320" font-weight="500">Agent</text><text class="ax" x="0" y="370">Reports its $20 fee</text>
-<icon name="factory" x="560" y="292" size="76" /><icon name="house" x="1580" y="292" size="76" />
-<road y="330" from="640" to="1500" />
-<text class="ax" x="560" y="420" text-anchor="middle">Supplier</text><text class="ax" x="1580" y="420" text-anchor="middle">Customer</text>
+svg h=504
+<text x="0" y="80" font-weight="500">Principal</text><text class="ax" x="0" y="130">Reports the full $100</text>
+<picture name="factory" x="560" y="150" width="180" height="150" /><picture name="storage-units" x="1070" y="150" width="180" height="150" /><picture name="house" x="1580" y="150" width="180" height="150" />
+<road y="92" from="676" to="1464" around="1070" class="green" />
+<text class="ax" x="560" y="204" text-anchor="middle">Supplier</text><text x="1070" y="204" text-anchor="middle">Polar's warehouse</text><text class="ax" x="1580" y="204" text-anchor="middle">Customer</text>
+<text x="0" y="370" font-weight="500">Agent</text><text class="ax" x="0" y="420">Reports its $20 fee</text>
+<picture name="factory" x="560" y="440" width="180" height="150" /><picture name="house" x="1580" y="440" width="180" height="150" />
+<road y="382" from="676" to="1464" />
+<text class="ax" x="560" y="494" text-anchor="middle">Supplier</text><text class="ax" x="1580" y="494" text-anchor="middle">Customer</text>
 [phone]
-svg h=600 w=760
+svg h=560 w=760
 <text x="0" y="36" font-weight="500">Principal: reports the full $100</text>
-<icon name="factory" x="70" y="84" size="72" /><icon name="warehouse" x="380" y="80" size="78" class="green" /><icon name="house" x="690" y="84" size="72" />
-<road y="120" from="140" to="620" around="380" class="green" />
-<text class="ax" x="0" y="212">Supplier</text><text x="380" y="212" text-anchor="middle">Polar</text><text class="ax" x="760" y="212" text-anchor="end">Customer</text>
-<text x="0" y="356" font-weight="500">Agent: reports its $20 fee</text>
-<icon name="factory" x="70" y="404" size="72" /><icon name="house" x="690" y="404" size="72" />
-<road y="440" from="140" to="620" />
-<text class="ax" x="0" y="532">Supplier</text><text class="ax" x="760" y="532" text-anchor="end">Customer</text>
+<picture name="factory" x="70" y="188" width="140" height="120" /><picture name="storage-units" x="380" y="188" width="140" height="120" /><picture name="house" x="690" y="188" width="140" height="120" />
+<road y="142" from="160" to="600" around="380" class="green" />
+<text class="ax" x="0" y="238">Supplier</text><text x="380" y="238" text-anchor="middle">Polar</text><text class="ax" x="760" y="238" text-anchor="end">Customer</text>
+<text x="0" y="344" font-weight="500">Agent: reports its $20 fee</text>
+<picture name="factory" x="70" y="496" width="140" height="120" /><picture name="house" x="690" y="496" width="140" height="120" />
+<road y="450" from="160" to="600" />
+<text class="ax" x="0" y="546">Supplier</text><text class="ax" x="760" y="546" text-anchor="end">Customer</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00527">

@@ -460,7 +460,7 @@ svg h=560
 <g><text x="110" y="462" text-anchor="middle">Bear Co.</text><text x="1480" y="462" text-anchor="middle">The customer</text></g>
 <road y="350" from="220" to="1350" around="350" />
 <g><picture name="delivery-truck" x="350" y="396" width="160" height="130" /></g>
-<g><path d="M520 376V462Q520 482 540 482H710Q730 482 730 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><icon name="coffee" x="625" y="396" size="60" /></g>
+<g><path d="M520 376V462Q520 482 540 482H710Q730 482 730 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><picture name="hot-coffee" x="625" y="476" width="116" height="116" /></g>
 <text x="520" y="546" font-weight="500">Detour</text><text x="664" y="546">Bear Co. and the driver are liable</text>
 <g><path d="M880 324V110Q880 90 900 90H1010" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" /><picture name="house" x="1150" y="195" width="240" height="190" /></g>
 <text x="850" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="850" y="176" text-anchor="end">Only the driver is liable</text>
@@ -469,7 +469,7 @@ svg h=640
 <g><picture name="warehouse" x="85" y="415" width="170" height="146" /><picture name="store" x="725" y="415" width="180" height="156" /></g>
 <g><text x="85" y="464" text-anchor="middle">Bear Co.</text><text x="820" y="464" text-anchor="end">The customer</text></g>
 <road y="350" from="190" to="620" />
-<g><path d="M250 376V462Q250 482 270 482H400Q420 482 420 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><icon name="coffee" x="335" y="396" size="60" /></g>
+<g><path d="M250 376V462Q250 482 270 482H400Q420 482 420 462V376" fill="none" stroke="var(--green)" stroke-width="8" stroke-linecap="round" /><picture name="hot-coffee" x="335" y="473" width="110" height="110" /></g>
 <text x="250" y="548" font-weight="500">Detour</text><text x="250" y="596">Bear Co. and the driver are liable</text>
 <g><path d="M500 324V110Q500 90 520 90H580" fill="none" stroke="var(--quiet)" stroke-width="8" stroke-linecap="round" /><picture name="house" x="700" y="185" width="220" height="180" /></g>
 <text x="470" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="470" y="174" text-anchor="end">Only the driver is liable</text>

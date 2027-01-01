@@ -266,14 +266,14 @@ The same tests apply to partnerships, using the greater of the capital interest 
 ```drawing
 # Sam has no Sloth shares and still owns 66%
 text: Ownership of Sloth Security. Sam holds none of its shares but owns 80% of Cub Entertainment, which owns 70% of Sloth Security, so 56% counts as Sam's. Robin, Sam's spouse, owns 10% of Sloth Security, and all of it counts as Sam's. Together, Sam owns 66%.
-svg h=440
-<icon name="user" x="90" y="8" size="92" /><text x="90" y="146" text-anchor="middle" font-weight="500">Sam</text>
-<arrow x="200" y="20" width="390" class="green" text="Owns 80%" />
-<icon name="building" x="760" y="8" size="92" /><text x="760" y="146" text-anchor="middle" font-weight="500">Cub Entertainment</text>
-<arrow x="930" y="20" width="400" class="green" text="Owns 70%" />
-<icon name="user-round" x="90" y="262" size="92" /><text x="90" y="400" text-anchor="middle" font-weight="500">Robin</text>
-<arrow x="200" y="274" width="1130" class="gray" text="Owns 10%" />
-<icon name="building-2" x="1500" y="104" size="110" /><text x="1500" y="262" text-anchor="middle" font-weight="500">Sloth Security</text><text x="1500" y="308" text-anchor="middle" class="ax">66% is Sam's</text>
+svg h=500
+<picture name="brown-portrait" x="90" y="150" width="160" height="150" /><text x="90" y="200" text-anchor="middle" font-weight="500">Sam</text>
+<arrow x="210" y="36" width="370" class="green" text="Owns 80%" />
+<picture name="theater" x="760" y="160" width="200" height="160" /><text x="760" y="214" text-anchor="middle" font-weight="500">Cub Entertainment</text>
+<arrow x="940" y="36" width="390" class="green" text="Owns 70%" />
+<picture name="panda-portrait" x="90" y="434" width="160" height="150" /><text x="90" y="484" text-anchor="middle" font-weight="500">Robin</text>
+<arrow x="210" y="318" width="1120" class="gray" text="Owns 10%" />
+<picture name="alarm-watch" x="1510" y="300" width="250" height="220" /><text x="1510" y="356" text-anchor="middle" font-weight="500">Sloth Security</text><text x="1510" y="404" text-anchor="middle" class="ax">66% is Sam's</text>
 [phone]
 stack max=100 Sam's part of Sloth Security: 66%
 - green 56 56% ;; 80% of Cub's 70%
@@ -702,18 +702,18 @@ For a **term loan** (with a fixed repayment date) that is not a gift loan, the l
 ```drawing
 # An $8,000 gift that comes back as interest
 text: Pat's $200,000 loan to Jamie at 1%, when the federal rate is 5%. Pat is treated as making a gift of $8,000 to Jamie, and Jamie as paying $8,000 of interest back to Pat. With the $2,000 of interest actually received, Pat reports $10,000 of interest income.
-svg h=290
-<icon name="user" x="90" y="38" size="100" /><text x="90" y="186" text-anchor="middle" font-weight="500">Pat</text><text x="0" y="268" class="ax">Pat reports $10,000 of interest: $8,000 and the $2,000 received</text>
+svg h=320
+<picture name="polar-clerk" x="95" y="176" width="190" height="172" /><text x="95" y="226" text-anchor="middle" font-weight="500">Pat</text><text x="0" y="306" class="ax">Pat reports $10,000 of interest: $8,000 and the $2,000 received</text>
 <arrow x="240" y="8" width="1200" class="green" text="A gift of $8,000" />
 <arrow x="240" y="108" width="1200" way="back" class="gray" text="Interest of $8,000" />
-<icon name="user-round" x="1590" y="38" size="100" /><text x="1590" y="186" text-anchor="middle" font-weight="500">Jamie</text>
+<picture name="brown-portrait" x="1585" y="176" width="190" height="172" /><text x="1585" y="226" text-anchor="middle" font-weight="500">Jamie</text>
 [phone]
-svg h=300 w=760
-<icon name="user" x="60" y="34" size="100" /><text x="60" y="184" text-anchor="middle" font-weight="500">Pat</text>
-<arrow x="150" y="4" width="460" class="green" text="$8,000 gift" />
-<arrow x="150" y="104" width="460" way="back" class="gray" text="$8,000 interest" />
-<icon name="user-round" x="700" y="34" size="100" /><text x="700" y="184" text-anchor="middle" font-weight="500">Jamie</text>
-<text x="0" y="244" class="ax">Pat reports $10,000 of interest:</text><text x="0" y="288" class="ax">$8,000 and the $2,000 received</text>
+svg h=320 w=760
+<picture name="polar-clerk" x="68" y="160" width="136" height="130" /><text x="68" y="206" text-anchor="middle" font-weight="500">Pat</text>
+<arrow x="160" y="4" width="440" class="green" text="$8,000 gift" />
+<arrow x="160" y="104" width="440" way="back" class="gray" text="$8,000 interest" />
+<picture name="brown-portrait" x="692" y="160" width="136" height="130" /><text x="692" y="206" text-anchor="middle" font-weight="500">Jamie</text>
+<text x="0" y="264" class="ax">Pat reports $10,000 of interest:</text><text x="0" y="308" class="ax">$8,000 and the $2,000 received</text>
 ```
 
 <MultipleChoice id="MCQ-TCP-00797">

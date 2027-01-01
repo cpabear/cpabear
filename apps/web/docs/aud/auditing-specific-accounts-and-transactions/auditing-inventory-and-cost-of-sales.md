@@ -311,31 +311,31 @@ Cutoff testing makes sure inventory transactions near year-end land in the right
 # Both trucks are carrying Kodiak's inventory on December 31
 text: Two trucks on the road at year-end. Goods coming in from a supplier under FOB shipping point became Kodiak's when they left the supplier. Goods going out to a customer under FOB destination stay Kodiak's until they arrive in January. Both are in Kodiak's inventory on December 31.
 slide: aud/10.6/roads/3
-svg h=650 w=1680
+svg h=712 w=1680
 <text x="0" y="36" font-weight="500">Coming in, FOB shipping point</text>
-<icon name="warehouse" x="50" y="96" size="80" class="gray" /><icon name="warehouse" x="1630" y="96" size="80" class="green" /><text x="0" y="240" class="ax">Supplier</text><text x="1680" y="240" text-anchor="end" class="ax">Kodiak Partners</text>
-<road y="136" from="180" to="1500" around="840" /><road y="136" from="180" to="1500" around="840" class="green" />
-<icon name="truck" x="840" y="94" size="84" /><text x="840" y="240" text-anchor="middle" class="ax">December 31</text>
-<path d="M136 80V194" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="160" y="96">Title passes here, in December</text>
-<wave y="316" />
-<text x="0" y="436" font-weight="500">Going out, FOB destination</text>
-<icon name="warehouse" x="50" y="496" size="80" class="green" /><icon name="store" x="1630" y="496" size="80" class="gray" /><text x="0" y="640" class="ax">Kodiak Partners</text><text x="1680" y="640" text-anchor="end" class="ax">Customer</text>
-<road y="536" from="180" to="1500" around="840" /><road y="536" from="180" to="1500" around="840" class="green" />
-<icon name="truck" x="840" y="494" size="84" /><text x="840" y="640" text-anchor="middle" class="ax">December 31</text>
-<path d="M1544 480V594" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="1520" y="496" text-anchor="end">Title passes here, in January</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="warehouse" x="80" y="222" width="160" height="150" /></g><picture name="warehouse" x="1600" y="222" width="160" height="150" /><text x="0" y="274" class="ax">Supplier</text><text x="1680" y="274" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="168" from="222" to="1490" around="840" class="green" />
+<picture name="truck" x="840" y="218" width="180" height="140" /><text x="840" y="274" text-anchor="middle" class="ax">December 31</text>
+<path d="M190 82V212" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="214" y="112">Title passes in December</text>
+<wave y="348" />
+<text x="0" y="464" font-weight="500">Going out, FOB destination</text>
+<picture name="warehouse" x="80" y="650" width="160" height="150" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="1600" y="650" width="160" height="150" /></g><text x="0" y="702" class="ax">Kodiak Partners</text><text x="1680" y="702" text-anchor="end" class="ax">Customer</text>
+<road y="596" from="190" to="1456" around="840" class="green" />
+<picture name="truck" x="840" y="646" width="180" height="140" /><text x="840" y="702" text-anchor="middle" class="ax">December 31</text>
+<path d="M1488 510V640" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="1464" y="540" text-anchor="end">Title passes in January</text>
 [phone]
-svg h=690 w=760
+svg h=760 w=760
 <text x="0" y="32" font-weight="500">Coming in, FOB shipping point</text>
-<icon name="warehouse" x="40" y="146" size="72" class="gray" /><icon name="warehouse" x="720" y="146" size="72" class="green" /><text x="0" y="280" class="ax">Supplier</text><text x="760" y="280" text-anchor="end" class="ax">Kodiak Partners</text>
-<road y="182" from="130" to="640" around="380" /><road y="182" from="130" to="640" around="380" class="green" />
-<icon name="truck" x="380" y="142" size="78" />
-<path d="M103 84V240" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="124" y="106">Title passes in December</text>
-<wave y="350" />
-<text x="0" y="446" font-weight="500">Going out, FOB destination</text>
-<icon name="warehouse" x="40" y="560" size="72" class="green" /><icon name="store" x="720" y="560" size="72" class="gray" /><text x="0" y="684" class="ax">Kodiak Partners</text><text x="760" y="684" text-anchor="end" class="ax">Customer</text>
-<road y="596" from="130" to="640" around="380" /><road y="596" from="130" to="640" around="380" class="green" />
-<icon name="truck" x="380" y="556" size="78" />
-<path d="M660 498V650" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="638" y="520" text-anchor="end">Title passes in January</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="warehouse" x="66" y="260" width="132" height="124" /></g><picture name="warehouse" x="694" y="260" width="132" height="124" /><text x="0" y="308" class="ax">Supplier</text><text x="760" y="308" text-anchor="end" class="ax">Kodiak Partners</text>
+<road y="216" from="176" to="614" around="380" class="green" />
+<picture name="truck" x="380" y="256" width="150" height="116" />
+<path d="M149 80V250" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="172" y="106">Title passes in December</text>
+<wave y="376" />
+<text x="0" y="480" font-weight="500">Going out, FOB destination</text>
+<picture name="warehouse" x="66" y="706" width="132" height="124" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="store" x="694" y="706" width="132" height="124" /></g><text x="0" y="754" class="ax">Kodiak Partners</text><text x="760" y="754" text-anchor="end" class="ax">Customer</text>
+<road y="662" from="146" to="584" around="380" class="green" />
+<picture name="truck" x="380" y="702" width="150" height="116" />
+<path d="M611 526V696" style="stroke:var(--green);stroke-width:6;fill:none" /><text x="588" y="552" text-anchor="end">Title passes in January</text>
 ```
 
 <RealExample logos="trafigura" title="Nickel on the papers, but not in the containers">

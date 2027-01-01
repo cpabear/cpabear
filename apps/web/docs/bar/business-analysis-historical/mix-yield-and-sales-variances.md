@@ -104,17 +104,17 @@ Together they equal the \$13,500 unfavorable labor efficiency variance: senior s
 text: Out of every 10 hours that Kodiak Partners works on tax returns, the standard gives 4 to senior staff at $60 and 6 to junior staff at $30. In March, senior staff worked 5 of every 10. The richer mix cost $9,300, and the 100 hours over the 3,000 allowed cost $4,200.
 svg h=300
 <text x="0" y="46" font-weight="500">The standard</text><text class="ax" x="0" y="92">3,000 hours</text>
-<many name="clock" count="10" across="10" x="400" y="10" size="84" step="124" green="4" />
+<many picture="clock" count="10" across="10" x="400" y="10" size="100" step="124" green="4" />
 <text x="0" y="226" font-weight="500">In March</text><text class="ax" x="0" y="272">3,100 hours</text>
-<many name="clock" count="10" across="10" x="400" y="190" size="84" step="124" green="5" />
-small Senior hours in green, junior hours in gray
+<many picture="clock" count="10" across="10" x="400" y="190" size="100" step="124" green="5" />
+small Senior hours in color, junior hours in gray
 [phone]
 svg h=340 w=760
 <text x="0" y="36" font-weight="500">The standard: 3,000 hours</text>
-<many name="clock" count="10" across="10" x="0" y="64" size="58" step="76" green="4" />
+<many picture="clock" count="10" across="10" x="0" y="64" size="68" step="76" green="4" />
 <text x="0" y="226" font-weight="500">In March: 3,100 hours</text>
-<many name="clock" count="10" across="10" x="0" y="254" size="58" step="76" green="5" />
-small Senior hours in green, junior hours in gray
+<many picture="clock" count="10" across="10" x="0" y="254" size="68" step="76" green="5" />
+small Senior hours in color, junior hours in gray
 ```
 
 <MultipleChoice id="MCQ-BAR-00160">

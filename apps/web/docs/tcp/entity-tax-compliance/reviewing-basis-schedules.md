@@ -139,12 +139,12 @@ The draft overstated Dana's deductions by \$45,000 and her capital gains by \$9,
 # Basis lets through $35,000 of Dana's $80,000
 text: Dana's $80,000 of losses and deductions as 16 coins of $5,000 each. Seven coins, or $35,000, are allowed, one by her stock basis and six by her debt basis. The other nine, or $45,000, wait for a later year.
 svg h=250
-<many name="circle-dollar-sign" count="16" across="16" x="0" y="0" size="84" step="106" green="7" />
+<many picture="coin" count="16" across="16" x="0" y="0" size="92" step="106" green="7" />
 <text x="0" y="146" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="192">$5,000 of it by stock basis</text><text class="ax" x="0" y="238">and $30,000 by debt basis</text>
 <text x="742" y="146" font-weight="500">$45,000 waits</text><text class="ax" x="742" y="192">Carried forward to 2027</text>
 [phone]
 svg h=440 w=760
-<many name="circle-dollar-sign" count="16" across="8" x="0" y="0" size="76" step="97" green="7" />
+<many picture="coin" count="16" across="8" x="0" y="0" size="86" step="97" green="7" />
 <text x="0" y="238" font-weight="500">$35,000 is allowed</text><text class="ax" x="0" y="280">$5,000 of it by stock basis</text><text class="ax" x="0" y="322">and $30,000 by debt basis</text>
 <text x="0" y="386" font-weight="500">$45,000 waits</text><text class="ax" x="0" y="428">Carried forward to 2027</text>
 ```

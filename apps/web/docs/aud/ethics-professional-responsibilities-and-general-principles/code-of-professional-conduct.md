@@ -232,31 +232,31 @@ text: In the lead partner's office, the team and every partner are covered, but 
 slide: aud/2.2/who/5
 svg h=520
 <building x="0" y="0" width="900" height="430" />
-<g><icon name="user" x="115" y="140" size="96" class="green" /><text x="115" y="290" text-anchor="middle">Lead<tspan x="115" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="335" y="140" size="96" class="green" /><text x="335" y="290" text-anchor="middle">Team<tspan x="335" dy="46">member</tspan></text></g>
-<g><icon name="user" x="555" y="140" size="96" class="green" /><text x="555" y="290" text-anchor="middle">Any other<tspan x="555" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="780" y="140" size="96" class="gray" /><text class="ax" x="780" y="290" text-anchor="middle">Staff on<tspan x="780" dy="46">other clients</tspan></text></g>
+<g><picture name="polar-portrait" x="115" y="240" width="144" height="144" /><text x="115" y="290" text-anchor="middle">Lead<tspan x="115" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="335" y="240" width="144" height="144" /><text x="335" y="290" text-anchor="middle">Team<tspan x="335" dy="46">member</tspan></text></g>
+<g><picture name="brown-portrait" x="555" y="240" width="144" height="144" /><text x="555" y="290" text-anchor="middle">Any other<tspan x="555" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="780" y="240" width="144" height="144" /></g><text class="ax" x="780" y="290" text-anchor="middle">Staff on<tspan x="780" dy="46">other clients</tspan></text></g>
 <text x="450" y="496" text-anchor="middle" font-weight="500">The lead partner's office</text>
 <building x="940" y="0" width="740" height="430" />
-<g><icon name="user" x="1065" y="140" size="96" class="green" /><text x="1065" y="290" text-anchor="middle">Supervises<tspan x="1065" dy="46">the lead</tspan><tspan x="1065" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="1310" y="140" size="96" class="green" /><text x="1310" y="290" text-anchor="middle">Manager, 10<tspan x="1310" dy="46">hours of other</tspan><tspan x="1310" dy="46">services</tspan></text></g>
-<g><icon name="user" x="1555" y="140" size="96" class="gray" /><text class="ax" x="1555" y="290" text-anchor="middle">Partner<tspan x="1555" dy="46">with no part</tspan><tspan x="1555" dy="46">in it</tspan></text></g>
+<g><picture name="panda-manager" x="1065" y="240" width="144" height="144" /><text x="1065" y="290" text-anchor="middle">Supervises<tspan x="1065" dy="46">the lead</tspan><tspan x="1065" dy="46">partner</tspan></text></g>
+<g><picture name="polar-clerk" x="1310" y="240" width="144" height="144" /><text x="1310" y="290" text-anchor="middle">Manager, 10<tspan x="1310" dy="46">hours of other</tspan><tspan x="1310" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="1555" y="240" width="144" height="144" /></g><text class="ax" x="1555" y="290" text-anchor="middle">Partner<tspan x="1555" dy="46">with no part</tspan><tspan x="1555" dy="46">in it</tspan></text></g>
 <text x="1310" y="496" text-anchor="middle" font-weight="500">Another office</text>
-text Green is covered. So is __the firm itself__, with its employee benefit plans.
+text Whoever is in full color is covered. So is __the firm itself__, with its employee benefit plans.
 [phone]
 svg w=820 h=1080
 <building x="0" y="0" width="820" height="430" />
-<g><icon name="user" x="105" y="140" size="96" class="green" /><text x="105" y="290" text-anchor="middle">Lead<tspan x="105" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="300" y="140" size="96" class="green" /><text x="300" y="290" text-anchor="middle">Team<tspan x="300" dy="46">member</tspan></text></g>
-<g><icon name="user" x="500" y="140" size="96" class="green" /><text x="500" y="290" text-anchor="middle">Any other<tspan x="500" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="708" y="140" size="96" class="gray" /><text class="ax" x="708" y="290" text-anchor="middle">Staff on<tspan x="708" dy="46">other clients</tspan></text></g>
+<g><picture name="polar-portrait" x="105" y="238" width="136" height="136" /><text x="105" y="290" text-anchor="middle">Lead<tspan x="105" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="300" y="238" width="136" height="136" /><text x="300" y="290" text-anchor="middle">Team<tspan x="300" dy="46">member</tspan></text></g>
+<g><picture name="brown-portrait" x="500" y="238" width="136" height="136" /><text x="500" y="290" text-anchor="middle">Any other<tspan x="500" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="708" y="238" width="136" height="136" /></g><text class="ax" x="708" y="290" text-anchor="middle">Staff on<tspan x="708" dy="46">other clients</tspan></text></g>
 <text x="410" y="490" text-anchor="middle" font-weight="500">The lead partner's office</text>
 <building x="0" y="560" width="820" height="440" />
-<g><icon name="user" x="135" y="700" size="96" class="green" /><text x="135" y="850" text-anchor="middle">Supervises<tspan x="135" dy="46">the lead</tspan><tspan x="135" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="410" y="700" size="96" class="green" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
-<g><icon name="user" x="685" y="700" size="96" class="gray" /><text class="ax" x="685" y="850" text-anchor="middle">Partner<tspan x="685" dy="46">with no part</tspan><tspan x="685" dy="46">in it</tspan></text></g>
+<g><picture name="panda-manager" x="135" y="798" width="136" height="136" /><text x="135" y="850" text-anchor="middle">Supervises<tspan x="135" dy="46">the lead</tspan><tspan x="135" dy="46">partner</tspan></text></g>
+<g><picture name="polar-clerk" x="410" y="798" width="136" height="136" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="685" y="798" width="136" height="136" /></g><text class="ax" x="685" y="850" text-anchor="middle">Partner<tspan x="685" dy="46">with no part</tspan><tspan x="685" dy="46">in it</tspan></text></g>
 <text x="410" y="1060" text-anchor="middle" font-weight="500">Another office</text>
-text Green is covered. So is __the firm itself__, with its employee benefit plans.
+text Whoever is in full color is covered. So is __the firm itself__, with its employee benefit plans.
 ```
 
 A covered member's **immediate family** (spouse, spousal equivalent, and dependents) is generally subject to the same rules as the covered member. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently, as described below.
@@ -505,12 +505,12 @@ Before performing the service, the firm should document in writing its understan
 # Under the AICPA's rule, Kodiak makes the decisions
 text: The audit firm proposes a journal entry, Kodiak's controller approves it, the firm posts it, and Kodiak accepts responsibility for the records. The approval and the responsibility have to stay with the client.
 slide: aud/2.3/books/2
-svg h=310
-<trail y="150" stops="180, 620, 1060, 1500" />
-<g><icon name="pencil" x="180" y="52" size="56" /><text x="180" y="228" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="280" text-anchor="middle">The firm</text></g>
-<g><icon name="stamp" x="620" y="52" size="56" class="green" /><text x="620" y="228" text-anchor="middle">Approve it</text><text x="620" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
-<g><icon name="notebook-text" x="1060" y="52" size="56" /><text x="1060" y="228" text-anchor="middle">Post it</text><text class="ax" x="1060" y="280" text-anchor="middle">The firm</text></g>
-<g><icon name="signature" x="1500" y="52" size="56" class="green" /><text x="1500" y="228" text-anchor="middle">Take responsibility</text><text x="1500" y="280" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
+svg h=362
+<trail y="202" stops="180, 620, 1060, 1500" />
+<g><picture name="pen-change" x="180" y="160" width="160" height="160" /><text x="180" y="280" text-anchor="middle">Propose the entry</text><text class="ax" x="180" y="332" text-anchor="middle">The firm</text></g>
+<g><picture name="stamp" x="620" y="160" width="160" height="160" /><text x="620" y="280" text-anchor="middle">Approve it</text><text x="620" y="332" text-anchor="middle" style="fill:var(--green-text)">Kodiak's controller</text></g>
+<g><picture name="logbook" x="1060" y="160" width="160" height="160" /><text x="1060" y="280" text-anchor="middle">Post it</text><text class="ax" x="1060" y="332" text-anchor="middle">The firm</text></g>
+<g><picture name="signing" x="1500" y="160" width="160" height="160" /><text x="1500" y="280" text-anchor="middle">Take responsibility</text><text x="1500" y="332" text-anchor="middle" style="fill:var(--green-text)">Kodiak</text></g>
 [phone]
 list numbers
 - Propose the entry ;; The firm
@@ -595,16 +595,16 @@ For the books, the payroll, and other payments, an interpretation shows where he
 # Help with the payroll, step by step
 text: Four steps in order. A manager at Sun Bear approves the hours, the audit firm computes the pay, the firm prints the checks, and Sun Bear's controller reviews and signs them. The first and last steps are the client's, and the firm has the two in the middle.
 slide: aud/2.8/pay
-svg h=300
-<icon name="calendar-check" x="175" y="0" size="104" class="green" /><icon name="calculator" x="618" y="0" size="104" /><icon name="printer" x="1062" y="0" size="104" /><icon name="signature" x="1505" y="0" size="104" class="green" />
-<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="230" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="230" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="230" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="230" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
+svg h=376
+<picture name="calendar" x="175" y="180" width="180" height="180" /><picture name="calculator-tape" x="618" y="180" width="180" height="180" /><picture name="pay-stubs" x="1062" y="180" width="180" height="180" /><picture name="check" x="1505" y="180" width="180" height="180" />
+<trail y="226" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="306" text-anchor="middle">Sun Bear approves<tspan x="175" dy="46">the hours</tspan></text><text x="618" y="306" text-anchor="middle">The firm computes<tspan x="618" dy="46">the pay</tspan></text><text x="1062" y="306" text-anchor="middle">The firm prints<tspan x="1062" dy="46">the checks</tspan></text><text x="1505" y="306" text-anchor="middle">Sun Bear reviews<tspan x="1505" dy="46">and signs</tspan></text>
 [phone]
 svg w=820 h=580
-<icon name="calendar-check" x="50" y="10" size="84" class="green" /><text x="140" y="44">Sun Bear approves<tspan x="140" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
-<icon name="calculator" x="50" y="160" size="84" /><text x="140" y="194">The firm computes<tspan x="140" dy="46">the pay</tspan></text><path class="gr" d="M0 276H820" />
-<icon name="printer" x="50" y="310" size="84" /><text x="140" y="344">The firm prints<tspan x="140" dy="46">the checks</tspan></text><path class="gr" d="M0 426H820" />
-<icon name="signature" x="50" y="460" size="84" class="green" /><text x="140" y="494">Sun Bear reviews<tspan x="140" dy="46">and signs</tspan></text>
+<picture name="calendar" x="64" y="108" width="112" height="112" /><text x="150" y="44">Sun Bear approves<tspan x="150" dy="46">the hours</tspan></text><path class="gr" d="M0 126H820" />
+<picture name="calculator-tape" x="64" y="258" width="112" height="112" /><text x="150" y="194">The firm computes<tspan x="150" dy="46">the pay</tspan></text><path class="gr" d="M0 276H820" />
+<picture name="pay-stubs" x="64" y="408" width="112" height="112" /><text x="150" y="344">The firm prints<tspan x="150" dy="46">the checks</tspan></text><path class="gr" d="M0 426H820" />
+<picture name="check" x="64" y="558" width="112" height="112" /><text x="150" y="494">Sun Bear reviews<tspan x="150" dy="46">and signs</tspan></text>
 ```
 
 A related interpretation covers **hosting services**, which means having custody or control of the client's data or systems. Independence is impaired if the firm is the only host of one of the client's systems, financial or not, if it keeps data or records that the client does not have itself, so that the client's own records are incomplete, or if it is the client's backup or disaster recovery provider. A firm that keeps Sun Bear's general ledger on its own server, with no copy at Sun Bear, is not independent. Keeping a copy of its own work, such as a payroll calculation, is not hosting, and neither is a portal for exchanging documents, if the client's access ends within a reasonable time after the engagement does.
@@ -659,17 +659,17 @@ For a system that produces information significant to the financial statements, 
 # How far the auditor can go with a vendor's software
 text: Four steps in order. Installing a vendor's software and configuring it with the client's choices are allowed. Changing the vendor's code and running the system afterward impair independence.
 slide: aud/2.8/system
-svg h=390
-<icon name="download" x="175" y="0" size="104" class="green" /><icon name="sliders-horizontal" x="618" y="0" size="104" class="green" /><icon name="code-xml" x="1062" y="0" size="104" class="gray" /><icon name="monitor-cog" x="1505" y="0" size="104" class="gray" />
-<trail y="150" stops="a0 175, a1 618, a2 1062, a3 1505" />
-<text x="175" y="230" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="230" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="230" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="230" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
-<text x="175" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="366" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="366" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="366" text-anchor="middle" font-weight="500">Impairs</text>
+svg h=466
+<picture name="software-box" x="175" y="180" width="180" height="180" /><picture name="control-panel" x="618" y="180" width="180" height="180" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="1062" y="180" width="180" height="180" /></g><g style="filter:grayscale(1) opacity(0.5)"><picture name="system-setup" x="1505" y="180" width="180" height="180" /></g>
+<trail y="226" stops="a0 175, a1 618, a2 1062, a3 1505" />
+<text x="175" y="306" text-anchor="middle">Install<tspan x="175" dy="46">the software</tspan></text><text x="618" y="306" text-anchor="middle">Configure, with<tspan x="618" dy="46">the client's choices</tspan></text><text x="1062" y="306" text-anchor="middle">Change<tspan x="1062" dy="46">the vendor's code</tspan></text><text x="1505" y="306" text-anchor="middle">Run it<tspan x="1505" dy="46">afterward</tspan></text>
+<text x="175" y="442" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="618" y="442" text-anchor="middle" font-weight="500" style="fill:var(--green-text)">Allowed</text><text x="1062" y="442" text-anchor="middle" font-weight="500">Impairs</text><text x="1505" y="442" text-anchor="middle" font-weight="500">Impairs</text>
 [phone]
 svg w=820 h=580
-<icon name="download" x="50" y="10" size="84" class="green" /><text x="140" y="44">Install<tspan x="140" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />
-<icon name="sliders-horizontal" x="50" y="160" size="84" class="green" /><text x="140" y="194">Configure, with<tspan x="140" dy="46">the client's choices</tspan></text><text x="820" y="194" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 276H820" />
-<icon name="code-xml" x="50" y="310" size="84" class="gray" /><text x="140" y="344">Change<tspan x="140" dy="46">the vendor's code</tspan></text><text x="820" y="344" text-anchor="end" font-weight="500">Impairs</text><path class="gr" d="M0 426H820" />
-<icon name="monitor-cog" x="50" y="460" size="84" class="gray" /><text x="140" y="494">Run it<tspan x="140" dy="46">afterward</tspan></text><text x="820" y="494" text-anchor="end" font-weight="500">Impairs</text>
+<picture name="software-box" x="64" y="108" width="112" height="112" /><text x="150" y="44">Install<tspan x="150" dy="46">the software</tspan></text><text x="820" y="44" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 126H820" />
+<picture name="control-panel" x="64" y="258" width="112" height="112" /><text x="150" y="194">Configure, with<tspan x="150" dy="46">the client's choices</tspan></text><text x="820" y="194" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Allowed</text><path class="gr" d="M0 276H820" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="code-screen" x="64" y="408" width="112" height="112" /></g><text x="150" y="344">Change<tspan x="150" dy="46">the vendor's code</tspan></text><text x="820" y="344" text-anchor="end" font-weight="500">Impairs</text><path class="gr" d="M0 426H820" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="system-setup" x="64" y="558" width="112" height="112" /></g><text x="150" y="494">Run it<tspan x="150" dy="46">afterward</tspan></text><text x="820" y="494" text-anchor="end" font-weight="500">Impairs</text>
 ```
 
 The general requirements apply to each step that is allowed. For a system with no part in the financial statements or in internal control over financial reporting, such as one that schedules the delivery trucks, the firm may go further and even design and build it, if those requirements are met. Running any system for the client still impairs independence, and so does being its only host.

@@ -77,7 +77,7 @@ Management also often states that its representations are made **"to the best of
 text: Three steps in a row. Bear Co.'s three division controllers tell the CFO what they know. The CEO and the CFO sign the representation letter. The letter goes to the auditor.
 slide: aud/12.4/who
 svg h=370
-<g><icon name="user" x="70" y="140" size="92" /><icon name="user" x="170" y="140" size="92" /><icon name="user" x="270" y="140" size="92" /><text x="170" y="320" text-anchor="middle" font-weight="500">Three controllers</text></g>
+<g><picture name="bear-trio" x="170" y="260" width="320" height="250" /><text x="170" y="320" text-anchor="middle" font-weight="500">Three controllers</text></g>
 <g><picture name="two-signers" x="860" y="260" width="380" height="260" /><text x="860" y="320" text-anchor="middle" font-weight="500">The CFO and the CEO</text></g>
 <g><picture name="audit" x="1530" y="260" width="260" height="250" /><text x="1530" y="320" text-anchor="middle" font-weight="500">The auditor</text></g>
 <road y="140" from="370" to="640" />
@@ -86,7 +86,7 @@ svg h=370
 <text x="1225" y="204" text-anchor="middle">A signed letter</text>
 [phone]
 svg w=760 h=740
-<g><icon name="user" x="46" y="50" size="80" /><icon name="user" x="130" y="50" size="80" /><icon name="user" x="214" y="50" size="80" /><text x="330" y="80" font-weight="500">Three controllers</text><text class="ax" x="330" y="126">Tell what they know</text></g>
+<g><picture name="bear-trio" x="130" y="170" width="250" height="170" /><text x="330" y="80" font-weight="500">Three controllers</text><text class="ax" x="330" y="126">Tell what they know</text></g>
 <g><picture name="two-signers" x="130" y="430" width="260" height="200" /><text x="330" y="320" font-weight="500">The CFO and the CEO</text><text class="ax" x="330" y="366">Sign the letter</text></g>
 <g><picture name="audit" x="130" y="720" width="210" height="210" /><text x="330" y="600" font-weight="500">The auditor</text><text class="ax" x="330" y="646">Receives it</text></g>
 ```

@@ -75,15 +75,15 @@ When one member sells inventory to another, S's profit is deferred until B sells
 # The profit is taxed as the goods leave the group
 text: The goods that Panda Industries sold to its subsidiary Panda Retail, drawn as ten boxes, with a profit of $50,000. By the end of 2026, Panda Retail has resold six of the ten, so $30,000 of the profit is taxed in 2026. The other four are still in its inventory, and their $20,000 waits until they are sold.
 svg h=240
-<many name="package" count="6" across="6" x="0" y="0" size="108" step="150" green="6" />
-<many name="package" count="4" across="4" x="1090" y="0" size="108" step="150" />
+<many picture="box" count="6" across="6" x="0" y="0" size="120" step="150" green="6" />
+<many picture="box" count="4" across="4" x="1090" y="0" size="120" step="150" />
 <text x="0" y="172" font-weight="500">$30,000</text><text class="ax" x="0" y="218">Resold, so taxed in 2026</text>
 <text x="1090" y="172" font-weight="500">$20,000</text><text class="ax" x="1090" y="218">Unsold, so it waits</text>
 [phone]
 svg h=430 w=760
-<many name="package" count="6" across="6" x="0" y="0" size="92" step="122" green="6" />
+<many picture="box" count="6" across="6" x="0" y="0" size="100" step="122" green="6" />
 <text x="0" y="146" font-weight="500">$30,000</text><text class="ax" x="0" y="188">Resold, so taxed in 2026</text>
-<many name="package" count="4" across="4" x="0" y="230" size="92" step="122" />
+<many picture="box" count="4" across="4" x="0" y="230" size="100" step="122" />
 <text x="0" y="376" font-weight="500">$20,000</text><text class="ax" x="0" y="418">Unsold, so it waits</text>
 ```
 
@@ -137,18 +137,18 @@ For land and other property that is not depreciated, S's entire gain is deferred
 ```drawing
 # Both gains count once the land leaves the group
 text: The land's way out of the group. Panda Retail's basis is $70,000. It sells it to Panda Industries for $100,000 in 2026, and that gain of $30,000 waits. Panda Industries sells it to an outsider for $110,000 in 2027. Its own gain is $10,000, and Panda Retail's $30,000 is now taxed too, so the group reports $40,000.
-svg h=330
-<text class="ax" x="545" y="80" text-anchor="middle">$30,000 gain waits</text><text class="ax" x="1135" y="80" text-anchor="middle">$10,000 gain</text>
-<icon name="store" x="250" y="30" size="72" /><icon name="factory" x="840" y="30" size="72" /><icon name="user" x="1430" y="30" size="72" class="green" />
-<trail y="146" stops="250, 840, 1430" />
-<text x="250" y="214" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
-<text x="840" y="214" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
-<text x="1430" y="214" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
+svg h=388
+<text class="ax" x="545" y="138" text-anchor="middle">$30,000 gain waits</text><text class="ax" x="1135" y="138" text-anchor="middle">$10,000 gain</text>
+<picture name="shop" x="250" y="160" width="160" height="160" /><picture name="factory" x="840" y="160" width="160" height="160" /><picture name="brown-portrait" x="1430" y="160" width="160" height="160" />
+<trail y="204" stops="250, 840, 1430" />
+<text x="250" y="272" text-anchor="middle"><tspan x="250" font-weight="500">Panda Retail</tspan><tspan class="ax" x="250" dy="46">Basis of $70,000</tspan></text>
+<text x="840" y="272" text-anchor="middle"><tspan x="840" font-weight="500">Panda Industries</tspan><tspan class="ax" x="840" dy="46">Pays $100,000 in 2026</tspan></text>
+<text x="1430" y="272" text-anchor="middle"><tspan x="1430" font-weight="500">An outsider</tspan><tspan class="ax" x="1430" dy="46">Pays $110,000 in 2027</tspan><tspan x="1430" dy="46" fill="var(--green-text)">$40,000 is taxed</tspan></text>
 [phone]
-cards
-- :store: Panda Retail ;; Basis of $70,000
-- :factory: Panda Industries ;; Pays $100,000 in 2026, and the $30,000 gain waits
-- :user: An outsider ;; Pays $110,000 in 2027, and __$40,000 is taxed__
+cards h=190
+- ![shop] Panda Retail ;; Basis of $70,000
+- ![factory] Panda Industries ;; Pays $100,000 in 2026, and the $30,000 gain waits
+- ![brown-portrait] An outsider ;; Pays $110,000 in 2027, and __$40,000 is taxed__
 ```
 
 An intercompany **loss** works the same way: it is deferred until B sells outside the group, then taken into account. It is not disallowed, as a loss on a sale to a related party outside a consolidated group can be (see [Related Party Transactions](../property-transactions/related-party-transactions.md#loss-disallowance-irc-267a1)).

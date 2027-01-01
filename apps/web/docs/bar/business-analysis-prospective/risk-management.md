@@ -600,20 +600,20 @@ svg h=470
 <text x="0" y="172" class="ax">Internal</text><text x="0" y="382" class="ax">External</text>
 <rect x="280" y="66" width="680" height="190" fill="var(--tint)" /><rect x="970" y="66" width="710" height="190" fill="var(--track)" />
 <rect x="280" y="268" width="680" height="190" fill="var(--tint)" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
-<icon name="gem" x="370" y="127" size="68" /><text x="460" y="150" font-weight="500">Strength</text><text x="460" y="198" class="ax">A strong brand</text>
-<icon name="wrench" x="1060" y="127" size="68" /><text x="1150" y="150" font-weight="500">Weakness</text><text x="1150" y="198" class="ax">Aging equipment</text>
-<icon name="trending-up" x="370" y="329" size="68" /><text x="460" y="352" font-weight="500">Opportunity</text><text x="460" y="400" class="ax">A growing market</text>
-<icon name="swords" x="1060" y="329" size="68" /><text x="1150" y="352" font-weight="500">Threat</text><text x="1150" y="400" class="ax">A new competitor</text>
+<picture name="medal" x="370" y="231" width="140" height="140" /><text x="476" y="150" font-weight="500">Strength</text><text x="476" y="198" class="ax">A strong brand</text>
+<picture name="forgotten-tool" x="1060" y="231" width="140" height="140" /><text x="1166" y="150" font-weight="500">Weakness</text><text x="1166" y="198" class="ax">Aging equipment</text>
+<picture name="share-price" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
+<picture name="openday" x="1060" y="433" width="140" height="140" /><text x="1166" y="352" font-weight="500">Threat</text><text x="1166" y="400" class="ax">A new competitor</text>
 [phone]
-svg h=580 w=760
+svg h=664 w=760
 <text x="0" y="36" class="ax">Internal</text>
-<rect x="0" y="60" width="374" height="200" fill="var(--tint)" /><rect x="386" y="60" width="374" height="200" fill="var(--track)" />
-<text x="24" y="146" font-weight="500">Strength</text><text x="24" y="196" class="ax">A strong brand</text>
-<text x="410" y="146" font-weight="500">Weakness</text><text x="410" y="196" class="ax">Aging equipment</text>
-<text x="0" y="326" class="ax">External</text>
-<rect x="0" y="350" width="374" height="200" fill="var(--tint)" /><rect x="386" y="350" width="374" height="200" fill="var(--track)" />
-<text x="24" y="436" font-weight="500">Opportunity</text><text x="24" y="486" class="ax">A growing market</text>
-<text x="410" y="436" font-weight="500">Threat</text><text x="410" y="486" class="ax">A new competitor</text>
+<rect x="0" y="60" width="374" height="244" fill="var(--tint)" /><rect x="386" y="60" width="374" height="244" fill="var(--track)" />
+<picture name="medal" x="76" y="186" width="120" height="112" /><text x="24" y="234" font-weight="500">Strength</text><text x="24" y="280" class="ax">A strong brand</text>
+<picture name="forgotten-tool" x="462" y="186" width="120" height="112" /><text x="410" y="234" font-weight="500">Weakness</text><text x="410" y="280" class="ax">Aging equipment</text>
+<text x="0" y="372" class="ax">External</text>
+<rect x="0" y="396" width="374" height="244" fill="var(--tint)" /><rect x="386" y="396" width="374" height="244" fill="var(--track)" />
+<picture name="share-price" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
+<picture name="openday" x="462" y="522" width="120" height="112" /><text x="410" y="570" font-weight="500">Threat</text><text x="410" y="616" class="ax">A new competitor</text>
 small Green is favorable, and gray is not.
 ```
 

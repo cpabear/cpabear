@@ -70,47 +70,25 @@ CSF 2.0 also gathered improvement into one place. Identify now includes an **Imp
 ```drawing
 # Govern informs the other five Functions
 text: The six Functions of the NIST CSF 2.0 Core as a wheel. Govern is at the center, where it sets strategy, policy, and oversight, with a line to each of the other five: Identify, Protect, Detect, Respond, and Recover. Those five run at the same time, not in sequence.
-svg h=524
-<path d="M460 172L460 102" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="search" x="460" y="7" size="66" />
-<text x="512" y="52" font-weight="500">Identify</text>
-<path d="M546 234L612 213" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="shield" x="671" y="160" size="66" />
-<text x="721" y="205" font-weight="500">Protect</text>
-<path d="M513 335L554 391" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="radar" x="590" y="409" size="66" />
-<text x="590" y="521" text-anchor="middle" font-weight="500">Detect</text>
-<path d="M407 335L366 391" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="siren" x="330" y="409" size="66" />
-<text x="330" y="521" text-anchor="middle" font-weight="500">Respond</text>
-<path d="M374 234L308 213" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="rotate-ccw" x="249" y="160" size="66" />
-<text x="199" y="205" text-anchor="end" font-weight="500">Recover</text>
-<icon name="compass" x="460" y="206" size="72" class="green" />
-<text x="460" y="320" text-anchor="middle" font-weight="500" fill="var(--green-text)">Govern</text>
-<text x="980" y="196" font-weight="500" fill="var(--green-text)">Govern sets the direction</text>
-<text class="ax" x="980" y="244">Strategy, policy, and oversight</text>
-<text x="980" y="344" font-weight="500">The other five run together</text>
-<text class="ax" x="980" y="392">At the same time, not in sequence</text>
+svg h=620
+<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
+<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
+<path d="M568.2 411.6L582.2 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="640.9" y="544.5" width="130" height="130" /><text x="640.9" y="586.5" text-anchor="middle" font-weight="500">Detect</text>
+<path d="M391.8 411.6L377.8 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="319.1" y="544.5" width="130" height="130" /><text x="319.1" y="586.5" text-anchor="middle" font-weight="500">Respond</text>
+<path d="M381.1 270.3L314.7 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="219.6" y="296.4" width="130" height="130" /><text x="138.6" y="243.4" text-anchor="end" font-weight="500">Recover</text>
+<picture name="compass" x="480" y="344" width="140" height="140" /><text x="480" y="386" text-anchor="middle" font-weight="500" fill="var(--green-text)">Govern</text>
+<text x="1080" y="246" font-weight="500" fill="var(--green-text)">Govern sets the direction</text>
+<text class="ax" x="1080" y="294">Strategy, policy, and oversight</text>
+<text x="1080" y="394" font-weight="500">The other five run together</text>
+<text class="ax" x="1080" y="442">At the same time, not in sequence</text>
 [phone]
-svg h=524 w=760
-<path d="M380 172L380 102" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="search" x="380" y="8" size="64" />
-<text x="432" y="52" font-weight="500">Identify</text>
-<path d="M466 234L532 213" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="shield" x="591" y="161" size="64" />
-<text x="591" y="271" text-anchor="middle" font-weight="500">Protect</text>
-<path d="M433 335L474 391" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="radar" x="510" y="410" size="64" />
-<text x="510" y="520" text-anchor="middle" font-weight="500">Detect</text>
-<path d="M327 335L286 391" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="siren" x="250" y="410" size="64" />
-<text x="250" y="520" text-anchor="middle" font-weight="500">Respond</text>
-<path d="M294 234L228 213" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="rotate-ccw" x="169" y="161" size="64" />
-<text x="169" y="271" text-anchor="middle" font-weight="500">Recover</text>
-<icon name="compass" x="380" y="206" size="72" class="green" />
-<text x="380" y="320" text-anchor="middle" font-weight="500" fill="var(--green-text)">Govern</text>
+svg h=610 w=760
+<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
+<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
+<path d="M468.2 411.6L479.6 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="530" y="536.4" width="120" height="120" /><text x="530" y="578.4" text-anchor="middle" font-weight="500">Detect</text>
+<path d="M291.8 411.6L280.4 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="230" y="536.4" width="120" height="120" /><text x="230" y="578.4" text-anchor="middle" font-weight="500">Respond</text>
+<path d="M281.1 270.3L218.9 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="137.3" y="292.6" width="120" height="120" /><text x="137.3" y="334.6" text-anchor="middle" font-weight="500">Recover</text>
+<picture name="compass" x="380" y="344" width="140" height="140" /><text x="380" y="386" text-anchor="middle" font-weight="500" fill="var(--green-text)">Govern</text>
 small The outer five run at the same time, not in sequence.
 ```
 
@@ -1030,26 +1008,26 @@ svg h=500
 <text x="0" y="82" font-weight="500">To follow privacy and financial reporting rules</text>
 <text class="ax" x="260" y="168">Enterprise goal</text>
 <text x="260" y="216" font-weight="500">Compliance with external laws and regulations</text>
-<path d="M20 108V156H242" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M20 108V156H242" fill="none" stroke="var(--road)" stroke-width="4" />
 <text class="ax" x="520" y="302">Alignment goal</text>
 <text x="520" y="350" font-weight="500">Technology that supports that compliance</text>
-<path d="M280 242V290H502" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M280 242V290H502" fill="none" stroke="var(--road)" stroke-width="4" />
 <text class="ax" x="780" y="436">Objective to emphasize</text>
 <text x="780" y="484" font-weight="500" fill="var(--green-text)">Managed Compliance With External Requirements</text>
-<path d="M540 376V424H762" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M540 376V424H762" fill="none" stroke="var(--road)" stroke-width="4" />
 [phone]
 svg h=548 w=760
 <text class="ax" x="0" y="34">Stakeholder need</text>
 <text x="0" y="82" font-weight="500">To follow the rules</text>
 <text class="ax" x="62" y="168">Enterprise goal</text>
 <text x="62" y="216" font-weight="500">Compliance with external laws</text>
-<path d="M16 108V156H44" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M16 108V156H44" fill="none" stroke="var(--road)" stroke-width="4" />
 <text class="ax" x="124" y="302">Alignment goal</text>
 <text x="124" y="350" font-weight="500">Technology that supports it</text>
-<path d="M78 242V290H106" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M78 242V290H106" fill="none" stroke="var(--road)" stroke-width="4" />
 <text class="ax" x="186" y="436">Objective to emphasize</text>
 <text x="186" y="484" font-weight="500" fill="var(--green-text)"><tspan x="186">Managed Compliance With</tspan><tspan x="186" dy="44">External Requirements</tspan></text>
-<path d="M140 376V424H168" fill="none" stroke="var(--green)" stroke-width="4" />
+<path d="M140 376V424H168" fill="none" stroke="var(--road)" stroke-width="4" />
 ```
 
 <MultipleChoice id="MCQ-ISC-00414">

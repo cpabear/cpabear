@@ -37,29 +37,23 @@ svg h=294
 <rect x="0" y="60" width="790" height="160" fill="var(--track)" />
 <rect x="890" y="60" width="790" height="160" fill="var(--tint)" />
 <path d="M840 46V234" fill="none" stroke="var(--text)" stroke-width="7" />
-<icon name="bug" x="132" y="100" size="80" />
-<icon name="factory" x="395" y="100" size="80" />
-<icon name="factory" x="658" y="100" size="80" />
-<icon name="book-open-text" x="1022" y="100" size="80" class="green" />
-<icon name="landmark" x="1285" y="100" size="80" class="green" />
-<icon name="database" x="1548" y="100" size="80" class="green" />
+<picture name="bug" x="132" y="207" width="134" height="134" />
+<picture name="factory" x="395" y="207" width="134" height="134" />
+<picture name="factory" x="658" y="207" width="134" height="134" />
+<picture name="ledger" x="1022" y="207" width="134" height="134" />
+<picture name="bank" x="1285" y="207" width="134" height="134" />
+<picture name="database" x="1548" y="207" width="134" height="134" />
 <text class="ax" x="0" y="276">Malware can spread here</text>
 <text x="890" y="276">It cannot cross into this network</text>
 [phone]
-svg h=270 w=760
+svg h=580 w=760
 <text x="0" y="34" font-weight="500">Factory floor</text>
-<text x="403" y="34" font-weight="500" fill="var(--green-text)">Finance systems</text>
-<rect x="0" y="60" width="357" height="136" fill="var(--track)" />
-<rect x="403" y="60" width="357" height="136" fill="var(--tint)" />
-<path d="M380 46V210" fill="none" stroke="var(--text)" stroke-width="7" />
-<icon name="bug" x="60" y="97" size="62" />
-<icon name="factory" x="178" y="97" size="62" />
-<icon name="factory" x="298" y="97" size="62" />
-<icon name="book-open-text" x="462" y="97" size="62" class="green" />
-<icon name="landmark" x="582" y="97" size="62" class="green" />
-<icon name="database" x="700" y="97" size="62" class="green" />
-<text class="ax" x="0" y="252">Malware spreads</text>
-<text x="403" y="252">It cannot cross</text>
+<rect x="0" y="58" width="760" height="150" fill="var(--track)" /><picture name="bug" x="130" y="196" width="124" height="124" /><picture name="factory" x="380" y="196" width="124" height="124" /><picture name="factory" x="630" y="196" width="124" height="124" />
+<text class="ax" x="0" y="256">Malware can spread here</text>
+<path d="M0 290H760" fill="none" stroke="var(--text)" stroke-width="7" />
+<text x="0" y="350" font-weight="500" fill="var(--green-text)">Finance systems</text>
+<rect x="0" y="374" width="760" height="150" fill="var(--tint)" /><picture name="ledger" x="130" y="512" width="124" height="124" /><picture name="bank" x="380" y="512" width="124" height="124" /><picture name="database" x="630" y="512" width="124" height="124" />
+<text x="0" y="572">It cannot cross into this network</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00466">
@@ -196,41 +190,26 @@ Both can use **signature-based detection**, which compares traffic with known at
 ```drawing
 # One watches a copy, the other stands in the way
 text: Traffic from the internet to a server, twice. An intrusion detection system watches a copy of the traffic from the side and raises an alert. An intrusion prevention system sits in the path itself and blocks the attack before it reaches the server.
-svg h=300
-<text x="0" y="34" font-weight="500">Detection system</text>
-<text x="910" y="34" font-weight="500" fill="var(--green-text)">Prevention system</text>
-<icon name="globe" x="38" y="76" size="76" />
-<icon name="server" x="732" y="76" size="76" />
-<path d="M100 114H670" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M650 94L670 114L650 134" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M385 114V196" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
-<icon name="eye" x="385" y="210" size="76" />
-<text class="ax" x="447" y="261">Raises an alert</text>
-<icon name="globe" x="948" y="76" size="76" />
-<icon name="server" x="1642" y="76" size="76" />
-<path d="M1010 114H1237" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="shield-x" x="1295" y="76" size="76" class="green" />
-<path d="M1353 114H1580" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M1560 94L1580 114L1560 134" fill="none" stroke="var(--text)" stroke-width="4" />
-<text x="1295" y="210" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
+svg h=384
+<text x="0" y="34" font-weight="500">Detection system</text><text x="910" y="34" font-weight="500" fill="var(--green-text)">Prevention system</text>
+<picture name="router" x="70" y="210" width="140" height="140" /><picture name="servers" x="700" y="210" width="140" height="140" />
+<path d="M156 140H612" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M592 120L612 140L592 160" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M385 140V232" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
+<picture name="bell" x="385" y="374" width="130" height="130" /><text class="ax" x="470" y="322">Raises an alert</text>
+<picture name="router" x="980" y="210" width="140" height="140" /><picture name="servers" x="1610" y="210" width="140" height="140" />
+<path d="M1066 140H1206" fill="none" stroke="var(--text)" stroke-width="4" /><picture name="firewall" x="1295" y="210" width="140" height="140" /><path d="M1384 140H1522" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1502 120L1522 140L1502 160" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="1295" y="264" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
 [phone]
-svg h=546 w=760
+svg h=672 w=760
 <text x="0" y="34" font-weight="500">Detection system</text>
-<icon name="globe" x="35" y="66" size="70" />
-<icon name="server" x="725" y="66" size="70" />
-<path d="M94 101H666" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M646 81L666 101L646 121" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M380 101V180" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
-<icon name="eye" x="380" y="194" size="70" />
-<text class="ax" x="439" y="242">Raises an alert</text>
-<text x="0" y="372" font-weight="500" fill="var(--green-text)">Prevention system</text>
-<icon name="globe" x="35" y="404" size="70" />
-<icon name="server" x="725" y="404" size="70" />
-<path d="M94 439H325" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="shield-x" x="380" y="404" size="70" class="green" />
-<path d="M435 439H666" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M646 419L666 439L646 459" fill="none" stroke="var(--text)" stroke-width="4" />
-<text x="380" y="532" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
+<picture name="router" x="64" y="190" width="128" height="128" /><picture name="servers" x="694" y="190" width="128" height="128" />
+<path d="M144 126H614" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M594 106L614 126L594 146" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M380 126V210" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="10 12" />
+<picture name="bell" x="380" y="344" width="122" height="122" /><text class="ax" x="460" y="296">Raises an alert</text>
+<text x="0" y="448" font-weight="500" fill="var(--green-text)">Prevention system</text>
+<picture name="router" x="64" y="604" width="128" height="128" /><picture name="servers" x="694" y="604" width="128" height="128" />
+<path d="M144 540H296" fill="none" stroke="var(--text)" stroke-width="4" /><picture name="firewall" x="380" y="604" width="128" height="128" /><path d="M464 540H614" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M594 520L614 540L594 560" fill="none" stroke="var(--text)" stroke-width="4" />
+<text x="380" y="656" text-anchor="middle" fill="var(--green-text)">Blocks the attack itself</text>
 ```
 
 :::tip[Exam Tip]
@@ -294,40 +273,40 @@ Whatever the type, a sound rule set ends by denying anything not explicitly allo
 ```drawing
 # Only the web firewall reads the attack
 text: An attacker types database commands into the order form on Bear Co.'s website. The network firewall sees ordinary web traffic for an open port and lets it pass. The web application firewall reads the content of the request and blocks it, so the attack never reaches the website.
-svg h=256
-<path d="M274 40H566" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M694 40H986" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M966 20L986 40L966 60" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M1114 40H1406" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="4 16" />
-<icon name="bug" x="210" y="0" size="80" />
-<text x="210" y="148" text-anchor="middle" font-weight="500">Typed attack</text>
-<text class="ax" x="210" y="196" text-anchor="middle"><tspan x="210">Hidden in the</tspan><tspan x="210" dy="46">order form</tspan></text>
-<icon name="door-open" x="630" y="0" size="80" />
-<text x="630" y="148" text-anchor="middle" font-weight="500">Network firewall</text>
-<text class="ax" x="630" y="196" text-anchor="middle"><tspan x="630">Sees an open port,</tspan><tspan x="630" dy="46">lets it pass</tspan></text>
-<icon name="shield-x" x="1050" y="0" size="80" class="green" />
-<text x="1050" y="148" text-anchor="middle" font-weight="500" fill="var(--green-text)">Web firewall</text>
-<text class="ax" x="1050" y="196" text-anchor="middle"><tspan x="1050">Reads the request,</tspan><tspan x="1050" dy="46">blocks it</tspan></text>
-<icon name="store" x="1470" y="0" size="80" class="gray" />
-<text x="1470" y="148" text-anchor="middle" font-weight="500">Bear&apos;s website</text>
-<text class="ax" x="1470" y="196" text-anchor="middle"><tspan x="1470">Never sees</tspan><tspan x="1470" dy="46">the attack</tspan></text>
+svg h=340
+<path d="M304 78H536" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M724 78H956" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M936 58L956 78L936 98" fill="none" stroke="var(--text)" stroke-width="4" />
+<path d="M1144 78H1376" fill="none" stroke="var(--line)" stroke-width="4" stroke-dasharray="4 16" />
+<picture name="bug" x="210" y="160" width="160" height="160" />
+<text x="210" y="232" text-anchor="middle" font-weight="500">Typed attack</text>
+<text class="ax" x="210" y="280" text-anchor="middle"><tspan x="210">Hidden in the</tspan><tspan x="210" dy="46">order form</tspan></text>
+<picture name="open-door" x="630" y="160" width="160" height="160" />
+<text x="630" y="232" text-anchor="middle" font-weight="500">Network firewall</text>
+<text class="ax" x="630" y="280" text-anchor="middle"><tspan x="630">Sees an open port,</tspan><tspan x="630" dy="46">lets it pass</tspan></text>
+<picture name="firewall" x="1050" y="160" width="160" height="160" />
+<text x="1050" y="232" text-anchor="middle" font-weight="500" fill="var(--green-text)">Web firewall</text>
+<text class="ax" x="1050" y="280" text-anchor="middle"><tspan x="1050">Reads the request,</tspan><tspan x="1050" dy="46">blocks it</tspan></text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bike-website" x="1470" y="160" width="160" height="160" /></g>
+<text x="1470" y="232" text-anchor="middle" font-weight="500">Bear&apos;s website</text>
+<text class="ax" x="1470" y="280" text-anchor="middle"><tspan x="1470">Never sees</tspan><tspan x="1470" dy="46">the attack</tspan></text>
 [phone]
-svg h=486 w=760
-<path d="M34 330V378" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 200V248" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V118" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="bug" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Typed attack</text>
-<text class="ax" x="104" y="82">Hidden in the order form</text>
-<icon name="door-open" x="34" y="130" size="58" />
-<text x="104" y="166" font-weight="500">Network firewall</text>
-<text class="ax" x="104" y="212">Sees an open port, lets it pass</text>
-<icon name="shield-x" x="34" y="260" size="58" class="green" />
-<text x="104" y="296" font-weight="500" fill="var(--green-text)">Web firewall</text>
-<text class="ax" x="104" y="342">Reads the request, blocks it</text>
-<icon name="store" x="34" y="390" size="58" class="gray" />
-<text x="104" y="426" font-weight="500">Bear&apos;s website</text>
-<text class="ax" x="104" y="472">Never sees the attack</text>
+svg h=577 w=760
+<path d="M54 116V144" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 268V296" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 420V448" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="bug" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Typed attack</text>
+<text class="ax" x="132" y="107">Hidden in the order form</text>
+<picture name="open-door" x="54" y="260" width="108" height="108" />
+<text x="132" y="213" font-weight="500">Network firewall</text>
+<text class="ax" x="132" y="259">Sees an open port, lets it pass</text>
+<picture name="firewall" x="54" y="412" width="108" height="108" />
+<text x="132" y="365" font-weight="500" fill="var(--green-text)">Web firewall</text>
+<text class="ax" x="132" y="411">Reads the request, blocks it</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="bike-website" x="54" y="564" width="108" height="108" /></g>
+<text x="132" y="517" font-weight="500">Bear&apos;s website</text>
+<text class="ax" x="132" y="563">Never sees the attack</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00473">
@@ -794,31 +773,31 @@ A single control can play more than one role. Anti-malware software **prevents**
 ```drawing
 # Spotted in minutes, so little data was lost
 text: Bear Co.'s ransomware attack in three steps. The preventive controls, email filtering and the firewall, miss the phishing email. The detective controls, EDR and SIEM, spot the mass encryption within minutes. The corrective controls isolate the machines and restore the backups, so less than an hour of transactions is lost.
-svg h=294
-<trail y="118" stops="280, 840, 1400" />
-<icon name="mail-warning" x="280" y="0" size="80" />
-<text x="280" y="186" text-anchor="middle" font-weight="500">Preventive controls</text>
-<text class="ax" x="280" y="234" text-anchor="middle"><tspan x="280">The email filter and</tspan><tspan x="280" dy="46">the firewall miss it</tspan></text>
-<icon name="scan-search" x="840" y="0" size="80" class="green" />
-<text x="840" y="186" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
-<text class="ax" x="840" y="234" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
-<icon name="database-backup" x="1400" y="0" size="80" />
-<text x="1400" y="186" text-anchor="middle" font-weight="500">Corrective controls</text>
-<text class="ax" x="1400" y="234" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
+svg h=384
+<trail y="208" stops="280, 840, 1400" />
+<picture name="phishing" x="280" y="170" width="170" height="170" />
+<text x="280" y="276" text-anchor="middle" font-weight="500">Preventive controls</text>
+<text class="ax" x="280" y="324" text-anchor="middle"><tspan x="280">The email filter and</tspan><tspan x="280" dy="46">the firewall miss it</tspan></text>
+<picture name="radar" x="840" y="170" width="170" height="170" />
+<text x="840" y="276" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
+<text class="ax" x="840" y="324" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
+<picture name="servers" x="1400" y="170" width="170" height="170" />
+<text x="1400" y="276" text-anchor="middle" font-weight="500">Corrective controls</text>
+<text class="ax" x="1400" y="324" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
 small Less than an hour of transactions was lost.
 [phone]
-svg h=402 w=760
-<path d="M34 246V294" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M34 70V164" fill="none" stroke="var(--line)" stroke-width="4" />
-<icon name="mail-warning" x="34" y="0" size="58" />
-<text x="104" y="36" font-weight="500">Preventive controls</text>
-<text class="ax" x="104" y="82"><tspan x="104">The email filter and</tspan><tspan x="104" dy="46">the firewall miss it</tspan></text>
-<icon name="scan-search" x="34" y="176" size="58" class="green" />
-<text x="104" y="212" font-weight="500" fill="var(--green-text)">Detective controls</text>
-<text class="ax" x="104" y="258">Monitoring spots it within minutes</text>
-<icon name="database-backup" x="34" y="306" size="58" />
-<text x="104" y="342" font-weight="500">Corrective controls</text>
-<text class="ax" x="104" y="388">Machines isolated, backups restored</text>
+svg h=471 w=760
+<path d="M54 116V190" fill="none" stroke="var(--line)" stroke-width="4" />
+<path d="M54 314V342" fill="none" stroke="var(--line)" stroke-width="4" />
+<picture name="phishing" x="54" y="108" width="108" height="108" />
+<text x="132" y="61" font-weight="500">Preventive controls</text>
+<text class="ax" x="132" y="107"><tspan x="132">The email filter and</tspan><tspan x="132" dy="46">the firewall miss it</tspan></text>
+<picture name="radar" x="54" y="306" width="108" height="108" />
+<text x="132" y="259" font-weight="500" fill="var(--green-text)">Detective controls</text>
+<text class="ax" x="132" y="305">Monitoring spots it within minutes</text>
+<picture name="servers" x="54" y="458" width="108" height="108" />
+<text x="132" y="411" font-weight="500">Corrective controls</text>
+<text class="ax" x="132" y="457">Machines isolated, backups restored</text>
 small Less than an hour of transactions was lost.
 ```
 
@@ -1002,45 +981,23 @@ Multi-factor authentication defeats a stolen password, but not every second fact
 ```drawing
 # The security key ignores a fake page
 text: What a fake sign-in page gets from three sign-in methods. A password is typed in and stolen. A code from an authenticator app is typed in too, and relayed to the real site within seconds. A FIDO2 security key answers only the genuine site, so it gives the fake page no answer.
-svg h=352
-<icon name="lock-keyhole" x="40" y="8" size="72" />
-<text x="110" y="34" font-weight="500">Password</text>
-<text class="ax" x="110" y="82">Typed in and stolen</text>
-<path d="M560 44H1220" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M1200 24L1220 44L1200 64" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="smartphone" x="40" y="140" size="72" />
-<text x="110" y="166" font-weight="500">Code from an app</text>
-<text class="ax" x="110" y="214">Relayed in seconds</text>
-<path d="M560 176H1220" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M1200 156L1220 176L1200 196" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="key-round" x="40" y="272" size="72" class="green" />
-<text x="110" y="298" font-weight="500" fill="var(--green-text)">Security key</text>
-<text class="ax" x="110" y="346">Gives no answer</text>
-<path d="M560 308H900" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M900 280V336" fill="none" stroke="var(--green)" stroke-width="5" />
-<rect x="1250" y="0" width="430" height="352" fill="var(--track)" />
-<icon name="fish" x="1465" y="90" size="96" />
-<text x="1465" y="250" text-anchor="middle" font-weight="500">Fake sign-in page</text>
+svg h=500
+<picture name="padlock" x="70" y="140" width="136" height="136" /><text x="164" y="66" font-weight="500">Password</text><text class="ax" x="164" y="114">Typed in and stolen</text>
+<path d="M640 76H1210" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1190 56L1210 76L1190 96" fill="none" stroke="var(--text)" stroke-width="4" />
+<picture name="smartphone" x="70" y="316" width="136" height="136" /><text x="164" y="242" font-weight="500">Code from an app</text><text class="ax" x="164" y="290">Relayed in seconds</text>
+<path d="M640 252H1210" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1190 232L1210 252L1190 272" fill="none" stroke="var(--text)" stroke-width="4" />
+<picture name="green-key" x="70" y="492" width="136" height="136" /><text x="164" y="418" font-weight="500" fill="var(--green-text)">Security key</text><text class="ax" x="164" y="466">Gives no answer</text>
+<path d="M640 428H930" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M930 400V456" fill="none" stroke="var(--green)" stroke-width="5" />
+<rect x="1250" y="0" width="430" height="496" fill="var(--track)" /><picture name="phishing" x="1465" y="310" width="240" height="240" /><text x="1465" y="372" text-anchor="middle" font-weight="500">Fake sign-in page</text>
 [phone]
-svg h=338 w=760
-<icon name="lock-keyhole" x="34" y="4" size="64" />
-<text x="96" y="30" font-weight="500">Password</text>
-<text class="ax" x="96" y="76">Typed in and stolen</text>
-<path d="M470 40H574" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M554 20L574 40L554 60" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="smartphone" x="34" y="132" size="64" />
-<text x="96" y="158" font-weight="500">Code from an app</text>
-<text class="ax" x="96" y="204">Relayed in seconds</text>
-<path d="M470 168H574" fill="none" stroke="var(--text)" stroke-width="4" />
-<path d="M554 148L574 168L554 188" fill="none" stroke="var(--text)" stroke-width="4" />
-<icon name="key-round" x="34" y="260" size="64" class="green" />
-<text x="96" y="286" font-weight="500" fill="var(--green-text)">Security key</text>
-<text class="ax" x="96" y="332">Gives no answer</text>
-<path d="M470 296H530" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M530 272V320" fill="none" stroke="var(--green)" stroke-width="5" />
-<rect x="596" y="0" width="164" height="338" fill="var(--track)" />
-<icon name="fish" x="678" y="64" size="84" />
-<text x="678" y="212" text-anchor="middle" font-weight="500"><tspan x="678">Fake</tspan><tspan x="678" dy="44">page</tspan></text>
+svg h=430 w=760
+<picture name="padlock" x="56" y="120" width="112" height="112" /><text x="130" y="54" font-weight="500">Password</text><text class="ax" x="130" y="100">Typed in and stolen</text>
+<path d="M494 64H560" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M540 44L560 64L540 84" fill="none" stroke="var(--text)" stroke-width="4" />
+<picture name="smartphone" x="56" y="272" width="112" height="112" /><text x="130" y="206" font-weight="500">Code from an app</text><text class="ax" x="130" y="252">Relayed in seconds</text>
+<path d="M494 216H560" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M540 196L560 216L540 236" fill="none" stroke="var(--text)" stroke-width="4" />
+<picture name="green-key" x="56" y="424" width="112" height="112" /><text x="130" y="358" font-weight="500" fill="var(--green-text)">Security key</text><text class="ax" x="130" y="404">Gives no answer</text>
+<path d="M494 368H536" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M536 344V392" fill="none" stroke="var(--green)" stroke-width="5" />
+<rect x="584" y="0" width="176" height="430" fill="var(--track)" /><picture name="phishing" x="672" y="230" width="160" height="160" /><text x="672" y="290" text-anchor="middle" font-weight="500"><tspan x="672">Fake</tspan><tspan x="672" dy="44">page</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00492">
@@ -1135,31 +1092,19 @@ The blueprint's three models are not the only ones; two more often appear in sce
 ```drawing
 # One changed attribute moves her access
 text: A regional sales manager at Panda Industries moves from East to West. As soon as HR changes her region attribute, she sees the West's customer records instead of the East's, with no new role to create.
-svg h=290
-<icon name="user" x="122" y="96" size="96" />
-<text x="122" y="250" text-anchor="middle" font-weight="500">Sales manager</text>
-<path d="M212 130C350 130 350 60 490 60H1190" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" />
-<path d="M212 158C350 158 350 232 490 232H1190" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M1170 212L1190 232L1170 252" fill="none" stroke="var(--green)" stroke-width="5" />
-<text class="ax" x="840" y="34" text-anchor="middle">Region was East</text>
-<text x="840" y="206" text-anchor="middle" font-weight="500" fill="var(--green-text)">HR changes it to West</text>
-<icon name="contact-round" x="1260" y="20" size="80" class="gray" />
-<text class="ax" x="1330" y="74">East customers</text>
-<icon name="contact-round" x="1260" y="192" size="80" class="green" />
-<text x="1330" y="246" font-weight="500" fill="var(--green-text)">West customers</text>
+svg h=360
+<picture name="salesperson" x="130" y="290" width="230" height="220" /><text x="130" y="344" text-anchor="middle" font-weight="500">Sales manager</text>
+<path d="M260 160C390 160 390 86 520 86H1150" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" /><text class="ax" x="840" y="58" text-anchor="middle">Region was East</text>
+<path d="M260 190C390 190 390 270 520 270H1150" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1130 250L1150 270L1130 290" fill="none" stroke="var(--green)" stroke-width="5" /><text x="840" y="242" text-anchor="middle" font-weight="500" fill="var(--green-text)">HR changes it to West</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="customer-cards" x="1260" y="166" width="166" height="160" /></g><text class="ax" x="1366" y="100">East customers</text>
+<picture name="customer-cards" x="1260" y="352" width="166" height="160" /><text x="1366" y="284" font-weight="500" fill="var(--green-text)">West customers</text>
 [phone]
-svg h=524 w=760
-<icon name="user" x="380" y="0" size="76" />
-<text x="436" y="50" font-weight="500">Sales manager</text>
-<path d="M360 96C360 200 160 130 160 316" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" />
-<path d="M400 96C400 200 600 130 600 316" fill="none" stroke="var(--green)" stroke-width="5" />
-<path d="M580 296L600 316L620 296" fill="none" stroke="var(--green)" stroke-width="5" />
-<icon name="contact-round" x="160" y="336" size="76" class="gray" />
-<text class="ax" x="160" y="460" text-anchor="middle">East customers</text>
-<text class="ax" x="160" y="506" text-anchor="middle">Region was East</text>
-<icon name="contact-round" x="600" y="336" size="76" class="green" />
-<text x="600" y="460" text-anchor="middle" font-weight="500" fill="var(--green-text)">West customers</text>
-<text x="600" y="506" text-anchor="middle" fill="var(--green-text)">Region is West</text>
+svg h=640 w=760
+<picture name="salesperson" x="380" y="180" width="190" height="180" /><text x="496" y="106" font-weight="500">Sales manager</text>
+<path d="M360 196C360 290 160 240 160 370" fill="none" stroke="var(--road)" stroke-width="4" stroke-dasharray="4 16" />
+<path d="M400 196C400 290 600 240 600 370" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M580 350L600 370L620 350" fill="none" stroke="var(--green)" stroke-width="5" />
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="customer-cards" x="160" y="536" width="160" height="150" /></g><text class="ax" x="160" y="584" text-anchor="middle">East customers</text><text class="ax" x="160" y="630" text-anchor="middle">Region was East</text>
+<picture name="customer-cards" x="600" y="536" width="160" height="150" /><text x="600" y="584" text-anchor="middle" font-weight="500" fill="var(--green-text)">West customers</text><text x="600" y="630" text-anchor="middle" fill="var(--green-text)">Region is West</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00495">

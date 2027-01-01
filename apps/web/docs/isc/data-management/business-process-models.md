@@ -214,21 +214,21 @@ Each has its use. A physical DFD records the current implementation, workarounds
 ```drawing
 # The logical diagram has no place for the spreadsheet
 text: Polar Inc.'s invoice recording, drawn twice. The physical diagram shows how it runs today: an invoice arrives as an emailed PDF, the AP clerk keys it, and it goes to the ERP system and to a side spreadsheet. The logical diagram shows only what must happen: invoice data goes to process 1, Record invoice, which writes to the data store D2, Open payables. The spreadsheet is not there, a clue that it can go.
-svg h=470
-<text x="0" y="60" font-weight="500">Physical</text><text class="ax" x="0" y="108">How it runs today</text>
-<icon name="mail" x="620" y="14" size="64" /><road y="46" from="730" to="930" /><icon name="user" x="1040" y="14" size="64" /><road y="46" from="1150" to="1330" /><icon name="database" x="1420" y="14" size="64" /><icon name="sheet" x="1530" y="14" size="64" class="green" />
-<text x="620" y="136" text-anchor="middle">Emailed PDF</text><text x="1040" y="136" text-anchor="middle">AP clerk keys it</text><text x="1475" y="136" text-anchor="middle"><tspan x="1475">ERP system and</tspan><tspan x="1475" dy="46" fill="var(--green-text)">a spreadsheet</tspan></text>
-<text x="0" y="330" font-weight="500">Logical</text><text class="ax" x="0" y="378">What has to happen</text>
-<icon name="file-text" x="620" y="284" size="64" /><road y="316" from="730" to="930" /><icon name="pencil-line" x="1040" y="284" size="64" /><road y="316" from="1150" to="1330" /><icon name="database" x="1475" y="284" size="64" />
-<text x="620" y="406" text-anchor="middle">Invoice data</text><text x="1040" y="406" text-anchor="middle">1 Record invoice</text><text x="1475" y="406" text-anchor="middle">D2 Open payables</text>
+svg h=622
+<text x="0" y="136" font-weight="500">Physical</text><text class="ax" x="0" y="184">How it runs today</text>
+<picture name="envelope" x="620" y="154" width="140" height="140" /><road y="122" from="730" to="930" /><picture name="clerk" x="1040" y="154" width="140" height="140" /><road y="122" from="1150" to="1290" /><picture name="database" x="1395" y="154" width="140" height="140" /><picture name="spreadsheet" x="1555" y="154" width="140" height="140" />
+<text x="620" y="212" text-anchor="middle">Emailed PDF</text><text x="1040" y="212" text-anchor="middle">AP clerk keys it</text><text x="1475" y="212" text-anchor="middle"><tspan x="1475">ERP system and</tspan><tspan x="1475" dy="46" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="482" font-weight="500">Logical</text><text class="ax" x="0" y="530">What has to happen</text>
+<picture name="invoice" x="620" y="500" width="140" height="140" /><road y="468" from="730" to="930" /><picture name="pen-change" x="1040" y="500" width="140" height="140" /><road y="468" from="1150" to="1330" /><picture name="database" x="1475" y="500" width="140" height="140" />
+<text x="620" y="558" text-anchor="middle">Invoice data</text><text x="1040" y="558" text-anchor="middle">1 Record invoice</text><text x="1475" y="558" text-anchor="middle">D2 Open payables</text>
 [phone]
-svg h=640 w=760
+svg h=706 w=760
 <text x="0" y="36" font-weight="500">Physical: how it runs today</text>
-<icon name="mail" x="110" y="80" size="64" /><road y="112" from="180" to="290" /><icon name="user" x="370" y="80" size="64" /><road y="112" from="440" to="530" /><icon name="database" x="590" y="80" size="64" /><icon name="sheet" x="690" y="80" size="64" class="green" />
-<text class="sm" x="110" y="194" text-anchor="middle"><tspan x="110">Emailed</tspan><tspan x="110" dy="42">PDF</tspan></text><text class="sm" x="370" y="194" text-anchor="middle"><tspan x="370">AP clerk</tspan><tspan x="370" dy="42">keys it</tspan></text><text class="sm" x="640" y="194" text-anchor="middle"><tspan x="640">ERP system and</tspan><tspan x="640" dy="42" fill="var(--green-text)">a spreadsheet</tspan></text>
-<text x="0" y="376" font-weight="500">Logical: what has to happen</text>
-<icon name="file-text" x="110" y="420" size="64" /><road y="452" from="180" to="290" /><icon name="pencil-line" x="370" y="420" size="64" /><road y="452" from="440" to="560" /><icon name="database" x="640" y="420" size="64" />
-<text class="sm" x="110" y="534" text-anchor="middle"><tspan x="110">Invoice</tspan><tspan x="110" dy="42">data</tspan></text><text class="sm" x="370" y="534" text-anchor="middle"><tspan x="370">1 Record</tspan><tspan x="370" dy="42">invoice</tspan></text><text class="sm" x="640" y="534" text-anchor="middle"><tspan x="640">D2 Open</tspan><tspan x="640" dy="42">payables</tspan></text>
+<picture name="envelope" x="100" y="200" width="130" height="130" /><road y="134" from="180" to="276" /><picture name="clerk" x="350" y="200" width="130" height="130" /><road y="134" from="430" to="506" /><picture name="database" x="568" y="200" width="104" height="104" /><picture name="spreadsheet" x="692" y="200" width="116" height="116" />
+<text class="sm" x="100" y="246" text-anchor="middle"><tspan x="100">Emailed</tspan><tspan x="100" dy="42">PDF</tspan></text><text class="sm" x="350" y="246" text-anchor="middle"><tspan x="350">AP clerk</tspan><tspan x="350" dy="42">keys it</tspan></text><text class="sm" x="630" y="246" text-anchor="middle"><tspan x="630">ERP system and</tspan><tspan x="630" dy="42" fill="var(--green-text)">a spreadsheet</tspan></text>
+<text x="0" y="440" font-weight="500">Logical: what has to happen</text>
+<picture name="invoice" x="100" y="604" width="130" height="130" /><road y="538" from="180" to="276" /><picture name="pen-change" x="350" y="604" width="130" height="130" /><road y="538" from="430" to="540" /><picture name="database" x="630" y="604" width="120" height="120" />
+<text class="sm" x="100" y="650" text-anchor="middle"><tspan x="100">Invoice</tspan><tspan x="100" dy="42">data</tspan></text><text class="sm" x="350" y="650" text-anchor="middle"><tspan x="350">1 Record</tspan><tspan x="350" dy="42">invoice</tspan></text><text class="sm" x="630" y="650" text-anchor="middle"><tspan x="630">D2 Open</tspan><tspan x="630" dy="42">payables</tspan></text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00288">

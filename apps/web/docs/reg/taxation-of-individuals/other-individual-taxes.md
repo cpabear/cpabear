@@ -107,21 +107,21 @@ Spouses are different. SE tax pays for each worker's own Social Security and Med
 # The same three businesses, added up in two ways
 text: Three results: a profit of $70,000 from catering, a loss of $10,000 from the food truck, and a loss of $8,000 from photography. For SE tax, each person stands alone: Theo has $60,000 of net profit, and Ruth has none. For income tax, the joint return adds up all three, for $52,000.
 slide: reg/10.3/job/4
-svg h=570
-<g><icon name="utensils" x="270" y="0" size="72" /><text x="270" y="122" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="270" y="170" text-anchor="middle">$70,000</text></g>
-<g><icon name="truck" x="830" y="0" size="72" /><text x="830" y="122" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="830" y="170" text-anchor="middle">-$10,000</text></g>
-<g><icon name="camera" x="1400" y="0" size="72" /><text x="1400" y="122" text-anchor="middle" font-weight="500">Photography</text><text class="ax" x="1400" y="170" text-anchor="middle">-$8,000</text></g>
-<g><bar x="0" y="220" width="1100" class="green" /><text x="0" y="336" font-weight="500">For SE tax: Theo's $60,000</text></g>
-<g><bar x="1160" y="220" width="520" class="hatch" /><text x="1160" y="336" font-weight="500">Ruth: no SE tax</text></g>
-<g><bar x="0" y="420" width="1680" class="gray" /><text x="0" y="536" font-weight="500">For income tax: the couple's $52,000</text></g>
+svg h=658
+<g><picture name="waiter" x="270" y="160" width="160" height="160" /><text x="270" y="210" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="270" y="258" text-anchor="middle">$70,000</text></g>
+<g><picture name="coffeetruck" x="830" y="160" width="160" height="160" /><text x="830" y="210" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="830" y="258" text-anchor="middle">-$10,000</text></g>
+<g><picture name="photo-camera" x="1400" y="160" width="160" height="160" /><text x="1400" y="210" text-anchor="middle" font-weight="500">Photography</text><text class="ax" x="1400" y="258" text-anchor="middle">-$8,000</text></g>
+<g><bar x="0" y="308" width="1100" class="green" /><text x="0" y="424" font-weight="500">For SE tax: Theo's $60,000</text></g>
+<g><bar x="1160" y="308" width="520" class="hatch" /><text x="1160" y="424" font-weight="500">Ruth: no SE tax</text></g>
+<g><bar x="0" y="508" width="1680" class="gray" /><text x="0" y="624" font-weight="500">For income tax: the couple's $52,000</text></g>
 [phone]
-svg h=570
-<g><icon name="utensils" x="130" y="0" size="60" /><text x="130" y="112" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="130" y="160" text-anchor="middle">$70,000</text></g>
-<g><icon name="truck" x="400" y="0" size="60" /><text x="400" y="112" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="400" y="160" text-anchor="middle">-$10,000</text></g>
-<g><icon name="camera" x="690" y="0" size="60" /><text x="690" y="112" text-anchor="middle" font-weight="500">Photos</text><text class="ax" x="690" y="160" text-anchor="middle">-$8,000</text></g>
-<g><bar x="0" y="210" width="528" class="green" /><text x="0" y="326" font-weight="500">For SE tax: Theo's $60,000</text></g>
-<g><bar x="562" y="210" width="258" class="hatch" /><text x="562" y="326" font-weight="500">Ruth: none</text></g>
-<g><bar x="0" y="410" width="820" class="gray" /><text x="0" y="526" font-weight="500">For income tax: the couple's $52,000</text></g>
+svg h=640
+<g><picture name="waiter" x="130" y="130" width="130" height="130" /><text x="130" y="182" text-anchor="middle" font-weight="500">Catering</text><text class="ax" x="130" y="230" text-anchor="middle">$70,000</text></g>
+<g><picture name="coffeetruck" x="400" y="130" width="130" height="130" /><text x="400" y="182" text-anchor="middle" font-weight="500">Food truck</text><text class="ax" x="400" y="230" text-anchor="middle">-$10,000</text></g>
+<g><picture name="photo-camera" x="690" y="130" width="130" height="130" /><text x="690" y="182" text-anchor="middle" font-weight="500">Photos</text><text class="ax" x="690" y="230" text-anchor="middle">-$8,000</text></g>
+<g><bar x="0" y="280" width="528" class="green" /><text x="0" y="396" font-weight="500">For SE tax: Theo's $60,000</text></g>
+<g><bar x="562" y="280" width="258" class="hatch" /><text x="562" y="396" font-weight="500">Ruth: none</text></g>
+<g><bar x="0" y="480" width="820" class="gray" /><text x="0" y="596" font-weight="500">For income tax: the couple's $52,000</text></g>
 ```
 
 <MultipleChoice id="MCQ-REG-00576">

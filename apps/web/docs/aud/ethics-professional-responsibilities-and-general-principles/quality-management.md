@@ -29,28 +29,28 @@ When a firm has no working system, the damage is not one bad audit. In May 2024,
 The system has eight components. Two are **processes** that run through everything else: the firm's risk assessment process and its monitoring and remediation process. The other six cover the areas in which the firm sets quality objectives.
 
 ```drawing
-# In the AICPA quality management system, two processes run through the other six components
+# Two processes run through the other six AICPA components
 text: Two of the system's eight components are processes that run the whole length of the system: risk assessment, and monitoring and remediation. Between them are the other six: governance and leadership, ethical requirements, accepting and keeping clients, engagement performance, resources, and information and communication.
 slide: aud/3.8/parts
-svg h=450
-<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
-<g><icon name="crown" x="140" y="126" size="56" /><text x="140" y="230" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text></g>
-<g><icon name="scale" x="420" y="126" size="56" /><text x="420" y="230" text-anchor="middle">Ethical<tspan x="420" dy="46">requirements</tspan></text></g>
-<g><icon name="handshake" x="700" y="126" size="56" /><text x="700" y="230" text-anchor="middle">Accepting and<tspan x="700" dy="46">keeping clients</tspan></text></g>
-<g><icon name="clipboard-check" x="980" y="126" size="56" /><text x="980" y="230" text-anchor="middle">Engagement<tspan x="980" dy="46">performance</tspan></text></g>
-<g><icon name="users" x="1260" y="126" size="56" /><text x="1260" y="230" text-anchor="middle">Resources</text></g>
-<g><icon name="megaphone" x="1540" y="126" size="56" /><text x="1540" y="230" text-anchor="middle">Information and<tspan x="1540" dy="46">communication</tspan></text></g>
-<path d="M4 350H1676" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="416" font-weight="500">The monitoring and remediation process</text>
+svg h=560
+<arrow x="0" y="0" width="1680" height="88" class="gray" text="The risk assessment process" />
+<picture name="crown" x="140" y="304" width="200" height="176" /><text x="140" y="356" text-anchor="middle">Governance<tspan x="140" dy="46">and leadership</tspan></text>
+<picture name="law-scale" x="420" y="304" width="200" height="176" /><text x="420" y="356" text-anchor="middle">Ethical<tspan x="420" dy="46">requirements</tspan></text>
+<picture name="handshake" x="700" y="304" width="200" height="176" /><text x="700" y="356" text-anchor="middle">Accepting and<tspan x="700" dy="46">keeping clients</tspan></text>
+<picture name="checklist" x="980" y="304" width="200" height="176" /><text x="980" y="356" text-anchor="middle">Engagement<tspan x="980" dy="46">performance</tspan></text>
+<picture name="laptops" x="1260" y="304" width="200" height="176" /><text x="1260" y="356" text-anchor="middle">Resources</text>
+<picture name="megaphone" x="1540" y="304" width="200" height="176" /><text x="1540" y="356" text-anchor="middle">Information and<tspan x="1540" dy="46">communication</tspan></text>
+<arrow x="0" y="462" width="1680" height="88" class="gray" way="back" text="The monitoring and remediation process" />
 [phone]
-svg w=820 h=890
-<text x="0" y="40" font-weight="500">The risk assessment process</text><path d="M4 72H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" />
-<g><icon name="crown" x="205" y="126" size="56" /><text x="205" y="230" text-anchor="middle">Governance<tspan x="205" dy="46">and leadership</tspan></text></g>
-<g><icon name="scale" x="615" y="126" size="56" /><text x="615" y="230" text-anchor="middle">Ethical<tspan x="615" dy="46">requirements</tspan></text></g>
-<g><icon name="handshake" x="205" y="356" size="56" /><text x="205" y="460" text-anchor="middle">Accepting and<tspan x="205" dy="46">keeping clients</tspan></text></g>
-<g><icon name="clipboard-check" x="615" y="356" size="56" /><text x="615" y="460" text-anchor="middle">Engagement<tspan x="615" dy="46">performance</tspan></text></g>
-<g><icon name="users" x="205" y="586" size="56" /><text x="205" y="690" text-anchor="middle">Resources</text></g>
-<g><icon name="megaphone" x="615" y="586" size="56" /><text x="615" y="690" text-anchor="middle">Information and<tspan x="615" dy="46">communication</tspan></text></g>
-<path d="M4 790H816" stroke="var(--green)" stroke-width="6" stroke-linecap="round" fill="none" /><text x="0" y="856" font-weight="500">The monitoring and remediation process</text>
+svg w=820 h=1110
+<arrow x="0" y="0" width="820" height="88" class="gray" text="The risk assessment process" />
+<picture name="crown" x="205" y="268" width="180" height="140" /><text x="205" y="320" text-anchor="middle">Governance<tspan x="205" dy="46">and leadership</tspan></text>
+<picture name="law-scale" x="615" y="268" width="180" height="140" /><text x="615" y="320" text-anchor="middle">Ethical<tspan x="615" dy="46">requirements</tspan></text>
+<picture name="handshake" x="205" y="542" width="180" height="140" /><text x="205" y="594" text-anchor="middle">Accepting and<tspan x="205" dy="46">keeping clients</tspan></text>
+<picture name="checklist" x="615" y="542" width="180" height="140" /><text x="615" y="594" text-anchor="middle">Engagement<tspan x="615" dy="46">performance</tspan></text>
+<picture name="laptops" x="205" y="816" width="180" height="140" /><text x="205" y="868" text-anchor="middle">Resources</text>
+<picture name="megaphone" x="615" y="816" width="180" height="140" /><text x="615" y="868" text-anchor="middle">Information and<tspan x="615" dy="46">communication</tspan></text>
+<arrow x="0" y="1010" width="820" height="88" class="gray" way="back" text="The monitoring and remediation process" />
 ```
 
 | Component | What it covers |
@@ -102,13 +102,13 @@ Responsibility is assigned to people. The firm's managing partner (or equivalent
 Behind that risk is a quality objective: the people assigned to each engagement have the competence to perform it well.
 
 ```drawing
-# From an objective to a response under AICPA quality management standards
+# From an objective to a response, under AICPA standards
 text: The objective is that every team has the competence its engagement needs. The risk is that teams on clients with complex Level 3 fair values may lack valuation expertise. The response is to put a member with valuation training on each such team and to consult the firm's specialists.
 slide: aud/3.8/risk
-cards
-- :target: Quality objective ;; Every team has the skills its engagement needs
-- :triangle-alert: Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
-- :shield-check: Response ;; A trained member on each team, and specialists to consult
+cards h=220
+- ![target] Quality objective ;; Every team has the skills its engagement needs
+- ![clear] Quality risk ;; Teams on Level 3 fair values may lack valuation expertise
+- ![shield] Response ;; A trained member on each team, and specialists to consult
 ```
 
 <MultipleChoice id="MCQ-AUD-00155">

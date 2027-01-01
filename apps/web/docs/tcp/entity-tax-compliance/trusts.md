@@ -688,10 +688,10 @@ Tax benefits the trust can no longer use pass to the beneficiaries who receive i
 ```drawing
 # A trust's last tax items go with its property
 text: What the beneficiaries take over when a trust ends. The gains of the final year are taxed to them through DNI. Unused loss carryovers, such as Pat's $12,000 capital loss from the Cub Family Trust, carry forward on their returns. Excess deductions count only in the year in which the trust ends.
-cards
-- :trending-up: Final gains ;; Taxed to them // through DNI
-- :trending-down: Unused losses ;; Carry forward on // their returns
-- :receipt: Excess deductions ;; Count only in // the final year
+cards h=220
+- ![coins] Final gains ;; Taxed to them // through DNI
+- ![coins-down] Unused losses ;; Carry forward on // their returns
+- ![receipts] Excess deductions ;; Count only in // the final year
 ```
 
 <MultipleChoice id="MCQ-TCP-00460">

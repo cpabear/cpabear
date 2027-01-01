@@ -185,25 +185,25 @@ Juniper is not on management's list of related parties, and Rosa Vega describes 
 # The buyer looks like a stranger until you ask who owns it
 text: Cub Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Rosa Vega runs Cub and owns 60% of it, and her brother Leo Vega owns all of Juniper. The two are siblings, so the companies are related.
 slide: aud/11.7/behind
-svg h=560
-<picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Cub Entertainment</text>
-<picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
-<path d="M480 420H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="474" text-anchor="middle">40 projectors, $600,000</text>
-<icon name="user" x="330" y="66" size="72" /><text x="330" y="36" text-anchor="middle" font-weight="500">Rosa Vega, CEO</text>
-<path d="M330 154V296" stroke="var(--green)" stroke-width="6" /><text x="362" y="236">Runs it, owns 60%</text>
-<icon name="user" x="1350" y="66" size="72" /><text x="1350" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
-<path d="M394 102H1286" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Siblings</text>
-<path d="M1350 154V296" stroke="var(--green)" stroke-width="6" /><text x="1318" y="236" text-anchor="end">Owns all of it</text>
+svg h=620
+<picture name="theater" x="330" y="560" width="230" height="200" /><text x="330" y="610" text-anchor="middle" font-weight="500">Cub Entertainment</text>
+<picture name="mailbox" x="1350" y="560" width="230" height="190" /><text x="1350" y="610" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M480 480H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="534" text-anchor="middle">40 projectors, $600,000</text>
+<picture name="brown-portrait" x="330" y="210" width="160" height="150" /><text x="330" y="36" text-anchor="middle" font-weight="500">Rosa Vega, CEO</text>
+<path d="M330 226V350" stroke="var(--green)" stroke-width="6" /><text x="362" y="302">Runs it, owns 60%</text>
+<picture name="brown-clerk" x="1350" y="210" width="160" height="150" /><text x="1350" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
+<path d="M430 140H1250" stroke="var(--green)" stroke-width="6" /><text x="840" y="114" text-anchor="middle">Siblings</text>
+<path d="M1350 226V350" stroke="var(--green)" stroke-width="6" /><text x="1318" y="302" text-anchor="end">Owns all of it</text>
 [phone]
-svg h=600
-<picture name="theater" x="170" y="500" width="210" height="180" /><text x="170" y="550" text-anchor="middle" font-weight="500">Cub</text>
-<picture name="mailbox" x="650" y="500" width="210" height="174" /><text x="650" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
-<path d="M300 420H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="470" text-anchor="middle">$600,000</text>
-<icon name="user" x="170" y="66" size="72" /><text x="170" y="36" text-anchor="middle" font-weight="500">Rosa Vega</text>
-<path d="M170 154V300" stroke="var(--green)" stroke-width="6" /><text x="202" y="240">Runs it, 60%</text>
-<icon name="user" x="650" y="66" size="72" /><text x="650" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
-<path d="M234 102H586" stroke="var(--green)" stroke-width="6" /><text x="410" y="84" text-anchor="middle">Siblings</text>
-<path d="M650 154V300" stroke="var(--green)" stroke-width="6" /><text x="618" y="240" text-anchor="end">Owns it</text>
+svg h=650
+<picture name="theater" x="170" y="556" width="210" height="180" /><text x="170" y="606" text-anchor="middle" font-weight="500">Cub</text>
+<picture name="mailbox" x="650" y="556" width="210" height="174" /><text x="650" y="606" text-anchor="middle" font-weight="500">Juniper LLC</text>
+<path d="M300 476H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="526" text-anchor="middle">$600,000</text>
+<picture name="brown-portrait" x="170" y="196" width="146" height="138" /><text x="170" y="36" text-anchor="middle" font-weight="500">Rosa Vega</text>
+<path d="M170 212V364" stroke="var(--green)" stroke-width="6" /><text x="202" y="302">Runs it, 60%</text>
+<picture name="brown-clerk" x="650" y="196" width="146" height="138" /><text x="650" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
+<path d="M262 132H558" stroke="var(--green)" stroke-width="6" /><text x="410" y="112" text-anchor="middle">Siblings</text>
+<path d="M650 212V364" stroke="var(--green)" stroke-width="6" /><text x="618" y="302" text-anchor="end">Owns it</text>
 ```
 
 **Example.** While auditing Grizzly Industries, the auditor learns from inquiry that the CEO's brother owns Panda Industries, which supplies promotional materials. The proxy statement shows that a director owns 15% of Cub Entertainment, a major customer. The prior-year file notes purchases from Kodiak Partners, a company co-owned by Grizzly's CFO. The auditor obtains a list of all transactions and year-end balances with all three companies and tests them as described below.
@@ -293,12 +293,12 @@ A related party that management never disclosed is a serious finding. The audito
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
 slide: aud/11.7/hidden
-svg h=280
-<trail y="100" stops="180, 620, 1060, 1480" />
-<icon name="users" x="180" y="12" size="54" /><text x="180" y="166" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="214" text-anchor="middle">Promptly</text>
-<icon name="files" x="620" y="12" size="54" /><text x="620" y="166" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="214" text-anchor="middle">From management</text>
-<icon name="search" x="1060" y="12" size="54" /><text x="1060" y="166" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="214" text-anchor="middle">Why did controls miss it?</text>
-<icon name="clipboard-check" x="1480" y="12" size="54" /><text x="1480" y="166" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="214" text-anchor="middle">Substantively</text>
+svg h=374
+<trail y="194" stops="180, 620, 1060, 1480" />
+<picture name="team" x="180" y="160" width="160" height="160" /><text x="180" y="260" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="308" text-anchor="middle">Promptly</text>
+<picture name="handshake" x="620" y="160" width="160" height="160" /><text x="620" y="260" text-anchor="middle" font-weight="500">Get every deal</text><text x="620" y="308" text-anchor="middle">From management</text>
+<picture name="magnifier" x="1060" y="160" width="160" height="160" /><text x="1060" y="260" text-anchor="middle" font-weight="500">Ask what failed</text><text x="1060" y="308" text-anchor="middle">Why did controls miss it?</text>
+<picture name="checklist" x="1480" y="160" width="160" height="160" /><text x="1480" y="260" text-anchor="middle" font-weight="500">Test the deals</text><text x="1480" y="308" text-anchor="middle">Substantively</text>
 [phone]
 list numbers
 - Tell the team ;; Promptly

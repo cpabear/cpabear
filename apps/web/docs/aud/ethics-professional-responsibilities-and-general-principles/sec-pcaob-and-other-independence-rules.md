@@ -146,29 +146,29 @@ text: In the lead partner's office, in Chicago, the audit team and every other p
 slide: aud/2.5/circle
 svg h=520
 <building x="0" y="0" width="820" height="430" />
-<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
-<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
-<g><icon name="user" x="683" y="140" size="96" class="gray" /><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
+<g><picture name="panda-portrait" x="137" y="240" width="144" height="144" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
+<g><picture name="brown-portrait" x="410" y="240" width="144" height="144" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="683" y="240" width="144" height="144" /></g><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
 <text x="410" y="496" text-anchor="middle" font-weight="500">The lead partner's office, in Chicago</text>
 <building x="860" y="0" width="820" height="430" />
-<g><icon name="user" x="997" y="140" size="96" class="green" /><text x="997" y="290" text-anchor="middle">Chain of<tspan x="997" dy="46">command, up</tspan><tspan x="997" dy="46">to the CEO</tspan></text></g>
-<g><icon name="user" x="1270" y="140" size="96" class="green" /><text x="1270" y="290" text-anchor="middle">Manager, 10<tspan x="1270" dy="46">hours of other</tspan><tspan x="1270" dy="46">services</tspan></text></g>
-<g><icon name="user" x="1543" y="140" size="96" class="gray" /><text class="ax" x="1543" y="290" text-anchor="middle">Partner<tspan x="1543" dy="46">with no part</tspan><tspan x="1543" dy="46">in it</tspan></text></g>
+<g><picture name="polar-portrait" x="997" y="240" width="144" height="144" /><text x="997" y="290" text-anchor="middle">Chain of<tspan x="997" dy="46">command, up</tspan><tspan x="997" dy="46">to the CEO</tspan></text></g>
+<g><picture name="panda-manager" x="1270" y="240" width="144" height="144" /><text x="1270" y="290" text-anchor="middle">Manager, 10<tspan x="1270" dy="46">hours of other</tspan><tspan x="1270" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="1543" y="240" width="144" height="144" /></g><text class="ax" x="1543" y="290" text-anchor="middle">Partner<tspan x="1543" dy="46">with no part</tspan><tspan x="1543" dy="46">in it</tspan></text></g>
 <text x="1270" y="496" text-anchor="middle" font-weight="500">The firm's other offices</text>
-text Green is covered: __no Polar stock__, for them or their immediate family.
+text Whoever is in full color is covered: __no Polar stock__, for them or their immediate family.
 [phone]
 svg w=820 h=1070
 <building x="0" y="0" width="820" height="430" />
-<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
-<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
-<g><icon name="user" x="683" y="140" size="96" class="gray" /><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
+<g><picture name="panda-portrait" x="137" y="238" width="136" height="136" /><text x="137" y="290" text-anchor="middle">The audit<tspan x="137" dy="46">team</tspan></text></g>
+<g><picture name="brown-portrait" x="410" y="238" width="136" height="136" /><text x="410" y="290" text-anchor="middle">Tax partner,<tspan x="410" dy="46">no Polar work</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="683" y="238" width="136" height="136" /></g><text class="ax" x="683" y="290" text-anchor="middle">Audit senior,<tspan x="683" dy="46">no Polar work</tspan></text></g>
 <text x="410" y="490" text-anchor="middle" font-weight="500">The lead partner's office, in Chicago</text>
 <building x="0" y="560" width="820" height="430" />
-<g><icon name="user" x="137" y="700" size="96" class="green" /><text x="137" y="850" text-anchor="middle">Chain of<tspan x="137" dy="46">command, up</tspan><tspan x="137" dy="46">to the CEO</tspan></text></g>
-<g><icon name="user" x="410" y="700" size="96" class="green" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
-<g><icon name="user" x="683" y="700" size="96" class="gray" /><text class="ax" x="683" y="850" text-anchor="middle">Partner<tspan x="683" dy="46">with no part</tspan><tspan x="683" dy="46">in it</tspan></text></g>
+<g><picture name="polar-portrait" x="137" y="798" width="136" height="136" /><text x="137" y="850" text-anchor="middle">Chain of<tspan x="137" dy="46">command, up</tspan><tspan x="137" dy="46">to the CEO</tspan></text></g>
+<g><picture name="panda-manager" x="410" y="798" width="136" height="136" /><text x="410" y="850" text-anchor="middle">Manager, 10<tspan x="410" dy="46">hours of other</tspan><tspan x="410" dy="46">services</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-portrait" x="683" y="798" width="136" height="136" /></g><text class="ax" x="683" y="850" text-anchor="middle">Partner<tspan x="683" dy="46">with no part</tspan><tspan x="683" dy="46">in it</tspan></text></g>
 <text x="410" y="1050" text-anchor="middle" font-weight="500">The firm's other offices</text>
-text Green is covered: __no Polar stock__, for them or their immediate family.
+text Whoever is in full color is covered: __no Polar stock__, for them or their immediate family.
 ```
 
 <MultipleChoice id="MCQ-AUD-00055">
@@ -1042,27 +1042,27 @@ text: In Chicago, the office that audits the plan, every partner is a member of 
 slide: aud/2.7/carl/3
 svg h=460
 <building x="0" y="0" width="900" height="370" />
-<g><icon name="user" x="150" y="140" size="96" class="green" /><text x="150" y="290" text-anchor="middle">Every<tspan x="150" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="450" y="140" size="96" class="green" /><text x="450" y="290" text-anchor="middle">Staff on<tspan x="450" dy="46">the audit</tspan></text></g>
-<g><icon name="user" x="750" y="140" size="96" class="green" /><text x="750" y="290" text-anchor="middle">The other<tspan x="750" dy="46">professionals</tspan></text></g>
+<g><picture name="polar-portrait" x="150" y="240" width="144" height="144" /><text x="150" y="290" text-anchor="middle">Every<tspan x="150" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="450" y="240" width="144" height="144" /><text x="450" y="290" text-anchor="middle">Staff on<tspan x="450" dy="46">the audit</tspan></text></g>
+<g><picture name="polar-clerk" x="750" y="240" width="144" height="144" /><text x="750" y="290" text-anchor="middle">The other<tspan x="750" dy="46">professionals</tspan></text></g>
 <text x="450" y="436" text-anchor="middle" font-weight="500">Chicago, which audits the plan</text>
 <building x="940" y="0" width="740" height="370" />
-<g><icon name="user" x="1125" y="140" size="96" class="green" /><text x="1125" y="290" text-anchor="middle">Every<tspan x="1125" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="1495" y="140" size="96" class="gray" /><text class="ax" x="1495" y="290" text-anchor="middle">Staff</text></g>
+<g><picture name="brown-portrait" x="1125" y="240" width="144" height="144" /><text x="1125" y="290" text-anchor="middle">Every<tspan x="1125" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="1495" y="240" width="144" height="144" /></g><text class="ax" x="1495" y="290" text-anchor="middle">Staff</text></g>
 <text x="1310" y="436" text-anchor="middle" font-weight="500">Miami, with no part in it</text>
-text Green is a member: __no Panda shares__, in Miami or in Chicago.
+text Whoever is in full color is a member: __no Panda shares__, in Miami or in Chicago.
 [phone]
 svg w=820 h=950
 <building x="0" y="0" width="820" height="370" />
-<g><icon name="user" x="137" y="140" size="96" class="green" /><text x="137" y="290" text-anchor="middle">Every<tspan x="137" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="410" y="140" size="96" class="green" /><text x="410" y="290" text-anchor="middle">Staff on<tspan x="410" dy="46">the audit</tspan></text></g>
-<g><icon name="user" x="683" y="140" size="96" class="green" /><text x="683" y="290" text-anchor="middle">The other<tspan x="683" dy="46">professionals</tspan></text></g>
+<g><picture name="polar-portrait" x="137" y="238" width="136" height="136" /><text x="137" y="290" text-anchor="middle">Every<tspan x="137" dy="46">partner</tspan></text></g>
+<g><picture name="panda-portrait" x="410" y="238" width="136" height="136" /><text x="410" y="290" text-anchor="middle">Staff on<tspan x="410" dy="46">the audit</tspan></text></g>
+<g><picture name="polar-clerk" x="683" y="238" width="136" height="136" /><text x="683" y="290" text-anchor="middle">The other<tspan x="683" dy="46">professionals</tspan></text></g>
 <text x="410" y="430" text-anchor="middle" font-weight="500">Chicago, which audits the plan</text>
 <building x="0" y="500" width="820" height="370" />
-<g><icon name="user" x="205" y="640" size="96" class="green" /><text x="205" y="790" text-anchor="middle">Every<tspan x="205" dy="46">partner</tspan></text></g>
-<g><icon name="user" x="615" y="640" size="96" class="gray" /><text class="ax" x="615" y="790" text-anchor="middle">Staff</text></g>
+<g><picture name="brown-portrait" x="205" y="738" width="136" height="136" /><text x="205" y="790" text-anchor="middle">Every<tspan x="205" dy="46">partner</tspan></text></g>
+<g><g style="filter:grayscale(1) opacity(0.5)"><picture name="brown-clerk" x="615" y="738" width="136" height="136" /></g><text class="ax" x="615" y="790" text-anchor="middle">Staff</text></g>
 <text x="410" y="930" text-anchor="middle" font-weight="500">Miami, with no part in it</text>
-text Green is a member: __no Panda shares__, in Miami or in Chicago.
+text Whoever is in full color is a member: __no Panda shares__, in Miami or in Chicago.
 ```
 
 <MultipleChoice id="MCQ-AUD-00071">

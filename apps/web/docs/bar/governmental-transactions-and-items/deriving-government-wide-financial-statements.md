@@ -562,17 +562,17 @@ After these steps, the expenses in the statement of activities reflect what the 
 ```drawing
 # An internal service fund's profit goes back
 text: The departments pay an internal service fund for its services. Those bills are eliminated government-wide. If the fund made a profit, the departments were overcharged, so the profit goes back to them as lower expenses, in proportion to what each was billed. A loss raises their expenses in the same way.
-svg h=250
-<icon name="building-2" x="180" y="26" size="110" /><text x="180" y="186" text-anchor="middle" font-weight="500">Departments</text>
-<icon name="wrench" x="1500" y="26" size="110" /><text x="1500" y="186" text-anchor="middle" font-weight="500"><tspan x="1500">Internal service</tspan><tspan x="1500" dy="42">fund</tspan></text>
+svg h=296
+<picture name="government" x="180" y="180" width="220" height="180" /><text x="180" y="236" text-anchor="middle" font-weight="500">Departments</text>
+<picture name="workshop" x="1500" y="180" width="230" height="180" /><text x="1500" y="236" text-anchor="middle" font-weight="500"><tspan x="1500">Internal service</tspan><tspan x="1500" dy="44">fund</tspan></text>
 <arrow x="380" y="10" width="920" height="84" class="gray" text="Payments for services" />
 <arrow x="380" y="124" width="920" height="84" class="green" way="back" text="Any profit, by share of the bills" />
 [phone]
-svg h=440 w=760
-<icon name="building-2" x="130" y="0" size="100" /><text x="130" y="152" text-anchor="middle" font-weight="500">Departments</text>
-<icon name="wrench" x="610" y="0" size="100" /><text x="610" y="152" text-anchor="middle" font-weight="500"><tspan x="610">Internal service</tspan><tspan x="610" dy="44">fund</tspan></text>
-<arrow x="0" y="230" width="760" height="86" class="gray" text="Payments for services" />
-<arrow x="0" y="336" width="760" height="86" class="green" way="back" text="Any profit, by share of the bills" />
+svg h=480 w=760
+<picture name="government" x="130" y="150" width="190" height="150" /><text x="130" y="204" text-anchor="middle" font-weight="500">Departments</text>
+<picture name="workshop" x="610" y="150" width="190" height="150" /><text x="610" y="204" text-anchor="middle" font-weight="500"><tspan x="610">Internal service</tspan><tspan x="610" dy="44">fund</tspan></text>
+<arrow x="0" y="280" width="760" height="86" class="gray" text="Payments for services" />
+<arrow x="0" y="386" width="760" height="86" class="green" way="back" text="Any profit, by share of the bills" />
 ```
 
 <MultipleChoice id="MCQ-BAR-01055">

@@ -133,43 +133,37 @@ At December 31, Year 1, two trucks are on their way to Panda Industries. One car
 # FOB names the place where title passes
 text: Two trucks between a supplier and Panda Industries. Shipped FOB shipping point, the $30,000 of canvas is Panda's from December 29, when it leaves the supplier, so Panda adds $30,000. Shipped FOB destination, the $20,000 of poles is the supplier's until it reaches Panda on January 3, so Panda leaves it out.
 slide: far/4.1/buy/2
-svg h=712 w=1680
-<g><text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text></g>
-<g><icon name="warehouse" x="54" y="148" size="72" /><icon name="warehouse" x="1626" y="148" size="72" /><text x="0" y="258" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="258" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
-<road y="184" from="172" to="1508" around="840" />
-<road y="184" from="172" to="1508" around="840" class="green" />
-<g><icon name="truck" x="840" y="144" size="78" /></g>
-<g><text x="840" y="258" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$30,000 of canvas</text></g>
-<arrow x="140" y="74" width="620" height="64" class="green" size="34" text="Title passes here" date="December 29" />
-<path d="M143 74V218" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<g><text x="1680" y="32" text-anchor="end" font-weight="500">The buyer's: add $30,000</text></g>
-<wave y="357" />
-<g><text x="0" y="476" text-anchor="start" font-weight="500">FOB destination</text></g>
-<g><icon name="warehouse" x="54" y="592" size="72" /><icon name="warehouse" x="1626" y="592" size="72" /><text x="0" y="702" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="702" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text></g>
-<road y="628" from="172" to="1508" around="840" />
-<g><icon name="truck" x="840" y="588" size="78" /></g>
-<g><text x="840" y="702" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text></g>
-<path d="M1537 550V662" pathLength="1000" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="920" y="518" width="620" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
-<g><text x="1680" y="476" text-anchor="end" font-weight="500">The seller's: leave it out</text></g>
+svg h=800 w=1680
+<text x="0" y="32" font-weight="500">FOB shipping point</text><text x="1680" y="32" text-anchor="end" font-weight="500">The buyer's: add $30,000</text>
+<picture name="warehouse" x="80" y="264" width="160" height="150" /><picture name="warehouse" x="1600" y="264" width="160" height="150" /><text x="0" y="314" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="314" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="212" from="224" to="1490" around="840" class="green" />
+<picture name="truck" x="840" y="262" width="180" height="140" /><text x="840" y="314" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$30,000 of canvas</text>
+<arrow x="190" y="70" width="620" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M193 70V252" style="stroke:var(--green);stroke-width:6;fill:none" />
+<wave y="396" />
+<text x="0" y="512" font-weight="500">FOB destination</text><text x="1680" y="512" text-anchor="end" font-weight="500">The seller's: leave it out</text>
+<picture name="warehouse" x="80" y="744" width="160" height="150" /><picture name="warehouse" x="1600" y="744" width="160" height="150" /><text x="0" y="794" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="1680" y="794" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="692" from="190" to="1456" around="840" />
+<picture name="truck" x="840" y="742" width="180" height="140" /><text x="840" y="794" text-anchor="middle" style="font-size:32px;fill:var(--quiet)">$20,000 of poles</text>
+<path d="M1487 550V732" style="stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="870" y="550" width="620" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
 [phone]
-svg h=880 w=820
-<text x="0" y="32" text-anchor="start" font-weight="500">FOB shipping point</text>
-<icon name="warehouse" x="40" y="164" size="72" /><icon name="warehouse" x="780" y="164" size="72" /><text x="0" y="274" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="274" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
-<road y="200" from="130" to="690" around="410" />
-<road y="200" from="130" to="690" around="410" class="green" />
-<icon name="truck" x="410" y="160" size="78" />
-<arrow x="100" y="80" width="600" height="64" class="green" size="34" text="Title passes here" date="December 29" />
-<path d="M103 80V234" style="stroke:var(--green);stroke-width:6;fill:none" />
-<text x="0" y="344" text-anchor="start" font-weight="500">The buyer's: add $30,000 of canvas</text>
-<wave y="430" />
-<text x="0" y="546" text-anchor="start" font-weight="500">FOB destination</text>
-<icon name="warehouse" x="40" y="678" size="72" /><icon name="warehouse" x="780" y="678" size="72" /><text x="0" y="788" text-anchor="start" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="788" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
-<road y="714" from="130" to="690" around="410" />
-<icon name="truck" x="410" y="674" size="78" />
-<path d="M717 626V748" style="stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="160" y="594" width="560" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
-<text x="0" y="858" text-anchor="start" font-weight="500">The seller's: leave out $20,000 of poles</text>
+svg h=960 w=820
+<text x="0" y="32" font-weight="500">FOB shipping point</text>
+<picture name="warehouse" x="68" y="284" width="136" height="130" /><picture name="warehouse" x="752" y="284" width="136" height="130" /><text x="0" y="332" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="332" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="238" from="182" to="670" around="410" class="green" />
+<picture name="truck" x="410" y="282" width="160" height="120" />
+<arrow x="150" y="74" width="580" height="64" class="green" size="34" text="Title passes here" date="December 29" />
+<path d="M153 74V276" style="stroke:var(--green);stroke-width:6;fill:none" />
+<text x="0" y="402" font-weight="500">The buyer's: add $30,000 of canvas</text>
+<wave y="470" />
+<text x="0" y="580" font-weight="500">FOB destination</text>
+<picture name="warehouse" x="68" y="832" width="136" height="130" /><picture name="warehouse" x="752" y="832" width="136" height="130" /><text x="0" y="880" style="font-size:32px;fill:var(--quiet)">Supplier</text><text x="820" y="880" text-anchor="end" style="font-size:32px;fill:var(--quiet)">Panda Industries</text>
+<road y="786" from="150" to="640" around="410" />
+<picture name="truck" x="410" y="830" width="160" height="120" />
+<path d="M667 622V824" style="stroke:var(--green);stroke-width:6;fill:none" />
+<arrow x="90" y="622" width="580" height="64" class="green" size="34" text="Title passes here" date="January 3" tip="plain" />
+<text x="0" y="950" font-weight="500">The seller's: leave out $20,000 of poles</text>
 ```
 
 <RealExample logos="tjx" title="A quarter of the inventory, still in transit">
@@ -347,16 +341,16 @@ slide: far/4.2/fifo
 cap FIFO
 svg w=760 h=290
 <text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
-<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" green="2 3 4 5" />
+<many picture="box" count="5" across="5" x="280" y="10" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="110" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="210" size="68" step="88" green="2 3 4 5" />
 big __80 units at $14: $1,120__
 small Each box is 20 units
 [right]
 cap LIFO
 svg w=760 h=290
 <text x="0" y="56">January, $10</text><text x="0" y="156">March, $12</text><text x="0" y="256">October, $14</text>
-<many name="package" count="5" across="5" x="280" y="10" size="68" step="88" green="4" /><many name="package" count="5" across="5" x="280" y="110" size="68" step="88" /><many name="package" count="5" across="5" x="280" y="210" size="68" step="88" />
+<many picture="box" count="5" across="5" x="280" y="10" size="68" step="88" green="4" /><many picture="box" count="5" across="5" x="280" y="110" size="68" step="88" /><many picture="box" count="5" across="5" x="280" y="210" size="68" step="88" />
 big __80 units at $10: $800__
-small The green boxes are left
+small The boxes in full color are left
 ```
 
 <MultipleChoice id="MCQ-FAR-00212">

@@ -409,17 +409,17 @@ The direction of a test often decides which assertion it addresses. **Vouching**
 # The direction of the test decides what it can find
 text: Source documents at the left, the accounting records at the right. Tracing goes from the documents to the records and tests completeness: is anything missing? Vouching goes from the records back to the documents and tests existence or occurrence: is it real?
 slide: aud/1.3/comp/3
-svg h=430
+svg h=510
 <arrow x="180" y="0" width="1320" class="green" text="Tracing tests completeness: is anything missing?" />
-<g><icon name="files" x="250" y="136" size="80" /><text x="250" y="272" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="1430" y="136" size="80" /><text x="1430" y="272" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="180" y="330" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
+<g><picture name="three-folders" x="250" y="296" width="180" height="180" /><text x="250" y="352" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><picture name="ledger" x="1430" y="296" width="180" height="180" /><text x="1430" y="352" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="180" y="410" width="1320" class="gray" way="back" text="Vouching tests existence or occurrence: is it real?" />
 [phone]
-svg h=520
+svg h=560
 <arrow x="0" y="0" width="760" class="green" text="Tracing tests completeness" />
-<g><icon name="files" x="160" y="180" size="80" /><text x="160" y="316" text-anchor="middle" font-weight="500">Source documents</text></g>
-<g><icon name="book-text" x="640" y="180" size="80" /><text x="640" y="316" text-anchor="middle" font-weight="500">The records</text></g>
-<arrow x="0" y="380" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
+<g><picture name="three-folders" x="160" y="300" width="170" height="170" /><text x="160" y="356" text-anchor="middle" font-weight="500">Source documents</text></g>
+<g><picture name="ledger" x="640" y="300" width="170" height="170" /><text x="640" y="356" text-anchor="middle" font-weight="500">The records</text></g>
+<arrow x="0" y="420" width="760" class="gray" way="back" text="Vouching tests existence or occurrence" />
 ```
 
 [Audit Evidence](../audit-evidence-and-procedures/audit-evidence.md#direction-of-testing-vouching-and-tracing) works through both directions with one company's sales.

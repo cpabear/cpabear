@@ -39,14 +39,14 @@ In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group L
 # Both default rules in one company, in 2013
 text: Three stages, from owners to subsidiaries, at the end of 2013. Fiat, with 58.5%, and a health care trust, with 41.5%, owned Chrysler Group LLC. It had two members, so it was taxed as a partnership. It owned LLCs of its own, each with one member, so they were disregarded.
 slide: reg/12.9/hook/3
-svg w=1800 h=370
-<g><icon name="building-2" x="60" y="40" size="80" /><text x="130" y="72" font-weight="500">Fiat</text><text class="ax" x="130" y="120">58.5%</text></g>
-<g><icon name="heart-pulse" x="60" y="230" size="80" /><text x="130" y="262" font-weight="500">Health care trust</text><text class="ax" x="130" y="310">41.5%</text></g>
-<road curve="300 80 480 80 500 120 680 120" class="green" />
-<road curve="500 260 600 260 560 170 680 170" class="green" />
-<g><icon name="car" x="830" y="80" size="110" /><text x="830" y="250" text-anchor="middle" font-weight="500">Chrysler Group LLC</text><text class="ax" x="830" y="298" text-anchor="middle">Two members</text><text x="830" y="352" text-anchor="middle">A partnership</text></g>
-<road y="140" from="980" to="1370" class="green" />
-<g><icon name="factory" x="1520" y="80" size="110" /><text x="1520" y="250" text-anchor="middle" font-weight="500">LLCs that it owned alone</text><text class="ax" x="1520" y="298" text-anchor="middle">One member each</text><text x="1520" y="352" text-anchor="middle">Disregarded</text></g>
+svg w=1800 h=400
+<picture name="car-showroom" x="90" y="160" width="180" height="156" /><text x="200" y="82" font-weight="500">Fiat</text><text class="ax" x="200" y="130">58.5%</text>
+<picture name="hospital" x="90" y="376" width="180" height="156" /><text x="200" y="298" font-weight="500">Health care trust</text><text class="ax" x="200" y="346">41.5%</text>
+<road curve="370 90 520 90 540 130 700 130" class="green" />
+<road curve="550 296 640 296 600 190 700 190" class="green" />
+<picture name="new-sedan" x="870" y="220" width="260" height="200" /><text x="870" y="278" text-anchor="middle" font-weight="500">Chrysler Group LLC</text><text class="ax" x="870" y="326" text-anchor="middle">Two members</text><text x="870" y="380" text-anchor="middle">A partnership</text>
+<road y="150" from="1030" to="1380" class="green" />
+<picture name="factory" x="1540" y="220" width="240" height="200" /><text x="1540" y="278" text-anchor="middle" font-weight="500">LLCs that it owned alone</text><text class="ax" x="1540" y="326" text-anchor="middle">One member each</text><text x="1540" y="380" text-anchor="middle">Disregarded</text>
 [phone]
 tree
 - Fiat, 58.5%, and a trust, 41.5%

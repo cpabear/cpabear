@@ -423,24 +423,24 @@ Cub therefore adds \$39,300 to consolidated net income, including the remeasurem
 ```drawing
 # Cub's year lands in two places
 text: Cub Entertainment's statements go from Hong Kong dollars, the currency of its books, to yen, its functional currency, and then to U.S. dollars, the currency of Bear Co.'s reports. Remeasurement into yen gives a gain of 1,100,000 yen in net income. Translation into U.S. dollars gives a loss of $18,620 in OCI.
-svg h=300
-<icon name="book-open" x="160" y="34" size="80" /><icon name="japanese-yen" x="840" y="34" size="80" class="green" /><icon name="dollar-sign" x="1530" y="34" size="80" />
-<road y="74" from="250" to="750" /><road y="74" from="930" to="1440" />
-<text x="500" y="36" text-anchor="middle">Remeasured</text><text x="1185" y="36" text-anchor="middle">Translated</text>
-<text x="160" y="216" text-anchor="middle">Hong Kong dollars</text><text class="ax" x="160" y="264" text-anchor="middle">Cub's books</text>
-<text x="840" y="216" text-anchor="middle">Yen</text><text class="ax" x="840" y="264" text-anchor="middle">Cub's business</text>
-<text x="1530" y="216" text-anchor="middle">U.S. dollars</text><text class="ax" x="1530" y="264" text-anchor="middle">Bear's reports</text>
-<text class="ax" x="500" y="138" text-anchor="middle">¥1,100,000 gain in net income</text>
-<text class="ax" x="1185" y="138" text-anchor="middle">$18,620 loss in OCI</text>
+svg h=284
+<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report" x="1530" y="170" width="200" height="164" />
+<road y="100" from="276" to="730" /><road y="100" from="950" to="1424" />
+<text x="500" y="60" text-anchor="middle">Remeasured</text><text x="1185" y="60" text-anchor="middle">Translated</text>
+<text x="160" y="226" text-anchor="middle">Hong Kong dollars</text><text class="ax" x="160" y="274" text-anchor="middle">Cub's books</text>
+<text x="840" y="226" text-anchor="middle">Yen</text><text class="ax" x="840" y="274" text-anchor="middle">Cub's business</text>
+<text x="1530" y="226" text-anchor="middle">U.S. dollars</text><text class="ax" x="1530" y="274" text-anchor="middle">Bear's reports</text>
+<text class="ax" x="500" y="158" text-anchor="middle"><tspan x="500">¥1,100,000 gain</tspan><tspan x="500" dy="44">in net income</tspan></text>
+<text class="ax" x="1185" y="158" text-anchor="middle"><tspan x="1185">$18,620 loss</tspan><tspan x="1185" dy="44">in OCI</tspan></text>
 [phone]
-svg h=880 w=760
-<icon name="book-open" x="44" y="6" size="76" /><icon name="japanese-yen" x="44" y="396" size="76" class="green" /><icon name="dollar-sign" x="44" y="786" size="76" />
-<path d="M44 116V366M44 506V756" fill="none" stroke="var(--line)" stroke-width="3" />
-<text x="130" y="36">Hong Kong dollars</text><text class="ax" x="130" y="84">Cub's books</text>
-<text x="130" y="190">Remeasured</text><text class="ax" x="130" y="238">A gain of ¥1,100,000</text><text class="ax" x="130" y="286">in net income</text>
-<text x="130" y="426">Yen</text><text class="ax" x="130" y="474">Cub's business</text>
-<text x="130" y="580">Translated</text><text class="ax" x="130" y="628">A loss of $18,620</text><text class="ax" x="130" y="676">in OCI</text>
-<text x="130" y="816">U.S. dollars</text><text class="ax" x="130" y="864">Bear's reports</text>
+svg h=920 w=760
+<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report" x="70" y="916" width="140" height="120" />
+<path d="M70 142V376M70 542V776" fill="none" stroke="var(--line)" stroke-width="3" />
+<text x="170" y="50">Hong Kong dollars</text><text class="ax" x="170" y="98">Cub's books</text>
+<text x="170" y="222">Remeasured</text><text class="ax" x="170" y="270">A gain of ¥1,100,000</text><text class="ax" x="170" y="318">in net income</text>
+<text x="170" y="450">Yen</text><text class="ax" x="170" y="498">Cub's business</text>
+<text x="170" y="622">Translated</text><text class="ax" x="170" y="670">A loss of $18,620</text><text class="ax" x="170" y="718">in OCI</text>
+<text x="170" y="850">U.S. dollars</text><text class="ax" x="170" y="898">Bear's reports</text>
 ```
 
 <MultipleChoice id="MCQ-BAR-00691">

@@ -325,8 +325,8 @@ stack max=10000 Expected over the cards' life
 - green 1000 $1,000 ;; Expected breakage
 stack max=10000 After $4,500 is redeemed (half of $9,000)
 - gray 4500 $4,500 ;; Redeemed
-- green 500 $500 ;; Breakage recognized
 - (hatch) 5000 $5,000 ;; Contract liability left
+- green 500 $500 ;; Breakage recognized
 ```
 
 <RealExample logos="starbucks" title="Gift cards that nobody will use">

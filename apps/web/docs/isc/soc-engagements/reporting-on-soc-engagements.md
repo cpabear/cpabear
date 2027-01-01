@@ -83,17 +83,17 @@ CSOCs work like CUECs, one level over: they are controls the service organizatio
 text: How many reports a user needs. Under the carve-out method, one report covers Bear Co., and users need Kingfisher Industries' own SOC report for the controls there. Under the inclusive method, one report covers both.
 svg h=290
 <text x="0" y="74">Carve-out</text>
-<rect x="300" y="0" width="684" height="120" fill="var(--track)" /><icon name="file-text" x="360" y="32" size="56" /><text x="420" y="74">Bear Co.'s report</text>
-<rect x="996" y="0" width="684" height="120" fill="var(--tint)" /><icon name="file-text" x="1056" y="32" size="56" class="green" /><text x="1116" y="74">Kingfisher's own SOC report</text>
+<rect x="300" y="0" width="684" height="120" fill="var(--track)" /><picture name="form" x="366" y="112" width="104" height="104" /><text x="438" y="74">Bear Co.'s report</text>
+<rect x="996" y="0" width="684" height="120" fill="var(--tint)" /><picture name="form" x="1062" y="112" width="104" height="104" /><text x="1134" y="74">Kingfisher's own SOC report</text>
 <text x="0" y="234">Inclusive</text>
-<rect x="300" y="160" width="1380" height="120" fill="var(--track)" /><icon name="file-text" x="360" y="192" size="56" /><text x="420" y="234">One report covers Bear Co. and Kingfisher</text>
+<rect x="300" y="160" width="1380" height="120" fill="var(--track)" /><picture name="form" x="366" y="272" width="104" height="104" /><text x="438" y="234">One report covers Bear Co. and Kingfisher</text>
 [phone]
 svg h=470 w=760
 <text x="0" y="36">Carve-out</text>
-<rect x="0" y="60" width="374" height="150" fill="var(--track)" /><icon name="file-text" x="50" y="107" size="56" /><text x="98" y="128">Bear Co.'s</text><text x="98" y="174">report</text>
-<rect x="386" y="60" width="374" height="150" fill="var(--tint)" /><icon name="file-text" x="436" y="107" size="56" class="green" /><text x="484" y="128">Kingfisher's</text><text x="484" y="174">own report</text>
+<rect x="0" y="60" width="374" height="150" fill="var(--track)" /><picture name="form" x="60" y="187" width="104" height="104" /><text x="122" y="128">Bear Co.'s</text><text x="122" y="174">report</text>
+<rect x="386" y="60" width="374" height="150" fill="var(--tint)" /><picture name="form" x="446" y="187" width="104" height="104" /><text x="508" y="128">Kingfisher's</text><text x="508" y="174">own report</text>
 <text x="0" y="290">Inclusive</text>
-<rect x="0" y="314" width="760" height="110" fill="var(--track)" /><icon name="file-text" x="50" y="341" size="56" /><text x="98" y="382">One report covers both</text>
+<rect x="0" y="314" width="760" height="110" fill="var(--track)" /><picture name="form" x="60" y="421" width="104" height="104" /><text x="122" y="382">One report covers both</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00788">

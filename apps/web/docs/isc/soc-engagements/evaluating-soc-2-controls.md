@@ -872,17 +872,17 @@ So the first question about any failure at a vendor is how the vendor is present
 ```drawing
 # Is the vendor inside the examination?
 text: Two ways to present a vendor whose control failed. Under the carve-out method, only the company is inside the examination, and the service auditor tests how the company monitors the vendor. Under the inclusive method, the company and the vendor are both inside, so the vendor's failure is a deviation in the examination.
-svg h=370
-<rect x="0" y="0" width="340" height="230" fill="var(--building)" /><icon name="building-2" x="170" y="48" size="84" class="green" /><text x="170" y="188" text-anchor="middle">The company</text><icon name="server" x="550" y="48" size="84" class="gray" /><text x="550" y="188" text-anchor="middle">The vendor</text>
-<text x="0" y="308" font-weight="500">Carve-out</text><text class="ax" x="0" y="354">Test how the company watches the vendor</text>
-<rect x="920" y="0" width="720" height="230" fill="var(--building)" /><icon name="building-2" x="1090" y="48" size="84" /><text x="1090" y="188" text-anchor="middle">The company</text><icon name="server" x="1470" y="48" size="84" class="green" /><text x="1470" y="188" text-anchor="middle">The vendor</text>
-<text x="920" y="308" font-weight="500">Inclusive</text><text class="ax" x="920" y="354">The vendor's failure is a deviation</text>
+svg h=420
+<rect x="0" y="0" width="340" height="280" fill="var(--building)" /><picture name="office" x="170" y="190" width="160" height="160" /><text x="170" y="244" text-anchor="middle">The company</text><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="540" y="190" width="160" height="160" /></g><text x="540" y="244" text-anchor="middle">The vendor</text>
+<text x="0" y="356" font-weight="500">Carve-out</text><text class="ax" x="0" y="402">Test how the company watches the vendor</text>
+<rect x="920" y="0" width="720" height="280" fill="var(--building)" /><picture name="office" x="1090" y="190" width="160" height="160" /><text x="1090" y="244" text-anchor="middle">The company</text><picture name="servers" x="1470" y="190" width="160" height="160" /><text x="1470" y="244" text-anchor="middle">The vendor</text>
+<text x="920" y="356" font-weight="500">Inclusive</text><text class="ax" x="920" y="402">The vendor's failure is a deviation</text>
 [phone]
-svg h=790 w=760
-<rect x="0" y="0" width="360" height="230" fill="var(--building)" /><icon name="building-2" x="190" y="48" size="84" class="green" /><text x="190" y="188" text-anchor="middle">The company</text><icon name="server" x="570" y="48" size="84" class="gray" /><text x="570" y="188" text-anchor="middle">The vendor</text>
-<text x="0" y="292" font-weight="500">Carve-out</text><text class="ax" x="0" y="338">Test how the company watches it</text>
-<rect x="0" y="430" width="760" height="230" fill="var(--building)" /><icon name="building-2" x="190" y="478" size="84" /><text x="190" y="618" text-anchor="middle">The company</text><icon name="server" x="570" y="478" size="84" class="green" /><text x="570" y="618" text-anchor="middle">The vendor</text>
-<text x="0" y="722" font-weight="500">Inclusive</text><text class="ax" x="0" y="768">The vendor's failure is a deviation</text>
+svg h=880 w=760
+<rect x="0" y="0" width="360" height="280" fill="var(--building)" /><picture name="office" x="180" y="190" width="160" height="160" /><text x="180" y="244" text-anchor="middle">The company</text><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="570" y="190" width="160" height="160" /></g><text x="570" y="244" text-anchor="middle">The vendor</text>
+<text x="0" y="342" font-weight="500">Carve-out</text><text class="ax" x="0" y="388">Test how the company watches it</text>
+<rect x="0" y="480" width="760" height="280" fill="var(--building)" /><picture name="office" x="180" y="670" width="160" height="160" /><text x="180" y="724" text-anchor="middle">The company</text><picture name="servers" x="570" y="670" width="160" height="160" /><text x="570" y="724" text-anchor="middle">The vendor</text>
+<text x="0" y="822" font-weight="500">Inclusive</text><text class="ax" x="0" y="868">The vendor's failure is a deviation</text>
 ```
 
 <MultipleChoice id="MCQ-ISC-00761">
