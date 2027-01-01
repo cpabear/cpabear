@@ -35,6 +35,22 @@ First-year MACRS rates for 7-year property are 14.29% under the half-year conven
 
 The 40% test looks at the basis of all property placed in service during the year, other than buildings, measured after any Section 179 deduction but before bonus depreciation. The computers count at \$200,000 even though bonus depreciation deducts all of it. The fourth quarter holds the October machinery and the December computers, \$50,000 + \$200,000 = \$250,000, out of \$300,000 + \$50,000 + \$200,000 = \$550,000, or 45.5%. That is more than 40%, so the mid-quarter convention applies to all of the year's additions. The March machinery, placed in service in the first quarter, gets \$300,000 × 25.00% = \$75,000, and the October machinery gets \$50,000 × 3.57% = \$1,785, for a total of \$76,785.
 
+```drawing
+id: FIG-REG-00985
+# Computers written off at once still count in the test
+text: Bars to compare. Correct: $200,000 (computers, December), $50,000 (October), $300,000 (March) and 40%. Draft: $50,000 (14.3%), $300,000 (March) and 40%. With the computers, 45.5% of the year's basis falls in the last quarter.
+stack max=550000 Correct
+- green 200000 $200,000 ;; Computers, December
+- green 50000 $50,000 ;; October
+- gray 300000 $300,000 ;; March
+- (mark) 220000 40%
+stack max=550000 Draft
+- green 50000 $50,000 ;; 14.3%
+- gray 300000 $300,000 ;; March
+- (mark) 140000 40%
+small With the computers, 45.5% of the year's basis falls in the last quarter.
+```
+
 </MultipleChoice>
 
 ## Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
@@ -55,6 +71,18 @@ In 2026, Polar Co. elected to expense \$150,000 of machinery, within the Section
   > This deducts the elected amount and the whole carryover but ignores the business income limit on line 11. The deduction cannot exceed \$170,000.
 
 Form 4562 adds the carryover from last year's line 13 to this year's tentative deduction, then applies the business income limit. Polar's total is \$150,000 + \$40,000 = \$190,000, and its \$170,000 of business income limits the deduction on line 12 to \$170,000. Line 13 carries the rest, \$190,000 - \$170,000 = \$20,000, to 2027. Entering the carryover on line 10 is the fix the validation check calls for: the input was missing, so the reviewer supplies it and reruns the form rather than overriding line 12. Book depreciation plays no part.
+
+```drawing
+id: FIG-REG-00986
+# Last year's carryover fills the room under the limit
+text: Bars to compare. To deduct: $190,000: $150,000 (elected in 2026) and $40,000 (from 2025). Business income: $170,000: $170,000 (line 12) and $20,000 (line 13).
+stack max=190000 To deduct: $190,000
+- gray 150000 $150,000 ;; Elected in 2026
+- gray 40000 $40,000 ;; From 2025
+stack max=190000 Business income: $170,000
+- green 170000 $170,000 ;; Line 12
+- (hatch) 20000 $20,000 ;; Line 13
+```
 
 </MultipleChoice>
 
@@ -93,6 +121,16 @@ Bear Co. claimed no depreciation on its 2024 and 2025 returns, both still open, 
   > The negative §481(a) adjustment for 2024 and 2025, \$16,000 + \$25,600 = \$41,600, is deducted in full in 2026, along with the 2026 depreciation of \$15,360.
 
 Leaving an asset off two consecutive returns adopts an impermissible method of accounting, so Bear cannot amend those returns, even though they are still open; it changes to a permissible method with Form 3115. The §481(a) adjustment is the depreciation allowable for the earlier years that Bear did not claim: \$80,000 × 20.00% = \$16,000 for 2024 plus \$80,000 × 32.00% = \$25,600 for 2025, or \$41,600. Because the adjustment reduces income, it is deducted in full in the year of change. Bear also deducts the 2026 depreciation, \$80,000 × 19.20% = \$15,360, for a total of \$41,600 + \$15,360 = \$56,960.
+
+```drawing
+id: FIG-REG-00987
+# Three years of depreciation on one return
+text: A bar. The 2026 return: $56,960: $16,000 (2024, missed), $25,600 (2025, missed) and $15,360 (2026).
+stack max=56960 The 2026 return: $56,960
+- gray 16000 $16,000 ;; 2024, missed
+- gray 25600 $25,600 ;; 2025, missed
+- green 15360 $15,360 ;; 2026
+```
 
 </MultipleChoice>
 
@@ -156,6 +194,23 @@ In June 2024, Casey, a self-employed contractor, bought a new pickup truck with 
   > This recaptures all the depreciation claimed. Only the excess over what ADS straight-line would have allowed is recaptured.
 
 Listed property must stay above 50% business use in every year of its recovery period. When business use falls to 50% or less, the taxpayer includes in income the depreciation claimed in earlier years minus what ADS straight-line would have allowed for those years at their actual business use. Casey claimed \$50,000 × 80% × 20% = \$8,000 for 2024 and \$50,000 × 70% × 32% = \$11,200 for 2025, or \$19,200. ADS would have allowed \$50,000 × 80% × 10% = \$4,000 and \$50,000 × 70% × 20% = \$7,000, or \$11,000. Casey includes \$19,200 - \$11,000 = \$8,200 in 2026 income, adds it to the truck's basis, and depreciates the truck under ADS from 2026 on, at the 40% business use the log supports.
+
+```drawing
+id: FIG-REG-00988
+# Each past year is compared at its own business use
+text: A table. 2024, Use: 80%; MACRS claimed: $8,000; ADS: $4,000. 2025, Use: 70%; MACRS claimed: 11,200; ADS: 7,000. Total, MACRS claimed: $19,200; ADS: $11,000. $19,200 - $11,000 = $8,200 back into income.
+table Year | Use | MACRS claimed | ADS
+- 2024 | 80% | $8,000 | $4,000
+- 2025 | 70% | 11,200 | 7,000
+- (total) Total | | $19,200 | $11,000
+small $19,200 - $11,000 = $8,200 back into income
+[phone]
+table Year | Use | MACRS | ADS
+- 2024 | 80% | $8,000 | $4,000
+- 2025 | 70% | 11,200 | 7,000
+- (total) Total | | $19,200 | $11,000
+small $19,200 - $11,000 = $8,200 back into income
+```
 
 </MultipleChoice>
 
@@ -312,6 +367,23 @@ In March 2026, Grizzly Inc. buys new packaging equipment (7-year property) for \
   > This is the draft. Bonus depreciation is not allowed for property placed in service and disposed of in the same year, so basis is not reduced to zero.
 
 An asset placed in service and disposed of in the same year gets no depreciation at all: no MACRS, and no bonus depreciation either. The equipment's basis on the sale is therefore its full \$80,000 cost, and the sale for \$70,000 produces a \$10,000 loss, reported on Form 4797. The decline in value shows up as a loss on the sale rather than as depreciation. The equipment is also left out of Grizzly's 40% test for the mid-quarter convention.
+
+```drawing
+id: FIG-REG-00989
+# Bought and sold in one year, it is never depreciated
+text: A table. Bonus depreciation, Draft: $80,000; Corrected: $0. Basis at the sale, Draft: 0; Corrected: 80,000. Gain or loss, Draft: $70,000 gain; Corrected: $10,000 loss. Effect on income, Draft: ($10,000); Corrected: ($10,000).
+table | Draft | Corrected
+- Bonus depreciation | $80,000 | __$0__
+- Basis at the sale | 0 | 80,000
+- Gain or loss | $70,000 gain | __$10,000 loss__
+- (total) Effect on income | ($10,000) | ($10,000)
+[phone]
+table | Draft | Corrected
+- Bonus | $80,000 | __$0__
+- Basis | 0 | 80,000
+- Gain (loss) | 70,000 | __(10,000)__
+- (total) Income | ($10,000) | ($10,000)
+```
 
 </MultipleChoice>
 

@@ -275,6 +275,18 @@ On March 1, 2026, Grizzly Inc., a C corporation, grants incentive stock options 
 
 An incentive stock option gives the corporation no deduction if the employee keeps the shares until both dates have passed: two years after the grant and one year after the exercise. Here, the first date is March 1, 2028, for everyone. The employee who exercised on May 1, 2028, had to keep the shares until May 1, 2029, and sold them about two months too soon. That employee has ordinary income in 2029, and Grizzly deducts the same amount in that year. The others either met both dates or have not sold.
 
+```drawing
+id: FIG-REG-00964
+# Two years after the grant, and one after the exercise
+text: A timeline. March 1, 2026: Grant. May 1, 2028: Exercise. March 2, 2029: Sold too soon. A period: Two years. A period: One year, to May 1.
+timeline 2026..2029.6
+- 2026.17 w=380 March 1, 2026 ;; Grant
+- 2028.33 w=380 May 1, 2028 ;; Exercise
+- 2029.17 w=380 March 2, 2029 ;; __=yellow Sold too soon__
+- span gray row=1 2026.17..2028.17 Two years
+- span green row=2 2028.33..2029.33 One year, to May 1
+```
+
 </MultipleChoice>
 
 ---
@@ -399,6 +411,21 @@ Polar Co., an accrual-method, calendar-year C corporation with audited financial
   > This applies the full inclusion method to the support contract. Polar uses the deferral method, which lets it include \$11,000 of the support payment in 2027.
 
 Advance rent is taxable when received, whatever the books do, so all \$36,000 is included in 2026, although the books recognize only \$6,000 for November and December. The support contract is an advance payment for services, and under the deferral method Polar includes the amount its financial statements recognize in 2026, \$12,000 × 1/12 = \$1,000, and the remaining \$11,000 in 2027. The 2026 inclusion is \$36,000 + \$1,000 = \$37,000. Only the rent creates a book-tax difference: the \$30,000 the books defer is a temporary difference that reverses in 2027. The support contract creates none, because the books also recognize \$1,000 in 2026 and the other \$11,000 in 2027.
+
+```drawing
+id: FIG-REG-00965
+# Only the rent splits the books from the return
+text: A table. Rent, $36,000, Return: $36,000; Books: $6,000. Support contract, $12,000, Return: 1,000; Books: 1,000. Total, Return: $37,000; Books: $7,000.
+table Counted in 2026 | Return | Books
+- Rent, $36,000 | __$36,000__ | $6,000
+- Support contract, $12,000 | 1,000 | 1,000
+- (total) Total | $37,000 | $7,000
+[phone]
+table In 2026 | Return | Books
+- Rent | __$36,000__ | $6,000
+- Support | 1,000 | 1,000
+- (total) Total | $37,000 | $7,000
+```
 
 </MultipleChoice>
 
@@ -556,6 +583,18 @@ In January 2025, Panda Industries, a calendar-year C corporation, paid \$300,000
 
 Under the equity method, the investment account grows with Panda's share of the earnings and shrinks with the dividends: \$300,000 + \$70,000 - \$30,000 = \$340,000. So the books show a gain of \$20,000. The return ignores the earnings and has already taxed the dividends, so it measures the gain from the \$300,000 cost, \$60,000. Panda adds \$40,000. That is the same \$70,000 - \$30,000 that it subtracted, net, in 2025 and 2026, so the temporary difference has fully reversed.
 
+```drawing
+id: FIG-REG-00966
+# The return never let the earnings into the stock's basis
+text: Bars to compare. Books: sold for $360,000: $340,000 (cost, plus earnings, less dividends) and $20,000 (gain). Return: sold for $360,000: $300,000 (cost) and $60,000 (gain).
+stack max=360000 Books: sold for $360,000
+- gray 340000 $340,000 ;; Cost, plus earnings, less dividends
+- green 20000 $20,000 ;; Gain
+stack max=360000 Return: sold for $360,000
+- gray 300000 $300,000 ;; Cost
+- green 60000 $60,000 ;; Gain
+```
+
 </MultipleChoice>
 
 ### Goodwill {/* #goodwill */}
@@ -637,6 +676,16 @@ In January 2026, Polar Co., a C corporation, bought all of a competitor's stock 
   > For tax, Polar bought shares, whose cost is not amortized. The return never deducts this goodwill, so the whole impairment loss is added back and never reverses.
 
 The 15-year amortization of goodwill belongs to a purchase of a business's assets. Polar bought stock and made no election to be treated otherwise, so in the tax law's eyes it paid for shares, and there is no goodwill on the return to amortize. The consolidated books still show goodwill, because they look through the shares to the business. When they write it down by \$130,000, the return has no matching deduction in that year or any other. The loss is added back in full, a permanent difference.
+
+```drawing
+id: FIG-REG-00967
+# What was bought decides the kind of difference
+text: Goodwill on the books: Bought with assets: 15 years on the return: temporary; Bought with stock: Not on the return: permanent.
+tree
+- Goodwill on the books
+  - Bought with assets ;; 15 years on the return: // temporary
+  - Bought with stock ;; Not on the return: // __permanent__
+```
 
 </MultipleChoice>
 
@@ -810,6 +859,30 @@ Kodiak has no NOL carryforward and received no dividends. What is Kodiak's 2026 
 
 Start with net income per books and add back what the books deducted but the return does not: federal income tax (\$90,000), half of the meals (\$8,000), and the net capital loss (\$10,000), which a corporation can use only against capital gains of other years. Then subtract what the books counted as income that is not taxable (the \$12,000 of tax-exempt interest) and the deduction the return takes beyond the books (the \$30,000 of extra tax depreciation): \$300,000 + \$108,000 - \$42,000 = \$366,000. State income tax needs no adjustment, because the books and the return both deduct it.
 
+```drawing
+id: FIG-REG-00968
+# Three amounts go back in, and two come out
+text: A running total: Net income, $300,000; federal tax, plus $90,000; half of meals, plus $8,000; capital loss, plus $10,000; exempt interest, minus $12,000; extra depreciation, minus $30,000; taxable income, $366,000.
+bridge h=400 min=250000 $
+- (start) Net // income | 300000
+- Federal // tax | +90000
+- Half of // meals | +8000
+- Capital // loss | +10000
+- Exempt // interest | -12000
+- Extra // depreciation | -30000
+- (total) Taxable // income | 366000
+small The columns start at $250,000.
+[phone]
+table | Amount
+- Net income | $300,000
+- Federal tax | 90,000
+- Half of meals | 8,000
+- Capital loss | 10,000
+- Exempt interest | (12,000)
+- Extra depreciation | (30,000)
+- (total) Taxable income | $366,000
+```
+
 </MultipleChoice>
 
 ---
@@ -946,6 +1019,23 @@ While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer finds tha
   > This gets the direction backward. When accruals exceed payments, the books deduct more than the return, so taxable income is higher than book income.
 
 Book warranty expense is the change in the liability plus the claims paid: \$45,000 - \$30,000 + \$25,000 = \$40,000. For tax, warranty costs are deductible only when paid, so Grizzly deducts \$25,000 and adds back the \$15,000 difference, which equals the growth in the liability. It is a temporary difference: it reverses when the remaining claims are paid, and it gives rise to a deferred tax asset on the books.
+
+```drawing
+id: FIG-REG-00969
+# The account shows the expense that the books deducted
+text: A T account of Warranty liability: credit side, Start, $30,000; credit side, Expense, $40,000; debit side, Claims paid, $25,000; credit side, End, $45,000. A table. On the books: $40,000. On the return: 25,000. Added back: $15,000.
+[left 60]
+tacct Warranty liability
+- right Start | 30,000
+- right Expense | 40,000
+- left Claims paid | 25,000
+- right (total) End | 45,000
+[right]
+table Deducted | Amount
+- On the books | $40,000
+- On the return | 25,000
+- (total) Added back | $15,000
+```
 
 </MultipleChoice>
 
@@ -1162,6 +1252,16 @@ The settlement agreement identifies \$14,000 of the \$20,000 as restitution for 
 
 What decides is who was paid and why, not the account's name. Amounts paid to a government, or at its direction, over a violation of a law are not deductible, so the \$6,000 penalty and the \$3,000 fine are added back. There is an exception for restitution and for the cost of coming into compliance, when the settlement or court order identifies the amount that way and the taxpayer can show it. The payment to the customer settles a contract, not a violation of a law. The addback is \$6,000 + \$3,000 = \$9,000, a permanent difference.
 
+```drawing
+id: FIG-REG-00970
+# The fine line is who was paid, and for what
+text: Questions in order. Was it paid to a government over a violation of a law? If no: The customer's $12,000: deducted. Is it identified as restitution, and can Panda show it? If yes: $14,000 of the settlement: deducted. At the end: $6,000 + $3,000 = $9,000 added back.
+fork
+- Was it paid to a government // over a violation of a law? | No > The customer's $12,000: deducted
+- Is it identified as restitution, // and can Panda show it? | Yes > $14,000 of the settlement: deducted
+- (end) $6,000 + $3,000 = $9,000 added back
+```
+
 </MultipleChoice>
 
 #### Interest on Both Sides {/* #interest-on-both-sides */}
@@ -1250,6 +1350,25 @@ A preparer's list for Kodiak Inc., a C corporation, starts with income before fe
   > The expense implies \$20,000 of permanent differences, and the list has \$10,000. A fine is never deductible, so leaving it out explains the gap.
 
 With a steady rate and no other tax adjustments, total federal income tax expense is 21% of income before tax plus the permanent differences. The list gives 21% × (\$400,000 + \$10,000) = \$86,100, but the books show \$88,200. The extra \$2,100 is 21% of \$10,000, so the list is short by \$10,000 of permanent differences that are added back. A fine paid to a city fits. Temporary differences do not enter the test, because the deferred tax on them offsets their effect on current tax.
+
+```drawing
+id: FIG-REG-00971
+# The tax expense shows that something is missing
+text: A running total: Before tax, $400,000; on the list, plus $10,000; missing, plus $10,000; taxed at 21% on the books, $420,000. $88,200 ÷ 21% = $420,000.
+bridge h=360 min=380000 $
+- (start) Before tax | 400000
+- On the list | +10000
+- Missing | +10000
+- (total) Taxed at 21% // on the books | 420000
+small $88,200 ÷ 21% = $420,000. The columns start at $380,000.
+[phone]
+table | Amount
+- Before tax | $400,000
+- On the list | 10,000
+- Missing | 10,000
+- (total) Taxed at 21% on the books | $420,000
+small $88,200 ÷ 21% = $420,000. 
+```
 
 </MultipleChoice>
 

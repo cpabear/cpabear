@@ -27,6 +27,17 @@ Four calendar-year C corporations are preparing their 2026 Forms 1120. None of t
 
 A corporation with total assets of \$10 million or more at the end of the year files Schedule M-3. One below that threshold files Schedule M-1, unless both its total receipts for the year and its total assets at the end of the year are under \$250,000, in which case it need not complete Schedule M-1 at all. Only the corporation with \$235,000 of receipts and \$190,000 of assets meets both tests. The first two each fail one test, and the third, with \$9 million of assets, is under the Schedule M-3 threshold but far over the \$250,000 exception, so it files Schedule M-1.
 
+```drawing
+id: FIG-REG-00992
+# It takes two small amounts to skip both schedules
+text: Questions in order. Year-end assets of $10 million or more? If yes: Schedule M-3. Receipts of $250,000 or more? If yes: Schedule M-1. Year-end assets of $250,000 or more? If yes: Schedule M-1. At the end: Neither: $235,000 and $190,000.
+fork
+- Year-end assets of $10 million or more? | Yes > Schedule M-3
+- Receipts of $250,000 or more? | Yes > Schedule M-1
+- Year-end assets of $250,000 or more? | Yes > Schedule M-1
+- (end) Neither: $235,000 and $190,000
+```
+
 </MultipleChoice>
 
 ## Permanent Differences {/* #permanent-differences */}
@@ -101,6 +112,17 @@ Bear Co., a calendar-year C corporation, reports 2026 net income per books of \$
 
 Starting in 2026, a corporation's contributions are deductible only to the extent they exceed 1% of its taxable income figured before the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback, and do not exceed 10% of it. Bear's floor is 1% × \$600,000 = \$6,000 and its cap is 10% × \$600,000 = \$60,000, so it deducts \$40,000 - \$6,000 = \$34,000. The books expense all \$40,000, so Bear adds back \$6,000. Because Bear's contributions did not exceed the cap, the \$6,000 does not carry forward: it is never deductible, a permanent difference.
 
+```drawing
+id: FIG-REG-00993
+# The first $6,000 is never deducted
+text: A bar. Bear gave $40,000: $6,000 (floor), $34,000 (deducted) and Cap. Of Bear's $600,000, the floor is 1% and the cap is 10%.
+stack max=65000 Bear gave $40,000
+- (hatch) 6000 $6,000 ;; Floor
+- green 34000 $34,000 ;; Deducted
+- (mark) 60000 Cap
+small Of Bear's $600,000, the floor is 1% and the cap is 10%.
+```
+
 </MultipleChoice>
 
 ## Investments Carried at Fair Value {/* #investments-carried-at-fair-value */}
@@ -121,6 +143,16 @@ In March 2025, Panda Industries, a C corporation, bought shares of a public comp
   > This adds \$30,000, as in a sale after an unrealized gain. Here the books recognized a loss in 2025, so in the year of sale the book gain is larger than the tax gain, and the difference is subtracted.
 
 For tax, Panda's gain is \$230,000 - \$200,000 = \$30,000, all in 2026, the year of sale. Its books recognized a \$30,000 loss in 2025, which Panda added back on its 2025 Schedule M-1, and a \$230,000 - \$170,000 = \$60,000 gain in 2026. Book income is \$30,000 higher than taxable income this year, so Panda subtracts \$30,000, reversing the 2025 addition: \$500,000 - \$30,000 = \$470,000. Over the two years, the books and the return both report a net gain of \$30,000.
+
+```drawing
+id: FIG-REG-00994
+# The books go down and up, the return only up
+text: A table. 2025, Books: ($30,000); Return: $0. 2026, the sale, Books: 60,000; Return: 30,000. Both years, Books: $30,000; Return: $30,000.
+table Gain (loss) | Books | Return
+- 2025 | ($30,000) | $0
+- 2026, the sale | 60,000 | 30,000
+- (total) Both years | $30,000 | $30,000
+```
 
 </MultipleChoice>
 
@@ -164,6 +196,17 @@ Polar Co., a privately held, calendar-year C corporation, has elected to amortiz
 
 Goodwill acquired in a purchase of a business's assets is amortized for tax over 180 months from the month it is acquired, whatever the books do. Polar bought it in January, so its 2026 deduction is a full year, \$1,200,000 ÷ 15 = \$80,000. Its books, which amortize over 10 years, deduct \$120,000. Polar adds back the book amortization and subtracts the tax amortization: \$700,000 + \$120,000 - \$80,000 = \$740,000. The \$40,000 difference is temporary: the books and the return recover the same cost, in 10 years and in 15.
 
+```drawing
+id: FIG-REG-00995
+# The same $1,200,000, in 10 years and in 15
+text: A timeline. A period: Books: $120,000 a year. A period: Return: $80,000 a year.
+timeline 2026..2041 pad=0
+- span gray row=1 2026..2036 Books: $120,000 a year
+- span green row=2 2026..2041 Return: $80,000 a year
+- year gray 2026..2036 2026 to 2035
+- year gray 2036..2041 2036 to 2040
+```
+
 </MultipleChoice>
 
 ## Schedule M-1 Format {/* #schedule-m-1-format */}
@@ -193,6 +236,28 @@ Kodiak also claims a \$14,000 dividends-received deduction on its return. What i
   > This runs the reconciliation forward from taxable income, adding the additions and subtracting the subtractions. Going from taxable income back to book income reverses every sign.
 
 Schedule M-1 runs: net income per books + additions - subtractions = taxable income before the NOL deduction and special deductions. The additions are federal income tax expense (\$88,000) and the nondeductible fine (\$7,000), \$95,000 in all. The subtractions are tax-exempt interest (\$10,000) and the excess tax depreciation, a deduction on the return not on the books (\$25,000), \$35,000 in all. So net income per books is \$420,000 - \$95,000 + \$35,000 = \$360,000. To check: \$360,000 + \$95,000 - \$35,000 = \$420,000. The dividends-received deduction comes after Schedule M-1 and plays no part.
+
+```drawing
+id: FIG-REG-00996
+# Going back to the books turns every sign around
+text: A running total: Taxable income, $420,000; federal tax, minus $88,000; fine, minus $7,000; exempt interest, plus $10,000; extra depreciation, plus $25,000; net income, $360,000.
+bridge h=400 min=300000 $
+- (start) Taxable // income | 420000
+- Federal // tax | -88000
+- Fine | -7000
+- Exempt // interest | +10000
+- Extra // depreciation | +25000
+- (total) Net // income | 360000
+small The columns start at $300,000.
+[phone]
+table | Amount
+- Taxable income | $420,000
+- Federal tax | (88,000)
+- Fine | (7,000)
+- Exempt interest | 10,000
+- Extra depreciation | 25,000
+- (total) Net income | $360,000
+```
 
 </MultipleChoice>
 
@@ -271,6 +336,19 @@ On Bear Co.'s 2026 adjusted trial balance, the allowance for doubtful accounts f
 
 Book bad debt expense is the change in the allowance plus write-offs: \$22,000 - \$30,000 + \$18,000 = \$10,000. The return deducts the \$18,000 written off, so Bear subtracts \$8,000, a temporary difference that reverses amounts added back in earlier years. The \$14,000 capital loss cannot offset ordinary income; it is added back and carried back 3 years and forward 5, also a temporary difference. The interest on the loan used to buy municipal bonds (§265) and the fine are permanent differences. The temporary differences add \$14,000 - \$8,000 = \$6,000.
 
+```drawing
+id: FIG-REG-00997
+# Two of the four differences will turn around
+text: Temporary: $6,000 added: Capital loss: add $14,000; Bad debts: subtract $8,000. Permanent: Interest on the bond loan: add $9,000; Fine: add $6,000.
+buckets
+- Temporary: __$6,000 added__
+  - Capital loss: add $14,000
+  - Bad debts: subtract $8,000
+- Permanent
+  - Interest on the bond loan: add $9,000
+  - Fine: add $6,000
+```
+
 </MultipleChoice>
 
 ## Common Exam Traps {/* #common-exam-traps */}
@@ -291,5 +369,25 @@ On July 1, 2025, Grizzly Inc., a C corporation that is not a real estate dealer,
   > This adds the whole \$100,000 payment. Part of each payment is a recovery of basis; only the 40% that is gain is taxable.
 
 The books recognized the entire \$200,000 gain in 2025, and Grizzly subtracted the deferred part on its 2025 Schedule M-1. Under the installment method, each payment carries gain in proportion to the gross profit percentage, \$200,000 ÷ \$500,000 = 40%. The \$100,000 collected in 2026 brings \$40,000 of gain onto the return with no matching book gain, so Grizzly adds \$40,000: \$350,000 + \$40,000 = \$390,000. The interest is income on both the books and the return, so it needs no adjustment. The temporary difference that lowered taxable income in the year of sale raises it in each year of collection.
+
+```drawing
+id: FIG-REG-00998
+# The books took it all at once, the return takes five years
+text: Columns. 2025: $200,000 (Gain on the books), $40,000 (Gain on the return). 2026: $0 (Gain on the books), $40,000 (Gain on the return). 2027: $0 (Gain on the books), $40,000 (Gain on the return). 2028: $0 (Gain on the books), $40,000 (Gain on the return). 2029: $0 (Gain on the books), $40,000 (Gain on the return).
+columns h=360 $
+- (legend) gray Gain on the books
+- (legend) green Gain on the return
+- 2025 | 200000 | 40000
+- 2026 | 0 | 40000
+- 2027 | 0 | 40000
+- 2028 | 0 | 40000
+- 2029 | 0 | 40000
+[phone]
+table Gain | Books | Return
+- 2025 | $200,000 | $40,000
+- 2026 | 0 | __40,000__
+- 2027 to 2029 | 0 | 120,000
+- (total) Total | $200,000 | $200,000
+```
 
 </MultipleChoice>

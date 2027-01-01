@@ -54,6 +54,19 @@ Riley contributes land (FMV \$240,000, adjusted basis \$90,000) to Bruin Partner
 
 Bruin's tax gain is \$300,000 - \$90,000 = \$210,000. Under §704(c), the \$150,000 built-in gain at contribution (\$240,000 - \$90,000) goes to Riley. The other \$60,000 arose while the partnership held the land and is shared equally, \$20,000 to each partner. Riley is allocated \$150,000 + \$20,000 = \$170,000, and Dana and Sam \$20,000 each. Because the tax gain exceeds the built-in gain, the ceiling rule does not come into play.
 
+```drawing
+id: FIG-TCP-00830
+# Riley alone answers for the growth before Bruin
+text: A timeline. $90,000: Riley's basis. $240,000: Value when contributed. $300,000: Sale price. A period: $150,000: all Riley's. A period: $60,000: shared. Riley gets $150,000 and one-third of $60,000.
+timeline 90..300
+- 90 w=420 $90,000 ;; Riley's basis
+- 240 w=420 $240,000 ;; Value when contributed
+- 300 w=420 $300,000 ;; Sale price
+- span green 90..240 $150,000: all Riley's
+- span gray 240..300 $60,000: shared
+small Riley gets $150,000 and one-third of $60,000.
+```
+
 </MultipleChoice>
 
 ### Section 704(c) Methods {/* #section-704c-methods */}
@@ -100,6 +113,17 @@ Jordan contributes land (FMV \$210,000, adjusted basis \$90,000) to Kodiak Partn
 
 Kodiak's tax gain is \$180,000 - \$90,000 = \$90,000, and its book loss is \$210,000 - \$180,000 = \$30,000, or \$10,000 for each partner. Ideally Jordan would bear his \$120,000 built-in gain less his \$10,000 share of the book loss, and Dana and Sam would each get a \$10,000 tax loss. The traditional method can allocate only real tax items, so all \$90,000 of tax gain goes to Jordan and Dana and Sam get no tax loss (the ceiling rule). The \$20,000 shortfall shifts tax away from Jordan until Dana and Sam sell their interests or the partnership liquidates.
 
+```drawing
+id: FIG-TCP-00831
+# Kodiak has no tax loss to give Dana and Sam
+text: A table. Jordan, Should get: $110,000; Gets: $90,000. Dana, Should get: (10,000); Gets: 0. Sam, Should get: (10,000); Gets: 0. Kodiak's tax gain, Should get: $90,000; Gets: $90,000.
+table Tax gain or loss | Should get | Gets
+- Jordan | $110,000 | __$90,000__
+- Dana | (10,000) | 0
+- Sam | (10,000) | 0
+- (total) Kodiak's tax gain | $90,000 | $90,000
+```
+
 </MultipleChoice>
 
 ### Depreciated Property {/* #depreciated-property */}
@@ -133,6 +157,18 @@ Jordan contributes land held for investment (FMV \$120,000, adjusted basis \$150
 
 Kodiak's tax loss is \$100,000 - \$150,000 = \$50,000. Under §704(c)(1)(C), the \$30,000 built-in loss (\$150,000 basis - \$120,000 FMV at contribution) can be taken into account only by Jordan. For the other partners, the land's basis is treated as its \$120,000 FMV, so they share only the \$20,000 decline after the contribution: \$12,000 for them and \$8,000 for Jordan. Jordan's total is \$30,000 + \$8,000 = \$38,000. Had Jordan sold the land to an unrelated buyer and contributed cash instead, he could have deducted the \$30,000 loss at once.
 
+```drawing
+id: FIG-TCP-00832
+# The loss from before the contribution is Jordan's alone
+text: A timeline. $100,000: Sale price. $120,000: Value when contributed. $150,000: Jordan's basis. A period: $20,000: 40% is Jordan's. A period: $30,000: all Jordan's.
+timeline 100..150
+- 100 w=420 $100,000 ;; Sale price
+- 120 w=420 $120,000 ;; Value when contributed
+- 150 w=420 $150,000 ;; Jordan's basis
+- span gray 100..120 $20,000: 40% is Jordan's
+- span green 120..150 $30,000: all Jordan's
+```
+
 </MultipleChoice>
 
 ### Planning Points for Contributions {/* #planning-points-for-contributions */}
@@ -158,6 +194,23 @@ Jordan contributes a building (FMV \$400,000, adjusted basis \$60,000) subject t
   > This is the net debt relief itself. Only the part of the deemed distribution that exceeds Jordan's \$60,000 basis is gain.
 
 Jordan's outside basis starts at his \$60,000 basis in the building, increases by his \$25,000 share of the partnership's new liability, and decreases by the \$100,000 of his debt that the partnership assumed. The net decrease of \$75,000 is a deemed cash distribution; it exceeds his \$60,000 basis by \$15,000, which he recognizes as gain, and his outside basis is zero. Paying the mortgage down by at least \$20,000 before the contribution would have avoided the gain, because each dollar paid down reduces his net relief by 75 cents.
+
+```drawing
+id: FIG-TCP-00833
+# Handing over the mortgage uses up more than Jordan's basis
+text: A running total: Basis of the building, $60,000; Jordan's 25% of the mortgage, plus $25,000; mortgage handed over, minus $100,000; below zero: the gain, $15,000.
+bridge h=360 $
+- (start) Basis of the // building | 60000
+- Jordan's 25% // of the mortgage | +25000
+- Mortgage // handed over | -100000
+- (total) Below zero: // the gain | -15000
+[phone]
+table | Amount
+- Basis of the building | $60,000
+- Jordan's 25% of the mortgage | 25,000
+- Mortgage handed over | (100,000)
+- (total) Below zero: the gain | ($15,000)
+```
 
 </MultipleChoice>
 
@@ -193,6 +246,16 @@ Dana contributes land she has held as an investment (FMV \$150,000, basis \$190,
   > This treats all of Dana's loss as capital. Section 724 keeps only the built-in loss capital; the loss that arose while Kodiak held the land as inventory is ordinary.
 
 Kodiak's tax loss is \$190,000 - \$120,000 = \$70,000. The \$40,000 built-in loss at contribution (\$190,000 basis - \$150,000 FMV) can be taken into account only by Dana under §704(c)(1)(C), and because the land was a capital asset in her hands and was sold within 5 years, §724 makes it a capital loss. The other \$30,000 arose while Kodiak held the land for sale to customers, so it is an ordinary loss, shared 40% to Dana (\$12,000) and 60% to the other partners. Dana has a \$40,000 capital loss and a \$12,000 ordinary loss.
+
+```drawing
+id: FIG-TCP-00834
+# Each part of the loss keeps its own character
+text: A bar. Kodiak's loss: $70,000: $40,000 (before Kodiak: Dana's capital loss), $12,000 (ordinary: Dana's 40%) and $18,000 (ordinary: the others' 60%).
+stack max=70000 Kodiak's loss: $70,000
+- green 40000 $40,000 ;; Before Kodiak: Dana's capital loss
+- dark 12000 $12,000 ;; Ordinary: // Dana's 40%
+- gray 18000 $18,000 ;; Ordinary: // the others' 60%
+```
 
 </MultipleChoice>
 
@@ -253,6 +316,19 @@ Pat is a 40% partner in Sun Bear Partners and receives a \$90,000 guaranteed pay
 
 A guaranteed payment is fixed without regard to partnership income, so Pat reports all \$90,000 even though Sun Bear earned less than that. Sun Bear deducts the payment, turning \$50,000 of income into a \$40,000 ordinary loss, which is allocated 40% (\$16,000) to Pat and 60% (\$24,000) to the other partners. Pat's net ordinary income is \$90,000 - \$16,000 = \$74,000. Like a salary, the guaranteed payment gives Pat a priority claim on the partnership's income, and here it shifts part of the partnership's loss to the other partners.
 
+```drawing
+id: FIG-TCP-00835
+# The payment goes past the income, and the rest is a loss
+text: Bars to compare. Pat's guaranteed payment: $90,000: $50,000 (covered by Sun Bear's income) and $40,000 (Sun Bear's loss). Who bears the $40,000 loss: $16,000 (Pat) and $24,000 (the others). Pat reports $90,000 less $16,000.
+stack max=90000 Pat's guaranteed payment: $90,000
+- gray 50000 $50,000 ;; Covered by Sun Bear's income
+- dark 40000 $40,000 ;; Sun Bear's loss
+stack max=90000 Who bears the $40,000 loss
+- green 16000 $16,000 ;; Pat
+- gray 24000 $24,000 ;; The others
+small Pat reports $90,000 less $16,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00611">
@@ -269,6 +345,23 @@ In 2026, Sun Bear Partners pays Riley, a limited partner who takes no part in ma
   > This treats Riley as a general partner, who pays self-employment tax on the distributive share as well as on guaranteed payments for services.
 
 Self-employment income from a partnership depends on the kind of partner. A general partner includes both guaranteed payments for services and the distributive share of ordinary income. A limited partner's self-employment income is limited to guaranteed payments for services, so Riley's is \$30,000. The payment is a §707(c) guaranteed payment, not a §707(a) payment, because it is for services Riley performs as a partner rather than as an outsider would. His \$50,000 distributive share is still taxable income, just not self-employment income, and the \$20,000 cash distribution reduces his outside basis without affecting either amount.
+
+```drawing
+id: FIG-TCP-00836
+# A limited partner's share of income stays out
+text: A table. Guaranteed payment, If general: $30,000; Riley, limited: $30,000. Distributive share, If general: 50,000; Riley, limited: 0. Cash distribution, If general: 0; Riley, limited: 0. Total, If general: $80,000; Riley, limited: $30,000.
+table Self-employment income | If general | Riley, limited
+- Guaranteed payment | $30,000 | $30,000
+- Distributive share | 50,000 | __0__
+- Cash distribution | 0 | 0
+- (total) Total | $80,000 | $30,000
+[phone]
+table Counts if | General | Limited
+- Guaranteed payment | $30,000 | $30,000
+- Distributive share | 50,000 | __0__
+- Cash distribution | 0 | 0
+- (total) Total | $80,000 | $30,000
+```
 
 </MultipleChoice>
 
@@ -331,6 +424,17 @@ Alex's outside basis in Grizzly Partners is \$40,000. In a nonliquidating distri
 
 The \$15,000 of cash is less than Alex's \$40,000 outside basis, so he recognizes no gain, and his basis drops to \$25,000. The land then takes the lesser of Grizzly's \$45,000 inside basis or Alex's \$25,000 remaining outside basis, and his outside basis falls to zero. The lower basis defers gain rather than forgiving it: if Alex later sells the land for \$55,000, he recognizes \$30,000 of gain.
 
+```drawing
+id: FIG-TCP-00837
+# Alex has too little basis left to give the land
+text: Bars to compare. Grizzly's basis in the land: $45,000. Alex's outside basis: $40,000: $15,000 (cash, first) and $25,000 (the land).
+stack max=45000 Grizzly's basis in the land
+- gray 45000 $45,000
+stack max=45000 Alex's outside basis: $40,000
+- gray 15000 $15,000 ;; Cash, first
+- green 25000 __$25,000__ ;; The land
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00614">
@@ -347,6 +451,17 @@ In 2023, Alex contributed land (FMV \$120,000, adjusted basis \$70,000) to Kodia
   > This taxes all of the land's appreciation, before and after the contribution. Alex recognizes only the \$50,000 of precontribution gain.
 
 Under §704(c)(1)(B), when a partnership distributes contributed property to another partner within 7 years of the contribution, the contributing partner recognizes his remaining precontribution gain, here \$120,000 - \$70,000 = \$50,000, even though he receives nothing. The \$30,000 of later appreciation is not taxed now. Alex's outside basis and Kodiak's basis in the land each increase by \$50,000, so the land's inside basis becomes \$120,000, and Sam takes that basis because his outside basis is larger.
+
+```drawing
+id: FIG-TCP-00838
+# For 7 years, Alex's old gain follows the land
+text: A timeline. 2023: Alex contributes the land. 2026: Sam gets the land. 2030: 7 years are up. A period: Alex can be taxed on the old $50,000 gain.
+timeline 2023..2030
+- 2023 w=420 2023 ;; Alex contributes the land
+- 2026 w=420 __2026__ ;; Sam gets the land
+- 2030 w=420 2030 ;; 7 years are up
+- span green 2023..2030 Alex can be taxed on the old $50,000 gain
+```
 
 </MultipleChoice>
 
@@ -377,6 +492,17 @@ In 2022, Sam contributed land he held as an investment (FMV \$180,000, basis \$6
   > This is Sam's whole net precontribution gain. Section 737 taxes the lesser of that amount and the excess of the other property's value over his outside basis.
 
 The \$20,000 of cash is less than Sam's \$100,000 outside basis, so it produces no gain itself and reduces his basis to \$80,000 for the §737 computation. The equipment is worth \$60,000 more than that, and Sam's net precontribution gain is \$180,000 - \$60,000 = \$120,000, so he recognizes the lesser amount, \$60,000. His outside basis becomes \$140,000, the equipment takes Bruin's \$130,000 basis, and Bruin's basis in the land rises to \$120,000.
+
+```drawing
+id: FIG-TCP-00839
+# Sam is taxed on the smaller of two amounts
+text: Bars to compare. The equipment: $140,000: $80,000 (Sam's basis, after the cash) and $60,000 (over the basis). The land's gain from before Bruin: $120,000.
+stack max=140000 The equipment: $140,000
+- gray 80000 $80,000 ;; Sam's basis, after the cash
+- green 60000 __$60,000__ ;; Over the basis
+stack max=140000 The land's gain from before Bruin
+- gray 120000 $120,000
+```
 
 </MultipleChoice>
 
@@ -422,6 +548,18 @@ In a nonliquidating distribution, Kodiak Partners, a cash-method partnership, di
 
 Sam takes Kodiak's basis in each item: \$0 in the receivables and \$12,000 in the inventory. Under §735, the receivables produce ordinary income whenever he disposes of them, so collecting them gives him \$20,000 of ordinary income. Distributed inventory is ordinary only if it is sold within 5 years after the distribution; Sam waited six years and held it as an investment, so his \$25,000 - \$12,000 = \$13,000 gain is capital gain.
 
+```drawing
+id: FIG-TCP-00840
+# Inventory turns capital after 5 years, receivables never do
+text: A timeline. Distribution. 2 years: Receivables: $20,000 ordinary. 5 years. 6 years: Inventory: $13,000 capital. A period: Inventory is still ordinary.
+timeline 0..6
+- 0 w=420 Distribution
+- 2 w=420 2 years ;; Receivables: $20,000 ordinary
+- 5 w=300 5 years
+- 6 w=420 6 years ;; Inventory: $13,000 capital
+- span green 0..5 Inventory is still ordinary
+```
+
 </MultipleChoice>
 
 ### Comparing Payment Types {/* #comparing-payment-types */}
@@ -450,6 +588,27 @@ At the start of 2026, Morgan's outside basis in Kodiak Partners is \$50,000. For
   > Morgan's basis is \$50,000 plus her \$60,000 distributive share and the \$10,000 increase in her share of liabilities, less the \$30,000 of draws.
 
 Outside basis increases for the partner's distributive share of income and any increase in her share of partnership liabilities, and decreases for distributions, including draws: \$50,000 + \$60,000 + \$10,000 - \$30,000 = \$90,000. The \$40,000 guaranteed payment is ordinary income to Morgan, but it is not part of her distributive share and is not a distribution, so it does not enter the basis computation. Morgan reports \$100,000 of ordinary income from Kodiak (\$40,000 + \$60,000); the draws are not income because they are less than her basis.
+
+```drawing
+id: FIG-TCP-00841
+# What moves Morgan's basis in 2026
+text: A running total: Start of 2026, $50,000; share of income, plus $60,000; more liabilities, plus $10,000; cash draws, minus $30,000; end of 2026, $90,000. The $40,000 guaranteed payment does not change it.
+bridge h=360 $
+- (start) Start of // 2026 | 50000
+- Share of // income | +60000
+- More // liabilities | +10000
+- Cash draws | -30000
+- (total) End of // 2026 | 90000
+small The $40,000 guaranteed payment does not change it.
+[phone]
+table | Amount
+- Start of 2026 | $50,000
+- Share of income | 60,000
+- More liabilities | 10,000
+- Cash draws | (30,000)
+- (total) End of 2026 | $90,000
+small The $40,000 guaranteed payment does not change it.
+```
 
 </MultipleChoice>
 
@@ -527,6 +686,16 @@ What amount of ordinary income does Morgan report on the sale?
 
 Morgan's gain is \$150,000 - \$120,000 = \$30,000. Section 751 looks through to what Morgan's share of the hot assets would produce if Grizzly sold them at FMV: \$20,000 of ordinary income from the cash-method receivables and \$6,000 from the inventory, whether or not the inventory is substantially appreciated. That \$26,000 is ordinary income, and the remaining \$4,000, attributable to the land, is capital gain.
 
+```drawing
+id: FIG-TCP-00842
+# Most of Morgan's gain comes from hot assets
+text: A bar. Morgan's $30,000 gain: $20,000 (receivables: ordinary), $6,000 (inventory: ordinary) and $4,000 (land: capital).
+stack max=30000 Morgan's $30,000 gain
+- green 20000 $20,000 ;; Receivables: ordinary
+- green 6000 $6,000 ;; Inventory: // ordinary
+- gray 4000 $4,000 ;; Land: // capital
+```
+
 </MultipleChoice>
 
 #### Ordinary Income on a Sale at a Loss {/* #ordinary-income-on-a-sale-at-a-loss */}
@@ -564,6 +733,17 @@ Jordan sells a 25% interest in Grizzly Partners, which has no liabilities, to an
 
 Jordan's overall loss is \$60,000 - \$90,000 = \$30,000. Section 751 looks through to the hot assets: his share of the equipment's §1245 recapture would be \$15,000 of ordinary income if Grizzly sold it, so he reports \$15,000 of ordinary income. The capital loss is the overall loss minus the ordinary income: -\$30,000 - \$15,000 = -\$45,000, a \$45,000 capital loss, which matches his share of the loss on the land. As an individual, he can use the capital loss only against capital gains plus \$3,000 of ordinary income a year.
 
+```drawing
+id: FIG-TCP-00843
+# The capital loss is larger than the loss on the sale
+text: Bars to compare. Ordinary income, from the recapture: $15,000. Capital loss: $45,000: $30,000 (the loss on the sale) and $15,000 (makes up for the income).
+stack max=45000 Ordinary income, from the recapture
+- green 15000 $15,000
+stack max=45000 Capital loss: $45,000
+- gray 30000 $30,000 ;; The loss on the sale
+- dark 15000 $15,000 ;; Makes up for the income
+```
+
 </MultipleChoice>
 
 ### Planning a Sale {/* #planning-a-sale */}
@@ -591,6 +771,27 @@ Riley sells a 30% interest in Grizzly Partners, a cash-method partnership, to an
 
 Relief from Riley's share of partnership liabilities is part of her amount realized: \$170,000 + \$40,000 = \$210,000. Her gain is \$210,000 - \$110,000 = \$100,000. Section 751 looks through to the hot assets: if Grizzly sold them at FMV, Riley would have \$30,000 of ordinary income from the receivables and \$15,000 from the recapture. So \$45,000 of her gain is ordinary income, and the other \$55,000 is capital gain.
 
+```drawing
+id: FIG-TCP-00844
+# The buyer pays Riley partly by taking over debt
+text: A running total: Cash, $170,000; liabilities taken over, plus $40,000; basis, minus $110,000; ordinary income, minus $45,000; capital gain, $55,000. Receivables bring $30,000 of the ordinary income, and recapture $15,000.
+bridge h=360 $
+- (start) Cash | 170000
+- Liabilities // taken over | +40000
+- Basis | -110000
+- Ordinary // income | -45000
+- (total) Capital // gain | 55000
+small Receivables bring $30,000 of the ordinary income, and recapture $15,000.
+[phone]
+table | Amount
+- Cash | $170,000
+- Liabilities taken over | 40,000
+- Basis | (110,000)
+- Ordinary income | (45,000)
+- (total) Capital gain | $55,000
+small Receivables bring $30,000 of the ordinary income, and recapture $15,000.
+```
+
 </MultipleChoice>
 
 #### The Partnership After a Sale {/* #the-partnership-after-a-sale */}
@@ -617,6 +818,17 @@ On August 1, 2026, Riley sells her entire 60% interest in Kodiak Partners, a cal
   > A §743(b) adjustment for the buyer requires a §754 election or a substantial built-in loss, and Kodiak has neither.
 
 Since the repeal of technical terminations, a partnership ends only when no part of its business is carried on by any of its partners in a partnership. Kodiak's business continues, so the sale of a 60% interest does not end it: Kodiak keeps its calendar year, its elections, and its depreciation. Its tax year closes for Riley on August 1, so she reports her share of income through that date, and Bear Co. is allocated its share for the rest of the year. Without a §754 election or a substantial built-in loss, Kodiak's inside basis is unchanged.
+
+```drawing
+id: FIG-TCP-00845
+# Riley's year ends, and Kodiak's goes on
+text: A timeline. August 1: Riley sells to Bear Co. A period: Riley's share of income. A period: Bear Co.'s share.
+timeline 0..12
+- year gray 0..12 Kodiak's 2026 tax year
+- 7 w=520 __August 1__ ;; Riley sells to Bear Co.
+- span green 0..7 Riley's share of income
+- span gray 7..12 Bear Co.'s share
+```
 
 </MultipleChoice>
 
@@ -651,6 +863,16 @@ Kodiak Partners liquidates Alex's entire interest by distributing \$30,000 of ca
   > This subtracts only the cash. The inventory takes a \$20,000 basis, which uses up part of Alex's outside basis.
 
 A partner recognizes a loss on a liquidating distribution only when the distribution consists solely of cash, unrealized receivables, and inventory. Here the cash reduces Alex's \$80,000 basis to \$50,000, the inventory takes Kodiak's \$20,000 basis, and the remaining \$30,000 is a capital loss. Had Kodiak also distributed a parcel of land, the land would have absorbed the \$30,000 of basis and Alex would have recognized no loss. Because the inventory keeps its \$20,000 basis, Alex will have \$5,000 of ordinary income if he sells it for \$25,000.
+
+```drawing
+id: FIG-TCP-00846
+# Nothing is there to take the last $30,000 of basis
+text: A bar. Alex's outside basis: $80,000: $30,000 (cash), $20,000 (inventory) and $30,000 (capital loss).
+stack max=80000 Alex's outside basis: $80,000
+- gray 30000 $30,000 ;; Cash
+- gray 20000 $20,000 ;; Inventory
+- (hatch) 30000 $30,000 ;; __Capital loss__
+```
 
 </MultipleChoice>
 
@@ -702,6 +924,19 @@ Sam contributes land (FMV \$500,000, adjusted basis \$200,000) to Grizzly Partne
 
 A contribution and a related distribution within 2 years are presumed to be a disguised sale under §707(a)(2)(B). When the cash is less than the property's value, the partner sells only part of it: \$150,000 ÷ \$500,000 = 30%. Sam's amount realized is \$150,000 and his basis in the part sold is 30% × \$200,000 = \$60,000, so he recognizes \$90,000 of gain. The other 70% of the land is a tax-free contribution with a carryover basis of \$140,000.
 
+```drawing
+id: FIG-TCP-00847
+# The cash buys 30% of the land, with 30% of its basis
+text: Bars to compare. The land: worth $500,000: $150,000 (sold for cash) and $350,000 (contributed). Its basis: $200,000: $60,000 and $140,000. The gain is $150,000 less $60,000, or $90,000.
+stack max=500000 The land: worth $500,000
+- green 150000 $150,000 ;; Sold for cash
+- gray 350000 $350,000 ;; Contributed
+stack max=500000 Its basis: $200,000
+- green 60000 $60,000
+- gray 140000 $140,000
+small The gain is $150,000 less $60,000, or $90,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00625">
@@ -718,6 +953,19 @@ Dana contributes land (FMV \$400,000, adjusted basis \$160,000) to Bruin Partner
   > This is the whole built-in gain at contribution, as if Dana had sold all of the land. Even a disguised sale would cover only the part paid for by the cash.
 
 A contribution and a distribution more than 2 years apart are presumed not to be a disguised sale, and nothing here rebuts that. The \$120,000 is therefore an ordinary nonliquidating cash distribution: it is less than Dana's \$160,000 outside basis, so she recognizes no gain, and her outside basis falls to \$40,000. Had the cash come within 2 years, she would have been treated as selling 30% of the land (\$120,000 ÷ \$400,000) and would have recognized \$120,000 - \$48,000 = \$72,000 of gain.
+
+```drawing
+id: FIG-TCP-00848
+# The cash came after the 2 years that suggest a sale
+text: A timeline. Dana contributes land. 2 years. 3 years: $120,000 of cash. A period: Presumed a sale. A period: Presumed a distribution. The cash is less than the $160,000 basis, so there is no gain.
+timeline 0..3
+- 0 w=420 Dana contributes land
+- 2 w=420 2 years
+- 3 w=420 __3 years__ ;; $120,000 of cash
+- span gray 0..2 Presumed a sale
+- span green 2..3 Presumed a distribution
+small The cash is less than the $160,000 basis, so there is no gain.
+```
 
 </MultipleChoice>
 
@@ -754,6 +1002,16 @@ Morgan retires as a general partner in Sun Bear Partners, a service partnership 
   > This treats the whole buyout as a guaranteed payment. The \$100,000 for Morgan's share of the cash is a §736(b) distribution, which her outside basis absorbs.
 
 Because Sun Bear is a service partnership and Morgan is a general partner, the payments for unrealized receivables and for goodwill (the agreement being silent) fall under §736(a): \$150,000 of ordinary income to Morgan, which reduces the remaining partners' income as a guaranteed payment would. The \$100,000 for her share of the cash is a §736(b) distribution against her \$100,000 outside basis, so it produces no gain or loss. Had the agreement provided for the goodwill payment, \$90,000 would have shifted to §736(b) and Morgan would have reported a \$90,000 capital gain instead of ordinary income.
+
+```drawing
+id: FIG-TCP-00849
+# With no goodwill clause, $150,000 is ordinary income
+text: A bar. What Morgan receives: $250,000: $100,000 (cash, equal to the basis), $60,000 (receivables) and $90,000 (goodwill, not in the agreement).
+stack max=250000 What Morgan receives: $250,000
+- gray 100000 $100,000 ;; Cash, equal to the basis
+- green 60000 $60,000 ;; Receivables
+- green 90000 $90,000 ;; Goodwill, // not in the agreement
+```
 
 </MultipleChoice>
 
@@ -794,6 +1052,18 @@ Alex contributes land (FMV \$200,000, adjusted basis \$50,000) to Sun Bear Partn
 
 Alex's outside basis starts at his \$50,000 basis in the land. Sun Bear's gain is \$260,000 - \$50,000 = \$210,000: the \$150,000 built-in gain goes to Alex under §704(c), and the \$60,000 of later appreciation is split equally. Alex is allocated \$180,000, so his basis becomes \$230,000, and Pat's becomes \$200,000 + \$30,000 = \$230,000. The built-in gain was deferred at contribution and taxed to Alex when the land was sold, which brings his basis up to match Pat's.
 
+```drawing
+id: FIG-TCP-00850
+# The sale brings Alex's basis up to match Pat's
+text: Columns. Alex: $50,000 (Basis at the start), $180,000 (Share of the gain). Pat: $200,000 (Basis at the start), $30,000 (Share of the gain). Alex's share is the $150,000 built-in gain and half of the later $60,000.
+columns h=380 $ stacked
+- (legend) gray Basis at the start
+- (legend) green Share of the gain
+- Alex | 50000 | 180000
+- Pat | 200000 | 30000
+small Alex's share is the $150,000 built-in gain and half of the later $60,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00628">
@@ -828,6 +1098,23 @@ Dana is a general partner in Kodiak Partners, whose business is a qualified trad
 
 A general partner's net earnings from self-employment include both guaranteed payments for services and the distributive share of ordinary income: \$60,000 + \$40,000 = \$100,000. Qualified business income excludes guaranteed payments, so Dana's is her \$40,000 distributive share. The \$70,000 cash distribution affects her outside basis but is neither self-employment income nor qualified business income.
 
+```drawing
+id: FIG-TCP-00851
+# The guaranteed payment counts for one and not the other
+text: A table. Guaranteed payment, Self-employment: $60,000; Qualified business income: $0. Distributive share, Self-employment: 40,000; Qualified business income: 40,000. Cash distribution, Self-employment: 0; Qualified business income: 0. Total, Self-employment: $100,000; Qualified business income: $40,000.
+table | Self-employment | Qualified business income
+- Guaranteed payment | $60,000 | __$0__
+- Distributive share | 40,000 | 40,000
+- Cash distribution | 0 | 0
+- (total) Total | $100,000 | $40,000
+[phone]
+table | Self-employed | Qualified
+- Guaranteed payment | $60,000 | __$0__
+- Share | 40,000 | 40,000
+- Cash | 0 | 0
+- (total) Total | $100,000 | $40,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00630">
@@ -844,6 +1131,19 @@ Kodiak Partners has a valid fiscal year ending September 30. Sam, a partner who 
   > This uses the partnership year that begins in 2026. Sam reports the partnership year that ends within his tax year.
 
 A partner reports a guaranteed payment, like the distributive share, in his tax year in which the partnership's tax year ends. Kodiak's year ending September 30, 2026, falls in Sam's 2026, so he reports the \$3,000 a month paid from October 2025 through September 2026, \$36,000 in all. The \$15,000 paid in October through December 2026 belongs to Kodiak's year ending September 30, 2027, and Sam reports it in 2027.
+
+```drawing
+id: FIG-TCP-00852
+# Sam's 2026 takes in Kodiak's year that ends in 2026
+text: A timeline. October 1, 2025. January 1, 2026: Sam's year begins. September 30, 2026: Kodiak's year ends. December 31, 2026: Sam's year ends. A period: $36,000: Sam's 2026 income. A period: $15,000.
+timeline 0..15
+- 0 w=420 October 1, 2025
+- 3 ^ w=420 January 1, 2026 ;; Sam's year begins
+- 12 w=420 __September 30, 2026__ ;; Kodiak's year ends
+- 15 ^ w=420 December 31, 2026 ;; Sam's year ends
+- span green 0..12 $36,000: Sam's 2026 income
+- span gray 12..15 $15,000
+```
 
 </MultipleChoice>
 
@@ -862,6 +1162,17 @@ Pat's outside basis in Sun Bear Partners is \$20,000 on January 1, 2026. For 202
 
 Pat's outside basis increases by her \$30,000 distributive share, to \$50,000, before the year-end distribution is applied. The \$50,000 guaranteed payment is ordinary income to Pat, but it neither increases nor reduces her basis. The \$70,000 distribution exceeds her \$50,000 basis by \$20,000, which is capital gain, and her basis falls to zero. Pat reports \$80,000 of ordinary income from Sun Bear and the \$20,000 gain.
 
+```drawing
+id: FIG-TCP-00853
+# Pat's share of income goes in before the cash comes out
+text: A bar. The cash: $70,000: $20,000 (January 1 basis), $30,000 (share of income) and $20,000 (capital gain). The $50,000 guaranteed payment does not change the basis.
+stack max=70000 The cash: $70,000
+- gray 20000 $20,000 ;; January 1 basis
+- gray 30000 $30,000 ;; Share of income
+- green 20000 $20,000 ;; Capital gain
+small The $50,000 guaranteed payment does not change the basis.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00632">
@@ -878,6 +1189,17 @@ On January 1, 2026, Bear Co. buys Riley's 30% interest in Kodiak Partners for \$
   > This is Kodiak's whole gain on the land. Bear reports only the share allocated to it, after its basis adjustment.
 
 Kodiak's gain on the land is \$600,000 - \$200,000 = \$400,000, and Bear's 30% share is \$120,000. Bear paid \$300,000, but its share of Kodiak's inside basis is only 30% × (\$400,000 + \$200,000) = \$180,000. With the §754 election, Bear has a \$120,000 §743(b) adjustment, all of it allocated to the land, the only asset with built-in gain. When the land is sold, the adjustment offsets Bear's share of the gain, so Bear reports none of it. That is why a buyer values a §754 election.
+
+```drawing
+id: FIG-TCP-00854
+# Bear already paid for its share of the land's gain
+text: Bars to compare. What Bear paid: $300,000: $180,000 (30% of Kodiak's basis) and $120,000 (added to the land's basis, for Bear). Bear's 30% of the land's $400,000 gain: $120,000 (offset in full).
+stack max=300000 What Bear paid: $300,000
+- gray 180000 $180,000 ;; 30% of Kodiak's basis
+- green 120000 $120,000 ;; Added to the land's basis, for Bear
+stack max=300000 Bear's 30% of the land's $400,000 gain
+- (hatch) 120000 $120,000 ;; Offset in full
+```
 
 </MultipleChoice>
 
@@ -896,6 +1218,18 @@ Kodiak Partners liquidates Pat's entire interest by distributing \$20,000 of cas
 
 In a liquidating distribution, cash reduces the partner's outside basis first: \$100,000 - \$20,000 = \$80,000. Inventory then takes the partnership's \$15,000 basis, leaving \$65,000, and that whole amount goes to the land, even though it exceeds Kodiak's \$30,000 basis. Pat recognizes no gain or loss. If she sells the land for its \$50,000 value, she will have a \$15,000 loss.
 
+```drawing
+id: FIG-TCP-00855
+# The land takes all the basis that is left
+text: Bars to compare. Pat's outside basis: $100,000: $20,000 (cash), $15,000 (inventory) and $65,000 (land). Kodiak's basis in the land: $30,000.
+stack max=100000 Pat's outside basis: $100,000
+- gray 20000 $20,000 ;; Cash
+- gray 15000 $15,000 ;; Inventory
+- green 65000 $65,000 ;; Land
+stack max=100000 Kodiak's basis in the land
+- gray 30000 $30,000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00634">
@@ -913,6 +1247,19 @@ In March 2023, Sam contributed land (FMV \$400,000, adjusted basis \$150,000) to
 
 The distribution comes more than 2 years after the contribution, so it is presumed not to be a disguised sale. It is within 7 years, though, and Grizzly still holds Sam's appreciated land, so §737 applies. Sam recognizes the lesser of the equipment's \$200,000 value minus his \$150,000 outside basis (\$50,000) or his \$250,000 net precontribution gain. The \$50,000 gain raises his outside basis to \$200,000, the equipment takes the lesser of Grizzly's \$180,000 basis or that \$200,000, and his outside basis falls to \$20,000. Grizzly's basis in the land rises to \$200,000.
 
+```drawing
+id: FIG-TCP-00856
+# Past the 2-year clock, but not past the 7-year one
+text: A timeline. March 2023: Sam contributes land. March 2025: Sale presumption ends. June 2026: Sam gets equipment. March 2030: 7 years are up. A period: The land's old gain can be taxed. The gain is $200,000 less the $150,000 basis, or $50,000.
+timeline 0..7
+- 0 w=420 March 2023 ;; Sam contributes land
+- 2 ^ w=420 March 2025 ;; Sale presumption ends
+- 3.25 w=420 __June 2026__ ;; Sam gets equipment
+- 7 w=420 March 2030 ;; 7 years are up
+- span green 0..7 The land's old gain can be taxed
+small The gain is $200,000 less the $150,000 basis, or $50,000.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00635">
@@ -929,5 +1276,17 @@ Alex retires from Grizzly Partners, a manufacturer in which capital is a materia
   > This treats the whole buyout as a guaranteed payment. Payments for a partner's share of partnership property are §736(b) distributions.
 
 Goodwill falls under §736(a) only when capital is not a material income-producing factor and the retiring partner is a general partner. Grizzly is a manufacturer, so every payment for Alex's share of its property, goodwill included, is a §736(b) distribution, whether or not the agreement mentions goodwill. The \$300,000 exceeds his \$150,000 outside basis by \$150,000, a capital gain, because Grizzly has no hot assets. Grizzly gets no deduction for any of the payments.
+
+```drawing
+id: FIG-TCP-00857
+# Grizzly's goodwill is property, so it is not ordinary income
+text: Questions in order. Is capital only a minor source of income? (Grizzly is a manufacturer). If no: Property. Is the retiring partner a general partner? If no: Property. Is the agreement silent on goodwill? If no: Property. At the end: Ordinary income. So $300,000 less the $150,000 basis is capital gain.
+fork
+- Is capital only a minor source of income? ;; Grizzly is a manufacturer | No > __Property__
+- Is the retiring partner a general partner? | No > Property
+- Is the agreement silent on goodwill? | No > Property
+- (end) Ordinary income
+small So $300,000 less the $150,000 basis is capital gain.
+```
 
 </MultipleChoice>

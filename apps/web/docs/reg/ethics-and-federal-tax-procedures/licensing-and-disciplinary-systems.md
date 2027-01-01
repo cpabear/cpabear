@@ -97,6 +97,21 @@ Morgan has a bachelor's degree with an accounting concentration (120 semester ho
 
 Every jurisdiction licenses CPAs on education, examination, and experience. Under the traditional pathway, Morgan would need 150 semester hours, 30 more than she has, plus about 1 year of experience. Under the newer pathway, a bachelor's degree with an accounting concentration is enough education, but the experience requirement is 2 years. Because she will not take more courses, the newer pathway is her route, and she must complete a second year of experience before applying.
 
+```drawing
+id: FIG-REG-00892
+# Less school, more experience
+text: A table. Education, Traditional: 150 hours; Newer: Bachelor's degree in accounting; Morgan has: The degree, 120 hours. Experience, Traditional: 1 year; Newer: 2 years; Morgan has: 1 year. Still missing, Traditional: 30 hours; Newer: 1 more year.
+table | Traditional | Newer | Morgan has
+- Education | 150 hours | Bachelor's degree // in accounting | The degree, // 120 hours
+- Experience | 1 year | 2 years | 1 year
+- (total) Still missing | 30 hours | __1 more year__ |
+[phone]
+table | Traditional | Newer
+- Education | 150 hours | Bachelor's
+- Experience | 1 year | 2 years
+- (total) Morgan lacks | 30 hours | __1 more year__
+```
+
 </MultipleChoice>
 
 ### Continuing Professional Education {/* #continuing-professional-education */}
@@ -174,6 +189,20 @@ Four firms with offices in State X apply for permits from the State X board of a
 
 Under the UAA, a simple majority of a firm's ownership, in both financial interests and voting rights, must belong to licensed CPAs, and every non-CPA owner must be an individual who actively participates in the firm or an affiliated entity. With equal interests, six licensed owners out of ten hold 60%, and the four non-CPA owners all work in the firm, so that firm qualifies. Five of ten is not a majority, a passive investor cannot be an owner, and owners who passed the exam but are not licensed do not count toward the majority.
 
+```drawing
+id: FIG-REG-00893
+# Half is not a majority
+text: Bars to compare. Six CPAs: qualifies: 6 (CPAs), 4 (work there full-time) and Half. Five CPAs: does not: 5 (CPAs), 5 (work there full-time) and Half.
+stack max=10 Six CPAs: qualifies
+- green 6 6 ;; CPAs
+- gray 4 4 ;; Work there full-time
+- (mark) 5 Half
+stack max=10 Five CPAs: does not
+- green 5 5 ;; CPAs
+- gray 5 5 ;; Work there full-time
+- (mark) 5 Half
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00034">
@@ -190,6 +219,16 @@ Kodiak CPAs holds a permit from its state board and performs reviews and compila
   > A system review is for firms that perform audits or examinations. Kodiak's highest level of service is reviews.
 
 A board makes peer review a condition of renewing the permit of a firm that performs attest or compilation services, and most boards rely on the AICPA's program, which reviews each firm once every three years. A firm that performs audits or examinations has a system review of its whole quality system. Kodiak's highest level of service is reviews, so it has an engagement review, which examines a sample of its engagements. Its tax work does not affect the answer.
+
+```drawing
+id: FIG-REG-00894
+# The highest service picks the kind of peer review
+text: Questions in order. Does Kodiak perform audits or examinations? If yes: System review, of its whole quality system. Does it perform reviews or compilations? If no: No peer review. At the end: Engagement review, every three years.
+fork
+- Does Kodiak perform audits or examinations? | Yes > System review, of its whole quality system
+- Does it perform reviews or compilations? | No > No peer review
+- (end) Engagement review, every three years
+```
 
 </MultipleChoice>
 
@@ -217,6 +256,17 @@ Jordan passed all four sections of the CPA Exam last year and is completing the 
   > The title itself is reserved for licensees, whatever services the person offers.
 
 Accountancy laws reserve the CPA title for licensees and for CPAs practicing under the mobility privilege. Jordan has passed the exam but does not yet hold a license, so she may not call herself a CPA, whether or not she offers attest services and whether or not she has applied. Preparing tax returns is not reserved for licensees, so she may continue her business as a paid preparer under the IRS's rules.
+
+```drawing
+id: FIG-REG-00895
+# The tax work can start before the license, the title cannot
+text: A timeline. Passes the exam. Gets the license. A period: May prepare tax returns for pay. A period: May say "CPA".
+timeline 0..10
+- 2 w=360 Passes the exam
+- 7 w=360 Gets the license
+- span green row=2 0..10 May prepare tax returns for pay
+- span gray row=1 7..10 May say "CPA"
+```
 
 </MultipleChoice>
 
@@ -330,6 +380,16 @@ Jamie is a CPA licensed only in State X and a member of the AICPA. After an inve
 
 A CPA license is granted under state law by a board of accountancy, and only that board can suspend or revoke it. The AICPA's Code binds only its members, and its strongest sanction is expulsion from membership. Expulsion leaves Jamie's license in force, although the State X board may open its own investigation and, after notice and a hearing, impose its own sanction.
 
+```drawing
+id: FIG-REG-00896
+# The license outlives the membership
+text: A timeline. The AICPA expels Jamie. A period: AICPA member. A period: Licensed by the State X board.
+timeline 0..10
+- 5 w=420 The AICPA expels Jamie
+- span gray row=1 0..5 AICPA member
+- span green row=2 0..10 Licensed by the State X board
+```
+
 </MultipleChoice>
 
 ---
@@ -396,6 +456,19 @@ Avery has held a CPA license in good standing in State A for six years. She acce
   > NASBA is an association of the boards and issues neither licenses nor practice privileges. The privilege comes from each state's own law.
 
 The practice privilege lets a CPA serve clients in other states without a second license, but only in states other than the one where the CPA has the principal place of business. When Avery moves her principal place of business to State B, the privilege no longer covers her practice there, and she must get a State B license. Reciprocity lets the State B board license her based on her State A license and qualifications, without a new exam. Once she has it, she can still serve clients in State A under the privilege.
+
+```drawing
+id: FIG-REG-00897
+# The move swaps what Avery needs in each state
+text: A table. In State A, before, State A needs: A license; State B needs: The privilege. In State B, after, State A needs: The privilege; State B needs: A license.
+table Her main office | State A needs | State B needs
+- In State A, before | A license | The privilege
+- In State B, after | The privilege | __A license__
+[phone]
+table Main office | State A | State B
+- Before: in A | License | Privilege
+- After: in B | Privilege | __License__
+```
 
 </MultipleChoice>
 
@@ -500,6 +573,17 @@ Ellis, a CPA, is convicted of a felony for preparing false financial statements 
 
 Among the grounds for discipline is conviction of a felony or of a crime involving dishonesty or fraud, so the board could act on the conviction without any other misconduct. Its sanctions range from reprimand to revocation. A license that continues subject to conditions, such as extra CPE or review of the CPA's work, is on probation. Ellis's license was neither suspended nor revoked, and the review condition makes the sanction more than a reprimand.
 
+```drawing
+id: FIG-REG-00898
+# The sanctions, from the mildest to the most severe
+text: A timeline. Reprimand: Keeps the license. Probation: Keeps it, on conditions. Suspension: Loses it for a time. Revocation: Loses it.
+timeline 0..3
+- 0 w=380 Reprimand ;; Keeps the license
+- 1 w=380 __Probation__ ;; Keeps it, on conditions
+- 2 w=380 Suspension ;; Loses it for a time
+- 3 w=380 Revocation ;; Loses it
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00045">
@@ -516,6 +600,18 @@ After an investigation, notice, and a hearing, the State X board of accountancy 
   > The SEC can only impose SEC practice sanctions barring an accountant from practicing before the SEC. It neither grants nor reinstates state licenses.
 
 Discipline begins with a complaint and an investigation. If the board finds grounds, the licensee gets notice and an opportunity for a hearing, and a licensee who disagrees with the board's final decision can generally ask a court to review it. NASBA, the AICPA, and the SEC have no authority over a state's licenses.
+
+```drawing
+id: FIG-REG-00899
+# After the board comes a court
+text: A timeline. Complaint. Investigation. Notice: and a hearing. Final decision: One-year suspension. A court: Can review it.
+timeline 0..4
+- 0 w=340 Complaint
+- 1 w=340 Investigation
+- 2 w=340 Notice ;; and a hearing
+- 3 w=340 Final decision ;; One-year suspension
+- 4 w=340 __A court__ ;; Can review it
+```
 
 </MultipleChoice>
 

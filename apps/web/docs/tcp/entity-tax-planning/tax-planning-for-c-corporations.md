@@ -40,6 +40,21 @@ Kodiak Corp., a C corporation, has a \$900,000 NOL carryforward from 2023. In 20
 
 With bonus depreciation, taxable income before the NOL is \$200,000, the NOL deduction is \$160,000, and \$740,000 of NOL carries forward. Electing out raises taxable income before the NOL to \$700,000 - \$100,000 = \$600,000, so the NOL deduction is 80% × \$600,000 = \$480,000, and only \$420,000 carries forward. Kodiak pays tax on \$120,000 instead of \$40,000 this year, but it uses \$320,000 more of the NOL now and keeps \$400,000 of depreciation on the equipment for later years, when it can offset income the NOL no longer shelters.
 
+```drawing
+id: FIG-TCP-00782
+# Electing out puts more of the NOL to work in 2026
+text: Bars to compare. With bonus depreciation: $40,000 is taxed: $500,000 (depreciation) and $160,000 (NOL). Electing out: $120,000 is taxed: $100,000 (depreciation), $480,000 (NOL) and $120,000 (taxed). The NOL covers 80% of what is left after depreciation.
+stack max=700000 With bonus depreciation: $40,000 is taxed
+- gray 500000 $500,000 ;; Depreciation
+- green 160000 $160,000 ;; NOL
+- dark 40000
+stack max=700000 Electing out: $120,000 is taxed
+- gray 100000 $100,000 ;; Depreciation
+- green 480000 $480,000 ;; NOL
+- dark 120000 $120,000 ;; Taxed
+small The NOL covers 80% of what is left after depreciation.
+```
+
 </MultipleChoice>
 
 ### Section 382 Planning {/* #section-382-planning */}
@@ -75,6 +90,19 @@ On December 31, 2025, Kodiak Corp. had an ownership change. At that time its sto
   > This is the NOL deduction itself, not the tax it saves. The saving is the deduction times the 21% rate.
 
 Two limits apply, and the smaller one controls. The §382 limitation is \$4,000,000 × 3.5% = \$140,000 a year, and the 80% limit is 80% × \$300,000 = \$240,000. Kodiak deducts \$140,000, saving 21% × \$140,000 = \$29,400, pays tax on the other \$160,000, and carries \$760,000 forward. At this pace the NOLs take years to use, which is why a buyer values them well below 21% of their face amount.
+
+```drawing
+id: FIG-TCP-00783
+# The smaller of two ceilings decides
+text: Bars to compare. 2026 income before the NOL: $300,000. 80% of that income: $240,000. The Section 382 limitation: $140,000 deducted. At 21%, the deduction saves $29,400.
+stack max=300000 2026 income before the NOL
+- gray 300000 $300,000
+stack max=300000 80% of that income
+- gray 240000 $240,000
+stack max=300000 The Section 382 limitation
+- green 140000 __$140,000__ deducted
+small At 21%, the deduction saves $29,400.
+```
 
 </MultipleChoice>
 
@@ -130,6 +158,20 @@ Bear Co., a calendar-year C corporation, has a \$60,000 net capital loss for 202
 
 A corporation's net capital loss is carried back to the third preceding year first, then forward year by year, and offsets only capital gains. The 2026 loss goes to 2023 (\$20,000), 2024 (\$10,000), and 2025 (\$15,000), producing a refund of 21% × \$45,000 = \$9,450. The 2022 gain is outside the 3-year window. The remaining \$15,000 carries forward as a short-term capital loss through 2031, so Bear should plan to realize capital or §1231 gains before then.
 
+```drawing
+id: FIG-TCP-00784
+# The loss goes back 3 years before it goes forward
+text: A timeline. A period: Back 3 years: $45,000. 2022: $30,000 gain, too early. 2023: $20,000 gain. 2024: $10,000 gain. 2025: $15,000 gain. 2026: $60,000 loss. 2027: $15,000 left.
+timeline 2022..2027
+- span green 2023..2025 Back 3 years: $45,000
+- 2022 w=260 2022 ;; $30,000 gain, too early
+- 2023 w=260 2023 ;; $20,000 gain
+- 2024 w=260 2024 ;; $10,000 gain
+- 2025 w=260 2025 ;; $15,000 gain
+- 2026 w=260 2026 ;; $60,000 loss
+- 2027 w=260 2027 ;; __$15,000__ left
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00539">
@@ -146,6 +188,18 @@ Panda Industries, a C corporation with ample ordinary income, has a \$100,000 ca
   > This lets the carryforward offset ordinary income. A corporation's capital losses offset only capital gains, however much ordinary income it has.
 
 The \$60,000 gain on the land is Panda's net §1231 gain for 2026. It is recaptured as ordinary income to the extent of the \$25,000 of net §1231 losses deducted in the previous 5 years, so \$25,000 is ordinary income and \$35,000 is long-term capital gain. The carryforward offsets the \$35,000, saving 21% × \$35,000 = \$7,350. The other \$65,000 of the carryforward expires unused after 2026, unless Panda also sells appreciated capital assets before the year ends.
+
+```drawing
+id: FIG-TCP-00785
+# An earlier loss takes part of the capital gain
+text: Bars to compare. The land's $60,000 gain: $25,000 (ordinary, because of 2023) and $35,000 (capital gain). The $100,000 carryforward, in its last year: $35,000 (used) and $65,000 (expires).
+stack max=100000 The land's $60,000 gain
+- gray 25000 $25,000 ;; Ordinary, // because of 2023
+- green 35000 $35,000 ;; Capital gain
+stack max=100000 The $100,000 carryforward, in its last year
+- green 35000 $35,000 ;; Used
+- (hatch) 65000 $65,000 ;; Expires
+```
 
 </MultipleChoice>
 
@@ -190,6 +244,17 @@ In 2026, Panda Industries, a C corporation, has a \$50,000 long-term capital gai
   > The \$45,000 loss is disallowed because Panda bought identical shares within 30 days, so the land gain stands alone, and the disallowed loss is added to the \$78,000 cost of the new shares.
 
 Panda's loss on the Polar shares is \$120,000 - \$75,000 = \$45,000, but it bought substantially identical shares within 30 days after the sale, so §1091 disallows the loss. Its net capital gain is the \$50,000 land gain alone, taxed at 21%. The disallowed loss is added to the basis of the replacement shares, \$78,000 + \$45,000 = \$123,000, so Panda will recover it when it sells them. To use the loss against the land gain in 2026, Panda needed to wait more than 30 days after the sale to buy Polar stock again.
+
+```drawing
+id: FIG-TCP-00786
+# The loss leaves 2026 and goes into the new shares
+text: Bars to compare. 2026 net capital gain: $50,000 (the land alone). Basis of the December 10 shares: $123,000: $78,000 (price) and $45,000 (the loss, disallowed for now).
+stack max=123000 2026 net capital gain
+- gray 50000 $50,000 ;; The land alone
+stack max=123000 Basis of the December 10 shares: $123,000
+- gray 78000 $78,000 ;; Price
+- green 45000 $45,000 ;; The loss, disallowed for now
+```
 
 </MultipleChoice>
 
@@ -258,6 +323,18 @@ Bear Co. has \$3,000,000 of apportionable business income. State X taxes corpora
 
 Under the three-factor formula, State X's share is (40% + 70% + 50%) ÷ 3 = 53.33% before the move and (40% + 40% + 50%) ÷ 3 = 43.33% after it. The 10-point drop moves 10% × \$3,000,000 = \$300,000 of income out of State X, and State Y does not tax it, so Bear saves 8% × \$300,000 = \$24,000 of State X tax a year. In a single sales factor state, the same move would save nothing.
 
+```drawing
+id: FIG-TCP-00787
+# One factor falls 30 points, and the average falls 10
+text: A table. Sales, Before: 40%; After: 40%. Property, Before: 70%; After: 40%. Payroll, Before: 50%; After: 50%. Average, Before: 53.33%; After: 43.33%. That moves $300,000 of income away from an 8% tax.
+table State X's share of | Before | After
+- Sales | 40% | 40%
+- Property | 70% | __40%__
+- Payroll | 50% | 50%
+- (total) Average | 53.33% | 43.33%
+small That moves $300,000 of income away from an 8% tax.
+```
+
 </MultipleChoice>
 
 #### Sourcing Sales for the Sales Factor {/* #sourcing-sales-for-the-sales-factor */}
@@ -289,6 +366,17 @@ Panda Industries ships all its products from State X, which taxes corporate inco
 
 Sales of goods are sourced to the destination state, so State X's own customers account for \$3,000,000 of sales. Panda ships from State X into State Z, which cannot tax it, so State X's throwback rule adds those \$3,000,000 to State X's numerator. The sales factor is (\$3,000,000 + \$3,000,000) ÷ \$12,000,000 = 50%, State X's share of income is 50% × \$4,000,000 = \$2,000,000, and the tax is 9% × \$2,000,000 = \$180,000. Becoming taxable in State Z, or shipping from a state without a throwback rule, would cut the State X tax to \$90,000.
 
+```drawing
+id: FIG-TCP-00788
+# State X claims the sales that State Z cannot tax
+text: A bar. Panda's sales: $12,000,000: $3,000,000 (state X), $3,000,000 (state Z, thrown back to State X) and $6,000,000 (other states that tax Panda). State X taxes half of the $4,000,000 of income, at 9%.
+stack max=12000000 Panda's sales: $12,000,000
+- gray 3000000 $3,000,000 ;; State X
+- green 3000000 $3,000,000 ;; State Z, thrown // back to State X
+- (hatch) 6000000 $6,000,000 ;; Other states that tax Panda
+small State X taxes half of the $4,000,000 of income, at 9%.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00544">
@@ -305,6 +393,17 @@ Kodiak Corp. incurs all of its costs of performing consulting services in State 
   > This assigns all the receipts to State M under both rules. Market-based sourcing assigns receipts to the state where the customer receives the benefit, so the \$4,000,000 from State N customers belong to State N.
 
 Under cost of performance, every service receipt is assigned to State M, where Kodiak incurs all its costs, so the sales factor is 100% and the tax is 8% × \$2,000,000 = \$160,000. Under market-based sourcing, only the \$1,000,000 from State M customers is in the numerator, so the factor is \$1,000,000 ÷ \$5,000,000 = 20%, and the tax is 8% × 20% × \$2,000,000 = \$32,000. For a service business whose people are in one state and whose customers are elsewhere, the move to market-based sourcing shifts income toward the customers' states.
+
+```drawing
+id: FIG-TCP-00789
+# Where the work is done, or where the customers are
+text: Bars to compare. Cost of performance: the whole $5,000,000 is State M's: $5,000,000 (a tax of $160,000). Market-based: only State M's own customers count: $1,000,000 (a tax of $32,000) and $4,000,000 (state N).
+stack max=5000000 Cost of performance: the whole $5,000,000 is State M's
+- green 5000000 $5,000,000 ;; A tax of $160,000
+stack max=5000000 Market-based: only State M's own customers count
+- green 1000000 $1,000,000 ;; A tax of $32,000
+- gray 4000000 $4,000,000 ;; State N
+```
 
 </MultipleChoice>
 
@@ -328,6 +427,18 @@ Kim, who files as single, owns all of the stock of Polar Inc., an S corporation.
   > This deducts every dollar, as a C corporation could. Without a PTET election, the state tax on Kim's share of S corporation income is her own itemized deduction, subject to the SALT cap.
 
 Kim's state income tax on her pass-through income and her property tax are both itemized deductions under the SALT cap. For 2026 the cap is \$40,400, reduced by 30% × (\$605,000 - \$505,000) = \$30,000, to \$10,400, which is not below the \$10,000 floor. Kim paid \$50,000, so she deducts \$10,400. Had Polar made a PTET election, it would have paid the state tax on its income and deducted it in full, outside the cap.
+
+```drawing
+id: FIG-TCP-00790
+# At Kim's income, most of the cap is gone
+text: Bars to compare. State and local taxes paid: $45,000 (income tax) and $5,000 (home). The 2026 cap: $40,400: $10,400 (deductible) and $30,000 (lost to Kim's high income).
+stack max=50000 State and local taxes paid
+- gray 45000 $45,000 ;; Income tax
+- dark 5000 $5,000 ;; Home
+stack max=50000 The 2026 cap: $40,400
+- green 10400 $10,400 ;; Deductible
+- (hatch) 30000 $30,000 ;; Lost to Kim's high income
+```
 
 </MultipleChoice>
 
@@ -402,6 +513,16 @@ The two shareholders are not related to each other. What amount of these bonuses
 
 Bear deducts \$130,000 for 2026: the \$80,000 to unrelated employees and the sales manager's \$50,000, both paid by March 15, 2027. A 30% owner is not a related person under §267, which requires more than 50% ownership, so her bonus follows the two-and-a-half-month rule like anyone else's. The president's \$40,000 is deductible only when she includes it in income, and the \$30,000 paid April 1 is deferred compensation deductible when paid. Both are deducted in 2027, for a total of \$70,000.
 
+```drawing
+id: FIG-TCP-00791
+# Two bonuses fail a test, and both wait until 2027
+text: Questions in order. Does the employee own over 50% of Bear? (Only the president does). If yes: $40,000 waits. Is it paid by March 15, 2027? (One bonus is paid on April 1). If no: $30,000 waits. At the end: $130,000 is deducted in 2026.
+fork
+- Does the employee own over 50% of Bear? ;; Only the president does | Yes > $40,000 waits
+- Is it paid by March 15, 2027? ;; One bonus is paid on April 1 | No > $30,000 waits
+- (end) $130,000 is deducted in 2026
+```
+
 </MultipleChoice>
 
 #### Installment Sales {/* #installment-sales */}
@@ -435,6 +556,19 @@ In 2026, Kodiak Corp., a C corporation, sells investment land with a basis of \$
   > This is the tax on the \$480,000 of gain the installment method defers past 2026. Electing out shelters only \$330,000 of it; the other \$150,000 is taxed in 2026.
 
 The gross profit is \$800,000 - \$200,000 = \$600,000, and the gross profit percentage is \$600,000 ÷ \$800,000 = 75%. On the installment method, Kodiak recognizes 75% × \$160,000 = \$120,000 in 2026, which the carryforward offsets, and the other \$330,000 of the carryforward expires. The remaining \$480,000 of gain is taxed later, for 21% × \$480,000 = \$100,800. Electing out puts the whole \$600,000 in 2026; the carryforward offsets \$450,000, and the tax is 21% × \$150,000 = \$31,500. The saving is \$100,800 - \$31,500 = \$69,300.
+
+```drawing
+id: FIG-TCP-00792
+# Electing out uses the whole carryforward before it expires
+text: Bars to compare. Installment method: only $120,000 of gain in 2026: $120,000 (sheltered) and $480,000 (taxed later). Electing out: all $600,000 in 2026: $450,000 (sheltered) and $150,000 (taxed). At 21%, the tax is $100,800 or $31,500.
+stack max=600000 Installment method: only $120,000 of gain in 2026
+- green 120000 $120,000 ;; Sheltered
+- gray 480000 $480,000 ;; Taxed later
+stack max=600000 Electing out: all $600,000 in 2026
+- green 450000 $450,000 ;; Sheltered
+- gray 150000 $150,000 ;; Taxed
+small At 21%, the tax is $100,800 or $31,500.
+```
 
 </MultipleChoice>
 
@@ -472,6 +606,25 @@ What amount can Polar deduct for these payments in 2026?
 
 Under the 12-month rule, a payment is deductible when made if its benefit ends by the earlier of 12 months after the benefit begins or the end of the tax year after the payment, here December 31, 2027. The property insurance (ending November 30, 2027) and the service contract (ending June 30, 2027) qualify, and as insurance and service contracts they meet economic performance when paid, so Polar deducts \$36,000 + \$12,000 = \$48,000. The liability insurance runs into 2028 and is capitalized, with nothing deducted in 2026. The cyber policy runs 24 months and is capitalized, so Polar deducts \$48,000 × 1/24 = \$2,000 for December 2026. The total is \$50,000.
 
+```drawing
+id: FIG-TCP-00793
+# Coverage has to end by December 31, 2027
+text: A table. Property insurance, Coverage ends: November 30, 2027; 2026 deduction: $36,000. Service contract, Coverage ends: June 30, 2027; 2026 deduction: 12,000. Liability insurance, Coverage ends: February 29, 2028; 2026 deduction: 0. Cyber insurance, Coverage ends: November 30, 2028; 2026 deduction: 1 month: 2,000. Total, 2026 deduction: $50,000.
+table Payment | Coverage ends | 2026 deduction
+- Property insurance | November 30, 2027 | $36,000
+- Service contract | June 30, 2027 | 12,000
+- Liability insurance | February 29, 2028 | 0
+- Cyber insurance | November 30, 2028 | 1 month: 2,000
+- (total) Total | | $50,000
+[phone]
+table Payment | Ends | Deduct
+- Property | Nov. 2027 | $36,000
+- Service | June 2027 | 12,000
+- Liability | Feb. 2028 | 0
+- Cyber: 1 month | Nov. 2028 | 2,000
+- (total) In 2026 | | $50,000
+```
+
 </MultipleChoice>
 
 ### The Corporate Charitable Floor {/* #the-corporate-charitable-floor */}
@@ -494,6 +647,20 @@ Kodiak Corp. expects taxable income, as computed for the charitable contribution
   > This is the tax value of the whole \$45,000 deducted under the bunched plan. The question asks how much more the bunched plan saves than giving \$30,000 a year.
 
 The floor is 1% × \$1,500,000 = \$15,000 a year, and the cap is 10% × \$1,500,000 = \$150,000. Giving \$30,000 a year deducts \$15,000 in each year, and the other \$15,000 a year is lost, because the cap is never exceeded. Giving \$60,000 in 2026 deducts \$60,000 - \$15,000 = \$45,000 that year. Bunching adds \$15,000 of deductions and saves 21% × \$15,000 = \$3,150.
+
+```drawing
+id: FIG-TCP-00794
+# Giving once means losing to the floor once
+text: Bars to compare. $30,000 in each year: $15,000 (floor, 2026), $15,000 (deducted), $15,000 (floor, 2027) and $15,000 (deducted). All $60,000 in 2026: $15,000 (floor, 2026) and $45,000 (deducted).
+stack max=60000 $30,000 in each year
+- (hatch) 15000 $15,000 ;; Floor, 2026
+- green 15000 $15,000 ;; Deducted
+- (hatch) 15000 $15,000 ;; Floor, 2027
+- green 15000 $15,000 ;; Deducted
+stack max=60000 All $60,000 in 2026
+- (hatch) 15000 $15,000 ;; Floor, 2026
+- green 45000 $45,000 ;; Deducted
+```
 
 </MultipleChoice>
 
@@ -560,6 +727,18 @@ Panda Industries, a calendar-year corporation, has had taxable income of more th
   > This is the cumulative amount due by June 15 (50% of \$560,000). The \$100,000 paid with the first installment counts toward it.
 
 Panda is a large corporation, because its taxable income was \$1,000,000 or more in at least one of the 3 preceding years. It may base its first installment on last year's tax, 25% × \$400,000 = \$100,000, but every later installment must be based on the current year. The second installment is 25% × \$560,000 = \$140,000 plus the \$40,000 shortfall from the first, or \$180,000. The third and fourth installments are \$140,000 each, for \$560,000 in all.
+
+```drawing
+id: FIG-TCP-00795
+# June makes up what April was short
+text: Bars to compare. April 15: 25% of last year's tax: $100,000 and $40,000 short. June 15: $180,000: $140,000 (25% of this year's tax) and $40,000 (from April).
+stack max=180000 April 15: 25% of last year's tax
+- gray 100000 $100,000
+- (hatch) 40000 $40,000 short
+stack max=180000 June 15: $180,000
+- gray 140000 $140,000 ;; 25% of this year's tax
+- green 40000 $40,000 ;; From April
+```
 
 </MultipleChoice>
 
@@ -637,6 +816,18 @@ For 2026, Panda Industries, a calendar-year corporation that is not a large corp
 
 For the third installment, the first 6 months' income is annualized: \$250,000 × 12/6 = \$500,000, with a tax of 21% × \$500,000 = \$105,000. The cumulative amount due is 75% × \$105,000 = \$78,750, and the first two installments paid \$42,000, so the third is \$36,750. That is less than the regular installment based on last year's tax (25% × \$240,000 = \$60,000), so Panda may pay the smaller amount. If its income keeps rising, the fourth installment will be larger.
 
+```drawing
+id: FIG-TCP-00796
+# By September, 75% of the annualized tax is due
+text: A bar. Tax on $500,000, the first 6 months annualized: $105,000: $21,000 (april), $21,000 (june), $36,750 (September) and $26,250 (not due yet). The regular installment would be $60,000.
+stack max=105000 Tax on $500,000, the first 6 months annualized: $105,000
+- gray 21000 $21,000 ;; April
+- gray 21000 $21,000 ;; June
+- green 36750 __$36,750__ ;; September
+- (hatch) 26250 $26,250 ;; Not due yet
+small The regular installment would be $60,000.
+```
+
 </MultipleChoice>
 
 #### Returning to the Regular Installment {/* #returning-to-the-regular-installment */}
@@ -669,6 +860,17 @@ For 2026, Bear Co., a calendar-year corporation that is not a large corporation,
 
 Bear's regular installment is 25% of its 2025 tax, 25% × \$320,000 = \$80,000, because last year's tax is lower than this year's. Its first two installments were \$38,000 below that amount each, \$76,000 in all. For the third installment, the first 6 months' income is annualized to \$1,600,000, with a tax of \$336,000; 75% of that is \$252,000, less the \$84,000 already paid, so the annualized amount is \$168,000. Because it exceeds the regular installment, Bear pays the regular installment plus the earlier reductions, \$80,000 + \$76,000 = \$156,000. Its payments then total \$240,000, which is 75% of \$320,000.
 
+```drawing
+id: FIG-TCP-00797
+# When income jumps, the skipped amounts come due
+text: Bars to compare. By the annualized method: $168,000. By the regular method, which is less: $156,000: $80,000 (September's own) and $76,000 (skipped in April and June).
+stack max=168000 By the annualized method
+- gray 168000 $168,000
+stack max=168000 By the regular method, which is less: $156,000
+- dark 80000 $80,000 ;; September's own
+- green 76000 $76,000 ;; Skipped in April and June
+```
+
 </MultipleChoice>
 
 ### The Underpayment Penalty {/* #the-underpayment-penalty */}
@@ -689,6 +891,17 @@ Bear Co., a calendar-year corporation, paid its September 15, 2026, installment 
   > This charges a full year at 8%. The penalty runs only for the 73 days the shortfall was outstanding.
 
 The penalty is figured on each installment's shortfall, at the underpayment rate (the federal short-term rate plus 3 points, here 8%), from the installment's due date until the shortfall is paid, but not past the return's original due date. Bear's \$50,000 was outstanding for 73 days: \$50,000 × 8% × 73/365 = \$800. Catching up a short installment quickly stops the penalty from growing; a later installment's payment is applied first to the earliest shortfall.
+
+```drawing
+id: FIG-TCP-00798
+# The penalty runs only while the money is missing
+text: A timeline. September 15, 2026: $50,000 short. November 27, 2026: Paid. April 15, 2027: The latest it could run. A period: 73 days at 8%: $800.
+timeline 0..212
+- 0 w=420 September 15, 2026 ;; $50,000 short
+- 73 w=420 __November 27, 2026__ ;; Paid
+- 212 w=420 April 15, 2027 ;; The latest it could run
+- span green 0..73 73 days at 8%: $800
+```
 
 </MultipleChoice>
 
@@ -729,6 +942,18 @@ Dana owns all of the stock of Polar Inc. In 2026, she contributes equipment with
 
 Dana owns 100% after the transfer, so §351 applies, and she recognizes no loss. Her stock takes a substituted basis of \$90,000. Because the equipment's \$90,000 basis exceeds its \$60,000 FMV, §362(e)(2) reduces Polar's basis by the \$30,000 net built-in loss, to \$60,000, and Polar's loss on the sale is \$60,000 - \$55,000 = \$5,000. The \$30,000 built-in loss is preserved only in Dana's stock. Had Dana sold the equipment to an unrelated buyer and contributed the cash, she could have deducted the \$30,000 loss herself in 2026.
 
+```drawing
+id: FIG-TCP-00799
+# Polar can deduct only the drop that came after the transfer
+text: Dana's basis in the new shares is $90,000. Polar's basis in the equipment is $60,000, without the $30,000 built-in loss. The sale for $55,000 is a $5,000 loss to Polar.
+stack max=90000 Dana's basis in the new shares
+- gray 90000 $90,000
+stack max=90000 Polar's basis: $60,000, without the $30,000 built-in loss
+- gray 55000 $55,000 ;; Sale price
+- green 5000 $5,000 ;; Loss
+- (hatch) 30000
+```
+
 </MultipleChoice>
 
 #### Adding Capital Later {/* #adding-capital-later */}
@@ -755,6 +980,18 @@ Casey, who files as single, bought 1,000 shares of Section 1244 stock directly f
   > Casey's \$40,000 loss is divided in proportion to basis: \$30,000 of her \$50,000 basis is §1244 stock, so 60% of the loss, \$24,000, is ordinary.
 
 Casey's basis is \$30,000 + \$20,000 = \$50,000, and her loss is \$50,000 - \$10,000 = \$40,000. The \$20,000 contribution raised her basis, but that increase is treated as stock that is not §1244 stock, so the loss is apportioned by basis: \$40,000 × \$30,000/\$50,000 = \$24,000 is an ordinary loss, within the \$50,000 limit for a single taxpayer, and the other \$16,000 is a capital loss. Her salary does not affect the §1244 computation. Had Casey received new shares for the \$20,000, all \$40,000 could have been ordinary.
+
+```drawing
+id: FIG-TCP-00800
+# Money added without new shares earns no ordinary loss
+text: Bars to compare. What Casey paid in: $50,000: $30,000 (for shares) and $20,000 (for no shares). The $40,000 loss, split the same way: $24,000 (ordinary) and $16,000 (capital).
+stack max=50000 What Casey paid in: $50,000
+- green 30000 $30,000 ;; For shares
+- gray 20000 $20,000 ;; For no shares
+stack max=50000 The $40,000 loss, split the same way
+- green 24000 $24,000 ;; Ordinary
+- gray 16000 $16,000 ;; Capital
+```
 
 </MultipleChoice>
 
@@ -797,6 +1034,21 @@ Polar Inc., a C corporation with ample E&P, plans to distribute equipment it has
   > This applies Dana's 23.8% dividend rate to the loss. The loss is Polar's deduction, so it saves tax at Polar's 21% rate; Dana's dividend does not change.
 
 If Polar distributes the equipment, it recognizes no loss, Dana has a \$40,000 dividend and takes a \$40,000 basis, and the \$60,000 decline in value is never deducted by anyone. If Polar sells the equipment first, it deducts a \$60,000 loss, saving 21% × \$60,000 = \$12,600, and Dana still receives \$40,000, now in cash, as a dividend. The planning rule is the mirror image of the one for appreciated property: distribute loss property only after selling it.
+
+```drawing
+id: FIG-TCP-00801
+# Dana gets the same $40,000, but only a sale saves the loss
+text: A table. Dana's dividend, Distribute it: $40,000; Sell it first: $40,000. Loss Polar deducts, Distribute it: $0; Sell it first: $60,000. Tax saved at 21%, Distribute it: $0; Sell it first: $12,600.
+table | Distribute it | Sell it first
+- Dana's dividend | $40,000 | $40,000
+- Loss Polar deducts | $0 | $60,000
+- (total) Tax saved at 21% | $0 | __$12,600__
+[phone]
+table | Distribute | Sell first
+- Dana's dividend | $40,000 | $40,000
+- Polar's loss | $0 | $60,000
+- (total) Tax saved | $0 | __$12,600__
+```
 
 </MultipleChoice>
 
@@ -847,6 +1099,20 @@ Grizzly Inc. has 100 shares of common stock outstanding, its only class. Sam own
 
 With attribution, Sam owns 70 of 100 shares (70%) before the redemption and 40 of 70 (57.1%) after it. That is not less than 50%, nor less than 80% of 70% (56%), so the redemption is not substantially disproportionate; it is not a complete termination; and because he still owns a majority, Sam has no meaningful reduction. The \$150,000 is therefore a §301 distribution: a \$120,000 dividend to the extent of E&P, then a \$30,000 tax-free return of basis. The basis of the redeemed shares that the return of capital does not use moves to Sam's remaining shares.
 
+```drawing
+id: FIG-TCP-00802
+# With his daughter's shares, Sam still has a majority
+text: Bars to compare. Before: Sam and Pat have 70%: 50 shares (Sam), 20 shares (Pat) and 30 shares (the investor). After: Sam and Pat have 57.1%: 20 shares (Sam), 20 shares (Pat) and 30 shares (the investor).
+stack max=100 Before: Sam and Pat have 70%
+- dark 50 50 shares ;; Sam
+- green 20 20 shares ;; Pat
+- gray 30 30 shares ;; The investor
+stack max=100 After: Sam and Pat have 57.1%
+- dark 28.55 20 shares ;; Sam
+- green 28.55 20 shares ;; Pat
+- gray 42.9 30 shares ;; The investor
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00560">
@@ -863,6 +1129,17 @@ Alex owns 60 of the 100 outstanding shares of Polar Inc.'s only class of stock, 
   > This treats the whole payment as gain. In an exchange, Alex recovers the basis of the shares redeemed before he has any gain.
 
 Siblings are not related under §318, so Alex owns only his own shares: 60 of 100 (60%) before the redemption and 30 of 70 (42.9%) after it. That is less than 50% of the vote and less than 80% of his former 60% (48%), so the redemption is substantially disproportionate under §302(b)(2), and Alex gets exchange treatment despite Polar's large E&P. His basis in the 30 shares redeemed is \$120,000 × 30/60 = \$60,000, so his capital gain is \$180,000 - \$60,000 = \$120,000. Staying on as a director matters only for waiving family attribution in a complete termination.
+
+```drawing
+id: FIG-TCP-00803
+# A brother's shares stay out of the count
+text: A table. Alex's own shares, Before: 60 of 100; After: 30 of 70. Jordan's shares, Before: Not counted; After: Not counted. Alex's share, Before: 60%; After: 42.9%. Below 50%, and below 48% (80% of 60%): an exchange.
+table | Before | After
+- Alex's own shares | 60 of 100 | 30 of 70
+- Jordan's shares | __Not counted__ | __Not counted__
+- (total) Alex's share | 60% | 42.9%
+small Below 50%, and below 48% (80% of 60%): an exchange.
+```
 
 </MultipleChoice>
 
@@ -891,6 +1168,16 @@ Panda Industries, which has ample E&P, has operated a retail business for 12 yea
 
 Panda ends a business it actively conducted for more than 5 years and did not acquire in a taxable transaction, distributes the proceeds under a plan in the same year, and continues another such business, so the distribution is in partial liquidation. Sam receives 60% × \$400,000 = \$240,000 for 12 of his 60 shares, whose basis is \$90,000 × 12/60 = \$18,000, so he has a \$222,000 capital gain even though the redemption is pro rata. Polar receives \$160,000 for 8 shares. As a corporation, it must meet one of the shareholder-level tests, and a pro rata redemption meets none, so its \$160,000 is a dividend out of Panda's ample E&P.
 
+```drawing
+id: FIG-TCP-00804
+# One distribution, a sale for Sam and a dividend for Polar
+text: Panda distributes $400,000 pro rata: Sam, an individual: $240,000 is an exchange: a $222,000 gain; Polar, a corporation: $160,000 is a dividend.
+tree
+- Panda distributes $400,000 pro rata
+  - Sam, an individual ;; $240,000 is an exchange: a $222,000 gain
+  - Polar, a corporation ;; $160,000 is a dividend
+```
+
 </MultipleChoice>
 
 ### Compensation Planning {/* #compensation-planning */}
@@ -916,6 +1203,17 @@ Grizzly Inc., a closely held C corporation, pays its sole shareholder and chief 
   > This disallows the whole \$900,000 salary. Only the \$300,000 above reasonable compensation is recharacterized as a dividend; the rest is deductible.
 
 The \$300,000 excess is treated as a dividend, so Grizzly loses the deduction for it and owes 21% × \$300,000 = \$63,000 more. Morgan now reports \$300,000 of dividends taxed at 23.8% instead of wages taxed at 37%, but, ignoring payroll taxes, the combined tax on that \$300,000 rises from \$111,000 (taxed once, as wages) to \$63,000 + \$71,400 = \$134,400 (taxed twice). That is why owner-employees document the reasonableness of their pay before the IRS asks.
+
+```drawing
+id: FIG-TCP-00805
+# As a dividend, the $300,000 is taxed twice
+text: Columns. As wages: $111,000 (Morgan's tax). As a dividend: $71,400 (Morgan's tax), $63,000 (Grizzly's tax).
+columns h=360 $ stacked
+- (legend) gray Morgan's tax
+- (legend) green Grizzly's tax
+- As wages | 111000
+- As a dividend | 71400 | 63000
+```
 
 </MultipleChoice>
 
@@ -1025,6 +1323,27 @@ Grizzly Inc., a calendar-year C corporation whose average annual gross receipts 
 
 Under §163(j), business interest expense is deductible up to business interest income plus 30% of adjusted taxable income. For tax years beginning after 2024, adjusted taxable income is computed without the business interest deduction, depreciation, or amortization: \$180,000 + \$320,000 + \$300,000 + \$100,000 = \$900,000. The limit is 30% × \$900,000 = \$270,000, and the other \$50,000 of interest carries forward indefinitely.
 
+```drawing
+id: FIG-TCP-00806
+# The limit starts from income before the big deductions
+text: A running total: Taxable income, $180,000; interest, plus $320,000; depreciation, plus $300,000; amortization, plus $100,000; adjusted taxable income, $900,000. Grizzly deducts 30% of it, $270,000, and carries $50,000 forward.
+bridge h=360 $
+- (start) Taxable // income | 180000
+- Interest | +320000
+- Depreciation | +300000
+- Amortization | +100000
+- (total) Adjusted taxable // income | 900000
+small Grizzly deducts 30% of it, $270,000, and carries $50,000 forward.
+[phone]
+table | Amount
+- Taxable income | $180,000
+- Interest | 320,000
+- Depreciation | 300,000
+- Amortization | 100,000
+- (total) Adjusted taxable income | $900,000
+small Grizzly deducts 30% of it, $270,000, and carries $50,000 forward.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00568">
@@ -1059,6 +1378,17 @@ Kodiak Corp. has 200 shares of a single class of stock outstanding. Riley owns 1
 
 Kodiak recognizes gain on the land as if it sold it: \$240,000 - \$100,000 = \$140,000. Riley owned 60% before the redemption and 60 of 140 shares, or 42.9%, after it. That is less than 50% and less than 80% of 60% (48%), so the redemption is substantially disproportionate and an exchange. Her basis in the 60 shares redeemed is \$180,000 × 60/120 = \$90,000, so her capital gain is \$240,000 - \$90,000 = \$150,000, and her basis in the land is its \$240,000 FMV.
 
+```drawing
+id: FIG-TCP-00807
+# The same land brings a gain to each side
+text: Columns. Kodiak's land: $100,000 (Basis), $140,000 (Gain). Riley's 60 shares: $90,000 (Basis), $150,000 (Gain).
+columns h=360 $ stacked
+- (legend) gray Basis
+- (legend) green Gain
+- Kodiak's land | 100000 | 140000
+- Riley's 60 shares | 90000 | 150000
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00570">
@@ -1076,6 +1406,17 @@ Bear Co. has 100 shares of a single class of stock outstanding. Morgan owns 40 s
 
 Under §318, Morgan owns her son's 60 shares, so she still owns 100% of Bear after the redemption. A complete termination would let her waive family attribution, but only if she keeps no interest in the corporation, not even as an officer, director, or employee. Staying on the board rules that out, and with no reduction in her ownership, no other §302(b) test is met. The \$200,000 is a §301 distribution: a \$150,000 dividend to the extent of E&P, then a \$50,000 tax-free return of basis. Morgan has no capital gain, and her unused basis moves to her son's shares.
 
+```drawing
+id: FIG-TCP-00808
+# Staying on the board keeps her son's shares in the count
+text: Questions in order. Did Bear redeem all of Morgan's own shares? If no: Not a termination. Did she give up every role at Bear? (She is still a director). If no: Riley's 60 shares count as hers. At the end: A complete termination. The $200,000 is a $150,000 dividend and a $50,000 return of basis.
+fork
+- Did Bear redeem all of Morgan's own shares? | No > Not a termination
+- Did she give up every role at Bear? ;; She is still a director | No > __Riley's 60 shares count as hers__
+- (end) A complete termination
+small The $200,000 is a $150,000 dividend and a $50,000 return of basis.
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-TCP-00571">
@@ -1092,5 +1433,15 @@ Bear Co., an accrual-method C corporation, owes its chief financial officer a \$
   > Nonqualified means the plan does not meet the qualified plan rules. The employer's deduction is deferred, not lost.
 
 Bear's liability is fixed at the end of 2026, but compensation paid under a nonqualified deferred compensation plan is deductible only in the year the employee includes it in income. Under §409A, the officer is taxed when the bonus is paid in 2029, so Bear deducts it in 2029. Had the bonus been paid by March 15, 2027, it would not be deferred compensation, and Bear could have deducted it for 2026.
+
+```drawing
+id: FIG-TCP-00809
+# The deduction waits for the officer's income
+text: A timeline. December 31, 2026: Amount is fixed. March 15, 2027: Last day to pay it and deduct it for 2026. January 2029: Paid, taxed, and deducted.
+timeline 2026..2029.5
+- 2027 w=420 December 31, 2026 ;; Amount is fixed
+- 2027.2 ^ w=520 March 15, 2027 ;; Last day to pay it and deduct it for 2026
+- 2029 w=420 __January 2029__ ;; Paid, taxed, and deducted
+```
 
 </MultipleChoice>
