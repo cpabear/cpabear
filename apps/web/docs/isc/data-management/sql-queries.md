@@ -70,21 +70,6 @@ In Bear Co.'s database, invoice 5007 carries CustomerID 199, but the Customers t
 
 CustomerID is the primary key of Customers and a foreign key in Invoices, linking each invoice to the customer billed. Referential integrity requires every foreign key value to match a primary key in the parent table. A database that enforced it, through a `REFERENCES` constraint, would have refused to save invoice 5007. Because Bear's does not, its reports have to reckon with an invoice whose customer cannot be checked for credit or found by an inner join.
 
-```drawing
-id: FIG-ISC-00191
-# The fault is in the link, not in either table
-text: A table. Entity integrity, What it is about: A table's own key; Broken here?: No. Domain integrity, What it is about: The values allowed; Broken here?: No. Referential integrity, What it is about: A key that points elsewhere; Broken here?: Yes.
-table Rule | What it is about | Broken here?
-- Entity integrity | A table's own key | No
-- Domain integrity | The values allowed | No
-- Referential integrity | __A key that points elsewhere__ | __Yes__
-[phone]
-table Integrity | It is about | Broken?
-- Entity | A table's own key | No
-- Domain | The values allowed | No
-- Referential | A key that points elsewhere | __Yes__
-```
-
 </MultipleChoice>
 
 ---
@@ -124,16 +109,6 @@ Grizzly Inc.'s Payments table holds 900 payments. An internal auditor whose acce
   > A `SELECT` query only reads. It builds a result to look at and changes nothing in the tables.
 
 A `SELECT` query reads the table and builds a separate result: here, 40 rows, sorted by amount. Nothing is removed, moved, or reordered in Payments. That is why an auditor is usually given access that allows `SELECT` and nothing else: the auditor can extract any data the audit needs, with no way to change the client's records, by accident or otherwise.
-
-```drawing
-id: FIG-ISC-00192
-# The result is a copy of 40 rows, and the table keeps all 900
-text: Bars to compare. The Payments table, before and after: 900 payments. The query's result: 40 payments.
-stack max=900 The Payments table, before and after
-- gray 900 900 payments
-stack max=900 The query's result
-- green 40 40 payments
-```
 
 </MultipleChoice>
 
@@ -198,15 +173,6 @@ How many rows and how many columns does the result have, respectively?
   > This is the whole table, which `SELECT *` would return. Naming two columns leaves the other four out.
 
 `SELECT` decides the columns of a result, and `WHERE` decides its rows. This query names two columns and has no `WHERE`, so it returns two columns for each of the 200 vendors. If two vendors share a name and a state, both rows come back: a query keeps repeated rows unless it is told to drop them.
-
-```drawing
-id: FIG-ISC-00193
-# `SELECT` trims the columns, and nothing trims the rows
-text: A table. Rows, In the table: 200; In the result: 200. Columns, In the table: 6; In the result: 2.
-table | In the table | In the result
-- Rows | 200 | 200
-- Columns | 6 | __2__
-```
 
 </MultipleChoice>
 
@@ -587,17 +553,6 @@ An analyst at Panda Industries writes a query to list the sales invoices still u
 
 A database reports what it cannot carry out: a table or a column that does not exist, missing quotes, or clauses in the wrong order. It has no way to know what the analyst meant. A test for the wrong year, a status left out, and the wrong sort are all valid SQL, so they run and return a result that looks as good as the right one. That is why a query that ran without an error still has to be reviewed against the purpose of the data set.
 
-```drawing
-id: FIG-ISC-00195
-# The database checks the SQL, and a person checks the purpose
-text: A table. A table that does not exist: Reports an error. The wrong year: Runs the query. A status left out: Runs the query. The wrong sort: Runs the query.
-table Mistake | What the database does
-- A table that does not exist | __Reports an error__
-- The wrong year | Runs the query
-- A status left out | Runs the query
-- The wrong sort | Runs the query
-```
-
 </MultipleChoice>
 
 ---
@@ -713,25 +668,6 @@ ORDER BY CreditLimit
   > Some databases sort NULLs first, but Sun Bear Sporting never reaches the sort: its NULL limit makes the `WHERE` condition unknown, so the row is dropped.
 
 The query filters first and sorts last. `>=` keeps a limit of exactly \$30,000, so Panda Industries stays in; Kodiak Partners (\$20,000) fails the test, and Sun Bear Sporting's NULL limit makes the comparison unknown, so it is dropped too. `ORDER BY CreditLimit` with no direction sorts ascending: Panda Industries (\$30,000), Polar Inc. (\$50,000), and Grizzly Inc. (\$60,000). The sort changes only the order of the three rows, never which rows are returned.
-
-```drawing
-id: FIG-ISC-00197
-# The filter keeps three, and the sort puts the smallest first
-text: A table. Panda Industries, Limit: $30,000; At least $30,000?: Yes; Place: 1. Polar Inc., Limit: 50,000; At least $30,000?: Yes; Place: 2. Grizzly Inc., Limit: 60,000; At least $30,000?: Yes; Place: 3. Kodiak Partners, Limit: 20,000; At least $30,000?: No; Place: -. Sun Bear Sporting, Limit: NULL; At least $30,000?: Unknown; Place: -.
-table Customer | Limit | At least $30,000? | Place
-- Panda Industries | $30,000 | Yes | __1__
-- Polar Inc. | 50,000 | Yes | 2
-- Grizzly Inc. | 60,000 | Yes | 3
-- Kodiak Partners | 20,000 | No | -
-- Sun Bear Sporting | `NULL` | Unknown | -
-[phone]
-table Customer | Limit | Kept? | Place
-- Panda | $30,000 | Yes | __1__
-- Polar | 50,000 | Yes | 2
-- Grizzly | 60,000 | Yes | 3
-- Kodiak | 20,000 | No | -
-- Sun Bear | `NULL` | No | -
-```
 
 </MultipleChoice>
 
@@ -1755,21 +1691,6 @@ WHERE Amount > 50000
 
 The largest invoice is \$45,000, so `WHERE Amount > 50000` keeps nothing. A query with aggregate functions and no `GROUP BY` still returns one row: `COUNT(*)` reports 0, and `SUM` and `MAX`, which have no values to add or compare, report NULL. A reviewer who sees a blank total should check the count and the filter before concluding that no large invoices exist. Here the result is right, but the same blank would appear if the filter had been mistyped.
 
-```drawing
-id: FIG-ISC-00208
-# With no rows, only the count has an answer
-text: A table. Invoices, What it asks: How many are there?; Answer: 0. Total, What it asks: What do they add up to?; Answer: NULL. Largest, What it asks: Which is the largest?; Answer: NULL.
-table Column | What it asks | Answer
-- `Invoices` | How many are there? | __0__
-- `Total` | What do they add up to? | `NULL`
-- `Largest` | Which is the largest? | `NULL`
-[phone]
-table Column | It asks | Answer
-- `Invoices` | How many? | __0__
-- `Total` | The sum? | `NULL`
-- `Largest` | The largest? | `NULL`
-```
-
 </MultipleChoice>
 
 ### GROUP BY and HAVING {/* #group-by-and-having */}
@@ -1945,25 +1866,6 @@ HAVING COUNT(*) > 1 | tests each group
 
 The six open invoices are 5002 and 5005 (customer 102), 5003 (101), 5006 (104), 5007 (199), and 5008 (103). Only customer 102 has more than one, so the result is one row: customer 102, 2 invoices, \$75,000.
 
-```drawing
-id: FIG-ISC-00209
-# Only one group has more than one open invoice
-text: A table. 101, Open invoices: 5003; Count: 1; Returned?: No. 102, Open invoices: 5002 and 5005; Count: 2; Returned?: Yes. 103, Open invoices: 5008; Count: 1; Returned?: No. 104, Open invoices: 5006; Count: 1; Returned?: No. 199, Open invoices: 5007; Count: 1; Returned?: No.
-table Customer | Open invoices | Count | Returned?
-- 101 | 5003 | 1 | No
-- 102 | 5002 and 5005 | __2__ | Yes
-- 103 | 5008 | 1 | No
-- 104 | 5006 | 1 | No
-- 199 | 5007 | 1 | No
-[phone]
-table Customer | Open | Returned?
-- 101 | 1 | No
-- 102 | __2__ | Yes
-- 103 | 1 | No
-- 104 | 1 | No
-- 199 | 1 | No
-```
-
 </MultipleChoice>
 
 #### NULLs in Groups {/* #nulls-in-groups */}
@@ -2018,21 +1920,6 @@ What does the result show for the claims with no approver?
   > The group is right, but `COUNT(ApproverID)` counts only rows where ApproverID has a value, and no row in this group has one.
 
 `GROUP BY` puts all rows with a NULL ApproverID into one group, so the result has three rows: M12 (2 claims, \$1,100), M15 (1 claim, \$300), and NULL (3 claims, \$2,400). Within the NULL group, `COUNT(*)` counts rows and returns 3, while `COUNT(ApproverID)` counts values and returns 0. The NULL group is the finding: \$2,400 of claims were paid with no approval recorded, and a reviewer reading the summary should treat that row as an exception, not as a blank line.
-
-```drawing
-id: FIG-ISC-00210
-# The claims with no approver share one row
-text: A table. M12, Claims: 2; Approved: 2; Total: $1,100. M15, Claims: 1; Approved: 1; Total: 300. NULL, Claims: 3; Approved: 0; Total: 2,400.
-table `ApproverID` | `Claims` | `Approved` | `Total`
-- M12 | 2 | 2 | $1,100
-- M15 | 1 | 1 | 300
-- __`NULL`__ | 3 | 0 | 2,400
-[phone]
-table Approver | Claims | Approved | Total
-- M12 | 2 | 2 | $1,100
-- M15 | 1 | 1 | 300
-- __`NULL`__ | 3 | 0 | 2,400
-```
 
 </MultipleChoice>
 
@@ -2294,18 +2181,6 @@ ORDER BY Total DESC
 
 Processing order explains the result. `GROUP BY` forms one group per customer, `SELECT` computes and names each total, and `ORDER BY`, the last step, sorts on that name: 102 (\$75,000), 101 (\$30,000), 103 (\$15,500), 104 (\$7,000), and 199 (\$4,000). The same alias in a `WHERE` clause would fail, because `WHERE` runs before the totals exist; a filter on the total belongs in `HAVING`, written with the aggregate itself.
 
-```drawing
-id: FIG-ISC-00213
-# The customers, sorted by their totals
-text: Columns for the total of each customer's invoices, in the order of the result: 102, $75,000, then 101, $30,000, 103, $15,500, 104, $7,000, and 199, $4,000.
-columns h=340 $
-- green 102 | 75000
-- gray 101 | 30000
-- gray 103 | 15500
-- gray 104 | 7000
-- gray 199 | 4000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00243">
@@ -2346,23 +2221,6 @@ Inc.' | then these letters, at the end
 ```
 
 `COUNT(*)` counts rows whatever their values, giving 3, while `SUM(CreditLimit)` adds only the values present: \$30,000 + \$20,000 = \$50,000. The pairing hides something a reviewer should notice: one of the three customers counted has no limit at all, which `COUNT(CreditLimit)`, returning 2, would reveal.
-
-```drawing
-id: FIG-ISC-00214
-# Three customers are counted, and only two have a limit
-text: A table. Panda Industries, Counted: 1; Limit: $30,000. Kodiak Partners, Counted: 1; Limit: 20,000. Sun Bear Sporting, Counted: 1; Limit: NULL. Result, Counted: 3; Limit: $50,000.
-table Name does not end in Inc. | Counted | Limit
-- Panda Industries | 1 | $30,000
-- Kodiak Partners | 1 | 20,000
-- Sun Bear Sporting | __1__ | __`NULL`__
-- (total) Result | 3 | $50,000
-[phone]
-table Customer | Counted | Limit
-- Panda | 1 | $30,000
-- Kodiak | 1 | 20,000
-- Sun Bear | __1__ | __`NULL`__
-- (total) Result | 3 | $50,000
-```
 
 </MultipleChoice>
 
@@ -2490,24 +2348,5 @@ END
 ```
 
 The two tests look as if they cover every possible limit, yet a third band appears. The bands total 5 customers, which reconciles to the table.
-
-```drawing
-id: FIG-ISC-00217
-# A missing limit fails both tests and lands in `ELSE`
-text: A table. Polar Inc., $40,000 or more?: Yes; Band: High. Grizzly Inc., $40,000 or more?: Yes; Band: High. Panda Industries, $40,000 or more?: No; Less than $40,000?: Yes; Band: Low. Kodiak Partners, $40,000 or more?: No; Less than $40,000?: Yes; Band: Low. Sun Bear Sporting, $40,000 or more?: Unknown; Less than $40,000?: Unknown; Band: None.
-table Customer | $40,000 or more? | Less than $40,000? | Band
-- Polar Inc. | Yes | | High
-- Grizzly Inc. | Yes | | High
-- Panda Industries | No | Yes | Low
-- Kodiak Partners | No | Yes | Low
-- Sun Bear Sporting | Unknown | Unknown | __None__
-[phone]
-table Customer | Limit | Band
-- Polar | $50,000 | High
-- Grizzly | 60,000 | High
-- Panda | 30,000 | Low
-- Kodiak | 20,000 | Low
-- Sun Bear | `NULL` | __None__
-```
 
 </MultipleChoice>

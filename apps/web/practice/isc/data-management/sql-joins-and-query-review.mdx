@@ -148,24 +148,6 @@ What total does the query return?
 
 Each inner join keeps only the rows that find a match. The join to Customers drops invoice 5007, because customer 199 does not exist, and the join to SalesReps drops invoice 5006, because Kodiak Partners' RepID is NULL, and a comparison with NULL is unknown, never true. The result is \$131,500 - \$4,000 - \$7,000 = \$120,500, and the query reports no warning. Cal Ward, who has no customers, and Sun Bear Sporting, which has no invoices, change nothing. Reconciling the \$120,500 to the \$131,500 in Invoices exposes the \$11,000 gap, and both missing invoices are worth a look: one has no customer, and the other has no rep to answer for it.
 
-```drawing
-id: FIG-ISC-00307
-# Each join drops one more invoice
-text: A running total: All eight invoices, $131,500; 5007: no customer, minus $4,000; 5006: no rep, minus $7,000; the query's total, $120,500.
-bridge h=360 min=100000 $
-- (start) All eight // invoices | 131500
-- 5007: no // customer | -4000
-- 5006: no // rep | -7000
-- (total) The query's // total | 120500
-small The columns start at $100,000.
-[phone]
-table | Amount
-- All eight invoices | $131,500
-- 5007: no customer | (4,000)
-- 5006: no rep | (7,000)
-- (total) The query's total | $120,500
-```
-
 </MultipleChoice>
 
 ## Missing Join Conditions {/* #missing-join-conditions */}
@@ -194,20 +176,6 @@ What number does the query return?
   > This is 8 × 5 × 4, the product of all three tables, as if no condition applied. The condition on CustomerID still matches invoices to their customers; only Periods is left unconnected.
 
 Listing tables in `FROM` with commas pairs every row of each table with every row of the others, and the conditions in `WHERE` then keep the combinations that pass. The condition `i.CustomerID = c.CustomerID` connects Invoices and Customers and leaves the 7 invoices that have a customer, but nothing connects Periods, so each of those 7 rows appears once for every quarter: 7 × 4 = 28 rows. Every amount in the result would be counted four times. The fix is a condition that places each invoice in its own quarter, comparing InvoiceDate with the quarter's start and end dates. Reconciling the record count, 28 against 8 in Invoices, exposes the problem at once.
-
-```drawing
-id: FIG-ISC-00308
-# Every invoice shows up once for each quarter
-text: Bars to compare. The Invoices table: 8 rows: 7 (with a customer) and 1 (customer 199). The query's result: 28 rows: 7 (quarter 1), 7 (quarter 2), 7 (quarter 3) and 7 (quarter 4).
-stack max=28 The Invoices table: 8 rows
-- gray 7 7 ;; With a customer
-- (hatch) 1 1 ;; Customer 199
-stack max=28 The query's result: __28 rows__
-- green 7 7 ;; Quarter 1
-- green 7 7 ;; Quarter 2
-- green 7 7 ;; Quarter 3
-- green 7 7 ;; Quarter 4
-```
 
 </MultipleChoice>
 
@@ -435,17 +403,6 @@ An auditor writes the query `SELECT InvoiceID FROM Invoices WHERE Amount > (subq
 
 A subquery placed where a single value belongs must return exactly one value, and one that returns several rows makes a comparison such as `>` fail with an error. An aggregate with no `GROUP BY`, such as `(SELECT AVG(Amount) FROM Invoices)`, returns one value, and so does a condition on a primary key, which can select no more than one row. The conditions `Status = 'Open'` and `State IN ('IL', 'NY')` select several rows, and `GROUP BY` turns one aggregate into one per group. When the inner query returns a list, the test has to be one written for a list, such as `IN`.
 
-```drawing
-id: FIG-ISC-00312
-# A comparison with `>` takes one value
-text: A table. The limit of customer 102, Values: 1; Runs?: Yes. The amounts of open invoices, Values: 6; Runs?: No. An average for each customer, Values: 5; Runs?: No. The limits in Illinois and New York, Values: 3; Runs?: No.
-table The subquery asks for | Values | Runs?
-- The limit of customer 102 | __1__ | Yes
-- The amounts of open invoices | 6 | No
-- An average for each customer | 5 | No
-- The limits in Illinois and New York | 3 | No
-```
-
 </MultipleChoice>
 
 ## EXISTS and NOT EXISTS {/* #exists-and-not-exists */}
@@ -495,20 +452,6 @@ What number does the query return?
 
 For each payment, the subquery looks for a row of ApprovedVendors with the same VendorID. It finds one for payments 81 and 83, so `NOT EXISTS` is false for them. For the payments to vendors 403 and 404 it finds none, and for payment 84 the comparison with a NULL VendorID is unknown on every row, so again it finds none. The NULL row in ApprovedVendors matches nothing and changes nothing. The count is 4: payments 82, 84, 85, and 86. `NOT IN` against the same list would have returned no rows, a test that looks clean. Payment 84, with no vendor recorded at all, deserves follow-up as much as the others.
 
-```drawing
-id: FIG-ISC-00313
-# A payment counts when no approved vendor matches it
-text: A table. 81, Vendor: 401; Match?: Yes; Counted: 0. 82, Vendor: 403; Match?: No; Counted: 1. 83, Vendor: 402; Match?: Yes; Counted: 0. 84, Vendor: NULL; Match?: No; Counted: 1. 85, Vendor: 404; Match?: No; Counted: 1. 86, Vendor: 403; Match?: No; Counted: 1. Total, Counted: 4.
-table Payment | Vendor | Match? | Counted
-- 81 | 401 | Yes | 0
-- 82 | 403 | No | 1
-- 83 | 402 | Yes | 0
-- 84 | `NULL` | __No__ | __1__
-- 85 | 404 | No | 1
-- 86 | 403 | No | 1
-- (total) Total | | | 4
-```
-
 </MultipleChoice>
 
 ## Stacking Results with UNION {/* #stacking-results-with-union */}
@@ -554,17 +497,6 @@ What is the total of the Amount column in the result?
   > This is the `UNION ALL` total. The payment IDs do not keep every row apart, because both divisions number from 1, so the two \$15,000 payments to vendor 302 are identical rows.
 
 `UNION` removes rows that repeat in every selected column. Adding PaymentID keeps North's two \$8,200 payments apart, because their IDs differ, but each division numbers its own payments, so North's payment 1 and South's payment 1, both \$15,000 to vendor 302, are the same row, and one of them disappears. The result has four rows totaling \$35,500, \$15,000 less than the five payments made. An identifier protects a `UNION` only when it is unique across both sources. For a population, use `UNION ALL`, or add a column that names the division, and reconcile the combined record count to the sum of the two sources' counts, 5.
-
-```drawing
-id: FIG-ISC-00314
-# Both divisions have a payment 1, and one of them goes
-text: Bars to compare. The five payments made: $50,500. What UNION keeps: $35,500 (four rows) and $15,000 (the other payment 1).
-stack max=50500 The five payments made
-- gray 50500 $50,500
-stack max=50500 What `UNION` keeps
-- green 35500 $35,500 ;; Four rows
-- (hatch) 15000 $15,000 ;; The other payment 1
-```
 
 </MultipleChoice>
 
@@ -995,17 +927,6 @@ Bear Co.'s internal auditor runs a duplicate payments query, which groups paymen
   > Amount is a grouping column, so the payment keyed as \$8,020 forms a group of its own. Grouping on the vendor and the cleaned invoice number alone would catch it.
 
 Every column in `GROUP BY` must agree for two payments to count as duplicates. The improved query cleans the invoice number with `UPPER` and `TRIM`, so it catches differences in capitals and in spaces at either end, and nothing else. A number keyed without its dash, a different amount, or a second vendor record for the same supplier each puts the second payment in a group of its own. These are the limits worth stating in the workpapers. A fuller test also removes dashes with `REPLACE`, looks for the same vendor and amount paid under any invoice number, and checks the vendor master file for suppliers set up twice.
-
-```drawing
-id: FIG-ISC-00321
-# What still counts as the same payment
-text: A table. Capitals and a space at the end: Yes. A dash in the invoice number: No. The amount: No. The vendor's number: No.
-table The second payment differs in | Found?
-- Capitals and a space at the end | __Yes__
-- A dash in the invoice number | No
-- The amount | No
-- The vendor's number | No
-```
 
 </MultipleChoice>
 

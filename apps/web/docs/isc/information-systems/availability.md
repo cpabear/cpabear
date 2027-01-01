@@ -77,21 +77,6 @@ Grizzly Inc. is preparing a business continuity plan and a disaster recovery pla
 
 Business resiliency is the broad goal, and two plans put it into practice. The business continuity plan covers the whole organization and keeps critical business functions running during and after a disruption, so it deals with people, processes, and facilities, such as where staff will work. The disaster recovery plan, usually a component of the BCP, restores the IT systems and data behind those functions: the backups, the recovery site, and the order in which servers and networks come back.
 
-```drawing
-id: FIG-ISC-00166
-# One plan runs the business, the other restores the systems
-text: Business continuity plan: Where staff take orders; People and processes; Facilities. Disaster recovery plan: Restoring the database; The recovery site; The order servers return.
-buckets
-- Business continuity plan
-  - __Where staff take orders__
-  - People and processes
-  - Facilities
-- Disaster recovery plan
-  - Restoring the database
-  - The recovery site
-  - The order servers return
-```
-
 </MultipleChoice>
 
 ### Alternate Processing Sites {/* #alternate-processing-sites */}
@@ -292,24 +277,6 @@ Kodiak Corp. copies its order database to a secondary data center 1,500 miles aw
 
 Mirroring keeps an exact, real-time copy. Synchronous replication confirms each change at the secondary before the transaction completes, so no data is lost, but every transaction waits, which suits shorter distances. Asynchronous replication copies changes shortly after they occur, which keeps transactions fast and suits long distances, at the cost of losing the most recent changes if the primary fails. If Kodiak's primary site loses power, the secondary can take over within minutes, missing only the orders saved in the moments before the outage. All three techniques copy mistakes too, which is why none replaces backups.
 
-```drawing
-id: FIG-ISC-00170
-# Waiting for the second site, or not
-text: A table. Each transaction, Synchronous: Waits for the second site; Asynchronous: Does not wait. Suits, Synchronous: Shorter distances; Asynchronous: Long ones, like 1,500 miles. If the primary fails, Synchronous: Nothing is lost; Asynchronous: The latest changes are lost.
-table | Synchronous | Asynchronous
-- Each transaction | Waits for the second site | Does not wait
-- Suits | Shorter distances | Long ones, like 1,500 miles
-- (total) If the primary fails | Nothing is lost | __The latest changes are lost__
-[phone]
-buckets
-- Synchronous
-  - Each transaction waits
-  - Nothing is lost
-- Asynchronous
-  - No waiting over 1,500 miles
-  - __The latest changes can be lost__
-```
-
 </MultipleChoice>
 
 ### Redundant Disks: RAID {/* #redundant-disks-raid */}
@@ -343,18 +310,6 @@ Panda Industries builds a storage array for its accounting database from six 2 T
 
 RAID 5 and RAID 6 stripe data across all the disks and add parity: one disk's worth for RAID 5 and two for RAID 6. Panda's six 2 TB disks give 12 TB of raw space, of which RAID 6 uses 4 TB for parity, leaving 8 TB, and any two disks can fail without losing data. The extra protection matters most during a rebuild, when a RAID 5 array would have none left.
 
-```drawing
-id: FIG-ISC-00171
-# Two disks' worth of space pays for two failures
-text: Bars to compare. RAID 6: six 2 TB disks, 12 TB in all: 8 TB (usable) and 4 TB (parity: any two can fail). RAID 5: the same six disks: 10 TB (usable) and 2 TB (parity: one can fail).
-stack max=12 RAID 6: six 2 TB disks, 12 TB in all
-- green 8 8 TB ;; Usable
-- gray 4 4 TB ;; Parity: any two can fail
-stack max=12 RAID 5: the same six disks
-- gray 10 10 TB ;; Usable
-- gray 2 2 TB ;; Parity: one can fail
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00065">
@@ -371,17 +326,6 @@ One disk in Grizzly Inc.'s four-disk RAID 5 array fails on Monday, and the repla
   > That would be true of RAID 0, which has no redundancy. RAID 5 can rebuild a failed disk's data from parity on the others.
 
 A RAID 5 array runs on after one disk fails, working out the missing data from parity as it is read, but it runs without protection until a new disk is installed and rebuilt. For three days Grizzly's database depends on all three remaining disks, and a second failure would lose the array. That exposure is why spare disks are often kept on hand, why large arrays use RAID 6, and why the array still needs backups, which also protect against the deletions and corruption that RAID copies to every disk.
-
-```drawing
-id: FIG-ISC-00172
-# Three days with no protection left
-text: A timeline. Monday: One of four disks fails. Thursday: The new disk arrives. A period: A second failure loses the data. A period: Rebuilding.
-timeline 0..4
-- 0 w=380 Monday ;; One of four disks fails
-- 3 w=380 Thursday ;; The new disk arrives
-- span green 0..3 __A second failure loses the data__
-- span gray 3..4 Rebuilding
-```
 
 </MultipleChoice>
 
@@ -836,19 +780,6 @@ Bear Co. takes a full backup of its general ledger database every Saturday night
 
 An incremental backup copies only what changed since the last backup of any type, so it is the fastest to take and uses the least storage, but the restore is the slowest: the last full backup, then every incremental since, in order. Bear restores Saturday's full backup and then the Sunday, Monday, and Tuesday incrementals. Under a differential scheme it would need only Saturday's full backup and Tuesday's differential. Either way, the work entered on Wednesday before the corruption is lost unless Bear also backs up during the day, which is why the backup frequency must meet the recovery point objective.
 
-```drawing
-id: FIG-ISC-00178
-# Each night holds one day, so Bear needs them all
-text: A timeline. Saturday: Full backup. Sunday: One day's changes. Monday: One day's changes. Tuesday: One day's changes. Wednesday: Corrupted. A period: Restore all four, in order.
-timeline 0..4
-- 0 w=300 Saturday ;; Full backup
-- 1 w=300 Sunday ;; One day's changes
-- 2 w=300 Monday ;; One day's changes
-- 3 w=300 Tuesday ;; One day's changes
-- 4 w=300 Wednesday ;; Corrupted
-- span green 0..3 Restore all four, in order
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00072">
@@ -911,18 +842,6 @@ Panda Industries' billing system has a recovery point objective of 4 hours and a
   > Regular testing matters, but the last test restored the system in 6 hours, within the 12-hour objective. More frequent tests do not shorten the gap between backups.
 
 Evaluate a backup strategy against each recovery objective in turn. The recovery point objective is the most data the business can afford to lose, measured in time, so backups must run at least that often: nightly backups miss a 4-hour objective, however well they are protected. The rest of Panda's strategy is sound: the backups are encrypted, kept off site in another region, and tested, and the tested restore time of 6 hours meets the 12-hour recovery time objective.
-
-```drawing
-id: FIG-ISC-00180
-# A nightly backup can lose six times the limit
-text: Bars to compare. The most data Panda can afford to lose: 4 hours. What nightly backups can lose: Up to 24 hours. Backups every 4 hours: Up to 4 hours.
-stack max=24 The most data Panda can afford to lose
-- gray 4 4 hours
-stack max=24 What nightly backups can lose
-- green 24 __Up to 24 hours__
-stack max=24 Backups every 4 hours
-- gray 4 Up to 4 hours
-```
 
 </MultipleChoice>
 
@@ -1172,18 +1091,6 @@ Polar Inc. has moved its ERP system to a cloud provider. Its disaster recovery p
 
 When evaluating a continuity or recovery plan, ask whether it covers all critical functions and systems, assigns specific people to specific tasks, includes a communication protocol, is updated when systems or personnel change, and has been tested. Polar's plan covers the ERP system, names its team, and has a communication protocol, but its restore steps are for servers that no longer exist, so it has not been kept current. A test of the plan would have exposed the gap at once, which is one more reason to test a plan after every major change.
 
-```drawing
-id: FIG-ISC-00184
-# The plan passes every test but one
-text: Questions in order. Does it cover the critical system? If no: A gap. Does it name who does the recovery? If no: A gap. Does it say how people will be told? If no: A gap. Do its steps fit today's systems? If no: Steps for the old servers. At the end: A sound plan.
-fork
-- Does it cover the critical system? | No > A gap
-- Does it name who does the recovery? | No > A gap
-- Does it say how people will be told? | No > A gap
-- Do its steps fit today's systems? | No > __Steps for the old servers__
-- (end) A sound plan
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00078">
@@ -1293,18 +1200,6 @@ Bear Co.'s SLA covers its order system 24 hours a day. During a 30-day month, th
 
 A 30-day month of round-the-clock service is 720 hours of agreed service time. Downtime is the 6 hours the system was unavailable, so availability is (720 - 6) ÷ 720 = 714 ÷ 720 = 99.17%. The mean time to repair is the total repair time divided by the number of failures, 6 ÷ 4 = 1.5 hours, and the mean time between failures is the running time divided by the failures, 714 ÷ 4 = 178.5 hours. Response time measures performance, not availability, so it enters neither calculation.
 
-```drawing
-id: FIG-ISC-00188
-# Six hours down, shared by four failures
-text: A bar. Downtime in the month: 6 hours: 1.5 hours (first), 1.5 hours (second), 1.5 hours (third) and 1.5 hours (fourth). Out of 720 hours, 714 were up: 99.17%.
-stack max=6 Downtime in the month: 6 hours
-- green 1.5 1.5 hours ;; First
-- gray 1.5 1.5 hours ;; Second
-- gray 1.5 1.5 hours ;; Third
-- gray 1.5 1.5 hours ;; Fourth
-small Out of 720 hours, 714 were up: 99.17%.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00082">
@@ -1347,20 +1242,5 @@ Each quarter, Panda Industries' IT staff restore a sample of backups to a test s
   > The common criteria apply throughout, but testing whether backups can be restored is named in the availability criteria themselves, in A1.3.
 
 The three availability criteria divide the work: A1.1 monitors and manages capacity, A1.2 puts backups and recovery infrastructure in place, and A1.3 tests the recovery procedures, including whether backup data is complete and restorable. Panda's quarterly test restores, with record counts and totals compared to production, test completeness and restorability, so they map to A1.3. The backups themselves map to A1.2, and a required quarterly restore test that was skipped would be an operating deviation.
-
-```drawing
-id: FIG-ISC-00190
-# Taking a backup is one criterion, testing it another
-text: A table. A1.1, Asks: Is there enough capacity?; At Panda: Not tested here. A1.2, Asks: Are there backups and a recovery site?; At Panda: The backups themselves. A1.3, Asks: Do the recovery steps work?; At Panda: The quarterly test restores.
-table Criterion | Asks | At Panda
-- A1.1 | Is there enough capacity? | Not tested here
-- A1.2 | Are there backups and a recovery site? | The backups themselves
-- __A1.3__ | Do the recovery steps work? | The quarterly test restores
-[phone]
-table | Asks about | At Panda
-- A1.1 | Capacity | Not tested here
-- A1.2 | Backups and sites | The backups
-- __A1.3__ | Recovery tests | Test restores
-```
 
 </MultipleChoice>

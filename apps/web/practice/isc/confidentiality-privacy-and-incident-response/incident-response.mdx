@@ -48,21 +48,6 @@ Grizzly Inc., a controller subject to the GDPR, records four security occurrence
 
 Article 4(12) of the GDPR defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data. The definition reaches all three security properties, so an attacker who changes customers' bank details commits a breach of integrity even though nothing leaves the network. Every data breach is a security incident, but not every incident is a breach: the denial-of-service attack and the ransomware are incidents, yet neither touched personal data, and the blocked attempt compromised nothing at all. Grizzly must document the altered records as a breach and assess whether it must notify the supervisory authority.
 
-```drawing
-id: FIG-ISC-00324
-# A breach needs personal data and harm to it
-text: A table. Personal data, Harm done: Bank details altered; Attack blocked: Try at the customer database. No personal data, Harm done: Website down, designs encrypted.
-table | Harm done | Attack blocked
-- Personal data | __Bank details altered__ | Try at the customer database
-- No personal data | Website down, designs encrypted |
-[phone]
-table Occurrence | Personal data? | Harm?
-- Blocked attempt | Yes | No
-- Website down | No | Yes
-- __Altered bank details__ | Yes | Yes
-- Locked designs | No | Yes
-```
-
 </MultipleChoice>
 
 ## Cyber Insurance {/* #cyber-insurance */}
@@ -83,19 +68,6 @@ Kodiak Corp.'s cyber insurance policy has first-party and third-party coverage a
   > A regulator's investigation is a claim against Kodiak by an outside party, and regulatory defense costs are paid under third-party coverage, along with lawsuits and insurable fines.
 
 First-party coverage pays the insured's own losses: forensic investigation, legal advice, notifying affected people, credit monitoring, restoring data, business interruption, and crisis communications. Third-party coverage pays claims made by others: defending and settling lawsuits, regulatory defense costs, insurable regulatory fines, and payment card assessments. The test is who is making the demand, not who benefits. Credit monitoring helps the customers, but it is a cost Kodiak incurs in its own response. Defending the regulator's investigation answers a claim by an outside party, so it falls under third-party coverage. All of these payments remain subject to the \$3 million limit and any sub-limits.
-
-```drawing
-id: FIG-ISC-00325
-# Ask who is making the demand
-text: First-party: its own costs: Credit monitoring; Counsel's advice; Forensic firm. Third-party: a claim by others: The state regulator's investigation.
-buckets
-- First-party: its own costs
-  - Credit monitoring
-  - Counsel's advice
-  - Forensic firm
-- Third-party: a claim by others
-  - __The state regulator's investigation__
-```
 
 </MultipleChoice>
 
@@ -206,16 +178,6 @@ During a ransomware attack, Grizzly Inc.'s response team lead reports that full 
   > Analysts investigate, contain, eradicate, and recover. They would carry out the shutdown, but they do not decide on it.
 
 An incident response plan assigns each role in advance. The incident commander holds overall authority during the incident and decides on escalation and resources, the response team lead directs the technical work, and the analysts carry it out. Executive management receives briefings and makes the major decisions, such as shutting down a business system. Taking the ordering system offline for two days trades about \$400,000 of sales against the risk of letting the attack spread, a business decision that belongs to executives, made with the team lead's technical advice and counsel's legal advice.
-
-```drawing
-id: FIG-ISC-00328
-# The price is in sales, so the decision is a business one
-text: A table. What would full containment take?: Response team lead. Is it worth about $400,000 of sales?: Executive management. How is the system taken offline?: Analysts.
-table Question | Who answers it
-- What would full containment take? | Response team lead
-- Is it worth about $400,000 of sales? | __Executive management__
-- How is the system taken offline? | Analysts
-```
 
 </MultipleChoice>
 
@@ -345,23 +307,6 @@ Kingfisher Industries, a GDPR controller with a data protection officer, became 
 
 Article 33(3) lists the minimum contents of the notice to the supervisory authority: the nature of the breach, including, where possible, the categories and approximate number of people and records concerned; the name and contact details of the data protection officer or another contact point; the likely consequences; and the measures taken or proposed. Where the controller cannot provide everything at once, it may provide the information in phases without undue further delay. Kingfisher became aware 40 hours ago, so it should file within the remaining 32 hours with its estimate, its contact point, the likely consequences, and its measures so far, and follow up when the forensic report is done. Because the risk is not high, it need not tell the customers, but it must document the breach.
 
-```drawing
-id: FIG-ISC-00331
-# The notice goes now, and the full report follows
-text: A table. Its data protection officer's contact details: Yes. An estimate of 15,000 customers: Yes. The forensic report, in three weeks: Later. A notice to customers: Not needed: the risk is not high.
-table What Kingfisher has | In the notice?
-- Its data protection officer's contact details | __Yes__
-- An estimate of 15,000 customers | Yes
-- The forensic report, in three weeks | Later
-- A notice to customers | Not needed: the risk is not high
-[phone]
-table What it has | In the notice?
-- Officer's contact details | __Yes__
-- Estimate of 15,000 | Yes
-- Forensic report | Later
-- Notice to customers | Not needed
-```
-
 </MultipleChoice>
 
 ## Encrypted Data and the Duty to Notify {/* #encrypted-data-and-the-duty-to-notify */}
@@ -467,15 +412,6 @@ Kingfisher Industries' incident response plan requires a severity rating for eve
 
 Testing whether an entity followed its plan starts with inspecting the incident log and tickets to confirm that incidents were recorded and classified as the plan requires. The severity rating sets how fast the response must be and who is told, so incidents that are not rated, or similar incidents rated very differently, mean that response priorities are inconsistent: a critical incident could wait in a queue meant for minor ones. The CPA reports the exceptions and considers whether the unrated incidents still received the response their severity called for. Timely notices do not cure the classification problem.
 
-```drawing
-id: FIG-ISC-00334
-# Seven incidents have no place in the queue
-text: A bar. The 30 tickets: 23 (rated, though two alike got critical and low) and 7 (no rating).
-stack max=30 The 30 tickets
-- gray 23 23 ;; Rated, though two alike got critical and low
-- green 7 7 ;; No rating
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-01115">
@@ -526,22 +462,5 @@ Kodiak Corp. had no security incidents during the period of its SOC 2® Type 2 e
   > A tabletop exercise runs on a schedule whether or not an incident occurs, so the auditor can inspect the year's exercise and its results.
 
 Testing a response requires incidents to test. Controls that operate only when an incident occurs, such as containment, customer notice, and the post-incident review, had no occasion to operate, so the service auditor cannot test their operating effectiveness. That is not a deviation: the description of tests and results says that no incidents occurred and that those controls were therefore not tested. The auditor first confirms that the empty log is complete by starting from the source, as Kodiak's auditor did with the SIEM alerts, and then tests the related controls that did operate during the period, such as daily monitoring of alerts, the annual review and approval of the plan, and the tabletop exercise.
-
-```drawing
-id: FIG-ISC-00336
-# A quiet year still has one exercise to test
-text: A table. Containment in two hours, What sets it off: An incident; In Year 2?: No. Notice to customers, What sets it off: An incident; In Year 2?: No. Lessons-learned review, What sets it off: An incident; In Year 2?: No. Tabletop exercise, What sets it off: The calendar; In Year 2?: Yes.
-table Control | What sets it off | In Year 2?
-- Containment in two hours | An incident | No
-- Notice to customers | An incident | No
-- Lessons-learned review | An incident | No
-- Tabletop exercise | __The calendar__ | __Yes__
-[phone]
-table Control | Set off by | Testable?
-- Containment | An incident | No
-- Notice | An incident | No
-- Review | An incident | No
-- Exercise | __The calendar__ | __Yes__
-```
 
 </MultipleChoice>

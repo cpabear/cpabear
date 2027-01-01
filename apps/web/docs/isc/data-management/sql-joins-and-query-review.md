@@ -155,19 +155,6 @@ Grizzly Inc. keeps its employees in an Employees table (EmployeeID, EmployeeName
 
 The `ON` condition says which rows belong together: a foreign key in one table equals the primary key it points to in the other. Reports has two foreign keys to Employees, one for the person who submitted the report and one for the manager who approved it, so a reviewer has to check which of them the query uses. Joining on EmployeeID runs without an error and lists real names, but they are the submitters, and a test of approvals built on it would examine the wrong people.
 
-```drawing
-id: FIG-ISC-00218
-# Two columns lead to an employee, and one is the approver
-text: A table. EmployeeID, Whose number it is: Who submitted the report; A join on it lists: The submitters. ApproverID, Whose number it is: Who approved it; A join on it lists: The managers.
-table Column in `Reports` | Whose number it is | A join on it lists
-- `EmployeeID` | Who submitted the report | The submitters
-- `ApproverID` | Who approved it | __The managers__
-[phone]
-table Column | Whose number | The join lists
-- `EmployeeID` | Who submitted | Submitters
-- `ApproverID` | Who approved | __Managers__
-```
-
 </MultipleChoice>
 
 ### Inner Joins {/* #inner-joins */}
@@ -264,7 +251,7 @@ The join changes the population in two directions at once. Invoices 5006 (custom
 ```drawing
 id: FIG-ISC-00219
 # One join loses $11,000 and adds $75,000
-text: A running total: Open invoices, $110,000; no contact on file, minus $11,000; Grizzly's counted twice, plus $75,000; the query's total, $174,000.
+text: A running total: Open invoices, $110,000; no contact on file, minus $11,000; customer 102's counted twice, plus $75,000; the query's total, $174,000.
 bridge h=360 $
 - (start) Open // invoices | 110000
 - No contact // on file | -11000
@@ -274,7 +261,7 @@ bridge h=360 $
 table | Amount
 - Open invoices | $110,000
 - No contact on file | (11,000)
-- Grizzly's counted twice | 75,000
+- Customer 102's counted twice | 75,000
 - (total) The query's total | $174,000
 ```
 
@@ -294,16 +281,6 @@ An analyst at Bear Co. joins the Invoices and Customers tables with an inner joi
   > Every name in the result came from Customers through the join, so this check always passes. It looks only at rows that are there.
 
 An inner join drops rows that have no match in the other table, silently. An invoice billed to a customer who is not in Customers simply disappears. Reading the result cannot reveal a row that is not there, and rerunning the query only repeats the omission. Reconciling the record count and control total to the source table finds the gap at once. If the result has seven rows totaling \$127,500 and Invoices has eight totaling \$131,500, an invoice for \$4,000 is missing, and a left join with an `IS NULL` test then identifies it.
-
-```drawing
-id: FIG-ISC-00220
-# The totals show a gap that no reading of the list can
-text: A table. Invoices table, Records: 8; Amount: $131,500. Result of the join, Records: 7; Amount: 127,500. Dropped, Records: 1; Amount: $4,000.
-table | Records | Amount
-- `Invoices` table | 8 | $131,500
-- Result of the join | 7 | 127,500
-- (total) Dropped | 1 | $4,000
-```
 
 </MultipleChoice>
 
@@ -917,25 +894,6 @@ What does the query return?
 
 `NOT IN` keeps an invoice when its CustomerID differs from every value the subquery returns. The subquery lists the five customer IDs, and none of them is NULL, as a primary key never is, so the trap that empties a `NOT IN` result does not arise. Only invoice 5007 (customer 199, \$4,000) is returned, the same orphan a left join with an `IS NULL` test would find. The trap arises only when the column the subquery returns can hold a NULL.
 
-```drawing
-id: FIG-ISC-00227
-# Only one customer billed differs from the whole list
-text: A table. 101, Invoices: 5001 and 5003; On the list?: Yes; Returned?: No. 102, Invoices: 5002 and 5005; On the list?: Yes; Returned?: No. 103, Invoices: 5004 and 5008; On the list?: Yes; Returned?: No. 104, Invoices: 5006; On the list?: Yes; Returned?: No. 199, Invoices: 5007; On the list?: No; Returned?: Yes.
-table Customer billed | Invoices | On the list? | Returned?
-- 101 | 5001 and 5003 | Yes | No
-- 102 | 5002 and 5005 | Yes | No
-- 103 | 5004 and 5008 | Yes | No
-- 104 | 5006 | Yes | No
-- 199 | 5007 | __No__ | __Yes__
-[phone]
-table Billed | Invoices | On the list?
-- 101 | 5001, 5003 | Yes
-- 102 | 5002, 5005 | Yes
-- 103 | 5004, 5008 | Yes
-- 104 | 5006 | Yes
-- 199 | __5007__ | __No__
-```
-
 </MultipleChoice>
 
 #### Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
@@ -1112,19 +1070,6 @@ AND i.Status = 'Open' | and not yet paid
 
 Polar Inc. (5003), Grizzly Inc. (5002 and 5005), Panda Industries (5008), and Kodiak Partners (5006) qualify; Sun Bear Sporting has no invoices at all. So the count is 4. A join on the same condition would return Grizzly twice, and orphan invoice 5007 cannot be counted because the query starts from Customers.
 
-```drawing
-id: FIG-ISC-00229
-# `EXISTS` counts a customer once, however many it finds
-text: A table. Polar Inc., Open invoices: 5003; Counted: 1. Grizzly Inc., Open invoices: 5002 and 5005; Counted: 1. Panda Industries, Open invoices: 5008; Counted: 1. Kodiak Partners, Open invoices: 5006; Counted: 1. Sun Bear Sporting, Open invoices: None; Counted: 0. Customers, Counted: 4.
-table Customer | Open invoices | Counted
-- Polar Inc. | 5003 | 1
-- Grizzly Inc. | 5002 and 5005 | __1__
-- Panda Industries | 5008 | 1
-- Kodiak Partners | 5006 | 1
-- Sun Bear Sporting | None | 0
-- (total) Customers | | 4
-```
-
 </MultipleChoice>
 
 ### Stacking Results with UNION {/* #stacking-results-with-union */}
@@ -1229,19 +1174,6 @@ What does the query return?
   > `UNION ALL` never drops one query's rows for a mismatch. It either runs and stacks everything or fails with an error.
 
 `UNION` and `UNION ALL` match columns by position: the first column of each query forms the first column of the result, which takes its name from the first query. Here the archive's amounts appear as invoice IDs and its invoice IDs as amounts, with no error, because both columns are numbers. A total of the Amount column would add archived invoice numbers to current amounts. A reviewer should read the column lists of every query in a union side by side, and reconciling the Amount total to the two sources would expose the mix-up.
-
-```drawing
-id: FIG-ISC-00231
-# A union matches columns by place, not by name
-text: A table. InvoiceID, From Invoices: InvoiceID; From ArchivedInvoices: Amount. Amount, From Invoices: Amount; From ArchivedInvoices: InvoiceID.
-table Column in the result | From `Invoices` | From `ArchivedInvoices`
-- `InvoiceID` | `InvoiceID` | __`Amount`__
-- `Amount` | `Amount` | __`InvoiceID`__
-[phone]
-table Result | Current | Archived
-- `InvoiceID` | `InvoiceID` | __`Amount`__
-- `Amount` | `Amount` | __`InvoiceID`__
-```
 
 </MultipleChoice>
 
@@ -1580,24 +1512,6 @@ Which category of SQL command is this, and which control does it support, respec
 
 SQL commands fall into four groups: data query (`SELECT`), data manipulation (`INSERT`, `UPDATE`, `DELETE`), data definition (`CREATE`, `ALTER`, `DROP`), and data control (`GRANT`, `REVOKE`). This statement takes away the sales clerk's right to update the Customers table, so it is data control, a logical access control. It also supports segregation of duties: a clerk who records sales should not be able to change customer records such as credit limits, which another function approves.
 
-```drawing
-id: FIG-ISC-00234
-# Four kinds of command, and one is about who may do what
-text: SQL commands: Query: SELECT; Manipulation: INSERT, UPDATE, DELETE; Definition: CREATE, ALTER, DROP; Control: GRANT, REVOKE.
-tree
-- SQL commands
-  - Query ;; `SELECT`
-  - Manipulation ;; `INSERT`, `UPDATE`, `DELETE`
-  - Definition ;; `CREATE`, `ALTER`, `DROP`
-  - __Control__ ;; `GRANT`, `REVOKE`
-[phone]
-table Kind | Commands
-- Query | `SELECT`
-- Manipulation | `INSERT`, `UPDATE`, `DELETE`
-- Definition | `CREATE`, `ALTER`, `DROP`
-- __Control__ | `GRANT`, `REVOKE`
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00264">
@@ -1640,19 +1554,6 @@ WHERE CustomerID = 102 | the part left out
 ```
 
 All five customers now have a \$75,000 limit, including Sun Bear Sporting, which now looks approved for credit though no one approved it. No constraint stops the statement, because \$75,000 is a valid limit. The controls lie outside the statement: limiting who can run data changes directly in production, requiring an approved request for each, and logging and reviewing what was run.
-
-```drawing
-id: FIG-ISC-00235
-# One missing line changes five customers instead of one
-text: A table. Polar Inc., As meant: $50,000; As run: $75,000. Grizzly Inc., As meant: 75,000; As run: 75,000. Panda Industries, As meant: 30,000; As run: 75,000. Kodiak Partners, As meant: 20,000; As run: 75,000. Sun Bear Sporting, As meant: None; As run: 75,000. Total, As meant: $175,000; As run: $375,000.
-table Credit limit | As meant | As run
-- Polar Inc. | $50,000 | $75,000
-- Grizzly Inc. | __75,000__ | 75,000
-- Panda Industries | 30,000 | 75,000
-- Kodiak Partners | 20,000 | 75,000
-- Sun Bear Sporting | None | 75,000
-- (total) Total | $175,000 | __$375,000__
-```
 
 </MultipleChoice>
 
@@ -1834,19 +1735,6 @@ Bear Co.'s system stores debits as positive amounts and credits as negative amou
 
 `%` stands for any number of characters and `_` for exactly one, so `LIKE '4%'` is the pattern for codes that begin with 4. The sign condition must follow the system's convention: with credits stored as negative amounts, `Amount < 0` keeps the credits. For a complete test of the revenue accounts, the auditor would usually drop the sign condition altogether, so that returns and reversals are tested too, and reconcile the total to the activity in those accounts in the general ledger.
 
-```drawing
-id: FIG-ISC-00238
-# The code finds revenue, and the sign finds the credits
-text: A table. Code begins with 4, Below zero: a credit: Revenue recorded; Above zero: a debit: Returns and corrections. Any other code, Below zero: a credit: Not revenue; Above zero: a debit: Not revenue.
-table | Below zero: a credit | Above zero: a debit
-- Code begins with 4 | __Revenue recorded__ | Returns and corrections
-- Any other code | Not revenue | Not revenue
-[phone]
-table Code | Credit | Debit
-- Begins with 4 | __Revenue__ | Returns
-- Any other | Not revenue | Not revenue
-```
-
 </MultipleChoice>
 
 ### Example: Duplicate Payments {/* #example-duplicate-payments */}
@@ -2010,17 +1898,6 @@ AND p1.PaymentID <> p2.PaymentID | not the payment itself
 
 Changing `<>` to `<` returns each pair once, 3 rows, which is the list the analyst should review.
 
-```drawing
-id: FIG-ISC-00240
-# The same three pairs, listed twice or once
-text: A table. 501 and 503, With <>: 2; With <: 1. 501 and 504, With <>: 2; With <: 1. 503 and 504, With <>: 2; With <: 1. Rows, With <>: 6; With <: 3.
-table Pair for vendor 40 | With `<>` | With `<`
-- 501 and 503 | 2 | 1
-- 501 and 504 | 2 | 1
-- 503 and 504 | 2 | 1
-- (total) Rows | __6__ | 3
-```
-
 </MultipleChoice>
 
 ### Example: Customers Over Their Credit Limit {/* #example-customers-over-their-credit-limit */}
@@ -2150,17 +2027,6 @@ Which customers does the result list?
 
 The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
 
-```drawing
-id: FIG-ISC-00242
-# The largest balance has no limit to be compared with
-text: Bars to compare. Grizzly Inc., with a limit of $60,000: $60,000 (within the limit) and $15,000 over (listed). Sun Bear Sporting, with no limit: $80,000 (the comparison is unknown: not listed).
-stack max=80000 Grizzly Inc., with a limit of $60,000
-- gray 60000 $60,000 ;; Within the limit
-- green 15000 $15,000 over ;; __Listed__
-stack max=80000 Sun Bear Sporting, with no limit
-- (hatch) 80000 $80,000 ;; The comparison is unknown: not listed
-```
-
 </MultipleChoice>
 
 ---
@@ -2202,21 +2068,6 @@ What does the query return?
   > Without `ORDER BY`, the database returns whichever ten rows it reads first, often in the order they were stored, and the choice can change from one run to the next.
 
 A limit keeps the first rows of the result, and only `ORDER BY` decides which rows come first. Without it, the "ten largest payments" are ten arbitrary payments, and a reviewer who tests them believes the largest items were covered. The fix is `ORDER BY Amount DESC LIMIT 10` (or `SELECT TOP 10 ... ORDER BY Amount DESC` in SQL Server). Whenever a query limits its rows, read its `ORDER BY` as carefully as its `WHERE`.
-
-```drawing
-id: FIG-ISC-00243
-# The sort decides which ten, and here there is none
-text: A table. LIMIT 10: Any ten. ORDER BY Amount LIMIT 10: The smallest. ORDER BY Amount DESC LIMIT 10: The largest.
-table The query ends with | The ten payments it returns
-- `LIMIT 10` | __Any ten__
-- `ORDER BY Amount LIMIT 10` | The smallest
-- `ORDER BY Amount DESC LIMIT 10` | The largest
-[phone]
-table The query ends with | Ten payments
-- `LIMIT 10` | __Any__
-- A sort by `Amount`, then `LIMIT 10` | The smallest
-- The same sort with `DESC` | The largest
-```
 
 </MultipleChoice>
 
@@ -2319,53 +2170,6 @@ What does the query return for RowsReturned and Billed, respectively?
 
 The full outer join keeps every row from both tables: O-1 and O-2 matched, shipments 43 and 44 with NULL billing columns, and the O-5 billing with NULL shipment columns, 5 rows in all. `SUM(b.Amount)` adds \$1,000 + \$2,500 + \$700 = \$4,200 and ignores the NULLs. Each unmatched row is an exception: orders O-3 and O-4 may be revenue never billed, and O-5 may be a bill for goods never shipped. Adding `WHERE s.OrderRef IS NULL OR b.OrderRef IS NULL` would list just those three.
 
-```drawing
-id: FIG-ISC-00244
-# Two pairs and three strays make five rows
-text: Shipments on the left and billings on the right. Lines join orders O-1, $1,000, and O-2, $2,500. Orders O-3 and O-4 were shipped with no bill, and O-5, $700, was billed with no shipment. Each of the three is a row of its own, so there are 5 rows, and the bills add up to $4,200.
-svg h=320 w=1500
-<text class="ax" x="16" y="34">Shipments</text>
-<text class="ax" x="576" y="34">Billings</text>
-<rect x="0" y="195" width="300" height="58" fill="var(--tint)" />
-<rect x="0" y="259" width="300" height="58" fill="var(--tint)" />
-<rect x="560" y="195" width="400" height="58" fill="var(--tint)" />
-<path class="gr" d="M0 58H300" />
-<path class="gr" d="M560 58H960" />
-<path d="M314 96C430 96 430 96 546 96" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M314 160C430 160 430 160 546 160" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="16" y="109">O-1</text>
-<text x="16" y="173">O-2</text>
-<text x="16" y="237">O-3</text>
-<text x="16" y="301">O-4</text>
-<text x="576" y="109">O-1</text>
-<text x="944" y="109" text-anchor="end">$1,000</text>
-<text x="576" y="173">O-2</text>
-<text x="944" y="173" text-anchor="end">$2,500</text>
-<text x="576" y="237">O-5</text>
-<text x="944" y="237" text-anchor="end">$700</text>
-[phone]
-svg h=320 w=760
-<text class="ax" x="16" y="34">Shipments</text>
-<text class="ax" x="406" y="34">Billings</text>
-<rect x="0" y="195" width="240" height="58" fill="var(--tint)" />
-<rect x="0" y="259" width="240" height="58" fill="var(--tint)" />
-<rect x="390" y="195" width="370" height="58" fill="var(--tint)" />
-<path class="gr" d="M0 58H240" />
-<path class="gr" d="M390 58H760" />
-<path d="M254 96C315 96 315 96 376 96" fill="none" stroke="var(--line)" stroke-width="4" />
-<path d="M254 160C315 160 315 160 376 160" fill="none" stroke="var(--line)" stroke-width="4" />
-<text x="16" y="109">O-1</text>
-<text x="16" y="173">O-2</text>
-<text x="16" y="237">O-3</text>
-<text x="16" y="301">O-4</text>
-<text x="406" y="109">O-1</text>
-<text x="744" y="109" text-anchor="end">$1,000</text>
-<text x="406" y="173">O-2</text>
-<text x="744" y="173" text-anchor="end">$2,500</text>
-<text x="406" y="237">O-5</text>
-<text x="744" y="237" text-anchor="end">$700</text>
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00274">
@@ -2390,19 +2194,6 @@ What number does the query return?
   > This counts every payment, as if the NULL in the list matched any vendor. A comparison with NULL is unknown, never true, so the payment to vendor 303 is not counted.
 
 `IN` is true when the value equals at least one item in the list. The five payments to vendors 301 and 302 find their match, and the NULL in the list does not matter for them. For the payment to vendor 303, the comparisons with 301 and 302 are false and the comparison with NULL is unknown, so `IN` is unknown and the row is dropped. The NULL trap is one-sided: it empties a `NOT IN` result, which would return nothing here, but leaves an `IN` result intact.
-
-```drawing
-id: FIG-ISC-00245
-# `IN` needs one match, so the `NULL` does no harm here
-text: A table. 301 or 302, Equals 301 or 302?: Yes; Equals NULL?: Unknown; Counted: 5. 303, Equals 301 or 302?: No; Equals NULL?: Unknown; Counted: 0.
-table Payments to | Equals 301 or 302? | Equals `NULL`? | Counted
-- 301 or 302 | Yes | Unknown | __5__
-- 303 | No | Unknown | 0
-[phone]
-table Paid to | 301 or 302? | `NULL`? | Counted
-- 301, 302 | Yes | Unknown | __5__
-- 303 | No | Unknown | 0
-```
 
 </MultipleChoice>
 
@@ -2520,17 +2311,6 @@ What key does the query produce for payment 9006, vendor 301's payment of invoic
   > This is the key with no cleaning. The functions inside `CONCAT` run first, so the small h and the trailing space are gone before the parts are joined.
 
 Functions are applied from the inside out. `TRIM('h-1001 ')` gives `'h-1001'`, `UPPER` gives `'H-1001'`, and `CONCAT(301, '-', 'H-1001')` gives `'301-H-1001'`. Another payment of the same invoice, keyed as H-1001, would get the same key, so a `GROUP BY` on the key would put the two payments together. Because the key includes the vendor, it also keeps the same invoice number from two different vendors apart, which a key on the invoice number alone would merge.
-
-```drawing
-id: FIG-ISC-00247
-# Work from the inside out
-text: A table. As keyed: h-1001 and a space. TRIM: h-1001. UPPER: H-1001. CONCAT: 301-H-1001.
-table Step | What it gives
-- As keyed | `h-1001` and a space
-- `TRIM` | `h-1001`
-- `UPPER` | `H-1001`
-- `CONCAT` | __`301-H-1001`__
-```
 
 </MultipleChoice>
 
@@ -2693,16 +2473,6 @@ Is the resulting data set relevant and complete, respectively?
 
 Start from the objective: every Illinois invoice, of any status. Polar Inc. and Kodiak Partners are the Illinois customers, and their invoices are 5001 (\$12,000, Paid), 5003 (\$18,000, Open), and 5006 (\$7,000, Open). The query returns 5003 and 5006, both in scope, so the data set is relevant, but `i.Status = 'Open'` drops 5001, so it is incomplete. Removing the status condition fixes it. The inner join does no harm here: the only unmatched invoice, 5007, has no customer record and so nothing to place it in Illinois.
 
-```drawing
-id: FIG-ISC-00250
-# The status test drops an invoice that was needed
-text: A table. 5001, $12,000, Status: Paid; Returned?: No. 5003, $18,000, Status: Open; Returned?: Yes. 5006, $7,000, Status: Open; Returned?: Yes.
-table Illinois invoices | Status | Returned?
-- 5001, $12,000 | Paid | __No__
-- 5003, $18,000 | Open | Yes
-- 5006, $7,000 | Open | Yes
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00281">
@@ -2719,22 +2489,5 @@ An analyst converts a query written for one database so that it will run on anot
   > `SUBSTR()` is the name Oracle and SQLite use for the same function, taking the same start position and number of characters.
 
 Dialects differ mostly in names and symbols: `!=` for `<>`, `TOP` for `LIMIT`, `SUBSTR()` for `SUBSTRING()`. None of these changes a query's logic. The `LIKE` wildcards are standard, and `%` and `_` are not interchangeable: `CustomerName LIKE 'P%'` returns every name that begins with P, while `LIKE 'P_'` returns only names of two characters that begin with P.
-
-```drawing
-id: FIG-ISC-00251
-# Three changes of spelling and one of meaning
-text: A table. !=, In place of: <>; The rows: The same. TOP 10, In place of: LIMIT 10; The rows: The same. SUBSTR(), In place of: SUBSTRING(); The rows: The same. 'P_', In place of: 'P%'; The rows: Only two-letter names.
-table Written as | In place of | The rows
-- `!=` | `<>` | The same
-- `TOP 10` | `LIMIT 10` | The same
-- `SUBSTR()` | `SUBSTRING()` | The same
-- `'P_'` | `'P%'` | __Only two-letter names__
-[phone]
-table Written as | In place of | The rows
-- `!=` | `<>` | The same
-- `TOP 10` | `LIMIT 10` | The same
-- `SUBSTR` | `SUBSTRING` | The same
-- `'P_'` | `'P%'` | __Fewer__
-```
 
 </MultipleChoice>

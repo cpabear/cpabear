@@ -27,20 +27,6 @@ Panda Industries' accounts receivable clerk prepares a list of past-due invoices
 
 Sorting and filtering by hand leaves nothing behind that shows which rows were hidden, and a second person could not repeat it with confidence. A query is text. The auditor can read it, see exactly what it asks for, and run it again on the same data or on next month's. That does not make the list right: the data may hold errors, and the query may ask for the wrong rows. But both can now be checked.
 
-```drawing
-id: FIG-ISC-00291
-# Only the query leaves something to check
-text: A table. What was asked for, Sorted by hand: No record; Saved query: In its text. Doing it again, Sorted by hand: From memory; Saved query: The same steps. Is the list right?, Sorted by hand: Cannot tell; Saved query: Can be checked.
-table | Sorted by hand | Saved query
-- What was asked for | No record | __In its text__
-- Doing it again | From memory | __The same steps__
-- Is the list right? | Cannot tell | Can be checked
-[phone]
-table | By hand | Query
-- What was asked | No record | __Its text__
-- Done again | By memory | __Same steps__
-```
-
 </MultipleChoice>
 
 ## Keeping Some of the Rows {/* #keeping-some-of-the-rows */}
@@ -128,18 +114,6 @@ The first returns \$640,000. The second returns three rows: East, \$210,000; Nor
 
 `GROUP BY` puts each row in one pile, so the totals of the piles should add up to the total of the table. Here \$210,000 + \$180,000 + \$250,000 = \$640,000, so the grouped result is complete. Comparing a grouped result with a total of the source is a quick check, and a difference between them means that rows were lost or repeated on the way.
 
-```drawing
-id: FIG-ISC-00293
-# The three piles hold everything in the table
-text: Bars to compare. The whole table adds up to $640,000. So do the three branches: East $210,000, North $180,000, and West $250,000.
-stack max=640000 The whole table
-- gray 640000 $640,000
-stack max=640000 By branch: $640,000
-- green 210000 $210,000 ;; East
-- green 180000 $180,000 ;; North
-- green 250000 $250,000 ;; West
-```
-
 </MultipleChoice>
 
 ## Errors and Wrong Answers {/* #errors-and-wrong-answers */}
@@ -200,16 +174,6 @@ WHERE Amount >= 9500 -- AND Status = 'Open'
   > This totals all eight invoices, as if the whole `WHERE` line were a comment. A comment starts at the two hyphens, so the amount test written before them still filters the rows.
 
 Text after two hyphens is a comment that the database ignores, and an alias such as OpenTotal only names the computed column; neither one filters anything. The query keeps every invoice of \$9,500 or more, whatever its status: 5001 (\$12,000, Paid), 5002 (\$45,000), 5003 (\$18,000), 5004 (\$9,500, Disputed), and 5005 (\$30,000), for \$114,500. The data set is not what its label says: it includes \$21,500 of paid and disputed invoices. A reviewer reads the clauses the database runs, not the comments and names around them.
-
-```drawing
-id: FIG-ISC-00294
-# The label says open, but the query never asks
-text: A bar. What the query returns: $114,500: $93,000 (open), $12,000 (paid) and $9,500 (disputed).
-stack max=114500 What the query returns: $114,500
-- gray 93000 $93,000 ;; Open
-- green 12000 $12,000 ;; Paid
-- green 9500 $9,500 ;; Disputed
-```
 
 </MultipleChoice>
 
@@ -308,23 +272,6 @@ Status = 'Open' OR Status = 'Disputed' | read first
 ```
 
 Parentheses around the two status tests make the amount test apply to both: `Amount > 10000 AND (Status = 'Open' OR Status = 'Disputed')` returns 5002 (\$45,000), 5003 (\$18,000), and 5005 (\$30,000). `Status IN ('Open', 'Disputed')` in place of the two status tests would do the same.
-
-```drawing
-id: FIG-ISC-00296
-# Parentheses drop the one invoice that is too small
-text: A table. 5002, $45,000, open, As written: Yes; With parentheses: Yes. 5003, $18,000, open, As written: Yes; With parentheses: Yes. 5005, $30,000, open, As written: Yes; With parentheses: Yes. 5004, $9,500, disputed, As written: Yes; With parentheses: No.
-table Invoice | As written | With parentheses
-- 5002, $45,000, open | Yes | Yes
-- 5003, $18,000, open | Yes | Yes
-- 5005, $30,000, open | Yes | Yes
-- 5004, $9,500, disputed | __=yellow Yes__ | __No__
-[phone]
-table Invoice | Written | Fixed
-- 5002, $45,000 | Yes | Yes
-- 5003, $18,000 | Yes | Yes
-- 5005, $30,000 | Yes | Yes
-- 5004, $9,500 | __=yellow Yes__ | __No__
-```
 
 </MultipleChoice>
 
@@ -640,15 +587,6 @@ What does the query return for Priced and Smallest, respectively?
 
 Aggregate functions other than `COUNT(*)` ignore NULLs. `COUNT(Amount)` counts the rows where Amount has a value: 301, 303, 304, and 305, or 4. `MIN(Amount)` looks at the same four values, \$1,800, \$650, \$0, and \$2,400, and returns \$0. A zero is a known amount; a NULL is unknown. `COUNT(*)` would return 6, and the gap of 2 is the number of orders not yet priced, which a reviewer should follow up rather than read the minimum as the whole picture.
 
-```drawing
-id: FIG-ISC-00301
-# A price of zero counts, and a missing price does not
-text: A bar. The 6 purchase orders: 4 (priced, the one at $0 included) and 2 (NULL: not priced yet).
-stack max=6 The 6 purchase orders
-- green 4 4 ;; Priced, the one at $0 included
-- (hatch) 2 2 ;; `NULL`: not priced yet
-```
-
 </MultipleChoice>
 
 ## Aggregates Over No Rows {/* #aggregates-over-no-rows */}
@@ -678,15 +616,6 @@ What does the query return?
   > `WHERE` keeps no invoices, so `GROUP BY` has nothing to group, and the result is empty.
 
 No invoice has the status Opened, so `WHERE` keeps no rows. With `GROUP BY`, each result row is a group, and no rows form no groups, so the query returns nothing at all, not even a row of zeros or NULLs. Without the `GROUP BY` and the CustomerID column, the same filter would return one row with a NULL total. Either way, an empty result can look like a clean one. Before concluding that no customer has open invoices, run `SELECT DISTINCT Status FROM Invoices` and confirm that the filter matches a value the column actually holds.
-
-```drawing
-id: FIG-ISC-00302
-# With no rows there are no groups, so there is no result
-text: A table. With GROUP BY CustomerID: No rows. With no grouping: One row: NULL.
-table The filter finds nothing | What comes back
-- With `GROUP BY CustomerID` | __No rows__
-- With no grouping | One row: `NULL`
-```
 
 </MultipleChoice>
 
@@ -787,16 +716,6 @@ What do the amounts in the result's Total column add up to?
   > This assumes a grouped summary always adds up to the whole table. `WHERE` removes rows before grouping, so the East sale and the two sales with no region are in no group.
 
 `WHERE` runs before `GROUP BY`. For the two sales with no region, `Region <> 'East'` is unknown, not true, so `WHERE` drops them, and the NULL group that `GROUP BY` would otherwise form never appears. The result has two rows, South (1 sale, \$1,200) and West (2 sales, \$2,500 + \$3,000 = \$5,500), which add up to \$6,700. The table's sales outside East total \$9,200, so \$2,500 of sales has dropped out with no sign in the result. `WHERE Region <> 'East' OR Region IS NULL` would keep them, as a NULL group.
-
-```drawing
-id: FIG-ISC-00304
-# Two sales drop out with no sign in the result
-text: A running total: All sales outside East, $9,200; no region: sales 3 and 5, minus $2,500; what the result shows, $6,700.
-bridge h=360 $
-- (start) All sales // outside East | 9200
-- No region: // sales 3 and 5 | -2500
-- (total) What the // result shows | 6700
-```
 
 </MultipleChoice>
 
