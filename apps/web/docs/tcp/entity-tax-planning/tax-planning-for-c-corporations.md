@@ -773,7 +773,7 @@ id: FIG-TCP-00111
 # Polar's land is taxed twice on its way to Dana
 text: Polar Inc. hands its sole shareholder, Dana, land worth $300,000 with a basis of $180,000. Polar pays $25,200 of tax on its $120,000 gain. Dana pays $71,400 on a $300,000 dividend. The distribution costs $96,600.
 svg h=430
-<picture name="office" x="170" y="270" width="300" height="270" /><picture name="farmland" x="840" y="270" width="300" height="200" /><picture name="signing" x="1470" y="270" width="300" height="250" />
+<picture name="brick-shop" x="170" y="270" width="300" height="270" /><picture name="farmland" x="840" y="270" width="300" height="200" /><picture name="signing" x="1470" y="270" width="300" height="250" />
 <road y="215" from="350" to="680" /><road y="215" from="1000" to="1290" />
 <text x="170" y="340" text-anchor="middle" font-weight="500">Polar pays $25,200</text><text class="ax" x="170" y="386" text-anchor="middle">21% of its gain</text>
 <text x="840" y="340" text-anchor="middle" font-weight="500">Land worth $300,000</text><text class="ax" x="840" y="386" text-anchor="middle">Basis of $180,000</text>
@@ -781,7 +781,7 @@ svg h=430
 [phone]
 cards
 - ![farmland] Land worth $300,000 ;; Basis of $180,000
-- ![office] Polar pays $25,200 ;; 21% of its $120,000 gain
+- ![brick-shop] Polar pays $25,200 ;; 21% of its $120,000 gain
 - ![signing] Dana pays $71,400 ;; 23.8% of the $300,000 dividend
 ```
 

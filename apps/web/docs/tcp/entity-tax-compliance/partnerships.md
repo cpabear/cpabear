@@ -149,7 +149,7 @@ text: Which partner's outside basis each of Grizzly's three loans raises. The re
 cards h=220
 - ![bank] The bank's loan ;; All $100,000 // to Jamie
 - ![deed] The mortgage ;; $100,000 to each // of the partners
-- ![friend-loan] Sarah's own loan ;; __All $40,000__ // to Sarah
+- ![own-money-on-the-table] Sarah's own loan ;; __All $40,000__ // to Sarah
 ```
 
 <MultipleChoice id="MCQ-TCP-00358">

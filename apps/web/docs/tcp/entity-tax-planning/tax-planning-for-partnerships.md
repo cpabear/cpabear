@@ -491,10 +491,10 @@ id: FIG-TCP-00122
 # What is inside the partnership decides the character
 text: Morgan's 25% share of what Sun Bear Partners owns, and what each asset does to the $80,000 gain. The cash brings no gain. The receivables bring $40,000 and the equipment $10,000, both ordinary income. The land brings $30,000 of capital gain.
 cards h=200
-- ![cash] Cash ;; No gain
+- ![new-chest] Cash ;; No gain
 - ![invoice] Receivables ;; $40,000 of // __ordinary income__
-- ![factory-machine] Equipment ;; $10,000 of // __ordinary income__
-- ![farmland] Land ;; $30,000 of // capital gain
+- ![drum-machine] Equipment ;; $10,000 of // __ordinary income__
+- ![forest-lot] Land ;; $30,000 of // capital gain
 ```
 
 :::warning

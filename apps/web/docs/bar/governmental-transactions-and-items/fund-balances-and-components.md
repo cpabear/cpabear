@@ -364,8 +364,8 @@ id: FIG-BAR-00226
 text: Three rainy day amounts. One required by a constitution, enabling legislation, or an outside party is restricted. One set by formal action for a declared emergency, which is not expected to be routine, is committed. One set aside informally, or for a routine revenue shortfall, stays unassigned.
 cards h=220
 - ![law-books] Required by law or // an outside party ;; Restricted
-- ![gavel] An ordinance, for a // declared emergency ;; Committed
-- ![piggybank] Informal, or for a // routine shortfall ;; Unassigned
+- ![lectern] An ordinance, for a // declared emergency ;; Committed
+- ![cookie-tin] Informal, or for a // routine shortfall ;; Unassigned
 ```
 
 <MultipleChoice id="MCQ-BAR-01090">

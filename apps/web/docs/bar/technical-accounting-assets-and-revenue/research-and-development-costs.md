@@ -78,7 +78,7 @@ id: FIG-BAR-00122
 # Another use keeps the cost on the balance sheet
 text: Three things bought for research and development. Equipment built for one experiment has no alternative future use, so its whole cost is expense now. Equipment that can be used in other projects or in regular operations is an asset, and its depreciation is the expense. A license bought from others that has another use is an asset too, and its amortization is the expense.
 cards h=220
-- ![factory-machine] Equipment for // one experiment ;; All expense now
+- ![test-once-machine] Equipment for // one experiment ;; All expense now
 - ![tool-cabinet] Equipment with // other uses ;; An asset, depreciated
 - ![patent-seal-vault] A license with // other uses ;; An asset, amortized
 ```

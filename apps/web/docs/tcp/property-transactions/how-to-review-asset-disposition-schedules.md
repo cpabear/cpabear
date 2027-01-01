@@ -22,14 +22,14 @@ id: FIG-TCP-00139
 # Three passes, and the order matters
 text: Three passes over the schedule, in order. First, completeness: is every sale on the list? Second, accuracy: is each amount right? Third, character: is each gain the right kind?
 svg h=400
-<picture name="plan" x="280" y="180" width="180" height="180" /><picture name="calculator-tape" x="840" y="180" width="180" height="180" /><picture name="price-tag" x="1400" y="180" width="180" height="180" />
+<picture name="blank-box-on-form" x="280" y="180" width="180" height="180" /><picture name="sum-of-employee-cards" x="840" y="180" width="180" height="180" /><picture name="price-tag" x="1400" y="180" width="180" height="180" />
 <trail y="240" stops="280, 840, 1400" />
 <text x="280" y="328" text-anchor="middle" font-weight="500">Completeness</text><text x="840" y="328" text-anchor="middle" font-weight="500">Accuracy</text><text x="1400" y="328" text-anchor="middle" font-weight="500">Character</text>
 <text x="280" y="374" text-anchor="middle" class="ax">Is every sale on the list?</text><text x="840" y="374" text-anchor="middle" class="ax">Is each amount right?</text><text x="1400" y="374" text-anchor="middle" class="ax">Is each gain the right kind?</text>
 [phone]
 cards h=190
-- ![plan] Completeness ;; Is every sale on the list?
-- ![calculator-tape] Accuracy ;; Is each amount right?
+- ![blank-box-on-form] Completeness ;; Is every sale on the list?
+- ![sum-of-employee-cards] Accuracy ;; Is each amount right?
 - ![price-tag] Character ;; Is each gain the right kind?
 ```
 
@@ -597,7 +597,7 @@ id: FIG-TCP-00142
 text: A client gives up land worth $500,000 and receives a building worth $470,000 with $30,000 of furniture. The building is like-kind property. The furniture is not, so $30,000 of the realized gain is taxed now.
 cards h=230
 - ![empty-lot] Given up ;; Land worth $500,000
-- ![office] Received ;; A building worth $470,000, // like-kind
+- ![shop-flats] Received ;; A building worth $470,000, // like-kind
 - ![living-room] Also received ;; $30,000 of furniture, // __taxed now__
 ```
 

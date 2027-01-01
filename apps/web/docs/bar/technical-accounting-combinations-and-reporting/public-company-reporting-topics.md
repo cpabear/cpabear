@@ -156,7 +156,7 @@ id: FIG-BAR-00163
 # One rule for the numbers, one for the words
 text: Regulation S-X governs the financial statements and their notes. Regulation S-K governs what surrounds them, such as the description of the business, the risk factors, and management's discussion and analysis.
 cards
-- ![ledger] Regulation S-X ;; The financial statements // and their notes
+- ![trial-balance-sorter] Regulation S-X ;; The financial statements // and their notes
 - ![megaphone] Regulation S-K ;; The business, its risks, // and management's view
 ```
 

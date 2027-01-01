@@ -73,7 +73,7 @@ id: FIG-BAR-00114
 text: Three ways to miss a condition. An employee who leaves early misses the service condition, and the cost is reversed. When revenue will not reach its target, the performance condition is missed, and the cost is reversed. When the share price does not reach its target, the market condition is missed, and the cost stays, because the chance of missing it was already in the grant-date fair value.
 cards h=220
 - ![leaving] Leaves before vesting ;; The cost is reversed
-- ![trend] Misses the revenue target ;; The cost is reversed
+- ![small-harvest] Misses the revenue target ;; The cost is reversed
 - ![share-drop] Misses the share price ;; __The cost stays__, because // the fair value allowed for it
 ```
 

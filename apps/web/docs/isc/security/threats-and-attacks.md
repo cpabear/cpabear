@@ -473,7 +473,7 @@ id: FIG-ISC-00096
 # Each attack strikes at its own place on the way
 text: A web request goes from the customer's browser over the network to the application and then to the database. Cross-site scripting runs a script in the browser. A replay attack captures a login on the network and sends it again. A buffer overflow writes past the application's memory. SQL injection turns what is typed into part of the database's query.
 svg h=460
-<picture name="laptop" x="180" y="160" width="160" height="160" /><picture name="router" x="620" y="160" width="160" height="160" /><picture name="servers" x="1060" y="160" width="160" height="160" /><picture name="database" x="1500" y="160" width="160" height="160" />
+<picture name="laptop" x="180" y="160" width="160" height="160" /><picture name="router" x="620" y="160" width="160" height="160" /><picture name="control-panel" x="1060" y="160" width="160" height="160" /><picture name="database" x="1500" y="160" width="160" height="160" />
 <trail y="220" stops="180, 620, 1060, 1500" />
 <text x="180" y="308" text-anchor="middle" font-weight="500">Browser</text><text x="620" y="308" text-anchor="middle" font-weight="500">Network</text><text x="1060" y="308" text-anchor="middle" font-weight="500">Application</text><text x="1500" y="308" text-anchor="middle" font-weight="500">Database</text>
 <text x="180" y="370" text-anchor="middle">Cross-site scripting</text><text class="ax" x="180" y="416" text-anchor="middle">Runs its own script</text>
@@ -484,7 +484,7 @@ svg h=460
 cards h=200
 - ![laptop] Browser ;; Cross-site scripting runs its own script
 - ![router] Network ;; A replay attack sends a captured login again
-- ![servers] Application ;; A buffer overflow writes past its memory
+- ![control-panel] Application ;; A buffer overflow writes past its memory
 - ![database] Database ;; SQL injection rewrites the query
 ```
 
@@ -577,7 +577,7 @@ text: Six stages of a cyber-attack in order: reconnaissance, gaining access, esc
 svg h=514
 <rect x="286" y="0" width="540" height="514" fill="#ecffef" />
 <text x="556" y="76" text-anchor="middle" font-weight="500" fill="var(--green-text)">Alerts here save the data</text>
-<picture name="magnifier" x="130" y="270" width="150" height="150" /><picture name="green-key" x="414" y="270" width="150" height="150" /><picture name="crown" x="698" y="270" width="150" height="150" /><picture name="open-door" x="982" y="270" width="150" height="150" /><picture name="network" x="1266" y="270" width="150" height="150" /><picture name="eraser" x="1550" y="270" width="150" height="150" />
+<picture name="watching-the-provider" x="130" y="270" width="150" height="150" /><picture name="green-key" x="414" y="270" width="150" height="150" /><picture name="crown" x="698" y="270" width="150" height="150" /><picture name="open-door" x="982" y="270" width="150" height="150" /><picture name="network" x="1266" y="270" width="150" height="150" /><picture name="eraser" x="1550" y="270" width="150" height="150" />
 <trail y="330" stops="130, 414, 698, 982, 1266, 1550" />
 <text class="sm" x="130" y="414" text-anchor="middle">Reconnaissance</text>
 <text class="sm" x="414" y="414" text-anchor="middle"><tspan x="414">Gaining</tspan><tspan x="414" dy="42">access</tspan></text>

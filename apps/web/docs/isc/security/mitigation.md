@@ -788,7 +788,7 @@ svg h=426
 <picture name="radar" x="840" y="170" width="170" height="170" />
 <text x="840" y="318" text-anchor="middle" font-weight="500" fill="var(--green-text)">Detective controls</text>
 <text class="ax" x="840" y="366" text-anchor="middle"><tspan x="840">Monitoring spots it</tspan><tspan x="840" dy="46">within minutes</tspan></text>
-<picture name="servers" x="1400" y="170" width="170" height="170" />
+<picture name="restore-test" x="1400" y="170" width="170" height="170" />
 <text x="1400" y="318" text-anchor="middle" font-weight="500">Corrective controls</text>
 <text class="ax" x="1400" y="366" text-anchor="middle"><tspan x="1400">Machines isolated,</tspan><tspan x="1400" dy="46">backups restored</tspan></text>
 small Less than an hour of transactions was lost.
@@ -802,7 +802,7 @@ svg h=471 w=760
 <picture name="radar" x="54" y="306" width="108" height="108" />
 <text x="132" y="259" font-weight="500" fill="var(--green-text)">Detective controls</text>
 <text class="ax" x="132" y="305">Monitoring spots it within minutes</text>
-<picture name="servers" x="54" y="458" width="108" height="108" />
+<picture name="restore-test" x="54" y="458" width="108" height="108" />
 <text x="132" y="411" font-weight="500">Corrective controls</text>
 <text class="ax" x="132" y="457">Machines isolated, backups restored</text>
 small Less than an hour of transactions was lost.
@@ -990,7 +990,7 @@ id: FIG-ISC-00104
 # The security key ignores a fake page
 text: What a fake sign-in page gets from three sign-in methods. A password is typed in and stolen. A code from an authenticator app is typed in too, and relayed to the real site within seconds. A FIDO2 security key answers only the genuine site, so it gives the fake page no answer.
 svg h=500
-<picture name="padlock" x="70" y="140" width="136" height="136" /><text x="164" y="66" font-weight="500">Password</text><text class="ax" x="164" y="114">Typed in and stolen</text>
+<picture name="keyboard" x="70" y="140" width="136" height="136" /><text x="164" y="66" font-weight="500">Password</text><text class="ax" x="164" y="114">Typed in and stolen</text>
 <path d="M640 76H1210" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1190 56L1210 76L1190 96" fill="none" stroke="var(--text)" stroke-width="4" />
 <picture name="smartphone" x="70" y="316" width="136" height="136" /><text x="164" y="242" font-weight="500">Code from an app</text><text class="ax" x="164" y="290">Relayed in seconds</text>
 <path d="M640 252H1210" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M1190 232L1210 252L1190 272" fill="none" stroke="var(--text)" stroke-width="4" />
@@ -999,7 +999,7 @@ svg h=500
 <rect x="1250" y="0" width="430" height="496" fill="var(--track)" /><picture name="phishing" x="1465" y="310" width="240" height="240" /><text x="1465" y="372" text-anchor="middle" font-weight="500">Fake sign-in page</text>
 [phone]
 svg h=430 w=760
-<picture name="padlock" x="56" y="120" width="112" height="112" /><text x="130" y="54" font-weight="500">Password</text><text class="ax" x="130" y="100">Typed in and stolen</text>
+<picture name="keyboard" x="56" y="120" width="112" height="112" /><text x="130" y="54" font-weight="500">Password</text><text class="ax" x="130" y="100">Typed in and stolen</text>
 <path d="M494 64H560" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M540 44L560 64L540 84" fill="none" stroke="var(--text)" stroke-width="4" />
 <picture name="smartphone" x="56" y="272" width="112" height="112" /><text x="130" y="206" font-weight="500">Code from an app</text><text class="ax" x="130" y="252">Relayed in seconds</text>
 <path d="M494 216H560" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M540 196L560 216L540 236" fill="none" stroke="var(--text)" stroke-width="4" />

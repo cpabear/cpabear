@@ -66,8 +66,8 @@ id: FIG-BAR-00168
 # A promised benefit has to be reported too
 text: Two kinds of plan. A defined contribution plan presents two statements, about what it has and how that changed. A defined benefit plan presents the same two, and also the value of the benefits it has promised and what changed that value.
 cards
-- ![piggybank] Defined contribution ;; What the plan has, // and how it changed
-- ![pension-nest-egg] Defined benefit ;; The same, and what // the plan __has promised__
+- ![jar-plain] Defined contribution ;; What the plan has, // and how it changed
+- ![must-take-some-out] Defined benefit ;; The same, and what // the plan __has promised__
 ```
 
 <MultipleChoice id="MCQ-BAR-00804">

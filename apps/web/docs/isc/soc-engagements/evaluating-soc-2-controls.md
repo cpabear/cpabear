@@ -155,7 +155,7 @@ id: FIG-ISC-00144
 # Too weak by design, or a slip in use
 text: Three findings to sort. A monthly review of user lists could never remove access within 24 hours, even done perfectly, so it is a design deficiency. A system that disables accounts within 24 hours, and missed 3 of them, is an operating deviation. Data kept under an approved legal hold is neither, because the control provides for it.
 cards h=220
-- ![calendar] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
+- ![access-list-review] A monthly review ;; Can never remove access // in 24 hours, as promised: // __design deficiency__
 - ![zero-trust-keycard] An automatic shutoff ;; Works in 24 hours, but // missed 3 accounts: // __operating deviation__
 - ![locked-files] A legal hold ;; Data kept as the control // provides: neither
 ```

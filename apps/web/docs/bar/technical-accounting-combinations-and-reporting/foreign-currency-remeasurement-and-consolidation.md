@@ -55,8 +55,8 @@ id: FIG-BAR-00145
 # Money moves with the rate, and things do not
 text: What takes which rate in remeasurement. Cash, receivables, payables, and debt are fixed amounts of the local currency, so they take today's rate. Inventory, buildings, and equipment keep the rate of the day they were bought.
 cards
-- ![cash] Cash, receivables, and debt ;; __Today's rate__
-- ![factory] Inventory and fixed assets ;; The rate on the day // they were bought
+- ![new-chest] Cash, receivables, and debt ;; __Today's rate__
+- ![sawmill] Inventory and fixed assets ;; The rate on the day // they were bought
 ```
 
 <MultipleChoice id="MCQ-BAR-00681">
@@ -429,7 +429,7 @@ id: FIG-BAR-00149
 # Cub's year lands in two places
 text: Cub Entertainment's statements go from Hong Kong dollars, the currency of its books, to yen, its functional currency, and then to U.S. dollars, the currency of Bear Co.'s reports. Remeasurement into yen gives a gain of 1,100,000 yen in net income. Translation into U.S. dollars gives a loss of $18,620 in OCI.
 svg h=284
-<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report" x="1530" y="170" width="200" height="164" />
+<picture name="ledger" x="160" y="170" width="200" height="160" /><picture name="stage" x="840" y="170" width="200" height="164" /><picture name="report-anatomy" x="1530" y="170" width="200" height="164" />
 <road y="100" from="276" to="730" /><road y="100" from="950" to="1424" />
 <text x="500" y="60" text-anchor="middle">Remeasured</text><text x="1185" y="60" text-anchor="middle">Translated</text>
 <text x="160" y="226" text-anchor="middle">Hong Kong dollars</text><text class="ax" x="160" y="274" text-anchor="middle">Cub's books</text>
@@ -439,7 +439,7 @@ svg h=284
 <text class="ax" x="1185" y="158" text-anchor="middle"><tspan x="1185">$18,620 loss</tspan><tspan x="1185" dy="44">in OCI</tspan></text>
 [phone]
 svg h=920 w=760
-<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report" x="70" y="916" width="140" height="120" />
+<picture name="ledger" x="70" y="116" width="140" height="116" /><picture name="stage" x="70" y="516" width="140" height="120" /><picture name="report-anatomy" x="70" y="916" width="140" height="120" />
 <path d="M70 142V376M70 542V776" fill="none" stroke="var(--line)" stroke-width="3" />
 <text x="170" y="50">Hong Kong dollars</text><text class="ax" x="170" y="98">Cub's books</text>
 <text x="170" y="222">Remeasured</text><text class="ax" x="170" y="270">A gain of ¥1,100,000</text><text class="ax" x="170" y="318">in net income</text>

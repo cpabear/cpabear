@@ -222,7 +222,7 @@ svg h=740
 <picture name="unplugged" x="300" y="214" width="140" height="140" /><picture name="cycle" x="840" y="214" width="140" height="140" /><picture name="unplugged" x="1380" y="214" width="140" height="140" />
 <trail y="274" stops="300, 840, 1380" />
 <text x="300" y="362" text-anchor="middle">Signatures out of date</text><text x="840" y="362" text-anchor="middle">Update them once</text><text x="1380" y="362" text-anchor="middle">Out of date again</text>
-<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="id-badge" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
+<picture name="unplugged" x="300" y="584" width="140" height="140" /><picture name="role-uniforms" x="840" y="584" width="140" height="140" /><picture name="shield" x="1380" y="584" width="140" height="140" />
 <trail y="644" stops="300, 840, 1380" />
 <text x="300" y="732" text-anchor="middle">Signatures out of date</text><text x="840" y="732" text-anchor="middle">Give the task to a role, with alerts</text><text x="1380" y="732" text-anchor="middle">Up to date</text>
 [phone]
@@ -481,13 +481,13 @@ id: FIG-ISC-00109
 text: Two directions between HR's records and the system's list of active accounts. Tracing forward, from HR's list of departures to the accounts, finds a person who left and still has access. Working back, from the active accounts to HR's records, finds an account that HR never knew about, such as the consultant's at Grizzly Inc.
 svg h=536
 <arrow x="180" y="0" width="1320" class="green" text="Forward: did everyone who left lose access?" />
-<picture name="notes" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="290" y="286" width="150" height="150" /><text x="290" y="348" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="290" y="394" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="1390" y="286" width="150" height="150" /><text x="1390" y="348" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="1390" y="394" text-anchor="middle">Active accounts</text>
 <arrow x="180" y="436" width="1320" class="gray" way="back" text="Back: does every account belong to someone HR knows?" />
 [phone]
 svg h=620
 <arrow x="0" y="0" width="760" class="green" text="Forward: who left with access?" />
-<picture name="notes" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
+<picture name="left-but-still-has-keys" x="160" y="306" width="140" height="140" /><text x="160" y="366" text-anchor="middle" font-weight="500">HR's list</text><text class="ax" x="160" y="414" text-anchor="middle">Who left</text>
 <picture name="customer-cards" x="600" y="306" width="140" height="140" /><text x="600" y="366" text-anchor="middle" font-weight="500">The system's list</text><text class="ax" x="600" y="414" text-anchor="middle">Active accounts</text>
 <arrow x="0" y="480" width="760" class="gray" way="back" text="Back: whose account is this?" />
 ```

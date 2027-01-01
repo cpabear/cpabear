@@ -418,14 +418,14 @@ id: FIG-ISC-00115
 # Three steps stop 500 numbers at the door
 text: How Illini Security's DLP tool stops an email. It inspects the content and finds 500 Social Security numbers in a spreadsheet. It considers the context: the email goes to a personal address. It enforces the policy by blocking the email and alerting the security team.
 svg h=470
-<picture name="magnifier" x="260" y="170" width="170" height="170" /><picture name="envelope" x="840" y="170" width="170" height="170" /><picture name="siren" x="1420" y="170" width="170" height="170" />
+<picture name="bread-line-quality-gate" x="260" y="170" width="170" height="170" /><picture name="envelope" x="840" y="170" width="170" height="170" /><picture name="siren" x="1420" y="170" width="170" height="170" />
 <trail y="230" stops="260, 840, 1420" />
 <text x="260" y="318" text-anchor="middle" font-weight="500">Inspect the content</text><text class="ax" x="260" y="366" text-anchor="middle"><tspan x="260">500 Social Security</tspan><tspan x="260" dy="46">numbers in a file</tspan></text>
 <text x="840" y="318" text-anchor="middle" font-weight="500">Consider the context</text><text class="ax" x="840" y="366" text-anchor="middle"><tspan x="840">On the way to a</tspan><tspan x="840" dy="46">personal address</tspan></text>
 <text x="1420" y="318" text-anchor="middle" font-weight="500">Enforce the policy</text><text class="ax" x="1420" y="366" text-anchor="middle"><tspan x="1420">Block the email and</tspan><tspan x="1420" dy="46">alert the security team</tspan></text>
 [phone]
 cards h=200
-- ![magnifier] Inspect the content ;; 500 Social Security numbers in a file
+- ![bread-line-quality-gate] Inspect the content ;; 500 Social Security numbers in a file
 - ![envelope] Consider the context ;; On the way to a personal address
 - ![siren] Enforce the policy ;; __Block the email__ and alert the security team
 ```

@@ -241,16 +241,16 @@ id: FIG-ISC-00128
 text: A wide base with four blocks on it. The base is security, evaluated by the common criteria, which apply in every SOC 2 engagement. The four blocks are the categories management may add: availability, processing integrity, confidentiality, and privacy.
 svg h=414
 <rect x="0" y="0" width="411" height="230" fill="var(--track)" /><picture name="power-button" x="205.5" y="164" width="140" height="140" /><text x="205.5" y="204" text-anchor="middle">Availability</text>
-<rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="calculator-tape" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
-<rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="padlock" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
-<rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="id-badge" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
+<rect x="423" y="0" width="411" height="230" fill="var(--track)" /><picture name="shape-sorter" x="628.5" y="164" width="140" height="140" /><text x="628.5" y="204" text-anchor="middle">Processing integrity</text>
+<rect x="846" y="0" width="411" height="230" fill="var(--track)" /><picture name="whispered-merger" x="1051.5" y="164" width="140" height="140" /><text x="1051.5" y="204" text-anchor="middle">Confidentiality</text>
+<rect x="1269" y="0" width="411" height="230" fill="var(--track)" /><picture name="blinds-on-windows" x="1474.5" y="164" width="140" height="140" /><text x="1474.5" y="204" text-anchor="middle">Privacy</text>
 <rect x="0" y="242" width="1680" height="170" fill="#ecffef" /><picture name="shield" x="90" y="398" width="142" height="142" /><text x="190" y="318" font-weight="500">Security</text><text x="190" y="366">The common criteria, in every SOC 2 report</text>
 [phone]
 svg h=630 w=760
 <rect x="0" y="0" width="374" height="220" fill="var(--track)" /><picture name="power-button" x="187" y="154" width="130" height="130" /><text x="187" y="194" text-anchor="middle">Availability</text>
-<rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="calculator-tape" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
-<rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="padlock" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
-<rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="id-badge" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
+<rect x="386" y="0" width="374" height="220" fill="var(--track)" /><picture name="shape-sorter" x="573" y="154" width="130" height="130" /><text x="573" y="194" text-anchor="middle">Processing integrity</text>
+<rect x="0" y="232" width="374" height="220" fill="var(--track)" /><picture name="whispered-merger" x="187" y="386" width="130" height="130" /><text x="187" y="426" text-anchor="middle">Confidentiality</text>
+<rect x="386" y="232" width="374" height="220" fill="var(--track)" /><picture name="blinds-on-windows" x="573" y="386" width="130" height="130" /><text x="573" y="426" text-anchor="middle">Privacy</text>
 <rect x="0" y="464" width="760" height="164" fill="#ecffef" /><picture name="shield" x="64" y="604" width="112" height="112" /><text x="128" y="538" font-weight="500">Security</text><text x="128" y="584">The common criteria, in every report</text>
 ```
 
@@ -696,13 +696,13 @@ id: FIG-ISC-00129
 # Where the service auditor's tests stop
 text: Three parties: the service auditor, Bear Co., and a vendor that Bear Co. relies on. Under the inclusive method, the service auditor tests the controls of both Bear Co. and the vendor. Under the carve-out method, the service auditor tests only Bear Co., including how Bear Co. reviews the vendor's own SOC report.
 svg h=520
-<picture name="audit" x="480" y="200" width="250" height="200" /><picture name="office" x="960" y="200" width="250" height="200" /><picture name="servers" x="1440" y="200" width="250" height="200" />
+<picture name="it-auditor-at-rack" x="480" y="200" width="250" height="200" /><picture name="office" x="960" y="200" width="250" height="200" /><picture name="servers" x="1440" y="200" width="250" height="200" />
 <text x="480" y="254" text-anchor="middle" font-weight="500">Service auditor</text><text x="960" y="254" text-anchor="middle" font-weight="500">Bear Co.</text><text x="1440" y="254" text-anchor="middle" font-weight="500">Its vendor</text>
 <text x="0" y="353">Inclusive</text><arrow x="480" y="300" width="960" class="green" text="The auditor tests both" />
 <text x="0" y="473">Carve-out</text><arrow x="480" y="420" width="470" class="green" text="Tests Bear Co." /><arrow x="970" y="420" width="470" class="gray" text="Reviews its report" />
 [phone]
 svg h=690 w=760
-<picture name="audit" x="120" y="160" width="200" height="160" /><picture name="office" x="380" y="160" width="200" height="160" /><picture name="servers" x="640" y="160" width="200" height="160" />
+<picture name="it-auditor-at-rack" x="120" y="160" width="200" height="160" /><picture name="office" x="380" y="160" width="200" height="160" /><picture name="servers" x="640" y="160" width="200" height="160" />
 <text x="120" y="212" text-anchor="middle" font-weight="500">Auditor</text><text x="380" y="212" text-anchor="middle" font-weight="500">Bear Co.</text><text x="640" y="212" text-anchor="middle" font-weight="500">Its vendor</text>
 <text x="0" y="306">Inclusive: tests both</text><arrow x="120" y="332" width="520" class="green" />
 <text x="0" y="480">Carve-out: tests Bear Co., which</text><text x="0" y="526">reviews its vendor's own report</text><arrow x="120" y="552" width="252" class="green" /><arrow x="388" y="552" width="252" class="gray" />
@@ -872,12 +872,12 @@ id: FIG-ISC-00130
 # The report tests only the part in the middle
 text: Three parties whose controls together achieve the objectives. The vendor, for example, guards the data center. The service organization reviews the vendor each year. Each customer removes access for its people who leave. The service auditor tests only the service organization's controls. The other two are listed in the description as assumed, and not tested.
 svg h=406
-<rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
+<rect x="0" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="data-center" x="276" y="168" width="146" height="146" /></g><text x="276" y="236" text-anchor="middle" font-weight="500">The vendor</text><text class="ax" x="276" y="284" text-anchor="middle">Guards the data center</text><text x="276" y="384" text-anchor="middle">Listed, not tested</text>
 <rect x="564" y="0" width="552" height="326" fill="#ecffef" /><picture name="office" x="840" y="168" width="146" height="146" /><text x="840" y="236" text-anchor="middle" font-weight="500">The service organization</text><text class="ax" x="840" y="284" text-anchor="middle">Reviews the vendor each year</text><text x="840" y="384" text-anchor="middle" fill="var(--green-text)">Tested</text>
 <rect x="1128" y="0" width="552" height="326" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="1404" y="168" width="146" height="146" /></g><text x="1404" y="236" text-anchor="middle" font-weight="500">Each customer</text><text class="ax" x="1404" y="284" text-anchor="middle">Removes people who leave</text><text x="1404" y="384" text-anchor="middle">Listed, not tested</text>
 [phone]
 svg h=580 w=760
-<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="servers" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
+<rect x="0" y="0" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="data-center" x="84" y="155" width="130" height="130" /></g><text x="172" y="58" font-weight="500">The vendor</text><text class="ax" x="172" y="104">Guards the data center</text><text x="172" y="150">Listed, not tested</text>
 <rect x="0" y="192" width="760" height="180" fill="#ecffef" /><picture name="office" x="84" y="347" width="130" height="130" /><text x="172" y="250" font-weight="500">The service organization</text><text class="ax" x="172" y="296">Reviews the vendor each year</text><text x="172" y="342" fill="var(--green-text)">Tested</text>
 <rect x="0" y="384" width="760" height="180" fill="var(--track)" /><g style="filter:grayscale(1) opacity(0.5)"><picture name="client-visit" x="84" y="539" width="130" height="130" /></g><text x="172" y="442" font-weight="500">Each customer</text><text class="ax" x="172" y="488">Removes people who leave</text><text x="172" y="534">Listed, not tested</text>
 ```

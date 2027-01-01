@@ -859,9 +859,9 @@ id: FIG-BAR-00160
 text: When the transfer is not a sale, three things follow for the seller-lessee. The building stays on its books, and it goes on depreciating it. The cash it received, $600,000, is a liability. Each rent payment is part interest and part repayment.
 slide: bar/11.12/test
 cards
-- ![office] The building ;; Stays on Bear's books // and is depreciated
-- ![cash] The $600,000 ;; __A loan__, not // the price of a sale
-- ![calendar] The rent ;; Part interest, // part repayment
+- ![shop-flats] The building ;; Stays on Bear's books // and is depreciated
+- ![borrow-from-own-company] The $600,000 ;; __A loan__, not // the price of a sale
+- ![january-payment] The rent ;; Part interest, // part repayment
 ```
 
 <MultipleChoice id="MCQ-BAR-00752">

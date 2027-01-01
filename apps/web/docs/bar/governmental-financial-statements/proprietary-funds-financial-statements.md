@@ -651,7 +651,7 @@ cards h=200
 - ![well-pump] Operating ;; Customers' payments
 - ![moves-cash] Noncapital financing ;; Transfer to the General Fund
 - ![pipeline] Capital and related ;; Pipes, their bonds, and the interest
-- ![piggybank] Investing ;; Interest received
+- ![coin-jar] Investing ;; Interest received
 ```
 
 <MultipleChoice id="MCQ-BAR-00902">

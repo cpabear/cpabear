@@ -484,7 +484,7 @@ svg h=310
 <rect x="0" y="0" width="1040" height="310" fill="var(--track)" /><rect x="1054" y="0" width="626" height="310" fill="var(--track)" />
 <text x="30" y="56" font-weight="500">Governmental activities</text><text x="1084" y="56" font-weight="500">Business-type activities</text>
 <picture name="workshop" x="150" y="229" width="150" height="150" /><text x="150" y="268" text-anchor="middle">Motor pool</text>
-<picture name="shield" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
+<picture name="city-safety-hub" x="790" y="229" width="150" height="150" /><text x="790" y="268" text-anchor="middle">Police</text>
 <picture name="well-pump" x="1520" y="229" width="150" height="150" /><text x="1520" y="268" text-anchor="middle">Water utility</text>
 <arrow x="270" y="118" width="410" height="80" class="gray" text="Eliminated" />
 <arrow x="900" y="118" width="500" height="80" class="green" way="back" text="Stays" />

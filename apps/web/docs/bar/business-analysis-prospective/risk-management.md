@@ -608,7 +608,7 @@ svg h=470
 <rect x="280" y="268" width="680" height="190" fill="#ecffef" /><rect x="970" y="268" width="710" height="190" fill="var(--track)" />
 <picture name="medal" x="370" y="231" width="140" height="140" /><text x="476" y="150" font-weight="500">Strength</text><text x="476" y="198" class="ax">A strong brand</text>
 <picture name="forgotten-tool" x="1060" y="231" width="140" height="140" /><text x="1166" y="150" font-weight="500">Weakness</text><text x="1166" y="198" class="ax">Aging equipment</text>
-<picture name="share-price" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
+<picture name="seed-to-big-tree" x="370" y="433" width="140" height="140" /><text x="476" y="352" font-weight="500">Opportunity</text><text x="476" y="400" class="ax">A growing market</text>
 <picture name="openday" x="1060" y="433" width="140" height="140" /><text x="1166" y="352" font-weight="500">Threat</text><text x="1166" y="400" class="ax">A new competitor</text>
 [phone]
 svg h=664 w=760
@@ -618,7 +618,7 @@ svg h=664 w=760
 <picture name="forgotten-tool" x="462" y="186" width="120" height="112" /><text x="410" y="234" font-weight="500">Weakness</text><text x="410" y="280" class="ax">Aging equipment</text>
 <text x="0" y="372" class="ax">External</text>
 <rect x="0" y="396" width="374" height="244" fill="#ecffef" /><rect x="386" y="396" width="374" height="244" fill="var(--track)" />
-<picture name="share-price" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
+<picture name="seed-to-big-tree" x="76" y="522" width="120" height="112" /><text x="24" y="570" font-weight="500">Opportunity</text><text x="24" y="616" class="ax">A growing market</text>
 <picture name="openday" x="462" y="522" width="120" height="112" /><text x="410" y="570" font-weight="500">Threat</text><text x="410" y="616" class="ax">A new competitor</text>
 small Green is favorable, and gray is not.
 ```

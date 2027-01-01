@@ -287,7 +287,7 @@ text: The four levels of testing in order, with who runs each. Developers run un
 slide: isc/3.1/strip
 svg h=370
 <trail y="220" stops="210, 630, 1050, 1470" />
-<picture name="code-screen" x="210" y="160" width="160" height="160" />
+<picture name="software-code-sprint" x="210" y="160" width="160" height="160" />
 <text x="210" y="308" text-anchor="middle" font-weight="500">Unit testing</text>
 <text class="ax" x="210" y="356" text-anchor="middle">Developers</text>
 <picture name="puzzle-fit" x="630" y="160" width="160" height="160" />
@@ -304,7 +304,7 @@ svg h=565 w=760
 <path d="M54 116V140" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
-<picture name="code-screen" x="54" y="108" width="108" height="108" />
+<picture name="software-code-sprint" x="54" y="108" width="108" height="108" />
 <text x="132" y="61" font-weight="500">Unit testing</text>
 <text class="ax" x="132" y="107">Developers</text>
 <picture name="puzzle-fit" x="54" y="256" width="108" height="108" />

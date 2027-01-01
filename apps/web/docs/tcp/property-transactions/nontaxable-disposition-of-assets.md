@@ -889,7 +889,7 @@ id: FIG-TCP-00130
 text: Morgan's $100,000 gain in a qualified opportunity fund. In 2027, Morgan invests the gain. In 2032, five years later, $90,000 of it is taxed, after a 10% increase in basis. After 10 years, the growth of the investment is tax-free.
 cards h=230
 - ![coin-sprout] 2027 ;; Invests the $100,000 gain
-- ![hourglass] 2032 ;; Pays tax on __$90,000__
+- ![five-rings-of-a-tree] 2032 ;; Pays tax on __$90,000__
 - ![tree] After 10 years ;; The growth is tax-free
 ```
 

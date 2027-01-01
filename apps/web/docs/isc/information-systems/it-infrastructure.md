@@ -713,7 +713,7 @@ id: FIG-ISC-00006
 text: The five components of COSO's enterprise risk management framework applied to the cloud. Governance and culture: the board oversees cloud use. Strategy and objective-setting: cloud adoption fits the strategy and the risk appetite. Performance: cloud risks are identified, assessed, and answered. Review and revision: changes are monitored. Information, communication, and reporting: decision makers are kept informed.
 svg h=416
 <trail y="220" stops="168, 504, 840, 1176, 1512" />
-<picture name="boss" x="168" y="160" width="160" height="160" />
+<picture name="captain-and-crew" x="168" y="160" width="160" height="160" />
 <text x="168" y="308" text-anchor="middle" font-weight="500"><tspan x="168">Governance</tspan><tspan x="168" dy="44">and culture</tspan></text>
 <text class="ax" x="168" y="402" text-anchor="middle">Board oversight</text>
 <picture name="target" x="504" y="160" width="160" height="160" />
@@ -734,7 +734,7 @@ svg h=713 w=760
 <path d="M54 264V288" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 412V436" fill="none" stroke="var(--line)" stroke-width="4" />
 <path d="M54 560V584" fill="none" stroke="var(--line)" stroke-width="4" />
-<picture name="boss" x="54" y="108" width="108" height="108" />
+<picture name="captain-and-crew" x="54" y="108" width="108" height="108" />
 <text x="132" y="61" font-weight="500">Governance and culture</text>
 <text class="ax" x="132" y="107">Board oversight</text>
 <picture name="target" x="54" y="256" width="108" height="108" />

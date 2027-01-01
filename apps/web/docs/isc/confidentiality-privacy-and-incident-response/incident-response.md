@@ -635,7 +635,7 @@ text: The four phases of incident response, with Illini Entertainment's incident
 svg h=532
 <text x="842" y="30" text-anchor="middle" fill="var(--green-text)">New findings</text>
 <pointer from="1040 84" to="650 84" class="green" bend="0.12" />
-<picture name="checklist" x="190" y="260" width="150" height="150" /><picture name="magnifier" x="625" y="260" width="150" height="150" /><picture name="firewall" x="1060" y="260" width="150" height="150" /><picture name="lightbulb" x="1495" y="260" width="150" height="150" />
+<picture name="checklist" x="190" y="260" width="150" height="150" /><picture name="log-lumber-reader" x="625" y="260" width="150" height="150" /><picture name="firewall" x="1060" y="260" width="150" height="150" /><picture name="lightbulb" x="1495" y="260" width="150" height="150" />
 <trail y="320" stops="190, 625, 1060, 1495" />
 <text x="190" y="408" text-anchor="middle" font-weight="500">Preparation</text><text class="ax" x="190" y="456" text-anchor="middle">The plan and practice</text>
 <text x="625" y="408" text-anchor="middle" font-weight="500"><tspan x="625">Detection</tspan><tspan x="625" dy="46">and analysis</tspan></text><text class="ax" x="625" y="506" text-anchor="middle">Unusual queries</text>

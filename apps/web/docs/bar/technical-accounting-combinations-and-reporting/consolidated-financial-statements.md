@@ -293,8 +293,8 @@ id: FIG-BAR-00136
 # Power and exposure count, not the 30%
 text: Kodiak Receivables and Bear Co. Bear decides which receivables Kodiak buys and how they are collected, and it guarantees 80% of Kodiak's debt. So Bear consolidates Kodiak although it owns only 30% of the equity.
 cards
-- ![boss] Power ;; Decides what Kodiak // buys and collects
-- ![loan] Exposure ;; Guarantees 80% // of Kodiak's debt
+- ![control-panel] Power ;; Decides what Kodiak // buys and collects
+- ![who-pays-if-it-fails] Exposure ;; Guarantees 80% // of Kodiak's debt
 - ![stake] Ownership ;; Only 30%, and Bear // __still consolidates__
 ```
 

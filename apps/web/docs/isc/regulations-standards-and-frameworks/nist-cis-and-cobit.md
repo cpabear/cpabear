@@ -72,8 +72,8 @@ id: FIG-ISC-00087
 # Govern informs the other five Functions
 text: The six Functions of the NIST CSF 2.0 Core as a wheel. Govern is at the center, where it sets strategy, policy, and oversight, with a line to each of the other five: Identify, Protect, Detect, Respond, and Recover. Those five run at the same time, not in sequence.
 svg h=620
-<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
-<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
+<path d="M480 204L480 152.2" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="480" y="143.2" width="130" height="130" /><text x="561" y="90.2" font-weight="500">Identify</text>
+<path d="M578.9 270.3L645.3 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="740.4" y="296.4" width="130" height="130" /><text x="821.4" y="243.4" font-weight="500">Protect</text>
 <path d="M568.2 411.6L582.2 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="640.9" y="544.5" width="130" height="130" /><text x="640.9" y="586.5" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M391.8 411.6L377.8 419.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="319.1" y="544.5" width="130" height="130" /><text x="319.1" y="586.5" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M381.1 270.3L314.7 254.3" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="219.6" y="296.4" width="130" height="130" /><text x="138.6" y="243.4" text-anchor="end" font-weight="500">Recover</text>
@@ -84,8 +84,8 @@ svg h=620
 <text class="ax" x="1080" y="442">At the same time, not in sequence</text>
 [phone]
 svg h=610 w=760
-<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="magnifier" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
-<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="padlock" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
+<path d="M380 204L380 155.9" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="catalog" x="380" y="141.9" width="120" height="120" /><text x="456" y="93.9" font-weight="500">Identify</text>
+<path d="M478.9 270.3L541.1 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="castle-layers" x="622.7" y="292.6" width="120" height="120" /><text x="622.7" y="334.6" text-anchor="middle" font-weight="500">Protect</text>
 <path d="M468.2 411.6L479.6 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="radar" x="530" y="536.4" width="120" height="120" /><text x="530" y="578.4" text-anchor="middle" font-weight="500">Detect</text>
 <path d="M291.8 411.6L280.4 416.6" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="siren" x="230" y="536.4" width="120" height="120" /><text x="230" y="578.4" text-anchor="middle" font-weight="500">Respond</text>
 <path d="M281.1 270.3L218.9 255.5" fill="none" stroke="var(--road)" stroke-width="4" /><picture name="cycle" x="137.3" y="292.6" width="120" height="120" /><text x="137.3" y="334.6" text-anchor="middle" font-weight="500">Recover</text>

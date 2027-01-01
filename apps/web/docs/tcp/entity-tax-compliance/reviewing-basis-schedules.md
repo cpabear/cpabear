@@ -580,7 +580,7 @@ id: FIG-TCP-00087
 # Each file held an error that no message flagged
 text: One error in each exercise that the software did not flag. The mortgage on Dana's land was $15,000 above her basis, which is taxed as gain. Jamie received $10,000 more cash and deemed cash than his basis, which is also gain. And Riley's carryforwards were added together, although each comes back under its own rule.
 cards h=220
-- ![farmland] Dana's land ;; Its mortgage is $15,000 // above her basis
+- ![mortgaged-land-into-partnership] Dana's land ;; Its mortgage is $15,000 // above her basis
 - ![jar-over] Jamie's cash ;; It is $10,000 more // than his basis
 - ![sorter] Riley's carryforwards ;; Each has a rule // of its own
 ```

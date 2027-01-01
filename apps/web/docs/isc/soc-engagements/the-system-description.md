@@ -40,8 +40,8 @@ id: FIG-ISC-00132
 # Management writes it, and the auditor judges it
 text: Who does what with the description. Management of the service organization writes it. The service auditor evaluates it, and should not draft it. Customers, their auditors, and other specified parties rely on it.
 cards h=220
-- ![typing] Management ;; Writes the description
-- ![audit] The service auditor ;; Evaluates it, and // __does not draft it__
+- ![typewriter] Management ;; Writes the description
+- ![criteria-measuring-stick] The service auditor ;; Evaluates it, and // __does not draft it__
 - ![laptops] Its readers ;; Customers, their auditors, // and other specified parties
 ```
 
@@ -320,11 +320,11 @@ id: FIG-ISC-00134
 # Nine criteria, in three groups
 text: The nine SOC 2 description criteria in three groups. The system: services (DC1), commitments (DC2), and components (DC3). Who controls what: the company's own controls (DC5), customers' controls (DC6), and vendors' controls (DC7). What readers should know: incidents (DC4), criteria that are not relevant (DC8), and, in Type 2 only, changes (DC9).
 buckets h=190
-- ![servers] The system
+- ![under-the-floor] The system
   - DC1, services
   - DC2, commitments
   - DC3, components
-- ![shield] Who controls what
+- ![landlord-and-tenant-locks] Who controls what
   - DC5, its own controls
   - DC6, customers' controls
   - DC7, vendors' controls
@@ -828,25 +828,25 @@ svg h=540
 <text x="0" y="36" font-weight="500">Inside</text><text x="1130" y="36" font-weight="500">Outside</text>
 <rect x="0" y="60" width="1060" height="476" fill="var(--building)" />
 <picture name="laptops" x="80" y="176" width="104" height="104" /><text x="156" y="136">Portal, payroll application, databases</text>
-<picture name="servers" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
-<picture name="shield" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
+<picture name="server-room-cooling" x="80" y="292" width="104" height="104" /><text x="156" y="252">Kingfisher's data center</text>
+<picture name="guard-dog-and-camera" x="80" y="408" width="104" height="104" /><text x="156" y="368">Security tools</text>
 <picture name="headphones" x="80" y="524" width="104" height="104" /><text x="156" y="484">Service line for clients</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="1180" y="176" width="100" height="100" /></g><text class="ax" x="1252" y="136">Billing system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="1180" y="292" width="100" height="100" /></g><text class="ax" x="1252" y="252">Employers' time systems</text>
-<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="address-card-master" x="1180" y="408" width="100" height="100" /></g><text class="ax" x="1252" y="368">Bear Co.'s HR system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="1180" y="524" width="100" height="100" /></g><text class="ax" x="1252" y="484">Office cleaning</text>
 <arrow x="560" y="314" width="552" class="green" way="back" text="Notice of who left" />
 [phone]
 svg h=1036 w=760
 <text x="0" y="36" font-weight="500">Inside</text><rect x="0" y="60" width="760" height="436" fill="var(--building)" />
 <picture name="laptops" x="68" y="166" width="96" height="96" /><text x="136" y="130">Portal, application, databases</text>
-<picture name="servers" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
-<picture name="shield" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
+<picture name="server-room-cooling" x="68" y="272" width="96" height="96" /><text x="136" y="236">Kingfisher's data center</text>
+<picture name="guard-dog-and-camera" x="68" y="378" width="96" height="96" /><text x="136" y="342">Security tools</text>
 <picture name="headphones" x="68" y="484" width="96" height="96" /><text x="136" y="448">Service line for clients</text>
 <text x="0" y="566" font-weight="500">Outside</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="bills" x="68" y="686" width="96" height="96" /></g><text class="ax" x="136" y="650">Billing system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="clock" x="68" y="792" width="96" height="96" /></g><text class="ax" x="136" y="756">Employers' time systems</text>
-<g style="filter:grayscale(1) opacity(0.5)"><picture name="id-badge" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
+<g style="filter:grayscale(1) opacity(0.5)"><picture name="address-card-master" x="68" y="898" width="96" height="96" /></g><text class="ax" x="136" y="842">Bear Co.'s HR system</text>
 <g style="filter:grayscale(1) opacity(0.5)"><picture name="mop-bucket" x="68" y="1028" width="96" height="96" /></g><text class="ax" x="136" y="992">Office cleaning</text>
 <text x="136" y="890" fill="var(--green-text)">Its notice of who left comes in</text>
 ```

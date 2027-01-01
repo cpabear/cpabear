@@ -596,7 +596,7 @@ id: FIG-ISC-00084
 # The controller has 72 hours to tell the authority
 text: Who tells whom about a breach under the GDPR. The processor tells the controller without undue delay. The controller tells the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk, and tells the affected people without undue delay if the risk is high.
 svg h=400
-<picture name="servers" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
+<picture name="data-center" x="110" y="276" width="180" height="180" /><text x="110" y="330" text-anchor="middle" font-weight="500">Processor</text>
 <path d="M230 196H620" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M600 176L620 196L600 216" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="425" y="164" text-anchor="middle">Without undue delay</text>
 <picture name="office" x="740" y="276" width="180" height="180" /><text x="740" y="330" text-anchor="middle" font-weight="500">Controller</text>
 <path d="M860 196C960 196 960 96 1040 96H1230" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M1210 76L1230 96L1210 116" fill="none" stroke="var(--green)" stroke-width="5" /><text x="1120" y="66" text-anchor="middle" font-weight="500" fill="var(--green-text)">Within 72 hours</text>
@@ -605,7 +605,7 @@ svg h=400
 <picture name="waiting-line" x="1330" y="394" width="160" height="160" /><text x="1430" y="330" font-weight="500">The people</text>
 [phone]
 svg h=800 w=760
-<picture name="servers" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
+<picture name="data-center" x="380" y="150" width="150" height="150" /><text x="474" y="90" font-weight="500">Processor</text>
 <path d="M380 166V254" fill="none" stroke="var(--text)" stroke-width="4" /><path d="M360 234L380 254L400 234" fill="none" stroke="var(--text)" stroke-width="4" /><text class="ax" x="414" y="222">Without undue delay</text>
 <picture name="office" x="380" y="414" width="150" height="150" /><text x="474" y="354" font-weight="500">Controller</text>
 <path d="M380 430C380 490 170 460 170 540" fill="none" stroke="var(--green)" stroke-width="5" /><path d="M150 520L170 540L190 520" fill="none" stroke="var(--green)" stroke-width="5" />

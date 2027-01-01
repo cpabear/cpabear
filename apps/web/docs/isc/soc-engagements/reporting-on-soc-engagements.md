@@ -151,9 +151,9 @@ id: FIG-ISC-00157
 # In a Type 2 report, the opinion adds a third matter
 text: The three matters that a service auditor's opinion addresses. The description: does it present the system fairly (SOC 1), or in accordance with the description criteria (SOC 2)? The design: would the controls work? The operation, only in a Type 2 report: did the controls work throughout the period?
 cards h=210
-- ![typing] The description ;; Does it present the // system fairly?
+- ![owner-writes-the-story] The description ;; Does it present the // system fairly?
 - ![bike-design] The design ;; Would the controls // do their job?
-- ![factory-machine] The operation ;; Did they, all period? // __Type 2 only__
+- ![samples-through-the-year] The operation ;; Did they, all period? // __Type 2 only__
 ```
 
 The causes of modification and their usual results:
