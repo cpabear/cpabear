@@ -27,15 +27,6 @@ The financial statements of Bear Co., a nonissuer, contain \$40,000 of inventory
 
 An unmodified opinion says that the financial statements present fairly, in all material respects, the entity's financial position, results of operations, and cash flows in accordance with the applicable framework. It does not say they are correct or free of error, and it rests on reasonable assurance, not a guarantee. Bear's uncorrected misstatements of \$40,000 are well below the \$250,000 materiality for the statements as a whole, and the auditor has concluded that they are not material in the aggregate either. The auditor also has the evidence it needs, so there is neither a material misstatement nor a scope limitation, and the report carries an unmodified opinion with nothing added. Only a misstatement that is material, alone or in the aggregate, would lead to a qualified or adverse opinion.
 
-```drawing
-id: FIG-AUD-00618
-# The error is far below what would matter to users
-text: A bar. Materiality: $250,000: $40,000 and $210,000 (room left).
-stack max=250000 Materiality: $250,000
-- green 40000 $40,000
-- (hatch) 210000 $210,000 ;; Room left
-```
-
 </MultipleChoice>
 
 ## The Nonissuer Report {/* #the-nonissuer-report */}
@@ -111,18 +102,6 @@ The auditor's report on Kodiak Partners' December 31, Year 1, financial statemen
 
 The report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that management has asserted that it takes responsibility for the statements. That date, March 6, Year 2, marks the end of the auditor's responsibility for searching out subsequent events, so the auditor's procedures cover the period from December 31, Year 1, to March 6, Year 2. Delivering the report on March 15 and Kodiak's sending the statements to its lenders on March 20 do not extend that responsibility. If an event requiring disclosure had come to light after March 6 but before the report was released, the auditor could have dual dated the report for the note describing it.
 
-```drawing
-id: FIG-AUD-00620
-# The search ends with the report date, not the mailing
-text: A timeline. December 31: Year-end. March 6: Report date. March 15: Delivery. March 20: To lenders. A period: The auditor searches for later events.
-timeline 0..79 pad=60
-- 0 w=300 December 31 ;; Year-end
-- 65 w=250 __March 6__ ;; Report date
-- 74 ^ w=250 March 15 ;; Delivery
-- 79 w=230 March 20 ;; To lenders
-- span green 0..65 The auditor searches for later events
-```
-
 </MultipleChoice>
 
 ## Critical Audit Matters (Issuers) {/* #critical-audit-matters-issuers */}
@@ -164,17 +143,6 @@ Bear Co., a nonissuer, engages its auditor to communicate key audit matters in i
   > The selection rests on the auditor's professional judgment, not on management's view of what users need.
 
 Under AU-C 701, key audit matters are the matters that, in the auditor's professional judgment, were of most significance in the audit of the financial statements of the current period, selected from the matters communicated with those charged with governance. They are the nonissuer counterpart of critical audit matters, but they are optional: the auditor reports them only when engaged to do so, as Bear has done, or when law or regulation requires it. For each, the report describes why the matter was considered one of the most significant, how it was addressed in the audit, and where it is disclosed in the statements, if applicable.
-
-```drawing
-id: FIG-AUD-00621
-# From everything told to the board to the key audit matters
-text: Questions in order. Was it communicated to the board? If no: Not a key audit matter. Is it about the Year 2 audit? If no: Not a key audit matter. Was it among the most significant? If no: Not a key audit matter. At the end: A key audit matter.
-fork
-- Was it communicated to the board? | No > Not a key audit matter
-- Is it about the Year 2 audit? | No > Not a key audit matter
-- Was it among the most significant? | No > Not a key audit matter
-- (end) A key audit matter
-```
 
 </MultipleChoice>
 
@@ -258,15 +226,6 @@ Before engaging an auditor, Bear Co., a nonissuer, forbids confirmation of its a
   > The rule against acceptance covers only limitations that would force a disclaimer. A limitation expected to lead to a qualified opinion does not bar acceptance.
 
 AU-C 210 directs the auditor not to accept an audit engagement when management or those charged with governance impose a limitation in the terms of the proposed engagement that the auditor believes will result in a disclaimer of opinion on the financial statements as a whole, unless law or regulation requires the audit. The rule covers only limitations that would force a disclaimer. Bear's limitation reaches only its receivables, and the auditor expects a qualified opinion, so the rule does not bar acceptance. Whether to accept remains the auditor's decision. If it accepts and the limitation stays in place, it asks management to remove it, informs those charged with governance, tries alternative procedures, and qualifies the opinion if those fail.
-
-```drawing
-id: FIG-AUD-00624
-# The rule stops at limits that would force a disclaimer
-text: A table. Disclaimer of opinion: No, unless law requires the audit. Qualified opinion: Yes, the rule does not bar it.
-table Expected result | May the auditor accept?
-- Disclaimer of opinion | No, unless law requires the audit
-- Qualified opinion | __Yes, the rule does not bar it__
-```
 
 </MultipleChoice>
 
@@ -357,15 +316,5 @@ Polar Inc., an issuer, refuses to record a material impairment loss. The auditor
   > The audit committee has been told the reasons and the wording, as required, and the matter remains unresolved, so the auditor issues the modified report.
 
 Under PCAOB AS 1301, as under AU-C 705 for nonissuers, an auditor who expects to modify its opinion tells the audit committee the reasons for the expected modification and the wording of the report before the report is issued. The communication gives the committee notice of what the report will say, lets the auditor confirm the facts, and gives the committee a chance to provide further information. It does not give the committee a veto. If the matter were resolved, for example because management recorded the loss, the modification would no longer be needed. Polar's loss remains unrecorded and the committee offered nothing that changes the facts, so the auditor issues the qualified opinion.
-
-```drawing
-id: FIG-AUD-00627
-# The committee can add facts, but it cannot veto
-text: Questions in order. Did Polar record the loss? If yes: No modification needed. Did the committee bring new facts? If yes: Weigh them first. At the end: Issue the qualified opinion.
-fork
-- Did Polar record the loss? | Yes > No modification needed
-- Did the committee bring new facts? | Yes > Weigh them first
-- (end) Issue the qualified opinion
-```
 
 </MultipleChoice>

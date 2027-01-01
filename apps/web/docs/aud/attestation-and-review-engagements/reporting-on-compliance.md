@@ -74,23 +74,6 @@ Kodiak Corp., a nonissuer that receives no government awards, is regulated by a 
 
 The setting decides the standard. The GAAS rules for compliance reports issued in connection with a financial statement audit apply when the entity's auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. The GAAS compliance audit standards apply to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, the AICPA attestation standards (SSAEs) apply: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
 
-```drawing
-id: FIG-AUD-00752
-# Three settings do not fit Kodiak, and one does
-text: A table. A report given with its audit: No: another firm audits it. A government compliance audit: No: it gets no awards. An attestation review: No: never on compliance. An attestation examination: Yes: it ends in an opinion.
-table Engagement | Does it fit Kodiak?
-- A report given with its audit | No: another firm audits it
-- A government compliance audit | No: it gets no awards
-- An attestation review | No: never on compliance
-- An attestation examination | __Yes: it ends in an opinion__
-[phone]
-table Engagement | Does it fit?
-- With the audit | No: another firm
-- Government audit | No: no awards
-- Attestation review | No: not allowed
-- Examination | __Yes, an opinion__
-```
-
 </MultipleChoice>
 
 ---
@@ -129,17 +112,6 @@ Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial 
 
 AICPA auditing standards (GAAS) let an auditor that has expressed an unmodified or qualified opinion give negative assurance on compliance with contractual or regulatory terms that relate to accounting matters subjected to audit procedures. The report states that nothing came to the auditor's attention that caused it to believe the entity failed to comply, notes that the audit was not directed primarily toward obtaining knowledge of compliance, and restricts its use to Polar, its bank, and those charged with governance. A debt-to-equity ratio is measured from the audited statements; insurance, management continuity, and permits are not accounting matters.
 
-```drawing
-id: FIG-AUD-00753
-# Only one covenant can be checked in the audited statements
-text: A table. Insurance on all inventory: No. The same chief executive officer: No. Environmental permits: No. Debt to equity of 2.0 or less: Yes.
-table Covenant | In the statements?
-- Insurance on all inventory | No
-- The same chief executive officer | No
-- Environmental permits | No
-- Debt to equity of 2.0 or less | __Yes__
-```
-
 </MultipleChoice>
 
 ### When the Auditor Finds Noncompliance {/* #when-the-auditor-finds-noncompliance */}
@@ -176,21 +148,6 @@ A current ratio covenant violation makes Polar Inc.'s \$2,000,000 term loan call
   > A compliance report issued in connection with a financial statement audit gives no opinion on compliance. An opinion on compliance would come from an attestation examination under the SSAEs.
 
 A covenant violation affects both the financial statements and the compliance report. Under GAAP, long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The loan officer's comment is not a waiver, so the full \$2,000,000 is current, and the auditor evaluates that classification and the related disclosure before issuing its opinion. In the compliance report issued in connection with the audit, the auditor describes the noncompliance with the current ratio covenant rather than giving negative assurance on it. As long as Polar classifies the loan correctly, the opinion on the financial statements can be unmodified, and the compliance report remains available.
-
-```drawing
-id: FIG-AUD-00754
-# One violation leaves its mark in two places
-text: A table. The balance sheet: All $2,000,000 is current. The compliance report: It describes the violation. The audit opinion: It can still be unmodified.
-table Without a waiver | What happens
-- The balance sheet | __All $2,000,000 is current__
-- The compliance report | __It describes the violation__
-- The audit opinion | It can still be unmodified
-[phone]
-table With no waiver | What happens
-- Balance sheet | __$2,000,000 is current__
-- Compliance report | __Names the violation__
-- Audit opinion | Can be unmodified
-```
 
 </MultipleChoice>
 
@@ -263,16 +220,6 @@ In an examination of Kodiak Corp.'s compliance with a government contract, a CPA
 
 In an examination of compliance, the practitioner obtains reasonable assurance and requests a written assertion from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement. The clean test results do not matter, because the assertion is a required part of the evidence, and a review of compliance is not an option under the SSAEs.
 
-```drawing
-id: FIG-AUD-00756
-# Clean tests are only part of what the CPA needs
-text: A table. Tests of compliance: No exceptions. Written assertion: Refused. The CPA: Withdraws.
-table What the CPA needs | At Kodiak
-- Tests of compliance | No exceptions
-- Written assertion | __=yellow Refused__
-- (total) The CPA | Withdraws
-```
-
 </MultipleChoice>
 
 ### Agreed-Upon Procedures on Compliance {/* #agreed-upon-procedures-on-compliance */}
@@ -314,16 +261,6 @@ A fire destroyed ten months of Polar Inc.'s Year 2 records, so a CPA examining i
   > When the practitioner cannot obtain sufficient appropriate evidence and the possible effects could be material and pervasive, the practitioner disclaims an opinion.
 
 Compliance opinions follow the same logic as audit opinions. Material noncompliance leads to a qualified opinion, or an adverse opinion if it is also pervasive. An inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, and to a disclaimer if they could be material and pervasive. Ten of twelve months cannot be tested, so the CPA disclaims an opinion.
-
-```drawing
-id: FIG-AUD-00757
-# Two good months cannot speak for ten lost ones
-text: A bar. The twelve months of Year 2: 2 months (tested) and 10 months (records lost in the fire). The effects could be material and pervasive, so the CPA disclaims an opinion.
-stack max=12 The twelve months of Year 2
-- gray 2 2 months ;; Tested
-- (hatch) 10 __10 months__ ;; Records lost in the fire
-small The effects could be material and pervasive, so the CPA disclaims an opinion.
-```
 
 </MultipleChoice>
 
@@ -370,16 +307,6 @@ In an examination under Government Auditing Standards, Kodiak Corp. complied wit
   > The opinion is on compliance, and Kodiak complied in all material respects. A control deficiency is reported, but it does not modify the opinion on compliance.
 
 GAGAS incorporates the AICPA attestation standards and adds reporting requirements. The examination report states that the engagement was conducted in accordance with GAGAS and includes all significant deficiencies and material weaknesses in internal control that the auditor identified, even those communicated during the engagement, along with material noncompliance and fraud. Kodiak's significant deficiency therefore goes in the report (or in a separate report that the examination report refers to as an integral part of the GAGAS examination). Because Kodiak complied in all material respects, the opinion on compliance stays unmodified.
-
-```drawing
-id: FIG-AUD-00758
-# The deficiency is reported, and the opinion stays clean
-text: A table. Found, Controls: A significant deficiency; Compliance: No material problem. In the report, Controls: The deficiency; Compliance: An unmodified opinion. Telling the controller earlier does not replace the report.
-table | Controls | Compliance
-- Found | A significant deficiency | No material problem
-- In the report | __The deficiency__ | An unmodified opinion
-small Telling the controller earlier does not replace the report.
-```
 
 </MultipleChoice>
 
@@ -503,16 +430,6 @@ In a single audit, inherent risk of noncompliance with the housing program's all
 
 The GAAS compliance audit standards apply the audit risk model to compliance. Audit risk of noncompliance depends on the risk of material noncompliance (inherent risk and control risk of noncompliance) and on detection risk of noncompliance, and the auditor assesses the risk of material noncompliance for each applicable compliance requirement. High inherent risk and poorly designed controls make the risk of material noncompliance for allowable costs high, so to keep audit risk low the auditor must accept a lower detection risk. That means more extensive tests of compliance, such as a larger sample.
 
-```drawing
-id: FIG-AUD-00761
-# When two risks are high, the third has to be low
-text: A table. Inherent risk: High. Control risk, with weak controls: High. Detection risk the auditor accepts: Low: test more.
-table Risk of noncompliance | For allowable costs
-- Inherent risk | High
-- Control risk, with weak controls | High
-- (total) Detection risk the auditor accepts | __Low: test more__
-```
-
 </MultipleChoice>
 
 ---
@@ -578,17 +495,6 @@ An auditor expressed an adverse opinion on the financial statements of Panda Ind
 
 An auditor may give negative assurance on compliance with accounting-related covenants only when it has expressed an unmodified or qualified opinion on the financial statements. After an adverse opinion or a disclaimer, the statements as a whole cannot support a statement that nothing came to the auditor's attention about compliance. The auditor therefore declines, whatever form the report would take.
 
-```drawing
-id: FIG-AUD-00763
-# The opinion on the statements opens or shuts the door
-text: A table. Unmodified: Yes. Qualified: Yes. Adverse, as for Panda: No. Disclaimer: No.
-table Opinion on the statements | Negative assurance?
-- Unmodified | Yes
-- Qualified | Yes
-- Adverse, as for Panda | __=yellow No__
-- Disclaimer | No
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01250">
@@ -605,21 +511,6 @@ A state agency engages a CPA, who is not Bruin Community Foundation's auditor, t
   > This is a review conclusion, and the SSAEs do not permit a review of compliance.
 
 Compliance is the principal objective here, so the engagement falls under the AICPA attestation standards (SSAEs). Because the agency specifies the procedures and wants only the results, the CPA performs agreed-upon procedures on compliance and reports each procedure and its findings, with no opinion or conclusion. An examination would end in an opinion, a review is not permitted, and negative assurance in connection with a financial statement audit is available only to the entity's financial statement auditor.
-
-```drawing
-id: FIG-AUD-00764
-# The CPA reports the differences, and the agency decides
-text: A table. Chooses the procedures, Agreed-upon procedures: The agency; Examination: The CPA. Draws the conclusion, Agreed-upon procedures: The agency; Examination: The CPA. The report gives, Agreed-upon procedures: Findings; Examination: An opinion.
-table | Agreed-upon procedures | Examination
-- Chooses the procedures | The agency | The CPA
-- Draws the conclusion | __The agency__ | The CPA
-- The report gives | Findings | An opinion
-[phone]
-table | Agreed-upon | Examination
-- Procedures by | The agency | The CPA
-- Conclusion by | __The agency__ | The CPA
-- Report gives | Findings | An opinion
-```
 
 </MultipleChoice>
 
@@ -638,16 +529,6 @@ In an examination of Polar Inc.'s compliance with emissions reporting requiremen
 
 In an examination of compliance, the practitioner requests a written assertion from the responsible party, and when there is no material noncompliance the report may address either compliance or the assertion. Material noncompliance changes both the opinion and its object. A qualified opinion fits noncompliance that is material but not pervasive, and an adverse opinion fits noncompliance that is also pervasive. Because the noncompliance is material, the CPA reports directly on Polar's compliance rather than on management's assertion, which says Polar complied.
 
-```drawing
-id: FIG-AUD-00765
-# One wrong month out of twelve is not pervasive
-text: A bar. Polar's monthly emissions reports: 11 reports (correct) and 1 report (too low). A qualified opinion, directly on compliance, since the assertion still says that Polar complied.
-stack max=12 Polar's monthly emissions reports
-- gray 11 11 reports ;; Correct
-- green 1 __1 report__ ;; Too low
-small A qualified opinion, directly on compliance, since the assertion still says that Polar complied.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01252">
@@ -664,21 +545,5 @@ In a single audit, lost case files prevent testing of most of Grizzly Foundation
   > An adverse opinion requires evidence of material and pervasive noncompliance. Missing evidence is a scope limitation, not proof of noncompliance.
 
 Under the GAAS compliance audit standards, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. Opinions on compliance follow the same logic as audit opinions: material noncompliance leads to a qualified or adverse opinion, and an inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, or a disclaimer if they could be material and pervasive. The lost case files are a scope limitation that could be pervasive to the research program, so the auditor disclaims an opinion on that program and gives unmodified opinions on the two programs that complied.
-
-```drawing
-id: FIG-AUD-00766
-# Three programs, three opinions
-text: Grizzly Foundation's major programs: Research: Case files lost: disclaimer; Second program: Complied: unmodified; Third program: Complied: unmodified.
-tree
-- Grizzly Foundation's major programs
-  - Research ;; Case files lost: __disclaimer__
-  - Second program ;; Complied: unmodified
-  - Third program ;; Complied: unmodified
-[phone]
-table Major program | Opinion
-- Research: case files lost | __Disclaimer__
-- Second: complied | Unmodified
-- Third: complied | Unmodified
-```
 
 </MultipleChoice>

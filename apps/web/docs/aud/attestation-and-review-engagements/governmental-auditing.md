@@ -38,21 +38,6 @@ Polar Foundation, a nongovernmental, not-for-profit entity, receives a grant fro
 
 The Yellow Book, issued by the Comptroller General of the United States, applies when a law, regulation, contract, grant agreement, or policy requires it. That reaches beyond governments to nonprofits and other entities that receive government awards, such as Polar Foundation. For a financial audit, GAGAS incorporates GAAS by reference and adds requirements for ethics, competence, quality management, and reporting, so the auditor follows both. Because Polar Foundation expends no federal awards, no single audit is involved, but the grant agreement alone is enough to require GAGAS.
 
-```drawing
-id: FIG-AUD-00712
-# The grant agreement alone is enough to bring in GAGAS
-text: A table. GAAS: Yes, for any financial audit. GAGAS: Yes, by the grant agreement. Single audit: No, with no federal awards.
-table | Does it apply to Polar Foundation?
-- GAAS | Yes, for any financial audit
-- GAGAS | __Yes, by the grant agreement__
-- Single audit | No, with no federal awards
-[phone]
-table | Does it apply?
-- GAAS | Yes: a financial audit
-- GAGAS | __Yes: the agreement__
-- Single audit | No: no federal awards
-```
-
 </MultipleChoice>
 
 ---
@@ -82,23 +67,6 @@ The legislature of Grizzly County asks the county's audit office, which follows 
 
 GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS. Attestation engagements and reviews of financial statements follow the AICPA's attestation or SSARS standards plus GAGAS. Performance audits, which ask whether a program is effective, efficient, and economical, whether it complies with requirements, or how its internal control works, follow GAGAS only. Their reports describe the objectives, scope, and methodology and present findings and recommendations.
 
-```drawing
-id: FIG-AUD-00713
-# Only one kind of engagement stands on GAGAS alone
-text: GAGAS engagements: Financial audit: GAAS plus GAGAS; Attestation or review: SSAEs or SSARSs plus GAGAS; Performance audit: GAGAS only.
-tree
-- GAGAS engagements
-  - Financial audit ;; GAAS plus GAGAS
-  - Attestation or review ;; SSAEs or SSARSs plus GAGAS
-  - Performance audit ;; __GAGAS only__
-[phone]
-table Engagement | Standards
-- Financial audit | GAAS plus GAGAS
-- Attestation | SSAEs plus GAGAS
-- Review of statements | SSARSs plus GAGAS
-- Performance audit | __GAGAS only__
-```
-
 </MultipleChoice>
 
 ---
@@ -125,17 +93,6 @@ Bear City, a city, asks Honeycomb & Hollow LLP, which audits its financial state
   > Before providing any nonaudit service, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
 
 GAGAS applies a conceptual framework to independence and is stricter than the AICPA Code for nonaudit services. The auditor may never assume management responsibilities. Before providing a nonaudit service such as calculating depreciation, the auditor determines that management has designated an individual with suitable skill, knowledge, or experience who understands the service well enough to oversee it and who accepts responsibility for the results. The auditor also evaluates the threats the service creates and applies safeguards where needed; if the threats cannot be reduced to an acceptable level, the auditor declines the service.
-
-```drawing
-id: FIG-AUD-00714
-# What has to be true before the firm says yes
-text: Questions in order. Does management keep its own responsibilities? If no: Decline. Will a skilled city official oversee it? If no: Decline. Are the threats at an acceptable level? If no: Add safeguards, or decline. At the end: Calculate the depreciation.
-fork
-- Does management keep its own responsibilities? | No > Decline
-- Will a skilled city official oversee it? | No > __=yellow Decline__
-- Are the threats at an acceptable level? | No > Add safeguards, or decline
-- (end) Calculate the depreciation
-```
 
 </MultipleChoice>
 
@@ -350,16 +307,6 @@ In a GAGAS audit of Bear City, the auditor's tests identified no significant def
 
 A GAGAS financial audit adds a report on internal control over financial reporting and on compliance with provisions of laws, regulations, contracts, and grant agreements. It describes the scope of the testing, states that the testing was not designed to provide an opinion on internal control or compliance, and reports significant deficiencies, material weaknesses, and material fraud and noncompliance. It is issued even when there is nothing to report, and it never gives an opinion. Bear City's \$600,000 of federal expenditures is below the \$1,000,000 single audit threshold, so there is no compliance audit of major programs, but the GAGAS report is still required.
 
-```drawing
-id: FIG-AUD-00717
-# Too small for a single audit, never for the GAGAS report
-text: A bar. Federal awards that Bear City spent: $600,000 and $400,000 short of a single audit. The GAGAS report does not depend on this amount, or on whether the tests find anything.
-stack max=1000000 Federal awards that Bear City spent
-- gray 600000 $600,000
-- (hatch) 400000 $400,000 short of a single audit
-small The GAGAS report does not depend on this amount, or on whether the tests find anything.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01204">
@@ -376,17 +323,6 @@ In a GAGAS audit of Bear City, the auditor finds that 6 of 40 disbursements char
   > This is the effect or potential effect: the consequence of the gap between the condition and the criteria.
 
 GAGAS findings are developed using four elements. The criteria are what should be (every disbursement approved by the department head). The condition is what is (6 of 40 disbursements paid without approval). The cause is why the condition happened (no backup approver during the leave). The effect or potential effect is the consequence (up to \$45,000 of costs that could be improperly charged). A recommendation usually follows, such as naming a backup approver.
-
-```drawing
-id: FIG-AUD-00718
-# What is, next to what should be
-text: A table. Criteria: Each payment needs approval. Condition: 6 of 40 had none. Cause: No backup approver. Effect: Up to $45,000 charged improperly.
-table Element | In Bear City's finding
-- Criteria | Each payment needs approval
-- __Condition__ | 6 of 40 had none
-- Cause | No backup approver
-- Effect | Up to $45,000 charged improperly
-```
 
 </MultipleChoice>
 
@@ -430,17 +366,6 @@ An auditor following Government Auditing Standards tells the board of Polar Foun
   > When management fails to take timely and appropriate steps on material fraud involving government funding, and the entity still does not act after the auditor tells those charged with governance, the auditor reports that failure directly to the funding agency.
 
 GAGAS requires auditors to report fraud or noncompliance directly to parties outside the audited entity in two situations. One is when management fails to take timely and appropriate steps to respond to fraud or noncompliance that is likely to have a material effect and involves funding received directly or indirectly from a government agency. The auditor first reports management's failure to those charged with governance and, if the entity still does not act as soon as practicable, reports the failure directly to the funding agency. The auditor has told the board, and months have passed with no action, so it reports to the state agency that made the grant. Its dismissal does not end the duty.
-
-```drawing
-id: FIG-AUD-00719
-# A dismissal does not end the duty to report
-text: A timeline. Auditor tells the board: Management did nothing. Auditor is dismissed. State agency: Auditor reports to it. A period: Months with no answer.
-timeline 0..3 pad=60
-- 0 w=330 Auditor tells the board ;; Management did nothing
-- 2 w=300 Auditor is dismissed
-- 3 w=300 __State agency__ ;; Auditor reports to it
-- span gray 0..2 Months with no answer
-```
 
 </MultipleChoice>
 
@@ -643,19 +568,5 @@ In an audit of Grizzly County under GAAS and Government Auditing Standards, the 
   > The GAGAS report on internal control over financial reporting and on compliance gives no opinion on either. The significant deficiency is reported in it, not in an opinion.
 
 Every GAGAS financial audit adds a report on internal control over financial reporting and on compliance. It describes the scope of the testing, reports significant deficiencies and material weaknesses (here the one significant deficiency) and material fraud and noncompliance, and gives no opinion. A non-federal entity that expends \$1,000,000 or more of federal awards in a fiscal year also needs a single audit: a GAGAS financial audit plus a compliance audit of its major programs. Grizzly County's \$3,000,000 is above that threshold, and above the \$750,000 threshold that applied to earlier fiscal years, so it needs one whichever year this is. The auditor therefore also issues an opinion on compliance for each major program, a report on internal control over compliance, an opinion on the schedule of expenditures of federal awards in relation to the financial statements, and a schedule of findings and questioned costs.
-
-```drawing
-id: FIG-AUD-00724
-# The single audit comes on top of the GAGAS report
-text: A table. A GAGAS audit: The GAGAS report, with no opinion. $3,000,000 of federal awards: An opinion on compliance for each major program. A single audit is needed from $1,000,000 of federal awards.
-table Grizzly County has | So the auditor issues
-- A GAGAS audit | The GAGAS report, with no opinion
-- __$3,000,000 of federal awards__ | An opinion on compliance for each major program
-small A single audit is needed from $1,000,000 of federal awards.
-[phone]
-table It has | So the auditor issues
-- A GAGAS audit | The GAGAS report
-- $3,000,000 of federal awards | An opinion on compliance for each major program
-```
 
 </MultipleChoice>

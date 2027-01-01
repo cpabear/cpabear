@@ -34,15 +34,6 @@ Kodiak Partners, a nonissuer, receives an unmodified opinion on its Year 1 finan
 
 An unmodified opinion says that the financial statements present fairly, in all material respects, the entity's financial position, results of operations, and cash flows in accordance with the applicable framework. It does not say they are correct, accurate, or free of error. It rests on reasonable assurance, a high level of assurance but not a guarantee, and it covers only misstatements that are material. The banker reads more into the report than it says.
 
-```drawing
-id: FIG-AUD-00557
-# What the banker reads, and what the opinion says
-text: A table. How sure, The banker's reading: Certain; The opinion: Reasonable assurance. Which errors, The banker's reading: All of them; The opinion: Only material ones.
-table | The banker's reading | The opinion
-- How sure | Certain | Reasonable assurance
-- Which errors | All of them | __Only material ones__
-```
-
 </MultipleChoice>
 
 ---
@@ -166,17 +157,6 @@ Grizzly Industries is an issuer, and Honeycomb & Hollow LLP expresses an unquali
   > Both report models put the opinion first and follow it with the basis for the opinion.
 
 The two reports share most of their content and order: an opinion first, then a basis for opinion that cites the standards, states the independence requirement, and rests on reasonable assurance. Features that appear only in the issuer report include its title ("Report of Independent Registered Public Accounting Firm"), the statement that the firm is registered with the PCAOB, critical audit matters for most issuers, and the statement of auditor tenure. A nonissuer report, in contrast, sets out management's and the auditor's responsibilities in separate sections and includes key audit matters only when the auditor is engaged to report them.
-
-```drawing
-id: FIG-AUD-00558
-# Most of the content is shared, but not the tenure
-text: A table. Opinion section comes first, Issuer: Yes; Nonissuer: Yes. Independence is required, Issuer: Yes; Nonissuer: Yes. Reasonable assurance, Issuer: Yes; Nonissuer: Yes. Year the firm's service began, Issuer: Yes; Nonissuer: No.
-table In the report | Issuer | Nonissuer
-- Opinion section comes first | Yes | Yes
-- Independence is required | Yes | Yes
-- Reasonable assurance | Yes | Yes
-- Year the firm's service began | __Yes__ | No
-```
 
 </MultipleChoice>
 
@@ -423,16 +403,6 @@ The auditor of Polar Inc., an issuer, communicates five matters to the audit com
   > Matters that relate only to immaterial accounts cannot be CAMs, so the documentation requirement does not reach them.
 
 For each matter that was communicated or required to be communicated to the audit committee and that relates to accounts or disclosures that are material to the financial statements, PCAOB standards require the auditor to document whether or not it determined the matter to be a CAM, that is, whether it involved especially challenging, subjective, or complex auditor judgment, and the basis for the determination. Polar has three such matters. The two that relate to immaterial accounts fail the first test and cannot be CAMs.
-
-```drawing
-id: FIG-AUD-00563
-# Every matter on a material account needs a written reason
-text: A bar. Five matters told to the audit committee: 1 CAM (document why), 2 not CAMs (document why not) and 2 immaterial (nothing to document).
-stack max=5 Five matters told to the audit committee
-- green 1 1 CAM ;; Document why
-- green 2 2 not CAMs ;; Document why not
-- gray 2 2 immaterial ;; Nothing to document
-```
 
 </MultipleChoice>
 
@@ -751,17 +721,6 @@ A fire destroyed the records of a subsidiary that makes up 60% of Panda Industri
 
 Two questions decide the opinion. The problem is evidence, not misstatement: the records were destroyed, so the auditor cannot tell whether the subsidiary's amounts are right. And the possible effects are pervasive: although they are confined to one subsidiary, that subsidiary is a substantial portion of the financial statements. An evidence problem whose possible effects are material and pervasive leads to a disclaimer. It does not matter that the limitation arose from a fire rather than from management; a scope limitation is judged by its possible effects.
 
-```drawing
-id: FIG-AUD-00567
-# No evidence about more than half of the company
-text: Questions in order. Is evidence missing? If no: Look for misstatements. Could the effects be material? If no: Unmodified opinion. Could they be pervasive? (Yes: 60% of assets and revenue). If no: Qualified opinion. At the end: Disclaimer of opinion.
-fork
-- Is evidence missing? | No > Look for misstatements
-- Could the effects be material? | No > Unmodified opinion
-- Could they be pervasive? ;; Yes: 60% of assets and revenue | No > Qualified opinion
-- (end) Disclaimer of opinion
-```
-
 </MultipleChoice>
 
 #### Limitations Known Before Acceptance {/* #limitations-known-before-acceptance */}
@@ -828,21 +787,6 @@ The auditor engaged to audit Grizzly Industries, a nonissuer, and to report key 
 
 A disclaimer changes more than the opinion. The Disclaimer of Opinion section states that the auditor was engaged to audit the statements and does not express an opinion, and the Basis for Disclaimer of Opinion section explains why. The report omits the statement that the evidence obtained is sufficient and appropriate, revises the auditor's responsibilities section to explain that the auditor could not obtain sufficient appropriate evidence, and leaves out key audit matters even though the auditor was engaged to report them.
 
-```drawing
-id: FIG-AUD-00569
-# What a disclaimer changes in the report
-text: A table. What the auditor did, Unmodified report: Audited; Disclaimer: Was engaged to audit. Evidence, Unmodified report: Sufficient and appropriate; Disclaimer: No such statement. Key audit matters, Unmodified report: Reported; Disclaimer: Left out.
-table | Unmodified report | Disclaimer
-- What the auditor did | Audited | __Was engaged to audit__
-- Evidence | Sufficient and appropriate | No such statement
-- Key audit matters | Reported | Left out
-[phone]
-table | Unmodified | Disclaimer
-- The auditor | Audited | __Engaged to audit__
-- Evidence | Said to be sufficient | Not said
-- Key audit matters | Reported | Left out
-```
-
 </MultipleChoice>
 
 #### Describing the Matter in the Basis Section {/* #describing-the-matter-in-the-basis-section */}
@@ -886,17 +830,6 @@ Panda Industries, a nonissuer, has capitalized \$800,000 of research costs that 
 
 Under AICPA auditing standards (GAAS), when a material misstatement relates to specific amounts, the basis for modification section describes the misstatement and quantifies its financial effects, unless that is impracticable, in which case it says so. Panda's report would state that \$800,000 of research costs were capitalized rather than expensed and show the effects on assets, expenses, income taxes, net income, and equity. Omitted disclosures are handled differently: the section describes the nature of the omitted information and includes it when that is practicable and the auditor has evidence about it.
 
-```drawing
-id: FIG-AUD-00570
-# The basis section puts numbers on the error
-text: A table. Assets: $800,000 too high. Research expense: $800,000 too low. Income tax expense: Too high. Net income and equity: Too high.
-table In the statements | Effect
-- Assets | $800,000 too high
-- Research expense | $800,000 too low
-- Income tax expense | Too high
-- Net income and equity | Too high
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00900">
@@ -913,15 +846,6 @@ Engaged to report key audit matters, the auditor of Cub Entertainment, a nonissu
   > The adverse opinion rests on the consolidation failure, but the basis section also describes the other matter that would have required a modification, with its effects.
 
 The basis for modification section explains the reasons for the modification, and AICPA auditing standards (GAAS) add that even when the auditor expresses an adverse opinion or disclaims an opinion, the section describes the reasons for any other matters the auditor knows of that would have required a modification, and their effects. So Cub's Basis for Adverse Opinion section describes both the unconsolidated subsidiary and the investment the auditor could not verify. Although Cub engaged the auditor to report key audit matters, they are not reported with an adverse opinion unless law or regulation requires them.
-
-```drawing
-id: FIG-AUD-00571
-# The smaller problem is described too
-text: A table. Subsidiary left out, On its own: Adverse opinion; In the basis section?: Yes. Investment not verified, On its own: Qualified opinion; In the basis section?: Yes.
-table Problem | On its own | In the basis section?
-- Subsidiary left out | Adverse opinion | Yes
-- Investment not verified | Qualified opinion | __Yes__
-```
 
 </MultipleChoice>
 
@@ -1032,15 +956,6 @@ Polar Inc., an issuer, and Bear Co., a nonissuer, both receive clean opinions on
 
 Both report models put the opinion first and follow it with the basis for the opinion. The PCAOB's issuer report is more compact: its Basis for Opinion section states that the financial statements are management's responsibility, that the auditor's responsibility is to express an opinion, that the firm is registered with the PCAOB and independent, and how the audit was conducted. The AICPA's nonissuer report sets out management's responsibilities, including internal control and, when the framework requires it, the going concern evaluation, in a separate section, followed by a section on the auditor's responsibilities.
 
-```drawing
-id: FIG-AUD-00573
-# Bear's report gives management's duties their own section
-text: A table. Management, Polar's report: Basis for Opinion; Bear's report: Its own section. The auditor, Polar's report: Basis for Opinion; Bear's report: Its own section.
-table Responsibility of | Polar's report | Bear's report
-- Management | Basis for Opinion | __Its own section__
-- The auditor | Basis for Opinion | Its own section
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00904">
@@ -1058,16 +973,6 @@ Grizzly Industries is an emerging growth company that files with the SEC. Kodiak
 
 CAMs are required in issuer audit reports except for audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and certain employee benefit plans. Key audit matters, the nonissuer counterpart, are reported only when the auditor is engaged to report them or law or regulation requires it. So neither report needs the section, although Grizzly's auditor could include CAMs voluntarily and Kodiak could engage its auditor to report key audit matters.
 
-```drawing
-id: FIG-AUD-00574
-# Two different reasons, and neither report needs it
-text: A table. Files with the SEC, Grizzly: Yes; Kodiak: No. What could apply, Grizzly: Critical audit matters; Kodiak: Key audit matters. Why it does not, Grizzly: Emerging growth company; Kodiak: Not engaged or required to.
-table | Grizzly | Kodiak
-- Files with the SEC | Yes | No
-- What could apply | Critical audit matters | Key audit matters
-- Why it does not | Emerging growth company | Not engaged or required to
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00905">
@@ -1084,17 +989,6 @@ Panda Industries, a nonissuer, refuses to record a \$900,000 impairment loss. Th
   > A material misstatement that is not pervasive leads to a qualified opinion. The Opinion section is headed Qualified Opinion, and the reasons appear under Basis for Qualified Opinion.
 
 Two questions place the matter in the grid. The problem is a misstatement, because the auditor has the evidence and management will not correct what it found, and its effect is material but not pervasive, because it is confined to specific accounts that are not a substantial portion of the statements. That calls for a qualified opinion. The Opinion section becomes "Qualified Opinion", with "except for" language, and the Basis for Qualified Opinion section describes the misstatement and quantifies its effects.
-
-```drawing
-id: FIG-AUD-00575
-# A known error that stays in one place
-text: Questions in order. Is it a misstatement the auditor can prove? If no: A lack of evidence instead. Is it material? If no: No modification. Is it pervasive? If yes: Basis for Adverse Opinion. At the end: Basis for Qualified Opinion.
-fork
-- Is it a misstatement the auditor can prove? | No > A lack of evidence instead
-- Is it material? | No > No modification
-- Is it pervasive? | Yes > Basis for Adverse Opinion
-- (end) Basis for Qualified Opinion
-```
 
 </MultipleChoice>
 
@@ -1140,16 +1034,5 @@ Polar Inc., an issuer, accrued its best estimate of a probable lawsuit loss and 
   > The auditor obtained sufficient appropriate evidence about the lawsuit. An outcome that no one can know yet is not a scope limitation.
 
 An uncertainty such as pending litigation does not by itself lead to a modified opinion. Polar has accrued its best estimate of the probable loss and disclosed the case, and the auditor has the evidence it needs, so the opinion is unqualified, the PCAOB's term for a clean opinion. The auditor may add an emphasis paragraph, the issuer counterpart of an emphasis-of-matter paragraph, to direct readers to the note. Had management left the lawsuit out of the notes, the opinion would have been qualified or adverse for a departure from the framework.
-
-```drawing
-id: FIG-AUD-00577
-# A lawsuit that is handled properly leaves the opinion clean
-text: Questions in order. Is the loss accrued and disclosed as required? If no: Qualified or adverse opinion. Does the auditor have enough evidence? If no: Qualified opinion or disclaimer. At the end: Unqualified opinion. The auditor may add an emphasis paragraph on the note.
-fork
-- Is the loss accrued and disclosed as required? | No > Qualified or adverse opinion
-- Does the auditor have enough evidence? | No > Qualified opinion or disclaimer
-- (end) Unqualified opinion
-small The auditor may add an emphasis paragraph on the note.
-```
 
 </MultipleChoice>

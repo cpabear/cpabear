@@ -190,19 +190,6 @@ Under the AICPA's consulting standards, a CPA is building a model that forecasts
 
 Under the SSARSs, the preparation standard does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (such as controllership or CFO advisory services, litigation support, business valuation, personal financial planning, or cash flow modeling) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is governed by the AICPA consulting standards. Had Grizzly hired the CPA mainly to prepare monthly statements, the SSARS preparation requirements would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
 
-```drawing
-id: FIG-AUD-00650
-# What was the CPA mainly hired to do?
-text: A table. Build a cash flow model, The monthly statements are: A by-product; Standards: Consulting. Prepare monthly statements, The monthly statements are: The product itself; Standards: SSARSs: preparation.
-table Main purpose | The monthly statements are | Standards
-- Build a cash flow model | A by-product | __Consulting__
-- Prepare monthly statements | The product itself | SSARSs: preparation
-[phone]
-table Main purpose | Statements | Standards
-- The model | A by-product | __Consulting__
-- The statements | The product | SSARSs
-```
-
 </MultipleChoice>
 
 ### Preparing Prospective Financial Information {/* #preparing-prospective-financial-information */}
@@ -229,16 +216,6 @@ In a preparation engagement, a CPA whose brother is the controller of Grizzly In
   > The SSARS preparation standard does not allow the accountant to prepare prospective financial information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.
 
 The SSARS preparation standard governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insisted on leaving all of this out, the CPA would not prepare the projection.
-
-```drawing
-id: FIG-AUD-00651
-# A projection cannot go out without its assumptions
-text: Questions in order. Are the significant assumptions summarized? If no: Do not prepare it. Is one of them hypothetical? (Yes: three stores with no approval). If no: A forecast, ready to go. At the end: Name it, and the limits on use.
-fork
-- Are the significant assumptions summarized? | No > __=yellow Do not prepare it__
-- Is one of them hypothetical? ;; Yes: three stores with no approval | No > A forecast, ready to go
-- (end) Name it, and the limits on use
-```
 
 </MultipleChoice>
 
@@ -304,16 +281,6 @@ Grizzly Inc., a nonissuer, engages a CPA to compile its Year 2 financial stateme
   > Independence is not required for a compilation, and the report does not state that the accountant is independent. It mentions independence only when the accountant lacks it.
 
 The compilation report is short. It states that management is responsible for the statements, identifies them, states that the compilation was performed under SSARSs, and states that the accountant did not audit or review the statements, was not required to verify the information management provided, and expresses no opinion, conclusion, or assurance. It ends with the signature, city and state, and the date the compilation procedures were completed. It needs no title, describes no procedures, and gives no conclusion.
-
-```drawing
-id: FIG-AUD-00653
-# Each sentence belongs to one service
-text: A table. "Not required to verify the information": Compilation. "Not aware of any material modifications": Review. "Present fairly, in all material respects": Audit.
-table Words in the report | Service
-- "Not required to verify the information" | __Compilation__
-- "Not aware of any material modifications" | Review
-- "Present fairly, in all material respects" | Audit
-```
 
 </MultipleChoice>
 
@@ -402,16 +369,6 @@ During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer,
 
 The SSARS review standard builds limited assurance mainly from inquiry and analytical procedures, focused on the areas where misstatements are most likely. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed. Receivables growing eight times as fast as sales could point to overstated sales or uncollectible accounts, so the accountant asks why. Confirmations, tests of controls, and fraud risk assessment are audit procedures that a review does not require.
 
-```drawing
-id: FIG-AUD-00655
-# Receivables grew eight times as fast as sales
-text: Bars to compare. Growth in sales: 5%. Growth in accounts receivable: 40%: ask why (same credit terms, same customers).
-stack max=40 Growth in sales
-- gray 5 5%
-stack max=40 Growth in accounts receivable
-- green 40 40%: __ask why__ ;; Same credit terms, same customers
-```
-
 </MultipleChoice>
 
 #### Knowing the Industry and the Client {/* #knowing-the-industry-and-the-client */}
@@ -443,16 +400,6 @@ An accountant who has never had a client in the shipping industry is asked to re
   > No report makes such a statement, and it would not replace the knowledge. This confuses inexperience with a lack of independence, which a compilation report discloses.
 
 A review requires the accountant to understand the client's industry, including the accounting principles and practices generally used there, and the client's own business and accounting policies. The understanding shows where a material misstatement is more likely, so the inquiries and analytical procedures go to the right places. It can be obtained after the accountant accepts the work, from AICPA guides, industry publications, the statements of other companies in the industry, courses, or people who know it well. So the accountant may accept Polar's review and learn about cargo shipping before designing the procedures.
-
-```drawing
-id: FIG-AUD-00656
-# The learning can come after the yes
-text: A timeline. Accept: Polar's review. Learn the industry: Guides, courses, people who know shipping. Design the work: Inquiries and analytical procedures.
-timeline 0..4 pad=60
-- 0 w=300 Accept ;; Polar's review
-- 2 w=460 __Learn the industry__ ;; Guides, courses, people who know shipping
-- 4 w=340 Design the work ;; Inquiries and analytical procedures
-```
 
 </MultipleChoice>
 
@@ -558,16 +505,6 @@ In a review of Panda Industries, a nonissuer, the controller tells the accountan
   > The representation letter puts management's main answers in writing at the end. The accountant uses the answers during the review, to decide what else to ask or do.
 
 A review sits between two extremes. The accountant is not required to corroborate management's answers with other evidence, as an auditor would, but does not simply accept them either. The accountant considers whether each answer is reasonable, and whether it is consistent with the results of the other procedures and with what the accountant knows about the business. A new supplier could well explain lower warranty costs at Panda. If the accountant knew that the supplier had not changed, or that returns had risen, the answer would not fit, and more questions or other procedures would follow.
-
-```drawing
-id: FIG-AUD-00659
-# A review asks for more than a note and less than proof
-text: A table. Write it down and move on: Never enough. Ask whether it is reasonable and fits: Review. Back it up with other evidence: Audit.
-table What to do with the answer | Service
-- Write it down and move on | __=yellow Never enough__
-- Ask whether it is reasonable and fits | __Review__
-- Back it up with other evidence | Audit
-```
 
 </MultipleChoice>
 
@@ -723,17 +660,6 @@ In a review of Kodiak Corp., a nonissuer, December sales are three times those o
 
 When something suggests that the statements may be materially misstated, the accountant asks management. If the answer is not enough, the accountant performs additional procedures until it is possible to conclude either that a material misstatement is not likely or that there is one. The procedures may include a test of details or a confirmation, which a review does not otherwise call for, and the engagement is still a review with limited assurance. For Kodiak, the accountant could look at the December invoices and shipping records. If the sales turn out to be misstated, management is asked to correct them. If the accountant could reach neither conclusion, there would be no report, and the accountant would withdraw.
 
-```drawing
-id: FIG-AUD-00662
-# No new customer explains the extra sales
-text: Bars to compare. Sales in a normal month: As usual. Sales in December: As usual and Not explained (look at the invoices and shipping records).
-stack max=3 Sales in a normal month
-- gray 1 As usual
-stack max=3 Sales in December
-- gray 1 As usual
-- green 2 __Not explained__ ;; Look at the invoices and shipping records
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01935">
@@ -750,16 +676,6 @@ During a review of Polar Inc., a nonissuer whose board is independent of managem
   > A review is not designed to find fraud, but an accountant who comes to suspect it may not stay silent. The duty comes from what the accountant has learned.
 
 When an accountant comes to suspect fraud in a review, the accountant tells senior management, at a level above the people involved if possible, or those charged with governance, and asks for an assessment of the effect on the statements. When senior management itself is involved, or the fraud results in a material misstatement, the accountant goes directly to those charged with governance. At Polar, nobody in management is above the chief executive officer, and the board is independent of management, so the accountant informs the board.
-
-```drawing
-id: FIG-AUD-00663
-# Go above the person who is suspected
-text: Board of directors: Inform the board: Chief executive officer: Suspected; Controller: Works for the suspect.
-tree
-- Board of directors ;; __Inform the board__
-  - Chief executive officer ;; Suspected
-    - Controller ;; Works for the suspect
-```
 
 </MultipleChoice>
 
@@ -860,15 +776,6 @@ In a review of Bear Co., a nonissuer, management declines to correct small misst
 
 The accountant keeps a list of the misstatements found, and management may leave immaterial ones uncorrected. Because management is responsible for the statements, it takes a position on them in writing: the representation letter says whether management believes that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate. A summary of the items is included in the letter or attached to it, so it is clear what management is speaking about. Bear's two misstatements are immaterial, so the review report has nothing to say about them, and its conclusion can be unmodified.
 
-```drawing
-id: FIG-AUD-00666
-# Where an uncorrected misstatement is written down
-text: A table. Immaterial, alone and together: The representation letter. Material: The report's conclusion.
-table Left uncorrected | Where it shows
-- Immaterial, alone and together | __The representation letter__
-- Material | The report's conclusion
-```
-
 </MultipleChoice>
 
 #### What a Review Leaves Out {/* #what-a-review-leaves-out */}
@@ -898,18 +805,6 @@ Which of the following matters at Grizzly Inc., a nonissuer, would the inquiries
   > A changed invoice is found by examining the source document or asking the supplier. A review does not normally examine invoices or confirm balances.
 
 A review rests mainly on inquiry and analytical procedures, so it is good at finding what makes a recorded amount look wrong to someone who knows the business. Three months of missing interest do that: the loan balance times the rate gives an expected amount, and the books fall short of it by a quarter. A review does not call for inspecting assets, observing, confirming, or examining source documents. So matters that leave the recorded amounts looking normal, such as unrecorded cash sales, stolen tools, or a changed invoice, may well stay hidden. That is why a review report gives only limited assurance.
-
-```drawing
-id: FIG-AUD-00667
-# The loan itself says how much interest to expect
-text: Bars to compare. Expected: the balance times the rate: 12 months. Recorded: 9 months and 3 missing. Unrecorded sales, stolen tools, and a changed invoice leave no such gap.
-stack max=12 Expected: the balance times the rate
-- gray 12 12 months
-stack max=12 Recorded
-- gray 9 9 months
-- (hatch) 3 __3 missing__
-small Unrecorded sales, stolen tools, and a changed invoice leave no such gap.
-```
 
 </MultipleChoice>
 
@@ -987,16 +882,6 @@ In a review of Panda Industries, a nonissuer, management's plan does not allevia
 
 After considering the conditions and management's plan, the accountant concludes that substantial doubt remains, and Panda's note discloses it adequately. The SSARS review standard then calls for an unmodified conclusion plus a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." The section draws attention to the note that describes the conditions, management's plan, and the substantial doubt, and states that the conclusion is not modified with respect to the matter. Only inadequate disclosure would modify the conclusion, and a review never ends in a disclaimer.
 
-```drawing
-id: FIG-AUD-00669
-# The doubt gets a section, and the conclusion stays clean
-text: Questions in order. Does substantial doubt remain? If no: No separate section needed. Do the notes disclose it adequately? If no: A qualified or adverse conclusion. At the end: Unmodified, with a separate section.
-fork
-- Does substantial doubt remain? | No > No separate section needed
-- Do the notes disclose it adequately? | No > A qualified or adverse conclusion
-- (end) __Unmodified, with a separate section__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01163">
@@ -1013,17 +898,6 @@ In a review of Grizzly Inc., a nonissuer, management's plan alleviates the subst
   > An adverse conclusion is for a departure that is both material and pervasive. The accountant judged this omission material but not pervasive.
 
 Under GAAP, when management's plans alleviate substantial doubt, the notes must still describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt. Grizzly's refusal to include them is a departure from GAAP. The SSARS review standard calls for a qualified or adverse conclusion when going concern disclosure is inadequate, with the basis for conclusion section stating that substantial doubt has been alleviated by management's plans but the statements do not adequately disclose the matter. Because the omission is material but not pervasive, the conclusion is qualified. The optional emphasis-of-matter paragraph is available only when the alleviated doubt is adequately disclosed.
-
-```drawing
-id: FIG-AUD-00670
-# Doubt that a plan removes still belongs in the notes
-text: A table. The conditions or events: Missing. Management's evaluation: Missing. The plans that removed the doubt: Missing. Material, not pervasive: A qualified conclusion.
-table The notes must describe | Grizzly's notes
-- The conditions or events | Missing
-- Management's evaluation | Missing
-- The plans that removed the doubt | Missing
-- (total) Material, not pervasive | __A qualified conclusion__
-```
 
 </MultipleChoice>
 
@@ -1067,19 +941,6 @@ In a review of Kodiak Corp., a nonissuer, the accountant applied the review proc
   > When supplementary information has been subjected to the review procedures, the paragraph says so, gives limited assurance in negative form, and states that the accountant has not audited it and does not express an opinion on it.
 
 When the accountant has subjected supplementary information to the review procedures applied to the basic statements, the other-matter paragraph (or a separate report) states that the information is presented for additional analysis, is not a required part of the basic statements, and is management's responsibility; that it has been subjected to the review procedures; that the accountant is not aware of any material modifications that should be made to it; and that the accountant has not audited it and does not express an opinion on it. The assurance on the schedule matches the assurance on the statements: limited, never an opinion. Information that skipped the review procedures gets a statement that it was not audited or reviewed and that no assurance is provided.
-
-```drawing
-id: FIG-AUD-00671
-# The schedule gets what the work on it supports
-text: A table. Yes, as at Kodiak: "Not aware of any material modifications". No: Not audited or reviewed, no assurance.
-table Review procedures on the schedule? | The report says
-- __Yes, as at Kodiak__ | "Not aware of any material modifications"
-- No | Not audited or reviewed, no assurance
-[phone]
-table Reviewed too? | The report says
-- __Yes, at Kodiak__ | "Not aware of any material modifications"
-- No | Not reviewed, and no assurance
-```
 
 </MultipleChoice>
 
@@ -1215,15 +1076,6 @@ In a review of Panda Industries, a nonissuer, receivables are shown with no allo
 
 GAAP requires an allowance for expected credit losses, so receivables, equity, and profit in Panda's statements are misstated, and the effect is material. Disclosure repairs a departure only when what is missing is the disclosure itself. Here the recorded amounts are wrong, and they stay wrong whatever the note says. Management has not corrected them, and the effects are not pervasive, so the review report expresses a qualified conclusion, with a Basis for Qualified Conclusion paragraph that describes the departure and its effects.
 
-```drawing
-id: FIG-AUD-00674
-# A note can add words, but it cannot fix an amount
-text: A table. A disclosure is missing: Yes. An amount is wrong: no allowance: No.
-table What is wrong | Does a note repair it?
-- A disclosure is missing | Yes
-- An amount is wrong: no allowance | __=yellow No__
-```
-
 </MultipleChoice>
 
 ### When Nobody Knows the Amount {/* #when-the-amount-of-a-departure-is-not-known */}
@@ -1250,21 +1102,6 @@ In a review of Polar Inc., a nonissuer, management will not record a lease liabi
   > A reader who is told of a departure will look for its size. The report has to say that management has not determined it.
 
 When a review report is modified for a departure from GAAP, the basis paragraph gives the effects on the statements if management has determined them or if the accountant knows them from the procedures performed. The accountant is not required to work them out. If they are not known, the paragraph says that management has not determined them. The same rule applies to the separate paragraph of a compilation report. So Polar's review report has a qualified conclusion, describes the missing lease liability, and says that management has not determined the effects.
-
-```drawing
-id: FIG-AUD-00675
-# Describe the effects, or say that no one has them
-text: A table. Management: Gives them. The accountant, from the review: Gives them. No one, as at Polar: Says management has not determined them.
-table Who knows the effects? | The basis paragraph
-- Management | Gives them
-- The accountant, from the review | Gives them
-- __No one, as at Polar__ | Says management has not determined them
-[phone]
-table Who knows? | The basis paragraph
-- Management | Gives the effects
-- The accountant | Gives the effects
-- __No one__ | Says that management has not determined them
-```
 
 </MultipleChoice>
 
@@ -1308,19 +1145,6 @@ In a compilation for Bear Co., a nonissuer, management includes every note that 
 
 Leaving out one note is treated more strictly than leaving out all of them, because of what readers can see. Someone who receives statements without notes knows that they are missing. Someone who receives a full-looking set has no way to know that one has been left out. So in a compilation, one or more missing disclosures, with the rest included, are a departure from GAAP. The accountant asks management to add the note about the lawsuit. When management refuses, the report describes the missing disclosure in a separate paragraph, with its effects if they are known.
 
-```drawing
-id: FIG-AUD-00676
-# One missing note is harder to see than all of them
-text: A table. All the notes, What readers can tell: They are missing; The report: A paragraph on the election. Only the lawsuit, What readers can tell: Nothing; The report: A paragraph on the lawsuit.
-table Left out | What readers can tell | The report
-- All the notes | They are missing | A paragraph on the election
-- Only the lawsuit | __=yellow Nothing__ | __A paragraph on the lawsuit__
-[phone]
-table Left out | Readers see it? | Paragraph on
-- All the notes | Yes | The election
-- The lawsuit | __=yellow No__ | __The lawsuit__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01943">
@@ -1337,19 +1161,6 @@ Management of Grizzly Inc., a nonissuer, omits substantially all disclosures fro
   > The accountant may not issue a compilation report on statements that omit substantially all disclosures if, in the accountant's judgment, they would mislead their users.
 
 In a compilation, management may elect to omit substantially all the disclosures that GAAP requires. The report then says that management made that election, that the disclosures might influence users' conclusions if they were included, and that the statements are not designed for people who are not informed about such matters. There is one limit: the accountant does not issue the report if the statements would, in the accountant's judgment, be misleading to their users without the disclosures. The accountant has reached that judgment about Grizzly's statements and the buyer, so no report is issued unless management adds the disclosures.
-
-```drawing
-id: FIG-AUD-00677
-# The choice to leave out the notes has one limit
-text: A table. Not misleading: A report with a paragraph on the election. Misleading to the buyer: No report.
-table Without the notes, the statements would be | The accountant issues
-- Not misleading | A report with a paragraph on the election
-- Misleading to the buyer | __No report__
-[phone]
-table Without the notes | The accountant issues
-- Not misleading | A report, with a paragraph
-- Misleading to the buyer | __No report__
-```
 
 </MultipleChoice>
 
@@ -1476,19 +1287,6 @@ In a compilation for Panda Industries, a nonissuer, management will not correct 
 
 A compilation report discloses a departure that management will not correct in a separate paragraph. It may not go further and say that the statements as a whole are not in accordance with GAAP, because that would amount to an adverse opinion. So when paragraphs would not be enough, the accountant has no report that tells the truth about the statements. The accountant withdraws from Panda's compilation, tells management why, and provides no further services on those statements. In a review, the same facts would not force a withdrawal, because an adverse conclusion can say that the statements as a whole are wrong.
 
-```drawing
-id: FIG-AUD-00680
-# A compilation has no way to say "all of it is wrong"
-text: A table. Can the report say so?, Compilation: No; Review: Yes, in the conclusion. The accountant, Compilation: Withdraws; Review: May give an adverse conclusion.
-table | Compilation | Review
-- Can the report say so? | No | Yes, in the conclusion
-- (total) The accountant | __Withdraws__ | May give an adverse conclusion
-[phone]
-table | Compilation | Review
-- Can say so? | No | Yes
-- (total) The accountant | __Withdraws__ | May be adverse
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01947">
@@ -1505,21 +1303,6 @@ Which of the following, if discussions with management do not resolve it, would 
   > Management may leave an immaterial misstatement uncorrected. It goes on the summary that is included in the representation letter or attached to it.
 
 An accountant withdraws from a review when a report is not possible: when there is not enough evidence and no way to get it, when management does not provide the representation letter or its representations may not be reliable, or when the accountant's independence turns out to be impaired. A known misstatement is different, because the accountant can report it. A material one leads to a qualified conclusion, or to an adverse one if the effects are also pervasive. Withdrawing from Bear's review for that reason would be allowed, unless a law or regulation prohibits it, but not required.
-
-```drawing
-id: FIG-AUD-00681
-# A known error can be reported, unreliable answers cannot
-text: No report is possible: Unreliable representations; No letter at all; Not enough evidence; Independence lost. A report is possible: Material: qualified; Pervasive too: adverse.
-buckets
-- No report is possible
-  - __Unreliable representations__
-  - No letter at all
-  - Not enough evidence
-  - Independence lost
-- A report is possible
-  - Material: qualified
-  - Pervasive too: adverse
-```
 
 </MultipleChoice>
 
@@ -1594,17 +1377,6 @@ In a preparation engagement, management of Bear Co., a nonissuer, insists on car
 
 Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so the SSARS preparation standard requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here.
 
-```drawing
-id: FIG-AUD-00683
-# The extra $300,000 has to be explained somewhere
-text: Bars to compare. What GAAP allows: cost: $600,000. On Bear's balance sheet: appraised value: $600,000 and $300,000 (disclose it in the statements).
-stack max=900000 What GAAP allows: cost
-- gray 600000 $600,000
-stack max=900000 On Bear's balance sheet: appraised value
-- gray 600000 $600,000
-- green 300000 $300,000 ;; __Disclose it in the statements__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01168">
@@ -1621,19 +1393,6 @@ Polar Inc., a nonissuer, engages a CPA to compile its Year 2 financial statement
   > When management elects to omit substantially all disclosures, the compilation report includes a paragraph saying so.
 
 A compilation report is short, but two facts add to it here. Because management elected to omit substantially all disclosures, the report includes a paragraph stating that election. Because the CPA is not independent (the spouse owns 6% of Polar), the report states "We are not independent with respect to Polar Inc.", and explaining why is optional. The CPA may still perform the compilation but could not perform a review. In a preparation engagement, by contrast, there is no report: the omission is noted on the face of the statements, and a lack of independence is never disclosed.
-
-```drawing
-id: FIG-AUD-00684
-# Two facts about Polar, two sentences in the report
-text: A table. Notes left out, Compilation report: A paragraph says so; Preparation, with no report: The statements say so. The spouse's 6%, Compilation report: "We are not independent"; Preparation, with no report: Never disclosed.
-table | Compilation report | Preparation, with no report
-- Notes left out | __A paragraph says so__ | The statements say so
-- The spouse's 6% | "We are not independent" | Never disclosed
-[phone]
-table | Compilation | Preparation
-- Notes left out | __A paragraph__ | On the statements
-- Spouse's 6% | Not independent | Never disclosed
-```
 
 </MultipleChoice>
 
@@ -1668,17 +1427,6 @@ In a review of Grizzly Inc., a nonissuer, the accountant's procedures found no m
   > Clean results from inquiry and analytical procedures do not replace the written representations, which the SSARS review standard requires in every review.
 
 The SSARS review standard requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity.
-
-```drawing
-id: FIG-AUD-00685
-# A review without the letter is an unfinished review
-text: A table. Inquiries: Yes. Analytical procedures: Yes. Signed representation letter: Refused. Review report: None.
-table What a review needs | Done?
-- Inquiries | Yes
-- Analytical procedures | Yes
-- Signed representation letter | __=yellow Refused__
-- (total) Review report | None
-```
 
 </MultipleChoice>
 

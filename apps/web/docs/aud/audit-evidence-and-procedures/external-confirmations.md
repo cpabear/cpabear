@@ -227,16 +227,6 @@ Polar Inc., an issuer, has 4,000 small, similar receivables with a low assessed 
 
 AICPA standards let negative confirmations stand alone when four conditions are all met: a low assessed risk with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to expect recipients to disregard the requests. PCAOB standards have no such exception. For an issuer, negative requests are always supplemented by other substantive procedures, because silence does not show that anyone checked the balance.
 
-```drawing
-id: FIG-AUD-00920
-# For an issuer, the four conditions do not matter
-text: Questions in order. Is the client an issuer? (Polar is). If yes: Always add other procedures. Are all four conditions met? If no: Add other procedures. At the end: Negative requests may stand alone.
-fork
-- Is the client an issuer? ;; Polar is | Yes > __Always add other procedures__
-- Are all four conditions met? | No > Add other procedures
-- (end) Negative requests may stand alone
-```
-
 </MultipleChoice>
 
 ---
@@ -355,16 +345,6 @@ Bear Co.'s auditor wants to confirm the terms of a bill-and-hold arrangement und
 
 Responses to confirmation requests are more relevant and reliable when the request goes to a person at the confirming party who is knowledgeable about the information to be confirmed. The terms of a bill-and-hold arrangement, such as whether the customer asked for it and when delivery will occur, are known to whoever negotiated them, here the operations director. An accounts payable clerk or a receiving supervisor sees only part of the transaction, and Bear's own sales manager cannot provide external evidence.
 
-```drawing
-id: FIG-AUD-00923
-# Who at the customer knows the whole arrangement?
-text: Payables clerk: Sees the invoices. Receiving supervisor: Sees what arrives. Operations director: Agreed on the terms.
-cards h=210
-- ![brown-clerk] Payables clerk ;; Sees the invoices
-- ![shipping-log] Receiving supervisor ;; Sees what arrives
-- ![handshake] __Operations director__ ;; Agreed on the terms
-```
-
 </MultipleChoice>
 
 ---
@@ -420,16 +400,6 @@ While preparing confirmation requests for Grizzly Inc.'s receivables, the audito
 
 The value of a confirmation depends on the auditor controlling the process from start to finish: selecting the items, preparing the requests, verifying addresses and contact details independently, sending the requests directly, and receiving the responses directly. A post office box near the client's own office, given for a large new customer, could route the request back to someone at Grizzly, as it would for a fictitious sale. The auditor checks the address against a source outside Grizzly before sending, and mails the request itself rather than accepting the controller's offer.
 
-```drawing
-id: FIG-AUD-00924
-# Who would open the request at that post office box?
-text: The address on Grizzly's list: A real customer: Answers from its own records; Someone at Grizzly: Confirms a false sale.
-tree
-- The address on Grizzly's list
-  - A real customer ;; Answers from its own records
-  - __=yellow Someone at Grizzly__ ;; Confirms a false sale
-```
-
 </MultipleChoice>
 
 ### Electronic Confirmations and Intermediaries {/* #electronic-confirmations-and-intermediaries */}
@@ -452,19 +422,6 @@ Bear Co.'s auditor sends its bank confirmation requests through a secure electro
   > The auditor evaluates the intermediary's controls over the process, how it authenticates respondents, and whether it has any relationship with Bear that could compromise the responses.
 
 Electronic platforms are fast, leave a complete audit trail, and reduce the risk of interception, but they do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the confirmation process, often using a SOC report on the intermediary, along with how it authenticates respondents and whether it has any relationship with the entity that could compromise the responses. The audit trail is useful, but it does not show that the responses came from the banks.
-
-```drawing
-id: FIG-AUD-00925
-# The platform handles the request and the reply
-text: A timeline. Auditor: Sends. Platform. Bank: Replies. Platform. Auditor: Receives. Its SOC report helps the auditor to evaluate its controls.
-timeline 0..4 pad=60
-- 0 w=300 Auditor ;; Sends
-- 1 w=300 __Platform__
-- 2 w=300 Bank ;; Replies
-- 3 w=300 __Platform__
-- 4 w=300 Auditor ;; Receives
-small Its SOC report helps the auditor to evaluate its controls.
-```
 
 </MultipleChoice>
 
@@ -517,16 +474,6 @@ The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Ko
 
 When management refuses to let the auditor confirm a balance, AICPA standards require the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and determine the implications for the audit and the opinion, and only failed alternative procedures lead to a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
 
-```drawing
-id: FIG-AUD-00926
-# A good reason still leaves the balance to test
-text: Questions in order. Is the reason valid? (Court filings can show it). If no: Tell those charged with governance. Do other procedures give the evidence? If no: A scope limitation. At the end: Go on with the audit.
-fork
-- Is the reason valid? ;; Court filings can show it | No > Tell those charged with governance
-- Do other procedures give the evidence? | No > A scope limitation
-- (end) Go on with the audit
-```
-
 </MultipleChoice>
 
 ---
@@ -563,16 +510,6 @@ Panda Industries' auditor emails a positive confirmation request to a customer's
   > The auditor first tries to resolve its doubts about the reply's source. Panda's own invoices are internal documents and weaker evidence than a reliable reply from the customer.
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A reply from an unexpected email address is a warning sign, because anyone can open a webmail account with a similar name. The auditor obtains further evidence to resolve the doubt, for example by contacting the customer through independently verified contact details. Agreement with the recorded balance does not help, and a phone call arranged by the client is neither independent nor a written response.
-
-```drawing
-id: FIG-AUD-00927
-# The right amount does not prove who sent it
-text: Questions in order. Did it come from the customer's own domain? If yes: Evaluate the reply. Does the customer say that it sent it? (Call a number that the auditor finds). If no: Do not rely on it. At the end: Rely on the reply.
-fork
-- Did it come from the customer's own domain? | Yes > Evaluate the reply
-- Does the customer say that it sent it? ;; Call a number that the auditor finds | No > Do not rely on it
-- (end) Rely on the reply
-```
 
 </MultipleChoice>
 
@@ -617,19 +554,6 @@ Grizzly Inc.'s auditor receives four bank confirmation replies, each agreeing wi
   > Disclaiming responsibility for how the reply is used limits the bank's liability. It does not suggest the information is wrong or incomplete.
 
 Restrictive language in a confirmation reply affects reliability only when it casts doubt on the information itself. Statements that limit the bank's liability or say the reply is for the audit only are common and do not ordinarily make a response unreliable. A statement that the reply may not include all accounts undercuts its completeness, which is much of the reason for confirming with a bank. The auditor asks the bank to clarify or obtains the evidence in other ways, and if it concludes the reply is unreliable, it evaluates the effect on its risk assessment, including fraud risk, and on its other procedures.
-
-```drawing
-id: FIG-AUD-00928
-# Three banks protect themselves, and one doubts its answer
-text: Limits what the bank answers for: No warranty or liability; For your audit only; No responsibility for decisions. Limits the answer itself: May not include all accounts.
-buckets
-- Limits what the bank answers for
-  - No warranty or liability
-  - For your audit only
-  - No responsibility for decisions
-- Limits the answer itself
-  - __=yellow May not include all accounts__
-```
 
 </MultipleChoice>
 
@@ -698,18 +622,6 @@ What is the total misstatement of Polar's receivables shown by these responses?
 
 Not every exception is a misstatement. The payment mailed December 30 is a timing difference: Polar correctly carried the receivable until the cash arrived. The customer's misposted payment is a respondent error. The other two are misstatements: a return that arrived but was never recorded (\$10,000), and a sale recorded in December although control passed on delivery in January, a cutoff error (\$6,000). Together they overstate receivables by \$16,000, and the auditor also asks why the return and the cutoff were missed.
 
-```drawing
-id: FIG-AUD-00929
-# Two of the four differences are Polar's mistakes
-text: A bar. Differences reported: $27,000: $3,000 (misposted), $8,000 (check in the mail), $10,000 (return not recorded) and $6,000 (sale too early). Misstated: $10,000 + $6,000 = $16,000.
-stack max=27000 Differences reported: $27,000
-- gray 3000 $3,000 ;; Misposted
-- gray 8000 $8,000 ;; Check in the mail
-- green 10000 $10,000 ;; Return not recorded
-- green 6000 $6,000 ;; Sale too early
-small Misstated: $10,000 + $6,000 = $16,000
-```
-
 </MultipleChoice>
 
 ### Nonresponses {/* #nonresponses */}
@@ -749,16 +661,6 @@ Grizzly Inc.'s auditor sent a positive confirmation request to a customer whose 
 
 When a positive request goes unanswered after follow-up, the auditor performs alternative procedures, unless a response was necessary to obtain sufficient evidence. For receivables, examining subsequent cash receipts, matched to the remittance advice and the specific invoices open at year-end, is the strongest alternative; shipping documents and correspondence help when the customer has not yet paid. A payment for a later sale says nothing about the year-end balance, which is why the match to specific invoices matters.
 
-```drawing
-id: FIG-AUD-00930
-# A later payment points back to the invoices it pays
-text: A timeline. Three invoices, $48,000 in all, were open on December 31, Year 1. In January, the customer pays those same three invoices, which shows that the receivable existed at year-end.
-timeline 0..1 pad=60
-- 0 w=420 December 31 ;; Three open invoices: $48,000
-- 1 w=420 January ;; Cash for the same three
-- span green 0..1 The balance was real
-```
-
 </MultipleChoice>
 
 #### Requests Returned Undelivered {/* #requests-returned-undelivered */}
@@ -787,16 +689,6 @@ Panda Industries' auditor mails positive confirmation requests to 40 customers. 
   > A request returned undelivered raises the question of whether the customer exists. New customers with large December balances and addresses that do not work call for independent verification and attention to fraud risk.
 
 A request returned undelivered is a nonresponse, but it also raises the question of whether the confirming party exists. New customers with large balances added in December, whose addresses do not work, fit the pattern of fictitious sales. The auditor obtains contact information from sources independent of Panda, resends the requests where it finds the customers, considers the fraud risk, and performs alternative procedures that rely on evidence from outside Panda, such as cash received after year-end. Addresses from Panda's own staff and replacing the selections would both leave the question unanswered.
-
-```drawing
-id: FIG-AUD-00931
-# New in December, and already impossible to reach
-text: A timeline. December: Added to the customer list. Year-end: Owe $310,000. Requests mailed: Undeliverable.
-timeline 0..2 pad=60
-- 0 w=420 December ;; Added to the customer list
-- 1 w=420 Year-end ;; Owe $310,000
-- 2 w=420 Requests mailed ;; __=yellow Undeliverable__
-```
 
 </MultipleChoice>
 
@@ -851,17 +743,6 @@ Polar Inc., an issuer, has material receivables from government agencies whose p
 
 PCAOB standards require the auditor of an issuer to confirm receivables or obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end and comparing it with remittance advices and shipping documents. Negative confirmations are never enough on their own for an issuer, skipping the receivables is not an option, and the audit committee communication applies to a significant risk addressed without confirmation or direct access.
 
-```drawing
-id: FIG-AUD-00932
-# The order in which the PCAOB wants the evidence
-text: Questions in order. Will the agencies answer requests? If yes: Confirm. May the auditor read their records? If yes: Use direct access. At the end: Examine later cash receipts. Matched to remittance advices and shipping documents.
-fork
-- Will the agencies answer requests? | Yes > Confirm
-- May the auditor read their records? | Yes > Use direct access
-- (end) Examine later cash receipts
-small Matched to remittance advices and shipping documents.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00579">
@@ -911,16 +792,6 @@ Grizzly Inc.'s auditor plans to send its bank and customer confirmation requests
 
 Electronic platforms do not remove the auditor's responsibility for confirmations. The auditor evaluates the intermediary's controls over the process, often using its SOC report, how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses. A platform operator in which Grizzly's CFO has an ownership interest and a board seat is not independent of Grizzly's management, so the auditor considers whether the responses could be intercepted or altered and may send its requests another way.
 
-```drawing
-id: FIG-AUD-00934
-# The same person stands at both ends
-text: Grizzly's CFO: Runs Grizzly's finances: The balances to confirm; Part owner of the platform: The replies come through it.
-tree
-- Grizzly's CFO
-  - Runs Grizzly's finances ;; The balances to confirm
-  - __Part owner of the platform__ ;; The replies come through it
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00581">
@@ -969,14 +840,5 @@ Kodiak Corp.'s customer replies to a positive confirmation of its \$95,000 balan
   > A response that confirms only part of the information is followed up with the respondent, and the auditor performs alternative procedures for the unconfirmed portion.
 
 A response that confirms only part of the information is an incomplete response. The auditor follows up with the customer, for example by asking about the two blank invoices, and performs alternative procedures for the unconfirmed portion, such as examining cash received after year-end for those invoices, or the related shipping documents and customer orders. The reply remains good evidence for the three invoices it confirmed, and an unconfirmed amount is not by itself a misstatement.
-
-```drawing
-id: FIG-AUD-00936
-# Half an answer covers only the part it answers
-text: A bar. Customer's balance: $95,000: $60,000 (three invoices confirmed) and $35,000 (two left blank: follow up).
-stack max=95000 Customer's balance: $95,000
-- gray 60000 $60,000 ;; Three invoices confirmed
-- green 35000 __$35,000__ ;; Two left blank: follow up
-```
 
 </MultipleChoice>
