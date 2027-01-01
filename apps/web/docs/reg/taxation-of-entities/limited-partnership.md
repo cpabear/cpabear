@@ -74,6 +74,17 @@ Kodiak Partners LP has one general partner, Bear Co., with a 10% interest in pro
 
 Recourse liabilities are allocated to the partners who would bear the loss if the partnership could not pay, which here is Bear Co., the general partner. Nonrecourse liabilities are shared by all partners in proportion to profit shares, because no partner bears the risk, so Pat's share is 90% × \$200,000 = \$180,000. That share adds to Pat's outside basis and can let Pat deduct losses beyond Pat's cash investment, subject to the at-risk and passive activity limits.
 
+```drawing
+id: FIG-REG-01016
+# Pat shares only the loan that no one answers for
+text: Bars to compare. Recourse loan: $100,000: $100,000 (Bear, the general partner). Nonrecourse mortgage: $200,000: $20,000 (Bear) and $180,000 (Pat, with 90% of the profits).
+stack max=200000 Recourse loan: $100,000
+- gray 100000 $100,000 ;; Bear, the general partner
+stack max=200000 Nonrecourse mortgage: $200,000
+- gray 20000 $20,000 ;; Bear
+- green 180000 $180,000 ;; Pat, with 90% of the profits
+```
+
 </MultipleChoice>
 
 #### Amount at risk {/* #amount-at-risk */}
@@ -122,6 +133,18 @@ Dana's share of each nonrecourse liability is 25%. What is Dana's amount at risk
 
 Dana's amount at risk starts with her \$40,000 of cash. The bank mortgage is qualified nonrecourse financing, borrowed from a commercial lender for the activity of holding real property and secured by that property, so her 25% share, \$75,000, is at risk. The note to the seller is nonrecourse debt owed to the person who sold the property, which does not qualify, so her \$25,000 share of it adds to basis but not to the amount at risk. The recourse loan belongs to the general partner. Dana's amount at risk is \$40,000 + \$75,000 = \$115,000, while her basis is \$140,000.
 
+```drawing
+id: FIG-REG-01017
+# The seller's note is basis, but it is not at risk
+text: A table. Cash, In basis: $40,000; At risk: $40,000. 25% of the bank's mortgage, In basis: 75,000; At risk: 75,000. 25% of the seller's note, In basis: 25,000; At risk: 0. Recourse loan, In basis: 0; At risk: 0. Total, In basis: $140,000; At risk: $115,000.
+table Dana's | In basis | At risk
+- Cash | $40,000 | $40,000
+- 25% of the bank's mortgage | 75,000 | 75,000
+- 25% of the seller's note | 25,000 | __0__
+- Recourse loan | 0 | 0
+- (total) Total | $140,000 | $115,000
+```
+
 </MultipleChoice>
 
 #### When a partner's share of the debt changes {/* #when-a-partners-share-of-the-debt-changes */}
@@ -166,6 +189,17 @@ Grizzly Partners LP has two partners: Lee, its general partner, with a 30% inter
   > This counts the recourse loan that leaves Lee's share but not the \$60,000 of the new mortgage that comes in. When one transaction does both, only the net change counts.
 
 The recourse loan was all Lee's, because only he would have had to repay it. No partner is liable for the mortgage, so the partners share it by profits: \$60,000 to Lee and \$140,000 to Dana. Lee's share falls from \$200,000 to \$60,000, and the net decrease of \$140,000 is treated as cash distributed to him. Dana's share rises from zero to \$140,000, which is treated as cash that she contributed. The two changes offset, because the partnership owes the same amount as before.
+
+```drawing
+id: FIG-REG-01018
+# The new loan spreads Lee's debt to Dana
+text: Bars to compare. Before: the recourse loan, $200,000: $200,000 (Lee, who had to pay it). After: the nonrecourse mortgage, $200,000: $60,000 (Lee, 30%) and $140,000 (Dana, 70%).
+stack max=200000 Before: the recourse loan, $200,000
+- gray 200000 $200,000 ;; Lee, who had to pay it
+stack max=200000 After: the nonrecourse mortgage, $200,000
+- gray 60000 $60,000 ;; Lee, 30%
+- green 140000 $140,000 ;; Dana, 70%
+```
 
 </MultipleChoice>
 
@@ -213,6 +247,16 @@ Pat, a limited partner in Kodiak Partners LP, has a 40% interest in profits. Kod
 
 A loan is recourse to a partner to the extent that the partner bears the economic risk of loss. Pat's guarantee splits the mortgage in two. The \$100,000 that Pat would have to pay is recourse to Pat, so all of it is in Pat's share. No partner is liable for the other \$200,000, so the partners still share it by profits, and Pat's part is 40% × \$200,000 = \$80,000. Pat's share is \$180,000, up from 40% × \$300,000 = \$120,000 before the guarantee, and the other partners' shares fall by the same \$60,000.
 
+```drawing
+id: FIG-REG-01019
+# Pat's guarantee comes first, and then a share of the rest
+text: A bar. The mortgage after Pat signs: $300,000: $100,000 (guaranteed: all Pat's), $80,000 (Pat's 40% of the rest) and $120,000 (the other partners' 60%).
+stack max=300000 The mortgage after Pat signs: $300,000
+- green 100000 $100,000 ;; Guaranteed: all Pat's
+- green 80000 $80,000 ;; Pat's 40% of the rest
+- gray 120000 $120,000 ;; The other partners' 60%
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01440">
@@ -229,6 +273,16 @@ Dana is a limited partner in Sun Bear Partners LP. Its general partner is person
   > This is a "bottom dollar" guarantee, which is generally not counted, because Dana pays nothing until the lender has already lost the other 90%.
 
 Debt goes to the partner who would have to pay it in the end. A guarantee moves a loan to the guarantor only when the guarantor would bear the loss, with nobody to collect from. That is true of a nonrecourse mortgage, which no partner would otherwise have to pay. It is not true of a recourse loan, because the general partner would have to reimburse Dana, and a promise to pay only the last part of a loan is generally disregarded.
+
+```drawing
+id: FIG-REG-01020
+# Who would pay in the end?
+text: Questions in order. Could Dana collect from someone else? If yes: Recourse loan: no change. Does she promise only the last part? If yes: Generally disregarded. At the end: The mortgage: her share grows.
+fork
+- Could Dana collect from someone else? | Yes > Recourse loan: no change
+- Does she promise only the last part? | Yes > Generally disregarded
+- (end) The mortgage: her share grows
+```
 
 </MultipleChoice>
 
@@ -543,6 +597,17 @@ Lee, the general partner of Sun Bear Partners LP from 2016 through 2023, worked 
 
 A limited partner materially participates only by working more than 500 hours in the year, by having materially participated in any 5 of the 10 preceding years, or, for a personal service activity, by having materially participated in any 3 prior years. The 10 years before 2026 are 2016 through 2025, and Lee worked full time in the business, and so materially participated, in 2016 through 2023, eight of them. He therefore materially participates in 2026 even though he is now a limited partner working 120 hours, and his share of the loss is not passive.
 
+```drawing
+id: FIG-REG-01021
+# Eight working years still count in 2026
+text: A timeline. A period: Worked full time: 8 years, and 5 are enough. A period: 120 hours.
+timeline 2016..2027
+- year gray 2016..2026 The 10 years before 2026
+- year green 2026..2027 2026
+- span green 2016..2024 Worked full time: 8 years, and 5 are enough
+- span gray 2024..2026 120 hours
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00727">
@@ -560,6 +625,18 @@ Pat is a limited partner in Kodiak Partners LP and Sun Bear Partners LP and does
 
 Pat does not materially participate in either partnership, so both are passive activities. Kodiak's \$25,000 of ordinary business income is passive income and absorbs \$25,000 of the Sun Bear loss; the other \$15,000 is suspended. The \$7,000 of interest is portfolio income, taxed in full but unable to absorb passive losses, and the wages are nonpassive. As a limited partner, Pat's distributive share is not self-employment income, and interest never is, so Pat has no self-employment income from Kodiak.
 
+```drawing
+id: FIG-REG-01022
+# Interest cannot meet a passive loss
+text: Bars to compare. Kodiak's K-1: $32,000 of income: $25,000 (passive business income) and $7,000 (interest). Sun Bear's K-1: a $40,000 loss: $25,000 (deducted) and $15,000 (suspended).
+stack max=40000 Kodiak's K-1: $32,000 of income
+- green 25000 $25,000 ;; Passive business income
+- (hatch) 7000 $7,000 ;; Interest
+stack max=40000 Sun Bear's K-1: a $40,000 loss
+- green 25000 $25,000 ;; Deducted
+- gray 15000 $15,000 ;; Suspended
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00728">
@@ -576,5 +653,17 @@ Morgan is a limited partner in Polar Partners LP. At January 1, 2026, his outsid
   > This treats the whole decrease in Morgan's share of the mortgage as gain. It is a deemed cash distribution, which is gain only to the extent it exceeds his basis.
 
 Morgan's basis is first increased by his \$5,000 share of ordinary business income, to \$33,000. His share of the nonrecourse mortgage falls from \$50,000 to \$20,000, and that \$30,000 decrease is treated as a cash distribution, so his distributions total \$10,000 + \$30,000 = \$40,000. Cash distributed in excess of basis is gain, so Morgan recognizes \$7,000, treated as gain from the sale of his partnership interest, and his basis falls to zero.
+
+```drawing
+id: FIG-REG-01023
+# Morgan got $10,000 of cash but is treated as getting $40,000
+text: Bars to compare. What counts as cash: $40,000: $10,000 (cash) and $30,000 (debt that leaves his share). How it is taxed: $33,000 (covered by basis) and $7,000 (gain).
+stack max=40000 What counts as cash: $40,000
+- gray 10000 $10,000 ;; Cash
+- dark 30000 $30,000 ;; Debt that leaves his share
+stack max=40000 How it is taxed
+- gray 33000 $33,000 ;; Covered by basis
+- green 7000 $7,000 ;; Gain
+```
 
 </MultipleChoice>

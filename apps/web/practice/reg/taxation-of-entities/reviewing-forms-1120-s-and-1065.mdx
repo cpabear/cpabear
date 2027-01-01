@@ -119,6 +119,19 @@ What amount should Polar report as net Section 1231 gain on Schedule K, line 10,
 
 Each gain is split on Form 4797. The truck's adjusted basis is \$20,000, so its \$30,000 gain is less than its \$40,000 of depreciation and is all §1245 recapture. The machine's adjusted basis is \$40,000, so its \$60,000 gain is \$50,000 of recapture and \$10,000 of §1231 gain. The forklift's \$3,000 gain (\$27,000 - \$24,000) is ordinary because Polar held it one year or less. The land's \$24,000 gain is §1231 gain. Page 1, line 6, gets \$30,000 + \$50,000 + \$3,000 = \$83,000, and Schedule K, line 10, gets \$10,000 + \$24,000 = \$34,000, which each partner nets with his or her own §1231 items.
 
+```drawing
+id: FIG-REG-01110
+# Only two of the four sales leave anything for Schedule K
+text: Bars to compare. Page 1, line 6: $83,000: $30,000 (truck), $50,000 (machine: depreciation taken) and $3,000 (forklift). Schedule K, line 10: $34,000: $10,000 (machine) and $24,000 (land).
+stack max=83000 Page 1, line 6: $83,000
+- gray 30000 $30,000 ;; Truck
+- gray 50000 $50,000 ;; Machine: depreciation taken
+- gray 3000 $3,000 ;; Forklift
+stack max=83000 Schedule K, line 10: $34,000
+- green 10000 $10,000 ;; Machine
+- green 24000 $24,000 ;; Land
+```
+
 </MultipleChoice>
 
 ## Interest expense: business or investment {/* #interest-expense-business-or-investment */}
@@ -147,6 +160,18 @@ The bonds paid Kodiak \$5,000 of interest in 2026. What amount, if any, should K
 
 Under the interest tracing rules, interest is classified by how the borrowed money was spent, not by what secures the loan. The term loan financed \$300,000 of equipment and \$100,000 of bonds, so its \$24,000 of interest splits into \$18,000 of business interest on page 1 and \$6,000 of investment interest expense on Schedule K, line 13c. The mortgage financed the office building, so its \$10,000 is business interest on page 1. The \$5,000 of bond interest is separately stated as interest income, and each partner applies the investment interest limit using his or her own net investment income.
 
+```drawing
+id: FIG-REG-01111
+# The interest splits the way the money was spent
+text: Bars to compare. The term loan: $400,000: $300,000 (business equipment) and $100,000 (bonds). Its interest: $24,000: $18,000 (page 1) and $6,000 (investment interest).
+stack max=400000 The term loan: $400,000
+- gray 300000 $300,000 ;; Business equipment
+- green 100000 $100,000 ;; Bonds
+stack max=24000 Its interest: $24,000
+- gray 18000 $18,000 ;; Page 1
+- green 6000 $6,000 ;; Investment interest
+```
+
 </MultipleChoice>
 
 ## Allocations when ownership changes {/* #allocations-when-ownership-changes */}
@@ -167,6 +192,16 @@ Alex owned all 600 outstanding shares of Panda Industries, a calendar-year S cor
   > Income is \$1,000 a day. Alex receives all of it for 292 days (\$292,000) and 600/1,000 of it for 73 days (\$43,800).
 
 Without an election to close the books, each item is allocated per share, per day: spread evenly over the days of the year, then over the shares outstanding each day. Panda's \$365,000 is \$1,000 a day. For the first 292 days, Alex's 600 shares were the only shares outstanding, so he is allocated \$292,000. For the last 73 days, 1,000 shares were outstanding, and Alex's 60% is \$1,000 × 73 × 60% = \$43,800. His K-1 reports \$335,800, and Ben's reports \$1,000 × 73 × 40% = \$29,200.
+
+```drawing
+id: FIG-REG-01112
+# Alex has all of 292 days and 60% of the other 73
+text: A bar. A year at $1,000 a day: $365,000: $292,000 (292 days: all to Alex), $43,800 (Alex, 60%) and $29,200 (Ben).
+stack max=365000 A year at $1,000 a day: $365,000
+- green 292000 $292,000 ;; 292 days: all to Alex
+- green 43800 $43,800 ;; Alex, 60%
+- gray 29200 $29,200 ;; Ben
+```
 
 </MultipleChoice>
 
@@ -189,6 +224,16 @@ Bear Co. has been an S corporation since it was formed. Its AAA was \$20,000 on 
 
 AAA increases by income other than tax-exempt income and decreases by deductions, separately stated or not, and by nondeductible expenses such as penalties. Bear's income exceeds its losses and deductions this year, so those adjustments come before the distributions: \$20,000 + \$45,000 + \$3,000 - \$6,000 - \$2,000 = \$60,000. The \$63,000 of distributions reduces AAA to zero but not below it, so Schedule M-2 shows AAA of \$0 at year end. The other \$3,000 of distributions reduces the shareholders' stock basis but not AAA, and the tax-exempt interest goes to the other adjustments account.
 
+```drawing
+id: FIG-REG-01113
+# The distributions use up AAA and stop there
+text: A bar. Distributions: $63,000: $60,000 (takes AAA from $60,000 to zero) and $3,000. The last $3,000 reduces stock basis, not AAA.
+stack max=63000 Distributions: $63,000
+- gray 60000 $60,000 ;; Takes AAA from $60,000 to zero
+- green 3000 $3,000
+small The last $3,000 reduces stock basis, not AAA.
+```
+
 </MultipleChoice>
 
 ## Partners' capital accounts {/* #partners-capital-accounts */}
@@ -209,6 +254,16 @@ Sarah's tax capital account in Grizzly Partners was \$40,000 on January 1, 2026.
   > This uses fair market values, as a book capital account would: \$150,000 - \$30,000 for the building and \$25,000 for the land. The tax basis method uses adjusted bases.
 
 Item L reports the capital account on the tax basis, so fair market values do not enter it. Contributed property adds its adjusted basis less any liability the partnership assumes: \$100,000 - \$30,000 = \$70,000. Income adds \$20,000, and distributed property subtracts the partnership's \$15,000 basis in the land. Ending tax capital is \$40,000 + \$70,000 + \$20,000 - \$15,000 = \$115,000. Sarah's share of the mortgage and the partnership's other liabilities belongs in her outside basis, not in this account.
+
+```drawing
+id: FIG-REG-01114
+# Less than half of the building's value goes into the account
+text: A bar. The building: worth $150,000: $70,000 (added to Sarah's account), $30,000 (the mortgage) and $50,000 (value above her basis).
+stack max=150000 The building: worth $150,000
+- green 70000 $70,000 ;; Added to Sarah's account
+- gray 30000 $30,000 ;; The mortgage
+- (hatch) 50000 $50,000 ;; Value above her basis
+```
 
 </MultipleChoice>
 
@@ -231,6 +286,18 @@ Grizzly Inc., a calendar-year S corporation, had three shareholders on January 1
 
 Form 1120-S is due March 15 for a calendar year, and Grizzly's timely Form 7004 extended that to September 15, 2027. Filed on November 2, the return was late from September 16 through November 2: one full month and part of a second, which counts as a month. The penalty counts every person who was a shareholder at any time during 2026, which is the three original shareholders plus the buyer. The penalty is 4 × 2 × \$250 = \$2,000, even though Grizzly owes no income tax.
 
+```drawing
+id: FIG-REG-01115
+# The seller and the buyer both count
+text: A timeline. August 1: The sale. A period: The seller. A period: The buyer. A period: Two other shareholders. 4 people × 2 months × $250 = $2,000.
+timeline 0..12
+- 7 w=300 August 1 ;; The sale
+- span green row=1 0..7 The seller
+- span green row=1 7..12 The buyer
+- span green row=2 0..12 Two other shareholders
+small 4 people × 2 months × $250 = $2,000
+```
+
 </MultipleChoice>
 
 ## Amounts owed to owners at year end {/* #amounts-owed-to-owners-at-year-end */}
@@ -251,6 +318,19 @@ Polar Inc., a C corporation that is not a personal service corporation, and Bear
   > This deducts every accrual, ignoring the related party rule. An amount owed to a related cash-method payee is deductible only when the payee includes it in income.
 
 Under §267(a)(2), an accrual-method payer deducts an amount owed to a related cash-method payee only when the payee includes it in income, here on February 1, 2027. For Polar, a C corporation, only the 60% shareholder is related, so its \$6,000 of interest waits until 2027, while the \$20,000 bonus to the 10% shareholder, paid within 2½ months after year end, is deductible for 2026. For Bear, an S corporation, §267(e) makes every shareholder related, so both the bonus and the interest are deductible in 2027, when they are paid.
+
+```drawing
+id: FIG-REG-01116
+# A small shareholder is related to one of the two
+text: A table. Bonus to the 10% shareholder, Polar Inc., a C corporation: 2026: $20,000; Bear Co., an S corporation: 2027. Interest to the 60% shareholder, Polar Inc., a C corporation: 2027; Bear Co., an S corporation: 2027.
+table When it is deducted | Polar Inc., // a C corporation | Bear Co., // an S corporation
+- Bonus to the 10% shareholder | __2026: $20,000__ | 2027
+- Interest to the 60% shareholder | 2027 | 2027
+[phone]
+table Paid to | Polar (C) | Bear (S)
+- 10% shareholder | __2026__ | 2027
+- 60% shareholder | 2027 | 2027
+```
 
 </MultipleChoice>
 
@@ -304,6 +384,22 @@ Assuming each partner can deduct his or her full share of the Section 179 deduct
 
 QBI starts with ordinary business income, which already reflects the deductions for employee wages and the guaranteed payment, and takes in the separately stated items that come from the business, such as the §179 deduction: \$260,000 - \$10,000 = \$250,000. The bank interest, the dividends, and the tax-exempt interest are investment or excluded items and are left out. W-2 wages follow the payroll, so they are the \$120,000 paid to employees. Jamie's \$60,000 guaranteed payment is neither QBI nor W-2 wages.
 
+```drawing
+id: FIG-REG-01117
+# Jamie's payment is neither QBI nor W-2 wages
+text: QBI: $250,000: Ordinary income, $260,000; Less Section 179, $10,000. W-2 wages: $120,000: Employees' wages. Neither: Jamie's $60,000; Interest and dividends; Tax-exempt interest.
+buckets
+- QBI: $250,000
+  - Ordinary income, $260,000
+  - Less Section 179, $10,000
+- W-2 wages: $120,000
+  - Employees' wages
+- Neither
+  - __=yellow Jamie's $60,000__
+  - Interest and dividends
+  - Tax-exempt interest
+```
+
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-01306">
@@ -342,6 +438,18 @@ Polar Partners reports a 2026 ordinary business loss of \$120,000. Sarah, a part
 
 Limits on the business's own deductions, such as the 50% limit on business meals, apply at the entity level before ordinary business income is computed. Limits that depend on the owner's situation, including the basis, at-risk, passive activity, and excess business loss limits, apply on the owner's return. Polar reports Sarah's full share, 50% × \$120,000 = \$60,000, and Sarah applies the basis limit, then the at-risk limit, then the passive activity rules. Because she has no passive income, she may deduct none of the loss in 2026, but that result comes from her own computation, not from Polar's K-1.
 
+```drawing
+id: FIG-REG-01118
+# Sarah's limits start after the K-1
+text: Columns. Polar's K-1: $60,000. Her basis: $40,000. Her amount at risk: $30,000. Passive income: $0. The last three are on Sarah's own return: she may deduct nothing this year.
+columns h=360 $
+- green Polar's // K-1 | 60000
+- Her // basis | 40000
+- Her amount // at risk | 30000
+- Passive // income | 0
+small The last three are on Sarah's own return: she may deduct nothing this year.
+```
+
 </MultipleChoice>
 
 ## Messages raised by the software {/* #messages-raised-by-the-software */}
@@ -362,6 +470,16 @@ Panda Industries, an S corporation, reports ordinary business income of \$300,00
   > This also moves the bonus depreciation to Schedule K. Bonus depreciation is applied at the entity level with no owner-level limit, so it stays on line 14.
 
 Section 179 expense is separately stated because its dollar limit and business income limit apply again at the shareholder level, so the \$60,000 for the roof moves from line 14 to Schedule K, line 11, and ordinary business income rises by \$60,000. A roof on nonresidential real property qualifies for §179 but not for bonus depreciation, which is why Panda expensed it under §179. Bonus depreciation is a depreciation method with no owner-level limit, so the machine's \$35,000 stays on line 14 with the \$20,000 of regular MACRS, and line 14 falls to \$55,000. The reviewer clears the bonus depreciation message with a workpaper note citing the invoice and Form 4562.
+
+```drawing
+id: FIG-REG-01119
+# Only one of the two flagged amounts moves
+text: A bar. Line 14 in the draft: $115,000: $60,000 (Section 179: to Schedule K), $35,000 (bonus depreciation: stays) and $20,000 (regular: stays).
+stack max=115000 Line 14 in the draft: $115,000
+- green 60000 $60,000 ;; Section 179: to Schedule K
+- gray 35000 $35,000 ;; Bonus depreciation: stays
+- gray 20000 $20,000 ;; Regular: stays
+```
 
 </MultipleChoice>
 
@@ -393,6 +511,17 @@ Schedule M-1, line 8, which the preparer built from a book-tax workpaper that th
   > This includes the charitable contribution. Line 18 subtracts contributions whether they sit on page 1 or on Schedule K, so misclassifying them opens no gap.
 
 Schedule K, line 18, adds the income items and subtracts the deduction items, so moving a separately stated item such as the contribution or the §179 expense between page 1 and Schedule K changes ordinary business income but not line 18. Only a nondeductible expense deducted on page 1 pushes line 18 below the workpaper's reconciliation, which adds it back to book income. Here those are the \$4,000 penalty, the nondeductible half of the customer meals, \$8,000, and the \$6,000 of on-premises meals, which are not deductible at all in 2026: \$4,000 + \$8,000 + \$6,000 = \$18,000. Moving them to Schedule K, line 16c, raises ordinary business income and line 18 by \$18,000 and clears the message. Moving the contribution and the §179 expense to Schedule K raises ordinary business income by another \$40,000 without changing line 18.
+
+```drawing
+id: FIG-REG-01120
+# What is never deductible makes the whole gap
+text: A bar. The five items deducted on page 1: $66,000: $18,000 (never deductible: the gap), $40,000 (deductible, but on Schedule K) and $8,000 (stays). The $18,000 is the penalty, half of the customer meals, and the staff's meals.
+stack max=66000 The five items deducted on page 1: $66,000
+- green 18000 $18,000 ;; Never deductible: the gap
+- gray 40000 $40,000 ;; Deductible, but on Schedule K
+- (hatch) 8000 $8,000 ;; Stays
+small The $18,000 is the penalty, half of the customer meals, and the staff's meals.
+```
 
 </MultipleChoice>
 
