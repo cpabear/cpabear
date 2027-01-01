@@ -105,18 +105,6 @@ Dr. Interest expense[x] 3,200
     Cr. Interest payable[l] 3,200
 ```
 
-```drawing
-id: FIG-FAR-01002
-# Only four months of interest have built up by year-end
-text: A timeline. September 1: Borrows $120,000. December 31: Year-end. August 31: Pays $9,600. A period: $3,200: payable. A period: $6,400: Year 2's interest.
-timeline 0..12 pad=40
-- 0 w=300 September 1 ;; Borrows $120,000
-- 4 w=300 December 31 ;; Year-end
-- 12 w=300 August 31 ;; Pays $9,600
-- span green 0..4 $3,200: payable
-- span gray 4..12 $6,400: Year 2's interest
-```
-
 </MultipleChoice>
 
 ### Deferred Revenue {/* #deferred-revenue */}
@@ -217,16 +205,6 @@ Polar paid for the equipment up front, and each period's adjustment moves the co
 Dec 31, Year 1
 Dr. Depreciation expense[x] 2,250
     Cr. Accumulated depreciation[ca] 2,250
-```
-
-```drawing
-id: FIG-FAR-01003
-# Year 1 bears three months of depreciation, not twelve
-text: A bar. A full year of depreciation: $9,000: $2,250 (October to December) and $6,750 (january to September: in Year 2). Carrying amount: $84,000 less $2,250 is $81,750.
-stack max=9000 A full year of depreciation: $9,000
-- green 2250 $2,250 ;; October to // December
-- (hatch) 6750 $6,750 ;; January to September: in Year 2
-small Carrying amount: $84,000 less $2,250 is $81,750.
 ```
 
 </MultipleChoice>
@@ -338,15 +316,6 @@ Dr. Service revenue[r] 12,000
 
 Omitting it overstates Year 1 revenue and net income by \$12,000 and understates liabilities by the same amount. If the error is never corrected, it reverses in Year 2, when Polar earns the \$12,000 without recording it as revenue.
 
-```drawing
-id: FIG-FAR-01005
-# Work that is still owed was booked as revenue
-text: A table. Revenue, Recorded: $18,000; Should be: $6,000; Error: Too high. Liability, Recorded: 0; Should be: 12,000; Error: Too low.
-table Year 1 | Recorded | Should be | Error
-- Revenue | $18,000 | $6,000 | __Too high__
-- Liability | 0 | 12,000 | __Too low__
-```
-
 </MultipleChoice>
 
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
@@ -443,16 +412,6 @@ Before issuing its Year 1 financial statements, Bear Co.'s accountant prepared t
   > This entry has the shape of an adjustment (one balance sheet account, one income statement account, and no cash), but its purpose is to fix a misposting. That makes it a correcting entry.
 
 Ask what the entry is for. An adjusting entry updates timing at period-end, so that revenues and expenses fall in the period they belong to; it touches one income statement account and one balance sheet account and never involves cash. A correcting entry fixes an error, such as a missed or misposted transaction, and it may involve cash or two accounts of the same kind. Only the interest accrual is a timing adjustment.
-
-```drawing
-id: FIG-FAR-01007
-# The reason for an entry decides what it is
-text: Questions in order. Does it fix something that was missed or misposted? If yes: Correcting: the other three entries. Does it involve cash? If yes: Not an adjusting entry. At the end: Adjusting: interest earned in December.
-fork
-- Does it fix something that was missed or misposted? | Yes > Correcting: the other three entries
-- Does it involve cash? | Yes > Not an adjusting entry
-- (end) Adjusting: interest earned in December
-```
 
 </MultipleChoice>
 
@@ -583,15 +542,6 @@ Dr. Machinery[a] 20,000
 Dec 31, Year 1
 Dr. Depreciation expense[x] 1,600
     Cr. Accumulated depreciation[ca] 1,600
-```
-
-```drawing
-id: FIG-FAR-01011
-# The cost comes out of expense, and a little goes back in
-text: A bar. Repairs expense taken out: $20,000: $18,400 (the increase in pretax income) and $1,600 (six months of depreciation).
-stack max=20000 Repairs expense taken out: $20,000
-- green 18400 $18,400 ;; The increase in pretax income
-- gray 1600 $1,600 ;; Six months of depreciation
 ```
 
 </MultipleChoice>

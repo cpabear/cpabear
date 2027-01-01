@@ -79,17 +79,6 @@ Polar Co. had each of the following items in Year 2. Which of them should Polar 
 
 OCI is a short, specific list: pension adjustments, unrealized gains and losses on AFS debt securities (other than credit losses) and cash flow hedges, foreign currency translation adjustments, and instrument-specific credit risk on liabilities measured under the fair value option. Every other gain or loss, including the other three items here, flows through net income.
 
-```drawing
-id: FIG-FAR-00680
-# Only one kind of change in value waits in OCI
-text: A table. Equity securities: Net income. Trading debt securities: Net income. AFS debt securities, from credit: Net income. AFS debt securities, all else: OCI.
-table Change in the value of | Goes to
-- Equity securities | Net income
-- Trading debt securities | Net income
-- AFS debt securities, from credit | Net income
-- AFS debt securities, all else | __OCI__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00069">
@@ -179,16 +168,6 @@ Dr. OCI (tax effect)[oci]                          10,000
 ```
 
 The gain increases accumulated other comprehensive income by \$30,000, net of tax.
-
-```drawing
-id: FIG-FAR-00682
-# The tax follows the gain into OCI
-text: A table. Gain in value, Balance sheet: Securities up $40,000; OCI: +$40,000. Tax on it, at 25%, Balance sheet: Deferred tax up $10,000; OCI: -$10,000. Added to AOCI, OCI: $30,000.
-table | Balance sheet | OCI
-- Gain in value | Securities up $40,000 | +$40,000
-- Tax on it, at 25% | Deferred tax up $10,000 | -$10,000
-- (total) Added to AOCI | | __$30,000__
-```
 
 </MultipleChoice>
 
@@ -321,29 +300,6 @@ Bear's income tax rate is 25%. What amount should Bear report as accumulated oth
 | **OCI, net of tax** | **(\$3,000)** |
 
 AOCI at December 31, Year 2, is \$60,000 - \$3,000 = \$57,000. The \$10,000 gain on equity securities is in net income, so it reaches retained earnings, not AOCI.
-
-```drawing
-id: FIG-FAR-00684
-# AOCI moves only by what went through OCI
-text: A running total: January 1, $60,000; gain on AFS securities, plus $24,000; moved to net income, minus $8,000; pension loss, minus $20,000; tax at 25%, plus $1,000; December 31, $57,000. The gain on equity securities is in net income.
-bridge h=360 min=40000 $
-- (start) January 1 | 60000
-- Gain on AFS // securities | +24000
-- Moved to // net income | -8000
-- Pension // loss | -20000
-- Tax at // 25% | +1000
-- (total) December 31 | 57000
-small The columns start at $40,000. The gain on equity securities is in net income.
-[phone]
-table | Amount
-- January 1 | $60,000
-- Gain on AFS securities | 24,000
-- Moved to net income | (8,000)
-- Pension loss | (20,000)
-- Tax at 25% | 1,000
-- (total) December 31 | $57,000
-small The gain on equity securities is in net income.
-```
 
 </MultipleChoice>
 
@@ -500,20 +456,6 @@ Cub Entertainment, a for-profit company, had unrealized gains on available-for-s
 
 GAAP allows OCI to be presented in a single continuous statement of comprehensive income, or in two separate but consecutive statements: an income statement followed immediately by a statement of comprehensive income. Either way, OCI must appear in a statement of comprehensive income, below net income, and the tax effect of each component is shown on the face of the statement or in the notes.
 
-```drawing
-id: FIG-FAR-00686
-# Two ways to show OCI, both of them below net income
-text: One statement: Net income; Then OCI; Comprehensive income. Two statements in a row: The first ends with net income; The second adds OCI to it.
-buckets
-- One statement
-  - Net income
-  - Then OCI
-  - Comprehensive income
-- Two statements in a row
-  - The first ends with net income
-  - The second adds OCI to it
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00075">
@@ -547,19 +489,6 @@ Polar's income tax rate of 25% applies to all three items. What amount should Po
 | **Total OCI, net of tax** | **\$12,000** |
 
 Comprehensive income is \$250,000 + \$12,000 = \$262,000. The tax effect of each component must still be shown on the face of the statement or disclosed in the notes.
-
-```drawing
-id: FIG-FAR-00687
-# The tax is 25% of what the losses leave
-text: Bars to compare. The $30,000 gain: $10,000 (translation loss), $4,000 (pension loss) and $16,000 (OCI before tax). OCI before tax: $12,000 (net of tax) and $4,000 (tax).
-stack max=30000 The $30,000 gain
-- gray 10000 $10,000 ;; Translation loss
-- dark 4000 $4,000 ;; Pension loss
-- green 16000 $16,000 ;; OCI before tax
-stack max=30000 OCI before tax
-- green 12000 $12,000 ;; Net of tax
-- (hatch) 4000 __$4,000__ ;; Tax
-```
 
 </MultipleChoice>
 
@@ -692,17 +621,6 @@ At December 31, Year 1, Grizzly Inc.'s only available-for-sale (AFS) debt securi
 | **Other comprehensive income** | **\$10,000** |
 
 Net income includes the \$13,000 realized gain, so comprehensive income from the two securities is \$23,000 for Year 2: exactly the \$3,000 and \$20,000 increases in value that arose during the year. The \$10,000 gain that arose in Year 1 was in Year 1's comprehensive income and is not counted again.
-
-```drawing
-id: FIG-FAR-00689
-# OCI gives back what net income takes over
-text: A table. Old security, until the sale, OCI: $3,000. Gain on the sale, Net income: $13,000; OCI: (13,000). New security, OCI: 20,000. Year 2, Net income: $13,000; OCI: $10,000.
-table | Net income | OCI
-- Old security, until the sale | | $3,000
-- Gain on the sale | $13,000 | (13,000)
-- New security | | 20,000
-- (total) Year 2 | $13,000 | $10,000
-```
 
 </MultipleChoice>
 
@@ -1007,17 +925,6 @@ At January 1, Year 2, Bear Co.'s accumulated other comprehensive income included
 
 The \$90,000 beginning balance is not part of Year 2 OCI. After Year 2, the pension amounts in AOCI are a \$55,000 debit: \$75,000 of unamortized prior service cost less the \$20,000 actuarial gain.
 
-```drawing
-id: FIG-FAR-00693
-# Year 2's OCI is only what changed in Year 2
-text: A bar. Other comprehensive income: $40,000: $15,000 (cost amortized), $20,000 (actuarial gain) and $5,000 (AFS gain). The $90,000 at January 1 went through OCI in earlier years.
-stack max=40000 Other comprehensive income: $40,000
-- gray 15000 $15,000 ;; Cost amortized
-- green 20000 $20,000 ;; Actuarial gain
-- dark 5000 $5,000 ;; AFS gain
-small The $90,000 at January 1 went through OCI in earlier years.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00079">
@@ -1034,16 +941,6 @@ In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated o
   > This records only the OCI side. Amortization moves the cost into pension expense, which reduces net income by the same amount that OCI rises.
 
 Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassification adjustment adds \$18,000 to OCI, so comprehensive income, net income plus OCI, is unchanged. The prior service cost was part of comprehensive income in the year of the plan amendment, and counting it again would count it twice.
-
-```drawing
-id: FIG-FAR-00694
-# The cost counts only once, in the year it arose
-text: A table. Net income, Plan amended: $0; Year 2: ($18,000). OCI, Plan amended: (18,000); Year 2: 18,000. Comprehensive income, Plan amended: ($18,000); Year 2: $0.
-table This $18,000 | Plan amended | Year 2
-- Net income | $0 | ($18,000)
-- OCI | (18,000) | 18,000
-- (total) Comprehensive income | ($18,000) | __$0__
-```
 
 </MultipleChoice>
 
@@ -1099,23 +996,6 @@ Dr. Cash[a]                                    275,000
 ```
 
 The gain is \$35,000 - \$5,000 = \$30,000. Kodiak continues the equity method on the remaining \$720,000, and a \$15,000 loss stays in accumulated other comprehensive income.
-
-```drawing
-id: FIG-FAR-00695
-# The sale also brings a quarter of the OCI loss into income
-text: A running total: Cash, $275,000; a quarter of the investment, minus $240,000; a quarter of the OCI loss, minus $5,000; gain, $30,000.
-bridge h=360 $
-- (start) Cash | 275000
-- A quarter of // the investment | -240000
-- A quarter of // the OCI loss | -5000
-- (total) Gain | 30000
-[phone]
-table | Amount
-- Cash | $275,000
-- A quarter of the investment | (240,000)
-- A quarter of the OCI loss | (5,000)
-- (total) Gain | $30,000
-```
 
 </MultipleChoice>
 
@@ -1237,15 +1117,6 @@ Kodiak Corp. elected the fair value option for an investment in bonds issued by 
 
 Under the fair value option, changes in fair value go to net income, with one exception: for a financial liability, the part of the change caused by a change in the entity's own instrument-specific credit risk is reported in OCI. The exception keeps a company from reporting a gain in net income because its own credit standing has worsened. It does not apply to assets, so every change in the bonds' fair value goes to net income.
 
-```drawing
-id: FIG-FAR-00698
-# One of the four changes goes to OCI
-text: A table. Polar's bonds, an asset, Market rates: Net income; Credit risk: Net income. Kodiak's own notes, Market rates: Net income; Credit risk: OCI.
-table Value moved by | Market rates | Credit risk
-- Polar's bonds, an asset | Net income | Net income
-- Kodiak's own notes | Net income | __OCI__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00082">
@@ -1340,15 +1211,5 @@ Polar Co. presents each component of other comprehensive income net of tax, at 2
   > This is the adjustment before tax. Polar presents OCI components net of tax, so the adjustment is shown net of its \$5,000 tax effect.
 
 The sale produces a realized gain of \$120,000 - \$100,000 = \$20,000 in net income. The same gain was in OCI in Year 1, so a reclassification adjustment removes it: \$20,000 × (1 - 25%) = \$15,000, a reduction of Year 2 OCI. AOCI for the securities returns to zero, and comprehensive income is not affected by the sale.
-
-```drawing
-id: FIG-FAR-00701
-# What went into OCI net of tax comes out net of tax
-text: A table. Net income, Year 1: $0; Year 2: $15,000. OCI, Year 1: 15,000; Year 2: (15,000). Comprehensive income, Year 1: $15,000; Year 2: $0.
-table After tax at 25% | Year 1 | Year 2
-- Net income | $0 | $15,000
-- OCI | 15,000 | __(15,000)__
-- (total) Comprehensive income | $15,000 | $0
-```
 
 </MultipleChoice>

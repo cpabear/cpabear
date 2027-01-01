@@ -64,18 +64,6 @@ Polar Co. prepares a rollforward of trade receivables to support its December 31
 
 A rollforward is evidence only when each line comes from a source outside the account being tested. Polar takes the beginning balance from the prior year's statements, credit sales from the sales journal, credit memos from the credit memo register, write-offs from the approved write-off list, and collections from the cash receipts journal, separated from cash sales and other receipts. The ending balance it computes is then compared with the ledger.
 
-```drawing
-id: FIG-FAR-01342
-# Only one part of the journal touches receivables
-text: In the rollforward: Collections on account. In the journal, but left out: Cash sales; Price of the delivery van.
-buckets
-- In the rollforward
-  - __Collections on account__
-- In the journal, but left out
-  - Cash sales
-  - Price of the delivery van
-```
-
 </MultipleChoice>
 
 ## Reconciling a Subledger to the General Ledger {/* #reconciling-a-subledger-to-the-general-ledger */}
@@ -151,26 +139,6 @@ Dr. Inventory[a] 1,500
     Cr. Accounts payable[l] 1,500
 ```
 
-```drawing
-id: FIG-FAR-01344
-# Grizzly owes for the goods, and its check is on the way
-text: A running total: Grizzly shows, $12,000; goods shipped, plus $1,500; owed, $13,500; check in the mail, plus $2,000; supplier shows, $15,500.
-bridge h=360 min=10000 $
-- (start) Grizzly // shows | 12000
-- Goods // shipped | +1500
-- (total) Owed | 13500
-- Check in // the mail | +2000
-- (total) Supplier // shows | 15500
-small The columns start at $10,000.
-[phone]
-table | Amount
-- Grizzly shows | $12,000
-- Goods shipped | 1,500
-- (total) Owed | $13,500
-- Check in the mail | 2,000
-- (total) Supplier shows | $15,500
-```
-
 </MultipleChoice>
 
 ## Investigating an Unexplained Difference {/* #investigating-an-unexplained-difference */}
@@ -192,17 +160,6 @@ Panda Industries' receivables control account agreed with its customer subledger
 
 A difference that appears in one month and stays the same afterward suggests a single posting made in one record and not the other in that month. Comparing the reconciliations shows when it first appeared, April, and the control account's manual entries for that month are the first place to look, because they bypass the subledger. The \$2,400 is small next to materiality, but it is still investigated until it is explained, never written off as a plug.
 
-```drawing
-id: FIG-FAR-01345
-# The $2,400 appeared in April and never changed
-text: Columns. March: $0. April: $2,400. May: $2,400. June: $2,400.
-columns h=300 $
-- gray March | 0
-- green April | 2400
-- gray May | 2400
-- gray June | 2400
-```
-
 </MultipleChoice>
 
 ## Proof of Cash {/* #proof-of-cash */}
@@ -223,26 +180,6 @@ Panda Industries had deposits in transit of \$6,000 at November 30, Year 2, and 
   > This leaves the note and the interest in the bank's credits. Both started at the bank, and Panda has not recorded them, so they are not in its cash receipts journal.
 
 The list of deposits in transit rolls forward: beginning deposits in transit + receipts per books - Panda's own deposits credited by the bank = ending deposits in transit. Panda's own deposits leave out items that start at the bank: \$81,000 - \$3,000 - \$120 = \$77,880. So \$6,000 + receipts - \$77,880 = \$9,500, and receipts per books are \$81,380. The note and the interest are book-side items in the receipts column, which Panda now records; the service charge is a charge to the account and belongs in the disbursements column.
-
-```drawing
-id: FIG-FAR-01346
-# From the bank's credits to Panda's own receipts
-text: A running total: Bank's credits, $81,000; note and interest, minus $3,120; November's deposits, minus $6,000; not at the bank yet, plus $9,500; December receipts, $81,380.
-bridge h=360 min=60000 $
-- (start) Bank's // credits | 81000
-- Note and // interest | -3120
-- November's // deposits | -6000
-- Not at the // bank yet | +9500
-- (total) December // receipts | 81380
-small The columns start at $60,000.
-[phone]
-table | Amount
-- Bank's credits | $81,000
-- Note and interest | (3,120)
-- November's deposits | (6,000)
-- Not at the bank yet | 9,500
-- (total) December receipts | $81,380
-```
 
 </MultipleChoice>
 
@@ -293,23 +230,6 @@ At December 31, Year 2, Bear Co. shows a \$90,000 receivable from its wholly own
 
 Before eliminating, bring both records to the same correct balance. The check is an item in transit, so Bear, the company that has not caught up, records it as of December 31 (debit cash, credit receivable from Polar), leaving \$82,000. The supplier payment is not in transit; it is an error on Polar's side, corrected there (debit accounts payable, credit payable to Bear), which raises Polar's payable to Bear to \$82,000. The agreed \$82,000 is eliminated in full.
 
-```drawing
-id: FIG-FAR-01348
-# Each company corrects its own side
-text: A table. As shown, Bear's receivable: $90,000; Polar's payable: $78,000. Check in the mail, Bear's receivable: (8,000). Payment in the wrong account, Polar's payable: 4,000. Eliminated, Bear's receivable: $82,000; Polar's payable: $82,000.
-table | Bear's receivable | Polar's payable
-- As shown | $90,000 | $78,000
-- Check in the mail | (8,000) |
-- Payment in the wrong account | | 4,000
-- (total) Eliminated | __$82,000__ | __$82,000__
-[phone]
-table | Bear | Polar
-- As shown | $90,000 | $78,000
-- Check in the mail | (8,000) |
-- Wrong account | | 4,000
-- (total) Eliminated | __$82,000__ | __$82,000__
-```
-
 </MultipleChoice>
 
 ## Corrected Reconciliation and Entry {/* #corrected-reconciliation-and-entry */}
@@ -330,16 +250,6 @@ Polar Co.'s draft bank reconciliation at November 30, Year 2, shows an adjusted 
   > This books the whole difference as a plug. Both causes are on the bank side, so the entry would understate Polar's cash by \$1,500 and hide the errors in the reconciliation.
 
 Only book-side items are recorded. A check that cleared in November is no longer outstanding, so the list was \$1,100 too high, and a check charged in error is the bank's mistake, added back to the balance per bank. Together they raise the adjusted balance per bank by \$1,100 + \$400 = \$1,500, and the two sides agree. The service charge is the draft's one book-side item, and Polar records it as it would have anyway.
-
-```drawing
-id: FIG-FAR-01349
-# The whole difference is on the bank's side
-text: A bar. What the draft's bank side is missing: $1,500: $1,100 (check that had already cleared) and $400 (the bank's error). Polar's ledger needs $0 for it.
-stack max=1500 What the draft's bank side is missing: $1,500
-- gray 1100 $1,100 ;; Check that had already cleared
-- gray 400 $400 ;; The bank's error
-small Polar's ledger needs __$0__ for it.
-```
 
 </MultipleChoice>
 
@@ -400,21 +310,6 @@ On December 31, Year 2, Grizzly Inc. deposited in its payroll account a \$30,000
 
 When the receipt is recorded before year-end and the disbursement after, the same cash is counted in both accounts, and total cash is overstated by \$30,000. The side recorded late is corrected: Grizzly records the check in the operating account at December 31, Year 2. Then the \$30,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and total cash counts it once.
 
-```drawing
-id: FIG-FAR-01351
-# The $30,000 went in before it came out
-text: A table. Payroll account, In the books: $30,000; Corrected: $30,000. Operating account, In the books: 0; Corrected: (30,000). Total cash, In the books: $30,000; Corrected: $0.
-table Cash at December 31 | In the books | Corrected
-- Payroll account | $30,000 | $30,000
-- Operating account | 0 | (30,000)
-- (total) Total cash | __=yellow $30,000__ | $0
-[phone]
-table Cash | Books | Corrected
-- Payroll | $30,000 | $30,000
-- Operating | 0 | (30,000)
-- (total) Total | __=yellow $30,000__ | $0
-```
-
 </MultipleChoice>
 
 ## Review Findings {/* #review-findings-1 */}
@@ -435,16 +330,6 @@ Panda Industries' trade receivables were \$180,000 at January 1, Year 2, and its
   > This subtracts the whole cash receipts journal. Cash sales and the loan proceeds never passed through receivables, so only the \$640,000 of collections on account reduces them.
 
 Build every line from its source: \$180,000 + \$700,000 + \$1,500 - \$640,000 - \$12,000 - \$5,000 = \$224,500, so the ledger holds \$6,000 that the source documents do not support. The staff's balancing figure hid it: \$632,500 is \$7,500 below the journal's collections, which is the \$6,000 plus the \$1,500 recovery the staff left out. Panda investigates the \$6,000, starting with manual entries to the control account, before deciding on an adjustment.
-
-```drawing
-id: FIG-FAR-01352
-# One plugged figure hid two things
-text: A bar. Collections that the staff left out: $7,500: $6,000 (in the ledger with no support) and $1,500 (recovery). The journal has $640,000 of collections, and the staff used $632,500.
-stack max=7500 Collections that the staff left out: $7,500
-- green 6000 $6,000 ;; In the ledger with no support
-- gray 1500 $1,500 ;; Recovery
-small The journal has $640,000 of collections, and the staff used $632,500.
-```
 
 </MultipleChoice>
 
@@ -557,17 +442,6 @@ While reviewing Polar Co.'s December 31, Year 2, reconciliations, the controller
 
 The review checklist ends with follow-through: timing items clear next period, stale items such as old outstanding checks and unapplied cash are investigated, and control findings are reported. The deposit, the check, and the transfer are timing items that clear in January. A payment left unapplied since April is not a timing item, and carrying it forward again would leave a customer's account and the aging wrong for another period.
 
-```drawing
-id: FIG-FAR-01355
-# Three items clear in days, and one has sat since April
-text: A timeline. April: A payment arrives. December 31: Three items in transit. Early January: The three clear. A period: Still unapplied.
-timeline 0..10 pad=60
-- 0 w=420 April ;; A payment arrives
-- 8 w=480 December 31 ;; Three items in transit
-- 10 ^ w=420 Early January ;; The three clear
-- span green 0..8 Still unapplied
-```
-
 </MultipleChoice>
 
 ## Common Traps {/* #common-traps */}
@@ -588,16 +462,5 @@ Bear Co.'s check 4417, written to pay a \$2,840 invoice from Sloth Security that
   > The check image shows that Bear's books are right and the bank paid the wrong amount. A bank error is fixed on the bank side of the reconciliation, with no entry in Bear's books.
 
 The record that matches the source document is right, whichever it is. Here the canceled check and the invoice both show \$2,840, so Bear's books are right and the bank is wrong: it paid the check \$360 short, leaving its balance \$360 too high. The \$360 is subtracted from the balance per bank as a bank error, and Bear asks the bank to correct it. When a check clears at its correct amount and the books recorded it wrong, the books are the record corrected.
-
-```drawing
-id: FIG-FAR-01356
-# Three records agree, and the bank is the odd one
-text: Columns. Invoice: $2,840. Check: $2,840. Books: $2,840. Bank: $2,480.
-columns h=280 $
-- gray Invoice | 2840
-- gray Check | 2840
-- gray Books | 2840
-- green Bank | 2480
-```
 
 </MultipleChoice>

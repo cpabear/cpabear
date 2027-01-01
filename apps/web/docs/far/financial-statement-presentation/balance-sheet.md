@@ -213,18 +213,6 @@ What amount should Grizzly report as total current assets in its December 31, Ye
 
 Current assets are \$90,000 + \$210,000 + \$160,000 + \$15,000 = \$475,000. The installment receivables are current in full because they follow Grizzly's normal trade terms. The note from the warehouse sale arose from an unusual transaction and will not be collected within 12 months, so it is a noncurrent asset.
 
-```drawing
-id: FIG-FAR-00627
-# Normal trade terms make even the late payments current
-text: Bars to compare. Customers' installments, on normal terms: $210,000: $140,000 (due in Year 3) and $70,000 (due later: still current). Note from the sale of a warehouse: $120,000: $120,000 (due in Year 5: noncurrent). Current assets: $90,000 + $210,000 + $160,000 + $15,000 = $475,000.
-stack max=210000 Customers' installments, on normal terms: $210,000
-- green 140000 $140,000 ;; Due in Year 3
-- green 70000 $70,000 ;; Due later: __still current__
-stack max=210000 Note from the sale of a warehouse: $120,000
-- gray 120000 $120,000 ;; Due in Year 5: noncurrent
-small Current assets: $90,000 + $210,000 + $160,000 + $15,000 = $475,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00089">
@@ -348,17 +336,6 @@ Bear Co., a public business entity, owns each of the following assets at Decembe
   > Land is property, plant, and equipment with an unlimited useful life, so it is neither depreciated nor amortized.
 
 Finite-lived intangible assets, such as patents, copyrights, and customer lists, are amortized and reported net of accumulated amortization. Indefinite-lived intangibles, such as a trademark the company expects to keep renewing, are not amortized, and neither is the goodwill of a public business entity; private companies and not-for-profit entities may elect to amortize goodwill over 10 years or less. Land is not depreciated.
-
-```drawing
-id: FIG-FAR-00630
-# Only a life that ends is spread over the years
-text: A table. Patent, eight years left, Does its life end?: Yes; Amortized?: Yes. Trademark, to be renewed, Does its life end?: No; Amortized?: No. Goodwill, public company, Does its life end?: No; Amortized?: No. Land, Does its life end?: No; Amortized?: No.
-table Asset | Does its life end? | Amortized?
-- Patent, eight years left | Yes | __Yes__
-- Trademark, to be renewed | No | No
-- Goodwill, public company | No | No
-- Land | No | No
-```
 
 </MultipleChoice>
 
@@ -503,16 +480,6 @@ What amount should Grizzly report as total current liabilities in its December 3
 
 Current liabilities are \$90,000 + \$12,000 + \$18,000 + \$30,000 + \$100,000 = \$250,000. The declared cash dividend is a current liability because the declaration created the obligation. The bonds and the last four installments of the note (\$400,000) are noncurrent.
 
-```drawing
-id: FIG-FAR-00632
-# Only the next installment of the note is current
-text: A bar. The $500,000 note, in five installments: $100,000 (Year 3: current) and $400,000 (later: noncurrent). Current liabilities: $90,000 + $12,000 + $18,000 + $30,000 + $100,000 = $250,000.
-stack max=500000 The $500,000 note, in five installments
-- green 100000 $100,000 ;; Year 3: current
-- gray 400000 $400,000 ;; Later: noncurrent
-small Current liabilities: $90,000 + $12,000 + $18,000 + $30,000 + $100,000 = $250,000
-```
-
 </MultipleChoice>
 
 #### Demand Notes and Acceleration Clauses {/* #demand-notes-and-acceleration-clauses */}
@@ -623,26 +590,6 @@ On February 1, Year 3, before issuing its Year 2 financial statements, Bear issu
   > This leaves the whole lease liability in noncurrent liabilities: \$960,000 + \$300,000 + \$70,000 + \$200,000. The \$50,000 due in Year 3 is the current portion and is reported as a current liability.
 
 Noncurrent liabilities are \$960,000 + \$250,000 + \$70,000 + \$200,000 = \$1,480,000. The note is due within a year, but Bear intended to refinance it and showed it could by issuing long-term bonds after the balance sheet date and before the statements were issued, and the \$300,000 of proceeds covers the whole note. Deferred tax liabilities are always noncurrent. The accounts payable and the \$50,000 current portion of the lease liability are current.
-
-```drawing
-id: FIG-FAR-00635
-# A note that new bonds will replace is noncurrent
-text: A running total: Bonds, less the discount, $960,000; lease, due after Year 3, plus $250,000; deferred tax liability, plus $70,000; note to be refinanced, plus $200,000; noncurrent liabilities, $1,480,000.
-bridge h=360 min=800000 $
-- (start) Bonds, less // the discount | 960000
-- Lease, due // after Year 3 | +250000
-- Deferred tax // liability | +70000
-- Note to be // refinanced | +200000
-- (total) Noncurrent // liabilities | 1480000
-small The columns start at $800,000.
-[phone]
-table | Amount
-- Bonds, less the discount | $960,000
-- Lease, due after Year 3 | 250,000
-- Deferred tax liability | 70,000
-- Note to be refinanced | 200,000
-- (total) Noncurrent liabilities | $1,480,000
-```
 
 </MultipleChoice>
 
@@ -907,17 +854,6 @@ What amounts should Polar report as cash and as a current liability for bank ove
 
 Polar nets the two First Bank accounts, \$50,000 - \$8,000 = \$42,000, and reports that as cash. The \$5,000 Second Bank overdraft is in effect a short-term loan from that bank, so it is reported as a current liability rather than as negative cash.
 
-```drawing
-id: FIG-FAR-00639
-# An overdraft is offset only at its own bank
-text: Bars to compare. First Bank: $50,000, less an overdraft of $8,000: $42,000 (cash) and $8,000. Second Bank: nothing to offset: $5,000 (current liability).
-stack max=50000 First Bank: $50,000, less an overdraft of $8,000
-- green 42000 $42,000 ;; Cash
-- (hatch) 8000 $8,000
-stack max=50000 Second Bank: nothing to offset
-- dark 5000 $5,000 ;; Current liability
-```
-
 </MultipleChoice>
 
 ### Offsetting Assets and Liabilities {/* #offsetting-assets-and-liabilities */}
@@ -966,25 +902,6 @@ Grizzly offsets balances whenever GAAP permits. It has a legally enforceable rig
   > This reports every receivable gross: \$80,000 + \$25,000 + \$50,000. Grizzly has an enforceable right to settle with Kodiak net and intends to do so, so those balances may be offset, and Grizzly's policy is to offset them.
 
 A right of setoff requires that each party owe the other determinable amounts, that Grizzly have the right to set off, that it intend to, and that the right be enforceable at law. Only the Kodiak balances meet all four conditions, so they are netted to a \$50,000 receivable. The Cub balances fail the intent condition and stay gross, and the Polar receivable and the Panda payable involve different parties. Total receivables are \$50,000 + \$25,000 + \$50,000 = \$125,000, and total payables are \$40,000 + \$45,000 = \$85,000.
-
-```drawing
-id: FIG-FAR-00640
-# Only the Kodiak balances may be netted
-text: A table. Kodiak, Owes Grizzly: $80,000; Is owed: $30,000; Receivable: $50,000. Cub, Owes Grizzly: 25,000; Is owed: 40,000; Receivable: 25,000. Polar, Owes Grizzly: 50,000; Receivable: 50,000. Panda, Is owed: 45,000; Receivable: 0. Total, Receivable: $125,000.
-table Company | Owes Grizzly | Is owed | Receivable
-- Kodiak | $80,000 | $30,000 | __$50,000__
-- Cub | 25,000 | 40,000 | 25,000
-- Polar | 50,000 | | 50,000
-- Panda | | 45,000 | 0
-- (total) Total | | | $125,000
-[phone]
-table Company | Owes Grizzly | Receivable
-- Kodiak | $80,000 | __$50,000__
-- Cub | 25,000 | 25,000
-- Polar | 50,000 | 50,000
-- (total) Total | | $125,000
-small Kodiak's receivable is net of the $30,000 that Grizzly owes it.
-```
 
 </MultipleChoice>
 
@@ -1108,17 +1025,6 @@ At December 31, Year 2, Grizzly Inc. has \$200,000 in a bank account. Under its 
 
 Cash that is restricted to buying or building a noncurrent asset is left out of current assets, whenever it will be spent. Grizzly cannot use the \$200,000 to pay suppliers, wages, or other current liabilities, so counting it as current would make Grizzly look more liquid than it is. The amount goes on a separate line for restricted cash among the noncurrent assets.
 
-```drawing
-id: FIG-FAR-00642
-# The cash goes where the building will go
-text: A table. Spent in Year 3?, Ordinary cash: Yes; The $200,000: Yes. Can it pay suppliers?, Ordinary cash: Yes; The $200,000: No. What it turns into, Ordinary cash: Anything; The $200,000: A building. Reported as, Ordinary cash: Current; The $200,000: Noncurrent.
-table | Ordinary cash | The $200,000
-- Spent in Year 3? | Yes | Yes
-- Can it pay suppliers? | Yes | __No__
-- What it turns into | Anything | A building
-- (total) Reported as | Current | Noncurrent
-```
-
 </MultipleChoice>
 
 #### Receivables and Payables Shown Net {/* #receivables-and-payables-shown-net */}
@@ -1157,18 +1063,6 @@ Panda Industries' draft balance sheet at December 31, Year 2, shows current asse
   > This is the draft's own ratio: \$520,000 ÷ \$220,000. Both items hide a liability, so the draft makes Panda look more liquid than it is.
 
 Amounts that Panda owes and amounts that it is owed are shown separately unless a right of setoff exists. Undoing the two nettings raises current assets to \$600,000 and current liabilities to \$300,000. Working capital stays at \$300,000, because each correction adds the same amount to both, but a current ratio above 1.0 falls when that happens, here from about 2.36 to 2.00.
-
-```drawing
-id: FIG-FAR-00643
-# Undoing the netting adds the same amount to both sides
-text: A table. Draft, Current assets: $520,000; Current liabilities: $220,000. Owed to customers, Current assets: +50,000; Current liabilities: +50,000. Owed by the supplier, Current assets: +30,000; Current liabilities: +30,000. Corrected, Current assets: $600,000; Current liabilities: $300,000. The ratio falls from 2.36 to 2.00.
-table | Current assets | Current liabilities
-- Draft | $520,000 | $220,000
-- Owed to customers | +50,000 | +50,000
-- Owed by the supplier | +30,000 | +30,000
-- (total) Corrected | $600,000 | $300,000
-small The ratio falls from 2.36 to 2.00.
-```
 
 </MultipleChoice>
 
@@ -1220,18 +1114,6 @@ What amount should Bear report as property, plant, and equipment in its December
   > This adds the vacant lot: \$820,000 + \$200,000. Land held in the hope of a higher price is not used in operations, so it is not property, plant, and equipment.
 
 Property, plant, and equipment is property that a company uses in its operations: \$400,000 + \$300,000 + \$120,000 = \$820,000. What Bear is doing with each piece of land decides where it goes. The vacant lot is held for a gain, and the former warehouse is held for sale, so each is reported outside property, plant, and equipment.
-
-```drawing
-id: FIG-FAR-00644
-# What Bear does with a property decides where it goes
-text: A table. Headquarters and its land, What it is for: Used; PP&E: $700,000. Truck lot, What it is for: Used; PP&E: 120,000. Vacant lot, What it is for: Held for a gain. Former warehouse, What it is for: Held for sale. Total, PP&E: $820,000.
-table Property | What it is for | PP&E
-- Headquarters and its land | Used | $700,000
-- Truck lot | Used | 120,000
-- Vacant lot | __Held for a gain__ |
-- Former warehouse | __Held for sale__ |
-- (total) Total | | $820,000
-```
 
 </MultipleChoice>
 
@@ -1429,18 +1311,6 @@ Bear Co.'s draft balance sheet shows working capital of \$300,000 and a current 
 
 Working capital of \$300,000 and a ratio of 2.0 mean current assets of \$600,000 and current liabilities of \$300,000. Working capital changes only when a correction changes one of the two by itself, or by a different amount than the other. Taking restricted cash out of current assets does: \$560,000 - \$300,000 = \$260,000, and \$560,000 ÷ \$300,000 is about 1.87. An amount added to both leaves the difference alone and moves only the ratio.
 
-```drawing
-id: FIG-FAR-00647
-# Only one correction changes current assets alone
-text: A table. None yet, Working capital: $300,000; Ratio: 2.00. Own shares to equity, Working capital: 300,000; Ratio: 2.00. Customers' credits shown, Working capital: 300,000; Ratio: 1.88. Equipment cash moved, Working capital: $260,000; Ratio: 1.87. Appropriation to equity, Working capital: 300,000; Ratio: 2.00.
-table Correction | Working capital | Ratio
-- None yet | $300,000 | 2.00
-- Own shares to equity | 300,000 | 2.00
-- Customers' credits shown | 300,000 | 1.88
-- Equipment cash moved | __$260,000__ | __1.87__
-- Appropriation to equity | 300,000 | 2.00
-```
-
 </MultipleChoice>
 
 ---
@@ -1546,23 +1416,6 @@ What amount should Bear report as investments and funds in its December 31, Year
 
 Investments and funds are \$300,000 + \$200,000 + \$80,000 + \$15,000 = \$595,000. The AFS securities to be sold within the year and the trading securities are current assets, and the deferred tax asset is reported with other noncurrent assets.
 
-```drawing
-id: FIG-FAR-00648
-# Held for the long term, or to be sold soon?
-text: Current assets: $50,000 of AFS securities, to be sold; $40,000 of trading securities. Investments and funds: $300,000 stake in Polar; $200,000 of bonds to hold; $80,000 sinking fund; $15,000 of life insurance. Other noncurrent: $25,000 deferred tax asset.
-buckets
-- Current assets
-  - $50,000 of AFS securities, to be sold
-  - $40,000 of trading securities
-- Investments and funds
-  - $300,000 stake in Polar
-  - $200,000 of bonds to hold
-  - $80,000 sinking fund
-  - $15,000 of life insurance
-- Other noncurrent
-  - $25,000 deferred tax asset
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00104">
@@ -1590,20 +1443,6 @@ The sinking fund is reported with investments and funds. What amount should Pola
   > This adds the bonds due June 30, Year 3: \$217,000 + \$400,000. They will be retired from a sinking fund that is not a current asset, so they stay noncurrent.
 
 Current liabilities are accounts payable (\$100,000), the Second Bank overdraft (\$12,000), which cannot be offset against cash at another bank, the demand note (\$80,000), and the cash dividends payable (\$25,000), a total of \$217,000. The stock dividend distributable is part of equity, and the bonds to be paid from the sinking fund remain noncurrent.
-
-```drawing
-id: FIG-FAR-00649
-# Two of the six are not current liabilities
-text: A table. Accounts payable, Current: $100,000. Second Bank overdraft, Current: 12,000. Demand note, Current: 80,000. Cash dividends, Current: 25,000. Stock dividend, Reported elsewhere: In equity. Bonds the fund will pay, Reported elsewhere: As noncurrent. Total, Current: $217,000.
-table | Current | Reported elsewhere
-- Accounts payable | $100,000 |
-- Second Bank overdraft | 12,000 |
-- Demand note | 80,000 |
-- Cash dividends | 25,000 |
-- Stock dividend | | In equity
-- Bonds the fund will pay | | As noncurrent
-- (total) Total | $217,000 |
-```
 
 </MultipleChoice>
 
@@ -1661,18 +1500,6 @@ What amount should Kodiak report as working capital at December 31, Year 2?
   > This classifies the demand note by when Kodiak expects to pay it: \$412,000 - \$120,000. A note payable on demand is current, because the bank can require payment at any time.
 
 Current assets are \$50,000 + \$200,000 + \$150,000 + \$12,000 = \$412,000; installment receivables on normal trade terms are current in full. Current liabilities are \$90,000 + \$100,000 + \$30,000 = \$220,000; the deferred tax liability is always noncurrent. Working capital is \$412,000 - \$220,000 = \$192,000.
-
-```drawing
-id: FIG-FAR-00651
-# Working capital is what current assets leave over
-text: Bars to compare. Current assets: $412,000. Current liabilities, and what is left: $220,000 (current liabilities) and $192,000 (working capital). Current assets have $12,000 of the rent, and current liabilities all of the demand note.
-stack max=412000 Current assets
-- gray 412000 $412,000
-stack max=412000 Current liabilities, and what is left
-- dark 220000 $220,000 ;; Current liabilities
-- green 192000 $192,000 ;; Working capital
-small Current assets have $12,000 of the rent, and current liabilities all of the demand note.
-```
 
 </MultipleChoice>
 

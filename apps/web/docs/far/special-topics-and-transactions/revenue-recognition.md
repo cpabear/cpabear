@@ -191,17 +191,6 @@ Grizzly Inc. contracts to build a custom machine for \$400,000, plus a \$50,000 
 
 Grizzly estimates variable consideration with whichever method better predicts the amount it will be entitled to. For a bonus that is earned in full or not at all, that is the most likely amount: \$50,000, because earning it is more likely than not. The constraint does not limit it, so the transaction price is \$400,000 + \$50,000 = \$450,000. The sales tax is a liability to the state, not revenue.
 
-```drawing
-id: FIG-FAR-00500
-# The likely bonus is in the price, and the tax is not
-text: Bars to compare. Transaction price: $450,000: $400,000 (fixed price) and $50,000 (bonus, 80% likely). Collected for the state: $24,000.
-stack max=450000 Transaction price: $450,000
-- gray 400000 $400,000 ;; Fixed price
-- green 50000 $50,000 ;; Bonus, 80% likely
-stack max=450000 Collected for the state
-- (hatch) 24000 $24,000
-```
-
 </MultipleChoice>
 
 ### Significant Financing Component {/* #significant-financing-component */}
@@ -441,17 +430,6 @@ Dr. Credit loss expense[x] 30,000
     Cr. Allowance for credit losses[ca] 30,000
 ```
 
-```drawing
-id: FIG-FAR-00505
-# The price did not change, but the customer did
-text: Bars to compare. Revenue in March: $80,000. What Kodiak expects to collect after May: $50,000 and $30,000 (credit loss expense).
-stack max=80000 Revenue in March
-- gray 80000 $80,000
-stack max=80000 What Kodiak expects to collect after May
-- gray 50000 $50,000
-- green 30000 $30,000 ;; Credit loss expense
-```
-
 </MultipleChoice>
 
 ---
@@ -642,18 +620,6 @@ On July 1, Year 1, Polar Co. agreed to sell a customer products A and B for \$12
 
 At inception, Polar allocated the \$120,000 fixed price as \$80,000 to A and \$40,000 to B, in proportion to standalone selling prices of \$100,000 and \$50,000. When the approval resolves the uncertainty, the \$30,000 is allocated on the same basis: \$20,000 to A and \$10,000 to B. The later change in standalone selling prices is ignored. A was satisfied in Year 1, so Polar recognizes \$20,000 of revenue for A in March, Year 2. The \$10,000 for B is recognized with the rest of B's \$50,000 when B is delivered.
 
-```drawing
-id: FIG-FAR-00509
-# The bonus is split the way the first price was
-text: Bars to compare. Fixed price: $120,000: $80,000 (product A) and $40,000 (product B). After the approval: $30,000: $20,000 (a is delivered: revenue now) and $10,000 (B waits for delivery).
-stack max=120000 Fixed price: $120,000
-- green 80000 $80,000 ;; Product A
-- gray 40000 $40,000 ;; Product B
-stack max=30000 After the approval: $30,000
-- green 20000 $20,000 ;; A is delivered: revenue now
-- gray 10000 $10,000 ;; B waits for delivery
-```
-
 </MultipleChoice>
 
 #### Obligations That Are Partly Done {/* #obligations-that-are-partly-done */}
@@ -788,17 +754,6 @@ Polar Co. sells five-year phone plans for other companies. Its work is complete 
 
 Commissions that depend on the future are variable consideration. When their estimate changes, the part that belongs to an obligation already satisfied is recognized in the period of the change, as revenue or as a reduction of revenue. Polar finished its work on the Year 1 plans when they were sold, so all \$250,000 comes off Year 2's revenue: \$200,000 - \$250,000 = (\$50,000).
 
-```drawing
-id: FIG-FAR-00511
-# The cut for old plans is larger than the year's new revenue
-text: Bars to compare. Earned on Year 2's plans: $200,000. Taken off for Year 1's plans: $250,000: $200,000 (uses up Year 2's revenue) and $50,000 (below zero).
-stack max=250000 Earned on Year 2's plans
-- gray 200000 $200,000
-stack max=250000 Taken off for Year 1's plans: $250,000
-- gray 200000 $200,000 ;; Uses up Year 2's revenue
-- green 50000 $50,000 ;; Below zero
-```
-
 </MultipleChoice>
 
 #### When the Price Goes Down {/* #when-the-price-goes-down */}
@@ -845,16 +800,6 @@ Kodiak Partners has a \$5,000,000 contract to build a plant, a single performanc
 
 A penalty is variable consideration. Once Kodiak expects to finish late, the transaction price falls to \$4,700,000, and the change is recognized through a cumulative catch-up. Revenue to date is 60% × \$4,700,000 = \$2,820,000. Year 1 recognized 40% × \$5,000,000 = \$2,000,000, which is not restated, so Year 2 revenue is \$820,000. Put another way, Year 2's work brings in \$940,000, less 40% × \$300,000 = \$120,000 for Year 1's work.
 
-```drawing
-id: FIG-FAR-00512
-# Year 2 gets only what the lower price leaves it
-text: A bar. 60% of $4,700,000: $2,820,000: $2,000,000 (already in Year 1) and $820,000 (Year 2). Year 1 was 40% of the old price, $5,000,000.
-stack max=2820000 60% of $4,700,000: $2,820,000
-- gray 2000000 $2,000,000 ;; Already in Year 1
-- green 820000 $820,000 ;; Year 2
-small Year 1 was 40% of the old price, $5,000,000.
-```
-
 </MultipleChoice>
 
 #### A Changed Price or a New Deal {/* #a-changed-price-or-a-new-deal */}
@@ -892,17 +837,6 @@ Bear Co. has delivered 500 of the 900 distinct units that a customer ordered at 
 
 The question is whether the price could have moved under the original deal. Discounts that the contract promised, cuts that the seller usually gives, and cuts for its own poor work are changes in the original transaction price, so the share for units already delivered is recognized at once. A cut that answers a market change that neither side expected is a contract modification. Because the 400 remaining units are distinct from those delivered, Bear accounts for it prospectively, and revenue already recognized does not change.
 
-```drawing
-id: FIG-FAR-00513
-# Could the price have moved under the first deal?
-text: A table. Promised for large orders, First deal?: Yes; Falls on: All 900 units. Bear often gives cuts, First deal?: Yes; Falls on: All 900 units. Some units were faulty, First deal?: Yes; Falls on: Units delivered. The market fell, First deal?: No; Falls on: The 400 left.
-table Why the price was cut | First deal? | Falls on
-- Promised for large orders | Yes | All 900 units
-- Bear often gives cuts | Yes | All 900 units
-- Some units were faulty | Yes | Units delivered
-- The market fell | __No__ | __The 400 left__
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01600">
@@ -919,15 +853,6 @@ On January 1, Year 1, Panda Industries delivered a machine and began three years
   > The \$60,000 still to be earned falls to \$36,000, which is spread over the two years of maintenance that remain.
 
 The original contract did not foresee the cut, Panda does not usually give cuts, and the reason has nothing to do with its work, so this is a contract modification. The remaining months of maintenance are distinct from what was already delivered, so the change is prospective. The maintenance was allocated \$90,000, or \$30,000 a year, and \$60,000 of it was unearned on January 1, Year 2. After the cut, \$36,000 remains, or \$18,000 a year. The \$300,000 recognized in Year 1 does not change.
-
-```drawing
-id: FIG-FAR-00514
-# The cut falls on the upkeep still to come
-text: A bar. Unearned on January 1, Year 2: $60,000: $36,000 (left for two years: $18,000 a year) and $24,000 (the cut).
-stack max=60000 Unearned on January 1, Year 2: $60,000
-- green 36000 $36,000 ;; Left for two years: $18,000 a year
-- (hatch) 24000 $24,000 ;; The cut
-```
 
 </MultipleChoice>
 
@@ -1061,18 +986,6 @@ Progress is measured on a cumulative basis with the latest estimate of total cos
 
 The higher cost estimate is a change in estimate, recognized in Year 2 through this cumulative catch-up rather than by restating Year 1. Billings do not determine revenue; they decide only whether Polar reports a contract asset or a contract liability.
 
-```drawing
-id: FIG-FAR-00515
-# Year 2 gets the revenue to date, less Year 1's
-text: Bars to compare. End of Year 1: 40% done: $1,200,000. End of Year 2: 65% done: $1,200,000 (Year 1), $750,000 (Year 2) and $1,050,000 (still to earn).
-stack max=3000000 End of Year 1: 40% done
-- gray 1200000 $1,200,000
-stack max=3000000 End of Year 2: 65% done
-- gray 1200000 $1,200,000 ;; Year 1
-- green 750000 $750,000 ;; Year 2
-- (hatch) 1050000 $1,050,000 ;; Still to earn
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00520">
@@ -1132,15 +1045,6 @@ Kodiak Partners is building a research vessel, which the customer controls as it
   > This uses the amount billed. Billings do not determine revenue; they affect only the contract asset or contract liability.
 
 Kodiak satisfies the obligation over time but cannot reasonably measure progress, because it has no reliable estimate of total costs. Since it expects to recover its costs, it recognizes revenue equal to the \$1,500,000 of costs incurred, and Year 1 gross profit is zero. Kodiak has collected \$2,000,000 against \$1,500,000 of revenue, so it reports a \$500,000 contract liability. Once it can reliably estimate total costs, it will measure progress and catch up the profit on the work done to date.
-
-```drawing
-id: FIG-FAR-00517
-# With no measure of progress, revenue equals cost
-text: A bar. Collected: $2,000,000: $1,500,000 (revenue, the same as the costs) and $500,000 (contract liability).
-stack max=2000000 Collected: $2,000,000
-- green 1500000 $1,500,000 ;; Revenue, the same as the costs
-- (hatch) 500000 $500,000 ;; Contract liability
-```
 
 </MultipleChoice>
 
@@ -1311,17 +1215,6 @@ In December, Year 1, Panda Industries delivered one machine to each of four part
   > Panda can objectively determine that the machine meets the specifications, so acceptance is a formality and control transferred on delivery.
 
 An acceptance clause delays revenue only when the seller cannot objectively determine that the product meets the agreed specifications. The machine tested by Panda before shipping meets them by Panda's own measurement, so its formal acceptance is a formality and Panda recognizes revenue on delivery in Year 1. The machine judged by its results in the customer's line cannot be evaluated until it runs there, so it waits for acceptance. The trial machine waits for acceptance or the end of the trial, and the consigned machine waits for the dealer's resale.
-
-```drawing
-id: FIG-FAR-00520
-# What is each machine still waiting for?
-text: A table. At a dealer, Waits for: A resale; Year 1?: No. On a 60-day trial, Waits for: Acceptance, or the 60 days; Year 1?: No. Judged by its results in use, Waits for: Acceptance; Year 1?: No. Tested before shipping, Waits for: Nothing; Year 1?: Yes.
-table Machine | Waits for | Year 1?
-- At a dealer | A resale | No
-- On a 60-day trial | Acceptance, or the 60 days | No
-- Judged by its results in use | Acceptance | No
-- Tested before shipping | __Nothing__ | __Yes__
-```
 
 </MultipleChoice>
 
@@ -1547,17 +1440,6 @@ At December 31, Year 1, Panda Industries has recognized revenue for each of the 
 
 Both a contract asset and a receivable arise when the company performs before the customer pays. The difference is what the money still waits for. A receivable is an unconditional right: only time must pass before payment is due, even if some of the amount may be refunded, as when the customer can return goods. The refunds Panda expects are recorded separately, as a refund liability. The other three rights each wait for something else to happen, so they are contract assets until it does.
 
-```drawing
-id: FIG-FAR-00523
-# What does the money still wait for?
-text: A table. Design work, Waits for: The system; Reported as: Contract asset. Equipment, Waits for: Spare parts; Reported as: Contract asset. Building work, Waits for: An inspection; Reported as: Contract asset. Goods sold, Waits for: Only time; Reported as: Receivable.
-table | Waits for | Reported as
-- Design work | The system | Contract asset
-- Equipment | Spare parts | Contract asset
-- Building work | An inspection | Contract asset
-- Goods sold | __Only time__ | __Receivable__
-```
-
 </MultipleChoice>
 
 ### Contract Balances on Long-Term Contracts {/* #contract-balances-on-long-term-contracts */}
@@ -1616,17 +1498,6 @@ All billed amounts are due under the contracts' terms. What amounts should Grizz
   > Contract 1 has recognized \$300,000 more revenue than it has billed, a contract asset; Contract 2 has billed \$100,000 more than it has earned, a contract liability.
 
 Compare cumulative revenue with cumulative billings on each contract. Contract 1: \$2,400,000 - \$2,100,000 = \$300,000 of unbilled revenue, a contract asset. Contract 2: \$1,000,000 - \$900,000 = \$100,000 billed ahead of the work, a contract liability. The two are reported separately. Grizzly also reports \$300,000 of accounts receivable for Contract 1's uncollected billings (\$2,100,000 - \$1,800,000), which is neither a contract asset nor a contract liability.
-
-```drawing
-id: FIG-FAR-00524
-# One contract is ahead of its bills, and one is behind
-text: A table. Revenue to date, Contract 1: $2,400,000; Contract 2: $900,000. Bills to date, Contract 1: 2,100,000; Contract 2: 1,000,000. Contract asset, Contract 1: $300,000. Contract liability, Contract 2: $100,000.
-table | Contract 1 | Contract 2
-- Revenue to date | $2,400,000 | $900,000
-- Bills to date | 2,100,000 | 1,000,000
-- (total) Contract asset | $300,000 |
-- (total) Contract liability | | $100,000
-```
 
 </MultipleChoice>
 
@@ -1780,15 +1651,6 @@ What amount of gross profit should Polar report on the contract for Year 3?
 
 A finished contract's gross profit is its price less what the work really cost: \$9,000,000 - \$7,400,000 = \$1,600,000. Year 3 gets whatever earlier years did not recognize. At the end of Year 2, expected total costs were \$7,500,000, so progress was 70% and gross profit to date was 70% × (\$9,000,000 - \$7,500,000) = \$1,050,000. Year 3's gross profit is \$1,600,000 - \$1,050,000 = \$550,000. As a check, Year 3 revenue is \$2,700,000 (30% × \$9,000,000), and its costs are \$2,150,000.
 
-```drawing
-id: FIG-FAR-00525
-# Year 3 gets the profit that is left
-text: A bar. The whole contract: $1,600,000 of profit: $1,050,000 (recognized by Year 2) and $550,000 (Year 3).
-stack max=1600000 The whole contract: $1,600,000 of profit
-- gray 1050000 $1,050,000 ;; Recognized by Year 2
-- green 550000 $550,000 ;; Year 3
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01605">
@@ -1811,17 +1673,6 @@ Year 2
 Dr. Accounts receivable[a] 2,400,000
     Cr. Contract asset[a] 2,100,000
     Cr. Contract liability[l] 300,000
-```
-
-```drawing
-id: FIG-FAR-00526
-# The last $300,000 of bills is for work not yet done
-text: Bars to compare. Work to bill: $2,100,000 ($200,000 from before, and $1,900,000 in Year 2). Bills: $2,400,000: $2,100,000 (for that work) and $300,000 (contract liability).
-stack max=2400000 Work to bill
-- gray 2100000 $2,100,000 ;; $200,000 from before, and $1,900,000 in Year 2
-stack max=2400000 Bills: $2,400,000
-- gray 2100000 $2,100,000 ;; For that work
-- green 300000 $300,000 ;; Contract liability
 ```
 
 </MultipleChoice>
@@ -1858,18 +1709,6 @@ Late in Year 2, Grizzly Inc. learned that a construction contract would cost mor
 
 Total expected cost drives both the percentage complete and the profit expected on the contract. When it is too low, progress looks too high, and the year shows too much revenue and too much gross profit. The final profit depends only on the price and the actual costs, so Year 3 has to absorb the difference. Because Grizzly left out a cost it already knew about, the Year 2 amount is an error, not a change in estimate.
 
-```drawing
-id: FIG-FAR-00527
-# The total is right, but the wrong year has part of it
-text: Two bars of the same length, the contract's whole gross profit. As reported, Year 2 has the larger part and Year 3 the smaller. As it should be, Year 2 has less and Year 3 has more.
-stack max=100 Gross profit as reported
-- gray 62 Year 2 ;; Too much
-- green 38 Year 3 ;; Too little
-stack max=100 As it should be
-- gray 42 Year 2
-- green 58 Year 3
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-01607">
@@ -1886,17 +1725,6 @@ Polar Co. has a \$4,000,000 fixed-price construction contract, on which it recog
   > This is Year 2's loss: \$200,000 to reverse Year 1's profit and \$300,000 for the loss expected on the contract. It is already in Year 2's results.
 
 When a construction contract is expected to lose money, the entire loss is recognized at once. The contract would lose \$4,300,000 - \$4,000,000 = \$300,000, so Year 2 reported a \$500,000 loss, which reversed Year 1's \$200,000 profit and recorded the full \$300,000. The results to date were then the contract's final result. Because total costs matched the estimate, Year 3 shows neither a profit nor a loss.
-
-```drawing
-id: FIG-FAR-00528
-# Year 2 leaves nothing for Year 3
-text: A table. Year 1: $200,000. Year 2: (500,000). Year 3: 0. The contract: ($300,000).
-table | Profit or loss
-- Year 1 | $200,000
-- Year 2 | (500,000)
-- Year 3 | __0__
-- (total) The contract | ($300,000)
-```
 
 </MultipleChoice>
 
@@ -1963,17 +1791,6 @@ Grizzly Inc.'s customers hold back 10% of each construction bill. At December 31
 
 Retainage has no rule of its own, so the usual question decides: is anything other than time still in the way? When the contractor must finish or repair the work, or when an inspection or another contractor's work must come first, the right is conditional, and the retainage is included in that contract's net contract asset or contract liability. Once only a waiting period remains, the right is unconditional, and the retainage is a receivable.
 
-```drawing
-id: FIG-FAR-00530
-# Does anything but time stand in the way?
-text: A table. Grizzly makes repairs: In the contract balance. Other contractors finish: In the contract balance. The fire inspection is passed: In the contract balance. 45 days go by: A receivable.
-table First | The money held back is
-- Grizzly makes repairs | In the contract balance
-- Other contractors finish | In the contract balance
-- The fire inspection is passed | In the contract balance
-- 45 days go by | __A receivable__
-```
-
 </MultipleChoice>
 
 ---
@@ -2032,17 +1849,6 @@ Panda expects credit losses of 2% on each balance that is subject to expected cr
   > This applies the 2% to all three balances. A contract liability is something Panda owes, so there is no customer who could fail to pay it.
 
 The guidance on expected credit losses covers receivables and contract assets alike, because in both cases Panda has performed and a customer may not pay. A contract asset carries one more risk than a receivable, that the condition for payment is not met, but it carries the same credit risk. Contract liabilities are obligations to customers, so they have no credit losses. The allowance is 2% × \$650,000 = \$13,000.
-
-```drawing
-id: FIG-FAR-00531
-# Panda can lose only what its customers owe
-text: Bars to compare. Customers owe Panda: 2% of $650,000: $400,000 (receivables: $8,000) and $250,000 (contract assets: $5,000). Panda owes customers: $150,000 (no allowance).
-stack max=650000 Customers owe Panda: 2% of $650,000
-- green 400000 $400,000 ;; Receivables: $8,000
-- green 250000 $250,000 ;; Contract assets: $5,000
-stack max=650000 Panda owes customers
-- (hatch) 150000 $150,000 ;; No allowance
-```
 
 </MultipleChoice>
 
@@ -2125,18 +1931,6 @@ On December 30, Year 1, Kodiak Corp. shipped goods FOB shipping point for \$50,0
 
 Under FOB shipping point, the customer obtains control of the goods when Kodiak ships them. Delivery after that point would normally be a separate service, but Kodiak has elected to treat it as an activity to fulfill its promise to transfer the goods. So the entire \$50,000 is revenue on December 30, Year 1, and because the delivery has not yet occurred, Kodiak accrues its \$1,500 cost in Year 1 as well.
 
-```drawing
-id: FIG-FAR-00533
-# All the revenue comes when the goods ship
-text: A timeline. December 30: Shipped: $50,000 of revenue. December 31: Year 1 ends. January 3: The goods arrive. A period: The customer owns the goods. The $1,500 cost of delivery is accrued in Year 1 too.
-timeline 0..4
-- 0 December 30 ;; Shipped: $50,000 of revenue
-- 1.3 December 31 ;; Year 1 ends
-- 4 January 3 ;; The goods arrive
-- span gray 0..4 The customer owns the goods
-small The $1,500 cost of delivery is accrued in Year 1 too.
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00539">
@@ -2153,17 +1947,6 @@ On January 1, Year 1, Panda Industries transferred control of a machine to each 
   > This ignores customer Y's financing component. Panda is lending to customer Y for two years, so revenue is the cash selling price and the rest is interest.
 
 Customer X pays one year after delivery, so under the practical expedient Panda does not adjust the \$90,000 for the time value of money. Customer Y pays two years after delivery, and the contract has a significant financing component, so the transaction price is the present value of the payment: \$605,000 × 0.826446 = \$500,000 (rounded). Revenue for Year 1 is \$90,000 + \$500,000 = \$590,000. Panda also reports \$50,000 of interest income on customer Y's receivable in Year 1 and \$55,000 in Year 2.
-
-```drawing
-id: FIG-FAR-00534
-# Only the two-year wait holds interest
-text: Bars to compare. Customer X, paying in a year: $90,000. Customer Y, paying in two years: $605,000: $500,000 (revenue) and $105,000 (interest).
-stack max=605000 Customer X, paying in a year
-- green 90000 $90,000
-stack max=605000 Customer Y, paying in two years: $605,000
-- green 500000 $500,000 ;; Revenue
-- (hatch) 105000 $105,000 ;; Interest
-```
 
 </MultipleChoice>
 

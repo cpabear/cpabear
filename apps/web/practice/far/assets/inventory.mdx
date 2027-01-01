@@ -86,17 +86,6 @@ Dr. Purchase discounts lost[x] 500
 
 The freight is part of the cost of the goods and has no bearing on the discounts.
 
-```drawing
-id: FIG-FAR-00388
-# Only the late payments lose a discount
-text: A table. $20,000, paid in time, Discount: $400; Lost?: No. $30,000, paid late, Discount: 300; Lost?: Yes. $25,000, paid late, Discount: 500; Lost?: Yes. Purchase discounts lost, Lost?: $800.
-table Invoice | Discount | Lost?
-- $20,000, paid in time | $400 | No
-- $30,000, paid late | 300 | Yes
-- $25,000, paid late | 500 | Yes
-- (total) Purchase discounts lost | | $800
-```
-
 </MultipleChoice>
 
 ## Ownership of Goods {/* #ownership-of-goods */}
@@ -162,25 +151,6 @@ The count left out goods costing \$50,000 that Panda transferred to Polar Co., a
   > This keeps the \$30,000 of goods billed and held for the first customer (\$400,000 + \$50,000). Those goods meet all four criteria, so the customer controls them, and they leave Panda's inventory.
 
 A bill-and-hold customer obtains control only when the reason for the arrangement is substantive, the goods are identified separately as the customer's, they are ready for physical transfer, and the seller cannot use them or direct them to another customer. Group 1 meets all four, so it comes out of Panda's inventory. Group 2 fails the last criterion, so it stays. The goods at Polar stay in Panda's inventory too: Panda must buy them back, and because the \$63,000 repurchase price is at least the \$60,000 it received, the transfer is a financing, recorded as a \$60,000 liability with interest accruing to the repurchase date. Inventory is \$400,000 - \$30,000 + \$50,000 = \$420,000.
-
-```drawing
-id: FIG-FAR-00390
-# Group 1 leaves, and the goods at Polar stay
-text: A running total: Counted, $400,000; group 1: the customer's, minus $30,000; at Polar: a loan, plus $50,000; Panda's inventory, $420,000. Group 2 is in the count, and it stays.
-bridge h=360 min=300000 $
-- (start) Counted | 400000
-- Group 1: // the customer's | -30000
-- At Polar: // a loan | +50000
-- (total) Panda's // inventory | 420000
-small The columns start at $300,000. Group 2 is in the count, and it stays.
-[phone]
-table | Amount
-- Counted | $400,000
-- Group 1: the customer's | (30,000)
-- At Polar: a loan | 50,000
-- (total) Panda's inventory | $420,000
-small Group 2 is in the count, and it stays.
-```
 
 </MultipleChoice>
 
@@ -284,23 +254,6 @@ What amount should Bear report as inventory in its December 31, Year 2, balance 
 
 Convert each year-end inventory to base-year prices: \$176,000 ÷ 1.10 = \$160,000 at December 31, Year 1, a \$10,000 layer, and \$216,000 ÷ 1.20 = \$180,000 at December 31, Year 2, a \$20,000 layer. Then price each layer at the index for the year it was added: \$150,000 × 1.00 + \$10,000 × 1.10 + \$20,000 × 1.20 = \$150,000 + \$11,000 + \$24,000 = \$185,000.
 
-```drawing
-id: FIG-FAR-00393
-# Each layer keeps the price of its own year
-text: A table. Base, Base-year prices: $150,000; Index: 1.00; Inventory: $150,000. Year 1, Base-year prices: 10,000; Index: 1.10; Inventory: 11,000. Year 2, Base-year prices: 20,000; Index: 1.20; Inventory: 24,000. Total, Base-year prices: $180,000; Inventory: $185,000.
-table Layer | Base-year prices | Index | Inventory
-- Base | $150,000 | 1.00 | $150,000
-- Year 1 | 10,000 | 1.10 | 11,000
-- Year 2 | 20,000 | 1.20 | 24,000
-- (total) Total | $180,000 | | $185,000
-[phone]
-table Layer | Base | Index | Now
-- Base | $150,000 | 1.00 | $150,000
-- Year 1 | 10,000 | 1.10 | 11,000
-- Year 2 | 20,000 | 1.20 | 24,000
-- (total) | $180,000 | | $185,000
-```
-
 </MultipleChoice>
 
 ## Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
@@ -382,17 +335,6 @@ What amount should Kodiak report for the heaters in its December 31, Year 2, bal
 
 Inventory measured using LIFO is carried at the lower of cost or market, where market is replacement cost limited by a ceiling (NRV) and a floor (NRV less a normal profit margin). The ceiling is \$30 - \$4 = \$26, and the floor is \$26 - \$6 = \$20. Replacement cost of \$21 lies between them, so market is \$21, the middle value of the three. Market is below the \$28 cost, so the heaters are reported at 2,000 × \$21 = \$42,000, a write-down of \$14,000.
 
-```drawing
-id: FIG-FAR-00395
-# Replacement cost lies between the floor and the ceiling
-text: A timeline. $20: Floor. $21: Replacement cost. $26: Ceiling. $28: Cost.
-timeline 18..30 pad=40 | phone: timeline 18..30 pad=40
-- 20 $20 ;; Floor
-- 21 ^ __$21__ ;; Replacement cost
-- 26 $26 ;; Ceiling
-- 28 ^ $28 ;; Cost
-```
-
 </MultipleChoice>
 
 ## Commitments Protected by Sales Contracts {/* #commitments-protected-by-sales-contracts */}
@@ -460,21 +402,6 @@ Grizzly's gross profit has averaged 30% of net sales. What amount should Grizzly
   > Goods available of \$522,000 less estimated cost of goods sold of \$378,000 (\$540,000 × 70%).
 
 Goods available for sale are \$120,000 + \$390,000 + \$12,000 = \$522,000. Net sales are \$560,000 - \$20,000 = \$540,000, and with a gross profit of 30% of sales, estimated cost of goods sold is \$540,000 × 70% = \$378,000. Estimated ending inventory is \$522,000 - \$378,000 = \$144,000. The gross profit method is acceptable for interim reports like this one, though not for annual financial statements. The selling expenses play no part in the estimate.
-
-```drawing
-id: FIG-FAR-00397
-# The estimate, from goods available down
-text: A running total: Goods available, $522,000; cost of sales: 70% of net sales, minus $378,000; inventory, $144,000.
-bridge h=360 $
-- (start) Goods // available | 522000
-- Cost of sales: // 70% of net sales | -378000
-- (total) Inventory | 144000
-[phone]
-table | Amount
-- Goods available | $522,000
-- Cost of sales: 70% of net sales | (378,000)
-- (total) Inventory | $144,000
-```
 
 </MultipleChoice>
 

@@ -59,22 +59,10 @@ The fixed overhead rate is \$200,000 ÷ 10,000 = \$20 a unit, so \$160,000 is al
 ```drawing
 id: FIG-FAR-00361
 # The strike's idle capacity never reaches inventory
-text: A running total: Direct materials, $30; direct labor, plus $20; variable overhead, plus $10; fixed overhead, plus $20; cost of a unit, $80. Costs for each of 8,000 units. Fixed overhead is $200,000 over the normal 10,000.
-bridge h=340 $
-- (start) Direct materials | 30
-- Direct labor | +20
-- Variable overhead | +10
-- Fixed overhead | +20
-- (total) Cost of a unit | 80
-small Costs for each of 8,000 units. Fixed overhead is $200,000 over the normal 10,000.
-[phone]
-table | Amount
-- Direct materials | $30
-- Direct labor | 20
-- Variable overhead | 10
-- Fixed overhead | 20
-- (total) Cost of a unit | $80
-small Costs for each of 8,000 units. Fixed overhead is $200,000 over the normal 10,000.
+text: A bar. Fixed overhead: $200,000, or $20 for each of 10,000 units: $160,000 (cost of the 8,000 units made) and $40,000 (expensed).
+stack max=200000 Fixed overhead: $200,000, or $20 for each of 10,000 units
+- gray 160000 $160,000 ;; Cost of the 8,000 units made
+- green 40000 $40,000 ;; Expensed
 ```
 
 </MultipleChoice>
@@ -93,24 +81,6 @@ Kodiak Partners bought merchandise invoiced at \$80,000, terms 2/10, n/30, FOB s
   > This adds the \$4,500 of freight to customers (\$82,600 + \$4,500). Freight-out is a selling cost, not a cost of bringing the goods to a saleable location.
 
 Inventory cost is the purchase price, net of purchase discounts, plus the costs of bringing the goods to a saleable condition and location: \$80,000 × 98% + \$3,000 + \$1,200 = \$82,600. Under FOB shipping point terms, Kodiak owned the goods in transit, so the freight and insurance to its warehouse are part of their cost. Freight-out and sales commissions are selling costs, expensed as incurred.
-
-```drawing
-id: FIG-FAR-00362
-# What it takes to get the goods to the shelf
-text: A running total: Price, net of the discount, $78,400; freight-in, plus $3,000; insurance, plus $1,200; cost of the goods, $82,600.
-bridge h=340 min=70000 $
-- (start) Price, net of // the discount | 78400
-- Freight-in | +3000
-- Insurance | +1200
-- (total) Cost of // the goods | 82600
-small The columns start at $70,000.
-[phone]
-table | Amount
-- Price, net of the discount | $78,400
-- Freight-in | 3,000
-- Insurance | 1,200
-- (total) Cost of the goods | $82,600
-```
 
 </MultipleChoice>
 
@@ -661,19 +631,6 @@ Panda Industries uses LIFO for its camping stoves and the weighted-average metho
 
 Which test applies depends on the cost flow method. NRV, net realizable value, is the estimated selling price less the costs to complete and sell. Inventory measured using LIFO or the retail inventory method is carried at the lower of cost or market, where market is replacement cost limited by a ceiling (NRV) and a floor (NRV less a normal profit margin). Inventory measured using any other method, including FIFO and average cost, is carried at the lower of cost and NRV.
 
-```drawing
-id: FIG-FAR-00370
-# The cost flow method picks the test
-text: LIFO or the retail method: Lower of cost or market; Market has a ceiling and a floor. FIFO, average cost, and the rest: Lower of cost and NRV; Price less the costs to finish and sell.
-buckets
-- LIFO or the retail method
-  - Lower of cost or market
-  - Market has a ceiling // and a floor
-- FIFO, average cost, and the rest
-  - Lower of cost and NRV
-  - Price less the costs // to finish and sell
-```
-
 </MultipleChoice>
 
 ### Lower of Cost and Net Realizable Value {/* #lower-of-cost-and-net-realizable-value */}
@@ -965,17 +922,6 @@ A firm contract to sell the products made from the copper covers the copper's co
 
 A decline in market price below the price of a noncancelable purchase commitment is a loss in the period of the decline, unless the amounts to be realized from the goods are adequately protected by firm sales contracts. The copper is protected, so its \$30,000 decline is not a loss. The aluminum is not: its loss is \$120,000 - \$105,000 = \$15,000, measured at December 31, Year 2. The further \$5,000 decline by February 10 is a Year 3 loss.
 
-```drawing
-id: FIG-FAR-00375
-# A firm sales contract takes away the loss
-text: Questions in order. Is the contract to buy noncancelable? If no: No loss yet. Has the market price fallen below it? If no: No loss. Does a firm sale cover the contract price? If yes: Copper: no loss. At the end: Aluminum: a $15,000 loss.
-fork
-- Is the contract to buy noncancelable? | No > No loss yet
-- Has the market price fallen below it? | No > No loss
-- Does a firm sale cover the contract price? | Yes > Copper: no loss
-- (end) Aluminum: a $15,000 loss
-```
-
 </MultipleChoice>
 
 ## Estimating Ending Inventory {/* #estimating-ending-inventory */}
@@ -1044,23 +990,6 @@ Polar has consistently priced its goods at a markup of 25% on cost. Using the gr
 
 Goods available for sale are \$80,000 + \$320,000 - \$6,000 + \$10,000 = \$404,000, with freight-in included as part of the cost of purchases. With a 25% markup on cost, sales are 125% of cost, so estimated cost of goods sold is \$450,000 ÷ 1.25 = \$360,000, and estimated inventory at June 30 is \$44,000. Subtracting the \$8,000 salvaged leaves a loss of \$36,000.
 
-```drawing
-id: FIG-FAR-00376
-# What should have been there, less what was saved
-text: A running total: Goods available, $404,000; estimated cost of sales, minus $360,000; salvaged, minus $8,000; destroyed, $36,000.
-bridge h=360 $
-- (start) Goods // available | 404000
-- Estimated // cost of sales | -360000
-- Salvaged | -8000
-- (total) Destroyed | 36000
-[phone]
-table | Amount
-- Goods available | $404,000
-- Estimated cost of sales | (360,000)
-- Salvaged | (8,000)
-- (total) Destroyed | $36,000
-```
-
 </MultipleChoice>
 
 ### Retail Inventory Method {/* #retail-inventory-method */}
@@ -1118,25 +1047,6 @@ What amount should Polar report as inventory at cost in its December 31, Year 2,
   > This does not subtract the markdowns in computing ending inventory at retail (\$72,000 × 60%). Markdowns are left out of the ratio, but they still reduce the retail value of the goods on hand.
 
 Goods available at cost are \$192,000, including freight-in. At retail, before markdowns, they are \$320,000, so the conventional ratio is 60%. Ending inventory at retail is \$320,000 - \$12,000 - \$248,000 = \$60,000, and at cost it is \$60,000 × 60% = \$36,000.
-
-```drawing
-id: FIG-FAR-00377
-# Markdowns come off only after the ratio
-text: A running total: Available at retail, $320,000; net markdowns, minus $12,000; net sales, minus $248,000; on hand at retail, $60,000. At the 60% ratio, what is on hand is $36,000 at cost.
-bridge h=360 $
-- (start) Available // at retail | 320000
-- Net // markdowns | -12000
-- Net sales | -248000
-- (total) On hand // at retail | 60000
-small At the 60% ratio, what is on hand is $36,000 at cost.
-[phone]
-table | Amount
-- Available at retail | $320,000
-- Net markdowns | (12,000)
-- Net sales | (248,000)
-- (total) On hand at retail | $60,000
-small At the 60% ratio, what is on hand is $36,000 at cost.
-```
 
 </MultipleChoice>
 
@@ -1376,15 +1286,6 @@ In December, Year 2, Panda Industries shipped 100 tents that cost it \$180 each 
 
 A consignor keeps title to consigned goods until the consignee sells them, so the 60 tents still at Grizzly are Panda's inventory. The freight to deliver them to Grizzly, where they will be sold, is a cost of bringing them to a saleable location: \$900 ÷ 100 = \$9 a tent. Inventory on consignment is 60 × (\$180 + \$9) = \$11,340. The cost of the 40 tents sold, \$7,560, goes to cost of goods sold, and the selling price and commission affect Panda's revenue and selling expense, not its inventory.
 
-```drawing
-id: FIG-FAR-00381
-# Unsold tents stay Panda's, freight and all
-text: A bar. 100 tents at $189 each, with the freight to Grizzly: $7,560 (40 sold: cost of goods sold) and $11,340 (60 left: Panda's inventory).
-stack max=18900 100 tents at $189 each, with the freight to Grizzly
-- gray 7560 $7,560 ;; 40 sold: cost of goods sold
-- green 11340 $11,340 ;; 60 left: Panda's inventory
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00227">
@@ -1480,17 +1381,6 @@ Polar sold 700 units in Year 2. At December 31, Year 2, each unit had an estimat
 
 Under periodic FIFO, the 300 units on hand are the last ones bought, at \$25 each: \$7,500. NRV is the selling price less the costs to sell, \$26 - \$3 = \$23 a unit, or \$6,900. Because NRV is below cost, Polar writes the inventory down by \$600 to \$6,900. Replacement cost and the normal profit margin matter only under lower of cost or market.
 
-```drawing
-id: FIG-FAR-00384
-# First find the cost, then see if it holds
-text: Bars to compare. FIFO cost of the 300 newest units: $7,500. Net realizable value, at $23 a unit: $6,900 and $600.
-stack max=7500 FIFO cost of the 300 newest units
-- gray 7500 $7,500
-stack max=7500 Net realizable value, at $23 a unit
-- green 6900 __$6,900__
-- (hatch) 600 $600
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00230">
@@ -1560,24 +1450,6 @@ Dr. Inventory[a] 1,500
 Dec 31, Year 2
 Dr. Cost of goods sold[x] 5,000
     Cr. Inventory[a] 5,000
-```
-
-```drawing
-id: FIG-FAR-00386
-# Record the receipt before you call it shrinkage
-text: A running total: Perpetual records, $84,000; goods received, plus $1,500; shrinkage, minus $5,000; the count, $80,500.
-bridge h=340 min=75000 $
-- (start) Perpetual // records | 84000
-- Goods received | +1500
-- Shrinkage | -5000
-- (total) The count | 80500
-small The columns start at $75,000.
-[phone]
-table | Amount
-- Perpetual records | $84,000
-- Goods received | 1,500
-- Shrinkage | (5,000)
-- (total) The count | $80,500
 ```
 
 </MultipleChoice>

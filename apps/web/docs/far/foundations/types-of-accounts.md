@@ -130,16 +130,6 @@ During Year 2, Bear Co. paid \$30,000 to reacquire 1,000 shares of its own commo
 
 Treasury stock is the company's own stock, reacquired and not retired. Like owner's withdrawals in a proprietorship, it is a contra-equity account: it has a debit balance and reduces total equity, rather than appearing among the assets or in the income statement.
 
-```drawing
-id: FIG-FAR-00991
-# Cash goes down, and equity goes down with it
-text: A table. Assets: cash: -$30,000. Liabilities: None. Equity: treasury stock: -$30,000.
-table | Change
-- Assets: cash | -$30,000
-- Liabilities | None
-- (total) Equity: treasury stock | __-$30,000__
-```
-
 </MultipleChoice>
 
 ### The Accounting Equation {/* #the-accounting-equation */}
@@ -204,25 +194,6 @@ During Year 2, Polar Co.'s total assets increased by \$150,000 and its total lia
 
 By the accounting equation, equity rose by the increase in assets less the increase in liabilities: \$150,000 - \$40,000 = \$110,000. Equity changes through transactions with owners and through income, so net income is \$110,000 - \$50,000 of stock issued + \$15,000 of treasury stock bought + \$25,000 of dividends = \$100,000.
 
-```drawing
-id: FIG-FAR-00992
-# Net income is what the owners' dealings do not explain
-text: A running total: Stock issued, $50,000; treasury stock, minus $15,000; dividends, minus $25,000; net income, plus $100,000; change in equity, $110,000.
-bridge h=360 $
-- (start) Stock // issued | 50000
-- Treasury // stock | -15000
-- Dividends | -25000
-- __Net // income__ | +100000
-- (total) Change // in equity | 110000
-[phone]
-table | Amount
-- Stock issued | $50,000
-- Treasury stock | (15,000)
-- Dividends | (25,000)
-- __Net income__ | 100,000
-- (total) Change in equity | $110,000
-```
-
 </MultipleChoice>
 
 ---
@@ -273,24 +244,6 @@ What amount should Polar report as net sales for Year 2?
   > This subtracts returns and allowances but not sales discounts. A discount for early payment also reduces what Polar receives for its goods, so it is a contra-revenue account too.
 
 Contra-revenue accounts have debit balances and reduce gross sales to net sales: \$640,000 - \$22,000 - \$8,000 = \$610,000. Freight-out is a selling expense, cost of goods sold is an expense, and the gain is reported outside sales.
-
-```drawing
-id: FIG-FAR-00993
-# Only cuts in the price come off gross sales
-text: A running total: Sales, $640,000; returns and allowances, minus $22,000; sales discounts, minus $8,000; net sales, $610,000.
-bridge h=340 min=580000 $
-- (start) Sales | 640000
-- Returns and // allowances | -22000
-- Sales // discounts | -8000
-- (total) Net sales | 610000
-small The columns start at $580,000.
-[phone]
-table | Amount
-- Sales | $640,000
-- Returns and allowances | (22,000)
-- Sales discounts | (8,000)
-- (total) Net sales | $610,000
-```
 
 </MultipleChoice>
 
@@ -394,18 +347,6 @@ What amount should Grizzly report as other comprehensive income for Year 2?
   > This adds the gain on the tow truck. A realized gain on selling equipment is reported in net income.
 
 Only a short list of items goes to OCI: here, the \$4,000 unrealized gain on available-for-sale debt securities and the \$3,000 translation gain, for \$7,000. The \$1,500 loss on the listed equity securities and the \$2,000 gain on the truck are reported in net income.
-
-```drawing
-id: FIG-FAR-00995
-# Two of the four items go to OCI, and two to net income
-text: A table. Available-for-sale debt securities, OCI: $4,000. Translation of a subsidiary, OCI: 3,000. Listed equity securities, Net income: ($1,500). Sale of the tow truck, Net income: 2,000. Total, Net income: $500; OCI: $7,000.
-table | Net income | OCI
-- Available-for-sale debt securities | | $4,000
-- Translation of a subsidiary | | 3,000
-- Listed equity securities | ($1,500) |
-- Sale of the tow truck | 2,000 |
-- (total) Total | $500 | __$7,000__
-```
 
 </MultipleChoice>
 
@@ -552,21 +493,6 @@ Which of the following accounts in Bear Co.'s trial balance is a contra account 
 
 A contra account carries the opposite balance of the account it reduces. Contra-assets, such as accumulated depreciation and the allowance for credit losses, have credit balances. Contra-liabilities, such as a discount on bonds payable, and contra-equity accounts, such as treasury stock, have debit balances.
 
-```drawing
-id: FIG-FAR-00997
-# A contra account sits on the opposite side
-text: A table. An asset, Normal balance: Debit; Its contra account: Credit: accumulated depreciation. A liability, Normal balance: Credit; Its contra account: Debit: discount on bonds payable. Equity, Normal balance: Credit; Its contra account: Debit: treasury stock.
-table What it reduces | Normal balance | Its contra account
-- An asset | Debit | Credit: accumulated depreciation
-- A liability | Credit | __Debit: discount on bonds payable__
-- Equity | Credit | Debit: treasury stock
-[phone]
-table Reduces | Its side | Contra side
-- An asset | Debit | Credit
-- A liability | Credit | __Debit__
-- Equity | Credit | Debit
-```
-
 </MultipleChoice>
 
 ## Review Questions {/* #review-questions */}
@@ -601,25 +527,6 @@ What amount should Grizzly report as total assets in its December 31, Year 2, ba
 
 Assets are reported net of their contra-assets: \$25,000 + (\$80,000 - \$4,000) + \$45,000 + (\$150,000 - \$60,000) = \$236,000. A debit balance does not make an account an asset: the discount on bonds payable reduces liabilities, and treasury stock reduces equity.
 
-```drawing
-id: FIG-FAR-00998
-# Each asset goes in less its own contra account
-text: A table. Cash, Balance: $25,000; Net: $25,000. Receivables, Balance: 80,000; Contra: (4,000); Net: 76,000. Inventory, Balance: 45,000; Net: 45,000. Equipment, Balance: 150,000; Contra: (60,000); Net: 90,000. Total assets, Net: $236,000.
-table | Balance | Contra | Net
-- Cash | $25,000 | | $25,000
-- Receivables | 80,000 | (4,000) | 76,000
-- Inventory | 45,000 | | 45,000
-- Equipment | 150,000 | (60,000) | 90,000
-- (total) Total assets | | | $236,000
-[phone]
-table | Contra | Net
-- Cash | | $25,000
-- Receivables | (4,000) | 76,000
-- Inventory | | 45,000
-- Equipment | (60,000) | 90,000
-- (total) Total assets | | $236,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00889">
@@ -648,27 +555,6 @@ What amount should Polar report as total stockholders' equity in its December 31
 
 Equity is the credit-balance equity accounts less the contra-equity accounts: common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income, less treasury stock, for \$216,000. Dividends payable is an obligation to the stockholders, so it is a current liability.
 
-```drawing
-id: FIG-FAR-00999
-# Treasury stock comes off, and dividends payable stays out
-text: A running total: Common stock, $100,000; paid-in capital, plus $40,000; retained earnings, plus $85,000; AOCI, plus $6,000; treasury stock, minus $15,000; total equity, $216,000.
-bridge h=360 $
-- (start) Common // stock | 100000
-- Paid-in // capital | +40000
-- Retained // earnings | +85000
-- AOCI | +6000
-- Treasury // stock | -15000
-- (total) Total // equity | 216000
-[phone]
-table | Amount
-- Common stock | $100,000
-- Paid-in capital | 40,000
-- Retained earnings | 85,000
-- AOCI | 6,000
-- Treasury stock | (15,000)
-- (total) Total equity | $216,000
-```
-
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00890">
@@ -685,21 +571,6 @@ Panda Industries manufactures furniture and carries no flood insurance. Which of
   > A flood is incidental to Panda's operations, and the destroyed goods bring in no revenue. The decrease in equity is a loss.
 
 Expenses are the costs of carrying out an entity's central operations; losses are decreases in equity from peripheral or incidental events. Panda did not give up the furniture to earn revenue, so the cost of the inventory the flood destroyed is a loss. The other three are costs of making and selling furniture.
-
-```drawing
-id: FIG-FAR-01000
-# The flood earned nothing for Panda
-text: A table. Given up to earn revenue?, Furniture sold: Yes; Furniture flooded: No. Part of the main business?, Furniture sold: Yes; Furniture flooded: No. Its cost is, Furniture sold: An expense; Furniture flooded: A loss.
-table | Furniture sold | Furniture flooded
-- Given up to earn revenue? | Yes | No
-- Part of the main business? | Yes | No
-- (total) Its cost is | An expense | __A loss__
-[phone]
-table Furniture | Sold | Flooded
-- Given up for revenue? | Yes | No
-- Main business? | Yes | No
-- (total) Its cost is | Expense | __Loss__
-```
 
 </MultipleChoice>
 
